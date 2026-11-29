@@ -503,7 +503,8 @@ namespace MOD_nE7UL2.Mod
                 MapBuildPropertyEvent.AddBuildProperty(townB_atk, -(MapBuildPropertyEvent.GetBuildProperty(townB_atk) * 0.1).Parse<long>());
                 //B pillage
                 var tmp = damagedBudget / 2;
-                var give_for_joint = (tmp / TeamBWUnits.Count).FixValue(0, ModConst.MAX_VALUE).Parse<int>();
+                // no unit of team B (BugSplat 18: division by zero): the attacking town takes it all
+                var give_for_joint = TeamBWUnits.Count == 0 ? 0 : (tmp / TeamBWUnits.Count).FixValue(0, ModConst.MAX_VALUE).Parse<int>();
                 var pillagedBudget = damagedBudget - (give_for_joint * TeamBWUnits.Count);
                 MapBuildPropertyEvent.AddBuildProperty(BuildBaseB, pillagedBudget);
                 foreach (var wunit in TeamBWUnits)
@@ -987,6 +988,14 @@ namespace MOD_nE7UL2.Mod
             }
         }
 
+        /// <summary>Share of the units of a team lost in the battle (0..1; 0 when the team had no unit).</summary>
+        private static float LossRate(TeamSideEnum side)
+        {
+            var max = GetTeamInfo<float>(side, TeamInfoEnum.UnitCountMax);
+            if (max <= 0f) return 0f;
+            return Math.Max(0f, Math.Min(1f, 1f - GetTeamInfo<float>(side, TeamInfoEnum.UnitCount) / max));
+        }
+
         /// <summary>
         /// Applies the result (budgets, buildings, reputation).
         /// </summary>
@@ -1017,7 +1026,7 @@ namespace MOD_nE7UL2.Mod
                         if (SMLocalConfigsEvent.Instance.Configs.DestroyBuildingAfterTownWar)
                             BuildingArrangeEvent.Destroy(BuildBaseA, BuildingCostEnum.GetAllEnums<BuildingCostEnum>().Where(x => BuildingArrangeEvent.IsBuilt(BuildBaseA, x)).ToArray().Random());
                     }
-                    var lossrateA = 1f - (GetTeamInfo<float>(TeamSideEnum.TeamA, TeamInfoEnum.UnitCount) / GetTeamInfo<float>(TeamSideEnum.TeamA, TeamInfoEnum.UnitCountMax));
+                    var lossrateA = LossRate(TeamSideEnum.TeamA);
                     MapBuildPropertyEvent.AddBuildProperty(BuildBaseA, -(MapBuildPropertyEvent.GetBuildProperty(BuildBaseA) * lossrateA).Parse<long>());
                     //B damaged
                     if (IsBattleTownWar())
@@ -1054,11 +1063,12 @@ namespace MOD_nE7UL2.Mod
                     if (IsBattleTownWar())
                     {
                         //B damaged
-                        var lossrateB = 1f - (GetTeamInfo<float>(TeamSideEnum.TeamB, TeamInfoEnum.UnitCount) / GetTeamInfo<float>(TeamSideEnum.TeamB, TeamInfoEnum.UnitCountMax));
+                        var lossrateB = LossRate(TeamSideEnum.TeamB);
                         MapBuildPropertyEvent.AddBuildProperty(BuildBaseB, -(MapBuildPropertyEvent.GetBuildProperty(BuildBaseB) * lossrateB).Parse<long>());
                         //B pillage
                         var tmp = damagedBudget / 2;
-                        var give_for_joint = (tmp / TeamBWUnits.Count).FixValue(0, ModConst.MAX_VALUE).Parse<int>();
+                        // no unit of team B (BugSplat 18: division by zero): the attacking town takes it all
+                        var give_for_joint = TeamBWUnits.Count == 0 ? 0 : (tmp / TeamBWUnits.Count).FixValue(0, ModConst.MAX_VALUE).Parse<int>();
                         var pillagedBudget = damagedBudget - (give_for_joint * TeamBWUnits.Count);
                         MapBuildPropertyEvent.AddBuildProperty(BuildBaseB, pillagedBudget);
                         foreach (var wunit in TeamBWUnits)

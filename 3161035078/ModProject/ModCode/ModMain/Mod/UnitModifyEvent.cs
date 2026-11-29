@@ -221,7 +221,7 @@ namespace MOD_nE7UL2.Mod
                 foreach (var abi in wunit.data.unitData.GetActionMartial(MartialType.Ability))
                 {
                     var martialData = abi.data.To<DataProps.MartialData>();
-                    if (wunit.data.unitData.abilitys.Contains(martialData.data.soleID))
+                    if (HasAbility(wunit, martialData.data.soleID))
                     {
                         var expertLvl = ExpertEvent.GetExpertLvl(martialData.data.soleID, martialData.data.propsInfoBase.grade, martialData.data.propsInfoBase.level);
                         rs += UnitModifyHelper.GetAbilityExpertAtk(atk, expertLvl, martialData.data.propsInfoBase.grade, martialData.data.propsInfoBase.level);
@@ -277,7 +277,7 @@ namespace MOD_nE7UL2.Mod
                 foreach (var abi in wunit.data.unitData.GetActionMartial(MartialType.Ability))
                 {
                     var martialData = abi.data.To<DataProps.MartialData>();
-                    if (wunit.data.unitData.abilitys.Contains(martialData.data.soleID))
+                    if (HasAbility(wunit, martialData.data.soleID))
                     {
                         var expertLvl = ExpertEvent.GetExpertLvl(martialData.data.soleID, martialData.data.propsInfoBase.grade, martialData.data.propsInfoBase.level);
                         rs += UnitModifyHelper.GetAbilityExpertDef(def, expertLvl, martialData.data.propsInfoBase.grade, martialData.data.propsInfoBase.level);
@@ -299,6 +299,22 @@ namespace MOD_nE7UL2.Mod
             }
 
             return Instance.CachedValues[k];
+        }
+
+        /// <summary>
+        /// The ability (martial art) is equipped: abilitys of the unit holds its soleID. A broken string in the array (written by
+        /// another mod: BugSplat 26, "Length cannot be less than zero" in Il2CppStringArray.Contains) is skipped, not thrown.
+        /// </summary>
+        public static bool HasAbility(WorldUnitBase wunit, string soleId)
+        {
+            var arr = wunit?.data?.unitData?.abilitys;
+            if (arr == null || soleId == null) return false;
+            for (var i = 0; i < arr.Length; i++)
+            {
+                try { if (arr[i] == soleId) return true; }
+                catch (ArgumentOutOfRangeException) { }
+            }
+            return false;
         }
 
         /// <summary>
@@ -328,7 +344,7 @@ namespace MOD_nE7UL2.Mod
                 foreach (var abi in wunit.data.unitData.GetActionMartial(MartialType.Ability))
                 {
                     var martialData = abi.data.To<DataProps.MartialData>();
-                    if (wunit.data.unitData.abilitys.Contains(martialData.data.soleID))
+                    if (HasAbility(wunit, martialData.data.soleID))
                     {
                         var expertLvl = ExpertEvent.GetExpertLvl(martialData.data.soleID, martialData.data.propsInfoBase.grade, martialData.data.propsInfoBase.level);
                         rs += UnitModifyHelper.GetAbilityExpertHp(hpMax, expertLvl, martialData.data.propsInfoBase.grade, martialData.data.propsInfoBase.level);
@@ -377,7 +393,7 @@ namespace MOD_nE7UL2.Mod
                 foreach (var abi in wunit.data.unitData.GetActionMartial(MartialType.Ability))
                 {
                     var martialData = abi.data.To<DataProps.MartialData>();
-                    if (wunit.data.unitData.abilitys.Contains(martialData.data.soleID))
+                    if (HasAbility(wunit, martialData.data.soleID))
                     {
                         var expertLvl = ExpertEvent.GetExpertLvl(martialData.data.soleID, martialData.data.propsInfoBase.grade, martialData.data.propsInfoBase.level);
                         rs += UnitModifyHelper.GetAbilityExpertMp(mpMax, expertLvl, martialData.data.propsInfoBase.grade, martialData.data.propsInfoBase.level);
@@ -423,7 +439,7 @@ namespace MOD_nE7UL2.Mod
                 foreach (var abi in wunit.data.unitData.GetActionMartial(MartialType.Ability))
                 {
                     var martialData = abi.data.To<DataProps.MartialData>();
-                    if (wunit.data.unitData.abilitys.Contains(martialData.data.soleID))
+                    if (HasAbility(wunit, martialData.data.soleID))
                     {
                         var expertLvl = ExpertEvent.GetExpertLvl(martialData.data.soleID, martialData.data.propsInfoBase.grade, martialData.data.propsInfoBase.level);
                         rs += UnitModifyHelper.GetAbilityExpertSp(spMax, expertLvl, martialData.data.propsInfoBase.grade, martialData.data.propsInfoBase.level);
@@ -483,7 +499,7 @@ namespace MOD_nE7UL2.Mod
                 foreach (var abi in wunit.data.unitData.GetActionMartial(MartialType.Step))
                 {
                     var martialData = abi.data.To<DataProps.MartialData>();
-                    if (wunit.data.unitData.abilitys.Contains(martialData.data.soleID))
+                    if (HasAbility(wunit, martialData.data.soleID))
                     {
                         var expertLvl = ExpertEvent.GetExpertLvl(martialData.data.soleID, martialData.data.propsInfoBase.grade, martialData.data.propsInfoBase.level);
                         rs += UnitModifyHelper.GetStepExpertSpeed(expertLvl, martialData.data.propsInfoBase.grade, martialData.data.propsInfoBase.level);

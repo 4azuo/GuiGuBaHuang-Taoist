@@ -78,6 +78,10 @@ A town master player can also **declare war** on another town from its guardians
 
 `IsBattleTownWar()`, `IsBattleMonstWave()`, `IsBattleMonstWaveOnTown()`, `IsBattleMonstWaveOnSect()` (read by other battle features to skip these battles), `TownWar`, `MonstWave`, `CallToDefend`.
 
+## Fixes
+
+- 6.4.1: the loss rate of a team is 0 when it had no unit (`LossRate`), and a town war won by team B with no unit of team B left gives nothing to share (division by zero: bugsplat #18), in the player battle and the simulated one.
+
 ## Tests
 
 TM-23.

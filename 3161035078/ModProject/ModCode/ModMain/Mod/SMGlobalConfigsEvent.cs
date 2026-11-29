@@ -1138,6 +1138,19 @@ namespace MOD_nE7UL2.Mod
         /// <summary>
         /// Reads configs from a file.
         /// </summary>
+        /// <summary>A file of S&amp;M configs that can be imported: JSON of the configs, not empty, not "null".</summary>
+        public static bool IsImportable(string filePath)
+        {
+            try
+            {
+                return File.Exists(filePath) && JsonConvert.DeserializeObject<SMGlobalConfigsEvent>(File.ReadAllText(filePath)) != null;
+            }
+            catch
+            {
+                return false;
+            }
+        }
+
         private void ImportConfigs()
         {
             using (var dialog = new System.Windows.Forms.OpenFileDialog
@@ -1149,7 +1162,9 @@ namespace MOD_nE7UL2.Mod
                 {
                     CacheHelper.FlushWrites(); // a queued write must not land over the imported file
                     var confPath = CacheHelper.GetGlobalCacheFilePath(ModId, CacheId);
-                    if (FileHelper.IsReadable<SMGlobalConfigsEvent>(confPath))
+                    // the chosen file (was: the current file, always readable) and not empty / "null" (BugSplat 15: null copied over
+                    // the configs, then "Non-static method requires a target" in ReloadGlobalCachableObject)
+                    if (IsImportable(dialog.FileName))
                     {
                         uiCustom.Dispose();
                         File.Copy(dialog.FileName, confPath, true);

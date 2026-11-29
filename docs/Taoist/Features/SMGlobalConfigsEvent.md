@@ -173,6 +173,10 @@ by `WrapText` (about 140 Latin characters).
 
 `CalSMTotalScore()` sums the score of every enabled component whose condition holds; `CalCompScore(comp)`, `IsEnableComp(comp)`. `ShowTrainer(on)` (tests) sets the trainer toggle.
 
+## Fixes
+
+- 6.4.1: Import checks the **chosen** file (`IsImportable`: JSON of the configs, not empty, not `null`); it checked the current configs file (always readable), so an empty file was copied over the configs and the reload threw "Non-static method requires a target" (bugsplat #15).
+
 ## Tests
 
 TT-02.

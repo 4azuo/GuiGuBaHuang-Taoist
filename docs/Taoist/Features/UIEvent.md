@@ -38,6 +38,10 @@ Refine slots of an item another unit sells are hidden (`other500020083`) unless 
 
 Formulas: [UnitModifyEvent](UnitModifyEvent.md), [ExpertEvent](ExpertEvent.md), [CustomRefineEvent](CustomRefineEvent.md).
 
+## Fixes
+
+- 6.4.1: `PropInfo` without an item (or an item without a config) shows no refine texts (was a NullReferenceException in `IsRing`, bugsplat #17/#27).
+
 ## Tests
 
 TG-24, TG-26, TG-48.

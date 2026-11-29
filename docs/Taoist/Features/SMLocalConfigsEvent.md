@@ -23,7 +23,7 @@ Per-save copy of the S&M configs. Almost every Taoist feature reads its options 
 
 ## Notes
 
-- The level-up exp is changed in the game config table in memory, once per game load. Because the table is reloaded with the game, the rate is not applied twice.
+- The level-up exp (and the other [ConfBalance](ConfBalance.md) values) is worked out again from the values of the game at each save load, so the rate is never applied twice; the tables the game loads again after the title screen are kept anew (fix 6.3.3).
 - A save created before an option existed gets that option's default value from the class initializer.
 
 ## Tests

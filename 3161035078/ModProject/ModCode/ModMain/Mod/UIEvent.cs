@@ -412,6 +412,9 @@ namespace MOD_nE7UL2.Mod
                  (g.ui.HasUI(UIType.PropSelect) || g.ui.HasUI(UIType.PlayerInfo) || g.ui.HasUI(UIType.TownStorage) || (g.ui.HasUI(UIType.NPCInfo) && g.world.playerUnit.GetLuck(UnitTypeLuckEnum.Merchant.Value.Parse<int>()) != null)))
             {
                 var uiPropInfo = g.ui.GetUI<UIPropInfo>(UIType.PropInfo);
+                // the window may show nothing yet (no item / no config of the item: BugSplat 17, 27, NullReferenceException in IsRing)
+                if (uiPropInfo?.propData?.propsItem == null)
+                    return;
                 if (uiPropInfo.propData.propsItem.IsRing() != null)
                 {
                     var refineLvl = CustomRefineEvent.GetRefineLvl(uiPropInfo.propData);
@@ -539,7 +542,7 @@ namespace MOD_nE7UL2.Mod
             var uiArtifactInfo = g.ui.GetUI<UIArtifactInfo>(UIType.ArtifactInfo);
             var uiPropInfo = g.ui.GetUI<UIPropInfo>(UIType.PropInfo);
 
-            if (uiPropInfo.IsExists() &&
+            if (uiPropInfo.IsExists() && uiPropInfo.propData?.propsItem != null &&
                 (g.ui.HasUI(UIType.PropSelect) || g.ui.HasUI(UIType.PlayerInfo) || g.ui.HasUI(UIType.TownStorage) || (g.ui.HasUI(UIType.NPCInfo) && g.world.playerUnit.GetLuck(UnitTypeLuckEnum.Merchant.Value.Parse<int>()) != null)))
             {
                 if (uiPropInfo.propData.propsItem.IsRing() != null && IsReady(uiPropInfo_textRefineAdj3, uiPropInfo))

@@ -526,6 +526,7 @@ namespace MOD_nE7UL2.Mod
 
                 //remove error
                 //DebugHelper.WriteLine("1");
+                MarketStack.RemoveAll(x => x == null);
                 foreach (var item in MarketStack.ToArray())
                 {
                     //cancel
@@ -840,8 +841,10 @@ namespace MOD_nE7UL2.Mod
         {
             var ui = g.ui.OpenUISafe<UINPCSearch>(UIType.NPCSearch);
             ui.InitData(new Vector2Int(0, 0));
-            var town = g.world.playerUnit.GetMapBuild<MapBuildTown>();
-            ui.units = MarketStack.Where(x => x.TownId == town.buildData.id && predicate(x)).DistinctBySafe(x => x.SellerId).Select(x => x.Seller).ToIl2CppList();
+            // a null listing (save file) or no town under the player: BugSplat 16, NullReferenceException in this filter
+            var townId = g.world.playerUnit.GetMapBuild<MapBuildTown>()?.buildData?.id;
+            MarketStack.RemoveAll(x => x == null);
+            ui.units = MarketStack.Where(x => townId != null && x.TownId == townId && predicate(x)).DistinctBySafe(x => x.SellerId).Select(x => x.Seller).Where(x => x != null).ToIl2CppList();
             ui.UpdateUI();
             IsOpenMarket = true;
         }

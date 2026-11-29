@@ -69,6 +69,10 @@ GetSkillCD = adjustment SkillCD / 100 x current rate
 
 The adjustment is a percent of the game's cooldown rate (`ItemCD` base = grade, `SkillCD` base = grade, see [CustomRefineEvent](CustomRefineEvent.md)).
 
+## Fixes
+
+- 6.4.1: `HasAbility(wunit, soleId)` reads `abilitys` string by string and skips a broken string (written by another mod: "Length cannot be less than zero" in `Il2CppStringArray.Contains`, bugsplat #26); used by every ability bonus and `ExpertEvent`.
+
 ## Tests
 
 TG-17.

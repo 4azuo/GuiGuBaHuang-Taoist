@@ -118,6 +118,10 @@ Paid to the budget of the town / sect where the player stands; the slot gets a n
 
 `AddRefineExp`, `GetRefineExp`, `GetRefineLvl`, `ExpForLevel`, `GetCustomAdjType(props, i)`, `GetCustomAdjTypes`, `GetCustomAdjValue(wunit, type)`, `Reroll`, `RerollCost`, `CopyAdj(from, to)` (copies slots and exp to another item, e.g. when an item is replaced).
 
+## Fixes
+
+- 6.4.1: `GetEquippedRefinableItems` returns no item when the game cannot read the equipment of a unit (its `GetEquipProps` threw a NullReferenceException for a unit entering a battle, `BattleModifyEvent.OnBattleUnitInto`: bugsplat group 6, 5 reports 6.0-6.3.1); logged once per unit.
+
 ## Tests
 
 TG-08, TG-48.

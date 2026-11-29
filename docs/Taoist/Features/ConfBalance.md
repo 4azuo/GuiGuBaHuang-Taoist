@@ -22,8 +22,15 @@ rates at 0 (`ModMain.OnLoadClass`) and each time a save is loaded (`SMLocalConfi
 saves in the same session never multiplies twice (until 6.3 the level-up exp rate was multiplied again at each load).
 A power-up value used by several pills is scaled once (`AddPowerUpValue`).
 
+Back to the title screen the game loads its config tables again (new objects, values of the game) and `ModMain.OnLoadClass`
+runs again: `Init` keeps the values of each **new** table (`KeptRows`: rows kept per table object, key = pointer of the
+first row; the same table is not read again since its values are scaled). Until 6.3.3 `Init` ran once per session: the
+next saves of the session wrote the S&M rates into the old tables and played with the values of the game (player report:
+Levelup Exp +100 % gave 6,000 on the first new character, 3,000 on the next one after the main menu; the same for skill
+mastery exp, MP cost, cooldown, basis / Dao point requirements and power-up pills, and the ratios of `mod_configs.json`).
+
 New defaults of 6.3 in `mod_configs.json`: `SkillMpCostRatio` 1.3 / 1.5 / 1.8 / 2.2 / 2.8 / 3.6 / 5 / 7 / 10 / 14 (was up to 25),
 `SkillZizhiBaseRatio` 1.1 / 1.3 / 1.7 / 2.2 / 3 / 4 / 5.5 / 7.5 / 10 / 14 (was up to 25), `PowerUpPillEfxRatio` 6 / 8 / 11 / 14 / 18 / 23 / 29 /
 36 / 45 / 55 (was 10..100).
 
-Tests: unit tests `BalanceTests.ConfBalance_ScaleAndKinds`, `ModConfigs_Ratios`, `SkillSliders_Score`; autotests TG-92, TG-91, TT-02.
+Tests: unit tests `ConfBalanceTests` (`KeptRows`: a new table after the title screen), `BalanceTests.ConfBalance_ScaleAndKinds`, `ModConfigs_Ratios`, `SkillSliders_Score`; autotests TG-92, TG-91, TT-02.

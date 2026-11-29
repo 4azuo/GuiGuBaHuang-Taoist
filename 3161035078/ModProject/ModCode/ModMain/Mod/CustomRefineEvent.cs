@@ -287,12 +287,26 @@ namespace MOD_nE7UL2.Mod
         }
 
         /// <summary>
-        /// Equipped refinable items.
+        /// Equipped refinable items (none when the game cannot read the equipment of the unit: BugSplat group 6, the game's
+        /// GetEquipProps threw a NullReferenceException for a unit entering a battle, 5 reports 6.0-6.3.1).
         /// </summary>
         public static List<DataProps.PropsData> GetEquippedRefinableItems(WorldUnitBase wunit)
         {
-            return wunit.GetEquippedProps().Where(x => IsRefinableItem(x)).ToList();
+            if (wunit?.data?.unitData?.propData == null)
+                return new List<DataProps.PropsData>();
+            try
+            {
+                return wunit.GetEquippedProps().Where(x => IsRefinableItem(x)).ToList();
+            }
+            catch (UnhollowerBaseLib.Il2CppException ex)
+            {
+                if (_equipErrors.Add(wunit.GetUnitId()))
+                    DebugHelper.WriteLine($"CustomRefineEvent: equipment of {wunit.GetUnitId()} not readable by the game: {ex.Message}");
+                return new List<DataProps.PropsData>();
+            }
         }
+
+        private static readonly HashSet<string> _equipErrors = new HashSet<string>();
 
         /// <summary>
         /// Ring, outfit, artifact or mount.

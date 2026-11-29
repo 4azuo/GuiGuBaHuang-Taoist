@@ -38,7 +38,7 @@ namespace MOD_nE7UL2.Mod
                     {
                         if (wunit.IsPlayer())
                         {
-                            if (martialType != MartialType.Ability || !wunit.data.unitData.abilitys.Contains(martialData.data.soleID))
+                            if (martialType != MartialType.Ability || !UnitModifyEvent.HasAbility(wunit, martialData.data.soleID))
                                 continue;
                             AddExpertExp(wunit, martialData.data.soleID, Configs.SkillExpRatios[martialType] * ticks);
                         }

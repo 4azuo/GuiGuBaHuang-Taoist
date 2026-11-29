@@ -38,6 +38,7 @@ contribution     = max(1, value / CurMonthRatio)     (0 when value is 0)
 
 - On a new save no month has passed: the ratio is drawn when the selector opens (it was 0 -> division by zero).
 - The selected items are removed by the game's selector.
+- 6.4.1: the value of the selected items is summed in `long` and capped at `int.MaxValue` (many expensive items overflowed: bugsplat #23).
 
 ## Tests
 

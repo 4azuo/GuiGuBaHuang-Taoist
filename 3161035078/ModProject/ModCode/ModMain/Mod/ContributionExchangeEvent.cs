@@ -132,7 +132,8 @@ namespace MOD_nE7UL2.Mod
         /// </summary>
         private int CalExchangeSpiritStones()
         {
-            return UIPropSelect.allSlectDataProps.allProps.ToArray().Sum(x => x.propsInfoBase.sale * x.propsCount);
+            // long: many expensive items overflowed int (BugSplat 23: OverflowException in Sum); the town money is an int
+            return UIPropSelect.allSlectDataProps.allProps.ToArray().Sum(x => (long)x.propsInfoBase.sale * x.propsCount).FixValue(0, int.MaxValue).Parse<int>();
         }
 
         /// <summary>
