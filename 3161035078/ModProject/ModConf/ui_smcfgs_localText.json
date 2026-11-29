@@ -1562,9 +1562,9 @@
 	{
 		"id": -1000001245,
 		"key": "smcfgs245",
-		"en": "Hidden NPC info: the NPC window shows what you can perceive (realm gap, spirit sense, insight, luck) and what the NPC tells you (intimacy, a greeting for the name). Off: every NPC in full.",
-		"ch": "隐藏NPC信息：NPC窗口只显示你能察觉的（境界差、神识、悟性、气运）和对方愿意告诉你的（亲密度，打招呼后得知名字）。关闭：所有NPC完整显示。",
-		"tc": "隱藏NPC資訊：NPC視窗只顯示你能察覺的（境界差、神識、悟性、氣運）和對方願意告訴你的（親密度，打招呼後得知名字）。關閉：所有NPC完整顯示。",
-		"kr": "NPC 정보 숨김: NPC 창은 당신이 감지할 수 있는 것(경지 차이, 신식, 오성, 기운)과 상대가 알려주는 것(친밀도, 인사 후 이름)만 보여줍니다. 끄기: 모든 NPC를 완전히 표시."
+		"en": "Hidden NPC info: the NPC window shows what you can perceive (realm gap, spirit sense, insight, luck) and what the NPC tells you (intimacy, a greeting for the name). A close look at someone far above may backfire; hostile cultivators find you by their perception against your concealment (talismans). Off: every NPC in full.",
+		"ch": "隐藏NPC信息：NPC窗口只显示你能察觉的（境界差、神识、悟性、气运）和对方愿意告诉你的（亲密度，打招呼后得知名字）。近距离窥探远强于你的人可能遭到反噬；敌意修士以其感知对抗你的隐匿来寻找你（符箓）。关闭：所有NPC完整显示。",
+		"tc": "隱藏NPC資訊：NPC視窗只顯示你能察覺的（境界差、神識、悟性、氣運）和對方願意告訴你的（親密度，打招呼後得知名字）。近距離窺探遠強於你的人可能遭到反噬；敵意修士以其感知對抗你的隱匿來尋找你（符籙）。關閉：所有NPC完整顯示。",
+		"kr": "NPC 정보 숨김: NPC 창은 당신이 감지할 수 있는 것(경지 차이, 신식, 오성, 기운)과 상대가 알려주는 것(친밀도, 인사 후 이름)만 보여줍니다. 훨씬 강한 자를 가까이서 엿보면 반서를 당할 수 있고, 적대 수사는 감지로 당신의 은닉을 꿰뚫어 찾아옵니다(부적). 끄기: 모든 NPC를 완전히 표시."
 	}
 ]

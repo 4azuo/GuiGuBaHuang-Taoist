@@ -121,7 +121,7 @@ namespace MOD_nE7UL2.Mod
                         //stalker join battle
                         if (CommonTool.Random(0.00f, 100.00f).IsBetween(0.00f, Configs.StalkerJoinRate))
                         {
-                            var stalker = AroundUnits.FirstOrDefault(x => BattleAfterEvent.Instance.Stalkers.ContainsKey(x.GetUnitId()));
+                            var stalker = AroundUnits.FirstOrDefault(x => BattleAfterEvent.Instance.Stalkers.ContainsKey(x.GetUnitId()) && NpcConcealEvent.Finds(x));
                             if (stalker != null)
                             {
                                 var wunitId = stalker.GetUnitId();
@@ -144,6 +144,12 @@ namespace MOD_nE7UL2.Mod
                                     case Enum.StalkReasonEnum.MarketBuyerShowUp_Items:
                                         StalkerDrama("battleevent480110602", stalker, joined);
                                         break;
+                                    case Enum.StalkReasonEnum.Peeked:
+                                        StalkerDrama("conceal_stalker_peek", stalker, joined);
+                                        break;
+                                    case Enum.StalkReasonEnum.Constitution:
+                                        StalkerDrama("conceal_stalker_body", stalker, joined);
+                                        break;
                                     default:
                                         break;
                                 }
@@ -153,7 +159,7 @@ namespace MOD_nE7UL2.Mod
                         //enemy unit join battle
                         if (CommonTool.Random(0.00f, 100.00f).IsBetween(0.00f, Configs.RandomNpcJoinRate))
                         {
-                            var enemyUnit = AroundUnits.FirstOrDefault(x => IsEnemyUnit(g.world.playerUnit, x) >= 0);
+                            var enemyUnit = AroundUnits.FirstOrDefault(x => IsEnemyUnit(g.world.playerUnit, x) >= 0 && NpcConcealEvent.Finds(x));
                             if (enemyUnit != null)
                             {
                                 DebugHelper.WriteLine($"Enemy join: {enemyUnit.GetName()} ({enemyUnit.GetUnitId()})");

@@ -61,45 +61,46 @@ namespace MOD_nE7UL2.Mod
                 {
                     var uiCover = new UICover<UINPCInfo>(e.ui);
                     //hired unit
-                    // action column of the left panel (NpcInfoBar): each button with its info right under it, every tab
+                    // action column of the left panel (NpcInfoBar): the button alone (its info lines ran over the portrait),
+                    // the team / payment / cost are shown in the confirmation of the button
                     if (IsHired(uiCover.UI.unit))
                     {
-                        var pay = IsTeam(g.world.playerUnit, uiCover.UI.unit) && !IsFriend(g.world.playerUnit, uiCover.UI.unit)
-                            ? string.Format(GameTool.LS("other500020043"), GetRequiredSpiritStones(g.world.playerUnit, uiCover.UI.unit) / MONTHLY_PAYMENT_RATIO) : null;
-                        var team = ModTextHelper.LSF("ui_team_info", GetTeamInfoStr(uiCover.UI.unit));
                         if (isShowManageTeamUI || IsTeam(g.world.playerUnit, uiCover.UI.unit))
                         {
                             NpcInfoBar.Button(uiCover, () =>
                             {
-                                InfoDialog.Msg(GameTool.LS("team420041121"), GameTool.LS("team420041130"), MsgBoxButtonEnum.YesNo, () =>
+                                var pay = IsTeam(g.world.playerUnit, uiCover.UI.unit) && !IsFriend(g.world.playerUnit, uiCover.UI.unit)
+                                    ? string.Format(GameTool.LS("other500020043"), GetRequiredSpiritStones(g.world.playerUnit, uiCover.UI.unit) / MONTHLY_PAYMENT_RATIO) : null;
+                                var team = ModTextHelper.LSF("ui_team_info", GetTeamInfoStr(uiCover.UI.unit));
+                                InfoDialog.Msg(GameTool.LS("team420041121"), ConfirmText(GameTool.LS("team420041130"), team, pay), MsgBoxButtonEnum.YesNo, () =>
                                 {
                                     Dismiss(g.world.playerUnit, uiCover.UI.unit);
                                     g.ui.CloseUI(e.ui);
                                 });
-                            }, GameTool.LS("other500020012"), team, pay);
+                            }, GameTool.LS("other500020012"));
                         }
-                        else NpcInfoBar.Info(uiCover, null, team, pay);
+                        // a member of another team: nothing shown (the line ran over the portrait)
                     }
                     //hirable unit
                     else
                     {
                         if (!MapBuildPropertyEvent.IsTownGuardian(uiCover.UI.unit))
                         {
-                            string cost, rep;
-                            if (!IsFriend(g.world.playerUnit, uiCover.UI.unit))
-                            {
-                                cost = ModTextHelper.LSF("ui_team_hire_cost", GetRequiredSpiritStones(g.world.playerUnit, uiCover.UI.unit).ToString(ModConst.FORMAT_NUMBER), GetRequiredSpiritStones(g.world.playerUnit, uiCover.UI.unit) / MONTHLY_PAYMENT_RATIO);
-                                rep = ModTextHelper.LSF("ui_reputations", GetRequiredReputations(g.world.playerUnit, uiCover.UI.unit).ToString(ModConst.FORMAT_NUMBER));
-                            }
-                            else
-                            {
-                                cost = GameTool.LS("team420041132");
-                                rep = ModTextHelper.LSF("ui_reputations_n", GetRequiredReputations(g.world.playerUnit, uiCover.UI.unit));
-                            }
                             NpcInfoBar.Button(uiCover, () =>
                             {
                                 var player = g.world.playerUnit;
                                 var isFriend = IsFriend(player, uiCover.UI.unit);
+                                string cost, rep;
+                                if (!isFriend)
+                                {
+                                    cost = ModTextHelper.LSF("ui_team_hire_cost", GetRequiredSpiritStones(player, uiCover.UI.unit).ToString(ModConst.FORMAT_NUMBER), GetRequiredSpiritStones(player, uiCover.UI.unit) / MONTHLY_PAYMENT_RATIO);
+                                    rep = ModTextHelper.LSF("ui_reputations", GetRequiredReputations(player, uiCover.UI.unit).ToString(ModConst.FORMAT_NUMBER));
+                                }
+                                else
+                                {
+                                    cost = GameTool.LS("team420041132");
+                                    rep = ModTextHelper.LSF("ui_reputations_n", GetRequiredReputations(player, uiCover.UI.unit));
+                                }
 
                                 if (IsHired(player) && !IsTeamMaster(player))
                                 {
@@ -121,14 +122,14 @@ namespace MOD_nE7UL2.Mod
                                     return;
                                 }
 
-                                InfoDialog.Msg(GameTool.LS("team420041121"), GameTool.LS("team420041128"), MsgBoxButtonEnum.YesNo, () =>
+                                InfoDialog.Msg(GameTool.LS("team420041121"), ConfirmText(GameTool.LS("team420041128"), cost, rep), MsgBoxButtonEnum.YesNo, () =>
                                 {
                                     Hire(g.world.playerUnit, uiCover.UI.unit);
                                     if (!isFriend)
                                         player.AddUnitMoney(-requiredSpiritStones);
                                     g.ui.CloseUI(e.ui);
                                 });
-                            }, GameTool.LS("team420041133"), cost, rep);
+                            }, GameTool.LS("team420041133"), () => CanHire(g.world.playerUnit, uiCover.UI.unit));
                         }
                     }
                     uiCover.UpdateUI();
@@ -172,6 +173,24 @@ namespace MOD_nE7UL2.Mod
                     ui.ptextTip.text = GetTeamInfoStr(wunit);
                 }
             }
+        }
+
+        /// <summary>
+        /// Confirmation text: the question, then the info lines (cost, reputation, team, payment), empty ones left out.
+        /// </summary>
+        /// <summary>The master can hire the unit now: not a member of another team, the money (not for a friend) and the reputation.</summary>
+        public static bool CanHire(WorldUnitBase master, WorldUnitBase unit)
+        {
+            if (master == null || unit == null || unit.isDie || IsHired(master) && !IsTeamMaster(master)) return false;
+            if (!IsFriend(master, unit) && master.GetUnitMoney() < GetRequiredSpiritStones(master, unit)) return false;
+            return master.GetDynProperty(UnitDynPropertyEnum.Reputation).value >= GetRequiredReputations(master, unit);
+        }
+
+        public static string ConfirmText(string question, params string[] info)
+        {
+            var lines = new List<string> { question };
+            lines.AddRange(info.Where(x => !string.IsNullOrEmpty(x)));
+            return string.Join("\n", lines);
         }
 
         /// <summary>

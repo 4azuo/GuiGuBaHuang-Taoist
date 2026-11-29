@@ -70,6 +70,10 @@ Drama texts use `ModTextHelper.RandomLS` (random variants of a key).
 - `ModBattleEvent.School` / `Town` are the sect / town at the player's map position when the battle starts. Until 2026-11-19 these two rolls also required `DungeonHelper.IsArena()` (dungeon 24), which `IsJoinableBattle()` excludes, so they never happened.
 - `NPCJoin` skips units already in the battle.
 
+## Concealment of the player
+
+[NpcConcealEvent](NpcConcealEvent.md#the-players-concealment-npcconcealeventplayercs-design-8-and-9): a stalker or an enemy around joins the player's battle only after a roll of its find factor. Stalkers of the reasons `Peeked` / `Constitution` come with the dramas `conceal_stalker_peek` / `conceal_stalker_body`.
+
 ## Tests
 
 TB-07.

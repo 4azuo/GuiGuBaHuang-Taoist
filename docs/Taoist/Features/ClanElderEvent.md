@@ -93,6 +93,10 @@ in its affairs but vote on its wars and fight in them; one who flees a war is hu
 `JoinSeconds` (3), `BetrayAfterSeconds` (10), `BetrayLoyalty` (30), `BetrayLoyalMonths` (120), `BetrayIntimGap` (100),
 `BetrayLeaderHp` (0.5), `BetrayPowerRatio` (0.8), `BetrayRate` (0.05 a second), `BetrayMax` (1; 0: never).
 
+## Concealment of the player
+
+[NpcConcealEvent](NpcConcealEvent.md#the-players-concealment-npcconcealeventplayercs-design-8-and-9): a hunt on the player needs a roll of the hunter's find factor.
+
 ## Tests
 
 TG-90 (autotest: the elder joins the war battle, no betrayal at full HP, betrays under half of the HP, hunted, one a battle);

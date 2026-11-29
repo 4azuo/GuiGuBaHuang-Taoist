@@ -21,6 +21,7 @@ namespace UnitTests.Taoist
             var once = NpcConceal.Mask("29190/29190", NpcConceal.Num.FirstDigit);
             Check.Eq(once, NpcConceal.Mask(once, NpcConceal.Num.FirstDigit), "first digit twice");
             Check.Eq("???", NpcConceal.Mask("???", NpcConceal.Num.Hidden), "hidden twice");
+            Check.Eq("???/???", NpcConceal.Mask("4xx/1x,xxx", NpcConceal.Num.Hidden), "a first-digit number hidden whole");
         }
 
         [TestMethod, Description("NpcConceal: realm in phases; D = dR + bonuses (at most +-4), hearsay at most +2; tables of the numbers, realm, portrait")]
@@ -60,6 +61,86 @@ namespace UnitTests.Taoist
             Check.Eq(4, NpcConceal.IntimTier(180), "180: a friend (HirePeopleEvent)");
             Check.Eq(5, NpcConceal.IntimTier(250), "250");
             Check.Eq(5, NpcConceal.IntimTier(1000), "1000");
+        }
+
+        [TestMethod, Description("NpcConceal step 2: skills followed up to 1 big realm above; worn items hidden / kind / grade / full")]
+        public void SkillsAndWornItems()
+        {
+            Check.True(NpcConceal.CanFollow(10, 7), "NPC 3 phases above: followed");
+            Check.True(!NpcConceal.CanFollow(11, 7), "NPC 4 phases above: too fast");
+            Check.Eq(NpcConceal.Worn.Hidden, NpcConceal.WornOf(-6, 10, true), "dR -6: hidden whatever D / I");
+            Check.Eq(NpcConceal.Worn.Kind, NpcConceal.WornOf(-5, -3, false), "dR -5, D -3: the kind");
+            Check.Eq(NpcConceal.Worn.Grade, NpcConceal.WornOf(0, -2, false), "D -2: the grade");
+            Check.Eq(NpcConceal.Worn.Full, NpcConceal.WornOf(0, 6, false), "D +6: full");
+            Check.Eq(NpcConceal.Worn.Full, NpcConceal.WornOf(-3, -4, true), "I3: full");
+        }
+
+        [TestMethod, Description("NpcConceal step 3: constitutions shown by dR, D, battle, intimacy (design 6b)")]
+        public void Bodies()
+        {
+            Check.Eq(NpcConceal.Body.Hidden, NpcConceal.BodyOf(true, -6, 10, true, 0, false), "dR -6: nothing by the eye or battle");
+            Check.Eq(NpcConceal.Body.Exact, NpcConceal.BodyOf(true, -6, -10, false, 5, false), "dR -6 but I5: the tier");
+            Check.Eq(NpcConceal.Body.Type, NpcConceal.BodyOf(false, -6, -10, false, 4, false), "I4: the type");
+            Check.Eq(NpcConceal.Body.Exact, NpcConceal.BodyOf(false, 0, 6, false, 0, false), "D +6: the tier");
+            Check.Eq(NpcConceal.Body.Band, NpcConceal.BodyOf(true, 0, 3, false, 0, false), "outward, D +3: the band");
+            Check.Eq(NpcConceal.Body.Type, NpcConceal.BodyOf(false, 0, 3, false, 0, false), "inward, D +3: the type");
+            Check.Eq(NpcConceal.Body.Type, NpcConceal.BodyOf(true, 0, 0, false, 0, false), "outward, D 0: the type");
+            Check.Eq(NpcConceal.Body.Hidden, NpcConceal.BodyOf(false, 0, 0, false, 0, false), "inward, D 0: hidden");
+            Check.Eq(NpcConceal.Body.Type, NpcConceal.BodyOf(false, 0, 0, true, 0, false), "inward seen in battle: the type");
+            Check.Eq(NpcConceal.Body.Special, NpcConceal.BodyOf(false, -3, -4, false, 0, false), "D -4: a special body");
+            Check.Eq(NpcConceal.Body.Hidden, NpcConceal.BodyOf(true, -3, -6, false, 0, false), "D -6: hidden");
+            Check.Eq(NpcConceal.Body.Exact, NpcConceal.BodyOf(false, -9, -20, false, 0, true), "full view");
+            Check.Eq(NpcConceal.Band.Low, NpcConceal.BandOf(3), "tier 3 low");
+            Check.Eq(NpcConceal.Band.Middle, NpcConceal.BandOf(4), "tier 4 middle");
+            Check.Eq(NpcConceal.Band.High, NpcConceal.BandOf(9), "tier 9 high");
+            Check.Eq(NpcConceal.Band.Peak, NpcConceal.BandOf(10), "tier 10 peak");
+        }
+
+        [TestMethod, Description("NpcConceal step 4: backfire levels, chances, guard, reactions")]
+        public void Backfire()
+        {
+            Check.Eq(0, NpcConceal.BackfireLevel(-5), "D -5: none");
+            Check.Eq(1, NpcConceal.BackfireLevel(-6), "D -6: B1");
+            Check.Eq(2, NpcConceal.BackfireLevel(-9), "D -9: B2");
+            Check.Eq(3, NpcConceal.BackfireLevel(-14), "D -14: B3");
+            Check.Eq(4, NpcConceal.BackfireLevel(-15), "D -15: B4");
+            Check.Eq(5, NpcConceal.BackfireLevel(-18), "D -18: B5");
+            Check.Eq(40.0, NpcConceal.BackfireChance(1, 2, 0), "B1: 20 + 10 a NPC sense level");
+            Check.Eq(30.0, NpcConceal.BackfireChance(2, 2, 50), "B2: 40 - luck 50 / 5");
+            Check.Eq(80.0, NpcConceal.BackfireChance(5, 0, 1000), "luck at most -20");
+            Check.Eq(0.0, NpcConceal.BackfireChance(0, 5, 0), "no level, no chance");
+            Check.Eq(0.7, NpcConceal.BackfireGuard(3), "sense 3: -30 %");
+            Check.Eq(0.5, NpcConceal.BackfireGuard(9), "at most -50 %");
+            Check.Eq((5, 0, 0.0), NpcConceal.Reaction(0, 2), "kind: intimacy -5");
+            Check.Eq((0, 25, 0.0), NpcConceal.Reaction(1, 1), "Middle Way B1: hatred 50 x 0.5");
+            Check.Eq((0, 180, 20.0), NpcConceal.Reaction(2, 4), "Wicked B4: 120 x 1.5, duel 20 %");
+            Check.Eq((0, 600, 40.0), NpcConceal.Reaction(3, 5, 1.5), "Evil B5 Vengeful: 200 x 2 x 1.5");
+        }
+
+        [TestMethod, Description("HirePeopleEvent.ConfirmText: the info of a Hire / Dismiss button (cost, reputation, team, pay) in its confirmation, empty lines left out")]
+        public void HireConfirmText()
+        {
+            Check.Eq("Hire?\n16,225 (1,622/month)\n480 reputation", MOD_nE7UL2.Mod.HirePeopleEvent.ConfirmText("Hire?", "16,225 (1,622/month)", "480 reputation"), "question, cost, reputation");
+            Check.Eq("Dismiss?\nTeam: A", MOD_nE7UL2.Mod.HirePeopleEvent.ConfirmText("Dismiss?", "Team: A", null), "no pay line for a friend");
+            Check.Eq("Dismiss?", MOD_nE7UL2.Mod.HirePeopleEvent.ConfirmText("Dismiss?", "", null), "no info");
+            // the game's message box holds 3 lines of about 28 characters: the question wraps, so with a cost and a reputation it is long
+            Check.True(MOD_nE7UL2.Helper.InfoDialog.IsLong(MOD_nE7UL2.Mod.HirePeopleEvent.ConfirmText("Are you sure about adding this person?", "34,628 (3,462/month)", "480 reputation")), "hire confirmation: the text window");
+            Check.True(!MOD_nE7UL2.Helper.InfoDialog.IsLong("Cost 306.\nAre you sure?"), "a short confirmation stays a message box");
+        }
+
+        [TestMethod, Description("NpcConceal section 9: find factor by H, lose track chance")]
+        public void FindFactor()
+        {
+            Check.Eq(1.5, NpcConceal.FindFactor(6), "H +6");
+            Check.Eq(1.2, NpcConceal.FindFactor(3), "H +3");
+            Check.Eq(1.0, NpcConceal.FindFactor(-2), "H -2");
+            Check.Eq(0.5, NpcConceal.FindFactor(-5), "H -5");
+            Check.Eq(0.2, NpcConceal.FindFactor(-8), "H -8");
+            Check.Eq(0.0, NpcConceal.FindFactor(-9), "H -9");
+            Check.Eq(0.0, NpcConceal.LoseTrackChance(1.5, 0), "sees through: keeps track");
+            Check.Eq(25.0, NpcConceal.LoseTrackChance(0.5, 0), "x0.5: 25 %");
+            Check.Eq(95.0, NpcConceal.LoseTrackChance(0.5, 70), "+ Track-Erasing 70");
+            Check.Eq(100.0, NpcConceal.LoseTrackChance(0, 100), "Heaven-Veiling");
         }
     }
 }

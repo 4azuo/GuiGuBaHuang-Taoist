@@ -1,5 +1,7 @@
 using ModLib.AutoTest;
+using ModLib.Enum;
 using ModLib.Helper;
+using ModLib.Object;
 using MOD_nE7UL2.Const;
 using MOD_nE7UL2.Helper;
 using MOD_nE7UL2.Mod;
@@ -25,6 +27,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
         public Scenario Create()
         {
             WorldUnitBase npc = null;
+            int money = -1, reputation = -1;
             var saved = new NpcConcealTestHelper.Saved();
             var unknown = "";
 
@@ -169,6 +172,51 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                     c.Assert(NpcInfoBar.Snapshot().Where(x => x.Kind == "Bar").All(x => x.Item.Component.gameObject.activeInHierarchy), "action bar still shown on the Skills tab");
                     c.Snap("Skills tab: the action bar stays");
                 }, 800)
+                .Step("hire: the button alone", c =>
+                {
+                    if (npc == null) { c.Skip("no NPC"); return; }
+                    if (HirePeopleEvent.IsHired(Player) && !HirePeopleEvent.IsTeamMaster(Player)) { c.Skip("the player is a member of another team: no confirmation"); return; }
+                    var items = NpcInfoBar.Snapshot();
+                    var hire = items.FirstOrDefault(x => x.Kind == "Bar" && x.Item.Component.GetComponentInChildren<UnityEngine.UI.Text>()?.text == GameTool.LS("team420041133"));
+                    if (!c.Assert(hire.Item != null, "Hire / Team up button on the action bar")) return;
+                    c.AssertEqual(0, items.Count(x => x.Kind == "Line" && x.Slot == hire.Slot), "no info line under it (they ran over the portrait): cost and reputation in its confirmation");
+                    // enough money and reputation: the click opens the confirmation, not a refusal
+                    money = Player.GetUnitMoney();
+                    reputation = Player.GetProperty<int>(UnitPropertyEnum.Reputation);
+                    // not enough: the button is greyed like the game's buttons that cannot be used, and not clickable
+                    var cg = hire.Item.Component.GetComponent<CanvasGroup>();
+                    if (!HirePeopleEvent.IsFriend(Player, npc))
+                    {
+                        Player.SetUnitMoney(0);
+                        NpcInfoBar.Layout();
+                        cg = hire.Item.Component.GetComponent<CanvasGroup>();
+                        c.Assert(!NpcInfoBar.IsUsable(hire.Item) && cg != null && cg.alpha < 1f, $"no money: Hire greyed (alpha {cg?.alpha}) and not clickable");
+                    }
+                    Player.SetUnitMoney(Math.Max(money, HirePeopleEvent.GetRequiredSpiritStones(Player, npc) + 1));
+                    Player.SetProperty<int>(UnitPropertyEnum.Reputation, Math.Max(reputation, HirePeopleEvent.GetRequiredReputations(Player, npc) + 1));
+                    NpcInfoBar.Layout();
+                    cg = hire.Item.Component.GetComponent<CanvasGroup>();
+                    c.Assert(NpcInfoBar.IsUsable(hire.Item) && (cg == null || cg.alpha >= 1f), "enough money and reputation: Hire usable, not greyed");
+                    ((UIItemButton)hire.Item).Item.onClick.Invoke();
+                }, 1200)
+                .Step("hire: the confirmation", c =>
+                {
+                    if (npc == null || money < 0) { c.Skip("not clicked"); return; }
+                    var texts = string.Join(" | ", ScreenTexts());
+                    var friend = HirePeopleEvent.IsFriend(Player, npc);
+                    var cost = friend ? GameTool.LS("team420041132") : HirePeopleEvent.GetRequiredSpiritStones(Player, npc).ToString(ModConst.FORMAT_NUMBER);
+                    var rep = HirePeopleEvent.GetRequiredReputations(Player, npc).ToString(friend ? "0" : ModConst.FORMAT_NUMBER);
+                    c.Assert(texts.Contains(GameTool.LS("team420041128")), "the confirmation question");
+                    c.Assert(texts.Contains(cost) && texts.Contains(rep), $"its cost ({cost}) and reputation ({rep}) in the confirmation: {texts}");
+                    c.Snap("hire: the confirmation");
+                }, 300)
+                .Step("hire: no", c =>
+                {
+                    CloseAll(InfoDialog.LastUIType);
+                    if (money >= 0) Player.SetUnitMoney(money);
+                    if (reputation >= 0) Player.SetProperty<int>(UnitPropertyEnum.Reputation, reputation);
+                    c.Assert(npc == null || !HirePeopleEvent.IsTeam(Player, npc), "not hired (the confirmation closed with no)");
+                }, 500)
                 .Step("restore", c => saved.Restore());
         }
     }

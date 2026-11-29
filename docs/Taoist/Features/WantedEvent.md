@@ -32,7 +32,7 @@ Runtime: `HuntBattleBountyId` (the ambush battle running), `IsOpenWantedList`.
 
 Refused (LocalText key): `wanted_err_off`, `wanted_err_target` (no / dead target, or the poster itself), `wanted_err_already` (same town, same target), `wanted_err_min`, `wanted_err_budget`. Otherwise the reward leaves the town budget at once, log `log_wanted_post`; a bounty on the player opens the drama `wanted_on_player`.
 
-- **The player** (master of at least one town): NPC info -> "Post a bounty" (`wanted_post`, action bar of the left panel) -> window: target, town (the player's first town), budget and minimum, reward slider (min .. budget), rule text -> post.
+- **The player** (master of at least one town): NPC info -> "Post a bounty" (`wanted_post`, action bar of the left panel; greyed while `CanPost` fails: target dead, already posted from that town, budget under the minimum) -> window: target, town (the player's first town), budget and minimum, reward slider (min .. budget), rule text -> post.
 - **NPC masters** (`OnYearly`): 20 % a year each, on the unit they hate most (intimacy <= -200, the player included), reward `max(min, budget / 10)`.
 
 ## Monthly (`OnMonthly`)
@@ -61,6 +61,10 @@ Bounty board (`OnOpenUIEnd(TownBounty)`): button "Wanted list" (`wanted_list`) -
 
 - [FamilyEvent](FamilyEvent.md): relatives who are town masters post a bounty on the player who kills a family member.
 - [SeclusionEvent](SeclusionEvent.md): no hunters during a seclusion.
+
+## Concealment of the player
+
+[NpcConcealEvent](NpcConcealEvent.md#the-players-concealment-npcconcealeventplayercs-design-8-and-9): an ambush on the player needs a roll of the hunter's find factor and of the talisman (x0.5 / x0.2 / x0), else the hunter lost the trail (`log_conceal_hunter_lost`). An Evil town master that noticed a peek may post a bounty on the player.
 
 ## Tests
 

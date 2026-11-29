@@ -36,6 +36,10 @@ Stalkers: after a battle with a valuable drop, strong ill-intentioned cultivator
 - A unit already stalking is not added twice (BUG-03).
 - Stalkers are removed when they join / are beaten in a battle ([BattleEvent](BattleEvent.md)); dead units stay in the dictionary until then (skipped as `GetUnit` returns null).
 
+## Concealment of the player
+
+[NpcConcealEvent](NpcConcealEvent.md#the-players-concealment-npcconcealeventplayercs-design-8-and-9): the start chance of a stalker x its find factor; every month a "keep track" roll (lose track `(1 - factor) x 50 %` + the talisman's share, the team leaves, log `log_conceal_stalker_lost`); with a Track-Erasing / Heaven-Veiling Talisman the stalkers are not moved near the player. New reasons `Peeked` (a backfire) and `Constitution` (greedy eyes).
+
 ## Tests
 
 TB-07.

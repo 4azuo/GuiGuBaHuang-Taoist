@@ -27,7 +27,7 @@ namespace MOD_nE7UL2.Mod
     /// units, the hire / market lists, S&amp;M "No hidden NPC info", the autotests (TestFullView).
     /// </summary>
     [Cache(ModConst.NPC_CONCEAL_EVENT)]
-    public class NpcConcealEvent : ModEvent
+    public partial class NpcConcealEvent : ModEvent
     {
         public static NpcConcealEvent Instance { get; set; }
 
@@ -93,7 +93,8 @@ namespace MOD_nE7UL2.Mod
             var perception = NpcConceal.Perception(senseLvl,
                 p.GetDynProperty(UnitDynPropertyEnum.Talent).value - npc.GetDynProperty(UnitDynPropertyEnum.Talent).value,
                 p.GetDynProperty(UnitDynPropertyEnum.Luck).value - npc.GetDynProperty(UnitDynPropertyEnum.Luck).value,
-                Low(p, UnitDynPropertyEnum.Sp, UnitDynPropertyEnum.SpMax), Low(p, UnitDynPropertyEnum.Mp, UnitDynPropertyEnum.MpMax));
+                Low(p, UnitDynPropertyEnum.Sp, UnitDynPropertyEnum.SpMax), Low(p, UnitDynPropertyEnum.Mp, UnitDynPropertyEnum.MpMax))
+                - (IsSenseWounded ? NpcConceal.WOUNDED_SENSE : 0);
             var concealment = NpcConceal.Concealment(SpiritSenseEvent.Level(npc), DaoHeartEvent.Level(npc), BattleEvent.enemyInTraits.Contains(npc.data.unitData.propertyData.inTrait));
             v.D = NpcConceal.D(v.DR, perception, concealment, v.Close);
             v.I = NpcConceal.IntimTier(npc.data.unitData.relationData.GetIntim(p));
@@ -161,9 +162,17 @@ namespace MOD_nE7UL2.Mod
         public override void OnOpenUIEnd(OpenUIEnd e)
         {
             base.OnOpenUIEnd(e);
+            if (e.uiType.uiName == UIType.FateFeature.uiName)
+            {
+                AddFateButton(e);
+                return;
+            }
             if (e.uiType.uiName != UIType.NPCInfo.uiName) return;
             var ui = g.ui.GetUI<UINPCInfo>(UIType.NPCInfo);
             if (ui?.unit == null || ui.unit.IsPlayer()) return;
+            // a new window: the objects of the last one are gone (their pointers may be reused)
+            _tabsOff.Clear(); _standOff.Clear(); _iconsOff.Clear(); _colors.Clear(); _rayOff.Clear(); _names.Clear();
+            if (Backfire(ui)) return;
             var cover = new UICover<UINPCInfo>(ui);
             var p = ui.uiProperty;
             _bornHidden = cover.AddText(0, 0, GameTool.LS("conceal_hidden")).Align(TextAnchor.MiddleCenter).Format(Color.gray, 16)
@@ -192,6 +201,8 @@ namespace MOD_nE7UL2.Mod
                 ApplyLeft(ui, v);
                 ApplyStats(ui, v, npc);
                 ApplyTabs(ui, v);
+                ApplySkills(ui, v, npc);
+                ApplyItems(ui, v);
             }
             catch (Exception ex)
             {
@@ -215,8 +226,30 @@ namespace MOD_nE7UL2.Mod
                 SetText(info.textStand1, NpcConceal.Mask(info.textStand1?.text, NpcConceal.Num.Hidden));
                 SetText(info.textStand2, NpcConceal.Mask(info.textStand2?.text, NpcConceal.Num.Hidden));
             }
-            // the gold fill of the bar tells the balance: hidden with the numbers
+            // the bar tells the balance (its fill against its background): the whole bar hidden with the numbers
             SetActive(info.sliStand?.fillRect?.gameObject, v.Tier(2));
+            StandBar(info.sliStand, v.Tier(2));
+        }
+
+        /// <summary>The images of the standing bar this event turned off (shown again only by it).</summary>
+        private static readonly HashSet<IntPtr> _standOff = new HashSet<IntPtr>();
+
+        /// <summary>Shows / hides the images of the standing bar (its texts stay: they show "???").</summary>
+        private static void StandBar(Slider bar, bool show)
+        {
+            if (bar == null) return;
+            foreach (var img in bar.GetComponentsInChildren<Image>(true))
+            {
+                if (show)
+                {
+                    if (_standOff.Remove(img.Pointer)) img.enabled = true;
+                }
+                else if (img.enabled)
+                {
+                    img.enabled = false;
+                    _standOff.Add(img.Pointer);
+                }
+            }
         }
 
         /// <summary>Rows of the personal info (goInfoRoot): name, sect, race, position, sex, realm, charisma, reputation, interests.</summary>
@@ -248,13 +281,15 @@ namespace MOD_nE7UL2.Mod
                 SetActive(p.btnOutTraitB?.gameObject, false);
                 SetActive(p.btnOutTraitB_En?.gameObject, false);
             }
-            // destinies: acquired from I3, born from I4 (the constitutions too, for now)
-            ShowChildren(p.goBornLuckRoot, v.Tier(4));
-            ShowChildren(p.goBornLuckRoot_En, v.Tier(4));
-            ShowChildren(p.goAddLuckRoot, v.Tier(3));
-            ShowChildren(p.goAddLuckRoot_En, v.Tier(3));
-            SetActive(_bornHidden?.Component?.gameObject, !v.Tier(4));
-            SetActive(_addHidden?.Component?.gameObject, !v.Tier(3));
+            // destinies: acquired from I3, born from I4; the constitutions by their own rule (NpcConcealEvent.Body.cs)
+            // (the game may point both language fields at the same list: each list once, or the "special body" line is taken twice)
+            var special = false;
+            var born = ShowFates(p.goBornLuckRoot, v.Tier(4), v, npc, ref special)
+                | (p.goBornLuckRoot_En != p.goBornLuckRoot && ShowFates(p.goBornLuckRoot_En, v.Tier(4), v, npc, ref special));
+            var added = ShowFates(p.goAddLuckRoot, v.Tier(3), v, npc, ref special)
+                | (p.goAddLuckRoot_En != p.goAddLuckRoot && ShowFates(p.goAddLuckRoot_En, v.Tier(3), v, npc, ref special));
+            SetActive(_bornHidden?.Component?.gameObject, !v.Tier(4) && !born);
+            SetActive(_addHidden?.Component?.gameObject, !v.Tier(3) && !added);
             // numbers of the stats tables (Text2: the value, Text3: its bonus)
             if (v.Num != NpcConceal.Num.Exact)
                 foreach (var go in new[] { p.goItem1, p.goItem2, p.goItem4, p.goItem5, p.goItem6, p.goItem7, p.goItem7_En, p.goItem8, p.goItem8_En })
@@ -310,13 +345,5 @@ namespace MOD_nE7UL2.Mod
             if (go != null && go.activeSelf != on) go.SetActive(on);
         }
 
-        private static void ShowChildren(GameObject root, bool on)
-        {
-            if (root == null) return;
-            var t = root.transform;
-            for (var i = 0; i < t.childCount; i++)
-                if (!on) SetActive(t.GetChild(i).gameObject, false);
-                else if (!t.GetChild(i).gameObject.activeSelf && t.GetChild(i).name.EndsWith("Item")) t.GetChild(i).gameObject.SetActive(true);
-        }
     }
 }

@@ -23,6 +23,8 @@ namespace MOD_nE7UL2.Helper
         private class Block
         {
             public UIItemBase Button;
+            /// <summary>The button can be used now (null: always): checked every 100 ms, else greyed and not clickable.</summary>
+            public Func<bool> CanUse;
             public readonly List<UIItemBase> Lines = new List<UIItemBase>();
         }
 
@@ -43,11 +45,15 @@ namespace MOD_nE7UL2.Helper
         private static readonly List<PathEntry> _paths = new List<PathEntry>();
 
         /// <summary>A button of the action column with its info lines right under it.</summary>
-        public static UIItemBase Button(UICover<UINPCInfo> cover, Action act, string label, params string[] info)
+        public static UIItemBase Button(UICover<UINPCInfo> cover, Action act, string label, params string[] info) => Button(cover, act, label, null, info);
+
+        /// <summary>A button of the action column usable only while <paramref name="canUse"/> holds (else greyed like the
+        /// game's buttons that cannot be used), with its info lines right under it.</summary>
+        public static UIItemBase Button(UICover<UINPCInfo> cover, Action act, string label, Func<bool> canUse, params string[] info)
         {
             Ensure(cover.UI);
             var b = cover.AddButton(0, 0, act, label).Format(Color.black, 14).Size(BAR_W, BAR_H).SetParentTransform(cover.UI.uiUnitInfo.goGroupRoot);
-            var block = new Block { Button = b };
+            var block = new Block { Button = b, CanUse = canUse };
             AddLines(cover, block, null, info);
             _blocks.Add(block);
             Layout();
@@ -195,6 +201,7 @@ namespace MOD_nE7UL2.Helper
                         var cur = top;
                         if (b.Button?.Component != null)
                         {
+                            Usable(b.Button, b.CanUse);
                             var brt = b.Button.Component.GetComponent<RectTransform>();
                             if (brt != null && brt.sizeDelta != size) brt.sizeDelta = size;
                             Place(b.Button.Component.transform, anchor, dx, cur - size.y / 2f);
@@ -219,6 +226,31 @@ namespace MOD_nE7UL2.Helper
                 DebugHelper.WriteLine(ex);
             }
         }
+
+        /// <summary>Alpha of a button that cannot be used (the game greys its own: Mark / Theft / Attack).</summary>
+        public const float DISABLED_ALPHA = 0.45f;
+
+        /// <summary>A button usable or not: clickable, faded through a CanvasGroup (its image and its text together).</summary>
+        private static void Usable(UIItemBase item, Func<bool> canUse)
+        {
+            var on = true;
+            if (canUse != null)
+                try { on = canUse(); } catch (Exception ex) { DebugHelper.WriteLine(ex); }
+            var btn = item.Component.GetComponent<UnityEngine.UI.Button>();
+            if (btn != null && btn.interactable != on) btn.interactable = on;
+            var go = item.Component.gameObject;
+            var cg = go.GetComponent<CanvasGroup>();
+            if (cg == null)
+            {
+                if (on) return;
+                cg = go.AddComponent<CanvasGroup>();
+            }
+            var a = on ? 1f : DISABLED_ALPHA;
+            if (cg.alpha != a) cg.alpha = a;
+        }
+
+        /// <summary>Tests: the button can be used now (clickable).</summary>
+        public static bool IsUsable(UIItemBase item) => item?.Component?.GetComponent<UnityEngine.UI.Button>()?.interactable ?? false;
 
         /// <summary>World position of the reference + an offset in canvas units.</summary>
         private static void Place(Transform t, Transform reference, float dx, float dy)

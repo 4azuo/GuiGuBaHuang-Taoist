@@ -197,6 +197,12 @@ namespace MOD_nE7UL2.Mod
         {
             if (GameHelper.IsInBattlle() || (TimeSkipEvent.Instance?.IsProcessing ?? false))
                 return;
+            // the player's concealment (NpcConcealEvent): the hunter may not find him; the talismans keep hunters away
+            if (!NpcConcealEvent.Finds(hunter) || CommonTool.Random(0f, 1f) >= NpcConcealEvent.TalismanHunters(NpcConcealEvent.ActiveTalisman))
+            {
+                TaoistLogEvent.Log("log_conceal_hunter_lost", hunter.GetName());
+                return;
+            }
             // the spirit sense feels the hunter coming: the player slips away
             if (SpiritSenseEvent.SenseAmbush(hunter))
                 return;
@@ -293,13 +299,23 @@ namespace MOD_nE7UL2.Mod
             else if (e.uiType.uiName == UIType.NPCInfo.uiName && !RealMarketEvent3.IsOpenMarket && !RealMarketEvent3.IsOpenMySellingList && PlayerTowns().Count > 0)
             {
                 var cover = new UICover<UINPCInfo>(e.ui);
-                NpcInfoBar.Button(cover, () => OpenPost(cover.UI.unit), GameTool.LS("wanted_post"));
+                NpcInfoBar.Button(cover, () => OpenPost(cover.UI.unit), GameTool.LS("wanted_post"), () => CanPost(cover.UI.unit));
             }
             else if (e.uiType.uiName == UIType.TownBounty.uiName)
             {
                 var cover = new UICover<UITownBounty>(e.ui);
                 cover.AddButton(cover.LastCol - 6, cover.FirstRow + 5, () => OpenList(), GameTool.LS("wanted_list")).Size(200, 40);
             }
+        }
+
+        /// <summary>The player can post a bounty on the target from his first town: the target alive, not already posted
+        /// there, a budget of at least the minimum reward (the checks of Post).</summary>
+        public bool CanPost(WorldUnitBase target)
+        {
+            var town = PlayerTowns().FirstOrDefault();
+            if (Disabled || town == null || target == null || target.isDie || target.IsPlayer()) return false;
+            if (Bounties.Any(x => x.TownId == town.buildData.id && x.TargetId == target.GetUnitId())) return false;
+            return MapBuildPropertyEvent.GetBuildProperty(town) >= MinReward(target);
         }
 
         /// <summary>Post window: the town (first one of the player), the reward (budget), post.</summary>
@@ -342,8 +358,8 @@ namespace MOD_nE7UL2.Mod
             var ui = g.ui.OpenUISafe<UINPCSearch>(UIType.NPCSearch);
             ui.InitData(new Vector2Int(0, 0));
             ui.units = Bounties.Select(x => x.Target).Where(x => x != null && !x.isDie).GroupBy(x => x.GetUnitId()).Select(x => x.First()).ToIl2CppList();
+            IsOpenWantedList = true; // before UpdateUI: the hidden NPC info reads it to show the names (posters)
             ui.UpdateUI();
-            IsOpenWantedList = true;
             var cover = new UICover<UINPCSearch>(ui);
             cover.AddText(cover.MidCol, cover.FirstRow + 2, ui.units.Count == 0 ? GameTool.LS("wanted_none") : GameTool.LS("wanted_list_desc")).Format(Color.white, 18);
         }

@@ -576,6 +576,7 @@ namespace MOD_nE7UL2.Mod
                 if (!Alive(target) || hunter == null) continue;
                 if (target.IsPlayer())
                 {
+                    if (!NpcConcealEvent.Finds(hunter)) continue; // hidden NPC info: the player's concealment
                     if (asked || !ClanEvent.CanAsk() || Instance.PendingHunt != null || Instance.PendingCouncil != null) continue;
                     asked = true;
                     Ambush(h, hunter);

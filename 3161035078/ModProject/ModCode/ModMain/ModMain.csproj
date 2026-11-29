@@ -63,6 +63,11 @@
     <Compile Include="Mod\PillBodyEvent.cs" />
     <Compile Include="Mod\ConstitutionEvent.cs" />
     <Compile Include="Mod\NpcConcealEvent.cs" />
+    <Compile Include="Mod\NpcConcealEvent.Battle.cs" />
+    <Compile Include="Mod\NpcConcealEvent.Body.cs" />
+    <Compile Include="Mod\NpcConcealEvent.Backfire.cs" />
+    <Compile Include="Mod\NpcConcealEvent.Search.cs" />
+    <Compile Include="Mod\NpcConcealEvent.Player.cs" />
     <Compile Include="Mod\NpcConcealPatches.cs" />
     <Compile Include="Helper\NpcConceal.cs" />
     <Compile Include="Helper\NpcInfoBar.cs" />
@@ -270,6 +275,10 @@
     <Compile Include="AutoTest\Scenarios\Unit\TG96_NpcConcealTiers.cs" />
     <Compile Include="AutoTest\Scenarios\Unit\TG97_NpcConcealView.cs" />
     <Compile Include="AutoTest\Scenarios\Unit\TG98_NpcConcealWindow.cs" />
+    <Compile Include="AutoTest\Scenarios\Unit\TG76_NpcConcealSkills.cs" />
+    <Compile Include="AutoTest\Scenarios\Unit\TG77_NpcConcealBackfire.cs" />
+    <Compile Include="AutoTest\Scenarios\Unit\TG78_NpcConcealSearch.cs" />
+    <Compile Include="AutoTest\Scenarios\Unit\TG79_NpcConcealPlayer.cs" />
     <Compile Include="AutoTest\NpcConcealTestHelper.cs" />
     <Compile Include="AutoTest\Scenarios\Tool\TR_PromoShots.cs" />
     <Compile Include="AutoTest\Scenarios\Tool\TR04_Promo60.cs" />

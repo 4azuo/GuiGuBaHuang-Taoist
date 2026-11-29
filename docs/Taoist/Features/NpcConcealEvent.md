@@ -1,12 +1,16 @@
 # NpcConcealEvent
 
-`3161035078/ModProject/ModCode/ModMain/Mod/NpcConcealEvent.cs` - cache key `ModConst.NPC_CONCEAL_EVENT` - group: Global
-(order 6035, after every event that adds to the NPC info) - helpers `Helper/NpcConceal.cs` (pure formulas),
+`3161035078/ModProject/ModCode/ModMain/Mod/NpcConcealEvent.cs` (partial class: `.Battle.cs` skills / constitutions seen
+in battle, Skills and Items tabs; `.Body.cs` constitutions in the destinies; `.Backfire.cs`; `.Search.cs` NPC search
+list; `.Player.cs` the player's concealment, talismans, greedy eyes) - cache key `ModConst.NPC_CONCEAL_EVENT` - group:
+Global (order 6035, after every event that adds to the NPC info) - helpers `Helper/NpcConceal.cs` (pure formulas),
 `Helper/NpcInfoBar.cs` (layout), patches `Mod/NpcConcealPatches.cs` (Harmony, the first patches of Taoist)
 
-Hidden NPC info (6.3.4, step 1 of the design [09-NpcInfo-Concealment-Draft](../09-NpcInfo-Concealment-Draft.md)): the NPC
-window (`UINPCInfo`) shows a NPC by what the player can perceive of it and by what it tells the player. On by default:
-+2,000 P in the S&M score (it makes the game much harder); off with S&M `NoNpcConceal` (page 4): 0 P.
+Hidden NPC info (6.4.0, the design [09-NpcInfo-Concealment-Draft](../09-NpcInfo-Concealment-Draft.md)): the NPC window
+(`UINPCInfo`) and the NPC search list show a NPC by what the player can perceive of it, what he saw of it in battle and
+what it tells him; a close look at someone far above may backfire; the hostile NPCs find the player by their
+perception against his concealment (talismans). On by default: +2,000 P in the S&M score (it makes the game much
+harder); off with S&M `NoNpcConceal` (page 4): 0 P, everything shown, the hostile features as before.
 
 ## Values (`NpcConceal`)
 
@@ -32,22 +36,99 @@ for the whole run: the tests of the other features read the NPC info).
 |---|---|
 | Portrait (`rimgUnit.color`) | dR >= -5 clear, -8..-6 darkened, <= -9 black silhouette; the God Eye (Haotian Eye, not damaged) shows it |
 | Name (row 0 of `goInfoRoot`) | known only once greeted (`Known`), else "Unknown cultivator" (`conceal_unknown`); public on the wanted list and in the player's sect |
-| Position (row 3), Righteous / Demonic (numbers and the gold fill of the bar) | from I2 (an acquaintance); hidden for a stranger and an enemy |
+| Position (row 3), Righteous / Demonic (numbers and the whole bar: its images off, the texts show ???) | from I2 (an acquaintance); hidden for a stranger and an enemy |
 | Realm (row 5) | D >= -2 in full, -5..-3 the big realm only, <= -6 "Unfathomable" (`conceal_unfathomable`) |
 | Interests (row 8, `goHobbyRoot`) | I3 |
 | Inner trait (`textInTrait2`) | I5 |
 | Outer traits | I0 or I3: both; I2: the first; I1: hidden |
-| Destinies | acquired from I3, born from I4 ("???" under the title); the constitutions are destinies too (their own rule: step 3) |
+| Destinies | acquired from I3, born from I4 ("???" under the title, unless a constitution is shown); the constitutions by their own rule (below) |
 | Numbers (`goItemN/Item/Text2`, `Text3`; the +HP / +MP / +SP lines of `UIEvent`) | D >= +6 exact, -2..+5 the first digit (453 -> 4xx), <= -3 "???" (`NpcConceal.Mask`) |
 | Life log | below I3: "with me" only (the toggle locked) |
 | Family (tab 5) / Social (tab 6) / Taoist Mind (tab 7) | I3 / I4 / I5 (the heart is never read by perception); a tab hidden by another event (wanted list) stays hidden |
 
-Not masked yet (next steps of the design): skills (seen in battle), worn items, the constitutions' own rule, the NPC
-search list, the backfire, the talismans. The period of the log (5 / 20 years) is not limited.
+| Skills (tab 2) | only the skills the player saw the NPC cast (`Seen`: `OnBattleUnitUseSkill` / `OnBattleUnitUseStep` of a NPC at most 1 big realm above the player, `NpcConceal.CanFollow`); the others leave an empty slot (no icon, no tooltip); heart methods / abilities (never cast) and the ability points hidden; every skill at I5 or in full view; no skill seen: the tab is off |
+| Worn items (tab 3: ring, mount, clothes, combat items) | `NpcConceal.WornOf`: dR <= -6 hidden; the kind only (a dark shape, no grade, no tooltip); D >= -2 the grade (the coloured frame, a dark picture); I3 or D >= +6 the real item and its tooltip. The bag and the money stay masked by the game (God Eye) |
 
-The masks are put again after the game's `UpdateUI` (Harmony postfixes on `UINPCInfoProperty.UpdateUI` and
-`UINPCInfoUnitInfo.UpdateUI`: no flash of the real values) and every 100 ms (a cover with `IsAutoUpdate`); every mask
-is idempotent.
+The period of the log (5 / 20 years) is not limited.
+
+The masks are put again after the game's `UpdateUI` (Harmony postfixes on `UINPCInfoProperty`, `UINPCInfoUnitInfo`,
+`UINPCInfoSkill`, `UINPCInfoProp` `.UpdateUI`: no flash of the real values) and every 100 ms (a cover with
+`IsAutoUpdate`); every mask is idempotent and shows again only what it hid itself.
+
+## Constitutions (`NpcConcealEvent.Body.cs`, design 6b)
+
+The destinies of `ConstitutionEvent` (luck `420301001..420307010`) are bodies, not secrets: each is removed, shown as
+one line "A special body (???)" (at most one), as its type, its type + band (low / middle / high / peak: tiers 1-3,
+4-6, 7-9, 10) or its tier name (`NpcConceal.BodyOf`):
+
+| Source | Outward (Vajra, Dragon Blood, Thunder) | Inward (Pill, Sword Bone, Innate Spirit, Venom) |
+|---|---|---|
+| dR <= -6 | hidden (perception and battle) | hidden |
+| D >= +6 | tier | tier |
+| D +3..+5 | type + band | type |
+| D -2..+2 | type | hidden |
+| D -5..-3 | special body | special body |
+| Seen in battle (`SeenBody`) | type (tier by D): any skill cast | Sword Bone (sword hits), Venom Body (wood hits), Pill Body (a potion used); Innate Spirit never |
+| I4 / I5 / full view | type / tier / tier | type / tier / tier |
+
+The best source wins. Not done: the aura of the outward ones (portrait / battle effects), see the backlog.
+
+## Backfire (`NpcConcealEvent.Backfire.cs`, design 5)
+
+Opening the window of a NPC in the spirit sense range (close look, not in full view) at D <= -6 rolls every time
+(`NpcConceal.BackfireLevel` / `BackfireChance`: B1 20 % + 10 a NPC sense level, B2 40 %, B3 70 %, B4-B5 100 %, less
+Luck / 5 at most 20). A hit closes the window; a drama (`conceal_backfire_bN`) and a log line tell it:
+
+| Level | HP | SP / MP | Lasting |
+|---|---|---|---|
+| B1 Noticed (D -8..-6) | - | - | - |
+| B2 (D -11..-9) | -10 % of max | SP -20 % | - |
+| B3 (D -14..-12) | -20 % | SP -40 %, MP -20 % | wounded sense 3 months |
+| B4 (D -17..-15) | -35 % | SP -60 %, MP -40 % | 6 months, spirit sense exp -5 % |
+| B5 (D <= -18) | -60 % | SP -100 %, MP -60 % | 12 months, exp -10 % |
+
+Losses x (1 - 10 % a spirit sense level of the player, at most -50 %); HP never under 1. A wounded sense
+(`WoundedUntil`): perception -1, no spirit sense scan (the window tells it). The Heaven-Veiling Talisman breaks.
+
+The NPC reacts (base x 0.5 / 1 / 1 / 1.5 / 2 by the level, x 1.5 Vengeful, x 0.5 Carefree): Selfless / Upstanding /
+Kind intimacy -5; Middle Way hatred +50; Wicked / Selfish hatred +120 and 20 % to stalk the player; Evil hatred +200
+and 40 % to stalk, else a bounty when it is a town master (`WantedEvent.Post`, minimum reward). Glory Hound /
+Power-hungry: chance x 2; Protective / Family Oriented: its blood family hates the player +20. Those stalkers join a
+battle with the drama `conceal_stalker_peek` (`StalkReasonEnum.Peeked`).
+
+## NPC search list (`NpcConcealEvent.Search.cs`, design 10)
+
+Harmony postfixes on `UINPCUnitInfoItem.UpdateUI` / `UpdateRimgUnit`, items of `UINPCSearch` only: portrait by dR,
+name by greeting (public on the wanted list), grade icon hidden at "Unfathomable" (D <= -6), fate icon from I3.
+
+## The player's concealment (`NpcConcealEvent.Player.cs`, design 8 and 9)
+
+H = the perception gap of a hostile NPC on the player: `NpcConceal.D(R NPC - R shown by the player, NPC perception,
+player concealment (spirit sense, Dao heart))` - the talisman's concealment (after the cap). Find factor
+(`NpcConceal.FindFactor`): H >= +6 x1.5, +3 x1.2, -2..+2 x1, -5..-3 x0.5, -8..-6 x0.2, <= -9 x0; 1 when the feature
+is off or in the autotests (`TestFindFactor` forces it).
+
+| Feature | With the concealment |
+|---|---|
+| Stalkers (`BattleAfterEvent`) | start chance x factor; every month a "keep track" roll: lose track `(1 - factor) x 50 %` + the talisman's share (log `log_conceal_stalker_lost`, the team leaves); Track-Erasing / Heaven-Veiling: they cannot come near |
+| Bounty hunters (`WantedEvent.Ambush`) | a roll of the factor (capped at 1) and of the talisman (x0.5 / x0.2 / x0): missed, the hunter lost the trail (`log_conceal_hunter_lost`); the spirit sense warning +10 % a point of the player's D on the hunter (at most +50) |
+| Clan deserter hunts (`ClanElderEvent.HuntMonth`) | a roll of the factor |
+| NPCs joining the player's battles (`BattleEvent`) | stalkers and enemies: a roll of the factor |
+| Market traces (`RealMarketEvent3`) | a roll of the factor of the buyer |
+| Greedy eyes (`OnYearly`) | an Evil / Wicked NPC within the spirit sense range, >= 2 big realms above, H >= +6: 10 % a year to stalk the player for a tier 7+ Dragon Blood / Pill / Innate Spirit / Vajra Body (`StalkReasonEnum.Constitution`, drama `conceal_stalker_body`) |
+
+### Talismans (`conceal_itemProps.json`, ids `484410311..484410341`)
+
+Items of the bag, bought in a town (`500 x grade² x months`, inflation) or drawn by a talisman artisan (rank
+`(grade + 1) / 2`, 30 % of the price), used from the **Concealment** window (button of the fate window: state, wound,
+active talisman, a line a talisman with Use / Buy / Draw). One active at a time (a new one replaces it).
+
+| Talisman | Items (months, grade) | Concealment | Stalkers lose track | Hunters | Broken by |
+|---|---|---|---|---|---|
+| Breath-Hiding | 1 / 3 / 6 months (grade 2 / 3 / 4) | +3 | 30 % a month | x0.5 | a real battle, except an ambush (bounty hunter, clan hunt) |
+| Track-Erasing | 3 / 6 / 12 (4 / 5 / 6) | +6 | 70 %, cannot come near | x0.2 | any real battle |
+| Heaven-Veiling | 6 / 12 (7 / 9) | +9, nobody finds the player, the game's "Hidden" feature 8805552 (no NPC interaction) | at once | x0 | any real battle, a backfire |
+| Realm-Masking | 6 (3) | the realm shown 1 big realm lower (bait) or higher (deterrent) | - | - | any real battle |
 
 ## Greeting (`Known`)
 
@@ -61,23 +142,26 @@ What the features add to the NPC info, placed from the world position of the gam
 
 | Place | What |
 |---|---|
-| Action column of the left panel, above the game's buttons (Mark / Theft / Attack), every tab: blocks stacked upwards, each a button the size of the game's buttons with its own info lines right under it (`Button(cover, act, label, info...)`), or info lines alone (`Info`); lines cut at 200 units (not the texts with icons) | Transfer Qi / Receive Qi (`QiCulEvent`); Hire / Team up + cost and reputation, Dismiss + team and pay (`HirePeopleEvent`); Hire a guardian + salary and reputation, Dismiss + town and salary (`MapBuildPropertyEvent`); Post a bounty, the bounties on the unit (wanted list) with Cancel over the player's own (`WantedEvent`) |
+| Action column of the left panel, above the game's buttons (Mark / Theft / Attack), every tab: blocks stacked upwards, each a button the size of the game's buttons with its own info lines right under it (`Button(cover, act, label, [canUse,] info...)`: `canUse` checked every 100 ms, a button that cannot be used is greyed (alpha 0.45, like the game's) and not clickable), or info lines alone (`Info`); lines cut at 200 units (not the texts with icons) | Transfer Qi / Receive Qi (`QiCulEvent`); Hire / Team up, Dismiss (`HirePeopleEvent`) and Hire a guardian, Dismiss (`MapBuildPropertyEvent`): the button alone, the cost / reputation / team / pay / salary / town in its confirmation (`HirePeopleEvent.ConfirmText`; lines under these buttons ran over the portrait), nothing for a member of another team or a guardian seen elsewhere; Post a bounty, the bounties on the unit (wanted list) with Cancel over the player's own (`WantedEvent`) |
 | Paths block of the Stats tab (3 columns between the personal info and the tables) | Qi and its bonuses (D >= +6), body refining (D >= +3), Dao heart, spirit sense (D >= +6), artisan title, merit (public) |
 
 The Taoist Mind tab now holds only the game's Dao heart (view only for a NPC).
 
 ## Saved data
 
-`Known` (unit ids greeted), `KnownMigrated`.
+`Known` (unit ids greeted), `KnownMigrated`, `Seen` (skills seen, by NPC), `SeenBody` (constitutions seen, by NPC),
+`WoundedUntil`, `Talisman`, `TalismanUntil`, `RealmMask`.
 
 ## Texts
 
-`conceal_localText.json` (ids `-1000019000`...): `conceal_hidden`, `conceal_unknown`, `conceal_unfathomable`; S&M
-`smcfgs244`, `smcfgs245`.
+`conceal_localText.json` (ids `-1000019000`...`-1000019069`): masks, bands, backfire (`conceal_backfire_*`,
+`conceal_react_*`), stalker dramas, talismans (`conceal_tal_*`, `conceal_item_*`), the Concealment window, log lines
+`log_conceal_*`; S&M `smcfgs244`, `smcfgs245`. Items: `conceal_itemProps.json`.
 
 ## Tests
 
-Unit tests `NpcConcealTests` (masks, D, tables, intimacy tiers). Autotests (shared steps `AutoTest/NpcConcealTestHelper`,
+Unit tests `NpcConcealTests` (masks, D, tables, intimacy tiers, skills / worn items, constitutions, backfire, find
+factor). Autotests (shared steps `AutoTest/NpcConcealTestHelper`,
 everything changed put back):
 
 | Id | What |
@@ -86,5 +170,9 @@ everything changed put back):
 | TG-96 | every tier of the window with forced views (`TestView`): D +6 / +3 / -2 / -3 / -6, dR -5 / -6 / -9 / God Eye, I0..I5, the name, the full view |
 | TG-97 | the view of the NPCs of the save: full view rules, D of 20 strangers worked out again, low focus / energy, intimacy thresholds, greeting, old save migration, wanted list, same sect, God Eye |
 | TG-98 | the window in use: the game's UpdateUI (Harmony), tab changes, a tab hidden while shown, S&M off; layout of the action column and the Paths block |
+| TG-76 | skills seen (tab off, one skill, I5), worn items (hidden, kind, grade, I3), a Vajra Body in the destinies (type, special body, hidden, tier name) |
+| TG-77 | backfire B3 / B5 (losses, wound, no scan, HP >= 1, sense exp), reactions (intimacy, a dark NPC stalks), the roll when opening the window of a NPC far above |
+| TG-78 | the NPC search list (unknown names, silhouettes, grade / fate icons; greeted; the wanted list) |
+| TG-79 | the player's concealment: find factor = f(H), Breath-Hiding / Realm-Masking / Heaven-Veiling, stalkers lose track, buy / draw, the Concealment window |
 
 TG-43 reads the Qi lines in the Paths block; TI-03 (tool) dumps the window's hierarchy.

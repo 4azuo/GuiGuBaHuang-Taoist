@@ -187,21 +187,22 @@ namespace MOD_nE7UL2.Mod
                     if (IsTownGuardian(uiCover.UI.unit))
                     {
                         var town = GetGuardTown(uiCover.UI.unit);
-                        // action column of the left panel (NpcInfoBar): the button with its info right under it
+                        // action column of the left panel (NpcInfoBar): the button alone (info lines under it ran over the
+                        // portrait), its town and salary in its confirmation
                         var salary = IsTownMaster(town, g.world.playerUnit) ? string.Format(GameTool.LS("other500020042"), GetRequiredSpiritStones(town, uiCover.UI.unit)) : null;
                         var townInfo = ModTextHelper.LSF("ui_town_info", GetGuardTownInfoStr(uiCover.UI.unit));
                         if (isShowManageTeamUI1)
                         {
                             NpcInfoBar.Button(uiCover, () =>
                             {
-                                InfoDialog.Msg(GameTool.LS("other500020011"), GameTool.LS("other500020007"), MsgBoxButtonEnum.YesNo, () =>
+                                InfoDialog.Msg(GameTool.LS("other500020011"), HirePeopleEvent.ConfirmText(GameTool.LS("other500020007"), townInfo, salary), MsgBoxButtonEnum.YesNo, () =>
                                 {
                                     Leave(uiCover.UI.unit);
                                     g.ui.CloseUI(e.ui);
                                 });
-                            }, GameTool.LS("other500020012"), townInfo, salary);
+                            }, GameTool.LS("other500020012"));
                         }
-                        else NpcInfoBar.Info(uiCover, null, townInfo, salary);
+                        // a guardian seen elsewhere: nothing shown (the lines ran over the portrait)
                     }
                     else
                     if (isShowHirePeopleUI)
@@ -225,13 +226,13 @@ namespace MOD_nE7UL2.Mod
                                 return;
                             }
 
-                            InfoDialog.Msg(GameTool.LS("other500020011"), GameTool.LS("other500020008"), MsgBoxButtonEnum.YesNo, () =>
+                            InfoDialog.Msg(GameTool.LS("other500020011"), HirePeopleEvent.ConfirmText(GameTool.LS("other500020008"), salary, rep), MsgBoxButtonEnum.YesNo, () =>
                             {
                                 Hire(town, uiCover.UI.unit, TOWN_GUARDIAN_LUCK_ID);
                                 AddBuildProperty(town, -requiredSpiritStones);
                                 g.ui.CloseUI(e.ui);
                             });
-                        }, GameTool.LS("other500020013"), salary, rep);
+                        }, GameTool.LS("other500020013"), () => CanHireGuardian(player, town, uiCover.UI.unit));
                     }
                     uiCover.UpdateUI();
                 }
@@ -1092,6 +1093,12 @@ namespace MOD_nE7UL2.Mod
         /// <summary>
         /// Reputation required to hire a guardian.
         /// </summary>
+        /// <summary>The player can hire the unit as a guardian now: the money and the reputation (the checks of the Hire button).</summary>
+        public static bool CanHireGuardian(WorldUnitBase player, MapBuildTown town, WorldUnitBase wunit) =>
+            player != null && town != null && wunit != null && !wunit.isDie
+            && player.GetUnitMoney() >= GetRequiredSpiritStones(town, wunit)
+            && player.GetDynProperty(UnitDynPropertyEnum.Reputation).value >= GetRequiredReputations(town, wunit);
+
         public static int GetRequiredReputations(MapBuildTown town, WorldUnitBase wunit)
         {
             var k = (Instance.TownMasters.ContainsKey(town.buildData.id) ? Instance.TownMasters[town.buildData.id].Count : 1) + 1;

@@ -39,9 +39,9 @@ reputation   = 2^k x 100 + 2^grade x 10               (required)
 | UI | What is added |
 |---|---|
 | Bounty board (`TownBounty`) | "Hire people" (`team420041131`) -> NPC search window with the hirable units within 4 (not hired, not town guardians, grade < player grade + 2) |
-| NPC info (action column of the left panel: each button with its info lines right under it, [NpcConcealEvent](NpcConcealEvent.md)) | see the 2 rows below |
-| NPC info of a hired unit | monthly pay (`other500020043`, own team, not a friend), team name (`ui_team_info`), "Dismiss" (own team or manage window) with confirmation |
-| NPC info of a free unit (not a town guardian) | price and monthly pay (`ui_team_hire_cost`) and reputation (`ui_reputations`); for a friend: "free" (`team420041132`). Button "Hire" (`team420041133`): refused if the player is a member of another team (`team420041129`), lacks money (non-friends) or reputation; confirmation; pays (non-friends) |
+| NPC info (action column of the left panel, [NpcConcealEvent](NpcConcealEvent.md)) | the button alone (its info lines ran over the portrait): the price / pay / team are in its confirmation (`ConfirmText`); see the 2 rows below |
+| NPC info of a hired unit | "Dismiss" (own team or manage window); its confirmation shows the team name (`ui_team_info`) and the monthly pay (`other500020043`, own team, not a friend). Another team's member: nothing |
+| NPC info of a free unit (not a town guardian) | Button "Hire" (`team420041133`), greyed while `CanHire` fails (same checks): refused if the player is a member of another team (`team420041129`), lacks money (non-friends) or reputation; confirmation with the price and monthly pay (`ui_team_hire_cost`) and reputation (`ui_reputations`), for a friend "free" (`team420041132`); pays (non-friends) |
 | Player info (in a team) | "Disband team" (`team420041126`, master only), "Manage team" (`team420041127`: NPC search with the members, team name, total monthly pay), team name |
 | Sky tip of the team luck | replaced by the team name |
 

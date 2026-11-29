@@ -13,5 +13,340 @@
 		"id": -1000019002,
 		"key": "conceal_unfathomable",
 		"en|ch|tc|kr": "Inscrutabilis"
+	},
+	{
+		"id": -1000019003,
+		"key": "conceal_body_special",
+		"en|ch|tc|kr": "Corpus singulare (???)"
+	},
+	{
+		"id": -1000019004,
+		"key": "conceal_body_band",
+		"en|ch|tc|kr": "{0} ({1})"
+	},
+	{
+		"id": -1000019005,
+		"key": "conceal_band_0",
+		"en|ch|tc|kr": "infimum"
+	},
+	{
+		"id": -1000019006,
+		"key": "conceal_band_1",
+		"en|ch|tc|kr": "medium"
+	},
+	{
+		"id": -1000019007,
+		"key": "conceal_band_2",
+		"en|ch|tc|kr": "altum"
+	},
+	{
+		"id": -1000019008,
+		"key": "conceal_band_3",
+		"en|ch|tc|kr": "summum"
+	},
+	{
+		"id": -1000019009,
+		"key": "conceal_backfire_name1",
+		"en|ch|tc|kr": "Animadversum"
+	},
+	{
+		"id": -1000019010,
+		"key": "conceal_backfire_name2",
+		"en|ch|tc|kr": "Ictus sensus"
+	},
+	{
+		"id": -1000019011,
+		"key": "conceal_backfire_name3",
+		"en|ch|tc|kr": "Vulnus sensus"
+	},
+	{
+		"id": -1000019012,
+		"key": "conceal_backfire_name4",
+		"en|ch|tc|kr": "Repercussio"
+	},
+	{
+		"id": -1000019013,
+		"key": "conceal_backfire_name5",
+		"en|ch|tc|kr": "Ictus animae"
+	},
+	{
+		"id": -1000019014,
+		"key": "conceal_backfire_b1",
+		"en|ch|tc|kr": "{0} sensu exploras. Frigidus aspectus ad te vertitur: animadvertit."
+	},
+	{
+		"id": -1000019015,
+		"key": "conceal_backfire_b2",
+		"en|ch|tc|kr": "Sensus tuus {0} tangit et repellitur: caput sonat, mens dissipatur."
+	},
+	{
+		"id": -1000019016,
+		"key": "conceal_backfire_b3",
+		"en|ch|tc|kr": "Aura {0} sensum tuum ut gladius secat: sanguis in faucibus surgit."
+	},
+	{
+		"id": -1000019017,
+		"key": "conceal_backfire_b4",
+		"en|ch|tc|kr": "{0} explorationem in te vertit: repercussio meridianos lacerat."
+	},
+	{
+		"id": -1000019018,
+		"key": "conceal_backfire_b5",
+		"en|ch|tc|kr": "{0} inspicere est caelum ipsum intueri: anima tremit, tenebrae cadunt."
+	},
+	{
+		"id": -1000019019,
+		"key": "conceal_backfire_wound",
+		"en|ch|tc|kr": "Sensus tuus {0} menses vulneratus est (nulla exploratio, perceptio -1)."
+	},
+	{
+		"id": -1000019020,
+		"key": "conceal_react_0",
+		"en|ch|tc|kr": "\"Oculos tuos cave, iuvenis.\""
+	},
+	{
+		"id": -1000019021,
+		"key": "conceal_react_1",
+		"en|ch|tc|kr": "Cultor frontem contrahit et vultum tuum meminit."
+	},
+	{
+		"id": -1000019022,
+		"key": "conceal_react_2",
+		"en|ch|tc|kr": "\"Me scrutari audes?\" Odium nascitur."
+	},
+	{
+		"id": -1000019023,
+		"key": "conceal_react_3",
+		"en|ch|tc|kr": "Caedis voluntas in oculis eius fulget."
+	},
+	{
+		"id": -1000019024,
+		"key": "conceal_react_2_attack",
+		"en|ch|tc|kr": "\"Hoc componemus.\" Cultor te sequitur."
+	},
+	{
+		"id": -1000019025,
+		"key": "conceal_react_3_attack",
+		"en|ch|tc|kr": "\"Morere igitur.\" Cultor te venatur."
+	},
+	{
+		"id": -1000019026,
+		"key": "conceal_react_3_bounty",
+		"en|ch|tc|kr": "Cultor praemium in caput tuum ponit."
+	},
+	{
+		"id": -1000019027,
+		"key": "conceal_stalker_peek",
+		"en|ch|tc|kr": "\"Spectavisti quo non debuisti.\""
+	},
+	{
+		"id": -1000019028,
+		"key": "conceal_stalker_body",
+		"en|ch|tc|kr": "\"Tale corpus in te perditur. Trade.\""
+	},
+	{
+		"id": -1000019029,
+		"key": "conceal_sense_wounded",
+		"en|ch|tc|kr": "Sensus vulneratus: {0} menses reliqui (nulla exploratio)."
+	},
+	{
+		"id": -1000019030,
+		"key": "log_conceal_backfire",
+		"en|ch|tc|kr": "{0} exploratus: {1}."
+	},
+	{
+		"id": -1000019031,
+		"key": "log_conceal_talisman",
+		"en|ch|tc|kr": "Adhibitum: {0}."
+	},
+	{
+		"id": -1000019032,
+		"key": "log_conceal_talisman_broken",
+		"en|ch|tc|kr": "{0}: proelio fractum."
+	},
+	{
+		"id": -1000019033,
+		"key": "log_conceal_talisman_end",
+		"en|ch|tc|kr": "{0}: vis eius consumpta est."
+	},
+	{
+		"id": -1000019034,
+		"key": "log_conceal_hunter_lost",
+		"en|ch|tc|kr": "Venator praemii {0} vestigia tua amisit."
+	},
+	{
+		"id": -1000019035,
+		"key": "log_conceal_stalker_lost",
+		"en|ch|tc|kr": "{0} te amisit."
+	},
+	{
+		"id": -1000019036,
+		"key": "log_conceal_greedy",
+		"en|ch|tc|kr": "Oculi avidi in {0} tuo haerent: aliquis te sequitur."
+	},
+	{
+		"id": -1000019037,
+		"key": "conceal_tal_kind1",
+		"en|ch|tc|kr": "Talisma Spiritus Celandi"
+	},
+	{
+		"id": -1000019038,
+		"key": "conceal_tal_kind2",
+		"en|ch|tc|kr": "Talisma Vestigia Delens"
+	},
+	{
+		"id": -1000019039,
+		"key": "conceal_tal_kind3",
+		"en|ch|tc|kr": "Talisma Caelum Velans"
+	},
+	{
+		"id": -1000019040,
+		"key": "conceal_tal_kind4",
+		"en|ch|tc|kr": "Talisma Gradum Fingens"
+	},
+	{
+		"id": -1000019041,
+		"key": "conceal_tal_item",
+		"en|ch|tc|kr": "{0} ({1} menses)"
+	},
+	{
+		"id": -1000019042,
+		"key": "conceal_tal_none",
+		"en|ch|tc|kr": "nullum talisma"
+	},
+	{
+		"id": -1000019043,
+		"key": "conceal_tal_active",
+		"en|ch|tc|kr": "{0}: {1} menses reliqui"
+	},
+	{
+		"id": -1000019044,
+		"key": "conceal_err_town",
+		"en|ch|tc|kr": "Talismata in oppidis venduntur."
+	},
+	{
+		"id": -1000019045,
+		"key": "conceal_err_money",
+		"en|ch|tc|kr": "Lapides spiritales desunt."
+	},
+	{
+		"id": -1000019046,
+		"key": "conceal_err_rank",
+		"en|ch|tc|kr": "Ars tua talismatum nimis humilis est."
+	},
+	{
+		"id": -1000019047,
+		"key": "conceal_button",
+		"en|ch|tc|kr": "Occultatio"
+	},
+	{
+		"id": -1000019048,
+		"key": "conceal_title",
+		"en|ch|tc|kr": "Occultatio"
+	},
+	{
+		"id": -1000019049,
+		"key": "conceal_state",
+		"en|ch|tc|kr": "Sensus: {0}   Cor Dao: {1}   Talisma: {2}"
+	},
+	{
+		"id": -1000019050,
+		"key": "conceal_tal_line",
+		"en|ch|tc|kr": "{0}   x{1}   ({2} lapides)"
+	},
+	{
+		"id": -1000019051,
+		"key": "conceal_tal_use",
+		"en|ch|tc|kr": "Adhibe"
+	},
+	{
+		"id": -1000019052,
+		"key": "conceal_tal_use_low",
+		"en|ch|tc|kr": "Infra"
+	},
+	{
+		"id": -1000019053,
+		"key": "conceal_tal_use_high",
+		"en|ch|tc|kr": "Supra"
+	},
+	{
+		"id": -1000019054,
+		"key": "conceal_tal_buy",
+		"en|ch|tc|kr": "Eme"
+	},
+	{
+		"id": -1000019055,
+		"key": "conceal_tal_draw",
+		"en|ch|tc|kr": "Pinge (gradus {0})"
+	},
+	{
+		"id": -1000019056,
+		"key": "conceal_help",
+		"en|ch|tc|kr": "Cultores infesti te inveniunt perceptione contra occultationem tuam (gradus, sensus, cor Dao, talisma): insectatores, venatores praemii, venatores gentis, hostes proeliis se iungentes. Talisma menses suos durat; proelium id frangit (Spiritus Celandi: solum proelium a te coeptum). Artifices talismatum ea pingunt (30 % pretii)."
+	},
+	{
+		"id": -1000019057,
+		"key": "conceal_item_desc1",
+		"en|ch|tc|kr": "Spiritum celat: occultatio +3, insectatores vestigia amittunt (30 % in mense), venatores x0,5. In fenestra Occultationis adhibe."
+	},
+	{
+		"id": -1000019058,
+		"key": "conceal_item_desc2",
+		"en|ch|tc|kr": "Vestigia delet: occultatio +6, insectatores vestigia amittunt (70 % in mense) nec appropinquant, venatores x0,2. Omne proelium id frangit."
+	},
+	{
+		"id": -1000019059,
+		"key": "conceal_item_desc3",
+		"en|ch|tc|kr": "Utentem a caelo velat: occultatio +9, nemo eum invenit, \"Occultus\" ludi (nulla PNJ interactio, ne amici quidem). Omne proelium aut repercussio id frangit."
+	},
+	{
+		"id": -1000019060,
+		"key": "conceal_item_desc4",
+		"en|ch|tc|kr": "Gradum tuum fingit: infesti te uno magno gradu inferiorem (illecebra) aut superiorem (terror) vident, ut eligis. Proelium id frangit."
+	},
+	{
+		"id": -1000019061,
+		"key": "conceal_item_n11",
+		"en|ch|tc|kr": "Talisma Spiritus Celandi (1 menses)"
+	},
+	{
+		"id": -1000019062,
+		"key": "conceal_item_n12",
+		"en|ch|tc|kr": "Talisma Spiritus Celandi (3 menses)"
+	},
+	{
+		"id": -1000019063,
+		"key": "conceal_item_n13",
+		"en|ch|tc|kr": "Talisma Spiritus Celandi (6 menses)"
+	},
+	{
+		"id": -1000019064,
+		"key": "conceal_item_n21",
+		"en|ch|tc|kr": "Talisma Vestigia Delens (3 menses)"
+	},
+	{
+		"id": -1000019065,
+		"key": "conceal_item_n22",
+		"en|ch|tc|kr": "Talisma Vestigia Delens (6 menses)"
+	},
+	{
+		"id": -1000019066,
+		"key": "conceal_item_n23",
+		"en|ch|tc|kr": "Talisma Vestigia Delens (12 menses)"
+	},
+	{
+		"id": -1000019067,
+		"key": "conceal_item_n31",
+		"en|ch|tc|kr": "Talisma Caelum Velans (6 menses)"
+	},
+	{
+		"id": -1000019068,
+		"key": "conceal_item_n32",
+		"en|ch|tc|kr": "Talisma Caelum Velans (12 menses)"
+	},
+	{
+		"id": -1000019069,
+		"key": "conceal_item_n41",
+		"en|ch|tc|kr": "Talisma Gradum Fingens (6 menses)"
 	}
 ]

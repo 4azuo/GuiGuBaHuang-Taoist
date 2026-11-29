@@ -85,7 +85,7 @@ namespace MOD_nE7UL2.Mod
                         {
                             QiTransmit(g.world.playerUnit, uiBase.unit);
                             g.ui.CloseUI(uiBase);
-                        }, GameTool.LS("other500020071"));
+                        }, GameTool.LS("other500020071"), () => CanTransmit(g.world.playerUnit, uiBase.unit));
                         if (!uiBase.unit.isDie &&
                             LastYearReceiveQi != GameHelper.GetGameYear() &&
                             g.world.playerUnit.data.allUnitRelation.ContainsKey(unitId) &&
@@ -96,12 +96,17 @@ namespace MOD_nE7UL2.Mod
                                 LastYearReceiveQi = GameHelper.GetGameYear();
                                 QiTransmit(uiBase.unit, g.world.playerUnit);
                                 g.ui.CloseUI(uiBase);
-                            }, GameTool.LS("other500020072"));
+                            }, GameTool.LS("other500020072"), () => CanTransmit(uiBase.unit, g.world.playerUnit));
                         }
                     }
                 }
             }
         }
+
+        /// <summary>Qi can be sent: both alive, both cultivating Qi, the sender has some.</summary>
+        public static bool CanTransmit(WorldUnitBase from, WorldUnitBase to) =>
+            Instance != null && from != null && to != null && !from.isDie && !to.isDie
+            && Instance.Qi.TryGetValue(from.GetUnitId(), out var q) && q > 0 && Instance.Qi.ContainsKey(to.GetUnitId());
 
         /// <summary>
         /// Moves about 10 % of the sender Qi to the receiver (scaled by the receiver talent).

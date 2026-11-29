@@ -22,7 +22,7 @@ Qi cultivation: a unit whose exp is full keeps cultivating and stores Qi; Qi giv
 |---|---|
 | `OnMonthlyForEachWUnit` | All units (player too). If exp is full and `ticks > 0`: `Qi += Sp x Random(0.8, 1.2) x ticks`. |
 | `OnOpenUIEnd(FateFeature)` | Player cultivation screen: Qi, Atk/HP/MP bonuses, a tooltip button. |
-| `OnOpenUIEnd(NPCInfo)` | Units with Qi (not while the hire window is open): Qi and a line of its bonuses in the Paths block of the Stats tab (seen at D >= +6, [NpcConcealEvent](NpcConcealEvent.md)), button "Transfer Qi" (player -> NPC) on the action bar of the left panel; if the NPC is alive, is the player's **Master** and the player has not received this year: button "Receive Qi" (master -> player, sets `LastYearReceiveQi`). |
+| `OnOpenUIEnd(NPCInfo)` | Units with Qi (not while the hire window is open): Qi and a line of its bonuses in the Paths block of the Stats tab (seen at D >= +6, [NpcConcealEvent](NpcConcealEvent.md)), button "Transfer Qi" (player -> NPC) on the action bar of the left panel; if the NPC is alive, is the player's **Master** and the player has not received this year: button "Receive Qi" (master -> player, sets `LastYearReceiveQi`).; the Transfer / Receive buttons are greyed while `CanTransmit` fails (the sender has no Qi) |
 
 ## Formulas
 

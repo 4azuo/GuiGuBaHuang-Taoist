@@ -3008,21 +3008,111 @@
       "kind": "auto",
       "feature": "NpcConcealEvent",
       "title": "Hidden NPC info: the window in use, layout",
-      "description": "The NPC window while it is used: the game draws its texts again (UpdateUI): masked at once (Harmony); a tab change keeps the masks; a tab shown when the intimacy falls is hidden and the Stats tab selected; S&M off shows everything at once. Layout: the action bar above the game's first button, in its column, no overlap; the info lines under the Righteous / Demonic bar; the Paths block above the tables, a cell a line; the Paths hidden on another tab, the action bar kept.",
+      "description": "The NPC window while it is used: the game draws its texts again (UpdateUI): masked at once (Harmony); a tab change keeps the masks; a tab shown when the intimacy falls is hidden and the Stats tab selected; S&M off shows everything at once. Layout: the action bar above the game's first button, in its column, no overlap; the info lines under the Righteous / Demonic bar; the Paths block above the tables, a cell a line; the Paths hidden on another tab, the action bar kept. Hire / Team up on the action bar: no info line under it; without money it is greyed and not clickable, with enough money and reputation usable again; clicked with enough money and reputation, its confirmation shows the question, the cost and the reputation; closed with no, nothing hired (money and reputation put back).",
       "preconditions": "Save loaded, a stranger NPC not hired",
       "steps": [
         "NPC info of a stranger, the game's UpdateUI",
         "Skills tab, back to Stats",
         "Confidant on the Taoist Mind tab, intimacy falls",
         "S&M off",
-        "Full view with Qi and body refining: layout, Skills tab"
+        "Full view with Qi and body refining: layout, Skills tab",
+        "Hire / Team up clicked, confirmation closed with no"
       ],
       "expected": [
         "Name and numbers masked at once",
         "Masks kept",
         "Tab hidden, back to Stats",
         "Everything shown",
-        "Bar / lines / Paths in place, no overlap; the bar stays on every tab"
+        "Bar / lines / Paths in place, no overlap; the bar stays on every tab",
+        "No line under the button; greyed without money, usable with it; cost and reputation in the confirmation; not hired"
+      ]
+    },
+    {
+      "id": "TG-76",
+      "kind": "auto",
+      "feature": "NpcConcealEvent",
+      "title": "Hidden NPC info: skills seen, worn items, constitutions",
+      "description": "Forced views (TestView). Skills tab: off while the player saw no skill of the NPC, then only the martial art seen in a battle is shown (the others leave an empty slot, the heart methods / abilities and the ability points hidden), every skill at I5. Items tab (the first stranger wearing something): worn items hidden at dR -6, a dark shape without tooltip at D -4, the grade frame at D 0 (dark picture), the real items with their tooltip at I3. Destinies: a Vajra Body (awakened for the test) shows its type at D 0 / I1 though the other destinies are hidden, one 'special body' line at D -4, nothing at D -6, its tier name at I5 even 3 big realms above. The skills seen and the constitution are put back.",
+      "preconditions": "Save loaded, a stranger NPC with a martial art",
+      "steps": [
+        "No skill seen",
+        "One martial art seen (NpcConcealEvent.See)",
+        "I5",
+        "Worn items: dR -6, D -4, D 0, I3",
+        "Vajra Body: D 0, D -4, D -6, I5"
+      ],
+      "expected": [
+        "Skills tab off",
+        "Tab on, only that skill shown, abilities hidden",
+        "Every skill and ability",
+        "Hidden; dark shapes, no tooltip; grade frames; full with tooltip",
+        "Type; one 'special body' line; removed; tier name"
+      ]
+    },
+    {
+      "id": "TG-77",
+      "kind": "auto",
+      "feature": "NpcConcealEvent",
+      "title": "Hidden NPC info: backfire of a close look",
+      "description": "B3 on the player at full HP / SP / MP: HP -20 %, SP -40 %, MP -20 % (x the spirit sense guard), the spirit sense wounded 3 months (perception -1, the spirit sense window shows the wound instead of the scan button); B5 at HP 1: HP stays 1, spirit sense exp -10 %, 12 months of wound. Reactions: the NPC that noticed likes the player less; a Wicked / Evil one that rolls the attack stalks the player (reason Peeked). The strongest stranger brought next to the player: when it is far enough above (D <= -6), opening its window with roll 0 backfires and closes the window, roll 100 leaves a free look. Everything is put back.",
+      "preconditions": "Save loaded, strangers around",
+      "steps": [
+        "Backfire B3",
+        "Spirit sense window",
+        "Backfire B5 at HP 1",
+        "Reactions (roll 100, then a dark NPC with roll 0)",
+        "Strongest stranger next to the player: open its window with roll 0, then roll 100"
+      ],
+      "expected": [
+        "Losses as the table, wounded 3 months, D not higher",
+        "Wound shown, no scan",
+        "HP 1, exp -10 %, wounded 12 months",
+        "Intimacy falls; the dark NPC stalks (Peeked)",
+        "Window closed with a backfire; then the window stays"
+      ]
+    },
+    {
+      "id": "TG-78",
+      "kind": "auto",
+      "feature": "NpcConcealEvent",
+      "title": "Hidden NPC info: the NPC search list",
+      "description": "The NPC search list with 8 strangers not greeted, forced view D -6 / dR -9 / I1: 'Unknown cultivator', black silhouettes, no grade icon, no fate icon. Greeted, D 0 / dR 0 / I3: their names, clear portraits. The wanted list keeps the names of its targets (posters). Greetings are put back.",
+      "preconditions": "Save loaded, strangers around",
+      "steps": [
+        "Search list of strangers far above",
+        "Greeted, familiar",
+        "Wanted list"
+      ],
+      "expected": [
+        "Unknown names, silhouettes, no grade / fate icons",
+        "Names, clear portraits",
+        "Names public"
+      ]
+    },
+    {
+      "id": "TG-79",
+      "kind": "auto",
+      "feature": "NpcConcealEvent",
+      "title": "Hidden NPC info: the player's concealment, talismans",
+      "description": "The find factor of 15 strangers matches H (their perception gap on the player); 1 for the autotests of the other features. Breath-Hiding Talisman (3 months): used from the bag, H of every stranger -3, bounty hunters x0.5. Realm-Masking: looking lower makes H higher (bait), looking higher lower (deterrent). Heaven-Veiling: factor 0 for all, the game's 'Hidden' feature, stalkers kept away; broken: feature removed. Stalkers: factor 0 loses track 50 % a month, 1.5 keeps track; a stalker leaves within 30 months. Buying needs a town and money; drawing a grade 9 talisman needs the artisan rank. The Concealment window lists the talismans. Items, money, notes, talisman and stalkers are put back.",
+      "preconditions": "Save loaded, strangers around",
+      "steps": [
+        "Find factor of the strangers",
+        "Breath-Hiding Talisman",
+        "Realm-Masking Talisman (lower, higher)",
+        "Heaven-Veiling Talisman, broken",
+        "Stalkers lose track",
+        "Buy and draw",
+        "Concealment window"
+      ],
+      "expected": [
+        "Factor = FindFactor(H)",
+        "Active 3 months, H -3",
+        "H moves with the realm shown",
+        "Factor 0, Hidden feature, then removed",
+        "Lost within 30 months",
+        "Refused without town / money / rank",
+        "Talismans listed"
       ]
     },
     {

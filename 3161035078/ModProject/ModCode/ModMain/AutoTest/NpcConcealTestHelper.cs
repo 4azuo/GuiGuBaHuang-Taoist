@@ -64,6 +64,7 @@ namespace MOD_nE7UL2.AutoTest
             var pid = Player.GetUnitId();
             if (v.HasValue) d[pid] = v.Value;
             else if (d.ContainsKey(pid)) d.Remove(pid);
+            u.data.unitData.relationData.intimToPlayerUnit = v ?? 0f; // read by GetIntim for some units (FamilyEvent.ChangeIntim)
         }
 
         /// <summary>Strangers: not in full view (TestFullView off while it reads).</summary>
@@ -78,7 +79,7 @@ namespace MOD_nE7UL2.AutoTest
         /// <summary>What a test changed, put back by Restore (intimacies, greetings, Qi, body refining, the flags).</summary>
         public class Saved
         {
-            private readonly Dictionary<string, (WorldUnitBase u, float? intim, bool known)> units = new Dictionary<string, (WorldUnitBase, float?, bool)>();
+            private readonly Dictionary<string, (WorldUnitBase u, float? intim, bool known, float toPlayer)> units = new Dictionary<string, (WorldUnitBase, float?, bool, float)>();
             private readonly Dictionary<string, long?> qi = new Dictionary<string, long?>();
             private readonly Dictionary<string, BodyCulEvent.BodyData> bodies = new Dictionary<string, BodyCulEvent.BodyData>();
             private readonly HashSet<string> bodyIds = new HashSet<string>();
@@ -87,7 +88,7 @@ namespace MOD_nE7UL2.AutoTest
             public void Unit(WorldUnitBase u)
             {
                 if (u == null || units.ContainsKey(u.GetUnitId())) return;
-                units[u.GetUnitId()] = (u, GetIntim(u), NpcConcealEvent.Instance?.Known.Contains(u.GetUnitId()) ?? false);
+                units[u.GetUnitId()] = (u, GetIntim(u), NpcConcealEvent.Instance?.Known.Contains(u.GetUnitId()) ?? false, u.data.unitData.relationData.intimToPlayerUnit);
             }
 
             public void Qi(WorldUnitBase u, long value)
@@ -125,6 +126,7 @@ namespace MOD_nE7UL2.AutoTest
                 foreach (var x in units.Values)
                 {
                     SetIntim(x.u, x.intim);
+                    x.u.data.unitData.relationData.intimToPlayerUnit = x.toPlayer;
                     if (x.known) NpcConcealEvent.Instance?.Known.Add(x.u.GetUnitId());
                     else NpcConcealEvent.Instance?.Known.Remove(x.u.GetUnitId());
                 }

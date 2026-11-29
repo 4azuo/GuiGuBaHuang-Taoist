@@ -32,6 +32,47 @@ namespace MOD_nE7UL2.Mod
             }
         }
 
+        [HarmonyPatch(typeof(UINPCInfoSkill), nameof(UINPCInfoSkill.UpdateUI))]
+        public static class SkillUpdatePatch
+        {
+            public static void Postfix(UINPCInfoSkill __instance)
+            {
+                try { if (NpcConcealEvent.Enabled) NpcConcealEvent.Apply(__instance?.nPCInfo); }
+                catch (Exception ex) { DebugHelper.WriteLine(ex); }
+            }
+        }
+
+        [HarmonyPatch(typeof(UINPCInfoProp), nameof(UINPCInfoProp.UpdateUI))]
+        public static class PropUpdatePatch
+        {
+            public static void Postfix(UINPCInfoProp __instance)
+            {
+                try { if (NpcConcealEvent.Enabled) NpcConcealEvent.Apply(__instance?.nPCInfo); }
+                catch (Exception ex) { DebugHelper.WriteLine(ex); }
+            }
+        }
+
+        /// <summary>The NPC search list fills its items late (the portrait in a coroutine): masked after the game.</summary>
+        [HarmonyPatch(typeof(UINPCUnitInfoItem), nameof(UINPCUnitInfoItem.UpdateUI))]
+        public static class SearchItemUpdatePatch
+        {
+            public static void Postfix(UINPCUnitInfoItem __instance)
+            {
+                try { if (NpcConcealEvent.Enabled) NpcConcealEvent.ApplySearchItem(__instance); }
+                catch (Exception ex) { DebugHelper.WriteLine(ex); }
+            }
+        }
+
+        [HarmonyPatch(typeof(UINPCUnitInfoItem), nameof(UINPCUnitInfoItem.UpdateRimgUnit))]
+        public static class SearchItemPortraitPatch
+        {
+            public static void Postfix(UINPCUnitInfoItem __instance)
+            {
+                try { if (NpcConcealEvent.Enabled) NpcConcealEvent.ApplySearchItem(__instance); }
+                catch (Exception ex) { DebugHelper.WriteLine(ex); }
+            }
+        }
+
         [HarmonyPatch(typeof(UnitActionRoleChat), nameof(UnitActionRoleChat.PlayerToNPCAction))]
         public static class PlayerChatPatch
         {

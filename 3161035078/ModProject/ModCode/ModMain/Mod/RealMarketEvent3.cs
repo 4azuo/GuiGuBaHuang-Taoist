@@ -1008,7 +1008,7 @@ namespace MOD_nE7UL2.Mod
                 var getStalkedRate = SMLocalConfigsEvent.Instance.Calculate(Configs.GetStalkedRate, SMLocalConfigsEvent.Instance.Configs.MarketItemGetAttackedRate).Parse<float>();
                 BattleAfterEvent.AddStalker(StalkReasonEnum.MarketBuyerShowUp_SpiritStones,
                     selectedMarketItem.Deals
-                    .Where(x => x.IsValid && BattleAfterEvent.IsStalker(x.Buyer) && CommonTool.Random(0.00f, 100.00f).IsBetween(0.00f, getStalkedRate) && newPrice > 2 * x.Buyer.GetUnitMoney())
+                    .Where(x => x.IsValid && BattleAfterEvent.IsStalker(x.Buyer) && NpcConcealEvent.Finds(x.Buyer) && CommonTool.Random(0.00f, 100.00f).IsBetween(0.00f, getStalkedRate) && newPrice > 2 * x.Buyer.GetUnitMoney())
                     .Select(x => x.Buyer).ToArray());
             }
         }
@@ -1056,7 +1056,7 @@ namespace MOD_nE7UL2.Mod
                         {
                             BattleAfterEvent.AddStalker(StalkReasonEnum.MarketBuyerShowUp_Items,
                                 selectedMarketItem.Deals
-                                .Where(x => x.IsValid && BattleAfterEvent.IsStalker(x.Buyer) && CommonTool.Random(0.00f, 100.00f).IsBetween(0.00f, getStalkedRate) && x.Buyer.CheckItemCouldBeRobbed(prop))
+                                .Where(x => x.IsValid && BattleAfterEvent.IsStalker(x.Buyer) && NpcConcealEvent.Finds(x.Buyer) && CommonTool.Random(0.00f, 100.00f).IsBetween(0.00f, getStalkedRate) && x.Buyer.CheckItemCouldBeRobbed(prop))
                                 .Select(x => x.Buyer).ToArray());
                         }
                     }

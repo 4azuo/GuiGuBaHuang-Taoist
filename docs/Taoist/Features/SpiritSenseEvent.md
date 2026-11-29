@@ -48,6 +48,10 @@ Every month 2 + Talent / 20 (the player every month, NPCs on their [growth turn]
 "Spirit Sense" button on the cultivation screen (under "Dao Heart") -> window: level, exp / next, essence, effects, the
 scan button, the table of the levels. NPC info: "Spirit sense: Divine Thought" (Paths block of the Stats tab, seen at D >= +6: [NpcConcealEvent](NpcConcealEvent.md)).
 
+## Hidden NPC info
+
+[NpcConcealEvent](NpcConcealEvent.md): the level gives the perception (+0.5 a level) and the concealment of a unit; a backfire B3+ wounds the spirit sense (no scan, the window tells the months left; B4 / B5 cost 5 / 10 % of the exp); the ambush warning gets +10 % a point of the player's perception gap on the hunter (at most +50).
+
 ## Tests
 
 TG-85 (autotest), `FormulaTests.Mind_Formulas`.

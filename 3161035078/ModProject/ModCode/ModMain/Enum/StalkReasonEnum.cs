@@ -9,5 +9,9 @@
         MarketSellerShowUp,
         MarketBuyerShowUp_SpiritStones,
         MarketBuyerShowUp_Items,
+        /// <summary>NpcConcealEvent: the NPC noticed the player's look (a backfire).</summary>
+        Peeked,
+        /// <summary>NpcConcealEvent: greedy eyes on a high constitution of the player.</summary>
+        Constitution,
     }
 }

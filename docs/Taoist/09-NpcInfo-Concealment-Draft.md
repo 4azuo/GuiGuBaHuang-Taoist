@@ -1,10 +1,12 @@
 # NPC info concealment (draft, surveyed 2026-11-29)
 
 Design of the hidden NPC info and of the concealment of the player (backlog: `05-Backlog.md`, "Ideas for later").
-**Step 1 coded (6.3.4)**: [NpcConcealEvent](Features/NpcConcealEvent.md) (sections 1, 2, 3 portrait, 4, 7, 7a, 7b; the
-tuning values are the constants of `Helper/NpcConceal.cs`, not `ConfBalance`; intimacy tiers I1..I5 at -99 / 50 / 120 /
-180 / 250: the game has hearts, no levels). Steps left: 2 skills + worn items, 3 constitutions, 4 backfire, 5 search
-list, talismans, section 9. The NPC window (`UINPCInfo`) and the NPC search list (`UINPCSearch`) show an NPC by four rules:
+**Coded (6.4.0)**: [NpcConcealEvent](Features/NpcConcealEvent.md), every section but the aura of the outward
+constitutions (6b) and the line-by-line tooltips of the worn items (no tooltip below I3 / D +6 instead); the tuning
+values are the constants of `Helper/NpcConceal.cs` and `NpcConcealEvent.Player.cs`, not `ConfBalance`; intimacy tiers
+I1..I5 at -99 / 50 / 120 / 180 / 250 (the game has hearts, no levels); talismans bought in a town or drawn by a
+talisman artisan, used from the Concealment window of the fate window; the talisman concealment is added after the cap
+of the bonuses. The NPC window (`UINPCInfo`) and the NPC search list (`UINPCSearch`) show an NPC by four rules:
 
 | Rule | Decides | Section |
 |---|---|---|

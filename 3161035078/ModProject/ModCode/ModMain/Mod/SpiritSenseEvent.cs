@@ -108,7 +108,7 @@ namespace MOD_nE7UL2.Mod
         {
             if (!Enabled || hunter == null) return false;
             if (roll < 0) roll = TestRoll ?? CommonTool.Random(0f, 100f);
-            if (roll >= AmbushChanceOf(Level(Player))) return false;
+            if (roll >= AmbushChanceOf(Level(Player)) + NpcConcealEvent.AmbushBonus(hunter)) return false;
             Get(Player, true).Avoided++;
             TaoistLogEvent.Log("log_sense_ambush", hunter.GetName());
             DramaHelper.OpenDrama2(string.Format(GameTool.LS("sense_ambush"), hunter.GetName()), new List<string> { GameTool.LS("enc_leave") }, null, "hundengshangren");
@@ -217,7 +217,9 @@ namespace MOD_nE7UL2.Mod
                 ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("sense_effects"), Math.Round(SpRateOf(level, steps) * 100, 1), Math.Round(MpRateOf(level) * 100, 1), AmbushChanceOf(level),
                     Math.Round((1 - HeartDemonRateOf(level)) * 100), ScanRange(level), d.Avoided)).Format(null, 15);
                 row++;
-                if (d.LastScanMonth == GameHelper.GetGameTotalMonth())
+                if (NpcConcealEvent.IsSenseWounded)
+                    ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("conceal_sense_wounded"), NpcConcealEvent.WoundedMonthsLeft)).Format(new Color(0.6f, 0.1f, 0.1f), 13);
+                else if (d.LastScanMonth == GameHelper.GetGameTotalMonth())
                     ui.AddText(ui.MidCol, row++, GameTool.LS("sense_scan_done")).Format(Color.gray, 13);
                 else
                     ui.AddButton(ui.MidCol, ui.Rows[row++], () =>

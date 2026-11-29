@@ -13,5 +13,340 @@
 		"id": -1000019002,
 		"key": "conceal_unfathomable",
 		"en|ch|tc|kr": "底知れぬ"
+	},
+	{
+		"id": -1000019003,
+		"key": "conceal_body_special",
+		"en|ch|tc|kr": "特殊な体質（???）"
+	},
+	{
+		"id": -1000019004,
+		"key": "conceal_body_band",
+		"en|ch|tc|kr": "{0}（{1}）"
+	},
+	{
+		"id": -1000019005,
+		"key": "conceal_band_0",
+		"en|ch|tc|kr": "初成"
+	},
+	{
+		"id": -1000019006,
+		"key": "conceal_band_1",
+		"en|ch|tc|kr": "小成"
+	},
+	{
+		"id": -1000019007,
+		"key": "conceal_band_2",
+		"en|ch|tc|kr": "大成"
+	},
+	{
+		"id": -1000019008,
+		"key": "conceal_band_3",
+		"en|ch|tc|kr": "円満"
+	},
+	{
+		"id": -1000019009,
+		"key": "conceal_backfire_name1",
+		"en|ch|tc|kr": "察知された"
+	},
+	{
+		"id": -1000019010,
+		"key": "conceal_backfire_name2",
+		"en|ch|tc|kr": "神識の震え"
+	},
+	{
+		"id": -1000019011,
+		"key": "conceal_backfire_name3",
+		"en|ch|tc|kr": "神識の傷"
+	},
+	{
+		"id": -1000019012,
+		"key": "conceal_backfire_name4",
+		"en|ch|tc|kr": "反噬"
+	},
+	{
+		"id": -1000019013,
+		"key": "conceal_backfire_name5",
+		"en|ch|tc|kr": "神魂の衝撃"
+	},
+	{
+		"id": -1000019014,
+		"key": "conceal_backfire_b1",
+		"en|ch|tc|kr": "神識で{0}を探ると、冷たい視線がこちらを向いた。気づかれた。"
+	},
+	{
+		"id": -1000019015,
+		"key": "conceal_backfire_b2",
+		"en|ch|tc|kr": "神識が{0}に触れた途端に弾き返され、頭が鳴り、集中が乱れる。"
+	},
+	{
+		"id": -1000019016,
+		"key": "conceal_backfire_b3",
+		"en|ch|tc|kr": "{0}の気配が刃のように神識を斬り、喉に血がこみ上げる。"
+	},
+	{
+		"id": -1000019017,
+		"key": "conceal_backfire_b4",
+		"en|ch|tc|kr": "{0}は探りを跳ね返し、反噬の力が経脈を引き裂く。"
+	},
+	{
+		"id": -1000019018,
+		"key": "conceal_backfire_b5",
+		"en|ch|tc|kr": "{0}を覗くのは天そのものを見るに等しい。神魂が震え、目の前が暗くなる。"
+	},
+	{
+		"id": -1000019019,
+		"key": "conceal_backfire_wound",
+		"en|ch|tc|kr": "神識が{0}か月傷つく（探査不可、感知-1）。"
+	},
+	{
+		"id": -1000019020,
+		"key": "conceal_react_0",
+		"en|ch|tc|kr": "「小僧、目に気をつけよ。」"
+	},
+	{
+		"id": -1000019021,
+		"key": "conceal_react_1",
+		"en|ch|tc|kr": "相手は眉をひそめ、お前の顔を覚えた。"
+	},
+	{
+		"id": -1000019022,
+		"key": "conceal_react_2",
+		"en|ch|tc|kr": "「この私を探るとは？」恨みが生まれた。"
+	},
+	{
+		"id": -1000019023,
+		"key": "conceal_react_3",
+		"en|ch|tc|kr": "相手の目に殺意が閃く。"
+	},
+	{
+		"id": -1000019024,
+		"key": "conceal_react_2_attack",
+		"en|ch|tc|kr": "「この借りは返してもらう。」相手が後をつけてくる。"
+	},
+	{
+		"id": -1000019025,
+		"key": "conceal_react_3_attack",
+		"en|ch|tc|kr": "「ならば死ね。」相手がお前を狩りに来る。"
+	},
+	{
+		"id": -1000019026,
+		"key": "conceal_react_3_bounty",
+		"en|ch|tc|kr": "相手はお前の首に賞金を懸けた。"
+	},
+	{
+		"id": -1000019027,
+		"key": "conceal_stalker_peek",
+		"en|ch|tc|kr": "「見てはならぬものを見たな。」"
+	},
+	{
+		"id": -1000019028,
+		"key": "conceal_stalker_body",
+		"en|ch|tc|kr": "「その体質はお前には勿体ない。差し出せ。」"
+	},
+	{
+		"id": -1000019029,
+		"key": "conceal_sense_wounded",
+		"en|ch|tc|kr": "神識負傷：残り{0}か月（探査不可）。"
+	},
+	{
+		"id": -1000019030,
+		"key": "log_conceal_backfire",
+		"en|ch|tc|kr": "{0}を探る：{1}。"
+	},
+	{
+		"id": -1000019031,
+		"key": "log_conceal_talisman",
+		"en|ch|tc|kr": "使用：{0}。"
+	},
+	{
+		"id": -1000019032,
+		"key": "log_conceal_talisman_broken",
+		"en|ch|tc|kr": "{0}：戦闘で破れた。"
+	},
+	{
+		"id": -1000019033,
+		"key": "log_conceal_talisman_end",
+		"en|ch|tc|kr": "{0}：効力が尽きた。"
+	},
+	{
+		"id": -1000019034,
+		"key": "log_conceal_hunter_lost",
+		"en|ch|tc|kr": "賞金稼ぎ{0}はお前の足跡を見失った。"
+	},
+	{
+		"id": -1000019035,
+		"key": "log_conceal_stalker_lost",
+		"en|ch|tc|kr": "{0}はお前を見失った。"
+	},
+	{
+		"id": -1000019036,
+		"key": "log_conceal_greedy",
+		"en|ch|tc|kr": "誰かがお前の{0}を狙い、後をつけている。"
+	},
+	{
+		"id": -1000019037,
+		"key": "conceal_tal_kind1",
+		"en|ch|tc|kr": "斂息符"
+	},
+	{
+		"id": -1000019038,
+		"key": "conceal_tal_kind2",
+		"en|ch|tc|kr": "滅蹤符"
+	},
+	{
+		"id": -1000019039,
+		"key": "conceal_tal_kind3",
+		"en|ch|tc|kr": "遮天符"
+	},
+	{
+		"id": -1000019040,
+		"key": "conceal_tal_kind4",
+		"en|ch|tc|kr": "易境符"
+	},
+	{
+		"id": -1000019041,
+		"key": "conceal_tal_item",
+		"en|ch|tc|kr": "{0}（{1}か月）"
+	},
+	{
+		"id": -1000019042,
+		"key": "conceal_tal_none",
+		"en|ch|tc|kr": "符なし"
+	},
+	{
+		"id": -1000019043,
+		"key": "conceal_tal_active",
+		"en|ch|tc|kr": "{0}：残り{1}か月"
+	},
+	{
+		"id": -1000019044,
+		"key": "conceal_err_town",
+		"en|ch|tc|kr": "符は町でしか売っていない。"
+	},
+	{
+		"id": -1000019045,
+		"key": "conceal_err_money",
+		"en|ch|tc|kr": "霊石が足りない。"
+	},
+	{
+		"id": -1000019046,
+		"key": "conceal_err_rank",
+		"en|ch|tc|kr": "製符の腕が足りず描けない。"
+	},
+	{
+		"id": -1000019047,
+		"key": "conceal_button",
+		"en|ch|tc|kr": "隠匿"
+	},
+	{
+		"id": -1000019048,
+		"key": "conceal_title",
+		"en|ch|tc|kr": "隠匿"
+	},
+	{
+		"id": -1000019049,
+		"key": "conceal_state",
+		"en|ch|tc|kr": "神識：{0}　道心：{1}　符：{2}"
+	},
+	{
+		"id": -1000019050,
+		"key": "conceal_tal_line",
+		"en|ch|tc|kr": "{0}　x{1}　（{2}霊石）"
+	},
+	{
+		"id": -1000019051,
+		"key": "conceal_tal_use",
+		"en|ch|tc|kr": "使用"
+	},
+	{
+		"id": -1000019052,
+		"key": "conceal_tal_use_low",
+		"en|ch|tc|kr": "弱く見せる"
+	},
+	{
+		"id": -1000019053,
+		"key": "conceal_tal_use_high",
+		"en|ch|tc|kr": "強く見せる"
+	},
+	{
+		"id": -1000019054,
+		"key": "conceal_tal_buy",
+		"en|ch|tc|kr": "購入"
+	},
+	{
+		"id": -1000019055,
+		"key": "conceal_tal_draw",
+		"en|ch|tc|kr": "描く（{0}段）"
+	},
+	{
+		"id": -1000019056,
+		"key": "conceal_help",
+		"en|ch|tc|kr": "敵対する修士は感知でお前の隠匿（境界、神識、道心、符）を破り追ってくる：追跡者、賞金稼ぎ、一族の追手、戦闘に加わる敵。符は月数だけ効き、戦闘で破れる（斂息符：自分から始めた戦闘のみ）。符師は自分で描ける（価格の30%）。"
+	},
+	{
+		"id": -1000019057,
+		"key": "conceal_item_desc1",
+		"en|ch|tc|kr": "気配を隠す：隠匿+3、追跡者は毎月30%で見失う、賞金稼ぎx0.5。隠匿ウィンドウ（命格）で使用。"
+	},
+	{
+		"id": -1000019058,
+		"key": "conceal_item_desc2",
+		"en|ch|tc|kr": "足跡を消す：隠匿+6、追跡者は毎月70%で見失い近づけない、賞金稼ぎx0.2。どの戦闘でも破れる。"
+	},
+	{
+		"id": -1000019059,
+		"key": "conceal_item_desc3",
+		"en|ch|tc|kr": "天機を遮る：隠匿+9、誰にも見つからず、ゲームの「隠しユニット」（友人を含め一切のNPCと交流不可）。戦闘や反噬で破れる。"
+	},
+	{
+		"id": -1000019060,
+		"key": "conceal_item_desc4",
+		"en|ch|tc|kr": "境界を偽る：敵対修士には一大境界低く（囮）または高く（威嚇）見える。選択可。戦闘で破れる。"
+	},
+	{
+		"id": -1000019061,
+		"key": "conceal_item_n11",
+		"en|ch|tc|kr": "斂息符（1か月）"
+	},
+	{
+		"id": -1000019062,
+		"key": "conceal_item_n12",
+		"en|ch|tc|kr": "斂息符（3か月）"
+	},
+	{
+		"id": -1000019063,
+		"key": "conceal_item_n13",
+		"en|ch|tc|kr": "斂息符（6か月）"
+	},
+	{
+		"id": -1000019064,
+		"key": "conceal_item_n21",
+		"en|ch|tc|kr": "滅蹤符（3か月）"
+	},
+	{
+		"id": -1000019065,
+		"key": "conceal_item_n22",
+		"en|ch|tc|kr": "滅蹤符（6か月）"
+	},
+	{
+		"id": -1000019066,
+		"key": "conceal_item_n23",
+		"en|ch|tc|kr": "滅蹤符（12か月）"
+	},
+	{
+		"id": -1000019067,
+		"key": "conceal_item_n31",
+		"en|ch|tc|kr": "遮天符（6か月）"
+	},
+	{
+		"id": -1000019068,
+		"key": "conceal_item_n32",
+		"en|ch|tc|kr": "遮天符（12か月）"
+	},
+	{
+		"id": -1000019069,
+		"key": "conceal_item_n41",
+		"en|ch|tc|kr": "易境符（6か月）"
 	}
 ]

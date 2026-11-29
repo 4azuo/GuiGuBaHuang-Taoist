@@ -76,6 +76,10 @@ Window flags (`IsOpenMarket`, `IsOpenSellingList`, `IsOpenNegotiatingList`, `IsO
 - **Saved** in the cache: `BuyOrder.Town` / `Name` are `[JsonIgnore]`. Before 6.1.05 the save serialized the `MapBuildTown` game object, and the game closed at the month-end save while an order was open.
 - Before 6.1.06 the item list also offered the martial books, artifacts or outfits seen in the market: made from their id alone they have no data, and the item selector threw a NullReferenceException in `UIPropSelect.UpdateUI` (bugsplat #8/#10). TG-46 checks that only stackable items are offered.
 
+## Concealment of the player
+
+[NpcConcealEvent](NpcConcealEvent.md#the-players-concealment-npcconcealeventplayercs-design-8-and-9): a buyer stalks the seller after a roll of its find factor.
+
 ## Tests
 
 TG-14, TG-46.

@@ -85,7 +85,8 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                 .Step("pill body details", c =>
                 {
                     if (!ConstitutionEvent.Enabled) return;
-                    var b = MOD_nE7UL2.Helper.InfoDialog.LastUI?.Items.OfType<ModLib.Object.UIItemButton>().FirstOrDefault(x => x.GetFormat() == GameTool.LS("pill_title"));
+                    // the constitutions window is an InfoPanel (UITextInfoLong), not the last InfoDialog
+                    var b = FindButtons(UIType.TextInfoLong, GameTool.LS("pill_title")).FirstOrDefault();
                     if (!c.Assert(b != null, "'Pill Body' button in the constitutions window")) return;
                     b.Item.onClick.Invoke();
                 }, 1500)

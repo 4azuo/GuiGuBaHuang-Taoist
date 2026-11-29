@@ -39,6 +39,16 @@ namespace MOD_nE7UL2.Mod
             base.OnMonthly();
 
             var playerPos = g.world.playerUnit.GetUnitPos();
+            // the player's concealment (NpcConcealEvent): a "keep track" roll a month, lost stalkers leave with their team
+            foreach (var id in Stalkers.Keys.ToList())
+            {
+                if (!Stalkers.ContainsKey(id)) continue;
+                var w = g.world.unit.GetUnit(id);
+                if (w == null || !NpcConcealEvent.LosesTrack(w)) continue;
+                foreach (var member in HirePeopleEvent.GetTeamDetailData(w).Item2) Stalkers.Remove(member.GetUnitId());
+                TaoistLogEvent.Log("log_conceal_stalker_lost", w.GetName());
+            }
+            if (NpcConcealEvent.StalkersKeptAway) return;
             foreach (var stalker in Stalkers)
             {
                 var wunit = g.world.unit.GetUnit(stalker.Key);
@@ -69,7 +79,7 @@ namespace MOD_nE7UL2.Mod
                     foreach (var wunit in player.GetUnitsAround(player.GetGradeLvl(), true, false).ToArray()
                         .Where(x => IsStalker(x) && x.CheckItemCouldBeRobbed(bestItem)))
                     {
-                        if (CommonTool.Random(0.00f, 100.00f).IsBetween(0.00f, STALKE_RATE))
+                        if (CommonTool.Random(0.00f, 100.00f).IsBetween(0.00f, STALKE_RATE * (float)NpcConcealEvent.FindFactor(wunit)))
                         {
                             foreach (var item in HirePeopleEvent.GetTeamDetailData(wunit).Item2)
                             {

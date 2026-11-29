@@ -22,7 +22,12 @@ namespace MOD_nE7UL2.Helper
         public const int SHORT_TEXT = 120, SHORT_LINES = 3;
         public const int WRAP_CHARS = 64;
 
-        public static bool IsLong(string text) => !string.IsNullOrEmpty(text) && (text.Length > SHORT_TEXT || text.Split('\n').Length > SHORT_LINES);
+        /// <summary>Characters of a line of the game's message box (a longer line wraps: "Are you sure about adding this
+        /// person?" takes 2 lines, then a cost and a reputation ran under the Yes / No buttons).</summary>
+        public const int MSG_BOX_CHARS = 28;
+
+        public static bool IsLong(string text) => !string.IsNullOrEmpty(text) && (text.Length > SHORT_TEXT
+            || text.Split('\n').Sum(x => Math.Max(1, (int)Math.Ceiling(x.Length / (double)MSG_BOX_CHARS))) > SHORT_LINES);
 
         /// <summary>A message (OK).</summary>
         public static void Msg(string title, string text)

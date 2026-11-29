@@ -68,6 +68,8 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
             bool Hidden() => Numbers().Count > 0 && Numbers().All(x => x.Contains("???"));
             bool HasQi() => StatsTexts().Any(x => x.Contains("Qi:"));
             bool HasBody() => StatsTexts().Any(x => x.StartsWith(bodyPrefix));
+            // the standing bar: shown when one of its images is drawn
+            bool StandBarShown(UINPCInfo ui) => ui.uiUnitInfo.sliStand.GetComponentsInChildren<UnityEngine.UI.Image>(true).Any(x => x.enabled);
             string Grade() => GameTool.LS(npc.GetGradeConf().gradeName);
             int Active(GameObject root, string name) { var n = 0; if (root == null) return 0; for (var i = 0; i < root.transform.childCount; i++) if (root.transform.GetChild(i).name.StartsWith(name) && root.transform.GetChild(i).gameObject.activeSelf) n++; return n; }
             int All(GameObject root, string name) { var n = 0; if (root == null) return 0; for (var i = 0; i < root.transform.childCount; i++) if (root.transform.GetChild(i).name.StartsWith(name)) n++; return n; }
@@ -116,7 +118,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
             {
                 var p = ui.uiProperty;
                 c.AssertEqual(hidden, RowText(ROW_POSITION), "position hidden (not acquainted)");
-                c.Assert(ui.uiUnitInfo.textStand1.text.Contains("???") && !ui.uiUnitInfo.sliStand.fillRect.gameObject.activeSelf, $"standing hidden, bar without its fill: {ui.uiUnitInfo.textStand1.text}");
+                c.Assert(ui.uiUnitInfo.textStand1.text.Contains("???") && !StandBarShown(ui), $"standing hidden, bar hidden: {ui.uiUnitInfo.textStand1.text}");
                 c.Assert(p.textOutTraitA2_En.text != hidden, $"outer trait shown (an enemy has shown its character): {p.textOutTraitA2_En.text}");
                 c.AssertEqual(hidden, p.textInTrait2.text, "inner trait hidden");
                 c.Assert(!p.goHobbyRoot.activeSelf, "hobbies hidden");
@@ -129,7 +131,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                 var p = ui.uiProperty;
                 c.AssertEqual(hidden, RowText(ROW_POSITION), "position hidden");
                 c.Assert(ui.uiUnitInfo.textStand1.text.Contains("???") && ui.uiUnitInfo.textStand2.text.Contains("???"), $"standing hidden: {ui.uiUnitInfo.textStand1.text} / {ui.uiUnitInfo.textStand2.text}");
-                c.Assert(!ui.uiUnitInfo.sliStand.fillRect.gameObject.activeSelf, "bar without its fill (the balance hidden)");
+                c.Assert(!StandBarShown(ui), "bar hidden (the balance hidden)");
                 c.AssertEqual(hidden, p.textOutTraitA2_En.text, "outer traits hidden");
                 c.Assert(!p.btnOutTraitB_En.gameObject.activeSelf, "second outer trait hidden");
                 c.AssertEqual(hidden, RowText(ROW_INTERESTS), "interests hidden");
@@ -138,7 +140,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
             {
                 var p = ui.uiProperty;
                 c.Assert(RowText(ROW_POSITION) != hidden, "position shown (acquainted)");
-                c.Assert(!ui.uiUnitInfo.textStand1.text.Contains("???") && ui.uiUnitInfo.sliStand.fillRect.gameObject.activeSelf, $"standing shown with its fill: {ui.uiUnitInfo.textStand1.text}");
+                c.Assert(!ui.uiUnitInfo.textStand1.text.Contains("???") && ui.uiUnitInfo.sliStand.fillRect.gameObject.activeSelf && StandBarShown(ui), $"standing shown with its bar: {ui.uiUnitInfo.textStand1.text}");
                 c.Assert(p.textOutTraitA2_En.text != hidden, $"first outer trait shown: {p.textOutTraitA2_En.text}");
                 c.Assert(!p.btnOutTraitB_En.gameObject.activeSelf, "second outer trait hidden");
                 c.Assert(!p.goHobbyRoot.activeSelf && !TabOn(ui.tglTitle5), "hobbies, family still hidden");
