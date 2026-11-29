@@ -46,7 +46,7 @@ Every month 2 + Talent / 20 (the player every month, NPCs on their [growth turn]
 ## UI
 
 "Spirit Sense" button on the cultivation screen (under "Dao Heart") -> window: level, exp / next, essence, effects, the
-scan button, the table of the levels. NPC info: "Spirit sense: Divine Thought".
+scan button, the table of the levels. NPC info: "Spirit sense: Divine Thought" (Paths block of the Stats tab, seen at D >= +6: [NpcConcealEvent](NpcConcealEvent.md)).
 
 ## Tests
 

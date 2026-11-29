@@ -22,7 +22,12 @@ namespace MOD_nE7UL2.Mod
         protected override string ModVersion => ModConst.TAOIST_VERSION;
 
         /// <summary>The storylines do not open their dramas by themselves during a run (the scenarios open them).</summary>
-        protected override void OnRequestLoaded(AutoTestRequest request) => Story.StoryEvent.NoAutoOpen = true;
+        protected override void OnRequestLoaded(AutoTestRequest request)
+        {
+            Story.StoryEvent.NoAutoOpen = true;
+            // the tests of the other features read the NPC info: full view (TG-95 turns it off for its own steps)
+            NpcConcealEvent.TestFullView = true;
+        }
 
         /// <summary>The tests never fight a hired NPC (HirePeopleEvent).</summary>
         public override bool CanFightInTests(WorldUnitBase npc) => !HirePeopleEvent.IsHired(npc);

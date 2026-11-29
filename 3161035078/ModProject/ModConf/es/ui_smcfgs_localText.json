@@ -968,5 +968,15 @@
 		"id": -1000001243,
 		"key": "smcfgs243",
 		"en|ch|tc|kr": "NO"
+	},
+	{
+		"id": -1000001244,
+		"key": "smcfgs244",
+		"en|ch|tc|kr": "Sin información oculta de PNJ"
+	},
+	{
+		"id": -1000001245,
+		"key": "smcfgs245",
+		"en|ch|tc|kr": "Información oculta de PNJ: la ventana del PNJ muestra lo que puedes percibir (diferencia de reino, sentido espiritual, perspicacia, suerte) y lo que el PNJ te cuenta (intimidad, el nombre tras un saludo). Desactivado: todos los PNJ completos."
 	}
 ]

@@ -1,0 +1,17 @@
+[
+	{
+		"id": -1000019000,
+		"key": "conceal_hidden",
+		"en|ch|tc|kr": "???"
+	},
+	{
+		"id": -1000019001,
+		"key": "conceal_unknown",
+		"en|ch|tc|kr": "名も知らぬ修士"
+	},
+	{
+		"id": -1000019002,
+		"key": "conceal_unfathomable",
+		"en|ch|tc|kr": "底知れぬ"
+	}
+]

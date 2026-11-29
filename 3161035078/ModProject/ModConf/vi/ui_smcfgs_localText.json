@@ -968,5 +968,15 @@
 		"id": -1000001243,
 		"key": "smcfgs243",
 		"en|ch|tc|kr": "TẮT"
+	},
+	{
+		"id": -1000001244,
+		"key": "smcfgs244",
+		"en|ch|tc|kr": "Không ẩn thông tin NPC"
+	},
+	{
+		"id": -1000001245,
+		"key": "smcfgs245",
+		"en|ch|tc|kr": "Ẩn thông tin NPC: cửa sổ NPC chỉ hiện những gì bạn cảm nhận được (chênh lệch cảnh giới, thần thức, ngộ tính, khí vận) và những gì NPC cho bạn biết (thân mật, tên sau khi chào hỏi). Tắt: mọi NPC hiện đầy đủ."
 	}
 ]

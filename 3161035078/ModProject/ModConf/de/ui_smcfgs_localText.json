@@ -968,5 +968,15 @@
 		"id": -1000001243,
 		"key": "smcfgs243",
 		"en|ch|tc|kr": "AUS"
+	},
+	{
+		"id": -1000001244,
+		"key": "smcfgs244",
+		"en|ch|tc|kr": "Keine verborgenen NPC-Infos"
+	},
+	{
+		"id": -1000001245,
+		"key": "smcfgs245",
+		"en|ch|tc|kr": "Verborgene NPC-Infos: Das NPC-Fenster zeigt, was du wahrnehmen kannst (Reichsunterschied, Geistessinn, Einsicht, Glück) und was der NPC dir verrät (Vertrautheit, der Name nach einem Gruß). Aus: jeder NPC vollständig."
 	}
 ]

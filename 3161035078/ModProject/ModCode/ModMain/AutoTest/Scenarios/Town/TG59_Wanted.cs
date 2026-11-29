@@ -84,7 +84,10 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                 {
                     var b = WantedEvent.On(Player).FirstOrDefault();
                     if (b == null) return;
-                    W.Hunt(b, hunter);
+                    // the spirit sense of the player must not sense the ambush (random: the hunter would never come)
+                    SpiritSenseEvent.TestRoll = 100f;
+                    try { W.Hunt(b, hunter); }
+                    finally { SpiritSenseEvent.TestRoll = null; }
                 }, 1500)
                 .Step("ambush", c =>
                 {

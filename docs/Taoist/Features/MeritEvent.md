@@ -63,7 +63,7 @@ Taoist log: `log_merit_gain`, `log_merit_loss` (with the deed), `log_merit_level
 - **Karma bounty**: from karma -2, once a year the highest righteous cultivator puts a bounty on the player
   ([WantedEvent](WantedEvent.md), reward `MinReward x karma level`).
 - NPCs gather merit or karma by their side, so the old righteous cultivators of the world have merit levels (and their
-  bonuses); the NPC info shows the level.
+  bonuses); the NPC info shows the level (Paths block of the Stats tab, public: [NpcConcealEvent](NpcConcealEvent.md)).
 - **The world answers** (`MonthlyDeeds`, player): merit 2+: a gift of the grateful (1 % a month a level above 1: a herb
   or a pill of the grade); karma -2 or below: a revenge of the kin of the victims (1.5 % a month a level below -1: HP -15 %,
   Mood -10).

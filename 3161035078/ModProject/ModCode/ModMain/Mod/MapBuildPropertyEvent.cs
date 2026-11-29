@@ -187,33 +187,29 @@ namespace MOD_nE7UL2.Mod
                     if (IsTownGuardian(uiCover.UI.unit))
                     {
                         var town = GetGuardTown(uiCover.UI.unit);
-                        if (IsTownMaster(town, g.world.playerUnit))
-                            uiCover.AddText(300f, 100f, string.Format(GameTool.LS("other500020042"), GetRequiredSpiritStones(town, uiCover.UI.unit))).Align().Format(Color.white)
-                                    .SetParentTransform(uiCover.UI.uiProperty.textAddLuckTitle);
-                        uiCover.AddText(300f, 80f, ModTextHelper.LSF("ui_town_info", GetGuardTownInfoStr(uiCover.UI.unit))).Align().Format(Color.white)
-                                    .SetParentTransform(uiCover.UI.uiProperty.textAddLuckTitle);
+                        // action column of the left panel (NpcInfoBar): the button with its info right under it
+                        var salary = IsTownMaster(town, g.world.playerUnit) ? string.Format(GameTool.LS("other500020042"), GetRequiredSpiritStones(town, uiCover.UI.unit)) : null;
+                        var townInfo = ModTextHelper.LSF("ui_town_info", GetGuardTownInfoStr(uiCover.UI.unit));
                         if (isShowManageTeamUI1)
                         {
-                            uiCover.AddButton(200f, 90f, () =>
+                            NpcInfoBar.Button(uiCover, () =>
                             {
                                 InfoDialog.Msg(GameTool.LS("other500020011"), GameTool.LS("other500020007"), MsgBoxButtonEnum.YesNo, () =>
                                 {
                                     Leave(uiCover.UI.unit);
                                     g.ui.CloseUI(e.ui);
                                 });
-                            }, GameTool.LS("other500020012")).Format(Color.black).Size(100, 40)
-                                    .SetParentTransform(uiCover.UI.uiProperty.textAddLuckTitle);
+                            }, GameTool.LS("other500020012"), townInfo, salary);
                         }
+                        else NpcInfoBar.Info(uiCover, null, townInfo, salary);
                     }
                     else
                     if (isShowHirePeopleUI)
                     {
                         var town = uiCover.UI.unit.GetMapBuild<MapBuildTown>();
-                        uiCover.AddText(300f, 100f, string.Format(GameTool.LS("other500020042"), GetRequiredSpiritStones(town, uiCover.UI.unit))).Align().Format(Color.white)
-                                    .SetParentTransform(uiCover.UI.uiProperty.textAddLuckTitle);
-                        uiCover.AddText(300f, 80f, ModTextHelper.LSF("ui_reputations_n", GetRequiredReputations(town, uiCover.UI.unit))).Align().Format(Color.white)
-                                    .SetParentTransform(uiCover.UI.uiProperty.textAddLuckTitle);
-                        uiCover.AddButton(200f, 90f, () =>
+                        var salary = string.Format(GameTool.LS("other500020042"), GetRequiredSpiritStones(town, uiCover.UI.unit));
+                        var rep = ModTextHelper.LSF("ui_reputations_n", GetRequiredReputations(town, uiCover.UI.unit));
+                        NpcInfoBar.Button(uiCover, () =>
                         {
                             var requiredSpiritStones = GetRequiredSpiritStones(town, uiCover.UI.unit);
                             if (player.GetUnitMoney() < requiredSpiritStones)
@@ -235,8 +231,7 @@ namespace MOD_nE7UL2.Mod
                                 AddBuildProperty(town, -requiredSpiritStones);
                                 g.ui.CloseUI(e.ui);
                             });
-                        }, GameTool.LS("other500020013")).Format(Color.black).Size(100, 40)
-                                    .SetParentTransform(uiCover.UI.uiProperty.textAddLuckTitle);
+                        }, GameTool.LS("other500020013"), salary, rep);
                     }
                     uiCover.UpdateUI();
                 }

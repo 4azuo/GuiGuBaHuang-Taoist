@@ -2930,6 +2930,102 @@
       ]
     },
     {
+      "id": "TG-95",
+      "kind": "auto",
+      "feature": "NpcConcealEvent",
+      "title": "Hidden NPC info: stranger, greeted, confidant, layout",
+      "description": "The NPC info of a stranger (intimacy 0, not greeted) hides its name, inner trait, hobbies, family / relations / Taoist Mind tabs and shows only the life log with the player; its realm, numbers and portrait follow the perception gap (strongest and weakest stranger). Once greeted the name shows; as a confidant (intimacy 500) the tabs and the inner trait show. In full view the Paths block (Qi) and the action bar (Transfer Qi) of the other features are in place. Intimacies, greetings and Qi are put back.",
+      "preconditions": "Save loaded, NPCs around",
+      "steps": [
+        "Strongest and weakest stranger, intimacy 0, not greeted",
+        "NPC info of the strong one",
+        "Greet it, reopen",
+        "Intimacy 500, reopen",
+        "NPC info of the weak one",
+        "Full view with Qi: layout"
+      ],
+      "expected": [
+        "Stranger: 'Unknown cultivator', inner trait ???, no hobbies, tabs 5-7 off, log 'with me' locked; realm / numbers / portrait as its view",
+        "Greeted: its name",
+        "Confidant: tabs 5-7 on, inner trait told, whole log",
+        "Weak NPC: realm / numbers / portrait as its view",
+        "Paths block with the Qi lines, 'Transfer Qi' on the action bar"
+      ]
+    },
+    {
+      "id": "TG-96",
+      "kind": "auto",
+      "feature": "NpcConcealEvent",
+      "title": "Hidden NPC info: every tier of the window (forced views)",
+      "description": "The view of a stranger is forced (NpcConcealEvent.TestView) and its NPC window checked for each tier: perception D +6 / +3 / -2 / -3 / -6 (numbers exact / first digit / hidden, realm in full / big realm / unfathomable, the +Hp / +Mp / +Sp lines, the Paths lines of Qi at +6 and body refining at +3), realm gap dR -5 / -6 / -9 and -9 with the God Eye (portrait clear / darkened / silhouette / clear), intimacy I0..I5 (position, standing, outer and inner traits, hobbies, acquired and born destinies, tabs 5-7, life log), the name (not greeted, public, greeted) and the full view. The NPC gets Qi and body refining for the Paths block; everything is put back.",
+      "preconditions": "Save loaded, a stranger NPC",
+      "steps": [
+        "Give the NPC Qi and body refining",
+        "D +6, +3, -2, -3, -6",
+        "dR -5, -6, -9, -9 with the God Eye",
+        "I0, I1, I2, I3, I4, I5",
+        "Not greeted, public name, greeted",
+        "Full view"
+      ],
+      "expected": [
+        "D: numbers, realm, Paths lines as the table of the design",
+        "dR: portrait clear, darkened, black, clear with the God Eye",
+        "I: each part shown from its tier only",
+        "Name only when greeted or public",
+        "Full view: everything shown"
+      ]
+    },
+    {
+      "id": "TG-97",
+      "kind": "auto",
+      "feature": "NpcConcealEvent",
+      "title": "Hidden NPC info: the view of the NPCs of the save",
+      "description": "The view of the NPCs of the save, worked out again from their values: full view for the player, the relations, the family, the team, while the hire list is open and with the S&M switch; D of 20 strangers (realm gap, perception, concealment, close look / hearsay at most +2, bonuses at most +-4); focus and energy at 10 % (-1 each); the intimacy tiers at their thresholds; the greeting; the migration of an old save (once); the public names (wanted list open / closed, same sect); the God Eye.",
+      "preconditions": "Save loaded, NPCs around",
+      "steps": [
+        "Full view rules",
+        "D of 20 strangers",
+        "Focus and energy at 10 %",
+        "Intimacy -300 .. 900",
+        "Greeting",
+        "Old save: migration",
+        "Wanted list, same sect",
+        "God Eye"
+      ],
+      "expected": [
+        "Every rule of full view holds; S&M off: full view",
+        "D, dR, close as recomputed; hearsay <= +2",
+        "D lower (never higher), back when rested",
+        "I0 <= -100, I1, I2 50, I3 120, I4 180, I5 250",
+        "Name known once greeted; never the player",
+        "Every NPC of the intimacy list known, once",
+        "Names public on the wanted list and in the sect only",
+        "God Eye: portrait clear"
+      ]
+    },
+    {
+      "id": "TG-98",
+      "kind": "auto",
+      "feature": "NpcConcealEvent",
+      "title": "Hidden NPC info: the window in use, layout",
+      "description": "The NPC window while it is used: the game draws its texts again (UpdateUI): masked at once (Harmony); a tab change keeps the masks; a tab shown when the intimacy falls is hidden and the Stats tab selected; S&M off shows everything at once. Layout: the action bar above the game's first button, in its column, no overlap; the info lines under the Righteous / Demonic bar; the Paths block above the tables, a cell a line; the Paths hidden on another tab, the action bar kept.",
+      "preconditions": "Save loaded, a stranger NPC not hired",
+      "steps": [
+        "NPC info of a stranger, the game's UpdateUI",
+        "Skills tab, back to Stats",
+        "Confidant on the Taoist Mind tab, intimacy falls",
+        "S&M off",
+        "Full view with Qi and body refining: layout, Skills tab"
+      ],
+      "expected": [
+        "Name and numbers masked at once",
+        "Masks kept",
+        "Tab hidden, back to Stats",
+        "Everything shown",
+        "Bar / lines / Paths in place, no overlap; the bar stays on every tab"
+      ]
+    },
+    {
       "id": "TG-99",
       "kind": "auto",
       "feature": "CustomDestinyEvent",
@@ -3518,6 +3614,22 @@
       ],
       "expected": [
         "The dump in the mod log"
+      ]
+    },
+    {
+      "id": "TI-03",
+      "kind": "tool",
+      "feature": "Autotest",
+      "title": "Investigation: NPC info window",
+      "description": "Tool, not a test (runs only with -Scenario TI-03): the NPC info window of a NPC is opened, the hierarchy of its panels (objects, texts, world rectangles) is written to the mod log and every tab is captured: the layout used by the hidden NPC info (NpcConcealEvent).",
+      "preconditions": "An existing save",
+      "steps": [
+        "Open the NPC info of a NPC",
+        "Dump the panels",
+        "Capture every tab"
+      ],
+      "expected": [
+        "The dump in the mod log, a screenshot a tab"
       ]
     },
     {

@@ -195,9 +195,7 @@ namespace MOD_nE7UL2.Mod
                 if (unit != null && !unit.IsPlayer() && Level(unit) > 0 && !HirePeopleEvent.isShowHirePeopleUI)
                 {
                     var ui = new UICover<UINPCInfo>(uiBase);
-                    ui.AddText(ui.MidCol - 6, ui.MidRow - 9, string.Format(GameTool.LS("sense_npc"), LevelName(Level(unit)))).Align().Format(new Color(0.8f, 1f, 0.9f), 16)
-                        .SetParentTransform(ui.UI.uiHeart.goGroupRoot);
-                    ui.UpdateUI();
+                    NpcInfoBar.Path(ui, string.Format(GameTool.LS("sense_npc"), LevelName(Level(unit))), new Color(0.8f, 1f, 0.9f), NpcConceal.PATH_INNER);
                 }
             }
         }

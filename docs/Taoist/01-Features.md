@@ -93,6 +93,7 @@ One row per event class; the detailed page of each class (saved data, switches, 
 | Event | What it does | Tests |
 |---|---|---|
 | `UIEvent` | Hides some map widgets; shows Taoist info (artifact/expert/refine) in item/martial UIs; hides save/reload buttons | TG-24, TG-26, TG-48 |
+| `NpcConcealEvent` | Hidden NPC info: portrait, realm, numbers by the realm / perception gap; name once greeted; traits, hobbies, destinies, log, family, relations, Taoist Mind by intimacy; layout of what the features add to the NPC info (action bar, info lines, Paths block: `NpcInfoBar`); Harmony patches (`NpcConcealPatches`). On: +2,000 P; off: S&M `NoNpcConceal` | TG-95, TG-96, TG-97, TG-98 |
 | `UISettingScreenEvent` | Taoist settings (large window): hide damage multiplier, hide exception logs, market notifications, random encounters, Taoist log | TG-27, TM-27 |
 | `AnimaWeaponEvent` | Several divine artifacts: buttons side by side on the map and in battles; a hotkey per artifact bound in Settings > Bindings (rows added to the combat and map lists); map: opens the artifact window, battle: uses its skill (global) | TB-16 |
 | `TaoistLogEvent` | Taoist log of the save (taxes, fees, deals, buy orders, loans, encounters, stalkers...), shown in the current language from Taoist Settings; "Year 1, Month 2" and an icon per entry (`Icon(key)`) | TG-27 |

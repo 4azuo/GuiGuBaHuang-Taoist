@@ -61,46 +61,42 @@ namespace MOD_nE7UL2.Mod
                 {
                     var uiCover = new UICover<UINPCInfo>(e.ui);
                     //hired unit
+                    // action column of the left panel (NpcInfoBar): each button with its info right under it, every tab
                     if (IsHired(uiCover.UI.unit))
                     {
-                        if (IsTeam(g.world.playerUnit, uiCover.UI.unit) && !IsFriend(g.world.playerUnit, uiCover.UI.unit))
-                            uiCover.AddText(300f, 100f, string.Format(GameTool.LS("other500020043"), GetRequiredSpiritStones(g.world.playerUnit, uiCover.UI.unit) / MONTHLY_PAYMENT_RATIO)).Align().Format(Color.white)
-                                    .SetParentTransform(uiCover.UI.uiProperty.textAddLuckTitle);
-                        uiCover.AddText(300f, 80f, ModTextHelper.LSF("ui_team_info", GetTeamInfoStr(uiCover.UI.unit))).Align().Format(Color.white)
-                                    .SetParentTransform(uiCover.UI.uiProperty.textAddLuckTitle);
+                        var pay = IsTeam(g.world.playerUnit, uiCover.UI.unit) && !IsFriend(g.world.playerUnit, uiCover.UI.unit)
+                            ? string.Format(GameTool.LS("other500020043"), GetRequiredSpiritStones(g.world.playerUnit, uiCover.UI.unit) / MONTHLY_PAYMENT_RATIO) : null;
+                        var team = ModTextHelper.LSF("ui_team_info", GetTeamInfoStr(uiCover.UI.unit));
                         if (isShowManageTeamUI || IsTeam(g.world.playerUnit, uiCover.UI.unit))
                         {
-                            uiCover.AddButton(200f, 90f, () =>
+                            NpcInfoBar.Button(uiCover, () =>
                             {
                                 InfoDialog.Msg(GameTool.LS("team420041121"), GameTool.LS("team420041130"), MsgBoxButtonEnum.YesNo, () =>
                                 {
                                     Dismiss(g.world.playerUnit, uiCover.UI.unit);
                                     g.ui.CloseUI(e.ui);
                                 });
-                            }, GameTool.LS("other500020012")).Format(Color.black).Size(100, 40)
-                                    .SetParentTransform(uiCover.UI.uiProperty.textAddLuckTitle);
+                            }, GameTool.LS("other500020012"), team, pay);
                         }
+                        else NpcInfoBar.Info(uiCover, null, team, pay);
                     }
                     //hirable unit
                     else
                     {
                         if (!MapBuildPropertyEvent.IsTownGuardian(uiCover.UI.unit))
                         {
+                            string cost, rep;
                             if (!IsFriend(g.world.playerUnit, uiCover.UI.unit))
                             {
-                                uiCover.AddText(300f, 100f, ModTextHelper.LSF("ui_team_hire_cost", GetRequiredSpiritStones(g.world.playerUnit, uiCover.UI.unit).ToString(ModConst.FORMAT_NUMBER), GetRequiredSpiritStones(g.world.playerUnit, uiCover.UI.unit) / MONTHLY_PAYMENT_RATIO)).Align().Format(Color.white)
-                                    .SetParentTransform(uiCover.UI.uiProperty.textAddLuckTitle);
-                                uiCover.AddText(300f, 80f, ModTextHelper.LSF("ui_reputations", GetRequiredReputations(g.world.playerUnit, uiCover.UI.unit).ToString(ModConst.FORMAT_NUMBER))).Align().Format(Color.white)
-                                    .SetParentTransform(uiCover.UI.uiProperty.textAddLuckTitle);
+                                cost = ModTextHelper.LSF("ui_team_hire_cost", GetRequiredSpiritStones(g.world.playerUnit, uiCover.UI.unit).ToString(ModConst.FORMAT_NUMBER), GetRequiredSpiritStones(g.world.playerUnit, uiCover.UI.unit) / MONTHLY_PAYMENT_RATIO);
+                                rep = ModTextHelper.LSF("ui_reputations", GetRequiredReputations(g.world.playerUnit, uiCover.UI.unit).ToString(ModConst.FORMAT_NUMBER));
                             }
                             else
                             {
-                                uiCover.AddText(300f, 100f, GameTool.LS("team420041132")).Align().Format(Color.white)
-                                    .SetParentTransform(uiCover.UI.uiProperty.textAddLuckTitle);
-                                uiCover.AddText(300f, 80f, ModTextHelper.LSF("ui_reputations_n", GetRequiredReputations(g.world.playerUnit, uiCover.UI.unit))).Align().Format(Color.white)
-                                    .SetParentTransform(uiCover.UI.uiProperty.textAddLuckTitle);
+                                cost = GameTool.LS("team420041132");
+                                rep = ModTextHelper.LSF("ui_reputations_n", GetRequiredReputations(g.world.playerUnit, uiCover.UI.unit));
                             }
-                            uiCover.AddButton(200f, 90f, () =>
+                            NpcInfoBar.Button(uiCover, () =>
                             {
                                 var player = g.world.playerUnit;
                                 var isFriend = IsFriend(player, uiCover.UI.unit);
@@ -132,8 +128,7 @@ namespace MOD_nE7UL2.Mod
                                         player.AddUnitMoney(-requiredSpiritStones);
                                     g.ui.CloseUI(e.ui);
                                 });
-                            }, GameTool.LS("team420041133")).Format(Color.black).Size(100, 40)
-                                    .SetParentTransform(uiCover.UI.uiProperty.textAddLuckTitle);
+                            }, GameTool.LS("team420041133"), cost, rep);
                         }
                     }
                     uiCover.UpdateUI();

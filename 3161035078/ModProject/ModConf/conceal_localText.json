@@ -1,0 +1,26 @@
+[
+	{
+		"id": -1000019000,
+		"key": "conceal_hidden",
+		"en": "???",
+		"ch": "???",
+		"tc": "???",
+		"kr": "???"
+	},
+	{
+		"id": -1000019001,
+		"key": "conceal_unknown",
+		"en": "Unknown cultivator",
+		"ch": "无名修士",
+		"tc": "無名修士",
+		"kr": "이름 모를 수사"
+	},
+	{
+		"id": -1000019002,
+		"key": "conceal_unfathomable",
+		"en": "Unfathomable",
+		"ch": "深不可测",
+		"tc": "深不可測",
+		"kr": "헤아릴 수 없음"
+	}
+]

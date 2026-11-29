@@ -90,7 +90,7 @@ action (the exam button, "Take an apprentice (n / max)") or why there is none ye
 "Apprentices: n / max", "Essence of the craft: once Saint": the essence grows only at the top rank, apprentices come
 from Master, one more a rank above). Under the cards: the essence bonus, the crafts returned to simplicity, the sell
 price; the commissions and the apprentices in sections of their own (text and button on the same lines); the last 3
-masterpieces of the world. NPC info: "Craft: Master of Alchemy".
+masterpieces of the world. NPC info: "Craft: Master of Alchemy" (Paths block of the Stats tab, public: [NpcConcealEvent](NpcConcealEvent.md)).
 
 ## Tests
 

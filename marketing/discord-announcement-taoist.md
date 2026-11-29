@@ -1,24 +1,23 @@
 @everyone
-# Taoist v6.3.2 is out!
+# Taoist v6.3.3 is out!
 
-## ★ Seven constitutions
-- **Pill Body, Sword Bone, Vajra Body, Innate Spirit Body, Dragon Blood Body, Thunder Body, Venom Body**: 10 tiers each, every tier a destiny with its own name
-- They **awaken from the way you cultivate** (potions, battles with an art, treasures, herbs, lightning...): a rare chance first, then they grow with their points. Your realm caps the tier
-- Some cultivators are born with one, and NPCs awaken them too
+A balance patch: fortune should be earned, not handed out.
 
-## ★ Potions that keep up
-- The Pill Body and your alchemy rank raise the recovery of your potions in battle
-- Rare encounter (realm 8+): the **Nine-Turn Golden Pill**, every potion then also heals 10% of your max HP / MP
-- New storyline **The Medicine King's Testament** (from Golden Core): an old alchemist, three missing pages, a lasting gift for your potions
+## ★ Mine veins & herb valleys on the map
+- Every vein and valley now **shows on the world map** with its own picture: no more wandering around hoping to step on one
+- A stay is now real work: **one try a month**, and each try succeeds by your **Herbs / Mining value** against the herb or ore. Higher-level items, above what the area normally grows, are harder
+- You gather **what the game grows in that area**, not random items of its grade
+- The stay window shows **how many items you can expect** before you commit the years
+- 3 years in a valley used to give up to 90 herbs for free; now 36 tries at most, so a good herbalist gets most of them and a beginner much less
 
-## Also
-- New windows: constitutions, artisan ranks, trainee / merchant ranks, rebirth
-- Balance: monsters grow slower by grade, MP blocks cost by the damage blocked, new S&M page "Skills & pills"
-- Title screen: the other mods of the author, and a Support button (Ko-fi)
-- Body Refining window no longer overlaps its texts; S&M bank fee capped at +1,000%
+## ★ Fewer random encounters
+- Monthly encounter chance: **3% → 1%** (default). NPC fortunes are unchanged
+- S&M score now counts from 1%: lower is still a bonus, higher still a cost
+- The **spirit beast cub** no longer always gives Luck: 18% for +1, 2% for +2 (the merit stays)
+- Old saves keep their old rate: open **S&M Configs** and reset or move the encounter slider
 
 ## ⚠️ Before you play
-Update **Fouru's ModLib** to **v2.3.08+**, put it at the **top of the mod list**, then restart the game.
+Keep **Fouru's ModLib** at **v2.3.08+**, at the **top of the mod list**, then restart the game.
 
 ## Links
 - **Steam:** <https://steamcommunity.com/sharedfiles/filedetails/?id=3161035078>
@@ -27,4 +26,4 @@ Update **Fouru's ModLib** to **v2.3.08+**, put it at the **top of the mod list**
 - **Bugs & feedback:** <https://github.com/4azuo/GuiGuBaHuang-Taoist/issues/13>, or tell me here
 
 The mod is free and stays free. A 👍 on the Workshop helps a lot, and you can support me on [Ko-fi](<https://ko-fi.com/fouru>).
-Thank you all for playing and reporting bugs! **Which constitution will you awaken first?** 👇
+Thank you all for playing and reporting bugs! **Too stingy now, or just right? Tell me** 👇

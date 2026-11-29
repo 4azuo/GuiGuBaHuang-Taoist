@@ -134,28 +134,28 @@ namespace MOD_nE7UL2.Mod
                     ui.AddText(0, 0, string.Empty).Format(Color.white).SetParentTransform(ui.UI.uiProperty.goGroupRoot)
                         .Pos(ui.UI.uiProperty.goItem6, 36, -150).SetWork(new UIItemWork
                         {
-                            UpdateAct = ModLib.Helper.ActionHelper.WTracedAction<UIItemBase>((x) => x.Set(ModTextHelper.LSF("ui_adj_hp", UnitModifyHelper.GetMartialAdjHp(ui.UI.unit))))
+                            UpdateAct = ModLib.Helper.ActionHelper.WTracedAction<UIItemBase>((x) => x.Set(NpcConcealEvent.Mask(ui.UI.unit, ModTextHelper.LSF("ui_adj_hp", UnitModifyHelper.GetMartialAdjHp(ui.UI.unit)))))
                         });
                     ui.AddText(0, 0, string.Empty).Format(Color.white).SetParentTransform(ui.UI.uiProperty.goGroupRoot)
                         .Pos(ui.UI.uiProperty.goItem7, 72, -150).SetWork(new UIItemWork
                         {
-                            UpdateAct = ModLib.Helper.ActionHelper.WTracedAction<UIItemBase>((x) => x.Set(ModTextHelper.LSF("ui_adj_mp", UnitModifyHelper.GetSpiritualAdjMp(ui.UI.unit))))
+                            UpdateAct = ModLib.Helper.ActionHelper.WTracedAction<UIItemBase>((x) => x.Set(NpcConcealEvent.Mask(ui.UI.unit, ModTextHelper.LSF("ui_adj_mp", UnitModifyHelper.GetSpiritualAdjMp(ui.UI.unit)))))
                         });
                     ui.AddText(0, 0, string.Empty).Format(Color.white).SetParentTransform(ui.UI.uiProperty.goGroupRoot)
                         .Pos(ui.UI.uiProperty.goItem8, 72, -150).SetWork(new UIItemWork
                         {
-                            UpdateAct = ModLib.Helper.ActionHelper.WTracedAction<UIItemBase>((x) => x.Set(ModTextHelper.LSF("ui_adj_sp", UnitModifyHelper.GetArtisanshipAdjSp(ui.UI.unit))))
+                            UpdateAct = ModLib.Helper.ActionHelper.WTracedAction<UIItemBase>((x) => x.Set(NpcConcealEvent.Mask(ui.UI.unit, ModTextHelper.LSF("ui_adj_sp", UnitModifyHelper.GetArtisanshipAdjSp(ui.UI.unit)))))
                         });
 
                     ui.AddText(0, 0, string.Empty).Format(Color.white).SetParentTransform(ui.UI.uiSkill.textPoint1.transform)
                         .Pos(ui.UI.uiSkill.textPoint1.transform, 0, -12).SetWork(new UIItemWork
                         {
-                            UpdateAct = ModLib.Helper.ActionHelper.WTracedAction<UIItemBase>((x) => x.Set(ModTextHelper.LSF("ui_adj_hp", UnitModifyHelper.GetAbiPointAdjHp(ui.UI.unit))))
+                            UpdateAct = ModLib.Helper.ActionHelper.WTracedAction<UIItemBase>((x) => x.Set(NpcConcealEvent.Mask(ui.UI.unit, ModTextHelper.LSF("ui_adj_hp", UnitModifyHelper.GetAbiPointAdjHp(ui.UI.unit)))))
                         });
                     ui.AddText(0, 0, string.Empty).Format(Color.white).SetParentTransform(ui.UI.uiSkill.textPoint1.transform)
                         .Pos(ui.UI.uiSkill.textPoint1.transform, 0, -36).SetWork(new UIItemWork
                         {
-                            UpdateAct = ModLib.Helper.ActionHelper.WTracedAction<UIItemBase>((x) => x.Set(ModTextHelper.LSF("ui_adj_mp", UnitModifyHelper.GetAbiPointAdjMp(ui.UI.unit))))
+                            UpdateAct = ModLib.Helper.ActionHelper.WTracedAction<UIItemBase>((x) => x.Set(NpcConcealEvent.Mask(ui.UI.unit, ModTextHelper.LSF("ui_adj_mp", UnitModifyHelper.GetAbiPointAdjMp(ui.UI.unit)))))
                         });
                 }
                 ui.IsAutoUpdate = true;

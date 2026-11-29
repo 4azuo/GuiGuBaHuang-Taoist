@@ -27,7 +27,7 @@ ModConf (`3161035078/ModProject/ModConf/`): `mod_configs.json` (rebalancing of t
 | 3000-3060 | economy | MapBuildProperty, BankAccount, BuildingArrange, RealStorage, RealMarket 1/2/3 |
 | 4000-4020 | unit properties | CustomRefine, Expert, UnitModify |
 | 5000-5060 | battle | Battle, BattleAfter, MapBuildBattle, MonstStronger, RealTrial, Spiritlock, BattleModify, BattleManashield, SpecialMonster, BattleRewardV2 |
-| 6000-6030 | global UI | UIDifficulty, UICreatePlayer, UITitleScreen, UIEvent |
+| 6000-6035 | global UI | UIDifficulty, UICreatePlayer, UITitleScreen, UIEvent, NpcConcealEvent (6035: after every event that adds to the NPC info) |
 | 9990 | test | AutoTestEvent (only with an autotest request) |
 
 Events not listed get 9000+ automatically.

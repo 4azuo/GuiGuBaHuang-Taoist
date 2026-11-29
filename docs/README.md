@@ -23,6 +23,7 @@ docs/
     ├── 06-Storylines-Draft.md    design of the NPC storylines A-L and the links between them
     ├── 07-Paths-Feasibility.md   feasibility of the side cultivation paths (Artisan Dao, spirit sense, Dao heart, merit)
     ├── 08-Build-Release.md       what is specific to Taoist in build / deploy / release (projects, ModLib.dll, tags, Nexus)
+    ├── 09-NpcInfo-Concealment-Draft.md   design of the hidden NPC info (perception / intimacy tiers, backfire)
     ├── Features/                 one page per class of ModMain/Mod (saved data, switches, flow, formulas, UI)
     │   └── README.md             index by group + points found while documenting
     └── Storylines/               dialogue of every line

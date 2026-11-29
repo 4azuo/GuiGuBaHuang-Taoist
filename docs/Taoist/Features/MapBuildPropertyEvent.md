@@ -68,7 +68,8 @@ Buttons from [UIEvent](UIEvent.md) on the town window:
 - **Guardian / master**: "Manage town" -> `OpenUITownManage`: NPC search with the council; town and master, budget, monthly salaries, tax rate slider 0.4-20 (live base tax, help `town_tax_help`), tax statistics of last month (`TaxStatText`), the mortals (population -> target, mortal tax) and a "Plots" button ([EstateEvent](EstateEvent.md)); a "Build" button per missing sub-building it may rebuild ([BuildingArrangeEvent](BuildingArrangeEvent.md)); "Upgrade to city" (master, not yet a city; budget > cost), "Deposit", "Withdraw" (`UIPropSelectCount`), "Hire guardians" (NPC search with suitable units in the town within 4, grade < player + 2), "Leave".
 - **Others**: "Tax: N" -> `OpenUITownGuardians`: the council; a town master of another town gets "Declare war" -> `MapBuildBattleEvent.TownWar(town, own town, true)` ([MapBuildBattleEvent](MapBuildBattleEvent.md)).
 
-NPC info of a council member: salary (shown to the master), town; "Dismiss" in the manage window. NPC info from the hire window: salary, reputation, "Hire" (paid from the town budget).
+NPC info of a council member: salary (shown to the master), town; "Dismiss" in the manage window. NPC info from the hire window: salary, reputation, "Hire" (paid from the town budget). Action column of the left panel: the button with
+its info lines right under it ([NpcConcealEvent](NpcConcealEvent.md)).
 
 ## API
 

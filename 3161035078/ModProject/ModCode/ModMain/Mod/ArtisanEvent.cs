@@ -458,9 +458,8 @@ namespace MOD_nE7UL2.Mod
                 if (unit != null && !unit.IsPlayer() && CRAFTS.Any(x => Rank(unit, x) > 0) && !HirePeopleEvent.isShowHirePeopleUI)
                 {
                     var ui = new UICover<UINPCInfo>(uiBase);
-                    ui.AddText(ui.MidCol - 6, ui.MidRow - 7, string.Format(GameTool.LS("artisan_npc"), BestTitle(unit))).Align().Format(new Color(0.75f, 0.9f, 1f), 16)
-                        .SetParentTransform(ui.UI.uiHeart.goGroupRoot);
-                    ui.UpdateUI();
+                    // a title known to all (public)
+                    NpcInfoBar.Path(ui, string.Format(GameTool.LS("artisan_npc"), BestTitle(unit)), new Color(0.75f, 0.9f, 1f), null);
                 }
             }
         }

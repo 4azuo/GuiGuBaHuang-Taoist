@@ -1,0 +1,322 @@
+using EGameTypeData;
+using MOD_nE7UL2.Const;
+using MOD_nE7UL2.Helper;
+using ModLib.Attributes;
+using ModLib.Enum;
+using ModLib.Helper;
+using ModLib.Mod;
+using ModLib.Object;
+using Newtonsoft.Json;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using UnityEngine;
+using UnityEngine.UI;
+
+namespace MOD_nE7UL2.Mod
+{
+    /// <summary>
+    /// Hidden NPC info (design docs/Taoist/09-NpcInfo-Concealment-Draft.md, step 1): the NPC info window shows a NPC by
+    /// what the player can perceive of it (NpcConceal: realm gap dR, perception gap D) and by how close they are
+    /// (intimacy tier I, greeted or not):
+    /// - portrait: darkened / black silhouette when the NPC is 2 / 3 big realms above (the God Eye shows it);
+    /// - name: only once greeted (a chat), else "Unknown cultivator"; the wanted list and the player's sect show it;
+    /// - realm, numbers (exact / first digit / hidden), Taoist path levels (NpcInfoBar.Path) by D;
+    /// - standing, traits, hobbies, destinies, log, family, relations, Taoist Mind tab by I.
+    /// Full view: family, spouse, master / disciples, sworn siblings, the team, the guardians of the player's towns, dead
+    /// units, the hire / market lists, S&amp;M "No hidden NPC info", the autotests (TestFullView).
+    /// </summary>
+    [Cache(ModConst.NPC_CONCEAL_EVENT)]
+    public class NpcConcealEvent : ModEvent
+    {
+        public static NpcConcealEvent Instance { get; set; }
+
+        /// <summary>The NPCs the player has greeted (their name is known).</summary>
+        public HashSet<string> Known { get; set; } = new HashSet<string>();
+        /// <summary>The NPCs the player knew before this feature (an intimacy with them) were added once.</summary>
+        public bool KnownMigrated { get; set; }
+
+        /// <summary>Autotests: every NPC in full view (the tests of the other features read the NPC info).</summary>
+        public static bool TestFullView { get; set; }
+        /// <summary>Autotests: the view of every NPC forced (TG-96 checks the window for each tier).</summary>
+        public static View TestView { get; set; }
+
+        public override bool OnCacheHandler() => !(SMLocalConfigsEvent.Instance?.Configs?.NoNpcConceal ?? false);
+        public static bool Enabled => Instance != null && !(SMLocalConfigsEvent.Instance?.Configs?.NoNpcConceal ?? false);
+        private static WorldUnitBase Player => g.world.playerUnit;
+
+        // ------------------------------------------------------------------ the view of a NPC
+
+        /// <summary>What the player sees of a NPC.</summary>
+        public class View
+        {
+            public bool Full, GodEye, Close, Known, PublicName;
+            public int DR, D, I;
+            public NpcConceal.Num Num => Full ? NpcConceal.Num.Exact : NpcConceal.NumOf(D);
+            public NpcConceal.RealmShown Realm => Full ? NpcConceal.RealmShown.Full : NpcConceal.RealmOf(D);
+            public NpcConceal.Portrait Portrait => Full ? NpcConceal.Portrait.Clear : NpcConceal.PortraitOf(DR, GodEye);
+            public bool Name => Full || Known || PublicName;
+            public bool Tier(int i) => Full || I >= i;
+            public static View All => new View { Full = true, Known = true, I = 5, D = 99 };
+        }
+
+        /// <summary>Full view: the people close to the player, the dead, the lists that need the info, the feature off.</summary>
+        public static bool IsFullView(WorldUnitBase npc)
+        {
+            if (!Enabled || TestFullView || npc == null || npc.isDie || npc.IsPlayer()) return true;
+            if (HirePeopleEvent.isShowHirePeopleUI || MapBuildPropertyEvent.isShowHirePeopleUI || RealMarketEvent3.IsOpenMarket || RealMarketEvent3.IsOpenMySellingList)
+                return true;
+            var p = Player;
+            var id = npc.GetUnitId();
+            var rel = p.data.allUnitRelation;
+            if (rel != null && rel.ContainsKey(id) && rel[id] != UnitRelationType.None) return true;
+            if (FamilyEvent.IsFamilyOfPlayer(npc) || HirePeopleEvent.IsTeam(p, npc)) return true;
+            if (MapBuildPropertyEvent.IsTownGuardian(npc))
+            {
+                var town = MapBuildPropertyEvent.GetGuardTown(npc);
+                if (town != null && MapBuildPropertyEvent.IsTownMaster(town, p)) return true;
+            }
+            return false;
+        }
+
+        public static View ViewOf(WorldUnitBase npc)
+        {
+            if (TestView != null && npc != null && !npc.IsPlayer()) return TestView;
+            if (IsFullView(npc)) return View.All;
+            var p = Player;
+            var v = new View();
+            v.DR = NpcConceal.Realm(p.GetGradeLvl(), p.GetPhaseLvl()) - NpcConceal.Realm(npc.GetGradeLvl(), npc.GetPhaseLvl());
+            var senseLvl = SpiritSenseEvent.Level(p);
+            var pp = p.GetUnitPos();
+            var np = npc.GetUnitPos();
+            v.Close = Math.Max(Math.Abs(pp.x - np.x), Math.Abs(pp.y - np.y)) <= SpiritSenseEvent.ScanRange(senseLvl);
+            var perception = NpcConceal.Perception(senseLvl,
+                p.GetDynProperty(UnitDynPropertyEnum.Talent).value - npc.GetDynProperty(UnitDynPropertyEnum.Talent).value,
+                p.GetDynProperty(UnitDynPropertyEnum.Luck).value - npc.GetDynProperty(UnitDynPropertyEnum.Luck).value,
+                Low(p, UnitDynPropertyEnum.Sp, UnitDynPropertyEnum.SpMax), Low(p, UnitDynPropertyEnum.Mp, UnitDynPropertyEnum.MpMax));
+            var concealment = NpcConceal.Concealment(SpiritSenseEvent.Level(npc), DaoHeartEvent.Level(npc), BattleEvent.enemyInTraits.Contains(npc.data.unitData.propertyData.inTrait));
+            v.D = NpcConceal.D(v.DR, perception, concealment, v.Close);
+            v.I = NpcConceal.IntimTier(npc.data.unitData.relationData.GetIntim(p));
+            v.Known = Instance != null && Instance.Known.Contains(npc.GetUnitId());
+            v.PublicName = WantedEvent.IsOpenWantedList || SameSect(p, npc);
+            v.GodEye = GodArtifactHelper.IsEnabledGodEye() && !GodArtifactHelper.IsGodEyeDamaged();
+            return v;
+        }
+
+        private static bool Low(WorldUnitBase w, UnitDynPropertyEnum cur, UnitDynPropertyEnum max)
+        {
+            var m = w.GetDynProperty(max).value;
+            return m > 0 && w.GetDynProperty(cur).value < m * NpcConceal.LOW_RATIO;
+        }
+
+        private static bool SameSect(WorldUnitBase a, WorldUnitBase b)
+        {
+            var sa = a.data.school?.schoolNameID;
+            return !string.IsNullOrEmpty(sa) && sa == b.data.school?.schoolNameID;
+        }
+
+        /// <summary>A line of the Paths block (NpcInfoBar.Path) is shown at D >= minD.</summary>
+        public static bool ShowPath(WorldUnitBase npc, int minD)
+        {
+            var v = ViewOf(npc);
+            return v.Full || v.D >= minD;
+        }
+
+        /// <summary>A text of numbers of the NPC info, masked as the numbers of that NPC (UIEvent: the +Hp / +Mp texts).</summary>
+        public static string Mask(WorldUnitBase npc, string text) => NpcConceal.Mask(text, ViewOf(npc).Num);
+
+        /// <summary>The player greeted the NPC (a chat): its name is known from now on.</summary>
+        public static void Greet(WorldUnitBase npc)
+        {
+            if (Instance == null || npc == null || npc.IsPlayer()) return;
+            Instance.Known.Add(npc.GetUnitId());
+        }
+
+        // ------------------------------------------------------------------ events
+
+        /// <summary>Old saves: the NPCs the player already has an intimacy with are known.</summary>
+        public override void OnLoadGame()
+        {
+            base.OnLoadGame();
+            MigrateKnown();
+        }
+
+        /// <summary>Once a save: the NPCs in the player's intimacy list are known. Returns the NPCs added.</summary>
+        public int MigrateKnown()
+        {
+            if (KnownMigrated) return 0;
+            var n = 0;
+            var intims = Player?.data?.unitData?.relationData?.intimToUnit;
+            if (intims != null)
+                foreach (var kv in intims)
+                    if (Known.Add(kv.Key)) n++;
+            KnownMigrated = true;
+            return n;
+        }
+
+        private static UIItemBase _bornHidden, _addHidden;
+
+        /// <summary>NPC info: the masks (after the other events: order 6035), again every 100 ms and after the game's UpdateUI (NpcConcealPatches).</summary>
+        [EventCondition(IsInGame = HandleEnum.True, IsInBattle = HandleEnum.False)]
+        public override void OnOpenUIEnd(OpenUIEnd e)
+        {
+            base.OnOpenUIEnd(e);
+            if (e.uiType.uiName != UIType.NPCInfo.uiName) return;
+            var ui = g.ui.GetUI<UINPCInfo>(UIType.NPCInfo);
+            if (ui?.unit == null || ui.unit.IsPlayer()) return;
+            var cover = new UICover<UINPCInfo>(ui);
+            var p = ui.uiProperty;
+            _bornHidden = cover.AddText(0, 0, GameTool.LS("conceal_hidden")).Align(TextAnchor.MiddleCenter).Format(Color.gray, 16)
+                .SetParentTransform(p.textBornLuckTitle.transform.parent).Pos(p.textBornLuckTitle, 0, -44);
+            _addHidden = cover.AddText(0, 0, GameTool.LS("conceal_hidden")).Align(TextAnchor.MiddleCenter).Format(Color.gray, 16)
+                .SetParentTransform(p.textAddLuckTitle.transform.parent).Pos(p.textAddLuckTitle, 0, -44);
+            cover.UIWork = new UICustomWork { UpdateAct = _ => Apply(ui) };
+            cover.IsAutoUpdate = true;
+            Apply(ui);
+        }
+
+        // ------------------------------------------------------------------ masks
+
+        // properties, not static fields: a field of a Unity struct makes the class unloadable outside the game (unit tests)
+        private static Color DARK => new Color(0.3f, 0.3f, 0.3f, 1f);
+        private static Color SILHOUETTE => new Color(0f, 0f, 0f, 1f);
+
+        /// <summary>Masks the NPC info window of a NPC (idempotent: called again and again).</summary>
+        public static void Apply(UINPCInfo ui)
+        {
+            try
+            {
+                var npc = ui?.unit;
+                if (npc == null || npc.IsPlayer()) return;
+                var v = ViewOf(npc);
+                ApplyLeft(ui, v);
+                ApplyStats(ui, v, npc);
+                ApplyTabs(ui, v);
+            }
+            catch (Exception ex)
+            {
+                DebugHelper.WriteLine(ex);
+            }
+        }
+
+        private static string Hidden => GameTool.LS("conceal_hidden");
+
+        private static void ApplyLeft(UINPCInfo ui, View v)
+        {
+            var info = ui.uiUnitInfo;
+            if (info.rimgUnit != null)
+            {
+                var c = v.Portrait == NpcConceal.Portrait.Clear ? Color.white : v.Portrait == NpcConceal.Portrait.Dark ? DARK : SILHOUETTE;
+                if (info.rimgUnit.color != c) info.rimgUnit.color = c;
+            }
+            // standing (Righteous / Demonic): told only to an acquaintance (I2), never to a stranger or an enemy
+            if (!v.Tier(2))
+            {
+                SetText(info.textStand1, NpcConceal.Mask(info.textStand1?.text, NpcConceal.Num.Hidden));
+                SetText(info.textStand2, NpcConceal.Mask(info.textStand2?.text, NpcConceal.Num.Hidden));
+            }
+            // the gold fill of the bar tells the balance: hidden with the numbers
+            SetActive(info.sliStand?.fillRect?.gameObject, v.Tier(2));
+        }
+
+        /// <summary>Rows of the personal info (goInfoRoot): name, sect, race, position, sex, realm, charisma, reputation, interests.</summary>
+        private const int ROW_NAME = 0, ROW_POSITION = 3, ROW_REALM = 5, ROW_INTERESTS = 8;
+
+        private static void ApplyStats(UINPCInfo ui, View v, WorldUnitBase npc)
+        {
+            var p = ui.uiProperty;
+            var rows = p.goInfoRoot?.transform;
+            if (rows != null)
+            {
+                if (!v.Name) SetText(Row(rows, ROW_NAME), GameTool.LS("conceal_unknown"));
+                if (!v.Tier(2)) SetText(Row(rows, ROW_POSITION), Hidden);
+                if (v.Realm != NpcConceal.RealmShown.Full)
+                    SetText(Row(rows, ROW_REALM), v.Realm == NpcConceal.RealmShown.BigRealm ? GameTool.LS(npc.GetGradeConf()?.gradeName ?? string.Empty) : GameTool.LS("conceal_unfathomable"));
+                if (!v.Tier(3)) SetText(Row(rows, ROW_INTERESTS), Hidden);
+                SetActive(p.goHobbyRoot, v.Tier(3));
+            }
+            // traits: outer ones from I0 (an enemy shows them) / I2 (the first) / I3 (both); the inner one at I5 only
+            if (!v.Tier(5)) SetText(p.textInTrait2, Hidden);
+            var outer = v.Full || v.I == 0 || v.I >= 3 ? 2 : v.I == 2 ? 1 : 0;
+            if (outer == 0)
+            {
+                SetText(p.textOutTraitA2, Hidden);
+                SetText(p.textOutTraitA2_En, Hidden);
+            }
+            if (outer < 2)
+            {
+                SetActive(p.btnOutTraitB?.gameObject, false);
+                SetActive(p.btnOutTraitB_En?.gameObject, false);
+            }
+            // destinies: acquired from I3, born from I4 (the constitutions too, for now)
+            ShowChildren(p.goBornLuckRoot, v.Tier(4));
+            ShowChildren(p.goBornLuckRoot_En, v.Tier(4));
+            ShowChildren(p.goAddLuckRoot, v.Tier(3));
+            ShowChildren(p.goAddLuckRoot_En, v.Tier(3));
+            SetActive(_bornHidden?.Component?.gameObject, !v.Tier(4));
+            SetActive(_addHidden?.Component?.gameObject, !v.Tier(3));
+            // numbers of the stats tables (Text2: the value, Text3: its bonus)
+            if (v.Num != NpcConceal.Num.Exact)
+                foreach (var go in new[] { p.goItem1, p.goItem2, p.goItem4, p.goItem5, p.goItem6, p.goItem7, p.goItem7_En, p.goItem8, p.goItem8_En })
+                {
+                    if (go == null) continue;
+                    foreach (var t in go.GetComponentsInChildren<Text>(true))
+                        if (t.name == "Text2" || t.name == "Text3")
+                            SetText(t, NpcConceal.Mask(t.text, v.Num));
+                }
+        }
+
+        private static void ApplyTabs(UINPCInfo ui, View v)
+        {
+            // the life log: "with me" only below I3
+            var log = ui.uiLog?.tglWithMe;
+            if (log != null)
+            {
+                var forced = !v.Tier(3);
+                if (forced && !log.isOn) log.isOn = true;
+                if (log.interactable == forced) log.interactable = !forced;
+            }
+            Tab(ui, ui.tglTitle5, v.Tier(3));   // family tree
+            Tab(ui, ui.tglTitle6, v.Tier(4));   // friends / enemies
+            Tab(ui, ui.tglTitle7, v.Tier(5));   // Taoist Mind: never by perception
+        }
+
+        /// <summary>The tabs this event turned off (shown again only by it: other events turn tabs off too, e.g. the wanted list).</summary>
+        private static readonly HashSet<IntPtr> _tabsOff = new HashSet<IntPtr>();
+
+        private static void Tab(UINPCInfo ui, Toggle tgl, bool show)
+        {
+            if (tgl == null || tgl.gameObject.activeSelf == show) return;
+            if (show)
+            {
+                if (_tabsOff.Remove(tgl.Pointer)) tgl.gameObject.SetActive(true);
+                return;
+            }
+            if (tgl.isOn && ui.tglTitle1 != null) ui.tglTitle1.isOn = true;
+            tgl.gameObject.SetActive(false);
+            _tabsOff.Add(tgl.Pointer);
+        }
+
+        private static Text Row(Transform rows, int index) =>
+            index < rows.childCount ? rows.GetChild(index).Find("Text2")?.GetComponent<Text>() : null;
+
+        private static void SetText(Text t, string s)
+        {
+            if (t != null && s != null && t.text != s) t.text = s;
+        }
+
+        private static void SetActive(GameObject go, bool on)
+        {
+            if (go != null && go.activeSelf != on) go.SetActive(on);
+        }
+
+        private static void ShowChildren(GameObject root, bool on)
+        {
+            if (root == null) return;
+            var t = root.transform;
+            for (var i = 0; i < t.childCount; i++)
+                if (!on) SetActive(t.GetChild(i).gameObject, false);
+                else if (!t.GetChild(i).gameObject.activeSelf && t.GetChild(i).name.EndsWith("Item")) t.GetChild(i).gameObject.SetActive(true);
+        }
+    }
+}

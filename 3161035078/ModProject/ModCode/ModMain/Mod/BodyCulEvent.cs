@@ -973,9 +973,7 @@ namespace MOD_nE7UL2.Mod
                 if (lvl > 0 && !uiBase.unit.IsPlayer() && !HirePeopleEvent.isShowHirePeopleUI)
                 {
                     var ui = new UICover<UINPCInfo>(uiBase);
-                    ui.AddText(ui.MidCol - 6, ui.MidRow - 5, string.Format(GameTool.LS("body_npc"), RealmName(lvl))).Align().Format(Color.white, 16)
-                        .SetParentTransform(ui.UI.uiHeart.goGroupRoot);
-                    ui.UpdateUI();
+                    NpcInfoBar.Path(ui, string.Format(GameTool.LS("body_npc"), RealmName(lvl)), Color.white, NpcConceal.PATH_BODY);
                 }
             }
         }

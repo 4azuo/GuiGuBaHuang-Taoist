@@ -1550,5 +1550,21 @@
 		"ch": "关",
 		"tc": "關",
 		"kr": "꺼짐"
+	},
+	{
+		"id": -1000001244,
+		"key": "smcfgs244",
+		"en": "No hidden NPC info",
+		"ch": "不隐藏NPC信息",
+		"tc": "不隱藏NPC資訊",
+		"kr": "NPC 정보 숨김 없음"
+	},
+	{
+		"id": -1000001245,
+		"key": "smcfgs245",
+		"en": "Hidden NPC info: the NPC window shows what you can perceive (realm gap, spirit sense, insight, luck) and what the NPC tells you (intimacy, a greeting for the name). Off: every NPC in full.",
+		"ch": "隐藏NPC信息：NPC窗口只显示你能察觉的（境界差、神识、悟性、气运）和对方愿意告诉你的（亲密度，打招呼后得知名字）。关闭：所有NPC完整显示。",
+		"tc": "隱藏NPC資訊：NPC視窗只顯示你能察覺的（境界差、神識、悟性、氣運）和對方願意告訴你的（親密度，打招呼後得知名字）。關閉：所有NPC完整顯示。",
+		"kr": "NPC 정보 숨김: NPC 창은 당신이 감지할 수 있는 것(경지 차이, 신식, 오성, 기운)과 상대가 알려주는 것(친밀도, 인사 후 이름)만 보여줍니다. 끄기: 모든 NPC를 완전히 표시."
 	}
 ]

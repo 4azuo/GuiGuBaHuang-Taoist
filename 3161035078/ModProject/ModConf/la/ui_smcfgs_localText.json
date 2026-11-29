@@ -968,5 +968,15 @@
 		"id": -1000001243,
 		"key": "smcfgs243",
 		"en|ch|tc|kr": "INACTA"
+	},
+	{
+		"id": -1000001244,
+		"key": "smcfgs244",
+		"en|ch|tc|kr": "Nulla notitia NPC celata"
+	},
+	{
+		"id": -1000001245,
+		"key": "smcfgs245",
+		"en|ch|tc|kr": "Notitia NPC celata: fenestra NPC ostendit quae percipere potes (discrimen regni, sensus spiritalis, perspicacia, fortuna) et quae NPC tibi narrat (familiaritas, nomen post salutationem). Exstinctum: omnes NPC integri."
 	}
 ]

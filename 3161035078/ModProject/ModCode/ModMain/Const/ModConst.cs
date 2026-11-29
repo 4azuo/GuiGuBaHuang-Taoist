@@ -5,7 +5,7 @@
     /// </summary>
     public static class ModConst
     {
-        public const string TAOIST_VERSION = "6.3.3";
+        public const string TAOIST_VERSION = "6.3.4";
         public const string MODLIB_REQUIRED_VERSION = "2.3.08";
 
         //Events
@@ -17,6 +17,7 @@
         public const string SPIRIT_SENSE_EVENT = "SpiritSenseEvent";
         public const string PILL_BODY_EVENT = "PillBodyEvent";
         public const string CONSTITUTION_EVENT = "ConstitutionEvent";
+        public const string NPC_CONCEAL_EVENT = "NpcConcealEvent";
         public const string ESTATE_EVENT = "EstateEvent";
         public const string SPIRIT_NOTE_EVENT = "SpiritNoteEvent";
         public const string CLAN_EVENT = "ClanEvent";

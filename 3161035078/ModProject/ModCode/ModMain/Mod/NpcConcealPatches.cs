@@ -1,0 +1,55 @@
+using HarmonyLib;
+using ModLib.Helper;
+using System;
+
+namespace MOD_nE7UL2.Mod
+{
+    /// <summary>
+    /// Harmony patches of the hidden NPC info (NpcConcealEvent; applied by ModMain):
+    /// - the game writes the texts of the NPC info again in its UpdateUI (a tab, a change): masked again at once (no
+    ///   flash of the real values before the 100 ms update);
+    /// - a chat between the player and a NPC (either way) makes its name known.
+    /// </summary>
+    public static class NpcConcealPatches
+    {
+        [HarmonyPatch(typeof(UINPCInfoProperty), nameof(UINPCInfoProperty.UpdateUI))]
+        public static class PropertyUpdatePatch
+        {
+            public static void Postfix(UINPCInfoProperty __instance)
+            {
+                try { if (NpcConcealEvent.Enabled) NpcConcealEvent.Apply(__instance?.nPCInfo); }
+                catch (Exception ex) { DebugHelper.WriteLine(ex); }
+            }
+        }
+
+        [HarmonyPatch(typeof(UINPCInfoUnitInfo), nameof(UINPCInfoUnitInfo.UpdateUI))]
+        public static class UnitInfoUpdatePatch
+        {
+            public static void Postfix(UINPCInfoUnitInfo __instance)
+            {
+                try { if (NpcConcealEvent.Enabled) NpcConcealEvent.Apply(__instance?.nPCInfo); }
+                catch (Exception ex) { DebugHelper.WriteLine(ex); }
+            }
+        }
+
+        [HarmonyPatch(typeof(UnitActionRoleChat), nameof(UnitActionRoleChat.PlayerToNPCAction))]
+        public static class PlayerChatPatch
+        {
+            public static void Postfix(UnitActionRoleChat __instance)
+            {
+                try { NpcConcealEvent.Greet(__instance?.npcUnit); }
+                catch (Exception ex) { DebugHelper.WriteLine(ex); }
+            }
+        }
+
+        [HarmonyPatch(typeof(UnitActionRoleChat), nameof(UnitActionRoleChat.NPCToPlayerAction))]
+        public static class NpcChatPatch
+        {
+            public static void Postfix(UnitActionRoleChat __instance)
+            {
+                try { NpcConcealEvent.Greet(__instance?.npcUnit); }
+                catch (Exception ex) { DebugHelper.WriteLine(ex); }
+            }
+        }
+    }
+}

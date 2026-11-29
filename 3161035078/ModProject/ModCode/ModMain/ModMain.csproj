@@ -62,6 +62,10 @@
     <Compile Include="Mod\ConfBalance.cs" />
     <Compile Include="Mod\PillBodyEvent.cs" />
     <Compile Include="Mod\ConstitutionEvent.cs" />
+    <Compile Include="Mod\NpcConcealEvent.cs" />
+    <Compile Include="Mod\NpcConcealPatches.cs" />
+    <Compile Include="Helper\NpcConceal.cs" />
+    <Compile Include="Helper\NpcInfoBar.cs" />
     <Compile Include="Mod\SMScoreEvent.cs" />
     <Compile Include="Mod\ExpertEvent.cs" />
     <Compile Include="Mod\InflationaryEvent.cs" />
@@ -261,6 +265,12 @@
     <Compile Include="AutoTest\Scenarios\Progression\TG23_MissionDeclareEvent.cs" />
     <Compile Include="AutoTest\Scenarios\Title\TT01_UITitleScreenEvent.cs" />
     <Compile Include="AutoTest\Scenarios\Tool\TI02_TownBuildingsProbe.cs" />
+    <Compile Include="AutoTest\Scenarios\Tool\TI03_NpcInfoProbe.cs" />
+    <Compile Include="AutoTest\Scenarios\Unit\TG95_NpcConceal.cs" />
+    <Compile Include="AutoTest\Scenarios\Unit\TG96_NpcConcealTiers.cs" />
+    <Compile Include="AutoTest\Scenarios\Unit\TG97_NpcConcealView.cs" />
+    <Compile Include="AutoTest\Scenarios\Unit\TG98_NpcConcealWindow.cs" />
+    <Compile Include="AutoTest\NpcConcealTestHelper.cs" />
     <Compile Include="AutoTest\Scenarios\Tool\TR_PromoShots.cs" />
     <Compile Include="AutoTest\Scenarios\Tool\TR04_Promo60.cs" />
     <Compile Include="AutoTest\Scenarios\Title\TT02_SMGlobalConfigsEvent.cs" />

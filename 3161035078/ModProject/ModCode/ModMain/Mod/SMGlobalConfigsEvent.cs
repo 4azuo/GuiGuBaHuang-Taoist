@@ -158,6 +158,11 @@ namespace MOD_nE7UL2.Mod
         /// <summary>No constitutions (ConstitutionEvent): +1,000 P.</summary>
         public bool NoConstitution { get; set; } = false;
         private UIItemComposite tglNoConstitution;
+        /// <summary>No hidden NPC info (NpcConcealEvent: every NPC shown in full). The hidden info makes the game much harder:
+        /// on (the default) +2,000 P, off 0.</summary>
+        public bool NoNpcConceal { get; set; } = false;
+        public const int NPC_CONCEAL_SCORE = 2000;
+        private UIItemComposite tglNoNpcConceal;
         /// <summary>Keep the balance numbers of the play (Helper/TaoistStats: balance-stats.json in the global cache folder of
         /// Taoist, only on this computer): an option of the player, not in the score, the presets leave it alone.</summary>
         public bool KeepBalanceStats { get; set; } = true;
@@ -640,6 +645,7 @@ namespace MOD_nE7UL2.Mod
                 Register(() => slSkills[idx], funcCal: s => SkillSliderScore(SKILL_SLIDERS[idx].score, s.Get().Parse<float>()));
             }
             Register(() => tglNoConstitution, funcCal: s => 1000, funcCond: s => s.Get().Parse<bool>());   // no special bodies
+            Register(() => tglNoNpcConceal, funcCal: s => NPC_CONCEAL_SCORE, funcCond: s => !s.Get().Parse<bool>());   // hidden NPC info on: much harder
         }
 
         /// <summary>
@@ -959,6 +965,9 @@ namespace MOD_nE7UL2.Mod
                     row++;
                     tglNoConstitution = uiCustom.AddCompositeToggle(col, row++, GameTool.LS("smcfgs237"), NoConstitution, GameTool.LS("smcfgs102"));
                     foreach (var line in WrapText(GameTool.LS("smcfgs238"), WRAP_STORY))
+                        uiCustom.AddText(col - 1, row++, line).Format(null, 13).Align(TextAnchor.MiddleLeft);
+                    tglNoNpcConceal = uiCustom.AddCompositeToggle(col, row++, GameTool.LS("smcfgs244"), NoNpcConceal, GameTool.LS("smcfgs102"));
+                    foreach (var line in WrapText(GameTool.LS("smcfgs245"), WRAP_STORY))
                         uiCustom.AddText(col - 1, row++, line).Format(null, 13).Align(TextAnchor.MiddleLeft);
                     // the balance numbers of the play (not in the score)
                     tglKeepBalanceStats = uiCustom.AddCompositeToggle(col, row++, GameTool.LS("smcfgs239"), KeepBalanceStats, GameTool.LS("smcfgs240"));
@@ -1336,6 +1345,7 @@ namespace MOD_nE7UL2.Mod
             tglAllFunctionsApplyToNearestUnits.Set(false);
             foreach (var s in slSkills) s.Set(0f);
             tglNoConstitution.Set(false);
+            tglNoNpcConceal.Set(false);
             ApplyPerformanceOptions();
         }
 
@@ -1420,6 +1430,7 @@ namespace MOD_nE7UL2.Mod
             tglLostMoneyWhenDie.Set(level > 0);
             foreach (var s in slSkills) s.Set(0f);   // as in mod_configs.json: the presets keep their scores
             tglNoConstitution.Set(false);
+            tglNoNpcConceal.Set(false);
             ApplyPerformanceOptions();
         }
 
@@ -1514,6 +1525,7 @@ namespace MOD_nE7UL2.Mod
             for (var i = 0; i < SKILL_SLIDERS.Length; i++)
                 SetSkillRate(SKILL_SLIDERS[i].kind, slSkills[i].Get().Parse<float>());
             NoConstitution = tglNoConstitution.Get().Parse<bool>();
+            NoNpcConceal = tglNoNpcConceal.Get().Parse<bool>();
             PerformanceMode = performanceUI;
             KeepBalanceStats = tglKeepBalanceStats.Get().Parse<bool>() && !PerformanceMode;
             Helper.TaoistStats.Init(ModMain.ModObj?.ModId ?? "nE7UL2", ModConst.TAOIST_VERSION, KeepBalanceStats);

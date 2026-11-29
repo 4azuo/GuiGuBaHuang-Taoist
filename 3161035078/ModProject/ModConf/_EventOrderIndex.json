@@ -78,6 +78,7 @@
 	"UITitleScreenEvent": 6020,
 	"UISettingScreenEvent": 6025,
 	"UIEvent": 6030,
+	"NpcConcealEvent": 6035,
 	"NewGameEvent": 6040,
 	"AnimaWeaponEvent": 6045,
 

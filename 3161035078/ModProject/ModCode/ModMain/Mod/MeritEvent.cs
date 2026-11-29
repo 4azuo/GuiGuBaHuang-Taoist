@@ -403,10 +403,8 @@ namespace MOD_nE7UL2.Mod
                 if (unit != null && !unit.IsPlayer() && Level(unit) != 0 && !HirePeopleEvent.isShowHirePeopleUI)
                 {
                     var ui = new UICover<UINPCInfo>(uiBase);
-                    ui.AddText(ui.MidCol - 6, ui.MidRow - 6, string.Format(GameTool.LS("merit_npc"), LevelName(Level(unit))))
-                        .Align().Format(Level(unit) > 0 ? new Color(1f, 0.85f, 0.4f) : new Color(1f, 0.45f, 0.45f), 16)
-                        .SetParentTransform(ui.UI.uiHeart.goGroupRoot);
-                    ui.UpdateUI();
+                    // merit / karma: a reputation known to all (public)
+                    NpcInfoBar.Path(ui, string.Format(GameTool.LS("merit_npc"), LevelName(Level(unit))), Level(unit) > 0 ? new Color(1f, 0.85f, 0.4f) : new Color(1f, 0.45f, 0.45f), null);
                 }
             }
         }

@@ -88,7 +88,8 @@ One `<feature>_localText.json` per feature, key prefix = feature, one block of i
 | Taoist | `pill_localText.json` | `pill_`, `log_pill_` (pill body, Nine-Turn Golden Pill) | `-1000016000`… |
 | Taoist | `const_localText.json` | `const_`, `log_const_` (constitutions) | `-1000017000`… |
 | Taoist | `constluck_localText.json` | `constluck<luck id>`, `…desc` (destinies of the constitutions, a unique name a tier) | `-1000018000`… |
+| Taoist | `conceal_localText.json` | `conceal_` (hidden NPC info) | `-1000019000`… |
 | Taoist | older files (`other_`, `team_`, `townmaster_`…) | their prefix | positive ids of the game's style |
 
-A new feature with many texts gets a new file and the next free block (`-1000019000`…); the ids of a block go down
+A new feature with many texts gets a new file and the next free block (`-1000020000`…); the ids of a block go down
 (-1000008000, -1000008001…).

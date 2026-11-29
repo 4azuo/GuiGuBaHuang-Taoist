@@ -77,29 +77,28 @@ namespace MOD_nE7UL2.Mod
                 {
                     var ui = new UICover<UINPCInfo>(uiBase);
                     {
-                        ui.AddText(ui.MidCol - 6, ui.MidRow - 4, ModTextHelper.LSF("ui_qi", Qi[unitId].ToString(ModConst.FORMAT_NUMBER))).Align().Format(Color.white, 16).SetParentTransform(ui.UI.uiHeart.goGroupRoot);
-                        ui.AddText(ui.MidCol - 6, ui.MidRow - 3, ModTextHelper.LSF("ui_atk", UnitModifyHelper.GetQiAdjAtk(uiBase.unit))).Align().Format(Color.white, 16).SetParentTransform(ui.UI.uiHeart.goGroupRoot);
-                        ui.AddText(ui.MidCol - 6, ui.MidRow - 2, ModTextHelper.LSF("ui_hp", UnitModifyHelper.GetQiAdjHp(uiBase.unit))).Align().Format(Color.white, 16).SetParentTransform(ui.UI.uiHeart.goGroupRoot);
-                        ui.AddText(ui.MidCol - 6, ui.MidRow - 1, ModTextHelper.LSF("ui_mp", UnitModifyHelper.GetQiAdjMp(uiBase.unit))).Align().Format(Color.white, 16).SetParentTransform(ui.UI.uiHeart.goGroupRoot);
-                        ui.AddButton(ui.MidCol - 6, ui.MidRow, () =>
+                        // Paths block of the Stats tab (seen at D >= +6), buttons on the action bar (NpcInfoBar)
+                        NpcInfoBar.Path(ui, ModTextHelper.LSF("ui_qi", Qi[unitId].ToString(ModConst.FORMAT_NUMBER)), Color.white, NpcConceal.PATH_INNER);
+                        NpcInfoBar.Path(ui, string.Join("  ", ModTextHelper.LSF("ui_atk", UnitModifyHelper.GetQiAdjAtk(uiBase.unit)), ModTextHelper.LSF("ui_hp", UnitModifyHelper.GetQiAdjHp(uiBase.unit)),
+                            ModTextHelper.LSF("ui_mp", UnitModifyHelper.GetQiAdjMp(uiBase.unit))), Color.white, NpcConceal.PATH_INNER);
+                        NpcInfoBar.Button(ui, () =>
                         {
                             QiTransmit(g.world.playerUnit, uiBase.unit);
                             g.ui.CloseUI(uiBase);
-                        }, GameTool.LS("other500020071")).Format(Color.black, 14).Size(160, 30).SetParentTransform(ui.UI.uiHeart.goGroupRoot);
+                        }, GameTool.LS("other500020071"));
                         if (!uiBase.unit.isDie &&
                             LastYearReceiveQi != GameHelper.GetGameYear() &&
                             g.world.playerUnit.data.allUnitRelation.ContainsKey(unitId) &&
                             g.world.playerUnit.data.allUnitRelation[unitId] == UnitRelationType.Master)
                         {
-                            ui.AddButton(ui.MidCol - 6, ui.MidRow + 2, () =>
+                            NpcInfoBar.Button(ui, () =>
                             {
                                 LastYearReceiveQi = GameHelper.GetGameYear();
                                 QiTransmit(uiBase.unit, g.world.playerUnit);
                                 g.ui.CloseUI(uiBase);
-                            }, GameTool.LS("other500020072")).Format(Color.black, 14).Size(160, 30).SetParentTransform(ui.UI.uiHeart.goGroupRoot);
+                            }, GameTool.LS("other500020072"));
                         }
                     }
-                    ui.IsAutoUpdate = true;
                 }
             }
         }

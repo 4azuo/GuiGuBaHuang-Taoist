@@ -26,6 +26,8 @@ namespace MOD_nE7UL2
 
         public ModStts ModSettings { get; private set; }
         public static ModMain ModObj { get; private set; }
+        /// <summary>Harmony patches of Taoist (NpcConcealPatches), made once.</summary>
+        public static HarmonyLib.Harmony Harmony { get; private set; }
 
         /// <summary>World lists (units, towns, schools): the store of the mod (nearby units: option AllFunctionsApplyToNearestUnits, PrepareEvent), else the one of ModLib (the usual case). Use it everywhere in Taoist.</summary>
         public static ModLib.Object.ParameterStore Store => ModObj?.ParameterStore ?? ModLib.Mod.ModMaster.ModObj?.ParameterStore;
@@ -71,6 +73,13 @@ namespace MOD_nE7UL2
             DebugHelper.WriteLine($"Taoist-Version: {ModConst.TAOIST_VERSION}");
             //version of the error reports of Taoist (database: ModConf/crash_reports.json)
             CrashReportHelper.SetModVersion(modId, ModConst.TAOIST_VERSION);
+            //patches of Taoist (ModLib patches only its own assembly): NpcConcealPatches
+            if (Harmony == null)
+            {
+                Harmony = new HarmonyLib.Harmony("Taoist." + modId);
+                Harmony.PatchAll(typeof(ModMain).Assembly);
+                DebugHelper.WriteLine($"Taoist-Patches: {string.Join(", ", Harmony.GetPatchedMethods())}");
+            }
             //exp, skill mastery exp, skill MP cost / cooldown / requirements: the values of the game kept, worked out again for
             //each save (S&M rates, ConfBalance.Apply in SMLocalConfigsEvent.OnLoadGame)
             MOD_nE7UL2.Mod.ConfBalance.Init();

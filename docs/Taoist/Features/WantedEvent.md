@@ -32,7 +32,7 @@ Runtime: `HuntBattleBountyId` (the ambush battle running), `IsOpenWantedList`.
 
 Refused (LocalText key): `wanted_err_off`, `wanted_err_target` (no / dead target, or the poster itself), `wanted_err_already` (same town, same target), `wanted_err_min`, `wanted_err_budget`. Otherwise the reward leaves the town budget at once, log `log_wanted_post`; a bounty on the player opens the drama `wanted_on_player`.
 
-- **The player** (master of at least one town): NPC info -> "Post a bounty" (`wanted_post`) -> window: target, town (the player's first town), budget and minimum, reward slider (min .. budget), rule text -> post.
+- **The player** (master of at least one town): NPC info -> "Post a bounty" (`wanted_post`, action bar of the left panel) -> window: target, town (the player's first town), budget and minimum, reward slider (min .. budget), rule text -> post.
 - **NPC masters** (`OnYearly`): 20 % a year each, on the unit they hate most (intimacy <= -200, the player included), reward `max(min, budget / 10)`.
 
 ## Monthly (`OnMonthly`)
@@ -55,7 +55,7 @@ For each bounty:
 
 `OnBattleUnitDie`: the player kills a world unit with bounties -> every bounty on it is paid to the player (`log_wanted_player_claimed`).
 
-Bounty board (`OnOpenUIEnd(TownBounty)`): button "Wanted list" (`wanted_list`) -> the game's NPC search window with the portraits of the living targets (`wanted_list_desc` / `wanted_none`). Clicking one opens its NPC info with only the first tab and the bounties on it (`wanted_detail`: reward, town, poster, months left); the player's own bounties have a cancel button (refund, `log_wanted_cancel`).
+Bounty board (`OnOpenUIEnd(TownBounty)`): button "Wanted list" (`wanted_list`) -> the game's NPC search window with the portraits of the living targets (`wanted_list_desc` / `wanted_none`). Clicking one opens its NPC info with only the first tab and the bounties on it (`wanted_detail`: reward, town, poster, months left; action column of the left panel); the player's own bounties have a cancel button over their details (refund, `log_wanted_cancel`). The names of the wanted list are public (posters): [NpcConcealEvent](NpcConcealEvent.md) shows them without a greeting.
 
 ## Related
 

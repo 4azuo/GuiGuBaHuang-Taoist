@@ -293,8 +293,7 @@ namespace MOD_nE7UL2.Mod
             else if (e.uiType.uiName == UIType.NPCInfo.uiName && !RealMarketEvent3.IsOpenMarket && !RealMarketEvent3.IsOpenMySellingList && PlayerTowns().Count > 0)
             {
                 var cover = new UICover<UINPCInfo>(e.ui);
-                cover.AddButton(200f, 140f, () => OpenPost(cover.UI.unit), GameTool.LS("wanted_post")).Format(Color.black).Size(100, 40)
-                    .SetParentTransform(cover.UI.uiProperty.textAddLuckTitle);
+                NpcInfoBar.Button(cover, () => OpenPost(cover.UI.unit), GameTool.LS("wanted_post"));
             }
             else if (e.uiType.uiName == UIType.TownBounty.uiName)
             {
@@ -358,19 +357,15 @@ namespace MOD_nE7UL2.Mod
                 t?.gameObject.SetActive(false);
             if (info.tglTitle1 != null) info.tglTitle1.isOn = true;
             var cur = GameHelper.GetGameTotalMonth();
-            // free space between the basic info and the stats table (relative to the luck title, like the team buttons)
-            const float x = -180f;
-            var y = 70f;
-            cover.AddText(x, y, GameTool.LS("wanted_title")).Align().Format(Color.red, 18).SetParentTransform(info.uiProperty.textAddLuckTitle);
+            // action column of the left panel (NpcInfoBar): each bounty with its details, a cancel button over the player's own ones
+            NpcInfoBar.Info(cover, Color.red, GameTool.LS("wanted_title"));
             foreach (var b in On(info.unit))
             {
                 var bb = b;
-                y -= 22f;
-                cover.AddText(x, y, string.Format(GameTool.LS("wanted_detail"), b.Reward, b.Town?.name, b.Poster?.GetName(), EXPIRE_MONTHS - (cur - b.PostedMonth)))
-                    .Align().Format(Color.white, 15).SetParentTransform(info.uiProperty.textAddLuckTitle);
+                var detail = string.Format(GameTool.LS("wanted_detail"), b.Reward, b.Town?.name, b.Poster?.GetName(), EXPIRE_MONTHS - (cur - b.PostedMonth));
                 if (b.PosterId == Player.GetUnitId())
-                    cover.AddButton(x + 420f, y, () => { Refund(bb, "log_wanted_cancel"); g.ui.CloseUI(uiBase); }, GameTool.LS("other500020090")).Format(Color.black).Size(100, 30)
-                        .SetParentTransform(info.uiProperty.textAddLuckTitle);
+                    NpcInfoBar.Button(cover, () => { Refund(bb, "log_wanted_cancel"); g.ui.CloseUI(uiBase); }, GameTool.LS("other500020090"), detail);
+                else NpcInfoBar.Info(cover, null, detail);
             }
         }
 
