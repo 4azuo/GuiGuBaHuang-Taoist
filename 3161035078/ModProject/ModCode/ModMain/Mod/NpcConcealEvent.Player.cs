@@ -76,13 +76,20 @@ namespace MOD_nE7UL2.Mod
         {
             if (Instance == null || t == null || Player.GetUnitPropCount(t.Id) <= 0) return false;
             Player.RemoveUnitProp(t.Id, 1);
+            Activate(t, realmMask);
+            return true;
+        }
+
+        /// <summary>The talisman takes effect (the active one is replaced); tests call it without the item.</summary>
+        public static void Activate(TalismanDef t, int realmMask = -1)
+        {
+            if (Instance == null || t == null) return;
             EndTalisman(false);
             Instance.Talisman = t.Kind;
             Instance.TalismanUntil = GameHelper.GetGameTotalMonth() + t.Months;
             Instance.RealmMask = t.Kind == TalismanKind.RealmMasking ? Math.Sign(realmMask == 0 ? -1 : realmMask) : 0;
             if (t.Kind == TalismanKind.HeavenVeiling && Player.GetLuck(HIDDEN_FEATURE) == null) Player.AddLuck(HIDDEN_FEATURE);
             TaoistLogEvent.Log("log_conceal_talisman", TalismanName(t), t.Months);
-            return true;
         }
 
         /// <summary>The talisman ends (time out, broken by a battle).</summary>
@@ -106,8 +113,16 @@ namespace MOD_nE7UL2.Mod
             if (!InTown) return "conceal_err_town";
             var price = Price(t);
             if (!SpiritNoteEvent.CanPay(Player, price)) return "conceal_err_money";
-            SpiritNoteEvent.Pay(Player, price);
+            return Give(t, price);
+        }
+
+        /// <summary>The talisman into the bag, then the payment (a full bag takes nothing: nothing paid).</summary>
+        private static string Give(TalismanDef t, long cost)
+        {
+            var before = Player.GetUnitPropCount(t.Id);
             Player.AddUnitProp(t.Id, 1);
+            if (Player.GetUnitPropCount(t.Id) <= before) return "conceal_err_bag";
+            SpiritNoteEvent.Pay(Player, cost);
             return null;
         }
 
@@ -116,9 +131,7 @@ namespace MOD_nE7UL2.Mod
             if (ArtisanEvent.Rank(Player, ArtisanEvent.Craft.Talisman) < DrawRank(t.Grade)) return "conceal_err_rank";
             var cost = (long)Math.Ceiling(Price(t) * DRAW_COST);
             if (!SpiritNoteEvent.CanPay(Player, cost)) return "conceal_err_money";
-            SpiritNoteEvent.Pay(Player, cost);
-            Player.AddUnitProp(t.Id, 1);
-            return null;
+            return Give(t, cost);
         }
 
         /// <summary>A battle breaks the talismans: the Breath-Hiding one only when the player starts it (not an ambush, not a
@@ -238,6 +251,9 @@ namespace MOD_nE7UL2.Mod
             ui.UpdateUI();
         }
 
+        /// <summary>Width of the buttons of the Concealment window ("Draw (rank 5)" in every language).</summary>
+        public const float BTN_W = 140f;
+
         public static void OpenWindow()
         {
             TaoistWindows.Open1(() =>
@@ -255,22 +271,25 @@ namespace MOD_nE7UL2.Mod
                 {
                     var tt = t;
                     var have = p.GetUnitPropCount(t.Id);
-                    ui.AddText(ui.FirstCol + 2, row, string.Format(GameTool.LS("conceal_tal_line"), TalismanName(t), have, Price(t))).Align(TextAnchor.MiddleLeft).Format(null, 14);
+                    ui.AddText(ui.FirstCol + 2, row, string.Format(GameTool.LS("conceal_tal_line"), TalismanName(t), have, Price(t).ToString(MOD_nE7UL2.Const.ModConst.FORMAT_NUMBER))).Align(TextAnchor.MiddleLeft).Format(null, 14);
                     if (have > 0)
                     {
                         if (t.Kind == TalismanKind.RealmMasking)
                         {
-                            ui.AddButton(ui.LastCol - 10, row, () => { UseTalisman(tt, -1); OpenWindow(); }, GameTool.LS("conceal_tal_use_low")).Size(110f, 28f);
-                            ui.AddButton(ui.LastCol - 7, row, () => { UseTalisman(tt, 1); OpenWindow(); }, GameTool.LS("conceal_tal_use_high")).Size(110f, 28f);
+                            ui.AddButton(ui.LastCol - 14, row, () => { UseTalisman(tt, -1); OpenWindow(); }, GameTool.LS("conceal_tal_use_low")).Format(Color.black, 13).Size(BTN_W, 28f);
+                            ui.AddButton(ui.LastCol - 10, row, () => { UseTalisman(tt, 1); OpenWindow(); }, GameTool.LS("conceal_tal_use_high")).Format(Color.black, 13).Size(BTN_W, 28f);
                         }
                         else
-                            ui.AddButton(ui.LastCol - 7, row, () => { UseTalisman(tt); OpenWindow(); }, GameTool.LS("conceal_tal_use")).Size(110f, 28f);
+                            ui.AddButton(ui.LastCol - 10, row, () => { UseTalisman(tt); OpenWindow(); }, GameTool.LS("conceal_tal_use")).Format(Color.black, 13).Size(BTN_W, 28f);
                     }
-                    ui.AddButton(ui.LastCol - 4, row, () => Act(Buy(tt)), GameTool.LS("conceal_tal_buy")).Size(110f, 28f);
-                    ui.AddButton(ui.LastCol - 1, row, () => Act(Draw(tt)), string.Format(GameTool.LS("conceal_tal_draw"), DrawRank(tt.Grade))).Size(110f, 28f);
+                    ui.AddButton(ui.LastCol - 6, row, () => Act(Buy(tt)), GameTool.LS("conceal_tal_buy")).Format(Color.black, 13).Size(BTN_W, 28f);
+                    ui.AddButton(ui.LastCol - 2, row, () => Act(Draw(tt)), string.Format(GameTool.LS("conceal_tal_draw"), DrawRank(tt.Grade))).Format(Color.black, 13).Size(BTN_W, 28f);
                     row++;
                 }
-                ui.AddText(ui.MidCol, ui.LastRow - 1, GameTool.LS("conceal_help")).Format(null, 13);
+                // the help wrapped to the width of the window (one line ran out of it)
+                var help = NpcInfoBar.Wrap(GameTool.LS("conceal_help"), (ui.Columns[ui.LastCol] - ui.Columns[ui.FirstCol]) * 0.9f, 13);
+                for (var i = 0; i < help.Count; i++)
+                    ui.AddText(ui.MidCol, ui.LastRow - 1 - help.Count + i, help[i]).Format(null, 13);
             });
         }
 

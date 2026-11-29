@@ -30,6 +30,17 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
             var money = 0;
             var notes = -1;
 
+            // use a talisman from the bag; a full bag (the save) takes no item: the talisman is activated directly
+            bool Use(AutoTestContext c, NpcConcealEvent.TalismanDef t, int mask = -1)
+            {
+                var before = Player.GetUnitPropCount(t.Id);
+                Player.AddUnitProp(t.Id, 1);
+                if (Player.GetUnitPropCount(t.Id) > before) return NpcConcealEvent.UseTalisman(t, mask);
+                c.Info("the bag is full: the talisman activated without the item");
+                NpcConcealEvent.Activate(t, mask);
+                return true;
+            }
+
             void PutBack()
             {
                 NpcConcealEvent.EndTalisman(false);
@@ -78,8 +89,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                     if (strangers == null) { c.Skip("no stranger"); return; }
                     var t = NpcConcealEvent.TALISMANS.First(x => x.Kind == NpcConcealEvent.TalismanKind.BreathHiding && x.Months == 3);
                     var before = strangers.Select(NpcConcealEvent.H).ToList();
-                    Player.AddUnitProp(t.Id, 1);
-                    c.Assert(NpcConcealEvent.UseTalisman(t), "used from the bag");
+                    c.Assert(Use(c, t), "used from the bag");
                     c.AssertEqual(NpcConcealEvent.TalismanKind.BreathHiding, NpcConcealEvent.ActiveTalisman, "active");
                     c.AssertEqual(3, NpcConcealEvent.TalismanMonthsLeft, "3 months");
                     c.AssertEqual(counts[t.Id], Player.GetUnitPropCount(t.Id), "the talisman left the bag");
@@ -94,10 +104,9 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                     NpcConcealEvent.EndTalisman(false);
                     var npc = strangers[0];
                     var plain = NpcConcealEvent.H(npc);
-                    Player.AddUnitProp(t.Id, 2);
-                    NpcConcealEvent.UseTalisman(t, -1);
+                    Use(c, t, -1);
                     var low = NpcConcealEvent.H(npc);
-                    NpcConcealEvent.UseTalisman(t, 1);
+                    Use(c, t, 1);
                     var high = NpcConcealEvent.H(npc);
                     c.Info($"{npc.GetName()}: H {plain}, looking lower {low}, looking higher {high}");
                     c.Assert(low >= plain && high <= plain && low > high, "looking 1 big realm lower: easier to see through (bait); higher: harder (deterrent)");
@@ -106,8 +115,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                 {
                     if (strangers == null) { c.Skip("no stranger"); return; }
                     var t = NpcConcealEvent.TALISMANS.First(x => x.Kind == NpcConcealEvent.TalismanKind.HeavenVeiling && x.Months == 6);
-                    Player.AddUnitProp(t.Id, 1);
-                    NpcConcealEvent.UseTalisman(t);
+                    Use(c, t);
                     c.Assert(strangers.All(x => NpcConcealEvent.FindFactor(x) == 0), "nobody finds the player");
                     c.Assert(Player.GetLuck(NpcConcealEvent.HIDDEN_FEATURE) != null, "the game's 'Hidden' feature");
                     c.Assert(NpcConcealEvent.StalkersKeptAway, "stalkers kept away");
@@ -144,7 +152,8 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                     c.Assert(err == "conceal_err_town" || err == "conceal_err_money", $"no money: refused ({err})");
                     Player.SetUnitMoney((int)NpcConcealEvent.Price(t) * 2);
                     err = NpcConcealEvent.Buy(t);
-                    if (NpcConcealEvent.InTown) c.Assert(err == null && Player.GetUnitPropCount(t.Id) == counts[t.Id] + 1, "in a town: bought");
+                    if (NpcConcealEvent.InTown && err == "conceal_err_bag") c.Assert(Player.GetUnitMoney() == (int)NpcConcealEvent.Price(t) * 2, "in a town, the bag full: refused, nothing paid");
+                    else if (NpcConcealEvent.InTown) c.Assert(err == null && Player.GetUnitPropCount(t.Id) == counts[t.Id] + 1, "in a town: bought");
                     else c.AssertEqual("conceal_err_town", err, "out of town: refused");
                     var rank = ArtisanEvent.Rank(Player, ArtisanEvent.Craft.Talisman);
                     var drawn = NpcConcealEvent.Draw(NpcConcealEvent.TALISMANS.First(x => x.Grade == 9));
@@ -157,8 +166,8 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                     var texts = ScreenTexts();
                     c.Assert(texts.Any(x => x.Contains(GameTool.LS("conceal_tal_kind3"))), "the talismans are listed");
                     c.Snap("Concealment window");
-                    CloseAll(UIType.TextInfoLong);
-                })
+                }, 300)
+                .Step("close the window", c => CloseAll(UIType.TextInfoLong), 500)
                 .Step("restore", c =>
                 {
                     PutBack();

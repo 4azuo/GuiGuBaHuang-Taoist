@@ -348,5 +348,10 @@
 		"id": -1000019069,
 		"key": "conceal_item_n41",
 		"en|ch|tc|kr": "Dịch Cảnh Phù (6 tháng)"
+	},
+	{
+		"id": -1000019070,
+		"key": "conceal_err_bag",
+		"en|ch|tc|kr": "Túi đồ đã đầy: chưa trả gì cả."
 	}
 ]

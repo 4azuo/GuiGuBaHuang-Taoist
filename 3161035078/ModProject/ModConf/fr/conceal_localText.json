@@ -348,5 +348,10 @@
 		"id": -1000019069,
 		"key": "conceal_item_n41",
 		"en|ch|tc|kr": "Talisman Masque-Royaume (6 mois)"
+	},
+	{
+		"id": -1000019070,
+		"key": "conceal_err_bag",
+		"en|ch|tc|kr": "Ton sac est plein : rien n'a été payé."
 	}
 ]
