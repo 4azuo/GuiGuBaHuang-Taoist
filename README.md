@@ -22,57 +22,74 @@ coffee on [Ko-fi](https://ko-fi.com/fouru).
   `ModExportData` folder of the game.
 - ⚠ **Move ModLib to the TOP of your mod list**, then **restart the game**.
 
-## New in 6.1
+## What Taoist changes
 
-**Clan elders**
-- Outsiders of no kin who guard a clan: their realm follows the area, their number the clan's house. They are paid a
-  monthly salary and a yearly offering
-- They have no say in the clan's affairs, but they vote on its wars (the head has 3 votes) and fight in them
-- Invite elders to your own clan, become the guardian elder of an NPC clan that trusts you, or resign. Declare war
-  through the war council
-- In a clan war the elders fight beside their clan in the real battle. A disloyal elder may flee, or even **betray its
-  clan in the middle of the battle**, and is hunted down afterwards
+### A world that lives without you
 
-**Succession**
-- When the head of a clan dies, a son or daughter takes over (else a grandchild, a brother or sister, or the spouse).
-  Play on as your child and you may head the clan yourself
-- A clan wiped out leaves its mansion in ruins: another clan may take it as its seat, or it is split into plots for the mortals
+NPCs cultivate, break through, learn and improve their martial arts, craft artifacts, earn titles, take dao companions
+and raise children. They hire each other, hold grudges, chase rare items you carry, and join your battles as friends,
+enemies, sect brothers or town guards. Random encounters, reworked dramas, quests and commissions fill the months, and
+long seclusions let years pass while the world keeps moving.
 
-**Also**: faster months (the NPCs grow by turns, the game saves in the background), a balanced S&M score, new windows
-for the plots, the clans and the elders, an option to hide the "Damage Calc" button.
+What you know of a stranger depends on your perception against theirs: portrait, realm, numbers, traits and history are
+hidden until you are strong enough, close enough or acquainted. The same goes the other way: concealment talismans
+(sold in the market of a town or drawn by a talisman artisan) hide you from stalkers, bounty hunters and enemies.
 
-## New in 6.0
+### A harsh economy
 
-**Five new paths of cultivation** (buttons on the cultivation screen, each one can be turned off)
-- **Body Refining**: Copper Skin → Iron Bone → Jade Marrow → Golden Body → Undying Body. Temper your flesh with the
-  blows you take, training and medicinal baths; train under waterfalls, in lava and thunder pools, face the body tribulation
-- **Merit and Karma**: good deeds bring merit (luck, gifts, kinder NPCs, softer lightning); evil deeds bring karma, bounties
-  and revenge... and the evil way: **massacre a town** in a real battle and leave it in ruins for 10 years
-- **Artisan Dao**: alchemy, forging, talismans, feng shui, herbs and mining as 6 crafts with ranks, guild exams,
-  masterpieces, commissions and apprentices
+Prices rise every year until a currency reform resets them. Town shops buy and sell at a rate that moves each month and
+are limited by the town's budget. A player market lets NPCs list items, haggle, barter and fill buy orders. Banks charge
+for accounts and storage, lend money and send debt collectors; large sums travel as spirit banknotes. Sects trade
+items for contribution.
+
+### Towns, estates and clans
+
+Every town has a budget, taxes, a town master and guardians, and can be attacked by other towns or monster waves.
+Towns have their own map of plots where mortals live and grow: buy land, build from a thatched hut up to an immortal
+palace, add rooms and pay the house tax, or rule the town yourself. Cultivator families form clans with mansions,
+feuds and wars; clans hire elders of no kin who vote on wars, fight in them, and sometimes betray their clan in the
+middle of the battle. Bounties put a price on a head, and hunters come to collect.
+
+### Cultivation
+
+Natural breakthroughs, Qi cultivation, cultivation with spirit stones, rebirth and time skips sit beside five new
+paths, each one can be turned off:
+
+- **Body Refining**: temper your flesh with the blows you take, training and medicinal baths, up to an undying body
+- **Merit and Karma**: good deeds bring luck and kinder NPCs; evil deeds bring bounties, revenge, and the evil way
+- **Artisan Dao**: alchemy, forging, talismans, feng shui, herbs and mining as crafts with ranks, exams, masterpieces,
+  commissions and apprentices
 - **Dao Heart**: the steadiness of your mind, shaken by betrayal and broken promises
-- **Spirit Sense**: senses ambushes; scan your surroundings once a month (cultivators, herbs, ores, places)
+- **Spirit Sense**: sense ambushes and scan your surroundings
 
-**Estates**: every town has its own map of plots, mortals who live and grow, and a palace for the town master. Buy land,
-build from a thatched hut up to an immortal palace, add rooms, pay the house tax. NPCs buy houses too.
+### Families and legacy
 
-**4 new storylines** (16 in all): Old Tie's Forge, The House on the Old Street, Ashes of the Town, A Heartbeat in the Stone.
+Your household costs upkeep and keeps its own accounts. Children grow up, inherit, and take over a clan when its head
+dies. When you die, play on as your child or grandchild.
 
-## Features
+### Battle
 
-| | |
-|---|---|
-| **New game** | Starting divine artifacts, skip the intro, roles for the player and NPCs (Power, Speed, Tao, Atk, Def, Angel, Evil, Merchant), S&M presets (Level 0-10), one-life mode, in-game trainer |
-| **S&M score** | Every setting is worth points; the score changes battle exp and loot (-20 % to +50 %), gives a title and a start bonus, and is recorded for every character |
-| **Storylines** | 16 NPC storylines with portraits, real battles, several acts, time limits and endings (Cold Sword, Hundred-Year Wager, Roadside Inn, Heart Demon...). Failed acts open another path, and the lines remember each other |
-| **World and NPCs** | NPCs grow, craft, earn titles, take dao companions and have children. Hire a team, NPCs join your battles, stalkers chase rare items, random encounters, reworked dramas, quests and commissions |
-| **Families and legacy** | Household upkeep, family accounts, family tree; when you die, play on as your child or grandchild |
-| **Economy** | Inflation and currency reform, bank accounts and storage fees, bank loans with debt collectors, a player market with NPCs (negotiation, barter, buy orders), sect contribution exchange |
-| **Towns** | Budgets, taxes, town masters and guardians, town wars and monster waves, bounties and wanted hunters, your own house, cultivator clans with their elders, feuds and clan wars |
-| **Cultivation** | Long seclusions while the world keeps living, Qi cultivation, spirit stone cultivation, natural breakthroughs, rebirth, time skips |
-| **Battle** | Mana shields, special and growing monsters, reworked damage with block / evade / crit, the **Damage Calc** window (F9), losses on defeat, refining of rings, outfits, artifacts and mounts, several divine artifacts with hotkeys |
-| **Interface** | Taoist Settings, the Taoist log (month by month), icons in texts, optional hidden battle map / previews / damage multiplier |
-| **Languages** | English, Chinese (Simplified and Traditional), Korean, Japanese, Vietnamese, Thai, Russian, German, French, Spanish, Latin, plus a custom language system |
+Mana shields, special and growing monsters, a damage model with block, evade and crit (see it in the **Damage Calc**
+window, F9), losses on defeat, refining of rings, outfits, artifacts and mounts, several divine artifacts with hotkeys,
+town wars fought as real battles.
+
+### Storylines
+
+16 NPC storylines with portraits, real battles, several acts, time limits and endings. A failed act opens another path,
+and the lines remember each other.
+
+### Your own difficulty
+
+Most features can be tuned or turned off in **S&M Configs** (title screen), with presets from level 0 to 10. Every
+setting is worth points: the S&M score changes battle exp and loot (-20 % to +50 %), gives a title and a start bonus,
+and is recorded for every character. Character creation adds starting divine artifacts, any number of born destinies,
+roles for the player and NPCs, a one-life mode and an in-game trainer.
+
+### Interface and languages
+
+Taoist Settings, a month-by-month Taoist log of taxes, deals, loans and encounters, icons in texts, and optional hidden
+battle map, previews and damage multiplier. Available in English, Chinese (Simplified and Traditional), Korean,
+Japanese, Vietnamese, Thai, Russian, German, French, Spanish and Latin, plus a custom language system.
 
 ## Error reports
 

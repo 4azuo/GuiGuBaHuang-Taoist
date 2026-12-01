@@ -128,10 +128,18 @@ is off or in the autotests (`TestFindFactor` forces it).
 
 Items of the bag (`500 x grade² x months`, inflation):
 
-- **Bought** in the talisman shop of a town: button **Talismans** of the town window (`NpcConcealEvent.OpenShop`). A town
-  sells up to grade area + 2, a city 2 more (`NpcConceal.ShopGrade`), a stock a month by town (`ShopStock`: 3 up to grade
-  3, 2 up to grade 6, 1 above, `NpcConceal.ShopStock`; back at a new month, `ShopMonth`). The talisman goes into the bag
-  before the payment: a full bag pays nothing.
+- **Bought** in the market of a town (6.4.2: items of the game's market, no window of their own). A town sells up to
+  grade area + 2, a city 2 more (`NpcConceal.ShopGrade`), a stock a month by town (`ShopStock`, made again at a new month,
+  `ShopMonth`): a random count of each talisman (`NpcConceal.ShopStock`, 6.4.2): 1..5 up to grade 3, 0..4 up to grade 6
+  (some months none), 0..2 above; on average 3 / 2 / 1 as before. `PutInMarket` (Harmony postfix of
+  `UITownMarketBuy.InitData`, `NpcConcealPatches.MarketInitPatch`) puts the talismans in stock into the market data of
+  the game (`data.props` + `data.playerPropsCount` = count left) and redraws the list; the game shows and sells them as
+  its own items (price: `worth` of `conceal_itemProps.json` = `500 x grade² x months`, x the world price index, x the buy
+  rate of the town and into the town budget: `RealMarketEvent2`). `conceal_townMarketItem.json` gives them a market config
+  (without one the game's `UpdateUI` threw a NullReferenceException), group 99: a group of no `townMarketBase` row, so the
+  game never picks them for its own stock. When the market closes (`OnCloseUIEnd`, `TakeOutOfMarket`; also before an
+  InitData again) the counts left go back into `ShopStock` and the talismans are taken out of the market data: the save of
+  the game never keeps them. `Buy(town, t)` (tests) buys one without the market.
 - **Drawn** by a talisman artisan of rank `(grade + 1) / 2`, 30 % of the price, in a town or a sect (`AtDesk`), its rank
   a month (`NpcConceal.DrawLimit`; `Drawn` / `DrawnMonth`).
 - **Used** from the **Concealment** window (button of the fate window, any time): state, wound, drawn this month, a line
@@ -191,7 +199,7 @@ everything changed put back):
 | TG-76 | skills seen (tab off, one skill, I5), worn items (hidden, kind, grade, I3), a Vajra Body in the destinies (type, special body, hidden, tier name), its aura on the portrait, the family tree at I2 / I3, the log period |
 | TG-77 | backfire B3 / B5 (losses, wound, no scan, HP >= 1, sense exp), reactions (intimacy, a dark NPC stalks), the roll when opening the window of a NPC far above |
 | TG-78 | the NPC search list (unknown names, silhouettes, grade / fate icons; greeted; the wanted list) |
-| TG-79 | the player's concealment: find factor = f(H), Breath-Hiding / Realm-Masking / Heaven-Veiling, stalkers lose track, the talisman shop of a town (stock, sold out, back next month, window), draw limits, the Concealment window (no Buy), NPC talismans and shops, the hostile features (factor 0: never found), greedy eyes |
+| TG-79 | the player's concealment: find factor = f(H), Breath-Hiding / Realm-Masking / Heaven-Veiling, stalkers lose track, the talismans of a town (stock, sold out, back next month, listed in its market), draw limits, the Concealment window (no Buy), NPC talismans and shops, the hostile features (factor 0: never found), greedy eyes |
 | TX-11 | the Heaven-Veiling Talisman over 2 months (the game's 'Hidden' feature, the world goes on), a 1-month talisman ends by itself |
 
 TG-43 reads the Qi lines in the Paths block; TI-03 (tool) dumps the window's hierarchy.

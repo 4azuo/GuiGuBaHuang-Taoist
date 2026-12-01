@@ -432,14 +432,6 @@
 		"kr": "강하게"
 	},
 	{
-		"id": -1000019054,
-		"key": "conceal_tal_buy",
-		"en": "Buy",
-		"ch": "购买",
-		"tc": "購買",
-		"kr": "구매"
-	},
-	{
 		"id": -1000019055,
 		"key": "conceal_tal_draw",
 		"en": "Draw (rank {0})",
@@ -450,10 +442,10 @@
 	{
 		"id": -1000019056,
 		"key": "conceal_help",
-		"en": "Hostile cultivators find you by their perception against your concealment (realm, spirit sense, Dao heart, talisman): stalkers, bounty hunters, clan hunters, enemies joining your battles. Talismans are sold in the talisman shop of a town (bigger towns, stronger talismans), or drawn by a talisman artisan in a town or a sect (its rank a month, 30 % of the price). A talisman lasts its months; a battle breaks it (Breath-Hiding: only a battle you start).",
-		"ch": "敌意修士以其感知对抗你的隐匿（境界、神识、道心、符箓）来寻找你：跟踪者、赏金猎人、宗族追兵、加入战斗的敌人。符箓在城镇的符箓铺出售（城越大，符越强），或由制符师在城镇或宗门中绘制（每月按阶数，价格的30%）。符箓按月生效，战斗会使其破碎（敛息符：仅你主动发起的战斗）。",
-		"tc": "敵意修士以其感知對抗你的隱匿（境界、神識、道心、符籙）來尋找你：跟蹤者、賞金獵人、宗族追兵、加入戰鬥的敵人。符籙在城鎮的符籙鋪出售（城越大，符越強），或由製符師在城鎮或宗門中繪製（每月按階數，價格的30%）。符籙按月生效，戰鬥會使其破碎（斂息符：僅你主動發起的戰鬥）。",
-		"kr": "적대 수사는 감지로 당신의 은닉(경지, 신식, 도심, 부적)을 꿰뚫어 찾아온다: 추적자, 현상금 사냥꾼, 가문 추격자, 전투에 끼어드는 적. 부적은 마을의 부적 가게에서 팔며(큰 마을일수록 강한 부적), 부적 장인은 마을이나 종문에서 직접 그린다(매달 등급만큼, 가격의 30%). 부적은 정해진 달 동안 유지되고 전투가 깨뜨린다(염식부: 당신이 시작한 전투만)."
+		"en": "Hostile cultivators find you by their perception against your concealment (realm, spirit sense, Dao heart, talisman): stalkers, bounty hunters, clan hunters, enemies joining your battles. Talismans are sold in the market of a town (bigger towns, stronger talismans), or drawn by a talisman artisan in a town or a sect (its rank a month, 30 % of the price). A talisman lasts its months; a battle breaks it (Breath-Hiding: only a battle you start).",
+		"ch": "敌意修士以其感知对抗你的隐匿（境界、神识、道心、符箓）来寻找你：跟踪者、赏金猎人、宗族追兵、加入战斗的敌人。符箓在城镇的坊市出售（城越大，符越强），或由制符师在城镇或宗门中绘制（每月按阶数，价格的30%）。符箓按月生效，战斗会使其破碎（敛息符：仅你主动发起的战斗）。",
+		"tc": "敵意修士以其感知對抗你的隱匿（境界、神識、道心、符籙）來尋找你：跟蹤者、賞金獵人、宗族追兵、加入戰鬥的敵人。符籙在城鎮的坊市出售（城越大，符越強），或由製符師在城鎮或宗門中繪製（每月按階數，價格的30%）。符籙按月生效，戰鬥會使其破碎（斂息符：僅你主動發起的戰鬥）。",
+		"kr": "적대 수사는 감지로 당신의 은닉(경지, 신식, 도심, 부적)을 꿰뚫어 찾아온다: 추적자, 현상금 사냥꾼, 가문 추격자, 전투에 끼어드는 적. 부적은 마을의 시장에서 팔며(큰 마을일수록 강한 부적), 부적 장인은 마을이나 종문에서 직접 그린다(매달 등급만큼, 가격의 30%). 부적은 정해진 달 동안 유지되고 전투가 깨뜨린다(염식부: 당신이 시작한 전투만)."
 	},
 	{
 		"id": -1000019057,
@@ -574,54 +566,6 @@
 		"ch": "此城不出售该品阶的符箓：更大的城镇或大城才有。",
 		"tc": "此城不出售該品階的符籙：更大的城鎮或大城才有。",
 		"kr": "이 마을은 이 품계의 부적을 팔지 않습니다: 더 큰 마을이나 도시에서 팝니다."
-	},
-	{
-		"id": -1000019072,
-		"key": "conceal_shop_button",
-		"en": "Talismans",
-		"ch": "符箓铺",
-		"tc": "符籙鋪",
-		"kr": "부적 가게"
-	},
-	{
-		"id": -1000019073,
-		"key": "conceal_shop_title",
-		"en": "{0} - talisman shop",
-		"ch": "{0} - 符箓铺",
-		"tc": "{0} - 符籙鋪",
-		"kr": "{0} - 부적 가게"
-	},
-	{
-		"id": -1000019074,
-		"key": "conceal_shop_state",
-		"en": "Talismans up to grade {0}; the stock comes back every month.",
-		"ch": "出售至多{0}阶的符箓；存货每月补充。",
-		"tc": "出售至多{0}階的符籙；存貨每月補充。",
-		"kr": "{0}품계까지의 부적; 재고는 매달 채워진다."
-	},
-	{
-		"id": -1000019075,
-		"key": "conceal_shop_none",
-		"en": "No talisman for sale here.",
-		"ch": "此处没有符箓出售。",
-		"tc": "此處沒有符籙出售。",
-		"kr": "여기서는 부적을 팔지 않는다."
-	},
-	{
-		"id": -1000019076,
-		"key": "conceal_shop_line",
-		"en": "{0}   left {1}   ({2} stones)   you have {3}",
-		"ch": "{0}　剩{1}　（{2}灵石）　持有{3}",
-		"tc": "{0}　剩{1}　（{2}靈石）　持有{3}",
-		"kr": "{0}   남음 {1}   ({2} 영석)   보유 {3}"
-	},
-	{
-		"id": -1000019077,
-		"key": "conceal_shop_help",
-		"en": "Use a talisman from the Concealment window (fate window).",
-		"ch": "在隐匿窗口（命格窗口）使用符箓。",
-		"tc": "在隱匿窗口（命格窗口）使用符籙。",
-		"kr": "부적은 은닉 창(명격 창)에서 사용한다."
 	},
 	{
 		"id": -1000019078,

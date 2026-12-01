@@ -270,11 +270,6 @@
 		"en|ch|tc|kr": "Supra"
 	},
 	{
-		"id": -1000019054,
-		"key": "conceal_tal_buy",
-		"en|ch|tc|kr": "Eme"
-	},
-	{
 		"id": -1000019055,
 		"key": "conceal_tal_draw",
 		"en|ch|tc|kr": "Pinge (gradus {0})"
@@ -282,7 +277,7 @@
 	{
 		"id": -1000019056,
 		"key": "conceal_help",
-		"en|ch|tc|kr": "Cultores infesti te inveniunt perceptione contra occultationem tuam (gradus, sensus, cor Dao, talisma): insectatores, venatores praemii, venatores gentis, hostes in proeliis. Talismata in taberna oppidi venduntur (maius oppidum, fortiora talismata), aut artifex ea in oppido vel secta pingit (gradum suum quoque mense, 30 % pretii). Talisma menses suos durat; proelium id frangit (Spiritus Celandi: solum proelium a te coeptum)."
+		"en|ch|tc|kr": "Cultores infesti te inveniunt perceptione contra occultationem tuam (gradus, sensus, cor Dao, talisma): insectatores, venatores praemii, venatores gentis, hostes in proeliis. Talismata in foro oppidi venduntur (maius oppidum, fortiora talismata), aut artifex ea in oppido vel secta pingit (gradum suum quoque mense, 30 % pretii). Talisma menses suos durat; proelium id frangit (Spiritus Celandi: solum proelium a te coeptum)."
 	},
 	{
 		"id": -1000019057,
@@ -358,36 +353,6 @@
 		"id": -1000019071,
 		"key": "conceal_err_shop",
 		"en|ch|tc|kr": "Hoc oppidum talismata huius gradus non vendit: maius oppidum vendit."
-	},
-	{
-		"id": -1000019072,
-		"key": "conceal_shop_button",
-		"en|ch|tc|kr": "Talismata"
-	},
-	{
-		"id": -1000019073,
-		"key": "conceal_shop_title",
-		"en|ch|tc|kr": "{0} - taberna talismatum"
-	},
-	{
-		"id": -1000019074,
-		"key": "conceal_shop_state",
-		"en|ch|tc|kr": "Talismata usque ad gradum {0}; copia quoque mense redit."
-	},
-	{
-		"id": -1000019075,
-		"key": "conceal_shop_none",
-		"en|ch|tc|kr": "Hic talismata non venduntur."
-	},
-	{
-		"id": -1000019076,
-		"key": "conceal_shop_line",
-		"en|ch|tc|kr": "{0}   reliqui {1}   ({2} lapides)   habes {3}"
-	},
-	{
-		"id": -1000019077,
-		"key": "conceal_shop_help",
-		"en|ch|tc|kr": "Talisma in fenestra Occultationis adhibe."
 	},
 	{
 		"id": -1000019078,

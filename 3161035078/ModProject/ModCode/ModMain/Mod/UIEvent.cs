@@ -103,17 +103,10 @@ namespace MOD_nE7UL2.Mod
                                 ui.AddButton(ui.LastCol - 5, ui.FirstRow + 3, () => MapBuildPropertyEvent.OpenUITownGuardians(ui.UI.town), taxLabel).Size(300, 80);
                             }
                             ui.AddToolTipButton(ui.LastCol - 8, ui.FirstRow + 3, GameTool.LS("other500020020"));
-                            // plots of the town (EstateEvent) and its talisman shop (NpcConcealEvent: concealment talismans):
-                            // one row right under the tax button, side by side when both are on - the game's task panel
-                            // ("Newest") stands under it and covered a second row
-                            var x = ui.Columns[ui.LastCol - 5];
-                            var y = ui.Rows[ui.FirstRow + 5];
-                            var both = EstateEvent.Enabled && NpcConcealEvent.Enabled;
-                            var w = both ? 147f : 300f;
+                            // plots of the town (EstateEvent): right under the tax button - the game's task panel ("Newest")
+                            // stands under it and covered a second row; the talisman shop is a button of the market (RealMarketEvent2)
                             if (EstateEvent.Enabled)
-                                ui.AddButton(both ? x - 76.5f : x, y, () => EstateEvent.OpenPlots(ui.UI.town), GameTool.LS("estate_button")).Size(w, 36);
-                            if (NpcConcealEvent.Enabled)
-                                ui.AddButton(both ? x + 76.5f : x, y, () => NpcConcealEvent.OpenShop(ui.UI.town), GameTool.LS("conceal_shop_button")).Size(w, 36);
+                                ui.AddButton(ui.LastCol - 5, ui.FirstRow + 5, () => EstateEvent.OpenPlots(ui.UI.town), GameTool.LS("estate_button")).Size(300, 36);
                         }
                     }
                 }, 1);

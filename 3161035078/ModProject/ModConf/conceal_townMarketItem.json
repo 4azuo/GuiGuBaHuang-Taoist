@@ -1,0 +1,101 @@
+[
+	{
+		"id": "484410311",
+		"group": "99",
+		"level": "0|1|2|3|4|5",
+		"mainTown": "0",
+		"conflict": "-1",
+		"amountMin": "1",
+		"amountMax": "3",
+		"weight": "0",
+		"patch": "0"
+	},
+	{
+		"id": "484410312",
+		"group": "99",
+		"level": "0|1|2|3|4|5",
+		"mainTown": "0",
+		"conflict": "-1",
+		"amountMin": "1",
+		"amountMax": "3",
+		"weight": "0",
+		"patch": "0"
+	},
+	{
+		"id": "484410313",
+		"group": "99",
+		"level": "0|1|2|3|4|5",
+		"mainTown": "0",
+		"conflict": "-1",
+		"amountMin": "1",
+		"amountMax": "3",
+		"weight": "0",
+		"patch": "0"
+	},
+	{
+		"id": "484410321",
+		"group": "99",
+		"level": "0|1|2|3|4|5",
+		"mainTown": "0",
+		"conflict": "-1",
+		"amountMin": "1",
+		"amountMax": "3",
+		"weight": "0",
+		"patch": "0"
+	},
+	{
+		"id": "484410322",
+		"group": "99",
+		"level": "0|1|2|3|4|5",
+		"mainTown": "0",
+		"conflict": "-1",
+		"amountMin": "1",
+		"amountMax": "3",
+		"weight": "0",
+		"patch": "0"
+	},
+	{
+		"id": "484410323",
+		"group": "99",
+		"level": "0|1|2|3|4|5",
+		"mainTown": "0",
+		"conflict": "-1",
+		"amountMin": "1",
+		"amountMax": "3",
+		"weight": "0",
+		"patch": "0"
+	},
+	{
+		"id": "484410331",
+		"group": "99",
+		"level": "0|1|2|3|4|5",
+		"mainTown": "0",
+		"conflict": "-1",
+		"amountMin": "1",
+		"amountMax": "3",
+		"weight": "0",
+		"patch": "0"
+	},
+	{
+		"id": "484410332",
+		"group": "99",
+		"level": "0|1|2|3|4|5",
+		"mainTown": "0",
+		"conflict": "-1",
+		"amountMin": "1",
+		"amountMax": "3",
+		"weight": "0",
+		"patch": "0"
+	},
+	{
+		"id": "484410341",
+		"group": "99",
+		"level": "0|1|2|3|4|5",
+		"mainTown": "0",
+		"conflict": "-1",
+		"amountMin": "1",
+		"amountMax": "3",
+		"weight": "0",
+		"patch": "0"
+	}
+]

@@ -270,11 +270,6 @@
 		"en|ch|tc|kr": "Más fuerte"
 	},
 	{
-		"id": -1000019054,
-		"key": "conceal_tal_buy",
-		"en|ch|tc|kr": "Comprar"
-	},
-	{
 		"id": -1000019055,
 		"key": "conceal_tal_draw",
 		"en|ch|tc|kr": "Dibujar (rango {0})"
@@ -282,7 +277,7 @@
 	{
 		"id": -1000019056,
 		"key": "conceal_help",
-		"en|ch|tc|kr": "Los cultivadores hostiles te encuentran con su percepción contra tu ocultación (reino, sentido, corazón del Dao, talismán): acechadores, cazarrecompensas, cazadores del clan, enemigos en tus combates. Los talismanes se venden en la tienda de talismanes de una ciudad (ciudades mayores, talismanes más fuertes), o un artesano los dibuja en una ciudad o secta (su rango al mes, 30 % del precio). Un talismán dura sus meses; un combate lo rompe (Aliento Oculto: solo un combate que inicies)."
+		"en|ch|tc|kr": "Los cultivadores hostiles te encuentran con su percepción contra tu ocultación (reino, sentido, corazón del Dao, talismán): acechadores, cazarrecompensas, cazadores del clan, enemigos en tus combates. Los talismanes se venden en el mercado de una ciudad (ciudades mayores, talismanes más fuertes), o un artesano los dibuja en una ciudad o secta (su rango al mes, 30 % del precio). Un talismán dura sus meses; un combate lo rompe (Aliento Oculto: solo un combate que inicies)."
 	},
 	{
 		"id": -1000019057,
@@ -358,36 +353,6 @@
 		"id": -1000019071,
 		"key": "conceal_err_shop",
 		"en|ch|tc|kr": "Esta ciudad no vende talismanes de este grado: una ciudad mayor sí."
-	},
-	{
-		"id": -1000019072,
-		"key": "conceal_shop_button",
-		"en|ch|tc|kr": "Talismanes"
-	},
-	{
-		"id": -1000019073,
-		"key": "conceal_shop_title",
-		"en|ch|tc|kr": "{0} - tienda de talismanes"
-	},
-	{
-		"id": -1000019074,
-		"key": "conceal_shop_state",
-		"en|ch|tc|kr": "Talismanes hasta el grado {0}; las existencias vuelven cada mes."
-	},
-	{
-		"id": -1000019075,
-		"key": "conceal_shop_none",
-		"en|ch|tc|kr": "Aquí no se venden talismanes."
-	},
-	{
-		"id": -1000019076,
-		"key": "conceal_shop_line",
-		"en|ch|tc|kr": "{0}   quedan {1}   ({2} piedras)   tienes {3}"
-	},
-	{
-		"id": -1000019077,
-		"key": "conceal_shop_help",
-		"en|ch|tc|kr": "Usa un talismán en la ventana Ocultación (ventana del destino)."
 	},
 	{
 		"id": -1000019078,

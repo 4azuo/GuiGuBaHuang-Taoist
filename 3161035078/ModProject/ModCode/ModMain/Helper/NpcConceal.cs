@@ -81,8 +81,15 @@ namespace MOD_nE7UL2.Helper
         /// <summary>The highest talisman grade a town sells: its area + 2, a city 2 more (at most 9).</summary>
         public static int ShopGrade(int area, bool city) => Math.Min(9, Math.Max(1, area) + 2 + (city ? 2 : 0));
 
-        /// <summary>Talismans of a grade in the shop of a town a month: 3 up to grade 3, 2 up to grade 6, 1 above.</summary>
-        public static int ShopStock(int grade) => grade <= 3 ? 3 : grade <= 6 ? 2 : 1;
+        /// <summary>Fewest talismans of a grade in the market of a town a month: 1 up to grade 3, none above (sold out that month).</summary>
+        public static int ShopStockMin(int grade) => grade <= 3 ? 1 : 0;
+
+        /// <summary>Most talismans of a grade in the market of a town a month: 5 up to grade 3, 4 up to grade 6, 2 above.</summary>
+        public static int ShopStockMax(int grade) => grade <= 3 ? 5 : grade <= 6 ? 4 : 2;
+
+        /// <summary>Talismans of a grade in the market of a town this month: random between <see cref="ShopStockMin"/> and
+        /// <see cref="ShopStockMax"/> (on average 3 up to grade 3, 2 up to grade 6, 1 above).</summary>
+        public static int ShopStock(int grade, Random rnd) => rnd.Next(ShopStockMin(grade), ShopStockMax(grade) + 1);
 
         /// <summary>Talismans a talisman artisan draws a month: its rank (1..5).</summary>
         public static int DrawLimit(int rank) => Math.Max(0, rank);

@@ -1,6 +1,7 @@
 using MOD_nE7UL2.Const;
 using ModLib.Attributes;
 using ModLib.AutoTest;
+using ModLib.Enum;
 using ModLib.Helper;
 using Newtonsoft.Json;
 using System;
@@ -71,8 +72,29 @@ namespace MOD_nE7UL2.Mod
         private static string SMSettings() =>
             SMLocalConfigsEvent.Instance?.Configs == null ? null : JsonConvert.SerializeObject(SMLocalConfigsEvent.Instance.Configs);
 
+        /// <summary>Slots added to the bag of the player for the run: a full bag of the test save lost the items given by the
+        /// scenarios (TG-46 barter: "Sequence contains no elements") and sent the bought ones to the temporary storage. The
+        /// run never saves the game (and run-autotest.ps1 puts the saves back).</summary>
+        public const int BAG_EXTRA = 200;
+
+        /// <summary>The bag of the player <see cref="BAG_EXTRA"/> slots bigger (checked again before every game scenario): an
+        /// add handler on its DynInt (its baseValue comes from a handler of the game: setting it kept 52 slots).</summary>
+        private static void WidenBag(WorldUnitBase player)
+        {
+            try
+            {
+                var grid = player.GetDynProperty(UnitDynPropertyEnum.PropGridNum);
+                var before = grid.value;
+                if (before >= grid.baseValue + BAG_EXTRA) return; // already added (the same DynInt)
+                grid.AddValue((DynInt.DynObjectAddHandler)(() => BAG_EXTRA));
+                DebugHelper.WriteLine($"[AUTOTEST] bag of the player: {before} -> {player.GetDynProperty(UnitDynPropertyEnum.PropGridNum).value} slots, used {player.data.unitData.propData.GetGridCurNum()}");
+            }
+            catch (Exception ex) { DebugHelper.WriteLine(ex); }
+        }
+
         protected override Dictionary<string, string> CaptureModState(WorldUnitBase player)
         {
+            WidenBag(player);
             var state = PATH_DATA.ToDictionary(x => x.name, x => x.get(player.GetUnitId()));
             state[SM_SETTINGS] = SMSettings();
             return state;
@@ -80,6 +102,7 @@ namespace MOD_nE7UL2.Mod
 
         protected override List<string> RestoreModState(WorldUnitBase player, Dictionary<string, string> state)
         {
+            WidenBag(player);
             var changed = new List<string>();
             foreach (var pd in PATH_DATA)
             {

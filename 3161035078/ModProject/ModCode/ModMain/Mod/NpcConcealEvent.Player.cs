@@ -121,7 +121,10 @@ namespace MOD_nE7UL2.Mod
         public Dictionary<string, Dictionary<int, int>> ShopStock { get; set; } = new Dictionary<string, Dictionary<int, int>>();
         public int ShopMonth { get; set; } = -1;
 
-        /// <summary>The stock of a town this month (made again at a new month): the talismans of the grades it sells.</summary>
+        private static readonly System.Random _shopRnd = new System.Random();
+
+        /// <summary>The stock of a town this month (made again at a new month, a random count of each: NpcConceal.ShopStock):
+        /// the talismans of the grades it sells.</summary>
         public static Dictionary<int, int> Stock(MapBuildTown town)
         {
             if (Instance == null || town == null) return new Dictionary<int, int>();
@@ -131,7 +134,7 @@ namespace MOD_nE7UL2.Mod
             if (!Instance.ShopStock.TryGetValue(id, out var st))
             {
                 var max = NpcConceal.ShopGrade(town.gridData.areaBaseID, town.IsCity());
-                st = TALISMANS.Where(x => x.Grade <= max).ToDictionary(x => x.Id, x => NpcConceal.ShopStock(x.Grade));
+                st = TALISMANS.Where(x => x.Grade <= max).ToDictionary(x => x.Id, x => NpcConceal.ShopStock(x.Grade, _shopRnd));
                 Instance.ShopStock[id] = st;
             }
             return st;
@@ -365,36 +368,64 @@ namespace MOD_nE7UL2.Mod
             else OpenWindow();
         }
 
-        /// <summary>The talisman shop of a town (button of the town window): the talismans of the grades it sells, its stock
-        /// of the month, their price; Buy.</summary>
-        public static void OpenShop(MapBuildTown town)
+        // ------------------------------------------------------------------ the talismans in the market of a town
+
+        /// <summary>The town whose market shows the talismans now (put in by <see cref="PutInMarket"/>), with the count put in
+        /// of each talisman; read back and taken out when the market closes (<see cref="TakeOutOfMarket"/>).</summary>
+        private static MapBuildTown _marketTown;
+        private static readonly Dictionary<int, int> _marketPut = new Dictionary<int, int>();
+
+        public static bool IsTalisman(int propId) => propId > TALISMAN_BASE && propId < TALISMAN_BASE + 100;
+
+        /// <summary>
+        /// The market of a town (UITownMarketBuy, after its InitData: NpcConcealPatches) sells the talismans of the month
+        /// (<see cref="Stock"/>) as its own items: they go into the market data of the game (props + playerPropsCount: the
+        /// count left), the game shows them and sells them (price: worth of the item x world price, x the buy rate of the
+        /// town: RealMarketEvent2). Their config conceal_townMarketItem.json (group 99, a group of no town) lets the game
+        /// show them and never picks them in its own stock. Talismans left in the data (a closed game) are taken out first.
+        /// </summary>
+        public static void PutInMarket(UITownMarketBuy ui)
         {
-            if (town == null) return;
-            TaoistWindows.Open1(() =>
+            var data = ui?.data;
+            if (data == null) return;
+            TakeOutOfMarket(); // InitData again on an open market: what was bought counts
+            RemoveTalismans(data);
+            if (!Enabled || ui.town == null) return;
+            foreach (var kv in Stock(ui.town).Where(kv => kv.Value > 0).OrderBy(kv => kv.Key))
             {
-                var ui = new UICustom1(string.Format(GameTool.LS("conceal_shop_title"), town.name));
-                var row = ui.FirstRow + 1;
+                data.props.Add(kv.Key);
+                data.playerPropsCount[kv.Key] = kv.Value;
+                _marketPut[kv.Key] = kv.Value;
+            }
+            _marketTown = ui.town;
+            ui.UpdateUI(ui.curType);
+        }
+
+        /// <summary>The market closed: the talismans left (bought ones gone) back into the stock of the month, and taken out of
+        /// the market data (the save of the game keeps no item of the mod in its market).</summary>
+        public static void TakeOutOfMarket()
+        {
+            var town = _marketTown;
+            _marketTown = null;
+            if (town == null) return;
+            var data = town.GetBuildSub<MapBuildTownMarket>()?.data;
+            if (data != null && Instance != null && _marketPut.Count > 0)
+            {
                 var st = Stock(town);
-                ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("conceal_shop_state"), NpcConceal.ShopGrade(town.gridData.areaBaseID, town.IsCity()))).Format(null, 14);
-                row++;
-                if (st.Count == 0) ui.AddText(ui.MidCol, row++, GameTool.LS("conceal_shop_none")).Format(Color.gray, 14);
-                foreach (var t in TALISMANS.Where(x => st.ContainsKey(x.Id)))
-                {
-                    var tt = t;
-                    ui.AddPropIcon(ui.Columns[ui.FirstCol + 2] + 14f, ui.Rows[row], t.Id, ICON_PX);
-                    ui.AddText(ui.FirstCol + 4, row, string.Format(GameTool.LS("conceal_shop_line"), TalismanName(t), st[t.Id], Price(t).ToString(MOD_nE7UL2.Const.ModConst.FORMAT_NUMBER), Player.GetUnitPropCount(t.Id)))
-                        .Align(TextAnchor.MiddleLeft).Format(st[t.Id] > 0 ? (Color?)null : Color.gray, 14);
-                    if (st[t.Id] > 0)
-                        ui.AddButton(ui.LastCol - 2, row, () =>
-                        {
-                            var err = Buy(town, tt);
-                            if (err != null) InfoDialog.Msg(GameTool.LS("conceal_shop_button"), GameTool.LS(err));
-                            else OpenShop(town);
-                        }, GameTool.LS("conceal_tal_buy")).Format(Color.black, 13).Size(BTN_W, 28f);
-                    row += 2;
-                }
-                ui.AddText(ui.MidCol, ui.LastRow - 2, GameTool.LS("conceal_shop_help")).Format(null, 13);
-            });
+                foreach (var id in _marketPut.Keys)
+                    if (st.ContainsKey(id))
+                        st[id] = Math.Max(0, Math.Min(st[id], data.playerPropsCount.ContainsKey(id) && data.props.Contains(id) ? data.playerPropsCount[id] : 0));
+            }
+            _marketPut.Clear();
+            if (data != null) RemoveTalismans(data);
+        }
+
+        private static void RemoveTalismans(MapBuildTownMarket.Data data)
+        {
+            for (var i = data.props.Count - 1; i >= 0; i--)
+                if (IsTalisman(data.props[i])) data.props.RemoveAt(i);
+            foreach (var t in TALISMANS)
+                if (data.playerPropsCount.ContainsKey(t.Id)) data.playerPropsCount.Remove(t.Id);
         }
     }
 }

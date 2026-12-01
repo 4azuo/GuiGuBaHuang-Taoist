@@ -8,7 +8,8 @@ namespace MOD_nE7UL2.Mod
     /// Harmony patches of the hidden NPC info (NpcConcealEvent; applied by ModMain):
     /// - the game writes the texts of the NPC info again in its UpdateUI (a tab, a change): masked again at once (no
     ///   flash of the real values before the 100 ms update);
-    /// - a chat between the player and a NPC (either way) makes its name known.
+    /// - a chat between the player and a NPC (either way) makes its name known;
+    /// - the market of a town sells the talismans of the month (NpcConcealEvent.PutInMarket after its InitData).
     /// </summary>
     public static class NpcConcealPatches
     {
@@ -89,6 +90,16 @@ namespace MOD_nE7UL2.Mod
             public static void Postfix(UnitActionRoleChat __instance)
             {
                 try { NpcConcealEvent.Greet(__instance?.npcUnit); }
+                catch (Exception ex) { DebugHelper.WriteLine(ex); }
+            }
+        }
+
+        [HarmonyPatch(typeof(UITownMarketBuy), nameof(UITownMarketBuy.InitData))]
+        public static class MarketInitPatch
+        {
+            public static void Postfix(UITownMarketBuy __instance)
+            {
+                try { NpcConcealEvent.PutInMarket(__instance); }
                 catch (Exception ex) { DebugHelper.WriteLine(ex); }
             }
         }

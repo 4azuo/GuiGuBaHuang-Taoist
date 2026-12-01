@@ -270,11 +270,6 @@
 		"en|ch|tc|kr": "Giả mạnh"
 	},
 	{
-		"id": -1000019054,
-		"key": "conceal_tal_buy",
-		"en|ch|tc|kr": "Mua"
-	},
-	{
 		"id": -1000019055,
 		"key": "conceal_tal_draw",
 		"en|ch|tc|kr": "Vẽ (bậc {0})"
@@ -282,7 +277,7 @@
 	{
 		"id": -1000019056,
 		"key": "conceal_help",
-		"en|ch|tc|kr": "Tu sĩ thù địch tìm bạn bằng cảm tri so với ẩn nặc của bạn (cảnh giới, thần thức, đạo tâm, bùa): kẻ bám theo, thợ săn tiền thưởng, truy binh gia tộc, kẻ địch nhập trận. Bùa bán ở tiệm phù lục trong thành (thành càng lớn bùa càng mạnh), hoặc phù sư tự vẽ trong thành hay tông môn (mỗi tháng số lá bằng bậc, 30% giá). Bùa hiệu lực theo tháng; trận chiến phá bùa (Liễm Tức Phù: chỉ trận bạn khơi mào)."
+		"en|ch|tc|kr": "Tu sĩ thù địch tìm bạn bằng cảm tri so với ẩn nặc của bạn (cảnh giới, thần thức, đạo tâm, bùa): kẻ bám theo, thợ săn tiền thưởng, truy binh gia tộc, kẻ địch nhập trận. Bùa bán ở chợ trong thành (thành càng lớn bùa càng mạnh), hoặc phù sư tự vẽ trong thành hay tông môn (mỗi tháng số lá bằng bậc, 30% giá). Bùa hiệu lực theo tháng; trận chiến phá bùa (Liễm Tức Phù: chỉ trận bạn khơi mào)."
 	},
 	{
 		"id": -1000019057,
@@ -358,36 +353,6 @@
 		"id": -1000019071,
 		"key": "conceal_err_shop",
 		"en|ch|tc|kr": "Thành này không bán bùa phẩm cấp này: thành lớn hơn hoặc đại thành mới có."
-	},
-	{
-		"id": -1000019072,
-		"key": "conceal_shop_button",
-		"en|ch|tc|kr": "Phù lục"
-	},
-	{
-		"id": -1000019073,
-		"key": "conceal_shop_title",
-		"en|ch|tc|kr": "{0} - tiệm phù lục"
-	},
-	{
-		"id": -1000019074,
-		"key": "conceal_shop_state",
-		"en|ch|tc|kr": "Bán bùa tới phẩm cấp {0}; hàng bổ sung mỗi tháng."
-	},
-	{
-		"id": -1000019075,
-		"key": "conceal_shop_none",
-		"en|ch|tc|kr": "Ở đây không bán bùa."
-	},
-	{
-		"id": -1000019076,
-		"key": "conceal_shop_line",
-		"en|ch|tc|kr": "{0}   còn {1}   ({2} linh thạch)   đang có {3}"
-	},
-	{
-		"id": -1000019077,
-		"key": "conceal_shop_help",
-		"en|ch|tc|kr": "Dùng bùa trong cửa sổ Ẩn nặc (cửa sổ Mệnh cách)."
 	},
 	{
 		"id": -1000019078,

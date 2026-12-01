@@ -1,5 +1,7 @@
 using Microsoft.VisualStudio.TestTools.UnitTesting;
 using MOD_nE7UL2.Helper;
+using System;
+using System.Linq;
 
 namespace UnitTests.Taoist
 {
@@ -136,9 +138,15 @@ namespace UnitTests.Taoist
             Check.Eq(2.0, NpcConceal.NpcTalisman(4), "rank 4: +2");
             Check.Eq(4, NpcConceal.ShopGrade(2, false), "a town of area 2: up to grade 4");
             Check.Eq(6, NpcConceal.ShopGrade(2, true), "a city of area 2: up to grade 6");
-            Check.Eq(3, NpcConceal.ShopStock(1), "shop stock: 3 of a low grade a month");
-            Check.Eq(2, NpcConceal.ShopStock(5), "2 of a middle grade");
-            Check.Eq(1, NpcConceal.ShopStock(9), "1 of a high grade");
+            // the stock of a month is random: 1..5 of a low grade, 0..4 of a middle one, 0..2 of a high one (averages 3 / 2 / 1)
+            var rnd = new System.Random(7);
+            foreach (var (grade, min, max, avg) in new[] { (1, 1, 5, 3.0), (5, 0, 4, 2.0), (9, 0, 2, 1.0) })
+            {
+                var rolls = Enumerable.Range(0, 4000).Select(_ => NpcConceal.ShopStock(grade, rnd)).ToList();
+                Check.Eq(min, rolls.Min(), $"grade {grade}: fewest {min} a month");
+                Check.Eq(max, rolls.Max(), $"grade {grade}: most {max} a month");
+                Check.True(Math.Abs(rolls.Average() - avg) < 0.1, $"grade {grade}: {avg} a month on average ({rolls.Average():0.00})");
+            }
             Check.Eq(0, NpcConceal.DrawLimit(0), "no talisman art: draws nothing");
             Check.Eq(4, NpcConceal.DrawLimit(4), "rank 4: 4 talismans a month");
             Check.Eq(9, NpcConceal.ShopGrade(10, true), "at most grade 9");

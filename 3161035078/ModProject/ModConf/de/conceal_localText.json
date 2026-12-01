@@ -270,11 +270,6 @@
 		"en|ch|tc|kr": "Stärker"
 	},
 	{
-		"id": -1000019054,
-		"key": "conceal_tal_buy",
-		"en|ch|tc|kr": "Kaufen"
-	},
-	{
 		"id": -1000019055,
 		"key": "conceal_tal_draw",
 		"en|ch|tc|kr": "Zeichnen (Rang {0})"
@@ -282,7 +277,7 @@
 	{
 		"id": -1000019056,
 		"key": "conceal_help",
-		"en|ch|tc|kr": "Feindliche Kultivatoren finden dich durch ihre Wahrnehmung gegen dein Verbergen (Reich, Sinn, Dao-Herz, Talisman): Verfolger, Kopfgeldjäger, Clanjäger, Feinde in deinen Kämpfen. Talismane gibt es im Talismanladen einer Stadt (größere Städte, stärkere Talismane), oder ein Talismankünstler zeichnet sie in einer Stadt oder Sekte (sein Rang pro Monat, 30 % des Preises). Ein Talisman hält seine Monate; ein Kampf bricht ihn (Atemverbergung: nur ein Kampf, den du beginnst)."
+		"en|ch|tc|kr": "Feindliche Kultivatoren finden dich durch ihre Wahrnehmung gegen dein Verbergen (Reich, Sinn, Dao-Herz, Talisman): Verfolger, Kopfgeldjäger, Clanjäger, Feinde in deinen Kämpfen. Talismane gibt es auf dem Markt einer Stadt (größere Städte, stärkere Talismane), oder ein Talismankünstler zeichnet sie in einer Stadt oder Sekte (sein Rang pro Monat, 30 % des Preises). Ein Talisman hält seine Monate; ein Kampf bricht ihn (Atemverbergung: nur ein Kampf, den du beginnst)."
 	},
 	{
 		"id": -1000019057,
@@ -358,36 +353,6 @@
 		"id": -1000019071,
 		"key": "conceal_err_shop",
 		"en|ch|tc|kr": "Diese Stadt verkauft keine Talismane dieses Grades: eine größere Stadt schon."
-	},
-	{
-		"id": -1000019072,
-		"key": "conceal_shop_button",
-		"en|ch|tc|kr": "Talismane"
-	},
-	{
-		"id": -1000019073,
-		"key": "conceal_shop_title",
-		"en|ch|tc|kr": "{0} - Talismanladen"
-	},
-	{
-		"id": -1000019074,
-		"key": "conceal_shop_state",
-		"en|ch|tc|kr": "Talismane bis Grad {0}; der Vorrat kommt jeden Monat wieder."
-	},
-	{
-		"id": -1000019075,
-		"key": "conceal_shop_none",
-		"en|ch|tc|kr": "Hier gibt es keine Talismane."
-	},
-	{
-		"id": -1000019076,
-		"key": "conceal_shop_line",
-		"en|ch|tc|kr": "{0}   übrig {1}   ({2} Steine)   du hast {3}"
-	},
-	{
-		"id": -1000019077,
-		"key": "conceal_shop_help",
-		"en|ch|tc|kr": "Benutze einen Talisman im Fenster Verbergen (Schicksalsfenster)."
 	},
 	{
 		"id": -1000019078,

@@ -799,15 +799,21 @@
       "kind": "auto",
       "feature": "RealMarketEvent2",
       "title": "Shop: town budget and buy price rate",
-      "description": "Shop: Taoist shows the town budget ('Market: x Spirit Stones') and the current buy price rate. The test opens the shop and checks those texts and that the rate is in range. A town without a rate (a shop that is not a pill shop, bugsplat #11) opens with 100 % for buying and selling.",
+      "description": "Shop: Taoist shows the town budget ('Market: x Spirit Stones') and the current buy price rate, and sells the concealment talismans of the month as items of the market. The test opens the shop and checks those texts and that the rate is in range, the talismans in stock listed with their count, buys one through the game's Buy button and count dialog (bag, price x rate, budget, count left), then checks the stock after closing and that the market data of the game keeps no talisman; with the concealment off (S&M) the market sells none. A town without a rate (a shop that is not a pill shop, bugsplat #11) opens with 100 % for buying and selling.",
       "preconditions": "Test save in a town with shop",
       "steps": [
         "Open the shop",
+        "Buy a talisman of the market: its Buy button, OK of the count dialog",
+        "Close the market, open it again",
+        "S&M NoNpcConceal on, open the market",
         "Remove the town's buy and sell rates, open the shop again"
       ],
       "expected": [
         "'Market: x Spirit Stones' and 'Price rate: y%' texts",
-        "Buy rate in range",
+        "Buy rate in range; the talismans in stock listed with their count left",
+        "In the bag, paid price x buy rate, town budget up, one less left",
+        "Stock of the month keeps the purchase, no talisman left in the market data of the game; listed again with the count left",
+        "No talisman in the market",
         "Shop opened, buy and sell rates 100 % added (restored afterwards)"
       ]
     },
@@ -3146,7 +3152,7 @@
       "kind": "auto",
       "feature": "NpcConcealEvent",
       "title": "Hidden NPC info: the player's concealment, talismans",
-      "description": "The find factor of 15 strangers matches H (their perception gap on the player); 1 for the autotests of the other features. Breath-Hiding Talisman (3 months): used from the bag, H of every stranger -3, bounty hunters x0.5. Realm-Masking: looking lower makes H higher (bait), looking higher lower (deterrent). Heaven-Veiling: factor 0 for all, the game's 'Hidden' feature, stalkers kept away; broken: feature removed. Stalkers: factor 0 loses track 50 % a month, 1.5 keeps track; a stalker leaves within 30 months. The talisman shop of a town (Talismans button of the town window): refused without a town or money, a stock of the month by grade (3 / 2 / 1), sold out, back at a new month, its window lists the talismans; drawing a grade 9 talisman needs the artisan rank, drawing needs a town or a sect and is limited to the rank a month. The Concealment window lists the talismans with their icons, without a Buy button. Items, money, notes, talisman and stalkers are put back. NPC talismans (talisman artisans hide themselves: +1 from rank 2, +2 from rank 4) and the shops (a town sells up to its area + 2, a city 2 more); the hostile features with the find factor 0 never find the player (stalkers, battle joiners, clan hunters, market buyers: 20 rolls; a bounty hunter loses the trail, not moved to the player), 1.5 always; the spirit sense warning bonus; the greedy eyes list (Evil / Wicked, 2 big realms above, seeing through the player).",
+      "description": "The find factor of 15 strangers matches H (their perception gap on the player); 1 for the autotests of the other features. Breath-Hiding Talisman (3 months): used from the bag, H of every stranger -3, bounty hunters x0.5. Realm-Masking: looking lower makes H higher (bait), looking higher lower (deterrent). Heaven-Veiling: factor 0 for all, the game's 'Hidden' feature, stalkers kept away; broken: feature removed. Stalkers: factor 0 loses track 50 % a month, 1.5 keeps track; a stalker leaves within 30 months. The talismans of a town: refused without a town or money, a random stock of the month by grade (1..5 / 0..4 / 0..2), sold out, back at a new month; the market of the town lists the talismans in stock as its items (a sold-out one not); drawing a grade 9 talisman needs the artisan rank, drawing needs a town or a sect and is limited to the rank a month. The Concealment window lists the talismans with their icons, without a Buy button. Items, money, notes, talisman and stalkers are put back. NPC talismans (talisman artisans hide themselves: +1 from rank 2, +2 from rank 4) and the shops (a town sells up to its area + 2, a city 2 more); the hostile features with the find factor 0 never find the player (stalkers, battle joiners, clan hunters, market buyers: 20 rolls; a bounty hunter loses the trail, not moved to the player), 1.5 always; the spirit sense warning bonus; the greedy eyes list (Evil / Wicked, 2 big realms above, seeing through the player).",
       "preconditions": "Save loaded, strangers around",
       "steps": [
         "Find factor of the strangers",
@@ -3155,7 +3161,7 @@
         "Heaven-Veiling Talisman, broken",
         "Stalkers lose track",
         "Buy and draw",
-        "Talisman shop window",
+        "Talismans in the market",
         "Concealment window",
         "NPC talismans and shops",
         "Hostile features",
@@ -3168,7 +3174,7 @@
         "Factor 0, Hidden feature, then removed",
         "Lost within 30 months",
         "Shop: refused without town / money, the stock bought then sold out, back next month; drawing: rank, place, a month",
-        "The shop lists its talismans",
+        "The market lists the talismans in stock, not a sold-out one",
         "Talismans listed with icons, no Buy",
         "Concealment by rank; a grade 9 talisman refused in a small town",
         "Factor 0: never found, the hunter lost the trail; 1.5: always",

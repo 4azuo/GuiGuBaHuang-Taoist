@@ -150,25 +150,26 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                     var t = NpcConcealEvent.TALISMANS[0];
                     Player.SetUnitMoney(0);
                     if (notes > 0) Player.RemoveUnitProp(SpiritNoteEvent.NOTE_ID, notes);
-                    // the talisman shop of a town (the town window's button): its stock of the month
+                    // the talismans of a town (sold in its market): its stock of the month
                     shop = g.world.build.GetBuild<MapBuildTown>(Player.GetUnitPos()) ?? g.world.build.GetBuilds<MapBuildTown>().ToArray().FirstOrDefault();
                     c.AssertEqual("conceal_err_town", NpcConcealEvent.Buy(null, t), "no town: refused");
                     var err = NpcConcealEvent.Buy(shop, t);
                     c.AssertEqual("conceal_err_money", err, "no money: refused");
                     var stock = NpcConcealEvent.Stock(shop);
-                    c.AssertEqual(NpcConceal.ShopStock(t.Grade), stock[t.Id], $"{shop.name}: {stock[t.Id]} talismans of grade {t.Grade} this month");
+                    var month = stock[t.Id];
+                    c.AssertBetween(month, NpcConceal.ShopStockMin(t.Grade), NpcConceal.ShopStockMax(t.Grade), $"{shop.name}: {month} talismans of grade {t.Grade} this month (random)");
                     Player.SetUnitMoney((int)Math.Min(int.MaxValue, NpcConcealEvent.Price(t) * 10));
                     var bought = 0;
                     while ((err = NpcConcealEvent.Buy(shop, t)) == null) bought++;
                     if (err == "conceal_err_bag") c.Info("the bag full: the rest not bought");
                     else
                     {
-                        c.AssertEqual(NpcConceal.ShopStock(t.Grade), bought, "bought the whole stock");
+                        c.AssertEqual(month, bought, "bought the whole stock");
                         c.AssertEqual("conceal_err_stock", err, "then sold out this month");
                         c.AssertEqual(counts[t.Id] + bought, Player.GetUnitPropCount(t.Id), "in the bag");
                     }
                     NpcConcealEvent.Instance.ShopMonth = -1;
-                    c.AssertEqual(NpcConceal.ShopStock(t.Grade), NpcConcealEvent.Stock(shop)[t.Id], "a new month: the stock is back");
+                    c.AssertBetween(NpcConcealEvent.Stock(shop)[t.Id], NpcConceal.ShopStockMin(t.Grade), NpcConceal.ShopStockMax(t.Grade), "a new month: a new stock");
                     // drawing: the rank, a town or a sect, the rank a month
                     var rank = ArtisanEvent.Rank(Player, ArtisanEvent.Craft.Talisman);
                     var drawn = NpcConcealEvent.Draw(NpcConcealEvent.TALISMANS.First(x => x.Grade == 9));
@@ -183,16 +184,27 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                         c.Assert(d == "conceal_err_drawn" || d == "conceal_err_desk", $"rank {rank}: {NpcConceal.DrawLimit(rank)} drawn this month, no more ({d})");
                         NpcConcealEvent.Instance.DrawnMonth = -1;
                     }
-                    NpcConcealEvent.OpenShop(shop);
+                    // the talismans are sold in the market of the town (its own items); one of them sold out: not listed
+                    if (shop.GetBuildSub<MapBuildTownMarket>() == null) return;
+                    var st = NpcConcealEvent.Stock(shop);
+                    c.Bag["soldOut"] = st.Keys.Max();
+                    st[st.Keys.Max()] = 0;
+                    OpenTownUI<UITownMarketBuy>(UIType.TownMarketBuy, ui => ui.InitData(shop));
                 }, 1500)
-                .Step("talisman shop window", c =>
+                .Step("talismans in the market", c =>
                 {
                     if (strangers == null) { c.Skip("no stranger"); return; }
-                    var texts = ScreenTexts();
-                    c.Assert(texts.Any(x => x.Contains(string.Format(GameTool.LS("conceal_shop_title"), shop.name))), "the shop of the town is open");
-                    c.Assert(texts.Any(x => x.Contains(NpcConcealEvent.TalismanName(NpcConcealEvent.TALISMANS[0]))), "its talismans are listed with their stock");
-                    c.Snap("talisman shop");
-                    CloseAll(UIType.TextInfoLong);
+                    var ui = g.ui.GetUI<UITownMarketBuy>(UIType.TownMarketBuy);
+                    if (ui == null) { c.Skip($"{shop.name}: no market"); NpcConcealEvent.OpenWindow(); return; }
+                    var st = NpcConcealEvent.Stock(shop);
+                    var soldOut = (int)c.Bag["soldOut"];
+                    var listed = new List<int>(); foreach (var id in ui.data.props) if (NpcConcealEvent.IsTalisman(id)) listed.Add(id);
+                    c.AssertEqual(string.Join(",", st.Where(kv => kv.Value > 0).Select(kv => kv.Key).OrderBy(x => x)), string.Join(",", listed.OrderBy(x => x)), $"{shop.name} (grade up to {NpcConceal.ShopGrade(shop.gridData.areaBaseID, shop.IsCity())}): the talismans in stock are items of the market");
+                    c.Assert(!listed.Contains(soldOut), "a sold-out talisman is not listed");
+                    c.Assert(ScreenTexts().Any(x => x.Contains(GameTool.LS(g.conf.itemProps.GetItem(NpcConcealEvent.TALISMANS[0].Id).name))), "its name shown in the market");
+                    c.Snap("talismans in the market");
+                    CloseAll(UIType.TownMarketBuy);
+                    NpcConcealEvent.Instance.ShopMonth = -1;
                     NpcConcealEvent.OpenWindow();
                 }, 1500)
                 .Step("Concealment window", c =>
@@ -200,7 +212,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                     if (strangers == null) { c.Skip("no stranger"); return; }
                     var texts = ScreenTexts();
                     c.Assert(texts.Any(x => x.Contains(GameTool.LS("conceal_tal_kind3"))), "the talismans are listed");
-                    c.Assert(!texts.Any(x => x == GameTool.LS("conceal_tal_buy")), "no Buy button: talismans are bought in the shop of a town");
+                    c.Assert(!texts.Any(x => x == "Buy"), "no Buy button: talismans are bought in the market of a town");
                     c.Snap("Concealment window");
                 }, 300)
                 .Step("close the window", c => CloseAll(UIType.TextInfoLong), 500)

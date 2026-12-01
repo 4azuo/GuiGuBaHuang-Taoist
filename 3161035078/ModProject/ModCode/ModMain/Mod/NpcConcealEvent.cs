@@ -185,6 +185,13 @@ namespace MOD_nE7UL2.Mod
             Apply(ui);
         }
 
+        /// <summary>The market of a town closed: its talismans back into the stock of the month (TakeOutOfMarket).</summary>
+        public override void OnCloseUIEnd(CloseUIEnd e)
+        {
+            base.OnCloseUIEnd(e);
+            if (e.uiType.uiName == UIType.TownMarketBuy.uiName) TakeOutOfMarket();
+        }
+
         // ------------------------------------------------------------------ masks
 
         // properties, not static fields: a field of a Unity struct makes the class unloadable outside the game (unit tests)
