@@ -69,6 +69,11 @@ The scenarios of [03-Test-Scenarios](03-Test-Scenarios.md) run **inside the real
 - `-Deploy` (`Invoke-SafeDeploy`): one build + copy at a time (`deploy.lock`); the copy to the Workshop folder is
   skipped when it already has this build, otherwise it waits until no game runs (a running game reads that folder and
   locks its DLLs: a copy then would mix versions). A run starts its game only when no deploy is copying.
+- The games of a run end with the run, also when its script is killed (no `finally` runs then: a parallel run stopped by
+  Claude Code for low memory on 2026-11-30 left 4 games running all night): the first script of the run
+  (`run-autotest-parallel.ps1`, `run-effect-gallery.ps1`, `run-autotest.ps1` without `-KeepGame` / `-KeepAlive`) makes a
+  Windows job object "kill on job close" (`Enable-GameKillJob` in `_game.ps1`, name in `GGBH_KILL_JOB` for its
+  children) and `run-game.ps1` puts the game in it (`Add-GameToKillJob`). `run-game.ps1` alone does not: its game stays.
 
 Options: `-Timeout` (s, default 900: the game is closed after it, "Stop reason: duration" - a full run takes about 1 h 30, use `-Timeout 7200`), `-StallSeconds` (default 300: no step for that long = the game stopped running the
 mod, e.g. an exception in its TimerMgr; the scenario is marked ERROR with its last step, `screens/stalled.png` taken, the game
