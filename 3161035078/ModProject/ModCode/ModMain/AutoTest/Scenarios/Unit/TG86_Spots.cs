@@ -39,8 +39,20 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                     var spots = ArtisanEvent.Instance.Spots;
                     var areas = ModMain.Store.Towns.Select(x => x.gridData.areaBaseID).Distinct().ToList();
                     c.Info($"{spots.Count} spots in {areas.Count} areas: {string.Join(", ", areas.OrderBy(x => x).Select(a => $"{a}:{spots.Count(s => s.Area == a && s.Kind == 1)}m/{spots.Count(s => s.Area == a && s.Kind == 2)}h"))}");
-                    c.Assert(areas.All(a => spots.Count(s => s.Area == a && s.Kind == (int)ArtisanEvent.SpotKind.Mine) == ArtisanEvent.SPOTS_AN_AREA
-                        && spots.Count(s => s.Area == a && s.Kind == (int)ArtisanEvent.SpotKind.Herb) == ArtisanEvent.SPOTS_AN_AREA), "2 mine veins and 2 herb valleys an area");
+                    c.Assert(spots.Count > 0 && areas.All(a => spots.Count(s => s.Area == a && s.Kind == (int)ArtisanEvent.SpotKind.Mine) <= ArtisanEvent.SPOTS_AN_AREA
+                        && spots.Count(s => s.Area == a && s.Kind == (int)ArtisanEvent.SpotKind.Herb) <= ArtisanEvent.SPOTS_AN_AREA), "at most 2 mine veins and 2 herb valleys an area (a spot whose tries all fail is not there that year)");
+                    c.AssertEqual(GameHelper.GetGameYear(), ArtisanEvent.Instance.SpotsYear, "the spots of this year");
+                    // placed again for another year: new cells, the old cells get their own max back
+                    var before = spots.Select(s => new { s.X, s.Y, s.Kind, s.OrigMax }).ToList();
+                    var year = ArtisanEvent.Instance.SpotsYear;
+                    ArtisanEvent.PlaceSpots(year + 1);
+                    var moved = ArtisanEvent.Instance.Spots.Select(s => new { s.X, s.Y }).ToList();
+                    c.Info($"placed again: {moved.Count} spots, {moved.Count(s => before.Any(o => o.X == s.X && o.Y == s.Y))} on an old cell");
+                    c.Assert(moved.Count > 0 && moved.Any(s => !before.Any(o => o.X == s.X && o.Y == s.Y)), "the spots move when placed again");
+                    c.Assert(before.Where(o => o.OrigMax >= 0 && !moved.Any(s => s.X == o.X && s.Y == o.Y)).All(o => { var gd = g.data.grid.GetGridData(new UnityEngine.Vector2Int(o.X, o.Y)); return (o.Kind == 1 ? gd.mineralMax : gd.medicinalMax) == o.OrigMax; }),
+                        "the old spot cells have their own max back");
+                    ArtisanEvent.PlaceSpots(year);   // the spots of this year again
+                    c.Assert(ArtisanEvent.Instance.Spots.Count == before.Count && ArtisanEvent.Instance.Spots.All(s => before.Any(o => o.X == s.X && o.Y == s.Y)), "the same year places the same spots");
                     c.Assert(spots.All(s => { var gd = g.data.grid.GetGridData(s.Point()); return gd != null && gd.areaBaseID == s.Area && !gd.IsBuild() && g.world.build.GetBuild(s.Point()) == null; }),
                         "every spot on a free cell of its area");
                     c.Assert(spots.All(s => { var gd = g.data.grid.GetGridData(s.Point()); return s.Kind == 1 ? gd.mineral >= System.Math.Max(ArtisanEvent.SPOT_RICHNESS, gd.mineralMax) : gd.medicinal >= System.Math.Max(ArtisanEvent.SPOT_RICHNESS, gd.medicinalMax); }),

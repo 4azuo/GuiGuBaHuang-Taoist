@@ -32,7 +32,9 @@ the cells: not counted. The mod's own gifts
 ## Mine veins and herb valleys
 
 `ArtisanEvent.Spots.cs`. Every area with towns gets 2 mine veins (mỏ khoáng) and 2 herb valleys (thung lũng dược liệu) at
-load (`MakeSpots`, saved in `Spots`, fixed for the save): free cells of the area, 4-12 cells from one of its towns. Their
+load and again every new year (`MakeSpots`, saved in `Spots` with `SpotsYear`; seeded by the area's first town, the area and the
+year): free cells of the area, 4-12 cells from one of its towns, `SPOT_TRIES` = 3 random cells tried a spot (none that year, no
+marker, when they all fail). A moved spot gives its cell its own max back (`OrigMax`). Their
 cells are made rich every year (`Enrich`: mineral / medicinal 500), so the game's own gathering finds more there. When the
 player stands on one (or next to it), not offered in the last 12 months, a drama offers to stay 1, 3, 5 or 10 years: a
 seclusion (`SeclusionEvent.Kind.MineVein / HerbValley`, the time passes). At the end (`SpotReward`): `GatherTries` = 1 a month (the rank of Mining / Herbs

@@ -528,7 +528,7 @@ namespace MOD_nE7UL2.Mod
                 Exam(wunit, craft, CommonTool.Random(0f, 100f));
         }
 
-        /// <summary>The mine veins and herb valleys of the save are made at load (once), and their cells made rich again every year.</summary>
+        /// <summary>The mine veins and herb valleys of the year are placed at load (when not placed this year yet) and again every new year.</summary>
         [EventCondition(IsInGame = HandleEnum.True)]
         public override void OnLoadGame()
         {
@@ -541,7 +541,7 @@ namespace MOD_nE7UL2.Mod
         public override void OnYearly()
         {
             base.OnYearly();
-            Enrich();
+            MakeSpots();
         }
 
         /// <summary>The spots refilled every month (the game regrows its cells slowly; a spot stays full).</summary>

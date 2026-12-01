@@ -10,7 +10,7 @@ namespace MOD_nE7UL2.Mod
 {
     /// <summary>
     /// Mine veins and herb valleys (mỏ khoáng, thung lũng dược liệu): a few rich cells in every area, near its towns (2 of each
-    /// an area, fixed for the save). Their cells are rich in ores / herbs for the game's own gathering. When the player
+    /// an area, placed again every year: SPOT_TRIES tries a spot, none that year when they all fail). Their cells are rich in ores / herbs for the game's own gathering. When the player
     /// stands on one, a drama offers to stay 1, 3, 5 or 10 years (a seclusion, SeclusionEvent.Kind.MineVein / HerbValley):
     /// at the end the ores / herbs gathered and their Mining / Herbs exp: 1 try a month; each try
     /// picks an item the game gives in the area (SpotPool: WorldBlockHerb weights / the WorldBlockMine row of the area) and
@@ -28,14 +28,19 @@ namespace MOD_nE7UL2.Mod
             public int Area { get; set; }
             public int Kind { get; set; }
             public int LastOfferMonth { get; set; } = -999;
+            /// <summary>The game's max of the cell before the spot made it rich (-1: not made rich yet), given back when the spot moves.</summary>
+            public int OrigMax { get; set; } = -1;
             public Vector2Int Point() => new Vector2Int(X, Y);
         }
 
-        /// <summary>The spots of the save (made once, at load).</summary>
+        /// <summary>The spots of the year (placed again every year, MakeSpots).</summary>
         public List<Spot> Spots { get; set; } = new List<Spot>();
+        /// <summary>The game year of the spots (-1: none placed yet).</summary>
+        public int SpotsYear { get; set; } = -1;
 
         public const int SPOTS_AN_AREA = 2;           // of each kind
         public const int SPOT_MIN_RANGE = 4, SPOT_MAX_RANGE = 12;   // cells from a town of the area
+        public const int SPOT_TRIES = 3;              // cells tried for a spot; none that year when they all fail
         public const int SPOT_RICHNESS = 9;           // least max of herbs / ores of a spot cell (the game's cells hold 0..9); kept full every month
         public const int SPOT_COOLDOWN = 12;          // months before a spot offers again
         public static readonly int[] SPOT_YEARS = { 1, 3, 5, 10 };
@@ -173,6 +178,9 @@ namespace MOD_nE7UL2.Mod
             public static readonly Dictionary<int, Sprite> Sprites = new Dictionary<int, Sprite>();
         }
 
+        /// <summary>The spots moved: the markers are made again.</summary>
+        private static bool SpotMarkersDirty;
+
         private static bool Alive(UnityEngine.Object o)
         {
             try { return o != null && !o.WasCollected && o.GetInstanceID() != 0 && (o as GameObject)?.transform != null; }
@@ -182,19 +190,21 @@ namespace MOD_nE7UL2.Mod
         /// <summary>Markers of the mine veins and herb valleys on the world map (made again when the map scene is new).</summary>
         public static void UpdateSpotMarkers()
         {
-            if (!Enabled || Instance.Spots.Count == 0) return;
+            if (!Enabled) return;
             MapWorldMgr world = null;
             try { world = SceneType.map?.world; } catch { }
             if (world == null) return;
             Transform root = null;
             try { root = world.mapRoot; } catch { }
             if (root == null) return;
-            var same = Markers.Root != null && Markers.Objects.Count == Instance.Spots.Count && Markers.Objects.All(Alive)
+            var same = !SpotMarkersDirty && Markers.Root != null && Markers.Objects.Count == Instance.Spots.Count && Markers.Objects.All(Alive)
                 && Markers.Root.GetInstanceID() == root.GetInstanceID();
             if (same) return;
             foreach (var o in Markers.Objects) { try { if (Alive(o)) UnityEngine.Object.Destroy(o); } catch { } }
             Markers.Objects.Clear();
             Markers.Root = root;
+            SpotMarkersDirty = false;
+            if (Instance.Spots.Count == 0) return;
             try
             {
                 // the layer of the player's model, one order below it: above the ground, under the player
@@ -256,35 +266,70 @@ namespace MOD_nE7UL2.Mod
             return octant;
         }
 
-        /// <summary>Makes the spots of every area near its towns (deterministic for a save), the cells made rich.</summary>
+        /// <summary>
+        /// The spots of the year (at load and every new year): every area gets SPOTS_AN_AREA of each kind near its towns, each
+        /// spot SPOT_TRIES random cells tried (none that year when they all fail). Deterministic for a save and a year. The old
+        /// spot cells get their own max back, the new ones are made rich.
+        /// </summary>
         public static void MakeSpots()
         {
-            if (!Enabled || Instance.Spots.Count > 0 || ModMain.Store?.Towns == null)
+            if (!Enabled || ModMain.Store?.Towns == null)
                 return;
+            var year = GameHelper.GetGameYear();
+            if (Instance.SpotsYear != year)
+                PlaceSpots(year);
+        }
+
+        /// <summary>Places the spots of a year (the old ones removed, their cells given back).</summary>
+        public static void PlaceSpots(int year)
+        {
+            if (!Enabled || ModMain.Store?.Towns == null)
+                return;
+            RestoreSpotCells();
+            Instance.Spots.Clear();
             var used = new HashSet<string>();
             foreach (var area in ModMain.Store.Towns.Where(x => x != null).GroupBy(x => x.gridData.areaBaseID).OrderBy(x => x.Key))
             {
                 var towns = area.OrderBy(x => x.buildData.id, StringComparer.Ordinal).ToList();
-                var rnd = new System.Random(StableSeed(towns[0].buildData.id) + area.Key);
+                var rnd = new System.Random(unchecked(StableSeed(towns[0].buildData.id) + area.Key + year * 7919));
                 foreach (var kind in new[] { SpotKind.Mine, SpotKind.Herb })
                 {
-                    var made = 0;
-                    for (var tries = 0; tries < 200 && made < SPOTS_AN_AREA; tries++)
+                    for (var i = 0; i < SPOTS_AN_AREA; i++)
                     {
-                        var t = towns[rnd.Next(towns.Count)].GetOrigiPoint();
-                        var r = rnd.Next(SPOT_MIN_RANGE, SPOT_MAX_RANGE + 1);
-                        var p = new Vector2Int(t.x + rnd.Next(-r, r + 1), t.y + rnd.Next(-r, r + 1));
-                        if (Math.Abs(p.x - t.x) < SPOT_MIN_RANGE && Math.Abs(p.y - t.y) < SPOT_MIN_RANGE) continue;
-                        if (!WUnitHelper.IsValidPoint(p) || used.Contains($"{p.x},{p.y}")) continue;
-                        var gd = g.data.grid.GetGridData(p);
-                        if (gd == null || gd.IsBuild() || gd.isBlock || gd.areaBaseID != area.Key || g.world.build.GetBuild(p) != null) continue;
-                        used.Add($"{p.x},{p.y}");
-                        Instance.Spots.Add(new Spot { X = p.x, Y = p.y, Area = area.Key, Kind = (int)kind });
-                        made++;
+                        for (var tries = 0; tries < SPOT_TRIES; tries++)
+                        {
+                            var t = towns[rnd.Next(towns.Count)].GetOrigiPoint();
+                            var r = rnd.Next(SPOT_MIN_RANGE, SPOT_MAX_RANGE + 1);
+                            var p = new Vector2Int(t.x + rnd.Next(-r, r + 1), t.y + rnd.Next(-r, r + 1));
+                            if (Math.Abs(p.x - t.x) < SPOT_MIN_RANGE && Math.Abs(p.y - t.y) < SPOT_MIN_RANGE) continue;
+                            if (!WUnitHelper.IsValidPoint(p) || used.Contains($"{p.x},{p.y}")) continue;
+                            var gd = g.data.grid.GetGridData(p);
+                            if (gd == null || gd.IsBuild() || gd.isBlock || gd.areaBaseID != area.Key || g.world.build.GetBuild(p) != null) continue;
+                            used.Add($"{p.x},{p.y}");
+                            Instance.Spots.Add(new Spot { X = p.x, Y = p.y, Area = area.Key, Kind = (int)kind });
+                            break;
+                        }
                     }
                 }
             }
+            Instance.SpotsYear = year;
+            SpotMarkersDirty = true;
+            DebugHelper.WriteLine($"ArtisanEvent: {Instance.Spots.Count} spots for year {year}");
             Enrich();
+        }
+
+        /// <summary>The cells of the spots get the max they had before the spot (the value kept under it).</summary>
+        private static void RestoreSpotCells()
+        {
+            foreach (var s in Instance.Spots)
+            {
+                if (s.OrigMax < 0) continue;
+                DataGrid.GridData gd = null;
+                try { gd = g.data.grid.GetGridData(s.Point()); } catch { }
+                if (gd == null) continue;
+                if (s.Kind == (int)SpotKind.Mine) { gd.mineralMax = s.OrigMax; if (gd.mineral > s.OrigMax) gd.SetMineralValue(s.OrigMax); }
+                else { gd.medicinalMax = s.OrigMax; if (gd.medicinal > s.OrigMax) gd.SetMedicinalValue(s.OrigMax); }
+            }
         }
 
         private static int StableSeed(string s) { unchecked { var h = 23; foreach (var ch in s ?? "") h = h * 31 + ch; return h & 0x7fffffff; } }
@@ -297,6 +342,7 @@ namespace MOD_nE7UL2.Mod
                 DataGrid.GridData gd = null;
                 try { gd = g.data.grid.GetGridData(s.Point()); } catch { }
                 if (gd == null) continue;
+                if (s.OrigMax < 0) s.OrigMax = s.Kind == (int)SpotKind.Mine ? gd.mineralMax : gd.medicinalMax;
                 // the game's scale is small (a cell holds 0..9): a spot is full (its max, at least SPOT_RICHNESS)
                 if (s.Kind == (int)SpotKind.Mine) { if (gd.mineralMax < SPOT_RICHNESS) gd.mineralMax = SPOT_RICHNESS; gd.SetMineralValue(gd.mineralMax); }
                 else { if (gd.medicinalMax < SPOT_RICHNESS) gd.medicinalMax = SPOT_RICHNESS; gd.SetMedicinalValue(gd.medicinalMax); }
