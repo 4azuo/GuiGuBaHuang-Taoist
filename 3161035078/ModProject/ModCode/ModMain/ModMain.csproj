@@ -70,6 +70,7 @@
     <Compile Include="Mod\NpcConcealEvent.Player.cs" />
     <Compile Include="Mod\NpcConcealPatches.cs" />
     <Compile Include="Mod\FamilyPatches.cs" />
+    <Compile Include="Mod\DestinyFilterFocusPatches.cs" />
     <Compile Include="Mod\FamilyTree.cs" />
     <Compile Include="Helper\NpcConceal.cs" />
     <Compile Include="Helper\MarketIndex.cs" />

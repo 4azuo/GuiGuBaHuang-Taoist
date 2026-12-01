@@ -113,6 +113,12 @@ namespace MOD_nE7UL2.Mod
 
         public static void OpenWindow() => TaoistWindows.Open1(() => Window = new Picker());
 
+        public override void OnMonoUpdate()
+        {
+            base.OnMonoUpdate();
+            DestinyFilterFocusPatches.Tick();
+        }
+
         private static void Confirm(List<int> ids)
         {
             Picked.Clear();
@@ -147,7 +153,7 @@ namespace MOD_nE7UL2.Mod
                 float X(float share) => left + w * share;
 
                 penaltyText = InfoSheet.LeftText(UI, X(0f), UI.Rows[2], string.Empty, InfoSheet.BAD, 15, FontStyle.Bold);
-                // filters
+                // filters — stock AddInput; DestinyFilterFocusPatches keeps the caret/keys alive on create-player
                 var fy = UI.Rows[1];
                 InfoSheet.LeftText(UI, X(0f), fy, GameTool.LS("newgame014"), InfoSheet.LABEL, 14);
                 var nameInput = UI.AddInput(X(0.14f), fy, string.Empty);
@@ -184,8 +190,12 @@ namespace MOD_nE7UL2.Mod
                 var levels = new[] { GameTool.LS("newgame017") }.Concat(Enumerable.Range(27, 6).Select(i => GameTool.LS("smcfgs0" + i))).ToArray();
                 var levelSelect = UI.AddSelect(X(0.68f), fy, levels, 0);
                 levelSelect.SetWork(new UIItemWork { ChangeAct = ActionHelper.WTracedAction<UIItemBase, object>((s, v) => { Level = v.Parse<int>(); page = 0; Refresh(); }) });
+                DestinyFilterFocusPatches.Clear();
+                DestinyFilterFocusPatches.Register(nameInput?.Item, true);
+                DestinyFilterFocusPatches.Register(descInput?.Item, false);
                 nameInput.Item.onValueChanged.AddListener(ActionHelper.TracedUnityAction<string>(v => { NameFilter = v; page = 0; Refresh(); }));
                 descInput.Item.onValueChanged.AddListener(ActionHelper.TracedUnityAction<string>(v => { DescFilter = v; page = 0; Refresh(); }));
+                DebugHelper.WriteLine("CustomDestinyEvent: filter inputs hooked (focus patches)");
                 Refresh();
             }
 
