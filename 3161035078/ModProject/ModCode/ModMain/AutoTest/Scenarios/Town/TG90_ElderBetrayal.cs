@@ -24,6 +24,15 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
         public string Id => "TG-90";
 
         /// <summary>Builds the scenario and its steps.</summary>
+        /// <summary>The battle unit of the elder kept alive (BattleHelper.KeepAlive); false while it is not in the battle.</summary>
+        private static bool KeepElder(WorldUnitBase elder)
+        {
+            var unit = ClanElderEvent.BattleUnitOf(elder.GetUnitId());
+            if (unit == null) return false;
+            BattleHelper.KeepAlive(unit);
+            return true;
+        }
+
         public Scenario Create()
         {
             MapBuildTown town = null;
@@ -84,10 +93,13 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                 // only while the player is alive
                 .Wait("battle loaded", c => { StartBattle(); ProtectPlayer(); return InBattle && ModBattleEvent.BattleUnits.ToArray().Any(x => x.IsWorldUnit() && !x.IsPlayer()); }, 90000, 250)
                 .Wait("battle started", c => { ProtectPlayer(); return StartBattle(); }, 60000, 250)
-                .Wait("the elder joins", c => { ProtectPlayer(); return elder == null || ClanElderEvent.BattleUnitOf(elder.GetUnitId()) != null; }, 30000, 250)
+                // the elder kept alive too once in the battle: the monsters of a strong enemy killed it before the betrayal
+                // ("dead True" in the betrayal inputs), and a dead elder cannot turn
+                .Wait("the elder joins", c => { ProtectPlayer(); return elder == null || KeepElder(elder); }, 30000, 250)
                 .Step("no betrayal while the player is healthy", c =>
                 {
                     if (elder == null || !InBattle) return;
+                    KeepElder(elder);
                     var pu = ModBattleEvent.PlayerUnit;
                     c.Info($"player in the battle: {(pu == null ? "none" : $"hp {pu.data.hp}/{pu.data.maxHP.value}, dead {pu.isDie}")}; {ClanElderEvent.BetrayState()}");
                     c.Assert(ClanElderEvent.InWarBattle, "a clan war battle");
@@ -97,6 +109,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     ProtectPlayer();
                     ModBattleEvent.PlayerUnit.data.hp = ModBattleEvent.PlayerUnit.data.maxHP.value;
                     c.Bag["logs"] = TaoistLogEvent.Instance.Entries.Count;
+                    c.Bag["dramas"] = DramaHelper.OpenedDramas;
                     ClanElderEvent.WarSeconds = ClanElderEvent.Conf.BetrayAfterSeconds;
                     ClanElderEvent.PowerTheirs = ClanElderEvent.PowerOurs;
                     c.Assert(!ClanElderEvent.TryBetray(() => 0), "the player at full HP: no betrayal");
@@ -105,6 +118,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                 .Step("betrayal", c =>
                 {
                     if (elder == null || !InBattle) return;
+                    KeepElder(elder);
                     var unit = ClanElderEvent.BattleUnitOf(elder.GetUnitId());
                     if (unit == null) return;
                     var logs = (int)c.Bag["logs"];
@@ -117,7 +131,13 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     c.Assert(ClanElderEvent.PostOf(elder.GetUnitId()) == null, "it left the player's clan");
                     c.Assert(ClanElderEvent.HuntsOn(elder.GetUnitId()).Any(x => x.Head == Player.GetUnitId()), "the clan hunts the traitor");
                     c.Assert(TaoistLogEvent.Instance.Entries.Skip(logs).Any(x => x.Key == "log_clan_elder_betrayed"), "the Taoist log tells it");
-                    c.Assert(DramaUI() != null, "the drama in the battle");
+                    // the betrayal of the event itself came first: its drama opened in the battle and may be closed already
+                    // (the runner closes a drama left open 5 s)
+                    if (already)
+                        c.Assert(DramaHelper.OpenedDramas > (int)c.Bag["dramas"] && (DramaHelper.LastOpenedAt & DramaHelper.Screens.Battle) != 0,
+                            $"the drama opened in the battle (screens {DramaHelper.LastOpenedAt})");
+                    else
+                        c.Assert(DramaUI() != null, "the drama in the battle");
                     c.Assert(!ClanElderEvent.TryBetray(() => 0), "BetrayMax: one betrayal a battle");
                 }, 1500)
                 .Step("win", c =>

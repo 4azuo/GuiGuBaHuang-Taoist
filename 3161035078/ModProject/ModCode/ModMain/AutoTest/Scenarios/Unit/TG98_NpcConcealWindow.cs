@@ -63,7 +63,13 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                 .Step("other tab", c =>
                 {
                     if (npc == null) { c.Skip("no NPC"); return; }
-                    Ui().tglTitle2.isOn = true;
+                    // a tab the player can click: the Skills tab is hidden for a stranger whose skills were never seen (turned
+                    // on by code its panel stayed over the Stats tab: the game cannot turn a hidden toggle off)
+                    var ui = Ui();
+                    var tab = new[] { ui.tglTitle2, ui.tglTitle3, ui.tglTitle4 }.FirstOrDefault(t => t != null && t.gameObject.activeInHierarchy);
+                    if (!c.Assert(tab != null, "a tab other than Stats shown")) return;
+                    c.Info($"tab: {tab.name}");
+                    tab.isOn = true;
                 }, 800)
                 .Step("back to Stats", c =>
                 {
@@ -74,6 +80,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                 {
                     if (npc == null) { c.Skip("no NPC"); return; }
                     c.AssertEqual(unknown, RowText(ROW_NAME), "name still unknown after a tab change");
+                    c.Assert(Ui().uiSkill?.goGroupRoot == null || !Ui().uiSkill.goGroupRoot.activeInHierarchy, "no skill panel over the Stats tab");
                     c.Assert(!TabOn(Ui().tglTitle7), "Taoist Mind tab still off");
                     c.Snap("after the tabs");
                 }, 500)

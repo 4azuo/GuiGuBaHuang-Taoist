@@ -49,8 +49,15 @@ namespace MOD_nE7UL2.Mod
         /// open now (the error reports consent...). True when shown now (tests).</summary>
         public static bool ShowWorkshopInfo() => UICustom1.WhenFree(() =>
         {
+            // the page could not be read (no network, Steam busy: the download gives up after 10 s): no empty window
+            var text = GetWorkshopDescription();
+            if (string.IsNullOrWhiteSpace(text))
+            {
+                DebugHelper.WriteLine("UITitleScreenEvent: Workshop description not read, no [INFO] window");
+                return;
+            }
             var uiInfo = g.ui.OpenUISafe<UITextInfoLong>(UIType.TextInfoLong);
-            uiInfo.InitData(GameTool.LS("other500020046"), GetWorkshopDescription());
+            uiInfo.InitData(GameTool.LS("other500020046"), text);
         });
 
         /// <summary>The version button of the title screen (tests).</summary>

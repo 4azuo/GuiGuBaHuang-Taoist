@@ -1,4 +1,6 @@
-﻿using MOD_nE7UL2.Const;
+﻿using System.Collections.Generic;
+using System.Linq;
+using MOD_nE7UL2.Const;
 using ModLib.Mod;
 using UnityEngine;
 using UnityEngine.UI;
@@ -101,13 +103,17 @@ namespace MOD_nE7UL2.Mod
                                 ui.AddButton(ui.LastCol - 5, ui.FirstRow + 3, () => MapBuildPropertyEvent.OpenUITownGuardians(ui.UI.town), taxLabel).Size(300, 80);
                             }
                             ui.AddToolTipButton(ui.LastCol - 8, ui.FirstRow + 3, GameTool.LS("other500020020"));
-                            //plots of the town (EstateEvent)
-                            // right under the tax button, above the game's task panel ("Newest")
+                            // plots of the town (EstateEvent) and its talisman shop (NpcConcealEvent: concealment talismans):
+                            // one row right under the tax button, side by side when both are on - the game's task panel
+                            // ("Newest") stands under it and covered a second row
+                            var x = ui.Columns[ui.LastCol - 5];
+                            var y = ui.Rows[ui.FirstRow + 5];
+                            var both = EstateEvent.Enabled && NpcConcealEvent.Enabled;
+                            var w = both ? 147f : 300f;
                             if (EstateEvent.Enabled)
-                                ui.AddButton(ui.LastCol - 5, ui.FirstRow + 5, () => EstateEvent.OpenPlots(ui.UI.town), GameTool.LS("estate_button")).Size(300, 36);
-                            //the talisman shop of the town (NpcConcealEvent: concealment talismans), under the plots
+                                ui.AddButton(both ? x - 76.5f : x, y, () => EstateEvent.OpenPlots(ui.UI.town), GameTool.LS("estate_button")).Size(w, 36);
                             if (NpcConcealEvent.Enabled)
-                                ui.AddButton(ui.LastCol - 5, ui.FirstRow + 7, () => NpcConcealEvent.OpenShop(ui.UI.town), GameTool.LS("conceal_shop_button")).Size(300, 36);
+                                ui.AddButton(both ? x + 76.5f : x, y, () => NpcConcealEvent.OpenShop(ui.UI.town), GameTool.LS("conceal_shop_button")).Size(w, 36);
                         }
                     }
                 }, 1);
@@ -409,6 +415,7 @@ namespace MOD_nE7UL2.Mod
                         comp != uiMartialExpertInfo_textAdj5)
                         comp.gameObject.SetActive(false);
                 }
+                PlaceBeside(uiMartialExpertInfo, uiMartialInfo, new[] { uiMartialExpertInfo_textExpertLvl, uiMartialExpertInfo_textAdj1, uiMartialExpertInfo_textAdj2, uiMartialExpertInfo_textAdj3, uiMartialExpertInfo_textAdj4, uiMartialExpertInfo_textAdj5 });
             }
             else
             if (e.uiType.uiName == UIType.PropInfo.uiName &&
@@ -517,6 +524,68 @@ namespace MOD_nE7UL2.Mod
                 ui.btnSave.gameObject.SetActive(!SMLocalConfigsEvent.Instance.Configs.HideSaveButton);
                 ui.btnReloadCache.gameObject.SetActive(!SMLocalConfigsEvent.Instance.Configs.HideReloadButton);
             }
+        }
+
+        /// <summary>
+        /// The expertise panel (the preview) kept out of the skill details (MartialInfo): it stays at its place on the dark
+        /// band at the top (readable there: over the light window its white texts could not be read), moved sideways to
+        /// the right of the details - else to their left - only when its texts cross them (a long skill text makes the
+        /// details taller: they reached the panel). Left where it is when the bounds cannot be read.
+        /// </summary>
+        internal static void PlaceBeside(UINPCInfoPreview panel, UIMartialInfo details, IEnumerable<Text> texts)
+        {
+            try
+            {
+                var screen = WorldBounds(g.ui.canvas.GetComponent<RectTransform>());
+                if (!VisibleBounds(details, screen, out var d)) return;
+                // the texts shown (the panel's own rects are not where it draws)
+                var shown = texts.Where(t => t != null && t.gameObject.activeInHierarchy).Select(t => TextBounds(t)).ToList();
+                if (shown.Count == 0) return;
+                var p = shown.Aggregate((a, b) => Rect.MinMaxRect(Mathf.Min(a.xMin, b.xMin), Mathf.Min(a.yMin, b.yMin), Mathf.Max(a.xMax, b.xMax), Mathf.Max(a.yMax, b.yMax)));
+                if (!p.Overlaps(d)) return;
+                var gap = screen.width * 0.01f;
+                float dx;
+                if (d.xMax + gap + p.width <= screen.xMax) dx = d.xMax + gap - p.xMin;
+                else if (d.xMin - gap - p.width >= screen.xMin) dx = d.xMin - gap - p.width - p.xMin;
+                else return;
+                var pos = panel.transform.position;
+                panel.transform.position = new Vector3(pos.x + dx, pos.y, pos.z);
+            }
+            catch (System.Exception ex)
+            {
+                DebugHelper.WriteLine($"UIEvent.PlaceBeside: {ex.Message}");
+            }
+        }
+
+        /// <summary>The bounds of the text drawn (its preferred width from the left edge of its rect).</summary>
+        internal static Rect TextBounds(Text t)
+        {
+            var r = WorldBounds(t.rectTransform);
+            var scale = t.rectTransform.lossyScale.x;
+            var w = Mathf.Min(r.width, t.preferredWidth * (scale > 0 ? scale : 1f));
+            return new Rect(r.xMin, r.yMin, w, r.height);
+        }
+
+        internal static Rect WorldBounds(RectTransform rt)
+        {
+            var c = rt.GetWorldCorners();
+            return Rect.MinMaxRect(Mathf.Min(c[0].x, c[2].x), Mathf.Min(c[0].y, c[2].y), Mathf.Max(c[0].x, c[2].x), Mathf.Max(c[0].y, c[2].y));
+        }
+
+        /// <summary>The bounds of the visible graphics of a window, the full-screen ones (backgrounds, masks) left out.</summary>
+        internal static bool VisibleBounds(Component root, Rect screen, out Rect bounds)
+        {
+            bounds = default;
+            var any = false;
+            foreach (var gr in root.GetComponentsInChildren<Graphic>(false))
+            {
+                if (gr == null || !gr.enabled || !gr.gameObject.activeInHierarchy) continue;
+                var r = WorldBounds(gr.rectTransform);
+                if (r.width <= 0 || r.height <= 0 || r.width > screen.width * 0.8f || r.height > screen.height * 0.8f) continue;
+                bounds = any ? Rect.MinMaxRect(Mathf.Min(bounds.xMin, r.xMin), Mathf.Min(bounds.yMin, r.yMin), Mathf.Max(bounds.xMax, r.xMax), Mathf.Max(bounds.yMax, r.yMax)) : r;
+                any = true;
+            }
+            return any;
         }
 
         /// <summary>

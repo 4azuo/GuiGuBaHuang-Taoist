@@ -92,10 +92,36 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                     var shown = g.ui.GetUI<UINPCInfoPreview>(UIType.NPCInfoPreview)?.GetComponentsInChildren<UnityEngine.UI.Text>()
                         .Any(x => x.text == expected) ?? false;
                     c.Assert(shown, $"expertise level text visible: {expected}");
-                    UIClickHelper.CloseAll(UIType.MartialInfo, UIType.NPCInfoPreview, UIType.PlayerInfo);
+                    // a long skill text: details tall enough to reach the panel -> the panel moves sideways off them
+                    var panel = g.ui.GetUI<UINPCInfoPreview>(UIType.NPCInfoPreview);
+                    var details = g.ui.GetUI<UIMartialInfo>(UIType.MartialInfo);
+                    if (panel != null && details != null)
+                    {
+                        var texts = panel.GetComponentsInChildren<UnityEngine.UI.Text>().Where(x => x.gameObject.activeInHierarchy && !string.IsNullOrEmpty(x.text)).ToList();
+                        var screen = UIEvent.WorldBounds(g.ui.canvas.GetComponent<UnityEngine.RectTransform>());
+                        System.Func<UnityEngine.Rect> textRect = () => texts.Select(UIEvent.TextBounds).Aggregate((a, b) => UnityEngine.Rect.MinMaxRect(System.Math.Min(a.xMin, b.xMin), System.Math.Min(a.yMin, b.yMin), System.Math.Max(a.xMax, b.xMax), System.Math.Max(a.yMax, b.yMax)));
+                        if (texts.Count > 0 && UIEvent.VisibleBounds(details, screen, out var d))
+                        {
+                            var t = textRect();
+                            // the details moved up under the texts of the panel (as a long text grows them)
+                            var lift = t.center.y - d.center.y;
+                            var shift = t.center.x - d.center.x;
+                            var p0 = details.transform.position;
+                            details.transform.position = new UnityEngine.Vector3(p0.x + shift, p0.y + lift, p0.z);
+                            UIEvent.VisibleBounds(details, screen, out d);
+                            c.Assert(textRect().Overlaps(d), "the details moved under the panel (the case of a long skill text)");
+                            UIEvent.PlaceBeside(panel, details, texts);
+                            c.Assert(!textRect().Overlaps(d), "the panel moved sideways off the details");
+                            c.Bag["detailsPos"] = p0;
+                        }
+                    }
                 }, 1000)
                 .Step("restore", c =>
                 {
+                    // the screen of the step before (the panel beside the tall details) is taken before this step
+                    var moved = g.ui.GetUI<UIMartialInfo>(UIType.MartialInfo);
+                    if (moved != null && c.Bag.ContainsKey("detailsPos")) moved.transform.position = (UnityEngine.Vector3)c.Bag["detailsPos"];
+                    UIClickHelper.CloseAll(UIType.MartialInfo, UIType.NPCInfoPreview, UIType.PlayerInfo);
                     if (martial == null) return;
                     ExpertEvent.GetExpertExps()[martial.data.soleID] = (int)c.Bag["exp"];
                     c.AssertEqual((int)c.Bag["exp"], ExpertEvent.GetExpertExp(martial.data.soleID), "expertise exp restored");

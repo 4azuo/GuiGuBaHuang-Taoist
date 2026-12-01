@@ -48,7 +48,11 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
                     var pg = Player.GetGradeLvl();
                     opponent = Npcs.Where(x => !HirePeopleEvent.IsHired(x) && x.GetGradeLvl() > pg).OrderBy(x => x.GetGradeLvl()).FirstOrDefault()
                         ?? Npcs.Where(x => !HirePeopleEvent.IsHired(x)).OrderByDescending(x => x.GetGradeLvl()).FirstOrDefault();
-                    var pool = Npcs.Where(x => x != opponent && !HirePeopleEvent.IsHired(x) && !HirePeopleEvent.IsTeamMaster(x) && x.GetGradeLvl() >= pg - 1)
+                    // CondJoinBattle also wants the grade of the last battle (BattleEvent.AvgGrade, kept from the battles of the
+                    // scenarios before on the same game): NPCs below it never join
+                    var minGrade = System.Math.Max(pg - 1, (int)System.Math.Ceiling(BattleEvent.Instance.AvgGrade));
+                    c.Info($"player grade {pg}, AvgGrade of the last battle {BattleEvent.Instance.AvgGrade:0.0}: NPCs of grade {minGrade}+");
+                    var pool = Npcs.Where(x => x != opponent && !HirePeopleEvent.IsHired(x) && !HirePeopleEvent.IsTeamMaster(x) && x.GetGradeLvl() >= minGrade)
                         .OrderBy(x => x.GetGradeLvl()).Take(8).ToList();
                     // CondJoinBattle wants HP > 70 %, MP > 50 %, SP > 30 %: the chosen NPCs are rested for the test
                     foreach (var w in pool)

@@ -120,12 +120,15 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Story
                 {
                     DismissDramas();
                     Rich();
-                    var npc = Npcs.FirstOrDefault(x => !HirePeopleEvent.IsHired(x));
+                    // the NPC the least friendly with the player: an earlier scenario of the same game may have filled the
+                    // affinity of the first one (the game's cap: "AffinityFull", the friendship cannot grow)
+                    var npc = Npcs.Where(x => !HirePeopleEvent.IsHired(x)).OrderBy(x => x.data.unitData.relationData.GetIntim(Player)).FirstOrDefault();
                     if (!c.Assert(npc != null, "an NPC")) return;
                     var intim = npc.data.unitData.relationData.GetIntim(Player);
                     var items = Bag;
                     c.AssertEqual("enc_wounded_r1", EncounterEvent.Resolve(E.Wounded, 0, npc), "medicine");
-                    c.Assert(npc.data.unitData.relationData.GetIntim(Player) > intim && Bag == items + 1, "friendship and a herb");
+                    c.Assert(npc.data.unitData.relationData.GetIntim(Player) > intim, $"friendship ({intim} -> {npc.data.unitData.relationData.GetIntim(Player)})");
+                    c.AssertEqual(items + 1, Bag, "a herb");
                     if (npc.GetUnitMoney() < 100) npc.AddUnitMoney(1000);
                     var nm = npc.GetUnitMoney(); var m = Player.GetUnitMoney();
                     c.AssertEqual("enc_wounded_r2", EncounterEvent.Resolve(E.Wounded, 1, npc), "robbed");

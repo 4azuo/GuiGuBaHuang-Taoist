@@ -3224,6 +3224,38 @@
       ]
     },
     {
+      "id": "TG-101",
+      "kind": "auto",
+      "feature": "Performance",
+      "title": "Caches of the monthly tick give the results of before",
+      "description": "ModLib 2.3.10 / Taoist performance review: each cache or shortcut is compared on the whole world with the code of before (copied in the scenario): the town of every unit (ParameterStore.TownAt, also for a unit moved into a town and back), Town / TownsInArea, the kept DynInt wrappers (value and base value of a new wrapper of the same DynInt; ClearCache), the EnumObject lookups of 7 enum types, the best martial basis of every NPC (constitutions), land prices and the plot an NPC buys for 5 budgets in 30 towns, the house town of every owner and the towns an NPC looks at, the children records and family of every unit, the kin and elder candidates of 3 clans, the refine slots of equipped items, the deals of every listing (highest, lowest).",
+      "preconditions": "Save loaded",
+      "steps": [
+        "Towns of the units",
+        "Town lookups",
+        "DynInt wrappers",
+        "EnumObject lookups",
+        "Constitutions: best martial basis",
+        "Estates: plots to buy, houses",
+        "Family: children records",
+        "Clan elders: kin and candidates",
+        "Refine slots",
+        "Market deals"
+      ],
+      "expected": [
+        "Every unit: the town at its position; moved into a town: that town, moved back: none",
+        "The same towns as the scans",
+        "Same values; a new wrapper after ClearCache",
+        "Same instances, names and values",
+        "Same basis for every NPC",
+        "Same prices, plots, house towns and town sets",
+        "Same records, children and unborn",
+        "Same kin and the same candidates in the same order",
+        "Same slots",
+        "Same deals, highest and lowest"
+      ]
+    },
+    {
       "id": "TX-07",
       "kind": "auto",
       "feature": "TaoistLogEvent",

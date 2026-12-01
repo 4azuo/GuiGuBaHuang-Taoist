@@ -64,7 +64,8 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                 c.Info($"{who} {npc.GetName()}: {Describe(v)}");
                 var ui = Ui();
                 if (!c.Assert(ui != null && ui.unit?.GetUnitId() == npc.GetUnitId(), $"{who}: NPC info open")) return;
-                var expect = v.Portrait == NpcConceal.Portrait.Clear ? Color.white : v.Portrait == NpcConceal.Portrait.Dark ? new Color(0.3f, 0.3f, 0.3f, 1f) : Color.black;
+                // a clear portrait takes the tint of the outward constitution the player sees (white without one)
+                var expect = v.Portrait == NpcConceal.Portrait.Clear ? NpcConcealEvent.PortraitTint(npc, v) : v.Portrait == NpcConceal.Portrait.Dark ? new Color(0.3f, 0.3f, 0.3f, 1f) : Color.black;
                 c.Assert(ui.uiUnitInfo.rimgUnit.color == expect, $"{who}: portrait {v.Portrait} (color {ui.uiUnitInfo.rimgUnit.color})");
                 var realm = Row(5)?.text;
                 if (v.Realm == NpcConceal.RealmShown.Unfathomable) c.Assert(realm == GameTool.LS("conceal_unfathomable"), $"{who}: realm '{realm}' unfathomable");

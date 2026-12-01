@@ -235,14 +235,25 @@ namespace MOD_nE7UL2.Mod
             try
             {
                 // (the objects this event hid stay tracked: Apply shows them again when the new view allows it)
-                ui.uiUnitInfo?.UpdateUI();
-                ui.uiProperty?.UpdateUI();
-                ui.uiSkill?.UpdateUI();
-                ui.uiProp?.UpdateUI();
+                // the panel of a tab not shown stays hidden: UpdateUI of the game shows its root (the skills were drawn
+                // over the Stats tab)
+                Redraw(ui.uiUnitInfo?.goGroupRoot, () => ui.uiUnitInfo.UpdateUI());
+                Redraw(ui.uiProperty?.goGroupRoot, () => ui.uiProperty.UpdateUI());
+                Redraw(ui.uiSkill?.goGroupRoot, () => ui.uiSkill.UpdateUI());
+                Redraw(ui.uiProp?.goGroupRoot, () => ui.uiProp.UpdateUI());
             }
             catch (Exception ex) { DebugHelper.WriteLine(ex); }
             finally { _redrawing = false; }
             Apply(ui);
+        }
+
+        /// <summary>A panel drawn again, shown or hidden as it was (null root: not built, nothing to draw).</summary>
+        private static void Redraw(GameObject root, Action update)
+        {
+            if (root == null) return;
+            var was = root.activeSelf;
+            update();
+            if (root.activeSelf != was) root.SetActive(was);
         }
 
         private static string Hidden => GameTool.LS("conceal_hidden");
@@ -392,7 +403,14 @@ namespace MOD_nE7UL2.Mod
                 if (_tabsOff.Remove(tgl.Pointer)) tgl.gameObject.SetActive(true);
                 return;
             }
-            if (tgl.isOn && ui.tglTitle1 != null) ui.tglTitle1.isOn = true;
+            if (tgl.isOn && ui.tglTitle1 != null)
+            {
+                tgl.isOn = false;
+                ui.tglTitle1.isOn = true;
+                // the panel of the tab hidden goes too (the game shows it from the toggle; Stats shown again)
+                if (tgl == ui.tglTitle2 && ui.uiSkill?.goGroupRoot != null) ui.uiSkill.goGroupRoot.SetActive(false);
+                if (ui.uiProperty?.goGroupRoot != null) ui.uiProperty.goGroupRoot.SetActive(true);
+            }
             tgl.gameObject.SetActive(false);
             _tabsOff.Add(tgl.Pointer);
         }

@@ -281,6 +281,7 @@
     <Compile Include="AutoTest\Scenarios\Tool\TI04_LockEndBattle.cs" />
     <Compile Include="AutoTest\Scenarios\Tool\TI05_SkipProfile.cs" />
     <Compile Include="AutoTest\Scenarios\Tool\TI06_MonthlyBench.cs" />
+    <Compile Include="AutoTest\Scenarios\Core\TG101_PerfEquivalence.cs" />
     <Compile Include="AutoTest\Scenarios\Unit\TG95_NpcConceal.cs" />
     <Compile Include="AutoTest\Scenarios\Unit\TG96_NpcConcealTiers.cs" />
     <Compile Include="AutoTest\Scenarios\Unit\TG97_NpcConcealView.cs" />
