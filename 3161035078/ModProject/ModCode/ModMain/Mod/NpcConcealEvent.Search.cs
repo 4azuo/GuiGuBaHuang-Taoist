@@ -22,7 +22,7 @@ namespace MOD_nE7UL2.Mod
             var v = ViewOf(npc);
             if (item.rimgUnit != null)
             {
-                var c = v.Portrait == NpcConceal.Portrait.Clear ? Color.white : v.Portrait == NpcConceal.Portrait.Dark ? DARK : SILHOUETTE;
+                var c = v.Portrait == NpcConceal.Portrait.Clear ? PortraitTint(npc, v) : v.Portrait == NpcConceal.Portrait.Dark ? DARK : SILHOUETTE;
                 if (item.rimgUnit.color != c) item.rimgUnit.color = c;
             }
             if (!v.Name) SetText(item.textName, GameTool.LS("conceal_unknown"));

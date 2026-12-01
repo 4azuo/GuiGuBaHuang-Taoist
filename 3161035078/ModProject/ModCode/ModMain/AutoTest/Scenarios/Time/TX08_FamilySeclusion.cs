@@ -28,6 +28,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Time
             string heirName = null, heirSkillLeft = null, seatTown = null;
             var heirSkills = 0;
             long exp = 0;
+            FamilyEvent.Child young = null;
             return new Scenario { Id = "TX-08", Feature = "FamilyEvent", Title = "Family, continue as a descendant, seclusion", Overlay = false }
                 .Step("npc couple", c =>
                 {
@@ -41,10 +42,14 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Time
                     FamilyEvent.SetMarried(man, woman);
                     c.Assert(FamilyEvent.Spouse(man) == woman.GetUnitId() && FamilyEvent.Spouse(woman) == man.GetUnitId(), "married both ways");
                     var born = F.Birth(man, woman, GameHelper.GetGameTotalMonth() - FamilyEvent.ADULT_YEARS * 12);
+                    c.Assert(born.Name != null && born.Sex != 0, $"named at birth: {FamilyEvent.ChildName(born)} ({(born.Sex == (int)UnitSexType.Man ? "boy" : "girl")})");
                     F.OnMonthly();
                     child = FamilyEvent.Unit(born.UnitId);
                     if (!c.Assert(child != null && !child.isDie, $"the child grew up into an NPC: {child?.GetName()}")) return;
                     c.AssertEqual(FamilyEvent.ADULT_YEARS, FamilyEvent.AgeYears(child), "16 years old");
+                    c.AssertEqual(FamilyEvent.ChildName(born).Replace(" ", ""), child.GetName().Replace(" ", ""), $"the NPC keeps the name given at birth ({child.GetName()})");
+                    c.AssertEqual(born.Sex, (int)child.data.unitData.propertyData.sex, "the NPC is of the sex given at birth");
+                    young = F.Birth(man, woman, GameHelper.GetGameTotalMonth() - 5 * 12);
                     c.Assert(child.GetName().StartsWith(man.GetName().Split(' ')[0].Substring(0, 1)), $"surname of the father: {child.GetName()} / {man.GetName()}");
                     var f = FamilyEvent.Family(child);
                     c.Assert(f.Parents.Contains(man.GetUnitId()) && f.Parents.Contains(woman.GetUnitId()), "parents linked");
@@ -59,6 +64,31 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Time
                     CloseAll(UIType.NPCInfoRelation);
                     DismissDramas();
                 })
+                .Step("descendants: open", c =>
+                {
+                    if (man == null) return;
+                    g.ui.OpenUISafe<UINPCInfo>(UIType.NPCInfo).InitData(man, false);
+                }, 1500)
+                .Step("descendants: family tab", c =>
+                {
+                    var ui = g.ui.GetUI<UINPCInfo>(UIType.NPCInfo);
+                    if (ui == null) { c.Skip("no NPC info"); return; }
+                    ui.tglTitle5.isOn = true;
+                }, 1500)
+                .Step("descendants: the tree", c =>
+                {
+                    if (man == null || young == null) return;
+                    var texts = ScreenTexts();
+                    c.Assert(texts.Any(x => x.Contains(GameTool.LS("family_tree_title"))), "the descendants on the family tab");
+                    c.Assert(texts.Any(x => x.Contains(child?.GetName() ?? "?")), $"the grown child with its age: {child?.GetName()}");
+                    c.Assert(texts.Any(x => x.Contains(FamilyEvent.ChildName(young))), $"the child not grown up yet, named at birth: {FamilyEvent.ChildName(young)}");
+                    c.Snap("descendants on the family tree");
+                }, 300)
+                .Step("descendants: close", c =>
+                {
+                    CloseAll(UIType.NPCInfo);
+                    if (young != null) { FamilyEvent.Instance.Children.Remove(young); FamilyEvent.Instance.ChildrenChanged(); }
+                }, 800)
                 .Step("player family", c =>
                 {
                     if (mate == null) return;
@@ -111,10 +141,16 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Time
                     c.Assert(opt != null, $"options: {string.Join(" | ", labels)}");
                     c.Bag["gen"] = FamilyEvent.Instance.Generation;
                     if (opt == null) return;
-                    // choosing the heir opens the technique question once the drama has closed (a later frame): opened here directly
+                    // choosing the heir opens the technique question once the drama has closed (a later frame): opened here
+                    // as the option does, a continuation (ModLib's drama queue: it opens once the offer is closed)
                     DismissDramas();
-                    FamilyEvent.Instance.AskSkills(heir);
-                    labels = DramaOptions().Select(x => x.Item2).ToList();
+                    DramaHelper.AsContinuation(() => FamilyEvent.Instance.AskSkills(heir));
+                }, 0)
+                .Wait("the technique question", c => heir == null || c.Bag.ContainsKey("gen") && DramaOptions().Count > 0, 8000, 100)
+                .Step("choose the techniques", c =>
+                {
+                    if (heir == null || !c.Bag.ContainsKey("gen")) return;
+                    var labels = DramaOptions().Select(x => x.Item2).ToList();
                     var own = string.Format(GameTool.LS("family_inherit_skills_own"), heirName);
                     c.Assert(labels.Contains(own) && labels.Contains(GameTool.LS("family_inherit_skills_keep")), $"technique options: {string.Join(" | ", labels)}");
                     ChooseOption(own);

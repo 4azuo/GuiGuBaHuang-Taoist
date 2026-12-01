@@ -1,4 +1,5 @@
 using MOD_nE7UL2.Helper;
+using ModLib.Helper;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -16,6 +17,75 @@ namespace MOD_nE7UL2.Mod
     public partial class NpcConcealEvent
     {
         private static readonly Dictionary<IntPtr, string> _names = new Dictionary<IntPtr, string>();
+
+        // ------------------------------------------------------------------ aura of the outward constitutions (6b)
+
+        /// <summary>The aura of an outward constitution: its tint on the portrait, its looping effect in battle.</summary>
+        public static Color AuraColor(ConstitutionEvent.Kind k) =>
+            k == ConstitutionEvent.Kind.Vajra ? new Color(1f, 0.86f, 0.45f, 1f)
+            : k == ConstitutionEvent.Kind.DragonBlood ? new Color(1f, 0.62f, 0.55f, 1f)
+            : new Color(0.8f, 0.72f, 1f, 1f);
+
+        public static string AuraEffect(ConstitutionEvent.Kind k) =>
+            "Effect/Battle/Unit/" + (k == ConstitutionEvent.Kind.Vajra ? "jinwei_guang" : k == ConstitutionEvent.Kind.DragonBlood ? "longzong_longwei_buff" : "leiyong");
+
+        /// <summary>Strength of the aura by what is shown of the tier (no tier: faint).</summary>
+        public static float AuraStrength(NpcConceal.Body shown, int tier) =>
+            shown == NpcConceal.Body.Band || shown == NpcConceal.Body.Exact ? 0.25f + 0.15f * (int)NpcConceal.BandOf(tier) : 0.25f;
+
+        /// <summary>The strongest outward constitution the player sees on the unit (null: none, or the portrait not clear).</summary>
+        public static (ConstitutionEvent.Kind kind, float strength)? Aura(WorldUnitBase w, View v)
+        {
+            if (w == null || ConstitutionEvent.Instance == null || !ConstitutionEvent.Enabled) return null;
+            if (!w.IsPlayer() && v != null && v.Portrait != NpcConceal.Portrait.Clear) return null;
+            (ConstitutionEvent.Kind, float)? best = null;
+            foreach (var k in OUTWARD)
+            {
+                var tier = ConstitutionEvent.Instance.Tier(w, k);
+                if (tier <= 0) continue;
+                var shown = w.IsPlayer() || v == null ? NpcConceal.Body.Exact : BodyShown(v, w, k);
+                if (shown < NpcConceal.Body.Type) continue;
+                var s = AuraStrength(shown, tier);
+                if (best == null || s > best.Value.Item2) best = (k, s);
+            }
+            return best;
+        }
+
+        /// <summary>The tint of a portrait: white, or the colour of the aura by its strength.</summary>
+        public static Color PortraitTint(WorldUnitBase w, View v)
+        {
+            var a = Aura(w, v);
+            return a == null ? Color.white : Color.Lerp(Color.white, AuraColor(a.Value.kind), a.Value.strength);
+        }
+
+        /// <summary>Tests: the aura effects started in battle (unit id, effect path).</summary>
+        public static readonly List<(string unitId, string path)> AuraStarted = new List<(string, string)>();
+
+        /// <summary>A cultivator enters a battle: the looping effect of its outward constitution when the player sees it (his own always).</summary>
+        public override void OnBattleUnitInto(UnitCtrlBase e)
+        {
+            base.OnBattleUnitInto(e);
+            try
+            {
+                var w = e?.data?.TryCast<UnitDataHuman>()?.worldUnitData?.unit;
+                if (w == null || !Enabled && !w.IsPlayer()) return;
+                var a = Aura(w, w.IsPlayer() ? null : ViewOf(w));
+                if (a == null) return;
+                var path = AuraEffect(a.Value.kind);
+                var t = e.transform;
+                BattleEffectHelper.CreateEffect(path, t.position, AURA_SECONDS, go =>
+                {
+                    if (go == null || t == null) return;
+                    go.transform.SetParent(t, true);
+                    go.transform.localPosition = Vector3.zero;
+                }, true);
+                AuraStarted.Add((w.GetUnitId(), path));
+            }
+            catch (Exception ex) { DebugHelper.WriteLine(ex); }
+        }
+
+        /// <summary>The aura lasts the battle (an hour at most).</summary>
+        public const float AURA_SECONDS = 3600f;
 
         /// <summary>The constitution of a destiny id (ConstitutionEvent.LuckId), null for another destiny.</summary>
         public static (ConstitutionEvent.Kind kind, int tier)? BodyOfLuck(int luckId)

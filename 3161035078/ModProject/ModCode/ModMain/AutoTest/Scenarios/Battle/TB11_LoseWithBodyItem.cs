@@ -30,7 +30,22 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
                     if (!c.Assert(g4 != null, "grade 4 phase config")) return;
                     Player.SetProperty<int>(UnitPropertyEnum.GradeID, g4.id);
                     c.AssertEqual(4, Player.GetGradeLvl(), "player set to grade 4 for the test");
+                    var before = Player.GetUnitPropCount(BODY_ITEM);
                     Player.AddUnitProp(BODY_ITEM, 1);
+                    if (Player.GetUnitPropCount(BODY_ITEM) == before)
+                    {
+                        // a full bag (the save) takes no item: a stack of the bag set aside until the end
+                        var free = Player.GetUnequippedProps().Where(x => x != null && !string.IsNullOrEmpty(x.soleID) && x.propsID != BODY_ITEM && x.propsID != ModLib.Const.ModLibConst.MONEY_PROP_ID)
+                            .OrderByDescending(x => x.propsCount).FirstOrDefault();
+                        if (free != null)
+                        {
+                            c.Bag["freed"] = new[] { free.propsID, free.propsCount };
+                            c.Info($"the bag is full: {free.propsCount} x {free.propsID} set aside");
+                            Player.RemoveUnitProp(free.soleID);
+                            Player.AddUnitProp(BODY_ITEM, 1);
+                        }
+                    }
+                    if (!c.Assert(Player.GetUnitPropCount(BODY_ITEM) == before + 1, "a body reconstruction item in the bag")) { c.Bag.Remove("npc"); return; }
                     Player.ClearExp();
                     Player.AddExp(5000);
                     c.Bag["exp0"] = Player.GetExp();
@@ -45,6 +60,12 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
                     c.AssertEqual((int)c.Bag["exp0"], Player.GetExp(), "exp kept");
                     Player.RemoveUnitProp(BODY_ITEM);
                 }, 2000)
+                .Step("the bag back", c =>
+                {
+                    if (!c.Bag.ContainsKey("freed")) return;
+                    var f = (int[])c.Bag["freed"];
+                    Player.AddUnitProp(f[0], f[1]);
+                })
                 .Step("restore", c => RestoreAfterLoss(c));
         }
     }

@@ -309,7 +309,7 @@ namespace MOD_nE7UL2.Mod
             Resolve(town, ours, theirs, Alive(our) ? our : Player, their ?? theirs, f.War, e.isWin, () => CommonTool.Random(0f, 1f), true);
         }
 
-        private static MapBuildTown Town(string id) => ModMain.Store.Towns.FirstOrDefault(x => x.buildData.id == id);
+        private static MapBuildTown Town(string id) => ModMain.Store.Town(id);
 
         /// <summary>
         /// The end of a fight (aWon: side A won). Brawl: the loser's fighter hurt, dead with BrawlDeath; war: each member of

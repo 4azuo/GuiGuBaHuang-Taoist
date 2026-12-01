@@ -69,7 +69,11 @@
     <Compile Include="Mod\NpcConcealEvent.Search.cs" />
     <Compile Include="Mod\NpcConcealEvent.Player.cs" />
     <Compile Include="Mod\NpcConcealPatches.cs" />
+    <Compile Include="Mod\FamilyPatches.cs" />
+    <Compile Include="Mod\FamilyTree.cs" />
     <Compile Include="Helper\NpcConceal.cs" />
+    <Compile Include="Helper\MarketIndex.cs" />
+    <Compile Include="Helper\MemberIndex.cs" />
     <Compile Include="Helper\NpcInfoBar.cs" />
     <Compile Include="Mod\SMScoreEvent.cs" />
     <Compile Include="Mod\ExpertEvent.cs" />
@@ -168,6 +172,7 @@
     <Compile Include="Mod\NpcUpgradeSkillEvent.cs" />
     <Compile Include="Mod\MonstStrongerEvent.cs" />
     <Compile Include="Mod\TrainerEvent.cs" />
+    <Compile Include="Mod\TrainerEvent.Pages.cs" />
     <Compile Include="Mod\SpecialMonsterEvent.cs" />
     <Compile Include="Mod\UnitTypeEvent.cs" />
     <Compile Include="AutoTest\AutoTestScenarios.cs" />
@@ -239,6 +244,8 @@
     <Compile Include="AutoTest\Scenarios\Title\TT09_Wallpapers.cs" />
     <Compile Include="AutoTest\Scenarios\Title\TT10_CustomDestiny.cs" />
     <Compile Include="AutoTest\Scenarios\Unit\TG99_CustomDestinies.cs" />
+    <Compile Include="AutoTest\Scenarios\UI\TG100_DramaQueue.cs" />
+    <Compile Include="AutoTest\Scenarios\Battle\TB20_DramaQueueBattle.cs" />
     <Compile Include="AutoTest\Scenarios\Title\TT06_CrashReports.cs" />
     <Compile Include="AutoTest\Scenarios\Title\TT07_ErrorDialogNotice.cs" />
     <Compile Include="AutoTest\Scenarios\Time\TX06_Yearly.cs" />
@@ -271,6 +278,9 @@
     <Compile Include="AutoTest\Scenarios\Title\TT01_UITitleScreenEvent.cs" />
     <Compile Include="AutoTest\Scenarios\Tool\TI02_TownBuildingsProbe.cs" />
     <Compile Include="AutoTest\Scenarios\Tool\TI03_NpcInfoProbe.cs" />
+    <Compile Include="AutoTest\Scenarios\Tool\TI04_LockEndBattle.cs" />
+    <Compile Include="AutoTest\Scenarios\Tool\TI05_SkipProfile.cs" />
+    <Compile Include="AutoTest\Scenarios\Tool\TI06_MonthlyBench.cs" />
     <Compile Include="AutoTest\Scenarios\Unit\TG95_NpcConceal.cs" />
     <Compile Include="AutoTest\Scenarios\Unit\TG96_NpcConcealTiers.cs" />
     <Compile Include="AutoTest\Scenarios\Unit\TG97_NpcConcealView.cs" />
@@ -279,7 +289,10 @@
     <Compile Include="AutoTest\Scenarios\Unit\TG77_NpcConcealBackfire.cs" />
     <Compile Include="AutoTest\Scenarios\Unit\TG78_NpcConcealSearch.cs" />
     <Compile Include="AutoTest\Scenarios\Unit\TG79_NpcConcealPlayer.cs" />
+    <Compile Include="AutoTest\Scenarios\Time\TX11_HeavenVeiling.cs" />
     <Compile Include="AutoTest\NpcConcealTestHelper.cs" />
+    <Compile Include="AutoTest\PerfProbe.cs" />
+    <Compile Include="AutoTest\Scenarios\Title\TP02_Performance.cs" />
     <Compile Include="AutoTest\Scenarios\Tool\TR_PromoShots.cs" />
     <Compile Include="AutoTest\Scenarios\Tool\TR04_Promo60.cs" />
     <Compile Include="AutoTest\Scenarios\Title\TT02_SMGlobalConfigsEvent.cs" />

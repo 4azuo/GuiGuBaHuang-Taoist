@@ -194,8 +194,8 @@ namespace MOD_nE7UL2.Mod
 
         /// <summary>
         /// One skipped month. A month of the game itself (NPCs cultivate, break through, marry, die of old age... and the
-        /// game saves) takes ~15 s, so it runs only SAVES times (the save points, SaveAfter); the other months run the
-        /// month of ModLib and its mods only (~3 s, no save). Before a month run of the game every unit ages by the months
+        /// game saves) takes ~29 s (1,200 NPCs, TI-05), so it runs only SAVES times (the save points, SaveAfter); the other months run the
+        /// month of ModLib and its mods only (~25 s, no save; spread over frames: MONTH_SLICE_MS). Before a month run of the game every unit ages by the months
         /// passed without one, so lifespans and deaths follow the time skipped.
         /// </summary>
         private void NextMonth(Action done)
@@ -242,12 +242,16 @@ namespace MOD_nE7UL2.Mod
                     WatchRun(() => finished || month != Done, after, 0);
                     return;
                 }
-                // month of the mods only
+                // month of the mods only, spread over frames (ModMaster.SliceNextMonth): the window keeps drawing (the
+                // loading spinner, the months of the progress) instead of freezing for the whole month
                 _monthsWithoutGameRun++;
+                _stepFrom = Done - advance;
                 g.world.run.AddDay(g.world.run.roundDayMax + 1, false);
+                ModLib.Mod.ModMaster.SliceNextMonth = MONTH_SLICE_MS;
                 EventHelper.CallGameEvent<WorldRunStart>(EGameType.WorldRunStart);
                 EventHelper.CallGameEvent<WorldRunEnd>(EGameType.WorldRunEnd);
-                after();
+                ModLib.Mod.ModMaster.SliceNextMonth = 0;   // consumed by the month (still set: the month did not change)
+                ModLib.Mod.ModMaster.WhenMonthDone(after);
             }, MONTH_DELAY);
         }
 
@@ -340,12 +344,31 @@ namespace MOD_nE7UL2.Mod
 
         private UILoading _loading;
 
-        /// <summary>The loading window of the game with "Time passes... n / N months (year, month)".</summary>
-        private void ShowProgress()
+        /// <summary>Milliseconds of work a frame of a month of the mods (ModMaster.SliceNextMonth): ~25 frames a second.</summary>
+        public const int MONTH_SLICE_MS = 40;
+
+        /// <summary>Months done before the running step (the progress moves through the step with its units).</summary>
+        private int _stepFrom;
+        private int _shown = -1;
+
+        /// <summary>While a month of the mods is spread over frames: the months of the progress move with its units.</summary>
+        public override void OnMonoUpdate()
+        {
+            base.OnMonoUpdate();
+            if (!IsProcessing || Interrupted || !ModLib.Mod.ModMaster.MonthInProgress)
+                return;
+            var shown = _stepFrom + (int)(ModLib.Mod.ModMaster.MonthProgress * (Done - _stepFrom));
+            if (shown != _shown)
+                ShowProgress(shown);
+        }
+
+        /// <summary>The loading window of the game with "Time passes... n / N months (year, month)" (done: months shown).</summary>
+        private void ShowProgress(int done = -1)
         {
             try
             {
-                var text = string.Format(GameTool.LS("skip_progress"), Done, Total, GameHelper.GetGameYear(), GameHelper.GetGameMonth());
+                _shown = done < 0 ? Done : done;
+                var text = string.Format(GameTool.LS("skip_progress"), _shown, Total, GameHelper.GetGameYear(), GameHelper.GetGameMonth());
                 if (_loading == null || !g.ui.HasUI(UIType.Loading))
                     _loading = g.ui.OpenUISafe<UILoading>(UIType.Loading);
                 _loading?.InitData(text);

@@ -128,6 +128,26 @@ namespace UnitTests.Taoist
             Check.True(!MOD_nE7UL2.Helper.InfoDialog.IsLong("Cost 306.\nAre you sure?"), "a short confirmation stays a message box");
         }
 
+        [TestMethod, Description("NpcConceal: NPC talismans (talisman artisans), shop grades, log years, aura strength")]
+        public void TalismansShopsAura()
+        {
+            Check.Eq(0.0, NpcConceal.NpcTalisman(0), "no talisman art");
+            Check.Eq(1.0, NpcConceal.NpcTalisman(3), "rank 3: +1");
+            Check.Eq(2.0, NpcConceal.NpcTalisman(4), "rank 4: +2");
+            Check.Eq(4, NpcConceal.ShopGrade(2, false), "a town of area 2: up to grade 4");
+            Check.Eq(6, NpcConceal.ShopGrade(2, true), "a city of area 2: up to grade 6");
+            Check.Eq(3, NpcConceal.ShopStock(1), "shop stock: 3 of a low grade a month");
+            Check.Eq(2, NpcConceal.ShopStock(5), "2 of a middle grade");
+            Check.Eq(1, NpcConceal.ShopStock(9), "1 of a high grade");
+            Check.Eq(0, NpcConceal.DrawLimit(0), "no talisman art: draws nothing");
+            Check.Eq(4, NpcConceal.DrawLimit(4), "rank 4: 4 talismans a month");
+            Check.Eq(9, NpcConceal.ShopGrade(10, true), "at most grade 9");
+            Check.Eq(5, NpcConceal.LOG_YEARS_I3, "I3: 5 years of log");
+            Check.Eq(20, NpcConceal.LOG_YEARS_I4, "I4: 20 years");
+            Check.Eq(0.25f, MOD_nE7UL2.Mod.NpcConcealEvent.AuraStrength(NpcConceal.Body.Type, 9), "type only: faint");
+            Check.Eq(0.70, MOD_nE7UL2.Mod.NpcConcealEvent.AuraStrength(NpcConceal.Body.Exact, 10), 0.001, "peak tier shown: strong");
+        }
+
         [TestMethod, Description("NpcConceal section 9: find factor by H, lose track chance")]
         public void FindFactor()
         {

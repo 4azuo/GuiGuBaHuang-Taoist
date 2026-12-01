@@ -327,12 +327,32 @@ namespace MOD_nE7UL2.Mod
             years *= turns;
             foreach (var npc in all.Skip(start).Take(NPCS_A_YEAR))
             {
-                var best = new[] { "Sword", "Fist", "Palm", "Finger", "Blade", "Spear" }
-                    .OrderByDescending(b => npc.GetDynProperty(UnitDynPropertyEnum.GetEnumByName<UnitDynPropertyEnum>("Basis" + b))?.value ?? 0).First();
-                var k = MartialOf(best);
+                var k = MartialOf(BestMartialBasis(npc));
                 if (k != null) Add(npc, k.Value, NPC_GROWTH * Math.Max(1, npc.GetGradeLvl()) * years);
                 SyncLucks(npc); // born ones, innate tiers (the realm)
             }
+        }
+
+        /// <summary>The martial bases in the order of the ties (the first one of the highest wins). Made on first use: the
+        /// enum reads the game's classes (not loaded in the unit tests).</summary>
+        private static (string name, UnitDynPropertyEnum prop)[] martialBases;
+        private static (string name, UnitDynPropertyEnum prop)[] MARTIAL_BASES => martialBases ?? (martialBases = new[]
+        {
+            ("Sword", UnitDynPropertyEnum.BasisSword), ("Fist", UnitDynPropertyEnum.BasisFist), ("Palm", UnitDynPropertyEnum.BasisPalm),
+            ("Finger", UnitDynPropertyEnum.BasisFinger), ("Blade", UnitDynPropertyEnum.BasisBlade), ("Spear", UnitDynPropertyEnum.BasisSpear),
+        });
+
+        /// <summary>The martial basis of the unit with the highest value ("Sword", "Fist"...; the first one on a tie).</summary>
+        public static string BestMartialBasis(WorldUnitBase w)
+        {
+            string best = null;
+            var max = int.MinValue;
+            foreach (var (name, prop) in MARTIAL_BASES)
+            {
+                var v = w.GetDynProperty(prop)?.value ?? 0;
+                if (best == null || v > max) { max = v; best = name; }
+            }
+            return best;
         }
 
         // ------------------------------------------------------------------ treasures and herbs (window buttons)

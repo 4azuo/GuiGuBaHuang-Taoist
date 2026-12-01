@@ -12,182 +12,182 @@
 	{
 		"id": -1000002002,
 		"key": "trainer002",
-		"en|ch|tc|kr": "กู้คืนทั้งหมด"
+		"en|ch|tc|kr": "[icon:huifutili] กู้คืนทั้งหมด"
 	},
 	{
 		"id": -1000002003,
 		"key": "trainer003",
-		"en|ch|tc|kr": "+100,000 สูงสุด HP"
+		"en|ch|tc|kr": "[icon:jiankang] +100,000 สูงสุด HP"
 	},
 	{
 		"id": -1000002004,
 		"key": "trainer004",
-		"en|ch|tc|kr": "-100,000 สูงสุด HP"
+		"en|ch|tc|kr": "[icon:jiankang] -100,000 สูงสุด HP"
 	},
 	{
 		"id": -1000002005,
 		"key": "trainer005",
-		"en|ch|tc|kr": "+10,000 สูงสุด MP"
+		"en|ch|tc|kr": "[icon:lingli] +10,000 สูงสุด MP"
 	},
 	{
 		"id": -1000002006,
 		"key": "trainer006",
-		"en|ch|tc|kr": "-10,000 สูงสุด MP"
+		"en|ch|tc|kr": "[icon:lingli] -10,000 สูงสุด MP"
 	},
 	{
 		"id": -1000002007,
 		"key": "trainer007",
-		"en|ch|tc|kr": "+1,000 สูงสุด SP"
+		"en|ch|tc|kr": "[icon:nianli] +1,000 สูงสุด SP"
 	},
 	{
 		"id": -1000002008,
 		"key": "trainer008",
-		"en|ch|tc|kr": "-1,000 สูงสุด SP"
+		"en|ch|tc|kr": "[icon:nianli] -1,000 สูงสุด SP"
 	},
 	{
 		"id": -1000002009,
 		"key": "trainer009",
-		"en|ch|tc|kr": "+100 พื้นฐานทั้งหมด"
+		"en|ch|tc|kr": "[icon:daoli] +100 พื้นฐานทั้งหมด"
 	},
 	{
 		"id": -1000002010,
 		"key": "trainer010",
-		"en|ch|tc|kr": "-100 พื้นฐานทั้งหมด"
+		"en|ch|tc|kr": "[icon:daoli] -100 พื้นฐานทั้งหมด"
 	},
 	{
 		"id": -1000002011,
 		"key": "trainer011",
-		"en|ch|tc|kr": "พลังโจมตี +10,000"
+		"en|ch|tc|kr": "[icon:gongji] พลังโจมตี +10,000"
 	},
 	{
 		"id": -1000002012,
 		"key": "trainer012",
-		"en|ch|tc|kr": "-10,000 การโจมตี"
+		"en|ch|tc|kr": "[icon:gongji] -10,000 การโจมตี"
 	},
 	{
 		"id": -1000002013,
 		"key": "trainer013",
-		"en|ch|tc|kr": "+1,000 พลังป้องกัน"
+		"en|ch|tc|kr": "[icon:fangyu] +1,000 พลังป้องกัน"
 	},
 	{
 		"id": -1000002014,
 		"key": "trainer014",
-		"en|ch|tc|kr": "-1,000 การป้องกัน"
+		"en|ch|tc|kr": "[icon:fangyu] -1,000 การป้องกัน"
 	},
 	{
 		"id": -1000002015,
 		"key": "trainer015",
-		"en|ch|tc|kr": "เทเลพอร์ต"
+		"en|ch|tc|kr": "[icon:yisu] เทเลพอร์ต"
 	},
 	{
 		"id": -1000002016,
 		"key": "trainer016",
-		"en|ch|tc|kr": "+1,000,000 เงิน"
+		"en|ch|tc|kr": "[icon:zm_lingshi] +1,000,000 เงิน"
 	},
 	{
 		"id": -1000002017,
 		"key": "trainer017",
-		"en|ch|tc|kr": "-1,000,000 เงิน"
+		"en|ch|tc|kr": "[icon:zm_lingshi] -1,000,000 เงิน"
 	},
 	{
 		"id": -1000002018,
 		"key": "trainer018",
-		"en|ch|tc|kr": "+1,000 องศา"
+		"en|ch|tc|kr": "[icon:zm_mingyu] +1,000 องศา"
 	},
 	{
 		"id": -1000002019,
 		"key": "trainer019",
-		"en|ch|tc|kr": "-1,000 องศา"
+		"en|ch|tc|kr": "[icon:zm_mingyu] -1,000 องศา"
 	},
 	{
 		"id": -1000002020,
 		"key": "trainer020",
-		"en|ch|tc|kr": "+100,000 เงินสมทบ"
+		"en|ch|tc|kr": "[icon:zm_zhongchengdu] +100,000 เงินสมทบ"
 	},
 	{
 		"id": -1000002021,
 		"key": "trainer021",
-		"en|ch|tc|kr": "-100,000 เงินสมทบ"
+		"en|ch|tc|kr": "[icon:zm_zhongchengdu] -100,000 เงินสมทบ"
 	},
 	{
 		"id": -1000002022,
 		"key": "trainer022",
-		"en|ch|tc|kr": "+100,000 แต้มความสามารถ"
+		"en|ch|tc|kr": "[icon:jineng] +100,000 แต้มความสามารถ"
 	},
 	{
 		"id": -1000002023,
 		"key": "trainer023",
-		"en|ch|tc|kr": "-100,000 คะแนนความสามารถ"
+		"en|ch|tc|kr": "[icon:jineng] -100,000 คะแนนความสามารถ"
 	},
 	{
 		"id": -1000002024,
 		"key": "trainer024",
-		"en|ch|tc|kr": "เล่นเกมต่อ"
+		"en|ch|tc|kr": "[icon:chixushijian] เล่นเกมต่อ"
 	},
 	{
 		"id": -1000002025,
 		"key": "trainer025",
-		"en|ch|tc|kr": "หยุดเกม"
+		"en|ch|tc|kr": "[icon:chixushijian] หยุดเกม"
 	},
 	{
 		"id": -1000002026,
 		"key": "trainer026",
-		"en|ch|tc|kr": "ความเร็วของเกม x1"
+		"en|ch|tc|kr": "[icon:gongsu] ความเร็วของเกม x1"
 	},
 	{
 		"id": -1000002027,
 		"key": "trainer027",
-		"en|ch|tc|kr": "ความเร็วของเกม x2"
+		"en|ch|tc|kr": "[icon:gongsu] ความเร็วของเกม x2"
 	},
 	{
 		"id": -1000002028,
 		"key": "trainer028",
-		"en|ch|tc|kr": "ความเร็วของเกม x3"
+		"en|ch|tc|kr": "[icon:gongsu] ความเร็วของเกม x3"
 	},
 	{
 		"id": -1000002029,
 		"key": "trainer029",
-		"en|ch|tc|kr": "ระดับขึ้น"
+		"en|ch|tc|kr": "[icon:daoli] ระดับขึ้น"
 	},
 	{
 		"id": -1000002030,
 		"key": "trainer030",
-		"en|ch|tc|kr": "ลดระดับลง"
+		"en|ch|tc|kr": "[icon:daoli] ลดระดับลง"
 	},
 	{
 		"id": -1000002031,
 		"key": "trainer031",
-		"en|ch|tc|kr": "+10,000 ประสบการณ์"
+		"en|ch|tc|kr": "[icon:daodian] +10,000 ประสบการณ์"
 	},
 	{
 		"id": -1000002032,
 		"key": "trainer032",
-		"en|ch|tc|kr": "+100 อายุขัย"
+		"en|ch|tc|kr": "[icon:shouming] +100 อายุขัย"
 	},
 	{
 		"id": -1000002033,
 		"key": "trainer033",
-		"en|ch|tc|kr": "-100 ปี"
+		"en|ch|tc|kr": "[icon:shouming] -100 ปี"
 	},
 	{
 		"id": -1000002034,
 		"key": "trainer034",
-		"en|ch|tc|kr": "+1,000 ความเร็วในการเดินทาง"
+		"en|ch|tc|kr": "[icon:yisu] +1,000 ความเร็วในการเดินทาง"
 	},
 	{
 		"id": -1000002035,
 		"key": "trainer035",
-		"en|ch|tc|kr": "-1,000 ความเร็วในการเดินทาง"
+		"en|ch|tc|kr": "[icon:yisu] -1,000 ความเร็วในการเดินทาง"
 	},
 	{
 		"id": -1000002036,
 		"key": "trainer036",
-		"en|ch|tc|kr": "+10 ระยะการมอง"
+		"en|ch|tc|kr": "[icon:fanwei] +10 ระยะการมอง"
 	},
 	{
 		"id": -1000002037,
 		"key": "trainer037",
-		"en|ch|tc|kr": "-10 ระยะการมอง"
+		"en|ch|tc|kr": "[icon:fanwei] -10 ระยะการมอง"
 	},
 	{
 		"id": -1000002038,
@@ -212,12 +212,12 @@
 	{
 		"id": -1000002042,
 		"key": "trainer042",
-		"en|ch|tc|kr": "+10,000 ชื่อเสียง"
+		"en|ch|tc|kr": "[icon:shengwang] +10,000 ชื่อเสียง"
 	},
 	{
 		"id": -1000002043,
 		"key": "trainer043",
-		"en|ch|tc|kr": "-10,000 ชื่อเสียง"
+		"en|ch|tc|kr": "[icon:shengwang] -10,000 ชื่อเสียง"
 	},
 	{
 		"id": -1000002044,
@@ -227,7 +227,7 @@
 	{
 		"id": -1000002045,
 		"key": "trainer045",
-		"en|ch|tc|kr": "เพิ่มไอเท็มที่ล้ำสมัยลงในสินค้าคงคลังของคุณ!"
+		"en|ch|tc|kr": "[icon:liandan] เพิ่มไอเท็มที่ล้ำสมัยลงในสินค้าคงคลังของคุณ!"
 	},
 	{
 		"id": -1000002046,
@@ -237,12 +237,12 @@
 	{
 		"id": -1000002047,
 		"key": "trainer047",
-		"en|ch|tc|kr": "กลายเป็นเจ้าเมือง"
+		"en|ch|tc|kr": "[icon:zm_lingdi] กลายเป็นเจ้าเมือง"
 	},
 	{
 		"id": -1000002048,
 		"key": "trainer048",
-		"en|ch|tc|kr": "NPC จำนวน: {0:#,##0}"
+		"en|ch|tc|kr": "[icon:zm_renshu] NPC จำนวน: {0:#,##0}"
 	},
 	{
 		"id": -1000002049,
@@ -273,26 +273,6 @@
 		"id": -1000002054,
 		"key": "trainer054",
 		"en|ch|tc|kr": "{0:#,##0} :การขุด [icon:kuangcai]"
-	},
-	{
-		"id": -1000002055,
-		"key": "trainer055",
-		"en|ch|tc|kr": "ไม่มีอาวุธพระเจ้า"
-	},
-	{
-		"id": -1000002056,
-		"key": "trainer056",
-		"en|ch|tc|kr": "ปีศาจปีศาจ"
-	},
-	{
-		"id": -1000002057,
-		"key": "trainer057",
-		"en|ch|tc|kr": "พระเจ้าตา"
-	},
-	{
-		"id": -1000002058,
-		"key": "trainer058",
-		"en|ch|tc|kr": "จี้ราศีมีน"
 	},
 	{
 		"id": "-1000002059",
@@ -463,5 +443,215 @@
 		"id": "-1000002092",
 		"key": "trainer_lbl_area",
 		"en|ch|tc|kr": "พื้นที่ {0}:"
+	},
+	{
+		"id": -1000002093,
+		"key": "trainer_page_paths",
+		"en|ch|tc|kr": "[icon:daoli] เส้นทางการบำเพ็ญ: บุญกุศล ใจเต๋า จิตสัมผัส กาย ชี่ ธาตุกาย งานช่าง"
+	},
+	{
+		"id": -1000002094,
+		"key": "trainer_page_world",
+		"en|ch|tc|kr": "[icon:zm_fanrongdu] โลก: เงินกู้ ค่าหัว การซ่อนตัว ทีม ราคา"
+	},
+	{
+		"id": -1000002095,
+		"key": "trainer_sec_paths",
+		"en|ch|tc|kr": "[icon:daoli] เส้นทาง:"
+	},
+	{
+		"id": -1000002096,
+		"key": "trainer_sec_crafts",
+		"en|ch|tc|kr": "[icon:lianqi] งานช่าง:"
+	},
+	{
+		"id": -1000002097,
+		"key": "trainer_sec_world",
+		"en|ch|tc|kr": "[icon:zm_lingdi] โลก:"
+	},
+	{
+		"id": -1000002098,
+		"key": "trainer_off",
+		"en|ch|tc|kr": "(ปิดในการตั้งค่า S&M)"
+	},
+	{
+		"id": -1000002099,
+		"key": "trainer_yes",
+		"en|ch|tc|kr": "ใช่"
+	},
+	{
+		"id": -1000002100,
+		"key": "trainer_no",
+		"en|ch|tc|kr": "ไม่"
+	},
+	{
+		"id": -1000002101,
+		"key": "trainer_src",
+		"en|ch|tc|kr": "เทรนเนอร์"
+	},
+	{
+		"id": -1000002102,
+		"key": "trainer_lbl_merit",
+		"en|ch|tc|kr": "[icon:xingyun] บุญกุศล: {0} ({1})"
+	},
+	{
+		"id": -1000002103,
+		"key": "trainer_merit_add",
+		"en|ch|tc|kr": "[icon:xingyun] +1,000 บุญกุศล"
+	},
+	{
+		"id": -1000002104,
+		"key": "trainer_merit_sub",
+		"en|ch|tc|kr": "[icon:xingyun] -1,000 บุญกุศล"
+	},
+	{
+		"id": -1000002105,
+		"key": "trainer_lbl_heart",
+		"en|ch|tc|kr": "[icon:xinqing] ใจเต๋า: {0} ({1})"
+	},
+	{
+		"id": -1000002106,
+		"key": "trainer_heart_add",
+		"en|ch|tc|kr": "[icon:xinqing] +100 ใจเต๋า"
+	},
+	{
+		"id": -1000002107,
+		"key": "trainer_heart_sub",
+		"en|ch|tc|kr": "[icon:xinqing] -100 ใจเต๋า"
+	},
+	{
+		"id": -1000002108,
+		"key": "trainer_lbl_sense",
+		"en|ch|tc|kr": "[icon:nianli] จิตสัมผัส: {0} ({1})"
+	},
+	{
+		"id": -1000002109,
+		"key": "trainer_sense_add",
+		"en|ch|tc|kr": "[icon:nianli] +1,000 จิตสัมผัส"
+	},
+	{
+		"id": -1000002110,
+		"key": "trainer_sense_sub",
+		"en|ch|tc|kr": "[icon:nianli] -1,000 จิตสัมผัส"
+	},
+	{
+		"id": -1000002111,
+		"key": "trainer_lbl_body",
+		"en|ch|tc|kr": "[icon:hudun] ฝึกกาย: {0} (exp {1})"
+	},
+	{
+		"id": -1000002112,
+		"key": "trainer_body_exp",
+		"en|ch|tc|kr": "[icon:hudun] +1 ระดับ exp"
+	},
+	{
+		"id": -1000002113,
+		"key": "trainer_body_break",
+		"en|ch|tc|kr": "[icon:hudun] ระดับถัดไป"
+	},
+	{
+		"id": -1000002114,
+		"key": "trainer_lbl_qi",
+		"en|ch|tc|kr": "[icon:lingli] ชี่: {0}"
+	},
+	{
+		"id": -1000002115,
+		"key": "trainer_qi_add",
+		"en|ch|tc|kr": "[icon:lingli] +10,000 ชี่"
+	},
+	{
+		"id": -1000002116,
+		"key": "trainer_qi_sub",
+		"en|ch|tc|kr": "[icon:lingli] -10,000 ชี่"
+	},
+	{
+		"id": -1000002117,
+		"key": "trainer_lbl_const",
+		"en|ch|tc|kr": "[icon:jiankang] ธาตุกาย: {0}"
+	},
+	{
+		"id": -1000002118,
+		"key": "trainer_const_add",
+		"en|ch|tc|kr": "[icon:jiankang] ปลุกทั้งหมด ขั้น +1"
+	},
+	{
+		"id": -1000002119,
+		"key": "trainer_lbl_craft",
+		"en|ch|tc|kr": "{0}: {1} (exp {2})"
+	},
+	{
+		"id": -1000002120,
+		"key": "trainer_craft_rank",
+		"en|ch|tc|kr": "[icon:daoli] ยศ +1"
+	},
+	{
+		"id": -1000002121,
+		"key": "trainer_lbl_loan",
+		"en|ch|tc|kr": "[icon:zm_lingshi] เงินกู้: {0} (บัญชีดำ: {1})"
+	},
+	{
+		"id": -1000002122,
+		"key": "trainer_loan_clear",
+		"en|ch|tc|kr": "[icon:zm_lingshi] ล้างเงินกู้และบัญชีดำ"
+	},
+	{
+		"id": -1000002123,
+		"key": "trainer_lbl_bounty",
+		"en|ch|tc|kr": "[icon:gongji] ค่าหัวของคุณ: {0} ({1} หิน)"
+	},
+	{
+		"id": -1000002124,
+		"key": "trainer_bounty_clear",
+		"en|ch|tc|kr": "[icon:gongji] ถอนค่าหัว"
+	},
+	{
+		"id": -1000002125,
+		"key": "trainer_lbl_tal",
+		"en|ch|tc|kr": "[icon:huafu] ยันต์ซ่อนตัว: {0} ({1} เดือน)"
+	},
+	{
+		"id": -1000002126,
+		"key": "trainer_tal_pick",
+		"en|ch|tc|kr": "ใช้ยันต์..."
+	},
+	{
+		"id": -1000002127,
+		"key": "trainer_tal_end",
+		"en|ch|tc|kr": "[icon:huafu] ยุติยันต์"
+	},
+	{
+		"id": -1000002128,
+		"key": "trainer_lbl_team",
+		"en|ch|tc|kr": "[icon:zm_renshu] ทีมของคุณ: {0} คน"
+	},
+	{
+		"id": -1000002129,
+		"key": "trainer_team_dismiss",
+		"en|ch|tc|kr": "[icon:zm_renshu] ยุบทีม"
+	},
+	{
+		"id": -1000002130,
+		"key": "trainer_lbl_price",
+		"en|ch|tc|kr": "[icon:zm_fanrongdu] ดัชนีราคาโลก: {0}"
+	},
+	{
+		"id": -1000002131,
+		"key": "trainer_price_add",
+		"en|ch|tc|kr": "[icon:zm_fanrongdu] ราคาโลก +10%"
+	},
+	{
+		"id": -1000002132,
+		"key": "trainer_price_sub",
+		"en|ch|tc|kr": "[icon:zm_fanrongdu] ราคาโลก -10%"
+	},
+	{
+		"id": -1000002133,
+		"key": "trainer_anima_btn",
+		"en|ch|tc|kr": "[icon:lianqi] อาวุธเทพ (หน้า 4)"
+	},
+	{
+		"id": -1000002134,
+		"key": "trainer_lbl_anima",
+		"en|ch|tc|kr": "[icon:lianqi] อาวุธเทพ:"
 	}
 ]

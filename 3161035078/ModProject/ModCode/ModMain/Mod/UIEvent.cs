@@ -105,6 +105,9 @@ namespace MOD_nE7UL2.Mod
                             // right under the tax button, above the game's task panel ("Newest")
                             if (EstateEvent.Enabled)
                                 ui.AddButton(ui.LastCol - 5, ui.FirstRow + 5, () => EstateEvent.OpenPlots(ui.UI.town), GameTool.LS("estate_button")).Size(300, 36);
+                            //the talisman shop of the town (NpcConcealEvent: concealment talismans), under the plots
+                            if (NpcConcealEvent.Enabled)
+                                ui.AddButton(ui.LastCol - 5, ui.FirstRow + 7, () => NpcConcealEvent.OpenShop(ui.UI.town), GameTool.LS("conceal_shop_button")).Size(300, 36);
                         }
                     }
                 }, 1);

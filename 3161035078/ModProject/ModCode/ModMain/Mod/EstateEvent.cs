@@ -457,7 +457,9 @@ namespace MOD_nE7UL2.Mod
         public static double PriceRate => SMGlobalConfigsEvent.Rate(c => c.EstatePriceRate);
         public static double TaxRate => SMGlobalConfigsEvent.Rate(c => c.EstateTaxRate);
 
-        public static long LandPrice(MapBuildTown town, Plot p) => Payable((long)Math.Round(BaseLandPrice(PriceTax(town), DistrictOf(p.District).Code, p.Prosperity) * PriceRate));
+        public static long LandPrice(MapBuildTown town, Plot p) => LandPrice(p, PriceTax(town), PriceRate);
+        /// <summary>LandPrice with the price tax of the town and the S&amp;M rate already read (a scan of the plots of a town).</summary>
+        public static long LandPrice(Plot p, int priceTax, double priceRate) => Payable((long)Math.Round(BaseLandPrice(priceTax, DistrictOf(p.District).Code, p.Prosperity) * priceRate));
         public static long BuildCost(MapBuildTown town, int level) => Payable((long)Math.Round(BaseBuildCost(PriceTax(town), level) * PriceRate));
         public static long HouseTax(MapBuildTown town, Plot p, int level = 0) =>
             (long)Math.Round(HouseTax(MapBuildPropertyEvent.GetBaseTax(town), level > 0 ? level : p.Level, DistrictOf(p.District).Code) * TaxRate);
@@ -741,7 +743,7 @@ namespace MOD_nE7UL2.Mod
             var owners = Owners();
             if (!owners.TryGetValue(id, out var h) || h.plot.OwnerId != id || h.plot.Level <= 0)
                 return (null, null);
-            return (ModMain.Store.Towns.FirstOrDefault(x => x.buildData.id == h.townId), h.plot);
+            return (ModMain.Store.Town(h.townId), h.plot);
         }
 
         // the houses by owner, made again when a house changes hands (Touch) or a month passes: the monthly NPC
@@ -797,7 +799,7 @@ namespace MOD_nE7UL2.Mod
         {
             var area = wunit.GetUnitPosAreaId();
             var here = wunit.GetMapBuild<MapBuildTown>();
-            var towns = ModMain.Store.Towns.Where(x => x.gridData.areaBaseID == area).ToList();
+            var towns = ModMain.Store.TownsInArea(area).ToList();
             if (towns.Count == 0 && here != null) towns.Add(here);
             var wantCity = wunit.GetGradeLvl() >= Conf.Growth.NpcCityGrade;
             return towns.OrderBy(x => x.IsCity() == wantCity ? 0 : 1)
@@ -850,8 +852,12 @@ namespace MOD_nE7UL2.Mod
                     var me = Player?.GetUnitId();
                     if (e.Plots.Count(x => x.OwnerId != null && x.OwnerId != me) >= e.Plots.Count * gr.NpcShare)
                         continue;
+                    // the price index of the town once (PriceTax, PriceRate), not for every plot
+                    var tax = PriceTax(town);
+                    var rate = PriceRate;
+                    var build = BuildCost(town, 1);
                     var plot = e.Plots.Where(x => x.OwnerId == null && x.Level == 0)
-                        .Where(x => LandPrice(town, x) + BuildCost(town, 1) <= budget)
+                        .Where(x => LandPrice(x, tax, rate) + build <= budget)
                         .OrderByDescending(x => x.Prosperity).ThenBy(x => x.Index).FirstOrDefault();
                     if (plot != null && Buy(town, plot, wunit) == BuildResult.Ok)
                         return "buy";

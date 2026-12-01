@@ -242,7 +242,7 @@
 	{
 		"id": -1000001048,
 		"key": "smcfgs048",
-		"en|ch|tc|kr": "(Bắt buộc RAM: {0}MB)"
+		"en|ch|tc|kr": "(Ước tính: RAM ~{0}MB, ~{1} giây mỗi tháng)"
 	},
 	{
 		"id": -1000001049,
@@ -978,5 +978,15 @@
 		"id": -1000001245,
 		"key": "smcfgs245",
 		"en|ch|tc|kr": "Ẩn thông tin NPC: cửa sổ NPC chỉ hiện những gì bạn cảm nhận được (chênh lệch cảnh giới, thần thức, ngộ tính, khí vận) và những gì NPC cho bạn biết (thân mật, tên sau khi chào hỏi). Dò xét gần kẻ mạnh hơn nhiều có thể bị phản phệ; tu sĩ thù địch tìm bạn bằng cảm tri so với ẩn nặc của bạn (bùa). Tắt: mọi NPC hiện đầy đủ."
+	},
+	{
+		"id": -1000001246,
+		"key": "smcfgs246",
+		"en|ch|tc|kr": "(Chỉ NPC trong 3 vùng; NPC ở xa ngừng phát triển. ~-9% thời gian/tháng)"
+	},
+	{
+		"id": -1000001247,
+		"key": "smcfgs247",
+		"en|ch|tc|kr": "(Chợ chỉ trong 2 vùng. Tắt: ~+3% thời gian/tháng, RAM +3%)"
 	}
 ]

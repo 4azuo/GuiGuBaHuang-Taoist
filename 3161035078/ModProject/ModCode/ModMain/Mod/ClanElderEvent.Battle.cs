@@ -139,6 +139,25 @@ namespace MOD_nE7UL2.Mod
             return max <= 0 ? 1 : Math.Max(0, c.data.hp) / (double)max;
         }
 
+        /// <summary>The inputs of the betrayal of each elder in the battle (tests, log).</summary>
+        public static string BetrayState()
+        {
+            if (warFight == null) return "no war fight";
+            var ours = Unit(warFight.Ours); var theirs = Unit(warFight.Theirs);
+            var playerHp = HpShare(ModBattleEvent.PlayerUnit);
+            var theirHp = HpShare(Unit(warFight.TheirFighter).GetBattleUnit());
+            return $"turncoats {turncoats.Count}/{Conf.BetrayMax}, seconds {WarSeconds}, power {PowerOurs:0} / {PowerTheirs:0}, hp {playerHp:0.00} / {theirHp:0.00}; " + string.Join("; ", battleElders.Select(b =>
+            {
+                var u = Unit(b.Post.UnitId);
+                var own = b.PlayerSide ? ours : theirs;
+                var other = b.PlayerSide ? theirs : ours;
+                var motive = BetrayMotive(BadNature(u), b.Post.Unpaid, Intim(u, own), Intim(u, other));
+                var chance = BetrayChance(motive, WarSeconds, b.Post.Loyalty, Month - b.Post.Since, b.PlayerSide ? playerHp : theirHp,
+                    b.PlayerSide ? PowerOurs : PowerTheirs, b.PlayerSide ? PowerTheirs : PowerOurs);
+                return $"{u?.GetName()}: dead {b.Unit == null || b.Unit.isDie}, post {Instance.Elders.Contains(b.Post)}, alive {Alive(u)}, motive {motive}, loyalty {b.Post.Loyalty}, served {Month - b.Post.Since}, chance {chance:0.###}";
+            }));
+        }
+
         /// <summary>A second of the battle: each elder who could betray rolls its chance (one betrayal a second, BetrayMax a battle).</summary>
         public static bool TryBetray(Func<double> roll)
         {

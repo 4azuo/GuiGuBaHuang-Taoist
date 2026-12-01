@@ -11,7 +11,7 @@ Related objects: `Object/MarketItem.cs` (listing), `NegotiatingDeal.cs` (an offe
 | Property | Meaning |
 |---|---|
 | `MarketStack` | `List<MarketItem>`: SellerId, TownId, PropId, SoleId, Count, SellerPrice, CreateMonth, IsPartialItem (stackable), IsHidden (anonymous) |
-| `NegotiatingDeals` | `List<NegotiatingDeal>`: BuyerId, target listing, items (stones / items), TotalValue |
+| `NegotiatingDeals` | `List<NegotiatingDeal>`: BuyerId, target listing, items (stones / items), TotalValue. The offers of a listing that left the market go with it: `AcceptDeal` removes them (`RemoveDealsOf`) and the month drops those whose listing is gone (`RemoveOrphanDeals`: left by the sales before 6.4.1 and the market reset of `InflationaryEvent`). Read through `MarketItem.Deals` (index by listing, `MarketIndex.DealIndex`, kept up to date by every Add / Remove) |
 | `BoughtItems` | soleID -> month bought (an NPC does not resell it for 12 months) |
 | `PriceHistory` | item id -> last 10 unit prices of deals |
 | `BuyOrders` | `List<BuyOrder>`: TownId, PropId, Count, Price (per item), CreateMonth |

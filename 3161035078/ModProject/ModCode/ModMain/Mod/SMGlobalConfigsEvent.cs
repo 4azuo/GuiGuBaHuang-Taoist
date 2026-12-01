@@ -334,6 +334,10 @@ namespace MOD_nE7UL2.Mod
         {
             base.OnLoadClass(isNew, modId, attr);
             Helper.TaoistStats.Init(modId, ModConst.TAOIST_VERSION, KeepBalanceStats);
+            // the NPC amount of the new worlds: written into the game config at every start (and back to the title screen,
+            // the game loads its configs again), not only when the S&M window is confirmed (else a new world after a restart
+            // had the default amount of the game while S&M showed the player's)
+            ApplyNpcAmount(NPCAmount);
 
             ScoreCalculator.Clear();
             Register(() => slMonstAtk, // x1,000: +8 (x9) = +8,000 P
@@ -663,6 +667,19 @@ namespace MOD_nE7UL2.Mod
         public static int NpcAmountScore(int v) => v - 2000;
 
         /// <summary>
+        /// Estimated peak RAM (working set, MB, rounded to 10) of the game with NPCAmount v, from the performance runs
+        /// (TP-02, scripts/perf/run-perf.ps1, 2026-11-30: 1,000 = 2,600, 2,000 = 2,970, 3,000 = 3,330 MB during the first
+        /// months of a new world); above 3,000 extrapolated.
+        /// </summary>
+        public static int EstimatedRamMb(int v) => (int)Math.Round((2240 + v * 0.36) / 10) * 10;
+
+        /// <summary>
+        /// Estimated seconds of a month passing with NPCAmount v, from the same runs on the test PC (1,000 = 23 s,
+        /// 2,000 = 29 s, 3,000 = 40 s); a slower or faster machine scales it.
+        /// </summary>
+        public static int EstimatedMonthSeconds(int v) => (int)Math.Round(14 + v * 0.0088);
+
+        /// <summary>
         /// Registers one UI component with its score calculator and condition.
         /// </summary>
         private void Register(
@@ -779,7 +796,7 @@ namespace MOD_nE7UL2.Mod
                     slNPCAmount = uiCustom.AddCompositeSlider(col, row++, GameTool.LS("smcfgs047"), 1000, 10000, NPCAmount, GameTool.LS("smcfgs103"));
                     uiCustom.AddText(col + 3, row++, GameTool.LS("smcfgs048")).Format(null, 13).Align(TextAnchor.MiddleLeft).SetWork(new UIItemWork
                     {
-                        Formatter = ActionHelper.WTracedFunc<UIItemBase, object[]>((x) => new string[] { (slNPCAmount.Get().Parse<int>() / 2).ToString() }),
+                        Formatter = ActionHelper.WTracedFunc<UIItemBase, object[]>((x) => new string[] { EstimatedRamMb(slNPCAmount.Get().Parse<int>()).ToString("#,##0"), EstimatedMonthSeconds(slNPCAmount.Get().Parse<int>()).ToString() }),
                     });
                     //
                     row++;
@@ -833,7 +850,7 @@ namespace MOD_nE7UL2.Mod
                     uiCustom.AddButton(col + 1, row + 7, OpenModConfigs, GameTool.LS("smcfgs121")).Size(200, 40);
                     row += 9;
                     tglAllFunctionsApplyToNearestUnits = uiCustom.AddCompositeToggle(col, row++, GameTool.LS("smcfgs138"), AllFunctionsApplyToNearestUnits, GameTool.LS("smcfgs102"));
-                    uiCustom.AddText(col - 1, row++, GameTool.LS("smcfgs135")).Format(null, 13).Align(TextAnchor.MiddleLeft);
+                    uiCustom.AddText(col - 1, row++, GameTool.LS("smcfgs246")).Format(null, 13).Align(TextAnchor.MiddleLeft);
 
                     AddDifButtons();
                 }
@@ -866,7 +883,7 @@ namespace MOD_nE7UL2.Mod
                     slMaxBuyersOnSellingItem = uiCustom.AddCompositeSlider(col, row++, GameTool.LS("smcfgs131"), 1, 20, MaxBuyersOnSellingItem, GameTool.LS("smcfgs132"));
                     uiCustom.AddText(col - 1, row++, GameTool.LS("smcfgs119")).Format(null, 13).Align(TextAnchor.MiddleLeft);
                     tglOnlyActiveOnCurOrNearArea = uiCustom.AddCompositeToggle(col, row++, GameTool.LS("smcfgs134"), OnlyActiveOnCurOrNearArea, GameTool.LS("smcfgs102"));
-                    uiCustom.AddText(col - 1, row++, GameTool.LS("smcfgs135")).Format(null, 13).Align(TextAnchor.MiddleLeft);
+                    uiCustom.AddText(col - 1, row++, GameTool.LS("smcfgs247")).Format(null, 13).Align(TextAnchor.MiddleLeft);
 
                     col = 16; row = 0;
                     uiCustom.AddText(col, row++, SectionTitle("smcfgs020")).Format(SECTION_COLOR, 18, FontStyle.Bold).Align(TextAnchor.MiddleRight);
@@ -1547,7 +1564,14 @@ namespace MOD_nE7UL2.Mod
             CacheHelper.SaveGlobalCache(this);
 
             //edit conf
-            g.conf.npcInitParameters.GetItem(1).value = NPCAmount;
+            ApplyNpcAmount(NPCAmount);
+        }
+
+        /// <summary>The NPC amount of the new worlds into the game config (npcInitParameters, row 1).</summary>
+        public static void ApplyNpcAmount(int amount)
+        {
+            try { g.conf.npcInitParameters.GetItem(1).value = amount; }
+            catch (Exception ex) { DebugHelper.WriteLine(ex); }
         }
 
         /// <summary>The trainer toggle of the open window (promotion pictures: the score without the trainer; not saved

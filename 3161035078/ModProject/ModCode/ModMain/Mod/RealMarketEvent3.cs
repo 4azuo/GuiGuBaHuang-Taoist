@@ -45,6 +45,13 @@ namespace MOD_nE7UL2.Mod
         //data
         public List<MarketItem> MarketStack { get; set; } = new List<MarketItem>();
         public List<NegotiatingDeal> NegotiatingDeals { get; set; } = new List<NegotiatingDeal>();
+
+        /// <summary>The deals by listing (MarketIndex, performance study of arcaneink): kept up to date by every Add / Remove.</summary>
+        private readonly MOD_nE7UL2.Helper.MarketIndex.DealIndex _deals = new MOD_nE7UL2.Helper.MarketIndex.DealIndex();
+
+        /// <summary>The deals of a listing (a new list, in the order of NegotiatingDeals).</summary>
+        public static List<NegotiatingDeal> DealsOf(MarketItem item) =>
+            Instance == null ? new List<NegotiatingDeal>() : Instance._deals.Of(Instance.NegotiatingDeals, item);
         public Dictionary<string, int> BoughtItems { get; set; } = new Dictionary<string, int>();
 
         //configs
@@ -97,6 +104,7 @@ namespace MOD_nE7UL2.Mod
             {
                 deal = new NegotiatingDeal(buyerId, prop);
                 Instance.NegotiatingDeals.Add(deal);
+                Instance._deals.Added(Instance.NegotiatingDeals, deal);
             }
             return deal;
         }
@@ -131,7 +139,7 @@ namespace MOD_nE7UL2.Mod
         /// </summary>
         public static NegotiatingDeal GetNegotiatingHighestValue(MarketItem prop)
         {
-            return prop.Deals.OrderByDescending(x => x.TotalValue).FirstOrDefault();
+            return MOD_nE7UL2.Helper.MarketIndex.Highest(prop.Deals, x => x.TotalValue);
         }
 
         /// <summary>
@@ -139,7 +147,7 @@ namespace MOD_nE7UL2.Mod
         /// </summary>
         public static NegotiatingDeal GetNegotiatingLowestValue(MarketItem prop)
         {
-            return prop.Deals.OrderBy(x => x.TotalValue).FirstOrDefault();
+            return MOD_nE7UL2.Helper.MarketIndex.Lowest(prop.Deals, x => x.TotalValue);
         }
 
         /// <summary>
@@ -221,7 +229,8 @@ namespace MOD_nE7UL2.Mod
         /// </summary>
         public static void CancelWithoutMessage(NegotiatingDeal deal)
         {
-            Instance.NegotiatingDeals.Remove(deal);
+            var removed = Instance.NegotiatingDeals.Remove(deal);
+            Instance._deals.Removed(Instance.NegotiatingDeals, deal, removed);
         }
 
         /// <summary>
@@ -243,6 +252,45 @@ namespace MOD_nE7UL2.Mod
         /// Executes a deal: checks both sides still have money/items (else negative outcomes), transfers item and payment.
         /// </summary>
         public static void AcceptDeal(MarketItem item, NegotiatingDeal deal)
+        {
+            try
+            {
+                AcceptDealCore(item, deal);
+            }
+            finally
+            {
+                // the listing left the market (sold, or the deal failed at the last step): its offers go with it (they
+                // stayed in NegotiatingDeals and in the save for ever, and made every scan of the deals longer)
+                if (item != null && Instance != null && !Instance.MarketStack.Contains(item))
+                    RemoveDealsOf(item);
+            }
+        }
+
+        /// <summary>Removes every offer on a listing, without message (the listing is gone).</summary>
+        public static void RemoveDealsOf(MarketItem item)
+        {
+            if (item == null || Instance == null)
+                return;
+            foreach (var d in item.Deals)
+                CancelWithoutMessage(d);
+        }
+
+        /// <summary>
+        /// Drops the offers on listings no longer in the market (left by the sales before 6.4.1 and by the market reset of
+        /// InflationaryEvent): nothing reads them, they only grew the save and the scans. Returns the count dropped.
+        /// </summary>
+        public static int RemoveOrphanDeals()
+        {
+            if (Instance == null)
+                return 0;
+            var live = new HashSet<MarketItem>(Instance.MarketStack.Where(x => x != null), MOD_nE7UL2.Helper.MarketIndex.RefComparer<MarketItem>.Instance);
+            var n = Instance.NegotiatingDeals.RemoveAll(x => x == null || x.TargetProp == null || !live.Contains(x.TargetProp));
+            if (n > 0)
+                Instance._deals.Invalidate();
+            return n;
+        }
+
+        private static void AcceptDealCore(MarketItem item, NegotiatingDeal deal)
         {
             if (item == null || deal == null)
             {
@@ -527,6 +575,7 @@ namespace MOD_nE7UL2.Mod
                 //remove error
                 //DebugHelper.WriteLine("1");
                 MarketStack.RemoveAll(x => x == null);
+                RemoveOrphanDeals();
                 foreach (var item in MarketStack.ToArray())
                 {
                     //cancel
@@ -559,16 +608,19 @@ namespace MOD_nE7UL2.Mod
 
                 //add item
                 //DebugHelper.WriteLine("2");
+                // the listings by town / seller and the (seller, item) pairs counted once (they were scanned for each town,
+                // seller and item: performance study of arcaneink), kept up to date with the listings added below
+                var listings = new MOD_nE7UL2.Helper.MarketIndex.ListingIndex(MarketStack);
                 foreach (var wunitsInTown in wunitsInTowns)
                 {
                     //DebugHelper.WriteLine("2.1");
-                    var countSeller = MarketStack.Count(x => x.TownId == wunitsInTown.Key);
+                    var countSeller = listings.Town(wunitsInTown.Key);
                     if (countSeller < SMLocalConfigsEvent.Instance.Configs.MaxSellersEachTown)
                     {
                         foreach (var seller in wunitsInTown.Value)
                         {
                             var sellerId = seller.GetUnitId();
-                            var countItemBySeller = MarketStack.Count(x => x.SellerId == sellerId);
+                            var countItemBySeller = listings.Seller(sellerId);
                             if (!seller.IsPlayer() && CommonTool.Random(0f, 100f).IsBetween(0f, sellerJoinRate) &&
                                 countItemBySeller < SMLocalConfigsEvent.Instance.Configs.MaxItemsOnSeller.Parse<int>())
                             {
@@ -577,7 +629,7 @@ namespace MOD_nE7UL2.Mod
                                     .Where(x =>
                                         IsSellableItem(x) &&
                                         !BoughtItems.ContainsKey(x.soleID) &&
-                                        !MarketStack.Any(z => z.SellerId == sellerId && z.SoleId == x.soleID) &&
+                                        !listings.Listed(sellerId, x.soleID) &&
                                         CommonTool.Random(0f, 100f).IsBetween(0f, (7 - x.propsInfoBase.level) * Configs.SellRateDependOnGrade))
                                     .Take(SMLocalConfigsEvent.Instance.Configs.MaxItemsOnSeller.Parse<int>() - countItemBySeller)
                                     .Select(x => new MarketItem
@@ -599,6 +651,7 @@ namespace MOD_nE7UL2.Mod
                                 {
                                     //DebugHelper.WriteLine("2.1.2");
                                     MarketStack.AddRange(props);
+                                    foreach (var p in props) listings.Add(p);
 
                                     countSeller++;
                                     if (countSeller >= SMLocalConfigsEvent.Instance.Configs.MaxSellersEachTown)

@@ -28,7 +28,8 @@ namespace MOD_nE7UL2.Object
         {
             get
             {
-                return RealMarketEvent3.Instance.NegotiatingDeals.Where(x => x.TargetProp == this).ToList();
+                // indexed by listing (MarketIndex.DealIndex): the filter over every deal ran for each read
+                return RealMarketEvent3.DealsOf(this);
             }
         }
         [JsonIgnore]

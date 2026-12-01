@@ -10,7 +10,7 @@ The money side of the household is [FamilyFundEvent](FamilyFundEvent.md).
 
 | Property | Meaning |
 |---|---|
-| `Children` | `List<Child>`: Id, FatherId, MotherId, FatherName, MotherName, BirthMonth, UnitId (null until grown, "-" when creation failed) |
+| `Children` | `List<Child>`: Id, FatherId, MotherId, FatherName, MotherName, BirthMonth, UnitId (null until grown, "-" when creation failed), Name (the name parts, given at birth), Sex (1 male, 2 female, at birth) |
 | `Marriages` | marriages made by the mod |
 | `InheritDeclinedMonth` | month the player last refused to pass on (-1 none) |
 | `Generation` | generation of the player (1 at start) |
@@ -53,15 +53,23 @@ BirthChance(lived, avgGrade, born) = 0 if born >= 4 or lived >= 0.8
 
 **Marry**: single NPCs in random order, each with `MarryChance`; `FindPartner`: same area, single, of age with 20+ years left, grade within 2, not of the same blood (the unit and its ancestors, 3 generations), opposite sex unless same-sex allowed; best by `intimacy + 50 if same alignment + Random(0, 30)`. `SetMarried`: the game's Married relation both ways; log `log_family_married` when the player or the player's family is involved.
 
-**Births**: couples of opposite sex (NPCs and the player), each couple once: `BirthChance` roll -> `Birth`: a `Child` record; log `log_family_birth`; the player's child: drama `family_birth` (not during a skip / battle).
+**Births**: couples of opposite sex (NPCs and the player), each couple once: `BirthChance` roll -> `Birth`: a `Child` record; log `log_family_birth`; the player's child: drama `family_birth` (not during a skip / battle). The child is **named at birth** (`NameChild`: a sex rolled, a given name of the game `g.conf.npcNameFirst.RandomName(sex)`, the surname by `ChildSurname`; the drama tells the name, `family_child_named`); the records of an old save get their name on the first month (`OnMonthly`).
 
-**GrowUp** (16 years later): `g.world.run.npc.AddUnit(1, 1)` (a grade-1 NPC); surname = first part of the father's / mother's recorded name (before a space, or the first character); age 16; Talent = parents' average +-10; alignment = parents' average; placed within 3 of a living parent; `LinkParents` (parent array, parents' children lists); the player's child: +200 intimacy toward the player and drama `family_grown`; log `log_family_grown`.
+**GrowUp** (16 years later): `g.world.run.npc.AddUnit(1, 1)` (a grade-1 NPC) of the sex given at birth (`ForcedSex`: Harmony postfix on `ConfRoleAttributeCoefficient.UnitRandomSex`, `FamilyPatches`), the name given at birth; age 16; Talent = parents' average +-10; alignment = parents' average; placed within 3 of a living parent; `LinkParents` (parent array, parents' children lists); the player's child: +200 intimacy toward the player and drama `family_grown`; log `log_family_grown`.
 
 `IsFamilyOfPlayer(u)`: the player's companion or a grown child of the player. `Family(u)`: parents, spouse, children (game + mod records), unborn, siblings (game brothers + other children of the parents).
 
 ## Family tree (`OpenFamily(u)`)
 
 Opened from the household accounts window ([FamilyFundEvent](FamilyFundEvent.md)). The game's `NPCInfoRelation` screen (it shows the relations set by the mod), plus a note bottom left with what only the mod knows: unborn children (`family_unborn`, years to adult) and siblings (`family_siblings`, `family_dead` for the dead).
+
+## Descendants on the NPC info (`FamilyTree`)
+
+The family tab of the NPC info (`OnOpenUIEnd` NPCInfo -> `FamilyTree.Draw`): a tree of texts on the free top right part of
+the game's tree (no portraits): the unit, its children (NPCs and the children not grown up yet, greyed, `family_tree_young`)
+and their children, eldest first, each "name (age)" (`family_tree_node`), lines joining a parent to its children; at most
+18 rows (`family_tree_more` below). Hidden NPC info ([NpcConcealEvent](NpcConcealEvent.md)): the children from I3, the
+grandchildren from I4 (full view: all).
 
 ## Clan revenge
 

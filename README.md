@@ -141,7 +141,8 @@ Open bugs of the mods: [docs/Known-Issues.md](docs/Known-Issues.md).
 ## Credits
 
 Thanks to [vuphuong878](https://steamcommunity.com/id/vuphuong878/) for the Chinese and Vietnamese translations, and to
-Korland for the Russian translation.
+Korland for the Russian translation. Thanks to arcaneink for profiling the month processing on big worlds and for the
+performance study (market listings and deals, teams, town councils) behind its optimizations.
 
 ※ Sorry for my English (^_-)-☆
 

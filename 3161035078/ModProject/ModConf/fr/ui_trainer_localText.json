@@ -12,182 +12,182 @@
 	{
 		"id": -1000002002,
 		"key": "trainer002",
-		"en|ch|tc|kr": "Récupérer TOUT"
+		"en|ch|tc|kr": "[icon:huifutili] Récupérer TOUT"
 	},
 	{
 		"id": -1000002003,
 		"key": "trainer003",
-		"en|ch|tc|kr": "+100 000 Max HP"
+		"en|ch|tc|kr": "[icon:jiankang] +100 000 Max HP"
 	},
 	{
 		"id": -1000002004,
 		"key": "trainer004",
-		"en|ch|tc|kr": "-100 000 Max HP"
+		"en|ch|tc|kr": "[icon:jiankang] -100 000 Max HP"
 	},
 	{
 		"id": -1000002005,
 		"key": "trainer005",
-		"en|ch|tc|kr": "+10 000 Max MP"
+		"en|ch|tc|kr": "[icon:lingli] +10 000 Max MP"
 	},
 	{
 		"id": -1000002006,
 		"key": "trainer006",
-		"en|ch|tc|kr": "-10 000 Max MP"
+		"en|ch|tc|kr": "[icon:lingli] -10 000 Max MP"
 	},
 	{
 		"id": -1000002007,
 		"key": "trainer007",
-		"en|ch|tc|kr": "+1 000 Max SP"
+		"en|ch|tc|kr": "[icon:nianli] +1 000 Max SP"
 	},
 	{
 		"id": -1000002008,
 		"key": "trainer008",
-		"en|ch|tc|kr": "-1 000 Max SP"
+		"en|ch|tc|kr": "[icon:nianli] -1 000 Max SP"
 	},
 	{
 		"id": -1000002009,
 		"key": "trainer009",
-		"en|ch|tc|kr": "+100 TOUTES les bases"
+		"en|ch|tc|kr": "[icon:daoli] +100 TOUTES les bases"
 	},
 	{
 		"id": -1000002010,
 		"key": "trainer010",
-		"en|ch|tc|kr": "-100 TOUTES les bases"
+		"en|ch|tc|kr": "[icon:daoli] -100 TOUTES les bases"
 	},
 	{
 		"id": -1000002011,
 		"key": "trainer011",
-		"en|ch|tc|kr": "+10 000 Attaque"
+		"en|ch|tc|kr": "[icon:gongji] +10 000 Attaque"
 	},
 	{
 		"id": -1000002012,
 		"key": "trainer012",
-		"en|ch|tc|kr": "-10 000 Attaque"
+		"en|ch|tc|kr": "[icon:gongji] -10 000 Attaque"
 	},
 	{
 		"id": -1000002013,
 		"key": "trainer013",
-		"en|ch|tc|kr": "+1 000 Défense"
+		"en|ch|tc|kr": "[icon:fangyu] +1 000 Défense"
 	},
 	{
 		"id": -1000002014,
 		"key": "trainer014",
-		"en|ch|tc|kr": "-1 000 Défense"
+		"en|ch|tc|kr": "[icon:fangyu] -1 000 Défense"
 	},
 	{
 		"id": -1000002015,
 		"key": "trainer015",
-		"en|ch|tc|kr": "Téléportation"
+		"en|ch|tc|kr": "[icon:yisu] Téléportation"
 	},
 	{
 		"id": -1000002016,
 		"key": "trainer016",
-		"en|ch|tc|kr": "+1 000 000 d'argent"
+		"en|ch|tc|kr": "[icon:zm_lingshi] +1 000 000 d'argent"
 	},
 	{
 		"id": -1000002017,
 		"key": "trainer017",
-		"en|ch|tc|kr": "-1 000 000 d'argent"
+		"en|ch|tc|kr": "[icon:zm_lingshi] -1 000 000 d'argent"
 	},
 	{
 		"id": -1000002018,
 		"key": "trainer018",
-		"en|ch|tc|kr": "+1 000 degrés"
+		"en|ch|tc|kr": "[icon:zm_mingyu] +1 000 degrés"
 	},
 	{
 		"id": -1000002019,
 		"key": "trainer019",
-		"en|ch|tc|kr": "-1 000 degrés"
+		"en|ch|tc|kr": "[icon:zm_mingyu] -1 000 degrés"
 	},
 	{
 		"id": -1000002020,
 		"key": "trainer020",
-		"en|ch|tc|kr": "+100 000 Cotisations"
+		"en|ch|tc|kr": "[icon:zm_zhongchengdu] +100 000 Cotisations"
 	},
 	{
 		"id": -1000002021,
 		"key": "trainer021",
-		"en|ch|tc|kr": "-100 000 Cotisations"
+		"en|ch|tc|kr": "[icon:zm_zhongchengdu] -100 000 Cotisations"
 	},
 	{
 		"id": -1000002022,
 		"key": "trainer022",
-		"en|ch|tc|kr": "+100 000 points de capacité"
+		"en|ch|tc|kr": "[icon:jineng] +100 000 points de capacité"
 	},
 	{
 		"id": -1000002023,
 		"key": "trainer023",
-		"en|ch|tc|kr": "-100 000 points de capacité"
+		"en|ch|tc|kr": "[icon:jineng] -100 000 points de capacité"
 	},
 	{
 		"id": -1000002024,
 		"key": "trainer024",
-		"en|ch|tc|kr": "Reprendre le jeu"
+		"en|ch|tc|kr": "[icon:chixushijian] Reprendre le jeu"
 	},
 	{
 		"id": -1000002025,
 		"key": "trainer025",
-		"en|ch|tc|kr": "Arrêter le jeu"
+		"en|ch|tc|kr": "[icon:chixushijian] Arrêter le jeu"
 	},
 	{
 		"id": -1000002026,
 		"key": "trainer026",
-		"en|ch|tc|kr": "Vitesse de jeu x1"
+		"en|ch|tc|kr": "[icon:gongsu] Vitesse de jeu x1"
 	},
 	{
 		"id": -1000002027,
 		"key": "trainer027",
-		"en|ch|tc|kr": "Vitesse de jeu x2"
+		"en|ch|tc|kr": "[icon:gongsu] Vitesse de jeu x2"
 	},
 	{
 		"id": -1000002028,
 		"key": "trainer028",
-		"en|ch|tc|kr": "Vitesse de jeu x3"
+		"en|ch|tc|kr": "[icon:gongsu] Vitesse de jeu x3"
 	},
 	{
 		"id": -1000002029,
 		"key": "trainer029",
-		"en|ch|tc|kr": "Monter de niveau"
+		"en|ch|tc|kr": "[icon:daoli] Monter de niveau"
 	},
 	{
 		"id": -1000002030,
 		"key": "trainer030",
-		"en|ch|tc|kr": "Niveau inférieur"
+		"en|ch|tc|kr": "[icon:daoli] Niveau inférieur"
 	},
 	{
 		"id": -1000002031,
 		"key": "trainer031",
-		"en|ch|tc|kr": "+10 000 points d'expérience"
+		"en|ch|tc|kr": "[icon:daodian] +10 000 points d'expérience"
 	},
 	{
 		"id": -1000002032,
 		"key": "trainer032",
-		"en|ch|tc|kr": "+100 ans de vie"
+		"en|ch|tc|kr": "[icon:shouming] +100 ans de vie"
 	},
 	{
 		"id": -1000002033,
 		"key": "trainer033",
-		"en|ch|tc|kr": "-100 ans de vie"
+		"en|ch|tc|kr": "[icon:shouming] -100 ans de vie"
 	},
 	{
 		"id": -1000002034,
 		"key": "trainer034",
-		"en|ch|tc|kr": "+1 000 vitesse de déplacement"
+		"en|ch|tc|kr": "[icon:yisu] +1 000 vitesse de déplacement"
 	},
 	{
 		"id": -1000002035,
 		"key": "trainer035",
-		"en|ch|tc|kr": "-1 000 Vitesse de déplacement"
+		"en|ch|tc|kr": "[icon:yisu] -1 000 Vitesse de déplacement"
 	},
 	{
 		"id": -1000002036,
 		"key": "trainer036",
-		"en|ch|tc|kr": "+10 Portée de vue"
+		"en|ch|tc|kr": "[icon:fanwei] +10 Portée de vue"
 	},
 	{
 		"id": -1000002037,
 		"key": "trainer037",
-		"en|ch|tc|kr": "-10 portée de vue"
+		"en|ch|tc|kr": "[icon:fanwei] -10 portée de vue"
 	},
 	{
 		"id": -1000002038,
@@ -212,12 +212,12 @@
 	{
 		"id": -1000002042,
 		"key": "trainer042",
-		"en|ch|tc|kr": "+10 000 Réputation"
+		"en|ch|tc|kr": "[icon:shengwang] +10 000 Réputation"
 	},
 	{
 		"id": -1000002043,
 		"key": "trainer043",
-		"en|ch|tc|kr": "-10 000 Réputation"
+		"en|ch|tc|kr": "[icon:shengwang] -10 000 Réputation"
 	},
 	{
 		"id": -1000002044,
@@ -227,7 +227,7 @@
 	{
 		"id": -1000002045,
 		"key": "trainer045",
-		"en|ch|tc|kr": "Ajoutez des objets révolutionnaires à votre inventaire !"
+		"en|ch|tc|kr": "[icon:liandan] Ajoutez des objets révolutionnaires à votre inventaire !"
 	},
 	{
 		"id": -1000002046,
@@ -237,12 +237,12 @@
 	{
 		"id": -1000002047,
 		"key": "trainer047",
-		"en|ch|tc|kr": "Devenez le maître de la ville"
+		"en|ch|tc|kr": "[icon:zm_lingdi] Devenez le maître de la ville"
 	},
 	{
 		"id": -1000002048,
 		"key": "trainer048",
-		"en|ch|tc|kr": "NPC Montant : {0:#,##0}"
+		"en|ch|tc|kr": "[icon:zm_renshu] NPC Montant : {0:#,##0}"
 	},
 	{
 		"id": -1000002049,
@@ -273,26 +273,6 @@
 		"id": -1000002054,
 		"key": "trainer054",
 		"en|ch|tc|kr": "{0:#,##0} : Exploitation minière [icon:kuangcai]"
-	},
-	{
-		"id": -1000002055,
-		"key": "trainer055",
-		"en|ch|tc|kr": "Pas d'arme divine"
-	},
-	{
-		"id": -1000002056,
-		"key": "trainer056",
-		"en|ch|tc|kr": "Diable Démon"
-	},
-	{
-		"id": -1000002057,
-		"key": "trainer057",
-		"en|ch|tc|kr": "Oeil de Dieu"
-	},
-	{
-		"id": -1000002058,
-		"key": "trainer058",
-		"en|ch|tc|kr": "Pendentif Poissons"
 	},
 	{
 		"id": "-1000002059",
@@ -463,5 +443,215 @@
 		"id": "-1000002092",
 		"key": "trainer_lbl_area",
 		"en|ch|tc|kr": "Zone {0} :"
+	},
+	{
+		"id": -1000002093,
+		"key": "trainer_page_paths",
+		"en|ch|tc|kr": "[icon:daoli] Voies de cultivation : mérite, cœur du Dao, sens spirituel, corps, Qi, constitutions, artisanats"
+	},
+	{
+		"id": -1000002094,
+		"key": "trainer_page_world",
+		"en|ch|tc|kr": "[icon:zm_fanrongdu] Monde : prêt, primes, dissimulation, équipe, prix"
+	},
+	{
+		"id": -1000002095,
+		"key": "trainer_sec_paths",
+		"en|ch|tc|kr": "[icon:daoli] Voies :"
+	},
+	{
+		"id": -1000002096,
+		"key": "trainer_sec_crafts",
+		"en|ch|tc|kr": "[icon:lianqi] Artisanats :"
+	},
+	{
+		"id": -1000002097,
+		"key": "trainer_sec_world",
+		"en|ch|tc|kr": "[icon:zm_lingdi] Monde :"
+	},
+	{
+		"id": -1000002098,
+		"key": "trainer_off",
+		"en|ch|tc|kr": "(désactivé dans les réglages S&M)"
+	},
+	{
+		"id": -1000002099,
+		"key": "trainer_yes",
+		"en|ch|tc|kr": "oui"
+	},
+	{
+		"id": -1000002100,
+		"key": "trainer_no",
+		"en|ch|tc|kr": "non"
+	},
+	{
+		"id": -1000002101,
+		"key": "trainer_src",
+		"en|ch|tc|kr": "le trainer"
+	},
+	{
+		"id": -1000002102,
+		"key": "trainer_lbl_merit",
+		"en|ch|tc|kr": "[icon:xingyun] Mérite : {0} ({1})"
+	},
+	{
+		"id": -1000002103,
+		"key": "trainer_merit_add",
+		"en|ch|tc|kr": "[icon:xingyun] +1 000 mérite"
+	},
+	{
+		"id": -1000002104,
+		"key": "trainer_merit_sub",
+		"en|ch|tc|kr": "[icon:xingyun] -1 000 mérite"
+	},
+	{
+		"id": -1000002105,
+		"key": "trainer_lbl_heart",
+		"en|ch|tc|kr": "[icon:xinqing] Cœur du Dao : {0} ({1})"
+	},
+	{
+		"id": -1000002106,
+		"key": "trainer_heart_add",
+		"en|ch|tc|kr": "[icon:xinqing] +100 cœur du Dao"
+	},
+	{
+		"id": -1000002107,
+		"key": "trainer_heart_sub",
+		"en|ch|tc|kr": "[icon:xinqing] -100 cœur du Dao"
+	},
+	{
+		"id": -1000002108,
+		"key": "trainer_lbl_sense",
+		"en|ch|tc|kr": "[icon:nianli] Sens spirituel : {0} ({1})"
+	},
+	{
+		"id": -1000002109,
+		"key": "trainer_sense_add",
+		"en|ch|tc|kr": "[icon:nianli] +1 000 sens spirituel"
+	},
+	{
+		"id": -1000002110,
+		"key": "trainer_sense_sub",
+		"en|ch|tc|kr": "[icon:nianli] -1 000 sens spirituel"
+	},
+	{
+		"id": -1000002111,
+		"key": "trainer_lbl_body",
+		"en|ch|tc|kr": "[icon:hudun] Raffinement du corps : {0} (exp {1})"
+	},
+	{
+		"id": -1000002112,
+		"key": "trainer_body_exp",
+		"en|ch|tc|kr": "[icon:hudun] +1 niveau d’exp"
+	},
+	{
+		"id": -1000002113,
+		"key": "trainer_body_break",
+		"en|ch|tc|kr": "[icon:hudun] Niveau suivant"
+	},
+	{
+		"id": -1000002114,
+		"key": "trainer_lbl_qi",
+		"en|ch|tc|kr": "[icon:lingli] Qi : {0}"
+	},
+	{
+		"id": -1000002115,
+		"key": "trainer_qi_add",
+		"en|ch|tc|kr": "[icon:lingli] +10 000 Qi"
+	},
+	{
+		"id": -1000002116,
+		"key": "trainer_qi_sub",
+		"en|ch|tc|kr": "[icon:lingli] -10 000 Qi"
+	},
+	{
+		"id": -1000002117,
+		"key": "trainer_lbl_const",
+		"en|ch|tc|kr": "[icon:jiankang] Constitutions : {0}"
+	},
+	{
+		"id": -1000002118,
+		"key": "trainer_const_add",
+		"en|ch|tc|kr": "[icon:jiankang] Tout éveiller, palier +1"
+	},
+	{
+		"id": -1000002119,
+		"key": "trainer_lbl_craft",
+		"en|ch|tc|kr": "{0} : {1} (exp {2})"
+	},
+	{
+		"id": -1000002120,
+		"key": "trainer_craft_rank",
+		"en|ch|tc|kr": "[icon:daoli] Rang +1"
+	},
+	{
+		"id": -1000002121,
+		"key": "trainer_lbl_loan",
+		"en|ch|tc|kr": "[icon:zm_lingshi] Prêt : {0} (liste noire : {1})"
+	},
+	{
+		"id": -1000002122,
+		"key": "trainer_loan_clear",
+		"en|ch|tc|kr": "[icon:zm_lingshi] Effacer prêt et liste"
+	},
+	{
+		"id": -1000002123,
+		"key": "trainer_lbl_bounty",
+		"en|ch|tc|kr": "[icon:gongji] Primes sur vous : {0} ({1} pierres)"
+	},
+	{
+		"id": -1000002124,
+		"key": "trainer_bounty_clear",
+		"en|ch|tc|kr": "[icon:gongji] Retirer les primes"
+	},
+	{
+		"id": -1000002125,
+		"key": "trainer_lbl_tal",
+		"en|ch|tc|kr": "[icon:huafu] Talisman de dissimulation : {0} ({1} mois)"
+	},
+	{
+		"id": -1000002126,
+		"key": "trainer_tal_pick",
+		"en|ch|tc|kr": "Utiliser un talisman..."
+	},
+	{
+		"id": -1000002127,
+		"key": "trainer_tal_end",
+		"en|ch|tc|kr": "[icon:huafu] Arrêter le talisman"
+	},
+	{
+		"id": -1000002128,
+		"key": "trainer_lbl_team",
+		"en|ch|tc|kr": "[icon:zm_renshu] Votre équipe : {0} membres"
+	},
+	{
+		"id": -1000002129,
+		"key": "trainer_team_dismiss",
+		"en|ch|tc|kr": "[icon:zm_renshu] Dissoudre l’équipe"
+	},
+	{
+		"id": -1000002130,
+		"key": "trainer_lbl_price",
+		"en|ch|tc|kr": "[icon:zm_fanrongdu] Indice des prix : {0}"
+	},
+	{
+		"id": -1000002131,
+		"key": "trainer_price_add",
+		"en|ch|tc|kr": "[icon:zm_fanrongdu] Prix mondial +10 %"
+	},
+	{
+		"id": -1000002132,
+		"key": "trainer_price_sub",
+		"en|ch|tc|kr": "[icon:zm_fanrongdu] Prix mondial -10 %"
+	},
+	{
+		"id": -1000002133,
+		"key": "trainer_anima_btn",
+		"en|ch|tc|kr": "[icon:lianqi] Artefacts divins (page 4)"
+	},
+	{
+		"id": -1000002134,
+		"key": "trainer_lbl_anima",
+		"en|ch|tc|kr": "[icon:lianqi] Artefacts divins :"
 	}
 ]

@@ -207,7 +207,7 @@
 	{
 		"id": -1000019041,
 		"key": "conceal_tal_item",
-		"en|ch|tc|kr": "{0} ({1} meses)"
+		"en|ch|tc|kr": "{0} ({1} mes.)"
 	},
 	{
 		"id": -1000019042,
@@ -282,7 +282,7 @@
 	{
 		"id": -1000019056,
 		"key": "conceal_help",
-		"en|ch|tc|kr": "Los cultivadores hostiles te encuentran con su percepción contra tu ocultación (reino, sentido, corazón del Dao, talismán): acechadores, cazarrecompensas, cazadores del clan, enemigos que se unen a tus combates. Un talismán dura sus meses; un combate lo rompe (Aliento Oculto: solo un combate que inicies). Los artesanos de talismanes los dibujan (30 % del precio)."
+		"en|ch|tc|kr": "Los cultivadores hostiles te encuentran con su percepción contra tu ocultación (reino, sentido, corazón del Dao, talismán): acechadores, cazarrecompensas, cazadores del clan, enemigos en tus combates. Los talismanes se venden en la tienda de talismanes de una ciudad (ciudades mayores, talismanes más fuertes), o un artesano los dibuja en una ciudad o secta (su rango al mes, 30 % del precio). Un talismán dura sus meses; un combate lo rompe (Aliento Oculto: solo un combate que inicies)."
 	},
 	{
 		"id": -1000019057,
@@ -307,51 +307,106 @@
 	{
 		"id": -1000019061,
 		"key": "conceal_item_n11",
-		"en|ch|tc|kr": "Talismán de Aliento Oculto (1 meses)"
+		"en|ch|tc|kr": "Talismán de Aliento Oculto (1 mes.)"
 	},
 	{
 		"id": -1000019062,
 		"key": "conceal_item_n12",
-		"en|ch|tc|kr": "Talismán de Aliento Oculto (3 meses)"
+		"en|ch|tc|kr": "Talismán de Aliento Oculto (3 mes.)"
 	},
 	{
 		"id": -1000019063,
 		"key": "conceal_item_n13",
-		"en|ch|tc|kr": "Talismán de Aliento Oculto (6 meses)"
+		"en|ch|tc|kr": "Talismán de Aliento Oculto (6 mes.)"
 	},
 	{
 		"id": -1000019064,
 		"key": "conceal_item_n21",
-		"en|ch|tc|kr": "Talismán Borrahuellas (3 meses)"
+		"en|ch|tc|kr": "Talismán Borrahuellas (3 mes.)"
 	},
 	{
 		"id": -1000019065,
 		"key": "conceal_item_n22",
-		"en|ch|tc|kr": "Talismán Borrahuellas (6 meses)"
+		"en|ch|tc|kr": "Talismán Borrahuellas (6 mes.)"
 	},
 	{
 		"id": -1000019066,
 		"key": "conceal_item_n23",
-		"en|ch|tc|kr": "Talismán Borrahuellas (12 meses)"
+		"en|ch|tc|kr": "Talismán Borrahuellas (12 mes.)"
 	},
 	{
 		"id": -1000019067,
 		"key": "conceal_item_n31",
-		"en|ch|tc|kr": "Talismán Velo del Cielo (6 meses)"
+		"en|ch|tc|kr": "Talismán Velo del Cielo (6 mes.)"
 	},
 	{
 		"id": -1000019068,
 		"key": "conceal_item_n32",
-		"en|ch|tc|kr": "Talismán Velo del Cielo (12 meses)"
+		"en|ch|tc|kr": "Talismán Velo del Cielo (12 mes.)"
 	},
 	{
 		"id": -1000019069,
 		"key": "conceal_item_n41",
-		"en|ch|tc|kr": "Talismán Máscara de Reino (6 meses)"
+		"en|ch|tc|kr": "Talismán Máscara de Reino (6 mes.)"
 	},
 	{
 		"id": -1000019070,
 		"key": "conceal_err_bag",
 		"en|ch|tc|kr": "Tu bolsa está llena: no se pagó nada."
+	},
+	{
+		"id": -1000019071,
+		"key": "conceal_err_shop",
+		"en|ch|tc|kr": "Esta ciudad no vende talismanes de este grado: una ciudad mayor sí."
+	},
+	{
+		"id": -1000019072,
+		"key": "conceal_shop_button",
+		"en|ch|tc|kr": "Talismanes"
+	},
+	{
+		"id": -1000019073,
+		"key": "conceal_shop_title",
+		"en|ch|tc|kr": "{0} - tienda de talismanes"
+	},
+	{
+		"id": -1000019074,
+		"key": "conceal_shop_state",
+		"en|ch|tc|kr": "Talismanes hasta el grado {0}; las existencias vuelven cada mes."
+	},
+	{
+		"id": -1000019075,
+		"key": "conceal_shop_none",
+		"en|ch|tc|kr": "Aquí no se venden talismanes."
+	},
+	{
+		"id": -1000019076,
+		"key": "conceal_shop_line",
+		"en|ch|tc|kr": "{0}   quedan {1}   ({2} piedras)   tienes {3}"
+	},
+	{
+		"id": -1000019077,
+		"key": "conceal_shop_help",
+		"en|ch|tc|kr": "Usa un talismán en la ventana Ocultación (ventana del destino)."
+	},
+	{
+		"id": -1000019078,
+		"key": "conceal_err_stock",
+		"en|ch|tc|kr": "Agotado este mes."
+	},
+	{
+		"id": -1000019079,
+		"key": "conceal_err_desk",
+		"en|ch|tc|kr": "Los talismanes se dibujan en una ciudad o secta."
+	},
+	{
+		"id": -1000019080,
+		"key": "conceal_err_drawn",
+		"en|ch|tc|kr": "Ya dibujaste tus {0} talismanes del mes."
+	},
+	{
+		"id": -1000019081,
+		"key": "conceal_draw_state",
+		"en|ch|tc|kr": "Dibujados este mes: {0} / {1}"
 	}
 ]

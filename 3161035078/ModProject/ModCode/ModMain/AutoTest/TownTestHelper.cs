@@ -141,6 +141,8 @@ namespace MOD_nE7UL2.AutoTest
             Player.AddUnitMoney((int)Math.Max(int.MinValue, Math.Min(int.MaxValue, (long)(int)c.Bag["p.money"] - Player.GetUnitMoney())));
             Player.SetProperty<int>(UnitPropertyEnum.Life, (int)c.Bag["p.life"]);
             Player.SetProperty<int>(UnitPropertyEnum.Hp, int.MaxValue);
+            // the later scenarios need a living player (a dead one: no bounty on it, no clan of its family...)
+            c.Assert(!Player.isDie, $"the player alive on the map (isDie {Player.isDie})");
             c.Assert(Player.GetExp() == (int)c.Bag["p.exp"] && Player.GetUnitMoney() == (int)c.Bag["p.money"], "player exp, money, Life, grade restored; options restored");
         }
 

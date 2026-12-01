@@ -101,6 +101,8 @@ namespace MOD_nE7UL2.Mod
         public override void OnLoadGame()
         {
             base.OnLoadGame();
+            // the month caches and the council index belong to the world loaded before (a save of the same month would reuse them)
+            ResetCaches();
 
             foreach (var town in ModMain.Store.Towns)
             {
@@ -281,7 +283,7 @@ namespace MOD_nE7UL2.Mod
             var wunitId = wunit.GetUnitId();
 
             //fix bug every month
-            if (IsTownGuardian(wunit) && TownMasters.All(x => !x.Value.Contains(wunitId)))
+            if (IsTownGuardian(wunit) && GuardTownId(wunitId) == null)
             {
                 RemoveFromTownGuardians(wunitId, wunit);
             }
@@ -305,8 +307,8 @@ namespace MOD_nE7UL2.Mod
                 }
                 else if (!wunit.IsPlayer()) //npc only
                 {
-                    var tax = GetTax(town, wunit) * ModLib.Mod.ModMaster.MonthsPassed;
-                    var townMaster = GetTownMaster(town);
+                    var tax = GetTax(town, wunit, MonthBaseTax(town)) * ModLib.Mod.ModMaster.MonthsPassed;
+                    var townMaster = MonthTownMaster(town);
                     if (wunit.GetUnitMoney() > tax)
                     {
                         if (townMaster != null && tax > wunit.GetUnitMoney() * 0.01)
@@ -342,7 +344,7 @@ namespace MOD_nE7UL2.Mod
             if (school != null && !IsSchoolMember(school, wunit))
             {
                 //pay school tax
-                var tax = GetTax(school, wunit) * ModLib.Mod.ModMaster.MonthsPassed;
+                var tax = GetTax(school, wunit, MonthBaseTax(school)) * ModLib.Mod.ModMaster.MonthsPassed;
                 wunit.AddUnitMoney(-tax);
                 school.buildData.money += tax;
             }
@@ -539,6 +541,7 @@ namespace MOD_nE7UL2.Mod
         public static void Hire(MapBuildTown town, WorldUnitBase member, int luckId)
         {
             Instance.TownMasters[town.buildData.id].Add(member.GetUnitId());
+            _guards.Forget(member.GetUnitId());
             member.AddLuck(luckId);
         }
 
@@ -572,11 +575,11 @@ namespace MOD_nE7UL2.Mod
         /// <summary>
         /// Tax for a unit (S&amp;M tax rate, guardians exempt).
         /// </summary>
-        public static int GetTax(MapBuildBase buildbase, WorldUnitBase wunit)
+        public static int GetTax(MapBuildBase buildbase, WorldUnitBase wunit, int baseTax = -1)
         {
             if (wunit == null || wunit.isDie)
                 return 0;
-            var tax = GetBaseTax(buildbase);
+            var tax = baseTax >= 0 ? baseTax : GetBaseTax(buildbase);
             //if merchant, add more tax
             // (multiplied as floats: the rates are like 1.2, an int cast of the rate would drop the increase)
             if (UnitTypeEvent.GetUnitTypeEnum(wunit) == UnitTypeEnum.Merchant)
@@ -1012,13 +1015,59 @@ namespace MOD_nE7UL2.Mod
         /// </summary>
         public static MapBuildTown GetGuardTown(WorldUnitBase wunit)
         {
-            var wunitId = wunit.GetUnitId();
-            if (Instance.TownMasters.Any(x => x.Value.Contains(wunitId)))
-            {
-                var townId = Instance.TownMasters.First(x => x.Value.Contains(wunitId)).Key;
-                return g.world.build.GetBuild<MapBuildTown>(townId);
-            }
-            return null;
+            var townId = GuardTownId(wunit.GetUnitId());
+            return townId == null ? null : g.world.build.GetBuild<MapBuildTown>(townId);
+        }
+
+        // ------------------------------------------------------------------ indexes (performance study of arcaneink)
+
+        /// <summary>The councils by unit (MemberIndex: checked against TownMasters, scanned again when it moved).</summary>
+        private static readonly MemberIndex _guards = new MemberIndex();
+
+        /// <summary>The town whose council holds the unit (the first one, as a scan of TownMasters), null when none.</summary>
+        public static string GuardTownId(string wunitId) => _guards.KeyOf(Instance.TownMasters, wunitId, GameHelper.GetGameTotalMonth());
+
+        /// <summary>Base tax and master of a town for the month processing (computed for each NPC paying before).</summary>
+        private static int _cacheMonth = int.MinValue;
+        private static readonly Dictionary<string, int> _monthBaseTax = new Dictionary<string, int>();
+        private static readonly Dictionary<string, WorldUnitBase> _monthMaster = new Dictionary<string, WorldUnitBase>();
+
+        /// <summary>Drops the month caches and the council index (a game loaded; TownMasters replaced or changed directly).</summary>
+        public static void ResetCaches()
+        {
+            _cacheMonth = int.MinValue;
+            _monthBaseTax.Clear();
+            _monthMaster.Clear();
+            _guards.Reset();
+        }
+
+        private static void MonthCache()
+        {
+            var m = GameHelper.GetGameTotalMonth();
+            if (m == _cacheMonth) return;
+            _cacheMonth = m;
+            _monthBaseTax.Clear();
+            _monthMaster.Clear();
+        }
+
+        /// <summary>The base tax of the town this month (GetBaseTax once a town a month).</summary>
+        public static int MonthBaseTax(MapBuildBase build)
+        {
+            MonthCache();
+            var id = build.buildData.id;
+            if (!_monthBaseTax.TryGetValue(id, out var t)) _monthBaseTax[id] = t = GetBaseTax(build);
+            return t;
+        }
+
+        /// <summary>The master of the town this month (checked: still its master, else looked for again).</summary>
+        public static WorldUnitBase MonthTownMaster(MapBuildTown town)
+        {
+            MonthCache();
+            var id = town.buildData.id;
+            if (_monthMaster.TryGetValue(id, out var w) && w != null && !w.isDie && IsTownMaster(w) && IsTownGuardian(town, w)) return w;
+            w = GetTownMaster(town);
+            _monthMaster[id] = w;
+            return w;
         }
 
         /// <summary>

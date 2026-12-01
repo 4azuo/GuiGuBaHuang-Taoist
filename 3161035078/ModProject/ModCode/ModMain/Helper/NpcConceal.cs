@@ -75,6 +75,21 @@ namespace MOD_nE7UL2.Helper
             return t;
         }
 
+        /// <summary>A talisman artisan NPC hides itself with its own talismans: +1 from rank 2, +2 from rank 4.</summary>
+        public static double NpcTalisman(int talismanRank) => talismanRank >= 4 ? 2 : talismanRank >= 2 ? 1 : 0;
+
+        /// <summary>The highest talisman grade a town sells: its area + 2, a city 2 more (at most 9).</summary>
+        public static int ShopGrade(int area, bool city) => Math.Min(9, Math.Max(1, area) + 2 + (city ? 2 : 0));
+
+        /// <summary>Talismans of a grade in the shop of a town a month: 3 up to grade 3, 2 up to grade 6, 1 above.</summary>
+        public static int ShopStock(int grade) => grade <= 3 ? 3 : grade <= 6 ? 2 : 1;
+
+        /// <summary>Talismans a talisman artisan draws a month: its rank (1..5).</summary>
+        public static int DrawLimit(int rank) => Math.Max(0, rank);
+
+        /// <summary>The years of the life log told at I3 / I4 (all at I5).</summary>
+        public const int LOG_YEARS_I3 = 5, LOG_YEARS_I4 = 20;
+
         /// <summary>Taoist path levels shown in the Paths block: body refining at D >= +3, Qi / spirit sense / Dao heart at D >= +6.</summary>
         public const int PATH_BODY = 3, PATH_INNER = 6;
 

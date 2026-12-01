@@ -282,7 +282,7 @@
 	{
 		"id": -1000019056,
 		"key": "conceal_help",
-		"en|ch|tc|kr": "Les cultivateurs hostiles te trouvent par leur perception contre ta dissimulation (royaume, sens, cœur du Dao, talisman) : traqueurs, chasseurs de primes, chasseurs du clan, ennemis rejoignant tes combats. Un talisman dure ses mois ; un combat le brise (Souffle Caché : seulement un combat que tu lances). Les artisans de talismans les tracent (30 % du prix)."
+		"en|ch|tc|kr": "Les cultivateurs hostiles te trouvent par leur perception contre ta dissimulation (royaume, sens, cœur du Dao, talisman) : traqueurs, chasseurs de primes, chasseurs du clan, ennemis de tes combats. Les talismans se vendent dans la boutique de talismans d'une ville (plus grande ville, talismans plus forts), ou un artisan les trace en ville ou dans une secte (son rang par mois, 30 % du prix). Un talisman dure ses mois ; un combat le brise (Souffle Caché : seulement un combat que tu lances)."
 	},
 	{
 		"id": -1000019057,
@@ -353,5 +353,60 @@
 		"id": -1000019070,
 		"key": "conceal_err_bag",
 		"en|ch|tc|kr": "Ton sac est plein : rien n'a été payé."
+	},
+	{
+		"id": -1000019071,
+		"key": "conceal_err_shop",
+		"en|ch|tc|kr": "Cette ville ne vend pas de talismans de ce grade : une plus grande ville, oui."
+	},
+	{
+		"id": -1000019072,
+		"key": "conceal_shop_button",
+		"en|ch|tc|kr": "Talismans"
+	},
+	{
+		"id": -1000019073,
+		"key": "conceal_shop_title",
+		"en|ch|tc|kr": "{0} - boutique de talismans"
+	},
+	{
+		"id": -1000019074,
+		"key": "conceal_shop_state",
+		"en|ch|tc|kr": "Talismans jusqu'au grade {0} ; le stock revient chaque mois."
+	},
+	{
+		"id": -1000019075,
+		"key": "conceal_shop_none",
+		"en|ch|tc|kr": "Pas de talisman à vendre ici."
+	},
+	{
+		"id": -1000019076,
+		"key": "conceal_shop_line",
+		"en|ch|tc|kr": "{0}   reste {1}   ({2} pierres)   tu as {3}"
+	},
+	{
+		"id": -1000019077,
+		"key": "conceal_shop_help",
+		"en|ch|tc|kr": "Utilise un talisman dans la fenêtre Dissimulation (fenêtre du destin)."
+	},
+	{
+		"id": -1000019078,
+		"key": "conceal_err_stock",
+		"en|ch|tc|kr": "Épuisé ce mois-ci."
+	},
+	{
+		"id": -1000019079,
+		"key": "conceal_err_desk",
+		"en|ch|tc|kr": "On trace les talismans en ville ou dans une secte."
+	},
+	{
+		"id": -1000019080,
+		"key": "conceal_err_drawn",
+		"en|ch|tc|kr": "Tu as tracé tes {0} talismans du mois."
+	},
+	{
+		"id": -1000019081,
+		"key": "conceal_draw_state",
+		"en|ch|tc|kr": "Tracés ce mois-ci : {0} / {1}"
 	}
 ]

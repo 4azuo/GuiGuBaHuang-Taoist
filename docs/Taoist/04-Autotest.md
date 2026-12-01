@@ -153,6 +153,38 @@ Enable this function?"). Boxes with a real choice (Yes / No) are left to the sce
 answers a one-button box itself sets `KeepPopups = true`. Before this (2026-11-18) the boxes stayed over the next
 windows until the end of the scenario (TG-32, TG-33, TG-40, TG-43, TG-59, TS-05).
 
+Dramas asked by a step: since ModLib 2.3.10 a drama goes to the queue of `DramaHelper` and opens after a quiet second (no
+drama, no new window), so a step reading it right after asking would find none. The drama readers of `AutoTestHelper`
+(`DramaUI`, `DramaText`, `DramaOptions`, `ChooseOption`, `DramaNext`) first call `DramaHelper.OpenQueuedNow()`: the first
+queued drama of the screen opens at once when none is open (TS-05 read empty options before). A test of the queue itself
+(TG-100, TB-20) checks `GetOpenDrama()` instead and waits for the queue. The runner still closes a drama left open after
+`DramaTimeoutSec` (5 s) without answering it: a game run waiting for that answer (the month run) then waits until its own
+timeout, so a step that passes months hides the player (`TimeSkipEvent.HidePlayer`, see TP-02) or answers the dramas.
+
+## Performance runs (TP-02)
+
+`scripts/perf/run-perf.ps1` measures the game for each case (NPC amount, S&M options): a new world (TP-01 with the S&M
+settings of `perf.json`), then TP-02 (tool) takes the resources (`AutoTest/PerfProbe.cs`) after the load, idle 10 s, during
+each month (sampled every second) and during a save. Run it alone on an idle machine (other games or a browser change the
+month time and the GPU, not the RAM).
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts\perf\run-perf.ps1 [-Deploy] [-Cases npc1000,npc3000] [-Months 6]
+# cases: npc1000, npc2000, npc3000, npc2000-nearest / -allareas / -grow1 / -grow12 / -nomarket / -noconceal / -nostats / -noestate / -nofamily
+```
+
+- Results: `logs/perf/<time>/perf-result-<label>.json` (every phase) and `summary.md` (one line a case: RAM loaded / peak,
+  month seconds, CPU %, disk written, save, FPS idle, GPU peak, Taoist save size). About 5-8 min a case at 6 months.
+- RAM: working set and private bytes from `K32GetProcessMemoryInfo` (`Process.WorkingSet64` / `PrivateMemorySize64` read 0
+  in the game's runtime; runs before 2026-11-30 have no valid RAM). CPU from `Process.TotalProcessorTime` (% of all
+  cores), disk from `GetProcessIoCounters`, GPU from `nvidia-smi` when present (else n/a).
+- The player is hidden during the months (`TimeSkipEvent.HidePlayer`): an NPC drama would stop the month run (see above:
+  months of ~130 s in the first runs).
+- A month varies by +-3 s: compare averages of 6 months; a difference under ~2 s is noise.
+- The latest results and the estimates shown by S&M (RAM and month time by NPC amount, the effect of the options):
+  [Features/SMGlobalConfigsEvent.md](Features/SMGlobalConfigsEvent.md#performance-measured). After a new run, update the
+  formulas `EstimatedRamMb` / `EstimatedMonthSeconds` and the hints `smcfgs246` / `smcfgs247` there.
+
 ## Tools: effect galleries (TE-xx) and promotion pictures
 
 - `kind: "tool"` scenarios (`ScenarioKind.Tool`) are not tests: they run only when asked by id (`-Scenario TE-01`), never in a

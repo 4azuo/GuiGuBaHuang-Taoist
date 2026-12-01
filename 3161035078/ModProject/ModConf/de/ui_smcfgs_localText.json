@@ -242,7 +242,7 @@
 	{
 		"id": -1000001048,
 		"key": "smcfgs048",
-		"en|ch|tc|kr": "(Erforderlich RAM: {0}MB)"
+		"en|ch|tc|kr": "(Geschätzt: RAM ~{0} MB, ~{1} s pro Monat)"
 	},
 	{
 		"id": -1000001049,
@@ -978,5 +978,15 @@
 		"id": -1000001245,
 		"key": "smcfgs245",
 		"en|ch|tc|kr": "Verborgene NPC-Infos: Das NPC-Fenster zeigt, was du wahrnehmen kannst (Reichsunterschied, Geistessinn, Einsicht, Glück) und was der NPC dir verrät (Vertrautheit, der Name nach einem Gruß). Ein naher Blick auf weit Stärkere kann zurückschlagen; feindliche Kultivatoren finden dich durch ihre Wahrnehmung gegen dein Verbergen (Talismane). Aus: jeder NPC vollständig."
+	},
+	{
+		"id": -1000001246,
+		"key": "smcfgs246",
+		"en|ch|tc|kr": "(Nur NPCs bis 3 Gebiete entfernt; ferne wachsen nicht. ~-9% Monatszeit)"
+	},
+	{
+		"id": -1000001247,
+		"key": "smcfgs247",
+		"en|ch|tc|kr": "(Märkte nur bis 2 Gebiete. Aus: ~+3% Monatszeit, RAM +3%)"
 	}
 ]

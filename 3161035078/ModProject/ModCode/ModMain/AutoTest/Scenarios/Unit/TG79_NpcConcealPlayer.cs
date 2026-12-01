@@ -3,6 +3,7 @@ using ModLib.Helper;
 using MOD_nE7UL2.Const;
 using MOD_nE7UL2.Helper;
 using MOD_nE7UL2.Mod;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using static MOD_nE7UL2.AutoTest.AutoTestHelper;
@@ -26,6 +27,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
         {
             List<WorldUnitBase> strangers = null;
             Dictionary<int, int> counts = null;
+            MapBuildTown shop = null;
             HashSet<string> stalkers = null;
             var money = 0;
             var notes = -1;
@@ -148,16 +150,49 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                     var t = NpcConcealEvent.TALISMANS[0];
                     Player.SetUnitMoney(0);
                     if (notes > 0) Player.RemoveUnitProp(SpiritNoteEvent.NOTE_ID, notes);
-                    var err = NpcConcealEvent.Buy(t);
-                    c.Assert(err == "conceal_err_town" || err == "conceal_err_money", $"no money: refused ({err})");
-                    Player.SetUnitMoney((int)NpcConcealEvent.Price(t) * 2);
-                    err = NpcConcealEvent.Buy(t);
-                    if (NpcConcealEvent.InTown && err == "conceal_err_bag") c.Assert(Player.GetUnitMoney() == (int)NpcConcealEvent.Price(t) * 2, "in a town, the bag full: refused, nothing paid");
-                    else if (NpcConcealEvent.InTown) c.Assert(err == null && Player.GetUnitPropCount(t.Id) == counts[t.Id] + 1, "in a town: bought");
-                    else c.AssertEqual("conceal_err_town", err, "out of town: refused");
+                    // the talisman shop of a town (the town window's button): its stock of the month
+                    shop = g.world.build.GetBuild<MapBuildTown>(Player.GetUnitPos()) ?? g.world.build.GetBuilds<MapBuildTown>().ToArray().FirstOrDefault();
+                    c.AssertEqual("conceal_err_town", NpcConcealEvent.Buy(null, t), "no town: refused");
+                    var err = NpcConcealEvent.Buy(shop, t);
+                    c.AssertEqual("conceal_err_money", err, "no money: refused");
+                    var stock = NpcConcealEvent.Stock(shop);
+                    c.AssertEqual(NpcConceal.ShopStock(t.Grade), stock[t.Id], $"{shop.name}: {stock[t.Id]} talismans of grade {t.Grade} this month");
+                    Player.SetUnitMoney((int)Math.Min(int.MaxValue, NpcConcealEvent.Price(t) * 10));
+                    var bought = 0;
+                    while ((err = NpcConcealEvent.Buy(shop, t)) == null) bought++;
+                    if (err == "conceal_err_bag") c.Info("the bag full: the rest not bought");
+                    else
+                    {
+                        c.AssertEqual(NpcConceal.ShopStock(t.Grade), bought, "bought the whole stock");
+                        c.AssertEqual("conceal_err_stock", err, "then sold out this month");
+                        c.AssertEqual(counts[t.Id] + bought, Player.GetUnitPropCount(t.Id), "in the bag");
+                    }
+                    NpcConcealEvent.Instance.ShopMonth = -1;
+                    c.AssertEqual(NpcConceal.ShopStock(t.Grade), NpcConcealEvent.Stock(shop)[t.Id], "a new month: the stock is back");
+                    // drawing: the rank, a town or a sect, the rank a month
                     var rank = ArtisanEvent.Rank(Player, ArtisanEvent.Craft.Talisman);
                     var drawn = NpcConcealEvent.Draw(NpcConcealEvent.TALISMANS.First(x => x.Grade == 9));
                     c.Assert(rank >= NpcConcealEvent.DrawRank(9) || drawn == "conceal_err_rank", $"talisman artisan rank {rank}: drawing a grade 9 talisman needs rank {NpcConcealEvent.DrawRank(9)} ({drawn})");
+                    c.AssertEqual(0, NpcConceal.DrawLimit(0), "no rank: draws nothing");
+                    c.AssertEqual(3, NpcConceal.DrawLimit(3), "rank 3: 3 talismans a month");
+                    if (rank >= 1)
+                    {
+                        NpcConcealEvent.Instance.DrawnMonth = GameHelper.GetGameTotalMonth();
+                        NpcConcealEvent.Instance.Drawn = NpcConceal.DrawLimit(rank);
+                        var d = NpcConcealEvent.Draw(t);
+                        c.Assert(d == "conceal_err_drawn" || d == "conceal_err_desk", $"rank {rank}: {NpcConceal.DrawLimit(rank)} drawn this month, no more ({d})");
+                        NpcConcealEvent.Instance.DrawnMonth = -1;
+                    }
+                    NpcConcealEvent.OpenShop(shop);
+                }, 1500)
+                .Step("talisman shop window", c =>
+                {
+                    if (strangers == null) { c.Skip("no stranger"); return; }
+                    var texts = ScreenTexts();
+                    c.Assert(texts.Any(x => x.Contains(string.Format(GameTool.LS("conceal_shop_title"), shop.name))), "the shop of the town is open");
+                    c.Assert(texts.Any(x => x.Contains(NpcConcealEvent.TalismanName(NpcConcealEvent.TALISMANS[0]))), "its talismans are listed with their stock");
+                    c.Snap("talisman shop");
+                    CloseAll(UIType.TextInfoLong);
                     NpcConcealEvent.OpenWindow();
                 }, 1500)
                 .Step("Concealment window", c =>
@@ -165,9 +200,57 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                     if (strangers == null) { c.Skip("no stranger"); return; }
                     var texts = ScreenTexts();
                     c.Assert(texts.Any(x => x.Contains(GameTool.LS("conceal_tal_kind3"))), "the talismans are listed");
+                    c.Assert(!texts.Any(x => x == GameTool.LS("conceal_tal_buy")), "no Buy button: talismans are bought in the shop of a town");
                     c.Snap("Concealment window");
                 }, 300)
                 .Step("close the window", c => CloseAll(UIType.TextInfoLong), 500)
+                .Step("NPC talismans and shops", c =>
+                {
+                    if (strangers == null) { c.Skip("no stranger"); return; }
+                    c.AssertEqual(0.0, NpcConceal.NpcTalisman(1), "a talisman artisan of rank 1: no talisman of its own");
+                    c.AssertEqual(1.0, NpcConceal.NpcTalisman(2), "rank 2: concealment +1");
+                    c.AssertEqual(2.0, NpcConceal.NpcTalisman(5), "rank 4+: concealment +2");
+                    var artisan = strangers.FirstOrDefault(x => ArtisanEvent.Rank(x, ArtisanEvent.Craft.Talisman) >= 2);
+                    c.Info(artisan != null ? $"talisman artisan {artisan.GetName()} rank {ArtisanEvent.Rank(artisan, ArtisanEvent.Craft.Talisman)}: D {NpcConcealEvent.ViewOf(artisan).D}" : "no talisman artisan of rank 2+ among the strangers");
+                    c.AssertEqual(3, NpcConceal.ShopGrade(1, false), "a town of area 1 sells up to grade 3");
+                    c.AssertEqual(9, NpcConceal.ShopGrade(9, true), "a big city: every grade");
+                    var top = NpcConcealEvent.TALISMANS.First(x => x.Grade == 9);
+                    Player.SetUnitMoney((int)Math.Min(int.MaxValue, NpcConcealEvent.Price(top) * 2));
+                    var err = NpcConcealEvent.Buy(shop, top);
+                    var grade = NpcConceal.ShopGrade(shop.gridData.areaBaseID, shop.IsCity());
+                    if (grade < 9) c.AssertEqual("conceal_err_shop", err, $"{shop.name} sells up to grade {grade}: no grade 9 talisman");
+                    else c.Assert(err == null || err == "conceal_err_bag", $"a city of grade {grade}: grade 9 sold ({err})");
+                })
+                .Step("hostile features", c =>
+                {
+                    if (strangers == null) { c.Skip("no stranger"); return; }
+                    var npc = strangers[0];
+                    NpcConcealEvent.TestFindFactor = 0;
+                    c.Assert(Enumerable.Range(0, 20).All(_ => !NpcConcealEvent.Finds(npc)), "factor 0: a stalker, an enemy joining a battle, a clan hunter, a market buyer never find the player (20 rolls)");
+                    // a bounty hunter loses the trail: not moved to the player, a log line
+                    if (WantedEvent.Instance != null)
+                    {
+                        var pos = npc.GetUnitPos();
+                        var town = WantedEvent.PlayerTowns().FirstOrDefault();
+                        var b = new WantedEvent.Bounty { TownId = town?.buildData.id, TargetId = Player.GetUnitId(), PosterId = npc.GetUnitId(), Reward = 1000 };
+                        WantedEvent.Instance.Ambush(b, npc);
+                        c.Assert(npc.GetUnitPos() == pos, "factor 0: the bounty hunter lost the trail (not moved to the player, no ambush)");
+                        CloseAll(UIType.DramaDialogue);
+                    }
+                    NpcConcealEvent.TestFindFactor = 1.5;
+                    c.Assert(Enumerable.Range(0, 20).All(_ => NpcConcealEvent.Finds(npc)), "factor 1.5: always found");
+                    NpcConcealEvent.TestFindFactor = null;
+                    c.Assert(NpcConcealEvent.AmbushBonus(npc) >= 0 && NpcConcealEvent.AmbushBonus(npc) <= 50, $"the spirit sense warning: +{NpcConcealEvent.AmbushBonus(npc)} % on this hunter (0..50)");
+                })
+                .Step("greedy eyes", c =>
+                {
+                    if (strangers == null) { c.Skip("no stranger"); return; }
+                    var greedy = NpcConcealEvent.Greedy();
+                    var rP = NpcConceal.Realm(Player.GetGradeLvl(), Player.GetPhaseLvl());
+                    c.Assert(greedy.All(x => (x.data.unitData.propertyData.inTrait == (int)ModLib.Enum.UnitTraitEnum.Evil || x.data.unitData.propertyData.inTrait == (int)ModLib.Enum.UnitTraitEnum.Wicked)
+                        && NpcConceal.Realm(x.GetGradeLvl(), x.GetPhaseLvl()) - rP >= NpcConcealEvent.GREEDY_GAP && NpcConcealEvent.H(x) >= 6),
+                        $"greedy eyes: {greedy.Count} NPC(s) around, all Evil / Wicked, 2 big realms above, seeing through the player");
+                })
                 .Step("restore", c =>
                 {
                     PutBack();

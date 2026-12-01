@@ -25,6 +25,8 @@ namespace MOD_nE7UL2.Helper
             public UIItemBase Button;
             /// <summary>The button can be used now (null: always): checked every 100 ms, else greyed and not clickable.</summary>
             public Func<bool> CanUse;
+            /// <summary>A copy of the game's button: its own greyed look when not interactable (no fading).</summary>
+            public bool GameLook;
             public readonly List<UIItemBase> Lines = new List<UIItemBase>();
         }
 
@@ -52,8 +54,24 @@ namespace MOD_nE7UL2.Helper
         public static UIItemBase Button(UICover<UINPCInfo> cover, Action act, string label, Func<bool> canUse, params string[] info)
         {
             Ensure(cover.UI);
-            var b = cover.AddButton(0, 0, act, label).Format(Color.black, 14).Size(BAR_W, BAR_H).SetParentTransform(cover.UI.uiUnitInfo.goGroupRoot);
-            var block = new Block { Button = b, CanUse = canUse };
+            // a copy of the game's own button of the column (Mark / Theft...): its frame, font and greyed look; the sample
+            // button of ModLib drew its frame inside the frame of the game's size (two borders)
+            var game = GameButton(cover.UI)?.GetComponent<UnityEngine.UI.Button>();
+            var b = game != null
+                ? cover.AddButton(0, 0, act, label, game).SetParentTransform(cover.UI.uiUnitInfo.goGroupRoot)
+                : cover.AddButton(0, 0, act, label).Format(Color.black, 14).Size(BAR_W, BAR_H).SetParentTransform(cover.UI.uiUnitInfo.goGroupRoot);
+            if (game != null)
+            {
+                // the copy keeps the game's look, not its tooltip / events of the copied button (Mark...)
+                foreach (var comp in b.Component.GetComponents<Component>())
+                {
+                    var n = comp.GetIl2CppType().Name;
+                    if (n == "UISkyTipEffect" || n == "UIEventListener") UnityEngine.Object.Destroy(comp);
+                }
+                var gray = game.transform.parent?.GetComponent<UIButtonGray>();
+                if (gray != null && gray.grayAlpha > 0f && gray.grayAlpha < 1f) GrayAlpha = gray.grayAlpha;
+            }
+            var block = new Block { Button = b, CanUse = canUse, GameLook = game != null };
             AddLines(cover, block, null, info);
             _blocks.Add(block);
             Layout();
@@ -201,7 +219,7 @@ namespace MOD_nE7UL2.Helper
                         var cur = top;
                         if (b.Button?.Component != null)
                         {
-                            Usable(b.Button, b.CanUse);
+                            Usable(b.Button, b.CanUse, b.GameLook);
                             var brt = b.Button.Component.GetComponent<RectTransform>();
                             if (brt != null && brt.sizeDelta != size) brt.sizeDelta = size;
                             Place(b.Button.Component.transform, anchor, dx, cur - size.y / 2f);
@@ -230,8 +248,11 @@ namespace MOD_nE7UL2.Helper
         /// <summary>Alpha of a button that cannot be used (the game greys its own: Mark / Theft / Attack).</summary>
         public const float DISABLED_ALPHA = 0.45f;
 
+        /// <summary>The alpha of the game's buttons that cannot be used (UIButtonGray.grayAlpha of its first button).</summary>
+        public static float GrayAlpha { get; private set; } = DISABLED_ALPHA;
+
         /// <summary>A button usable or not: clickable, faded through a CanvasGroup (its image and its text together).</summary>
-        private static void Usable(UIItemBase item, Func<bool> canUse)
+        private static void Usable(UIItemBase item, Func<bool> canUse, bool gameLook)
         {
             var on = true;
             if (canUse != null)
@@ -245,7 +266,8 @@ namespace MOD_nE7UL2.Helper
                 if (on) return;
                 cg = go.AddComponent<CanvasGroup>();
             }
-            var a = on ? 1f : DISABLED_ALPHA;
+            // the copies of the game's buttons grey as the game's (UIButtonGray: the alpha of the group)
+            var a = on ? 1f : gameLook ? GrayAlpha : DISABLED_ALPHA;
             if (cg.alpha != a) cg.alpha = a;
         }
 

@@ -242,7 +242,7 @@
 	{
 		"id": -1000001048,
 		"key": "smcfgs048",
-		"en|ch|tc|kr": "Requiritur RAM: {0}MB)"
+		"en|ch|tc|kr": "(Aestimatum: RAM ~{0} MB, ~{1} s per mensem)"
 	},
 	{
 		"id": -1000001049,
@@ -978,5 +978,15 @@
 		"id": -1000001245,
 		"key": "smcfgs245",
 		"en|ch|tc|kr": "Notitia NPC celata: fenestra NPC ostendit quae percipere potes (discrimen regni, sensus spiritalis, perspicacia, fortuna) et quae NPC tibi narrat (familiaritas, nomen post salutationem). Propius inspicere multo fortiorem repercutere potest; cultores infesti te perceptione contra occultationem tuam inveniunt (talismata). Exstinctum: omnes NPC integri."
+	},
+	{
+		"id": -1000001246,
+		"key": "smcfgs246",
+		"en|ch|tc|kr": "(Solum NPC intra 3 regiones; remoti non crescunt. ~-9% temporis mensis)"
+	},
+	{
+		"id": -1000001247,
+		"key": "smcfgs247",
+		"en|ch|tc|kr": "(Fora solum intra 2 regiones. Clausum: ~+3% temporis mensis, RAM +3%)"
 	}
 ]

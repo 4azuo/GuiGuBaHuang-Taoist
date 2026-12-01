@@ -248,6 +248,27 @@
       ]
     },
     {
+      "id": "TP-02",
+      "kind": "tool",
+      "feature": "Performance",
+      "newCharacter": true,
+      "title": "Performance: RAM, CPU, disk, GPU by phase",
+      "description": "Tool, not a test (run by scripts/perf/run-perf.ps1: a new world each run with the S&M settings of perf.json, set by TP-01). The resources of the game process (PerfProbe): on the title screen, after the world is loaded, idle 10 s on the map, during each month that passes (sampled every second: CPU %, disk read / written, frames a second, RAM and GPU peaks) and during a save; the Taoist save data size. Results in perf-result-<label>.json of the autotest folder.",
+      "preconditions": "A new character (perf.json written by run-perf.ps1)",
+      "steps": [
+        "World loaded",
+        "Idle 10 s",
+        "Each month (perf.json Months)",
+        "Save"
+      ],
+      "expected": [
+        "Snapshots",
+        "Idle phase",
+        "Month phases",
+        "Save phase, results file"
+      ]
+    },
+    {
       "id": "TG-01",
       "kind": "auto",
       "feature": "ModMain",
@@ -377,16 +398,20 @@
       "kind": "auto",
       "feature": "HirePeopleEvent",
       "title": "Hire and dismiss a team member",
-      "description": "Hire people: the player can hire an NPC into a team for a monthly salary. The test hires a free NPC by code, checks price/reputation and monthly payment are positive, then dismisses it and checks it left the team.",
+      "description": "Hire people: the player can hire an NPC into a team for a monthly salary. The test hires a free NPC by code, checks price/reputation and monthly payment are positive, then dismisses it and checks it left the team. The windows as the player sees them: the team management window lists the member, its NPC info has the Dismiss button (screenshots of the game windows, no check panel).",
       "preconditions": "A free NPC exists",
       "steps": [
         "Hire the NPC",
-        "Dismiss the NPC"
+        "Dismiss the NPC",
+        "Team management window",
+        "The member's NPC info"
       ],
       "expected": [
         "Price and reputation > 0",
         "NPC in the team, monthly payment > 0",
-        "NPC removed after dismiss"
+        "NPC removed after dismiss",
+        "The member listed",
+        "Dismiss on its action bar"
       ]
     },
     {
@@ -394,15 +419,17 @@
       "kind": "auto",
       "feature": "MapBuildPropertyEvent",
       "title": "Town budget add/remove and taxes",
-      "description": "Each town has a budget (money) that receives taxes and pays for things (buying from the player, rebuilding). The test adds 12345 to a town budget, removes it again, and checks taxes are not negative.",
+      "description": "Each town has a budget (money) that receives taxes and pays for things (buying from the player, rebuilding). The test adds 12345 to a town budget, removes it again, and checks taxes are not negative. The council window of the town (the 'Tax' window of a town that is not the player's) lists its members (screenshot of the game window).",
       "preconditions": "A town exists",
       "steps": [
         "Add 12345 to the budget then remove it",
-        "Read taxes"
+        "Read taxes",
+        "Council window"
       ],
       "expected": [
         "Budget +12345 then restored",
-        "Taxes >= 0"
+        "Taxes >= 0",
+        "Its council members listed"
       ]
     },
     {
@@ -1628,6 +1655,7 @@
       "id": "TZ-01",
       "kind": "auto",
       "newCharacter": true,
+      "freshGameAfter": true,
       "feature": "BattleRewardEventV2",
       "title": "Battle lost with one-life: the character dies",
       "description": "Real duel lost by the player (the player unit is killed by the opponent). With the one-life option the lifespan is set to 0 and a month passes: the character dies. It ends the character, so it runs last (TZ); the save is restored after the run.",
@@ -1737,6 +1765,24 @@
         "The MP / SP / DP blocks never take over 80 % of a hit",
         "Never under the minimum damage",
         "At least one realm measured"
+      ]
+    },
+    {
+      "id": "TB-20",
+      "kind": "auto",
+      "feature": "DramaHelper",
+      "title": "Drama queue across a battle: the map's drama after the battle, the battle's in the battle",
+      "description": "ModLib DramaHelper, battle started by code: a mod drama queued on the map behind a drama of the game, then an option starts a battle: not opened in the battle, opens back on the map (counter OpenedDramas, LastOpenedAt: the battle helpers close the dramas they meet). In the battle a type-1 dialogue is a message of the battle (bottom right), not a window: it blocks nothing, a mod drama of the battle opens in the battle, not held behind the map's drama.",
+      "preconditions": "Save loaded, an NPC to fight",
+      "steps": [
+        "A drama of the game on the map, M1 queued, a battle starts",
+        "In the battle: B0 (the game's), B1 (a mod's)",
+        "Win, back to the map"
+      ],
+      "expected": [
+        "M1 queued",
+        "M1 not opened in the battle; B1 opens in the battle as a message, no drama window, M1 still queued",
+        "M1 opens on the map (no battle, no loading window), the queue empty"
       ]
     },
     {
@@ -3032,21 +3078,27 @@
       "kind": "auto",
       "feature": "NpcConcealEvent",
       "title": "Hidden NPC info: skills seen, worn items, constitutions",
-      "description": "Forced views (TestView). Skills tab: off while the player saw no skill of the NPC, then only the martial art seen in a battle is shown (the others leave an empty slot, the heart methods / abilities and the ability points hidden), every skill at I5. Items tab (the first stranger wearing something): worn items hidden at dR -6, a dark shape without tooltip at D -4, the grade frame at D 0 (dark picture), the real items with their tooltip at I3. Destinies: a Vajra Body (awakened for the test) shows its type at D 0 / I1 though the other destinies are hidden, one 'special body' line at D -4, nothing at D -6, its tier name at I5 even 3 big realms above. The skills seen and the constitution are put back.",
+      "description": "Forced views (TestView). Skills tab: off while the player saw no skill of the NPC, then only the martial art seen in a battle is shown (the others leave an empty slot, the heart methods / abilities and the ability points hidden), every skill at I5. Items tab (the first stranger wearing something): worn items hidden at dR -6, a dark shape without tooltip at D -4, the grade frame at D 0 (dark picture), the real items with their tooltip at I3. Destinies: a Vajra Body (awakened for the test) shows its type at D 0 / I1 though the other destinies are hidden, one 'special body' line at D -4, nothing at D -6, its tier name at I5 even 3 big realms above. The skills seen and the constitution are put back. Aura: the Vajra Body seen gives a golden tint to the portrait (none without an outward constitution). A married stranger at I2: the family tab is on with the spouse only; at I3 the whole tree; the life log stops at the last 5 years at I3.",
       "preconditions": "Save loaded, a stranger NPC with a martial art",
       "steps": [
         "No skill seen",
         "One martial art seen (NpcConcealEvent.See)",
         "I5",
         "Worn items: dR -6, D -4, D 0, I3",
-        "Vajra Body: D 0, D -4, D -6, I5"
+        "Vajra Body: D 0, D -4, D -6, I5",
+        "Aura on the portrait",
+        "Family tree at I2, then I3",
+        "Life log period at I3"
       ],
       "expected": [
         "Skills tab off",
         "Tab on, only that skill shown, abilities hidden",
         "Every skill and ability",
         "Hidden; dark shapes, no tooltip; grade frames; full with tooltip",
-        "Type; one 'special body' line; removed; tier name"
+        "Type; one 'special body' line; removed; tier name",
+        "Golden tint",
+        "The spouse only, then everyone",
+        "The button to older years stops at 5 years"
       ]
     },
     {
@@ -3094,7 +3146,7 @@
       "kind": "auto",
       "feature": "NpcConcealEvent",
       "title": "Hidden NPC info: the player's concealment, talismans",
-      "description": "The find factor of 15 strangers matches H (their perception gap on the player); 1 for the autotests of the other features. Breath-Hiding Talisman (3 months): used from the bag, H of every stranger -3, bounty hunters x0.5. Realm-Masking: looking lower makes H higher (bait), looking higher lower (deterrent). Heaven-Veiling: factor 0 for all, the game's 'Hidden' feature, stalkers kept away; broken: feature removed. Stalkers: factor 0 loses track 50 % a month, 1.5 keeps track; a stalker leaves within 30 months. Buying needs a town and money; drawing a grade 9 talisman needs the artisan rank. The Concealment window lists the talismans. Items, money, notes, talisman and stalkers are put back.",
+      "description": "The find factor of 15 strangers matches H (their perception gap on the player); 1 for the autotests of the other features. Breath-Hiding Talisman (3 months): used from the bag, H of every stranger -3, bounty hunters x0.5. Realm-Masking: looking lower makes H higher (bait), looking higher lower (deterrent). Heaven-Veiling: factor 0 for all, the game's 'Hidden' feature, stalkers kept away; broken: feature removed. Stalkers: factor 0 loses track 50 % a month, 1.5 keeps track; a stalker leaves within 30 months. The talisman shop of a town (Talismans button of the town window): refused without a town or money, a stock of the month by grade (3 / 2 / 1), sold out, back at a new month, its window lists the talismans; drawing a grade 9 talisman needs the artisan rank, drawing needs a town or a sect and is limited to the rank a month. The Concealment window lists the talismans with their icons, without a Buy button. Items, money, notes, talisman and stalkers are put back. NPC talismans (talisman artisans hide themselves: +1 from rank 2, +2 from rank 4) and the shops (a town sells up to its area + 2, a city 2 more); the hostile features with the find factor 0 never find the player (stalkers, battle joiners, clan hunters, market buyers: 20 rolls; a bounty hunter loses the trail, not moved to the player), 1.5 always; the spirit sense warning bonus; the greedy eyes list (Evil / Wicked, 2 big realms above, seeing through the player).",
       "preconditions": "Save loaded, strangers around",
       "steps": [
         "Find factor of the strangers",
@@ -3103,7 +3155,11 @@
         "Heaven-Veiling Talisman, broken",
         "Stalkers lose track",
         "Buy and draw",
-        "Concealment window"
+        "Talisman shop window",
+        "Concealment window",
+        "NPC talismans and shops",
+        "Hostile features",
+        "Greedy eyes"
       ],
       "expected": [
         "Factor = FindFactor(H)",
@@ -3111,8 +3167,12 @@
         "H moves with the realm shown",
         "Factor 0, Hidden feature, then removed",
         "Lost within 30 months",
-        "Refused without town / money / rank",
-        "Talismans listed"
+        "Shop: refused without town / money, the stock bought then sold out, back next month; drawing: rank, place, a month",
+        "The shop lists its talismans",
+        "Talismans listed with icons, no Buy",
+        "Concealment by rank; a grade 9 talisman refused in a small town",
+        "Factor 0: never found, the hunter lost the trail; 1.5: always",
+        "Every NPC of the list meets the conditions"
       ]
     },
     {
@@ -3131,6 +3191,36 @@
         "Born destinies added, effects active",
         "Score lowered once",
         "Player info shows them"
+      ]
+    },
+    {
+      "id": "TG-100",
+      "kind": "auto",
+      "feature": "DramaHelper",
+      "title": "Drama queue: one drama at a time, continuations first, held by a new screen",
+      "description": "ModLib DramaHelper: a drama opened while another is open is queued (nothing opened over it); a continuation (AsContinuation, an option callback) goes to the front; the next queued drama opens after the quiet period (QueueQuietMs) in order; a drama queued on the map waits while the NPC info opened after it is up, opens back on the map; a drama queued while the NPC info was already up opens over it. A chain of the game's dramas (closed, the next one opened 300 ms later with the timer of ModLib): the mod drama queued behind it does not open in the gap, it opens after the chain. A drama left open 12 s: still shown, nothing opens over it (no time limit); the next opens when it is answered.",
+      "preconditions": "Save loaded, an NPC",
+      "steps": [
+        "A drama open, B, C and the continuation A2 queued",
+        "A closed",
+        "A2 closed",
+        "B closed",
+        "A chain of the game's dramas X1, X2, Y queued",
+        "L left open 12 s, M queued",
+        "A game drama, E queued, the NPC info opens",
+        "NPC info closed",
+        "F over the NPC info, G queued, F closed"
+      ],
+      "expected": [
+        "3 queued, A still shown",
+        "A2 opens first",
+        "B after the quiet period, C still queued",
+        "C last",
+        "Y not opened between X1 and X2, opens after X2",
+        "L still shown, M queued; M opens when L is answered",
+        "E held while the NPC info is up",
+        "E opens",
+        "G opens over the NPC info"
       ]
     },
     {
@@ -3217,6 +3307,26 @@
         "Stones and the item in the storage, then the item gone; Taoist log entries",
         "The Family button is on the map",
         "Members listed, an entry with the child, the monthly upkeep shown"
+      ]
+    },
+    {
+      "id": "TX-11",
+      "kind": "auto",
+      "feature": "NpcConcealEvent",
+      "title": "Heaven-Veiling Talisman over months",
+      "description": "The Heaven-Veiling Talisman gives the game's 'Hidden' feature (no NPC interaction with the player); 2 months pass with it (the monthly runs of the game and of every Taoist feature: towns, sects, families, storylines): the months pass, the talisman counts down and the feature stays; ended, the feature leaves. A Breath-Hiding Talisman of 1 month ends by itself after a month. Changes the save (restored by run-autotest.ps1).",
+      "preconditions": "Save loaded (changes the save, restored)",
+      "steps": [
+        "Heaven-Veiling Talisman used",
+        "2 months pass",
+        "Talisman ended",
+        "Breath-Hiding Talisman of 1 month, a month passes"
+      ],
+      "expected": [
+        "Active, the 'Hidden' feature",
+        "The months passed, 4 months left, the feature kept, the world goes on",
+        "The feature removed",
+        "Ended by itself"
       ]
     },
     {
@@ -3720,6 +3830,60 @@
       ],
       "expected": [
         "The dump in the mod log, a screenshot a tab"
+      ]
+    },
+    {
+      "id": "TI-04",
+      "kind": "tool",
+      "feature": "Autotest",
+      "title": "Investigation: the battle end lock of the game (lockEndBattle)",
+      "description": "Tool, not a test (runs only with -Scenario TI-04): what SceneBattle.battleEnd.lockEndBattle holds, for a lock of ModLib's drama queue (a battle kept until its queued dramas are read). A duel started by code: the lock on and every enemy killed, then the lock off; the lock on again and BattleEnd(true) called, then the lock off. The states of the battle end manager (isEnd, isWin, lock, wait time, end UI) go to the checks of the run.",
+      "preconditions": "An existing save, an NPC to fight",
+      "steps": [
+        "Duel started by code, the lock on, every enemy killed, 6 s",
+        "The lock off, 6 s",
+        "The lock on, BattleEnd(true), 6 s; the lock off",
+        "Back to the map"
+      ],
+      "expected": [
+        "Whether the battle ended while locked",
+        "Whether it ended after the unlock",
+        "Whether the lock holds BattleEnd itself",
+        "Back on the map"
+      ]
+    },
+    {
+      "id": "TI-05",
+      "kind": "tool",
+      "feature": "TimeSkipEvent",
+      "title": "Investigation: profile of a 10-year time skip",
+      "description": "Tool, not a test (runs only with -Scenario TI-05): ModLib DebugMode Fine on (time of each phase of the month and of each handler, a 【Profile】 block in the mod log after every month of the mods), then 10 years skipped without interruption; the timing of the skip in the checks. DebugMode set back after.",
+      "preconditions": "An existing save",
+      "steps": [
+        "DebugMode Fine, skip 10 years",
+        "Timing"
+      ],
+      "expected": [
+        "120 months passed, the profile of every month in the mod log"
+      ]
+    },
+    {
+      "id": "TI-06",
+      "kind": "tool",
+      "feature": "Autotest",
+      "title": "Investigation: micro-benchmarks of the monthly hot paths",
+      "description": "Tool, not a test (runs only with -Scenario TI-06): the time of the accessors of the game a monthly handler calls for each NPC, then of the parts of the heaviest handlers (constitutions, unit types, estate, family, clan elders, town properties): total ms, calls and microseconds a call in the checks and the mod log. Changes the save (houses, NPC positions, lucks), restored by run-autotest.ps1.",
+      "preconditions": "An existing save",
+      "steps": [
+        "Accessors of the game",
+        "Constitutions",
+        "Unit types",
+        "Estate",
+        "Family",
+        "Clan elders and town properties"
+      ],
+      "expected": [
+        "A timing line for each part"
       ]
     },
     {

@@ -207,7 +207,7 @@
 	{
 		"id": -1000019041,
 		"key": "conceal_tal_item",
-		"en|ch|tc|kr": "{0} ({1} Monate)"
+		"en|ch|tc|kr": "{0} ({1} Mon.)"
 	},
 	{
 		"id": -1000019042,
@@ -282,7 +282,7 @@
 	{
 		"id": -1000019056,
 		"key": "conceal_help",
-		"en|ch|tc|kr": "Feindliche Kultivatoren finden dich durch ihre Wahrnehmung gegen dein Verbergen (Reich, Sinn, Dao-Herz, Talisman): Verfolger, Kopfgeldjäger, Clanjäger, Feinde, die sich deinen Kämpfen anschließen. Ein Talisman hält seine Monate; ein Kampf bricht ihn (Atemverbergung: nur ein Kampf, den du beginnst). Talismankünstler zeichnen sie selbst (30 % des Preises)."
+		"en|ch|tc|kr": "Feindliche Kultivatoren finden dich durch ihre Wahrnehmung gegen dein Verbergen (Reich, Sinn, Dao-Herz, Talisman): Verfolger, Kopfgeldjäger, Clanjäger, Feinde in deinen Kämpfen. Talismane gibt es im Talismanladen einer Stadt (größere Städte, stärkere Talismane), oder ein Talismankünstler zeichnet sie in einer Stadt oder Sekte (sein Rang pro Monat, 30 % des Preises). Ein Talisman hält seine Monate; ein Kampf bricht ihn (Atemverbergung: nur ein Kampf, den du beginnst)."
 	},
 	{
 		"id": -1000019057,
@@ -307,51 +307,106 @@
 	{
 		"id": -1000019061,
 		"key": "conceal_item_n11",
-		"en|ch|tc|kr": "Atemverbergungs-Talisman (1 Monate)"
+		"en|ch|tc|kr": "Atemverbergungs-Talisman (1 Mon.)"
 	},
 	{
 		"id": -1000019062,
 		"key": "conceal_item_n12",
-		"en|ch|tc|kr": "Atemverbergungs-Talisman (3 Monate)"
+		"en|ch|tc|kr": "Atemverbergungs-Talisman (3 Mon.)"
 	},
 	{
 		"id": -1000019063,
 		"key": "conceal_item_n13",
-		"en|ch|tc|kr": "Atemverbergungs-Talisman (6 Monate)"
+		"en|ch|tc|kr": "Atemverbergungs-Talisman (6 Mon.)"
 	},
 	{
 		"id": -1000019064,
 		"key": "conceal_item_n21",
-		"en|ch|tc|kr": "Spurentilgungs-Talisman (3 Monate)"
+		"en|ch|tc|kr": "Spurentilgungs-Talisman (3 Mon.)"
 	},
 	{
 		"id": -1000019065,
 		"key": "conceal_item_n22",
-		"en|ch|tc|kr": "Spurentilgungs-Talisman (6 Monate)"
+		"en|ch|tc|kr": "Spurentilgungs-Talisman (6 Mon.)"
 	},
 	{
 		"id": -1000019066,
 		"key": "conceal_item_n23",
-		"en|ch|tc|kr": "Spurentilgungs-Talisman (12 Monate)"
+		"en|ch|tc|kr": "Spurentilgungs-Talisman (12 Mon.)"
 	},
 	{
 		"id": -1000019067,
 		"key": "conceal_item_n31",
-		"en|ch|tc|kr": "Himmelsverschleierungs-Talisman (6 Monate)"
+		"en|ch|tc|kr": "Himmelsverschleierungs-Talisman (6 Mon.)"
 	},
 	{
 		"id": -1000019068,
 		"key": "conceal_item_n32",
-		"en|ch|tc|kr": "Himmelsverschleierungs-Talisman (12 Monate)"
+		"en|ch|tc|kr": "Himmelsverschleierungs-Talisman (12 Mon.)"
 	},
 	{
 		"id": -1000019069,
 		"key": "conceal_item_n41",
-		"en|ch|tc|kr": "Reichsmasken-Talisman (6 Monate)"
+		"en|ch|tc|kr": "Reichsmasken-Talisman (6 Mon.)"
 	},
 	{
 		"id": -1000019070,
 		"key": "conceal_err_bag",
 		"en|ch|tc|kr": "Deine Tasche ist voll: nichts wurde bezahlt."
+	},
+	{
+		"id": -1000019071,
+		"key": "conceal_err_shop",
+		"en|ch|tc|kr": "Diese Stadt verkauft keine Talismane dieses Grades: eine größere Stadt schon."
+	},
+	{
+		"id": -1000019072,
+		"key": "conceal_shop_button",
+		"en|ch|tc|kr": "Talismane"
+	},
+	{
+		"id": -1000019073,
+		"key": "conceal_shop_title",
+		"en|ch|tc|kr": "{0} - Talismanladen"
+	},
+	{
+		"id": -1000019074,
+		"key": "conceal_shop_state",
+		"en|ch|tc|kr": "Talismane bis Grad {0}; der Vorrat kommt jeden Monat wieder."
+	},
+	{
+		"id": -1000019075,
+		"key": "conceal_shop_none",
+		"en|ch|tc|kr": "Hier gibt es keine Talismane."
+	},
+	{
+		"id": -1000019076,
+		"key": "conceal_shop_line",
+		"en|ch|tc|kr": "{0}   übrig {1}   ({2} Steine)   du hast {3}"
+	},
+	{
+		"id": -1000019077,
+		"key": "conceal_shop_help",
+		"en|ch|tc|kr": "Benutze einen Talisman im Fenster Verbergen (Schicksalsfenster)."
+	},
+	{
+		"id": -1000019078,
+		"key": "conceal_err_stock",
+		"en|ch|tc|kr": "Diesen Monat ausverkauft."
+	},
+	{
+		"id": -1000019079,
+		"key": "conceal_err_desk",
+		"en|ch|tc|kr": "Talismane zeichnet man in einer Stadt oder Sekte."
+	},
+	{
+		"id": -1000019080,
+		"key": "conceal_err_drawn",
+		"en|ch|tc|kr": "Du hast diesen Monat schon {0} Talismane gezeichnet."
+	},
+	{
+		"id": -1000019081,
+		"key": "conceal_draw_state",
+		"en|ch|tc|kr": "Diesen Monat gezeichnet: {0} / {1}"
 	}
 ]

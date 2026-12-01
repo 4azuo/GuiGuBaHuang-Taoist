@@ -181,6 +181,38 @@ by `WrapText` (about 140 Latin characters).
 
 TT-02.
 
+## Performance (measured)
+
+The line under the NPC amount (`smcfgs048`, "Estimated: RAM ~{0} MB, ~{1} s a month", all locales) shows
+`EstimatedRamMb(v)` = 2,240 + 0.36 x v (peak working set, rounded to 10) and `EstimatedMonthSeconds(v)` = 14 + 0.0088 x v
+(was v / 2 MB, a guess). Both fit the TP-02 runs of 2026-11-30 (`scripts/perf/run-perf.ps1`, 6 months each of a new world,
+`logs/perf/20261130-205609/`; test PC, idle machine); above 3,000 they are extrapolated and the month time scales with the
+machine. The game creates about half the setting as NPCs (1,000 -> 617, 2,000 -> 1,070, 3,000 -> 1,556).
+
+| Setting | NPCs | RAM loaded / peak months (MB, working set) | Private peak (MB) | Month (s) | Save (s) | Disk written a month (MB) |
+|---|---|---|---|---|---|---|
+| 1,000 | 617 | 2,469 / 2,600 | 4,332 | 22.7 | 5.8 | 14.7 |
+| 2,000 | 1,070 | 2,520 / 2,973 | 4,742 | 29.4 | 5.9 | 18.1 |
+| 3,000 | 1,556 | 3,153 / 3,327 | 5,175 | 40.2 | 5.8 | 22.0 |
+
+CPU about 9 % of the machine during a month and the game at ~185 fps idle in every case. Options at 2,000 NPCs against the
+default (29.4 s, peak 2,973 MB); the months vary by +-3 s, so only a change above ~2 s is a real effect:
+
+| Option | Month (s) | Effect | RAM peak (MB) |
+|---|---|---|---|
+| `AllFunctionsApplyToNearestUnits` on | 26.9 | -9 % | 2,898 |
+| `OnlyActiveOnCurOrNearArea` off | 30.2 | +3 % (noise) | 3,066 (+90) |
+| `GrowUpSpeed` 1 | 33.5 | +14 % | 3,030 |
+| `GrowUpSpeed` 12 | 28.6 | -3 % (noise) | 3,001 |
+| `NoMarketItem`, `NoNpcConceal`, `NoEstate`, `NoFamily` on, `KeepBalanceStats` off | 29.0 - 30.6 | none measured | 2,936 - 2,975 |
+
+The hints under the two processing toggles tell their own effect and these numbers: `smcfgs246` (nearest units: only the
+NPCs within 3 areas, the far ones stop growing, ~-9 %) and `smcfgs247` (markets only within 2 areas; off ~+3 % time and RAM: in %, the MB depend on the NPC amount); both
+shared `smcfgs135` before (left in the files, unused).
+
+Six months of a new world only: estates, families and markets grow with the years, so their options may count more in a
+long play.
+
 ## Options of the other mods (6.2.0)
 
 Page 4 also holds the toggle "Keep balance numbers" (`KeepBalanceStats`, `smcfgs239`/`240`, default on, not in the score):

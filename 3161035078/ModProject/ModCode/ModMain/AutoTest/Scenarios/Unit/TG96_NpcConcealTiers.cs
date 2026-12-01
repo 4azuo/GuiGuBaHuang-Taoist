@@ -143,7 +143,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                 c.Assert(!ui.uiUnitInfo.textStand1.text.Contains("???") && ui.uiUnitInfo.sliStand.fillRect.gameObject.activeSelf && StandBarShown(ui), $"standing shown with its bar: {ui.uiUnitInfo.textStand1.text}");
                 c.Assert(p.textOutTraitA2_En.text != hidden, $"first outer trait shown: {p.textOutTraitA2_En.text}");
                 c.Assert(!p.btnOutTraitB_En.gameObject.activeSelf, "second outer trait hidden");
-                c.Assert(!p.goHobbyRoot.activeSelf && !TabOn(ui.tglTitle5), "hobbies, family still hidden");
+                c.Assert(!p.goHobbyRoot.activeSelf && TabOn(ui.tglTitle5), "hobbies still hidden; the family tab on (the spouse only)");
             });
             Case("I3 familiar", () => View(0, 0, 3, known: true), (c, ui) =>
             {

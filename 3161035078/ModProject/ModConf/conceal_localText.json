@@ -330,7 +330,7 @@
 	{
 		"id": -1000019041,
 		"key": "conceal_tal_item",
-		"en": "{0} ({1} months)",
+		"en": "{0} ({1} mo.)",
 		"ch": "{0}（{1}个月）",
 		"tc": "{0}（{1}個月）",
 		"kr": "{0} ({1}개월)"
@@ -450,10 +450,10 @@
 	{
 		"id": -1000019056,
 		"key": "conceal_help",
-		"en": "Hostile cultivators find you by their perception against your concealment (realm, spirit sense, Dao heart, talisman): stalkers, bounty hunters, clan hunters, enemies joining your battles. A talisman lasts its months; a battle breaks it (Breath-Hiding: only a battle you start). Draw talismans as a talisman artisan (30 % of the price).",
-		"ch": "敌意修士以其感知对抗你的隐匿（境界、神识、道心、符箓）来寻找你：跟踪者、赏金猎人、宗族追兵、加入战斗的敌人。符箓按月生效，战斗会使其破碎（敛息符：仅你主动发起的战斗）。制符师可自行绘制（价格的30%）。",
-		"tc": "敵意修士以其感知對抗你的隱匿（境界、神識、道心、符籙）來尋找你：跟蹤者、賞金獵人、宗族追兵、加入戰鬥的敵人。符籙按月生效，戰鬥會使其破碎（斂息符：僅你主動發起的戰鬥）。製符師可自行繪製（價格的30%）。",
-		"kr": "적대적인 수사는 감지로 너의 은닉(경지, 신식, 도심, 부적)을 꿰뚫어 찾아온다: 추적자, 현상금 사냥꾼, 가문 추격자, 전투에 끼어드는 적. 부적은 정해진 달 동안 유지되며 전투가 깨뜨린다 (염식부: 네가 시작한 전투만). 부적 장인은 직접 그릴 수 있다 (가격의 30%)."
+		"en": "Hostile cultivators find you by their perception against your concealment (realm, spirit sense, Dao heart, talisman): stalkers, bounty hunters, clan hunters, enemies joining your battles. Talismans are sold in the talisman shop of a town (bigger towns, stronger talismans), or drawn by a talisman artisan in a town or a sect (its rank a month, 30 % of the price). A talisman lasts its months; a battle breaks it (Breath-Hiding: only a battle you start).",
+		"ch": "敌意修士以其感知对抗你的隐匿（境界、神识、道心、符箓）来寻找你：跟踪者、赏金猎人、宗族追兵、加入战斗的敌人。符箓在城镇的符箓铺出售（城越大，符越强），或由制符师在城镇或宗门中绘制（每月按阶数，价格的30%）。符箓按月生效，战斗会使其破碎（敛息符：仅你主动发起的战斗）。",
+		"tc": "敵意修士以其感知對抗你的隱匿（境界、神識、道心、符籙）來尋找你：跟蹤者、賞金獵人、宗族追兵、加入戰鬥的敵人。符籙在城鎮的符籙鋪出售（城越大，符越強），或由製符師在城鎮或宗門中繪製（每月按階數，價格的30%）。符籙按月生效，戰鬥會使其破碎（斂息符：僅你主動發起的戰鬥）。",
+		"kr": "적대 수사는 감지로 당신의 은닉(경지, 신식, 도심, 부적)을 꿰뚫어 찾아온다: 추적자, 현상금 사냥꾼, 가문 추격자, 전투에 끼어드는 적. 부적은 마을의 부적 가게에서 팔며(큰 마을일수록 강한 부적), 부적 장인은 마을이나 종문에서 직접 그린다(매달 등급만큼, 가격의 30%). 부적은 정해진 달 동안 유지되고 전투가 깨뜨린다(염식부: 당신이 시작한 전투만)."
 	},
 	{
 		"id": -1000019057,
@@ -490,7 +490,7 @@
 	{
 		"id": -1000019061,
 		"key": "conceal_item_n11",
-		"en": "Breath-Hiding Talisman (1 months)",
+		"en": "Breath-Hiding Talisman (1 mo.)",
 		"ch": "敛息符（1个月）",
 		"tc": "斂息符（1個月）",
 		"kr": "염식부 (1개월)"
@@ -498,7 +498,7 @@
 	{
 		"id": -1000019062,
 		"key": "conceal_item_n12",
-		"en": "Breath-Hiding Talisman (3 months)",
+		"en": "Breath-Hiding Talisman (3 mo.)",
 		"ch": "敛息符（3个月）",
 		"tc": "斂息符（3個月）",
 		"kr": "염식부 (3개월)"
@@ -506,7 +506,7 @@
 	{
 		"id": -1000019063,
 		"key": "conceal_item_n13",
-		"en": "Breath-Hiding Talisman (6 months)",
+		"en": "Breath-Hiding Talisman (6 mo.)",
 		"ch": "敛息符（6个月）",
 		"tc": "斂息符（6個月）",
 		"kr": "염식부 (6개월)"
@@ -514,7 +514,7 @@
 	{
 		"id": -1000019064,
 		"key": "conceal_item_n21",
-		"en": "Track-Erasing Talisman (3 months)",
+		"en": "Track-Erasing Talisman (3 mo.)",
 		"ch": "灭踪符（3个月）",
 		"tc": "滅蹤符（3個月）",
 		"kr": "멸종부 (3개월)"
@@ -522,7 +522,7 @@
 	{
 		"id": -1000019065,
 		"key": "conceal_item_n22",
-		"en": "Track-Erasing Talisman (6 months)",
+		"en": "Track-Erasing Talisman (6 mo.)",
 		"ch": "灭踪符（6个月）",
 		"tc": "滅蹤符（6個月）",
 		"kr": "멸종부 (6개월)"
@@ -530,7 +530,7 @@
 	{
 		"id": -1000019066,
 		"key": "conceal_item_n23",
-		"en": "Track-Erasing Talisman (12 months)",
+		"en": "Track-Erasing Talisman (12 mo.)",
 		"ch": "灭踪符（12个月）",
 		"tc": "滅蹤符（12個月）",
 		"kr": "멸종부 (12개월)"
@@ -538,7 +538,7 @@
 	{
 		"id": -1000019067,
 		"key": "conceal_item_n31",
-		"en": "Heaven-Veiling Talisman (6 months)",
+		"en": "Heaven-Veiling Talisman (6 mo.)",
 		"ch": "遮天符（6个月）",
 		"tc": "遮天符（6個月）",
 		"kr": "차천부 (6개월)"
@@ -546,7 +546,7 @@
 	{
 		"id": -1000019068,
 		"key": "conceal_item_n32",
-		"en": "Heaven-Veiling Talisman (12 months)",
+		"en": "Heaven-Veiling Talisman (12 mo.)",
 		"ch": "遮天符（12个月）",
 		"tc": "遮天符（12個月）",
 		"kr": "차천부 (12개월)"
@@ -554,7 +554,7 @@
 	{
 		"id": -1000019069,
 		"key": "conceal_item_n41",
-		"en": "Realm-Masking Talisman (6 months)",
+		"en": "Realm-Masking Talisman (6 mo.)",
 		"ch": "易境符（6个月）",
 		"tc": "易境符（6個月）",
 		"kr": "역경부 (6개월)"
@@ -566,5 +566,93 @@
 		"ch": "背包已满：未扣除任何费用。",
 		"tc": "背包已滿：未扣除任何費用。",
 		"kr": "가방이 가득 찼습니다: 아무것도 지불하지 않았습니다."
+	},
+	{
+		"id": -1000019071,
+		"key": "conceal_err_shop",
+		"en": "This town does not sell talismans of this grade: a bigger town or a city does.",
+		"ch": "此城不出售该品阶的符箓：更大的城镇或大城才有。",
+		"tc": "此城不出售該品階的符籙：更大的城鎮或大城才有。",
+		"kr": "이 마을은 이 품계의 부적을 팔지 않습니다: 더 큰 마을이나 도시에서 팝니다."
+	},
+	{
+		"id": -1000019072,
+		"key": "conceal_shop_button",
+		"en": "Talismans",
+		"ch": "符箓铺",
+		"tc": "符籙鋪",
+		"kr": "부적 가게"
+	},
+	{
+		"id": -1000019073,
+		"key": "conceal_shop_title",
+		"en": "{0} - talisman shop",
+		"ch": "{0} - 符箓铺",
+		"tc": "{0} - 符籙鋪",
+		"kr": "{0} - 부적 가게"
+	},
+	{
+		"id": -1000019074,
+		"key": "conceal_shop_state",
+		"en": "Talismans up to grade {0}; the stock comes back every month.",
+		"ch": "出售至多{0}阶的符箓；存货每月补充。",
+		"tc": "出售至多{0}階的符籙；存貨每月補充。",
+		"kr": "{0}품계까지의 부적; 재고는 매달 채워진다."
+	},
+	{
+		"id": -1000019075,
+		"key": "conceal_shop_none",
+		"en": "No talisman for sale here.",
+		"ch": "此处没有符箓出售。",
+		"tc": "此處沒有符籙出售。",
+		"kr": "여기서는 부적을 팔지 않는다."
+	},
+	{
+		"id": -1000019076,
+		"key": "conceal_shop_line",
+		"en": "{0}   left {1}   ({2} stones)   you have {3}",
+		"ch": "{0}　剩{1}　（{2}灵石）　持有{3}",
+		"tc": "{0}　剩{1}　（{2}靈石）　持有{3}",
+		"kr": "{0}   남음 {1}   ({2} 영석)   보유 {3}"
+	},
+	{
+		"id": -1000019077,
+		"key": "conceal_shop_help",
+		"en": "Use a talisman from the Concealment window (fate window).",
+		"ch": "在隐匿窗口（命格窗口）使用符箓。",
+		"tc": "在隱匿窗口（命格窗口）使用符籙。",
+		"kr": "부적은 은닉 창(명격 창)에서 사용한다."
+	},
+	{
+		"id": -1000019078,
+		"key": "conceal_err_stock",
+		"en": "Sold out this month.",
+		"ch": "本月已售罄。",
+		"tc": "本月已售罄。",
+		"kr": "이번 달은 품절이다."
+	},
+	{
+		"id": -1000019079,
+		"key": "conceal_err_desk",
+		"en": "Draw talismans in a town or a sect.",
+		"ch": "需在城镇或宗门中绘制符箓。",
+		"tc": "需在城鎮或宗門中繪製符籙。",
+		"kr": "부적은 마을이나 종문에서 그린다."
+	},
+	{
+		"id": -1000019080,
+		"key": "conceal_err_drawn",
+		"en": "You have drawn your {0} talismans of the month.",
+		"ch": "本月已绘制{0}张符箓。",
+		"tc": "本月已繪製{0}張符籙。",
+		"kr": "이번 달 부적 {0}장을 모두 그렸다."
+	},
+	{
+		"id": -1000019081,
+		"key": "conceal_draw_state",
+		"en": "Drawn this month: {0} / {1}",
+		"ch": "本月已绘制：{0} / {1}",
+		"tc": "本月已繪製：{0} / {1}",
+		"kr": "이번 달 그린 부적: {0} / {1}"
 	}
 ]

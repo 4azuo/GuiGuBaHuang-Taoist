@@ -309,7 +309,9 @@ namespace MOD_nE7UL2.Mod
                 }
                 else
                 {
-                    var teamData = GetTeamData(wunit);
+                    // the team of this master (GetTeamData gives the first team holding the unit: another one when the
+                    // master is also a member of a team, and its own members were never paid)
+                    var teamData = new KeyValuePair<string, List<string>>(masterId, Instance.TeamData[masterId]);
                     foreach (var memberId in teamData.Value.ToArray())
                     {
                         if (memberId == masterId)
@@ -375,6 +377,9 @@ namespace MOD_nE7UL2.Mod
             if (teamData.Contains(member.GetUnitId())) // already in the team: no 2nd entry / payment (BUG-06)
                 return;
             teamData.Add(member.GetUnitId());
+            // the index looks for both again (the master may also be a member of an earlier team: the first one stays its team)
+            _teams.Forget(member.GetUnitId());
+            _teams.Forget(masterId);
             member.AddLuck(TEAM_LUCK_ID);
         }
 
@@ -461,9 +466,11 @@ namespace MOD_nE7UL2.Mod
         public static KeyValuePair<string, List<string>> GetTeamData(WorldUnitBase wunit)
         {
             var wunitId = wunit.GetUnitId();
-            if (!IsHired(wunit) || !Instance.TeamData.Any(x => x.Value.Contains(wunitId)))
+            // the team by member (MemberIndex, performance study of arcaneink): Any then First scanned every team twice
+            var master = IsHired(wunit) ? _teams.KeyOf(Instance.TeamData, wunitId, GameHelper.GetGameTotalMonth()) : null;
+            if (master == null)
                 return new KeyValuePair<string, List<string>>(wunitId, new List<string> { wunitId });
-            return Instance.TeamData.First(x => x.Value.Contains(wunitId));
+            return new KeyValuePair<string, List<string>>(master, Instance.TeamData[master]);
         }
 
         /// <summary>
@@ -512,8 +519,7 @@ namespace MOD_nE7UL2.Mod
         /// </summary>
         public static bool IsTeam(WorldUnitBase master, WorldUnitBase member)
         {
-            var masterId = master.GetUnitId();
-            return Instance.TeamData.ContainsKey(masterId) && Instance.TeamData[masterId].Contains(member.GetUnitId());
+            return Instance.TeamData.TryGetValue(master.GetUnitId(), out var team) && team.Contains(member.GetUnitId());
         }
 
         /// <summary>
@@ -534,11 +540,14 @@ namespace MOD_nE7UL2.Mod
         /// <summary>
         /// Hiring price (grade, team size, ability points, hero x2).
         /// </summary>
+        /// <summary>The teams by member (checked against TeamData, scanned again when it moved).</summary>
+        private static readonly MemberIndex _teams = new MemberIndex();
+
         public static int GetRequiredSpiritStones(WorldUnitBase master, WorldUnitBase wunit)
         {
             var masterId = master.GetUnitId();
             var lvl = wunit.GetGradeLvl();
-            var k = (Instance.TeamData.ContainsKey(masterId) ? Instance.TeamData[masterId].Count : 1) + 1;
+            var k = (Instance.TeamData.TryGetValue(masterId, out var team) ? team.Count : 1) + 1;
             return 
                 (
                     (Math.Pow(2, lvl) * 1000 * k).Parse<int>() + 
@@ -552,8 +561,7 @@ namespace MOD_nE7UL2.Mod
         /// </summary>
         public static int GetRequiredReputations(WorldUnitBase master, WorldUnitBase wunit)
         {
-            var masterId = master.GetUnitId();
-            var k = (Instance.TeamData.ContainsKey(masterId) ? Instance.TeamData[masterId].Count : 1) + 1;
+            var k = (Instance.TeamData.TryGetValue(master.GetUnitId(), out var team) ? team.Count : 1) + 1;
             return (Math.Pow(2, k) * 100 + Math.Pow(2, wunit.GetGradeLvl()) * 10).Parse<int>();
         }
     }

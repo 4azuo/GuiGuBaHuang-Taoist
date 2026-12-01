@@ -9,6 +9,7 @@ using ModLib.Object;
 using System;
 using System.Linq;
 using static MOD_nE7UL2.AutoTest.AutoTestHelper;
+using static MOD_nE7UL2.AutoTest.TownTestHelper;
 
 namespace MOD_nE7UL2.AutoTest.Scenarios.Economy
 {
@@ -23,7 +24,8 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Economy
         /// <summary>Builds the scenario and its steps.</summary>
         public Scenario Create()
         {
-            return new Scenario { Id = "TG-10", Feature = "MapBuildPropertyEvent", Title = "Town budget add/remove and taxes" }
+            MapBuildTown shown = null;
+            return new Scenario { Id = "TG-10", Feature = "MapBuildPropertyEvent", Title = "Town budget add/remove and taxes", Overlay = false }
                 .Step("budget", c =>
                 {
                     var town = AnyTown;
@@ -38,7 +40,19 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Economy
                     if (npc != null) c.Assert(MapBuildPropertyEvent.GetTax(town, npc) >= 0, $"tax of {npc.GetName()}: {MapBuildPropertyEvent.GetTax(town, npc)}");
                     var towns = ModMain.Store.Towns;
                     c.Info($"towns with a master: {towns.Count(x => MapBuildPropertyEvent.GetTownMaster(x) != null)}/{towns.Length}");
-                });
+                    // the council window as the player sees it (the "Tax" window of a town that is not his)
+                    shown = town;
+                    MapBuildPropertyEvent.OpenUITownGuardians(town);
+                }, 2000)
+                .Step("the council window", c =>
+                {
+                    if (shown == null) { c.Skip("no town"); return; }
+                    var ui = g.ui.GetUI<UINPCSearch>(UIType.NPCSearch);
+                    var council = MapBuildPropertyEvent.GetTownGuardians(shown).Count();
+                    c.Assert(ui != null && ui.units.Count == council, $"{shown.name}: the council window lists its {council} member(s)");
+                    c.Snap("the council of the town");
+                }, 300)
+                .Step("close", c => CloseAll(UIType.NPCSearch), 800);
         }
     }
 }

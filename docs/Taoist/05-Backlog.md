@@ -22,6 +22,21 @@ in the VIP market, but nothing else hides the seller:
 
 Test: extend TG-46 (register a hidden item, NPC buys it, check the drama has no seller portrait and no relation change).
 
+## Game loader errors: 14 NullReferenceException of GGBH_MOD at every start (Dao of Creation)
+
+Every game start logs 14 `NullReferenceException` at `GGBH_MOD.ModMain.OnGameCMDMelonLoader` (the game's
+`Mods\GGBH_MOD.dll`). They are **not Taoist's**: they come between the mod 2989358025 and Taoist in the load order, one
+per DLL of **Dao of Creation** (`<workshop>/3844723387/ModCode/dll`, 14 files, none of them loaded by MelonLoader, while
+Taoist's 14 DLLs are). The IL of that method (offset 0x37): `values[1].ToString()` of the `LoadDll` command, the
+namespace of the mod sent by the game is null. Dao of Creation still runs: ModLib loads its `MOD_rLvJjS.dll` itself
+("rLvJjS: Loaded!!!" in ModLib's debug log).
+
+Checked on 2026-12-01 (each a game run, then restored): Taoist in the former Workshop layout (`debug/Mod_<id>`): still
+14; Dao of Creation without its `debug/Mod_rLvJjS` folder (left by the mod editor's export): still 14; its root
+`ModExportData.cache` (2026-11-28) replaced by the newer one of that folder (2026-11-30): still 14. Left to check in
+the Dao of Creation repository: what of its export makes the game send no namespace (export again from the mod editor
+with the DLLs in place, compare with ModLib's export).
+
 ## Features not finished
 
 - NPC storylines: coded in `ModMain/Story/` (lines A-L, tests TS-01..TS-12). Simplified against the design (`06-Storylines-Draft.md`), to extend later:
@@ -45,7 +60,7 @@ Test: extend TG-46 (register a hidden item, NPC buys it, check the drama has no 
 
 - **Custom skills**: let the player create / edit skills.
 - **Demonic possession (đoạt xá)**: a demonic art to take over the body of another cultivator; usable by the player and by NPCs; can be discovered, then the whole world hunts the possessor (bounties in every town, sects and families hostile). Conditions to use it (art, realm, target weaker / dying, cost...) to be discussed. Technically close to "continue as a descendant" (`FamilyEvent.Inherit` copies the base properties of a unit onto the player).
-- **Hidden NPC info and concealment (surveyed 2026-11-29)**: NPCInfo and the NPC search list show an NPC by realm gap (portrait, worn equipment), perception (realm shown, numbers in 3 levels, path levels), intimacy (name, traits, relations, log, heart) and the skills seen in battle; bag and money only with the God Eye; a peek far above the player backfires (B1-B5); the action buttons move to the left panel; concealment talismans and the concealment of the player against stalkers, hunters and battle joiners. Design: `09-NpcInfo-Concealment-Draft.md`. **Done (6.4.0, [NpcConcealEvent](Features/NpcConcealEvent.md))**: values, NPC window (portrait, name by greeting, realm, numbers, traits, destinies, tabs, log "with me"), action bar / info lines / Paths block, skills seen in battle, worn items, constitutions by their own rule, backfire + reactions, NPC search list, talismans, find factor of the hostile features, greedy eyes. Left: the aura of the outward constitutions (portrait overlay, battle effect: to pick in the effect galleries); the tooltips of the worn items masked line by line (now: no tooltip below I3 / D +6); the period of the life log by intimacy (5 / 20 years); the spouse-only family tab at I2; NPC talismans (the concealment of a NPC has a talisman term, always 0); NPCs selling the talismans (today: bought in any town).
+- **Hidden NPC info and concealment (surveyed 2026-11-29)**: NPCInfo and the NPC search list show an NPC by realm gap (portrait, worn equipment), perception (realm shown, numbers in 3 levels, path levels), intimacy (name, traits, relations, log, heart) and the skills seen in battle; bag and money only with the God Eye; a peek far above the player backfires (B1-B5); the action buttons move to the left panel; concealment talismans and the concealment of the player against stalkers, hunters and battle joiners. Design: `09-NpcInfo-Concealment-Draft.md`. **Done (6.4.0, [NpcConcealEvent](Features/NpcConcealEvent.md))**: values, NPC window (portrait, name by greeting, realm, numbers, traits, destinies, tabs, log "with me"), action bar / info lines / Paths block, skills seen in battle, worn items, constitutions by their own rule, backfire + reactions, NPC search list, talismans, find factor of the hostile features, greedy eyes. Also done: the aura of the outward constitutions (portrait tint, battle effect), the period of the life log (5 / 20 years), the spouse-only family tab at I2, NPC talismans (talisman artisans), the shops by town size. Left: the tooltips of the worn items masked line by line (now: no tooltip below I3 / D +6: the tooltip of the game opens on hover, not patched); the "public events" of the log at I2 (the game does not mark them: "with me" only below I3).
 
 ## Cultivation paths (decided 2026-11-20: body refining first, the rest later)
 

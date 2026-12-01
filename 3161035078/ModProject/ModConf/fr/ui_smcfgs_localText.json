@@ -242,7 +242,7 @@
 	{
 		"id": -1000001048,
 		"key": "smcfgs048",
-		"en|ch|tc|kr": "(Requis RAM : {0} Mo)"
+		"en|ch|tc|kr": "(Estimé : RAM ~{0} Mo, ~{1} s par mois)"
 	},
 	{
 		"id": -1000001049,
@@ -978,5 +978,15 @@
 		"id": -1000001245,
 		"key": "smcfgs245",
 		"en|ch|tc|kr": "Infos de PNJ cachées : la fenêtre du PNJ montre ce que tu perçois (écart de royaume, sens spirituel, perspicacité, chance) et ce que le PNJ te confie (intimité, le nom après une salutation). Sonder de près quelqu'un de bien plus fort peut se retourner contre toi ; les cultivateurs hostiles te trouvent par leur perception contre ta dissimulation (talismans). Désactivé : chaque PNJ en entier."
+	},
+	{
+		"id": -1000001246,
+		"key": "smcfgs246",
+		"en|ch|tc|kr": "(Seuls les PNJ à 3 zones ; les lointains ne progressent plus. ~-9% temps/mois)"
+	},
+	{
+		"id": -1000001247,
+		"key": "smcfgs247",
+		"en|ch|tc|kr": "(Marchés seulement à 2 zones. Désactivé : ~+3% temps/mois, RAM +3%)"
 	}
 ]

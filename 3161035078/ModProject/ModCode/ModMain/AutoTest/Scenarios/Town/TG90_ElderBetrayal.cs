@@ -80,12 +80,16 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     };
                     ClanEvent.OnAnswer(0);
                 })
-                .Wait("battle loaded", c => { StartBattle(); ProtectPlayer(); return InBattle && ModBattleEvent.BattleUnits.ToArray().Any(x => x.IsWorldUnit() && !x.IsPlayer()); }, 90000, 1000)
-                .Wait("battle started", c => { ProtectPlayer(); return StartBattle(); }, 60000, 1000)
-                .Wait("the elder joins", c => { ProtectPlayer(); return elder == null || ClanElderEvent.BattleUnitOf(elder.GetUnitId()) != null; }, 30000, 1000)
+                // the player kept alive often (a strong enemy may take it to 0 hp between two checks): the elders join
+                // only while the player is alive
+                .Wait("battle loaded", c => { StartBattle(); ProtectPlayer(); return InBattle && ModBattleEvent.BattleUnits.ToArray().Any(x => x.IsWorldUnit() && !x.IsPlayer()); }, 90000, 250)
+                .Wait("battle started", c => { ProtectPlayer(); return StartBattle(); }, 60000, 250)
+                .Wait("the elder joins", c => { ProtectPlayer(); return elder == null || ClanElderEvent.BattleUnitOf(elder.GetUnitId()) != null; }, 30000, 250)
                 .Step("no betrayal while the player is healthy", c =>
                 {
                     if (elder == null || !InBattle) return;
+                    var pu = ModBattleEvent.PlayerUnit;
+                    c.Info($"player in the battle: {(pu == null ? "none" : $"hp {pu.data.hp}/{pu.data.maxHP.value}, dead {pu.isDie}")}; {ClanElderEvent.BetrayState()}");
                     c.Assert(ClanElderEvent.InWarBattle, "a clan war battle");
                     var unit = ClanElderEvent.BattleUnitOf(elder.GetUnitId());
                     if (!c.Assert(unit != null, $"{elder.GetName()} fights in the battle")) return;
@@ -107,6 +111,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     // the enemy may have hurt the player meanwhile: the second roll of the event itself may have come first
                     var already = unit.data.unitType == UnitType.Monst;
                     ModBattleEvent.PlayerUnit.data.hp = ModBattleEvent.PlayerUnit.data.maxHP.value * 2 / 5;
+                    c.Info($"betrayal inputs: {ClanElderEvent.BetrayState()}");
                     c.Assert(already || ClanElderEvent.TryBetray(() => 0), already ? "the elder already betrayed (the player under half of its HP)" : "the player at 40 % of its HP, the enemy as strong: the elder betrays");
                     c.Assert(unit.data.unitType == UnitType.Monst, "its battle unit fights for the enemy");
                     c.Assert(ClanElderEvent.PostOf(elder.GetUnitId()) == null, "it left the player's clan");

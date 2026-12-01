@@ -181,8 +181,8 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                 })
                 .Step("restore", c =>
                 {
-                    NpcConcealEvent.TestBackfireRoll = null;
-                    NpcConcealEvent.TestReactionRoll = null;
+                    NpcConcealEvent.TestBackfireRoll = NpcConcealEvent.NO_BACKFIRE_ROLL;
+                    NpcConcealEvent.TestReactionRoll = NpcConcealEvent.NO_BACKFIRE_ROLL;
                     CloseAll(UIType.DramaDialogue);
                     if (far != null) far.SetUnitPos(new Vector2Int(farX, farY));
                     if (stalkers != null && BattleAfterEvent.Instance != null)

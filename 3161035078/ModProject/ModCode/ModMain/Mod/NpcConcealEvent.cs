@@ -95,7 +95,8 @@ namespace MOD_nE7UL2.Mod
                 p.GetDynProperty(UnitDynPropertyEnum.Luck).value - npc.GetDynProperty(UnitDynPropertyEnum.Luck).value,
                 Low(p, UnitDynPropertyEnum.Sp, UnitDynPropertyEnum.SpMax), Low(p, UnitDynPropertyEnum.Mp, UnitDynPropertyEnum.MpMax))
                 - (IsSenseWounded ? NpcConceal.WOUNDED_SENSE : 0);
-            var concealment = NpcConceal.Concealment(SpiritSenseEvent.Level(npc), DaoHeartEvent.Level(npc), BattleEvent.enemyInTraits.Contains(npc.data.unitData.propertyData.inTrait));
+            var concealment = NpcConceal.Concealment(SpiritSenseEvent.Level(npc), DaoHeartEvent.Level(npc), BattleEvent.enemyInTraits.Contains(npc.data.unitData.propertyData.inTrait),
+                NpcConceal.NpcTalisman(ArtisanEvent.Rank(npc, ArtisanEvent.Craft.Talisman)));
             v.D = NpcConceal.D(v.DR, perception, concealment, v.Close);
             v.I = NpcConceal.IntimTier(npc.data.unitData.relationData.GetIntim(p));
             v.Known = Instance != null && Instance.Known.Contains(npc.GetUnitId());
@@ -171,7 +172,7 @@ namespace MOD_nE7UL2.Mod
             var ui = g.ui.GetUI<UINPCInfo>(UIType.NPCInfo);
             if (ui?.unit == null || ui.unit.IsPlayer()) return;
             // a new window: the objects of the last one are gone (their pointers may be reused)
-            _tabsOff.Clear(); _standOff.Clear(); _iconsOff.Clear(); _colors.Clear(); _rayOff.Clear(); _names.Clear();
+            _tabsOff.Clear(); _standOff.Clear(); _iconsOff.Clear(); _colors.Clear(); _rayOff.Clear(); _names.Clear(); _lastSig = null;
             if (Backfire(ui)) return;
             var cover = new UICover<UINPCInfo>(ui);
             var p = ui.uiProperty;
@@ -198,6 +199,16 @@ namespace MOD_nE7UL2.Mod
                 var npc = ui?.unit;
                 if (npc == null || npc.IsPlayer()) return;
                 var v = ViewOf(npc);
+                // the view changed while the window is open (a greeting, the intimacy, a test): the game draws its texts
+                // again (the masks are not undone one by one), its UpdateUI postfixes mask them by the new view
+                var sig = Signature(ui, v);
+                if (_lastSig != null && _lastSig != sig && !_redrawing)
+                {
+                    _lastSig = sig;
+                    Redraw(ui);
+                    return;
+                }
+                _lastSig = sig;
                 ApplyLeft(ui, v);
                 ApplyStats(ui, v, npc);
                 ApplyTabs(ui, v);
@@ -210,6 +221,30 @@ namespace MOD_nE7UL2.Mod
             }
         }
 
+        private static string _lastSig;
+        private static bool _redrawing;
+
+        /// <summary>What the masks of a window depend on (the window, its unit and the view).</summary>
+        private static string Signature(UINPCInfo ui, View v) =>
+            $"{ui.Pointer}|{ui.unit?.GetUnitId()}|{v.Full}|{v.GodEye}|{v.Known}|{v.PublicName}|{v.DR}|{v.D}|{v.I}";
+
+        /// <summary>The game draws the panels of the window again (their postfixes apply the masks of the new view).</summary>
+        private static void Redraw(UINPCInfo ui)
+        {
+            _redrawing = true;
+            try
+            {
+                // (the objects this event hid stay tracked: Apply shows them again when the new view allows it)
+                ui.uiUnitInfo?.UpdateUI();
+                ui.uiProperty?.UpdateUI();
+                ui.uiSkill?.UpdateUI();
+                ui.uiProp?.UpdateUI();
+            }
+            catch (Exception ex) { DebugHelper.WriteLine(ex); }
+            finally { _redrawing = false; }
+            Apply(ui);
+        }
+
         private static string Hidden => GameTool.LS("conceal_hidden");
 
         private static void ApplyLeft(UINPCInfo ui, View v)
@@ -217,7 +252,7 @@ namespace MOD_nE7UL2.Mod
             var info = ui.uiUnitInfo;
             if (info.rimgUnit != null)
             {
-                var c = v.Portrait == NpcConceal.Portrait.Clear ? Color.white : v.Portrait == NpcConceal.Portrait.Dark ? DARK : SILHOUETTE;
+                var c = v.Portrait == NpcConceal.Portrait.Clear ? PortraitTint(ui.unit, v) : v.Portrait == NpcConceal.Portrait.Dark ? DARK : SILHOUETTE;
                 if (info.rimgUnit.color != c) info.rimgUnit.color = c;
             }
             // standing (Righteous / Demonic): told only to an acquaintance (I2), never to a stranger or an enemy
@@ -311,9 +346,39 @@ namespace MOD_nE7UL2.Mod
                 if (forced && !log.isOn) log.isOn = true;
                 if (log.interactable == forced) log.interactable = !forced;
             }
-            Tab(ui, ui.tglTitle5, v.Tier(3));   // family tree
+            // the period of the log: the last 5 years at I3, 20 at I4, all at I5 (the years of the game, the newest last:
+            // the button to older years stops at the limit)
+            var years = v.Tier(5) ? int.MaxValue : v.Tier(4) ? NpcConceal.LOG_YEARS_I4 : NpcConceal.LOG_YEARS_I3;
+            var l = ui.uiLog;
+            if (l?.btnTimeLeft1 != null && l.allTime != null)
+            {
+                var first = years == int.MaxValue ? 0 : Math.Max(0, l.allTime.Count - years);
+                var older = l.curYearIndex > first;
+                if (l.btnTimeLeft1.interactable != older) l.btnTimeLeft1.interactable = older;
+            }
+            Tab(ui, ui.tglTitle5, v.Tier(2));   // family tree: the spouse at I2, the whole tree from I3
+            if (v.Tier(2)) FamilyItems(ui, !v.Tier(3));
             Tab(ui, ui.tglTitle6, v.Tier(4));   // friends / enemies
             Tab(ui, ui.tglTitle7, v.Tier(5));   // Taoist Mind: never by perception
+        }
+
+        /// <summary>The family tree: an acquaintance shows only its spouse (a marriage is known to all), from I3 everyone
+        /// (the ones hidden before shown again).</summary>
+        private static void FamilyItems(UINPCInfo ui, bool spouseOnly)
+        {
+            var root = ui.uiRelation1?.goView?.transform;
+            if (root == null) return;
+            var spouseId = FamilyEvent.Spouse(ui.unit);
+            var spouse = string.IsNullOrEmpty(spouseId) ? null : FamilyEvent.Unit(spouseId)?.GetName();
+            var self = ui.unit.GetName();
+            // a relative: an item with its "Name" text (the templates of the game, off, are left alone)
+            foreach (var text in root.GetComponentsInChildren<Text>(true))
+            {
+                if (text.name != "Name") continue;
+                var item = text.transform.parent.gameObject;
+                if (!item.activeSelf && !_iconsOff.Contains(item.Pointer)) continue;
+                Icon(item, !spouseOnly || text.text == self || spouse != null && text.text == spouse);
+            }
         }
 
         /// <summary>The tabs this event turned off (shown again only by it: other events turn tabs off too, e.g. the wanted list).</summary>

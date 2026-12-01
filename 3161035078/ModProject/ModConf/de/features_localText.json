@@ -1283,5 +1283,30 @@
 		"id": "-1000006300",
 		"key": "log_custom_destiny",
 		"en|ch|tc|kr": "{0} gewählte Schicksale, S&M-Punktzahl -{1} P."
+	},
+	{
+		"id": -1000006302,
+		"key": "family_tree_title",
+		"en|ch|tc|kr": "Nachkommen"
+	},
+	{
+		"id": -1000006303,
+		"key": "family_tree_node",
+		"en|ch|tc|kr": "{0} ({1})"
+	},
+	{
+		"id": -1000006304,
+		"key": "family_tree_young",
+		"en|ch|tc|kr": "{0} ({1}, noch nicht erwachsen)"
+	},
+	{
+		"id": -1000006305,
+		"key": "family_tree_more",
+		"en|ch|tc|kr": "und weitere…"
+	},
+	{
+		"id": -1000006306,
+		"key": "family_child_named",
+		"en|ch|tc|kr": "Das Kind heißt {0}."
 	}
 ]

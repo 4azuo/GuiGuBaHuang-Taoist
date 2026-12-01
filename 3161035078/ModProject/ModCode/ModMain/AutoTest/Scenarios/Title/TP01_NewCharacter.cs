@@ -50,6 +50,20 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
                     }
                     c.Info(changed.Count == 0 ? "S&M: default settings" : $"S&M back to the defaults for the test: {string.Join(", ", changed)}");
                     sm.EnableTrainer = true;
+                    // a performance run (TP-02, scripts/perf/run-perf.ps1): its S&M settings (NPC amount, the options measured)
+                    var perf = TP02_Performance.ReadRequest();
+                    if (perf?.Sm != null)
+                    {
+                        foreach (var kv in perf.Sm)
+                        {
+                            var prop = typeof(SMGlobalConfigsEvent).GetProperty(kv.Key);
+                            if (prop == null || !prop.CanWrite) { c.Info($"performance run: no S&M option {kv.Key}"); continue; }
+                            prop.SetValue(sm, Convert.ChangeType(kv.Value, prop.PropertyType, System.Globalization.CultureInfo.InvariantCulture));
+                        }
+                        c.Info($"performance run '{perf.Label}': S&M {string.Join(", ", perf.Sm.Select(x => x.Key + "=" + x.Value))}");
+                    }
+                    SMGlobalConfigsEvent.ApplyNpcAmount(sm.NPCAmount);
+                    TP02_Performance.Title = PerfProbe.Take("title screen (before the world)");
                     CacheHelper.SaveGlobalCache(sm);
                     c.Assert(sm.EnableTrainer, "S&M trainer on (saved in the global configs copied by the new save)");
                 })

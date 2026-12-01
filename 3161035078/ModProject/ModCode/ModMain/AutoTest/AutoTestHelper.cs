@@ -27,20 +27,25 @@ namespace MOD_nE7UL2.AutoTest
         /// <summary>Clicks the first button one of whose texts is the label (UIClickHelper.ClickOption).</summary>
         public static string ClickOption(string label) => UIClickHelper.ClickOption(label);
 
-        /// <summary>The open drama UI, null when none (DramaHelper.GetOpenDrama).</summary>
-        public static UIDramaBase DramaUI() => DramaHelper.GetOpenDrama();
+        // A drama asked for right after another one waits in the queue of DramaHelper (the quiet period): the readers below
+        // open it at once when no drama is open, so a step reads the drama it just asked for (DramaHelper.OpenQueuedNow).
+        // TG-100 / TB-20 test the queue itself: they read DramaHelper.GetOpenDrama first.
+        private static void OpenQueued() => DramaHelper.OpenQueuedNow();
 
-        /// <summary>Text of the open drama (DramaHelper.GetDramaText).</summary>
-        public static string DramaText() => DramaHelper.GetDramaText();
+        /// <summary>The open drama UI, null when none (DramaHelper.GetOpenDrama; a queued drama opened first).</summary>
+        public static UIDramaBase DramaUI() { OpenQueued(); return DramaHelper.GetOpenDrama(); }
 
-        /// <summary>Options shown by the open drama: (option, label) (DramaHelper.GetDramaOptions).</summary>
-        public static List<Tuple<ConfDramaOptionsItem, string>> DramaOptions() => DramaHelper.GetDramaOptions();
+        /// <summary>Text of the open drama (DramaHelper.GetDramaText; a queued drama opened first).</summary>
+        public static string DramaText() { OpenQueued(); return DramaHelper.GetDramaText(); }
 
-        /// <summary>Chooses the drama option with this label (DramaHelper.ChooseDramaOption).</summary>
-        public static bool ChooseOption(string label) => DramaHelper.ChooseDramaOption(label);
+        /// <summary>Options shown by the open drama: (option, label) (DramaHelper.GetDramaOptions; a queued drama opened first).</summary>
+        public static List<Tuple<ConfDramaOptionsItem, string>> DramaOptions() { OpenQueued(); return DramaHelper.GetDramaOptions(); }
 
-        /// <summary>Goes to the next line of the open drama (DramaHelper.NextDramaLine).</summary>
-        public static bool DramaNext() => DramaHelper.NextDramaLine();
+        /// <summary>Chooses the drama option with this label (DramaHelper.ChooseDramaOption; a queued drama opened first).</summary>
+        public static bool ChooseOption(string label) { OpenQueued(); return DramaHelper.ChooseDramaOption(label); }
+
+        /// <summary>Goes to the next line of the open drama (DramaHelper.NextDramaLine; a queued drama opened first).</summary>
+        public static bool DramaNext() { OpenQueued(); return DramaHelper.NextDramaLine(); }
 
         /// <summary>Labels of the buttons that confirm a dialog or leave a result screen (UIClickHelper.CONFIRM_LABELS).</summary>
         public static readonly string[] CONFIRM = UIClickHelper.CONFIRM_LABELS;

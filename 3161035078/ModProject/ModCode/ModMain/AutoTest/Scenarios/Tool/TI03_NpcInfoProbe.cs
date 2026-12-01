@@ -23,7 +23,8 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Tool
             var s = new Scenario { Id = Id, Feature = "Autotest", Title = "Investigation: NPC info window", Kind = ScenarioKind.Tool, Overlay = false }
                 .Step("open", c =>
                 {
-                    npc = Npcs.FirstOrDefault(x => !x.isDie);
+                    // a married NPC when there is one (the family tree of the dump)
+                    npc = Npcs.FirstOrDefault(x => !x.isDie && !string.IsNullOrEmpty(MOD_nE7UL2.Mod.FamilyEvent.Spouse(x))) ?? Npcs.FirstOrDefault(x => !x.isDie);
                     if (npc == null) { c.Skip("no NPC"); return; }
                     g.ui.OpenUISafe<UINPCInfo>(UIType.NPCInfo).InitData(npc, false);
                 })
@@ -53,7 +54,17 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Tool
                     if (ui == null) return;
                     if (i == 3) DebugHelper.WriteLine("TI-03 prop:\n" + Dump(ui.uiProp.goGroupRoot.transform, 0, 6));
                     if (i == 2) DebugHelper.WriteLine("TI-03 skill:\n" + Dump(ui.uiSkill.goGroupRoot.transform, 0, 6));
-                    if (i == 4) DebugHelper.WriteLine("TI-03 log:\n" + Dump(ui.uiLog.goGroupRoot.transform, 0, 4));
+                    if (i == 4)
+                    {
+                        DebugHelper.WriteLine("TI-03 log:\n" + Dump(ui.uiLog.goGroupRoot.transform, 0, 4));
+                        var times = ui.uiLog.allTime;
+                        var sb = new StringBuilder($"TI-03 log times (game year {GameHelper.GetGameYear()}, month {GameHelper.GetGameTotalMonth()}, year index {ui.uiLog.curYearIndex}): ");
+                        if (times != null)
+                            for (var k = 0; k < times.Count; k++)
+                                sb.Append($"[{k}] {times[k].t1}: {times[k].t2?.Count} month(s); ");
+                        DebugHelper.WriteLine(sb.ToString());
+                    }
+                    if (i == 5) DebugHelper.WriteLine("TI-03 family:\n" + Dump(ui.uiRelation1.goGroupRoot.transform, 0, 7));
                     c.Snap($"tab {i}");
                 }, 500);
             }

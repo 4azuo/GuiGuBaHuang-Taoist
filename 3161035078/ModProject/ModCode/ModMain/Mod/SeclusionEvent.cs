@@ -278,6 +278,19 @@ namespace MOD_nE7UL2.Mod
             var births = (TaoistLogEvent.Instance?.Entries.Skip(r.StartLogIndex) ?? Enumerable.Empty<TaoistLogEvent.Entry>()).Count(x => x.Key == "log_family_birth");
             TaoistLogEvent.Log("log_secl_end", GameTool.LS($"secl_name_{r.Kind}"), years, exp);
             var text = result + "\n\n" + string.Format(GameTool.LS("secl_summary"), years, exp, prices, died, births, Player.GetProperty<int>(UnitPropertyEnum.Age) / 12, LifeLeft() / 12);
+            ShowSummary(text);
+        }
+
+        /// <summary>The summary waits for the dramas of the game that came with the last month (an NPC asking a favour...):
+        /// opened with them, it was replaced and never seen (TX-08). Checked every second, no time limit (the player answers
+        /// the game's dramas when they come back); the drama queue of ModLib waits for the open drama.</summary>
+        private void ShowSummary(string text)
+        {
+            if (g.ui.HasUI(UIType.Loading) || (TimeSkipEvent.Instance?.IsProcessing ?? false))
+            {
+                ModDelayEvent.Instance.DelayEvent(this, () => ShowSummary(text), 1000);
+                return;
+            }
             DramaHelper.OpenDrama2(text, new List<string> { GameTool.LS("secl_end_o1") }, null, "huapaonanziganxie");
         }
 

@@ -27,10 +27,17 @@ namespace MOD_nE7UL2.Mod
             Story.StoryEvent.NoAutoOpen = true;
             // the tests of the other features read the NPC info: full view (TG-95 turns it off for its own steps)
             NpcConcealEvent.TestFullView = true;
+            // no backfire in the autotests (a random one wounded the player, its NPC stalked him into the battles of the next
+            // scenarios): TG-77 sets the rolls itself and puts these back
+            NpcConcealEvent.TestBackfireRoll = NpcConcealEvent.NO_BACKFIRE_ROLL;
+            NpcConcealEvent.TestReactionRoll = NpcConcealEvent.NO_BACKFIRE_ROLL;
         }
 
         /// <summary>The tests never fight a hired NPC (HirePeopleEvent).</summary>
         public override bool CanFightInTests(WorldUnitBase npc) => !HirePeopleEvent.IsHired(npc);
+
+        /// <summary>A time skip still running (left by the scenario before): the next scenario waits for it.</summary>
+        protected override string ModBusyReason() => (TimeSkipEvent.Instance?.IsProcessing ?? false) ? "a time skip running" : null;
 
         /// <summary>TP-01 creates the test character when the run asks for it.</summary>
         protected override void OnNewCharacterRequested(bool on) => AutoTest.Scenarios.Title.TP01_NewCharacter.Requested = on;

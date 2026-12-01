@@ -108,13 +108,60 @@ namespace MOD_nE7UL2.Mod
 
         public static bool InTown => g.world.build.GetBuild<MapBuildTown>(Player.GetUnitPos()) != null;
 
-        public static string Buy(TalismanDef t)
+        /// <summary>The highest grade sold in the town of the player (0: not in a town).</summary>
+        public static int ShopGrade()
         {
-            if (!InTown) return "conceal_err_town";
+            var town = g.world.build.GetBuild<MapBuildTown>(Player.GetUnitPos());
+            return town == null ? 0 : NpcConceal.ShopGrade(town.gridData.areaBaseID, town.IsCity());
+        }
+
+        // ------------------------------------------------------------------ the talisman shop of a town
+
+        /// <summary>The talismans left this month by town (talisman id -> count), and the month of the stock.</summary>
+        public Dictionary<string, Dictionary<int, int>> ShopStock { get; set; } = new Dictionary<string, Dictionary<int, int>>();
+        public int ShopMonth { get; set; } = -1;
+
+        /// <summary>The stock of a town this month (made again at a new month): the talismans of the grades it sells.</summary>
+        public static Dictionary<int, int> Stock(MapBuildTown town)
+        {
+            if (Instance == null || town == null) return new Dictionary<int, int>();
+            var month = GameHelper.GetGameTotalMonth();
+            if (Instance.ShopMonth != month) { Instance.ShopStock.Clear(); Instance.ShopMonth = month; }
+            var id = town.buildData.id;
+            if (!Instance.ShopStock.TryGetValue(id, out var st))
+            {
+                var max = NpcConceal.ShopGrade(town.gridData.areaBaseID, town.IsCity());
+                st = TALISMANS.Where(x => x.Grade <= max).ToDictionary(x => x.Id, x => NpcConceal.ShopStock(x.Grade));
+                Instance.ShopStock[id] = st;
+            }
+            return st;
+        }
+
+        /// <summary>Buys a talisman in the shop of the town (its stock of the month).</summary>
+        public static string Buy(MapBuildTown town, TalismanDef t)
+        {
+            if (town == null) return "conceal_err_town";
+            var st = Stock(town);
+            if (!st.TryGetValue(t.Id, out var left)) return "conceal_err_shop";
+            if (left <= 0) return "conceal_err_stock";
             var price = Price(t);
             if (!SpiritNoteEvent.CanPay(Player, price)) return "conceal_err_money";
-            return Give(t, price);
+            var err = Give(t, price);
+            if (err == null) st[t.Id] = left - 1;
+            return err;
         }
+
+        /// <summary>The shop of the town where the player stands (tests; null when not in a town).</summary>
+        public static string Buy(TalismanDef t) => Buy(g.world.build.GetBuild<MapBuildTown>(Player.GetUnitPos()), t);
+
+        /// <summary>Talismans drawn this month (a talisman artisan draws its rank a month).</summary>
+        public int DrawnMonth { get; set; } = -1;
+        public int Drawn { get; set; }
+
+        /// <summary>The player stands in a town or a sect (the place to draw a talisman).</summary>
+        public static bool AtDesk => g.world.build.GetBuild<MapBuildTown>(Player.GetUnitPos()) != null || g.world.build.GetBuild<MapBuildSchool>(Player.GetUnitPos()) != null;
+
+        public static int DrawnThisMonth => Instance == null || Instance.DrawnMonth != GameHelper.GetGameTotalMonth() ? 0 : Instance.Drawn;
 
         /// <summary>The talisman into the bag, then the payment (a full bag takes nothing: nothing paid).</summary>
         private static string Give(TalismanDef t, long cost)
@@ -128,10 +175,20 @@ namespace MOD_nE7UL2.Mod
 
         public static string Draw(TalismanDef t)
         {
-            if (ArtisanEvent.Rank(Player, ArtisanEvent.Craft.Talisman) < DrawRank(t.Grade)) return "conceal_err_rank";
+            var rank = ArtisanEvent.Rank(Player, ArtisanEvent.Craft.Talisman);
+            if (rank < DrawRank(t.Grade)) return "conceal_err_rank";
+            if (!AtDesk) return "conceal_err_desk";
+            if (DrawnThisMonth >= NpcConceal.DrawLimit(rank)) return "conceal_err_drawn";
             var cost = (long)Math.Ceiling(Price(t) * DRAW_COST);
             if (!SpiritNoteEvent.CanPay(Player, cost)) return "conceal_err_money";
-            return Give(t, cost);
+            var err = Give(t, cost);
+            if (err == null)
+            {
+                var m = GameHelper.GetGameTotalMonth();
+                if (Instance.DrawnMonth != m) { Instance.DrawnMonth = m; Instance.Drawn = 0; }
+                Instance.Drawn++;
+            }
+            return err;
         }
 
         /// <summary>A battle breaks the talismans: the Breath-Hiding one only when the player starts it (not an ambush, not a
@@ -254,6 +311,9 @@ namespace MOD_nE7UL2.Mod
         /// <summary>Width of the buttons of the Concealment window ("Draw (rank 5)" in every language).</summary>
         public const float BTN_W = 140f;
 
+        /// <summary>Size of the talisman icons of the window.</summary>
+        public const float ICON_PX = 34f;
+
         public static void OpenWindow()
         {
             TaoistWindows.Open1(() =>
@@ -266,12 +326,17 @@ namespace MOD_nE7UL2.Mod
                     .Format(null, 15);
                 if (IsSenseWounded)
                     ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("conceal_sense_wounded"), WoundedMonthsLeft)).Format(new Color(0.6f, 0.1f, 0.1f), 14);
+                var rank = ArtisanEvent.Rank(p, ArtisanEvent.Craft.Talisman);
+                if (rank > 0)
+                    ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("conceal_draw_state"), DrawnThisMonth, NpcConceal.DrawLimit(rank))).Format(null, 13);
                 row++;
                 foreach (var t in TALISMANS)
                 {
                     var tt = t;
                     var have = p.GetUnitPropCount(t.Id);
-                    ui.AddText(ui.FirstCol + 2, row, string.Format(GameTool.LS("conceal_tal_line"), TalismanName(t), have, Price(t).ToString(MOD_nE7UL2.Const.ModConst.FORMAT_NUMBER))).Align(TextAnchor.MiddleLeft).Format(null, 14);
+                    // the item's icon of the game (frame of its grade; its info with the use of the talisman, as in the bag)
+                    ui.AddPropIcon(ui.Columns[ui.FirstCol + 2] + 14f, ui.Rows[row], t.Id, ICON_PX);
+                    ui.AddText(ui.FirstCol + 4, row, string.Format(GameTool.LS("conceal_tal_line"), TalismanName(t), have, Price(t).ToString(MOD_nE7UL2.Const.ModConst.FORMAT_NUMBER))).Align(TextAnchor.MiddleLeft).Format(null, 14);
                     if (have > 0)
                     {
                         if (t.Kind == TalismanKind.RealmMasking)
@@ -282,9 +347,10 @@ namespace MOD_nE7UL2.Mod
                         else
                             ui.AddButton(ui.LastCol - 10, row, () => { UseTalisman(tt); OpenWindow(); }, GameTool.LS("conceal_tal_use")).Format(Color.black, 13).Size(BTN_W, 28f);
                     }
-                    ui.AddButton(ui.LastCol - 6, row, () => Act(Buy(tt)), GameTool.LS("conceal_tal_buy")).Format(Color.black, 13).Size(BTN_W, 28f);
-                    ui.AddButton(ui.LastCol - 2, row, () => Act(Draw(tt)), string.Format(GameTool.LS("conceal_tal_draw"), DrawRank(tt.Grade))).Format(Color.black, 13).Size(BTN_W, 28f);
-                    row++;
+                    // bought in the talisman shop of a town (OpenShop); drawn here by a talisman artisan of the rank
+                    if (rank >= DrawRank(tt.Grade))
+                        ui.AddButton(ui.LastCol - 2, row, () => Act(Draw(tt)), string.Format(GameTool.LS("conceal_tal_draw"), DrawRank(tt.Grade))).Format(Color.black, 13).Size(BTN_W, 28f);
+                    row += 2; // room for the icons
                 }
                 // the help wrapped to the width of the window (one line ran out of it)
                 var help = NpcInfoBar.Wrap(GameTool.LS("conceal_help"), (ui.Columns[ui.LastCol] - ui.Columns[ui.FirstCol]) * 0.9f, 13);
@@ -295,8 +361,40 @@ namespace MOD_nE7UL2.Mod
 
         private static void Act(string err)
         {
-            if (err != null) InfoDialog.Msg(GameTool.LS("conceal_title"), GameTool.LS(err));
+            if (err != null) InfoDialog.Msg(GameTool.LS("conceal_title"), string.Format(GameTool.LS(err), NpcConceal.DrawLimit(ArtisanEvent.Rank(Player, ArtisanEvent.Craft.Talisman))));
             else OpenWindow();
+        }
+
+        /// <summary>The talisman shop of a town (button of the town window): the talismans of the grades it sells, its stock
+        /// of the month, their price; Buy.</summary>
+        public static void OpenShop(MapBuildTown town)
+        {
+            if (town == null) return;
+            TaoistWindows.Open1(() =>
+            {
+                var ui = new UICustom1(string.Format(GameTool.LS("conceal_shop_title"), town.name));
+                var row = ui.FirstRow + 1;
+                var st = Stock(town);
+                ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("conceal_shop_state"), NpcConceal.ShopGrade(town.gridData.areaBaseID, town.IsCity()))).Format(null, 14);
+                row++;
+                if (st.Count == 0) ui.AddText(ui.MidCol, row++, GameTool.LS("conceal_shop_none")).Format(Color.gray, 14);
+                foreach (var t in TALISMANS.Where(x => st.ContainsKey(x.Id)))
+                {
+                    var tt = t;
+                    ui.AddPropIcon(ui.Columns[ui.FirstCol + 2] + 14f, ui.Rows[row], t.Id, ICON_PX);
+                    ui.AddText(ui.FirstCol + 4, row, string.Format(GameTool.LS("conceal_shop_line"), TalismanName(t), st[t.Id], Price(t).ToString(MOD_nE7UL2.Const.ModConst.FORMAT_NUMBER), Player.GetUnitPropCount(t.Id)))
+                        .Align(TextAnchor.MiddleLeft).Format(st[t.Id] > 0 ? (Color?)null : Color.gray, 14);
+                    if (st[t.Id] > 0)
+                        ui.AddButton(ui.LastCol - 2, row, () =>
+                        {
+                            var err = Buy(town, tt);
+                            if (err != null) InfoDialog.Msg(GameTool.LS("conceal_shop_button"), GameTool.LS(err));
+                            else OpenShop(town);
+                        }, GameTool.LS("conceal_tal_buy")).Format(Color.black, 13).Size(BTN_W, 28f);
+                    row += 2;
+                }
+                ui.AddText(ui.MidCol, ui.LastRow - 2, GameTool.LS("conceal_shop_help")).Format(null, 13);
+            });
         }
     }
 }

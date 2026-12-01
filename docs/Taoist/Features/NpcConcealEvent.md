@@ -20,7 +20,7 @@ harder); off with S&M `NoNpcConceal` (page 4): 0 P, everything shown, the hostil
 | dR | R player - R NPC |
 | D | dR + (perception - concealment, at most +-4), rounded; hearsay (the NPC out of `SpiritSenseEvent.ScanRange`): at most +2 |
 | Perception | spirit sense +0.5 a level, Talent gap / 40 and Luck gap / 50 (each at most +-1), SP or MP under 30 % of the max -1 each |
-| Concealment | NPC spirit sense +0.5 a level, Dao heart +0.5 a level, inner trait Wicked / Selfish / Evil +1 |
+| Concealment | NPC spirit sense +0.5 a level, Dao heart +0.5 a level, inner trait Wicked / Selfish / Evil +1, its own talismans (a talisman artisan: +1 from rank 2, +2 from rank 4, `NpcConceal.NpcTalisman`) |
 | I | intimacy of the NPC toward the player: I0 <= -100, I1 -99, I2 50, I3 120, I4 180 (a friend of `HirePeopleEvent`), I5 250 (the game has no levels: hearts only) |
 
 The tuning values are the constants of `NpcConceal` (`BONUS_CAP`, `SENSE_LEVEL`, `INTIM_TIERS`...).
@@ -44,12 +44,14 @@ for the whole run: the tests of the other features read the NPC info).
 | Destinies | acquired from I3, born from I4 ("???" under the title, unless a constitution is shown); the constitutions by their own rule (below) |
 | Numbers (`goItemN/Item/Text2`, `Text3`; the +HP / +MP / +SP lines of `UIEvent`) | D >= +6 exact, -2..+5 the first digit (453 -> 4xx), <= -3 "???" (`NpcConceal.Mask`) |
 | Life log | below I3: "with me" only (the toggle locked) |
-| Family (tab 5) / Social (tab 6) / Taoist Mind (tab 7) | I3 / I4 / I5 (the heart is never read by perception); a tab hidden by another event (wanted list) stays hidden |
+| Family (tab 5) / Social (tab 6) / Taoist Mind (tab 7) | I2 the spouse only (the other relatives of the tree hidden), I3 the whole tree / I4 / I5 (the heart is never read by perception); a tab hidden by another event (wanted list) stays hidden |
+| Period of the life log | I3 the last 5 years, I4 20 years, I5 all (`LOG_YEARS_I3` / `_I4`): the button to older years stops at the limit |
 
 | Skills (tab 2) | only the skills the player saw the NPC cast (`Seen`: `OnBattleUnitUseSkill` / `OnBattleUnitUseStep` of a NPC at most 1 big realm above the player, `NpcConceal.CanFollow`); the others leave an empty slot (no icon, no tooltip); heart methods / abilities (never cast) and the ability points hidden; every skill at I5 or in full view; no skill seen: the tab is off |
 | Worn items (tab 3: ring, mount, clothes, combat items) | `NpcConceal.WornOf`: dR <= -6 hidden; the kind only (a dark shape, no grade, no tooltip); D >= -2 the grade (the coloured frame, a dark picture); I3 or D >= +6 the real item and its tooltip. The bag and the money stay masked by the game (God Eye) |
 
-The period of the log (5 / 20 years) is not limited.
+When the view changes while the window is open (a greeting, the intimacy, a test), the game draws its panels again
+(`Redraw`: their `UpdateUI`) and the masks of the new view are applied: nothing stays masked by the old view.
 
 The masks are put again after the game's `UpdateUI` (Harmony postfixes on `UINPCInfoProperty`, `UINPCInfoUnitInfo`,
 `UINPCInfoSkill`, `UINPCInfoProp` `.UpdateUI`: no flash of the real values) and every 100 ms (a cover with
@@ -71,7 +73,12 @@ one line "A special body (???)" (at most one), as its type, its type + band (low
 | Seen in battle (`SeenBody`) | type (tier by D): any skill cast | Sword Bone (sword hits), Venom Body (wood hits), Pill Body (a potion used); Innate Spirit never |
 | I4 / I5 / full view | type / tier / tier | type / tier / tier |
 
-The best source wins. Not done: the aura of the outward ones (portrait / battle effects), see the backlog.
+The best source wins.
+
+**Aura** of an outward constitution the player sees (its type at least; the portrait clear; his own always): the
+portrait tinted (Vajra golden, Dragon Blood red, Thunder violet; 25 % with the type, up to 70 % with the peak tier shown)
+in the NPC window and the search list, and in battle a looping effect of the game on the unit
+(`Effect/Battle/Unit/jinwei_guang`, `longzong_longwei_buff`, `leiyong`; `OnBattleUnitInto`, `BattleEffectHelper`).
 
 ## Backfire (`NpcConcealEvent.Backfire.cs`, design 5)
 
@@ -119,9 +126,19 @@ is off or in the autotests (`TestFindFactor` forces it).
 
 ### Talismans (`conceal_itemProps.json`, ids `484410311..484410341`)
 
-Items of the bag, bought in a town (`500 x grade² x months`, inflation) or drawn by a talisman artisan (rank
-`(grade + 1) / 2`, 30 % of the price), used from the **Concealment** window (button of the fate window: state, wound,
-active talisman, a line a talisman with Use / Buy / Draw). One active at a time (a new one replaces it).
+Items of the bag (`500 x grade² x months`, inflation):
+
+- **Bought** in the talisman shop of a town: button **Talismans** of the town window (`NpcConcealEvent.OpenShop`). A town
+  sells up to grade area + 2, a city 2 more (`NpcConceal.ShopGrade`), a stock a month by town (`ShopStock`: 3 up to grade
+  3, 2 up to grade 6, 1 above, `NpcConceal.ShopStock`; back at a new month, `ShopMonth`). The talisman goes into the bag
+  before the payment: a full bag pays nothing.
+- **Drawn** by a talisman artisan of rank `(grade + 1) / 2`, 30 % of the price, in a town or a sect (`AtDesk`), its rank
+  a month (`NpcConceal.DrawLimit`; `Drawn` / `DrawnMonth`).
+- **Used** from the **Concealment** window (button of the fate window, any time): state, wound, drawn this month, a line
+  a talisman with its icon (the game's item icon: its info as in the bag), count, price, Use, Draw (only the talismans of
+  the artisan's rank). No Buy there.
+
+One active at a time (a new one replaces it).
 
 | Talisman | Items (months, grade) | Concealment | Stalkers lose track | Hunters | Broken by |
 |---|---|---|---|---|---|
@@ -142,7 +159,7 @@ What the features add to the NPC info, placed from the world position of the gam
 
 | Place | What |
 |---|---|
-| Action column of the left panel, above the game's buttons (Mark / Theft / Attack), every tab: blocks stacked upwards, each a button the size of the game's buttons with its own info lines right under it (`Button(cover, act, label, [canUse,] info...)`: `canUse` checked every 100 ms, a button that cannot be used is greyed (alpha 0.45, like the game's) and not clickable), or info lines alone (`Info`); lines cut at 200 units (not the texts with icons) | Transfer Qi / Receive Qi (`QiCulEvent`); Hire / Team up, Dismiss (`HirePeopleEvent`) and Hire a guardian, Dismiss (`MapBuildPropertyEvent`): the button alone, the cost / reputation / team / pay / salary / town in its confirmation (`HirePeopleEvent.ConfirmText`; lines under these buttons ran over the portrait), nothing for a member of another team or a guardian seen elsewhere; Post a bounty, the bounties on the unit (wanted list) with Cancel over the player's own (`WantedEvent`) |
+| Action column of the left panel, above the game's buttons (Mark / Theft / Attack), every tab: blocks stacked upwards, each a button the size of the game's buttons with its own info lines right under it (`Button(cover, act, label, [canUse,] info...)`: `canUse` checked every 100 ms, a button that cannot be used is greyed and not clickable; the buttons are copies of the game's own button of the column (one frame, its font), greyed with the game's `UIButtonGray.grayAlpha`), or info lines alone (`Info`); lines cut at 200 units (not the texts with icons) | Transfer Qi / Receive Qi (`QiCulEvent`); Hire / Team up, Dismiss (`HirePeopleEvent`) and Hire a guardian, Dismiss (`MapBuildPropertyEvent`): the button alone, the cost / reputation / team / pay / salary / town in its confirmation (`HirePeopleEvent.ConfirmText`; lines under these buttons ran over the portrait), nothing for a member of another team or a guardian seen elsewhere; Post a bounty, the bounties on the unit (wanted list) with Cancel over the player's own (`WantedEvent`) |
 | Paths block of the Stats tab (3 columns between the personal info and the tables) | Qi and its bonuses (D >= +6), body refining (D >= +3), Dao heart, spirit sense (D >= +6), artisan title, merit (public) |
 
 The Taoist Mind tab now holds only the game's Dao heart (view only for a NPC).
@@ -150,7 +167,8 @@ The Taoist Mind tab now holds only the game's Dao heart (view only for a NPC).
 ## Saved data
 
 `Known` (unit ids greeted), `KnownMigrated`, `Seen` (skills seen, by NPC), `SeenBody` (constitutions seen, by NPC),
-`WoundedUntil`, `Talisman`, `TalismanUntil`, `RealmMask`.
+`WoundedUntil`, `Talisman`, `TalismanUntil`, `RealmMask`, `ShopStock` / `ShopMonth` (stock of the month by town),
+`Drawn` / `DrawnMonth` (talismans drawn this month).
 
 ## Texts
 
@@ -170,9 +188,10 @@ everything changed put back):
 | TG-96 | every tier of the window with forced views (`TestView`): D +6 / +3 / -2 / -3 / -6, dR -5 / -6 / -9 / God Eye, I0..I5, the name, the full view |
 | TG-97 | the view of the NPCs of the save: full view rules, D of 20 strangers worked out again, low focus / energy, intimacy thresholds, greeting, old save migration, wanted list, same sect, God Eye |
 | TG-98 | the window in use: the game's UpdateUI (Harmony), tab changes, a tab hidden while shown, S&M off; layout of the action column and the Paths block |
-| TG-76 | skills seen (tab off, one skill, I5), worn items (hidden, kind, grade, I3), a Vajra Body in the destinies (type, special body, hidden, tier name) |
+| TG-76 | skills seen (tab off, one skill, I5), worn items (hidden, kind, grade, I3), a Vajra Body in the destinies (type, special body, hidden, tier name), its aura on the portrait, the family tree at I2 / I3, the log period |
 | TG-77 | backfire B3 / B5 (losses, wound, no scan, HP >= 1, sense exp), reactions (intimacy, a dark NPC stalks), the roll when opening the window of a NPC far above |
 | TG-78 | the NPC search list (unknown names, silhouettes, grade / fate icons; greeted; the wanted list) |
-| TG-79 | the player's concealment: find factor = f(H), Breath-Hiding / Realm-Masking / Heaven-Veiling, stalkers lose track, buy / draw, the Concealment window |
+| TG-79 | the player's concealment: find factor = f(H), Breath-Hiding / Realm-Masking / Heaven-Veiling, stalkers lose track, the talisman shop of a town (stock, sold out, back next month, window), draw limits, the Concealment window (no Buy), NPC talismans and shops, the hostile features (factor 0: never found), greedy eyes |
+| TX-11 | the Heaven-Veiling Talisman over 2 months (the game's 'Hidden' feature, the world goes on), a 1-month talisman ends by itself |
 
 TG-43 reads the Qi lines in the Paths block; TI-03 (tool) dumps the window's hierarchy.

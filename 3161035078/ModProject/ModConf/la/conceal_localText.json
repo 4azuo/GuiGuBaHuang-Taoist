@@ -207,7 +207,7 @@
 	{
 		"id": -1000019041,
 		"key": "conceal_tal_item",
-		"en|ch|tc|kr": "{0} ({1} menses)"
+		"en|ch|tc|kr": "{0} ({1} mens.)"
 	},
 	{
 		"id": -1000019042,
@@ -282,7 +282,7 @@
 	{
 		"id": -1000019056,
 		"key": "conceal_help",
-		"en|ch|tc|kr": "Cultores infesti te inveniunt perceptione contra occultationem tuam (gradus, sensus, cor Dao, talisma): insectatores, venatores praemii, venatores gentis, hostes proeliis se iungentes. Talisma menses suos durat; proelium id frangit (Spiritus Celandi: solum proelium a te coeptum). Artifices talismatum ea pingunt (30 % pretii)."
+		"en|ch|tc|kr": "Cultores infesti te inveniunt perceptione contra occultationem tuam (gradus, sensus, cor Dao, talisma): insectatores, venatores praemii, venatores gentis, hostes in proeliis. Talismata in taberna oppidi venduntur (maius oppidum, fortiora talismata), aut artifex ea in oppido vel secta pingit (gradum suum quoque mense, 30 % pretii). Talisma menses suos durat; proelium id frangit (Spiritus Celandi: solum proelium a te coeptum)."
 	},
 	{
 		"id": -1000019057,
@@ -307,51 +307,106 @@
 	{
 		"id": -1000019061,
 		"key": "conceal_item_n11",
-		"en|ch|tc|kr": "Talisma Spiritus Celandi (1 menses)"
+		"en|ch|tc|kr": "Talisma Spiritus Celandi (1 mens.)"
 	},
 	{
 		"id": -1000019062,
 		"key": "conceal_item_n12",
-		"en|ch|tc|kr": "Talisma Spiritus Celandi (3 menses)"
+		"en|ch|tc|kr": "Talisma Spiritus Celandi (3 mens.)"
 	},
 	{
 		"id": -1000019063,
 		"key": "conceal_item_n13",
-		"en|ch|tc|kr": "Talisma Spiritus Celandi (6 menses)"
+		"en|ch|tc|kr": "Talisma Spiritus Celandi (6 mens.)"
 	},
 	{
 		"id": -1000019064,
 		"key": "conceal_item_n21",
-		"en|ch|tc|kr": "Talisma Vestigia Delens (3 menses)"
+		"en|ch|tc|kr": "Talisma Vestigia Delens (3 mens.)"
 	},
 	{
 		"id": -1000019065,
 		"key": "conceal_item_n22",
-		"en|ch|tc|kr": "Talisma Vestigia Delens (6 menses)"
+		"en|ch|tc|kr": "Talisma Vestigia Delens (6 mens.)"
 	},
 	{
 		"id": -1000019066,
 		"key": "conceal_item_n23",
-		"en|ch|tc|kr": "Talisma Vestigia Delens (12 menses)"
+		"en|ch|tc|kr": "Talisma Vestigia Delens (12 mens.)"
 	},
 	{
 		"id": -1000019067,
 		"key": "conceal_item_n31",
-		"en|ch|tc|kr": "Talisma Caelum Velans (6 menses)"
+		"en|ch|tc|kr": "Talisma Caelum Velans (6 mens.)"
 	},
 	{
 		"id": -1000019068,
 		"key": "conceal_item_n32",
-		"en|ch|tc|kr": "Talisma Caelum Velans (12 menses)"
+		"en|ch|tc|kr": "Talisma Caelum Velans (12 mens.)"
 	},
 	{
 		"id": -1000019069,
 		"key": "conceal_item_n41",
-		"en|ch|tc|kr": "Talisma Gradum Fingens (6 menses)"
+		"en|ch|tc|kr": "Talisma Gradum Fingens (6 mens.)"
 	},
 	{
 		"id": -1000019070,
 		"key": "conceal_err_bag",
 		"en|ch|tc|kr": "Pera tua plena est: nihil solutum est."
+	},
+	{
+		"id": -1000019071,
+		"key": "conceal_err_shop",
+		"en|ch|tc|kr": "Hoc oppidum talismata huius gradus non vendit: maius oppidum vendit."
+	},
+	{
+		"id": -1000019072,
+		"key": "conceal_shop_button",
+		"en|ch|tc|kr": "Talismata"
+	},
+	{
+		"id": -1000019073,
+		"key": "conceal_shop_title",
+		"en|ch|tc|kr": "{0} - taberna talismatum"
+	},
+	{
+		"id": -1000019074,
+		"key": "conceal_shop_state",
+		"en|ch|tc|kr": "Talismata usque ad gradum {0}; copia quoque mense redit."
+	},
+	{
+		"id": -1000019075,
+		"key": "conceal_shop_none",
+		"en|ch|tc|kr": "Hic talismata non venduntur."
+	},
+	{
+		"id": -1000019076,
+		"key": "conceal_shop_line",
+		"en|ch|tc|kr": "{0}   reliqui {1}   ({2} lapides)   habes {3}"
+	},
+	{
+		"id": -1000019077,
+		"key": "conceal_shop_help",
+		"en|ch|tc|kr": "Talisma in fenestra Occultationis adhibe."
+	},
+	{
+		"id": -1000019078,
+		"key": "conceal_err_stock",
+		"en|ch|tc|kr": "Hoc mense venditum est."
+	},
+	{
+		"id": -1000019079,
+		"key": "conceal_err_desk",
+		"en|ch|tc|kr": "Talismata in oppido aut secta pinguntur."
+	},
+	{
+		"id": -1000019080,
+		"key": "conceal_err_drawn",
+		"en|ch|tc|kr": "Talismata {0} huius mensis pinxisti."
+	},
+	{
+		"id": -1000019081,
+		"key": "conceal_draw_state",
+		"en|ch|tc|kr": "Hoc mense picta: {0} / {1}"
 	}
 ]

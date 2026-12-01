@@ -1,4 +1,5 @@
-﻿using ModLib.AutoTest;
+﻿using System.Collections.Generic;
+using ModLib.AutoTest;
 using MOD_nE7UL2.Const;
 using MOD_nE7UL2.Mod;
 using ModLib.Helper;
@@ -40,8 +41,29 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.UI
                     trainer.AddMoney();
                     c.Assert(Player.GetUnitMoney() > before, $"money {before} -> {Player.GetUnitMoney()}");
                     Window?.UpdateUI();
+                })
+                .Step("divine artifacts: checkboxes", c =>
+                {
+                    // a new character may take any of the three: each checkbox turns one on or off, the others kept
+                    var list = GodArtifactHelper.GetAnimaWeapon();
+                    var before = new List<GameAnimaWeapon>();
+                    for (var i = 0; i < list.Count; i++) before.Add(list[i]);
+                    GodArtifactHelper.DisableAnimaWeapon();
+                    TrainerEvent.SetAnimaWeaponOn(GameAnimaWeapon.PiscesPendant, true);
+                    TrainerEvent.SetAnimaWeaponOn(GameAnimaWeapon.DevilDemon, true);
+                    c.Assert(GodArtifactHelper.IsEnabledPiscesPendant() && GodArtifactHelper.IsEnabledDevilDemon() && !GodArtifactHelper.IsEnabledGodEye(), "two on");
+                    c.Assert(!GodArtifactHelper.HasAnimaWeapon(GameAnimaWeapon.None), "no None left with artifacts on");
+                    TrainerEvent.SetAnimaWeaponOn(GameAnimaWeapon.HootinEye, true);
+                    c.Assert(GodArtifactHelper.IsEnabledPiscesPendant() && GodArtifactHelper.IsEnabledDevilDemon() && GodArtifactHelper.IsEnabledGodEye(), "the three on");
+                    TrainerEvent.SetAnimaWeaponOn(GameAnimaWeapon.PiscesPendant, false);
+                    c.Assert(!GodArtifactHelper.IsEnabledPiscesPendant() && GodArtifactHelper.IsEnabledDevilDemon() && GodArtifactHelper.IsEnabledGodEye(), "one off, two kept");
+                    TrainerEvent.SetAnimaWeaponOn(GameAnimaWeapon.DevilDemon, false);
+                    TrainerEvent.SetAnimaWeaponOn(GameAnimaWeapon.HootinEye, false);
+                    c.Assert(GodArtifactHelper.IsDisabledAnimaWeapon(), "all off");
+                    GodArtifactHelper.SetAnimaWeapon(before.ToArray());
+                    GodArtifactHelper.UpdateUI();
                 });
-            for (var p = 2; p <= 4; p++)
+            for (var p = 2; p <= 5; p++)
             {
                 var page = p;
                 s.Step($"page {page}", c =>
@@ -67,6 +89,30 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.UI
                         shown[0].Item3.Item.onClick.Invoke();
                         c.AssertEqual(other, Player.GetUnitPosAreaId(), $"teleported to {shown[0].Item2.name} (area {other})");
                     }, 1500);
+                if (page == 4)
+                    s.Step("paths: Qi and Dao heart", c =>
+                    {
+                        // the lines of the paths page go through the features (off in the S&M configs: nothing changes)
+                        if (!TrainerEvent.QiEnabled) { c.Skip("Qi cultivation off"); return; }
+                        var before = TrainerEvent.QiOf(Player);
+                        trainer.AddQi();
+                        c.AssertEqual(before + TrainerEvent.QI_STEP, TrainerEvent.QiOf(Player), "Qi +10,000");
+                        trainer.ReduceQi();
+                        c.AssertEqual(before, TrainerEvent.QiOf(Player), "Qi back");
+                        Window?.UpdateUI();
+                    });
+                if (page == 5)
+                    s.Step("world: price index up and down", c =>
+                    {
+                        var e = InflationaryEvent.Instance;
+                        if (e == null) { c.Skip("no InflationaryEvent"); return; }
+                        var before = e.WorldPrice;
+                        trainer.ChangeWorldPrice(1.1);
+                        c.Assert(e.WorldPrice > before, $"price {before} -> {e.WorldPrice}");
+                        e.WorldPrice = before;
+                        ModLib.Helper.EconomyHelper.SetWorldPrice(before);
+                        Window?.UpdateUI();
+                    });
             }
             return s.Step("close", c =>
             {

@@ -16,7 +16,7 @@ namespace MOD_nE7UL2.Mod
     /// Cheat trainer (only when enabled in S&amp;M configs). Ctrl+1/2/3 opens its pages: stats, resources, teleport, god weapons...
     /// </summary>
     [Cache(ModConst.TRAINER_EVENT)]
-    public class TrainerEvent : ModEvent
+    public partial class TrainerEvent : ModEvent
     {
         public static TrainerEvent Instance { get; set; }
 
@@ -47,13 +47,33 @@ namespace MOD_nE7UL2.Mod
             [13] = MultiValue.Create(4, new Func<MapBuildBase, bool>((x) => true)),
         };
 
-        private static readonly List<Tuple<string, GameAnimaWeapon, Action>> GodWeaponSelections = new List<Tuple<string, GameAnimaWeapon, Action>>
+        /// <summary>The divine artifacts of the checkboxes (page 4), labels of the new game window (same names).</summary>
+        public static readonly Tuple<GameAnimaWeapon, string>[] AnimaWeapons =
         {
-            new Tuple<string, GameAnimaWeapon, Action>(GameTool.LS("trainer055"), GameAnimaWeapon.None, GodArtifactHelper.DisableAnimaWeapon),
-            new Tuple<string, GameAnimaWeapon, Action>(GameTool.LS("trainer058"), GameAnimaWeapon.PiscesPendant, GodArtifactHelper.EnableOnlyPiscesPendant),
-            new Tuple<string, GameAnimaWeapon, Action>(GameTool.LS("trainer056"), GameAnimaWeapon.DevilDemon, GodArtifactHelper.EnableOnlyDevilDemon),
-            new Tuple<string, GameAnimaWeapon, Action>(GameTool.LS("trainer057"), GameAnimaWeapon.HootinEye, GodArtifactHelper.EnableOnlyGodEye)
+            Tuple.Create(GameAnimaWeapon.PiscesPendant, "newgame001"),
+            Tuple.Create(GameAnimaWeapon.HootinEye, "newgame002"),
+            Tuple.Create(GameAnimaWeapon.DevilDemon, "newgame003"),
         };
+
+        /// <summary>
+        /// One divine artifact on or off, the others kept (a new character may hold any of the three, as its checkboxes:
+        /// none, one, two or all). None left: the list of the game holds None (as DisableAnimaWeapon).
+        /// </summary>
+        public static void SetAnimaWeaponOn(GameAnimaWeapon weapon, bool on)
+        {
+            var list = GodArtifactHelper.GetAnimaWeapon();
+            var now = new List<GameAnimaWeapon>();
+            for (var i = 0; i < list.Count; i++)
+                if (list[i] != GameAnimaWeapon.None && list[i] != weapon && !now.Contains(list[i])) now.Add(list[i]);
+            if (on) now.Add(weapon);
+            if (now.Count == 0)
+                GodArtifactHelper.DisableAnimaWeapon();
+            else
+            {
+                GodArtifactHelper.SetAnimaWeapon(now.ToArray());
+                GodArtifactHelper.UpdateUI();
+            }
+        }
 
         private UICustom1 uiTrainer;
 
@@ -147,14 +167,8 @@ namespace MOD_nE7UL2.Mod
                     FormatButton1(uiTrainer.AddButton(col, row += 2, AddReputation, GameTool.LS("trainer042")));
                     FormatButton1(uiTrainer.AddButton(col, row += 2, ReduceReputation, GameTool.LS("trainer043")));
                     FormatButton1(uiTrainer.AddButton(col, row += 2, BecomeTownMaster, GameTool.LS("trainer047")));
-                    FormatButton1(uiTrainer.AddSelect(col, row += 2, GodWeaponSelections.Select(x => x.Item1).ToArray(), GodWeaponSelections.IndexOf(x => x.Item2 == (GodArtifactHelper.GetAnimaWeapon().Count > 0 ? GodArtifactHelper.GetAnimaWeapon()[0] : GameAnimaWeapon.None)).FixValue(0, GodWeaponSelections.Count - 1))
-                        .SetWork(new UIItemWork
-                        {
-                            ChangeAct = ModLib.Helper.ActionHelper.WTracedAction<UIItemBase, object>((comp, selectedIndex) =>
-                            {
-                                GodWeaponSelections[(comp as UIItemSelect).SelectedIndex].Item3.Invoke();
-                            })
-                        }) as UIItemSelect);
+                    // the divine artifacts: checkboxes on page 4 (any of the three, as a new character)
+                    FormatButton1(uiTrainer.AddButton(col, row += 2, () => uiTrainer.Pages[3].Active(), GameTool.LS("trainer_anima_btn")));
 
                     col = 14; row = 2;
                     FormatButton1((UIItemButton)uiTrainer.AddButton(col, row, GameHelper.ChangeGameSpeed, "{0}").SetWork(new UIItemWork
@@ -368,14 +382,11 @@ namespace MOD_nE7UL2.Mod
                     }
                 });
 
-                //page 4
-                uiTrainer.AddPage((ui) =>
-                {
-                    int col, row;
+                //page 4: the paths of cultivation of Taoist (merit, Dao heart, spirit sense, body, Qi, constitutions, crafts)
+                uiTrainer.AddPage((ui) => BuildPathsPage(uiTrainer, player));
 
-                    col = 2; row = 2;
-                    uiTrainer.AddText(col, row++, string.Format(GameTool.LS("trainer048"), g.world.unit.allUnits.Count)).Align(TextAnchor.MiddleLeft).Format(Color.black, 15);
-                });
+                //page 5: the world (bank loan, bounties, concealment talismans, team, world price, NPC amount)
+                uiTrainer.AddPage((ui) => BuildWorldPage(uiTrainer, player));
 
                 uiTrainer.Pages[defPage].Active();
             });
@@ -900,6 +911,7 @@ namespace MOD_nE7UL2.Mod
                 }
                 player.AddLuck(MapBuildPropertyEvent.TOWN_MASTER_LUCK_ID);
                 MapBuildPropertyEvent.Instance.TownMasters[town.buildData.id] = new List<string> { player.GetUnitId() };
+                MapBuildPropertyEvent.ResetCaches(); // the council replaced without Hire: master and index looked for again
                 InfoDialog.Msg(GameTool.LS("other500020011"), GameTool.LS("townmaster420041113drama"));
             }
             else

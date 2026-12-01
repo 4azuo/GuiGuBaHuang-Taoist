@@ -3,6 +3,7 @@ using ModLib.Helper;
 using MOD_nE7UL2.Const;
 using MOD_nE7UL2.Helper;
 using MOD_nE7UL2.Mod;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
@@ -49,10 +50,25 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
         /// <summary>Tinted by the mask of the worn items (the dark shape of NpcConcealEvent.ApplyItems).</summary>
         private static bool Dark(Image x) => Mathf.Abs(x.color.r - 0.12f) < 0.01f && Mathf.Abs(x.color.g - 0.12f) < 0.01f && Mathf.Abs(x.color.b - 0.12f) < 0.01f;
 
+        /// <summary>The names of the relatives in the family tree (shown ones only, or all).</summary>
+        private static List<string> FamilyNames(UINPCInfo ui, bool shownOnly)
+        {
+            var r = new List<string>();
+            var root = ui.uiRelation1?.goView?.transform;
+            if (root == null) return r;
+            foreach (var text in root.GetComponentsInChildren<Text>(true))
+                if (text.name == "Name" && text.text != "自己" && (!shownOnly || text.transform.parent.gameObject.activeInHierarchy))
+                    r.Add(text.text);
+            return r;
+        }
+
+        /// <summary>No outward constitution (Vajra, Dragon Blood, Thunder).</summary>
+        private static bool OUTWARD_NONE(WorldUnitBase w) => NpcConcealEvent.OUTWARD.All(k => ConstitutionEvent.Instance.Tier(w, k) <= 0);
+
         public Scenario Create()
         {
             var saved = new NpcConcealTestHelper.Saved();
-            WorldUnitBase npc = null, worn = null;
+            WorldUnitBase npc = null, worn = null, married = null;
             HashSet<string> seenCopy = null;
             string soleId = null;
             var awakened = false;
@@ -242,6 +258,65 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                     var name = go?.GetComponentsInChildren<Text>(true).FirstOrDefault(x => x.name.EndsWith("textName"))?.text;
                     c.Assert(go != null && go.activeSelf && name != GameTool.LS("const_vajra") && name != GameTool.LS("conceal_body_special"), $"I5 (dR -9): the tier name '{name}'");
                     c.Snap("constitution: confidant");
+                })
+                .Step("aura view", c =>
+                {
+                    if (luckId == 0) { c.Skip("no constitution"); return; }
+                    NpcConcealEvent.TestView = View(0, 0, 1);
+                    Open(npc);
+                }, 1500)
+                .Step("aura on the portrait", c =>
+                {
+                    if (luckId == 0) { c.Skip("no constitution"); return; }
+                    var col = PortraitColor(Ui());
+                    var expected = Color.Lerp(Color.white, NpcConcealEvent.AuraColor(ConstitutionEvent.Kind.Vajra), 0.25f);
+                    c.Assert(Mathf.Abs(col.r - expected.r) < 0.02f && Mathf.Abs(col.b - expected.b) < 0.02f, $"Vajra Body seen (its type): golden tint on the portrait ({col})");
+                    c.Snap("aura: golden tint");
+                    var w = Strangers().FirstOrDefault(x => x != npc && OUTWARD_NONE(x));
+                    if (w != null) c.AssertEqual(Color.white, NpcConcealEvent.PortraitTint(w, View(0, 0, 1)), "no outward constitution: no tint");
+                }, 300)
+                .Step("family: acquaintance", c =>
+                {
+                    married = Strangers().FirstOrDefault(x => !string.IsNullOrEmpty(FamilyEvent.Spouse(x)) && FamilyEvent.Unit(FamilyEvent.Spouse(x)) != null);
+                    if (married == null) { c.Skip("no married stranger"); return; }
+                    NpcConcealEvent.TestView = View(0, 0, 2);
+                    Open(married);
+                }, 1500)
+                .Step("family tab", c =>
+                {
+                    if (married == null) { c.Skip("no married stranger"); return; }
+                    c.Assert(TabOn(Ui().tglTitle5), "I2: the family tab is on");
+                    Ui().tglTitle5.isOn = true;
+                }, 1500)
+                .Step("family: the spouse only", c =>
+                {
+                    if (married == null) { c.Skip("no married stranger"); return; }
+                    var spouse = FamilyEvent.Unit(FamilyEvent.Spouse(married)).GetName();
+                    var shown = FamilyNames(Ui(), true);
+                    c.Info($"the tree: {string.Join(", ", FamilyNames(Ui(), false))}");
+                    shown.Remove(married.GetName());
+                    c.Assert(shown.Count == 1 && shown[0] == spouse, $"I2: only the spouse in the tree ({string.Join(", ", shown)}; spouse {spouse})");
+                    c.Snap("family: acquaintance, the spouse only");
+                }, 300)
+                .Step("family: familiar", c =>
+                {
+                    if (married == null) { c.Skip("no married stranger"); return; }
+                    NpcConcealEvent.TestView = View(0, 0, 3);
+                    NpcConcealEvent.Apply(Ui());
+                }, 600)
+                .Step("family: the whole tree", c =>
+                {
+                    if (married == null) { c.Skip("no married stranger"); return; }
+                    var all = FamilyNames(Ui(), false);
+                    c.AssertEqual(all.Count, FamilyNames(Ui(), true).Count, $"I3: the whole tree shown again ({all.Count} relatives)");
+                    Ui().tglTitle4.isOn = true;
+                }, 1200)
+                .Step("log period", c =>
+                {
+                    if (married == null) { c.Skip("no married stranger"); return; }
+                    var l = Ui().uiLog;
+                    var first = Math.Max(0, l.allTime.Count - NpcConceal.LOG_YEARS_I3);
+                    c.AssertEqual(l.curYearIndex > first, l.btnTimeLeft1.interactable, $"I3: the older years stop at {NpcConceal.LOG_YEARS_I3} ({l.allTime.Count} year(s), shown {l.curYearIndex})");
                 })
                 .Step("restore", c =>
                 {

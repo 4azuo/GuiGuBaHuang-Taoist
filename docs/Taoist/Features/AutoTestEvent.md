@@ -10,6 +10,7 @@ The runner itself is ModLib's (`GuiGuBaHuang-ModLib/ModLib/AutoTest/AutoTestRunn
 | `OnRequestLoaded` | `StoryEvent.NoAutoOpen` (the storylines do not open their dramas by themselves) |
 | `OnNewCharacterRequested` | `TP01_NewCharacter.Requested` |
 | `CaptureModState` / `RestoreModState` | the player's data of the cultivation paths (merit, body, artisan, Dao heart, spirit sense) and the S&M settings, put back before every game scenario |
+| `ModBusyReason` | a time skip running (`TimeSkipEvent.IsProcessing`): the next scenario waits for it (TX-11 left its loading window over TG-58) |
 | `CanFightInTests` | never a hired NPC (`HirePeopleEvent.IsHired`) |
 | `CreateScenarios` (default) | the `IScenarioDefinition` classes of Taoist (`AutoTest/Scenarios/`) + ModLib's (effect galleries TE-xx) |
 

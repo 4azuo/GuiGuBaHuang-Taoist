@@ -403,7 +403,15 @@ namespace MOD_nE7UL2.Mod
         /// </summary>
         public static List<CustomRefine> GetCustomAdjTypes(DataProps.PropsData props)
         {
-            return Instance.CustomRefine.Keys.Where(x => x.StartsWith(props.soleID)).Select(x => Instance.CustomRefine[x]).ToList();
+            // the slots of an item are "<soleID>_<1..MAX_ADJ_PER_PROP>": looked up by key (every key of every item was scanned
+            // with StartsWith for each item and each stat of every unit)
+            var rs = new List<CustomRefine>();
+            if (props?.soleID == null || Instance?.CustomRefine == null)
+                return rs;
+            for (var i = 1; i <= MAX_ADJ_PER_PROP; i++)
+                if (Instance.CustomRefine.TryGetValue($"{props.soleID}_{i}", out var a) && a != null)
+                    rs.Add(a);
+            return rs;
         }
 
         /// <summary>

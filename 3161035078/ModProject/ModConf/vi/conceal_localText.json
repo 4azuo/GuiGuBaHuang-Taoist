@@ -282,7 +282,7 @@
 	{
 		"id": -1000019056,
 		"key": "conceal_help",
-		"en|ch|tc|kr": "Tu sĩ thù địch tìm ngươi bằng cảm tri so với ẩn nặc của ngươi (cảnh giới, thần thức, đạo tâm, bùa): kẻ bám theo, thợ săn tiền thưởng, truy binh gia tộc, kẻ địch nhập trận. Bùa hiệu lực theo tháng, trận chiến sẽ phá nó (Liễm Tức Phù: chỉ trận ngươi khơi mào). Phù sư có thể tự vẽ (30% giá)."
+		"en|ch|tc|kr": "Tu sĩ thù địch tìm bạn bằng cảm tri so với ẩn nặc của bạn (cảnh giới, thần thức, đạo tâm, bùa): kẻ bám theo, thợ săn tiền thưởng, truy binh gia tộc, kẻ địch nhập trận. Bùa bán ở tiệm phù lục trong thành (thành càng lớn bùa càng mạnh), hoặc phù sư tự vẽ trong thành hay tông môn (mỗi tháng số lá bằng bậc, 30% giá). Bùa hiệu lực theo tháng; trận chiến phá bùa (Liễm Tức Phù: chỉ trận bạn khơi mào)."
 	},
 	{
 		"id": -1000019057,
@@ -353,5 +353,60 @@
 		"id": -1000019070,
 		"key": "conceal_err_bag",
 		"en|ch|tc|kr": "Túi đồ đã đầy: chưa trả gì cả."
+	},
+	{
+		"id": -1000019071,
+		"key": "conceal_err_shop",
+		"en|ch|tc|kr": "Thành này không bán bùa phẩm cấp này: thành lớn hơn hoặc đại thành mới có."
+	},
+	{
+		"id": -1000019072,
+		"key": "conceal_shop_button",
+		"en|ch|tc|kr": "Phù lục"
+	},
+	{
+		"id": -1000019073,
+		"key": "conceal_shop_title",
+		"en|ch|tc|kr": "{0} - tiệm phù lục"
+	},
+	{
+		"id": -1000019074,
+		"key": "conceal_shop_state",
+		"en|ch|tc|kr": "Bán bùa tới phẩm cấp {0}; hàng bổ sung mỗi tháng."
+	},
+	{
+		"id": -1000019075,
+		"key": "conceal_shop_none",
+		"en|ch|tc|kr": "Ở đây không bán bùa."
+	},
+	{
+		"id": -1000019076,
+		"key": "conceal_shop_line",
+		"en|ch|tc|kr": "{0}   còn {1}   ({2} linh thạch)   đang có {3}"
+	},
+	{
+		"id": -1000019077,
+		"key": "conceal_shop_help",
+		"en|ch|tc|kr": "Dùng bùa trong cửa sổ Ẩn nặc (cửa sổ Mệnh cách)."
+	},
+	{
+		"id": -1000019078,
+		"key": "conceal_err_stock",
+		"en|ch|tc|kr": "Tháng này đã bán hết."
+	},
+	{
+		"id": -1000019079,
+		"key": "conceal_err_desk",
+		"en|ch|tc|kr": "Phải vẽ bùa trong thành hoặc tông môn."
+	},
+	{
+		"id": -1000019080,
+		"key": "conceal_err_drawn",
+		"en|ch|tc|kr": "Tháng này đã vẽ đủ {0} lá bùa."
+	},
+	{
+		"id": -1000019081,
+		"key": "conceal_draw_state",
+		"en|ch|tc|kr": "Đã vẽ tháng này: {0} / {1}"
 	}
 ]

@@ -43,7 +43,7 @@ Seclusion / enlightenment: years pass in a few minutes through the time skip of 
 
 `Start(kind, months)`: records `Current` (start month, exp, log index, friends, price of 10,000 stones, a roll), log `log_secl_start`, `TimeSkipEvent.SkipTime(months, End)`.
 
-`End()`: if interrupted (a drama / battle during the skip), the text `secl_interrupted` and the rewards of the months passed only; then the summary drama `secl_summary`: years, exp gained, price change %, friends who died, births in the family (log entries `log_family_birth`), age, lifespan left. Log `log_secl_end`.
+`End()`: if interrupted (a drama / battle during the skip), the text `secl_interrupted` and the rewards of the months passed only; then the summary drama `secl_summary`: years, exp gained, price change %, friends who died, births in the family (log entries `log_family_birth`), age, lifespan left. Log `log_secl_end`. The summary drama waits for the dramas of the game that came with the last month (an NPC asking a favour...), the loading window and the skip (`ShowSummary`: the loading window and the skip checked every second, the open drama by the drama queue of ModLib; no time limit): opened together, the game's drama replaced it and it was never seen.
 
 ## While secluded
 

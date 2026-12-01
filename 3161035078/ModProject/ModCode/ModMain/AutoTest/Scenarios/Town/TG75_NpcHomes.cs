@@ -64,8 +64,10 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                 .Step("b: the family lives together", c =>
                 {
                     // a married NPC with a grown child: the head buys, the others live with it
+                    // (no town guards: a guard stays in the town it guards, step c would not send it home)
                     head = Npcs.FirstOrDefault(x => !HirePeopleEvent.IsHired(x) && EstateEvent.HomeOf(x).town == null && EstateEvent.FamilyHome(x).town == null
-                        && FamilyEvent.Unit(FamilyEvent.Spouse(x)) is WorldUnitBase s && !s.isDie && EstateEvent.HomeOf(s).town == null
+                        && MapBuildPropertyEvent.GetGuardTown(x) == null
+                        && FamilyEvent.Unit(FamilyEvent.Spouse(x)) is WorldUnitBase s && !s.isDie && EstateEvent.HomeOf(s).town == null && MapBuildPropertyEvent.GetGuardTown(s) == null
                         && FamilyEvent.Family(x).Children.Select(FamilyEvent.Unit).Any(k => k != null && !k.isDie && !k.IsPlayer() && EstateEvent.HomeOf(k).town == null));
                     if (!c.Assert(head != null, "a married NPC with a grown child")) return;
                     spouse = FamilyEvent.Unit(FamilyEvent.Spouse(head));

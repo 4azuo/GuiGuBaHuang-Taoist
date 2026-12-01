@@ -83,7 +83,7 @@ namespace MOD_nE7UL2.Mod
         private static WorldUnitBase Unit(string id) => FamilyEvent.Unit(id);
         private static bool Alive(WorldUnitBase u) => u != null && !u.isDie;
         private static int Month => GameHelper.GetGameTotalMonth();
-        private static MapBuildTown Town(string id) => ModMain.Store.Towns.FirstOrDefault(x => x.buildData.id == id);
+        private static MapBuildTown Town(string id) => ModMain.Store.Town(id);
         private static Func<double> Roll => () => CommonTool.Random(0f, 1f);
 
         // ------------------------------------------------------------------ formulas (pure, unit tests)
@@ -157,14 +157,40 @@ namespace MOD_nE7UL2.Mod
             return FamilyEvent.Family(head).Siblings.Contains(id);
         }
 
+        /// <summary>
+        /// The ids of the kin of the head on its side (itself, its clan members, its blood, its siblings), made once for a scan
+        /// of many units: IsKin(kin, head, u) is then IsKin(head, u) without the clan members looked up for every unit.
+        /// </summary>
+        public static HashSet<string> KinOf(WorldUnitBase head)
+        {
+            var rs = new HashSet<string>();
+            if (head == null) return rs;
+            rs.Add(head.GetUnitId());
+            foreach (var m in ClanEvent.Members(head)) rs.Add(m.GetUnitId());
+            rs.UnionWith(FamilyEvent.Blood(head));
+            rs.UnionWith(FamilyEvent.Family(head).Siblings);
+            return rs;
+        }
+
+        /// <summary>IsKin with the kin of the head made once (KinOf): its side, or the head in the blood of the unit.</summary>
+        public static bool IsKin(HashSet<string> kin, WorldUnitBase head, WorldUnitBase u) =>
+            head != null && u != null && (kin.Contains(u.GetUnitId()) || FamilyEvent.Blood(u).Contains(head.GetUnitId()));
+
         /// <summary>Why a unit cannot guard the clan (a LocalText key), null when it can.</summary>
-        public static string CannotServe(MapBuildTown town, WorldUnitBase head, WorldUnitBase u, bool countRoom = true)
+        public static string CannotServe(MapBuildTown town, WorldUnitBase head, WorldUnitBase u, bool countRoom = true) =>
+            CannotServe(town, head, u, countRoom, null, null);
+
+        /// <summary>
+        /// CannotServe with what a scan of many units asks for each of them made once: the kin of the head (KinOf) and the
+        /// heads of the town (ClanEvent.Heads: ~5 ms); null: looked up here.
+        /// </summary>
+        private static string CannotServe(MapBuildTown town, WorldUnitBase head, WorldUnitBase u, bool countRoom, HashSet<string> kin, ICollection<string> heads)
         {
             if (!Alive(u) || !Alive(head)) return "elder_err_dead";
-            if (IsKin(head, u)) return "elder_err_kin";
+            if (kin != null ? IsKin(kin, head, u) : IsKin(head, u)) return "elder_err_kin";
             if (u.GetGradeLvl() < MinGrade(town)) return "elder_err_grade";
             if (PostOf(u.GetUnitId()) != null) return "elder_err_busy";
-            if (ClanEvent.Heads(town).Contains(u.GetUnitId())) return "elder_err_head";
+            if ((heads ?? ClanEvent.Heads(town)).Contains(u.GetUnitId())) return "elder_err_head";
             if (HuntsOn(u.GetUnitId()).Any(x => x.Head == head.GetUnitId())) return "elder_err_hunted";
             if (countRoom && Of(town, head).Count >= MaxElders(town, head)) return "elder_err_full";
             return null;
@@ -407,11 +433,14 @@ namespace MOD_nE7UL2.Mod
         /// <summary>Elders gone: dead, their clan gone (the head dead or no clan any more), kin now (a marriage).</summary>
         public static void Clean()
         {
+            // the heads of a town once (ClanEvent.Heads: ~5 ms a town), not for every elder
+            var headsOf = new Dictionary<string, List<string>>();
             foreach (var e in Instance.Elders.ToList())
             {
                 var u = Unit(e.UnitId); var head = Unit(e.Head); var town = Town(e.TownId);
                 if (!Alive(u) || town == null) { Instance.Elders.Remove(e); continue; }
-                if (!Alive(head) || !ClanEvent.Heads(town).Contains(e.Head)) { Leave(e, "log_clan_elder_clan_gone"); continue; }
+                if (!headsOf.TryGetValue(e.TownId, out var heads)) headsOf[e.TownId] = heads = ClanEvent.Heads(town);
+                if (!Alive(head) || !heads.Contains(e.Head)) { Leave(e, "log_clan_elder_clan_gone"); continue; }
                 if (IsKin(head, u)) Instance.Elders.Remove(e);
             }
             Instance.Hunts.RemoveAll(h => !Alive(Unit(h.TargetId)) || !Alive(Unit(h.Head)) || Month - h.Since >= Conf.HuntMonths);
@@ -473,8 +502,10 @@ namespace MOD_nE7UL2.Mod
         public static List<WorldUnitBase> Candidates(MapBuildTown town, WorldUnitBase head, int max = 8)
         {
             var area = Area(town);
+            var kin = Alive(head) ? KinOf(head) : null;
+            var heads = new HashSet<string>(ClanEvent.Heads(town));
             return (ModMain.Store?.WUnits ?? new WorldUnitBase[0])
-                .Where(x => Alive(x) && !x.IsPlayer() && x.GetUnitPosAreaId() == area && !HirePeopleEvent.IsHired(x) && CannotServe(town, head, x, false) == null)
+                .Where(x => Alive(x) && !x.IsPlayer() && x.GetUnitPosAreaId() == area && !HirePeopleEvent.IsHired(x) && CannotServe(town, head, x, false, kin, heads) == null)
                 .OrderByDescending(x => Intim(x, head)).ThenByDescending(x => x.GetGradeLvl())
                 .Take(max).ToList();
         }
@@ -501,13 +532,17 @@ namespace MOD_nE7UL2.Mod
             var rs = new List<(MapBuildTown, WorldUnitBase)>();
             if (Player == null || PlayerPost != null || Player.GetDynProperty(UnitDynPropertyEnum.Reputation).value < Conf.InviteReputation) return rs;
             foreach (var town in ModMain.Store.Towns)
-                foreach (var hid in ClanEvent.Heads(town))
+            {
+                // the heads of the town once (ClanEvent.Heads: ~5 ms a town)
+                var heads = ClanEvent.Heads(town);
+                foreach (var hid in heads)
                 {
                     var head = Unit(hid);
                     if (!Alive(head) || head.IsPlayer() || Intim(head, Player) < Conf.InviteIntim) continue;
-                    if (EstateEvent.HasHouse(town, Player) && ClanEvent.Heads(town).Contains(Player.GetUnitId()) && ClanEvent.Relation(town, Player, head) <= ClanEvent.Conf.HostileAt) continue;
-                    if (CannotServe(town, head, Player) == null) rs.Add((town, head));
+                    if (EstateEvent.HasHouse(town, Player) && heads.Contains(Player.GetUnitId()) && ClanEvent.Relation(town, Player, head) <= ClanEvent.Conf.HostileAt) continue;
+                    if (CannotServe(town, head, Player, true, null, heads) == null) rs.Add((town, head));
                 }
+            }
             return rs;
         }
 

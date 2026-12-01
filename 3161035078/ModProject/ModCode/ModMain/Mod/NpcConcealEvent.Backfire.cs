@@ -23,6 +23,9 @@ namespace MOD_nE7UL2.Mod
         public static bool IsSenseWounded => Enabled && Instance != null && Instance.WoundedUntil > GameHelper.GetGameTotalMonth();
         public static int WoundedMonthsLeft => IsSenseWounded ? Instance.WoundedUntil - GameHelper.GetGameTotalMonth() : 0;
 
+        /// <summary>The roll of the autotests: never a backfire, never an attack (AutoTestEvent; TG-77 sets its own).</summary>
+        public const float NO_BACKFIRE_ROLL = 100f;
+
         /// <summary>Tests: a fixed roll 0..100 for the backfire (null: random), and the attack / bounty roll.</summary>
         public static float? TestBackfireRoll { get; set; }
         public static float? TestReactionRoll { get; set; }

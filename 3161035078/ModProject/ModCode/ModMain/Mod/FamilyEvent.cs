@@ -56,6 +56,10 @@ namespace MOD_nE7UL2.Mod
             public int BirthMonth { get; set; }
             /// <summary>Unit id once grown up (null before).</summary>
             public string UnitId { get; set; }
+            /// <summary>Given at birth (surname, given name: the parts of the game's names), kept by the NPC at 16.</summary>
+            public string[] Name { get; set; }
+            /// <summary>Sex given at birth (UnitSexType), the NPC is made of this sex at 16.</summary>
+            public int Sex { get; set; }
             [JsonIgnore] public bool Grown => !string.IsNullOrEmpty(UnitId);
             public int YearsToAdult(int cur) => Math.Max(0, (BirthMonth + ADULT_YEARS * 12 - cur + 11) / 12);
         }
@@ -132,6 +136,17 @@ namespace MOD_nE7UL2.Mod
             }
         }
 
+        /// <summary>The NPC info: the descendants on the family tab (FamilyTree: names and ages, the children not grown up too).</summary>
+        [EventCondition(IsInGame = HandleEnum.True, IsInBattle = HandleEnum.False)]
+        public override void OnOpenUIEnd(EGameTypeData.OpenUIEnd e)
+        {
+            base.OnOpenUIEnd(e);
+            if (Disabled || e.uiType.uiName != UIType.NPCInfo.uiName) return;
+            var ui = g.ui.GetUI<UINPCInfo>(UIType.NPCInfo);
+            if (ui?.unit == null || ui.unit.IsPlayer()) return;
+            try { FamilyTree.Draw(ui); } catch (Exception ex) { DebugHelper.WriteLine(ex); }
+        }
+
         /// <summary>Monthly: children who reach 16 years become NPCs.</summary>
         [EventCondition(IsInGame = HandleEnum.True)]
         public override void OnMonthly()
@@ -139,6 +154,9 @@ namespace MOD_nE7UL2.Mod
             base.OnMonthly();
             if (Disabled)
                 return;
+            // the children born before the names at birth (old saves): named now
+            foreach (var c in Children.Where(x => !x.Grown && x.Name == null))
+                NameChild(c);
             var cur = GameHelper.GetGameTotalMonth();
             foreach (var c in Children.Where(x => !x.Grown && cur - x.BirthMonth >= ADULT_YEARS * 12).ToList())
             {
@@ -150,36 +168,61 @@ namespace MOD_nE7UL2.Mod
 
         public void Marry()
         {
-            var singles = Npcs().Where(x => string.IsNullOrEmpty(Spouse(x))).ToList();
+            // the singles read once (id, area, sex, age, life, grade; the blood when asked): a partner is looked for among
+            // all of them for every try, the game was asked again for each candidate before (O(n²) calls)
+            var singles = Npcs().Where(x => string.IsNullOrEmpty(Spouse(x))).Select(x => new Single(x)).ToList();
             var taken = new HashSet<string>();
             var count = 0;
             foreach (var u in singles.OrderBy(x => CommonTool.Random(0, 10000)))
             {
                 if (count >= MAX_MARRIAGES_A_YEAR) break;
-                if (taken.Contains(u.GetUnitId()) || !CommonTool.Random(0f, 100f).IsBetween(0f, MarryChance(AgeYears(u), LifeYears(u))))
+                if (taken.Contains(u.Id) || !CommonTool.Random(0f, 100f).IsBetween(0f, MarryChance(u.Age, u.Life)))
                     continue;
-                var partner = FindPartner(u, singles.Where(x => !taken.Contains(x.GetUnitId())));
+                var partner = FindPartner(u, singles.Where(x => !taken.Contains(x.Id)));
                 if (partner == null)
                     continue;
-                SetMarried(u, partner);
-                taken.Add(u.GetUnitId()); taken.Add(partner.GetUnitId());
+                SetMarried(u.Unit, partner.Unit);
+                taken.Add(u.Id); taken.Add(partner.Id);
                 count++;
             }
             Marriages += count;
             if (count > 0) DebugHelper.WriteLine($"FamilyEvent: {count} marriages");
         }
 
-        public static WorldUnitBase FindPartner(WorldUnitBase u, IEnumerable<WorldUnitBase> candidates)
+        /// <summary>A single of a round of marriages: what the partner search reads, read once.</summary>
+        private sealed class Single
         {
-            var area = u.GetUnitPosAreaId();
-            var blood = Blood(u);
-            var righteous = u.GetProperty<int>(UnitPropertyEnum.StandUp) >= u.GetProperty<int>(UnitPropertyEnum.StandDown);
+            public readonly WorldUnitBase Unit;
+            public readonly string Id;
+            public readonly int Area, Age, Life, Grade;
+            public readonly bool Man;
+            private HashSet<string> blood;
+            public HashSet<string> Blood => blood ?? (blood = FamilyEvent.Blood(Unit));
+
+            public Single(WorldUnitBase u)
+            {
+                Unit = u; Id = u.GetUnitId(); Area = u.GetUnitPosAreaId(); Man = IsMan(u);
+                Age = AgeYears(u); Life = LifeYears(u); Grade = u.GetGradeLvl();
+            }
+        }
+
+        public static WorldUnitBase FindPartner(WorldUnitBase u, IEnumerable<WorldUnitBase> candidates) =>
+            FindPartner(new Single(u), candidates.Where(x => string.IsNullOrEmpty(Spouse(x))).Select(x => new Single(x)))?.Unit;
+
+        /// <summary>
+        /// The partner of u among the candidates (single ones): same area, the other sex (S&amp;M SameSex: any), grown up with
+        /// years to live, a grade within 2, no common blood; the most intimate first (+50 for the same stand, + 0-29 at random).
+        /// </summary>
+        private static Single FindPartner(Single u, IEnumerable<Single> candidates)
+        {
+            var righteous = u.Unit.GetProperty<int>(UnitPropertyEnum.StandUp) >= u.Unit.GetProperty<int>(UnitPropertyEnum.StandDown);
+            var rel = Rel(u.Unit);
             return candidates
-                .Where(x => x.GetUnitId() != u.GetUnitId() && string.IsNullOrEmpty(Spouse(x)) && x.GetUnitPosAreaId() == area)
-                .Where(x => SameSex || IsMan(x) != IsMan(u))
-                .Where(x => AgeYears(x) >= MARRY_MIN_YEARS && LifeYears(x) - AgeYears(x) >= MARRY_MIN_LIFE_LEFT_YEARS)
-                .Where(x => Math.Abs(x.GetGradeLvl() - u.GetGradeLvl()) <= 2 && !Blood(x).Overlaps(blood))
-                .OrderByDescending(x => Rel(u).GetIntim(x) + ((x.GetProperty<int>(UnitPropertyEnum.StandUp) >= x.GetProperty<int>(UnitPropertyEnum.StandDown)) == righteous ? 50 : 0) + CommonTool.Random(0, 30))
+                .Where(x => x.Id != u.Id && x.Area == u.Area)
+                .Where(x => SameSex || x.Man != u.Man)
+                .Where(x => x.Age >= MARRY_MIN_YEARS && x.Life - x.Age >= MARRY_MIN_LIFE_LEFT_YEARS)
+                .Where(x => Math.Abs(x.Grade - u.Grade) <= 2 && !x.Blood.Overlaps(u.Blood))
+                .OrderByDescending(x => rel.GetIntim(x.Unit) + ((x.Unit.GetProperty<int>(UnitPropertyEnum.StandUp) >= x.Unit.GetProperty<int>(UnitPropertyEnum.StandDown)) == righteous ? 50 : 0) + CommonTool.Random(0, 30))
                 .FirstOrDefault();
         }
 
@@ -234,11 +277,13 @@ namespace MOD_nE7UL2.Mod
         public Child Birth(WorldUnitBase father, WorldUnitBase mother, int month)
         {
             var c = new Child { FatherId = father.GetUnitId(), MotherId = mother.GetUnitId(), FatherName = father.GetName(), MotherName = mother.GetName(), BirthMonth = month };
+            NameChild(c);
             Children.Add(c);
             var mine = father.IsPlayer() || mother.IsPlayer();
             TaoistLogEvent.LogIf(mine || IsFamilyOfPlayer(father) || IsFamilyOfPlayer(mother), "log_family_birth", father.GetName(), mother.GetName());
             if (mine && !(TimeSkipEvent.Instance?.IsProcessing ?? false) && !GameHelper.IsInBattlle())
-                DramaHelper.OpenDrama2(string.Format(GameTool.LS("family_birth"), (father.IsPlayer() ? mother : father).GetName(), ADULT_YEARS),
+                DramaHelper.OpenDrama2(string.Format(GameTool.LS("family_birth"), (father.IsPlayer() ? mother : father).GetName(), ADULT_YEARS)
+                    + "\n" + string.Format(GameTool.LS("family_child_named"), ChildName(c)),
                     new List<string> { GameTool.LS("family_birth_o1") }, null, "shimengzhai_denglong");
             return c;
         }
@@ -248,15 +293,19 @@ namespace MOD_nE7UL2.Mod
         {
             var father = Unit(c.FatherId);
             var mother = Unit(c.MotherId);
-            var units = g.world.run.npc.AddUnit(1, 1);
+            // the sex given at birth (the game rolls it again until it matches: FamilyPatches, the looks follow the sex)
+            if (c.Name == null) NameChild(c);
+            ForcedSex = c.Sex;
+            List<WorldUnitBase> units;
+            try { units = g.world.run.npc.AddUnit(1, 1).ToArray().ToList(); }
+            finally { ForcedSex = 0; }
             var u = units == null || units.Count == 0 ? null : units[0];
             if (u == null) { c.UnitId = "-"; return null; }
             c.UnitId = u.GetUnitId();
             var p = u.data.unitData.propertyData;
-            var surnameFrom = FatherSurname(SurnameRule, CommonTool.Random(0, 100)) ? c.FatherName : c.MotherName;
-            var surname = SurnameOf(father, surnameFrom);
-            if (!string.IsNullOrEmpty(surname) && p.name != null && p.name.Length > 0)
-                p.name[0] = surname;
+            // the name given at birth
+            if (c.Name != null && c.Name.Length > 0)
+                p.name = new UnhollowerBaseLib.Il2CppStringArray(c.Name);
             u.SetProperty<int>(UnitPropertyEnum.Age, ADULT_YEARS * 12);
             var parents = new[] { father, mother }.Where(x => x != null).ToList();
             if (parents.Count > 0)
@@ -275,6 +324,32 @@ namespace MOD_nE7UL2.Mod
                 DramaHelper.OpenDrama1(string.Format(GameTool.LS("family_grown"), u.GetName()), new List<string> { GameTool.LS("family_grown_o1") }, null, u, Player);
             DebugHelper.WriteLine($"FamilyEvent: {u.GetName()} ({u.GetUnitId()}) grown up, parents {c.FatherName} / {c.MotherName}");
             return u;
+        }
+
+        /// <summary>The sex the game must give to the NPC it creates now (0: its own roll; FamilyPatches).</summary>
+        public static int ForcedSex { get; set; }
+
+        /// <summary>A name and a sex for a newborn: a name of the game for the sex, the surname of the father or the mother
+        /// (S&amp;M ChildSurname).</summary>
+        public static void NameChild(Child c)
+        {
+            if (c.Sex == 0) c.Sex = CommonTool.Random(0, 100) < 50 ? (int)UnitSexType.Man : (int)UnitSexType.Woman;
+            string[] parts = null;
+            try { parts = g.conf.npcNameFirst.RandomName(c.Sex)?.ToArray(); } catch (Exception ex) { DebugHelper.WriteLine(ex); }
+            if (parts == null || parts.Length == 0) return;
+            var surnameFrom = FatherSurname(SurnameRule, CommonTool.Random(0, 100)) ? c.FatherName : c.MotherName;
+            var surname = SurnameOf(null, surnameFrom);
+            if (!string.IsNullOrEmpty(surname)) parts[0] = surname;
+            c.Name = parts;
+        }
+
+        /// <summary>The name of a child record as the game writes a name (latin parts with a space, CJK together).</summary>
+        public static string ChildName(Child c)
+        {
+            if (c?.Name == null || c.Name.Length == 0) return "?";
+            var latin = c.Name.Any(x => x != null && x.Any(ch => ch < 0x2E80 && char.IsLetter(ch)));
+            var name = string.Join(latin ? " " : "", c.Name.Where(x => !string.IsNullOrEmpty(x)).Select(x => x.Trim()));
+            return System.Text.RegularExpressions.Regex.Replace(name, " {2,}", " ").Trim();
         }
 
         /// <summary>The surname of a parent: the first part of its name (the parent unit when alive, else its recorded full name).</summary>
@@ -322,6 +397,41 @@ namespace MOD_nE7UL2.Mod
             public List<string> Siblings = new List<string>();
         }
 
+        // the children records by parent id (Family is asked for every unit by the monthly handlers: the records were
+        // scanned twice for each); made again when a record is added or the parents change (ChildrenChanged)
+        private Dictionary<string, List<Child>> _childrenOf;
+        private List<Child> _childrenIndexed;
+        private int _childrenCount = -1;
+        private static readonly List<Child> NO_CHILD = new List<Child>();
+
+        /// <summary>The children records of a parent (father or mother), in the order of Children.</summary>
+        public List<Child> ChildRecordsOf(string parentId)
+        {
+            if (_childrenOf == null || !ReferenceEquals(_childrenIndexed, Children) || _childrenCount != Children.Count)
+            {
+                var d = new Dictionary<string, List<Child>>();
+                void Put(string k, Child c)
+                {
+                    if (k == null) return;
+                    if (!d.TryGetValue(k, out var l)) d[k] = l = new List<Child>();
+                    l.Add(c);
+                }
+                foreach (var c in Children)
+                {
+                    if (c == null) continue;
+                    Put(c.FatherId, c);
+                    if (c.MotherId != c.FatherId) Put(c.MotherId, c);
+                }
+                _childrenOf = d;
+                _childrenIndexed = Children;
+                _childrenCount = Children.Count;
+            }
+            return parentId != null && _childrenOf.TryGetValue(parentId, out var rs) ? rs : NO_CHILD;
+        }
+
+        /// <summary>The parents of children records changed (an heir takes over): the index is made again.</summary>
+        public void ChildrenChanged() => _childrenOf = null;
+
         /// <summary>Family of a unit (relations of the game + the children records).</summary>
         public static Members Family(WorldUnitBase u)
         {
@@ -333,8 +443,9 @@ namespace MOD_nE7UL2.Mod
             m.Children.AddRange(r.children?.ToArray() ?? new string[0]);
             if (Instance != null)
             {
-                m.Children.AddRange(Instance.Children.Where(x => x.Grown && x.UnitId != "-" && (x.FatherId == id || x.MotherId == id)).Select(x => x.UnitId));
-                m.Unborn.AddRange(Instance.Children.Where(x => !x.Grown && (x.FatherId == id || x.MotherId == id)));
+                var recs = Instance.ChildRecordsOf(id);
+                m.Children.AddRange(recs.Where(x => x.Grown && x.UnitId != "-").Select(x => x.UnitId));
+                m.Unborn.AddRange(recs.Where(x => !x.Grown));
             }
             m.Children = m.Children.Distinct().ToList();
             m.Siblings.AddRange((r.brother?.ToArray() ?? new string[0]));
@@ -513,6 +624,7 @@ namespace MOD_nE7UL2.Mod
                 if (c.MotherId == hid) c.MotherId = pid;
                 if (c.UnitId == hid) c.UnitId = pid;
             }
+            ChildrenChanged();
 
             // 7. S&M score: with easy settings (P < 0) the descendant keeps only a share of the spirit stones
             var share = SMScoreEvent.InheritShare(SMScoreEvent.P);

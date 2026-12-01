@@ -12,182 +12,182 @@
 	{
 		"id": -1000002002,
 		"key": "trainer002",
-		"en|ch|tc|kr": "Восстановить ВСЕ"
+		"en|ch|tc|kr": "[icon:huifutili] Восстановить ВСЕ"
 	},
 	{
 		"id": -1000002003,
 		"key": "trainer003",
-		"en|ch|tc|kr": "+100 000 Макс. HP"
+		"en|ch|tc|kr": "[icon:jiankang] +100 000 Макс. HP"
 	},
 	{
 		"id": -1000002004,
 		"key": "trainer004",
-		"en|ch|tc|kr": "-100 000 Макс. HP"
+		"en|ch|tc|kr": "[icon:jiankang] -100 000 Макс. HP"
 	},
 	{
 		"id": -1000002005,
 		"key": "trainer005",
-		"en|ch|tc|kr": "+10 000 Макс. MP"
+		"en|ch|tc|kr": "[icon:lingli] +10 000 Макс. MP"
 	},
 	{
 		"id": -1000002006,
 		"key": "trainer006",
-		"en|ch|tc|kr": "-10 000 Макс. MP"
+		"en|ch|tc|kr": "[icon:lingli] -10 000 Макс. MP"
 	},
 	{
 		"id": -1000002007,
 		"key": "trainer007",
-		"en|ch|tc|kr": "+1000 Макс. SP"
+		"en|ch|tc|kr": "[icon:nianli] +1000 Макс. SP"
 	},
 	{
 		"id": -1000002008,
 		"key": "trainer008",
-		"en|ch|tc|kr": "-1000 Макс. SP"
+		"en|ch|tc|kr": "[icon:nianli] -1000 Макс. SP"
 	},
 	{
 		"id": -1000002009,
 		"key": "trainer009",
-		"en|ch|tc|kr": "+100 ВСЕХ Баз"
+		"en|ch|tc|kr": "[icon:daoli] +100 ВСЕХ Баз"
 	},
 	{
 		"id": -1000002010,
 		"key": "trainer010",
-		"en|ch|tc|kr": "-100 ВСЕХ баз"
+		"en|ch|tc|kr": "[icon:daoli] -100 ВСЕХ баз"
 	},
 	{
 		"id": -1000002011,
 		"key": "trainer011",
-		"en|ch|tc|kr": "+10 000 атаки"
+		"en|ch|tc|kr": "[icon:gongji] +10 000 атаки"
 	},
 	{
 		"id": -1000002012,
 		"key": "trainer012",
-		"en|ch|tc|kr": "-10 000 атаки"
+		"en|ch|tc|kr": "[icon:gongji] -10 000 атаки"
 	},
 	{
 		"id": -1000002013,
 		"key": "trainer013",
-		"en|ch|tc|kr": "+1000 защиты"
+		"en|ch|tc|kr": "[icon:fangyu] +1000 защиты"
 	},
 	{
 		"id": -1000002014,
 		"key": "trainer014",
-		"en|ch|tc|kr": "-1000 защиты"
+		"en|ch|tc|kr": "[icon:fangyu] -1000 защиты"
 	},
 	{
 		"id": -1000002015,
 		"key": "trainer015",
-		"en|ch|tc|kr": "Телепортироваться"
+		"en|ch|tc|kr": "[icon:yisu] Телепортироваться"
 	},
 	{
 		"id": -1000002016,
 		"key": "trainer016",
-		"en|ch|tc|kr": "+1 000 000 денег"
+		"en|ch|tc|kr": "[icon:zm_lingshi] +1 000 000 денег"
 	},
 	{
 		"id": -1000002017,
 		"key": "trainer017",
-		"en|ch|tc|kr": "-1 000 000 денег"
+		"en|ch|tc|kr": "[icon:zm_lingshi] -1 000 000 денег"
 	},
 	{
 		"id": -1000002018,
 		"key": "trainer018",
-		"en|ch|tc|kr": "+1000 градусов"
+		"en|ch|tc|kr": "[icon:zm_mingyu] +1000 градусов"
 	},
 	{
 		"id": -1000002019,
 		"key": "trainer019",
-		"en|ch|tc|kr": "-1000 градусов"
+		"en|ch|tc|kr": "[icon:zm_mingyu] -1000 градусов"
 	},
 	{
 		"id": -1000002020,
 		"key": "trainer020",
-		"en|ch|tc|kr": "+100 000 вклад"
+		"en|ch|tc|kr": "[icon:zm_zhongchengdu] +100 000 вклад"
 	},
 	{
 		"id": -1000002021,
 		"key": "trainer021",
-		"en|ch|tc|kr": "-100 000 Вклад"
+		"en|ch|tc|kr": "[icon:zm_zhongchengdu] -100 000 Вклад"
 	},
 	{
 		"id": -1000002022,
 		"key": "trainer022",
-		"en|ch|tc|kr": "+100 000 очков способностей"
+		"en|ch|tc|kr": "[icon:jineng] +100 000 очков способностей"
 	},
 	{
 		"id": -1000002023,
 		"key": "trainer023",
-		"en|ch|tc|kr": "-100 000 очков способностей"
+		"en|ch|tc|kr": "[icon:jineng] -100 000 очков способностей"
 	},
 	{
 		"id": -1000002024,
 		"key": "trainer024",
-		"en|ch|tc|kr": "Возобновить игру"
+		"en|ch|tc|kr": "[icon:chixushijian] Возобновить игру"
 	},
 	{
 		"id": -1000002025,
 		"key": "trainer025",
-		"en|ch|tc|kr": "Остановить игру"
+		"en|ch|tc|kr": "[icon:chixushijian] Остановить игру"
 	},
 	{
 		"id": -1000002026,
 		"key": "trainer026",
-		"en|ch|tc|kr": "Скорость игры x1"
+		"en|ch|tc|kr": "[icon:gongsu] Скорость игры x1"
 	},
 	{
 		"id": -1000002027,
 		"key": "trainer027",
-		"en|ch|tc|kr": "Скорость игры x2"
+		"en|ch|tc|kr": "[icon:gongsu] Скорость игры x2"
 	},
 	{
 		"id": -1000002028,
 		"key": "trainer028",
-		"en|ch|tc|kr": "Скорость игры x3"
+		"en|ch|tc|kr": "[icon:gongsu] Скорость игры x3"
 	},
 	{
 		"id": -1000002029,
 		"key": "trainer029",
-		"en|ch|tc|kr": "Повышение уровня"
+		"en|ch|tc|kr": "[icon:daoli] Повышение уровня"
 	},
 	{
 		"id": -1000002030,
 		"key": "trainer030",
-		"en|ch|tc|kr": "Уровень вниз"
+		"en|ch|tc|kr": "[icon:daoli] Уровень вниз"
 	},
 	{
 		"id": -1000002031,
 		"key": "trainer031",
-		"en|ch|tc|kr": "+10 000 опыта"
+		"en|ch|tc|kr": "[icon:daodian] +10 000 опыта"
 	},
 	{
 		"id": -1000002032,
 		"key": "trainer032",
-		"en|ch|tc|kr": "+100 лет жизни"
+		"en|ch|tc|kr": "[icon:shouming] +100 лет жизни"
 	},
 	{
 		"id": -1000002033,
 		"key": "trainer033",
-		"en|ch|tc|kr": "-100 лет жизни"
+		"en|ch|tc|kr": "[icon:shouming] -100 лет жизни"
 	},
 	{
 		"id": -1000002034,
 		"key": "trainer034",
-		"en|ch|tc|kr": "+1000 Скорость передвижения"
+		"en|ch|tc|kr": "[icon:yisu] +1000 Скорость передвижения"
 	},
 	{
 		"id": -1000002035,
 		"key": "trainer035",
-		"en|ch|tc|kr": "-1000 Скорость передвижения"
+		"en|ch|tc|kr": "[icon:yisu] -1000 Скорость передвижения"
 	},
 	{
 		"id": -1000002036,
 		"key": "trainer036",
-		"en|ch|tc|kr": "+10 дальность обзора"
+		"en|ch|tc|kr": "[icon:fanwei] +10 дальность обзора"
 	},
 	{
 		"id": -1000002037,
 		"key": "trainer037",
-		"en|ch|tc|kr": "-10 Дальность обзора"
+		"en|ch|tc|kr": "[icon:fanwei] -10 Дальность обзора"
 	},
 	{
 		"id": -1000002038,
@@ -212,12 +212,12 @@
 	{
 		"id": -1000002042,
 		"key": "trainer042",
-		"en|ch|tc|kr": "+10 000 репутации"
+		"en|ch|tc|kr": "[icon:shengwang] +10 000 репутации"
 	},
 	{
 		"id": -1000002043,
 		"key": "trainer043",
-		"en|ch|tc|kr": "-10 000 репутации"
+		"en|ch|tc|kr": "[icon:shengwang] -10 000 репутации"
 	},
 	{
 		"id": -1000002044,
@@ -227,7 +227,7 @@
 	{
 		"id": -1000002045,
 		"key": "trainer045",
-		"en|ch|tc|kr": "Добавьте прорывные предметы в свой инвентарь!"
+		"en|ch|tc|kr": "[icon:liandan] Добавьте прорывные предметы в свой инвентарь!"
 	},
 	{
 		"id": -1000002046,
@@ -237,12 +237,12 @@
 	{
 		"id": -1000002047,
 		"key": "trainer047",
-		"en|ch|tc|kr": "Стать городским мастером"
+		"en|ch|tc|kr": "[icon:zm_lingdi] Стать городским мастером"
 	},
 	{
 		"id": -1000002048,
 		"key": "trainer048",
-		"en|ch|tc|kr": "NPC Сумма: {0:#,##0}"
+		"en|ch|tc|kr": "[icon:zm_renshu] NPC Сумма: {0:#,##0}"
 	},
 	{
 		"id": -1000002049,
@@ -273,26 +273,6 @@
 		"id": -1000002054,
 		"key": "trainer054",
 		"en|ch|tc|kr": "{0:#,##0} :Горное дело [icon:kuangcai]"
-	},
-	{
-		"id": -1000002055,
-		"key": "trainer055",
-		"en|ch|tc|kr": "Нет оружия Бога"
-	},
-	{
-		"id": -1000002056,
-		"key": "trainer056",
-		"en|ch|tc|kr": "Дьявол Демон"
-	},
-	{
-		"id": -1000002057,
-		"key": "trainer057",
-		"en|ch|tc|kr": "Глаз Бога"
-	},
-	{
-		"id": -1000002058,
-		"key": "trainer058",
-		"en|ch|tc|kr": "Кулон Рыбы"
 	},
 	{
 		"id": "-1000002059",
@@ -463,5 +443,215 @@
 		"id": "-1000002092",
 		"key": "trainer_lbl_area",
 		"en|ch|tc|kr": "Область {0}:"
+	},
+	{
+		"id": -1000002093,
+		"key": "trainer_page_paths",
+		"en|ch|tc|kr": "[icon:daoli] Пути совершенствования: заслуги, сердце Дао, духовное чутьё, тело, Ци, конституции, ремёсла"
+	},
+	{
+		"id": -1000002094,
+		"key": "trainer_page_world",
+		"en|ch|tc|kr": "[icon:zm_fanrongdu] Мир: заём, награды за голову, сокрытие, отряд, цены"
+	},
+	{
+		"id": -1000002095,
+		"key": "trainer_sec_paths",
+		"en|ch|tc|kr": "[icon:daoli] Пути:"
+	},
+	{
+		"id": -1000002096,
+		"key": "trainer_sec_crafts",
+		"en|ch|tc|kr": "[icon:lianqi] Ремёсла мастера:"
+	},
+	{
+		"id": -1000002097,
+		"key": "trainer_sec_world",
+		"en|ch|tc|kr": "[icon:zm_lingdi] Мир:"
+	},
+	{
+		"id": -1000002098,
+		"key": "trainer_off",
+		"en|ch|tc|kr": "(выключено в настройках S&M)"
+	},
+	{
+		"id": -1000002099,
+		"key": "trainer_yes",
+		"en|ch|tc|kr": "да"
+	},
+	{
+		"id": -1000002100,
+		"key": "trainer_no",
+		"en|ch|tc|kr": "нет"
+	},
+	{
+		"id": -1000002101,
+		"key": "trainer_src",
+		"en|ch|tc|kr": "трейнер"
+	},
+	{
+		"id": -1000002102,
+		"key": "trainer_lbl_merit",
+		"en|ch|tc|kr": "[icon:xingyun] Заслуги: {0} ({1})"
+	},
+	{
+		"id": -1000002103,
+		"key": "trainer_merit_add",
+		"en|ch|tc|kr": "[icon:xingyun] +1 000 заслуг"
+	},
+	{
+		"id": -1000002104,
+		"key": "trainer_merit_sub",
+		"en|ch|tc|kr": "[icon:xingyun] -1 000 заслуг"
+	},
+	{
+		"id": -1000002105,
+		"key": "trainer_lbl_heart",
+		"en|ch|tc|kr": "[icon:xinqing] Сердце Дао: {0} ({1})"
+	},
+	{
+		"id": -1000002106,
+		"key": "trainer_heart_add",
+		"en|ch|tc|kr": "[icon:xinqing] +100 сердца Дао"
+	},
+	{
+		"id": -1000002107,
+		"key": "trainer_heart_sub",
+		"en|ch|tc|kr": "[icon:xinqing] -100 сердца Дао"
+	},
+	{
+		"id": -1000002108,
+		"key": "trainer_lbl_sense",
+		"en|ch|tc|kr": "[icon:nianli] Духовное чутьё: {0} ({1})"
+	},
+	{
+		"id": -1000002109,
+		"key": "trainer_sense_add",
+		"en|ch|tc|kr": "[icon:nianli] +1 000 чутья"
+	},
+	{
+		"id": -1000002110,
+		"key": "trainer_sense_sub",
+		"en|ch|tc|kr": "[icon:nianli] -1 000 чутья"
+	},
+	{
+		"id": -1000002111,
+		"key": "trainer_lbl_body",
+		"en|ch|tc|kr": "[icon:hudun] Закалка тела: {0} (опыт {1})"
+	},
+	{
+		"id": -1000002112,
+		"key": "trainer_body_exp",
+		"en|ch|tc|kr": "[icon:hudun] +1 уровень опыта"
+	},
+	{
+		"id": -1000002113,
+		"key": "trainer_body_break",
+		"en|ch|tc|kr": "[icon:hudun] Следующий уровень"
+	},
+	{
+		"id": -1000002114,
+		"key": "trainer_lbl_qi",
+		"en|ch|tc|kr": "[icon:lingli] Ци: {0}"
+	},
+	{
+		"id": -1000002115,
+		"key": "trainer_qi_add",
+		"en|ch|tc|kr": "[icon:lingli] +10 000 Ци"
+	},
+	{
+		"id": -1000002116,
+		"key": "trainer_qi_sub",
+		"en|ch|tc|kr": "[icon:lingli] -10 000 Ци"
+	},
+	{
+		"id": -1000002117,
+		"key": "trainer_lbl_const",
+		"en|ch|tc|kr": "[icon:jiankang] Конституции: {0}"
+	},
+	{
+		"id": -1000002118,
+		"key": "trainer_const_add",
+		"en|ch|tc|kr": "[icon:jiankang] Пробудить все, ступень +1"
+	},
+	{
+		"id": -1000002119,
+		"key": "trainer_lbl_craft",
+		"en|ch|tc|kr": "{0}: {1} (опыт {2})"
+	},
+	{
+		"id": -1000002120,
+		"key": "trainer_craft_rank",
+		"en|ch|tc|kr": "[icon:daoli] Ранг +1"
+	},
+	{
+		"id": -1000002121,
+		"key": "trainer_lbl_loan",
+		"en|ch|tc|kr": "[icon:zm_lingshi] Заём: {0} (чёрный список: {1})"
+	},
+	{
+		"id": -1000002122,
+		"key": "trainer_loan_clear",
+		"en|ch|tc|kr": "[icon:zm_lingshi] Снять заём и список"
+	},
+	{
+		"id": -1000002123,
+		"key": "trainer_lbl_bounty",
+		"en|ch|tc|kr": "[icon:gongji] Награды за вашу голову: {0} ({1} камней)"
+	},
+	{
+		"id": -1000002124,
+		"key": "trainer_bounty_clear",
+		"en|ch|tc|kr": "[icon:gongji] Отозвать награды"
+	},
+	{
+		"id": -1000002125,
+		"key": "trainer_lbl_tal",
+		"en|ch|tc|kr": "[icon:huafu] Талисман сокрытия: {0} ({1} мес.)"
+	},
+	{
+		"id": -1000002126,
+		"key": "trainer_tal_pick",
+		"en|ch|tc|kr": "Применить талисман..."
+	},
+	{
+		"id": -1000002127,
+		"key": "trainer_tal_end",
+		"en|ch|tc|kr": "[icon:huafu] Снять талисман"
+	},
+	{
+		"id": -1000002128,
+		"key": "trainer_lbl_team",
+		"en|ch|tc|kr": "[icon:zm_renshu] Ваш отряд: {0} чел."
+	},
+	{
+		"id": -1000002129,
+		"key": "trainer_team_dismiss",
+		"en|ch|tc|kr": "[icon:zm_renshu] Распустить отряд"
+	},
+	{
+		"id": -1000002130,
+		"key": "trainer_lbl_price",
+		"en|ch|tc|kr": "[icon:zm_fanrongdu] Индекс цен мира: {0}"
+	},
+	{
+		"id": -1000002131,
+		"key": "trainer_price_add",
+		"en|ch|tc|kr": "[icon:zm_fanrongdu] Цены мира +10%"
+	},
+	{
+		"id": -1000002132,
+		"key": "trainer_price_sub",
+		"en|ch|tc|kr": "[icon:zm_fanrongdu] Цены мира -10%"
+	},
+	{
+		"id": -1000002133,
+		"key": "trainer_anima_btn",
+		"en|ch|tc|kr": "[icon:lianqi] Божественные артефакты (стр. 4)"
+	},
+	{
+		"id": -1000002134,
+		"key": "trainer_lbl_anima",
+		"en|ch|tc|kr": "[icon:lianqi] Божественные артефакты:"
 	}
 ]

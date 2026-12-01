@@ -242,7 +242,7 @@
 	{
 		"id": -1000001048,
 		"key": "smcfgs048",
-		"en|ch|tc|kr": "(Requerido RAM: {0}MB)"
+		"en|ch|tc|kr": "(Estimado: RAM ~{0} MB, ~{1} s por mes)"
 	},
 	{
 		"id": -1000001049,
@@ -978,5 +978,15 @@
 		"id": -1000001245,
 		"key": "smcfgs245",
 		"en|ch|tc|kr": "Información oculta de PNJ: la ventana del PNJ muestra lo que puedes percibir (diferencia de reino, sentido espiritual, perspicacia, suerte) y lo que el PNJ te cuenta (intimidad, el nombre tras un saludo). Mirar de cerca a alguien muy superior puede volverse en tu contra; los cultivadores hostiles te encuentran con su percepción contra tu ocultación (talismanes). Desactivado: todos los PNJ completos."
+	},
+	{
+		"id": -1000001246,
+		"key": "smcfgs246",
+		"en|ch|tc|kr": "(Solo PNJ a 3 zonas; los lejanos no crecen. ~-9% tiempo al mes)"
+	},
+	{
+		"id": -1000001247,
+		"key": "smcfgs247",
+		"en|ch|tc|kr": "(Mercados solo a 2 zonas. Desact.: ~+3% tiempo al mes, RAM +3%)"
 	}
 ]
