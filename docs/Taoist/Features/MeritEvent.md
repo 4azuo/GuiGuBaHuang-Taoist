@@ -78,6 +78,7 @@ master as the opponent; the player can die):
 - **Defenders**: the town master, the cultivators of the town (6 cells) who are not evil, not the player's family or
   hired, of grade at least the player's - 1 (`Defends`, the strongest 8), and the town guards (2 + 2 a palace level,
   monsters of the area). The others **flee** (righteous ones hate the player more after a massacre, evil ones like it).
+  No town guardian or sect member joins it at random ([BattleEvent](BattleEvent.md), `IsMassacreBattle`).
 - **Won** (the player stands, the town master fell; no master: every defender fell): the town master and the fallen
   defenders die, 1 % of the mortals survive (`Survivors`), the town is a **ruin** for 10 years (population target x0.2,
   `Ruins`), half of the town budget is looted, karma -3,000 (Damned) and a bounty; the result shows on the map.

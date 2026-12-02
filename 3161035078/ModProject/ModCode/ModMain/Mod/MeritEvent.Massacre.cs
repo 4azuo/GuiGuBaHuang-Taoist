@@ -128,6 +128,9 @@ namespace MOD_nE7UL2.Mod
 
         private static bool InMassacre => Enabled && Instance.CurrentMassacre != null && GameHelper.IsInBattlle() && ModBattleEvent.SceneBattle != null;
 
+        /// <summary>The battle running is the massacre of a town (its own defenders and guards: BattleEvent lets no town guard or sect member join).</summary>
+        public static bool IsMassacreBattle => InMassacre;
+
         /// <summary>The other defenders and the guards join the battle.</summary>
         public override void OnBattleStart(ETypeData e)
         {

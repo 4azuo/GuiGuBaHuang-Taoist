@@ -51,6 +51,8 @@ Each join brings the unit's **whole team**, placed at one of 4 points 16 away fr
 | `TeamMemberJoinRate` per member | team member | player | - |
 | `TeamMemberBetrayRate` per joined member | if `IsBetrayUnit >= 0` | switches to enemy, dismissed from the team, +200 hate both ways | type 2: righteous / evil drama, else `480110500` |
 
+No town guardian or sect member joins the massacre of a town ([MeritEvent](MeritEvent.md) `IsMassacreBattle`: it has its own defenders and guards; a guardian friendly to the player joined on his side and killed the town master, TG-82).
+
 Drama texts use `ModTextHelper.RandomLS` (random variants of a key).
 
 ### Relations

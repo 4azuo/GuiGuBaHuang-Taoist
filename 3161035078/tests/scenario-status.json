@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T12:02:47",
+  "updatedAt": "2026-12-02T14:44:11",
   "counts": {
     "OK": 166,
     "NG": 0,
@@ -386,8 +386,8 @@
       "feature": "Pre-test (new character)",
       "title": "Create a new character (trainer on, CrueltyShura, 3 artifacts, intro skipped)",
       "result": "SKIP",
-      "lastRun": "2026-12-02T12:02:47",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261202-115805",
+      "lastRun": "2026-12-02T14:44:11",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261202-144008",
       "tester": "autotest",
       "note": null,
       "checks": {}
@@ -1633,8 +1633,8 @@
       "feature": "MapBuildBattleEvent/ModBattleEvent/BattleManashieldEvent/BattleRewardEventV2",
       "title": "Monster wave battle: join, kill, win, back to the map",
       "result": "OK",
-      "lastRun": "2026-12-01T14:13:50",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-123946",
+      "lastRun": "2026-12-02T14:44:11",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261202-144008",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -3159,8 +3159,8 @@
       "feature": "MeritEvent",
       "title": "Merit: the massacre of a town (the evil way)",
       "result": "OK",
-      "lastRun": "2026-12-01T14:13:50",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-123946",
+      "lastRun": "2026-12-02T14:44:11",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261202-144008",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -3191,7 +3191,9 @@
         "TG-82-25": "OK",
         "TG-82-26": "OK",
         "TG-82-27": "OK",
-        "TG-82-28": "OK"
+        "TG-82-28": "OK",
+        "TG-82-29": "OK",
+        "TG-82-30": "OK"
       }
     },
     {
@@ -4643,8 +4645,8 @@
       "feature": "StoryEvent",
       "title": "Story E Granny's Herb Garden: E0-E4 (A Li adopted, Granny dies), garden seclusion choice",
       "result": "OK",
-      "lastRun": "2026-12-01T14:13:50",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-123946",
+      "lastRun": "2026-12-02T12:48:18",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261202-123547-s2",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5082,8 +5084,8 @@
       "feature": "Promo",
       "title": "Promotion pictures: feature windows (in the game)",
       "result": "OK",
-      "lastRun": "2026-11-19T01:36:26",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261119-011835",
+      "lastRun": "2026-12-02T12:48:18",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261202-123547-s2",
       "tester": "autotest",
       "note": null,
       "checks": {

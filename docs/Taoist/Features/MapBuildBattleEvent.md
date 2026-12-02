@@ -59,7 +59,7 @@ Choices: helping a side -> its guardians +50 intimacy (`Loved`), the other side'
 | A (wave) | as above | `10 + (units x (1.6 if city) + budget / 1M) x 2` |
 | B (wave) | 2 monsters per A unit, more spawned as they die | `(month + A lives x gameLevel + 2^area) x Random(0.8, 1.1)` |
 
-`OnBattleStart`: units created on their side (A left, B right of the room center), unable to die (`NotDie`), full HP/MP/SP. A human of a side brought to 1 HP: one life used and revived on its side; with no lives left it is removed. In a wave, each monster killed uses a B life and spawns a new one. `OnTimeUpdate1000ms`: counters updated; a side at 0 lives ends the battle (all units paused).
+`OnBattleStart`: units created on their side (A left, B right of the room center), unable to die (`NotDie`), full HP/MP/SP (`InitUnitStatus`: each at its own max; before 6.5.0 MP and SP were set to the max HP, the battle bars read "Energy 454/231"). A human of a side brought to 1 HP: one life used and revived on its side; with no lives left it is removed. In a wave, each monster killed uses a B life and spawns a new one. `OnTimeUpdate1000ms`: counters updated; a side at 0 lives ends the battle (all units paused).
 
 ## Results
 

@@ -1199,8 +1199,13 @@ namespace MOD_nE7UL2.Mod
         public static void InitUnitStatus(UnitCtrlBase cunit)
         {
             cunit.data.hp = cunit.data.maxHP.value;
-            cunit.data.mp = cunit.data.maxHP.value;
-            cunit.data.sp = cunit.data.maxHP.value;
+            // energy and focus at their own max (they were set to the max HP: the bars of the battle showed 454/231, BUG-23)
+            var human = cunit.data.TryCast<UnitDataHuman>();
+            if (human != null)
+            {
+                human.mp = human.maxMP.value;
+                human.sp = human.maxSP.value;
+            }
         }
 
         /// <summary>

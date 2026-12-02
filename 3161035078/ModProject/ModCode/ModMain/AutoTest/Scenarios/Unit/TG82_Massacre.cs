@@ -70,6 +70,12 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                 }, 3000)
                 .Step("battle 1: into the battle", c =>
                 {
+                    // the random joins of a battle in a town at 100 %: none may come into the massacre (a guardian of the
+                    // town friendly to the player joined on his side and killed the town master)
+                    c.Bag["guardRate"] = BattleEvent.Configs.TownGuardNpcJoinRate;
+                    c.Bag["sectRate"] = BattleEvent.Configs.SectNpcJoinRate;
+                    BattleEvent.Configs.TownGuardNpcJoinRate = 100;
+                    BattleEvent.Configs.SectNpcJoinRate = 100;
                     DramaHelper.DismissDramas();
                     CloseAll(UIType.TextInfoLong);
                     Start(c);
@@ -86,7 +92,22 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                     if (m.MasterId != null)
                         c.Assert(foes.Any(x => x.GetWorldUnit()?.GetUnitId() == m.MasterId), "the town master fights");
                 }, 3000)
-                .Step("battle 1: the master stands", c => { ProtectPlayer(); if (InBattle) EndBattle(true); }, 1500)
+                .Step("battle 1: nobody joins", c =>
+                {
+                    ProtectPlayer();
+                    if (!InBattle) return;
+                    var m = MeritEvent.Instance.CurrentMassacre;
+                    var allies = ModBattleEvent.BattleUnitsIncludeDie.ToArray().Where(x => x != ModBattleEvent.PlayerUnit && x.data.unitType == UnitType.PlayerNPC).ToList();
+                    c.Assert(allies.Count == 0, $"no ally joined the massacre ({allies.Count}: {string.Join(", ", allies.Select(x => x.GetWorldUnit()?.GetName()))})");
+                    if (m.MasterId != null) c.Assert(Foes().Any(x => x.GetWorldUnit()?.GetUnitId() == m.MasterId && !x.isDie), "the town master still stands");
+                }, 9000)
+                .Step("battle 1: the master stands", c =>
+                {
+                    ProtectPlayer();
+                    BattleEvent.Configs.TownGuardNpcJoinRate = (float)c.Bag["guardRate"];
+                    BattleEvent.Configs.SectNpcJoinRate = (float)c.Bag["sectRate"];
+                    if (InBattle) EndBattle(true);
+                }, 1500)
                 .Wait("battle 1: back to the map", c => LeaveBattle(), 90000, 2000)
                 .Step("a failed massacre", c =>
                 {
@@ -149,6 +170,8 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                 .Step("restore", c =>
                 {
                     CloseAll(UIType.TextInfo);
+                    if (c.Bag.ContainsKey("guardRate")) BattleEvent.Configs.TownGuardNpcJoinRate = (float)c.Bag["guardRate"];
+                    if (c.Bag.ContainsKey("sectRate")) BattleEvent.Configs.SectNpcJoinRate = (float)c.Bag["sectRate"];
                     var d = MeritEvent.Get(Player);
                     if (d != null) { d.Merit = 0; d.Essence = 0; MeritEvent.Sync(Player); }
                     MeritEvent.Instance.CurrentMassacre = null;
