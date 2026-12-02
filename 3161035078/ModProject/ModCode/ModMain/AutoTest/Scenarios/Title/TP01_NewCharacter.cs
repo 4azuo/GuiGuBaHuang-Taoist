@@ -50,6 +50,8 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
                     }
                     c.Info(changed.Count == 0 ? "S&M: default settings" : $"S&M back to the defaults for the test: {string.Join(", ", changed)}");
                     sm.EnableTrainer = true;
+                    // the hidden NPC info is off by default: on for the test (TG-76..79, TG-95..98, TG-103, TX-11 test it)
+                    sm.NoNpcConceal = false;
                     // a performance run (TP-02, scripts/perf/run-perf.ps1): its S&M settings (NPC amount, the options measured)
                     var perf = TP02_Performance.ReadRequest();
                     if (perf?.Sm != null)

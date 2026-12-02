@@ -120,6 +120,7 @@ namespace MOD_nE7UL2.Mod
                 g.world.battle.IntoBattle(new DataMap.MonstData { id = MapBuildBattleEvent.monstList[GuardLevel()], level = 5 * Math.Max(1, town.gridData.areaBaseID) });
                 return;
             }
+            BattleEvent.TownLawExempt = true; // the massacre has its own guards
             g.world.battle.IntoBattle(lead, BattleHelper.NPC_FIGHT_DUNGEON_ID, null, new WorldBattleData { npcUnit = lead, isRealBattle = true });
         }
 

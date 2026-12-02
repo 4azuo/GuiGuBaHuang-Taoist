@@ -28,5 +28,240 @@
 		"id": "480010104",
 		"key": "qicul480010104",
 		"en|ch|tc|kr": "Tập trung vào dòng chảy của khí"
+	},
+	{
+		"id": "-1000020027",
+		"key": "qi_give_o4",
+		"en|ch|tc|kr": "Để sau"
+	},
+	{
+		"id": "-1000020000",
+		"key": "qi_master_weak",
+		"en|ch|tc|kr": "{0} đặt lòng bàn tay lên lưng ngươi, rồi khựng lại. Sắc mặt tái nhợt: chân khí của chính họ đã cạn dần. \"Không sao... ngồi yên.\""
+	},
+	{
+		"id": "-1000020001",
+		"key": "qi_master_insists",
+		"en|ch|tc|kr": "{0} kiệt sức, kinh mạch gần như trống rỗng, nhưng nhất quyết không dừng: \"Sư phụ có bao nhiêu thì cho bấy nhiêu. Nhận lấy.\" Làm vậy có thể khiến họ trọng thương rất lâu."
+	},
+	{
+		"id": "-1000020002",
+		"key": "qi_master_accept",
+		"en|ch|tc|kr": "Nhận chân khí"
+	},
+	{
+		"id": "-1000020003",
+		"key": "qi_master_decline",
+		"en|ch|tc|kr": "Từ chối: sư phụ nghỉ ngơi trước đã"
+	},
+	{
+		"id": "-1000020004",
+		"key": "qi_master_stop",
+		"en|ch|tc|kr": "Ngăn họ lại bằng mọi giá"
+	},
+	{
+		"id": "-1000020005",
+		"key": "qi_scheme_sensed",
+		"en|ch|tc|kr": "Khi chân khí của {0} chạm vào kinh mạch, thần thức ngươi khẽ động: dòng khí không chảy vào mà đang hút ra. Đây không phải ban tặng."
+	},
+	{
+		"id": "-1000020006",
+		"key": "qi_scheme_o1",
+		"en|ch|tc|kr": "Lập tức cắt đứt dòng khí"
+	},
+	{
+		"id": "-1000020007",
+		"key": "qi_scheme_o2",
+		"en|ch|tc|kr": "Đảo ngược dòng khí về phía họ"
+	},
+	{
+		"id": "-1000020008",
+		"key": "qi_scheme_o3",
+		"en|ch|tc|kr": "Đoạn tuyệt với sư phụ này"
+	},
+	{
+		"id": "-1000020009",
+		"key": "qi_cut",
+		"en|ch|tc|kr": "Ngươi giật kinh mạch khỏi lòng bàn tay {0}. Không ai nói lời nào; mọi thứ sẽ không còn như trước."
+	},
+	{
+		"id": "-1000020010",
+		"key": "qi_cut_npc",
+		"en|ch|tc|kr": "Được nửa chừng, {0} bắt đầu hút nhiều hơn ngươi trao. Thần thức cảnh báo kịp lúc, ngươi rút ra."
+	},
+	{
+		"id": "-1000020011",
+		"key": "qi_turned",
+		"en|ch|tc|kr": "Ngươi nắm lấy dòng khí và đẩy ngược lại: {1:#,##0} chân khí từ {0} chảy vào ngươi. Mắt họ rực lửa căm hận."
+	},
+	{
+		"id": "-1000020012",
+		"key": "qi_turn_failed",
+		"en|ch|tc|kr": "Ngươi cố đảo ngược dòng khí, nhưng {0} mạnh hơn: {1:#,##0} chân khí của ngươi bị đoạt mất."
+	},
+	{
+		"id": "-1000020013",
+		"key": "qi_left_master",
+		"en|ch|tc|kr": "Ngươi đứng dậy, cúi lạy một lần rồi bước ra. {0} không còn là sư phụ của ngươi."
+	},
+	{
+		"id": "-1000020014",
+		"key": "qi_siphoned",
+		"en|ch|tc|kr": "Có gì đó không đúng. Khi {0} rút tay, ngươi yếu đi chứ không mạnh lên: {1:#,##0} chân khí đã mất."
+	},
+	{
+		"id": "-1000020015",
+		"key": "qi_tainted",
+		"en|ch|tc|kr": "Chân khí của {0} lắng xuống trong ngươi ({1:#,##0}), nặng nề và lạnh lẽo. Đêm đến, ngươi nghe thấy một giọng nói không phải của mình."
+	},
+	{
+		"id": "-1000020016",
+		"key": "qi_src_taint",
+		"en|ch|tc|kr": "chân khí ô uế"
+	},
+	{
+		"id": "-1000020017",
+		"key": "qi_received",
+		"en|ch|tc|kr": "{0} nhận được {1:#,##0} chân khí."
+	},
+	{
+		"id": "-1000020018",
+		"key": "qi_msg_strain",
+		"en|ch|tc|kr": "{0} hao tổn nguyên khí, sức lực giảm sút nhiều."
+	},
+	{
+		"id": "-1000020019",
+		"key": "qi_msg_injury",
+		"en|ch|tc|kr": "{0} gục xuống: đã trao nhiều hơn những gì mình có và bị trọng thương."
+	},
+	{
+		"id": "-1000020020",
+		"key": "qi_msg_backfire",
+		"en|ch|tc|kr": "Chân khí không dung hợp được với {0}: nó cuộn xoáy trong kinh mạch và phần lớn tiêu tán."
+	},
+	{
+		"id": "-1000020021",
+		"key": "qi_msg_empower",
+		"en|ch|tc|kr": "Quán đỉnh: chân khí khai mở kinh mạch của {0} và lắng sâu hơn nhiều so với dự tính."
+	},
+	{
+		"id": "-1000020022",
+		"key": "qi_give_ask",
+		"en|ch|tc|kr": "Ngươi ngồi đối diện {0}. Chân khí của ngươi: {1:#,##0}. {2}Truyền bao nhiêu?"
+	},
+	{
+		"id": "-1000020023",
+		"key": "qi_give_low",
+		"en|ch|tc|kr": "Chân khí dự trữ của ngươi đã thấp: truyền đi sẽ tổn hại bản thân. "
+	},
+	{
+		"id": "-1000020024",
+		"key": "qi_give_o1",
+		"en|ch|tc|kr": "Một ít (5%)"
+	},
+	{
+		"id": "-1000020025",
+		"key": "qi_give_o2",
+		"en|ch|tc|kr": "Như thường (10%)"
+	},
+	{
+		"id": "-1000020026",
+		"key": "qi_give_o3",
+		"en|ch|tc|kr": "Dốc hết sức (25%, sẽ tổn thương)"
+	},
+	{
+		"id": "-1000020028",
+		"key": "log_qi_normal",
+		"en|ch|tc|kr": "{0} truyền chân khí cho {1} ({2:#,##0})."
+	},
+	{
+		"id": "-1000020029",
+		"key": "log_qi_empower",
+		"en|ch|tc|kr": "{0} quán đỉnh cho {1}: chân khí lắng sâu ({2:#,##0})."
+	},
+	{
+		"id": "-1000020030",
+		"key": "log_qi_backfire",
+		"en|ch|tc|kr": "Chân khí của {0} phản phệ trong người {1}: phần lớn tiêu tán (còn {2:#,##0})."
+	},
+	{
+		"id": "-1000020031",
+		"key": "log_qi_strain",
+		"en|ch|tc|kr": "{0} hao tổn nguyên khí khi truyền chân khí cho {1}."
+	},
+	{
+		"id": "-1000020032",
+		"key": "log_qi_injury",
+		"en|ch|tc|kr": "{0} trọng thương khi truyền chân khí cho {1}."
+	},
+	{
+		"id": "-1000020033",
+		"key": "log_qi_spared",
+		"en|ch|tc|kr": "Ngươi ngăn {0} truyền thứ chân khí mà họ không kham nổi; họ rất cảm động."
+	},
+	{
+		"id": "-1000020034",
+		"key": "log_qi_siphon",
+		"en|ch|tc|kr": "{0} mượn danh truyền công để hút {2:#,##0} chân khí của {1}."
+	},
+	{
+		"id": "-1000020035",
+		"key": "log_qi_taint",
+		"en|ch|tc|kr": "{0} truyền cho {1} chân khí ô uế ({2:#,##0}): một hạt giống tâm ma."
+	},
+	{
+		"id": "-1000020036",
+		"key": "log_qi_cut",
+		"en|ch|tc|kr": "Ngươi nhận ra âm mưu của {0} và cắt đứt dòng chân khí."
+	},
+	{
+		"id": "-1000020037",
+		"key": "log_qi_turned",
+		"en|ch|tc|kr": "Ngươi phản lại âm mưu của {0} và đoạt được {1:#,##0} chân khí."
+	},
+	{
+		"id": "-1000020038",
+		"key": "log_qi_turn_failed",
+		"en|ch|tc|kr": "Ngươi cố phản lại âm mưu của {0} nhưng mất {1:#,##0} chân khí."
+	},
+	{
+		"id": "-1000020039",
+		"key": "log_qi_left_master",
+		"en|ch|tc|kr": "Ngươi đã đoạn tuyệt với sư phụ {0}."
+	},
+	{
+		"id": "-1000020040",
+		"key": "log_qi_npc_normal",
+		"en|ch|tc|kr": "{0} truyền chân khí cho đệ tử {1}."
+	},
+	{
+		"id": "-1000020041",
+		"key": "log_qi_npc_empower",
+		"en|ch|tc|kr": "{0} quán đỉnh cho đệ tử {1}."
+	},
+	{
+		"id": "-1000020042",
+		"key": "log_qi_npc_strain",
+		"en|ch|tc|kr": "{0} hao tổn nguyên khí khi truyền chân khí cho đệ tử {1}."
+	},
+	{
+		"id": "-1000020043",
+		"key": "log_qi_npc_injury",
+		"en|ch|tc|kr": "{0} trọng thương khi truyền chút chân khí cuối cùng cho đệ tử {1}."
+	},
+	{
+		"id": "-1000020044",
+		"key": "log_qi_npc_backfire",
+		"en|ch|tc|kr": "Chân khí {0} truyền cho đệ tử {1} đã phản phệ."
+	},
+	{
+		"id": "-1000020045",
+		"key": "log_qi_npc_siphon",
+		"en|ch|tc|kr": "{0} mượn danh truyền công để hút chân khí của chính đệ tử {1}."
+	},
+	{
+		"id": "-1000020046",
+		"key": "log_qi_npc_taint",
+		"en|ch|tc|kr": "{0} dùng chân khí ô uế gieo tâm ma vào đệ tử {1}."
 	}
 ]

@@ -15,7 +15,7 @@ namespace MOD_nE7UL2.Mod
     /// NPCs nearby may join the player's battle (enemies, friends, sect members, town guards, stalkers); team members join and may betray.
     /// </summary>
     [Cache(ModConst.BATTLE_EVENT)]
-    public class BattleEvent : ModEvent
+    public partial class BattleEvent : ModEvent
     {
         public static BattleEvent Instance { get; set; }
         public static BattleConfig Configs => BattleConfig.Conf;
@@ -49,6 +49,7 @@ namespace MOD_nE7UL2.Mod
         public override void OnBattleStart(ETypeData e)
         {
             base.OnBattleStart(e);
+            try { TownLawStart(); } catch (Exception ex) { DebugHelper.WriteLine($"BattleEvent.TownLawStart: {ex}"); }
 
             AvgGrade = g.world.playerUnit.GetGradeLvl() - 1;
             AroundUnits.Clear();
@@ -82,6 +83,7 @@ namespace MOD_nE7UL2.Mod
         public override void OnBattleEndHandler(BattleEndHandler e)
         {
             base.OnBattleEndHandler(e);
+            try { TownLawEnd(); } catch (Exception ex) { DebugHelper.WriteLine($"BattleEvent.TownLawEnd: {ex}"); }
 
             var player = g.world.playerUnit;
             var playerId = g.world.playerUnit.GetUnitId();
@@ -111,6 +113,7 @@ namespace MOD_nE7UL2.Mod
         public override void OnTimeUpdate1000ms()
         {
             base.OnTimeUpdate1000ms();
+            try { TownLawSecond(); } catch (Exception ex) { DebugHelper.WriteLine($"BattleEvent.TownLawSecond: {ex}"); }
             if (ModBattleEvent.SceneBattle != null && IsJoinableBattle())
             {
                 if (DungeonHelper.IsRealBattle() && ModBattleEvent.SceneBattle.battleMap.isStartBattle &&
@@ -143,6 +146,9 @@ namespace MOD_nE7UL2.Mod
                                         break;
                                     case Enum.StalkReasonEnum.MarketBuyerShowUp_Items:
                                         StalkerDrama("battleevent480110602", stalker, joined);
+                                        break;
+                                    case Enum.StalkReasonEnum.MarketSellerShowUp:
+                                        StalkerDrama("conceal_stalker_market_seller", stalker, joined);
                                         break;
                                     case Enum.StalkReasonEnum.Peeked:
                                         StalkerDrama("conceal_stalker_peek", stalker, joined);

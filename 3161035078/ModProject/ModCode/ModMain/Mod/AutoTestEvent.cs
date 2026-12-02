@@ -28,6 +28,8 @@ namespace MOD_nE7UL2.Mod
             Story.StoryEvent.NoAutoOpen = true;
             // the tests of the other features read the NPC info: full view (TG-95 turns it off for its own steps)
             NpcConcealEvent.TestFullView = true;
+            // the hidden NPC info is off by default: on for the run (SMLocalConfigsEvent, when the save loads)
+            SMLocalConfigsEvent.TestNpcConcealOn = true;
             // no backfire in the autotests (a random one wounded the player, its NPC stalked him into the battles of the next
             // scenarios): TG-77 sets the rolls itself and puts these back
             NpcConcealEvent.TestBackfireRoll = NpcConcealEvent.NO_BACKFIRE_ROLL;

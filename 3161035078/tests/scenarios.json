@@ -989,16 +989,22 @@
       "id": "TG-43",
       "kind": "auto",
       "feature": "QiCulEvent",
-      "title": "Qi in NPC info and Qi transfer",
-      "description": "Qi cultivation on NPCs: the NPC info shows its Qi and bonuses, and 'transfer Qi' moves part of the player's Qi to the NPC. The test sets Qi values, opens the NPC info and does a transfer.",
+      "title": "Qi in NPC info, Qi transfer and its outcomes",
+      "description": "Qi cultivation on NPCs: the NPC info shows its Qi and bonuses; 'transfer Qi' asks how much to pass (a little, as usual, all I can spare, not now) and moves part of the player's Qi to the NPC. A siphon (a scheming NPC) drains the victim's Qi, an injured giver loses most of its HP, a master passing Qi to a student between NPCs writes a Taoist log line.",
       "preconditions": "Save loaded, Qi cultivation enabled",
       "steps": [
-        "Set Qi of the player/NPC, open the NPC info",
-        "Click 'transfer Qi'"
+        "Set Qi of the player/NPC (a good nature), open the NPC info",
+        "Click 'transfer Qi'",
+        "Choose 'as usual'",
+        "Close",
+        "Siphon, a transfer with an injury, an NPC master to an NPC student"
       ],
       "expected": [
         "Qi and Atk/Hp/Mp bonus texts",
-        "Qi moved from the player to the NPC"
+        "The question with 4 options",
+        "Qi moved from the player to the NPC",
+        "-",
+        "Player Qi drained; the giver's HP down; one log line log_qi_npc_*"
       ],
       "replaces": [
         "TM-19"
@@ -1893,13 +1899,16 @@
       "id": "TG-59",
       "kind": "auto",
       "feature": "WantedEvent",
-      "title": "Bounties: post, hunt, expire, wanted player, wanted list",
-      "description": "Bounties paid from a town budget: posting takes the reward from the budget (duplicates and rewards under the minimum refused); a hunter who wins kills the target and gets the reward; a failed hunt keeps the bounty; an expired bounty is refunded; a bounty on the player shows a notice and brings an ambush (fight / pay 1.5 x the reward to clear the name); the bounty board shows the wanted list as portraits and a portrait opens the NPC info with the first tab only and the bounty details; everything is logged.",
+      "title": "Bounties: post (town or purse), hunt, expire, defaulter, wanted player, wanted list",
+      "description": "Bounties: a town master posts from the town budget, anyone else from its purse (deposit 30 % + fee 5 % at once, the rest owed after the kill; a poster who does not pay is wanted by the town master; the player as the killer decides: report, collect by force, forgive). Posting from the budget takes the reward from the budget (duplicates and rewards under the minimum refused); a hunter who wins kills the target and gets the reward; a failed hunt keeps the bounty; an expired bounty is refunded; a bounty on the player shows a notice and brings an ambush (fight / pay 1.5 x the reward to clear the name); the bounty board shows the wanted list as portraits and a portrait opens the NPC info with the first tab only and the bounty details; everything is logged.",
       "preconditions": "Save loaded (a town with a bounty board and an NPC master)",
       "steps": [
         "Post under the minimum, post, post again",
         "Hunt with a winning roll",
         "Post on a 2nd NPC, failed hunt, expiry",
+        "A poster of a good nature posts from its purse, the hunter kills the target",
+        "A poster without money posts, the hunter kills the target",
+        "An unpaid bounty for the player: the story, forgive",
         "Post on the player, hunt (ambush), clear the name",
         "Open the bounty board, Wanted list",
         "Open a wanted portrait"
@@ -1908,6 +1917,9 @@
         "Refused / budget - reward / refused",
         "Target dead, hunter paid, bounty done",
         "Bounty kept, then refunded",
+        "Deposit and fee paid, the fee to the town; the hunter gets the deposit and the rest",
+        "The town master posts a bounty on the defaulter; logged",
+        "Report / collect / forgive; the poster grateful",
         "Notice, ambush with 2 options, paid, town refunded, no longer wanted",
         "The wanted NPC is listed, events logged",
         "First tab only, bounty details"
@@ -2832,6 +2844,8 @@
         "Monthly pay (paid, unpaid, leaves)",
         "War council votes; the ballots",
         "Desertion and hunt",
+        "The window of the hunted traitors",
+        "Hunted down (the hunters win, roll 0)",
         "An NPC clan invites the player; accept",
         "The player guards the clan; resign",
         "Restore"
@@ -2843,7 +2857,9 @@
         "A level 1 house keeps one elder",
         "Paid: +loyalty; unpaid: -loyalty; at 0 the elder leaves",
         "3/4 passes, 3/6 fails, 4/6 passes; To war button",
-        "The deserter hunted and killed",
+        "The deserter hunted; the chance of an attack and the hunters logged",
+        "The window, a Pardon button for the player's clan",
+        "The deserter dies, the hunt ends",
         "The invitation drama, accepted",
         "Its side, its salary; Resign button, no hunt",
         "Budget restored"
@@ -3259,6 +3275,62 @@
         "Same kin and the same candidates in the same order",
         "Same slots",
         "Same deals, highest and lowest"
+      ]
+    },
+    {
+      "id": "TG-102",
+      "kind": "auto",
+      "feature": "BattleEvent",
+      "title": "The town / sect steps into a fight the player starts in it",
+      "description": "BattleEvent.TownLaw (6.5.0): the player attacks a cultivator in a town -> the town master and the guards around step in for the victim a few seconds after the start, unless the player's side has 3 x their power; afterwards the town master holds it against the player (intimacy down, Taoist log). NPC hunters never attack where the guards would step in (Pursuit.DaresInTown). The settings are in pursuit_configs.json (TownLaw). Then the same in a sect: its members around step in (no town master to hold it).",
+      "preconditions": "Save loaded (a town with an NPC master; guardians appointed for the test, put back)",
+      "steps": [
+        "Travel to the town, pick the victim",
+        "The law (pure), the guards by the player, a weak hunter; start a duel with the victim",
+        "The duel starts",
+        "The town steps in",
+        "The guards in the battle, end it",
+        "Back on the map",
+        "A sect: the player there, its members around, a cultivator of no sect; start a duel",
+        "The sect's law",
+        "The members step in, end the battle",
+        "Back on the map, restore"
+      ],
+      "expected": [
+        "A master, 2+ guards, a victim",
+        "Even powers / under 3x: steps in; 3x: stays out; the weak hunter does not attack there",
+        "The law applies: the victim, defenders planned",
+        "Intervened within 20 s",
+        "Defenders in the battle",
+        "Taoist log log_town_law; the master's intimacy down",
+        "The members around are its defenders",
+        "The law applies, no town master",
+        "Members in the battle within 20 s",
+        "Player back in the town"
+      ]
+    },
+    {
+      "id": "TG-103",
+      "kind": "auto",
+      "feature": "NpcConcealEvent",
+      "title": "Hidden NPC info: the lists and windows of the mod",
+      "description": "The lists and windows of the mod that show NPCs follow the hidden NPC info: the hire lists (team; town guardians, in a town) list every hirable cultivator (strangers brought next to the player), each as the player perceives it, no full view; the bounty board lists only the cultivators whose face and name the player knows (not greeted, the face hidden or the name not known: left out; an acquaintance far above: listed); the scan of the spirit sense (the player raised to grade 10, sense level 5) lists every cultivator below him in sense and realm, one given an equal sense slips past, the cards show the names as known; selling a precious item in the open market draws greedy stalkers (not for an anonymous listing, a low grade, the S&M switch, the buyer, a player not found, a stalker already following); the list of the NPCs on the player's cell (map) is masked. Everything changed is put back.",
+      "preconditions": "Save loaded, hidden NPC info on, strangers in the world",
+      "steps": [
+        "Open the hire list",
+        "Into a town, open the guardian hire list",
+        "Bounty board: not greeted, greeted, the face hidden, an acquaintance far above, the name unknown; its window",
+        "Scan: the rule; the player raised, a real scan and its window",
+        "Seller stalkers: grade, anonymous, S&M, the buyer, not found, open market, already stalking",
+        "The list of the NPCs on the player's cell with a forced view"
+      ],
+      "expected": [
+        "Every hirable cultivator listed, masked as perceived, no full view",
+        "The strangers of the town listed, masked, no full view",
+        "Only face and name known; the window shows no hidden name",
+        "Only sense and realm below; an equal sense slips past; 'Unknown cultivator' on the cards not greeted",
+        "A stalker only for a precious item sold openly to a player found (reason MarketSellerShowUp), once",
+        "Names hidden, silhouettes, no grade icon"
       ]
     },
     {

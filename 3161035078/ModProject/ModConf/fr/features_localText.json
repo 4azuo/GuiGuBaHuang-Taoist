@@ -605,11 +605,6 @@
 		"en|ch|tc|kr": "Prime"
 	},
 	{
-		"id": "-1000006156",
-		"key": "wanted_post_rule",
-		"en|ch|tc|kr": "La prime est prélevée tout de suite sur le budget de la ville. Plus elle est élevée, plus les chasseurs viennent souvent. Non réclamée après 36 mois (ou si la cible meurt autrement) : remboursée."
-	},
-	{
 		"id": "-1000006157",
 		"key": "wanted_posted",
 		"en|ch|tc|kr": "L'avis de recherche de {0} est cloué à la porte de la ville."
@@ -1308,5 +1303,160 @@
 		"id": -1000006306,
 		"key": "family_child_named",
 		"en|ch|tc|kr": "L'enfant s'appelle {0}."
+	},
+	{
+		"id": "-1000006310",
+		"key": "wanted_post_list",
+		"en|ch|tc|kr": "Mettre une prime"
+	},
+	{
+		"id": "-1000006301",
+		"key": "enc_cub_r0",
+		"en|ch|tc|kr": "Le petit mange, te lèche la main et s'éloigne en boitant dans les buissons. Rien de plus ne se passe, mais ton cœur se sent plus léger."
+	},
+	{
+		"id": "-1000006156",
+		"key": "wanted_post_rule",
+		"en|ch|tc|kr": "La prime sort tout de suite du budget de la ville. Les chasseurs proches de la cible viennent plus souvent pour une prime élevée, moins souvent plus elle reste en liberté. Non réclamée après 36 mois (ou si la cible meurt autrement) : remboursée."
+	},
+	{
+		"id": "-1000006307",
+		"key": "wanted_post_purse",
+		"en|ch|tc|kr": "Tes pierres spirituelles : {0:#,##0} — prime minimale : {1:#,##0}"
+	},
+	{
+		"id": "-1000006308",
+		"key": "wanted_post_rule_personal",
+		"en|ch|tc|kr": "Tu paies maintenant un acompte de {0:0} % de la prime (gardé pour le chasseur) et des frais de {1:0} % à la ville (conservés). Quand la cible est tuée, tu dois le reste à son tueur : qui ne paie pas est recherché par le seigneur de la ville. Non réclamée après 36 mois (ou si la cible meurt autrement) : l'acompte est rendu."
+	},
+	{
+		"id": "-1000006309",
+		"key": "wanted_err_money",
+		"en|ch|tc|kr": "Tu n'as pas assez de pierres spirituelles pour l'acompte et les frais."
+	},
+	{
+		"id": "-1000006311",
+		"key": "wanted_post_list_desc",
+		"en|ch|tc|kr": "Les cultivateurs que tu connais, les plus haïs d'abord : clique sur un portrait, puis sur « Mettre une prime »."
+	},
+	{
+		"id": "-1000006312",
+		"key": "wanted_post_none",
+		"en|ch|tc|kr": "Tu ne connais personne sur qui mettre une prime."
+	},
+	{
+		"id": "-1000006313",
+		"key": "wanted_detail_personal",
+		"en|ch|tc|kr": "Payée de sa poche par l'auteur : {0:#,##0} gardés, {1:#,##0} dus après la mort"
+	},
+	{
+		"id": "-1000006314",
+		"key": "log_wanted_post_personal",
+		"en|ch|tc|kr": "{3} a mis une prime de {2:#,##0} sur {1} à {0} (de sa poche)."
+	},
+	{
+		"id": "-1000006315",
+		"key": "log_wanted_wounded",
+		"en|ch|tc|kr": "{0} a rattrapé {1}, qui s'est enfui grièvement blessé."
+	},
+	{
+		"id": "-1000006316",
+		"key": "log_wanted_hunter_died",
+		"en|ch|tc|kr": "Le chasseur de primes {0} s'en est pris à {1} et a été tué."
+	},
+	{
+		"id": "-1000006317",
+		"key": "log_wanted_poster_gone",
+		"en|ch|tc|kr": "L'auteur de la prime sur {0} n'est plus là : personne ne paie les {1:#,##0} restants."
+	},
+	{
+		"id": "-1000006318",
+		"key": "log_wanted_rest_paid",
+		"en|ch|tc|kr": "{0} a payé à {1} les {2:#,##0} restants de la prime."
+	},
+	{
+		"id": "-1000006319",
+		"key": "log_wanted_defaulted",
+		"en|ch|tc|kr": "{0} n'a pas payé à {1} les {2:#,##0} restants de la prime ; le seigneur de {3} l'apprend."
+	},
+	{
+		"id": "-1000006320",
+		"key": "wanted_owe",
+		"en|ch|tc|kr": "{0} a abattu {1} et vient réclamer le reste de ta prime : {2:#,##0} [icon:zm_lingshi]. Si tu ne paies pas, le seigneur de la ville mettra ta tête à prix."
+	},
+	{
+		"id": "-1000006321",
+		"key": "wanted_owe_pay",
+		"en|ch|tc|kr": "Payer {0:#,##0}"
+	},
+	{
+		"id": "-1000006322",
+		"key": "wanted_owe_refuse",
+		"en|ch|tc|kr": "Refuser"
+	},
+	{
+		"id": "-1000006323",
+		"key": "wanted_unpaid",
+		"en|ch|tc|kr": "Tu apportes à {0} la preuve que {1} est mort. {0} détourne le regard : « Le reste... {2:#,##0} [icon:zm_lingshi] ? Les temps sont durs. Prends l'acompte et estime-toi heureux. » Le seigneur de {3} n'aimerait pas l'apprendre."
+	},
+	{
+		"id": "-1000006324",
+		"key": "wanted_unpaid_o1",
+		"en|ch|tc|kr": "Le signaler au seigneur de la ville"
+	},
+	{
+		"id": "-1000006325",
+		"key": "wanted_unpaid_o2",
+		"en|ch|tc|kr": "Le récupérer par la force"
+	},
+	{
+		"id": "-1000006326",
+		"key": "wanted_unpaid_o3",
+		"en|ch|tc|kr": "Laisser tomber"
+	},
+	{
+		"id": "-1000006327",
+		"key": "wanted_unpaid_reported",
+		"en|ch|tc|kr": "Le seigneur de {1} t'écoute. Bientôt, un avis portant le visage de {0} est affiché à la porte."
+	},
+	{
+		"id": "-1000006328",
+		"key": "log_wanted_forgiven",
+		"en|ch|tc|kr": "Tu fais grâce à {0} des {1:#,##0} dus ; il s'en souviendra."
+	},
+	{
+		"id": "-1000006329",
+		"key": "log_wanted_collected",
+		"en|ch|tc|kr": "Tu as pris {1:#,##0} à {0} par la force."
+	},
+	{
+		"id": "-1000006330",
+		"key": "wanted_collected",
+		"en|ch|tc|kr": "Battu, {0} remet {1:#,##0} des {2:#,##0} dus."
+	},
+	{
+		"id": "-1000006331",
+		"key": "wanted_collect_failed",
+		"en|ch|tc|kr": "{0} t'a repoussé. La dette reste impayée."
+	},
+	{
+		"id": "-1000006332",
+		"key": "log_hunt_spotted_player",
+		"en|ch|tc|kr": "Tu te sens observé : {0} rôde autour de {1}, attendant que tu partes. Ta trace ne sera plus perdue."
+	},
+	{
+		"id": "-1000006333",
+		"key": "log_hunt_waits",
+		"en|ch|tc|kr": "{0} a trouvé {2} à {1} mais n'ose pas frapper là ; il attend que {2} parte."
+	},
+	{
+		"id": "-1000006334",
+		"key": "town_law_intervene",
+		"en|ch|tc|kr": "{0} : « Pas de sang dans les rues de {1} ! » Le seigneur de la ville et les gardes prennent le parti de {2}."
+	},
+	{
+		"id": "-1000006335",
+		"key": "log_town_law",
+		"en|ch|tc|kr": "{0} : tu as attaqué {1} en ville ; le seigneur de la ville et les gardes sont intervenus. Le seigneur s'en souviendra."
 	}
 ]

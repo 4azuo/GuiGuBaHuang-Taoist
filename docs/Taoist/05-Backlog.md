@@ -8,19 +8,20 @@ features not finished yet. Remove an item once it is done.
 ### Market: anonymous listings (`RealMarketEvent3`, note "Todo: IsHidden, xử lý drama")
 
 A listing registered with "Hidden" (`MarketItem.IsHidden`, 10 % fee, also `HiddenRate` for NPC listings) is shown only
-in the VIP market, but nothing else hides the seller:
+in the VIP market. Done (6.5.0, with the hidden NPC info on: `RealMarketEvent3.Veiled`): the VIP market and the offers of
+an anonymous listing show nobody (anonymous view), the deal dramas open without the portraits (`MarketDrama`), the Taoist
+log and the offer messages write "Unknown cultivator" (`NameIn`), no contact and no stalker through the merchant guild.
+Left:
 
-- the deal dramas (`NG_Seller1`, `NG_Seller2`, `NG_Buyer1`, `NG_Buyer2`, `NG_Buyer3`, `OK`) open `DramaHelper.OpenDrama1`
-  with the seller as speaker: the buyer sees who sold the item. For a hidden listing the buyer side should get an
-  `OpenDrama2` text with a background ("an anonymous seller...") instead of the seller's portrait;
 - intimacy / hatred of the deal (`AddIntim` / `AddHate` between seller and buyer) still targets the seller: for a
   hidden listing the buyer should not gain hatred or friendship toward a seller they do not know (the seller still
   knows the buyer);
-- the selling list / negotiating list should show "Anonymous" instead of the seller name;
 - the commented hint "Anonymous fee = 10% of selling price" in `OpenRegister` (key `other500020097`) can be shown
-  under the Hidden toggle (`UIItemWork.UpdateAct` with the toggle state).
+  under the Hidden toggle (`UIItemWork.UpdateAct` with the toggle state);
+- with the hidden NPC info off (S&M `NoNpcConceal`, the default) an anonymous listing still shows the seller in the
+  dramas and the log (as before 6.5.0).
 
-Test: extend TG-46 (register a hidden item, NPC buys it, check the drama has no seller portrait and no relation change).
+Test: TG-46 (anonymous listing, deal) and TG-97 (`Veiled`, `NameIn`) check what is done; add the relation change.
 
 ## Game loader errors: 14 NullReferenceException of GGBH_MOD at every start (Dao of Creation)
 
@@ -59,8 +60,12 @@ with the DLLs in place, compare with ModLib's export).
 ## Ideas for later (to discuss before coding)
 
 - **Custom skills**: let the player create / edit skills.
+- **Clans: betrayal and trust (asked 2026-12-01, after the 6.5.0 hunts)**: today only elders betray (in the battle of a clan war) or desert (flee a war; the player: stay out of a war of the clan it guards); the player cannot betray its clan actively, a head never betrays or flees, and the only trust value is the elders' loyalty (0..100; members and the clan's view of the player: intimacy and the relation of the clans only). To discuss: the player betraying in a war battle (switch sides) or selling out its clan; a head who flees a lost war (the heir takes over, the clan hunts the head?); a trust score of the clan for its members and the player (what moves it, what it opens: votes, posts, the inheritance).
+- **LocalText ids of `estate_localText.json`**: the file ran past its block into the one of `mind_localText.json` (estate uses -1000011000..-1000015319, mind -1000015000..-1000015070): no id is used twice today, but the next id of mind (-1000015071) is one of estate's. Move the newer estate rows to a free block (or give mind a new one) before adding texts to mind.
 - **Demonic possession (đoạt xá)**: a demonic art to take over the body of another cultivator; usable by the player and by NPCs; can be discovered, then the whole world hunts the possessor (bounties in every town, sects and families hostile). Conditions to use it (art, realm, target weaker / dying, cost...) to be discussed. Technically close to "continue as a descendant" (`FamilyEvent.Inherit` copies the base properties of a unit onto the player).
 - **Hidden NPC info and concealment (surveyed 2026-11-29)**: NPCInfo and the NPC search list show an NPC by realm gap (portrait, worn equipment), perception (realm shown, numbers in 3 levels, path levels), intimacy (name, traits, relations, log, heart) and the skills seen in battle; bag and money only with the God Eye; a peek far above the player backfires (B1-B5); the action buttons move to the left panel; concealment talismans and the concealment of the player against stalkers, hunters and battle joiners. Design: `09-NpcInfo-Concealment-Draft.md`. **Done (6.4.0, [NpcConcealEvent](Features/NpcConcealEvent.md))**: values, NPC window (portrait, name by greeting, realm, numbers, traits, destinies, tabs, log "with me"), action bar / info lines / Paths block, skills seen in battle, worn items, constitutions by their own rule, backfire + reactions, NPC search list, talismans, find factor of the hostile features, greedy eyes. Also done: the aura of the outward constitutions (portrait tint, battle effect), the period of the life log (5 / 20 years), the spouse-only family tab at I2, NPC talismans (talisman artisans), the shops by town size. Left: the tooltips of the worn items masked line by line (now: no tooltip below I3 / D +6: the tooltip of the game opens on hover, not patched); the "public events" of the log at I2 (the game does not mark them: "with me" only below I3).
+- **Hidden NPC info: the names outside the NPC window and the lists (2026-12-02)**: the NPC window, the NPC lists (search, the player's cell, hire lists, bounty board, clan elders, spirit sense scan) and the market follow the hidden NPC info, but the real name of a stranger is still shown by the game and by other features of the mod: the name over a unit on the map and in battle, the dialogues of the game (`DramaTool` with the unit as speaker: its name in the title), the monthly log of the game and the Taoist log (`TaoistLogEvent`: every `log_*` text with a unit name, e.g. battles, bounties, clan, family), the dramas of the mod with a unit (`DramaHelper.OpenDrama1` with wunitLeft / wunitRight). To do: one helper (`NpcConcealEvent.NameOf`) for the texts the mod builds (log, dramas, messages); a Harmony postfix on the name of a map / battle unit (to find: the text of the unit's name above its model); the game's own dialogues and monthly log are written by the game (out of reach, or patched text by text). Test: an NPC not greeted, its name in a log line, a drama, on the map.
+- **Hidden item info (ItemConceal, surveyed 2026-12-02, feasible; off by default: an S&M toggle like `NoNpcConceal`)**: every item is shown masked (name "???", no description / effects / value) until the player knows it. Hooks of the game: `UIPropInfo.UpdateUI` / `InitData` (the tooltip: `textName`, `textType`, `textGrade`, `ptextInfo`, `goEffectRoot`, `textSell` of `UIPropInfoBase`), `UIMartialPropInfo.UpdateUI` (technique books), `UIPropInfoHorse` / `UIPropInfoLotusSword` / `UIPropInfoSoulDevourSword` (special items), `UIIconPropItem.UpdateUI` (the icon of the bag / shops / rewards: dark picture, grade frame), the same postfix pattern as `NpcConcealPatches`; the tiers of the worn items of `NpcConceal.Worn` (kind / grade / full) reused. Known items: a set of item ids in the cache of the save (by id, not by `PropsData`: one copy known = all). Ways to know an item: use it once; appraise it (a bag option, spirit sense or spirit stones, chance by the item grade vs the realm); the crafts (alchemy knows the pills of its grade, refining the equipment, talisman art the talismans, geomancy the formation flags); items far below the realm known at once; buying it in a town market shows its kind and grade; grade 1 common items, quest / breakthrough / storyline items and the mod's own items always known. To decide: what the NPCs see (only the player's view is masked), the item names in the texts of dramas / logs / reward tips (the game writes the name into the text: masked only where the mod builds the text), the mod's own lists (RealMarket, auction, contribution exchange, estate) masked through one helper.
 
 ## Cultivation paths (decided 2026-11-20: body refining first, the rest later)
 

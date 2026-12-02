@@ -11,7 +11,7 @@ in its affairs but vote on its wars and fight in them; one who flees a war is hu
 | Property | Meaning |
 |---|---|
 | `Elders` | `List<Elder>`: TownId, Head (the clan), UnitId, Since (game month), Loyalty 0..100, Unpaid (months in a row) |
-| `Hunts` | `List<Hunt>`: TownId, Head, TargetId (the deserter), Since, Salary (its last salary), Wins (attacks it beat off) |
+| `Hunts` | `List<Hunt>`: TownId, Head, TargetId (the traitor), Since (the start of the hunt; again when a hunter fell), Salary (its last salary), Wins (attacks it beat off), Kills (hunters it killed) |
 | `Asked` | unit id -> the year the player last invited it |
 | `InvitedYear` | the year an NPC clan last invited the player |
 | `PendingHunt` | the hunter's attack the player is fighting (resolved after the battle) |
@@ -60,11 +60,34 @@ in its affairs but vote on its wars and fight in them; one who flees a war is hu
   `elder_betray_theirs`), Taoist log `log_clan_elder_betrayed`. After the battle (`EndWarBattle`): a turncoat alive
   whose new side won becomes an elder of that clan when it can serve there (`log_clan_elder_turncoat`; the player's
   clan: message `elder_turncoat_joined`). An elder who fled before the war (`FleeLoyalty`) is not in the battle.
-- **Desertion** (`Desert`): the elder leaves, the clan members' intimacy with it -100, a hunt for `HuntMonths`. The
-  player deserts by staying out of a war of the clan it guards (ClanEvent.OnAnswer). Each month a hunt attacks with
-  `HuntChance`: the hunter is the strongest member or elder of the clan; an NPC deserter beaten dies with `HuntDeath`;
-  the player is ambushed (drama): fight (a real battle, not killed; `HuntWins` fights won end the hunt) or pay
-  `CompensationMonths` salaries to the clan.
+- **Desertion** (`Desert`): the elder leaves, the clan members' intimacy with it -100, a hunt. The player deserts by
+  staying out of a war of the clan it guards (ClanEvent.OnAnswer).
+- **Hunts** (6.5.0, a deserter or a turncoat: `Outlaw`). A hunt lasts until `HuntMonths` pass without a hunter killed
+  (the target or the head dead also ends it; a new head takes it over). Each month an attack with `HuntChanceOf(months,
+  kills)` = `HuntChance` x `HuntDecay`^months x (1 + `HuntKillBonus` x hunters killed), at most `HuntChanceMax` (5 %,
+  falling to ~0.8 % after 5 years; harder to find the longer it hides), and only when hunters are there: `Party` takes
+  only the units within `HuntRange` cells of the traitor who want it dead (`ClanEvent.WillingToHunt`: not its blood nor
+  its spouse, intimacy with it under `HuntWillingIntim`); nobody -> no attack that month.
+  **On the trail** (`Helper/Pursuit.cs`, settings `pursuit_configs.json` `Trail`): each month the willing hunters of the next party (wherever they are)
+  move with 40 % toward where the traitor was the month before (8 cells; one who stays in place is reached after a few
+  months); near it the chance of an attack is x2 in a town or a sect, x3 outside, x1.5 more when spotted (at most 60 %);
+  in a town / sect they only attack with a realm above the traitor, twice its power and too strong for the town to step in (`Pursuit.DaresInTown`, [BattleEvent](BattleEvent.md) TownLaw), else they wait for it to leave:
+  it is spotted (Taoist log `log_hunt_waits` / `log_hunt_spotted_player`), tailed every month to where it is, until the
+  next attack (saved: `LastX`, `LastY`, `HasLast`, `Spotted`).
+  The hunters: the strongest members and
+  elders of the clan, `PartySize` = 1 + attacks beaten off (at most `HuntPartyMax`); when the clan has not enough, the
+  strongest of its allied clans of the town (relation >= AllyAt) join. An NPC traitor fights them (`ClanEvent.WinChance`
+  of the summed powers, `ResolveHunt`): the hunters won -> the traitor is hurt and dies with `HuntDeathOf(hunters,
+  traitor)` = `HuntDeath` x (2 x the winner's share)^2 in `HuntDeathMin`..`HuntDeathMax` (the hunt ends,
+  `log_clan_elder_hunted_down`); the hunters lost -> they are hurt, `Wins` +1, their leader dies with
+  `HuntDeathOf(traitor, hunters)` -> `HunterFell`: `Kills` +1, the hunt starts again (`Since`), the clan members'
+  intimacy with the traitor -50 (`log_clan_elder_hunter_fell`). No end by wins any more (`HuntWins` removed).
+  The player as the traitor is ambushed (drama `elder_hunt_ask` with the hunters' names, the attacks beaten off and the
+  hunters fallen): fight (a real battle against the leader, the other hunters join after `JoinSeconds`; the player is not
+  killed; won: `Wins` +1, the hunters killed in it count as fallen) or pay `CompensationMonths` salaries to the clan.
+- **Hunted traitors window** (`OpenHunts`, Clans window button `elder_hunts_button`): a card per hunt of the clans of the
+  town (portrait, name, the clan, months, attacks beaten off, hunters fallen, the chance of an attack a month, the hunters near it); the
+  player's clan may pardon one (`Pardon`, `log_clan_elder_pardoned`); the player hunted may pay the compensation.
 - **Invitations**: the player invites from the Elders window of its clan (the candidates of the area, with their chance
   `AcceptChance(intimacy, reputation, house level, realms above the player)`, once a year each). NPC clans take an NPC
   elder with `RecruitChance` a year, and invite the player (`InviteChance` a year, at most one a year) when the head's
@@ -80,7 +103,10 @@ in its affairs but vote on its wars and fight in them; one who flees a war is hu
   (clan, salary) with Resign; each clan card lists its elders (`ElderNames`).
 - Elders window (`OpenElders`, 6.1.01 cards): rules, then a card per elder (portrait - `InfoSheet.Portrait`, a click
   opens its information -, name, realm and salary, loyalty in red when low / green; Dismiss), then a card per candidate
-  (portrait, name, realm and intimacy, salary and the chance it accepts - red at 0 %, green from 50 %; Invite).
+  (portrait, name, realm and intimacy, salary and the chance it accepts - red at 0 %, green from 50 %; Invite). Every
+  candidate is listed, known or not: portrait, name and realm as the player perceives them ([NpcConcealEvent](NpcConcealEvent.md):
+  silhouette / "Unknown cultivator" / "?" for an unfathomable realm); an invitation (asked in person) and an elder serving the
+  clan make the name known.
 - War council (`OpenWarCouncil`): the hostile clans (relation, members, elders, chance to win; Declare war); the ballots
   (`ShowBallots`).
 
@@ -88,7 +114,7 @@ in its affairs but vote on its wars and fight in them; one who flees a war is hu
 
 `Enabled`, `GradeOverArea`, `MaxElders`, `Salary`, `OfferingMonths`, `StartLoyalty`, `LoyaltyPerIntim`, `PaidLoyalty`,
 `UnpaidLoyalty`, `WarLoyalty`, `SuccessionLoyalty`, `HeadVotes`, `FleeLoyalty`, `ElderDeath`, `HuntMonths`, `HuntChance`,
-`HuntDeath`, `HuntWins`, `CompensationMonths`, `RecruitChance`, `InviteChance`, `InviteIntim`, `InviteReputation`,
+`HuntDecay`, `HuntKillBonus`, `HuntChanceMax`, `HuntDeath`, `HuntDeathMin`, `HuntDeathMax`, `HuntPartyMax`, `HuntRange`, `HuntWillingIntim`, `CompensationMonths`, `RecruitChance`, `InviteChance`, `InviteIntim`, `InviteReputation`,
 `AcceptBase`, `AcceptIntim`, `AcceptReputation`, `AcceptHouse`, `AcceptGrade`; in the battle: `BattleJoin` (true),
 `JoinSeconds` (3), `BetrayAfterSeconds` (10), `BetrayLoyalty` (30), `BetrayLoyalMonths` (120), `BetrayIntimGap` (100),
 `BetrayLeaderHp` (0.5), `BetrayPowerRatio` (0.8), `BetrayRate` (0.05 a second), `BetrayMax` (1; 0: never).
@@ -101,5 +127,5 @@ in its affairs but vote on its wars and fight in them; one who flees a war is hu
 
 TG-90 (autotest: the elder joins the war battle, no betrayal at full HP, betrays under half of the HP, hunted, one a battle);
 TG-88 (autotest: who can serve, the invitation, the Elders window, pay and loyalty, the war council, desertion and hunt,
-an NPC clan inviting the player, resign); `FormulaTests.ClanElder_Formulas`, `FormulaTests.ClanElder_Betrayal`. Promotion pictures: TR-04 (`elders`,
+the window of the hunted traitors, hunted down, an NPC clan inviting the player, resign); `FormulaTests.ClanElder_Formulas`, `FormulaTests.ClanElder_Betrayal`, `FormulaTests.ClanElder_Hunt`. Promotion pictures: TR-04 (`elders`,
 `elder-council`, `elder-invite`, `elder-hunt`).

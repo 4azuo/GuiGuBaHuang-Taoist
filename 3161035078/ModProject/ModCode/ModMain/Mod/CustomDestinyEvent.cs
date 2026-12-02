@@ -128,6 +128,8 @@ namespace MOD_nE7UL2.Mod
             public readonly List<int> Chosen = new List<int>(Picked);
             public int Level;
             public string NameFilter = string.Empty, DescFilter = string.Empty;
+            /// <summary>The name filter (tests).</summary>
+            public UIItemInput NameInput { get; private set; }
 
             /// <summary>Longest description shown on its line, in Latin characters.</summary>
             private const int DESC_CHARS = 100;
@@ -150,7 +152,7 @@ namespace MOD_nE7UL2.Mod
                 // filters
                 var fy = UI.Rows[1];
                 InfoSheet.LeftText(UI, X(0f), fy, GameTool.LS("newgame014"), InfoSheet.LABEL, 14);
-                var nameInput = UI.AddInput(X(0.14f), fy, string.Empty);
+                var nameInput = NameInput = UI.AddInput(X(0.14f), fy, string.Empty);
                 InfoSheet.LeftText(UI, X(0.25f), fy, GameTool.LS("newgame015"), InfoSheet.LABEL, 14);
                 var descInput = UI.AddInput(X(0.42f), fy, string.Empty);
                 InfoSheet.LeftText(UI, X(0.53f), fy, GameTool.LS("newgame016"), InfoSheet.LABEL, 14);

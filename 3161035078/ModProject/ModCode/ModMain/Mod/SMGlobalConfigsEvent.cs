@@ -158,9 +158,9 @@ namespace MOD_nE7UL2.Mod
         /// <summary>No constitutions (ConstitutionEvent): +1,000 P.</summary>
         public bool NoConstitution { get; set; } = false;
         private UIItemComposite tglNoConstitution;
-        /// <summary>No hidden NPC info (NpcConcealEvent: every NPC shown in full). The hidden info makes the game much harder:
-        /// on (the default) +2,000 P, off 0.</summary>
-        public bool NoNpcConceal { get; set; } = false;
+        /// <summary>No hidden NPC info (NpcConcealEvent: every NPC shown in full), the default: the player turns the hidden
+        /// info on in S&amp;M. The hidden info makes the game much harder: on +2,000 P, off (the default) 0.</summary>
+        public bool NoNpcConceal { get; set; } = true;
         public const int NPC_CONCEAL_SCORE = 2000;
         private UIItemComposite tglNoNpcConceal;
         /// <summary>Keep the balance numbers of the play (Helper/TaoistStats: balance-stats.json in the global cache folder of
@@ -1377,7 +1377,7 @@ namespace MOD_nE7UL2.Mod
             tglAllFunctionsApplyToNearestUnits.Set(false);
             foreach (var s in slSkills) s.Set(0f);
             tglNoConstitution.Set(false);
-            tglNoNpcConceal.Set(false);
+            tglNoNpcConceal.Set(true);   // the hidden NPC info is off by default (the player turns it on)
             ApplyPerformanceOptions();
         }
 
@@ -1462,7 +1462,7 @@ namespace MOD_nE7UL2.Mod
             tglLostMoneyWhenDie.Set(level > 0);
             foreach (var s in slSkills) s.Set(0f);   // as in mod_configs.json: the presets keep their scores
             tglNoConstitution.Set(false);
-            tglNoNpcConceal.Set(false);
+            tglNoNpcConceal.Set(true);   // the hidden NPC info is off by default (the player turns it on)
             ApplyPerformanceOptions();
         }
 

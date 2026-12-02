@@ -373,5 +373,20 @@
 		"id": -1000019081,
 		"key": "conceal_draw_state",
 		"en|ch|tc|kr": "Đã vẽ tháng này: {0} / {1}"
+	},
+	{
+		"id": -1000019082,
+		"key": "conceal_stalker_market_seller",
+		"en|ch|tc|kr": "\"Món bảo vật đó bán được giá hời ở chợ. Đống linh thạch kia giờ là của ta.\""
+	},
+	{
+		"id": -1000019083,
+		"key": "conceal_stalker_market_seller_1",
+		"en|ch|tc|kr": "\"Lộ mặt bán bảo vật... Ngươi tưởng không ai để mắt tới sao?\""
+	},
+	{
+		"id": -1000019084,
+		"key": "conceal_market_desc",
+		"en|ch|tc|kr": "Chợ công khai: ngươi thấy được những tu sĩ mình giao dịch (trả giá hoặc chốt giao dịch là quen biết), nhưng họ cũng thấy ngươi: bán vật phẩm trân quý có thể khiến kẻ tham lam bám theo.\nThương hội (chợ VIP, bán ẩn danh): thương hội đứng giữa người mua và người bán, không ai thấy ai. Tốn phí, nhưng không ai biết linh thạch nằm trong tay ai: an toàn hơn."
 	}
 ]

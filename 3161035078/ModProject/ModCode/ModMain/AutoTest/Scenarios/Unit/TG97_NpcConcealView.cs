@@ -17,8 +17,10 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
     /// TG-97 (NpcConcealEvent): the view of the NPCs of the save, worked out again from their values: who is in full view
     /// (relations, family, team, hire list, the S&amp;M switch, the player), D of 20 strangers (realm gap, perception,
     /// concealment, close look / hearsay at most +2), low focus and energy (-1 each), the intimacy tiers at their
-    /// thresholds, the greeting, the migration of an old save, the public names (wanted list, same sect), the God Eye.
-    /// Everything changed is put back.
+    /// thresholds, the greeting, the migration of an old save, the public names (wanted list, same sect), the God Eye,
+    /// the face of an acquaintance whatever the realm gap, the anonymous market (nobody seen) and the contacts of the open
+    /// market (an offer makes the seller known, not an anonymous listing), the bounty board (face and name known only),
+    /// the scan of the spirit sense (below the player only). Everything changed is put back.
     /// </summary>
     public class TG97_NpcConcealView : IScenarioDefinition
     {
@@ -68,7 +70,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                     strangers = npcs.Where(x => !NpcConcealEvent.IsFullView(x)).ToList();
                     if (!c.Assert(strangers.Count > 0, $"strangers: {strangers.Count}")) return;
                     HirePeopleEvent.isShowHirePeopleUI = true;
-                    c.Assert(NpcConcealEvent.IsFullView(strangers[0]), "hire list open: full view (the player chooses whom to hire)");
+                    c.Assert(!NpcConcealEvent.IsFullView(strangers[0]), "hire list open: a stranger stays hidden (the player hires whom he likes)");
                     HirePeopleEvent.isShowHirePeopleUI = false;
                     saved.NoConceal(true);
                     c.Assert(!NpcConcealEvent.Enabled && NpcConcealEvent.IsFullView(strangers[0]) && NpcConcealEvent.ViewOf(strangers[0]).Full, "S&M 'No hidden NPC info': full view");
@@ -184,6 +186,72 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                     var v = NpcConcealEvent.ViewOf(strangers[0]);
                     c.AssertEqual(expected, v.GodEye, $"God Eye working: {expected}");
                     if (expected) c.AssertEqual(NpcConceal.Portrait.Clear, v.Portrait, "God Eye: the portrait is always clear");
+                })
+                .Step("acquaintance", c =>
+                {
+                    if (strangers == null) { c.Skip("no stranger"); return; }
+                    var npc = strangers[0];
+                    saved.Unit(npc);
+                    SetIntim(npc, NpcConceal.INTIM_TIERS[1] + 1);
+                    var v = NpcConcealEvent.ViewOf(npc);
+                    c.Assert(v.I >= 2 && v.Portrait == NpcConceal.Portrait.Clear, $"I{v.I}, dR {v.DR}: an acquaintance's face is seen whatever the realm gap ({v.Portrait})");
+                    SetIntim(npc, 0);
+                    v = NpcConcealEvent.ViewOf(npc);
+                    c.AssertEqual(NpcConceal.PortraitOf(v.DR, v.GodEye), v.Portrait, $"I{v.I}: a stranger's face by the realm gap dR {v.DR}");
+                })
+                .Step("anonymous market", c =>
+                {
+                    if (strangers == null) { c.Skip("no stranger"); return; }
+                    var npc = strangers[0];
+                    saved.Unit(npc);
+                    NpcConcealEvent.Greet(npc);
+                    RealMarketEvent3.IsOpenVipMarket = true;
+                    var v = NpcConcealEvent.ViewOf(npc);
+                    c.Assert(!v.Name && v.Portrait == NpcConceal.Portrait.Silhouette && v.Realm == NpcConceal.RealmShown.Unfathomable, "VIP market: even a known NPC is not seen");
+                    var near = Npcs.FirstOrDefault(x => NpcConcealEvent.IsFullView(x) && !x.IsPlayer());
+                    if (near != null) c.Assert(!NpcConcealEvent.ViewOf(near).Full, "VIP market: the family / team not seen either");
+                    RealMarketEvent3.IsOpenVipMarket = false;
+                    RealMarketEvent3.IsOpenAnonymousDeals = true;
+                    c.Assert(!NpcConcealEvent.ViewOf(npc).Name, "offers of an anonymous listing: the buyers not seen");
+                    RealMarketEvent3.IsOpenAnonymousDeals = false;
+                    c.Assert(NpcConcealEvent.ViewOf(npc).Name, "anonymous part closed: the name known again");
+                })
+                .Step("market contacts", c =>
+                {
+                    if (strangers == null || strangers.Count < 2) { c.Skip("not enough strangers"); return; }
+                    var a = strangers[0]; var b = strangers[1];
+                    saved.Unit(a); saved.Unit(b);
+                    NpcConcealEvent.Instance.Known.Remove(a.GetUnitId());
+                    NpcConcealEvent.Instance.Known.Remove(b.GetUnitId());
+                    RealMarketEvent3.Contact(new MOD_nE7UL2.Object.MarketItem { SellerId = a.GetUnitId(), IsHidden = false }, a);
+                    c.Assert(NpcConcealEvent.Instance.Known.Contains(a.GetUnitId()), "open market: an offer makes the seller known");
+                    RealMarketEvent3.Contact(new MOD_nE7UL2.Object.MarketItem { SellerId = b.GetUnitId(), IsHidden = true }, b);
+                    c.Assert(!NpcConcealEvent.Instance.Known.Contains(b.GetUnitId()), "anonymous listing: the seller stays unknown");
+                    RealMarketEvent3.IsOpenVipMarket = true;
+                    RealMarketEvent3.Contact(new MOD_nE7UL2.Object.MarketItem { SellerId = b.GetUnitId(), IsHidden = false }, b);
+                    RealMarketEvent3.IsOpenVipMarket = false;
+                    c.Assert(!NpcConcealEvent.Instance.Known.Contains(b.GetUnitId()), "VIP market: the seller stays unknown");
+                    // the names of the trades (dramas, Taoist log, offer and buy order messages)
+                    var unknown = GameTool.LS("conceal_unknown");
+                    var veiled = new MOD_nE7UL2.Object.MarketItem { SellerId = Player.GetUnitId(), IsHidden = true };
+                    var open = new MOD_nE7UL2.Object.MarketItem { SellerId = Player.GetUnitId(), IsHidden = false };
+                    c.Assert(RealMarketEvent3.Veiled(veiled) && !RealMarketEvent3.Veiled(open), "an anonymous listing is veiled, an open one is not");
+                    c.AssertEqual(unknown, RealMarketEvent3.NameIn(veiled, a), "through the merchant guild: no name, even a known one");
+                    c.AssertEqual(a.GetName(), RealMarketEvent3.NameIn(open, a), "open market, met: the name");
+                    c.AssertEqual(unknown, RealMarketEvent3.NameIn(open, b), "open market, not met: no name");
+                    c.AssertEqual(Player.GetName(), RealMarketEvent3.NameIn(veiled, Player), "the player: his own name");
+                    c.AssertEqual(0, RealMarketEvent3.SellerStalkers(new MOD_nE7UL2.Object.MarketItem { SellerId = Player.GetUnitId(), IsHidden = true }, 9, null, strangers), "anonymous sale: no stalker");
+                })
+                .Step("bounty board and scan", c =>
+                {
+                    var cands = WantedEvent.PostCandidates();
+                    c.Assert(cands.All(NpcConcealEvent.KnowsFaceAndName), $"bounty board: {cands.Count} cultivator(s), face and name known");
+                    var p = Player;
+                    var r = SpiritSenseEvent.Scan(p);
+                    var pr = NpcConceal.Realm(p.GetGradeLvl(), p.GetPhaseLvl());
+                    c.Assert(r.UnitList.All(x => SpiritSenseEvent.Level(x) < SpiritSenseEvent.Level(p) && NpcConceal.Realm(x.GetGradeLvl(), x.GetPhaseLvl()) < pr),
+                        $"scan: {r.UnitList.Count} cultivator(s), all below the player (sense {SpiritSenseEvent.Level(p)}, realm {pr})");
+                    c.AssertEqual(r.Units, r.UnitList.Count, "scan: the count is the list");
                 })
                 .Step("restore", c =>
                 {

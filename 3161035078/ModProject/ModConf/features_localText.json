@@ -978,10 +978,10 @@
   {
     "id": -1000006156,
     "key": "wanted_post_rule",
-    "en": "The reward leaves the town budget now. Hunters come more often for higher rewards. Unclaimed after 36 months (or if the target dies otherwise): refunded.",
-    "ch": "赏金立即从城镇预算中扣除。赏金越高，赏金猎人来得越频繁。36个月内无人领取（或目标死于他因）则退还。",
-    "tc": "賞金立即從城鎮預算中扣除。賞金越高，賞金獵人來得越頻繁。36個月內無人領取（或目標死於他因）則退還。",
-    "kr": "현상금은 즉시 마을 예산에서 빠집니다. 현상금이 높을수록 사냥꾼이 자주 옵니다. 36개월 동안 아무도 받지 않으면 (또는 대상이 다른 이유로 죽으면) 환불됩니다."
+    "en": "The reward leaves the town budget now. Hunters near the target come more often for higher rewards, less often the longer it stays at large. Unclaimed after 36 months (or if the target dies otherwise): refunded.",
+    "ch": "赏金立即从城镇预算中扣除。赏金越高，目标附近的赏金猎人来得越频繁；目标逍遥越久，来得越少。36个月内无人领取（或目标死于他因）则退还。",
+    "tc": "賞金立即從城鎮預算中扣除。賞金越高，目標附近的賞金獵人來得越頻繁；目標逍遙越久，來得越少。36個月內無人領取（或目標死於他因）則退還。",
+    "kr": "현상금은 즉시 마을 예산에서 나간다. 현상금이 높을수록 목표 주변의 현상금 사냥꾼이 더 자주 오고, 목표가 오래 숨을수록 덜 온다. 36개월 안에 아무도 받지 않으면(또는 목표가 다른 이유로 죽으면) 환불된다."
   },
   {
     "id": -1000006157,
@@ -2102,5 +2102,237 @@
     "ch": "孩子取名为{0}。",
     "tc": "孩子取名為{0}。",
     "kr": "아이의 이름은 {0}(이)다."
+  },
+  {
+    "id": -1000006307,
+    "key": "wanted_post_purse",
+    "en": "Your spirit stones: {0:#,##0} — minimum reward: {1:#,##0}",
+    "ch": "你的灵石：{0:#,##0} —— 最低赏金：{1:#,##0}",
+    "tc": "你的靈石：{0:#,##0} —— 最低賞金：{1:#,##0}",
+    "kr": "보유 영석: {0:#,##0} — 최저 현상금: {1:#,##0}"
+  },
+  {
+    "id": -1000006308,
+    "key": "wanted_post_rule_personal",
+    "en": "You pay now a deposit of {0:0}% of the reward (held for the hunter) and a fee of {1:0}% to the town (kept). When the target is killed you owe the rest to the killer: a poster who does not pay is wanted by the town master. Unclaimed after 36 months (or if the target dies otherwise): the deposit comes back.",
+    "ch": "你现在需支付赏金的{0:0}%作为押金（留给猎人）以及{1:0}%的手续费给城镇（不退）。目标被杀后，你须把余款付给击杀者：拒不支付者将被城主通缉。36个月内无人领取（或目标死于他因）则押金退还。",
+    "tc": "你現在需支付賞金的{0:0}%作為押金（留給獵人）以及{1:0}%的手續費給城鎮（不退）。目標被殺後，你須把餘款付給擊殺者：拒不支付者將被城主通緝。36個月內無人領取（或目標死於他因）則押金退還。",
+    "kr": "지금 현상금의 {0:0}%를 보증금(사냥꾼 몫으로 보관)으로, {1:0}%를 마을 수수료(환불 불가)로 낸다. 목표가 죽으면 나머지를 처치자에게 지불해야 한다: 지불하지 않으면 성주가 현상수배한다. 36개월 안에 아무도 받지 않으면(또는 목표가 다른 이유로 죽으면) 보증금이 돌아온다."
+  },
+  {
+    "id": -1000006309,
+    "key": "wanted_err_money",
+    "en": "You do not have enough spirit stones for the deposit and the fee.",
+    "ch": "你的灵石不够支付押金和手续费。",
+    "tc": "你的靈石不夠支付押金和手續費。",
+    "kr": "보증금과 수수료를 낼 영석이 부족하다."
+  },
+  {
+    "id": -1000006310,
+    "key": "wanted_post_list",
+    "en": "Post a bounty",
+    "ch": "发布悬赏",
+    "tc": "發布懸賞",
+    "kr": "현상금 걸기"
+  },
+  {
+    "id": -1000006311,
+    "key": "wanted_post_list_desc",
+    "en": "The cultivators you know, the most hated first: click a portrait, then \"Post a bounty\".",
+    "ch": "你认识的修士，最仇视的在前：点击头像，再点「发布悬赏」。",
+    "tc": "你認識的修士，最仇視的在前：點擊頭像，再點「發布懸賞」。",
+    "kr": "아는 수사들, 가장 미워하는 자가 먼저: 초상화를 누른 뒤 \"현상금 걸기\"를 누른다."
+  },
+  {
+    "id": -1000006312,
+    "key": "wanted_post_none",
+    "en": "You know no one to post a bounty on.",
+    "ch": "你没有认识的人可以悬赏。",
+    "tc": "你沒有認識的人可以懸賞。",
+    "kr": "현상금을 걸 아는 사람이 없다."
+  },
+  {
+    "id": -1000006313,
+    "key": "wanted_detail_personal",
+    "en": "Posted from the poster's purse: {0:#,##0} held, {1:#,##0} owed after the kill",
+    "ch": "由发布者私人出资：已押 {0:#,##0}，击杀后另付 {1:#,##0}",
+    "tc": "由發布者私人出資：已押 {0:#,##0}，擊殺後另付 {1:#,##0}",
+    "kr": "게시자 개인 출자: 보관 {0:#,##0}, 처치 후 {1:#,##0} 지불"
+  },
+  {
+    "id": -1000006314,
+    "key": "log_wanted_post_personal",
+    "en": "{3} put a {2:#,##0} bounty on {1} at {0} (from their purse).",
+    "ch": "{3}在{0}私人悬赏 {2:#,##0} 通缉{1}。",
+    "tc": "{3}在{0}私人懸賞 {2:#,##0} 通緝{1}。",
+    "kr": "{3}이(가) {0}에서 사비로 {1}에게 현상금 {2:#,##0}을 걸었다."
+  },
+  {
+    "id": -1000006315,
+    "key": "log_wanted_wounded",
+    "en": "{0} caught up with {1}, who escaped badly wounded.",
+    "ch": "{0}追上了{1}，对方身负重伤逃脱。",
+    "tc": "{0}追上了{1}，對方身負重傷逃脫。",
+    "kr": "{0}이(가) {1}을(를) 따라잡았으나, {1}은(는) 중상을 입고 달아났다."
+  },
+  {
+    "id": -1000006316,
+    "key": "log_wanted_hunter_died",
+    "en": "The bounty hunter {0} went after {1} and was killed.",
+    "ch": "赏金猎人{0}追杀{1}，反被击杀。",
+    "tc": "賞金獵人{0}追殺{1}，反被擊殺。",
+    "kr": "현상금 사냥꾼 {0}이(가) {1}을(를) 쫓다가 도리어 죽었다."
+  },
+  {
+    "id": -1000006317,
+    "key": "log_wanted_poster_gone",
+    "en": "The poster of the bounty on {0} is gone: nobody pays the remaining {1:#,##0}.",
+    "ch": "{0}的悬赏发布者已不在：剩余的 {1:#,##0} 无人支付。",
+    "tc": "{0}的懸賞發布者已不在：剩餘的 {1:#,##0} 無人支付。",
+    "kr": "{0}의 현상금 게시자가 사라졌다: 남은 {1:#,##0}은 아무도 내지 않는다."
+  },
+  {
+    "id": -1000006318,
+    "key": "log_wanted_rest_paid",
+    "en": "{0} paid {1} the remaining {2:#,##0} of the bounty.",
+    "ch": "{0}向{1}付清了悬赏余款 {2:#,##0}。",
+    "tc": "{0}向{1}付清了懸賞餘款 {2:#,##0}。",
+    "kr": "{0}이(가) {1}에게 현상금 잔액 {2:#,##0}을 지불했다."
+  },
+  {
+    "id": -1000006319,
+    "key": "log_wanted_defaulted",
+    "en": "{0} did not pay {1} the remaining {2:#,##0} of the bounty; the master of {3} hears of it.",
+    "ch": "{0}拒付{1}悬赏余款 {2:#,##0}；{3}城主已得知此事。",
+    "tc": "{0}拒付{1}懸賞餘款 {2:#,##0}；{3}城主已得知此事。",
+    "kr": "{0}이(가) {1}에게 현상금 잔액 {2:#,##0}을 지불하지 않았다; {3}의 성주가 이를 알게 되었다."
+  },
+  {
+    "id": -1000006320,
+    "key": "wanted_owe",
+    "en": "{0} has brought down {1} and comes for the rest of your bounty: {2:#,##0} [icon:zm_lingshi]. If you do not pay, the town master will put a price on your head.",
+    "ch": "{0}已击杀{1}，前来索要你悬赏的余款：{2:#,##0} [icon:zm_lingshi]。若不支付，城主将悬赏通缉你。",
+    "tc": "{0}已擊殺{1}，前來索要你懸賞的餘款：{2:#,##0} [icon:zm_lingshi]。若不支付，城主將懸賞通緝你。",
+    "kr": "{0}이(가) {1}을(를) 처치하고 현상금 잔액을 받으러 왔다: {2:#,##0} [icon:zm_lingshi]. 지불하지 않으면 성주가 네게 현상금을 걸 것이다."
+  },
+  {
+    "id": -1000006321,
+    "key": "wanted_owe_pay",
+    "en": "Pay {0:#,##0}",
+    "ch": "支付 {0:#,##0}",
+    "tc": "支付 {0:#,##0}",
+    "kr": "{0:#,##0} 지불"
+  },
+  {
+    "id": -1000006322,
+    "key": "wanted_owe_refuse",
+    "en": "Refuse",
+    "ch": "拒绝",
+    "tc": "拒絕",
+    "kr": "거절"
+  },
+  {
+    "id": -1000006323,
+    "key": "wanted_unpaid",
+    "en": "You bring {0} proof that {1} is dead. {0} looks away: \"The rest... {2:#,##0} [icon:zm_lingshi]? Times are hard. Take the deposit and be glad of it.\" The master of {3} would not like to hear of this.",
+    "ch": "你把{1}的死讯证据交给{0}。{0}移开目光：“余款……{2:#,##0} [icon:zm_lingshi]？世道艰难，拿着押金知足吧。”{3}城主若听闻此事，必不乐见。",
+    "tc": "你把{1}的死訊證據交給{0}。{0}移開目光：「餘款……{2:#,##0} [icon:zm_lingshi]？世道艱難，拿著押金知足吧。」{3}城主若聽聞此事，必不樂見。",
+    "kr": "{0}에게 {1}이(가) 죽었다는 증거를 내민다. {0}은(는) 시선을 피한다: \"나머지... {2:#,##0} [icon:zm_lingshi]? 요즘 형편이 어렵네. 보증금이나 받고 만족하게.\" {3}의 성주가 이를 들으면 좋아하지 않을 것이다."
+  },
+  {
+    "id": -1000006324,
+    "key": "wanted_unpaid_o1",
+    "en": "Report it to the town master",
+    "ch": "禀报城主",
+    "tc": "稟報城主",
+    "kr": "성주에게 알린다"
+  },
+  {
+    "id": -1000006325,
+    "key": "wanted_unpaid_o2",
+    "en": "Collect it by force",
+    "ch": "强行讨债",
+    "tc": "強行討債",
+    "kr": "힘으로 받아낸다"
+  },
+  {
+    "id": -1000006326,
+    "key": "wanted_unpaid_o3",
+    "en": "Let it go",
+    "ch": "算了",
+    "tc": "算了",
+    "kr": "그냥 넘어간다"
+  },
+  {
+    "id": -1000006327,
+    "key": "wanted_unpaid_reported",
+    "en": "The master of {1} hears you out. Soon a notice with the face of {0} hangs on the gate.",
+    "ch": "{1}城主听完你的禀报。不久，{0}的通缉令便贴上了城门。",
+    "tc": "{1}城主聽完你的稟報。不久，{0}的通緝令便貼上了城門。",
+    "kr": "{1}의 성주가 네 말을 들었다. 곧 {0}의 얼굴이 그려진 방이 성문에 붙었다."
+  },
+  {
+    "id": -1000006328,
+    "key": "log_wanted_forgiven",
+    "en": "You let {0} off the {1:#,##0} owed; they will remember it.",
+    "ch": "你免了{0}所欠的 {1:#,##0}，对方会记住这份人情。",
+    "tc": "你免了{0}所欠的 {1:#,##0}，對方會記住這份人情。",
+    "kr": "{0}이(가) 진 빚 {1:#,##0}을 면해 주었다; 그는 이 은혜를 기억할 것이다."
+  },
+  {
+    "id": -1000006329,
+    "key": "log_wanted_collected",
+    "en": "You took {1:#,##0} from {0} by force.",
+    "ch": "你从{0}手中强行讨回了 {1:#,##0}。",
+    "tc": "你從{0}手中強行討回了 {1:#,##0}。",
+    "kr": "{0}에게서 {1:#,##0}을 힘으로 받아냈다."
+  },
+  {
+    "id": -1000006330,
+    "key": "wanted_collected",
+    "en": "Beaten, {0} hands over {1:#,##0} of the {2:#,##0} owed.",
+    "ch": "{0}落败，交出了所欠 {2:#,##0} 中的 {1:#,##0}。",
+    "tc": "{0}落敗，交出了所欠 {2:#,##0} 中的 {1:#,##0}。",
+    "kr": "패배한 {0}이(가) 빚 {2:#,##0} 중 {1:#,##0}을 내놓았다."
+  },
+  {
+    "id": -1000006331,
+    "key": "wanted_collect_failed",
+    "en": "{0} drove you off. The debt stays unpaid.",
+    "ch": "{0}将你击退，欠款仍未讨回。",
+    "tc": "{0}將你擊退，欠款仍未討回。",
+    "kr": "{0}이(가) 너를 물리쳤다. 빚은 여전히 갚지 않았다."
+  },
+  {
+    "id": -1000006332,
+    "key": "log_hunt_spotted_player",
+    "en": "You feel watched: {0} lurks around {1}, waiting for you to leave. They will not lose your trail now.",
+    "ch": "你感觉被人盯上了：{0}在{1}附近徘徊，等你离开。此后对方不会再跟丢你。",
+    "tc": "你感覺被人盯上了：{0}在{1}附近徘徊，等你離開。此後對方不會再跟丟你。",
+    "kr": "누군가 지켜보는 느낌이다: {0}이(가) {1} 주변을 맴돌며 네가 떠나기를 기다린다. 이제 네 흔적을 놓치지 않을 것이다."
+  },
+  {
+    "id": -1000006333,
+    "key": "log_hunt_waits",
+    "en": "{0} found {2} in {1} but dares not strike there; they wait for {2} to leave.",
+    "ch": "{0}在{1}找到了{2}，却不敢在此动手，只等{2}离开。",
+    "tc": "{0}在{1}找到了{2}，卻不敢在此動手，只等{2}離開。",
+    "kr": "{0}이(가) {1}에서 {2}을(를) 찾았지만 그곳에서는 감히 손을 쓰지 못하고 {2}이(가) 떠나기를 기다린다."
+  },
+  {
+    "id": -1000006334,
+    "key": "town_law_intervene",
+    "en": "{0}: \"No bloodshed in the streets of {1}!\" The town master and the guards step in for {2}.",
+    "ch": "{0}：“休得在{1}街头行凶！”城主与守卫出手相助{2}。",
+    "tc": "{0}：「休得在{1}街頭行兇！」城主與守衛出手相助{2}。",
+    "kr": "{0}: \"{1}의 거리에서 피를 보게 둘 수는 없다!\" 성주와 수비병들이 {2}의 편에 선다."
+  },
+  {
+    "id": -1000006335,
+    "key": "log_town_law",
+    "en": "{0}: you attacked {1} in the town; the town master and the guards stepped in. The town master will remember it.",
+    "ch": "{0}：你在城中攻击{1}，城主与守卫出手干预。城主会记住此事。",
+    "tc": "{0}：你在城中攻擊{1}，城主與守衛出手干預。城主會記住此事。",
+    "kr": "{0}: 마을 안에서 {1}을(를) 공격했다; 성주와 수비병들이 개입했다. 성주는 이 일을 기억할 것이다."
   }
 ]

@@ -29,6 +29,8 @@ namespace MOD_nE7UL2.Mod
         public float HiddenRate { get; set; } = 20.00f;
         /// <summary>Chance in % that a stalker follows a buyer (S&amp;M MarketItemGetAttackedRate on top).</summary>
         public float GetStalkedRate { get; set; } = 10.00f;
+        /// <summary>The player sells an item of this grade or more in the open market: the greedy around may stalk him (by GetStalkedRate).</summary>
+        public int SellerStalkMinGrade { get; set; } = 4;
 
         protected override void Fix(MarketItemConfig d)
         {
@@ -42,6 +44,7 @@ namespace MOD_nE7UL2.Mod
             CancelDealLastMinuteRate = Rate(CancelDealLastMinuteRate);
             HiddenRate = Rate(HiddenRate);
             GetStalkedRate = Rate(GetStalkedRate);
+            SellerStalkMinGrade = Math.Max(1, SellerStalkMinGrade);
         }
     }
 }

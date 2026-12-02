@@ -133,11 +133,12 @@ namespace MOD_nE7UL2.Mod
         public static ScanResult Scan(WorldUnitBase p)
         {
             var range = ScanRange(Level(p));
-            var units = p.GetUnitsAround(range, false, false).ToArray().Where(x => x != null && !x.isDie && !x.IsPlayer()).ToList();
+            // the cultivators below the player, sense and realm (CanSense: the stronger ones slip past the spirit sense)
+            var units = p.GetUnitsAround(range, false, false).ToArray().Where(x => x != null && !x.isDie && !x.IsPlayer() && CanSense(p, x)).ToList();
             var rs = new ScanResult { Units = units.Count };
             rs.Hostile = units.Count(x => x.data.unitData.relationData.GetIntim(p) <= -100);
             var strong = units.OrderByDescending(x => x.GetGradeLvl()).FirstOrDefault();
-            rs.Strongest = strong?.GetName();
+            rs.Strongest = strong == null ? null : NpcConcealEvent.NameOf(strong);
             rs.StrongestGrade = strong?.GetGradeLvl() ?? 0;
             var p0 = p.GetUnitPos();
             for (var dx = -range; dx <= range; dx++)

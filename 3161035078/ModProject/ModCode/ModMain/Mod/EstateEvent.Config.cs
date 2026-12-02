@@ -273,11 +273,23 @@ namespace MOD_nE7UL2.Mod
             public int FleeLoyalty { get; set; } = 40;
             /// <summary>An elder dies in a lost war with WarDeath x ElderDeath.</summary>
             public float ElderDeath { get; set; } = 0.5f;
-            /// <summary>A deserter is hunted by the clan for HuntMonths: each month HuntChance of an attack; an NPC deserter beaten dies with HuntDeath. The player ends it by winning HuntWins fights or paying CompensationMonths salaries.</summary>
+            /// <summary>A traitor (deserter, turncoat) is hunted by the clan until HuntMonths pass without a hunter killed (a hunter killed starts them again).
+            /// Each month an attack with HuntChance x HuntDecay^(months of the hunt) x (1 + HuntKillBonus x hunters killed), at most HuntChanceMax.</summary>
             public int HuntMonths { get; set; } = 60;
-            public float HuntChance { get; set; } = 0.15f;
+            public float HuntChance { get; set; } = 0.05f;
+            public float HuntDecay { get; set; } = 0.97f;
+            public float HuntKillBonus { get; set; } = 0.5f;
+            public float HuntChanceMax { get; set; } = 0.25f;
+            /// <summary>The loser of an attack dies with HuntDeath x (2 x winner power share)^2 (HuntDeathMin..HuntDeathMax): even powers HuntDeath; else hurt.</summary>
             public float HuntDeath { get; set; } = 0.3f;
-            public int HuntWins { get; set; } = 3;
+            public float HuntDeathMin { get; set; } = 0.02f;
+            public float HuntDeathMax { get; set; } = 0.9f;
+            /// <summary>Hunters of an attack: 1 + the attacks the target beat off, at most HuntPartyMax (the strongest of the clan, then of its allied clans).</summary>
+            public int HuntPartyMax { get; set; } = 4;
+            /// <summary>An attack needs hunters near the target (HuntRange cells) who want it dead: not its kin, intimacy with it under HuntWillingIntim.</summary>
+            public int HuntRange { get; set; } = 12;
+            public int HuntWillingIntim { get; set; } = 100;
+            /// <summary>The player ends the hunt on it by paying CompensationMonths salaries.</summary>
             public int CompensationMonths { get; set; } = 24;
             /// <summary>An NPC clan takes an NPC elder with RecruitChance a year.</summary>
             public float RecruitChance { get; set; } = 0.25f;
@@ -403,11 +415,17 @@ namespace MOD_nE7UL2.Mod
             Elders.HeadVotes = Math.Max(1, Elders.HeadVotes);
             Elders.HuntChance = Math.Max(0f, Math.Min(1f, Elders.HuntChance));
             Elders.HuntDeath = Math.Max(0f, Math.Min(1f, Elders.HuntDeath));
+            Elders.HuntDecay = Math.Max(0f, Math.Min(1f, Elders.HuntDecay));
+            Elders.HuntKillBonus = Math.Max(0f, Elders.HuntKillBonus);
+            Elders.HuntChanceMax = Math.Max(0f, Math.Min(1f, Elders.HuntChanceMax));
+            Elders.HuntDeathMin = Math.Max(0f, Math.Min(1f, Elders.HuntDeathMin));
+            Elders.HuntDeathMax = Math.Max(Elders.HuntDeathMin, Math.Min(1f, Elders.HuntDeathMax));
+            Elders.HuntPartyMax = Math.Max(1, Elders.HuntPartyMax);
+            Elders.HuntRange = Math.Max(1, Elders.HuntRange);
             Elders.RecruitChance = Math.Max(0f, Math.Min(1f, Elders.RecruitChance));
             Elders.InviteChance = Math.Max(0f, Math.Min(1f, Elders.InviteChance));
             Elders.ElderDeath = Math.Max(0f, Elders.ElderDeath);
             Elders.FleeLoyalty = Math.Max(1, Elders.FleeLoyalty);
-            Elders.HuntWins = Math.Max(1, Elders.HuntWins);
             Elders.AcceptIntim = Math.Max(1f, Elders.AcceptIntim);
             Elders.AcceptReputation = Math.Max(1f, Elders.AcceptReputation);
             Growth.MortalChance = Math.Max(0f, Math.Min(1f, Growth.MortalChance));

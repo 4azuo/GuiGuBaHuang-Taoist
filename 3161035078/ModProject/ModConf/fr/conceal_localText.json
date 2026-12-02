@@ -373,5 +373,20 @@
 		"id": -1000019081,
 		"key": "conceal_draw_state",
 		"en|ch|tc|kr": "Tracés ce mois-ci : {0} / {1}"
+	},
+	{
+		"id": -1000019082,
+		"key": "conceal_stalker_market_seller",
+		"en|ch|tc|kr": "« Ce trésor s'est vendu à bon prix au marché. Ces pierres spirituelles sont à moi maintenant. »"
+	},
+	{
+		"id": -1000019083,
+		"key": "conceal_stalker_market_seller_1",
+		"en|ch|tc|kr": "« Vendre des trésors à visage découvert… Pensais-tu que personne ne regardait ? »"
+	},
+	{
+		"id": -1000019084,
+		"key": "conceal_market_desc",
+		"en|ch|tc|kr": "Marché ouvert : tu vois les cultivateurs avec qui tu commerces (une offre ou une vente te les fait connaître), mais eux aussi te voient : vendre un objet précieux peut attirer des cultivateurs avides sur tes traces.\nGuilde des marchands (marché VIP, ventes anonymes) : la guilde se tient entre acheteur et vendeur, personne ne voit personne. Cela coûte des frais, mais nul ne sait qui porte les pierres spirituelles : plus sûr."
 	}
 ]

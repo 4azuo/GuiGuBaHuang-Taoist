@@ -34,6 +34,43 @@ namespace MOD_nE7UL2.Mod
         public static bool IsOpenRegister { get; private set; } = false;
         public static bool IsOpenMySellingList { get; private set; } = false;
         public static bool IsOpenMyDeals { get; private set; } = false;
+        /// <summary>The market list open is the VIP one (the merchant guild between buyer and seller: nobody seen).</summary>
+        public static bool IsOpenVipMarket { get; internal set; } = false;
+        /// <summary>The offers open are those of an anonymous listing of the player (the buyers not seen).</summary>
+        public static bool IsOpenAnonymousDeals { get; internal set; } = false;
+        /// <summary>The hidden NPC info (NpcConcealEvent) shows nobody: the anonymous part of the market is open.</summary>
+        public static bool IsAnonymousView => IsOpenVipMarket || IsOpenAnonymousDeals;
+
+        /// <summary>A trade through the anonymous part of the market: an anonymous listing or the VIP market.</summary>
+        public static bool IsAnonymousTrade(MarketItem item) => item == null || item.IsHidden || IsOpenVipMarket;
+
+        /// <summary>The merchant guild stands between the two (an anonymous listing, hidden NPC info on): nobody seen.</summary>
+        public static bool Veiled(MarketItem item) => item != null && item.IsHidden && NpcConcealEvent.Enabled;
+
+        /// <summary>
+        /// The name of the other one of a trade as the player knows it: "Unknown cultivator" through the merchant guild
+        /// (Veiled), else by the hidden NPC info (NpcConcealEvent.NameOf: the name once met).
+        /// </summary>
+        public static string NameIn(MarketItem item, WorldUnitBase u) =>
+            u == null ? string.Empty : u.IsPlayer() ? u.GetName() : Veiled(item) ? GameTool.LS("conceal_unknown") : NpcConcealEvent.NameOf(u);
+
+        /// <summary>A drama of a trade with the player: the two portraits, none through the merchant guild (Veiled).</summary>
+        private static void MarketDrama(MarketItem item, string key, WorldUnitBase left, WorldUnitBase right)
+        {
+            var options = new List<string> { GameTool.LS("other500020045") };
+            if (Veiled(item)) DramaHelper.OpenDrama1(GameTool.LS(key), options, null);
+            else DramaHelper.OpenDrama1(GameTool.LS(key), options, null, left, right);
+        }
+
+        /// <summary>
+        /// A contact in the open market (an offer, a deal): the other one is known from now on (NpcConcealEvent.Greet), not
+        /// through the merchant guild (anonymous).
+        /// </summary>
+        public static void Contact(MarketItem item, WorldUnitBase other)
+        {
+            if (other == null || other.IsPlayer() || IsAnonymousTrade(item)) return;
+            NpcConcealEvent.Greet(other);
+        }
 
         public const int MAX_PRICE = 100000000;
         public const int MIN_PRICE = 10;
@@ -114,6 +151,7 @@ namespace MOD_nE7UL2.Mod
         /// </summary>
         public static void AddNegotiatingItem(MarketItem prop, WorldUnitBase buyer, DataProps.PropsData negoProp, int count)
         {
+            if (buyer.IsPlayer()) Contact(prop, prop.Seller);
             var curDeal = GetBuyerDeal(prop, buyer);
             curDeal.Items.Add(new NegotiatingItem(curDeal)
             {
@@ -169,6 +207,7 @@ namespace MOD_nE7UL2.Mod
         /// </summary>
         public static void SetNegotiatingPrice(MarketItem prop, WorldUnitBase buyer, int value)
         {
+            if (buyer.IsPlayer()) Contact(prop, prop.Seller);
             var curDeal = GetBuyerDeal(prop, buyer);
             var spItem = curDeal.Items.FirstOrDefault(x => x.IsSpiritStones);
             if (spItem != null)
@@ -315,6 +354,9 @@ namespace MOD_nE7UL2.Mod
                 return;
             }
 
+            // the other bidders, before the listing and its offers leave the market
+            var rivals = seller.IsPlayer() ? item.Deals.Where(x => x != null && x != deal && x.IsValid).Select(x => x.Buyer).Where(x => x != null).ToList() : null;
+
             //cancel data for processing
             CancelWithoutMessage(item);
 
@@ -367,6 +409,13 @@ namespace MOD_nE7UL2.Mod
             //ok
             DebugHelper.WriteLine($"【{seller.GetName()}】→【{buyer.GetName()}】：「{itemInfo.name}」：OK：{price}／{string.Join(", ", deal.Items.Where(x => x.NegotiatingPropSoleId != null).Select(x => x.GetPropInfo().name))}");
             OK(seller, buyer, item);
+            // a deal in the open market: they met (the merchant guild keeps an anonymous listing anonymous)
+            if (!item.IsHidden)
+            {
+                if (seller.IsPlayer()) NpcConcealEvent.Greet(buyer);
+                if (buyer.IsPlayer()) NpcConcealEvent.Greet(seller);
+            }
+            if (seller.IsPlayer()) SellerStalkers(item, itemInfo.grade, buyer, rivals);
 
             //transfer money to seller
             buyer.AddUnitMoney(-price);
@@ -377,13 +426,36 @@ namespace MOD_nE7UL2.Mod
             Instance.BoughtItems[item.SoleId] = GameHelper.GetGameTotalMonth();
             RecordPrice(item.PropId, deal.TotalValue, item.Count);
             if (seller.IsPlayer() || buyer.IsPlayer())
-                TaoistLogEvent.Log(seller.IsPlayer() ? "log_market_sold" : "log_market_bought", item.Count, itemInfo.name, price, seller.IsPlayer() ? buyer.GetName() : seller.GetName());
+                TaoistLogEvent.Log(seller.IsPlayer() ? "log_market_sold" : "log_market_bought", item.Count, itemInfo.name, price, NameIn(item, seller.IsPlayer() ? buyer : seller));
 
             //transfer negotiated items to seller
             foreach (var ni in deal.Items.Where(x => !x.IsSpiritStones))
             {
                 TransferItem(seller, buyer, ni);
             }
+        }
+
+        /// <summary>
+        /// The player sold a precious item (grade &gt;= SellerStalkMinGrade) in the open market: the bidders who lost it and
+        /// the cultivators around the town heard of the spirit stones; the greedy ones (BattleAfterEvent.IsStalker) who find
+        /// the player (NpcConcealEvent.Finds) follow him, each by GetStalkedRate (S&amp;M MarketItemGetAttackedRate on top).
+        /// An anonymous listing (the merchant guild) is safe. Returns the stalkers added.
+        /// </summary>
+        public static int SellerStalkers(MarketItem item, int grade, WorldUnitBase buyer, List<WorldUnitBase> rivals)
+        {
+            if (item == null || item.IsHidden || SMLocalConfigsEvent.Instance.Configs.NoStalker || grade < Configs.SellerStalkMinGrade)
+                return 0;
+            var rate = SMLocalConfigsEvent.Instance.Calculate(Configs.GetStalkedRate, SMLocalConfigsEvent.Instance.Configs.MarketItemGetAttackedRate).Parse<float>();
+            var town = string.IsNullOrEmpty(item.TownId) ? null : item.Town;
+            var around = town == null ? new WorldUnitBase[0] : g.world.unit.GetUnitExact(town.GetOrigiPoint(), Configs.JoinRange).ToArray();
+            var stalkers = (rivals ?? new List<WorldUnitBase>()).Concat(around)
+                .Where(x => x != null && !x.isDie && !x.IsPlayer() && (buyer == null || x.GetUnitId() != buyer.GetUnitId()))
+                .GroupBy(x => x.GetUnitId()).Select(x => x.First())
+                .Where(x => !BattleAfterEvent.Instance.Stalkers.ContainsKey(x.GetUnitId()) && BattleAfterEvent.IsStalker(x) && NpcConcealEvent.Finds(x) && CommonTool.Random(0.00f, 100.00f).IsBetween(0.00f, rate))
+                .ToArray();
+            if (stalkers.Length > 0)
+                BattleAfterEvent.AddStalker(StalkReasonEnum.MarketSellerShowUp, stalkers);
+            return stalkers.Length;
         }
 
         //seller cancel
@@ -397,7 +469,7 @@ namespace MOD_nE7UL2.Mod
                 return;
             buyer.data.unitData.relationData.AddHate(seller.GetUnitId(), dealPropInfo.grade * 10);
             if (seller.IsPlayer() || buyer.IsPlayer())
-                DramaHelper.OpenDrama1(GameTool.LS("other500020080"), new List<string> { GameTool.LS("other500020045") }, null, buyer, seller);
+                MarketDrama(item, "other500020080", buyer, seller);
         }
 
         //seller try to dump buyer
@@ -411,7 +483,7 @@ namespace MOD_nE7UL2.Mod
                 return;
             buyer.data.unitData.relationData.AddHate(seller.GetUnitId(), dealPropInfo.grade * 10);
             if (seller.IsPlayer() || buyer.IsPlayer())
-                DramaHelper.OpenDrama1(GameTool.LS("other500020081"), new List<string> { GameTool.LS("other500020045") }, null, buyer, seller);
+                MarketDrama(item, "other500020081", buyer, seller);
         }
 
         //buyer cant pay for what he deals
@@ -425,7 +497,7 @@ namespace MOD_nE7UL2.Mod
                 return;
             seller.data.unitData.relationData.AddHate(buyer.GetUnitId(), dealPropInfo.grade * 10);
             if (seller.IsPlayer() || buyer.IsPlayer())
-                DramaHelper.OpenDrama1(GameTool.LS("other500020078"), new List<string> { GameTool.LS("other500020045") }, null, seller, buyer);
+                MarketDrama(item, "other500020078", seller, buyer);
         }
 
         //buyer try to dump seller
@@ -439,7 +511,7 @@ namespace MOD_nE7UL2.Mod
                 return;
             seller.data.unitData.relationData.AddHate(buyer.GetUnitId(), dealPropInfo.grade * 15);
             if (seller.IsPlayer() || buyer.IsPlayer())
-                DramaHelper.OpenDrama1(GameTool.LS("other500020088"), new List<string> { GameTool.LS("other500020045") }, null, seller, buyer);
+                MarketDrama(item, "other500020088", seller, buyer);
         }
 
         //buyer cancel
@@ -453,7 +525,7 @@ namespace MOD_nE7UL2.Mod
                 return;
             seller.data.unitData.relationData.AddHate(buyer.GetUnitId(), dealPropInfo.grade * 5);
             if (seller.IsPlayer() || buyer.IsPlayer())
-                DramaHelper.OpenDrama1(GameTool.LS("other500020093"), new List<string> { GameTool.LS("other500020045") }, null, seller, buyer);
+                MarketDrama(item, "other500020093", seller, buyer);
         }
 
         /// <summary>
@@ -468,7 +540,7 @@ namespace MOD_nE7UL2.Mod
             buyer.data.unitData.relationData.AddIntim(seller.GetUnitId(), dealPropInfo.grade * 5);
             if (seller.IsPlayer() || buyer.IsPlayer())
             {
-                DramaHelper.OpenDrama1(GameTool.LS("other500020079"), new List<string> { GameTool.LS("other500020045") }, null, seller, buyer);
+                MarketDrama(item, "other500020079", seller, buyer);
             }
             else if (item.Deals.Any(x => x.Buyer.IsPlayer()))
             {
@@ -763,7 +835,7 @@ namespace MOD_nE7UL2.Mod
                 {
                     var ui = new UICover<UITownMarket>(e.ui);
                     {
-                        ui.AddToolTipButton(ui.MidCol - 11, ui.MidRow - 1, GameTool.LS("other500020041"));
+                        ui.AddToolTipButton(ui.MidCol - 11, ui.MidRow - 1, GameTool.LS("other500020041") + "\n\n" + GameTool.LS("conceal_market_desc"));
                         ui.AddButton(ui.MidCol - 8, ui.MidRow - 1, () =>
                         {
                             // the town of the market open now (the cover could hold the UI object of an earlier opening)
@@ -776,7 +848,7 @@ namespace MOD_nE7UL2.Mod
                                     g.world.playerUnit.AddUnitMoney(-vipPrice);
                                     MapBuildPropertyEvent.AddBuildProperty(town, vipPrice);
                                     DebugHelper.WriteLine($"RealMarketEvent3: VIP {vipPrice} paid to {town.name} (budget {MapBuildPropertyEvent.GetBuildProperty(town)})");
-                                    OpenMarket(x => x.IsHidden || (x.GetPropInfo()?.grade ?? 0) >= 4);
+                                    OpenMarket(x => x.IsHidden || (x.GetPropInfo()?.grade ?? 0) >= 4, true);
                                 }
                                 else
                                 {
@@ -838,6 +910,7 @@ namespace MOD_nE7UL2.Mod
                     if (IsOpenMarket)
                     {
                         IsOpenMarket = false;
+                        IsOpenVipMarket = false;
                         IsOpenSellingList = false;
                         IsOpenNegotiatingList = false;
                     }
@@ -845,6 +918,7 @@ namespace MOD_nE7UL2.Mod
                     if (IsOpenMySellingList)
                     {
                         IsOpenMySellingList = false;
+                        IsOpenAnonymousDeals = false;
                         IsOpenMyDeals = false;
                     }
 
@@ -890,8 +964,9 @@ namespace MOD_nE7UL2.Mod
         /// <summary>
         /// Lists all matching listings.
         /// </summary>
-        private void OpenMarket(Func<MarketItem, bool> predicate)
+        private void OpenMarket(Func<MarketItem, bool> predicate, bool vip = false)
         {
+            IsOpenVipMarket = vip; // before UpdateUI: the hidden NPC info reads it
             var ui = g.ui.OpenUISafe<UINPCSearch>(UIType.NPCSearch);
             ui.InitData(new Vector2Int(0, 0));
             // a null listing (save file) or no town under the player: BugSplat 16, NullReferenceException in this filter
@@ -1058,8 +1133,8 @@ namespace MOD_nE7UL2.Mod
             var newPrice = curPrice + (curPrice * CommonTool.Random(0.05f, 0.20f)).FixValue(0, g.world.playerUnit.GetUnitMoney()).Parse<int>();
             SetNegotiatingPrice(selectedMarketItem, g.world.playerUnit, newPrice);
 
-            //stalker
-            if (!SMLocalConfigsEvent.Instance.Configs.NoStalker)
+            //stalker (the open market only: the merchant guild keeps the buyers of the anonymous part unknown)
+            if (!SMLocalConfigsEvent.Instance.Configs.NoStalker && !IsAnonymousTrade(selectedMarketItem))
             {
                 var getStalkedRate = SMLocalConfigsEvent.Instance.Calculate(Configs.GetStalkedRate, SMLocalConfigsEvent.Instance.Configs.MarketItemGetAttackedRate).Parse<float>();
                 BattleAfterEvent.AddStalker(StalkReasonEnum.MarketBuyerShowUp_SpiritStones,
@@ -1107,8 +1182,8 @@ namespace MOD_nE7UL2.Mod
                     {
                         AddNegotiatingItem(selectedMarketItem, g.world.playerUnit, prop, prop.propsCount);
 
-                        //stalker
-                        if (!SMLocalConfigsEvent.Instance.Configs.NoStalker)
+                        //stalker (the open market only)
+                        if (!SMLocalConfigsEvent.Instance.Configs.NoStalker && !IsAnonymousTrade(selectedMarketItem))
                         {
                             BattleAfterEvent.AddStalker(StalkReasonEnum.MarketBuyerShowUp_Items,
                                 selectedMarketItem.Deals
@@ -1247,6 +1322,10 @@ namespace MOD_nE7UL2.Mod
                 InfoDialog.Msg(GameTool.LS("other500020092"), GameTool.LS("other500020110"));
                 return;
             }
+
+            // the offers of an open listing: the player meets the buyers (known from now on); an anonymous one shows nobody
+            IsOpenAnonymousDeals = selectedMarketItem.IsHidden;
+            foreach (var b in buyers) Contact(selectedMarketItem, b);
 
             // Mở UI NPC Search
             var ui = g.ui.OpenUISafe<UINPCSearch>(UIType.NPCSearch);

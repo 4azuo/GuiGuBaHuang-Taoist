@@ -660,24 +660,9 @@
 		"en|ch|tc|kr": "Du bist jetzt Schutzältester von {0} (Sold {1:#,##0} im Monat)."
 	},
 	{
-		"id": "-1000015219",
-		"key": "elder_hunt_ask",
-		"en|ch|tc|kr": "{0} von {1} stellt sich dir in den Weg: \"Deserteur! Der Clan vergibt nicht.\" ({2}/{3} Angriffe abgewehrt)"
-	},
-	{
 		"id": "-1000015221",
 		"key": "elder_hunt_pay",
 		"en|ch|tc|kr": "{0:#,##0} Geistersteine zahlen und die Sache beilegen"
-	},
-	{
-		"id": "-1000015222",
-		"key": "elder_hunt_won",
-		"en|ch|tc|kr": "Du hast den Jäger von {0} abgewehrt ({1}/{2})."
-	},
-	{
-		"id": "-1000015223",
-		"key": "elder_hunt_ended",
-		"en|ch|tc|kr": "Du hast die Jäger von {0} zu oft abgewehrt: der Clan gibt die Jagd auf."
 	},
 	{
 		"id": "-1000015224",
@@ -1088,5 +1073,65 @@
 		"id": "-1000015309",
 		"key": "elder_card_accept",
 		"en|ch|tc|kr": "{0:#,##0}/Monat · nimmt an: {1}%"
+	},
+	{
+		"id": "-1000015319",
+		"key": "elder_hunt_no_money",
+		"en|ch|tc|kr": "Du hast nicht genug Geistersteine."
+	},
+	{
+		"id": "-1000015219",
+		"key": "elder_hunt_ask",
+		"en|ch|tc|kr": "{0} von {1} versperren dir den Weg: \"Verräter! Der Clan vergibt nicht.\" (abgewehrte Angriffe: {2}, gefallene Jäger: {3})"
+	},
+	{
+		"id": "-1000015222",
+		"key": "elder_hunt_won",
+		"en|ch|tc|kr": "Du hast die Jäger von {0} abgewehrt ({1} Angriffe abgewehrt, {2} Jäger gefallen). Sie werden wiederkommen, und zwar mehr."
+	},
+	{
+		"id": "-1000015310",
+		"key": "log_clan_elder_hunter_fell",
+		"en|ch|tc|kr": "{0}: {1} von {2} fiel bei der Jagd auf den Verräter {3}; der Hass des Clans wächst."
+	},
+	{
+		"id": "-1000015311",
+		"key": "log_clan_elder_pardoned",
+		"en|ch|tc|kr": "{0}: {1} begnadigt {2}; die Jagd ist vorbei."
+	},
+	{
+		"id": "-1000015312",
+		"key": "elder_hunts_button",
+		"en|ch|tc|kr": "Gejagte Verräter ({0})"
+	},
+	{
+		"id": "-1000015313",
+		"key": "elder_hunts_title",
+		"en|ch|tc|kr": "Von den Clans von {0} gejagte Verräter"
+	},
+	{
+		"id": "-1000015315",
+		"key": "elder_hunts_none",
+		"en|ch|tc|kr": "Kein Clan dieser Stadt jagt jemanden."
+	},
+	{
+		"id": "-1000015316",
+		"key": "elder_hunts_by",
+		"en|ch|tc|kr": "Gejagt von {0}"
+	},
+	{
+		"id": "-1000015318",
+		"key": "elder_hunt_pardon",
+		"en|ch|tc|kr": "Begnadigen"
+	},
+	{
+		"id": "-1000015314",
+		"key": "elder_hunts_rules",
+		"en|ch|tc|kr": "Ein Clan jagt einen Verräter (Deserteur, Überläufer), bis {0} Monate ohne getöteten Jäger vergehen. Ein Angriff braucht Jäger in der Nähe des Verräters, die ihn tot sehen wollen (keine Verwandten, keine Freunde). Jeder abgewehrte Angriff bringt mehr Jäger; jeder getötete Jäger lässt den Hass des Clans wachsen und die Jagd von vorn beginnen. Je länger der Verräter verborgen bleibt, desto schwerer wird die Jagd."
+	},
+	{
+		"id": "-1000015317",
+		"key": "elder_hunts_line",
+		"en|ch|tc|kr": "{0} Monate, abgewehrt {1}, gefallen {2}, {3:0.0}%/Monat, {4} Jäger in der Nähe"
 	}
 ]

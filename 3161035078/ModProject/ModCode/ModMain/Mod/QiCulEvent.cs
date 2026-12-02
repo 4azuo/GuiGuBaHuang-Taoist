@@ -12,10 +12,11 @@ using UnityEngine;
 namespace MOD_nE7UL2.Mod
 {
     /// <summary>
-    /// Qi cultivation: units with full exp accumulate Qi (from SP) which gives Atk/HP/MP bonuses; Qi can be transferred.
+    /// Qi cultivation: units with full exp accumulate Qi (from SP) which gives Atk/HP/MP bonuses; Qi can be transferred
+    /// (what may happen then: QiCulEvent.Transfer.cs).
     /// </summary>
     [Cache(ModConst.QI_CUL_EVENT)]
-    public class QiCulEvent : ModEvent
+    public partial class QiCulEvent : ModEvent
     {
         public static QiCulEvent Instance { get; set; }
 
@@ -83,8 +84,9 @@ namespace MOD_nE7UL2.Mod
                             ModTextHelper.LSF("ui_mp", UnitModifyHelper.GetQiAdjMp(uiBase.unit))), Color.white, NpcConceal.PATH_INNER);
                         NpcInfoBar.Button(ui, () =>
                         {
-                            QiTransmit(g.world.playerUnit, uiBase.unit);
+                            var npc = uiBase.unit;
                             g.ui.CloseUI(uiBase);
+                            AskGive(npc);
                         }, GameTool.LS("other500020071"), () => CanTransmit(g.world.playerUnit, uiBase.unit));
                         if (!uiBase.unit.isDie &&
                             LastYearReceiveQi != GameHelper.GetGameYear() &&
@@ -93,9 +95,9 @@ namespace MOD_nE7UL2.Mod
                         {
                             NpcInfoBar.Button(ui, () =>
                             {
-                                LastYearReceiveQi = GameHelper.GetGameYear();
-                                QiTransmit(uiBase.unit, g.world.playerUnit);
+                                var master = uiBase.unit;
                                 g.ui.CloseUI(uiBase);
+                                ReceiveFromMaster(master);
                             }, GameTool.LS("other500020072"), () => CanTransmit(uiBase.unit, g.world.playerUnit));
                         }
                     }
@@ -107,23 +109,5 @@ namespace MOD_nE7UL2.Mod
         public static bool CanTransmit(WorldUnitBase from, WorldUnitBase to) =>
             Instance != null && from != null && to != null && !from.isDie && !to.isDie
             && Instance.Qi.TryGetValue(from.GetUnitId(), out var q) && q > 0 && Instance.Qi.ContainsKey(to.GetUnitId());
-
-        /// <summary>
-        /// Moves about 10 % of the sender Qi to the receiver (scaled by the receiver talent).
-        /// </summary>
-        public static void QiTransmit(WorldUnitBase fwunit, WorldUnitBase twunit)
-        {
-            var fwunitId = fwunit.GetUnitId();
-            var twunitId = twunit.GetUnitId();
-            var oldFqi = Instance.Qi[fwunitId];
-            double fqi = (oldFqi / 10d) * CommonTool.Random(0.8f, 1.1f);
-            var insightRate = twunit.GetDynProperty(UnitDynPropertyEnum.Talent).value / 100f;
-            double tqi = fqi * insightRate * CommonTool.Random(0.8f, 1.1f);
-            Instance.Qi[fwunitId] -= fqi.Parse<long>();
-            Instance.Qi[twunitId] += tqi.Parse<long>();
-
-            DramaTool.OpenDrama(QI_TRANSFER_DRAMA);
-            InfoDialog.Msg(GameTool.LS("ui_qi_transfer"), ModTextHelper.LSF("ui_qi_change", oldFqi, Instance.Qi[fwunitId]));
-        }
     }
 }

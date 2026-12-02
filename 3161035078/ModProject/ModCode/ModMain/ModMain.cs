@@ -55,6 +55,7 @@ namespace MOD_nE7UL2
             MOD_nE7UL2.Mod.BattleConfig.Load(modId);
             MOD_nE7UL2.Mod.MarketItemConfig.Load(modId);
             MOD_nE7UL2.Mod.MapBuildBattleConfig.Load(modId);
+            MOD_nE7UL2.Mod.PursuitConfig.Load(modId);
             MOD_nE7UL2.Mod.InflationaryConfig.Load(modId);
             MOD_nE7UL2.Mod.BankAccountConfig.Load(modId);
             MOD_nE7UL2.Mod.CustomRefineConfig.Load(modId);

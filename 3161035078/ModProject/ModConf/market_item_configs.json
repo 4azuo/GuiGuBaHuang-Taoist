@@ -6,7 +6,8 @@
 		"SellerJoinMarketRate / BuyerJoinMarketRate: chances in % a month (S&M MarketItemNpcJoinRate on top).",
 		"SellRateDependOnGrade: chance in % that a seller puts up an item = (7 - item level) x this. BuyRateDependOnGrade: chance in % of a bid = item level x this.",
 		"GetDealRate: chance in % a month of a deal = this x best bid / price. CancelDealOnMonth: chance in % a month that the seller takes the item back = this x months on sale.",
-		"CancelDealLastMinuteRate, HiddenRate (seller hides the name), GetStalkedRate (S&M MarketItemGetAttackedRate on top): chances in %."
+		"CancelDealLastMinuteRate, HiddenRate (seller hides the name), GetStalkedRate (S&M MarketItemGetAttackedRate on top): chances in %.",
+		"SellerStalkMinGrade: the player sells an item of this grade or more in the open market (not anonymous): the losing bidders and the cultivators around the town may stalk him (GetStalkedRate each)."
 	],
 	"JoinRange": 3,
 	"SellerJoinMarketRate": 8.00,
@@ -17,5 +18,6 @@
 	"CancelDealOnMonth": 3.00,
 	"CancelDealLastMinuteRate": 8.00,
 	"HiddenRate": 20.00,
-	"GetStalkedRate": 10.00
+	"GetStalkedRate": 10.00,
+	"SellerStalkMinGrade": 4
 }

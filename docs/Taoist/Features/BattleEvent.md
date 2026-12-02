@@ -65,6 +65,15 @@ Drama texts use `ModTextHelper.RandomLS` (random variants of a key).
 
 `StalkerFee = max(CalculateInflationary(500 x grade), player money / 10)`. Option 2 of the drama: enough money -> the money goes to the stalker, its joined units are removed from the battle (no kill rewards), log `log_stalker_paid`, drama `battleevent480110612`; not enough -> `battleevent480110613` and the fight goes on.
 
+## The law of the towns (`BattleEvent.TownLaw.cs`, 6.5.0)
+
+Settings: `pursuit_configs.json`, `TownLaw` (`Enabled`, `OverwhelmPower` 3, `Range` 12, `MaxDefenders` 4, `JoinSeconds` 3, `MasterHate` 100).
+
+- `TownLawStart` (OnBattleStart): a real, joinable battle against a world NPC (`g.world.battle.data.npcUnit`) while the player stands in a town or a sect is the player's attack, unless the mod that started it set `TownLawExempt` (the hunters of a clan ambushing the player, a clan war, a story fight, the massacre of a town) or an autotest runs (`TownLawInTests` turns it on). The defenders: the town's master and guardians (a sect: its members) within `Range` cells of the player, not the victim nor the player's team, the strongest `MaxDefenders`. They step in when `Intervenes(attackers, defenders)`: they exist and the player's side (the player and its team) has less than `OverwhelmPower` x their power; a far stronger player is left alone.
+- `TownLawSecond` (each second): `JoinSeconds` after the start the defenders join on the enemy side (`NPCJoin`), drama `town_law_intervene` ("Fight on"; TG-102 answers it through `AutoTestRunner.AnswerDramas`: no step runs while the drama pauses the battle).
+- `TownLawEnd` (battle end): the master of the town of the fight (not a guardian who is the master of another town; nobody in a sect) loses `MasterHate` intimacy with the player; Taoist log `log_town_law`.
+- NPC hunters (clan hunts, bounties) attack a target in a town only when `Pursuit.DaresInTown`: a realm above it, `Trail.DarePower` x its power and so strong that the defenders would not step in; otherwise they wait outside. So the law only ever catches the player.
+
 ## Notes
 
 - `ModBattleEvent.School` / `Town` are the sect / town at the player's map position when the battle starts. Until 2026-11-19 these two rolls also required `DungeonHelper.IsArena()` (dungeon 24), which `IsJoinableBattle()` excludes, so they never happened.
@@ -76,4 +85,4 @@ Drama texts use `ModTextHelper.RandomLS` (random variants of a key).
 
 ## Tests
 
-TB-07.
+TB-07, TG-102 (the law of the towns); `FormulaTests.Pursuit_Formulas` (`Intervenes`).

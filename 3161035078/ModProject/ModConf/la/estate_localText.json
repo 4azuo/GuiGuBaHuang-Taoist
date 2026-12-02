@@ -660,24 +660,9 @@
 		"en|ch|tc|kr": "Nunc senior custos {0} es (stipendium {1:#,##0} in mense)."
 	},
 	{
-		"id": "-1000015219",
-		"key": "elder_hunt_ask",
-		"en|ch|tc|kr": "{0} gentis {1} viam tibi obstruit: \"Desertor! Gens non ignoscit.\" ({2}/{3} impetus repulsi)"
-	},
-	{
 		"id": "-1000015221",
 		"key": "elder_hunt_pay",
 		"en|ch|tc|kr": "{0:#,##0} lapides spiritales solvere ut res componatur"
-	},
-	{
-		"id": "-1000015222",
-		"key": "elder_hunt_won",
-		"en|ch|tc|kr": "Venatorem {0} repulisti ({1}/{2})."
-	},
-	{
-		"id": "-1000015223",
-		"key": "elder_hunt_ended",
-		"en|ch|tc|kr": "Venatores {0} saepius repulisti: gens venationem omittit."
 	},
 	{
 		"id": "-1000015224",
@@ -1088,5 +1073,65 @@
 		"id": "-1000015309",
 		"key": "elder_card_accept",
 		"en|ch|tc|kr": "{0:#,##0}/mense · accipit {1}%"
+	},
+	{
+		"id": "-1000015319",
+		"key": "elder_hunt_no_money",
+		"en|ch|tc|kr": "Lapides spiritales non satis habes."
+	},
+	{
+		"id": "-1000015219",
+		"key": "elder_hunt_ask",
+		"en|ch|tc|kr": "{0} gentis {1} viam tibi obstruunt: \"Proditor! Gens non ignoscit.\" (impetus repulsi: {2}, venatores caesi: {3})"
+	},
+	{
+		"id": "-1000015222",
+		"key": "elder_hunt_won",
+		"en|ch|tc|kr": "Venatores gentis {0} repulisti ({1} impetus repulsi, {2} venatores caesi). Redibunt, et plures."
+	},
+	{
+		"id": "-1000015310",
+		"key": "log_clan_elder_hunter_fell",
+		"en|ch|tc|kr": "{0}: {1} gentis {2} cecidit proditorem {3} persequens; odium gentis crescit."
+	},
+	{
+		"id": "-1000015311",
+		"key": "log_clan_elder_pardoned",
+		"en|ch|tc|kr": "{0}: {1} {2} ignoscit; venatio finita est."
+	},
+	{
+		"id": "-1000015312",
+		"key": "elder_hunts_button",
+		"en|ch|tc|kr": "Proditores persecuti ({0})"
+	},
+	{
+		"id": "-1000015313",
+		"key": "elder_hunts_title",
+		"en|ch|tc|kr": "Proditores a gentibus {0} persecuti"
+	},
+	{
+		"id": "-1000015315",
+		"key": "elder_hunts_none",
+		"en|ch|tc|kr": "Nulla gens huius oppidi quemquam persequitur."
+	},
+	{
+		"id": "-1000015316",
+		"key": "elder_hunts_by",
+		"en|ch|tc|kr": "A {0} persecutus"
+	},
+	{
+		"id": "-1000015318",
+		"key": "elder_hunt_pardon",
+		"en|ch|tc|kr": "Ignoscere"
+	},
+	{
+		"id": "-1000015314",
+		"key": "elder_hunts_rules",
+		"en|ch|tc|kr": "Gens proditorem (desertorem, transfugam) persequitur donec {0} menses sine venatore caeso transeant. Impetus venatores prope proditorem postulat qui eum mortuum velint (non cognatos, non amicos). Quisque impetus repulsus plures venatores adducit; quisque venator caesus odium gentis auget et venationem renovat. Quo diutius proditor latet, eo difficilius invenitur."
+	},
+	{
+		"id": "-1000015317",
+		"key": "elder_hunts_line",
+		"en|ch|tc|kr": "{0} menses, repulsi {1}, caesi {2}, {3:0.0}%/mense, {4} venatores prope"
 	}
 ]

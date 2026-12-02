@@ -46,5 +46,381 @@
 		"ch": "凝神引导真气",
 		"tc": "凝神引導真氣",
 		"kr": "기의 흐름에 집중한다"
+	},
+	{
+		"id": "-1000020000",
+		"key": "qi_master_weak",
+		"en": "{0} lays a palm on your back, then stops. Their face has gone pale: their own Qi runs low. \"It is nothing... sit still.\"",
+		"ch": "{0}将手掌贴上你的后背，却又停住。对方面色发白：自身真气已然不足。“无妨……坐好。”",
+		"tc": "{0}將手掌貼上你的後背，卻又停住。對方面色發白：自身真氣已然不足。「無妨……坐好。」",
+		"kr": "{0}이(가) 네 등에 손바닥을 댔다가 멈춘다. 얼굴이 창백하다: 자신의 진기가 부족하다. \"괜찮다... 가만히 있거라.\""
+	},
+	{
+		"id": "-1000020001",
+		"key": "qi_master_insists",
+		"en": "{0} is drained, their meridians close to empty, yet they will not hear of stopping: \"A master gives what a master has. Take it.\" Doing so may cripple them for a long while.",
+		"ch": "{0}真气几近枯竭，经脉空虚，却不肯罢手：“为师有多少，便给多少。收下。”如此一来，恐怕会让对方重伤许久。",
+		"tc": "{0}真氣幾近枯竭，經脈空虛，卻不肯罷手：「為師有多少，便給多少。收下。」如此一來，恐怕會讓對方重傷許久。",
+		"kr": "{0}의 진기는 거의 바닥나 경맥이 비어 가는데도 멈추려 하지 않는다: \"스승은 가진 만큼 주는 법이다. 받아라.\" 그렇게 하면 오랫동안 중상을 입을지도 모른다."
+	},
+	{
+		"id": "-1000020002",
+		"key": "qi_master_accept",
+		"en": "Accept the Qi",
+		"ch": "接受真气",
+		"tc": "接受真氣",
+		"kr": "진기를 받는다"
+	},
+	{
+		"id": "-1000020003",
+		"key": "qi_master_decline",
+		"en": "Decline: rest first, master",
+		"ch": "婉拒：师父先歇息吧",
+		"tc": "婉拒：師父先歇息吧",
+		"kr": "사양한다: 스승님 먼저 쉬십시오"
+	},
+	{
+		"id": "-1000020004",
+		"key": "qi_master_stop",
+		"en": "Stop them, whatever it takes",
+		"ch": "无论如何都要拦住师父",
+		"tc": "無論如何都要攔住師父",
+		"kr": "무슨 수를 써서라도 말린다"
+	},
+	{
+		"id": "-1000020005",
+		"key": "qi_scheme_sensed",
+		"en": "As {0}'s Qi touches your meridians, your spirit sense stirs: the current does not flow in, it pulls. This is no gift.",
+		"ch": "{0}的真气触及你经脉的一刹那，你的神识一动：这股气流不是在注入，而是在抽取。这绝非馈赠。",
+		"tc": "{0}的真氣觸及你經脈的一剎那，你的神識一動：這股氣流不是在注入，而是在抽取。這絕非饋贈。",
+		"kr": "{0}의 진기가 경맥에 닿는 순간 신식이 꿈틀한다: 이 기류는 흘러드는 것이 아니라 빨아들이고 있다. 이것은 선물이 아니다."
+	},
+	{
+		"id": "-1000020006",
+		"key": "qi_scheme_o1",
+		"en": "Cut the flow at once",
+		"ch": "立刻切断气流",
+		"tc": "立刻切斷氣流",
+		"kr": "즉시 기류를 끊는다"
+	},
+	{
+		"id": "-1000020007",
+		"key": "qi_scheme_o2",
+		"en": "Turn the current back on them",
+		"ch": "反将气流逆转回去",
+		"tc": "反將氣流逆轉回去",
+		"kr": "기류를 거꾸로 되돌린다"
+	},
+	{
+		"id": "-1000020008",
+		"key": "qi_scheme_o3",
+		"en": "Break with this master",
+		"ch": "与此师恩断义绝",
+		"tc": "與此師恩斷義絕",
+		"kr": "이 스승과 연을 끊는다"
+	},
+	{
+		"id": "-1000020009",
+		"key": "qi_cut",
+		"en": "You tear your meridians free of {0}'s palm. Neither of you says a word; nothing will be the same.",
+		"ch": "你猛然挣脱{0}的掌心。双方都没说话，但一切已不复从前。",
+		"tc": "你猛然掙脫{0}的掌心。雙方都沒說話，但一切已不復從前。",
+		"kr": "{0}의 손바닥에서 경맥을 떼어낸다. 둘 다 말이 없지만, 이제 예전 같을 수는 없다."
+	},
+	{
+		"id": "-1000020010",
+		"key": "qi_cut_npc",
+		"en": "Halfway through, {0} starts to draw more than you give. Your spirit sense warns you in time and you pull away.",
+		"ch": "进行到一半，{0}开始索取多于你给出的真气。神识及时示警，你抽身而退。",
+		"tc": "進行到一半，{0}開始索取多於你給出的真氣。神識及時示警，你抽身而退。",
+		"kr": "절반쯤 지났을 때 {0}이(가) 네가 주는 것보다 더 많이 빨아들이기 시작한다. 신식이 제때 경고해 몸을 뺀다."
+	},
+	{
+		"id": "-1000020011",
+		"key": "qi_turned",
+		"en": "You seize the current and drive it back: {1:#,##0} Qi flows out of {0} into you. Their eyes burn with hatred.",
+		"ch": "你抓住气流反向逼回：{1:#,##0}点真气自{0}体内涌入你身。对方眼中燃起恨意。",
+		"tc": "你抓住氣流反向逼回：{1:#,##0}點真氣自{0}體內湧入你身。對方眼中燃起恨意。",
+		"kr": "기류를 붙잡아 되돌린다: {1:#,##0}의 진기가 {0}에게서 네게로 흘러든다. 그의 눈에 증오가 타오른다."
+	},
+	{
+		"id": "-1000020012",
+		"key": "qi_turn_failed",
+		"en": "You try to turn the current, but {0} is stronger: {1:#,##0} of your Qi is torn away.",
+		"ch": "你试图逆转气流，但{0}更强：你被夺走了{1:#,##0}点真气。",
+		"tc": "你試圖逆轉氣流，但{0}更強：你被奪走了{1:#,##0}點真氣。",
+		"kr": "기류를 되돌리려 했지만 {0}이(가) 더 강하다: 진기 {1:#,##0}을 빼앗겼다."
+	},
+	{
+		"id": "-1000020013",
+		"key": "qi_left_master",
+		"en": "You stand, bow once, and walk out. {0} is no longer your master.",
+		"ch": "你起身，一拜，转身离去。{0}从此不再是你的师父。",
+		"tc": "你起身，一拜，轉身離去。{0}從此不再是你的師父。",
+		"kr": "일어나 한 번 절하고 걸어 나간다. {0}은(는) 더 이상 너의 스승이 아니다."
+	},
+	{
+		"id": "-1000020014",
+		"key": "qi_siphoned",
+		"en": "Something is wrong. When {0} lifts their palm, you are weaker, not stronger: {1:#,##0} of your Qi is gone.",
+		"ch": "不对劲。{0}收回手掌时，你非但没有变强，反而虚弱了：你失去了{1:#,##0}点真气。",
+		"tc": "不對勁。{0}收回手掌時，你非但沒有變強，反而虛弱了：你失去了{1:#,##0}點真氣。",
+		"kr": "뭔가 이상하다. {0}이(가) 손을 거두자 강해지기는커녕 약해졌다: 진기 {1:#,##0}이 사라졌다."
+	},
+	{
+		"id": "-1000020015",
+		"key": "qi_tainted",
+		"en": "{0}'s Qi settles in you ({1:#,##0}), heavy and cold. At night you hear a voice that is not yours.",
+		"ch": "{0}的真气沉入你体内（{1:#,##0}），沉重而阴冷。夜里，你听见一个不属于自己的声音。",
+		"tc": "{0}的真氣沉入你體內（{1:#,##0}），沉重而陰冷。夜裡，你聽見一個不屬於自己的聲音。",
+		"kr": "{0}의 진기가 네 안에 가라앉는다 ({1:#,##0}), 무겁고 차갑게. 밤이면 네 것이 아닌 목소리가 들린다."
+	},
+	{
+		"id": "-1000020016",
+		"key": "qi_src_taint",
+		"en": "a tainted Qi",
+		"ch": "被污染的真气",
+		"tc": "被污染的真氣",
+		"kr": "오염된 진기"
+	},
+	{
+		"id": "-1000020017",
+		"key": "qi_received",
+		"en": "{0} received {1:#,##0} Qi.",
+		"ch": "{0}获得了{1:#,##0}点真气。",
+		"tc": "{0}獲得了{1:#,##0}點真氣。",
+		"kr": "{0}이(가) 진기 {1:#,##0}을 얻었다."
+	},
+	{
+		"id": "-1000020018",
+		"key": "qi_msg_strain",
+		"en": "{0} is drained by the effort and loses much of their strength.",
+		"ch": "{0}因此元气大伤，气力大减。",
+		"tc": "{0}因此元氣大傷，氣力大減。",
+		"kr": "{0}은(는) 기력을 크게 소모해 힘이 많이 빠졌다."
+	},
+	{
+		"id": "-1000020019",
+		"key": "qi_msg_injury",
+		"en": "{0} collapses: they gave more than they had and are badly hurt.",
+		"ch": "{0}倒了下去：付出的超出了自身所有，身受重伤。",
+		"tc": "{0}倒了下去：付出的超出了自身所有，身受重傷。",
+		"kr": "{0}이(가) 쓰러진다: 가진 것보다 더 많이 주어 중상을 입었다."
+	},
+	{
+		"id": "-1000020020",
+		"key": "qi_msg_backfire",
+		"en": "The Qi does not take in {0}: it lashes through the meridians and most of it is lost.",
+		"ch": "真气无法被{0}吸纳：它在经脉中乱窜，大半散失。",
+		"tc": "真氣無法被{0}吸納：它在經脈中亂竄，大半散失。",
+		"kr": "진기가 {0}에게 자리 잡지 못하고 경맥을 휘젓다 대부분 흩어졌다."
+	},
+	{
+		"id": "-1000020021",
+		"key": "qi_msg_empower",
+		"en": "An empowerment: the Qi opens {0}'s meridians wide and settles far more deeply than expected.",
+		"ch": "醍醐灌顶：真气冲开{0}的经脉，沉淀得远比预想更深。",
+		"tc": "醍醐灌頂：真氣衝開{0}的經脈，沉澱得遠比預想更深。",
+		"kr": "관정: 진기가 {0}의 경맥을 활짝 열고 예상보다 훨씬 깊이 자리 잡았다."
+	},
+	{
+		"id": "-1000020022",
+		"key": "qi_give_ask",
+		"en": "You sit facing {0}. Your Qi: {1:#,##0}. {2}How much do you pass on?",
+		"ch": "你与{0}相对而坐。你的真气：{1:#,##0}。{2}要传多少？",
+		"tc": "你與{0}相對而坐。你的真氣：{1:#,##0}。{2}要傳多少？",
+		"kr": "{0}과(와) 마주 앉는다. 너의 진기: {1:#,##0}. {2}얼마나 전할까?"
+	},
+	{
+		"id": "-1000020023",
+		"key": "qi_give_low",
+		"en": "Your own reserves are low: giving will cost you. ",
+		"ch": "你自身的储备已经不足：传功会伤及自身。",
+		"tc": "你自身的儲備已經不足：傳功會傷及自身。",
+		"kr": "네 진기 비축이 부족하다: 전하면 몸이 상할 것이다. "
+	},
+	{
+		"id": "-1000020024",
+		"key": "qi_give_o1",
+		"en": "A little (5%)",
+		"ch": "少许（5%）",
+		"tc": "少許（5%）",
+		"kr": "조금 (5%)"
+	},
+	{
+		"id": "-1000020025",
+		"key": "qi_give_o2",
+		"en": "As usual (10%)",
+		"ch": "照常（10%）",
+		"tc": "照常（10%）",
+		"kr": "평소대로 (10%)"
+	},
+	{
+		"id": "-1000020026",
+		"key": "qi_give_o3",
+		"en": "All I can spare (25%, it will hurt)",
+		"ch": "倾囊相授（25%，会伤及自身）",
+		"tc": "傾囊相授（25%，會傷及自身）",
+		"kr": "아낌없이 (25%, 몸이 상한다)"
+	},
+	{
+		"id": "-1000020027",
+		"key": "qi_give_o4",
+		"en": "Not now",
+		"ch": "改日再说",
+		"tc": "改日再說",
+		"kr": "지금은 말자"
+	},
+	{
+		"id": "-1000020028",
+		"key": "log_qi_normal",
+		"en": "{0} passed Qi to {1} ({2:#,##0}).",
+		"ch": "{0}向{1}传功（{2:#,##0}）。",
+		"tc": "{0}向{1}傳功（{2:#,##0}）。",
+		"kr": "{0}이(가) {1}에게 진기를 전했다 ({2:#,##0})."
+	},
+	{
+		"id": "-1000020029",
+		"key": "log_qi_empower",
+		"en": "{0} empowered {1}: the Qi settled deep ({2:#,##0}).",
+		"ch": "{0}为{1}醍醐灌顶，真气深植（{2:#,##0}）。",
+		"tc": "{0}為{1}醍醐灌頂，真氣深植（{2:#,##0}）。",
+		"kr": "{0}이(가) {1}에게 관정했다: 진기가 깊이 자리 잡았다 ({2:#,##0})."
+	},
+	{
+		"id": "-1000020030",
+		"key": "log_qi_backfire",
+		"en": "The Qi of {0} backfired in {1}: most of it was lost ({2:#,##0} kept).",
+		"ch": "{0}的真气在{1}体内反噬，大半散失（仅存{2:#,##0}）。",
+		"tc": "{0}的真氣在{1}體內反噬，大半散失（僅存{2:#,##0}）。",
+		"kr": "{0}의 진기가 {1}의 몸에서 반발했다: 대부분 흩어졌다 ({2:#,##0} 남음)."
+	},
+	{
+		"id": "-1000020031",
+		"key": "log_qi_strain",
+		"en": "{0} strained themselves passing Qi to {1}.",
+		"ch": "{0}为向{1}传功而元气大伤。",
+		"tc": "{0}為向{1}傳功而元氣大傷。",
+		"kr": "{0}이(가) {1}에게 진기를 전하느라 기력을 크게 소모했다."
+	},
+	{
+		"id": "-1000020032",
+		"key": "log_qi_injury",
+		"en": "{0} was badly hurt passing Qi to {1}.",
+		"ch": "{0}向{1}传功，身受重伤。",
+		"tc": "{0}向{1}傳功，身受重傷。",
+		"kr": "{0}이(가) {1}에게 진기를 전하다 중상을 입었다."
+	},
+	{
+		"id": "-1000020033",
+		"key": "log_qi_spared",
+		"en": "You spared {0} a transfer of Qi they could not afford; they are touched.",
+		"ch": "你没让{0}勉强传功，对方深为感动。",
+		"tc": "你沒讓{0}勉強傳功，對方深為感動。",
+		"kr": "{0}이(가) 감당 못 할 전공을 말렸다; 그는 감동했다."
+	},
+	{
+		"id": "-1000020034",
+		"key": "log_qi_siphon",
+		"en": "{0} drained {2:#,##0} Qi from {1} under the cover of a transfer.",
+		"ch": "{0}借传功之名，从{1}身上夺走{2:#,##0}点真气。",
+		"tc": "{0}借傳功之名，從{1}身上奪走{2:#,##0}點真氣。",
+		"kr": "{0}이(가) 전공을 핑계로 {1}에게서 진기 {2:#,##0}을 빼앗았다."
+	},
+	{
+		"id": "-1000020035",
+		"key": "log_qi_taint",
+		"en": "{0} passed {1} a tainted Qi ({2:#,##0}): a seed of a heart demon.",
+		"ch": "{0}传给{1}的真气暗藏污秽（{2:#,##0}）：种下了心魔之种。",
+		"tc": "{0}傳給{1}的真氣暗藏污穢（{2:#,##0}）：種下了心魔之種。",
+		"kr": "{0}이(가) {1}에게 오염된 진기를 전했다 ({2:#,##0}): 심마의 씨앗이다."
+	},
+	{
+		"id": "-1000020036",
+		"key": "log_qi_cut",
+		"en": "You sensed the scheme of {0} and cut the flow of Qi.",
+		"ch": "你察觉{0}的图谋，切断了气流。",
+		"tc": "你察覺{0}的圖謀，切斷了氣流。",
+		"kr": "{0}의 흉계를 알아채고 기류를 끊었다."
+	},
+	{
+		"id": "-1000020037",
+		"key": "log_qi_turned",
+		"en": "You turned {0}'s scheme back on them and took {1:#,##0} Qi.",
+		"ch": "你将{0}的图谋反制回去，夺得{1:#,##0}点真气。",
+		"tc": "你將{0}的圖謀反制回去，奪得{1:#,##0}點真氣。",
+		"kr": "{0}의 흉계를 되돌려 진기 {1:#,##0}을 빼앗았다."
+	},
+	{
+		"id": "-1000020038",
+		"key": "log_qi_turn_failed",
+		"en": "You tried to turn {0}'s scheme back and lost {1:#,##0} Qi.",
+		"ch": "你试图反制{0}的图谋，反失{1:#,##0}点真气。",
+		"tc": "你試圖反制{0}的圖謀，反失{1:#,##0}點真氣。",
+		"kr": "{0}의 흉계를 되돌리려다 진기 {1:#,##0}을 잃었다."
+	},
+	{
+		"id": "-1000020039",
+		"key": "log_qi_left_master",
+		"en": "You broke with your master {0}.",
+		"ch": "你与师父{0}恩断义绝。",
+		"tc": "你與師父{0}恩斷義絕。",
+		"kr": "스승 {0}과(와) 연을 끊었다."
+	},
+	{
+		"id": "-1000020040",
+		"key": "log_qi_npc_normal",
+		"en": "{0} passed Qi to their student {1}.",
+		"ch": "{0}向弟子{1}传功。",
+		"tc": "{0}向弟子{1}傳功。",
+		"kr": "{0}이(가) 제자 {1}에게 진기를 전했다."
+	},
+	{
+		"id": "-1000020041",
+		"key": "log_qi_npc_empower",
+		"en": "{0} empowered their student {1}.",
+		"ch": "{0}为弟子{1}醍醐灌顶。",
+		"tc": "{0}為弟子{1}醍醐灌頂。",
+		"kr": "{0}이(가) 제자 {1}에게 관정했다."
+	},
+	{
+		"id": "-1000020042",
+		"key": "log_qi_npc_strain",
+		"en": "{0} strained themselves passing Qi to their student {1}.",
+		"ch": "{0}为弟子{1}传功，元气大伤。",
+		"tc": "{0}為弟子{1}傳功，元氣大傷。",
+		"kr": "{0}이(가) 제자 {1}에게 진기를 전하느라 기력을 크게 소모했다."
+	},
+	{
+		"id": "-1000020043",
+		"key": "log_qi_npc_injury",
+		"en": "{0} was badly hurt passing their last Qi to their student {1}.",
+		"ch": "{0}将最后的真气传给弟子{1}，身受重伤。",
+		"tc": "{0}將最後的真氣傳給弟子{1}，身受重傷。",
+		"kr": "{0}이(가) 남은 진기를 제자 {1}에게 전하다 중상을 입었다."
+	},
+	{
+		"id": "-1000020044",
+		"key": "log_qi_npc_backfire",
+		"en": "The Qi {0} passed to their student {1} backfired.",
+		"ch": "{0}传给弟子{1}的真气反噬了。",
+		"tc": "{0}傳給弟子{1}的真氣反噬了。",
+		"kr": "{0}이(가) 제자 {1}에게 전한 진기가 반발했다."
+	},
+	{
+		"id": "-1000020045",
+		"key": "log_qi_npc_siphon",
+		"en": "{0} drained their own student {1} under the cover of a transfer.",
+		"ch": "{0}借传功之名，夺取了亲传弟子{1}的真气。",
+		"tc": "{0}借傳功之名，奪取了親傳弟子{1}的真氣。",
+		"kr": "{0}이(가) 전공을 핑계로 제자 {1}의 진기를 빼앗았다."
+	},
+	{
+		"id": "-1000020046",
+		"key": "log_qi_npc_taint",
+		"en": "{0} planted a heart demon in their student {1} with a tainted Qi.",
+		"ch": "{0}以污秽真气在弟子{1}心中种下心魔。",
+		"tc": "{0}以污穢真氣在弟子{1}心中種下心魔。",
+		"kr": "{0}이(가) 오염된 진기로 제자 {1}에게 심마를 심었다."
 	}
 ]

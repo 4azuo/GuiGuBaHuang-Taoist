@@ -660,24 +660,9 @@
 		"en|ch|tc|kr": "Ngươi đã trở thành trưởng lão bảo hộ của {0} (bổng lộc {1:#,##0} mỗi tháng)."
 	},
 	{
-		"id": "-1000015219",
-		"key": "elder_hunt_ask",
-		"en|ch|tc|kr": "{0} của {1} chặn đường ngươi: \"Kẻ phản bội! Gia tộc không tha thứ.\" (đã đẩy lui {2}/{3} lần)"
-	},
-	{
 		"id": "-1000015221",
 		"key": "elder_hunt_pay",
 		"en|ch|tc|kr": "Bồi thường {0:#,##0} linh thạch để giải hòa"
-	},
-	{
-		"id": "-1000015222",
-		"key": "elder_hunt_won",
-		"en|ch|tc|kr": "Ngươi đã đẩy lui kẻ truy sát của {0} ({1}/{2})."
-	},
-	{
-		"id": "-1000015223",
-		"key": "elder_hunt_ended",
-		"en|ch|tc|kr": "Ngươi đẩy lui người của {0} quá nhiều lần: gia tộc từ bỏ việc truy sát."
 	},
 	{
 		"id": "-1000015224",
@@ -1088,5 +1073,65 @@
 		"id": "-1000015309",
 		"key": "elder_card_accept",
 		"en|ch|tc|kr": "{0:#,##0}/tháng · nhận lời {1}%"
+	},
+	{
+		"id": "-1000015319",
+		"key": "elder_hunt_no_money",
+		"en|ch|tc|kr": "Ngươi không đủ linh thạch."
+	},
+	{
+		"id": "-1000015219",
+		"key": "elder_hunt_ask",
+		"en|ch|tc|kr": "{0} của {1} chặn đường ngươi: \"Phản đồ! Gia tộc không tha thứ.\" (đã đẩy lui: {2}, kẻ truy sát đã ngã xuống: {3})"
+	},
+	{
+		"id": "-1000015222",
+		"key": "elder_hunt_won",
+		"en|ch|tc|kr": "Ngươi đã đẩy lui những kẻ truy sát của {0} (đẩy lui {1} lần, {2} kẻ truy sát đã chết). Chúng sẽ quay lại, đông hơn."
+	},
+	{
+		"id": "-1000015310",
+		"key": "log_clan_elder_hunter_fell",
+		"en|ch|tc|kr": "{0}: {1} của {2} đã tử trận khi truy sát phản đồ {3}; thù hận của gia tộc càng sâu."
+	},
+	{
+		"id": "-1000015311",
+		"key": "log_clan_elder_pardoned",
+		"en|ch|tc|kr": "{0}: {1} tha thứ cho {2}; cuộc truy sát chấm dứt."
+	},
+	{
+		"id": "-1000015312",
+		"key": "elder_hunts_button",
+		"en|ch|tc|kr": "Phản đồ bị truy sát ({0})"
+	},
+	{
+		"id": "-1000015313",
+		"key": "elder_hunts_title",
+		"en|ch|tc|kr": "Phản đồ bị các gia tộc ở {0} truy sát"
+	},
+	{
+		"id": "-1000015315",
+		"key": "elder_hunts_none",
+		"en|ch|tc|kr": "Không gia tộc nào ở thành này đang truy sát ai."
+	},
+	{
+		"id": "-1000015316",
+		"key": "elder_hunts_by",
+		"en|ch|tc|kr": "Bị {0} truy sát"
+	},
+	{
+		"id": "-1000015318",
+		"key": "elder_hunt_pardon",
+		"en|ch|tc|kr": "Tha thứ"
+	},
+	{
+		"id": "-1000015314",
+		"key": "elder_hunts_rules",
+		"en|ch|tc|kr": "Gia tộc truy sát phản đồ (kẻ đào ngũ, kẻ trở giáo) cho đến khi {0} tháng trôi qua mà không kẻ truy sát nào bị giết. Muốn tấn công phải có kẻ truy sát ở gần phản đồ và muốn lấy mạng hắn (không phải thân nhân, không phải bạn bè). Mỗi lần bị đẩy lui, lần sau sẽ đến đông hơn; mỗi kẻ truy sát bị giết khiến thù hận gia tộc sâu thêm và cuộc truy sát bắt đầu lại. Phản đồ càng ẩn náu lâu, càng khó bị tìm ra."
+	},
+	{
+		"id": "-1000015317",
+		"key": "elder_hunts_line",
+		"en|ch|tc|kr": "{0} tháng, đẩy lui {1}, tử trận {2}, {3:0.0}%/tháng, {4} kẻ truy sát ở gần"
 	}
 ]

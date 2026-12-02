@@ -28,9 +28,22 @@ namespace MOD_nE7UL2.Mod
 
         /// <summary>The cultivators and places a scan lists (filled by Scan).</summary>
         public static List<WorldUnitBase> ScanUnits(WorldUnitBase p, int range) =>
-            p.GetUnitsAround(range, false, false).ToArray().Where(x => x != null && !x.isDie && !x.IsPlayer())
+            p.GetUnitsAround(range, false, false).ToArray().Where(x => x != null && !x.isDie && !x.IsPlayer() && CanSense(p, x))
                 .OrderByDescending(x => x.data.unitData.relationData.GetIntim(p) <= -100)
                 .ThenByDescending(x => x.GetGradeLvl()).ToList();
+
+        /// <summary>
+        /// The spirit sense of the player reaches a cultivator below him, sense and realm (hidden NPC info on: NpcConcealEvent);
+        /// every one when the feature is off.
+        /// </summary>
+        public static bool CanSense(WorldUnitBase p, WorldUnitBase x)
+        {
+            if (!NpcConcealEvent.Enabled || NpcConcealEvent.TestFullView || p == null || x == null) return true;
+            return CanSenseOf(Level(p), NpcConceal.Realm(p.GetGradeLvl(), p.GetPhaseLvl()), Level(x), NpcConceal.Realm(x.GetGradeLvl(), x.GetPhaseLvl()));
+        }
+
+        /// <summary>The rule of <see cref="CanSense"/>: a spirit sense level and a realm (NpcConceal.Realm) both below the player's.</summary>
+        public static bool CanSenseOf(int playerSense, int playerRealm, int sense, int realm) => sense < playerSense && realm < playerRealm;
 
         public static List<ScanPlace> ScanPlaces(WorldUnitBase p, int range)
         {
@@ -90,7 +103,7 @@ namespace MOD_nE7UL2.Mod
                     }
                     catch (Exception ex) { DebugHelper.WriteLine($"SpiritSense scan portrait: {ex.Message}"); }
                     var hostile = npc.data.unitData.relationData.GetIntim(Player) <= -100;
-                    ui.AddButton(cx, cardTop - CARD_H - dy * 0.3f, () => g.ui.OpenUISafe<UINPCInfo>(UIType.NPCInfo).InitData(npc, false), npc.GetName())
+                    ui.AddButton(cx, cardTop - CARD_H - dy * 0.3f, () => g.ui.OpenUISafe<UINPCInfo>(UIType.NPCInfo).InitData(npc, false), NpcConcealEvent.NameOf(npc))
                         .Format(hostile ? new Color(0.7f, 0.1f, 0.1f) : Color.black, 13).Size(cardW - 8f, 28f);
                     ui.AddText(cx, cardTop - CARD_H - dy * 1.1f, string.Format(GameTool.LS("sense_scan_unit"), npc.GetGradeLvl(),
                         GameTool.LS(hostile ? "sense_scan_hostile" : "sense_scan_neutral"))).Format(hostile ? new Color(0.7f, 0.1f, 0.1f) : new Color(0.3f, 0.3f, 0.3f), 12);

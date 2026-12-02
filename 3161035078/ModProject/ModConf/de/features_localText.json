@@ -605,11 +605,6 @@
 		"en|ch|tc|kr": "Belohnung"
 	},
 	{
-		"id": "-1000006156",
-		"key": "wanted_post_rule",
-		"en|ch|tc|kr": "Die Belohnung wird sofort aus der Stadtkasse genommen. Bei höheren Belohnungen kommen Kopfgeldjäger öfter. Nach 36 Monaten ohne Abholung (oder wenn das Ziel anders stirbt): Rückerstattung."
-	},
-	{
 		"id": "-1000006157",
 		"key": "wanted_posted",
 		"en|ch|tc|kr": "Der Steckbrief von {0} wird an das Stadttor genagelt."
@@ -1308,5 +1303,160 @@
 		"id": -1000006306,
 		"key": "family_child_named",
 		"en|ch|tc|kr": "Das Kind heißt {0}."
+	},
+	{
+		"id": "-1000006310",
+		"key": "wanted_post_list",
+		"en|ch|tc|kr": "Kopfgeld aussetzen"
+	},
+	{
+		"id": "-1000006301",
+		"key": "enc_cub_r0",
+		"en|ch|tc|kr": "Das Junge frisst, leckt dir die Hand und humpelt ins Gebüsch. Mehr geschieht nicht, doch dein Herz fühlt sich leichter an."
+	},
+	{
+		"id": "-1000006156",
+		"key": "wanted_post_rule",
+		"en|ch|tc|kr": "Die Belohnung verlässt sofort das Stadtbudget. Jäger in der Nähe des Ziels kommen bei höherer Belohnung öfter, seltener je länger es frei bleibt. Nach 36 Monaten ohne Abholung (oder wenn das Ziel anders stirbt): Rückerstattung."
+	},
+	{
+		"id": "-1000006307",
+		"key": "wanted_post_purse",
+		"en|ch|tc|kr": "Deine Geiststeine: {0:#,##0} — Mindestbelohnung: {1:#,##0}"
+	},
+	{
+		"id": "-1000006308",
+		"key": "wanted_post_rule_personal",
+		"en|ch|tc|kr": "Du zahlst jetzt eine Anzahlung von {0:0}% der Belohnung (für den Jäger verwahrt) und eine Gebühr von {1:0}% an die Stadt (einbehalten). Wird das Ziel getötet, schuldest du dem Töter den Rest: Wer nicht zahlt, wird vom Stadtherrn gesucht. Nach 36 Monaten ohne Abholung (oder wenn das Ziel anders stirbt): Die Anzahlung kommt zurück."
+	},
+	{
+		"id": "-1000006309",
+		"key": "wanted_err_money",
+		"en|ch|tc|kr": "Du hast nicht genug Geiststeine für Anzahlung und Gebühr."
+	},
+	{
+		"id": "-1000006311",
+		"key": "wanted_post_list_desc",
+		"en|ch|tc|kr": "Die Kultivierenden, die du kennst, die meistgehassten zuerst: Klicke auf ein Porträt, dann auf \"Kopfgeld aussetzen\"."
+	},
+	{
+		"id": "-1000006312",
+		"key": "wanted_post_none",
+		"en|ch|tc|kr": "Du kennst niemanden, auf den du ein Kopfgeld aussetzen könntest."
+	},
+	{
+		"id": "-1000006313",
+		"key": "wanted_detail_personal",
+		"en|ch|tc|kr": "Aus eigener Tasche ausgesetzt: {0:#,##0} verwahrt, {1:#,##0} nach dem Töten geschuldet"
+	},
+	{
+		"id": "-1000006314",
+		"key": "log_wanted_post_personal",
+		"en|ch|tc|kr": "{3} setzte in {0} ein Kopfgeld von {2:#,##0} auf {1} aus (aus eigener Tasche)."
+	},
+	{
+		"id": "-1000006315",
+		"key": "log_wanted_wounded",
+		"en|ch|tc|kr": "{0} holte {1} ein, der schwer verwundet entkam."
+	},
+	{
+		"id": "-1000006316",
+		"key": "log_wanted_hunter_died",
+		"en|ch|tc|kr": "Der Kopfgeldjäger {0} ging auf {1} los und wurde getötet."
+	},
+	{
+		"id": "-1000006317",
+		"key": "log_wanted_poster_gone",
+		"en|ch|tc|kr": "Der Auftraggeber des Kopfgelds auf {0} ist nicht mehr da: Niemand zahlt die restlichen {1:#,##0}."
+	},
+	{
+		"id": "-1000006318",
+		"key": "log_wanted_rest_paid",
+		"en|ch|tc|kr": "{0} zahlte {1} die restlichen {2:#,##0} des Kopfgelds."
+	},
+	{
+		"id": "-1000006319",
+		"key": "log_wanted_defaulted",
+		"en|ch|tc|kr": "{0} zahlte {1} die restlichen {2:#,##0} des Kopfgelds nicht; der Herr von {3} erfährt davon."
+	},
+	{
+		"id": "-1000006320",
+		"key": "wanted_owe",
+		"en|ch|tc|kr": "{0} hat {1} zur Strecke gebracht und will den Rest deines Kopfgelds: {2:#,##0} [icon:zm_lingshi]. Zahlst du nicht, setzt der Stadtherr einen Preis auf deinen Kopf aus."
+	},
+	{
+		"id": "-1000006321",
+		"key": "wanted_owe_pay",
+		"en|ch|tc|kr": "{0:#,##0} zahlen"
+	},
+	{
+		"id": "-1000006322",
+		"key": "wanted_owe_refuse",
+		"en|ch|tc|kr": "Ablehnen"
+	},
+	{
+		"id": "-1000006323",
+		"key": "wanted_unpaid",
+		"en|ch|tc|kr": "Du bringst {0} den Beweis, dass {1} tot ist. {0} sieht weg: \"Der Rest... {2:#,##0} [icon:zm_lingshi]? Die Zeiten sind hart. Nimm die Anzahlung und sei froh.\" Der Herr von {3} würde davon nicht gern hören."
+	},
+	{
+		"id": "-1000006324",
+		"key": "wanted_unpaid_o1",
+		"en|ch|tc|kr": "Dem Stadtherrn melden"
+	},
+	{
+		"id": "-1000006325",
+		"key": "wanted_unpaid_o2",
+		"en|ch|tc|kr": "Mit Gewalt eintreiben"
+	},
+	{
+		"id": "-1000006326",
+		"key": "wanted_unpaid_o3",
+		"en|ch|tc|kr": "Darauf verzichten"
+	},
+	{
+		"id": "-1000006327",
+		"key": "wanted_unpaid_reported",
+		"en|ch|tc|kr": "Der Herr von {1} hört dich an. Bald hängt ein Steckbrief mit dem Gesicht von {0} am Tor."
+	},
+	{
+		"id": "-1000006328",
+		"key": "log_wanted_forgiven",
+		"en|ch|tc|kr": "Du erlässt {0} die geschuldeten {1:#,##0}; das wird man dir nicht vergessen."
+	},
+	{
+		"id": "-1000006329",
+		"key": "log_wanted_collected",
+		"en|ch|tc|kr": "Du hast {0} mit Gewalt {1:#,##0} abgenommen."
+	},
+	{
+		"id": "-1000006330",
+		"key": "wanted_collected",
+		"en|ch|tc|kr": "Geschlagen übergibt {0} {1:#,##0} der geschuldeten {2:#,##0}."
+	},
+	{
+		"id": "-1000006331",
+		"key": "wanted_collect_failed",
+		"en|ch|tc|kr": "{0} hat dich vertrieben. Die Schuld bleibt unbezahlt."
+	},
+	{
+		"id": "-1000006332",
+		"key": "log_hunt_spotted_player",
+		"en|ch|tc|kr": "Du fühlst dich beobachtet: {0} lauert um {1} und wartet, dass du gehst. Deine Spur geht jetzt nicht mehr verloren."
+	},
+	{
+		"id": "-1000006333",
+		"key": "log_hunt_waits",
+		"en|ch|tc|kr": "{0} hat {2} in {1} gefunden, wagt dort aber keinen Angriff und wartet, bis {2} geht."
+	},
+	{
+		"id": "-1000006334",
+		"key": "town_law_intervene",
+		"en|ch|tc|kr": "{0}: \"Kein Blutvergießen in den Straßen von {1}!\" Der Stadtherr und die Wachen stellen sich auf die Seite von {2}."
+	},
+	{
+		"id": "-1000006335",
+		"key": "log_town_law",
+		"en|ch|tc|kr": "{0}: Du hast {1} in der Stadt angegriffen; der Stadtherr und die Wachen griffen ein. Der Stadtherr wird es nicht vergessen."
 	}
 ]

@@ -420,6 +420,99 @@ namespace UnitTests.Taoist
             Check.Eq(0, ClanElderEvent.BetrayChance(true, 10, 0, 12, 0.5, 100, 79), 0.0001, "the other side clearly weaker");
         }
 
+        [TestMethod, Description("ClanElderEvent hunts (6.5.0): 5 % a month, less each month, more per hunter killed (25 % at most); the loser dies by the power gap; more hunters after each attack beaten off")]
+        public void ClanElder_Hunt()
+        {
+            Check.Eq(0.05, ClanElderEvent.HuntChanceOf(0, 0), 0.0001, "a new hunt: 5 %");
+            Check.Eq(0.05 * Math.Pow(0.97, 12), ClanElderEvent.HuntChanceOf(12, 0), 0.0001, "a year at large: x 0.97^12");
+            Check.True(ClanElderEvent.HuntChanceOf(48, 0) < ClanElderEvent.HuntChanceOf(12, 0), "harder to find the longer it hides", null);
+            Check.Eq(0.1, ClanElderEvent.HuntChanceOf(0, 2), 0.0001, "two hunters killed: x 2");
+            Check.Eq(0.25, ClanElderEvent.HuntChanceOf(0, 10), 0.0001, "at most 25 %");
+            Check.Eq(0.3, ClanElderEvent.HuntDeathOf(100, 100), 0.0001, "even powers: 30 %");
+            Check.Eq(0.3 * 2.25, ClanElderEvent.HuntDeathOf(300, 100), 0.0001, "a winner 3 times stronger: x 2.25");
+            Check.Eq(0.3 * 0.25, ClanElderEvent.HuntDeathOf(100, 300), 0.0001, "a lucky win of the weaker: x 0.25");
+            Check.Eq(0.9, ClanElderEvent.HuntDeathOf(100000, 1), 0.0001, "at most 90 %");
+            Check.Eq(0.02, ClanElderEvent.HuntDeathOf(1, 100000), 0.0001, "at least 2 %");
+            Check.Eq(1, ClanElderEvent.PartySize(0), "the first attack: one hunter");
+            Check.Eq(3, ClanElderEvent.PartySize(2), "beaten off twice: three");
+            Check.Eq(4, ClanElderEvent.PartySize(10), "at most four");
+            Check.True(MOD_nE7UL2.Mod.ClanEvent.WillingToHunt(0, false, 100), "a stranger hunts", null);
+            Check.True(MOD_nE7UL2.Mod.ClanEvent.WillingToHunt(-300, false, 100), "an enemy hunts", null);
+            Check.False(MOD_nE7UL2.Mod.ClanEvent.WillingToHunt(100, false, 100), "a friend (intimacy 100) does not");
+            Check.False(MOD_nE7UL2.Mod.ClanEvent.WillingToHunt(-300, true, 100), "kin never hunts");
+        }
+
+        [TestMethod, Description("Pursuit (6.5.0): trackers step toward the last place of the target; near it the chance of an attack x2 in a town, x3 outside, x1.5 spotted (60 % at most); in a town only a higher realm with twice the power attacks")]
+        public void Pursuit_Formulas()
+        {
+            Check.Eq(106, ModLib.Helper.VectorHelper.CalRange(10, 29, 116, 54), "CalRange: the longer axis (2.3.11)");
+            Check.Eq(0, ModLib.Helper.VectorHelper.CalRange(3, 3, 3, 3), "same place");
+            Check.Eq((8, 0), MOD_nE7UL2.Helper.Pursuit.StepToward(0, 0, 20, 0, 8), "8 cells toward it");
+            Check.Eq((20, 3), MOD_nE7UL2.Helper.Pursuit.StepToward(16, 0, 20, 3, 8), "close enough: lands on it");
+            Check.Eq((-8, 8), MOD_nE7UL2.Helper.Pursuit.StepToward(0, 0, -30, 30, 8), "both axes");
+            var p = (x: 30, y: -12);
+            for (var i = 0; i < 4; i++) p = MOD_nE7UL2.Helper.Pursuit.StepToward(p.x, p.y, 0, 0, 8);
+            Check.Eq((0, 0), p, "a target staying in place is reached after a few moves");
+            Check.Eq(0.1, MOD_nE7UL2.Helper.Pursuit.Chance(0.05, true, false), 0.0001, "in a town: x2");
+            Check.Eq(0.15, MOD_nE7UL2.Helper.Pursuit.Chance(0.05, false, false), 0.0001, "outside: x3");
+            Check.Eq(0.225, MOD_nE7UL2.Helper.Pursuit.Chance(0.05, false, true), 0.0001, "spotted before, outside: x4.5");
+            Check.Eq(0.6, MOD_nE7UL2.Helper.Pursuit.Chance(0.5, false, true), 0.0001, "at most 60 %");
+            Check.True(MOD_nE7UL2.Helper.Pursuit.Dares(5, 4, 200, 100), "a realm above, twice the power: fights in the town", null);
+            Check.False(MOD_nE7UL2.Helper.Pursuit.Dares(5, 5, 1000, 100), "the same realm: waits outside");
+            Check.False(MOD_nE7UL2.Helper.Pursuit.Dares(6, 4, 199, 100), "not twice the power: waits outside");
+            Check.True(BattleEvent.Intervenes(100, 100), "the town steps in at even powers");
+            Check.True(BattleEvent.Intervenes(299, 100), "under 3 x the defenders: it steps in");
+            Check.False(BattleEvent.Intervenes(300, 100), "3 x the defenders: too strong, it stays out");
+            Check.False(BattleEvent.Intervenes(100, 0), "no defender: nobody steps in");
+        }
+
+        [TestMethod, Description("WantedEvent (6.5.0): deposit 30 % + fee 5 % of a personal bounty; hunts 5 % at the minimum reward (x3 at most), x 0.95 a month; the loser of a hunt dies by the power gap")]
+        public void Wanted_Formulas()
+        {
+            Check.Eq(300, WantedEvent.Deposit(1000), "deposit 30 %");
+            Check.Eq(50, WantedEvent.Fee(1000), "fee 5 %");
+            Check.Eq(350, WantedEvent.PersonalCost(1000), "paid at once");
+            Check.Eq(5, WantedEvent.HuntChanceOf(1000, 1000, 0), 0.0001, "the minimum reward: 5 %");
+            Check.Eq(15, WantedEvent.HuntChanceOf(3000, 1000, 0), 0.0001, "3 x the minimum: 15 %");
+            Check.Eq(15, WantedEvent.HuntChanceOf(10000, 1000, 0), 0.0001, "x3 at most");
+            Check.Eq(5 * Math.Pow(0.95, 12), WantedEvent.HuntChanceOf(1000, 1000, 12), 0.001, "a year at large: x 0.95^12");
+            Check.Eq(0.5, WantedEvent.DeathOf(WantedEvent.TARGET_DEATH, 100, 100), 0.0001, "a target beaten by an even hunter: 50 %");
+            Check.Eq(0.2, WantedEvent.DeathOf(WantedEvent.HUNTER_DEATH, 100, 100), 0.0001, "a hunter beaten by an even target: 20 %");
+            Check.Eq(0.95, WantedEvent.DeathOf(WantedEvent.TARGET_DEATH, 100000, 1), 0.0001, "at most 95 %");
+        }
+
+        [TestMethod, Description("QiCulEvent transfers (6.5.0): strain by the reserve, scheme / empowerment / backfire / detection chances, the outcome picked before and after the transfer")]
+        public void Qi_TransferOutcomes()
+        {
+            Check.Eq(60000L, QiCulEvent.Reserve(3), "reserve 20,000 x grade");
+            Check.Eq(0.5, QiCulEvent.StrainOf(30000, 3), 0.0001, "half the reserve");
+            Check.Eq(0, QiCulEvent.SchemeChance(false, true, -1000), 0.0001, "a good nature never schemes");
+            Check.Eq(0.3, QiCulEvent.SchemeChance(true, false, 0), 0.0001, "a bad nature, intimacy 0");
+            Check.Eq(0.4, QiCulEvent.SchemeChance(true, true, 0), 0.0001, "Evil: +10 %");
+            Check.Eq(0.6, QiCulEvent.SchemeChance(true, false, -1000), 0.0001, "at most 60 %");
+            Check.Eq(0, QiCulEvent.SchemeChance(true, false, 300), 0.0001, "close enough: never");
+            Check.Eq(0, QiCulEvent.EmpowerChance(false, 199), 0.0001, "intimacy under 200");
+            Check.Eq(0.2, QiCulEvent.EmpowerChance(false, 200), 0.0001, "intimacy 200: 20 %");
+            Check.Eq(0.5, QiCulEvent.EmpowerChance(false, 900), 0.0001, "at most 50 %");
+            Check.Eq(0, QiCulEvent.EmpowerChance(true, 900), 0.0001, "a bad nature never empowers");
+            Check.Eq(0, QiCulEvent.BackfireChance(50), 0.0001, "talent 50: no backfire");
+            Check.Eq(0.2, QiCulEvent.BackfireChance(30), 0.0001, "talent 30: 20 %");
+            Check.Eq(0.4, QiCulEvent.BackfireChance(-100), 0.0001, "at most 40 %");
+            Check.Eq(0.1, QiCulEvent.DetectChance(0, 3, 3), 0.0001, "no spirit sense: 10 %");
+            Check.Eq(0.85, QiCulEvent.DetectChance(5, 3, 3), 0.0001, "level 5: 85 %");
+            Check.Eq(0.9, QiCulEvent.DetectChance(5, 10, 1), 0.0001, "at most 90 %");
+            Check.Eq(QiCulEvent.Outcome.Siphon, QiCulEvent.Before(0.5, false, 100000, 1, 0, 0.1, 0.1), "a scheme of a selfish master: siphon");
+            Check.Eq(QiCulEvent.Outcome.Taint, QiCulEvent.Before(0.5, true, 100000, 1, 0, 0.1, 0.1), "an Evil master: taint");
+            Check.Eq(QiCulEvent.Outcome.Siphon, QiCulEvent.Before(0.5, true, 100000, 1, 0, 0.1, 0.9), "an Evil master may siphon too");
+            Check.Eq(QiCulEvent.Outcome.Injury, QiCulEvent.Before(0.5, false, 1000, 1, 300, 0.9, 0), "very low Qi, devoted: injury");
+            Check.Eq(QiCulEvent.Outcome.Strain, QiCulEvent.Before(0.5, false, 1000, 1, 0, 0.9, 0), "very low Qi, not devoted: strain");
+            Check.Eq(QiCulEvent.Outcome.Strain, QiCulEvent.Before(0, false, 15000, 1, 300, 0.9, 0), "low Qi: strain");
+            Check.Eq(QiCulEvent.Outcome.Normal, QiCulEvent.Before(0, false, 20000, 1, 0, 0.9, 0), "the reserve: normal");
+            Check.Eq(QiCulEvent.Outcome.Backfire, QiCulEvent.Settle(0.2, 0.3, 0.1), "backfire first");
+            Check.Eq(QiCulEvent.Outcome.Empower, QiCulEvent.Settle(0.2, 0.3, 0.3), "then empowerment");
+            Check.Eq(QiCulEvent.Outcome.Normal, QiCulEvent.Settle(0.2, 0.3, 0.6), "else normal");
+        }
+
         [TestMethod, Description("ClanElderEvent: grade by area, elders by house, salary, loyalty, acceptance, the war council, flight")]
         public void ClanElder_Formulas()
         {

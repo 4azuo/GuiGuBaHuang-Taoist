@@ -42,7 +42,7 @@ A war / wave is **skipped** (simulated) when the player already joined one this 
 | Where the player is | War | Wave |
 |---|---|---|
 | inside the target | drama `battleevent480112890`: help defend / help attack / try to escape | help / try to escape |
-| same area, within 8 | drama `battleevent480112894`: help defend / help attack / don't care | `battleevent480112895`: help / don't care |
+| same area, within 8 cells (`CalRange`: max(dx, dy) since ModLib 2.3.11; before: anywhere on the same row or column) | drama `battleevent480112894`: help defend / help attack / don't care | `battleevent480112895`: help / don't care |
 | far away, master or guardian of the defending town | `CallToDefend`: drama `town_call` (log `log_town_call`): rush back (moved to the town, joins the defense) / trust the guardians (simulated) | - |
 | elsewhere | simulated | simulated |
 

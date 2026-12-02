@@ -27,7 +27,9 @@ S&M switch `NoSpiritSense` (+500 points).
 - **Ambush sensed** (`SenseAmbush`, from `WantedEvent.Ambush`): a bounty hunter comes for the player; with the chance of
   the level the hunter is sensed and the player slips away (drama, Taoist log `log_sense_ambush`), no ambush.
 - **Heart demons**: the monthly chance of the forced heart demon seclusion x the rate of the level (`SeclusionEvent.HeartDemonRate`).
-- **Scan** (window button, once a month, +20 exp): range 6 + 3 a level; the cultivators around, the hostile ones (intimacy
+- **Scan** (window button, once a month, +20 exp): range 6 + 3 a level; the cultivators around - only those below the
+  player, spirit sense level and realm (`CanSense`; all when the hidden NPC info is off): the stronger ones slip past -, their
+  names as the player knows them ([NpcConcealEvent](NpcConcealEvent.md): "Unknown cultivator" before a greeting), the hostile ones (intimacy
   -100 or less), the strongest one and its grade, the herbs and ores of the cells, and the nearest mine vein / herb valley
   ([ArtisanEvent](ArtisanEvent.md)) with its distance and direction.
 - **Scan window** (`SpiritSenseEvent.Scan.cs`, `OpenScanWindow`, a big `UICustom1`): the summary line; up to 10

@@ -9,8 +9,9 @@ Global (order 6035, after every event that adds to the NPC info) - helpers `Help
 Hidden NPC info (6.4.0, the design [09-NpcInfo-Concealment-Draft](../09-NpcInfo-Concealment-Draft.md)): the NPC window
 (`UINPCInfo`) and the NPC search list show a NPC by what the player can perceive of it, what he saw of it in battle and
 what it tells him; a close look at someone far above may backfire; the hostile NPCs find the player by their
-perception against his concealment (talismans). On by default: +2,000 P in the S&M score (it makes the game much
-harder); off with S&M `NoNpcConceal` (page 4): 0 P, everything shown, the hostile features as before.
+perception against his concealment (talismans). Off by default (S&M `NoNpcConceal` on, page 4, the presets too: 0 P,
+everything shown, the hostile features as before); turned on by the player in S&M: +2,000 P in the S&M score (it makes
+the game much harder). The autotests turn it on (TP-01).
 
 ## Values (`NpcConceal`)
 
@@ -27,14 +28,23 @@ The tuning values are the constants of `NpcConceal` (`BONUS_CAP`, `SENSE_LEVEL`,
 
 **Full view** (nothing hidden): family / spouse / children (`FamilyEvent`), every game relation (parents, children,
 sworn siblings, spouse, lover, master, disciples), the team (`HirePeopleEvent.IsTeam`), the guardians of the player's
-towns, dead units, the player; while the hire lists or the market lists are open; `TestFullView` (set by `AutoTestEvent`
-for the whole run: the tests of the other features read the NPC info).
+towns, dead units, the player; `TestFullView` (set by `AutoTestEvent` for the whole run: the tests of the other features
+read the NPC info). The hire lists (team, guardians) and the market lists are masked like any list: the player hires or
+trades with whom he likes, known or not.
+
+**Anonymous view** (`View.Anonymous`, before the full view): the anonymous part of the market (`RealMarketEvent3.IsAnonymousView`:
+the VIP market, the offers on an anonymous listing of the player): the merchant guild stands between them, nobody is seen
+(silhouette, no name, realm unfathomable), family included.
+
+**Contacts that make a name known** (besides a chat): an offer on a listing of the open market (the seller), the offers of
+an open listing of the player looked at (the buyers), a deal of the open market (both), a clan elder invited (asked in
+person) or serving the player's clan (`RealMarketEvent3.Contact`, `ClanElderEvent.Invite` / `OpenElders`).
 
 ## What is masked
 
 | Part | Rule |
 |---|---|
-| Portrait (`rimgUnit.color`) | dR >= -5 clear, -8..-6 darkened, <= -9 black silhouette; the God Eye (Haotian Eye, not damaged) shows it |
+| Portrait (`rimgUnit.color`) | a stranger or an enemy (I0 / I1): dR >= -5 clear, -8..-6 darkened, <= -9 black silhouette; an acquaintance (I2+) always clear; the God Eye (Haotian Eye, not damaged) shows it |
 | Name (row 0 of `goInfoRoot`) | known only once greeted (`Known`), else "Unknown cultivator" (`conceal_unknown`); public on the wanted list and in the player's sect |
 | Position (row 3), Righteous / Demonic (numbers and the whole bar: its images off, the texts show ???) | from I2 (an acquaintance); hidden for a stranger and an enemy |
 | Realm (row 5) | D >= -2 in full, -5..-3 the big realm only, <= -6 "Unfathomable" (`conceal_unfathomable`) |
@@ -105,8 +115,11 @@ battle with the drama `conceal_stalker_peek` (`StalkReasonEnum.Peeked`).
 
 ## NPC search list (`NpcConcealEvent.Search.cs`, design 10)
 
-Harmony postfixes on `UINPCUnitInfoItem.UpdateUI` / `UpdateRimgUnit`, items of `UINPCSearch` only: portrait by dR,
-name by greeting (public on the wanted list), grade icon hidden at "Unfathomable" (D <= -6), fate icon from I3.
+Harmony postfixes on `UINPCUnitInfoItem.UpdateUI` / `UpdateRimgUnit` / `ShowGrade`, items of `UINPCSearch` and of the
+list of the NPCs on a tile of the map (`UIMapMain`) only: portrait by dR, name by greeting (public on the wanted list),
+grade icon only when the name is known (greeted / public) and the realm is not "Unfathomable" (D <= -6), fate icon from I3.
+The preview of a NPC (`UINPCInfoPreview`, mouse over its portrait: realm, reputation, sect...) is hidden for a NPC not
+in full view (postfixes of `InitData` / `UpdateUI`; the expertise panel of `UIEvent`, not opened by `InitData`, is left alone).
 
 ## The player's concealment (`NpcConcealEvent.Player.cs`, design 8 and 9)
 
@@ -159,7 +172,8 @@ One active at a time (a new one replaces it).
 
 Harmony postfixes on `UnitActionRoleChat.PlayerToNPCAction` and `NPCToPlayerAction`: a chat between the player and a
 NPC makes its name known (`Greet`). First load of an old save: every NPC in the player's intimacy list is known
-(`KnownMigrated`). Limit: only the NPC window hides the name (map, battle, dialogues still show it).
+(`KnownMigrated`). Limit: the NPC window, the NPC lists of the game and of the mod and the market hide the name; the map,
+battle, the dialogues of the game and the logs still show it ([backlog](../05-Backlog.md)).
 
 ## Layout of the window (`NpcInfoBar`)
 
@@ -194,11 +208,13 @@ everything changed put back):
 |---|---|
 | TG-95 | smoke: a stranger, greeted, confidant, the weakest NPC, the layout |
 | TG-96 | every tier of the window with forced views (`TestView`): D +6 / +3 / -2 / -3 / -6, dR -5 / -6 / -9 / God Eye, I0..I5, the name, the full view |
-| TG-97 | the view of the NPCs of the save: full view rules, D of 20 strangers worked out again, low focus / energy, intimacy thresholds, greeting, old save migration, wanted list, same sect, God Eye |
+| TG-97 | the view of the NPCs of the save: full view rules (the hire list masked), D of 20 strangers worked out again, low focus / energy, intimacy thresholds, greeting, old save migration, wanted list, same sect, God Eye, an acquaintance's face, the anonymous market, the market contacts, the bounty board (face and name known), the scan (below the player) |
 | TG-98 | the window in use: the game's UpdateUI (Harmony), tab changes, a tab hidden while shown, S&M off; layout of the action column and the Paths block |
 | TG-76 | skills seen (tab off, one skill, I5), worn items (hidden, kind, grade, I3), a Vajra Body in the destinies (type, special body, hidden, tier name), its aura on the portrait, the family tree at I2 / I3, the log period |
 | TG-77 | backfire B3 / B5 (losses, wound, no scan, HP >= 1, sense exp), reactions (intimacy, a dark NPC stalks), the roll when opening the window of a NPC far above |
-| TG-78 | the NPC search list (unknown names, silhouettes, grade / fate icons; greeted; the wanted list) |
+| TG-78 | the NPC search list (unknown names, silhouettes, grade / fate icons; greeted; an acquaintance far above: the face, no name, no grade; the wanted list), no preview of a stranger |
+| TG-103 | the lists and windows of the mod: hire lists of the team and of the guardians (masked, no full view), bounty board (face and name known: every case, forced views for the hidden face), scan (the player raised: below the player only, an equal sense slips past, the cards), seller stalkers (every case), the list of the player's cell (map) |
+| TG-46 / TG-88 | the market contacts (an offer, the offers looked at, a deal: known; the VIP market and an anonymous listing: anonymous view, not known, no seller stalker); a clan elder invited / serving: known |
 | TG-79 | the player's concealment: find factor = f(H), Breath-Hiding / Realm-Masking / Heaven-Veiling, stalkers lose track, the talismans of a town (stock, sold out, back next month, listed in its market), draw limits, the Concealment window (no Buy), NPC talismans and shops, the hostile features (factor 0: never found), greedy eyes |
 | TX-11 | the Heaven-Veiling Talisman over 2 months (the game's 'Hidden' feature, the world goes on), a 1-month talisman ends by itself |
 

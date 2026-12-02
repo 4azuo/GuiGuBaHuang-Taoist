@@ -103,6 +103,7 @@ namespace UnitTests.Taoist
             CheckJsonConfig<BattleConfig>(BattleConfig.FILE);
             CheckJsonConfig<MarketItemConfig>(MarketItemConfig.FILE);
             CheckJsonConfig<MapBuildBattleConfig>(MapBuildBattleConfig.FILE);
+            CheckJsonConfig<PursuitConfig>(PursuitConfig.FILE);
             CheckJsonConfig<InflationaryConfig>(InflationaryConfig.FILE);
             CheckJsonConfig<BankAccountConfig>(BankAccountConfig.FILE);
             CheckJsonConfig<CustomRefineConfig>(CustomRefineConfig.FILE);

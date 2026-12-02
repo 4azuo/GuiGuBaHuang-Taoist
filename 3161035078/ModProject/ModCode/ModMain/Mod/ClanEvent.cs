@@ -69,6 +69,31 @@ namespace MOD_nE7UL2.Mod
         /// <summary>Chance (0-1) of side A to win: its power against the other's.</summary>
         public static double WinChance(double powerA, double powerB) => powerA <= 0 && powerB <= 0 ? 0.5 : powerA / Math.Max(1.0, powerA + powerB);
 
+        /// <summary>
+        /// A unit is willing to hunt the target: not of its blood nor its spouse, and its intimacy with it under maxIntim
+        /// (a friend does not go after it).
+        /// </summary>
+        public static bool WillingToHunt(float intimWithTarget, bool kin, float maxIntim) => !kin && intimWithTarget < maxIntim;
+
+        /// <summary>A unit is willing to hunt the target (WillingToHunt with the family and the intimacy of the unit).</summary>
+        public static bool WillingToHunt(WorldUnitBase u, WorldUnitBase target, float maxIntim)
+        {
+            if (u == null || target == null) return false;
+            var tid = target.GetUnitId();
+            var kin = FamilyEvent.Spouse(u) == tid || FamilyEvent.Blood(u).Contains(tid);
+            return WillingToHunt(u.data.unitData.relationData.GetIntim(tid), kin, maxIntim);
+        }
+
+        /// <summary>
+        /// Chance that the loser of a fight dies: baseDeath x (2 x the winner's share of the power)^2, min..max. Even powers:
+        /// baseDeath; a winner 3 times stronger: 2.25 x baseDeath; a winner 3 times weaker (a lucky win): 0.25 x baseDeath.
+        /// </summary>
+        public static double DeathChance(double baseDeath, double winnerPower, double loserPower, double min, double max)
+        {
+            var r = 2 * WinChance(winnerPower, loserPower);
+            return Math.Max(min, Math.Min(max, baseDeath * r * r));
+        }
+
         public static string Key(string townId, string a, string b) => string.CompareOrdinal(a, b) < 0 ? $"{townId}|{a}|{b}" : $"{townId}|{b}|{a}";
 
         // ------------------------------------------------------------------ clans
@@ -275,6 +300,7 @@ namespace MOD_nE7UL2.Mod
             if (opt == 0 && town != null && Alive(their) && !GameHelper.IsInBattlle())
             {
                 their.SetUnitPos(Player.GetUnitPos());
+                BattleEvent.TownLawExempt = true; // a clan war, not the player's attack
                 g.world.battle.IntoBattle(their, BattleHelper.NPC_FIGHT_DUNGEON_ID, null, new WorldBattleData
                 {
                     npcUnit = their,

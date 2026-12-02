@@ -373,5 +373,20 @@
 		"id": -1000019081,
 		"key": "conceal_draw_state",
 		"en|ch|tc|kr": "Hoc mense picta: {0} / {1}"
+	},
+	{
+		"id": -1000019082,
+		"key": "conceal_stalker_market_seller",
+		"en|ch|tc|kr": "\"Thesaurus ille magno pretio in foro venditus est. Lapides spirituales illi nunc mei sunt.\""
+	},
+	{
+		"id": -1000019083,
+		"key": "conceal_stalker_market_seller_1",
+		"en|ch|tc|kr": "\"Thesauros aperto vultu vendere... Putabasne neminem spectare?\""
+	},
+	{
+		"id": -1000019084,
+		"key": "conceal_market_desc",
+		"en|ch|tc|kr": "Forum apertum: cultores quibuscum mercaris vides (oblatio vel pactum eos notos facit), sed et illi te vident: res pretiosa vendita cultores avaros post te trahere potest.\nCollegium mercatorum (forum VIP, venditiones anonymae): collegium inter emptorem et venditorem stat, nemo quemquam videt. Pretium constat, sed nemo scit quis lapides spirituales ferat: tutius."
 	}
 ]

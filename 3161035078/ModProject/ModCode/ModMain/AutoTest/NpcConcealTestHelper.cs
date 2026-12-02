@@ -67,6 +67,32 @@ namespace MOD_nE7UL2.AutoTest
             u.data.unitData.relationData.intimToPlayerUnit = v ?? 0f; // read by GetIntim for some units (FamilyEvent.ChangeIntim)
         }
 
+        /// <summary>The NPC items (portrait, name, grade icon) under a window, active and with a unit.</summary>
+        public static List<UINPCUnitInfoItem> ListItems(UnityEngine.Component root) =>
+            root == null ? new List<UINPCUnitInfoItem>() : root.GetComponentsInChildren<UINPCUnitInfoItem>(true).Where(x => x.unit != null && x.gameObject.activeInHierarchy).ToList();
+
+        /// <summary>
+        /// Every item of a list shows its NPC as the player perceives it (NpcConcealEvent.ViewOf): the name (or "Unknown
+        /// cultivator"), the colour of the portrait, no grade icon when ShowGradeIcon says no. Returns the items masked.
+        /// </summary>
+        public static int CheckListItems(ModLib.AutoTest.AutoTestContext c, List<UINPCUnitInfoItem> items, string what)
+        {
+            var masked = 0;
+            var bad = new List<string>();
+            foreach (var it in items)
+            {
+                var v = NpcConcealEvent.ViewOf(it.unit);
+                if (!v.Name) masked++;
+                var nameOk = v.Name ? it.textName.text != GameTool.LS("conceal_unknown") : it.textName.text == GameTool.LS("conceal_unknown");
+                var colorOk = it.rimgUnit == null || it.rimgUnit.color == NpcConcealEvent.PortraitColor(it.unit, v);
+                var gradeOk = NpcConcealEvent.ShowGradeIcon(v) || it.imgGrade == null || !it.imgGrade.gameObject.activeSelf;
+                if (!(nameOk && colorOk && gradeOk))
+                    bad.Add($"{it.unit.GetName()} (name {v.Name}, portrait {v.Portrait}) shows '{it.textName.text}', color {it.rimgUnit?.color}, grade icon {it.imgGrade?.gameObject.activeSelf}");
+            }
+            c.Assert(bad.Count == 0, $"{what}: {items.Count} item(s) as the player perceives them, {masked} name(s) hidden" + (bad.Count == 0 ? string.Empty : ": " + string.Join("; ", bad.Take(3))));
+            return masked;
+        }
+
         /// <summary>Strangers: not in full view (TestFullView off while it reads).</summary>
         public static List<WorldUnitBase> Strangers()
         {
@@ -122,6 +148,8 @@ namespace MOD_nE7UL2.AutoTest
                 NpcConcealEvent.TestView = null;
                 NpcConcealEvent.TestFullView = true;
                 HirePeopleEvent.isShowHirePeopleUI = false;
+                RealMarketEvent3.IsOpenVipMarket = false;
+                RealMarketEvent3.IsOpenAnonymousDeals = false;
                 if (noConceal.HasValue && SMLocalConfigsEvent.Instance?.Configs != null) SMLocalConfigsEvent.Instance.Configs.NoNpcConceal = noConceal.Value;
                 foreach (var x in units.Values)
                 {

@@ -373,5 +373,20 @@
 		"id": -1000019081,
 		"key": "conceal_draw_state",
 		"en|ch|tc|kr": "Dibujados este mes: {0} / {1}"
+	},
+	{
+		"id": -1000019082,
+		"key": "conceal_stalker_market_seller",
+		"en|ch|tc|kr": "\"Ese tesoro alcanzó un buen precio en el mercado. Esas piedras espirituales ahora son mías.\""
+	},
+	{
+		"id": -1000019083,
+		"key": "conceal_stalker_market_seller_1",
+		"en|ch|tc|kr": "\"Vender tesoros a cara descubierta... ¿Creías que nadie estaba mirando?\""
+	},
+	{
+		"id": -1000019084,
+		"key": "conceal_market_desc",
+		"en|ch|tc|kr": "Mercado abierto: ves a los cultivadores con los que comercias (una oferta o un trato los da a conocer), pero ellos también te ven: vender un objeto valioso puede atraer a cultivadores codiciosos tras tus pasos.\nGremio de mercaderes (mercado VIP, ventas anónimas): el gremio se interpone entre comprador y vendedor, nadie ve a nadie. Cuesta una comisión, pero nadie sabe quién lleva las piedras espirituales: más seguro."
 	}
 ]

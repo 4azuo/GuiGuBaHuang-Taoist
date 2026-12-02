@@ -550,6 +550,7 @@ namespace MOD_nE7UL2.Story
             s.Battle = tag;
             if (StoryEvent.NoBattles) { StoryEvent.Instance.BattleEnded(s, tag, true); return; }
             enemy.SetUnitPos(Player.GetUnitPos());
+            BattleEvent.TownLawExempt = true; // a story fight
             g.world.battle.IntoBattle(enemy, NPC_FIGHT_DUNGEON_ID, null, new WorldBattleData
             {
                 npcUnit = enemy,

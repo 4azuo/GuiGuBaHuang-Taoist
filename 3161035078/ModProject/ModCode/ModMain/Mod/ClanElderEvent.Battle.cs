@@ -85,6 +85,7 @@ namespace MOD_nE7UL2.Mod
         {
             base.OnBattleStart(e);
             ResetWarBattle();
+            huntSeconds = 0;
             var f = ClanEvent.Instance?.Pending;
             if (!Enabled || !Conf.BattleJoin || f == null || !f.War) return;
             var town = Town(f.TownId);
@@ -95,12 +96,17 @@ namespace MOD_nE7UL2.Mod
             PowerTheirs = ClanEvent.SidePower(town, theirs, null, true);
         }
 
+        private static int huntSeconds;
+
         /// <summary>Every second of a clan war battle: the elders join, then may betray.</summary>
         [ErrorIgnore]
         [EventCondition(IsInGame = HandleEnum.Ignore, IsInBattle = HandleEnum.True)]
         public override void OnTimeUpdate1000ms()
         {
             base.OnTimeUpdate1000ms();
+            // the attack of the hunters on the player: the others join after JoinSeconds
+            if (Instance?.PendingHunt != null && BattleHelper.BattleStarted && ++huntSeconds == Math.Max(1, Conf.JoinSeconds))
+                JoinHunters();
             if (warFight == null || !BattleHelper.BattleStarted || ModBattleEvent.PlayerUnit == null || ModBattleEvent.PlayerUnit.isDie) return;
             WarSeconds++;
             if (WarSeconds == Math.Max(1, Conf.JoinSeconds))

@@ -28,5 +28,240 @@
 		"id": "480010104",
 		"key": "qicul480010104",
 		"en|ch|tc|kr": "Sich auf den Fluss des Qi konzentrieren"
+	},
+	{
+		"id": "-1000020027",
+		"key": "qi_give_o4",
+		"en|ch|tc|kr": "Nicht jetzt"
+	},
+	{
+		"id": "-1000020000",
+		"key": "qi_master_weak",
+		"en|ch|tc|kr": "{0} legt dir eine Handfläche auf den Rücken und hält inne. Das Gesicht ist bleich geworden: Das eigene Qi wird knapp. \"Es ist nichts... halt still.\""
+	},
+	{
+		"id": "-1000020002",
+		"key": "qi_master_accept",
+		"en|ch|tc|kr": "Das Qi annehmen"
+	},
+	{
+		"id": "-1000020003",
+		"key": "qi_master_decline",
+		"en|ch|tc|kr": "Ablehnen: Ruht euch erst aus, Meister"
+	},
+	{
+		"id": "-1000020004",
+		"key": "qi_master_stop",
+		"en|ch|tc|kr": "Aufhalten, um jeden Preis"
+	},
+	{
+		"id": "-1000020005",
+		"key": "qi_scheme_sensed",
+		"en|ch|tc|kr": "Als das Qi von {0} deine Meridiane berührt, regt sich dein Geistsinn: Der Strom fließt nicht hinein, er zieht. Das ist kein Geschenk."
+	},
+	{
+		"id": "-1000020006",
+		"key": "qi_scheme_o1",
+		"en|ch|tc|kr": "Den Fluss sofort abbrechen"
+	},
+	{
+		"id": "-1000020007",
+		"key": "qi_scheme_o2",
+		"en|ch|tc|kr": "Den Strom gegen sie umkehren"
+	},
+	{
+		"id": "-1000020008",
+		"key": "qi_scheme_o3",
+		"en|ch|tc|kr": "Mit diesem Meister brechen"
+	},
+	{
+		"id": "-1000020009",
+		"key": "qi_cut",
+		"en|ch|tc|kr": "Du reißt deine Meridiane von der Hand von {0} los. Keiner sagt ein Wort; nichts wird mehr sein wie zuvor."
+	},
+	{
+		"id": "-1000020010",
+		"key": "qi_cut_npc",
+		"en|ch|tc|kr": "Auf halbem Weg beginnt {0}, mehr zu ziehen, als du gibst. Dein Geistsinn warnt dich rechtzeitig, und du ziehst dich zurück."
+	},
+	{
+		"id": "-1000020011",
+		"key": "qi_turned",
+		"en|ch|tc|kr": "Du packst den Strom und treibst ihn zurück: {1:#,##0} Qi fließen aus {0} in dich. In den Augen brennt Hass."
+	},
+	{
+		"id": "-1000020012",
+		"key": "qi_turn_failed",
+		"en|ch|tc|kr": "Du versuchst, den Strom umzukehren, doch {0} ist stärker: {1:#,##0} deines Qi werden dir entrissen."
+	},
+	{
+		"id": "-1000020013",
+		"key": "qi_left_master",
+		"en|ch|tc|kr": "Du stehst auf, verbeugst dich einmal und gehst. {0} ist nicht länger dein Meister."
+	},
+	{
+		"id": "-1000020014",
+		"key": "qi_siphoned",
+		"en|ch|tc|kr": "Etwas stimmt nicht. Als {0} die Hand hebt, bist du schwächer statt stärker: {1:#,##0} deines Qi sind fort."
+	},
+	{
+		"id": "-1000020015",
+		"key": "qi_tainted",
+		"en|ch|tc|kr": "Das Qi von {0} setzt sich in dir ab ({1:#,##0}), schwer und kalt. Nachts hörst du eine Stimme, die nicht deine ist."
+	},
+	{
+		"id": "-1000020016",
+		"key": "qi_src_taint",
+		"en|ch|tc|kr": "ein verunreinigtes Qi"
+	},
+	{
+		"id": "-1000020017",
+		"key": "qi_received",
+		"en|ch|tc|kr": "{0} erhielt {1:#,##0} Qi."
+	},
+	{
+		"id": "-1000020018",
+		"key": "qi_msg_strain",
+		"en|ch|tc|kr": "{0} ist von der Anstrengung erschöpft und verliert viel Kraft."
+	},
+	{
+		"id": "-1000020019",
+		"key": "qi_msg_injury",
+		"en|ch|tc|kr": "{0} bricht zusammen: mehr gegeben, als vorhanden war, und schwer verletzt."
+	},
+	{
+		"id": "-1000020020",
+		"key": "qi_msg_backfire",
+		"en|ch|tc|kr": "Das Qi findet in {0} keinen Halt: Es peitscht durch die Meridiane und geht größtenteils verloren."
+	},
+	{
+		"id": "-1000020021",
+		"key": "qi_msg_empower",
+		"en|ch|tc|kr": "Eine Ermächtigung: Das Qi öffnet die Meridiane von {0} weit und setzt sich viel tiefer als erwartet."
+	},
+	{
+		"id": "-1000020022",
+		"key": "qi_give_ask",
+		"en|ch|tc|kr": "Du sitzt {0} gegenüber. Dein Qi: {1:#,##0}. {2}Wie viel gibst du weiter?"
+	},
+	{
+		"id": "-1000020023",
+		"key": "qi_give_low",
+		"en|ch|tc|kr": "Deine eigenen Reserven sind gering: Geben wird dich etwas kosten. "
+	},
+	{
+		"id": "-1000020024",
+		"key": "qi_give_o1",
+		"en|ch|tc|kr": "Ein wenig (5%)"
+	},
+	{
+		"id": "-1000020025",
+		"key": "qi_give_o2",
+		"en|ch|tc|kr": "Wie üblich (10%)"
+	},
+	{
+		"id": "-1000020026",
+		"key": "qi_give_o3",
+		"en|ch|tc|kr": "So viel ich kann (25%, es wird schmerzen)"
+	},
+	{
+		"id": "-1000020028",
+		"key": "log_qi_normal",
+		"en|ch|tc|kr": "{0} gab {1} Qi ({2:#,##0})."
+	},
+	{
+		"id": "-1000020029",
+		"key": "log_qi_empower",
+		"en|ch|tc|kr": "{0} ermächtigte {1}: Das Qi setzte sich tief ({2:#,##0})."
+	},
+	{
+		"id": "-1000020030",
+		"key": "log_qi_backfire",
+		"en|ch|tc|kr": "Das Qi von {0} schlug in {1} zurück: Das meiste ging verloren ({2:#,##0} behalten)."
+	},
+	{
+		"id": "-1000020034",
+		"key": "log_qi_siphon",
+		"en|ch|tc|kr": "{0} entzog {1} unter dem Deckmantel einer Übertragung {2:#,##0} Qi."
+	},
+	{
+		"id": "-1000020035",
+		"key": "log_qi_taint",
+		"en|ch|tc|kr": "{0} gab {1} ein verunreinigtes Qi ({2:#,##0}): die Saat eines Herzdämons."
+	},
+	{
+		"id": "-1000020036",
+		"key": "log_qi_cut",
+		"en|ch|tc|kr": "Du hast den Plan von {0} gespürt und den Qi-Fluss abgebrochen."
+	},
+	{
+		"id": "-1000020037",
+		"key": "log_qi_turned",
+		"en|ch|tc|kr": "Du hast den Plan von {0} umgekehrt und {1:#,##0} Qi genommen."
+	},
+	{
+		"id": "-1000020038",
+		"key": "log_qi_turn_failed",
+		"en|ch|tc|kr": "Du hast versucht, den Plan von {0} umzukehren, und {1:#,##0} Qi verloren."
+	},
+	{
+		"id": "-1000020039",
+		"key": "log_qi_left_master",
+		"en|ch|tc|kr": "Du hast mit deinem Meister {0} gebrochen."
+	},
+	{
+		"id": "-1000020040",
+		"key": "log_qi_npc_normal",
+		"en|ch|tc|kr": "{0} gab dem Schüler {1} Qi."
+	},
+	{
+		"id": "-1000020041",
+		"key": "log_qi_npc_empower",
+		"en|ch|tc|kr": "{0} ermächtigte den Schüler {1}."
+	},
+	{
+		"id": "-1000020044",
+		"key": "log_qi_npc_backfire",
+		"en|ch|tc|kr": "Das Qi, das {0} dem Schüler {1} gab, schlug zurück."
+	},
+	{
+		"id": "-1000020045",
+		"key": "log_qi_npc_siphon",
+		"en|ch|tc|kr": "{0} entzog dem eigenen Schüler {1} unter dem Deckmantel einer Übertragung Qi."
+	},
+	{
+		"id": "-1000020046",
+		"key": "log_qi_npc_taint",
+		"en|ch|tc|kr": "{0} pflanzte dem Schüler {1} mit verunreinigtem Qi einen Herzdämon ein."
+	},
+	{
+		"id": "-1000020001",
+		"key": "qi_master_insists",
+		"en|ch|tc|kr": "{0} ist erschöpft, die Meridiane fast leer, und will doch nicht aufhören: \"Ein Meister gibt, was ein Meister hat. Nimm es.\" Das könnte für lange Zeit schwere Verletzungen bedeuten."
+	},
+	{
+		"id": "-1000020031",
+		"key": "log_qi_strain",
+		"en|ch|tc|kr": "{0} überanstrengte sich bei der Qi-Übertragung an {1}."
+	},
+	{
+		"id": "-1000020032",
+		"key": "log_qi_injury",
+		"en|ch|tc|kr": "{0} wurde bei der Qi-Übertragung an {1} schwer verletzt."
+	},
+	{
+		"id": "-1000020033",
+		"key": "log_qi_spared",
+		"en|ch|tc|kr": "Du hast {0} eine Qi-Übertragung erspart, die nicht zu verkraften gewesen wäre; das rührt dein Gegenüber."
+	},
+	{
+		"id": "-1000020042",
+		"key": "log_qi_npc_strain",
+		"en|ch|tc|kr": "{0} überanstrengte sich bei der Qi-Übertragung an den Schüler {1}."
+	},
+	{
+		"id": "-1000020043",
+		"key": "log_qi_npc_injury",
+		"en|ch|tc|kr": "{0} wurde bei der Übertragung des letzten Qi an den Schüler {1} schwer verletzt."
 	}
 ]

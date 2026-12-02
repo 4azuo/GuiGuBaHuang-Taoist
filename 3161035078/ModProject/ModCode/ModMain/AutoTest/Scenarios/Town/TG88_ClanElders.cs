@@ -71,7 +71,13 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     var e = EstateEvent.Get(town);
                     if (EstateEvent.HouseOf(town, Player) == null)
                     {
-                        var plot = e.Plots.First(x => x.OwnerId == null && x.Level == 0);
+                        // a free empty plot; a town of the save may have none: a free built one, else a plot of an NPC (the
+                        // estate of the town is put back at the end)
+                        var pid = Player.GetUnitId();
+                        var plot = e.Plots.FirstOrDefault(x => x.OwnerId == null && x.Level == 0)
+                            ?? e.Plots.FirstOrDefault(x => x.OwnerId == null)
+                            ?? e.Plots.FirstOrDefault(x => x.OwnerId != pid);
+                        if (!c.Assert(plot != null, $"a plot for the player's house ({e.Plots.Count} plot(s) in the town)")) return;
                         plot.OwnerId = Player.GetUnitId();
                         plot.Level = 3;
                     }
@@ -109,11 +115,19 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                 {
                     if (elder == null) return;
                     ClanElderEvent.Instance.Asked.Remove(elder.GetUnitId());
+                    // hidden NPC info: an invitation is asked in person, the candidate is known from then on
+                    var wasKnown = NpcConcealEvent.Instance != null && NpcConcealEvent.Instance.Known.Contains(elder.GetUnitId());
+                    NpcConcealEvent.Instance?.Known.Remove(elder.GetUnitId());
                     SetIntim(elder, Player, 100);
                     // the save's reputation may be low: enough for the test
                     Player.SetProperty<int>(UnitPropertyEnum.Reputation, Math.Max(Player.GetProperty<int>(UnitPropertyEnum.Reputation), 1000));
                     c.Info($"chance {ClanElderEvent.ChanceOf(town, elder):P0}: intimacy {elder.data.unitData.relationData.GetIntim(Player.GetUnitId())}, reputation {Player.GetDynProperty(UnitDynPropertyEnum.Reputation).value} (base {Player.GetProperty<int>(UnitPropertyEnum.Reputation)}), house {ClanElderEvent.HouseLevel(town, Player)}, realms above {elder.GetGradeLvl() - Player.GetGradeLvl()}");
                     c.AssertEqual("elder_refused", ClanElderEvent.Invite(town, elder, () => 0.99), "a bad roll: declined");
+                    if (NpcConcealEvent.Instance != null)
+                    {
+                        c.Assert(NpcConcealEvent.Instance.Known.Contains(elder.GetUnitId()), "invited (even declined): the candidate is known");
+                        if (!wasKnown) NpcConcealEvent.Instance.Known.Remove(elder.GetUnitId());
+                    }
                     c.AssertEqual("elder_err_asked", ClanElderEvent.Invite(town, elder, () => 0), "asked once a year");
                     ClanElderEvent.Instance.Asked.Remove(elder.GetUnitId());
                     c.AssertEqual("elder_accepted", ClanElderEvent.Invite(town, elder, () => 0), "accepted");
@@ -126,6 +140,8 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                 {
                     if (elder == null) return;
                     c.Assert(g.ui.HasUI(UIType.TextInfoLong), "the window");
+                    if (NpcConcealEvent.Instance != null)
+                        c.Assert(NpcConcealEvent.Instance.Known.Contains(elder.GetUnitId()), "an elder serving the clan: known (the Elders window)");
                     c.Assert(FindButtons(UIType.TextInfoLong, GameTool.LS("elder_dismiss")).Any(), "a Dismiss button");
                     // room: level 1 keeps one elder
                     var other = Npcs.FirstOrDefault(x => !HirePeopleEvent.IsHired(x) && x != elder && ClanElderEvent.CannotServe(town, Player, x, false) == null);
@@ -196,12 +212,53 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     c.Assert(h != null && h.Head == Player.GetUnitId(), "the clan hunts the deserter");
                     c.AssertEqual("elder_err_hunted", ClanElderEvent.CannotServe(town, Player, elder), "a deserter is not invited again");
                     c.Assert(TaoistLogEvent.Instance.Entries.Any(x => x.Key == "log_clan_elder_fled"), "Taoist log");
-                    // the hunter beats the deserter, who dies with HuntDeath
-                    var hunter = ClanElderEvent.Hunter(h);
-                    if (hunter != null)
+                    c.Info($"chance of an attack {ClanElderEvent.ChanceOf(h):0.000}, hunters near it {ClanElderEvent.Party(h).Count}, anywhere {ClanElderEvent.Party(h, false).Count}");
+                    // no hunter near the deserter: no attack, whatever the roll
+                    var far = ClanElderEvent.Party(h, false).FirstOrDefault();
+                    if (far != null)
                     {
-                        ClanElderEvent.ResolveHunt(h, hunter, true, () => 0);
-                        c.Assert(elder.isDie && !ClanElderEvent.Instance.Hunts.Contains(h), $"{hunter.GetName()} hunted the deserter down");
+                        var keep = elder.GetUnitPos();
+                        // a real place of the map far from the deserter: where a cultivator 25+ cells away stands
+                        var away = Npcs.Select(x => x.GetUnitPos()).Where(x => x.CalRange(keep) >= 25).OrderBy(x => x.CalRange(keep)).FirstOrDefault();
+                        foreach (var x in ClanElderEvent.Party(h, false)) if (x.GetUnitPos().CalRange(keep) <= ClanElderEvent.Conf.HuntRange) x.SetUnitPos(away);
+                        c.Info($"deserter at ({keep.x}, {keep.y}), the hunters moved to ({away.x}, {away.y}), distance {away.CalRange(keep)}");
+                        c.AssertEqual(0, ClanElderEvent.Party(h).Count, "nobody near the deserter: no hunter");
+                        // the deserter comes near a hunter: it can attack
+                        elder.SetUnitPos(far.GetUnitPos());
+                        c.Info($"deserter at ({elder.GetUnitPos().x}, {elder.GetUnitPos().y}), {far.GetName()} at ({far.GetUnitPos().x}, {far.GetUnitPos().y}), distance {elder.GetUnitPos().CalRange(far.GetUnitPos())}, willing {ClanEvent.WillingToHunt(far, elder, ClanElderEvent.Conf.HuntWillingIntim)}");
+                        c.Assert(ClanElderEvent.Party(h).Any(x => x.GetUnitId() == far.GetUnitId()), $"{far.GetName()} near the deserter: a hunter");
+                        elder.SetUnitPos(keep);
+                        // the trail: a hunter far away reaches the deserter who stays in place after a few months (8 cells a move)
+                        far.SetUnitPos(away);
+                        c.Assert(far.GetUnitPos().CalRange(keep) >= 25, $"{far.GetName()} far from the deserter: {far.GetUnitPos().CalRange(keep)} cells");
+                        h.LastX = keep.x; h.LastY = keep.y; h.HasLast = true; h.Spotted = false;
+                        var moves = 0;
+                        while (far.GetUnitPos() != keep && moves < 40) { ClanElderEvent.TrackMonth(h, elder, () => 0); moves++; }
+                        c.Assert(far.GetUnitPos() == keep, $"{far.GetName()} on the trail reached the deserter after {moves} months: ({far.GetUnitPos().x}, {far.GetUnitPos().y}) / ({keep.x}, {keep.y})");
+                        c.Assert(moves >= 3, $"not at once: {moves} months");
+                        c.Assert(ClanElderEvent.Party(h).Any(x => x.GetUnitId() == far.GetUnitId()), "near it now: a hunter");
+                    }
+                    ClanElderEvent.OpenHunts(town);
+                })
+                .Step("the hunts window", c =>
+                {
+                    if (elder == null) return;
+                    c.Assert(g.ui.HasUI(UIType.TextInfoLong), "the window of the hunted traitors");
+                    c.Assert(FindButtons(UIType.TextInfoLong, GameTool.LS("elder_hunt_pardon")).Any(), "the player's clan may pardon its deserter");
+                    CloseAll(UIType.TextInfoLong);
+                }, 1500)
+                .Step("hunted down", c =>
+                {
+                    if (elder == null) return;
+                    var h = ClanElderEvent.HuntsOn(elder.GetUnitId()).FirstOrDefault();
+                    c.Assert(h != null, "the hunt");
+                    if (h == null) return;
+                    // the hunters beat the deserter, who dies with HuntDeathOf (roll 0)
+                    var party = ClanElderEvent.Party(h, false);
+                    if (party.Count > 0)
+                    {
+                        ClanElderEvent.ResolveHunt(h, party, true, () => 0);
+                        c.Assert(elder.isDie && !ClanElderEvent.Instance.Hunts.Contains(h), $"{party[0].GetName()} hunted the deserter down");
                     }
                     else c.Info("no hunter in the clan");
                 })

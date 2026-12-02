@@ -605,11 +605,6 @@
 		"en|ch|tc|kr": "Praemium"
 	},
 	{
-		"id": "-1000006156",
-		"key": "wanted_post_rule",
-		"en|ch|tc|kr": "Praemium statim ex aerario oppidi aufertur. Quo maius, eo saepius venatores veniunt. Si post 36 menses non petitum est (aut si scopus aliter moritur): redditur."
-	},
-	{
 		"id": "-1000006157",
 		"key": "wanted_posted",
 		"en|ch|tc|kr": "Edictum de {0} portae oppidi affigitur."
@@ -1308,5 +1303,160 @@
 		"id": -1000006306,
 		"key": "family_child_named",
 		"en|ch|tc|kr": "Infans {0} nominatur."
+	},
+	{
+		"id": "-1000006310",
+		"key": "wanted_post_list",
+		"en|ch|tc|kr": "Praemium proponere"
+	},
+	{
+		"id": "-1000006301",
+		"key": "enc_cub_r0",
+		"en|ch|tc|kr": "Catulus edit, manum tuam lambit et claudicans in dumeta abit. Nihil amplius fit, sed cor tuum levius est."
+	},
+	{
+		"id": "-1000006156",
+		"key": "wanted_post_rule",
+		"en|ch|tc|kr": "Praemium statim ex aerario oppidi exit. Venatores prope scopum saepius veniunt pro praemio maiore, rarius quo diutius liber manet. Post 36 menses non petitum (aut si scopus aliter moritur): redditur."
+	},
+	{
+		"id": "-1000006307",
+		"key": "wanted_post_purse",
+		"en|ch|tc|kr": "Lapides spirituales tui: {0:#,##0} — praemium minimum: {1:#,##0}"
+	},
+	{
+		"id": "-1000006308",
+		"key": "wanted_post_rule_personal",
+		"en|ch|tc|kr": "Nunc pignus {0:0}% praemii (venatori servatum) et vectigal {1:0}% oppido (retentum) solvis. Cum scopus occiditur, reliquum interfectori debes: qui non solvit, a domino oppidi quaeritur. Post 36 menses non petitum (aut si scopus aliter moritur): pignus redit."
+	},
+	{
+		"id": "-1000006309",
+		"key": "wanted_err_money",
+		"en|ch|tc|kr": "Lapides spirituales non sufficiunt pignori et vectigali."
+	},
+	{
+		"id": "-1000006311",
+		"key": "wanted_post_list_desc",
+		"en|ch|tc|kr": "Cultores quos novisti, invisissimi primi: imaginem preme, deinde \"Praemium proponere\"."
+	},
+	{
+		"id": "-1000006312",
+		"key": "wanted_post_none",
+		"en|ch|tc|kr": "Neminem novisti in quem praemium proponas."
+	},
+	{
+		"id": "-1000006313",
+		"key": "wanted_detail_personal",
+		"en|ch|tc|kr": "E crumena propositoris: {0:#,##0} servata, {1:#,##0} post caedem debita"
+	},
+	{
+		"id": "-1000006314",
+		"key": "log_wanted_post_personal",
+		"en|ch|tc|kr": "{3} praemium {2:#,##0} in {1} apud {0} proposuit (e crumena sua)."
+	},
+	{
+		"id": "-1000006315",
+		"key": "log_wanted_wounded",
+		"en|ch|tc|kr": "{0} {1} assecutus est, qui graviter vulneratus effugit."
+	},
+	{
+		"id": "-1000006316",
+		"key": "log_wanted_hunter_died",
+		"en|ch|tc|kr": "Venator praemiorum {0} {1} petivit et occisus est."
+	},
+	{
+		"id": "-1000006317",
+		"key": "log_wanted_poster_gone",
+		"en|ch|tc|kr": "Propositor praemii in {0} abest: nemo reliqua {1:#,##0} solvit."
+	},
+	{
+		"id": "-1000006318",
+		"key": "log_wanted_rest_paid",
+		"en|ch|tc|kr": "{0} {1} reliqua {2:#,##0} praemii solvit."
+	},
+	{
+		"id": "-1000006319",
+		"key": "log_wanted_defaulted",
+		"en|ch|tc|kr": "{0} {1} reliqua {2:#,##0} praemii non solvit; dominus {3} rem audit."
+	},
+	{
+		"id": "-1000006320",
+		"key": "wanted_owe",
+		"en|ch|tc|kr": "{0} {1} prostravit et reliquum praemii tui petit: {2:#,##0} [icon:zm_lingshi]. Nisi solvis, dominus oppidi pretium capiti tuo imponet."
+	},
+	{
+		"id": "-1000006321",
+		"key": "wanted_owe_pay",
+		"en|ch|tc|kr": "Solvere {0:#,##0}"
+	},
+	{
+		"id": "-1000006322",
+		"key": "wanted_owe_refuse",
+		"en|ch|tc|kr": "Recusare"
+	},
+	{
+		"id": "-1000006323",
+		"key": "wanted_unpaid",
+		"en|ch|tc|kr": "{0} probationem affers {1} mortuum esse. {0} oculos avertit: \"Reliquum... {2:#,##0} [icon:zm_lingshi]? Tempora dura sunt. Pignus cape et gaude.\" Domino {3} hoc audire non placeret."
+	},
+	{
+		"id": "-1000006324",
+		"key": "wanted_unpaid_o1",
+		"en|ch|tc|kr": "Domino oppidi nuntiare"
+	},
+	{
+		"id": "-1000006325",
+		"key": "wanted_unpaid_o2",
+		"en|ch|tc|kr": "Vi exigere"
+	},
+	{
+		"id": "-1000006326",
+		"key": "wanted_unpaid_o3",
+		"en|ch|tc|kr": "Omittere"
+	},
+	{
+		"id": "-1000006327",
+		"key": "wanted_unpaid_reported",
+		"en|ch|tc|kr": "Dominus {1} te audit. Mox libellus cum vultu {0} in porta pendet."
+	},
+	{
+		"id": "-1000006328",
+		"key": "log_wanted_forgiven",
+		"en|ch|tc|kr": "{0} debita {1:#,##0} remisisti; meminerit."
+	},
+	{
+		"id": "-1000006329",
+		"key": "log_wanted_collected",
+		"en|ch|tc|kr": "{1:#,##0} a {0} vi abstulisti."
+	},
+	{
+		"id": "-1000006330",
+		"key": "wanted_collected",
+		"en|ch|tc|kr": "Victus, {0} {1:#,##0} ex {2:#,##0} debitis tradit."
+	},
+	{
+		"id": "-1000006331",
+		"key": "wanted_collect_failed",
+		"en|ch|tc|kr": "{0} te depulit. Debitum insolutum manet."
+	},
+	{
+		"id": "-1000006332",
+		"key": "log_hunt_spotted_player",
+		"en|ch|tc|kr": "Observari te sentis: {0} circa {1} latet, exspectans dum abeas. Vestigia tua iam non amittet."
+	},
+	{
+		"id": "-1000006333",
+		"key": "log_hunt_waits",
+		"en|ch|tc|kr": "{0} {2} in {1} invenit, sed ibi ferire non audet; exspectat dum {2} abeat."
+	},
+	{
+		"id": "-1000006334",
+		"key": "town_law_intervene",
+		"en|ch|tc|kr": "{0}: \"Nulla caedes in viis {1}!\" Dominus oppidi et custodes pro {2} intercedunt."
+	},
+	{
+		"id": "-1000006335",
+		"key": "log_town_law",
+		"en|ch|tc|kr": "{0}: {1} in oppido aggressus es; dominus oppidi et custodes intercesserunt. Dominus hoc meminerit."
 	}
 ]

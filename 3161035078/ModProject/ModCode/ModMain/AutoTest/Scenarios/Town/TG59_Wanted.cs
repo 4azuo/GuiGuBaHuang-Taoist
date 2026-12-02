@@ -1,3 +1,4 @@
+﻿using System.Collections.Generic;
 using ModLib.AutoTest;
 using ModLib.Helper;
 using MOD_nE7UL2.Mod;
@@ -25,6 +26,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
         {
             MapBuildTown town = null;
             WorldUnitBase master = null, target = null, target2 = null, hunter = null;
+            List<WorldUnitBase> others = null;
             return new Scenario { Id = "TG-59", Feature = "WantedEvent", Title = "Bounties: post, hunt, expire, wanted player, wanted list", Overlay = false }
                 .Step("town", c =>
                 {
@@ -35,6 +37,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     var npcs = Npcs.Where(x => x.GetUnitId() != master.GetUnitId() && !HirePeopleEvent.IsHired(x)).OrderBy(x => x.GetGradeLvl()).ToList();
                     target = npcs.FirstOrDefault(); target2 = npcs.Skip(1).FirstOrDefault();
                     hunter = npcs.LastOrDefault();
+                    others = npcs.Skip(2).Where(x => x != hunter).Take(4).ToList();
                     MapBuildPropertyEvent.AddBuildProperty(town, WantedEvent.MinReward(Player) * 20);
                     c.Assert(target != null && target2 != null && hunter != null, $"master {master.GetName()}, targets {target?.GetName()}, {target2?.GetName()}, hunter {hunter?.GetName()}");
                 })
@@ -53,7 +56,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     var b = target == null ? null : WantedEvent.On(target).FirstOrDefault();
                     if (!c.Assert(b != null, "bounty listed")) return;
                     var hm = hunter.GetUnitMoney();
-                    W.Hunt(b, hunter, 0f);
+                    W.Hunt(b, hunter, 0f, 0f);
                     c.Assert(target.isDie, "the hunter killed the target");
                     c.AssertEqual(hm + b.Reward, hunter.GetUnitMoney(), "the hunter got the reward");
                     c.Assert(!W.Bounties.Contains(b), "bounty done");
@@ -63,13 +66,68 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     if (target2 == null) return;
                     W.Post(town, master, target2, WantedEvent.MinReward(target2));
                     var b = WantedEvent.On(target2).First();
-                    W.Hunt(b, hunter, 100f);
+                    W.Hunt(b, hunter, 100f, 100f);
                     c.Assert(!target2.isDie && W.Bounties.Contains(b) && b.Attempts == 1, "a failed hunt keeps the bounty");
                     var budget = MapBuildPropertyEvent.GetBuildProperty(town);
                     b.PostedMonth = GameHelper.GetGameTotalMonth() - WantedEvent.EXPIRE_MONTHS;
                     W.OnMonthly();
                     c.Assert(!W.Bounties.Contains(b) && MapBuildPropertyEvent.GetBuildProperty(town) == budget + b.Reward, "expired: refunded to the town budget");
                 })
+                .Step("personal bounty", c =>
+                {
+                    // a poster of a good nature with the money: deposit + fee at once, the rest after the kill
+                    var poster = others?.FirstOrDefault(x => !ClanElderEvent.BadNature(x));
+                    var t3 = others?.FirstOrDefault(x => x != poster);
+                    if (poster == null || t3 == null) { c.Skip("not enough cultivators"); return; }
+                    var reward = WantedEvent.MinReward(t3) * 2;
+                    poster.AddUnitMoney(reward * 2);
+                    var pm = poster.GetUnitMoney(); var budget = MapBuildPropertyEvent.GetBuildProperty(town);
+                    c.AssertEqual(null, W.Post(town, poster, t3, reward, true), $"{poster.GetName()} posts {reward:#,##0} on {t3.GetName()} from its purse");
+                    c.AssertEqual(pm - WantedEvent.PersonalCost(reward), poster.GetUnitMoney(), "deposit and fee paid");
+                    c.AssertEqual(budget + WantedEvent.Fee(reward), MapBuildPropertyEvent.GetBuildProperty(town), "the fee goes to the town");
+                    var b = WantedEvent.On(t3).First();
+                    c.Assert(b.Personal && b.Paid == WantedEvent.Deposit(reward) && b.Owed == reward - b.Paid, "deposit held, the rest owed");
+                    var hm = hunter.GetUnitMoney();
+                    W.Hunt(b, hunter, 0f, 0f);
+                    c.Assert(t3.isDie, "the hunter killed the target");
+                    c.AssertEqual(hm + reward, hunter.GetUnitMoney(), "the hunter got the deposit and the rest");
+                })
+                .Step("defaulter", c =>
+                {
+                    // a poster without the money for the rest: the town master posts a bounty on it
+                    var poster = others?.Where(x => !x.isDie).Skip(1).FirstOrDefault();
+                    var t4 = others?.Where(x => !x.isDie && x != poster).Skip(1).FirstOrDefault();
+                    if (poster == null || t4 == null || poster.GetUnitId() == master.GetUnitId()) { c.Skip("not enough cultivators"); return; }
+                    var reward = WantedEvent.MinReward(t4) * 2;
+                    poster.AddUnitMoney(WantedEvent.PersonalCost(reward) - poster.GetUnitMoney());
+                    c.AssertEqual(null, W.Post(town, poster, t4, reward, true), $"{poster.GetName()} posts on {t4.GetName()} with no money left");
+                    var b = WantedEvent.On(t4).First();
+                    W.Hunt(b, hunter, 0f, 0f);
+                    c.Assert(t4.isDie, "the hunter killed the target");
+                    c.Assert(WantedEvent.On(poster).Any(x => x.PosterId == master.GetUnitId()), $"{master.GetName()} posts a bounty on the defaulter {poster.GetName()}");
+                    c.Assert(TaoistLogEvent.Instance.Entries.Any(x => x.Key == "log_wanted_defaulted"), "Taoist log");
+                    foreach (var x in WantedEvent.On(poster)) W.Refund(x, "log_wanted_cancel");
+                })
+                .Step("unpaid: the story", c =>
+                {
+                    // the player killed the target of a personal bounty, the poster does not pay the rest
+                    var poster = others?.FirstOrDefault(x => !x.isDie && x.GetUnitId() != master.GetUnitId());
+                    if (poster == null) { c.Skip("no poster"); return; }
+                    var b = new WantedEvent.Bounty { TownId = town.buildData.id, TargetId = hunter.GetUnitId(), PosterId = poster.GetUnitId(), Reward = 3000, Paid = 900, Personal = true };
+                    c.Bag["unpaidIntim"] = (double)poster.data.unitData.relationData.GetIntim(Player.GetUnitId());
+                    c.Bag["unpaidPoster"] = poster.GetUnitId();
+                    W.AskDefaulted(b);
+                }, 1500)
+                .Step("unpaid: forgive", c =>
+                {
+                    if (!c.Bag.ContainsKey("unpaidPoster")) return;
+                    var labels = DramaOptions().Select(x => x.Item2).ToList();
+                    c.Assert(new[] { "wanted_unpaid_o1", "wanted_unpaid_o2", "wanted_unpaid_o3" }.All(k => labels.Contains(GameTool.LS(k))), $"report / collect / forgive: {string.Join(" | ", labels)}");
+                    c.Assert(ChooseOption(GameTool.LS("wanted_unpaid_o3")), "forgive");
+                    var poster = WantedEvent.Unit((string)c.Bag["unpaidPoster"]);
+                    c.Assert(poster.data.unitData.relationData.GetIntim(Player.GetUnitId()) > System.Convert.ToDouble(c.Bag["unpaidIntim"]), "the poster is grateful");
+                    DismissDramas();
+                }, 1500)
                 .Step("wanted player", c =>
                 {
                     if (town == null) return;

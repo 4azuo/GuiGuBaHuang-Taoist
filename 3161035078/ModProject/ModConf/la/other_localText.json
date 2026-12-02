@@ -202,7 +202,7 @@
 	{
 		"id": 500020041,
 		"key": "other500020041",
-		"en|ch|tc|kr": "Emere potes/remen vendere cum NPC hic. Sed ac odio odio."
+		"en|ch|tc|kr": "Hic res cum aliis cultoribus emere et vendere potes. Sed odio haberi et spoliari potes."
 	},
 	{
 		"id": 500020042,
@@ -392,7 +392,7 @@
 	{
 		"id": 500020085,
 		"key": "other500020085",
-		"en|ch|tc|kr": "VIP Market"
+		"en|ch|tc|kr": "Forum VIP"
 	},
 	{
 		"id": 500020086,
@@ -427,7 +427,7 @@
 	{
 		"id": 500020094,
 		"key": "other500020094",
-		"en|ch|tc|kr": "Anonymous (cost fee)"
+		"en|ch|tc|kr": "Anonyme (cum pretio)"
 	},
 	{
 		"id": 500020095,

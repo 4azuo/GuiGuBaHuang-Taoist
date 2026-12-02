@@ -3,8 +3,10 @@ using ModLib.Enum;
 using ModLib.Helper;
 using ModLib.Object;
 using MOD_nE7UL2.Const;
+using MOD_nE7UL2.Enum;
 using MOD_nE7UL2.Mod;
 using MOD_nE7UL2.Object;
+using System.Collections.Generic;
 using System.Linq;
 using static MOD_nE7UL2.AutoTest.AutoTestHelper;
 using static MOD_nE7UL2.AutoTest.TownTestHelper;
@@ -66,6 +68,18 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
             DataProps.PropsData herb = null;
             MarketItem listing = null;
             DataProps.PropsData npcProp = null;
+            // hidden NPC info: who the player knew before the test (put back at the end)
+            var knownBefore = new Dictionary<string, bool>();
+            void Forget(WorldUnitBase u)
+            {
+                if (u == null || NpcConcealEvent.Instance == null) return;
+                var id = u.GetUnitId();
+                if (!knownBefore.ContainsKey(id)) knownBefore[id] = NpcConcealEvent.Instance.Known.Contains(id);
+                NpcConcealEvent.Instance.Known.Remove(id);
+            }
+            bool Known(WorldUnitBase u) => NpcConcealEvent.Instance == null || NpcConcealEvent.Instance.Known.Contains(u.GetUnitId());
+            MarketItem hidden = null;
+            WorldUnitBase npc2 = null;
             return new Scenario { Id = "TG-46", Feature = "RealMarketEvent3", Title = "Player market: VIP, register, my items, price, deals, sell, buy, barter, buy orders", Overlay = false }
                 .Step("travel", c => TravelTo(c, FindTown(t => t.GetBuildSub<MapBuildTownMarket>() != null)))
                 .Step("open market", c =>
@@ -92,12 +106,14 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     c.AssertEqual((int)c.Bag["money"] - vip, Player.GetUnitMoney(), $"VIP fee {vip} paid");
                     c.AssertEqual((long)c.Bag["budget"] + vip, MapBuildPropertyEvent.GetBuildProperty(BagTown(c)), "fee added to the town budget");
                     c.Assert(g.ui.HasUI(UIType.PropSelect) || g.ui.HasUI(UIType.NPCSearch) || RealMarketEvent3.IsRealMarket3Open(), "VIP listings opened");
+                    if (g.ui.HasUI(UIType.NPCSearch)) c.Assert(RealMarketEvent3.IsOpenVipMarket && RealMarketEvent3.IsAnonymousView, "VIP market: the anonymous view (merchant guild)");
                 }, 1500)
 
                 // ------------------------------------------------------------ sell
                 .Step("register", c =>
                 {
                     CloseAll(UIType.PropSelect, UIType.NPCSearch);
+                    c.Assert(!RealMarketEvent3.IsOpenVipMarket && !RealMarketEvent3.IsAnonymousView, "VIP market closed: the anonymous view ends");
                     Player.AddUnitProp(HerbId, 3);
                     var btn = FindButtons(UIType.TownMarket, GameTool.LS("other500020061")).FirstOrDefault();
                     if (!c.Assert(btn != null, "'Register' button")) return;
@@ -169,8 +185,10 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     npc = Npcs.FirstOrDefault(x => !HirePeopleEvent.IsHired(x));
                     if (!c.Assert(npc != null, "an NPC buyer")) return;
                     if (npc.GetUnitMoney() < OFFER * 10) npc.AddUnitMoney(OFFER * 10);
+                    Forget(npc);
                     RealMarketEvent3.SetNegotiatingPrice(item, npc, OFFER);
                     c.AssertEqual(OFFER, RealMarketEvent3.GetNegotiatingPrice(item, npc), "first offer of the NPC keeps its price");
+                    c.Assert(!Known(npc), "an offer of an NPC alone: not met yet");
                 })
                 .Step("deals", c =>
                 {
@@ -181,6 +199,9 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     var search = g.ui.GetUI<UINPCSearch>(UIType.NPCSearch);
                     if (!c.Assert(search != null && RealMarketEvent3.IsOpenMySellingList, "buyers list opened")) return;
                     c.Assert(search.units.ToArray().Any(x => x.GetUnitId() == npc.GetUnitId()), $"the NPC buyer {npc.GetName()} is in the buyers list");
+                    c.Assert(!RealMarketEvent3.IsOpenAnonymousDeals, "offers of an open listing: not anonymous");
+                    c.Assert(Known(npc), "offers of an open listing looked at: the buyer is known");
+                    Forget(npc);
                 }, 1000)
                 .Step("open NPC deal", c =>
                 {
@@ -209,6 +230,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     var nHerbs = npc.GetUnitPropCount(item.PropId);
                     var count = item.Count;
                     NoCancel(() => btn.Item.onClick.Invoke());
+                    c.Assert(Known(npc), "a deal of the open market: the buyer is known");
                     // the deal drama, seen at once (a random drama of the game may close the UIs before the next step)
                     c.Bag["dealDrama"] = DramaUI() != null;
                     c.AssertEqual(pMoney + price, Player.GetUnitMoney(), $"seller (player) received {price}");
@@ -278,7 +300,9 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     if (!c.Assert(up != null && Btn(UIType.PropSelect, "other500020067") != null && Btn(UIType.PropSelect, "other500020077") != null,
                         "'Up', 'Negotiate' and 'Give up' buttons")) return;
                     if (Player.GetUnitMoney() < NPC_PRICE * 2) Player.AddUnitMoney(NPC_PRICE * 2);
+                    Forget(npc);
                     up.Item.onClick.Invoke();
+                    c.Assert(Known(npc), "an offer of the player in the open market: the seller is known");
                     c.AssertEqual(NPC_PRICE, RealMarketEvent3.GetNegotiatingPrice(listing, Player), "player first offer = seller price");
                     c.Assert(FindTexts(PropSelect, NPC_PRICE.ToString(ModConst.FORMAT_NUMBER)).Any(), "the offer is shown in the sell list");
                 }, 1000)
@@ -291,13 +315,49 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     var pHerbs = Player.GetUnitPropCount(listing.PropId);
                     var nHerbs = npc.GetUnitPropCount(listing.PropId);
                     // the monthly handler accepts the best offer (random chance): done here directly
+                    Forget(npc);
                     NoCancel(() => RealMarketEvent3.AcceptDeal(listing, RealMarketEvent3.GetNegotiatingHighestValue(listing)));
+                    c.Assert(Known(npc), "a deal of the open market: the seller is known");
                     c.AssertEqual(pMoney - price, Player.GetUnitMoney(), $"player paid {price}");
                     c.AssertEqual(nMoney + price, npc.GetUnitMoney(), "the NPC seller received the money");
                     c.AssertEqual(pHerbs + 1, Player.GetUnitPropCount(listing.PropId), "player received the item");
                     c.AssertEqual(nHerbs - 1, npc.GetUnitPropCount(listing.PropId), "the item left the NPC bag");
                     c.Assert(!RealMarketEvent3.Instance.MarketStack.Contains(listing), "NPC listing removed");
                 })
+                // ------------------------------------------------------------ anonymous listing (merchant guild)
+                .Step("anonymous listing", c =>
+                {
+                    CloseAll(UIType.PropSelect, UIType.NPCInfo, UIType.NPCSearch);
+                    npc2 = Npcs.FirstOrDefault(x => !HirePeopleEvent.IsHired(x) && npc != null && x.GetUnitId() != npc.GetUnitId());
+                    if (!c.Assert(npc2 != null, "another NPC buyer")) return;
+                    Player.AddUnitProp(HerbId, 1);
+                    var prop = Player.GetUnitProps(HerbId).FirstOrDefault();
+                    if (!c.Assert(prop != null, "a herb to sell anonymously")) return;
+                    hidden = new MarketItem
+                    {
+                        SellerId = Player.GetUnitId(), TownId = BagTown(c).buildData.id, PropId = prop.propsID, Count = 1, SellerPrice = NPC_PRICE,
+                        SoleId = prop.soleID, CreateMonth = GameHelper.GetGameTotalMonth(), IsPartialItem = prop.IsPartialItem() == CheckEnum.True, IsHidden = true,
+                    };
+                    RealMarketEvent3.Instance.MarketStack.Add(hidden);
+                    if (npc2.GetUnitMoney() < OFFER * 10) npc2.AddUnitMoney(OFFER * 10);
+                    Forget(npc2);
+                    RealMarketEvent3.SetNegotiatingPrice(hidden, npc2, OFFER);
+                    RealMarketEvent3.Instance.ShowDeals(null, Player, prop, hidden);
+                    c.Assert(g.ui.HasUI(UIType.NPCSearch) && RealMarketEvent3.IsOpenAnonymousDeals && RealMarketEvent3.IsAnonymousView, "offers of an anonymous listing: the anonymous view");
+                    c.Assert(!Known(npc2), "offers of an anonymous listing looked at: the buyer stays unknown");
+                }, 1000)
+                .Step("anonymous deal", c =>
+                {
+                    if (hidden == null || npc2 == null) { c.Skip("no anonymous listing"); return; }
+                    CloseAll(UIType.NPCSearch);
+                    c.Assert(!RealMarketEvent3.IsOpenAnonymousDeals && !RealMarketEvent3.IsAnonymousView, "offers closed: the anonymous view ends");
+                    var money = Player.GetUnitMoney();
+                    NoCancel(() => RealMarketEvent3.AcceptDeal(hidden, RealMarketEvent3.GetNegotiatingHighestValue(hidden)));
+                    c.AssertEqual(money + OFFER, Player.GetUnitMoney(), "anonymous sale: the player is paid through the guild");
+                    c.Assert(!Known(npc2), "a deal through the merchant guild: the buyer stays unknown");
+                    c.Assert(!BattleAfterEvent.Instance.Stalkers.ContainsKey(npc2.GetUnitId()) || BattleAfterEvent.Instance.Stalkers[npc2.GetUnitId()] != StalkReasonEnum.MarketSellerShowUp, "an anonymous sale: no seller stalker");
+                    DismissDramas();
+                }, 1000)
                 // ------------------------------------------------------------ additions
                 .Step("price history", c =>
                 {
@@ -412,6 +472,9 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     for (var i = 0; i < 3; i++) ClickButton(CONFIRM);
                     CloseAll(UIType.PropSelect, UIType.NPCInfo, UIType.NPCSearch, UIType.TownMarket);
                     c.Assert(!g.ui.HasUI(UIType.TownMarket), "market closed");
+                    if (NpcConcealEvent.Instance != null)
+                        foreach (var kv in knownBefore)
+                            if (kv.Value) NpcConcealEvent.Instance.Known.Add(kv.Key); else NpcConcealEvent.Instance.Known.Remove(kv.Key);
                 }, 1500);
         }
     }

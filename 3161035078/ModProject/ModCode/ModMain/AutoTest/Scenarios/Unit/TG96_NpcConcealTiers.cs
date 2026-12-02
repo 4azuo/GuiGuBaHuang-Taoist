@@ -109,9 +109,10 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
 
             // ---- realm gap dR (portrait)
             Case("dR -5", () => View(0, -5, 3, known: true), (c, ui) => c.AssertEqual(Color.white, PortraitColor(ui), "portrait clear"));
-            Case("dR -6", () => View(0, -6, 3, known: true), (c, ui) => c.Assert(PortraitColor(ui).r > 0.2f && PortraitColor(ui).r < 0.4f, $"portrait darkened: {PortraitColor(ui)}"));
-            Case("dR -9", () => View(0, -9, 3, known: true), (c, ui) => c.AssertEqual(Color.black, PortraitColor(ui), "portrait: black silhouette"));
-            Case("dR -9 God Eye", () => View(0, -9, 3, known: true, godEye: true), (c, ui) => c.AssertEqual(Color.white, PortraitColor(ui), "God Eye: portrait clear"));
+            Case("dR -6", () => View(0, -6, 1, known: true), (c, ui) => c.Assert(PortraitColor(ui).r > 0.2f && PortraitColor(ui).r < 0.4f, $"portrait darkened: {PortraitColor(ui)}"));
+            Case("dR -9", () => View(0, -9, 1, known: true), (c, ui) => c.AssertEqual(Color.black, PortraitColor(ui), "portrait: black silhouette"));
+            Case("dR -9 God Eye", () => View(0, -9, 1, known: true, godEye: true), (c, ui) => c.AssertEqual(Color.white, PortraitColor(ui), "God Eye: portrait clear"));
+            Case("dR -9 acquaintance", () => View(0, -9, 2, known: true), (c, ui) => c.AssertEqual(Color.white, PortraitColor(ui), "an acquaintance (I2): portrait clear whatever the realm gap"));
 
             // ---- intimacy I0..I5 (D 0, greeted)
             Case("I0 enemy", () => View(0, 0, 0, known: true), (c, ui) =>

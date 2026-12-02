@@ -47,7 +47,7 @@ namespace MOD_nE7UL2.Mod
             public int Unpaid { get; set; }
         }
 
-        /// <summary>A deserter hunted by a clan.</summary>
+        /// <summary>A traitor (a deserter, a turncoat) hunted by a clan; Since: the start of the hunt (again when a hunter fell).</summary>
         public class Hunt
         {
             public string TownId { get; set; }
@@ -56,8 +56,16 @@ namespace MOD_nE7UL2.Mod
             public int Since { get; set; }
             /// <summary>Monthly salary of the deserter (the compensation of the player is counted in it).</summary>
             public int Salary { get; set; }
-            /// <summary>Fights the target won.</summary>
+            /// <summary>Attacks the target beat off (more hunters the next time).</summary>
             public int Wins { get; set; }
+            /// <summary>Hunters killed by the target (the clan's hatred: a higher chance, the hunt started again).</summary>
+            public int Kills { get; set; }
+            /// <summary>Where the target was last month (the trackers go there: Pursuit); HasLast false before the first month.</summary>
+            public int LastX { get; set; }
+            public int LastY { get; set; }
+            public bool HasLast { get; set; }
+            /// <summary>The hunters found the target in a town and did not dare: they tail it (Pursuit.SPOTTED_RATE) until the next attack.</summary>
+            public bool Spotted { get; set; }
         }
 
         /// <summary>A war council in which the player (an elder) is asked to vote.</summary>
@@ -579,6 +587,7 @@ namespace MOD_nE7UL2.Mod
             var year = GameHelper.GetGameYear();
             if (Instance.Asked.TryGetValue(u.GetUnitId(), out var y) && y == year) return "elder_err_asked";
             Instance.Asked[u.GetUnitId()] = year;
+            NpcConcealEvent.Greet(u); // asked in person: the player knows the candidate from now on
             if (roll() >= ChanceOf(town, u)) return "elder_refused";
             Appoint(town, Player, u);
             return "elder_accepted";
@@ -590,78 +599,179 @@ namespace MOD_nE7UL2.Mod
 
         // ------------------------------------------------------------------ hunts
 
-        /// <summary>The one who goes after a deserter: the strongest member or elder of the clan (not the player).</summary>
-        public static WorldUnitBase Hunter(Hunt h)
+        /// <summary>Chance of an attack this month: HuntChance x HuntDecay^(months of the hunt) x (1 + HuntKillBonus x hunters killed), at most HuntChanceMax.</summary>
+        public static double HuntChanceOf(int months, int kills) =>
+            Math.Min(Conf.HuntChanceMax, Conf.HuntChance * Math.Pow(Conf.HuntDecay, Math.Max(0, months)) * (1 + Conf.HuntKillBonus * Math.Max(0, kills)));
+
+        /// <summary>Chance that the loser of an attack dies: HuntDeath x (2 x the winner's share of the power)^2, HuntDeathMin..HuntDeathMax.</summary>
+        public static double HuntDeathOf(double winnerPower, double loserPower) =>
+            ClanEvent.DeathChance(Conf.HuntDeath, winnerPower, loserPower, Conf.HuntDeathMin, Conf.HuntDeathMax);
+
+        /// <summary>Hunters of an attack: 1 + the attacks the target beat off, at most HuntPartyMax.</summary>
+        public static int PartySize(int wins) => Math.Max(1, Math.Min(Conf.HuntPartyMax, 1 + Math.Max(0, wins)));
+
+        /// <summary>The chance of an attack on a hunt this month.</summary>
+        public static double ChanceOf(Hunt h) => HuntChanceOf(Month - h.Since, h.Kills);
+
+        /// <summary>
+        /// The ones who go after a traitor: the strongest members and elders of the clan near it (HuntRange cells) and
+        /// willing (not its kin, intimacy with it under HuntWillingIntim; nearOnly false: wherever they are) - none: no attack
+        /// this month whatever the roll. Not the player, not the target;
+        /// more of them each time the target beat them off (PartySize); when the clan has not enough, the strongest of its
+        /// allied clans of the town join.
+        /// </summary>
+        public static List<WorldUnitBase> Party(Hunt h, bool nearOnly = true)
         {
-            var town = Town(h.TownId); var head = Unit(h.Head);
-            if (town == null || !Alive(head)) return null;
-            return ClanEvent.Members(head).Concat(Of(town, head).Select(x => Unit(x.UnitId)))
-                .Where(x => Alive(x) && !x.IsPlayer() && x.GetUnitId() != h.TargetId)
-                .OrderByDescending(x => UnitPowerCalHelper.CalWUnitBattlePower(x)).FirstOrDefault();
+            var town = Town(h.TownId); var head = Unit(h.Head); var target = Unit(h.TargetId);
+            if (town == null || !Alive(head) || !Alive(target)) return new List<WorldUnitBase>();
+            var n = PartySize(h.Wins);
+            var pos = target.GetUnitPos();
+            // a hunter: alive, not the player, near the target (HuntRange cells) and willing to go after it (not its kin, not a friend)
+            bool Ok(WorldUnitBase x) => Alive(x) && !x.IsPlayer() && x.GetUnitId() != h.TargetId
+                && (!nearOnly || x.GetUnitPos().CalRange(pos) <= Conf.HuntRange) && ClanEvent.WillingToHunt(x, target, Conf.HuntWillingIntim);
+            var rs = ClanEvent.Members(head).Concat(Of(town, head).Select(x => Unit(x.UnitId))).Where(Ok)
+                .GroupBy(x => x.GetUnitId()).Select(x => x.First())
+                .OrderByDescending(x => UnitPowerCalHelper.CalWUnitBattlePower(x)).Take(n).ToList();
+            if (rs.Count < n && h.Wins > 0)
+            {
+                var ids = new HashSet<string>(rs.Select(x => x.GetUnitId()));
+                var allies = ClanEvent.Heads(town).Where(x => x != h.Head).Select(Unit)
+                    .Where(x => Alive(x) && ClanEvent.Relation(town, head, x) >= ClanEvent.Conf.AllyAt)
+                    .SelectMany(x => ClanEvent.Members(x).Concat(Of(town, x).Select(e => Unit(e.UnitId))))
+                    .Where(x => Ok(x) && !ids.Contains(x.GetUnitId())).GroupBy(x => x.GetUnitId()).Select(x => x.First())
+                    .OrderByDescending(x => UnitPowerCalHelper.CalWUnitBattlePower(x)).Take(n - rs.Count);
+                rs.AddRange(allies);
+            }
+            return rs;
         }
 
-        /// <summary>A month of the hunts: each attacks with HuntChance; an NPC deserter fights the hunter, the player is ambushed (one a month).</summary>
+        /// <summary>The strongest hunter of the clan (the leader of an attack).</summary>
+        public static WorldUnitBase Hunter(Hunt h) => Party(h).FirstOrDefault();
+
+        public static double PartyPower(IEnumerable<WorldUnitBase> party) => party.Where(Alive).Sum(x => (double)UnitPowerCalHelper.CalWUnitBattlePower(x));
+
+        /// <summary>A month of the hunts: each attacks with its chance (ChanceOf); an NPC traitor fights the hunters, the player is ambushed (one a month).</summary>
         public static void HuntMonth(Func<double> roll)
         {
             var asked = false;
             foreach (var h in Instance.Hunts.ToList())
             {
-                if (roll() >= Conf.HuntChance) continue;
-                var target = Unit(h.TargetId); var hunter = Hunter(h);
-                if (!Alive(target) || hunter == null) continue;
-                if (target.IsPlayer())
+                var target = Unit(h.TargetId);
+                if (!Alive(target)) continue;
+                try { TrackMonth(h, target, roll); }
+                finally { var p = target.GetUnitPos(); h.LastX = p.x; h.LastY = p.y; h.HasLast = true; }
+                // hunters near the target who want it dead, then the roll (x2 in a town, x3 outside, x1.5 spotted)
+                var party = Party(h);
+                if (party.Count == 0) continue;
+                var inTown = Pursuit.InTown(target);
+                if (roll() >= Pursuit.Chance(ChanceOf(h), inTown, h.Spotted)) continue;
+                var pp = PartyPower(party);
+                var tp = (double)UnitPowerCalHelper.CalWUnitBattlePower(target);
+                // in a town / sect the guards and the master step in: only a party clearly above the target fights there
+                if (inTown && !Pursuit.DaresInTown(target, party))
                 {
-                    if (!NpcConcealEvent.Finds(hunter)) continue; // hidden NPC info: the player's concealment
-                    if (asked || !ClanEvent.CanAsk() || Instance.PendingHunt != null || Instance.PendingCouncil != null) continue;
-                    asked = true;
-                    Ambush(h, hunter);
+                    if (!h.Spotted && (target.IsPlayer() || h.Head == Player?.GetUnitId()))
+                        TaoistLogEvent.Log(target.IsPlayer() ? "log_hunt_spotted_player" : "log_hunt_waits", party[0].GetName(), target.GetMapBuild<MapBuildBase>()?.name ?? "-", target.GetName());
+                    h.Spotted = true;
                     continue;
                 }
-                ResolveHunt(h, hunter, roll() < ClanEvent.WinChance(UnitPowerCalHelper.CalWUnitBattlePower(hunter), UnitPowerCalHelper.CalWUnitBattlePower(target)), roll);
+                if (target.IsPlayer())
+                {
+                    if (!NpcConcealEvent.Finds(party[0])) continue; // hidden NPC info: the player's concealment
+                    if (asked || !ClanEvent.CanAsk() || Instance.PendingHunt != null || Instance.PendingCouncil != null) continue;
+                    asked = true;
+                    h.Spotted = false;
+                    Ambush(h, party);
+                    continue;
+                }
+                h.Spotted = false;
+                ResolveHunt(h, party, roll() < ClanEvent.WinChance(pp, tp), roll);
             }
         }
 
-        /// <summary>The end of an attack (hunterWon): the loser is hurt; an NPC deserter beaten dies with HuntDeath (the hunt ends); the player wins HuntWins fights to end it.</summary>
-        public static void ResolveHunt(Hunt h, WorldUnitBase hunter, bool hunterWon, Func<double> roll)
+        /// <summary>
+        /// The hunters of the clan on the trail (Pursuit.Track): the willing ones wherever they are (the next party, at
+        /// most HuntPartyMax) move toward where the target was last month (spotted: where it is). The player hidden from a
+        /// hunter (concealment) is not tracked by it.
+        /// </summary>
+        public static int TrackMonth(Hunt h, WorldUnitBase target, Func<double> roll)
+        {
+            if (!h.HasLast && !h.Spotted) return 0;
+            var last = new UnityEngine.Vector2Int(h.LastX, h.LastY);
+            var n = 0;
+            foreach (var u in Party(h, false).Take(Math.Max(1, Conf.HuntPartyMax)))
+            {
+                if (target.IsPlayer() && !NpcConcealEvent.Finds(u)) continue;
+                if (Pursuit.Track(u, target, last, h.Spotted, roll)) n++;
+            }
+            return n;
+        }
+
+        /// <summary>
+        /// The end of an attack of the hunters on an NPC traitor (hunterWon). Won: the traitor is hurt and dies with
+        /// HuntDeathOf(the hunters' power, its power) - the hunt ends. Lost: the hunters are hurt, their leader dies with
+        /// HuntDeathOf(its power, the hunters' power) (the clan's hatred grows: HunterFell), the next attack sends more.
+        /// </summary>
+        public static void ResolveHunt(Hunt h, List<WorldUnitBase> party, bool hunterWon, Func<double> roll)
         {
             var target = Unit(h.TargetId);
             var town = Town(h.TownId);
             var clan = ClanEvent.ClanName(Unit(h.Head));
+            party = party.Where(Alive).ToList();
+            if (party.Count == 0 || !Alive(target)) return;
+            var pp = PartyPower(party);
+            var tp = (double)UnitPowerCalHelper.CalWUnitBattlePower(target);
             if (hunterWon)
             {
                 ClanEvent.Hurt(target);
-                if (Alive(target) && !target.IsPlayer() && roll() < Conf.HuntDeath)
+                if (!target.IsPlayer() && roll() < HuntDeathOf(pp, tp))
                 {
                     target.Die();
                     Instance.Hunts.Remove(h);
-                    TaoistLogEvent.Log("log_clan_elder_hunted_down", town?.name ?? "-", target.GetName(), clan, hunter.GetName());
+                    TaoistLogEvent.Log("log_clan_elder_hunted_down", town?.name ?? "-", target.GetName(), clan, party[0].GetName());
                 }
                 return;
             }
-            ClanEvent.Hurt(hunter);
             h.Wins++;
-            if (h.Wins >= Conf.HuntWins)
+            foreach (var u in party) ClanEvent.Hurt(u);
+            if (roll() < HuntDeathOf(tp, pp))
             {
-                Instance.Hunts.Remove(h);
-                TaoistLogEvent.LogIf(target.IsPlayer(), "log_clan_elder_hunt_over", town?.name ?? "-", target.GetName(), clan);
+                party[0].Die();
+                HunterFell(h, party[0]);
             }
+        }
+
+        /// <summary>A hunter fell: the hunt starts again (its months, its chance up by HuntKillBonus), the clan hates the traitor more.</summary>
+        public static void HunterFell(Hunt h, WorldUnitBase hunter)
+        {
+            h.Kills++;
+            h.Since = Month;
+            var head = Unit(h.Head);
+            if (Alive(head))
+                foreach (var m in ClanEvent.Members(head).Where(x => Alive(x) && !x.IsPlayer()))
+                    FamilyEvent.ChangeIntim(m.data.unitData.relationData, h.TargetId, -50);
+            TaoistLogEvent.Log("log_clan_elder_hunter_fell", Town(h.TownId)?.name ?? "-", hunter?.GetName() ?? "-", ClanEvent.ClanName(head), Unit(h.TargetId)?.GetName() ?? "-");
         }
 
         /// <summary>Compensation the player pays to end a hunt.</summary>
         public static int Compensation(Hunt h) => InflationaryEvent.CalculateInflationary(Math.Max(1, h.Salary) * Conf.CompensationMonths);
 
-        /// <summary>Hunters of the clan catch up with the player: fight (a real battle against the hunter) or pay the compensation.</summary>
-        public static void Ambush(Hunt h, WorldUnitBase hunter)
+        /// <summary>The hunters of the attack on the player (runtime: the battle).</summary>
+        private static List<string> huntParty = new List<string>();
+
+        /// <summary>Hunters of the clan catch up with the player: fight (a real battle against the leader, the others join) or pay the compensation.</summary>
+        public static void Ambush(Hunt h, List<WorldUnitBase> party)
         {
-            var text = string.Format(GameTool.LS("elder_hunt_ask"), hunter.GetName(), ClanEvent.ClanName(Unit(h.Head)), h.Wins, Conf.HuntWins);
+            var names = string.Join(", ", party.Select(x => x.GetName()));
+            var text = string.Format(GameTool.LS("elder_hunt_ask"), names, ClanEvent.ClanName(Unit(h.Head)), h.Wins, h.Kills);
             DramaHelper.OpenDrama1(text, new List<string> { GameTool.LS("elder_hunt_fight"), string.Format(GameTool.LS("elder_hunt_pay"), Compensation(h)) },
-                x => OnAmbush(h, hunter, x.id % 10), hunter, Player);
+                x => OnAmbush(h, party, x.id % 10), party[0], Player);
         }
 
-        /// <summary>0: fight the hunter; 1: pay the compensation (the hunt ends; not enough money: the hunter attacks anyway).</summary>
-        public static void OnAmbush(Hunt h, WorldUnitBase hunter, int opt)
+        /// <summary>0: fight the hunters; 1: pay the compensation (the hunt ends; not enough money: the hunters attack anyway).</summary>
+        public static void OnAmbush(Hunt h, List<WorldUnitBase> party, int opt)
         {
-            // the hunt ended meanwhile (paid, given up)
+            // the hunt ended meanwhile (paid, pardoned)
             if (!Instance.Hunts.Contains(h)) return;
             if (opt == 1 && Player.GetUnitMoney() >= Compensation(h))
             {
@@ -672,9 +782,13 @@ namespace MOD_nE7UL2.Mod
                 TaoistLogEvent.Log("log_clan_elder_hunt_paid", Town(h.TownId)?.name ?? "-", ClanEvent.ClanName(head), Compensation(h));
                 return;
             }
-            if (!Alive(hunter) || GameHelper.IsInBattlle()) return;
+            party = party.Where(Alive).ToList();
+            if (party.Count == 0 || GameHelper.IsInBattlle()) return;
+            var hunter = party[0];
             Instance.PendingHunt = h;
+            huntParty = party.Select(x => x.GetUnitId()).ToList();
             hunter.SetUnitPos(Player.GetUnitPos());
+            BattleEvent.TownLawExempt = true; // the hunters attack the player
             g.world.battle.IntoBattle(hunter, BattleHelper.NPC_FIGHT_DUNGEON_ID, null, new WorldBattleData
             {
                 npcUnit = hunter,
@@ -684,7 +798,15 @@ namespace MOD_nE7UL2.Mod
             });
         }
 
-        /// <summary>The battle against a hunter ended.</summary>
+        /// <summary>The other hunters of the attack on the player join the battle (JoinSeconds after its start).</summary>
+        public static int JoinHunters()
+        {
+            if (Instance?.PendingHunt == null || huntParty.Count < 2) return 0;
+            var others = huntParty.Skip(1).Select(Unit).Where(Alive).ToArray();
+            return others.Length == 0 ? 0 : BattleEvent.NPCJoin(UnitType.Monst, others).Count;
+        }
+
+        /// <summary>The battle against the hunters ended: lost -> hurt, the hunt goes on; won -> the hunters who fell in it count (HunterFell), the hunt goes on with more of them.</summary>
         public override void OnBattleEndHandler(BattleEndHandler e)
         {
             base.OnBattleEndHandler(e);
@@ -692,13 +814,27 @@ namespace MOD_nE7UL2.Mod
             var h = Instance?.PendingHunt;
             if (h == null) return;
             Instance.PendingHunt = null;
+            var party = huntParty.Select(Unit).Where(x => x != null).ToList();
+            huntParty = new List<string>();
             if (!Instance.Hunts.Contains(h)) return;
-            var hunter = Hunter(h);
-            if (hunter != null) ResolveHunt(h, hunter, !e.isWin, Roll);
+            if (e.isWin)
+            {
+                h.Wins++;
+                foreach (var u in party)
+                    if (u.isDie) HunterFell(h, u);
+                    else ClanEvent.Hurt(u);
+            }
             var town = Town(h.TownId);
             InfoDialog.Msg(town?.name ?? "-", e.isWin
-                ? string.Format(GameTool.LS(Instance.Hunts.Contains(h) ? "elder_hunt_won" : "elder_hunt_ended"), ClanEvent.ClanName(Unit(h.Head)), h.Wins, Conf.HuntWins)
+                ? string.Format(GameTool.LS("elder_hunt_won"), ClanEvent.ClanName(Unit(h.Head)), h.Wins, h.Kills)
                 : string.Format(GameTool.LS("elder_hunt_lost"), ClanEvent.ClanName(Unit(h.Head))));
+        }
+
+        /// <summary>The head of the clan pardons a traitor: the hunt ends.</summary>
+        public static void Pardon(Hunt h)
+        {
+            if (Instance == null || !Instance.Hunts.Remove(h)) return;
+            TaoistLogEvent.Log("log_clan_elder_pardoned", Town(h.TownId)?.name ?? "-", ClanEvent.ClanName(Unit(h.Head)), Unit(h.TargetId)?.GetName() ?? "-");
         }
     }
 }

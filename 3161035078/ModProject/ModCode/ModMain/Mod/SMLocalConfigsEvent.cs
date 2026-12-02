@@ -28,7 +28,12 @@ namespace MOD_nE7UL2.Mod
                 catch (System.Exception ex) { DebugHelper.WriteLine($"SMLocalConfigsEvent: global configs not read: {ex.Message}"); }
                 Configs = Configs ?? new SMGlobalConfigsEvent();
             }
+            // the autotests test the hidden NPC info (off by default): on for the run, before NpcConcealEvent is accepted
+            if (TestNpcConcealOn && Configs != null) Configs.NoNpcConceal = false;
         }
+
+        /// <summary>Autotests (AutoTestEvent): the hidden NPC info turned on when a save is loaded.</summary>
+        public static bool TestNpcConcealOn { get; set; }
 
         /// <summary>
         /// Works out again the values of the game scaled by the S&amp;M configs of this save (ConfBalance: level-up exp, skill

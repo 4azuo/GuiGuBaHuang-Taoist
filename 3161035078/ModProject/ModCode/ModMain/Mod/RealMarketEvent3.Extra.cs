@@ -104,8 +104,10 @@ namespace MOD_nE7UL2.Mod
                 if (best == null || (buyers <= kv.Value.Item1 && best.TotalValue <= kv.Value.Item2))
                     continue;
                 var name = item.GetPropInfo()?.name;
-                lines.Add(string.Format(GameTool.LS("market_offer_line"), name, best.Buyer?.GetName(), best.TotalValue, buyers));
-                TaoistLogEvent.Log("market_offer_line", name, best.Buyer?.GetName(), best.TotalValue, buyers);
+                // the buyer as the player knows it (an offer alone is no meeting; nobody through the merchant guild)
+                var who = NameIn(item, best.Buyer);
+                lines.Add(string.Format(GameTool.LS("market_offer_line"), name, who, best.TotalValue, buyers));
+                TaoistLogEvent.Log("market_offer_line", name, who, best.TotalValue, buyers);
             }
             if (lines.Count > 0 && (UISettingScreenEvent.Instance?.NotifyMarketOffers ?? true))
                 InfoDialog.Msg(GameTool.LS("market_offer_title"), string.Join("\n", lines));
@@ -206,8 +208,10 @@ namespace MOD_nE7UL2.Mod
                     order.Count -= sold;
                     RecordPrice(order.PropId, sold * order.Price, sold);
                     seller.data.unitData.relationData.AddIntim(player.GetUnitId(), 5);
-                    filled.Add(string.Format(GameTool.LS("market_buyorder_filled"), sold, order.Name, seller.GetName(), sold * order.Price));
-                    TaoistLogEvent.Log("market_buyorder_filled", sold, order.Name, seller.GetName(), sold * order.Price);
+                    // the seller as the player knows it (a buy order meets nobody: hidden NPC info)
+                    var who = NpcConcealEvent.NameOf(seller);
+                    filled.Add(string.Format(GameTool.LS("market_buyorder_filled"), sold, order.Name, who, sold * order.Price));
+                    TaoistLogEvent.Log("market_buyorder_filled", sold, order.Name, who, sold * order.Price);
                 }
                 if (order.Count <= 0)
                     BuyOrders.Remove(order);

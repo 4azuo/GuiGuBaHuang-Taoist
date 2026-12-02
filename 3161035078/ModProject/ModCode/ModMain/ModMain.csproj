@@ -47,6 +47,7 @@
     <Compile Include="Helper\ItemHelper.cs" />
     <Compile Include="Helper\InfoDialog.cs" />
     <Compile Include="Helper\InfoSheet.cs" />
+    <Compile Include="Helper\Pursuit.cs" />
     <Compile Include="Helper\InfoPanel.cs" />
     <Compile Include="Helper\TaoistStats.cs" />
     <Compile Include="Helper\DocHelper.cs" />
@@ -83,6 +84,8 @@
     <Compile Include="Mod\MapBuildBattleEvent.cs" />
     <Compile Include="Mod\NpcAutoCraftArtifact.cs" />
     <Compile Include="Mod\QiCulEvent.cs" />
+    <Compile Include="Mod\QiCulEvent.Transfer.cs" />
+    <Compile Include="Mod\PursuitConfig.cs" />
     <Compile Include="Mod\BodyCulEvent.cs" />
     <Compile Include="Mod\MeritEvent.cs" />
     <Compile Include="Mod\MeritEvent.Massacre.cs" />
@@ -167,6 +170,7 @@
     <Compile Include="Mod\ContributionExchangeEvent.cs" />
     <Compile Include="Mod\RealTrialEvent.cs" />
     <Compile Include="Mod\BattleEvent.cs" />
+    <Compile Include="Mod\BattleEvent.TownLaw.cs" />
     <Compile Include="Mod\BattleManashieldEvent.cs" />
     <Compile Include="Mod\NpcAutoEvent.cs" />
     <Compile Include="Mod\NpcUpgradeSkillEvent.cs" />
@@ -282,10 +286,12 @@
     <Compile Include="AutoTest\Scenarios\Tool\TI05_SkipProfile.cs" />
     <Compile Include="AutoTest\Scenarios\Tool\TI06_MonthlyBench.cs" />
     <Compile Include="AutoTest\Scenarios\Core\TG101_PerfEquivalence.cs" />
+    <Compile Include="AutoTest\Scenarios\Town\TG102_TownLaw.cs" />
     <Compile Include="AutoTest\Scenarios\Unit\TG95_NpcConceal.cs" />
     <Compile Include="AutoTest\Scenarios\Unit\TG96_NpcConcealTiers.cs" />
     <Compile Include="AutoTest\Scenarios\Unit\TG97_NpcConcealView.cs" />
     <Compile Include="AutoTest\Scenarios\Unit\TG98_NpcConcealWindow.cs" />
+    <Compile Include="AutoTest\Scenarios\Unit\TG103_NpcConcealLists.cs" />
     <Compile Include="AutoTest\Scenarios\Unit\TG76_NpcConcealSkills.cs" />
     <Compile Include="AutoTest\Scenarios\Unit\TG77_NpcConcealBackfire.cs" />
     <Compile Include="AutoTest\Scenarios\Unit\TG78_NpcConcealSearch.cs" />

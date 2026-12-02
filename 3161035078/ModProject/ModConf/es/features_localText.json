@@ -605,11 +605,6 @@
 		"en|ch|tc|kr": "Recompensa"
 	},
 	{
-		"id": "-1000006156",
-		"key": "wanted_post_rule",
-		"en|ch|tc|kr": "La recompensa sale ya del presupuesto de la ciudad. Cuanto mayor es, más a menudo vienen los cazadores. Sin reclamar tras 36 meses (o si el objetivo muere de otra forma): se reembolsa."
-	},
-	{
 		"id": "-1000006157",
 		"key": "wanted_posted",
 		"en|ch|tc|kr": "El cartel de búsqueda de {0} queda clavado en la puerta de la ciudad."
@@ -1308,5 +1303,160 @@
 		"id": -1000006306,
 		"key": "family_child_named",
 		"en|ch|tc|kr": "El niño se llama {0}."
+	},
+	{
+		"id": "-1000006310",
+		"key": "wanted_post_list",
+		"en|ch|tc|kr": "Poner precio a una cabeza"
+	},
+	{
+		"id": "-1000006301",
+		"key": "enc_cub_r0",
+		"en|ch|tc|kr": "La cría come, te lame la mano y se aleja cojeando entre los arbustos. No pasa nada más, pero tu corazón se siente más ligero."
+	},
+	{
+		"id": "-1000006156",
+		"key": "wanted_post_rule",
+		"en|ch|tc|kr": "La recompensa sale ahora del presupuesto de la ciudad. Los cazadores cercanos al objetivo vienen más a menudo con recompensas altas, y menos cuanto más tiempo sigue libre. Sin reclamar tras 36 meses (o si el objetivo muere de otro modo): se devuelve."
+	},
+	{
+		"id": "-1000006307",
+		"key": "wanted_post_purse",
+		"en|ch|tc|kr": "Tus piedras espirituales: {0:#,##0} — recompensa mínima: {1:#,##0}"
+	},
+	{
+		"id": "-1000006308",
+		"key": "wanted_post_rule_personal",
+		"en|ch|tc|kr": "Pagas ahora un depósito del {0:0}% de la recompensa (guardado para el cazador) y una tasa del {1:0}% a la ciudad (no se devuelve). Cuando el objetivo muera, deberás el resto a quien lo mate: quien no paga es buscado por el señor de la ciudad. Sin reclamar tras 36 meses (o si el objetivo muere de otro modo): el depósito se devuelve."
+	},
+	{
+		"id": "-1000006309",
+		"key": "wanted_err_money",
+		"en|ch|tc|kr": "No tienes suficientes piedras espirituales para el depósito y la tasa."
+	},
+	{
+		"id": "-1000006311",
+		"key": "wanted_post_list_desc",
+		"en|ch|tc|kr": "Los cultivadores que conoces, los más odiados primero: haz clic en un retrato y luego en \"Poner una recompensa\"."
+	},
+	{
+		"id": "-1000006312",
+		"key": "wanted_post_none",
+		"en|ch|tc|kr": "No conoces a nadie por quien poner una recompensa."
+	},
+	{
+		"id": "-1000006313",
+		"key": "wanted_detail_personal",
+		"en|ch|tc|kr": "Pagada de su bolsillo por quien la puso: {0:#,##0} retenidos, {1:#,##0} adeudados tras la muerte"
+	},
+	{
+		"id": "-1000006314",
+		"key": "log_wanted_post_personal",
+		"en|ch|tc|kr": "{3} puso una recompensa de {2:#,##0} por {1} en {0} (de su bolsillo)."
+	},
+	{
+		"id": "-1000006315",
+		"key": "log_wanted_wounded",
+		"en|ch|tc|kr": "{0} alcanzó a {1}, que escapó gravemente herido."
+	},
+	{
+		"id": "-1000006316",
+		"key": "log_wanted_hunter_died",
+		"en|ch|tc|kr": "El cazarrecompensas {0} fue tras {1} y murió."
+	},
+	{
+		"id": "-1000006317",
+		"key": "log_wanted_poster_gone",
+		"en|ch|tc|kr": "Quien puso la recompensa por {0} ya no está: nadie paga los {1:#,##0} restantes."
+	},
+	{
+		"id": "-1000006318",
+		"key": "log_wanted_rest_paid",
+		"en|ch|tc|kr": "{0} pagó a {1} los {2:#,##0} restantes de la recompensa."
+	},
+	{
+		"id": "-1000006319",
+		"key": "log_wanted_defaulted",
+		"en|ch|tc|kr": "{0} no pagó a {1} los {2:#,##0} restantes de la recompensa; el señor de {3} se entera."
+	},
+	{
+		"id": "-1000006320",
+		"key": "wanted_owe",
+		"en|ch|tc|kr": "{0} ha abatido a {1} y viene por el resto de tu recompensa: {2:#,##0} [icon:zm_lingshi]. Si no pagas, el señor de la ciudad pondrá precio a tu cabeza."
+	},
+	{
+		"id": "-1000006321",
+		"key": "wanted_owe_pay",
+		"en|ch|tc|kr": "Pagar {0:#,##0}"
+	},
+	{
+		"id": "-1000006322",
+		"key": "wanted_owe_refuse",
+		"en|ch|tc|kr": "Negarse"
+	},
+	{
+		"id": "-1000006323",
+		"key": "wanted_unpaid",
+		"en|ch|tc|kr": "Le llevas a {0} la prueba de que {1} ha muerto. {0} aparta la mirada: \"¿El resto... {2:#,##0} [icon:zm_lingshi]? Corren malos tiempos. Quédate con el depósito y alégrate.\" Al señor de {3} no le gustaría oír esto."
+	},
+	{
+		"id": "-1000006324",
+		"key": "wanted_unpaid_o1",
+		"en|ch|tc|kr": "Informar al señor de la ciudad"
+	},
+	{
+		"id": "-1000006325",
+		"key": "wanted_unpaid_o2",
+		"en|ch|tc|kr": "Cobrarlo por la fuerza"
+	},
+	{
+		"id": "-1000006326",
+		"key": "wanted_unpaid_o3",
+		"en|ch|tc|kr": "Dejarlo pasar"
+	},
+	{
+		"id": "-1000006327",
+		"key": "wanted_unpaid_reported",
+		"en|ch|tc|kr": "El señor de {1} te escucha. Pronto un cartel con el rostro de {0} cuelga de la puerta."
+	},
+	{
+		"id": "-1000006328",
+		"key": "log_wanted_forgiven",
+		"en|ch|tc|kr": "Perdonas a {0} los {1:#,##0} que te debía; no lo olvidará."
+	},
+	{
+		"id": "-1000006329",
+		"key": "log_wanted_collected",
+		"en|ch|tc|kr": "Le quitaste a {0} {1:#,##0} por la fuerza."
+	},
+	{
+		"id": "-1000006330",
+		"key": "wanted_collected",
+		"en|ch|tc|kr": "Derrotado, {0} entrega {1:#,##0} de los {2:#,##0} adeudados."
+	},
+	{
+		"id": "-1000006331",
+		"key": "wanted_collect_failed",
+		"en|ch|tc|kr": "{0} te ahuyentó. La deuda sigue sin pagarse."
+	},
+	{
+		"id": "-1000006332",
+		"key": "log_hunt_spotted_player",
+		"en|ch|tc|kr": "Te sientes vigilado: {0} merodea por {1}, esperando a que te vayas. Ya no perderá tu rastro."
+	},
+	{
+		"id": "-1000006333",
+		"key": "log_hunt_waits",
+		"en|ch|tc|kr": "{0} encontró a {2} en {1}, pero no se atreve a atacar allí; espera a que {2} se vaya."
+	},
+	{
+		"id": "-1000006334",
+		"key": "town_law_intervene",
+		"en|ch|tc|kr": "{0}: \"¡Nada de sangre en las calles de {1}!\" El señor de la ciudad y los guardias intervienen a favor de {2}."
+	},
+	{
+		"id": "-1000006335",
+		"key": "log_town_law",
+		"en|ch|tc|kr": "{0}: atacaste a {1} en la ciudad; el señor de la ciudad y los guardias intervinieron. El señor de la ciudad lo recordará."
 	}
 ]

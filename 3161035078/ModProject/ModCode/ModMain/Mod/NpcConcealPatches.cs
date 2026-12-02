@@ -8,6 +8,8 @@ namespace MOD_nE7UL2.Mod
     /// Harmony patches of the hidden NPC info (NpcConcealEvent; applied by ModMain):
     /// - the game writes the texts of the NPC info again in its UpdateUI (a tab, a change): masked again at once (no
     ///   flash of the real values before the 100 ms update);
+    /// - the NPC lists (search, the NPCs on a tile of the map) masked after the game; the preview of a NPC (mouse over its
+    ///   portrait) hidden for a NPC not in full view;
     /// - a chat between the player and a NPC (either way) makes its name known;
     /// - the market of a town sells the talismans of the month (NpcConcealEvent.PutInMarket after its InitData).
     /// </summary>
@@ -60,6 +62,37 @@ namespace MOD_nE7UL2.Mod
             public static void Postfix(UINPCUnitInfoItem __instance)
             {
                 try { if (NpcConcealEvent.Enabled) NpcConcealEvent.ApplySearchItem(__instance); }
+                catch (Exception ex) { DebugHelper.WriteLine(ex); }
+            }
+        }
+
+        [HarmonyPatch(typeof(UINPCUnitInfoItem), nameof(UINPCUnitInfoItem.ShowGrade))]
+        public static class SearchItemGradePatch
+        {
+            public static void Postfix(UINPCUnitInfoItem __instance)
+            {
+                try { if (NpcConcealEvent.Enabled) NpcConcealEvent.ApplySearchItem(__instance); }
+                catch (Exception ex) { DebugHelper.WriteLine(ex); }
+            }
+        }
+
+        /// <summary>The preview of a NPC (mouse over its portrait): hidden for a NPC not in full view.</summary>
+        [HarmonyPatch(typeof(UINPCInfoPreview), nameof(UINPCInfoPreview.InitData))]
+        public static class PreviewInitPatch
+        {
+            public static void Postfix(UINPCInfoPreview __instance, string unitID)
+            {
+                try { if (NpcConcealEvent.Enabled) NpcConcealEvent.ApplyPreview(__instance, unitID ?? string.Empty); }
+                catch (Exception ex) { DebugHelper.WriteLine(ex); }
+            }
+        }
+
+        [HarmonyPatch(typeof(UINPCInfoPreview), nameof(UINPCInfoPreview.UpdateUI))]
+        public static class PreviewUpdatePatch
+        {
+            public static void Postfix(UINPCInfoPreview __instance)
+            {
+                try { if (NpcConcealEvent.Enabled) NpcConcealEvent.ApplyPreview(__instance, null); }
                 catch (Exception ex) { DebugHelper.WriteLine(ex); }
             }
         }

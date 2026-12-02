@@ -14,7 +14,8 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
 {
     /// <summary>
     /// TG-78 (NpcConcealEvent, step 5): the NPC search list with strangers: a stranger not greeted shows "Unknown
-    /// cultivator", a silhouette at dR -9, no grade icon at D -6, no fate icon below I3; a greeted one at I3 with a clear
+    /// cultivator", a silhouette at dR -9, no grade icon at D -6 or not greeted, no fate icon below I3, no preview (mouse
+    /// over the portrait) of a stranger; a greeted one at I3 with a clear
     /// portrait shows all (forced views); the wanted list keeps the names (posters). Greetings are put back.
     /// </summary>
     public class TG78_NpcConcealSearch : IScenarioDefinition
@@ -64,6 +65,24 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                     c.Assert(items.All(x => x.imgFateIcon == null || !x.imgFateIcon.gameObject.activeSelf), "I1: no fate icon");
                     c.Snap("search list: strangers far above");
                 }, 300)
+                .Step("preview", c =>
+                {
+                    if (units == null) { c.Skip("no stranger"); return; }
+                    // the preview of the mouse over a portrait: nothing of a stranger
+                    CloseAll(UIType.NPCInfoPreview);
+                    var ui = g.ui.OpenUISafe<UINPCInfoPreview>(UIType.NPCInfoPreview);
+                    ui?.InitData(units[0].GetUnitId(), Vector3.zero);
+                }, 800)
+                .Step("preview hidden", c =>
+                {
+                    if (units == null) { c.Skip("no stranger"); return; }
+                    var ui = g.ui.GetUI<UINPCInfoPreview>(UIType.NPCInfoPreview);
+                    if (!c.Assert(ui != null, "preview open")) return;
+                    var root = ui.goRootPosi != null ? ui.goRootPosi : ui.goRoot;
+                    c.Assert(root == null || !root.activeSelf, "stranger: the preview shows nothing");
+                    c.Snap("preview of a stranger");
+                    CloseAll(UIType.NPCInfoPreview);
+                }, 300)
                 .Step("close", c =>
                 {
                     if (units == null) { c.Skip("no stranger"); return; }
@@ -82,13 +101,32 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                     var items = Items();
                     c.Assert(items.Count > 0 && items.All(x => x.textName.text != GameTool.LS("conceal_unknown") && !string.IsNullOrEmpty(x.textName.text)), "greeted: the names (" + string.Join(", ", items.Select(x => x.textName.text)) + ")");
                     c.Assert(items.All(x => x.rimgUnit.color == Color.white), "dR 0: clear portraits");
+                    c.Info($"greeted, D 0: {items.Count(x => x.imgGrade != null && x.imgGrade.gameObject.activeSelf)} grade icon(s) shown (not hidden by the mod)");
                     c.Snap("search list: greeted, familiar");
                 }, 300)
                 .Step("close again", c =>
                 {
                     if (units == null) { c.Skip("no stranger"); return; }
-                    NpcConcealEvent.TestView = null;
                     foreach (var u in units) NpcConcealEvent.Instance.Known.Remove(u.GetUnitId());
+                    // an acquaintance far above, never greeted: the face seen, not the name, no grade icon
+                    NpcConcealEvent.TestView = View(0, -9, 2);
+                    CloseAll(UIType.NPCSearch);
+                }, 800)
+                .Step("reopen as acquaintances", c =>
+                {
+                    if (units == null) { c.Skip("no stranger"); return; }
+                    OpenSearch(units);
+                }, 2500)
+                .Step("acquaintances not greeted", c =>
+                {
+                    if (units == null) { c.Skip("no stranger"); return; }
+                    var items = Items();
+                    if (!c.Assert(items.Count > 0, $"{items.Count} item(s) in the list")) return;
+                    c.Assert(NpcConcealEvent.ViewOf(items[0].unit).Portrait == NpcConceal.Portrait.Clear && items.All(x => x.rimgUnit.color == NpcConcealEvent.PortraitTint(x.unit, NpcConcealEvent.ViewOf(x.unit))), "I2 at dR -9: the faces seen (no silhouette)");
+                    c.Assert(items.All(x => x.textName.text == GameTool.LS("conceal_unknown")), "not greeted: no name");
+                    c.Assert(items.All(x => x.imgGrade == null || !x.imgGrade.gameObject.activeSelf), "not greeted (D 0): no grade icon");
+                    c.Snap("search list: acquaintances not greeted");
+                    NpcConcealEvent.TestView = null;
                     CloseAll(UIType.NPCSearch);
                 }, 800)
                 .Step("wanted list", c =>

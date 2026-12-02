@@ -40,7 +40,7 @@ namespace MOD_nE7UL2.Helper
         /// The portrait of a cultivator in a box centered at (cx, cy) (the face and the bust, as the scan of the spirit
         /// sense); a click opens its information when onClick is null and clickable. Null when it cannot be drawn.
         /// </summary>
-        public static UIItemImage Portrait(UICustomBase ui, WorldUnitBase unit, float cx, float cy, float w, float h, bool clickable = true)
+        public static UIItemImage Portrait(UICustomBase ui, WorldUnitBase unit, float cx, float cy, float w, float h, bool clickable = true, Color? tint = null)
         {
             if (unit == null) return null;
             try
@@ -50,6 +50,7 @@ namespace MOD_nE7UL2.Helper
                 holder.Size(w, h);
                 var img = PortraitHelper.Draw(holder.Item.transform, unit, new Vector2(w, h), Vector2.zero);
                 if (img != null) img.uvRect = DamageInfo.HUMAN_UV;
+                if (img != null && tint != null) img.color = tint.Value;
                 if (clickable)
                 {
                     holder.Item.raycastTarget = true;

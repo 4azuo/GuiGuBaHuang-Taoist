@@ -28,5 +28,240 @@
 		"id": "480010104",
 		"key": "qicul480010104",
 		"en|ch|tc|kr": "In fluxum qi intendere"
+	},
+	{
+		"id": "-1000020027",
+		"key": "qi_give_o4",
+		"en|ch|tc|kr": "Non nunc"
+	},
+	{
+		"id": "-1000020000",
+		"key": "qi_master_weak",
+		"en|ch|tc|kr": "{0} palmam tergo tuo imponit, deinde consistit. Vultus palluit: Qi suum deficit. \"Nihil est... quiesce.\""
+	},
+	{
+		"id": "-1000020001",
+		"key": "qi_master_insists",
+		"en|ch|tc|kr": "{0} exhaustus est, meridiani paene vacui, neque tamen desistere vult: \"Magister dat quod habet. Accipe.\" Hoc eum diu graviter laedere potest."
+	},
+	{
+		"id": "-1000020002",
+		"key": "qi_master_accept",
+		"en|ch|tc|kr": "Qi accipere"
+	},
+	{
+		"id": "-1000020003",
+		"key": "qi_master_decline",
+		"en|ch|tc|kr": "Recusare: prius quiesce, magister"
+	},
+	{
+		"id": "-1000020004",
+		"key": "qi_master_stop",
+		"en|ch|tc|kr": "Eum sistere, quoquo modo"
+	},
+	{
+		"id": "-1000020005",
+		"key": "qi_scheme_sensed",
+		"en|ch|tc|kr": "Cum Qi {0} meridianos tuos tangit, sensus spiritualis tuus movetur: fluxus non influit, sed trahit. Hoc donum non est."
+	},
+	{
+		"id": "-1000020006",
+		"key": "qi_scheme_o1",
+		"en|ch|tc|kr": "Fluxum statim abrumpere"
+	},
+	{
+		"id": "-1000020007",
+		"key": "qi_scheme_o2",
+		"en|ch|tc|kr": "Fluxum in eum retorquere"
+	},
+	{
+		"id": "-1000020008",
+		"key": "qi_scheme_o3",
+		"en|ch|tc|kr": "Cum hoc magistro rumpere"
+	},
+	{
+		"id": "-1000020009",
+		"key": "qi_cut",
+		"en|ch|tc|kr": "Meridianos tuos a palma {0} avellis. Neuter verbum dicit; nihil idem erit."
+	},
+	{
+		"id": "-1000020010",
+		"key": "qi_cut_npc",
+		"en|ch|tc|kr": "Medio in opere {0} plus trahere incipit quam das. Sensus spiritualis tempore monet et recedis."
+	},
+	{
+		"id": "-1000020011",
+		"key": "qi_turned",
+		"en|ch|tc|kr": "Fluxum arripis et retro pellis: {1:#,##0} Qi ex {0} in te fluunt. Oculi eius odio ardent."
+	},
+	{
+		"id": "-1000020012",
+		"key": "qi_turn_failed",
+		"en|ch|tc|kr": "Fluxum retorquere conaris, sed {0} fortior est: {1:#,##0} Qi tui eripiuntur."
+	},
+	{
+		"id": "-1000020013",
+		"key": "qi_left_master",
+		"en|ch|tc|kr": "Surgis, semel inclinas et exis. {0} iam non est magister tuus."
+	},
+	{
+		"id": "-1000020014",
+		"key": "qi_siphoned",
+		"en|ch|tc|kr": "Aliquid perperam est. Cum {0} palmam tollit, debilior es, non fortior: {1:#,##0} Qi tui abierunt."
+	},
+	{
+		"id": "-1000020015",
+		"key": "qi_tainted",
+		"en|ch|tc|kr": "Qi {0} in te sidit ({1:#,##0}), grave et frigidum. Nocte vocem audis quae tua non est."
+	},
+	{
+		"id": "-1000020016",
+		"key": "qi_src_taint",
+		"en|ch|tc|kr": "Qi inquinatum"
+	},
+	{
+		"id": "-1000020017",
+		"key": "qi_received",
+		"en|ch|tc|kr": "{0} {1:#,##0} Qi accepit."
+	},
+	{
+		"id": "-1000020018",
+		"key": "qi_msg_strain",
+		"en|ch|tc|kr": "{0} labore exhaustus multum virium amittit."
+	},
+	{
+		"id": "-1000020019",
+		"key": "qi_msg_injury",
+		"en|ch|tc|kr": "{0} collabitur: plus dedit quam habuit et graviter vulneratus est."
+	},
+	{
+		"id": "-1000020020",
+		"key": "qi_msg_backfire",
+		"en|ch|tc|kr": "Qi in {0} non haeret: per meridianos saevit et maxima pars perit."
+	},
+	{
+		"id": "-1000020021",
+		"key": "qi_msg_empower",
+		"en|ch|tc|kr": "Initiatio: Qi meridianos {0} late aperit et multo altius quam speratum sidit."
+	},
+	{
+		"id": "-1000020022",
+		"key": "qi_give_ask",
+		"en|ch|tc|kr": "Contra {0} sedes. Qi tuum: {1:#,##0}. {2}Quantum transmittis?"
+	},
+	{
+		"id": "-1000020023",
+		"key": "qi_give_low",
+		"en|ch|tc|kr": "Copiae tuae parvae sunt: dare tibi constabit. "
+	},
+	{
+		"id": "-1000020024",
+		"key": "qi_give_o1",
+		"en|ch|tc|kr": "Paulum (5%)"
+	},
+	{
+		"id": "-1000020025",
+		"key": "qi_give_o2",
+		"en|ch|tc|kr": "Ut solet (10%)"
+	},
+	{
+		"id": "-1000020026",
+		"key": "qi_give_o3",
+		"en|ch|tc|kr": "Quantum possum (25%, nocebit)"
+	},
+	{
+		"id": "-1000020028",
+		"key": "log_qi_normal",
+		"en|ch|tc|kr": "{0} Qi {1} transmisit ({2:#,##0})."
+	},
+	{
+		"id": "-1000020029",
+		"key": "log_qi_empower",
+		"en|ch|tc|kr": "{0} {1} initiavit: Qi alte sedit ({2:#,##0})."
+	},
+	{
+		"id": "-1000020030",
+		"key": "log_qi_backfire",
+		"en|ch|tc|kr": "Qi {0} in {1} recurrit: maxima pars periit ({2:#,##0} servata)."
+	},
+	{
+		"id": "-1000020031",
+		"key": "log_qi_strain",
+		"en|ch|tc|kr": "{0} se defatigavit Qi {1} transmittens."
+	},
+	{
+		"id": "-1000020032",
+		"key": "log_qi_injury",
+		"en|ch|tc|kr": "{0} graviter vulneratus est Qi {1} transmittens."
+	},
+	{
+		"id": "-1000020033",
+		"key": "log_qi_spared",
+		"en|ch|tc|kr": "{0} transmissionem Qi quam ferre non poterat pepercisti; commotus est."
+	},
+	{
+		"id": "-1000020034",
+		"key": "log_qi_siphon",
+		"en|ch|tc|kr": "{0} specie transmissionis {2:#,##0} Qi ex {1} hausit."
+	},
+	{
+		"id": "-1000020035",
+		"key": "log_qi_taint",
+		"en|ch|tc|kr": "{0} {1} Qi inquinatum transmisit ({2:#,##0}): semen daemonis cordis."
+	},
+	{
+		"id": "-1000020036",
+		"key": "log_qi_cut",
+		"en|ch|tc|kr": "Dolum {0} sensisti et fluxum Qi abrupisti."
+	},
+	{
+		"id": "-1000020037",
+		"key": "log_qi_turned",
+		"en|ch|tc|kr": "Dolum {0} in eum retorsisti et {1:#,##0} Qi cepisti."
+	},
+	{
+		"id": "-1000020038",
+		"key": "log_qi_turn_failed",
+		"en|ch|tc|kr": "Dolum {0} retorquere conatus {1:#,##0} Qi amisisti."
+	},
+	{
+		"id": "-1000020039",
+		"key": "log_qi_left_master",
+		"en|ch|tc|kr": "Cum magistro tuo {0} rupisti."
+	},
+	{
+		"id": "-1000020040",
+		"key": "log_qi_npc_normal",
+		"en|ch|tc|kr": "{0} Qi discipulo {1} transmisit."
+	},
+	{
+		"id": "-1000020041",
+		"key": "log_qi_npc_empower",
+		"en|ch|tc|kr": "{0} discipulum {1} initiavit."
+	},
+	{
+		"id": "-1000020042",
+		"key": "log_qi_npc_strain",
+		"en|ch|tc|kr": "{0} se defatigavit Qi discipulo {1} transmittens."
+	},
+	{
+		"id": "-1000020043",
+		"key": "log_qi_npc_injury",
+		"en|ch|tc|kr": "{0} graviter vulneratus est ultimum Qi discipulo {1} transmittens."
+	},
+	{
+		"id": "-1000020044",
+		"key": "log_qi_npc_backfire",
+		"en|ch|tc|kr": "Qi quod {0} discipulo {1} transmisit recurrit."
+	},
+	{
+		"id": "-1000020045",
+		"key": "log_qi_npc_siphon",
+		"en|ch|tc|kr": "{0} specie transmissionis Qi ex discipulo suo {1} hausit."
+	},
+	{
+		"id": "-1000020046",
+		"key": "log_qi_npc_taint",
+		"en|ch|tc|kr": "{0} daemonem cordis in discipulo {1} Qi inquinato sevit."
 	}
 ]

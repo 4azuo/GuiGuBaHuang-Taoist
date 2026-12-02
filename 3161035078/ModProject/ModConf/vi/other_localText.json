@@ -202,7 +202,7 @@
 	{
 		"id": 500020041,
 		"key": "other500020041",
-		"en|ch|tc|kr": "Bạn có thể mua/bán vật phẩm bằng NPC tại đây. Nhưng bạn có thể bị ghét và bị cướp."
+		"en|ch|tc|kr": "Tại đây ngươi có thể mua bán vật phẩm với các tu sĩ khác. Nhưng cũng có thể bị oán hận và bị cướp."
 	},
 	{
 		"id": 500020042,
@@ -427,7 +427,7 @@
 	{
 		"id": 500020094,
 		"key": "other500020094",
-		"en|ch|tc|kr": "Ẩn danh (chi phí phí)"
+		"en|ch|tc|kr": "Ẩn danh (mất phí)"
 	},
 	{
 		"id": 500020095,

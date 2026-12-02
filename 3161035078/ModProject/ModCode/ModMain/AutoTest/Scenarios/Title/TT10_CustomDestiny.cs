@@ -3,6 +3,8 @@ using ModLib.Helper;
 using MOD_nE7UL2.Mod;
 using System;
 using System.Linq;
+using ModLib.Object;
+using UnityEngine.EventSystems;
 using static MOD_nE7UL2.AutoTest.AutoTestHelper;
 using static MOD_nE7UL2.AutoTest.TownTestHelper;
 
@@ -10,15 +12,43 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
 {
     /// <summary>
     /// TT-10 (CustomDestinyEvent): the destiny window of the character creation: the list sorted by quality then name, its
-    /// filters, the picked ones in their column, the P they cost. Nothing is created (the screens are closed).
+    /// filters (an input keeps the focus: the game gave it back to the OK button of its window), the picked ones in their
+    /// column, the P they cost. Nothing is created (the screens are closed).
     /// </summary>
     public class TT10_CustomDestiny : IScenarioDefinition
     {
         public string Id => "TT-10";
 
+        private static int polls;
+        private static UIItemInput controlInput;
+
+        /// <summary>The input selected as by a click (the game gave the selection back to the OK button of its window).</summary>
+        private static void Focus(UIItemInput input)
+        {
+            EventSystem.current.SetSelectedGameObject(input.Item.gameObject);
+            input.Item.ActivateInputField();
+            polls = 0;
+        }
+
+        /// <summary>1.5 s later the input still has the focus (UIInputFocusGuard of ModLib).</summary>
+        private static bool FocusKept(AutoTestContext c, UIItemInput input, string what)
+        {
+            if (++polls < 15) return false;
+            var sel = EventSystem.current?.currentSelectedGameObject;
+            c.Assert(input.Item.isFocused && sel == input.Item.gameObject, $"{what} keeps the focus (selected: {(sel == null ? "none" : sel.name)})");
+            return true;
+        }
+
         public Scenario Create()
         {
             return new Scenario { Id = "TT-10", Feature = "CustomDestinyEvent", Title = "New game: pick any destinies", Scope = ScenarioScope.Title, Overlay = false }
+                .Step("an input of a window of ModLib", c =>
+                {
+                    controlInput = new UICustom1("TT-10", string.Empty, null, true).AddInput(0f, 0f, string.Empty);
+                    Focus(controlInput);
+                }, 500)
+                .Wait("its focus", c => FocusKept(c, controlInput, "the input of a UICustom1"), 5000, 100)
+                .Step("window of ModLib closed", c => g.ui.CloseUI(UIType.TextInfoLong), 500)
                 .Step("character creation", c =>
                 {
                     var ui = g.ui.OpenUISafe<UICreatePlayer>(UIType.CreatePlayer);
@@ -68,6 +98,8 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
                     w.Refresh();
                     c.Assert(w.Filtered().Any(x => x.Id == w.Items[3].Id), $"name '{w.NameFilter}': {w.Filtered().Count}");
                 }, 1500)
+                .Step("click the name filter", c => Focus(CustomDestinyEvent.Window.NameInput), 0)
+                .Wait("typing in the name filter", c => FocusKept(c, CustomDestinyEvent.Window.NameInput, "the name filter"), 5000, 100)
                 .Step("OK", c =>
                 {
                     var w = CustomDestinyEvent.Window;

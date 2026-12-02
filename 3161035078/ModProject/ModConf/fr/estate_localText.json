@@ -660,24 +660,9 @@
 		"en|ch|tc|kr": "Tu es maintenant un ancien gardien de {0} (solde de {1:#,##0} par mois)."
 	},
 	{
-		"id": "-1000015219",
-		"key": "elder_hunt_ask",
-		"en|ch|tc|kr": "{0} de {1} te barre la route : « Déserteur ! Le clan ne pardonne pas. » ({2}/{3} attaques repoussées)"
-	},
-	{
 		"id": "-1000015221",
 		"key": "elder_hunt_pay",
 		"en|ch|tc|kr": "Payer {0:#,##0} pierres spirituelles pour régler l'affaire"
-	},
-	{
-		"id": "-1000015222",
-		"key": "elder_hunt_won",
-		"en|ch|tc|kr": "Tu as repoussé le chasseur de {0} ({1}/{2})."
-	},
-	{
-		"id": "-1000015223",
-		"key": "elder_hunt_ended",
-		"en|ch|tc|kr": "Tu as repoussé les chasseurs de {0} trop souvent : le clan abandonne la traque."
 	},
 	{
 		"id": "-1000015224",
@@ -1088,5 +1073,65 @@
 		"id": "-1000015309",
 		"key": "elder_card_accept",
 		"en|ch|tc|kr": "{0:#,##0}/mois · accepte {1}%"
+	},
+	{
+		"id": "-1000015319",
+		"key": "elder_hunt_no_money",
+		"en|ch|tc|kr": "Vous n'avez pas assez de pierres spirituelles."
+	},
+	{
+		"id": "-1000015219",
+		"key": "elder_hunt_ask",
+		"en|ch|tc|kr": "{0} de {1} te barrent la route : « Traître ! Le clan ne pardonne pas. » (attaques repoussées : {2}, chasseurs tombés : {3})"
+	},
+	{
+		"id": "-1000015222",
+		"key": "elder_hunt_won",
+		"en|ch|tc|kr": "Tu as repoussé les chasseurs de {0} ({1} attaques repoussées, {2} chasseurs tombés). Ils reviendront, plus nombreux."
+	},
+	{
+		"id": "-1000015310",
+		"key": "log_clan_elder_hunter_fell",
+		"en|ch|tc|kr": "{0} : {1} de {2} est tombé en traquant le traître {3} ; la haine du clan grandit."
+	},
+	{
+		"id": "-1000015311",
+		"key": "log_clan_elder_pardoned",
+		"en|ch|tc|kr": "{0} : {1} pardonne à {2} ; la traque est terminée."
+	},
+	{
+		"id": "-1000015312",
+		"key": "elder_hunts_button",
+		"en|ch|tc|kr": "Traîtres traqués ({0})"
+	},
+	{
+		"id": "-1000015313",
+		"key": "elder_hunts_title",
+		"en|ch|tc|kr": "Traîtres traqués par les clans de {0}"
+	},
+	{
+		"id": "-1000015315",
+		"key": "elder_hunts_none",
+		"en|ch|tc|kr": "Aucun clan de cette ville ne traque personne."
+	},
+	{
+		"id": "-1000015316",
+		"key": "elder_hunts_by",
+		"en|ch|tc|kr": "Traqué par {0}"
+	},
+	{
+		"id": "-1000015318",
+		"key": "elder_hunt_pardon",
+		"en|ch|tc|kr": "Pardonner"
+	},
+	{
+		"id": "-1000015314",
+		"key": "elder_hunts_rules",
+		"en|ch|tc|kr": "Un clan traque un traître (déserteur, renégat) jusqu'à ce que {0} mois passent sans qu'un chasseur soit tué. Une attaque demande des chasseurs proches du traître qui veulent sa mort (ni parents ni amis). Chaque attaque repoussée amène plus de chasseurs ; chaque chasseur tué attise la haine du clan et relance la traque. Plus le traître reste caché, plus il est difficile à trouver."
+	},
+	{
+		"id": "-1000015317",
+		"key": "elder_hunts_line",
+		"en|ch|tc|kr": "{0} mois, repoussées {1}, tombés {2}, {3:0.0} %/mois, {4} chasseurs proches"
 	}
 ]

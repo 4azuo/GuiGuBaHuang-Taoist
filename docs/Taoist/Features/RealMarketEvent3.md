@@ -31,7 +31,8 @@ S&M: `NoMarketItem` (all off), `MarketItemNpcJoinRate`, `OnlyActiveOnCurOrNearAr
 | `CancelDealOnMonth` | 3 | cancel chance `3 x months listed` % a month |
 | `CancelDealLastMinuteRate` | 8 % | seller backs out at the deal |
 | `HiddenRate` | 20 % | NPC listing anonymous |
-| `GetStalkedRate` | 10 % | a rival buyer stalks the player |
+| `GetStalkedRate` | 10 % | a rival buyer stalks the player; a greedy cultivator stalks the player who sold a precious item |
+| `SellerStalkMinGrade` | 4 | the player sells an item of this grade or more in the open market: seller stalkers (below) |
 
 `MIN_PRICE` 10, `MAX_PRICE` 100,000,000.
 
@@ -79,6 +80,16 @@ Window flags (`IsOpenMarket`, `IsOpenSellingList`, `IsOpenNegotiatingList`, `IsO
 ## Concealment of the player
 
 [NpcConcealEvent](NpcConcealEvent.md#the-players-concealment-npcconcealeventplayercs-design-8-and-9): a buyer stalks the seller after a roll of its find factor.
+
+## Open market and merchant guild (hidden NPC info)
+
+The tooltip of the market (`other500020041` + `conceal_market_desc`) tells the two ways:
+
+| | Open market (public listings, Market button) | Merchant guild (VIP market, anonymous listings) |
+|---|---|---|
+| Names in the texts | the dramas with the two portraits; the Taoist log, the offer messages and the filled buy orders: the name once met (`NameIn` / `NpcConcealEvent.NameOf`), else "Unknown cultivator" | the dramas without the portraits (`MarketDrama`), "Unknown cultivator" in the log and the messages (`Veiled`, hidden NPC info on) |
+| Seeing the others | the lists masked like any list ([NpcConcealEvent](NpcConcealEvent.md)); a contact makes the name known (`Contact`: an offer of the player on a listing - the seller -, the offers of the player's listing looked at - the buyers -, a deal - both) | nobody seen (`IsAnonymousView`: `IsOpenVipMarket`, `IsOpenAnonymousDeals`; silhouette, no name, family included); no contact |
+| Danger | rival buyers stalk an offer they cannot follow (`MarketBuyerShowUp_*`); the player sells an item of grade >= `SellerStalkMinGrade` (4): the losing bidders and the cultivators within `JoinRange` of the town (not the buyer) who are greedy (`BattleAfterEvent.IsStalker`) and find the player (`NpcConcealEvent.Finds`) stalk him, each `GetStalkedRate` % (S&M `MarketItemGetAttackedRate` on top; `SellerStalkers`, reason `MarketSellerShowUp`, drama `conceal_stalker_market_seller` / `_1`) | no stalker (the fee of the anonymous listing, the VIP pass) |
 
 ## Fixes
 

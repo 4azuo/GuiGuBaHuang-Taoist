@@ -28,5 +28,240 @@
 		"id": "480010104",
 		"key": "qicul480010104",
 		"en|ch|tc|kr": "Se concentrer sur le flux du qi"
+	},
+	{
+		"id": "-1000020027",
+		"key": "qi_give_o4",
+		"en|ch|tc|kr": "Pas maintenant"
+	},
+	{
+		"id": "-1000020000",
+		"key": "qi_master_weak",
+		"en|ch|tc|kr": "{0} pose une paume sur ton dos, puis s'arrête. Son visage a pâli : son propre Qi s'épuise. « Ce n'est rien... reste tranquille. »"
+	},
+	{
+		"id": "-1000020001",
+		"key": "qi_master_insists",
+		"en|ch|tc|kr": "{0} est épuisé, les méridiens presque vides, mais refuse de s'arrêter : « Un maître donne ce qu'il a. Prends-le. » Cela pourrait le laisser gravement blessé pour longtemps."
+	},
+	{
+		"id": "-1000020002",
+		"key": "qi_master_accept",
+		"en|ch|tc|kr": "Accepter le Qi"
+	},
+	{
+		"id": "-1000020003",
+		"key": "qi_master_decline",
+		"en|ch|tc|kr": "Refuser : reposez-vous d'abord, maître"
+	},
+	{
+		"id": "-1000020004",
+		"key": "qi_master_stop",
+		"en|ch|tc|kr": "L'arrêter, coûte que coûte"
+	},
+	{
+		"id": "-1000020005",
+		"key": "qi_scheme_sensed",
+		"en|ch|tc|kr": "Quand le Qi de {0} touche tes méridiens, ton sens spirituel s'éveille : le courant n'entre pas, il aspire. Ce n'est pas un cadeau."
+	},
+	{
+		"id": "-1000020006",
+		"key": "qi_scheme_o1",
+		"en|ch|tc|kr": "Couper le flux aussitôt"
+	},
+	{
+		"id": "-1000020007",
+		"key": "qi_scheme_o2",
+		"en|ch|tc|kr": "Retourner le courant contre lui"
+	},
+	{
+		"id": "-1000020008",
+		"key": "qi_scheme_o3",
+		"en|ch|tc|kr": "Rompre avec ce maître"
+	},
+	{
+		"id": "-1000020009",
+		"key": "qi_cut",
+		"en|ch|tc|kr": "Tu arraches tes méridiens à la paume de {0}. Aucun de vous ne dit mot ; rien ne sera plus comme avant."
+	},
+	{
+		"id": "-1000020010",
+		"key": "qi_cut_npc",
+		"en|ch|tc|kr": "À mi-chemin, {0} se met à prendre plus que tu ne donnes. Ton sens spirituel t'avertit à temps et tu te retires."
+	},
+	{
+		"id": "-1000020011",
+		"key": "qi_turned",
+		"en|ch|tc|kr": "Tu saisis le courant et le renvoies : {1:#,##0} de Qi passent de {0} en toi. Ses yeux brûlent de haine."
+	},
+	{
+		"id": "-1000020012",
+		"key": "qi_turn_failed",
+		"en|ch|tc|kr": "Tu tentes de retourner le courant, mais {0} est plus fort : {1:#,##0} de ton Qi te sont arrachés."
+	},
+	{
+		"id": "-1000020013",
+		"key": "qi_left_master",
+		"en|ch|tc|kr": "Tu te lèves, t'inclines une fois et sors. {0} n'est plus ton maître."
+	},
+	{
+		"id": "-1000020014",
+		"key": "qi_siphoned",
+		"en|ch|tc|kr": "Quelque chose ne va pas. Quand {0} retire sa paume, tu es plus faible, pas plus fort : {1:#,##0} de ton Qi ont disparu."
+	},
+	{
+		"id": "-1000020015",
+		"key": "qi_tainted",
+		"en|ch|tc|kr": "Le Qi de {0} se dépose en toi ({1:#,##0}), lourd et froid. La nuit, tu entends une voix qui n'est pas la tienne."
+	},
+	{
+		"id": "-1000020016",
+		"key": "qi_src_taint",
+		"en|ch|tc|kr": "un Qi souillé"
+	},
+	{
+		"id": "-1000020017",
+		"key": "qi_received",
+		"en|ch|tc|kr": "{0} a reçu {1:#,##0} de Qi."
+	},
+	{
+		"id": "-1000020018",
+		"key": "qi_msg_strain",
+		"en|ch|tc|kr": "{0} est épuisé par l'effort et perd une grande partie de ses forces."
+	},
+	{
+		"id": "-1000020019",
+		"key": "qi_msg_injury",
+		"en|ch|tc|kr": "{0} s'effondre : il a donné plus qu'il n'avait et est grièvement blessé."
+	},
+	{
+		"id": "-1000020020",
+		"key": "qi_msg_backfire",
+		"en|ch|tc|kr": "Le Qi ne prend pas en {0} : il fouette les méridiens et se perd en grande partie."
+	},
+	{
+		"id": "-1000020021",
+		"key": "qi_msg_empower",
+		"en|ch|tc|kr": "Une initiation : le Qi ouvre grand les méridiens de {0} et se dépose bien plus profondément que prévu."
+	},
+	{
+		"id": "-1000020022",
+		"key": "qi_give_ask",
+		"en|ch|tc|kr": "Tu t'assois face à {0}. Ton Qi : {1:#,##0}. {2}Combien transmets-tu ?"
+	},
+	{
+		"id": "-1000020023",
+		"key": "qi_give_low",
+		"en|ch|tc|kr": "Tes propres réserves sont basses : donner te coûtera. "
+	},
+	{
+		"id": "-1000020024",
+		"key": "qi_give_o1",
+		"en|ch|tc|kr": "Un peu (5 %)"
+	},
+	{
+		"id": "-1000020025",
+		"key": "qi_give_o2",
+		"en|ch|tc|kr": "Comme d'habitude (10 %)"
+	},
+	{
+		"id": "-1000020026",
+		"key": "qi_give_o3",
+		"en|ch|tc|kr": "Tout ce que je peux (25 %, ça fera mal)"
+	},
+	{
+		"id": "-1000020028",
+		"key": "log_qi_normal",
+		"en|ch|tc|kr": "{0} a transmis du Qi à {1} ({2:#,##0})."
+	},
+	{
+		"id": "-1000020029",
+		"key": "log_qi_empower",
+		"en|ch|tc|kr": "{0} a initié {1} : le Qi s'est déposé profondément ({2:#,##0})."
+	},
+	{
+		"id": "-1000020030",
+		"key": "log_qi_backfire",
+		"en|ch|tc|kr": "Le Qi de {0} s'est retourné en {1} : la plus grande partie s'est perdue ({2:#,##0} gardés)."
+	},
+	{
+		"id": "-1000020031",
+		"key": "log_qi_strain",
+		"en|ch|tc|kr": "{0} s'est épuisé en transmettant du Qi à {1}."
+	},
+	{
+		"id": "-1000020032",
+		"key": "log_qi_injury",
+		"en|ch|tc|kr": "{0} a été grièvement blessé en transmettant du Qi à {1}."
+	},
+	{
+		"id": "-1000020033",
+		"key": "log_qi_spared",
+		"en|ch|tc|kr": "Tu as épargné à {0} une transmission de Qi qu'il ne pouvait se permettre ; il en est touché."
+	},
+	{
+		"id": "-1000020034",
+		"key": "log_qi_siphon",
+		"en|ch|tc|kr": "{0} a aspiré {2:#,##0} de Qi à {1} sous couvert d'une transmission."
+	},
+	{
+		"id": "-1000020035",
+		"key": "log_qi_taint",
+		"en|ch|tc|kr": "{0} a transmis à {1} un Qi souillé ({2:#,##0}) : la graine d'un démon du cœur."
+	},
+	{
+		"id": "-1000020036",
+		"key": "log_qi_cut",
+		"en|ch|tc|kr": "Tu as senti la ruse de {0} et coupé le flux de Qi."
+	},
+	{
+		"id": "-1000020037",
+		"key": "log_qi_turned",
+		"en|ch|tc|kr": "Tu as retourné la ruse de {0} contre lui et pris {1:#,##0} de Qi."
+	},
+	{
+		"id": "-1000020038",
+		"key": "log_qi_turn_failed",
+		"en|ch|tc|kr": "Tu as tenté de retourner la ruse de {0} et perdu {1:#,##0} de Qi."
+	},
+	{
+		"id": "-1000020039",
+		"key": "log_qi_left_master",
+		"en|ch|tc|kr": "Tu as rompu avec ton maître {0}."
+	},
+	{
+		"id": "-1000020040",
+		"key": "log_qi_npc_normal",
+		"en|ch|tc|kr": "{0} a transmis du Qi à son disciple {1}."
+	},
+	{
+		"id": "-1000020041",
+		"key": "log_qi_npc_empower",
+		"en|ch|tc|kr": "{0} a initié son disciple {1}."
+	},
+	{
+		"id": "-1000020042",
+		"key": "log_qi_npc_strain",
+		"en|ch|tc|kr": "{0} s'est épuisé en transmettant du Qi à son disciple {1}."
+	},
+	{
+		"id": "-1000020043",
+		"key": "log_qi_npc_injury",
+		"en|ch|tc|kr": "{0} a été grièvement blessé en transmettant son dernier Qi à son disciple {1}."
+	},
+	{
+		"id": "-1000020044",
+		"key": "log_qi_npc_backfire",
+		"en|ch|tc|kr": "Le Qi transmis par {0} à son disciple {1} s'est retourné."
+	},
+	{
+		"id": "-1000020045",
+		"key": "log_qi_npc_siphon",
+		"en|ch|tc|kr": "{0} a aspiré le Qi de son propre disciple {1} sous couvert d'une transmission."
+	},
+	{
+		"id": "-1000020046",
+		"key": "log_qi_npc_taint",
+		"en|ch|tc|kr": "{0} a planté un démon du cœur dans son disciple {1} avec un Qi souillé."
 	}
 ]

@@ -202,7 +202,7 @@
 	{
 		"id": 500020041,
 		"key": "other500020041",
-		"en|ch|tc|kr": "Puedes comprar/vender artículos con NPC aquí. Pero te pueden odiar y robar."
+		"en|ch|tc|kr": "Aquí puedes comprar y vender objetos con otros cultivadores. Pero pueden odiarte y robarte."
 	},
 	{
 		"id": 500020042,
@@ -427,7 +427,7 @@
 	{
 		"id": 500020094,
 		"key": "other500020094",
-		"en|ch|tc|kr": "Anónimo (tarifa de costos)"
+		"en|ch|tc|kr": "Anónimo (con comisión)"
 	},
 	{
 		"id": 500020095,

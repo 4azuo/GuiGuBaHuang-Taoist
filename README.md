@@ -32,8 +32,10 @@ enemies, sect brothers or town guards. Random encounters, reworked dramas, quest
 long seclusions let years pass while the world keeps moving.
 
 What you know of a stranger depends on your perception against theirs: portrait, realm, numbers, traits and history are
-hidden until you are strong enough, close enough or acquainted. The same goes the other way: concealment talismans
-(sold in the market of a town or drawn by a talisman artisan) hide you from stalkers, bounty hunters and enemies.
+hidden until you are strong enough, close enough or acquainted, in the NPC window and in every list (search, map cell,
+hire lists, clan elders, bounty board, spirit sense scan). The same goes the other way: concealment talismans (sold in
+the market of a town or drawn by a talisman artisan) hide you from stalkers, bounty hunters and enemies, and the
+anonymous merchant guild of the market keeps your trades unseen. Off by default: S&M Configs, untick "No hidden NPC info".
 
 ### A harsh economy
 

@@ -598,5 +598,29 @@
 		"ch": "本月已绘制：{0} / {1}",
 		"tc": "本月已繪製：{0} / {1}",
 		"kr": "이번 달 그린 부적: {0} / {1}"
+	},
+	{
+		"id": -1000019082,
+		"key": "conceal_stalker_market_seller",
+		"en": "\"Such a treasure fetched a fine price at the market. Those spirit stones are mine now.\"",
+		"ch": "“那件宝物在坊市卖了个好价钱，这些灵石现在归我了。”",
+		"tc": "「那件寶物在坊市賣了個好價錢，這些靈石現在歸我了。」",
+		"kr": "\"그 보물은 시장에서 좋은 값을 받았지. 이제 그 영석은 내 것이다.\""
+	},
+	{
+		"id": -1000019083,
+		"key": "conceal_stalker_market_seller_1",
+		"en": "\"Selling treasures with your face bare... Did you think nobody was watching?\"",
+		"ch": "“抛头露面地卖宝物……你以为没人在看吗？”",
+		"tc": "「拋頭露面地賣寶物……你以為沒人在看嗎？」",
+		"kr": "\"얼굴을 드러낸 채 보물을 팔다니... 아무도 안 보는 줄 알았나?\""
+	},
+	{
+		"id": -1000019084,
+		"key": "conceal_market_desc",
+		"en": "Open market: you see the cultivators you trade with (an offer or a deal makes them known), but they see you too: selling a precious item may draw greedy cultivators after you.\nMerchant guild (VIP market, anonymous listings): the guild stands between buyer and seller, nobody sees anybody. It costs a fee, but no one learns who carries the spirit stones: safer.",
+		"ch": "公开坊市：你能看到与你交易的修士（出价或成交后便认识对方），但对方也能看到你：出售珍贵物品可能引来贪婪的修士尾随。\n商会（贵宾市场、匿名出售）：商会居中交易，买卖双方互不相见。需要支付费用，但没人知道灵石落在谁手里：更安全。",
+		"tc": "公開坊市：你能看到與你交易的修士（出價或成交後便認識對方），但對方也能看到你：出售珍貴物品可能引來貪婪的修士尾隨。\n商會（貴賓市場、匿名出售）：商會居中交易，買賣雙方互不相見。需要支付費用，但沒人知道靈石落在誰手裡：更安全。",
+		"kr": "공개 시장: 거래하는 수사를 볼 수 있지만(제안이나 거래를 하면 서로 알게 됨), 상대도 당신을 본다. 귀한 물건을 팔면 탐욕스러운 수사가 뒤를 밟을 수 있다.\n상회(VIP 시장, 익명 판매): 상회가 중간에서 거래하여 서로 얼굴을 보지 못한다. 수수료가 들지만 누가 영석을 가졌는지 아무도 모른다: 더 안전하다."
 	}
 ]

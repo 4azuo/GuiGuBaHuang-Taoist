@@ -256,9 +256,9 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Tool
                 if (town == null || heads.Count < 2 || !ClanElderEvent.Enabled) return false;
                 hunt = new ClanElderEvent.Hunt { TownId = town.buildData.id, Head = heads[1].GetUnitId(), TargetId = Player.GetUnitId(), Salary = ClanElderEvent.Salary(Player), Wins = 1 };
                 ClanElderEvent.Instance.Hunts.Add(hunt);
-                var hunter = ClanElderEvent.Hunter(hunt);
-                if (hunter == null) return false;
-                ClanElderEvent.Ambush(hunt, hunter);
+                var party = ClanElderEvent.Party(hunt);
+                if (party.Count == 0) return false;
+                ClanElderEvent.Ambush(hunt, party);
                 return true;
             }, () => DramaUI() != null).Close(() =>
             {

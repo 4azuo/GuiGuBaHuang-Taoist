@@ -373,5 +373,20 @@
 		"id": -1000019081,
 		"key": "conceal_draw_state",
 		"en|ch|tc|kr": "Diesen Monat gezeichnet: {0} / {1}"
+	},
+	{
+		"id": -1000019082,
+		"key": "conceal_stalker_market_seller",
+		"en|ch|tc|kr": "„Dieser Schatz hat auf dem Markt einen schönen Preis erzielt. Diese Geistersteine gehören jetzt mir.“"
+	},
+	{
+		"id": -1000019083,
+		"key": "conceal_stalker_market_seller_1",
+		"en|ch|tc|kr": "„Schätze mit unverhülltem Gesicht verkaufen … Dachtest du, niemand schaut zu?“"
+	},
+	{
+		"id": -1000019084,
+		"key": "conceal_market_desc",
+		"en|ch|tc|kr": "Offener Markt: Du siehst die Kultivierenden, mit denen du handelst (ein Angebot oder ein Geschäft macht sie bekannt), aber sie sehen dich auch: Der Verkauf eines wertvollen Gegenstands kann gierige Kultivierende auf deine Spur locken.\nHändlergilde (VIP-Markt, anonyme Angebote): Die Gilde steht zwischen Käufer und Verkäufer, niemand sieht den anderen. Das kostet eine Gebühr, aber niemand erfährt, wer die Geistersteine trägt: sicherer."
 	}
 ]

@@ -20,6 +20,7 @@ One file per feature in `ModProject/ModConf/`, read once in `ModMain.OnLoadClass
 | `battle_configs.json` | `BattleConfig` | BattleEvent, HirePeopleEvent | join range and rates, intimacy thresholds, betray rate, righteousness difference |
 | `market_item_configs.json` | `MarketItemConfig` | RealMarketEvent3 | join/deal/cancel rates, hidden/stalked rates, range |
 | `map_build_battle_configs.json` | `MapBuildBattleConfig` | MapBuildBattleEvent | `EscapeChance` |
+| `pursuit_configs.json` | `PursuitConfig` | Helper/Pursuit (ClanElderEvent, WantedEvent), WantedEvent, BattleEvent.TownLaw, QiCulEvent.Transfer | `Trail` (trackers, attack rates in / out of a town, spotted, daring), `Wanted` (bounties: rates, deposit and fee, ranges, deaths), `TownLaw` (the town stepping into the player's fights), `Qi` (outcomes of a transfer) |
 | `inflationary_configs.json` | `InflationaryConfig` | InflationaryEvent | `InflationaryRate` |
 | `bank_account_configs.json` | `BankAccountConfig` | BankAccountEvent | `OpenFee` per area (an area left out: its default) |
 | `custom_refine_configs.json` | `CustomRefineConfig` | CustomRefine | `LevelRates` (adjustment quality chances) |
@@ -89,7 +90,8 @@ One `<feature>_localText.json` per feature, key prefix = feature, one block of i
 | Taoist | `const_localText.json` | `const_`, `log_const_` (constitutions) | `-1000017000`… |
 | Taoist | `constluck_localText.json` | `constluck<luck id>`, `…desc` (destinies of the constitutions, a unique name a tier) | `-1000018000`… |
 | Taoist | `conceal_localText.json` | `conceal_`, `log_conceal_` (hidden NPC info, talismans; items `conceal_itemProps.json` 484410311..484410341) | `-1000019000`… |
+| Taoist | `qicul_localText.json` | `qi_`, `log_qi_` (Qi transfer outcomes, 6.5.0; the older rows keep their positive ids) | `-1000020000`… |
 | Taoist | older files (`other_`, `team_`, `townmaster_`…) | their prefix | positive ids of the game's style |
 
-A new feature with many texts gets a new file and the next free block (`-1000020000`…); the ids of a block go down
+A new feature with many texts gets a new file and the next free block (`-1000021000`…); the ids of a block go down
 (-1000008000, -1000008001…).

@@ -202,7 +202,7 @@
 	{
 		"id": 500020041,
 		"key": "other500020041",
-		"en|ch|tc|kr": "Hier können Sie Artikel mit NPC kaufen/verkaufen. Aber man kann gehasst und ausgeraubt werden."
+		"en|ch|tc|kr": "Hier kannst du mit anderen Kultivierenden Gegenstände kaufen und verkaufen. Doch man kann dich dafür hassen und ausrauben."
 	},
 	{
 		"id": 500020042,
@@ -427,7 +427,7 @@
 	{
 		"id": 500020094,
 		"key": "other500020094",
-		"en|ch|tc|kr": "Anonym (kostenpflichtig)"
+		"en|ch|tc|kr": "Anonym (gegen Gebühr)"
 	},
 	{
 		"id": 500020095,

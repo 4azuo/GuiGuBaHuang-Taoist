@@ -32,6 +32,8 @@ namespace MOD_nE7UL2.Mod
                 var width = ui.Columns[ui.LastCol] - left;
                 var row = ui.FirstRow;
                 var list = Of(town, Player).Where(x => Unit(x.UnitId) != null).ToList();
+                // the elders serve the player: he knows them (hidden NPC info)
+                foreach (var e0 in list) NpcConcealEvent.Greet(Unit(e0.UnitId));
                 var max = MaxElders(town, Player);
                 foreach (var line in InfoDialog.Wrap(string.Format(GameTool.LS("elder_rules"), MinGrade(town), Conf.HeadVotes), InfoDialog.WRAP_CHARS_LONG))
                     ui.AddText(ui.MidCol, row++, line).Format(new Color(0.3f, 0.3f, 0.3f), 13);
@@ -77,7 +79,7 @@ namespace MOD_nE7UL2.Mod
                     var cx = ui.Columns[ui.MidCol] + cardW * (i - (cands.Count - 1) / 2f);
                     var chance = (int)Math.Round(ChanceOf(town, cand) * 100);
                     Card(ui, cand, cx, y - dy * 0.8f, picW, picH, dy,
-                        string.Format(GameTool.LS("elder_card_cand"), cand.GetGradeLvl(), (int)Intim(cand, Player)), Color.black,
+                        string.Format(GameTool.LS("elder_card_cand"), RealmOf(cand), (int)Intim(cand, Player)), Color.black,
                         string.Format(GameTool.LS("elder_card_accept"), Salary(cand), chance), chance <= 0 ? RED : chance >= 50 ? new Color(0.1f, 0.45f, 0.1f) : Color.black,
                         GameTool.LS("elder_invite"), () =>
                         {
@@ -90,16 +92,90 @@ namespace MOD_nE7UL2.Mod
             });
         }
 
+        /// <summary>The realm of a candidate as the player perceives it ("?" when unfathomable: NpcConcealEvent).</summary>
+        private static string RealmOf(WorldUnitBase u) =>
+            NpcConcealEvent.ViewOf(u).Realm == NpcConceal.RealmShown.Unfathomable ? "?" : u.GetGradeLvl().ToString();
+
         /// <summary>A card of a cultivator: its portrait under top, its name, two lines, a button.</summary>
         private static void Card(UICustom1 ui, WorldUnitBase u, float cx, float top, float picW, float picH, float dy,
             string line1, Color color1, string line2, Color color2, string button, Action act, float btnW)
         {
-            InfoSheet.Portrait(ui, u, cx, top - picH / 2f, picW, picH);
+            // hidden NPC info (NpcConcealEvent): the portrait and the name as the player sees them
+            var v = NpcConcealEvent.ViewOf(u);
+            InfoSheet.Portrait(ui, u, cx, top - picH / 2f, picW, picH, true, NpcConcealEvent.PortraitColor(u, v));
             var y = top - picH - dy * 0.6f;
-            ui.AddText(cx, y, u.GetName()).Format(Color.black, 14, FontStyle.Bold);
+            ui.AddText(cx, y, v.Name ? u.GetName() : GameTool.LS("conceal_unknown")).Format(Color.black, 14, FontStyle.Bold);
             ui.AddText(cx, y - dy, line1).Format(color1, 12);
             ui.AddText(cx, y - dy * 2f, line2).Format(color2, 12);
-            ui.AddButton(cx, y - dy * 3.2f, act, button).Size(Math.Max(90f, btnW), 28);
+            if (button != null)
+                ui.AddButton(cx, y - dy * 3.2f, act, button).Size(Math.Max(90f, btnW), 28);
+        }
+
+        /// <summary>Hunts of the clans of a town (a card shown at most).</summary>
+        public const int HUNTS_SHOWN = 12;
+
+        /// <summary>
+        /// The traitors hunted by the clans of the town: a card each (portrait - a click opens its information -, name, the
+        /// clan hunting it, the months of the hunt, the attacks beaten off, the hunters fallen, the chance of an attack a
+        /// month). The player's clan may pardon one; the player hunted may pay the compensation.
+        /// </summary>
+        public static void OpenHunts(MapBuildTown town)
+        {
+            TaoistWindows.CloseMine(true);
+            TaoistWindows.CloseMine(false);
+            TaoistWindows.Open1(() =>
+            {
+                var ui = new UICustom1(string.Format(GameTool.LS("elder_hunts_title"), town.name));
+                var dy = InfoSheet.RowHeight(ui);
+                var left = ui.Columns[ui.FirstCol];
+                var width = ui.Columns[ui.LastCol] - left;
+                var row = ui.FirstRow;
+                foreach (var line in InfoDialog.Wrap(string.Format(GameTool.LS("elder_hunts_rules"), Conf.HuntMonths), InfoDialog.WRAP_CHARS_LONG))
+                    ui.AddText(ui.MidCol, row++, line).Format(new Color(0.3f, 0.3f, 0.3f), 13);
+                var hunts = Instance.Hunts.Where(x => x.TownId == town.buildData.id && Alive(Unit(x.TargetId))).OrderByDescending(x => x.Kills).ThenByDescending(x => x.Since).Take(HUNTS_SHOWN).ToList();
+                if (hunts.Count == 0)
+                {
+                    ui.AddText(ui.MidCol, row + 1, GameTool.LS("elder_hunts_none")).Format(Color.gray, 14);
+                    return;
+                }
+                var top = ui.Rows[row] - dy * 0.2f;
+                var bottom = ui.Rows[ui.LastRow] + dy * 0.8f;
+                var perRow = 6;
+                var rows = (hunts.Count + perRow - 1) / perRow;
+                var picH = Math.Max(dy * 2f, Math.Min(dy * 5.5f, ((top - bottom) - rows * dy * 5.2f) / rows));
+                var picW = picH * 0.85f;
+                var cardH = picH + dy * 5.2f;
+                var cardW = Math.Min(width / perRow, picW + 90f);
+                for (var i = 0; i < hunts.Count; i++)
+                {
+                    var h = hunts[i];
+                    var u = Unit(h.TargetId);
+                    var inRow = Math.Min(perRow, hunts.Count - i / perRow * perRow);
+                    var cx = ui.Columns[ui.MidCol] + cardW * (i % perRow - (inRow - 1) / 2f);
+                    var y = top - cardH * (i / perRow);
+                    var head = Unit(h.Head);
+                    string button = null; Action act = null;
+                    if (h.Head == Player.GetUnitId())
+                    {
+                        button = GameTool.LS("elder_hunt_pardon");
+                        act = () => { Pardon(h); OpenHunts(town); };
+                    }
+                    else if (u.IsPlayer())
+                    {
+                        button = string.Format(GameTool.LS("elder_hunt_pay"), Compensation(h));
+                        act = () =>
+                        {
+                            if (Player.GetUnitMoney() < Compensation(h)) { InfoDialog.Msg(town.name, GameTool.LS("elder_hunt_no_money")); return; }
+                            OnAmbush(h, new List<WorldUnitBase>(), 1);
+                            OpenHunts(town);
+                        };
+                    }
+                    Card(ui, u, cx, y, picW, picH, dy,
+                        string.Format(GameTool.LS("elder_hunts_by"), ClanEvent.ClanName(head)), RED,
+                        string.Format(GameTool.LS("elder_hunts_line"), Month - h.Since, h.Wins, h.Kills, ChanceOf(h) * 100, Party(h).Count), Color.black,
+                        button, act, cardW - 12f);
+                }
+            });
         }
 
         /// <summary>The war council of the player's clan: the clans of the town hostile to it, war declared on one by a vote.</summary>
@@ -159,6 +235,8 @@ namespace MOD_nE7UL2.Mod
                 ui.AddButton(mid - 120f, y, () => OpenElders(town), string.Format(GameTool.LS("elder_button"), Of(town, Player).Count, MaxElders(town, Player))).Size(200, 30);
                 ui.AddButton(mid + 120f, y, () => OpenWarCouncil(town), GameTool.LS("elder_council_button")).Size(200, 30);
             }
+            var hunts = Instance.Hunts.Count(x => x.TownId == town.buildData.id && Alive(Unit(x.TargetId)));
+            ui.AddButton(mid - 360f, y, () => OpenHunts(town), string.Format(GameTool.LS("elder_hunts_button"), hunts)).Size(200, 30);
             var post = PlayerPost;
             if (post != null && post.TownId == town.buildData.id)
             {

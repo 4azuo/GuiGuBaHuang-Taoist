@@ -660,24 +660,9 @@
 		"en|ch|tc|kr": "Ahora eres un anciano guardián de {0} (salario de {1:#,##0} al mes)."
 	},
 	{
-		"id": "-1000015219",
-		"key": "elder_hunt_ask",
-		"en|ch|tc|kr": "{0} de {1} te cierra el paso: \"¡Desertor! El clan no perdona.\" ({2}/{3} ataques rechazados)"
-	},
-	{
 		"id": "-1000015221",
 		"key": "elder_hunt_pay",
 		"en|ch|tc|kr": "Pagar {0:#,##0} piedras espirituales para zanjarlo"
-	},
-	{
-		"id": "-1000015222",
-		"key": "elder_hunt_won",
-		"en|ch|tc|kr": "Rechazaste al cazador de {0} ({1}/{2})."
-	},
-	{
-		"id": "-1000015223",
-		"key": "elder_hunt_ended",
-		"en|ch|tc|kr": "Rechazaste a los cazadores de {0} demasiadas veces: el clan abandona la caza."
 	},
 	{
 		"id": "-1000015224",
@@ -1088,5 +1073,65 @@
 		"id": "-1000015309",
 		"key": "elder_card_accept",
 		"en|ch|tc|kr": "{0:#,##0}/mes · acepta {1}%"
+	},
+	{
+		"id": "-1000015319",
+		"key": "elder_hunt_no_money",
+		"en|ch|tc|kr": "No tienes suficientes piedras espirituales."
+	},
+	{
+		"id": "-1000015219",
+		"key": "elder_hunt_ask",
+		"en|ch|tc|kr": "{0} de {1} te cierran el paso: \"¡Traidor! El clan no perdona.\" (ataques rechazados: {2}, cazadores caídos: {3})"
+	},
+	{
+		"id": "-1000015222",
+		"key": "elder_hunt_won",
+		"en|ch|tc|kr": "Rechazaste a los cazadores de {0} ({1} ataques rechazados, {2} cazadores caídos). Volverán, y serán más."
+	},
+	{
+		"id": "-1000015310",
+		"key": "log_clan_elder_hunter_fell",
+		"en|ch|tc|kr": "{0}: {1} de {2} cayó cazando al traidor {3}; el odio del clan crece."
+	},
+	{
+		"id": "-1000015311",
+		"key": "log_clan_elder_pardoned",
+		"en|ch|tc|kr": "{0}: {1} perdona a {2}; la cacería ha terminado."
+	},
+	{
+		"id": "-1000015312",
+		"key": "elder_hunts_button",
+		"en|ch|tc|kr": "Traidores perseguidos ({0})"
+	},
+	{
+		"id": "-1000015313",
+		"key": "elder_hunts_title",
+		"en|ch|tc|kr": "Traidores perseguidos por los clanes de {0}"
+	},
+	{
+		"id": "-1000015315",
+		"key": "elder_hunts_none",
+		"en|ch|tc|kr": "Ningún clan de esta ciudad persigue a nadie."
+	},
+	{
+		"id": "-1000015316",
+		"key": "elder_hunts_by",
+		"en|ch|tc|kr": "Perseguido por {0}"
+	},
+	{
+		"id": "-1000015318",
+		"key": "elder_hunt_pardon",
+		"en|ch|tc|kr": "Perdonar"
+	},
+	{
+		"id": "-1000015314",
+		"key": "elder_hunts_rules",
+		"en|ch|tc|kr": "Un clan persigue a un traidor (desertor, renegado) hasta que pasen {0} meses sin que muera ningún cazador. Un ataque necesita cazadores cerca del traidor que lo quieran muerto (ni parientes ni amigos). Cada ataque rechazado trae más cazadores; cada cazador muerto aumenta el odio del clan y reinicia la cacería. Cuanto más tiempo se oculta el traidor, más difícil es encontrarlo."
+	},
+	{
+		"id": "-1000015317",
+		"key": "elder_hunts_line",
+		"en|ch|tc|kr": "{0} meses, rechazados {1}, caídos {2}, {3:0.0}%/mes, {4} cazadores cerca"
 	}
 ]

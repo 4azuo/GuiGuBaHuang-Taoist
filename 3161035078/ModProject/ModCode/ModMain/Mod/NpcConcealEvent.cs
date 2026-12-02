@@ -19,12 +19,15 @@ namespace MOD_nE7UL2.Mod
     /// Hidden NPC info (design docs/Taoist/09-NpcInfo-Concealment-Draft.md, step 1): the NPC info window shows a NPC by
     /// what the player can perceive of it (NpcConceal: realm gap dR, perception gap D) and by how close they are
     /// (intimacy tier I, greeted or not):
-    /// - portrait: darkened / black silhouette when the NPC is 2 / 3 big realms above (the God Eye shows it);
+    /// - portrait: darkened / black silhouette when the NPC is 2 / 3 big realms above, for a stranger or an enemy only
+///   (an acquaintance, I2, is always seen; the God Eye shows it);
     /// - name: only once greeted (a chat), else "Unknown cultivator"; the wanted list and the player's sect show it;
     /// - realm, numbers (exact / first digit / hidden), Taoist path levels (NpcInfoBar.Path) by D;
     /// - standing, traits, hobbies, destinies, log, family, relations, Taoist Mind tab by I.
     /// Full view: family, spouse, master / disciples, sworn siblings, the team, the guardians of the player's towns, dead
-    /// units, the hire / market lists, S&amp;M "No hidden NPC info", the autotests (TestFullView).
+    /// units, S&amp;M "No hidden NPC info", the autotests (TestFullView). The hire / market lists are masked like the others.
+/// Anonymous view (<see cref="View.Anonymous"/>): the anonymous part of the market (VIP market, offers on an anonymous
+/// listing of the player): the merchant guild stands between them, nobody is seen.
     /// </summary>
     [Cache(ModConst.NPC_CONCEAL_EVENT)]
     public partial class NpcConcealEvent : ModEvent
@@ -54,18 +57,19 @@ namespace MOD_nE7UL2.Mod
             public int DR, D, I;
             public NpcConceal.Num Num => Full ? NpcConceal.Num.Exact : NpcConceal.NumOf(D);
             public NpcConceal.RealmShown Realm => Full ? NpcConceal.RealmShown.Full : NpcConceal.RealmOf(D);
-            public NpcConceal.Portrait Portrait => Full ? NpcConceal.Portrait.Clear : NpcConceal.PortraitOf(DR, GodEye);
+            /// <summary>The realm gap hides the face of a stranger or an enemy only (I &lt;= 1): an acquaintance is seen.</summary>
+            public NpcConceal.Portrait Portrait => Full || I >= 2 ? NpcConceal.Portrait.Clear : NpcConceal.PortraitOf(DR, GodEye);
             public bool Name => Full || Known || PublicName;
             public bool Tier(int i) => Full || I >= i;
             public static View All => new View { Full = true, Known = true, I = 5, D = 99 };
+            /// <summary>Nobody seen (the anonymous market): a silhouette, no name, nothing of the realm.</summary>
+            public static View Anonymous => new View { DR = -99, D = -99, I = 1 };
         }
 
         /// <summary>Full view: the people close to the player, the dead, the lists that need the info, the feature off.</summary>
         public static bool IsFullView(WorldUnitBase npc)
         {
             if (!Enabled || TestFullView || npc == null || npc.isDie || npc.IsPlayer()) return true;
-            if (HirePeopleEvent.isShowHirePeopleUI || MapBuildPropertyEvent.isShowHirePeopleUI || RealMarketEvent3.IsOpenMarket || RealMarketEvent3.IsOpenMySellingList)
-                return true;
             var p = Player;
             var id = npc.GetUnitId();
             var rel = p.data.allUnitRelation;
@@ -82,6 +86,8 @@ namespace MOD_nE7UL2.Mod
         public static View ViewOf(WorldUnitBase npc)
         {
             if (TestView != null && npc != null && !npc.IsPlayer()) return TestView;
+            if (!Enabled || TestFullView || npc == null || npc.IsPlayer()) return View.All;
+            if (RealMarketEvent3.IsAnonymousView) return View.Anonymous;
             if (IsFullView(npc)) return View.All;
             var p = Player;
             var v = new View();
@@ -190,6 +196,7 @@ namespace MOD_nE7UL2.Mod
         {
             base.OnCloseUIEnd(e);
             if (e.uiType.uiName == UIType.TownMarketBuy.uiName) TakeOutOfMarket();
+            if (e.uiType.uiName == UIType.NPCInfoPreview.uiName) ClosePreview();
         }
 
         // ------------------------------------------------------------------ masks

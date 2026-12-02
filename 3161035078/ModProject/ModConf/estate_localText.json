@@ -1042,10 +1042,10 @@
 	{
 		"id": "-1000015219",
 		"key": "elder_hunt_ask",
-		"en": "{0} of {1} blocks your way: \"Deserter! The clan does not forgive.\" ({2}/{3} attacks beaten off)",
-		"ch": "{1}的{0}拦住去路：「叛徒！本族绝不宽恕。」（已击退{2}/{3}次）",
-		"tc": "{1}的{0}攔住去路：「叛徒！本族絕不寬恕。」（已擊退{2}/{3}次）",
-		"kr": "{1}의 {0}이(가) 길을 막는다: \"배신자! 가문은 용서하지 않는다.\" (격퇴 {2}/{3})"
+		"en": "{0} of {1} block your way: \"Traitor! The clan does not forgive.\" (attacks beaten off: {2}, hunters fallen: {3})",
+		"ch": "{1}的{0}拦住去路：「叛徒！本族绝不宽恕。」（已击退{2}次，追杀者阵亡{3}人）",
+		"tc": "{1}的{0}攔住去路：「叛徒！本族絕不寬恕。」（已擊退{2}次，追殺者陣亡{3}人）",
+		"kr": "{1}의 {0}이(가) 길을 막는다: \"배신자! 가문은 용서하지 않는다.\" (격퇴 {2}회, 쓰러진 추격자 {3}명)"
 	},
 	{
 		"id": "-1000015220",
@@ -1066,18 +1066,10 @@
 	{
 		"id": "-1000015222",
 		"key": "elder_hunt_won",
-		"en": "You beat off the hunter of {0} ({1}/{2}).",
-		"ch": "你击退了{0}的追杀者（{1}/{2}）。",
-		"tc": "你擊退了{0}的追殺者（{1}/{2}）。",
-		"kr": "{0}의 추격자를 물리쳤다 ({1}/{2})."
-	},
-	{
-		"id": "-1000015223",
-		"key": "elder_hunt_ended",
-		"en": "You beat off the hunters of {0} once too often: the clan gives up the hunt.",
-		"ch": "你屡次击退{0}的追杀：该族放弃了追杀。",
-		"tc": "你屢次擊退{0}的追殺：該族放棄了追殺。",
-		"kr": "{0}의 추격을 여러 번 물리치자 가문이 추살을 포기했다."
+		"en": "You beat off the hunters of {0} ({1} attacks beaten off, {2} hunters fallen). They will come back, more of them.",
+		"ch": "你击退了{0}的追杀者（已击退{1}次，阵亡{2}人）。他们还会再来，人会更多。",
+		"tc": "你擊退了{0}的追殺者（已擊退{1}次，陣亡{2}人）。他們還會再來，人會更多。",
+		"kr": "{0}의 추격자들을 물리쳤다 (격퇴 {1}회, 쓰러진 추격자 {2}명). 그들은 더 많은 수로 다시 올 것이다."
 	},
 	{
 		"id": "-1000015224",
@@ -1742,5 +1734,85 @@
 		"ch": "每月{0:#,##0} · 应允{1}%",
 		"tc": "每月{0:#,##0} · 應允{1}%",
 		"kr": "월 {0:#,##0} · 수락 {1}%"
+	},
+	{
+		"id": "-1000015310",
+		"key": "log_clan_elder_hunter_fell",
+		"en": "{0}: {1} of {2} fell hunting the traitor {3}; the clan's hatred grows.",
+		"ch": "{0}：{2}的{1}在追杀叛徒{3}时身亡，该族仇恨更深。",
+		"tc": "{0}：{2}的{1}在追殺叛徒{3}時身亡，該族仇恨更深。",
+		"kr": "{0}: {2}의 {1}이(가) 배신자 {3}을(를) 쫓다 쓰러졌다; 가문의 증오가 깊어진다."
+	},
+	{
+		"id": "-1000015311",
+		"key": "log_clan_elder_pardoned",
+		"en": "{0}: {1} pardons {2}; the hunt is over.",
+		"ch": "{0}：{1}赦免了{2}，追杀就此了结。",
+		"tc": "{0}：{1}赦免了{2}，追殺就此了結。",
+		"kr": "{0}: {1}이(가) {2}을(를) 용서했다; 추살이 끝났다."
+	},
+	{
+		"id": "-1000015312",
+		"key": "elder_hunts_button",
+		"en": "Hunted traitors ({0})",
+		"ch": "追杀名单（{0}）",
+		"tc": "追殺名單（{0}）",
+		"kr": "추살 명단 ({0})"
+	},
+	{
+		"id": "-1000015313",
+		"key": "elder_hunts_title",
+		"en": "Traitors hunted by the clans of {0}",
+		"ch": "{0}各家族追杀的叛徒",
+		"tc": "{0}各家族追殺的叛徒",
+		"kr": "{0} 가문들이 쫓는 배신자"
+	},
+	{
+		"id": "-1000015314",
+		"key": "elder_hunts_rules",
+		"en": "A clan hunts a traitor (a deserter, a turncoat) until {0} months pass without a hunter killed. An attack needs hunters near the traitor who want it dead (not its kin, not its friends). Each attack beaten off brings more hunters; each hunter killed makes the clan's hatred grow and the hunt start again. The hunt grows harder each month the traitor stays hidden.",
+		"ch": "家族会追杀叛徒（逃兵、倒戈者），直到{0}个月内再无追杀者阵亡。只有叛徒附近有欲取其性命的追杀者（非其亲属、非其好友）时才会出手。每击退一次，下次来的追杀者就更多；每杀一名追杀者，该族仇恨更深，追杀重新开始。叛徒藏得越久，追杀越难。",
+		"tc": "家族會追殺叛徒（逃兵、倒戈者），直到{0}個月內再無追殺者陣亡。只有叛徒附近有欲取其性命的追殺者（非其親屬、非其好友）時才會出手。每擊退一次，下次來的追殺者就更多；每殺一名追殺者，該族仇恨更深，追殺重新開始。叛徒藏得越久，追殺越難。",
+		"kr": "가문은 배신자(탈영자, 변절자)를 추격자가 죽지 않은 채 {0}개월이 지날 때까지 쫓는다. 공격하려면 배신자 근처에 그의 목숨을 노리는 추격자(친족도 친구도 아닌 자)가 있어야 한다. 격퇴할 때마다 더 많은 추격자가 오고, 추격자를 죽일 때마다 가문의 증오가 깊어져 추살이 다시 시작된다. 배신자가 오래 숨을수록 찾기 어려워진다."
+	},
+	{
+		"id": "-1000015315",
+		"key": "elder_hunts_none",
+		"en": "No clan of this town hunts anyone.",
+		"ch": "本城没有家族在追杀任何人。",
+		"tc": "本城沒有家族在追殺任何人。",
+		"kr": "이 마을의 가문은 아무도 쫓고 있지 않다."
+	},
+	{
+		"id": "-1000015316",
+		"key": "elder_hunts_by",
+		"en": "Hunted by {0}",
+		"ch": "被{0}追杀",
+		"tc": "被{0}追殺",
+		"kr": "{0}이(가) 추살 중"
+	},
+	{
+		"id": "-1000015317",
+		"key": "elder_hunts_line",
+		"en": "{0} months, beaten off {1}, fallen {2}, {3:0.0}%/month, {4} hunters near",
+		"ch": "{0}个月，击退{1}，阵亡{2}，每月{3:0.0}%，附近追杀者{4}",
+		"tc": "{0}個月，擊退{1}，陣亡{2}，每月{3:0.0}%，附近追殺者{4}",
+		"kr": "{0}개월, 격퇴 {1}, 사망 {2}, 월 {3:0.0}%, 근처 추격자 {4}"
+	},
+	{
+		"id": "-1000015318",
+		"key": "elder_hunt_pardon",
+		"en": "Pardon",
+		"ch": "赦免",
+		"tc": "赦免",
+		"kr": "용서"
+	},
+	{
+		"id": "-1000015319",
+		"key": "elder_hunt_no_money",
+		"en": "You do not have enough spirit stones.",
+		"ch": "你的灵石不够。",
+		"tc": "你的靈石不夠。",
+		"kr": "영석이 부족하다."
 	}
 ]

@@ -143,8 +143,8 @@ Eight sliders added to x1 of the ratios of `mod_configs.json` ([ConfBalance](Con
 mastery exp (-50..+200 %, +1,000 P a +100 %), MP cost (-75..+100 %, +3,000), cooldown (-50..+100 %, +3,000), basis
 required base / a level (-75..+100 %, +1,000 / +500), Dao points required base / a level (-50..+100 %, +1,000 / +500),
 power-up pill effect (-75..+100 %, -2,000). The presets set them to 0 (their scores unchanged). Hint `smcfgs234`. Under them `NoConstitution` (+1,000 P, [ConstitutionEvent](ConstitutionEvent.md), hint `smcfgs238`) and `NoNpcConceal` ([NpcConcealEvent](NpcConcealEvent.md), hint `smcfgs245`): the hidden NPC info makes the game much
-harder, so it counts while **on** (the default): +2,000 P (`NPC_CONCEAL_SCORE`); off (every NPC in full): 0. The
-default settings therefore score +2,000 P.
+harder, so it counts while **on**: +2,000 P (`NPC_CONCEAL_SCORE`); off (every NPC in full, the default and the presets:
+`NoNpcConceal` true): 0. The player turns it on.
 
 The pages of another mod (after page 5): a banner "Options of the mod <title> (not counted in the S&M score)" (`smcfgs236`, blue, `MOD_OPTIONS_COLOR`) and the note of the mod on the top rows, the options of `ModOptionsPage` on the rows under them (the grid rows of the window are narrowed while they are added: they stood over the note and over the red line of the last row). Two columns of options at the grid columns `MOD_OPTION_COLUMNS` (3 and 16; the first one was at 4: its values ran into the labels of the second one).
 

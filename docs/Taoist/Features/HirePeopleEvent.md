@@ -39,6 +39,7 @@ reputation   = 2^k x 100 + 2^grade x 10               (required)
 | UI | What is added |
 |---|---|
 | Bounty board (`TownBounty`) | "Hire people" (`team420041131`) -> NPC search window with the hirable units within 4 (not hired, not town guardians, grade < player grade + 2) |
+| Hire list ([NpcConcealEvent](NpcConcealEvent.md)) | every cultivator around who can be hired, known or not: each shown as the player perceives it (a stranger masked); the player hires whom he likes |
 | NPC info (action column of the left panel, [NpcConcealEvent](NpcConcealEvent.md)) | the button alone (its info lines ran over the portrait): the price / pay / team are in its confirmation (`ConfirmText`); see the 2 rows below |
 | NPC info of a hired unit | "Dismiss" (own team or manage window); its confirmation shows the team name (`ui_team_info`) and the monthly pay (`other500020043`, own team, not a friend). Another team's member: nothing |
 | NPC info of a free unit (not a town guardian) | Button "Hire" (`team420041133`), greyed while `CanHire` fails (same checks): refused if the player is a member of another team (`team420041129`), lacks money (non-friends) or reputation; confirmation with the price and monthly pay (`ui_team_hire_cost`) and reputation (`ui_reputations`), for a friend "free" (`team420041132`); pays (non-friends) |

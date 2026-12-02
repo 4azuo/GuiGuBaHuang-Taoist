@@ -605,11 +605,6 @@
 		"en|ch|tc|kr": "Tiền thưởng"
 	},
 	{
-		"id": "-1000006156",
-		"key": "wanted_post_rule",
-		"en|ch|tc|kr": "Tiền thưởng được trừ khỏi ngân sách trấn ngay. Thưởng càng cao, thợ săn càng hay tìm đến. Sau 36 tháng không ai nhận (hoặc mục tiêu chết vì lý do khác): hoàn tiền."
-	},
-	{
 		"id": "-1000006157",
 		"key": "wanted_posted",
 		"en|ch|tc|kr": "Lệnh truy nã {0} đã được đóng lên cổng thành."
@@ -1308,5 +1303,160 @@
 		"id": -1000006306,
 		"key": "family_child_named",
 		"en|ch|tc|kr": "Đứa trẻ được đặt tên là {0}."
+	},
+	{
+		"id": "-1000006310",
+		"key": "wanted_post_list",
+		"en|ch|tc|kr": "Treo thưởng"
+	},
+	{
+		"id": "-1000006301",
+		"key": "enc_cub_r0",
+		"en|ch|tc|kr": "Con thú nhỏ ăn xong, liếm tay ngươi rồi tập tễnh chạy vào bụi rậm. Không có gì xảy ra thêm, nhưng lòng ngươi nhẹ nhõm hơn."
+	},
+	{
+		"id": "-1000006156",
+		"key": "wanted_post_rule",
+		"en|ch|tc|kr": "Tiền thưởng được trừ ngay từ ngân sách thành. Thưởng càng cao, thợ săn gần mục tiêu đến càng thường xuyên; mục tiêu lẩn trốn càng lâu, họ đến càng thưa. Không ai nhận sau 36 tháng (hoặc mục tiêu chết vì lý do khác): hoàn lại."
+	},
+	{
+		"id": "-1000006307",
+		"key": "wanted_post_purse",
+		"en|ch|tc|kr": "Linh thạch của ngươi: {0:#,##0} — thưởng tối thiểu: {1:#,##0}"
+	},
+	{
+		"id": "-1000006308",
+		"key": "wanted_post_rule_personal",
+		"en|ch|tc|kr": "Ngươi trả ngay tiền cọc {0:0}% tiền thưởng (giữ cho thợ săn) và phí {1:0}% cho thành (không hoàn lại). Khi mục tiêu bị giết, ngươi nợ phần còn lại cho kẻ giết: người treo thưởng không chi trả sẽ bị thành chủ truy nã. Không ai nhận sau 36 tháng (hoặc mục tiêu chết vì lý do khác): tiền cọc được trả lại."
+	},
+	{
+		"id": "-1000006309",
+		"key": "wanted_err_money",
+		"en|ch|tc|kr": "Ngươi không đủ linh thạch để trả tiền cọc và phí."
+	},
+	{
+		"id": "-1000006311",
+		"key": "wanted_post_list_desc",
+		"en|ch|tc|kr": "Những tu sĩ ngươi quen, kẻ bị ghét nhất đứng đầu: bấm vào chân dung, rồi chọn \"Treo thưởng\"."
+	},
+	{
+		"id": "-1000006312",
+		"key": "wanted_post_none",
+		"en|ch|tc|kr": "Ngươi không quen ai để treo thưởng."
+	},
+	{
+		"id": "-1000006313",
+		"key": "wanted_detail_personal",
+		"en|ch|tc|kr": "Treo bằng tiền riêng của người treo: đang giữ {0:#,##0}, còn nợ {1:#,##0} sau khi giết"
+	},
+	{
+		"id": "-1000006314",
+		"key": "log_wanted_post_personal",
+		"en|ch|tc|kr": "{3} treo thưởng {2:#,##0} lấy đầu {1} tại {0} (tiền riêng)."
+	},
+	{
+		"id": "-1000006315",
+		"key": "log_wanted_wounded",
+		"en|ch|tc|kr": "{0} đuổi kịp {1}, kẻ đó trọng thương bỏ chạy."
+	},
+	{
+		"id": "-1000006316",
+		"key": "log_wanted_hunter_died",
+		"en|ch|tc|kr": "Thợ săn tiền thưởng {0} truy sát {1} và bị giết."
+	},
+	{
+		"id": "-1000006317",
+		"key": "log_wanted_poster_gone",
+		"en|ch|tc|kr": "Người treo thưởng {0} không còn nữa: không ai trả phần còn lại {1:#,##0}."
+	},
+	{
+		"id": "-1000006318",
+		"key": "log_wanted_rest_paid",
+		"en|ch|tc|kr": "{0} đã trả {1} phần thưởng còn lại {2:#,##0}."
+	},
+	{
+		"id": "-1000006319",
+		"key": "log_wanted_defaulted",
+		"en|ch|tc|kr": "{0} không trả {1} phần thưởng còn lại {2:#,##0}; thành chủ {3} đã nghe chuyện."
+	},
+	{
+		"id": "-1000006320",
+		"key": "wanted_owe",
+		"en|ch|tc|kr": "{0} đã hạ {1} và đến đòi phần thưởng còn lại: {2:#,##0} [icon:zm_lingshi]. Nếu không trả, thành chủ sẽ treo thưởng lấy đầu ngươi."
+	},
+	{
+		"id": "-1000006321",
+		"key": "wanted_owe_pay",
+		"en|ch|tc|kr": "Trả {0:#,##0}"
+	},
+	{
+		"id": "-1000006322",
+		"key": "wanted_owe_refuse",
+		"en|ch|tc|kr": "Từ chối"
+	},
+	{
+		"id": "-1000006323",
+		"key": "wanted_unpaid",
+		"en|ch|tc|kr": "Ngươi đưa {0} bằng chứng {1} đã chết. {0} nhìn đi chỗ khác: \"Phần còn lại... {2:#,##0} [icon:zm_lingshi]? Thời buổi khó khăn. Cầm tiền cọc mà mừng đi.\" Thành chủ {3} hẳn không muốn nghe chuyện này."
+	},
+	{
+		"id": "-1000006324",
+		"key": "wanted_unpaid_o1",
+		"en|ch|tc|kr": "Bẩm báo thành chủ"
+	},
+	{
+		"id": "-1000006325",
+		"key": "wanted_unpaid_o2",
+		"en|ch|tc|kr": "Đòi bằng vũ lực"
+	},
+	{
+		"id": "-1000006326",
+		"key": "wanted_unpaid_o3",
+		"en|ch|tc|kr": "Bỏ qua"
+	},
+	{
+		"id": "-1000006327",
+		"key": "wanted_unpaid_reported",
+		"en|ch|tc|kr": "Thành chủ {1} nghe ngươi trình bày. Chẳng bao lâu, cáo thị có mặt {0} đã dán trên cổng thành."
+	},
+	{
+		"id": "-1000006328",
+		"key": "log_wanted_forgiven",
+		"en|ch|tc|kr": "Ngươi xóa cho {0} khoản nợ {1:#,##0}; hắn sẽ nhớ ơn này."
+	},
+	{
+		"id": "-1000006329",
+		"key": "log_wanted_collected",
+		"en|ch|tc|kr": "Ngươi đã dùng vũ lực lấy {1:#,##0} từ {0}."
+	},
+	{
+		"id": "-1000006330",
+		"key": "wanted_collected",
+		"en|ch|tc|kr": "Thua trận, {0} giao ra {1:#,##0} trong số {2:#,##0} còn nợ."
+	},
+	{
+		"id": "-1000006331",
+		"key": "wanted_collect_failed",
+		"en|ch|tc|kr": "{0} đánh lui ngươi. Món nợ vẫn chưa đòi được."
+	},
+	{
+		"id": "-1000006332",
+		"key": "log_hunt_spotted_player",
+		"en|ch|tc|kr": "Ngươi cảm thấy bị theo dõi: {0} lảng vảng quanh {1}, chờ ngươi rời đi. Từ giờ hắn sẽ không mất dấu ngươi nữa."
+	},
+	{
+		"id": "-1000006333",
+		"key": "log_hunt_waits",
+		"en|ch|tc|kr": "{0} đã tìm thấy {2} ở {1} nhưng không dám ra tay tại đó; hắn chờ {2} rời đi."
+	},
+	{
+		"id": "-1000006334",
+		"key": "town_law_intervene",
+		"en|ch|tc|kr": "{0}: \"Cấm đổ máu trên đường phố {1}!\" Thành chủ và vệ thành ra tay giúp {2}."
+	},
+	{
+		"id": "-1000006335",
+		"key": "log_town_law",
+		"en|ch|tc|kr": "{0}: ngươi tấn công {1} trong thành; thành chủ và vệ thành đã can thiệp. Thành chủ sẽ nhớ chuyện này."
 	}
 ]
