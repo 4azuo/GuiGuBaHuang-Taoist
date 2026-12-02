@@ -46,15 +46,18 @@ items for contribution.
 
 ### Towns, estates and clans
 
-Every town has a budget, taxes, a town master and guardians, and can be attacked by other towns or monster waves.
+Every town has a budget, taxes, a town master and guardians who keep the law (attack someone inside its walls and
+they step in), and can be attacked by other towns or monster waves.
 Towns have their own map of plots where mortals live and grow: buy land, build from a thatched hut up to an immortal
 palace, add rooms and pay the house tax, or rule the town yourself. Cultivator families form clans with mansions,
 feuds and wars; clans hire elders of no kin who vote on wars, fight in them, and sometimes betray their clan in the
-middle of the battle. Bounties put a price on a head, and hunters come to collect.
+middle of the battle; a traitor is hunted on its trail. Bounties put a price on a head (post your own on anyone you
+know, from the town budget or your purse), and hunters come to collect.
 
 ### Cultivation
 
-Natural breakthroughs, Qi cultivation, cultivation with spirit stones, rebirth and time skips sit beside five new
+Natural breakthroughs, Qi cultivation (a transfer of Qi may empower, strain or backfire, and a scheming master may
+siphon yours), cultivation with spirit stones, rebirth and time skips sit beside five new
 paths, each one can be turned off:
 
 - **Body Refining**: temper your flesh with the blows you take, training and medicinal baths, up to an undying body
