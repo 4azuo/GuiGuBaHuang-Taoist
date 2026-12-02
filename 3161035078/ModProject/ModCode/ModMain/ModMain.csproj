@@ -297,6 +297,8 @@
     <Compile Include="AutoTest\Scenarios\Unit\TG78_NpcConcealSearch.cs" />
     <Compile Include="AutoTest\Scenarios\Unit\TG79_NpcConcealPlayer.cs" />
     <Compile Include="AutoTest\Scenarios\Time\TX11_HeavenVeiling.cs" />
+    <Compile Include="AutoTest\Scenarios\Time\TX12_SaveResultAware.cs" />
+    <Compile Include="AutoTest\Scenarios\Time\TX13_SeclusionSaveMatrix.cs" />
     <Compile Include="AutoTest\NpcConcealTestHelper.cs" />
     <Compile Include="AutoTest\PerfProbe.cs" />
     <Compile Include="AutoTest\Scenarios\Title\TP02_Performance.cs" />

@@ -3440,6 +3440,44 @@
       ]
     },
     {
+      "id": "TX-12",
+      "kind": "auto",
+      "feature": "GameHelper.SaveGame/SaveRequestCoordinator",
+      "title": "Result-aware save callbacks and coalesced follow-up",
+      "description": "ModLib SaveGame(Action<bool>) delivers the native success flag to the owning request; a second SaveGame while busy attaches only to the coalesced follow-up; ObserveSaveSince(require) is false when no save ran. Also asserts Player.log gains no InvalidCastException during these saves. Requires ModLib 2.3.13+. Changes the save (restored by run-autotest.ps1).",
+      "preconditions": "Save loaded (changes the save, restored); ModLib with SaveRequestCoordinator",
+      "steps": [
+        "SaveGame with callback",
+        "Two overlapping SaveGame calls",
+        "ObserveSaveSince(require) while idle"
+      ],
+      "expected": [
+        "Callback true, LastSaveSucceeded true, SaveEpoch advanced",
+        "Both callbacks true, two coordinator epochs, no new InvalidCastException",
+        "ObserveSaveSince(require) false when no save ran"
+      ]
+    },
+    {
+      "id": "TX-13",
+      "kind": "auto",
+      "feature": "TimeSkipEvent/SaveGame",
+      "title": "Five-year skip matrix: sliced/unsliced (± Dao of Creation when loaded)",
+      "description": "Repeated 60-month skips (seclusion-length) with sliced (MONTH_SLICE_MS) and unsliced (SliceOverrideMs=0) monthly processing. Stops the skip on failed checkpoints (result-aware WhenSaveReady). Counts InvalidCastException in Player.log before/after each leg — does not suppress casts or rewrite data. When a Dao of Creation assembly is loaded, runs the same pair again. Prefer identical disposable starting saves for a full A/B matrix. Requires ModLib 2.3.13+. Changes the save (restored by run-autotest.ps1).",
+      "preconditions": "Save loaded (changes the save, restored); ModLib result-aware SaveGame",
+      "steps": [
+        "Taoist only, sliced 5 years",
+        "Taoist only, unsliced 5 years",
+        "If Dao of Creation loaded: sliced 5 years",
+        "If Dao of Creation loaded: unsliced 5 years"
+      ],
+      "expected": [
+        "60 months, 4 game-month checkpoints, no interrupt, no new InvalidCastException",
+        "Same for unsliced",
+        "DOC legs same when assembly present; otherwise noted as skipped"
+      ],
+      "freshGameAfter": true
+    },
+    {
       "id": "TS-01",
       "kind": "auto",
       "feature": "StoryEvent",
