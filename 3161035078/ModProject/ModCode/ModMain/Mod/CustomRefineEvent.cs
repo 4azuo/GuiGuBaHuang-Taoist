@@ -1,4 +1,5 @@
-﻿using MOD_nE7UL2.Helper;
+﻿using UnhollowerBaseLib;
+using MOD_nE7UL2.Helper;
 using EGameTypeData;
 using MOD_nE7UL2.Const;
 using MOD_nE7UL2.Enum;
@@ -298,7 +299,7 @@ namespace MOD_nE7UL2.Mod
             {
                 return wunit.GetEquippedProps().Where(x => IsRefinableItem(x)).ToList();
             }
-            catch (UnhollowerBaseLib.Il2CppException ex)
+            catch (Il2CppException ex)
             {
                 if (_equipErrors.Add(wunit.GetUnitId()))
                     DebugHelper.WriteLine($"CustomRefineEvent: equipment of {wunit.GetUnitId()} not readable by the game: {ex.Message}");

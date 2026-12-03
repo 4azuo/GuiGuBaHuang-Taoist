@@ -1,3 +1,4 @@
+using UnhollowerBaseLib;
 using MOD_nE7UL2.Object;
 using ModLib.Helper;
 using System;
@@ -101,7 +102,7 @@ namespace MOD_nE7UL2.Mod
         private static bool initDone;
 
         /// <summary>Key of a table: the pointer of its first row (a new table loaded by the game: new rows).</summary>
-        private static IntPtr TableKey(object firstRow) => (firstRow as UnhollowerBaseLib.Il2CppObjectBase)?.Pointer ?? IntPtr.Zero;
+        private static IntPtr TableKey(object firstRow) => (firstRow as Il2CppObjectBase)?.Pointer ?? IntPtr.Zero;
 
         /// <summary>The ratio of mod_configs.json of the kind at the grade (1-10; 1 when missing).</summary>
         public static float Ratio(Kind k, int grade)

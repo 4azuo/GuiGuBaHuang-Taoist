@@ -1,3 +1,4 @@
+using UnhollowerBaseLib;
 using ModLib.AutoTest;
 using ModLib.Helper;
 using ModLib.Mod;
@@ -109,14 +110,14 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Tool
                     // 10-12. the caches of the bag (by id, by soleID) missing, the unit without its bag
                     foreach (var field in new[] { "_allPropsTab", "_allProsSoleIDTab" })
                     {
-                        var ptr = UnhollowerBaseLib.IL2CPP.Il2CppObjectBaseToPtrNotNull(props);
-                        var f = UnhollowerBaseLib.IL2CPP.GetIl2CppField(UnhollowerBaseLib.IL2CPP.il2cpp_object_get_class(ptr), field);
+                        var ptr = IL2CPP.Il2CppObjectBaseToPtrNotNull(props);
+                        var f = IL2CPP.GetIl2CppField(IL2CPP.il2cpp_object_get_class(ptr), field);
                         if (f == IntPtr.Zero) { c.Info($"{field}: no field"); continue; }
-                        var at = IntPtr.Add(ptr, (int)UnhollowerBaseLib.IL2CPP.il2cpp_field_get_offset(f));
+                        var at = IntPtr.Add(ptr, (int)IL2CPP.il2cpp_field_get_offset(f));
                         var keep = System.Runtime.InteropServices.Marshal.ReadIntPtr(at);
-                        UnhollowerBaseLib.IL2CPP.il2cpp_gc_wbarrier_set_field(ptr, at, IntPtr.Zero);
+                        IL2CPP.il2cpp_gc_wbarrier_set_field(ptr, at, IntPtr.Zero);
                         c.Info($"bag without its cache {field}: {Calls(npc)}");
-                        UnhollowerBaseLib.IL2CPP.il2cpp_gc_wbarrier_set_field(ptr, at, keep);
+                        IL2CPP.il2cpp_gc_wbarrier_set_field(ptr, at, keep);
                     }
                     Il2CppWriteHelper.SetField(d, "propData", (Il2CppSystem.Object)null);
                     c.Info($"unit without its bag: {Calls(npc)}");
@@ -148,12 +149,12 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Tool
                     {
                         var p = u?.data?.unitData?.propData;
                         if (p == null) return "no bag";
-                        var ptr = UnhollowerBaseLib.IL2CPP.Il2CppObjectBaseToPtrNotNull(p);
-                        var cls = UnhollowerBaseLib.IL2CPP.il2cpp_object_get_class(ptr);
+                        var ptr = IL2CPP.Il2CppObjectBaseToPtrNotNull(p);
+                        var cls = IL2CPP.il2cpp_object_get_class(ptr);
                         bool Null(string field)
                         {
-                            var f = UnhollowerBaseLib.IL2CPP.GetIl2CppField(cls, field);
-                            return f != IntPtr.Zero && System.Runtime.InteropServices.Marshal.ReadIntPtr(IntPtr.Add(ptr, (int)UnhollowerBaseLib.IL2CPP.il2cpp_field_get_offset(f))) == IntPtr.Zero;
+                            var f = IL2CPP.GetIl2CppField(cls, field);
+                            return f != IntPtr.Zero && System.Runtime.InteropServices.Marshal.ReadIntPtr(IntPtr.Add(ptr, (int)IL2CPP.il2cpp_field_get_offset(f))) == IntPtr.Zero;
                         }
                         var bad = new[] { "unitInfo", "_allPropsTab", "_allProsSoleIDTab" }.Where(Null).ToList();
                         return bad.Count == 0 ? "ok" : "null " + string.Join(", ", bad);

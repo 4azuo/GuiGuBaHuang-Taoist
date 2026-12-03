@@ -14,7 +14,6 @@ using System.Diagnostics;
 using System.IO;
 using System.Linq;
 using System.Text;
-using System.Windows.Forms;
 using UnityEngine;
 
 namespace MOD_nE7UL2.Mod
@@ -1131,24 +1130,11 @@ namespace MOD_nE7UL2.Mod
         private void ExportConfigs()
         {
             CacheHelper.SaveGlobalCache(this);
-            using (var dialog = new SaveFileDialog
+            var file = FileDialogHelper.PickSaveFile("json");
+            if (file != null)
             {
-                RestoreDirectory = true,
-                AddExtension = true,
-                DefaultExt = "json",
-            })
-            {
-                if (dialog.ShowDialog() == DialogResult.OK)
-                {
-                    using (var stream = dialog.OpenFile())
-                    {
-                        using (var writer = new StreamWriter(stream))
-                        {
-                            CacheHelper.FlushWrites(); // the monthly save may still be writing it
-                            writer.Write(File.ReadAllText(CacheHelper.GetGlobalCacheFilePath(ModId, CacheId)));
-                        }
-                    }
-                }
+                CacheHelper.FlushWrites(); // the monthly save may still be writing it
+                File.WriteAllText(file, File.ReadAllText(CacheHelper.GetGlobalCacheFilePath(ModId, CacheId)));
             }
         }
 
@@ -1170,27 +1156,22 @@ namespace MOD_nE7UL2.Mod
 
         private void ImportConfigs()
         {
-            using (var dialog = new System.Windows.Forms.OpenFileDialog
+            var file = FileDialogHelper.PickOpenFile();
+            if (file != null)
             {
-                RestoreDirectory = true,
-            })
-            {
-                if (dialog.ShowDialog() == DialogResult.OK)
+                CacheHelper.FlushWrites(); // a queued write must not land over the imported file
+                var confPath = CacheHelper.GetGlobalCacheFilePath(ModId, CacheId);
+                // the chosen file (was: the current file, always readable) and not empty / "null" (BugSplat 15: null copied over
+                // the configs, then "Non-static method requires a target" in ReloadGlobalCachableObject)
+                if (IsImportable(file))
                 {
-                    CacheHelper.FlushWrites(); // a queued write must not land over the imported file
-                    var confPath = CacheHelper.GetGlobalCacheFilePath(ModId, CacheId);
-                    // the chosen file (was: the current file, always readable) and not empty / "null" (BugSplat 15: null copied over
-                    // the configs, then "Non-static method requires a target" in ReloadGlobalCachableObject)
-                    if (IsImportable(dialog.FileName))
-                    {
-                        uiCustom.Dispose();
-                        File.Copy(dialog.FileName, confPath, true);
-                        CacheHelper.ReloadGlobalCachableObject(this);
-                    }
-                    else
-                    {
-                        InfoDialog.Msg(GameTool.LS("ui_error"), GameTool.LS("ui_file_errors"));
-                    }
+                    uiCustom.Dispose();
+                    File.Copy(file, confPath, true);
+                    CacheHelper.ReloadGlobalCachableObject(this);
+                }
+                else
+                {
+                    InfoDialog.Msg(GameTool.LS("ui_error"), GameTool.LS("ui_file_errors"));
                 }
             }
         }

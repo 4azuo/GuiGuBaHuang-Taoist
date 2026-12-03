@@ -1,3 +1,4 @@
+using TMPro;
 using ModLib.AutoTest;
 using ModLib.Helper;
 using MOD_nE7UL2.Mod;
@@ -19,7 +20,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Time
             var ui = g.ui.GetUI<UIMonthLog>(UIType.MonthLog);
             if (ui == null) { if (last) c.Assert(c.Bag.ContainsKey("found"), $"the Taoist entry is in the month log: {text}"); return; }
             var all = ui.GetComponentsInChildren<UnityEngine.UI.Text>().Select(x => x.text)
-                .Concat(ui.GetComponentsInChildren<TMPro.TextMeshProUGUI>().Select(x => x.text)).Where(x => !string.IsNullOrEmpty(x)).ToList();
+                .Concat(ui.GetComponentsInChildren<TextMeshProUGUI>().Select(x => x.text)).Where(x => !string.IsNullOrEmpty(x)).ToList();
             c.Info($"month log: {string.Join(" | ", all.Take(12))}");
             if (all.Any(x => x.Contains(text ?? "?")))
             {

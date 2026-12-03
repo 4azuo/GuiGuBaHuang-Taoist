@@ -241,11 +241,11 @@
             "problemMatcher": []
         },
         {
-            "label": "ModLib: Build MelonLoader Variant",
-            "detail": "ModLib for another MelonLoader (0.6+): game assemblies (made again after a game update), build into 3385996759/debug-ml-<ver> (commit it; Release: Tag ModLib builds every melonLoaderVersions too)",
+            "label": "Project: Build MelonLoader Variant",
+            "detail": "Taoist for another MelonLoader (0.6+): game assemblies, build against the ModLib of the submodule for that MelonLoader into 3161035078/debug-ml-<ver> (commit it; Release: Tag Taoist builds every melonLoaderVersions too)",
             "type": "process",
             "command": "powershell.exe",
-            "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/GuiGuBaHuang-ModLib/scripts/project/build-ml-variant.ps1", "-MelonVersion", "${input:melonVersion}"],
+            "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/GuiGuBaHuang-ModLib/scripts/project/build-ml-variant.ps1", "-RepoRoot", "${workspaceFolder}", "-MelonVersion", "${input:melonVersion}"],
             "problemMatcher": "$msCompile"
         },
         {
@@ -279,11 +279,11 @@
             "presentation": { "panel": "dedicated", "clear": true }
         },
         {
-            "label": "Game: Run ModLib on Another MelonLoader",
-            "detail": "Build the ModLib variant, run it in a sandbox copy of the game with that MelonLoader (installed game untouched, runs next to a running game), check that ModLib loads; logs in logs/ml-variant/",
+            "label": "Game: Run on Another MelonLoader",
+            "detail": "Build ModLib and Taoist for that MelonLoader, run them in a sandbox copy of the game (installed game untouched, runs next to a running game), check that both load; logs in logs/ml-variant/",
             "type": "process",
             "command": "powershell.exe",
-            "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/GuiGuBaHuang-ModLib/scripts/game/run-ml-variant.ps1", "-MelonVersion", "${input:melonVersion}"],
+            "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/GuiGuBaHuang-ModLib/scripts/game/run-ml-variant.ps1", "-RepoRoot", "${workspaceFolder}", "-MelonVersion", "${input:melonVersion}"],
             "problemMatcher": "$msCompile",
             "presentation": { "panel": "dedicated", "clear": true }
         },
@@ -461,10 +461,10 @@
         },
         {
             "label": "Setup: Add MelonLoader Version",
-            "detail": "ModLib for a new MelonLoader (0.6+): package (folder/zip, empty = download), game assemblies, build into 3385996759/debug-ml-<ver>, then add it to melonLoaderVersions (released from then on)",
+            "detail": "Taoist for a new MelonLoader (0.6+; the ModLib of the submodule must have it): package (folder/zip, empty = download), game assemblies, build into 3161035078/debug-ml-<ver>, then add it to melonLoaderVersions (released from then on)",
             "type": "process",
             "command": "powershell.exe",
-            "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/GuiGuBaHuang-ModLib/scripts/setup/add-melonloader-version.ps1", "-MelonVersion", "${input:melonVersion}", "-PackagePath:${input:melonPackage}"],
+            "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/GuiGuBaHuang-ModLib/scripts/setup/add-melonloader-version.ps1", "-RepoRoot", "${workspaceFolder}", "-MelonVersion", "${input:melonVersion}", "-PackagePath:${input:melonPackage}"],
             "presentation": { "focus": true },
             "problemMatcher": "$msCompile"
         },

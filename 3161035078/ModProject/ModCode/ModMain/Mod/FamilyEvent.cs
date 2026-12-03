@@ -138,7 +138,7 @@ namespace MOD_nE7UL2.Mod
 
         /// <summary>The NPC info: the descendants on the family tab (FamilyTree: names and ages, the children not grown up too).</summary>
         [EventCondition(IsInGame = HandleEnum.True, IsInBattle = HandleEnum.False)]
-        public override void OnOpenUIEnd(EGameTypeData.OpenUIEnd e)
+        public override void OnOpenUIEnd(OpenUIEnd e)
         {
             base.OnOpenUIEnd(e);
             if (Disabled || e.uiType.uiName != UIType.NPCInfo.uiName) return;

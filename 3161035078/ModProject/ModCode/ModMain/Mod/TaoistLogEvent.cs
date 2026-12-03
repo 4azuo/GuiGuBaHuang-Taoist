@@ -1,4 +1,5 @@
-﻿using MOD_nE7UL2.Helper;
+﻿using EGameTypeData;
+using MOD_nE7UL2.Helper;
 using MOD_nE7UL2.Const;
 using ModLib.Attributes;
 using ModLib.Helper;
@@ -78,7 +79,7 @@ namespace MOD_nE7UL2.Mod
         /// Month log window of the game (map): the Taoist entries of the month shown are added under its own lines
         /// (the window is built by the game from its own events, it cannot hold other lines).
         /// </summary>
-        public override void OnOpenUIEnd(EGameTypeData.OpenUIEnd e)
+        public override void OnOpenUIEnd(OpenUIEnd e)
         {
             base.OnOpenUIEnd(e);
             if (e.uiType.uiName != UIType.MonthLog.uiName)

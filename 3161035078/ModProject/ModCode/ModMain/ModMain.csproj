@@ -45,6 +45,7 @@
     <Compile Include="Enum\UnitTypeLuckEnum.cs" />
     <Compile Include="Enum\UnitTypeEnum.cs" />
     <Compile Include="Helper\ItemHelper.cs" />
+    <Compile Include="Helper\FileDialogHelper.cs" />
     <Compile Include="Helper\InfoDialog.cs" />
     <Compile Include="Helper\InfoSheet.cs" />
     <Compile Include="Helper\Pursuit.cs" />

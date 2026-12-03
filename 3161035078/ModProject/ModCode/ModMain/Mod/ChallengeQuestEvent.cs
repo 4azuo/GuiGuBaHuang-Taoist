@@ -1,4 +1,5 @@
-﻿using EBattleTypeData;
+﻿using EGameTypeData;
+using EBattleTypeData;
 using MOD_nE7UL2.Const;
 using ModLib.Attributes;
 using ModLib.Mod;
@@ -121,7 +122,7 @@ namespace MOD_nE7UL2.Mod
         /// <summary>
         /// Map screen: gives the luck of a level completed during the last battle.
         /// </summary>
-        public override void OnOpenUIEnd(EGameTypeData.OpenUIEnd e)
+        public override void OnOpenUIEnd(OpenUIEnd e)
         {
             base.OnOpenUIEnd(e);
             if (PendingLuck && e.uiType.uiName == UIType.MapMain.uiName && !GameHelper.IsInBattlle())
