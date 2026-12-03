@@ -3440,6 +3440,43 @@
       ]
     },
     {
+      "id": "TX-12",
+      "kind": "auto",
+      "feature": "GameHelper.SaveGame/SaveRequestCoordinator",
+      "title": "Result-aware save callbacks and coalesced follow-up",
+      "description": "ModLib SaveGame(Action<bool>) delivers the native success flag to the owning request; a second SaveGame while busy attaches only to the coalesced follow-up; ObserveSaveSince(require) is false when no save ran. Also asserts Player.log gains no InvalidCastException during these saves. Requires ModLib 2.3.15+. Changes the save (restored by run-autotest.ps1).",
+      "preconditions": "Save loaded (changes the save, restored); ModLib with SaveRequestCoordinator",
+      "steps": [
+        "SaveGame with callback",
+        "Two overlapping SaveGame calls",
+        "ObserveSaveSince(require) while idle"
+      ],
+      "expected": [
+        "Callback true, LastSaveSucceeded true, SaveEpoch advanced",
+        "Both callbacks true, two coordinator epochs, no new InvalidCastException",
+        "ObserveSaveSince(require) false when no save ran"
+      ]
+    },
+    {
+      "id": "TX-13",
+      "kind": "auto",
+      "feature": "TimeSkipEvent",
+      "title": "Time skip save points: 5 years sliced / one frame, a failed save stops the skip",
+      "description": "A 5-year skip (a seclusion) with the months of the mods spread over frames, the same in one frame (SliceOverrideMs = 0), then a skip of a game whose save fails (an Int32 in npcIn of a sect, as TI-09): it stops at its first save point even with NoInterrupt (only the dramas / battles of the tests go on). Each 5-year skip: months passed, 4 month runs of the game, one save of ModLib a save point, last save succeeded, no new InvalidCastException in Player.log. With Dao of Creation loaded the skips run with it (noted). Changes the save (restored by run-autotest.ps1).",
+      "preconditions": "Save loaded (changes the save, restored); ModLib 2.3.15+",
+      "steps": [
+        "5 years, months of the mods spread over frames",
+        "5 years, months of the mods in one frame",
+        "A save broken, 1 year skipped, then repaired and saved"
+      ],
+      "expected": [
+        "60 months, 4 month runs of the game, 4 saves of ModLib, last save OK, no new InvalidCastException, not stopped",
+        "Same in one frame",
+        "Stopped after 3 months (the first save point), the save failed; saved after the repair"
+      ],
+      "freshGameAfter": true
+    },
+    {
       "id": "TS-01",
       "kind": "auto",
       "feature": "StoryEvent",
@@ -4075,6 +4112,28 @@
         "One month, every save ran OnSave once",
         "Saves of the game itself logged",
         "Field replaced, old DynInt whole, restored, saved"
+      ]
+    },
+    {
+      "id": "TI-12",
+      "kind": "tool",
+      "feature": "Autotest",
+      "title": "Investigation: states of a unit behind the BugSplat errors",
+      "description": "Tool, not a test (runs only with -Scenario TI-12): which state of a unit makes the game throw the NullReferenceException of the BugSplat reports. A: the bag of an NPC broken one way at a time (items, slots, the bag list, its unit info, its caches by id and by soleID, the unit without its bag), the game's GetEquipProps (group 6: units of a battle) and RewardPropMoney (UnitTypeEvent money) called, every state restored. Found: GetEquipProps throws with no unitInfo or no _allProsSoleIDTab, RewardPropMoney with no _allPropsTab: a bag never initialized by the game (UnitDataProps.Init). C: an NPC after Die / Destroy (bag kept). E: the units of the world and a new NPC of AddUnit (bags initialized). D: a teleport to every place of the trainer page (UpdateAllUI). B: in a duel, AddMP of the game with full and empty MP raises no hit (the StackOverflow loop 36-39 comes from another mod patching AddMP). Changes the save (restored by run-autotest.ps1).",
+      "preconditions": "An existing save",
+      "steps": [
+        "Bag of an NPC broken one way at a time, the game's calls",
+        "An NPC after Die, one after Destroy",
+        "Bags of every unit of the world, a new NPC of AddUnit",
+        "Teleport to every place of the trainer page",
+        "Duel, AddMP with full and empty MP"
+      ],
+      "expected": [
+        "The states that make each call throw (infos); intact and restored unit work",
+        "Calls of the game on them (infos)",
+        "Units with a bag not initialized (infos)",
+        "Places whose UpdateAllUI fails (infos); player back home",
+        "Hits raised by AddMP (infos)"
       ]
     },
     {

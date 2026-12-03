@@ -317,7 +317,7 @@ namespace MOD_nE7UL2.Story
             var posi = $"{p.x}_{p.y}";
             if (pos != null && pos.posiID != posi) pos.posiID = posi;
             if (task == null)
-                Player.CreateTask(new DataUnit.TaskData { id = GARDEN_TASK_ID, soleID = CommonTool.SoleID(), state = TaskState.Unfinished, curCount = 0 });
+                Player.CreateTask(WUnitHelper.NewTaskData(GARDEN_TASK_ID));
             if (!AtGarden(s)) { _gardenShown = false; return; }
             if (_gardenShown || SeclusionEvent.IsSecluded || Busy()) return;
             _gardenShown = true;
@@ -372,7 +372,7 @@ namespace MOD_nE7UL2.Story
                     continue;
                 }
                 if (task == null)
-                    task = Player.CreateTask(new DataUnit.TaskData { id = id, soleID = CommonTool.SoleID(), state = TaskState.Unfinished, curCount = 0 });
+                    task = Player.CreateTask(WUnitHelper.NewTaskData(id));
                 var act = Math.Min(s.Act, line.Acts - 1);
                 if (task?.taskData != null && task.taskData.curCount != act) task.taskData.curCount = act;
                 // roles not cast yet: "?"

@@ -25,8 +25,8 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Tool
 
         private const string MARK = "TI09_placeholder";
 
-        /// <summary>Puts a boxed Int32 at the index of a list of strings (as a corrupted save holds it).</summary>
-        private static string PutInt(Il2CppSystem.Collections.Generic.List<string> list, int index, int value)
+        /// <summary>Puts a boxed Int32 at the index of a list of strings (as a corrupted save holds it; also TX-13).</summary>
+        internal static string PutInt(Il2CppSystem.Collections.Generic.List<string> list, int index, int value)
         {
             var listPtr = IL2CPP.Il2CppObjectBaseToPtrNotNull(list);
             // List<T>._items read from the object itself (field offset of il2cpp), not through the wrapper

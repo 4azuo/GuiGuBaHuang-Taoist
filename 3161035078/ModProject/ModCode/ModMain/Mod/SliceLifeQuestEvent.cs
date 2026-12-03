@@ -167,13 +167,7 @@ namespace MOD_nE7UL2.Mod
             var task = g.world.playerUnit.GetTask(taskInfo.TaskId).ToArray().FirstOrDefault();
             if (task == null && taskInfo.ActiveCondition())
             {
-                var rs = g.world.playerUnit.CreateTask(new DataUnit.TaskData
-                {
-                    id = taskInfo.TaskId,
-                    soleID = CommonTool.SoleID(),
-                    state = TaskState.Unfinished,
-                    curCount = LastCount,
-                });
+                var rs = g.world.playerUnit.CreateTask(WUnitHelper.NewTaskData(taskInfo.TaskId, LastCount));
                 return rs;
             }
             return task;

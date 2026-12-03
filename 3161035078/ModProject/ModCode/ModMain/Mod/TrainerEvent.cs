@@ -5,6 +5,7 @@ using ModLib.Enum;
 using ModLib.Helper;
 using ModLib.Mod;
 using ModLib.Object;
+using Newtonsoft.Json;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -461,7 +462,9 @@ namespace MOD_nE7UL2.Mod
         /// <summary>The area shown on the teleport page (its places), 0 before the page is built.</summary>
         public int TeleArea { get; private set; }
         /// <summary>The buttons of the teleport page: area -> its button; the places with their area (tests).</summary>
+        [JsonIgnore]
         public Dictionary<int, UIItemButton> TeleAreaButtons { get; } = new Dictionary<int, UIItemButton>();
+        [JsonIgnore]
         public List<Tuple<int, MapBuildBase, UIItemButton, UIItemText>> TelePlaces { get; } = new List<Tuple<int, MapBuildBase, UIItemButton, UIItemText>>();
         private UIItemImage teleGlow;
 

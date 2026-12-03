@@ -148,9 +148,13 @@ namespace MOD_nE7UL2.Mod
         [JsonIgnore]
         public static bool NoInterrupt { get; set; }
 
-        private void Interrupt(string why)
+        /// <summary>
+        /// Stops the skip after the month in progress. <paramref name="always"/>: a failed save point or a month run of
+        /// the game that does not end stop it even with NoInterrupt (only the dramas / battles of the tests go on).
+        /// </summary>
+        private void Interrupt(string why, bool always = false)
         {
-            if (Interrupted || NoInterrupt) return;
+            if (Interrupted || (NoInterrupt && !always)) return;
             Interrupted = true;
             DebugHelper.WriteLine($"TimeSkipEvent: interrupted at month {Done}/{Total} ({why})");
             HideProgress();
@@ -164,7 +168,7 @@ namespace MOD_nE7UL2.Mod
         }
 
         /// <summary>A drama or a battle waits for the player: the month run of the game waits too (no timeout).</summary>
-        private static bool PlayerBusy() => GameHelper.IsInBattlle() || DRAMAS.Any(t => g.ui.HasUI(t));
+        private static bool PlayerBusy() => GameHelper.IsInBattlle() || g.ui.HasUI(UIType.MapBattlePre) || DRAMAS.Any(t => g.ui.HasUI(t));
 
         /// <summary>Tests only: the player is hidden during the skip (no NPC drama: deterministic timings).</summary>
         [JsonIgnore]
@@ -214,6 +218,7 @@ namespace MOD_nE7UL2.Mod
                 var finished = false;
                 var gameRun = save || FullSimulation;
                 var start = _watch.ElapsedMilliseconds;
+                var epochBefore = GameHelper.SaveEpoch;
                 Action after = () =>
                 {
                     if (finished || month != Done) return;
@@ -225,16 +230,19 @@ namespace MOD_nE7UL2.Mod
                     var player = g.world.playerUnit;
                     player.AddExp((player.GetDynProperty(UnitDynPropertyEnum.Mp).value / 10 + player.GetDynProperty(UnitDynPropertyEnum.Sp).value / 2) * advance);
                     if (!Interrupted) ShowProgress();
-                    if (Done >= Total || Interrupted)
-                        WhenSaved(() =>
+                    // Checkpoint months require a successful native save before the skip continues.
+                    WhenSaveReady(epochBefore, requireSave: save, () =>
+                    {
+                        if (Done >= Total || Interrupted)
                         {
                             LastTiming.Months = Done;
                             LastTiming.TotalMs = _watch.ElapsedMilliseconds;
                             DebugHelper.WriteLine($"TimeSkipEvent: {(Interrupted ? "interrupted" : "done")}, {LastTiming}");
                             IsProcessing = false; if (HidePlayer) Hide(false); HideProgress(); done?.Invoke();
-                        });
-                    else
-                        WhenSaved(() => NextMonth(done));
+                        }
+                        else
+                            NextMonth(done);
+                    });
                 };
                 ModLib.Mod.ModMaster.NoSaveOnWorldRunEnd = !save;
                 if (gameRun && RunGameMonth(after))
@@ -247,7 +255,7 @@ namespace MOD_nE7UL2.Mod
                 _monthsWithoutGameRun++;
                 _stepFrom = Done - advance;
                 g.world.run.AddDay(g.world.run.roundDayMax + 1, false);
-                ModLib.Mod.ModMaster.SliceNextMonth = MONTH_SLICE_MS;
+                ModLib.Mod.ModMaster.SliceNextMonth = SliceOverrideMs ?? MONTH_SLICE_MS;
                 EventHelper.CallGameEvent<WorldRunStart>(EGameType.WorldRunStart);
                 EventHelper.CallGameEvent<WorldRunEnd>(EGameType.WorldRunEnd);
                 ModLib.Mod.ModMaster.SliceNextMonth = 0;   // consumed by the month (still set: the month did not change)
@@ -257,7 +265,9 @@ namespace MOD_nE7UL2.Mod
 
         /// <summary>
         /// Safety net of a month run of the game: when the game is no longer running and its end call did not come, go
-        /// on; never while it still runs (the next month would run on top of it). Gives up after RUN_TIMEOUT_MS.
+        /// on; never while it still runs (the next month would run on top of it). Still running SAVED_GRACE_MS after its
+        /// save (an error in the AI of the game): goes on once the save point is checked (WhenSaveReady). Still running
+        /// after RUN_TIMEOUT_MS: the skip stops (the run is not over, its save not done).
         /// </summary>
         private void WatchRun(Func<bool> over, Action after, int waited, int savedAt = -1)
         {
@@ -268,12 +278,32 @@ namespace MOD_nE7UL2.Mod
                 if (PlayerBusy()) { WatchRun(over, after, waited, savedAt); return; }
                 waited += 2000;
                 // the save closes the month run; an error in the game's own AI can leave it "running" forever after it
-                if (savedAt < 0 && DataMgr.isSaveData) savedAt = 0;
-                else if (savedAt >= 0 && !DataMgr.isSaveData) savedAt += 2000;
+                if (savedAt < 0 && (DataMgr.isSaveData || GameHelper.IsSaveInProgress)) savedAt = 0;
+                else if (savedAt >= 0 && !DataMgr.isSaveData && !GameHelper.IsSaveInProgress) savedAt += 2000;
                 var stuck = savedAt >= SAVED_GRACE_MS;
-                if (g.world.run.isRunning && !stuck && waited < RUN_TIMEOUT_MS) { WatchRun(over, after, waited, savedAt); return; }
-                DebugHelper.WriteLine($"TimeSkipEvent: month run of the game {(!g.world.run.isRunning ? "ended without its end call" : stuck ? $"still running {savedAt / 1000} s after its save" : "timed out")}");
-                WhenSaved(after);
+                if (g.world.run.isRunning && !stuck && waited < RUN_TIMEOUT_MS)
+                {
+                    WatchRun(over, after, waited, savedAt);
+                    return;
+                }
+
+                if (!g.world.run.isRunning)
+                {
+                    DebugHelper.WriteLine("TimeSkipEvent: month run of the game ended without its end call");
+                    after();
+                    return;
+                }
+
+                if (stuck)
+                {
+                    DebugHelper.WriteLine($"TimeSkipEvent: month run of the game still running {savedAt / 1000} s after its save");
+                    after();
+                    return;
+                }
+
+                DebugHelper.WriteLine($"TimeSkipEvent: month run of the game still running after {waited / 1000} s: skip stopped");
+                Interrupt("month run timeout", always: true);
+                after();
             }, 2000);
         }
 
@@ -293,7 +323,8 @@ namespace MOD_nE7UL2.Mod
                 DebugHelper.WriteLine($"TimeSkipEvent: month {Done}/{Total}: month run of the game ({g.world.run.isRunning})");
                 if (g.world.run.isRunning)
                 {
-                    g.world.run.AddRunEndCall(ActionHelper.TracedIl2Action(() => WhenSaved(after)));
+                    // End-call does not prove the checkpoint save succeeded; after() uses WhenSaveReady.
+                    g.world.run.AddRunEndCall(ActionHelper.TracedIl2Action(after));
                     return true;
                 }
                 // not started (blocked by the game): the month of the mods, saved; the units age by this month too
@@ -331,13 +362,34 @@ namespace MOD_nE7UL2.Mod
 
         /// <summary>Age (months) after a catch-up of the months skipped: at most life - 1; never lower than now.</summary>
         public static int CatchUpAge(int age, int life, int months) => Math.Max(age, Math.Min(age + Math.Max(0, months), life - 1));
-        /// <summary>Runs the action once the save in progress (if any) is written.</summary>
-        private void WhenSaved(Action act)
+
+        /// <summary>
+        /// Runs <paramref name="act"/> once no save is running or queued (ModLib GameHelper.ObserveSaveSince). A save of
+        /// ModLib started in the step that failed stops the skip (the save is broken: more months would only be lost);
+        /// a save point (<paramref name="requireSave"/>) also needs one that succeeded: requested when none started (the
+        /// game ended its run before the month of ModLib asked for it). The saves queued by others are left alone.
+        /// </summary>
+        private void WhenSaveReady(int epochBefore, bool requireSave, Action act)
         {
-            if (DataMgr.isSaveData)
-                ModDelayEvent.Instance.DelayEvent(this, () => WhenSaved(act), 300);
-            else
+            if (Interrupted)
+            {
+                GameHelper.WhenSaveIdle(act);
+                return;
+            }
+            if (requireSave && GameHelper.SaveEpoch <= epochBefore && !GameHelper.IsSaveInProgress)
+            {
+                DebugHelper.WriteLine("TimeSkipEvent: save point without a save of ModLib: saving");
+                GameHelper.SaveGame();
+            }
+            GameHelper.ObserveSaveSince(epochBefore, requireSave, ok =>
+            {
+                if (!ok)
+                {
+                    DebugHelper.WriteLine($"TimeSkipEvent: save {(requireSave ? "point " : string.Empty)}failed (epoch {epochBefore} -> {GameHelper.SaveEpoch}, last {GameHelper.LastSaveSucceeded})");
+                    Interrupt("save failed", always: true);
+                }
                 act();
+            });
         }
 
         // ------------------------------------------------------------------ progress
@@ -346,6 +398,13 @@ namespace MOD_nE7UL2.Mod
 
         /// <summary>Milliseconds of work a frame of a month of the mods (ModMaster.SliceNextMonth): ~25 frames a second.</summary>
         public const int MONTH_SLICE_MS = 40;
+
+        /// <summary>
+        /// Tests only: when set, replaces <see cref="MONTH_SLICE_MS"/> for mod-only months (0 = unsliced, one frame).
+        /// Null restores the default.
+        /// </summary>
+        [JsonIgnore]
+        public static int? SliceOverrideMs { get; set; }
 
         /// <summary>Months done before the running step (the progress moves through the step with its units).</summary>
         private int _stepFrom;

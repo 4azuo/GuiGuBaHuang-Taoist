@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-03T10:29:57",
+  "updatedAt": "2026-12-03T14:31:22",
   "counts": {
-    "OK": 172,
-    "NG": 0,
-    "SKIP": 5,
+    "OK": 173,
+    "NG": 1,
+    "SKIP": 6,
     "NOT RUN": 2,
     "-": 4
   },
@@ -385,37 +385,12 @@
       "kind": "auto",
       "feature": "Pre-test (new character)",
       "title": "Create a new character (trainer on, CrueltyShura, 3 artifacts, intro skipped)",
-      "result": "OK",
-      "lastRun": "2026-12-03T10:29:57",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-102451",
+      "result": "SKIP",
+      "lastRun": "2026-12-03T14:31:22",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-142904",
       "tester": "autotest",
       "note": null,
-      "checks": {
-        "TP-01-01": "OK",
-        "TP-01-02": "OK",
-        "TP-01-03": "OK",
-        "TP-01-04": "OK",
-        "TP-01-05": "OK",
-        "TP-01-06": "OK",
-        "TP-01-07": "OK",
-        "TP-01-08": "OK",
-        "TP-01-09": "OK",
-        "TP-01-10": "OK",
-        "TP-01-11": "OK",
-        "TP-01-12": "OK",
-        "TP-01-13": "OK",
-        "TP-01-14": "OK",
-        "TP-01-15": "OK",
-        "TP-01-16": "OK",
-        "TP-01-17": "OK",
-        "TP-01-18": "OK",
-        "TP-01-19": "OK",
-        "TP-01-20": "OK",
-        "TP-01-21": "OK",
-        "TP-01-22": "OK",
-        "TP-01-23": "OK",
-        "TP-01-24": "OK"
-      }
+      "checks": {}
     },
     {
       "id": "TP-02",
@@ -4439,13 +4414,14 @@
       "feature": "TaoistLogEvent",
       "title": "Taoist log in the month log of the game",
       "result": "OK",
-      "lastRun": "2026-12-01T14:13:50",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-123946",
+      "lastRun": "2026-12-03T12:50:48",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-122802",
       "tester": "autotest",
       "note": null,
       "checks": {
         "TX-07-01": "OK",
-        "TX-07-02": "OK"
+        "TX-07-02": "OK",
+        "TX-07-03": "OK"
       }
     },
     {
@@ -4454,8 +4430,8 @@
       "feature": "FamilyEvent",
       "title": "Family, continue as a descendant, seclusion",
       "result": "OK",
-      "lastRun": "2026-12-01T14:13:50",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-123946",
+      "lastRun": "2026-12-03T12:50:48",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-122802",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4519,8 +4495,8 @@
       "feature": "TimeSkipEvent",
       "title": "Time skip: timings (full simulation, 10 years) and interruption",
       "result": "OK",
-      "lastRun": "2026-12-01T14:13:50",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-123946",
+      "lastRun": "2026-12-03T12:50:48",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-122802",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4582,6 +4558,61 @@
       "checks": {
         "TX-11-01": "OK",
         "TX-11-02": "OK"
+      }
+    },
+    {
+      "id": "TX-12",
+      "kind": "auto",
+      "feature": "GameHelper.SaveGame/SaveRequestCoordinator",
+      "title": "Result-aware save callbacks and coalesced follow-up",
+      "result": "OK",
+      "lastRun": "2026-12-03T12:50:48",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-122802",
+      "tester": "autotest",
+      "note": null,
+      "checks": {
+        "TX-12-01": "OK",
+        "TX-12-02": "OK",
+        "TX-12-03": "OK",
+        "TX-12-04": "OK",
+        "TX-12-05": "OK",
+        "TX-12-06": "OK",
+        "TX-12-07": "OK",
+        "TX-12-08": "OK"
+      }
+    },
+    {
+      "id": "TX-13",
+      "kind": "auto",
+      "feature": "TimeSkipEvent",
+      "title": "Time skip save points: 5 years sliced / one frame, a failed save stops the skip",
+      "result": "OK",
+      "lastRun": "2026-12-03T12:50:48",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-122802",
+      "tester": "autotest",
+      "note": null,
+      "checks": {
+        "TX-13-01": "OK",
+        "TX-13-02": "OK",
+        "TX-13-03": "OK",
+        "TX-13-04": "OK",
+        "TX-13-05": "OK",
+        "TX-13-06": "OK",
+        "TX-13-07": "OK",
+        "TX-13-08": "OK",
+        "TX-13-09": "OK",
+        "TX-13-10": "OK",
+        "TX-13-11": "OK",
+        "TX-13-12": "OK",
+        "TX-13-13": "OK",
+        "TX-13-14": "OK",
+        "TX-13-15": "OK",
+        "TX-13-16": "OK",
+        "TX-13-17": "OK",
+        "TX-13-18": "OK",
+        "TX-13-19": "OK",
+        "TX-13-20": "OK",
+        "TX-13-21": "OK"
       }
     },
     {
@@ -5247,6 +5278,23 @@
         "TI-11-72": "OK",
         "TI-11-73": "OK",
         "TI-11-74": "OK"
+      }
+    },
+    {
+      "id": "TI-12",
+      "kind": "tool",
+      "feature": "Autotest",
+      "title": "Investigation: states of a unit behind the BugSplat errors",
+      "result": "NG",
+      "lastRun": "2026-12-03T14:31:22",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-142904",
+      "tester": "autotest",
+      "note": "D: teleport to every place of the trainer page (UpdateAllUI): System.NullReferenceException: Object reference not set to an instance of an object\r",
+      "checks": {
+        "TI-12-01": "OK",
+        "TI-12-02": "OK",
+        "TI-12-03": "OK",
+        "TI-12-04": "OK"
       }
     },
     {

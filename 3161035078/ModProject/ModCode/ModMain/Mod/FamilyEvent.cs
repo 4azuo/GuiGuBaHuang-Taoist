@@ -243,8 +243,10 @@ namespace MOD_nE7UL2.Mod
                 public static void SetMarried(WorldUnitBase a, WorldUnitBase b)
         {
             try { a.CreateAction(new UnitActionRelationSet(b, UnitRelationType.Married, 0)); } catch (Exception ex) { DebugHelper.WriteLine($"FamilyEvent.SetMarried: {ex.Message}"); }
-            if (Spouse(a) != b.GetUnitId()) Rel(a).married = b.GetUnitId();
-            if (Spouse(b) != a.GetUnitId()) Rel(b).married = a.GetUnitId();
+            // strings of saved data written with the GC write barrier (Il2CppWriteHelper: a plain set of Unhollower can
+            // leave a collected string in the save: "Fail to save the game")
+            if (Spouse(a) != b.GetUnitId()) Il2CppWriteHelper.SetField(Rel(a), "married", b.GetUnitId());
+            if (Spouse(b) != a.GetUnitId()) Il2CppWriteHelper.SetField(Rel(b), "married", a.GetUnitId());
             TaoistLogEvent.LogIf(a.IsPlayer() || b.IsPlayer() || IsFamilyOfPlayer(a) || IsFamilyOfPlayer(b), "log_family_married", a.GetName(), b.GetName());
         }
 
@@ -305,7 +307,7 @@ namespace MOD_nE7UL2.Mod
             var p = u.data.unitData.propertyData;
             // the name given at birth
             if (c.Name != null && c.Name.Length > 0)
-                p.name = new UnhollowerBaseLib.Il2CppStringArray(c.Name);
+                Il2CppWriteHelper.SetField(p, "name", Il2CppWriteHelper.NewStringArray(c.Name));
             u.SetProperty<int>(UnitPropertyEnum.Age, ADULT_YEARS * 12);
             var parents = new[] { father, mother }.Where(x => x != null).ToList();
             if (parents.Count > 0)
@@ -369,7 +371,7 @@ namespace MOD_nE7UL2.Mod
         public static void LinkParents(WorldUnitBase child, WorldUnitBase father, WorldUnitBase mother, Child c)
         {
             var r = Rel(child);
-            r.parent = new UnhollowerBaseLib.Il2CppStringArray(new[] { c.FatherId ?? string.Empty, c.MotherId ?? string.Empty });
+            Il2CppWriteHelper.SetField(r, "parent", Il2CppWriteHelper.NewStringArray(c.FatherId ?? string.Empty, c.MotherId ?? string.Empty));
             foreach (var parent in new[] { father, mother }.Where(x => x != null))
             {
                 var pr = Rel(parent);
@@ -578,13 +580,15 @@ namespace MOD_nE7UL2.Mod
                 var hu = heir.data.unitData;
                 try
                 {
-                    pu.allActionMartial = hu.allActionMartial;
-                    pu.skillLeft = hu.skillLeft;
-                    pu.skillRight = hu.skillRight;
-                    pu.ultimate = hu.ultimate;
-                    pu.step = hu.step;
-                    pu.abilitys = hu.abilitys;
-                    hu.allActionMartial = new Il2CppSystem.Collections.Generic.Dictionary<string, DataUnit.ActionMartialData>();
+                    // written with the GC write barrier (Il2CppWriteHelper: a plain set of Unhollower can leave a collected
+                    // object in the saved data: "Fail to save the game"); the heart art slots copied, not shared
+                    Il2CppWriteHelper.SetField(pu, "allActionMartial", hu.allActionMartial);
+                    Il2CppWriteHelper.SetField(pu, "skillLeft", hu.skillLeft);
+                    Il2CppWriteHelper.SetField(pu, "skillRight", hu.skillRight);
+                    Il2CppWriteHelper.SetField(pu, "ultimate", hu.ultimate);
+                    Il2CppWriteHelper.SetField(pu, "step", hu.step);
+                    Il2CppWriteHelper.SetField(pu, "abilitys", Il2CppWriteHelper.Copy(hu.abilitys));
+                    Il2CppWriteHelper.SetField(hu, "allActionMartial", new Il2CppSystem.Collections.Generic.Dictionary<string, DataUnit.ActionMartialData>());
                 }
                 catch (Exception ex) { DebugHelper.WriteLine($"FamilyEvent.Inherit skills: {ex.Message}"); }
             }
@@ -665,19 +669,19 @@ namespace MOD_nE7UL2.Mod
 
             // the old player's companion and children are no longer the player's
             var spouse = Unit(oldSpouse);
-            if (spouse != null && Rel(spouse).married == pid) Rel(spouse).married = string.Empty;
+            if (spouse != null && Rel(spouse).married == pid) Il2CppWriteHelper.SetField(Rel(spouse), "married", string.Empty);
             foreach (var cid in oldChildren)
             {
                 var c = Unit(cid);
                 if (c == null) continue;
                 var cp = Rel(c).parent;
-                if (cp != null) for (var i = 0; i < cp.Length; i++) if (cp[i] == pid) cp[i] = string.Empty;
+                if (cp != null) for (var i = 0; i < cp.Length; i++) if (cp[i] == pid) Il2CppWriteHelper.SetItem(cp, i, string.Empty);
             }
 
             // the heir's bonds
             var parents = (hr.parent?.ToArray() ?? new string[0]).Select(x => x == pid ? string.Empty : x).ToArray();
-            pr.parent = new UnhollowerBaseLib.Il2CppStringArray(new[] { parents.ElementAtOrDefault(0) ?? string.Empty, parents.ElementAtOrDefault(1) ?? string.Empty });
-            pr.married = hr.married ?? string.Empty;
+            Il2CppWriteHelper.SetField(pr, "parent", Il2CppWriteHelper.NewStringArray(parents.ElementAtOrDefault(0) ?? string.Empty, parents.ElementAtOrDefault(1) ?? string.Empty));
+            Il2CppWriteHelper.SetField(pr, "married", hr.married ?? string.Empty);
             CopyList(hr.children, pr.children, pid);
             CopyList(hr.brother, pr.brother, pid);
             CopyList(hr.lover, pr.lover, pid);
@@ -717,9 +721,9 @@ namespace MOD_nE7UL2.Mod
                     list.Remove(pid);
                     if (list.Remove(hid)) list.Add(pid);
                 }
-                if (r.married == hid) r.married = pid;
+                if (r.married == hid) Il2CppWriteHelper.SetField(r, "married", pid);
                 var up = r.parent;
-                if (up != null) for (var i = 0; i < up.Length; i++) if (up[i] == hid) up[i] = pid;
+                if (up != null) for (var i = 0; i < up.Length; i++) if (up[i] == hid) Il2CppWriteHelper.SetItem(up, i, pid);
                 if (r.children != null && r.children.Remove(hid) && !r.children.Contains(pid)) r.children.Add(pid);
             }
         }

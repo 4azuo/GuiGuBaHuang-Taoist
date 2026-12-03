@@ -269,13 +269,16 @@ namespace MOD_nE7UL2.Mod
                 if (data.bornLuck != null && data.bornLuck.Any(x => x != null && x.id == id)) continue; // rolled too: free
                 try
                 {
-                    var luck = new DataUnit.LuckData { id = id, duration = -1, createTime = 0, objData = new DataObjectData() };
+                    // objects of saved data written with the GC write barrier (Il2CppWriteHelper: a plain set of
+                    // Unhollower can leave a collected object in the save: "Fail to save the game")
+                    var luck = new DataUnit.LuckData { id = id, duration = -1, createTime = 0 };
+                    Il2CppWriteHelper.SetField(luck, "objData", new DataObjectData());
                     var old = data.bornLuck;
                     var count = old == null ? 0 : old.Length;
                     var list = new Il2CppReferenceArray<DataUnit.LuckData>(count + 1);
-                    for (var i = 0; i < count; i++) list[i] = old[i];
-                    list[count] = luck;
-                    data.bornLuck = list;
+                    for (var i = 0; i < count; i++) Il2CppWriteHelper.SetItem(list, i, old[i]);
+                    Il2CppWriteHelper.SetItem(list, count, luck);
+                    Il2CppWriteHelper.SetField(data, "bornLuck", list);
                     unit.CreateLuck(luck)?.NewCreateLuck();
                     given++;
                     penalty += Penalty(conf.level);

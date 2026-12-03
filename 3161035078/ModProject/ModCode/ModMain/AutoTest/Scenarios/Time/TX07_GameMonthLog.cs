@@ -51,11 +51,16 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Time
                     TaoistLogEvent.Log("log_team_friend", name);
                     text = string.Format(GameTool.LS("log_team_friend"), name);
                     c.Bag["month"] = GameHelper.GetGameTotalMonth();
+                    // the player hidden: no NPC drama during the month run (an ambush opens the battle window and the run
+                    // waits for the player's answer)
+                    TimeSkipEvent.HidePlayer = true; TimeSkipEvent.NoInterrupt = true;
                     TimeSkipEvent.Instance.SkipTime(1);
                 })
-                .Wait("next month", c => !TimeSkipEvent.Instance.IsProcessing && GameHelper.GetGameTotalMonth() > (int)c.Bag["month"], 300000, 1000) // longer than the 2 min a stuck month run of the game may last (TimeSkipEvent.RUN_TIMEOUT_MS)
+                .Wait("next month", c => !TimeSkipEvent.Instance.IsProcessing && GameHelper.GetGameTotalMonth() > (int)c.Bag["month"], 300000, 1000)
                 .Step("diagnose", c =>
                 {
+                    TimeSkipEvent.HidePlayer = false; TimeSkipEvent.NoInterrupt = false;
+                    c.Assert(!TimeSkipEvent.Instance.Interrupted, "the month ran to its end");
                     var pid = Player.GetUnitId();
                     var pending = g.world.unitLog.allAddLogData;
                     c.Info($"now {GameHelper.GetGameYear()}/{GameHelper.GetGameMonth()} (total {GameHelper.GetGameTotalMonth()}, before {(int)c.Bag["month"]}), pending {(pending.ContainsKey(pid) ? pending[pid].Count : 0)}");

@@ -289,6 +289,7 @@
     <Compile Include="AutoTest\Scenarios\Tool\TI09_SaveFailure.cs" />
     <Compile Include="AutoTest\Scenarios\Tool\TI10_SaveDiagnosticsNative.cs" />
     <Compile Include="AutoTest\Scenarios\Tool\TI11_SaveEvents.cs" />
+    <Compile Include="AutoTest\Scenarios\Tool\TI12_BugsplatProbe.cs" />
     <Compile Include="AutoTest\Scenarios\Tool\TI06_MonthlyBench.cs" />
     <Compile Include="AutoTest\Scenarios\Core\TG101_PerfEquivalence.cs" />
     <Compile Include="AutoTest\Scenarios\Town\TG102_TownLaw.cs" />
@@ -302,6 +303,8 @@
     <Compile Include="AutoTest\Scenarios\Unit\TG78_NpcConcealSearch.cs" />
     <Compile Include="AutoTest\Scenarios\Unit\TG79_NpcConcealPlayer.cs" />
     <Compile Include="AutoTest\Scenarios\Time\TX11_HeavenVeiling.cs" />
+    <Compile Include="AutoTest\Scenarios\Time\TX12_SaveResultAware.cs" />
+    <Compile Include="AutoTest\Scenarios\Time\TX13_SeclusionSaveMatrix.cs" />
     <Compile Include="AutoTest\NpcConcealTestHelper.cs" />
     <Compile Include="AutoTest\PerfProbe.cs" />
     <Compile Include="AutoTest\Scenarios\Title\TP02_Performance.cs" />

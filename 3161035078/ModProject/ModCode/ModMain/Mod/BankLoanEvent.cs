@@ -53,6 +53,8 @@ namespace MOD_nE7UL2.Mod
 
         private static WorldUnitBase Player => g.world.playerUnit;
         public bool HasLoan => Debt > 0;
+        /// <summary>The town of the loan (a game object: never written to the cache).</summary>
+        [JsonIgnore]
         public MapBuildTown Town => string.IsNullOrEmpty(TownId) ? null : g.world.build.GetBuild(TownId)?.TryCast<MapBuildTown>();
 
         /// <summary>Most the player can borrow: 2,000 x grade² (inflation).</summary>

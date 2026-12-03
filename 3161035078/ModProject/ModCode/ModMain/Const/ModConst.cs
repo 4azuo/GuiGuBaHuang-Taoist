@@ -5,8 +5,8 @@
     /// </summary>
     public static class ModConst
     {
-        public const string TAOIST_VERSION = "6.5.0";
-        public const string MODLIB_REQUIRED_VERSION = "2.3.11";
+        public const string TAOIST_VERSION = "6.5.1";
+        public const string MODLIB_REQUIRED_VERSION = "2.3.15";
 
         //Events
         public const string QI_CUL_EVENT = "QiCulEvent";

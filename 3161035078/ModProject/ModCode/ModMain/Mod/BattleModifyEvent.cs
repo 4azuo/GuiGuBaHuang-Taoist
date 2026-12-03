@@ -147,6 +147,22 @@ namespace MOD_nE7UL2.Mod
         public override void OnBattleUnitHitDynIntHandler(UnitHitDynIntHandler e)
         {
             base.OnBattleUnitHitDynIntHandler(e);
+            // a hit raised inside this one (another mod turns the MP spent below, AddMP, into a hit): left as it is,
+            // rewritten it spends MP again and so on (StackOverflowException, BugSplat Taoist groups 24/25)
+            HitHandlerCalls++;
+            if (_inHit) { NestedHits++; return; }
+            _inHit = true;
+            try { RewriteHit(e); }
+            finally { _inHit = false; }
+        }
+
+        private static bool _inHit;
+
+        /// <summary>Hits seen by the handler / of them, the ones raised inside another (left as they are): TI-12.</summary>
+        public static int HitHandlerCalls, NestedHits;
+
+        private void RewriteHit(UnitHitDynIntHandler e)
+        {
             DamageInfo.BeginHit();
 
             var attackUnitData = ModBattleEvent.AttackingUnit.data.TryCast<UnitDataHuman>();
