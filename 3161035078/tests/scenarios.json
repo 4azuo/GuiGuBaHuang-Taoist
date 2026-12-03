@@ -4052,6 +4052,32 @@
       ]
     },
     {
+      "id": "TI-11",
+      "kind": "tool",
+      "feature": "Autotest",
+      "title": "Investigation: SaveData events, saves of every path, next month button",
+      "description": "Tool, not a test (runs only with -Scenario TI-11): OnSave of the mods runs once per save of the game (ModLib raises SaveData before g.data.SaveData, the game raises it again inside: skipped), for a save of ModLib, g.data.SaveData called directly, two saves at once, a save during a month spread over frames (the month finished before the game writes), the next month button of the map (month run of the game) with and without the save of ModLib; caches on disk = memory, no new InvalidCastException / FileNotFoundException; UnitDynPropertyEnum.Set replaces the DynInt of the unit and leaves the old object whole. Changes the save (restored by run-autotest.ps1).",
+      "preconditions": "An existing save",
+      "steps": [
+        "ModLib save",
+        "Direct save",
+        "Two saves at once",
+        "Save during a sliced month",
+        "Next month button",
+        "Next month button, no save of ModLib",
+        "UnitDynPropertyEnum.Set, last save"
+      ],
+      "expected": [
+        "OnSave once, skipped once, caches written",
+        "OnSave once, nothing skipped",
+        "Both true, OnSave twice, skipped twice",
+        "Month finished before the save",
+        "One month, every save ran OnSave once",
+        "Saves of the game itself logged",
+        "Field replaced, old DynInt whole, restored, saved"
+      ]
+    },
+    {
       "id": "TI-06",
       "kind": "tool",
       "feature": "Autotest",
