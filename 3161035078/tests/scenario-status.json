@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-02T14:44:11",
+  "updatedAt": "2026-12-03T09:12:38",
   "counts": {
-    "OK": 166,
+    "OK": 170,
     "NG": 0,
     "SKIP": 6,
     "NOT RUN": 2,
@@ -386,8 +386,8 @@
       "feature": "Pre-test (new character)",
       "title": "Create a new character (trainer on, CrueltyShura, 3 artifacts, intro skipped)",
       "result": "SKIP",
-      "lastRun": "2026-12-02T14:44:11",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261202-144008",
+      "lastRun": "2026-12-03T09:12:38",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-090953",
       "tester": "autotest",
       "note": null,
       "checks": {}
@@ -5052,6 +5052,89 @@
       "note": null,
       "checks": {
         "TI-05-01": "OK"
+      }
+    },
+    {
+      "id": "TI-07",
+      "kind": "tool",
+      "feature": "SeclusionEvent",
+      "title": "Investigation: data of the save the game cannot write",
+      "result": "OK",
+      "lastRun": "2026-12-03T07:33:59",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-072918",
+      "tester": "autotest",
+      "note": null,
+      "checks": {
+        "TI-07-01": "OK",
+        "TI-07-02": "OK",
+        "TI-07-03": "OK"
+      }
+    },
+    {
+      "id": "TI-08",
+      "kind": "tool",
+      "feature": "Autotest",
+      "title": "Investigation: array writes with no GC write barrier",
+      "result": "OK",
+      "lastRun": "2026-12-03T07:44:17",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-074037",
+      "tester": "autotest",
+      "note": null,
+      "checks": {
+        "TI-08-01": "OK",
+        "TI-08-02": "OK"
+      }
+    },
+    {
+      "id": "TI-09",
+      "kind": "tool",
+      "feature": "Autotest",
+      "title": "Investigation: save of a broken game, result and diagnostics",
+      "result": "OK",
+      "lastRun": "2026-12-03T09:03:53",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-090033",
+      "tester": "autotest",
+      "note": null,
+      "checks": {
+        "TI-09-01": "OK",
+        "TI-09-02": "OK",
+        "TI-09-03": "OK",
+        "TI-09-04": "OK",
+        "TI-09-05": "OK",
+        "TI-09-06": "OK",
+        "TI-09-07": "OK",
+        "TI-09-08": "OK",
+        "TI-09-09": "OK",
+        "TI-09-10": "OK",
+        "TI-09-11": "OK",
+        "TI-09-12": "OK",
+        "TI-09-13": "OK",
+        "TI-09-14": "OK",
+        "TI-09-15": "OK",
+        "TI-09-16": "OK",
+        "TI-09-17": "OK"
+      }
+    },
+    {
+      "id": "TI-10",
+      "kind": "tool",
+      "feature": "Autotest",
+      "title": "Investigation: save diagnostics on the saves of the game itself",
+      "result": "OK",
+      "lastRun": "2026-12-03T09:12:38",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-090953",
+      "tester": "autotest",
+      "note": null,
+      "checks": {
+        "TI-10-01": "OK",
+        "TI-10-02": "OK",
+        "TI-10-03": "OK",
+        "TI-10-04": "OK",
+        "TI-10-05": "OK",
+        "TI-10-06": "OK",
+        "TI-10-07": "OK",
+        "TI-10-08": "OK",
+        "TI-10-09": "OK"
       }
     },
     {

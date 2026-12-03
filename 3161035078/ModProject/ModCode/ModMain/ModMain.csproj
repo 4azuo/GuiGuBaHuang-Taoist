@@ -284,6 +284,10 @@
     <Compile Include="AutoTest\Scenarios\Tool\TI03_NpcInfoProbe.cs" />
     <Compile Include="AutoTest\Scenarios\Tool\TI04_LockEndBattle.cs" />
     <Compile Include="AutoTest\Scenarios\Tool\TI05_SkipProfile.cs" />
+    <Compile Include="AutoTest\Scenarios\Tool\TI07_SaveProbe.cs" />
+    <Compile Include="AutoTest\Scenarios\Tool\TI08_ArrayWriteBarrier.cs" />
+    <Compile Include="AutoTest\Scenarios\Tool\TI09_SaveFailure.cs" />
+    <Compile Include="AutoTest\Scenarios\Tool\TI10_SaveDiagnosticsNative.cs" />
     <Compile Include="AutoTest\Scenarios\Tool\TI06_MonthlyBench.cs" />
     <Compile Include="AutoTest\Scenarios\Core\TG101_PerfEquivalence.cs" />
     <Compile Include="AutoTest\Scenarios\Town\TG102_TownLaw.cs" />

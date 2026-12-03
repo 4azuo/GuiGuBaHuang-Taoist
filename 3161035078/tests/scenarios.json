@@ -3978,6 +3978,80 @@
       ]
     },
     {
+      "id": "TI-07",
+      "kind": "tool",
+      "feature": "SeclusionEvent",
+      "title": "Investigation: data of the save the game cannot write",
+      "description": "Tool, not a test (runs only with -Scenario TI-07): every data block of the game (g.data.*) written to JSON as the game saves it; for a block that fails (Fail to save the game: InvalidCastException Int32 -> String), the JSON path of the bad value. On the loaded save, then after a 5-year herb valley seclusion. Changes the save (restored by run-autotest.ps1).",
+      "preconditions": "An existing save",
+      "steps": [
+        "Probe the loaded save",
+        "Herb valley seclusion, 5 years",
+        "Probe after the seclusion"
+      ],
+      "expected": [
+        "Every block can be written",
+        "60 months passed",
+        "Every block can be written (else: the path of the bad value)"
+      ]
+    },
+    {
+      "id": "TI-08",
+      "kind": "tool",
+      "feature": "Autotest",
+      "title": "Investigation: array writes with no GC write barrier",
+      "description": "Tool, not a test (runs only with -Scenario TI-08): the heart art slots of every NPC (unitData.abilitys, saved) written again with their own value through the Unhollower indexer (a new Il2Cpp string stored with no GC write barrier, as Dao of Creation NpcCreate) for 90 s with garbage made to keep the incremental GC busy; then every data block written to JSON (TI-07). Changes the save (restored by run-autotest.ps1).",
+      "preconditions": "An existing save",
+      "steps": [
+        "Probe before",
+        "Write the slots again and again",
+        "Probe after"
+      ],
+      "expected": [
+        "Every block can be written",
+        "Writes done",
+        "Every block can be written (else: the path of the slot whose string was collected)"
+      ]
+    },
+    {
+      "id": "TI-09",
+      "kind": "tool",
+      "feature": "Autotest",
+      "title": "Investigation: save of a broken game, result and diagnostics",
+      "description": "Tool, not a test (runs only with -Scenario TI-09): a boxed Int32 put into SchoolData.npcIn of a sect (the error of a broken save: Fail to save the game, InvalidCastException Int32 -> String); the result of GameHelper.SaveGame (false, main thread), a direct g.data.SaveData seen by the patch of ModLib, the JSON path found by SaveDiagnosticsHelper; the value taken out, the save works again. Changes the save (restored by run-autotest.ps1).",
+      "preconditions": "An existing save",
+      "steps": [
+        "Save",
+        "Break the save and save",
+        "Direct save of the game",
+        "Repair and save"
+      ],
+      "expected": [
+        "SaveGame true, callback on the main thread",
+        "SaveGame false on the main thread, diagnostics: buildSchool npcIn",
+        "Result false seen by the patch",
+        "SaveGame true"
+      ]
+    },
+    {
+      "id": "TI-10",
+      "kind": "tool",
+      "feature": "Autotest",
+      "title": "Investigation: save diagnostics on the saves of the game itself",
+      "description": "Tool, not a test (runs only with -Scenario TI-10): DataMgr.SaveData(null) (no callback) seen once by the patch of ModLib; a month run of the game with no save of ModLib: whether the game saves by itself (a call made inside the game) and the patch sees it; duration of a probe (3 runs). Changes the save (restored by run-autotest.ps1).",
+      "preconditions": "An existing save",
+      "steps": [
+        "Save without callback",
+        "Month run of the game, no save of ModLib",
+        "Cost of a probe"
+      ],
+      "expected": [
+        "Seen once by the patch, not a save of ModLib",
+        "Saves of the game during the month: seen by the patch (count logged)",
+        "Each probe under 10 s (durations logged)"
+      ]
+    },
+    {
       "id": "TI-06",
       "kind": "tool",
       "feature": "Autotest",
