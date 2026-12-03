@@ -1,38 +1,48 @@
-**Title:** [Mod] Taoist 6.3 — 7 constitutions to awaken (Sword Bone, Dragon Blood, Thunder Body...), potions that keep up, a new storyline (hardcore overhaul, free)
+**Title:** [Mod] Taoist 6.5 — towns with a law, bounties on anyone you know, hunted clan traitors, risky Qi transfers, and strangers who stay strangers (hardcore overhaul, free)
 
 ---
 
-Hi everyone! Taoist is a hardcore overhaul for Tale of Immortal that I have been working on for a long time. Version **6.3** is out.
+Hi everyone! Taoist is a hardcore overhaul for Tale of Immortal that I have been working on for a long time. Version **6.5** is out.
 
 ## What Taoist is (short version)
 
 - **A living world**: NPCs grow, craft artifacts, marry, have children and join your battles. Hire a team, meet random encounters, get chased by stalkers when you show rare items.
 - **A harsh economy**: inflation, bank loans (with debt collectors), storage fees, a player market where you haggle with NPCs.
-- **Towns** with budgets, taxes, town masters, bounties and cultivator clans (feuds and clan wars).
+- **Towns** with budgets, taxes, town masters and guardians who keep the law, bounties and cultivator clans (feuds and clan wars).
 - **Families and legacy**: when you die, play on as your child or grandchild.
-- **New paths of cultivation**: Body Refining, Merit & Karma, Artisan Dao (6 crafts with ranks), Dao Heart, Spirit Sense, and houses of your own you can grow into a palace.
+- **New paths of cultivation**: Body Refining, Merit & Karma, Artisan Dao (6 crafts with ranks), Dao Heart, Spirit Sense, 7 constitutions, and houses of your own you can grow into a palace.
 - **Storylines**: long NPC storylines with portraits, real battles and several endings — some of them last over a hundred years.
 - **Tougher battles**: mana shields, growing monsters, reworked damage, and a Damage Calc window (F9) that shows every number.
 - **S&M Configs**: almost everything can be tuned or turned off. Harder settings = higher S&M score = better rewards.
 
-## New in 6.3
+## New in 6.5
 
-**Seven constitutions**
+**The law of the towns**
 
-- *Pill Body, Sword Bone, Vajra Body, Innate Spirit Body, Dragon Blood Body, Thunder Body, Venom Body*: special bodies of 10 tiers each, every tier a destiny with its own name.
-- They awaken from what you do (potions, battles with an art, treasures, herbs, lightning...): a rare chance at first, then they grow with their points. Your realm caps the tier. Some cultivators are born with one, and NPCs awaken them too.
+- Attack someone inside a town or a sect and its guards and town master step in, unless your side is far stronger.
+- The master holds it against you, and hunters wait for you outside the walls.
 
-**Potions that keep up**
+**Bounties and hunts**
 
-- The Pill Body and your alchemy rank raise the recovery of your potions in battle.
-- A rare encounter at realm 8+: the Nine-Turn Golden Pill, after which every potion also heals 10% of your max HP / MP.
-- A new storyline, *The Medicine King's Testament* (from Golden Core): an old alchemist, three missing pages, and a lasting gift for your potions.
+- Post your own bounty on anyone you know: from the town budget if you are its master, otherwise from your purse (a deposit and a fee, the rest after the kill). NPCs post bounties on the ones they hate.
+- Clan traitors are hunted: deserters and turncoats are followed on their trail by their clan. Fight the hunters or pay the compensation.
 
-**Also**: new windows for constitutions, artisan ranks and rebirth; monsters grow slower by grade; a new S&M page "Skills & pills" (mastery exp, MP cost, cooldown, power-up pills).
+**Qi transfer has outcomes**
+
+- Empowered, strained, injured, or a backfire. A scheming master may siphon your Qi or taint you — and your spirit sense may notice.
+
+**Hidden NPC info, everywhere** (introduced in 6.4)
+
+- Strangers are strangers: you only know what you can *perceive* (realm, numbers, portrait, worn items) and what they are willing to *tell* you (name after a greeting, traits and family as you grow closer, skills only once you saw them cast).
+- Now the same rules hold in every list (NPC search, map cell, hire lists, clan elders), on the bounty board (only faces and names you know) and in the spirit sense scan.
+- Market: in the open market you meet the ones you trade with, but a precious sale may draw greedy stalkers. Through the merchant guild (VIP market, anonymous listings) nobody sees anybody: a fee, but safer.
+- Now **off by default** — turn it on in S&M Configs (untick "No hidden NPC info", +2,000 S&M score).
+
+**Also**: mine veins and herb valleys move every year; fixes for town wars and monster waves.
 
 ## Links
 
-- Steam Workshop: [Taoist](https://steamcommunity.com/sharedfiles/filedetails/?id=3161035078) — requires [Fouru's ModLib](https://steamcommunity.com/sharedfiles/filedetails/?id=3385996759) (put it at the top of the mod list, then restart)
+- Steam Workshop: [Taoist](https://steamcommunity.com/sharedfiles/filedetails/?id=3161035078) — requires [Fouru's ModLib](https://steamcommunity.com/sharedfiles/filedetails/?id=3385996759) v2.3.11+ (put it at the top of the mod list, then restart)
 - Nexus Mods: [Taoist](https://www.nexusmods.com/taleofimmortal/mods/60)
 - Source code / releases: [GitHub](https://github.com/4azuo/GuiGuBaHuang-Taoist/)
 - Make your own mod: [Fouru's ModLib on GitHub](https://github.com/4azuo/GuiGuBaHuang-ModLib/) (source, docs, how to create a mod)

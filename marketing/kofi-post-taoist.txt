@@ -1,19 +1,20 @@
-Taoist 6.3 is out! (v6.3.2, ModLib v2.3.08)
+Taoist 6.5 is out! (v6.5.0, ModLib v2.3.11)
 
 Thank you so much to everyone who supports the mod — your coffees keep it going, and the mod stays free for everyone.
 
 For newcomers: Taoist is a hardcore overhaul of Tale of Immortal. A living world where NPCs grow, marry and fight beside you; a harsh economy with inflation, loans and a player market; towns with taxes, bounties and cultivator clans; families that carry your legacy after you die; long storylines with real battles; and tougher battles with a Damage Calc window. Almost everything can be tuned in S&M Configs.
 
-What's new in 6.3:
+What's new in 6.5:
 
-• Seven constitutions — Pill Body, Sword Bone, Vajra Body, Innate Spirit Body, Dragon Blood Body, Thunder Body and Venom Body. 10 tiers each, awakened by the way you cultivate; your realm caps the tier, and NPCs awaken them too.
-• Potions that keep up — the Pill Body and your alchemy rank raise their recovery; a rare Nine-Turn Golden Pill makes every potion heal 10% of your max HP / MP.
-• A new storyline, The Medicine King's Testament: an old alchemist, three missing pages, and a lasting gift for your potions.
-• New windows for constitutions, artisan ranks and rebirth; slower monster growth; a new S&M page "Skills & pills".
-• A Support button on the title screen — thank you to everyone who uses it!
+• The law of the towns — attack someone in a town or a sect and its guards and town master step in, unless your side is far stronger. The master holds it against you, and hunters wait outside the walls.
+• Your own bounties — put a price on anyone you know, from the town budget as its master or from your purse. NPCs post bounties on the ones they hate.
+• Clan traitors are hunted — deserters and turncoats are followed on their trail: fight the hunters or pay the compensation.
+• Qi transfer has outcomes — empowered, strained, injured or backfire; a scheming master may siphon or taint you, and your spirit sense may notice.
+• Hidden NPC info (from 6.4) now in every list, the bounty board and the spirit sense scan. In the market, the open market shows who you trade with (a precious sale may draw stalkers), while the merchant guild keeps everyone anonymous for a fee. It is off by default now: turn it on in S&M Configs for +2,000 S&M score.
+• Mine veins and herb valleys move every year, and fixes for town wars and monster waves.
 
 Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3161035078
-(Requires Fouru's ModLib: https://steamcommunity.com/sharedfiles/filedetails/?id=3385996759 — put it at the top of the mod list and restart.)
+(Requires Fouru's ModLib v2.3.11: https://steamcommunity.com/sharedfiles/filedetails/?id=3385996759 — put it at the top of the mod list and restart.)
 Nexus Mods: https://www.nexusmods.com/taleofimmortal/mods/60
 Feedback: https://github.com/4azuo/GuiGuBaHuang-Taoist/issues/13
 Discord (news, questions, bug reports): https://discord.gg/XKaP3EYfw
