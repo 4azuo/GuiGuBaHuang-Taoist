@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-03T14:31:22",
+  "updatedAt": "2026-12-03T15:33:52",
   "counts": {
-    "OK": 173,
-    "NG": 1,
-    "SKIP": 6,
+    "OK": 175,
+    "NG": 0,
+    "SKIP": 5,
     "NOT RUN": 2,
     "-": 4
   },
@@ -385,12 +385,37 @@
       "kind": "auto",
       "feature": "Pre-test (new character)",
       "title": "Create a new character (trainer on, CrueltyShura, 3 artifacts, intro skipped)",
-      "result": "SKIP",
-      "lastRun": "2026-12-03T14:31:22",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-142904",
+      "result": "OK",
+      "lastRun": "2026-12-03T15:33:52",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-152045",
       "tester": "autotest",
       "note": null,
-      "checks": {}
+      "checks": {
+        "TP-01-01": "OK",
+        "TP-01-02": "OK",
+        "TP-01-03": "OK",
+        "TP-01-04": "OK",
+        "TP-01-05": "OK",
+        "TP-01-06": "OK",
+        "TP-01-07": "OK",
+        "TP-01-08": "OK",
+        "TP-01-09": "OK",
+        "TP-01-10": "OK",
+        "TP-01-11": "OK",
+        "TP-01-12": "OK",
+        "TP-01-13": "OK",
+        "TP-01-14": "OK",
+        "TP-01-15": "OK",
+        "TP-01-16": "OK",
+        "TP-01-17": "OK",
+        "TP-01-18": "OK",
+        "TP-01-19": "OK",
+        "TP-01-20": "OK",
+        "TP-01-21": "OK",
+        "TP-01-22": "OK",
+        "TP-01-23": "OK",
+        "TP-01-24": "OK"
+      }
     },
     {
       "id": "TP-02",
@@ -1653,8 +1678,8 @@
       "feature": "BattleEvent/BattleManashieldEvent/BattleRewardEventV2",
       "title": "NPC duel: start, defeat the NPC, back to the map",
       "result": "OK",
-      "lastRun": "2026-12-01T14:13:50",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-123946",
+      "lastRun": "2026-12-03T15:17:01",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-150230",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -1786,8 +1811,8 @@
       "feature": "BattleRewardEventV2",
       "title": "Battle won: training growth and exp from damage",
       "result": "OK",
-      "lastRun": "2026-12-02T00:28:11",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261202-001747",
+      "lastRun": "2026-12-03T14:53:15",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-143710",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -2000,8 +2025,8 @@
       "feature": "ModLib save/monthly tick",
       "title": "Month passes and the Taoist data is saved to disk",
       "result": "OK",
-      "lastRun": "2026-12-01T14:13:50",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-123946",
+      "lastRun": "2026-12-03T14:53:15",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-143710",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -2019,7 +2044,8 @@
         "TX-05-12": "OK",
         "TX-05-13": "OK",
         "TX-05-14": "OK",
-        "TX-05-15": "OK"
+        "TX-05-15": "OK",
+        "TX-05-16": "OK"
       }
     },
     {
@@ -4414,8 +4440,8 @@
       "feature": "TaoistLogEvent",
       "title": "Taoist log in the month log of the game",
       "result": "OK",
-      "lastRun": "2026-12-03T12:50:48",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-122802",
+      "lastRun": "2026-12-03T14:53:15",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-143710",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4430,8 +4456,8 @@
       "feature": "FamilyEvent",
       "title": "Family, continue as a descendant, seclusion",
       "result": "OK",
-      "lastRun": "2026-12-03T12:50:48",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-122802",
+      "lastRun": "2026-12-03T14:53:15",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-143710",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4495,8 +4521,8 @@
       "feature": "TimeSkipEvent",
       "title": "Time skip: timings (full simulation, 10 years) and interruption",
       "result": "OK",
-      "lastRun": "2026-12-03T12:50:48",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-122802",
+      "lastRun": "2026-12-03T14:53:15",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-143710",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4566,8 +4592,8 @@
       "feature": "GameHelper.SaveGame/SaveRequestCoordinator",
       "title": "Result-aware save callbacks and coalesced follow-up",
       "result": "OK",
-      "lastRun": "2026-12-03T12:50:48",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-122802",
+      "lastRun": "2026-12-03T15:17:01",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-150230",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4587,8 +4613,8 @@
       "feature": "TimeSkipEvent",
       "title": "Time skip save points: 5 years sliced / one frame, a failed save stops the skip",
       "result": "OK",
-      "lastRun": "2026-12-03T12:50:48",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-122802",
+      "lastRun": "2026-12-03T15:33:52",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-152045",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5147,8 +5173,8 @@
       "feature": "Autotest",
       "title": "Investigation: save of a broken game, result and diagnostics",
       "result": "OK",
-      "lastRun": "2026-12-03T09:03:53",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-090033",
+      "lastRun": "2026-12-03T15:33:52",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-152045",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5199,8 +5225,8 @@
       "feature": "Autotest",
       "title": "Investigation: SaveData events, saves of every path, next month button",
       "result": "OK",
-      "lastRun": "2026-12-03T10:29:57",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-102451",
+      "lastRun": "2026-12-03T15:33:52",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-152045",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5285,16 +5311,19 @@
       "kind": "tool",
       "feature": "Autotest",
       "title": "Investigation: states of a unit behind the BugSplat errors",
-      "result": "NG",
-      "lastRun": "2026-12-03T14:31:22",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-142904",
+      "result": "OK",
+      "lastRun": "2026-12-03T14:53:15",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-143710",
       "tester": "autotest",
-      "note": "D: teleport to every place of the trainer page (UpdateAllUI): System.NullReferenceException: Object reference not set to an instance of an object\r",
+      "note": null,
       "checks": {
         "TI-12-01": "OK",
         "TI-12-02": "OK",
         "TI-12-03": "OK",
-        "TI-12-04": "OK"
+        "TI-12-04": "OK",
+        "TI-12-05": "OK",
+        "TI-12-06": "OK",
+        "TI-12-07": "OK"
       }
     },
     {

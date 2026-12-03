@@ -1206,11 +1206,15 @@ namespace MOD_nE7UL2.Mod
         public override void OnTimeUpdate1000ms()
         {
             base.OnTimeUpdate1000ms();
-            if (g.world.battle.data.dungeonBaseItem.id == CATCH_SNEAKY_DUNGEON_ID && 
-                (ModBattleEvent.PlayerUnit.isDie || ModBattleEvent.BattleUnits.ToArray().Where(x => x.IsEnemy(ModBattleEvent.PlayerUnit)).All(x => x.isDie)))
-            {
-                ModBattleEvent.SceneBattle.battleEnd.BattleEnd(!ModBattleEvent.PlayerUnit.isDie);
-            }
+            if (g.world.battle.data?.dungeonBaseItem?.id != CATCH_SNEAKY_DUNGEON_ID)
+                return;
+            // the battle still loading: no unit of the player, no enemy yet (an empty list is "all dead")
+            var me = ModBattleEvent.PlayerUnit;
+            if (me == null)
+                return;
+            var enemies = ModBattleEvent.BattleUnits.ToArray().Where(x => x.IsEnemy(me)).ToList();
+            if (me.isDie || (enemies.Count > 0 && enemies.All(x => x.isDie)))
+                ModBattleEvent.SceneBattle.battleEnd.BattleEnd(!me.isDie);
         }
     }
 }

@@ -65,6 +65,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Tool
             var probes = 0;
             var results = 0;
             var skipped = 0;
+            var interval = 0;
             return new Scenario { Id = "TI-09", Feature = "Autotest", Title = "Investigation: save of a broken game, result and diagnostics", Kind = ScenarioKind.Tool, Overlay = false }
                 .Step("save", c =>
                 {
@@ -102,6 +103,9 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Tool
                     probes = SaveDiagnosticsHelper.ProbeCount;
                     results = SaveDiagnosticsHelper.NativeSaveResults;
                     c.Assert(SaveDiagnosticsHelper.IsPatched, "DataMgr.SaveData patched");
+                    // a probe of a scenario run just before (TX-13) would hold this one back: no interval for this save
+                    interval = SaveDiagnosticsHelper.MinProbeIntervalMs;
+                    SaveDiagnosticsHelper.MinProbeIntervalMs = 0;
                     GameHelper.SaveGame(ok => { broken = ok; brokenThread = Thread.CurrentThread.ManagedThreadId; });
                 })
                 .Wait("the save of the broken game ends", c => broken.HasValue, 200000, 200)
@@ -118,6 +122,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Tool
                     c.Snap("after the failed save");
                     // the save of the game called directly, as the player's save (not through GameHelper): seen by the
                     // patch only; failing again within MinProbeIntervalMs, its probe is skipped (no second stop of the game)
+                    SaveDiagnosticsHelper.MinProbeIntervalMs = interval; // the interval back: the direct save below is skipped
                     probes = SaveDiagnosticsHelper.ProbeCount;
                     results = SaveDiagnosticsHelper.NativeSaveResults;
                     skipped = SaveDiagnosticsHelper.SkippedProbeCount;
