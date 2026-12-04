@@ -7,7 +7,7 @@ using UnityEngine;
 
 namespace MOD_nE7UL2.Helper
 {
-    /// <summary>A window of facts of Taoist: ModLib SheetKit (2.3.17) with Taoist's windows and dialogs.</summary>
+    /// <summary>A window of facts of Taoist: ModLib SheetKit (2.4.0) with Taoist's windows and dialogs.</summary>
     public static class InfoSheet
     {
         public static readonly SheetKit Kit = new SheetKit(InfoDialog.Kit);

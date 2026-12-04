@@ -3222,5 +3222,109 @@
     "ch": "第{0}级时：{1}",
     "tc": "第{0}級時：{1}",
     "kr": "{0}단계: {1}"
+  },
+  {
+    "id": -1000006447,
+    "key": "wardpill_n1",
+    "en": "Antidote Pill",
+    "ch": "解毒丹",
+    "tc": "解毒丹",
+    "kr": "해독단"
+  },
+  {
+    "id": -1000006448,
+    "key": "wardpill_n2",
+    "en": "Calm Spirit Pill",
+    "ch": "定神丹",
+    "tc": "定神丹",
+    "kr": "정신단"
+  },
+  {
+    "id": -1000006449,
+    "key": "wardpill_n3",
+    "en": "Frost-Fire Pill",
+    "ch": "冰火丹",
+    "tc": "冰火丹",
+    "kr": "빙화단"
+  },
+  {
+    "id": -1000006450,
+    "key": "wardpill_desc1",
+    "en": "Carried in the bag: swallowed by itself in a battle when poison or bleeding is about to strike you; resist them 60% for 60 s (Dao of Creation).",
+    "ch": "放在包中：战斗中即将中毒或流血时自动服下；60秒内抵抗它们60%（造化之道）。",
+    "tc": "放在包中：戰鬥中即將中毒或流血時自動服下；60秒內抵抗它們60%（造化之道）。",
+    "kr": "가방에 지니면: 전투 중 중독이나 출혈을 당하기 직전 저절로 삼킴; 60초간 60% 저항 (조화지도)."
+  },
+  {
+    "id": -1000006451,
+    "key": "wardpill_desc2",
+    "en": "Carried in the bag: swallowed by itself in a battle when a stun, paralysis or seal is about to strike you; resist them 50% for 60 s (Dao of Creation).",
+    "ch": "放在包中：战斗中即将眩晕、麻痹或封印时自动服下；60秒内抵抗它们50%（造化之道）。",
+    "tc": "放在包中：戰鬥中即將眩暈、麻痺或封印時自動服下；60秒內抵抗它們50%（造化之道）。",
+    "kr": "가방에 지니면: 전투 중 기절·마비·봉인을 당하기 직전 저절로 삼킴; 60초간 50% 저항 (조화지도)."
+  },
+  {
+    "id": -1000006452,
+    "key": "wardpill_desc3",
+    "en": "Carried in the bag: swallowed by itself in a battle when a burn, chill or freeze is about to strike you; resist them 50% for 60 s (Dao of Creation).",
+    "ch": "放在包中：战斗中即将灼烧、寒冷或冰冻时自动服下；60秒内抵抗它们50%（造化之道）。",
+    "tc": "放在包中：戰鬥中即將灼燒、寒冷或冰凍時自動服下；60秒內抵抗它們50%（造化之道）。",
+    "kr": "가방에 지니면: 전투 중 화상·한기·빙결을 당하기 직전 저절로 삼킴; 60초간 50% 저항 (조화지도)."
+  },
+  {
+    "id": -1000006453,
+    "key": "log_ward_pill",
+    "en": "{0} swallowed: its statuses resisted {1}% for {2} s.",
+    "ch": "服下{0}：{2}秒内抵抗其状态{1}%。",
+    "tc": "服下{0}：{2}秒內抵抗其狀態{1}%。",
+    "kr": "{0} 복용: {2}초간 해당 상태 이상 {1}% 저항."
+  },
+  {
+    "id": -1000006454,
+    "key": "monst_trait_Swift",
+    "en": "Swift",
+    "ch": "迅捷",
+    "tc": "迅捷",
+    "kr": "민첩"
+  },
+  {
+    "id": -1000006455,
+    "key": "monst_trait_Ironhide",
+    "en": "Ironhide",
+    "ch": "铁皮",
+    "tc": "鐵皮",
+    "kr": "강철 가죽"
+  },
+  {
+    "id": -1000006456,
+    "key": "monst_trait_Burning",
+    "en": "Burning",
+    "ch": "炎灼",
+    "tc": "炎灼",
+    "kr": "작열"
+  },
+  {
+    "id": -1000006457,
+    "key": "monst_trait_Venomous",
+    "en": "Venomous",
+    "ch": "剧毒",
+    "tc": "劇毒",
+    "kr": "맹독"
+  },
+  {
+    "id": -1000006458,
+    "key": "monst_trait_Frost",
+    "en": "Frost",
+    "ch": "寒霜",
+    "tc": "寒霜",
+    "kr": "서리"
+  },
+  {
+    "id": -1000006459,
+    "key": "monst_trait_Thunder",
+    "en": "Thunder",
+    "ch": "雷霆",
+    "tc": "雷霆",
+    "kr": "뇌전"
   }
 ]

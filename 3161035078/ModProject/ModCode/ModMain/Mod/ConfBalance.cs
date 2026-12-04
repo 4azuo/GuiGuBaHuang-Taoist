@@ -191,11 +191,10 @@ namespace MOD_nE7UL2.Mod
 
         private static void Write(ConfBattleSkillValueItem i, float[] o, float[] r, float rate)
         {
-            i.value1 = Scale(o[0], r[0], rate).ToString(); i.value2 = Scale(o[1], r[1], rate).ToString();
-            i.value3 = Scale(o[2], r[2], rate).ToString(); i.value4 = Scale(o[3], r[3], rate).ToString();
-            i.value5 = Scale(o[4], r[4], rate).ToString(); i.value6 = Scale(o[5], r[5], rate).ToString();
-            i.value7 = Scale(o[6], r[6], rate).ToString(); i.value8 = Scale(o[7], r[7], rate).ToString();
-            i.value9 = Scale(o[8], r[8], rate).ToString(); i.value10 = Scale(o[9], r[9], rate).ToString();
+            // strings of a config of the game: written with the GC write barrier (ModLib Il2CppWriteHelper; a plain set can
+            // leave a collected string, the settings can change while playing)
+            for (var k = 0; k < 10; k++)
+                Il2CppWriteHelper.SetField(i, "value" + (k + 1), Scale(o[k], r[k], rate).ToString());
         }
     }
 }

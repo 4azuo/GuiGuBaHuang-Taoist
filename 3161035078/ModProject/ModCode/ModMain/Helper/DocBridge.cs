@@ -25,6 +25,14 @@ namespace MOD_nE7UL2.Helper
         public static bool RegisterStatusResistProvider(string source, System.Func<string, string, int> provider) =>
             HasStatusApi && ModApiHelper.Call(API_TYPE, "RegisterStatusResistProvider", false, source, provider);
 
+        /// <summary>A resistance of a source for a unit (0 takes it off; for the game session); false without DocApi 3.</summary>
+        public static bool SetStatusResist(string source, string unitId, string status, int percent) =>
+            HasStatusApi && ModApiHelper.Call(API_TYPE, "SetStatusResist", false, source, unitId, status, percent);
+
+        /// <summary>The resistance (%) of one source for a unit; 0 without DocApi 3.</summary>
+        public static int GetStatusResist(string source, string unitId, string status) =>
+            HasStatusApi ? ModApiHelper.Call(API_TYPE, "GetStatusResist", 0, source, unitId, status) : 0;
+
         /// <summary>The total resistance (%) of a unit to a status (every source); 0 without DocApi 3.</summary>
         public static int GetStatusResist(string unitId, string status) =>
             HasStatusApi ? ModApiHelper.Call(API_TYPE, "GetStatusResist", 0, unitId, status) : 0;

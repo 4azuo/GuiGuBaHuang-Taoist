@@ -16,11 +16,11 @@ namespace MOD_nE7UL2.Helper
     ///   damage multiplier of the time at the end;
     /// - constitution/awaken/&lt;kind&gt;, constitution/tier&lt;n&gt;/&lt;kind&gt;: game months when the player got it;
     /// - rebirth/realm: the realm of a rebirth.
-    /// The calls are ModLib BalanceStatsClient (2.3.17): they never throw.
+    /// The calls are ModLib BalanceStatsClient (2.4.0): they never throw.
     /// </summary>
     public static class TaoistStats
     {
-        /// <summary>ModLib BalanceStatsClient (2.3.17): the calls that never throw.</summary>
+        /// <summary>ModLib BalanceStatsClient (2.4.0): the calls that never throw.</summary>
         public static readonly BalanceStatsClient Client = new BalanceStatsClient(() => ModMain.ModObj?.ModId ?? "nE7UL2", "Taoist");
 
         /// <summary>At the load of the mod and when the S&amp;M option changes.</summary>

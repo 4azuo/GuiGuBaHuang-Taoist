@@ -55,6 +55,8 @@ namespace MOD_nE7UL2.Mod
         public float AddSpecialMonsterRate { set { AddMonstShieldRate = AddMonstExplodeRate = AddMonstMultiplyRate = value; } }
         /// <summary>No shield on any monster (BossHasShield included).</summary>
         public bool NoMonsterShield { get; set; } = false;
+        /// <summary>No traits of the monsters (Swift, Ironhide, statuses of Dao of Creation: SpecialMonsterEvent, 6.6.0).</summary>
+        public bool NoMonsterTraits { get; set; } = false;
         public float AddTaxRate { get; set; } = 0f;
         public float AddInflationRate { get; set; } = 0f;
         public float AddBuildingCostRate { get; set; } = 0f;
@@ -248,6 +250,7 @@ namespace MOD_nE7UL2.Mod
         private UIItemComposite slMonstExplodeRate;
         private UIItemComposite slMonstMultiplyRate;
         private UIItemComposite tglNoMonsterShield;
+        private UIItemComposite tglNoMonsterTraits;
         private UIItemComposite slEcoTaxRate;
         private UIItemComposite slEcoInfRate;
         private UIItemComposite slEcoBuildingCost;
@@ -361,6 +364,7 @@ namespace MOD_nE7UL2.Mod
                 funcCal: s => (s.Get().Parse<float>() * 1000).Parse<int>());
             Register(() => slMonstMultiplyRate,
                 funcCal: s => (s.Get().Parse<float>() * 1000).Parse<int>());
+            Register(() => tglNoMonsterTraits, funcCal: s => -1500, funcCond: s => s.Get().Parse<bool>());   // no traits: easier
             Register(() => tglNoMonsterShield, // the same as a shield rate of -100 %
                 funcCal: s => -1000,
                 funcCond: s => s.Get().Parse<bool>(),
@@ -800,6 +804,7 @@ namespace MOD_nE7UL2.Mod
                     AddRowHelp(row, DependOnPlayerHelp());
                     tglMonsterPropertiesDependOnPlayerProperties = uiCustom.AddCompositeToggle(col, row++, GameTool.LS("smcfgs058"), MonsterPropertiesDependOnPlayerProperties, GameTool.LS("smcfgs102"));
                     tglNoMonsterShield = uiCustom.AddCompositeToggle(col, row++, GameTool.LS("smcfgs217"), NoMonsterShield, GameTool.LS("smcfgs102"));
+                    tglNoMonsterTraits = uiCustom.AddCompositeToggle(col, row++, GameTool.LS("smcfgs252"), NoMonsterTraits, GameTool.LS("smcfgs102"));
                     tglSysBossHasShield = uiCustom.AddCompositeToggle(col, row++, GameTool.LS("smcfgs038"), BossHasShield, GameTool.LS("smcfgs102"));
                     //
                     row++;
@@ -1275,6 +1280,7 @@ namespace MOD_nE7UL2.Mod
             slMonstExplodeRate.Set(0f);
             slMonstMultiplyRate.Set(0f);
             tglNoMonsterShield.Set(false);
+            tglNoMonsterTraits.Set(false);
             slEcoTaxRate.Set(0f);
             slEcoInfRate.Set(0f);
             slEcoBuildingCost.Set(0f);
@@ -1362,6 +1368,7 @@ namespace MOD_nE7UL2.Mod
             slMonstExplodeRate.SetPercent(level * 0.10000f, -0.50f);
             slMonstMultiplyRate.SetPercent(level * 0.10000f, -0.50f);
             tglNoMonsterShield.Set(false);
+            tglNoMonsterTraits.Set(false);
             slEcoTaxRate.SetPercent(level * 0.00500f);
             slEcoInfRate.SetPercent(level * 0.05000f);
             slEcoBuildingCost.SetPercent(level * 0.04000f);
@@ -1451,6 +1458,7 @@ namespace MOD_nE7UL2.Mod
             AddMonstExplodeRate = slMonstExplodeRate.Get().Parse<float>();
             AddMonstMultiplyRate = slMonstMultiplyRate.Get().Parse<float>();
             NoMonsterShield = tglNoMonsterShield.Get().Parse<bool>();
+            NoMonsterTraits = tglNoMonsterTraits.Get().Parse<bool>();
             AddTaxRate = slEcoTaxRate.Get().Parse<float>();
             AddInflationRate = slEcoInfRate.Get().Parse<float>();
             AddBuildingCostRate = slEcoBuildingCost.Get().Parse<float>();

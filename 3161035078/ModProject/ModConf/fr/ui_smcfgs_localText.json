@@ -998,5 +998,10 @@
 		"id": "-1000001249",
 		"key": "smcfgs249",
 		"en|ch|tc|kr": "Perte d'exp si tué au combat"
+	},
+	{
+		"id": "-1000001250",
+		"key": "smcfgs252",
+		"en|ch|tc|kr": "Pas de traits de monstres"
 	}
 ]

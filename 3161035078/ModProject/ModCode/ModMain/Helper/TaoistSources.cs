@@ -247,6 +247,10 @@ namespace MOD_nE7UL2.Helper
             ("Burn", ModLib.Mod.ModBattleEvent.DmgTypeEnum.Fire, 3f),          // J: the black fire mastered, 10 %
         };
         public const float INFLICT_COOLDOWN = 2f;
+        /// <summary>Tests: every hit with a chance puts its status (no roll, no cooldown).</summary>
+        public static bool ForceInflict { get; set; }
+        /// <summary>Tests: the last status tried (status, put).</summary>
+        public static (string status, bool put) LastInflict { get; private set; }
         private static readonly Dictionary<IntPtr, float> _lastInflict = new Dictionary<IntPtr, float>();
 
         /// <summary>Chance (%) of a world unit to put the status of an element with its hits.</summary>
@@ -266,13 +270,15 @@ namespace MOD_nE7UL2.Helper
         {
             if (attacker == null || target == null || w == null || damage <= 0 || !DocBridge.HasStatusApi) return;
             var now = UnityEngine.Time.time;
-            if (_lastInflict.TryGetValue(attacker.Pointer, out var last) && now - last < INFLICT_COOLDOWN) return;
+            if (!ForceInflict && _lastInflict.TryGetValue(attacker.Pointer, out var last) && now - last < INFLICT_COOLDOWN) return;
             foreach (var x in INFLICTS)
             {
                 if (x.element != element) continue;
                 var chance = InflictChance(w, x.status);
-                if (chance <= 0 || CommonTool.Random(0f, 100f) >= chance) continue;
-                if (DocBridge.Inflict(attacker, target, x.status, x.seconds, damage)) _lastInflict[attacker.Pointer] = now;
+                if (chance <= 0 || (!ForceInflict && CommonTool.Random(0f, 100f) >= chance)) continue;
+                var put = DocBridge.Inflict(attacker, target, x.status, x.seconds, damage);
+                LastInflict = (x.status, put);
+                if (put) _lastInflict[attacker.Pointer] = now;
                 return;
             }
         }

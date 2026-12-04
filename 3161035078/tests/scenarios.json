@@ -1835,6 +1835,26 @@
       ]
     },
     {
+      "id": "TB-23",
+      "kind": "auto",
+      "feature": "SpecialMonsterEvent/WardPills",
+      "title": "Monster traits and ward pills",
+      "description": "6.6.0: in a monster wave a monster gets a trait at a sure roll and none with S&M 'No Monster Traits' or a failed roll; status traits only with Dao of Creation. Swift adds 5 + 2 x grade % evasion (max 40), Ironhide nullifies 1 + grade / 3 hits then none, the battle info names the trait. With Dao of Creation: each status trait puts its status (Burn, Poison, Chill, Paralyze) on the player; a ward pill in the bag is swallowed once (its statuses resisted by its % through DocApi, no second pill while warded, never for another unit), Clear takes the resistances off; no ward left after the battle. Options and test hooks put back.",
+      "preconditions": "Save loaded (Dao of Creation for the status steps, skipped without it)",
+      "steps": [
+        "Join a monster wave",
+        "Roll traits (sure, failed, No Monster Traits)",
+        "Swift, Ironhide, battle info",
+        "Status traits and a ward pill",
+        "Win the battle"
+      ],
+      "expected": [
+        "Traits rolled as set, none with the S&M option",
+        "Swift evasion, Ironhide charges, trait shown",
+        "Statuses put, pill swallowed once, resistances set and removed"
+      ]
+    },
+    {
       "id": "TG-55",
       "kind": "auto",
       "feature": "EncounterEvent",
@@ -3500,6 +3520,26 @@
       "expected": [
         "The bonuses in the pipeline, summed and capped",
         "A broken provider counts 0, InvalidateStats refreshes"
+      ]
+    },
+    {
+      "id": "TG-110",
+      "kind": "auto",
+      "feature": "TaoistSources/BattlePower",
+      "title": "Special stats of the paths and the battle power",
+      "description": "6.6.0: an awakened constitution (Sword Bone, tier from its points) adds its special stats to StatBonus (up to the cap) and its text lists them; the texts of the paths are built; every resistance stays 0..100 %; the battle power (ModLib BattlePowerHelper + Taoist's contributor) is at least the game part and +10 % evasion raises it by at most 5 % of the stats part; the stronger of two NPCs has a win chance >= 50 %, a team is the average. The constitution and the sources of the test put back.",
+      "preconditions": "Save loaded",
+      "steps": [
+        "Awaken Sword Bone with points",
+        "Read the paths' texts and resistances",
+        "Battle power with +10 % evasion",
+        "Win chance of NPCs"
+      ],
+      "expected": [
+        "Special stats of the tier in StatBonus, put back after",
+        "Resistances 0..100 %",
+        "Power raised by the special stats, within 5 %",
+        "Stronger NPC favored"
       ]
     },
     {

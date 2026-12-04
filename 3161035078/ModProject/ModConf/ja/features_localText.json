@@ -2013,5 +2013,70 @@
 		"id": "-1000006446",
 		"key": "statsrc_top",
 		"en|ch|tc|kr": "レベル{0}で：{1}"
+	},
+	{
+		"id": "-1000006459",
+		"key": "monst_trait_Thunder",
+		"en|ch|tc|kr": "サンダー"
+	},
+	{
+		"id": "-1000006447",
+		"key": "wardpill_n1",
+		"en|ch|tc|kr": "解毒丹"
+	},
+	{
+		"id": "-1000006448",
+		"key": "wardpill_n2",
+		"en|ch|tc|kr": "定神丹"
+	},
+	{
+		"id": "-1000006449",
+		"key": "wardpill_n3",
+		"en|ch|tc|kr": "氷火丹"
+	},
+	{
+		"id": "-1000006450",
+		"key": "wardpill_desc1",
+		"en|ch|tc|kr": "袋に入れておくと、戦闘で毒や出血を受けそうな時に自動で服用。60秒間それらに60%抵抗（造化の道）。"
+	},
+	{
+		"id": "-1000006451",
+		"key": "wardpill_desc2",
+		"en|ch|tc|kr": "袋に入れておくと、戦闘で気絶・麻痺・封印を受けそうな時に自動で服用。60秒間それらに50%抵抗（造化の道）。"
+	},
+	{
+		"id": "-1000006452",
+		"key": "wardpill_desc3",
+		"en|ch|tc|kr": "袋に入れておくと、戦闘で炎上・寒気・凍結を受けそうな時に自動で服用。60秒間それらに50%抵抗（造化の道）。"
+	},
+	{
+		"id": "-1000006453",
+		"key": "log_ward_pill",
+		"en|ch|tc|kr": "{0}を服用：{2}秒間その状態異常に{1}%抵抗。"
+	},
+	{
+		"id": "-1000006454",
+		"key": "monst_trait_Swift",
+		"en|ch|tc|kr": "迅速"
+	},
+	{
+		"id": "-1000006455",
+		"key": "monst_trait_Ironhide",
+		"en|ch|tc|kr": "鉄皮"
+	},
+	{
+		"id": "-1000006456",
+		"key": "monst_trait_Burning",
+		"en|ch|tc|kr": "灼熱"
+	},
+	{
+		"id": "-1000006457",
+		"key": "monst_trait_Venomous",
+		"en|ch|tc|kr": "猛毒"
+	},
+	{
+		"id": "-1000006458",
+		"key": "monst_trait_Frost",
+		"en|ch|tc|kr": "寒霜"
 	}
 ]

@@ -189,6 +189,13 @@ namespace MOD_nE7UL2.Mod
                     return;
                 }
             }
+            // a monster of the trait Ironhide (SpecialMonsterEvent): its first hits nullified
+            else if (SpecialMonsterEvent.ConsumeIronhide(ModBattleEvent.HitUnit))
+            {
+                e.dynV.baseValue = 0;
+                Trace("ironhide", e);
+                return;
+            }
 
             //instant kill
             if (ModBattleEvent.IsWorldUnitAttacking && !ModBattleEvent.IsWorldUnitHit) // a world unit hits a monster (BUG-01)
@@ -218,7 +225,8 @@ namespace MOD_nE7UL2.Mod
             else
             {
                 var evaRate = GetEvadeBase(ModBattleEvent.HitUnit);
-                if (ValueHelper.IsBetween(CommonTool.Random(0.00f, 100.00f), 0.00f, Math.Min(GetEvadeMaxBase(ModBattleEvent.HitUnit), evaRate)))
+                // + the evasion of the trait Swift (SpecialMonsterEvent)
+                if (ValueHelper.IsBetween(CommonTool.Random(0.00f, 100.00f), 0.00f, Math.Min(GetEvadeMaxBase(ModBattleEvent.HitUnit), evaRate) + SpecialMonsterEvent.EvadeBonus(ModBattleEvent.HitUnit)))
                 {
                     e.hitData.isEvade = true;
                     e.dynV.baseValue = 0;
@@ -416,6 +424,13 @@ namespace MOD_nE7UL2.Mod
                 //steal sp
                 ModBattleEvent.AttackingUnit.data.AddSP(
                     ((double)e.dynV.baseValue * (GetStealSpBase(ModBattleEvent.AttackingWorldUnit) + GetStealSpPlus(ModBattleEvent.AttackingWorldUnit))).ToIntClamp());
+            }
+
+            // a monster of a status trait (SpecialMonsterEvent; Dao of Creation): the status of its element
+            if (!ModBattleEvent.IsWorldUnitAttacking && e.dynV.baseValue > 0)
+            {
+                try { SpecialMonsterEvent.OnMonsterHit(ModBattleEvent.AttackingUnit, ModBattleEvent.HitUnit, e.dynV.baseValue); }
+                catch (Exception ex) { DebugHelper.WriteLine($"BattleModifyEvent: status of the monster: {ex.Message}"); }
             }
 
             // a status of the element of the hit (constitutions, storylines; with Dao of Creation: TaoistSources)

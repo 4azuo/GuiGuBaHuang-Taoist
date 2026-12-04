@@ -20,7 +20,7 @@ Automatic scenario code: `3161035078/ModProject/ModCode/ModMain/AutoTest/Scenari
 
 **Test data**: use a dedicated copy of a save (mid game, in or near a town, a few NPCs around, some items in storage). The scenarios call mod functions on it (most changes are reverted, NPC exp is not).
 
-## Automatic scenarios (174)
+## Automatic scenarios (176)
 
 Field `replaces`: former manual ids now covered by the scenario.
 
@@ -118,6 +118,7 @@ Field `replaces`: former manual ids now covered by the scenario.
 | TB-20 | DramaHelper | Drama queue across a battle: the map's drama after the battle, the battle's in the battle | Save loaded, an NPC to fight | 1. M1 queued<br>2. M1 not opened in the battle; B1 opens in the battle as a message, no drama window, M1 still queued<br>3. M1 opens on the map (no battle, no loading window), the queue empty | `Battle/TB20_DramaQueueBattle.cs` |
 | TB-21 | MeritEvent | Karma: the hits of the player drain HP in a battle | Save loaded, an NPC | 1. Damned<br>2. HP rose by the drain (at most 3 % of the max HP a hit)<br>3. Merit restored | `Battle/TB21_KarmaLeech.cs` |
 | TB-22 | BattleRewardEventV2 | S&M lose exp when killed, no coma: the exp cleared | Save loaded | 1. Exp of the phase lost<br>2. No coma, no month passed | `Battle/TB22_DefeatPenaltyExp.cs` |
+| TB-23 | SpecialMonsterEvent/WardPills | Monster traits and ward pills | Save loaded (Dao of Creation for the status steps, skipped without it) | 1. Traits rolled as set, none with the S&M option<br>2. Swift evasion, Ironhide charges, trait shown<br>3. Statuses put, pill swallowed once, resistances set and removed | `Battle/TB23_MonsterTraits.cs` |
 | TG-55 | EncounterEvent | Random encounters: dramas, choices and rewards | Save loaded | 1. Drama with its options<br>2. An encounter opens<br>3. Money/items/exp/luck/mood/HP change as described, result drama shown, results logged | `Story/TG55_Encounters.cs` |
 | TG-56 | BattleEvent/QiCulEvent (dramas) | Drama texts: variants, chains and options | Save loaded | 1. Expected variant counts, picks among them<br>2. A variant text shown<br>3. Second line and its option<br>4. Both options shown | `Story/TG56_DramaTexts.cs` |
 | TG-57 | BankLoanEvent | Bank loan: borrow, interest, overdue, collector, blacklist | Save loaded (account, budget and loan changed for the test, restored at the end) | 1. Loan window with the limit<br>2. Money +, budget -, second loan refused<br>3. Debt +3 %, then -1,000 (budget +1,000)<br>4. +8 %, reminder letter<br>5. Money and items taken, -100 reputation<br>6. Debt written off, blacklisted, account closed, taxes x3, logged | `Town/TG57_BankLoan.cs` |
@@ -173,6 +174,7 @@ Field `replaces`: former manual ids now covered by the scenario.
 | TG-107 | EstateEvent | District effects of a house | Save loaded (changes the save, restored) | 1. Each district gives and costs as its config says, Taoist log entries<br>2. The district line in the house window | `?` |
 | TG-108 | EstateEvent | House upgrade under construction: scaffolding, months of building | Save loaded (changes the save, restored) | 1. Scaffolding and the months left on the map and in the house<br>2. No second upgrade while building<br>3. The mansion built, the scaffolding gone | `?` |
 | TG-109 | TaoistApi | TaoistApi: stat sources of other mods in the battle pipeline | Save loaded | 1. The bonuses in the pipeline, summed and capped<br>2. A broken provider counts 0, InvalidateStats refreshes | `?` |
+| TG-110 | TaoistSources/BattlePower | Special stats of the paths and the battle power | Save loaded | 1. Special stats of the tier in StatBonus, put back after<br>2. Resistances 0..100 %<br>3. Power raised by the special stats, within 5 %<br>4. Stronger NPC favored | `?` |
 | TX-07 | TaoistLogEvent | Taoist log in the month log of the game | Save loaded (changes the save, restored) | 1. Entry in the game buffer<br>2. Month passed<br>3. The entry is shown | `Time/TX07_GameMonthLog.cs` |
 | TX-08 | FamilyEvent | Family, continue as a descendant, seclusion | Save loaded (changes the save, restored) | 1. Married both ways; child NPC of 16 years with the father surname and linked parents<br>2. The window lists the child<br>3. The child is an heir<br>4. The player has the name, age, reputation and techniques of the heir; the heir NPC is gone; next generation; a friendship of the old player halved, an enmity in full; its town seat and the bounty on it ended<br>5. Secluded<br>6. 12 months passed, more exp, summary drama, family and seclusion entries in the Taoist log | `Time/TX08_FamilySeclusion.cs` |
 | TX-09 | TimeSkipEvent | Time skip: timings (full simulation, 10 years) and interruption | Save loaded (changes the save, restored) | 1. 3 months passed, 3 month runs of the game; timing in the infos<br>2. 120 months passed, 4 month runs of the game; timing in the infos; loading window closed<br>3. The skip stops before 24 months, interrupted, loading window closed | `Time/TX09_SkipTiming.cs` |

@@ -5,7 +5,7 @@ using UnityEngine;
 
 namespace MOD_nE7UL2.Helper
 {
-    /// <summary>Drawing kit of Taoist's information windows: ModLib PanelKit (2.3.17) with Taoist's windows and dialogs.</summary>
+    /// <summary>Drawing kit of Taoist's information windows: ModLib PanelKit (2.4.0) with Taoist's windows and dialogs.</summary>
     public static class InfoPanel
     {
         public static readonly PanelKit Kit = new PanelKit(InfoDialog.Kit);

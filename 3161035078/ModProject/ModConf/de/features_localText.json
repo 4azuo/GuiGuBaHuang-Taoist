@@ -2013,5 +2013,70 @@
 		"id": "-1000006446",
 		"key": "statsrc_top",
 		"en|ch|tc|kr": "Auf Stufe {0}: {1}"
+	},
+	{
+		"id": "-1000006459",
+		"key": "monst_trait_Thunder",
+		"en|ch|tc|kr": "Donner"
+	},
+	{
+		"id": "-1000006447",
+		"key": "wardpill_n1",
+		"en|ch|tc|kr": "Gegengift-Pille"
+	},
+	{
+		"id": "-1000006448",
+		"key": "wardpill_n2",
+		"en|ch|tc|kr": "Geistesruhe-Pille"
+	},
+	{
+		"id": "-1000006449",
+		"key": "wardpill_n3",
+		"en|ch|tc|kr": "Frost-Feuer-Pille"
+	},
+	{
+		"id": "-1000006450",
+		"key": "wardpill_desc1",
+		"en|ch|tc|kr": "Im Beutel getragen: wird im Kampf von selbst geschluckt, wenn Gift oder Blutung dich treffen würde; widersteht ihnen 60 s lang zu 60% (Dao of Creation)."
+	},
+	{
+		"id": "-1000006451",
+		"key": "wardpill_desc2",
+		"en|ch|tc|kr": "Im Beutel getragen: wird im Kampf von selbst geschluckt, wenn Betäubung, Lähmung oder Siegel dich treffen würde; widersteht ihnen 60 s lang zu 50% (Dao of Creation)."
+	},
+	{
+		"id": "-1000006452",
+		"key": "wardpill_desc3",
+		"en|ch|tc|kr": "Im Beutel getragen: wird im Kampf von selbst geschluckt, wenn Verbrennung, Kälte oder Gefrieren dich treffen würde; widersteht ihnen 60 s lang zu 50% (Dao of Creation)."
+	},
+	{
+		"id": "-1000006453",
+		"key": "log_ward_pill",
+		"en|ch|tc|kr": "{0} geschluckt: seinen Zuständen {2} s lang zu {1}% widerstanden."
+	},
+	{
+		"id": "-1000006454",
+		"key": "monst_trait_Swift",
+		"en|ch|tc|kr": "Flink"
+	},
+	{
+		"id": "-1000006455",
+		"key": "monst_trait_Ironhide",
+		"en|ch|tc|kr": "Eisenhaut"
+	},
+	{
+		"id": "-1000006456",
+		"key": "monst_trait_Burning",
+		"en|ch|tc|kr": "Brennend"
+	},
+	{
+		"id": "-1000006457",
+		"key": "monst_trait_Venomous",
+		"en|ch|tc|kr": "Giftig"
+	},
+	{
+		"id": "-1000006458",
+		"key": "monst_trait_Frost",
+		"en|ch|tc|kr": "Frost"
 	}
 ]

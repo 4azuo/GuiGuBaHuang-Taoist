@@ -31,6 +31,14 @@ Monsters only, not the Devil Demon pot (`IsPotmon`), not summons.
 
 Example: grade 3 elite at game level 4 -> shield 7.2 %, explosion 4.8 %, split 2.4 %.
 
+## Traits (6.6.0)
+
+- A monster entering the battle gets a trait with a chance of `TRAIT_CHANCE` (0.5) x grade x game level %, never with S&M "No Monster Traits" (score -1500). Not saved: cleared at the start and end of a battle.
+- **Swift**: evasion + `5 + 2 x grade` % (at most 40), added in BattleModifyEvent. **Ironhide**: nullifies `1 + grade / 3` hits.
+- With Dao of Creation (DocApi 3) only: **Burning** (Burn), **Venomous** (Poison), **Frost** (Chill), **Thunder** (Paralyze): a hit puts the status for 3 s with a chance of 25 %, at most once every 3 s per monster.
+- Ward pills (`Helper/WardPills.cs`, items 484410401-403, sold in the towns): when a status is about to be put on the player's battle unit and a pill against it is in the bag, one is swallowed: its statuses are resisted by its % for 60 s (DocApi `SetStatusResist`, source `Taoist.pill`), taken off at the end of the time or of the battle.
+- The battle info (DamageInfo) names the trait of the last foe.
+
 ## Notes
 
 - Copies cannot split again (they are in `MultipliedUnits`) but can explode and have shields.
@@ -38,4 +46,4 @@ Example: grade 3 elite at game level 4 -> shield 7.2 %, explosion 4.8 %, split 2
 
 ## Tests
 
-TB-06.
+TB-06, TB-23 (traits, ward pills); unit tests `tests/UnitTests/Taoist/SpecialStatsTests.cs`.

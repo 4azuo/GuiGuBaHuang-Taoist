@@ -5,7 +5,7 @@ using System;
 
 namespace MOD_nE7UL2.Helper
 {
-    /// <summary>Message windows of Taoist: ModLib DialogKit (2.3.17) with Taoist's windows (TaoistWindows).</summary>
+    /// <summary>Message windows of Taoist: ModLib DialogKit (2.4.0) with Taoist's windows (TaoistWindows).</summary>
     public static class InfoDialog
     {
         public static readonly DialogKit Kit = new DialogKit(TaoistWindows.Mine);

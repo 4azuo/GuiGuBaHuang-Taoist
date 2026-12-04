@@ -2013,5 +2013,70 @@
 		"id": "-1000006446",
 		"key": "statsrc_top",
 		"en|ch|tc|kr": "Gradu {0}: {1}"
+	},
+	{
+		"id": "-1000006459",
+		"key": "monst_trait_Thunder",
+		"en|ch|tc|kr": "Tonitru"
+	},
+	{
+		"id": "-1000006447",
+		"key": "wardpill_n1",
+		"en|ch|tc|kr": "Pilula antidotum"
+	},
+	{
+		"id": "-1000006448",
+		"key": "wardpill_n2",
+		"en|ch|tc|kr": "Pilula animi tranquilli"
+	},
+	{
+		"id": "-1000006449",
+		"key": "wardpill_n3",
+		"en|ch|tc|kr": "Pilula gelu et ignis"
+	},
+	{
+		"id": "-1000006450",
+		"key": "wardpill_desc1",
+		"en|ch|tc|kr": "In sacculo gestata: in proelio sponte sorbetur cum venenum vel sanguinis fluxus te ferire paratur; eis resistit 60% per 60 s (Dao of Creation)."
+	},
+	{
+		"id": "-1000006451",
+		"key": "wardpill_desc2",
+		"en|ch|tc|kr": "In sacculo gestata: in proelio sponte sorbetur cum stupor, paralysis vel sigillum te ferire paratur; eis resistit 50% per 60 s (Dao of Creation)."
+	},
+	{
+		"id": "-1000006452",
+		"key": "wardpill_desc3",
+		"en|ch|tc|kr": "In sacculo gestata: in proelio sponte sorbetur cum ustio, frigus vel gelu te ferire paratur; eis resistit 50% per 60 s (Dao of Creation)."
+	},
+	{
+		"id": "-1000006453",
+		"key": "log_ward_pill",
+		"en|ch|tc|kr": "{0} sorpta: statibus eius {1}% per {2} s resistitur."
+	},
+	{
+		"id": "-1000006454",
+		"key": "monst_trait_Swift",
+		"en|ch|tc|kr": "Velox"
+	},
+	{
+		"id": "-1000006455",
+		"key": "monst_trait_Ironhide",
+		"en|ch|tc|kr": "Cutis ferrea"
+	},
+	{
+		"id": "-1000006456",
+		"key": "monst_trait_Burning",
+		"en|ch|tc|kr": "Ardens"
+	},
+	{
+		"id": "-1000006457",
+		"key": "monst_trait_Venomous",
+		"en|ch|tc|kr": "Venenatus"
+	},
+	{
+		"id": "-1000006458",
+		"key": "monst_trait_Frost",
+		"en|ch|tc|kr": "Gelu"
 	}
 ]

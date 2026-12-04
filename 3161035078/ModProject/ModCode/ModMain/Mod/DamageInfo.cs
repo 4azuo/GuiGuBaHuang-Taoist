@@ -370,6 +370,9 @@ namespace MOD_nE7UL2.Mod
             {
                 foe = FromCtrl(LastFoe);
                 foeTitle = string.Format(GameTool.LS("dmginfo_target"), foe.Name, foe.Grade);
+                // a trait of a special monster (6.6.0)
+                var trait = SpecialMonsterEvent.TraitOf(LastFoe);
+                if (trait != SpecialMonsterEvent.Trait.None) foeTitle += " · " + GameTool.LS("monst_trait_" + trait);
             }
             else
             {

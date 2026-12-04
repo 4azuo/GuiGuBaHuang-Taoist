@@ -4,7 +4,7 @@ using System;
 namespace MOD_nE7UL2.Helper
 {
     /// <summary>
-    /// The windows of Taoist (ModLib ModWindows, 2.3.17): a window of Taoist open in UICustom1 / UICustom2 is replaced at
+    /// The windows of Taoist (ModLib ModWindows, 2.4.0): a window of Taoist open in UICustom1 / UICustom2 is replaced at
     /// once; the window of another mod or of the game is never written over (Taoist's waits until it is closed).
     /// </summary>
     public static class TaoistWindows

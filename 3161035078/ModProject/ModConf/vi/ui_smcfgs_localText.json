@@ -998,5 +998,10 @@
 		"id": "-1000001249",
 		"key": "smcfgs249",
 		"en|ch|tc|kr": "Mất kinh nghiệm khi bị giết"
+	},
+	{
+		"id": "-1000001250",
+		"key": "smcfgs252",
+		"en|ch|tc|kr": "Không có đặc tính quái"
 	}
 ]

@@ -1,0 +1,35 @@
+[
+	{
+		"id": "484410401",
+		"group": "99",
+		"level": "0|1|2|3|4|5",
+		"mainTown": "0",
+		"conflict": "-1",
+		"amountMin": "1",
+		"amountMax": "3",
+		"weight": "0",
+		"patch": "0"
+	},
+	{
+		"id": "484410402",
+		"group": "99",
+		"level": "0|1|2|3|4|5",
+		"mainTown": "0",
+		"conflict": "-1",
+		"amountMin": "1",
+		"amountMax": "3",
+		"weight": "0",
+		"patch": "0"
+	},
+	{
+		"id": "484410403",
+		"group": "99",
+		"level": "0|1|2|3|4|5",
+		"mainTown": "0",
+		"conflict": "-1",
+		"amountMin": "1",
+		"amountMax": "3",
+		"weight": "0",
+		"patch": "0"
+	}
+]
