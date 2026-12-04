@@ -40,7 +40,8 @@ Only the luck of the last level is kept.
 |---|---|
 | `OnLoadGame`, `OnMonthly` | `AddTask()`: creates the quest of the next level if missing (`curCount = CurrentWins`). |
 | `OnBattleUnitDie` | The dead unit is a world unit, the killer is the player, `dead grade - player grade >= MinLevelDifference`, not counted before -> `CurrentWins + 1`, quest count updated; enough wins -> `CompleteTask`. |
-| `CompleteTask` | `TaskLevel + 1`, wins and list reset, quest removed, `AddLuck()`. |
+| `CompleteTask` | `TaskLevel + 1`, wins and list reset, quest removed, `AddLuck()`, Taoist log `log_challenge_level`; out of a battle the next quest is created at once (6.5.3). |
+| `OnOpenUIEnd(MapMain)` | not in battle: `AddTask()` (the quest of a level completed in a battle appears back on the map, 6.5.3). |
 | `AddLuck` | In battle: `PendingLuck = true` (the game throws when a luck is added in a battle scene). Else: removes all challenge lucks, adds the one of `TaskLevel`. |
 | `OnOpenUIEnd(MapMain)` | `PendingLuck` and not in battle: 2 s later (the map is not ready right after a battle, TB-07), adds the luck; on error it stays pending for the next map opening. |
 | `OnLoadNewGame` | Resets level, wins and list. |

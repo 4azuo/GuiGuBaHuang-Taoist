@@ -48,14 +48,20 @@ namespace MOD_nE7UL2.Mod
         // bonuses (share of the base value)
         public const float ATK_PER_LEVEL = 0.01f;
         public const float DEF_PER_LEVEL = 0.015f;
-        public const float KARMA_ATK_PER_LEVEL = 0.02f;
+        /// <summary>Karma: +4 % attack a level (6.5.3; was 2 %: under "monsters depend on the player" the merit kept its
+        /// defense and Luck while the karma kept only its loss).</summary>
+        public const float KARMA_ATK_PER_LEVEL = 0.04f;
         public const float KARMA_DEF_PER_LEVEL = 0.02f;
         public const float ESSENCE_ATK = 0.005f;
         public const float ESSENCE_DEF = 0.005f;
         public const int ESSENCE_LUCK_STEPS = 5;
-        /// <summary>Lightning damage: -5 % a merit level, +10 % a karma level.</summary>
+        /// <summary>Lightning damage: -5 % a merit level, +15 % a karma level (the price of the karma instead of its Luck).</summary>
         public const float LIGHTNING_MERIT = 0.05f;
-        public const float LIGHTNING_KARMA = 0.10f;
+        public const float LIGHTNING_KARMA = 0.15f;
+        /// <summary>Karma: the HP drawn from a hit (2 % of the damage a level), at most 1 % of the max HP a level a hit.</summary>
+        public const float KARMA_LEECH = 0.02f, KARMA_LEECH_CAP = 0.01f;
+        /// <summary>Karma -2 and below: the towns whose righteous master posts a bounty on the player every year.</summary>
+        public static int KarmaBountyTowns(int level) => level <= -3 ? 4 : level <= -2 ? 2 : 0;
 
         // sources
         public const int MONSTER_MERIT = 2;        // x the beast grade
@@ -116,8 +122,11 @@ namespace MOD_nE7UL2.Mod
         public static float AtkRate(int level, double steps) => level >= 0 ? ATK_PER_LEVEL * level + ESSENCE_ATK * (float)steps : KARMA_ATK_PER_LEVEL * -level;
         /// <summary>Defense share: +1.5 % a level and +0.5 % an essence step; karma -2 % a level.</summary>
         public static float DefRate(int level, double steps) => level >= 0 ? DEF_PER_LEVEL * level + ESSENCE_DEF * (float)steps : -KARMA_DEF_PER_LEVEL * -level;
-        /// <summary>Luck: +1 every 2 levels, +1 every 5 essence steps; karma -1 a level.</summary>
-        public static int LuckOf(int level, double steps) => level >= 0 ? level / 2 + (int)(steps / ESSENCE_LUCK_STEPS) : level;
+        /// <summary>Luck: +1 every 2 levels, +1 every 5 essence steps; karma: none (6.5.3: its price is the lightning and the bounties).</summary>
+        public static int LuckOf(int level, double steps) => level >= 0 ? level / 2 + (int)(steps / ESSENCE_LUCK_STEPS) : 0;
+        /// <summary>HP drawn from a hit of <paramref name="damage"/> by a unit of this level (karma only).</summary>
+        public static long LeechOf(int level, long damage, long maxHp) =>
+            level >= 0 || damage <= 0 ? 0 : Math.Min((long)Math.Round(damage * (double)(decimal)KARMA_LEECH * -level, 6), (long)Math.Round(maxHp * (double)(decimal)KARMA_LEECH_CAP * -level, 6));
         /// <summary>Lightning damage rate (trials, body tribulations).</summary>
         public static float LightningRateOf(int level) => level >= 0 ? Math.Max(0.5f, 1f - LIGHTNING_MERIT * level) : 1f + LIGHTNING_KARMA * -level;
         /// <summary>Intimacy a month of an NPC near a unit of this level: same side (merit / righteous, karma / evil) up, other side down.</summary>
@@ -217,7 +226,7 @@ namespace MOD_nE7UL2.Mod
         // ------------------------------------------------------------------ bonuses (UnitModifyEvent, RealTrialEvent, BodyCulEvent)
 
         /// <summary>Flat part of the bonuses (a low grade has small base values): attack +1 a level (karma +2), defense +1 a level (karma -1).</summary>
-        public const int FLAT_ATK = 1, FLAT_DEF = 1, KARMA_FLAT_ATK = 2, KARMA_FLAT_DEF = 1;
+        public const int FLAT_ATK = 1, FLAT_DEF = 1, KARMA_FLAT_ATK = 3, KARMA_FLAT_DEF = 1;
         public static int FlatAtk(int level) => level >= 0 ? FLAT_ATK * level : KARMA_FLAT_ATK * -level;
         public static int FlatDef(int level) => level >= 0 ? FLAT_DEF * level : -KARMA_FLAT_DEF * -level;
         /// <summary>Attack bonus of a base attack: the share of the level and the essence + the flat part.</summary>
@@ -248,13 +257,45 @@ namespace MOD_nE7UL2.Mod
                 return;
             }
             if (dead.IsMonster())
-                Add(Player, KillMerit(true, dead.data.grade.value, 0), "merit_src_beast");
+            {
+                // a beast killed is a good deed only for one walking the righteous way: the karma of an evil cultivator
+                // stays (hunting beasts is needed to progress)
+                if (MeritOf(Player) >= 0)
+                    Add(Player, KillMerit(true, dead.data.grade.value, 0), "merit_src_beast");
+            }
             else if (dead.IsWorldUnit())
             {
                 var w = dead.GetWorldUnit();
                 var side = Side(w);
                 Add(Player, KillMerit(false, w.GetGradeLvl(), side), side > 0 ? "merit_src_kill_good" : side < 0 ? "merit_src_kill_evil" : "merit_src_kill");
             }
+        }
+
+        /// <summary>HP drawn by the hits of the player (and of the cultivators) on the karma way (6.5.3).</summary>
+        public static long LeechTotal { get; private set; }
+        private static bool _leeching;
+
+        /// <summary>Karma: a hit of a cultivator heals it by a share of the damage (LeechOf).</summary>
+        public override void OnBattleUnitHit(UnitHit e)
+        {
+            base.OnBattleUnitHit(e);
+            if (!Enabled || _leeching || e?.attackUnit == null || e.hitData == null || e.attackUnit.isDie) return;
+            var w = e.attackUnit.GetWorldUnit();
+            if (w == null) return;
+            var level = Level(w);
+            if (level >= 0) return;
+            var data = e.attackUnit.data;
+            var heal = LeechOf(level, Math.Abs((long)e.hitData.hitValue), data.maxHP.value);
+            heal = Math.Min(heal, Math.Max(0L, (long)data.maxHP.value - data.hp));
+            if (heal <= 0) return;
+            _leeching = true;
+            try
+            {
+                data.AddHP(new MartialTool.HitData(e.attackUnit, null, 0, 0, (int)Math.Min(int.MaxValue, heal)));
+                LeechTotal += heal;
+            }
+            catch (Exception ex) { DebugHelper.WriteIgnoredError("MeritEvent.Leech", ex); }
+            finally { _leeching = false; }
         }
 
         /// <summary>NPCs gather merit or karma by their side; the NPCs near the player like or hate them by their merit.</summary>
@@ -336,7 +377,8 @@ namespace MOD_nE7UL2.Mod
             DropMassacreAtLoad();
         }
 
-        /// <summary>Heavy karma (level -2 or below): once a year a righteous cultivator puts a bounty on the player.</summary>
+        /// <summary>Heavy karma (level -2 or below): once a year the righteous town masters of the towns nearest to the
+        /// player put a bounty on him (KarmaBountyTowns: 2 towns at -2, 4 at -3) - wanted everywhere around him.</summary>
         [EventCondition(IsInGame = HandleEnum.True)]
         public override void OnYearly()
         {
@@ -344,20 +386,56 @@ namespace MOD_nE7UL2.Mod
             if (Level(Player) > -2 || WantedEvent.Disabled || WantedEvent.Instance == null || LastBountyYear == GameHelper.GetGameYear())
                 return;
             LastBountyYear = GameHelper.GetGameYear();
-            PostKarmaBounty();
+            PostKarmaBounties();
+        }
+
+        /// <summary>
+        /// The karma bounties of a year: in the KarmaBountyTowns(level) towns nearest to the player whose master is righteous
+        /// (an evil master does not care; the player's own towns are skipped), each master from its town budget. No such
+        /// town: the highest righteous cultivator posts in the nearest town (as before 6.5.3). Returns the bounties posted.
+        /// </summary>
+        public static int PostKarmaBounties()
+        {
+            var level = Level(Player);
+            var reward = WantedEvent.MinReward(Player) * Math.Max(1, -level);
+            var pos = Player.GetUnitPos();
+            var towns = (ModMain.Store?.Towns ?? new MapBuildTown[0])
+                .Where(t => t != null && !MapBuildPropertyEvent.IsTownMaster(t, Player))
+                .OrderBy(t => t.GetOrigiPoint().CalRange(pos))
+                .Select(t => new { Town = t, Master = MapBuildPropertyEvent.GetTownMaster(t) })
+                .Where(x => x.Master != null && !x.Master.isDie && !x.Master.IsPlayer() && Side(x.Master) > 0)
+                .Take(Math.Max(1, KarmaBountyTowns(level)))
+                .ToList();
+            var posted = 0;
+            foreach (var x in towns)
+            {
+                // the reward of a town: at least the karma price, a tenth of the budget when it is richer
+                var r = (int)Math.Max(reward, Math.Min(int.MaxValue / 2, MapBuildPropertyEvent.GetBuildProperty(x.Town) / 10));
+                if (WantedEvent.Instance.Post(x.Town, x.Master, Player, r) == null)
+                {
+                    posted++;
+                    TaoistLogEvent.Log("log_merit_bounty", x.Master.GetName(), x.Town.name, r);
+                }
+            }
+            if (posted == 0 && PostKarmaBounty() == null)
+                posted++;
+            return posted;
         }
 
         /// <summary>A righteous NPC of a town puts a bounty on the player for his karma. Returns the error key (null = posted).</summary>
         public static string PostKarmaBounty()
         {
-            var town = Player.GetMapBuild<MapBuildTown>() ?? WantedEvent.PlayerTowns().FirstOrDefault() ?? ModMain.Store?.Towns?.FirstOrDefault();
+            var town = Player.GetMapBuild<MapBuildTown>() ?? WantedEvent.TownOf(Player) ?? ModMain.Store?.Towns?.FirstOrDefault();
             var poster = (ModMain.Store?.WUnits ?? new WorldUnitBase[0])
                 .Where(x => x != null && !x.isDie && !x.IsPlayer() && Side(x) > 0)
                 .OrderByDescending(x => x.GetGradeLvl()).FirstOrDefault();
             if (town == null || poster == null)
                 return "wanted_err_target";
             var reward = WantedEvent.MinReward(Player) * Math.Max(1, -Level(Player));
-            var err = WantedEvent.Instance.Post(town, poster, Player, reward);
+            // a cultivator who is not the master of the town: from its purse (deposit and fee), else from the budget
+            var err = WantedEvent.Instance.Post(town, poster, Player, reward, !WantedEvent.IsTownFunded(town, poster));
+            if (err != null && !WantedEvent.IsTownFunded(town, poster))
+                err = WantedEvent.Instance.Post(town, poster, Player, reward, false);
             if (err == null)
                 TaoistLogEvent.Log("log_merit_bounty", poster.GetName(), town.name, reward);
             return err;
@@ -430,6 +508,8 @@ namespace MOD_nE7UL2.Mod
                 ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("merit_bonus"),
                     Math.Round(AtkRate(level, steps) * 100, 1), Math.Round(DefRate(level, steps) * 100, 1), LuckOf(level, steps))).Format(null, 15);
                 ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("merit_flat"), FlatAtk(level), FlatDef(level))).Format(null, 14);
+                if (level < 0)
+                    ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("merit_leech"), Math.Round(KARMA_LEECH * -level * 100, 1), Math.Round(KARMA_LEECH_CAP * -level * 100, 1))).Format(new Color(0.6f, 0.1f, 0.1f), 14);
                 ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("merit_lightning"), (int)Math.Round((LightningRateOf(level) - 1) * 100))).Format(null, 15);
                 ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("merit_intim"), IntimOf(level, true), IntimOf(level, false))).Format(null, 15);
                 if (level <= -2)

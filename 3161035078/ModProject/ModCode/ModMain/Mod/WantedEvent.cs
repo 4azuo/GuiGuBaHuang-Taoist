@@ -29,10 +29,15 @@ namespace MOD_nE7UL2.Mod
     ///   power gap) or escapes hurt; lost -> the hunter dies (HUNTER_DEATH by the power gap) or is hurt. The player is
     ///   ambushed: fight the hunter, or pay 1.5 x the reward to the town to clear the name.
     /// - The player can hunt too: the bounty board lists the wanted units; killing a target in a battle pays its reward.
+    /// - 6.5.3: a bounty holds only in its town: it is taken by a cultivator standing there (AcceptRate % a month; its
+    ///   realm at least the target's, its nature willing: WouldAccept), who goes on the trail; nobody else hunts. To be
+    ///   hunted everywhere a target needs bounties in many towns. The poster chooses how long it stays (the fee grows
+    ///   with it); the player posts only in the town it stands in.
+    /// - The information commission of the bounty board (WantedEvent.Intel.cs).
     /// Off with S&amp;M "No bounty".
     /// </summary>
     [Cache(ModConst.WANTED_EVENT)]
-    public class WantedEvent : ModEvent
+    public partial class WantedEvent : ModEvent
     {
         public static WantedEvent Instance { get; set; }
 
@@ -64,6 +69,13 @@ namespace MOD_nE7UL2.Mod
         public static double DEATH_MAX => C.DeathMax;
         /// <summary>An NPC poster of a bad nature refuses to pay the rest with this chance (even with the money).</summary>
         public static double REFUSE_BAD => C.RefuseBad;
+        /// <summary>Chance (%) a month that a willing cultivator of the town takes an open bounty.</summary>
+        public static double ACCEPT_RATE => C.AcceptRate;
+        /// <summary>A cultivator with more money than this x the reward does not take a bounty for it (only for the glory).</summary>
+        public static double RICH_FACTOR => C.RichFactor;
+        public static int MIN_MONTHS => C.MinMonths;
+        /// <summary>The fee grows by this share of the reward a month the bounty stays.</summary>
+        public static double FEE_MONTH_RATE => C.FeeMonthRate;
 
         public class Bounty
         {
@@ -87,6 +99,13 @@ namespace MOD_nE7UL2.Mod
             public bool HasLast { get; set; }
             /// <summary>Found in a town by a hunter who did not dare: tailed (Pursuit.SPOTTED_RATE) until the next attack.</summary>
             public bool Spotted { get; set; }
+            /// <summary>How long it stays (months, chosen by the poster); 0: EXPIRE_MONTHS (older saves, NPC bounties).</summary>
+            public int Months { get; set; }
+            /// <summary>When the bounty hunter (TrackerId) took it (6.5.3: only a cultivator of the town takes it).</summary>
+            public int TakenMonth { get; set; } = -1;
+
+            [JsonIgnore] public int Duration => Months > 0 ? Months : EXPIRE_MONTHS;
+            [JsonIgnore] public bool Taken => !string.IsNullOrEmpty(TrackerId);
 
             // the player is not found by g.world.unit.GetUnit
             [JsonIgnore] public WorldUnitBase Target => Unit(TargetId);
@@ -127,9 +146,38 @@ namespace MOD_nE7UL2.Mod
         }
 
         public static int Deposit(int reward) => (int)Math.Ceiling(reward * DEPOSIT_RATE);
-        public static int Fee(int reward) => (int)Math.Ceiling(reward * FEE_RATE);
+        public static int Fee(int reward) => Fee(reward, 0);
+        /// <summary>The fee of a bounty staying <paramref name="months"/> (0: the base fee only, NPC bounties): FEE_RATE + FEE_MONTH_RATE a month.</summary>
+        public static int Fee(int reward, int months) => (int)Math.Ceiling(Math.Round(reward * (FEE_RATE + FEE_MONTH_RATE * Math.Max(0, months)), 6));
         /// <summary>What a poster pays at once from its purse.</summary>
-        public static int PersonalCost(int reward) => Deposit(reward) + Fee(reward);
+        public static int PersonalCost(int reward) => PersonalCost(reward, 0);
+        public static int PersonalCost(int reward, int months) => Deposit(reward) + Fee(reward, months);
+        /// <summary>What the budget of a town pays for a bounty of its master: the reward, and the fee of the months chosen.</summary>
+        public static long TownCost(int reward, int months) => (long)reward + (months > 0 ? Fee(reward, months) : 0);
+
+        /// <summary>
+        /// A cultivator takes a bounty (6.5.3), by its nature: never on a target of a higher realm; a kind heart (Selfless,
+        /// Upstanding, Kind) only on an evil one, a righteous cultivator never on a righteous one; Carefree never bothers; a
+        /// rich one (money over RICH_FACTOR x the reward) only for the glory (Glory Hound, Power-hungry, Vengeful).
+        /// side: -1 evil, 0 none, 1 righteous (MeritEvent.Side); realm: NpcConceal.Realm.
+        /// </summary>
+        public static bool WouldAccept(int inTrait, int out1, int out2, int takerSide, int targetSide, int takerRealm, int targetRealm, long takerMoney, int reward)
+        {
+            if (targetRealm > takerRealm) return false;
+            if (out1 == (int)UnitTraitEnum.Carefree || out2 == (int)UnitTraitEnum.Carefree) return false;
+            var kind = inTrait == (int)UnitTraitEnum.Selfless || inTrait == (int)UnitTraitEnum.Upstanding || inTrait == (int)UnitTraitEnum.Kind;
+            if (kind && targetSide >= 0) return false;
+            if (takerSide > 0 && targetSide > 0) return false;
+            var glory = IsGlory(out1) || IsGlory(out2);
+            if (!glory && takerMoney > reward * RICH_FACTOR) return false;
+            return true;
+        }
+
+        private static bool IsGlory(int t) => t == (int)UnitTraitEnum.Glory_Hound || t == (int)UnitTraitEnum.Power_hungry || t == (int)UnitTraitEnum.Vengeful;
+
+        /// <summary>Who of the willing ones takes it first: the ones after glory or money (Self-centered) twice as often.</summary>
+        public static int AcceptWeight(int out1, int out2) =>
+            IsGlory(out1) || IsGlory(out2) || out1 == (int)UnitTraitEnum.Self_centered || out2 == (int)UnitTraitEnum.Self_centered ? 2 : 1;
 
         /// <summary>Chance (%) of a hunt this month: HUNT_RATE x min(3, reward / minimum) x HUNT_DECAY^months.</summary>
         public static float HuntChanceOf(int reward, int minReward, int months) =>
@@ -172,8 +220,9 @@ namespace MOD_nE7UL2.Mod
         /// Posts a bounty. personal: from the poster's purse (deposit + fee); else from the town budget (the whole reward).
         /// Null when done, otherwise the reason (localText key).
         /// </summary>
-        public string Post(MapBuildTown town, WorldUnitBase poster, WorldUnitBase target, int reward, bool personal = false)
+        public string Post(MapBuildTown town, WorldUnitBase poster, WorldUnitBase target, int reward, bool personal = false, int months = 0)
         {
+            if (months > 0) months = Math.Max(MIN_MONTHS, Math.Min(EXPIRE_MONTHS, months));
             if (Disabled) return "wanted_err_off";
             if (town == null || poster == null || target == null || target.isDie) return "wanted_err_target";
             if (target.GetUnitId() == poster.GetUnitId()) return "wanted_err_target";
@@ -181,19 +230,21 @@ namespace MOD_nE7UL2.Mod
             if (reward < MinReward(target)) return "wanted_err_min";
             if (personal)
             {
-                if (poster.GetUnitMoney() < PersonalCost(reward)) return "wanted_err_money";
-                poster.AddUnitMoney(-PersonalCost(reward));
-                MapBuildPropertyEvent.AddBuildProperty(town, Fee(reward));
+                if (poster.GetUnitMoney() < PersonalCost(reward, months)) return "wanted_err_money";
+                poster.AddUnitMoney(-PersonalCost(reward, months));
+                MapBuildPropertyEvent.AddBuildProperty(town, Fee(reward, months));
             }
             else
             {
-                if (MapBuildPropertyEvent.GetBuildProperty(town) < reward) return "wanted_err_budget";
-                MapBuildPropertyEvent.AddBuildProperty(town, -reward);
+                // the reward is held from the budget; the fee of the months chosen is spent
+                var cost = TownCost(reward, months);
+                if (MapBuildPropertyEvent.GetBuildProperty(town) < cost) return "wanted_err_budget";
+                MapBuildPropertyEvent.AddBuildProperty(town, -cost);
             }
             var b = new Bounty
             {
                 TownId = town.buildData.id, TargetId = target.GetUnitId(), PosterId = poster.GetUnitId(), Reward = reward, PostedMonth = GameHelper.GetGameTotalMonth(),
-                Personal = personal, Paid = personal ? Deposit(reward) : reward,
+                Personal = personal, Paid = personal ? Deposit(reward) : reward, Months = months,
             };
             Bounties.Add(b);
             TaoistLogEvent.Log(personal ? "log_wanted_post_personal" : "log_wanted_post", town.name, target.GetName(), reward, poster.GetName());
@@ -344,7 +395,7 @@ namespace MOD_nE7UL2.Mod
             foreach (var b in Bounties.ToArray())
             {
                 var target = b.Target;
-                if (cur - b.PostedMonth >= EXPIRE_MONTHS)
+                if (cur - b.PostedMonth >= b.Duration)
                     Refund(b, "log_wanted_expired");
                 else if (target == null || target.isDie)
                     Refund(b, "log_wanted_dead");
@@ -362,10 +413,13 @@ namespace MOD_nE7UL2.Mod
         /// </summary>
         public void HuntMonth(Bounty b, WorldUnitBase target)
         {
+            if (Taker(b) == null)
+                TryAccept(b, ModLib.Mod.ModMaster.ChanceOver((float)ACCEPT_RATE, ModLib.Mod.ModMaster.MonthsPassed));
             try { TrackMonth(b, target); }
             finally { var p = target.GetUnitPos(); b.LastX = p.x; b.LastY = p.y; b.HasLast = true; }
-            var hunter = FindHunter(b);
-            if (hunter == null)
+            // only the one who took the bounty hunts, once it is near the target
+            var hunter = Taker(b);
+            if (hunter == null || hunter.GetUnitPos().CalRange(target.GetUnitPos()) > HUNTER_RANGE)
                 return;
             var inTown = Pursuit.InTown(target);
             var baseChance = ModLib.Mod.ModMaster.ChanceOver(HuntChance(b), ModLib.Mod.ModMaster.MonthsPassed) / 100.0;
@@ -382,23 +436,89 @@ namespace MOD_nE7UL2.Mod
             Hunt(b, hunter);
         }
 
-        /// <summary>The bounty hunter on the trail: the one of the bounty while it lives and wants the target dead, else a new one within TRACKER_RANGE.</summary>
-        public static WorldUnitBase Tracker(Bounty b)
+        /// <summary>The bounty hunter on the trail: the one who took the bounty (TryAccept) while it lives and wants the target dead.</summary>
+        public static WorldUnitBase Tracker(Bounty b) => Taker(b);
+
+        /// <summary>
+        /// The one who took the bounty, while it lives and still wants the target dead; else the bounty is open again
+        /// (the player told when it is one of its bounties).
+        /// </summary>
+        public static WorldUnitBase Taker(Bounty b)
         {
+            if (b == null || !b.Taken) return null;
+            var t = Unit(b.TrackerId);
             var target = b.Target;
-            if (target == null) return null;
-            var t = b.TrackerId == null ? null : Unit(b.TrackerId);
-            if (Alive(t) && !t.IsPlayer() && ClanEvent.WillingToHunt(t, target, HUNTER_WILLING_INTIM)) return t;
-            t = FindHunter(b, TRACKER_RANGE);
-            b.TrackerId = t?.GetUnitId();
-            return t;
+            if (Alive(t) && !t.IsPlayer() && target != null && ClanEvent.WillingToHunt(t, target, HUNTER_WILLING_INTIM)) return t;
+            if (b.PosterId == g.world.playerUnit.GetUnitId())
+                TaoistLogEvent.Log("log_wanted_dropped", t?.GetName() ?? "?", target?.GetName() ?? "?", b.Town?.name ?? "?");
+            b.TrackerId = null;
+            b.TakenMonth = -1;
+            return null;
+        }
+
+        /// <summary>
+        /// The cultivators standing in the town of a bounty who would take it (6.5.3): alive, not the target, the poster
+        /// nor the player's team, willing to see the target dead (not its kin, intimacy under HUNTER_WILLING_INTIM),
+        /// and by their nature and realm (WouldAccept).
+        /// </summary>
+        public static List<WorldUnitBase> Candidates(Bounty b)
+        {
+            var target = b?.Target;
+            var town = b?.Town;
+            if (target == null || town == null) return new List<WorldUnitBase>();
+            var tid = target.GetUnitId();
+            var townId = town.buildData.id;
+            var team = HirePeopleEvent.GetTeamDetailData(target).Item2.Select(x => x.GetUnitId()).ToList();
+            var targetSide = MeritEvent.Side(target);
+            var targetRealm = NpcConceal.Realm(target.GetGradeLvl(), target.GetPhaseLvl());
+            return (ModMain.Store?.WUnits ?? new WorldUnitBase[0])
+                .Where(x => x != null && !x.isDie && !x.IsPlayer() && x.GetUnitId() != tid && x.GetUnitId() != b.PosterId && !team.Contains(x.GetUnitId())
+                    && !HirePeopleEvent.IsTeam(g.world.playerUnit, x)
+                    && x.GetMapBuild<MapBuildTown>()?.buildData.id == townId)
+                .Where(x =>
+                {
+                    var pd = x.data.unitData.propertyData;
+                    return WouldAccept(pd.inTrait, pd.outTrait1, pd.outTrait2, MeritEvent.Side(x), targetSide,
+                        NpcConceal.Realm(x.GetGradeLvl(), x.GetPhaseLvl()), targetRealm, x.GetUnitMoney(), b.Reward);
+                })
+                .Where(x => ClanEvent.WillingToHunt(x, target, HUNTER_WILLING_INTIM))
+                .ToList();
+        }
+
+        /// <summary>
+        /// With <paramref name="chancePercent"/> (below 0: always, tests) a willing cultivator of the town takes the
+        /// bounty (the ones after glory or money twice as often). Returns the taker, null when nobody took it.
+        /// </summary>
+        public static WorldUnitBase TryAccept(Bounty b, double chancePercent)
+        {
+            if (b == null || b.Taken) return Taker(b);
+            if (chancePercent >= 0 && CommonTool.Random(0f, 100f) >= chancePercent) return null;
+            var pool = Candidates(b);
+            if (pool.Count == 0) return null;
+            var total = pool.Sum(x => AcceptWeight(x.data.unitData.propertyData.outTrait1, x.data.unitData.propertyData.outTrait2));
+            var roll = CommonTool.Random(0, total);
+            WorldUnitBase taker = pool[pool.Count - 1];
+            foreach (var x in pool)
+            {
+                roll -= AcceptWeight(x.data.unitData.propertyData.outTrait1, x.data.unitData.propertyData.outTrait2);
+                if (roll < 0) { taker = x; break; }
+            }
+            b.TrackerId = taker.GetUnitId();
+            b.TakenMonth = GameHelper.GetGameTotalMonth();
+            b.HasLast = false;
+            if (b.PosterId == g.world.playerUnit.GetUnitId() || b.OnPlayer)
+                TaoistLogEvent.Log(b.OnPlayer ? "log_wanted_taken_on_player" : "log_wanted_taken", NpcConcealEvent.NameOf(taker), b.Target?.GetName() ?? "?", b.Town?.name ?? "?");
+            DebugHelper.WriteLine($"WantedEvent: {taker.GetName()} takes the bounty on {b.Target?.GetName()} in {b.Town?.name}");
+            return taker;
         }
 
         /// <summary>A month of the tracker of a bounty: it moves toward where the target was last month (spotted: where it is).</summary>
         public static bool TrackMonth(Bounty b, WorldUnitBase target)
         {
-            if (!b.HasLast && !b.Spotted) return false;
             var t = Tracker(b);
+            // just taken: it leaves the town toward where the target is now
+            if (t != null && !b.HasLast) { var p = target.GetUnitPos(); b.LastX = p.x; b.LastY = p.y; b.HasLast = true; }
+            if (!b.HasLast && !b.Spotted) return false;
             if (t == null || (target.IsPlayer() && !NpcConcealEvent.Finds(t))) return false;
             return Pursuit.Track(t, target, new Vector2Int(b.LastX, b.LastY), b.Spotted, () => CommonTool.Random(0f, 1f));
         }
@@ -427,7 +547,7 @@ namespace MOD_nE7UL2.Mod
         /// </summary>
         public void Hunt(Bounty b, WorldUnitBase hunter = null, float roll = -1f, float deathRoll = -1f)
         {
-            hunter = hunter ?? FindHunter(b);
+            hunter = hunter ?? Taker(b) ?? FindHunter(b);
             var target = b.Target;
             if (hunter == null || target == null)
                 return;
@@ -622,6 +742,10 @@ namespace MOD_nE7UL2.Mod
             {
                 ShowBountyInfo(e.ui);
             }
+            else if (e.uiType.uiName == UIType.NPCInfo.uiName && IsOpenIntelList)
+            {
+                ShowIntelShop(e.ui);
+            }
             else if (e.uiType.uiName == UIType.NPCInfo.uiName && !RealMarketEvent3.IsOpenMarket && !RealMarketEvent3.IsOpenMySellingList && !HirePeopleEvent.isShowHirePeopleUI)
             {
                 var cover = new UICover<UINPCInfo>(e.ui);
@@ -633,11 +757,12 @@ namespace MOD_nE7UL2.Mod
                 var cover = new UICover<UITownBounty>(e.ui);
                 cover.AddButton(cover.LastCol - 6, cover.FirstRow + 5, () => OpenList(), GameTool.LS("wanted_list")).Size(200, 40);
                 cover.AddButton(cover.LastCol - 6, cover.FirstRow + 7, () => OpenPostList(), GameTool.LS("wanted_post_list")).Size(200, 40);
+                cover.AddButton(cover.LastCol - 6, cover.FirstRow + 9, () => OpenIntel(), GameTool.LS("wanted_intel_button")).Size(200, 40);
             }
         }
 
-        /// <summary>The town the player posts in (the one it stands in, else the nearest).</summary>
-        public static MapBuildTown PostTown() => TownOf(Player);
+        /// <summary>The town the player posts in: the one it stands in (6.5.3: a bounty holds only in its town).</summary>
+        public static MapBuildTown PostTown() => Player.GetMapBuild<MapBuildTown>();
 
         /// <summary>The player can post a bounty on the target in its town: the target alive, not already posted there, the
         /// minimum reward affordable (the budget of its own town, else the deposit and the fee from its purse).</summary>
@@ -647,15 +772,23 @@ namespace MOD_nE7UL2.Mod
             if (Disabled || town == null || target == null || target.isDie || target.IsPlayer()) return false;
             if (Bounties.Any(x => x.TownId == town.buildData.id && x.TargetId == target.GetUnitId())) return false;
             var min = MinReward(target);
-            return IsTownFunded(town, Player) ? MapBuildPropertyEvent.GetBuildProperty(town) >= min : Player.GetUnitMoney() >= PersonalCost(min);
+            return IsTownFunded(town, Player) ? MapBuildPropertyEvent.GetBuildProperty(town) >= TownCost(min, MIN_MONTHS) : Player.GetUnitMoney() >= PersonalCost(min, MIN_MONTHS);
         }
 
-        /// <summary>Post window: the town, the reward (the budget of the player's town, else what its purse covers), post.</summary>
+        /// <summary>
+        /// Post window: the town, the reward (the budget of the player's town, else what its purse covers), how long it
+        /// stays (MIN_MONTHS..EXPIRE_MONTHS: the fee grows with it), what it costs now, post. The bounty holds only in this town.
+        /// </summary>
         public void OpenPost(WorldUnitBase target)
         {
             var town = PostTown();
-            if (town == null || target == null)
+            if (target == null)
                 return;
+            if (town == null)
+            {
+                InfoDialog.Msg(GameTool.LS("wanted_title"), GameTool.LS("wanted_err_town"));
+                return;
+            }
             var funded = IsTownFunded(town, Player);
             TaoistWindows.CloseMine(true);
             TaoistWindows.Open1(() =>
@@ -663,15 +796,28 @@ namespace MOD_nE7UL2.Mod
                 var ui = new UICustom1(GameTool.LS("wanted_title"));
                 var row = ui.FirstRow + 2;
                 var min = MinReward(target);
-                var cap = funded ? MapBuildPropertyEvent.GetBuildProperty(town) : (long)(Player.GetUnitMoney() / (DEPOSIT_RATE + FEE_RATE));
+                var cap = funded ? MapBuildPropertyEvent.GetBuildProperty(town) : (long)(Player.GetUnitMoney() / (DEPOSIT_RATE + FEE_RATE + FEE_MONTH_RATE * MIN_MONTHS));
                 var max = (int)Math.Min(int.MaxValue / 2, Math.Max(min, cap));
-                ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("wanted_post_desc"), target.GetName(), target.GetGradeLvl(), town.name)).Format(null, 16);
+                ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("wanted_post_desc"), NpcConcealEvent.NameOf(target), target.GetGradeLvl(), town.name)).Format(null, 16);
                 ui.AddText(ui.MidCol, row++, funded
                     ? string.Format(GameTool.LS("wanted_post_budget"), MapBuildPropertyEvent.GetBuildProperty(town), min)
                     : string.Format(GameTool.LS("wanted_post_purse"), Player.GetUnitMoney(), min)).Format(null, 14);
                 row++;
                 var reward = ui.AddCompositeSlider(ui.MidCol - 3, row++, GameTool.LS("wanted_reward"), min, max, min, "{0}");
                 reward.Postfix.SetWork(new UIItemWork { Formatter = ActionHelper.WTracedFunc<UIItemBase, object[]>(x => new object[] { reward.MainComponent.Get().Parse<int>() }) });
+                var months = ui.AddCompositeSlider(ui.MidCol - 3, row++, GameTool.LS("wanted_months"), MIN_MONTHS, EXPIRE_MONTHS, Math.Min(EXPIRE_MONTHS, Math.Max(MIN_MONTHS, 12)), "{0}");
+                months.Postfix.SetWork(new UIItemWork { Formatter = ActionHelper.WTracedFunc<UIItemBase, object[]>(x => new object[] { months.MainComponent.Get().Parse<int>() }) });
+                int R() => reward.MainComponent.Get().Parse<int>();
+                int M() => months.MainComponent.Get().Parse<int>();
+                // what it costs now (the reward and the months chosen)
+                ui.AddText(ui.MidCol, row++, "{0}").Format(new Color(0.5f, 0.2f, 0f), 15).SetWork(new UIItemWork
+                {
+                    Formatter = ActionHelper.WTracedFunc<UIItemBase, object[]>(x => new object[] { funded
+                        ? string.Format(GameTool.LS("wanted_cost_town"), TownCost(R(), M()), R(), Fee(R(), M()))
+                        : string.Format(GameTool.LS("wanted_cost_purse"), PersonalCost(R(), M()), Deposit(R()), Fee(R(), M())) }),
+                });
+                foreach (var line in InfoDialog.Wrap(string.Format(GameTool.LS("wanted_post_rule_local"), town.name, FEE_RATE * 100, FEE_MONTH_RATE * 100), InfoDialog.WRAP_CHARS_LONG))
+                    ui.AddText(ui.MidCol, row++, line).Format(null, 13);
                 foreach (var line in InfoDialog.Wrap(funded ? GameTool.LS("wanted_post_rule")
                     : string.Format(GameTool.LS("wanted_post_rule_personal"), DEPOSIT_RATE * 100, FEE_RATE * 100), InfoDialog.WRAP_CHARS_LONG))
                     ui.AddText(ui.MidCol, row++, line).Format(null, 13);
@@ -679,8 +825,8 @@ namespace MOD_nE7UL2.Mod
                 row++;
                 ui.AddButton(ui.MidCol, row, () =>
                 {
-                    var err = Post(town, Player, target, reward.MainComponent.Get().Parse<int>(), !funded);
-                    InfoDialog.Msg(GameTool.LS("wanted_title"), err == null ? string.Format(GameTool.LS("wanted_posted"), target.GetName()) : GameTool.LS(err));
+                    var err = Post(town, Player, target, R(), !funded, M());
+                    InfoDialog.Msg(GameTool.LS("wanted_title"), err == null ? string.Format(GameTool.LS("wanted_posted"), NpcConcealEvent.NameOf(target)) : GameTool.LS(err));
                     if (err == null) TaoistWindows.CloseMine(true);
                 }, GameTool.LS("wanted_post")).Size(200, 40);
             });
@@ -743,12 +889,17 @@ namespace MOD_nE7UL2.Mod
             foreach (var b in On(info.unit))
             {
                 var bb = b;
-                var detail = string.Format(GameTool.LS("wanted_detail"), b.Reward, b.Town?.name, b.Poster?.GetName(), EXPIRE_MONTHS - (cur - b.PostedMonth));
+                var detail = string.Format(GameTool.LS("wanted_detail"), b.Reward, b.Town?.name, b.Poster?.GetName(), b.Duration - (cur - b.PostedMonth));
                 if (b.PosterId == Player.GetUnitId())
                     NpcInfoBar.Button(cover, () => { Refund(bb, "log_wanted_cancel"); g.ui.CloseUI(uiBase); }, GameTool.LS("other500020090"), detail);
                 else NpcInfoBar.Info(cover, null, detail);
                 if (b.Personal)
                     NpcInfoBar.Info(cover, Color.gray, string.Format(GameTool.LS("wanted_detail_personal"), b.Paid, b.Owed));
+                // who took it (the name as the player knows it); open: nobody of the town has taken it yet
+                var taker = b.Taken ? Unit(b.TrackerId) : null;
+                NpcInfoBar.Info(cover, Color.gray, taker != null && !taker.isDie
+                    ? string.Format(GameTool.LS("wanted_detail_taker"), NpcConcealEvent.NameOf(taker), cur - b.TakenMonth)
+                    : GameTool.LS("wanted_detail_open"));
             }
         }
 
@@ -757,7 +908,10 @@ namespace MOD_nE7UL2.Mod
         {
             base.OnCloseUIStart(e);
             if (e.uiType.uiName == UIType.NPCSearch.uiName)
+            {
                 IsOpenWantedList = false;
+                IsOpenIntelList = false;
+            }
         }
     }
 }

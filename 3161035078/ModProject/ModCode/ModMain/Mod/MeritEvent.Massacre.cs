@@ -214,7 +214,7 @@ namespace MOD_nE7UL2.Mod
                 else if (Side(w) < 0) w.data.unitData.relationData.AddIntim(Player.GetUnitId(), MASSACRE_HATE / 5);
             }
             if (!WantedEvent.Disabled && WantedEvent.Instance != null)
-                PostKarmaBounty();
+                PostKarmaBounties();
             TaoistLogEvent.Log("log_merit_massacre", town.name, dead, before - after, loot);
             return string.Format(GameTool.LS("merit_massacre_ok"), town.name, dead, before - after, loot);
         }

@@ -1315,19 +1315,9 @@
 		"en|ch|tc|kr": "Con thú nhỏ ăn xong, liếm tay ngươi rồi tập tễnh chạy vào bụi rậm. Không có gì xảy ra thêm, nhưng lòng ngươi nhẹ nhõm hơn."
 	},
 	{
-		"id": "-1000006156",
-		"key": "wanted_post_rule",
-		"en|ch|tc|kr": "Tiền thưởng được trừ ngay từ ngân sách thành. Thưởng càng cao, thợ săn gần mục tiêu đến càng thường xuyên; mục tiêu lẩn trốn càng lâu, họ đến càng thưa. Không ai nhận sau 36 tháng (hoặc mục tiêu chết vì lý do khác): hoàn lại."
-	},
-	{
 		"id": "-1000006307",
 		"key": "wanted_post_purse",
 		"en|ch|tc|kr": "Linh thạch của ngươi: {0:#,##0} — thưởng tối thiểu: {1:#,##0}"
-	},
-	{
-		"id": "-1000006308",
-		"key": "wanted_post_rule_personal",
-		"en|ch|tc|kr": "Ngươi trả ngay tiền cọc {0:0}% tiền thưởng (giữ cho thợ săn) và phí {1:0}% cho thành (không hoàn lại). Khi mục tiêu bị giết, ngươi nợ phần còn lại cho kẻ giết: người treo thưởng không chi trả sẽ bị thành chủ truy nã. Không ai nhận sau 36 tháng (hoặc mục tiêu chết vì lý do khác): tiền cọc được trả lại."
 	},
 	{
 		"id": "-1000006309",
@@ -1458,5 +1448,320 @@
 		"id": "-1000006335",
 		"key": "log_town_law",
 		"en|ch|tc|kr": "{0}: ngươi tấn công {1} trong thành; thành chủ và vệ thành đã can thiệp. Thành chủ sẽ nhớ chuyện này."
+	},
+	{
+		"id": "-1000006336",
+		"key": "log_slicelife_level",
+		"en|ch|tc|kr": "Nhân Gian Bình Đạm: hoàn thành cấp {0}; cấp tiếp theo bắt đầu ngay."
+	},
+	{
+		"id": "-1000006337",
+		"key": "log_slicelife_locked",
+		"en|ch|tc|kr": "Nhân Gian Bình Đạm: hoàn thành cấp {0}; cấp tiếp theo mở vào năm {1}."
+	},
+	{
+		"id": "-1000006338",
+		"key": "log_challenge_level",
+		"en|ch|tc|kr": "Khiêu Chiến Giả: hoàn thành cấp {0}."
+	},
+	{
+		"id": "-1000006339",
+		"key": "log_slicelife_done",
+		"en|ch|tc|kr": "Nhân Gian Bình Đạm: hoàn thành cấp {0}, cấp cuối cùng."
+	},
+	{
+		"id": "-1000006340",
+		"key": "wanted_err_town",
+		"en|ch|tc|kr": "Hãy treo thưởng tại bảng truy nã của một thành: lệnh truy nã chỉ có hiệu lực ở thành đã treo."
+	},
+	{
+		"id": "-1000006341",
+		"key": "wanted_months",
+		"en|ch|tc|kr": "Số tháng treo"
+	},
+	{
+		"id": "-1000006342",
+		"key": "wanted_cost_town",
+		"en|ch|tc|kr": "Chi phí: {0:#,##0} từ ngân khố (giữ tiền thưởng {1:#,##0}, phí {2:#,##0})"
+	},
+	{
+		"id": "-1000006343",
+		"key": "wanted_cost_purse",
+		"en|ch|tc|kr": "Chi phí: {0:#,##0} linh thạch (tiền cọc {1:#,##0}, phí {2:#,##0})"
+	},
+	{
+		"id": "-1000006344",
+		"key": "wanted_post_rule_local",
+		"en|ch|tc|kr": "Lệnh truy nã chỉ có hiệu lực ở {0}: chỉ tu sĩ đang ở đó mới nhận (khoảng một phần mười mỗi tháng, nếu có người đủ mạnh và sẵn lòng). Muốn mục tiêu bị truy đuổi khắp nơi thì treo ở nhiều thành. Phí: {1:0.#} % tiền thưởng + {2:0.#} % mỗi tháng treo."
+	},
+	{
+		"id": "-1000006345",
+		"key": "wanted_detail_taker",
+		"en|ch|tc|kr": "{0} đã nhận ({1} tháng trước): đang truy dấu."
+	},
+	{
+		"id": "-1000006346",
+		"key": "wanted_detail_open",
+		"en|ch|tc|kr": "Chưa ai nhận: chưa có ai trong thành nhận lệnh."
+	},
+	{
+		"id": "-1000006347",
+		"key": "log_wanted_taken",
+		"en|ch|tc|kr": "{0} đã nhận lệnh truy nã {1} của ngươi tại {2}."
+	},
+	{
+		"id": "-1000006348",
+		"key": "log_wanted_taken_on_player",
+		"en|ch|tc|kr": "{0} đã nhận lệnh truy nã ngươi tại {2}: có thợ săn đang bám theo ngươi."
+	},
+	{
+		"id": "-1000006349",
+		"key": "log_wanted_dropped",
+		"en|ch|tc|kr": "{0} đã bỏ lệnh truy nã {1} ({2}): lệnh được mở lại."
+	},
+	{
+		"id": "-1000006350",
+		"key": "wanted_intel_button",
+		"en|ch|tc|kr": "Ủy thác tìm tin"
+	},
+	{
+		"id": "-1000006351",
+		"key": "wanted_intel_title",
+		"en|ch|tc|kr": "Ủy thác tìm tin"
+	},
+	{
+		"id": "-1000006352",
+		"key": "wanted_intel_desc",
+		"en|ch|tc|kr": "Mật thám trong thành tìm tu sĩ theo những gì ngươi mô tả. Họ chỉ biết những gì chính ngươi thấy được: tên chưa từng nghe, cảnh giới khó lường hay sở thích chưa biết đều không khớp. Để trống nghĩa là bất kỳ."
+	},
+	{
+		"id": "-1000006353",
+		"key": "wanted_intel_name",
+		"en|ch|tc|kr": "Tên"
+	},
+	{
+		"id": "-1000006354",
+		"key": "wanted_intel_keyword",
+		"en|ch|tc|kr": "Từ khóa (tông môn, mô tả)"
+	},
+	{
+		"id": "-1000006355",
+		"key": "wanted_intel_hobby",
+		"en|ch|tc|kr": "Sở thích"
+	},
+	{
+		"id": "-1000006356",
+		"key": "wanted_intel_trait",
+		"en|ch|tc|kr": "Tính cách"
+	},
+	{
+		"id": "-1000006357",
+		"key": "wanted_intel_side",
+		"en|ch|tc|kr": "Lập trường"
+	},
+	{
+		"id": "-1000006358",
+		"key": "wanted_intel_realm",
+		"en|ch|tc|kr": "Cảnh giới"
+	},
+	{
+		"id": "-1000006359",
+		"key": "wanted_intel_sex",
+		"en|ch|tc|kr": "Giới tính"
+	},
+	{
+		"id": "-1000006360",
+		"key": "wanted_intel_any",
+		"en|ch|tc|kr": "Bất kỳ"
+	},
+	{
+		"id": "-1000006361",
+		"key": "wanted_intel_righteous",
+		"en|ch|tc|kr": "Chính đạo"
+	},
+	{
+		"id": "-1000006362",
+		"key": "wanted_intel_neutral",
+		"en|ch|tc|kr": "Trung lập"
+	},
+	{
+		"id": "-1000006363",
+		"key": "wanted_intel_demonic",
+		"en|ch|tc|kr": "Ma đạo"
+	},
+	{
+		"id": "-1000006364",
+		"key": "wanted_intel_male",
+		"en|ch|tc|kr": "Nam"
+	},
+	{
+		"id": "-1000006365",
+		"key": "wanted_intel_female",
+		"en|ch|tc|kr": "Nữ"
+	},
+	{
+		"id": "-1000006366",
+		"key": "wanted_intel_search",
+		"en|ch|tc|kr": "Tìm ({0:#,##0} linh thạch)"
+	},
+	{
+		"id": "-1000006367",
+		"key": "wanted_intel_rule",
+		"en|ch|tc|kr": "Phí thuộc về thành. Nhấn vào tu sĩ tìm được để mua thêm tin."
+	},
+	{
+		"id": "-1000006368",
+		"key": "wanted_intel_empty",
+		"en|ch|tc|kr": "Hãy cho mật thám biết cần tìm gì."
+	},
+	{
+		"id": "-1000006369",
+		"key": "wanted_intel_none",
+		"en|ch|tc|kr": "Mật thám không tìm thấy ai phù hợp."
+	},
+	{
+		"id": "-1000006370",
+		"key": "wanted_intel_found",
+		"en|ch|tc|kr": "Mật thám tìm thấy {0} tu sĩ (gần nhất trước). Nhấn vào một người để mua tin."
+	},
+	{
+		"id": "-1000006371",
+		"key": "wanted_intel_shop",
+		"en|ch|tc|kr": "Mật thám: tin tức đang bán"
+	},
+	{
+		"id": "-1000006372",
+		"key": "wanted_intel_buy_name",
+		"en|ch|tc|kr": "Tên ({0:#,##0})"
+	},
+	{
+		"id": "-1000006373",
+		"key": "wanted_intel_buy_realm",
+		"en|ch|tc|kr": "Cảnh giới ({0:#,##0})"
+	},
+	{
+		"id": "-1000006374",
+		"key": "wanted_intel_buy_side",
+		"en|ch|tc|kr": "Lập trường, thân phận ({0:#,##0})"
+	},
+	{
+		"id": "-1000006375",
+		"key": "wanted_intel_buy_hobbies",
+		"en|ch|tc|kr": "Sở thích ({0:#,##0})"
+	},
+	{
+		"id": "-1000006376",
+		"key": "wanted_intel_buy_traits",
+		"en|ch|tc|kr": "Tính cách ({0:#,##0})"
+	},
+	{
+		"id": "-1000006377",
+		"key": "wanted_intel_buy_skills",
+		"en|ch|tc|kr": "Công pháp ({0:#,##0})"
+	},
+	{
+		"id": "-1000006378",
+		"key": "wanted_intel_buy_location",
+		"en|ch|tc|kr": "Nơi xuất hiện cuối ({0:#,##0})"
+	},
+	{
+		"id": "-1000006379",
+		"key": "wanted_intel_kind_name",
+		"en|ch|tc|kr": "tên"
+	},
+	{
+		"id": "-1000006380",
+		"key": "wanted_intel_kind_realm",
+		"en|ch|tc|kr": "cảnh giới"
+	},
+	{
+		"id": "-1000006381",
+		"key": "wanted_intel_kind_side",
+		"en|ch|tc|kr": "lập trường"
+	},
+	{
+		"id": "-1000006382",
+		"key": "wanted_intel_kind_hobbies",
+		"en|ch|tc|kr": "sở thích"
+	},
+	{
+		"id": "-1000006383",
+		"key": "wanted_intel_kind_traits",
+		"en|ch|tc|kr": "tính cách"
+	},
+	{
+		"id": "-1000006384",
+		"key": "wanted_intel_kind_skills",
+		"en|ch|tc|kr": "công pháp"
+	},
+	{
+		"id": "-1000006385",
+		"key": "wanted_intel_kind_location",
+		"en|ch|tc|kr": "nơi xuất hiện"
+	},
+	{
+		"id": "-1000006386",
+		"key": "wanted_intel_location",
+		"en|ch|tc|kr": "{0} được thấy lần cuối gần {1} ({2}, {3}), cách ngươi {4} ô."
+	},
+	{
+		"id": "-1000006387",
+		"key": "log_wanted_intel",
+		"en|ch|tc|kr": "Ngươi đã mua {1} của {0} từ mật thám ({2:#,##0} linh thạch)."
+	},
+	{
+		"id": "-1000006388",
+		"key": "wanted_intel_sect",
+		"en|ch|tc|kr": "Tông môn (thành viên của)"
+	},
+	{
+		"id": "-1000006389",
+		"key": "wanted_intel_place",
+		"en|ch|tc|kr": "Nơi đang ở (thành / tông môn)"
+	},
+	{
+		"id": "-1000006156",
+		"key": "wanted_post_rule",
+		"en|ch|tc|kr": "Tiền thưởng rời ngân khố thành ngay (kèm phí theo số tháng đã chọn). Người nhận lệnh sẽ truy sát mục tiêu; thưởng càng cao càng ra tay sớm. Hết hạn mà chưa ai lĩnh (hoặc mục tiêu chết vì lý do khác): hoàn lại tiền thưởng."
+	},
+	{
+		"id": "-1000006308",
+		"key": "wanted_post_rule_personal",
+		"en|ch|tc|kr": "Ngươi trả ngay tiền cọc {0}% tiền thưởng (giữ cho thợ săn) và phí (thuộc về thành). Khi mục tiêu bị giết, ngươi nợ phần còn lại cho kẻ giết: người treo không trả sẽ bị thành chủ truy nã. Hết hạn mà chưa ai lĩnh (hoặc mục tiêu chết vì lý do khác): hoàn lại tiền cọc."
+	},
+	{
+		"id": "-1000006390",
+		"key": "wanted_intel_shop_btn",
+		"en|ch|tc|kr": "Mua tin"
+	},
+	{
+		"id": "-1000006391",
+		"key": "wanted_intel_shop_desc",
+		"en|ch|tc|kr": "Những gì mật thám biết về {0} (linh thạch của ngươi: {1:#,##0})"
+	},
+	{
+		"id": "-1000006392",
+		"key": "wanted_intel_known",
+		"en|ch|tc|kr": "Đã biết: {0}"
+	},
+	{
+		"id": "-1000006393",
+		"key": "wanted_intel_who",
+		"en|ch|tc|kr": "Tu sĩ"
+	},
+	{
+		"id": "-1000006394",
+		"key": "wanted_intel_where",
+		"en|ch|tc|kr": "Nơi ở và lập trường"
+	},
+	{
+		"id": "-1000006395",
+		"key": "wanted_intel_fee_rule",
+		"en|ch|tc|kr": "Tìm ở thành hoặc tông môn khác tốn phí x{0}. Tối đa {1} tu sĩ, gần nhất trước."
+	},
+	{
+		"id": "-1000006396",
+		"key": "wanted_intel_location_need_name",
+		"en|ch|tc|kr": "Nơi thấy lần cuối: cần mua tên trước"
 	}
 ]

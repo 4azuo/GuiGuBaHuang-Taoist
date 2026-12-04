@@ -94,6 +94,23 @@ namespace MOD_nE7UL2.AutoTest
             UIHelper.GetUICustomBase(t).SelectMany(x => x.Items).OfType<UIItemButton>()
                 .Where(x => (x.GetFormat() ?? string.Empty).Contains(text)).ToList();
 
+        /// <summary>The texts of the custom items of a game UI (texts as shown, button labels, composite prefixes).</summary>
+        public static List<string> WindowTexts(UIType.UITypeBase t)
+        {
+            var rs = new List<string>();
+            foreach (var it in UIHelper.GetUICustomBase(t).SelectMany(x => x.Items))
+            {
+                try
+                {
+                    if (it is UIItemButton b) rs.Add(b.Get()?.ToString() ?? b.GetFormat() ?? string.Empty);
+                    else if (it is UIItemText tx) rs.Add(tx.Get()?.ToString() ?? tx.GetFormat() ?? string.Empty);
+                    else if (it is UIItemComposite cp) rs.Add(cp.Prefix?.Get()?.ToString() ?? string.Empty);
+                }
+                catch { }
+            }
+            return rs;
+        }
+
         /// <summary>True when the numeric parts of cur are >= req (AssemblyHelper.VersionGreaterOrEqual).</summary>
         public static bool VersionGreaterOrEqual(string cur, string req) => AssemblyHelper.VersionGreaterOrEqual(cur, req);
     }

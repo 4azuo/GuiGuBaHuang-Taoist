@@ -201,6 +201,32 @@ namespace MOD_nE7UL2.Mod
             }
         }
 
+        /// <summary>
+        /// A scan of the surroundings (once a month; not with a wounded sense): its window, or a message telling why not
+        /// (the window of the spirit sense and the quick panel of the map). True when scanned.
+        /// </summary>
+        public static bool TryScan()
+        {
+            if (!Enabled) return false;
+            var d = Get(Player, true);
+            if (NpcConcealEvent.IsSenseWounded)
+            {
+                InfoDialog.Msg(GameTool.LS("sense_title"), string.Format(GameTool.LS("conceal_sense_wounded"), NpcConcealEvent.WoundedMonthsLeft));
+                return false;
+            }
+            if (d.LastScanMonth == GameHelper.GetGameTotalMonth())
+            {
+                InfoDialog.Msg(GameTool.LS("sense_title"), GameTool.LS("sense_scan_done"));
+                return false;
+            }
+            d.LastScanMonth = GameHelper.GetGameTotalMonth();
+            AddExp(Player, SCAN_EXP);
+            var r = Scan(Player);
+            LastScan = r;
+            OpenScanWindow(r);
+            return true;
+        }
+
         public static void OpenWindow()
         {
             TaoistWindows.Open1(() =>
@@ -223,14 +249,7 @@ namespace MOD_nE7UL2.Mod
                 else if (d.LastScanMonth == GameHelper.GetGameTotalMonth())
                     ui.AddText(ui.MidCol, row++, GameTool.LS("sense_scan_done")).Format(Color.gray, 13);
                 else
-                    ui.AddButton(ui.MidCol, ui.Rows[row++], () =>
-                    {
-                        d.LastScanMonth = GameHelper.GetGameTotalMonth();
-                        AddExp(Player, SCAN_EXP);
-                        var r = Scan(Player);
-                        LastScan = r;
-                        OpenScanWindow(r);
-                    }, string.Format(GameTool.LS("sense_scan_button"), ScanRange(level), SCAN_EXP)).Format(Color.black, 14).Size(420, 34);
+                    ui.AddButton(ui.MidCol, ui.Rows[row++], () => TryScan(), string.Format(GameTool.LS("sense_scan_button"), ScanRange(level), SCAN_EXP)).Format(Color.black, 14).Size(420, 34);
                 row++;
                 for (var l = 1; l <= MAX_LEVEL; l++)
                     ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("sense_level_line"), LevelName(l), LEVELS[l - 1], Math.Round(SpRateOf(l, 0) * 100), Math.Round(MpRateOf(l) * 100), AmbushChanceOf(l)))

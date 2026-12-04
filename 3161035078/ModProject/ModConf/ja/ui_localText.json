@@ -458,5 +458,70 @@
 		"id": "-1000008091",
 		"key": "ui_support_info",
 		"en|ch|tc|kr": "まったく新しい修仙の世界：再調整された境界、生きた経済、成長する宗門と町、ストーリー、職人、体錬……何年もかけて作り上げ、調整してきました。皆さまのご支援が新しいコンテンツにつながります。"
+	},
+	{
+		"id": "-1000008094",
+		"key": "ui_quick_log",
+		"en|ch|tc|kr": "Taoist日誌"
+	},
+	{
+		"id": "-1000008097",
+		"key": "ui_quick_team",
+		"en|ch|tc|kr": "チーム"
+	},
+	{
+		"id": "-1000008095",
+		"key": "ui_quick_donate",
+		"en|ch|tc|kr": "寄付"
+	},
+	{
+		"id": "-1000008096",
+		"key": "ui_quick_scan",
+		"en|ch|tc|kr": "周囲を探る"
+	},
+	{
+		"id": "-1000008098",
+		"key": "ui_quick_settings",
+		"en|ch|tc|kr": "設定"
+	},
+	{
+		"id": "-1000008099",
+		"key": "ui_quick_donated",
+		"en|ch|tc|kr": "{0}に寄付した：功徳+{1}。"
+	},
+	{
+		"id": "-1000008100",
+		"key": "ui_quick_title",
+		"en|ch|tc|kr": "Taoist"
+	},
+	{
+		"id": "-1000008101",
+		"key": "ui_quick_ready",
+		"en|ch|tc|kr": "使用可"
+	},
+	{
+		"id": "-1000008102",
+		"key": "ui_quick_need_town",
+		"en|ch|tc|kr": "町の中のみ"
+	},
+	{
+		"id": "-1000008103",
+		"key": "ui_quick_done_month",
+		"en|ch|tc|kr": "今月は済み"
+	},
+	{
+		"id": "-1000008104",
+		"key": "ui_quick_wounded",
+		"en|ch|tc|kr": "神識負傷"
+	},
+	{
+		"id": "-1000008105",
+		"key": "ui_quick_no_team",
+		"en|ch|tc|kr": "隊員なし"
+	},
+	{
+		"id": "-1000008106",
+		"key": "ui_quick_off",
+		"en|ch|tc|kr": "オフ"
 	}
 ]

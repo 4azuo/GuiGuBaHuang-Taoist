@@ -27,7 +27,7 @@ The "Taoist Settings" window, opened from a button of the game settings.
 | Display (`setting010`) | toggle hide damage multiplier (`setting002`); toggle hide the battle "Damage Calc" button (`setting017`); toggle hide exception logs (`setting003`); note `setting004` |
 | Game (`setting011`) | toggle market notifications (`setting012`); toggle random encounters (`setting014`, `EncounterEvent.Enabled`); buttons "Taoist log" (`setting013` -> `TaoistLogEvent.OpenLog`) and "Score records" (`setting016` -> `SMScoreEvent.OpenRecords`) |
 | Divine artifact hotkeys (`setting005`) | help text `setting006` (wrapped at 110 characters), then a binding row per artifact (`AnimaWeaponEvent.AddBindingRows`) |
-| Other hotkeys (`setting015`) | the damage calculation row (default F9) |
+| Other hotkeys (`setting015`) | the damage calculation row (default F9); "Feature hotkeys" (`setting_feature_keys`, 6.5.3): a window with the help `setting_feature_keys_help` and a binding row per feature of the map panel ([QuickPanelEvent](QuickPanelEvent.md)), in two columns |
 | footer | red note `setting001` |
 
 Toggles write the value at once (saved with the save). The hotkeys are global ([AnimaWeaponEvent](AnimaWeaponEvent.md)).

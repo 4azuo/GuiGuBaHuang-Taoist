@@ -27,61 +27,21 @@ namespace MOD_nE7UL2.Mod
         public class SliceLifeTaskInfo
         {
             public int TaskLevel { get; set; }
-            public Func<bool> ActiveCondition { get; set; }
+            /// <summary>Game year from which the level can be taken.</summary>
+            public int FromYear { get; set; }
+            public bool ActiveCondition() => GameHelper.GetGameYear() >= FromYear;
             public int TaskId { get { return TASK_BASE_ID + TaskLevel; } }
             public int LuckId { get { return LUCK_BASE_ID + TaskLevel; } }
         }
 
         public static IList<SliceLifeTaskInfo> TaskInfo { get; set; } = new List<SliceLifeTaskInfo>
         {
-            new SliceLifeTaskInfo
-            {
-                TaskLevel = 1,
-                ActiveCondition = () =>
-                {
-                    return GameHelper.GetGameYear() >= 2;
-                },
-            },
-            new SliceLifeTaskInfo
-            {
-                TaskLevel = 2,
-                ActiveCondition = () =>
-                {
-                    return GameHelper.GetGameYear() >= 10;
-                },
-            },
-            new SliceLifeTaskInfo
-            {
-                TaskLevel = 3,
-                ActiveCondition = () =>
-                {
-                    return GameHelper.GetGameYear() >= 30;
-                },
-            },
-            new SliceLifeTaskInfo
-            {
-                TaskLevel = 4,
-                ActiveCondition = () =>
-                {
-                    return GameHelper.GetGameYear() >= 70;
-                },
-            },
-            new SliceLifeTaskInfo
-            {
-                TaskLevel = 5,
-                ActiveCondition = () =>
-                {
-                    return GameHelper.GetGameYear() >= 150;
-                },
-            },
-            new SliceLifeTaskInfo
-            {
-                TaskLevel = 6,
-                ActiveCondition = () =>
-                {
-                    return GameHelper.GetGameYear() >= 400;
-                },
-            }
+            new SliceLifeTaskInfo { TaskLevel = 1, FromYear = 1 },
+            new SliceLifeTaskInfo { TaskLevel = 2, FromYear = 10 },
+            new SliceLifeTaskInfo { TaskLevel = 3, FromYear = 30 },
+            new SliceLifeTaskInfo { TaskLevel = 4, FromYear = 70 },
+            new SliceLifeTaskInfo { TaskLevel = 5, FromYear = 150 },
+            new SliceLifeTaskInfo { TaskLevel = 6, FromYear = 400 }
         };
 
         public int TaskLevel { get; set; } = 0;
@@ -118,6 +78,14 @@ namespace MOD_nE7UL2.Mod
                     LastCount = 0;
                     AddLuck();
                     RemoveTask();
+                    // the next level at once (not a month later); a level still locked: the log tells its year
+                    var next = TaskInfo.FirstOrDefault(x => x.TaskLevel == TaskLevel + 1);
+                    if (next == null)
+                        TaoistLogEvent.Log("log_slicelife_done", TaskLevel);
+                    else if (AddTask() == null)
+                        TaoistLogEvent.Log("log_slicelife_locked", TaskLevel, next.FromYear);
+                    else
+                        TaoistLogEvent.Log("log_slicelife_level", TaskLevel);
                 }
             }
         }
@@ -144,7 +112,7 @@ namespace MOD_nE7UL2.Mod
         /// <summary>
         /// Removes quest tasks.
         /// </summary>
-        private void RemoveTask()
+        public void RemoveTask()
         {
             foreach (var tInfo in TaskInfo)
             {
@@ -157,7 +125,7 @@ namespace MOD_nE7UL2.Mod
         /// <summary>
         /// Creates the next quest task when unlocked.
         /// </summary>
-        private TaskBase AddTask()
+        public TaskBase AddTask()
         {
             var taskInfo = TaskInfo.FirstOrDefault(x => x.TaskLevel == TaskLevel + 1);
             if (taskInfo == null)
@@ -176,7 +144,7 @@ namespace MOD_nE7UL2.Mod
         /// <summary>
         /// Removes reward lucks.
         /// </summary>
-        private void RemoveLuck()
+        public void RemoveLuck()
         {
             foreach (var tInfo in TaskInfo)
             {
@@ -187,7 +155,7 @@ namespace MOD_nE7UL2.Mod
         /// <summary>
         /// Gives the luck of the completed level.
         /// </summary>
-        private void AddLuck()
+        public void AddLuck()
         {
             RemoveLuck();
             g.world.playerUnit.AddLuck(TaskInfo[TaskLevel - 1].LuckId);

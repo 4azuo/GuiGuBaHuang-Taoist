@@ -21,7 +21,7 @@
 
 | Level | Unlocked from game year | Months without battle | Reward luck |
 |---|---|---|---|
-| 1 | 2 | 60 (5 years) | +25 % max HP, +6 % max MP |
+| 1 | 1 | 60 (5 years) | +25 % max HP, +6 % max MP |
 | 2 | 10 | 120 (10 y) | +50 % HP, +12 % MP |
 | 3 | 30 | 240 (20 y) | +80 % HP, +20 % MP |
 | 4 | 70 | 480 (40 y) | +120 % HP, +30 % MP, +2 % Def |
@@ -35,7 +35,7 @@ Only the luck of the last level is kept (the previous one is removed).
 | Hook | What happens |
 |---|---|
 | `OnLoadGame` | `AddTask()`: the quest of level `TaskLevel + 1` is created (with `curCount = LastCount`) once its year is reached. |
-| `OnMonthly` | Quest exists: `curCount += MonthsPassed`; reached `requireNumber` -> `TaskLevel + 1`, count 0, new luck, quest removed. No quest (locked / all done): `LastCount = 0`. |
+| `OnMonthly` | Quest exists: `curCount += MonthsPassed`; reached `requireNumber` -> `TaskLevel + 1`, count 0, new luck, quest removed, and the next quest created at once (6.5.3; Taoist log `log_slicelife_level`; its year not reached: `log_slicelife_locked` with the year; the last: `log_slicelife_done`). No quest (locked / all done): `LastCount = 0`. |
 | `OnBattleEndHandler` | Any battle end: `curCount = 0`. |
 
 ## Notes

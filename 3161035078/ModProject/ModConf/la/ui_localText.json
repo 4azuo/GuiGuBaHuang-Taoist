@@ -458,5 +458,70 @@
 		"id": "-1000008091",
 		"key": "ui_support_info",
 		"en|ch|tc|kr": "Mundus cultivationis omnino novus: regna librata, oeconomia viva, sectae et oppida crescentia, fabulae, artifices, corporis refinatio... per annos aedificatus et libratus. Auxilium tuum nova semper affert."
+	},
+	{
+		"id": "-1000008094",
+		"key": "ui_quick_log",
+		"en|ch|tc|kr": "Diarium Taoist"
+	},
+	{
+		"id": "-1000008097",
+		"key": "ui_quick_team",
+		"en|ch|tc|kr": "Team"
+	},
+	{
+		"id": "-1000008095",
+		"key": "ui_quick_donate",
+		"en|ch|tc|kr": "Dona"
+	},
+	{
+		"id": "-1000008096",
+		"key": "ui_quick_scan",
+		"en|ch|tc|kr": "Circumspice"
+	},
+	{
+		"id": "-1000008098",
+		"key": "ui_quick_settings",
+		"en|ch|tc|kr": "Optiones"
+	},
+	{
+		"id": "-1000008099",
+		"key": "ui_quick_donated",
+		"en|ch|tc|kr": "{0} donavisti: meritum +{1}."
+	},
+	{
+		"id": "-1000008100",
+		"key": "ui_quick_title",
+		"en|ch|tc|kr": "Taoist"
+	},
+	{
+		"id": "-1000008101",
+		"key": "ui_quick_ready",
+		"en|ch|tc|kr": "Paratum"
+	},
+	{
+		"id": "-1000008102",
+		"key": "ui_quick_need_town",
+		"en|ch|tc|kr": "In oppido tantum"
+	},
+	{
+		"id": "-1000008103",
+		"key": "ui_quick_done_month",
+		"en|ch|tc|kr": "Hoc mense factum"
+	},
+	{
+		"id": "-1000008104",
+		"key": "ui_quick_wounded",
+		"en|ch|tc|kr": "Sensus spiritalis laesus"
+	},
+	{
+		"id": "-1000008105",
+		"key": "ui_quick_no_team",
+		"en|ch|tc|kr": "Nullus socius"
+	},
+	{
+		"id": "-1000008106",
+		"key": "ui_quick_off",
+		"en|ch|tc|kr": "Inactivum"
 	}
 ]

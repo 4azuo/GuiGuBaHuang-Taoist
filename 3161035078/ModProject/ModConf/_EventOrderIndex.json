@@ -81,6 +81,7 @@
 	"NpcConcealEvent": 6035,
 	"NewGameEvent": 6040,
 	"AnimaWeaponEvent": 6045,
+	"QuickPanelEvent": 6050,
 
 	//time (month skip: after every other event, as before)
 	"TimeSkipEvent": 7000,

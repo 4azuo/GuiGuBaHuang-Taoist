@@ -125,6 +125,13 @@ namespace MOD_nE7UL2.Mod
         public override void OnOpenUIEnd(OpenUIEnd e)
         {
             base.OnOpenUIEnd(e);
+            // the quest of the next level as soon as the map is back (a level is mostly completed in a battle, where the
+            // quest is removed: it came back only on the next month)
+            if (e.uiType.uiName == UIType.MapMain.uiName && !GameHelper.IsInBattlle())
+            {
+                try { AddTask(); }
+                catch (System.Exception ex) { DebugHelper.WriteIgnoredError("ChallengeQuestEvent.AddTask", ex); }
+            }
             if (PendingLuck && e.uiType.uiName == UIType.MapMain.uiName && !GameHelper.IsInBattlle())
             {
                 // not in the open event itself: right after a battle the map is not ready yet and CreateAction
@@ -225,7 +232,7 @@ namespace MOD_nE7UL2.Mod
         /// <summary>
         /// Next level and reward.
         /// </summary>
-        private void CompleteTask()
+        public void CompleteTask()
         {
             TaskLevel++;
             CurrentWins = 0;
@@ -234,12 +241,14 @@ namespace MOD_nE7UL2.Mod
             // task first: the quest state stays right even if adding the luck fails
             RemoveTask();
             AddLuck();
+            TaoistLogEvent.Log("log_challenge_level", TaskLevel);
+            if (!GameHelper.IsInBattlle()) AddTask();
         }
 
         /// <summary>
         /// Removes quest tasks.
         /// </summary>
-        private void RemoveTask()
+        public void RemoveTask()
         {
             foreach (var tInfo in TaskInfo)
             {
@@ -264,7 +273,7 @@ namespace MOD_nE7UL2.Mod
         /// <summary>
         /// Creates the current quest task.
         /// </summary>
-        private TaskBase AddTask()
+        public TaskBase AddTask()
         {
             var taskInfo = TaskInfo.FirstOrDefault(x => x.TaskLevel == TaskLevel + 1);
             if (taskInfo == null)
@@ -284,7 +293,7 @@ namespace MOD_nE7UL2.Mod
         /// <summary>
         /// Removes reward lucks.
         /// </summary>
-        private void RemoveLuck()
+        public void RemoveLuck()
         {
             foreach (var tInfo in TaskInfo)
             {
@@ -295,7 +304,7 @@ namespace MOD_nE7UL2.Mod
         /// <summary>
         /// Gives the luck of the completed level.
         /// </summary>
-        private void AddLuck()
+        public void AddLuck()
         {
             if (GameHelper.IsInBattlle())
             {

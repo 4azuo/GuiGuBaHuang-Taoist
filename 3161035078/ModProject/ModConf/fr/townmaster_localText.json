@@ -1,10 +1,5 @@
 [
 	{
-		"id": "420041110",
-		"key": "townmaster420041110desc",
-		"en|ch|tc|kr": "townmaster420041110desc"
-	},
-	{
 		"id": "420041111",
 		"key": "townmaster420041111",
 		"en|ch|tc|kr": "Maître de ville"
@@ -53,5 +48,10 @@
 		"id": "420041150",
 		"key": "townmaster420041120",
 		"en|ch|tc|kr": "Accepter le sceau"
+	},
+	{
+		"id": "420041110",
+		"key": "townmaster420041110desc",
+		"en|ch|tc|kr": "Un siège au conseil d'une ville (son maître ou l'un de ses gardiens). Les membres du conseil assurent la sécurité de la ville et fixent ses taxes ; dans leur ville ils sont entièrement soignés chaque mois et reçoivent chaque année un salaire du budget."
 	}
 ]

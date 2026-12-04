@@ -1,9 +1,10 @@
-using MOD_nE7UL2.Helper;
+﻿using MOD_nE7UL2.Helper;
 using EGameTypeData;
 using MOD_nE7UL2.Const;
 using ModLib.Attributes;
 using ModLib.Mod;
 using ModLib.Object;
+using System.Linq;
 using UnityEngine;
 using ModLib.Helper;
 
@@ -50,14 +51,19 @@ namespace MOD_nE7UL2.Mod
             }
         }
 
-        /// <summary>Taoist settings window.</summary>
+        /// <summary>
+        /// Taoist settings window, two columns: on the left the settings (display, notifications), the hotkeys of the divine
+        /// artifacts and of the damage calculation; on the right the hotkeys of the feature windows (QuickFeatures: the
+        /// features of the quick panel of the map), in two columns of binding rows.
+        /// </summary>
         public void OpenTaoistSettings()
         {
             TaoistWindows.Open1(() =>
             {
                 var ui = new UICustom1(GameTool.LS("setting000"));
                 {
-                    var col = ui.MidCol;
+                    // left column: the settings
+                    var col = ui.MidCol - COL_OFFSET;
                     var row = ui.FirstRow + 1;
                     ui.AddText(col, row++, GameTool.LS("setting010")).Format(null, 17, FontStyle.Italic);
                     AddToggle(ui, col, row++, "setting002", HideDamageMultiplier, v => HideDamageMultiplier = v);
@@ -67,25 +73,47 @@ namespace MOD_nE7UL2.Mod
                         DebugHelper.IsDebugMode = !v;
                         HideExceptionLogs = v;
                     });
-                    ui.AddText(col, row++, GameTool.LS("setting004")).Format(null, 13);
+                    foreach (var line in BankLoanEvent.WrapWords(GameTool.LS("setting004"), WRAP))
+                        ui.AddText(col, row++, line).Format(null, 13);
                     row++;
                     ui.AddText(col, row++, GameTool.LS("setting011")).Format(null, 17, FontStyle.Italic);
                     AddToggle(ui, col, row++, "setting012", NotifyMarketOffers, v => NotifyMarketOffers = v);
                     AddToggle(ui, col, row++, "setting014", EncounterEvent.Instance?.Enabled ?? true, v => { if (EncounterEvent.Instance != null) EncounterEvent.Instance.Enabled = v; });
-                    ui.AddButton(col - 3, row, () => TaoistLogEvent.Instance?.OpenLog(), GameTool.LS("setting013")).Size(240, 40);
-                    ui.AddButton(col + 3, row++, SMScoreEvent.OpenRecords, GameTool.LS("setting016")).Size(240, 40);
                     row++;
-                    // divine artifact hotkeys, then the other hotkeys of the mod (damage calculation)
+                    ui.AddButton(col - 3, row, () => TaoistLogEvent.Instance?.OpenLog(), GameTool.LS("setting013")).Size(220, 40);
+                    ui.AddButton(col + 3, row++, SMScoreEvent.OpenRecords, GameTool.LS("setting016")).Size(220, 40);
+                    row++;
+                    // divine artifact hotkeys, then the damage calculation
                     ui.AddText(col, row++, GameTool.LS("setting005")).Format(null, 17, FontStyle.Italic);
-                    foreach (var line in BankLoanEvent.WrapWords(GameTool.LS("setting006"), 110))
+                    foreach (var line in BankLoanEvent.WrapWords(GameTool.LS("setting006"), WRAP))
                         ui.AddText(col, row++, line).Format(null, 13);
-                    row = AnimaWeaponEvent.Instance?.AddBindingRows(ui, row, AnimaWeaponEvent.WEAPONS) ?? row;
+                    var weapon = AnimaWeaponEvent.Instance;
+                    row = weapon?.AddBindingRows(ui, row, AnimaWeaponEvent.WEAPONS, true, col) ?? row;
                     ui.AddText(col, row++, GameTool.LS("setting015")).Format(null, 17, FontStyle.Italic);
-                    row = AnimaWeaponEvent.Instance?.AddBindingRows(ui, row, new[] { AnimaWeaponEvent.DamageInfoRow }, false) ?? row;
-                    ui.AddText(col, ui.LastRow, GameTool.LS("setting001")).Format(Color.red, 15);
+                    row = weapon?.AddBindingRows(ui, row, new[] { AnimaWeaponEvent.DamageInfoRow }, false, col) ?? row;
+                    // right column: the hotkeys of the feature windows
+                    var right = ui.MidCol + COL_OFFSET;
+                    row = ui.FirstRow + 1;
+                    ui.AddText(right, row++, GameTool.LS("setting_feature_keys")).Format(null, 17, FontStyle.Italic);
+                    foreach (var line in BankLoanEvent.WrapWords(GameTool.LS("setting_feature_keys_help"), WRAP))
+                        ui.AddText(right, row++, line).Format(null, 13);
+                    row++;
+                    var features = AnimaWeaponEvent.FEATURES;
+                    var half = (features.Length + 1) / 2;
+                    if (weapon != null)
+                    {
+                        weapon.AddBindingRows(ui, row, features.Take(half), false, ui.MidCol + FEATURE_COLS[0]);
+                        weapon.AddBindingRows(ui, row, features.Skip(half), false, ui.MidCol + FEATURE_COLS[1]);
+                    }
+                    ui.AddText(ui.MidCol, ui.LastRow, GameTool.LS("setting001")).Format(Color.red, 15);
                 }
             });
         }
+
+        /// <summary>The columns of the settings window (from its middle); the characters of a wrapped help line.</summary>
+        private const int COL_OFFSET = 7, WRAP = 62;
+        /// <summary>The two columns of the feature hotkeys (from the middle; a binding row is about 6 columns wide).</summary>
+        private static readonly int[] FEATURE_COLS = { 4, 11 };
 
         private static void AddToggle(UICustom1 ui, int col, int row, string labelKey, bool value, System.Action<bool> set)
         {

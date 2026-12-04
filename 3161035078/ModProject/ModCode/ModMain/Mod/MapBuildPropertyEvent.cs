@@ -172,11 +172,16 @@ namespace MOD_nE7UL2.Mod
             if (e.uiType.uiName == UIType.SkyTip.uiName)
             {
                 var ui = g.ui.GetUI<UISkyTip>(UIType.SkyTip);
-                if (ui?.ptextTip.text == TOWN_COUCIL_LUCK_DESC)
+                var desc = GameTool.LS(TOWN_COUCIL_LUCK_DESC);
+                if (ui != null && (ui.ptextTip.text == desc || ui.ptextTip.text == TOWN_COUCIL_LUCK_DESC))
                 {
+                    // the town of the council member when its info is open (elsewhere - a drama, a battle intro - only the
+                    // description: the unit hovered is not known)
                     var a = g.ui.GetUI<UINPCInfo>(UIType.NPCInfo);
                     var b = g.ui.GetUI<UIPlayerInfo>(UIType.PlayerInfo);
-                    ui.ptextTip.text = GetGuardTown(a?.unit ?? b?.unit)?.name;
+                    var unit = a?.unit ?? b?.unit;
+                    var town = unit == null ? null : GetGuardTown(unit)?.name;
+                    ui.ptextTip.text = string.IsNullOrEmpty(town) ? desc : $"{town}\n{desc}";
                 }
             }
             else

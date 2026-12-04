@@ -1,10 +1,5 @@
 [
 	{
-		"id": "420041110",
-		"key": "townmaster420041110desc",
-		"en|ch|tc|kr": "townmaster420041110desc"
-	},
-	{
 		"id": "420041111",
 		"key": "townmaster420041111",
 		"en|ch|tc|kr": "Stadtmeister"
@@ -53,5 +48,10 @@
 		"id": "420041150",
 		"key": "townmaster420041120",
 		"en|ch|tc|kr": "Das Siegel annehmen"
+	},
+	{
+		"id": "420041110",
+		"key": "townmaster420041110desc",
+		"en|ch|tc|kr": "Ein Sitz im Rat einer Stadt (ihr Meister oder einer ihrer Wächter). Ratsmitglieder halten die Stadt sicher und legen die Steuern fest; in ihrer Stadt werden sie jeden Monat vollständig geheilt und erhalten jedes Jahr ein Gehalt aus der Stadtkasse."
 	}
 ]

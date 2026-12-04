@@ -168,6 +168,13 @@ One active at a time (a new one replaces it).
 | Heaven-Veiling | 6 / 12 (7 / 9) | +9, nobody finds the player, the game's "Hidden" feature 8805552 (no NPC interaction) | at once | x0 | any real battle, a backfire |
 | Realm-Masking | 6 (3) | the realm shown 1 big realm lower (bait) or higher (deterrent) | - | - | any real battle |
 
+## Information bought (6.5.3)
+
+The information commission of the bounty board ([WantedEvent](WantedEvent.md#information-commission-wantedeventintelcs-653))
+sells pieces of a cultivator's NPC info; `View.Intel` (from `WantedEvent.IntelOf`) opens them for good: `View.Realm` full,
+`View.Side` (standing bar and position, else I2), `View.Hobbies` (else I3), `View.Traits` (inner and outer traits),
+`View.Skills` (every skill, else I5); a bought name greets the NPC (`Greet`). The signature of the window includes it.
+
 ## Greeting (`Known`)
 
 Harmony postfixes on `UnitActionRoleChat.PlayerToNPCAction` and `NPCToPlayerAction`: a chat between the player and a

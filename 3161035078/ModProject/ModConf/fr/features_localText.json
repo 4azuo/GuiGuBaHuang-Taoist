@@ -1315,19 +1315,9 @@
 		"en|ch|tc|kr": "Le petit mange, te lèche la main et s'éloigne en boitant dans les buissons. Rien de plus ne se passe, mais ton cœur se sent plus léger."
 	},
 	{
-		"id": "-1000006156",
-		"key": "wanted_post_rule",
-		"en|ch|tc|kr": "La prime sort tout de suite du budget de la ville. Les chasseurs proches de la cible viennent plus souvent pour une prime élevée, moins souvent plus elle reste en liberté. Non réclamée après 36 mois (ou si la cible meurt autrement) : remboursée."
-	},
-	{
 		"id": "-1000006307",
 		"key": "wanted_post_purse",
 		"en|ch|tc|kr": "Tes pierres spirituelles : {0:#,##0} — prime minimale : {1:#,##0}"
-	},
-	{
-		"id": "-1000006308",
-		"key": "wanted_post_rule_personal",
-		"en|ch|tc|kr": "Tu paies maintenant un acompte de {0:0} % de la prime (gardé pour le chasseur) et des frais de {1:0} % à la ville (conservés). Quand la cible est tuée, tu dois le reste à son tueur : qui ne paie pas est recherché par le seigneur de la ville. Non réclamée après 36 mois (ou si la cible meurt autrement) : l'acompte est rendu."
 	},
 	{
 		"id": "-1000006309",
@@ -1458,5 +1448,320 @@
 		"id": "-1000006335",
 		"key": "log_town_law",
 		"en|ch|tc|kr": "{0} : tu as attaqué {1} en ville ; le seigneur de la ville et les gardes sont intervenus. Le seigneur s'en souviendra."
+	},
+	{
+		"id": "-1000006336",
+		"key": "log_slicelife_level",
+		"en|ch|tc|kr": "Vie quotidienne : niveau {0} terminé ; le niveau suivant commence maintenant."
+	},
+	{
+		"id": "-1000006337",
+		"key": "log_slicelife_locked",
+		"en|ch|tc|kr": "Vie quotidienne : niveau {0} terminé ; le niveau suivant s'ouvre en l'an {1}."
+	},
+	{
+		"id": "-1000006338",
+		"key": "log_challenge_level",
+		"en|ch|tc|kr": "Défieur : niveau {0} terminé."
+	},
+	{
+		"id": "-1000006339",
+		"key": "log_slicelife_done",
+		"en|ch|tc|kr": "Vie quotidienne : niveau {0} terminé, le dernier."
+	},
+	{
+		"id": "-1000006340",
+		"key": "wanted_err_town",
+		"en|ch|tc|kr": "Affichez une prime au tableau des primes d'une ville : elle ne vaut que dans la ville où elle est affichée."
+	},
+	{
+		"id": "-1000006341",
+		"key": "wanted_months",
+		"en|ch|tc|kr": "Mois d'affichage"
+	},
+	{
+		"id": "-1000006342",
+		"key": "wanted_cost_town",
+		"en|ch|tc|kr": "Coût : {0:#,##0} du budget (récompense {1:#,##0} bloquée, frais {2:#,##0})"
+	},
+	{
+		"id": "-1000006343",
+		"key": "wanted_cost_purse",
+		"en|ch|tc|kr": "Coût : {0:#,##0} pierres spirituelles (caution {1:#,##0}, frais {2:#,##0})"
+	},
+	{
+		"id": "-1000006344",
+		"key": "wanted_post_rule_local",
+		"en|ch|tc|kr": "La prime ne vaut qu'à {0} : seul un cultivateur qui s'y trouve peut l'accepter (environ une chance sur dix par mois, si quelqu'un y est assez fort et volontaire). Affichez-la dans plus de villes pour que la cible soit traquée partout. Frais : {1:0.#} % de la récompense + {2:0.#} % par mois."
+	},
+	{
+		"id": "-1000006345",
+		"key": "wanted_detail_taker",
+		"en|ch|tc|kr": "Acceptée par {0} (il y a {1} mois) : sur la piste."
+	},
+	{
+		"id": "-1000006346",
+		"key": "wanted_detail_open",
+		"en|ch|tc|kr": "Ouverte : personne en ville ne l'a encore acceptée."
+	},
+	{
+		"id": "-1000006347",
+		"key": "log_wanted_taken",
+		"en|ch|tc|kr": "{0} a accepté votre prime sur {1} à {2}."
+	},
+	{
+		"id": "-1000006348",
+		"key": "log_wanted_taken_on_player",
+		"en|ch|tc|kr": "{0} a accepté la prime sur vous à {2} : un chasseur est sur votre piste."
+	},
+	{
+		"id": "-1000006349",
+		"key": "log_wanted_dropped",
+		"en|ch|tc|kr": "{0} a abandonné la prime sur {1} ({2}) : elle est de nouveau ouverte."
+	},
+	{
+		"id": "-1000006350",
+		"key": "wanted_intel_button",
+		"en|ch|tc|kr": "Commande de renseignements"
+	},
+	{
+		"id": "-1000006351",
+		"key": "wanted_intel_title",
+		"en|ch|tc|kr": "Commande de renseignements"
+	},
+	{
+		"id": "-1000006352",
+		"key": "wanted_intel_desc",
+		"en|ch|tc|kr": "Les informateurs de la ville cherchent un cultivateur d'après ce que vous pouvez en dire. Ils ne savent que ce que vous avez pu voir vous-même : un nom jamais entendu, un royaume insondable ou des passions jamais confiées ne correspondent à rien. Laissez un champ vide pour n'importe lequel."
+	},
+	{
+		"id": "-1000006353",
+		"key": "wanted_intel_name",
+		"en|ch|tc|kr": "Nom"
+	},
+	{
+		"id": "-1000006354",
+		"key": "wanted_intel_keyword",
+		"en|ch|tc|kr": "Mot-clé (secte, description)"
+	},
+	{
+		"id": "-1000006355",
+		"key": "wanted_intel_hobby",
+		"en|ch|tc|kr": "Passion"
+	},
+	{
+		"id": "-1000006356",
+		"key": "wanted_intel_trait",
+		"en|ch|tc|kr": "Trait"
+	},
+	{
+		"id": "-1000006357",
+		"key": "wanted_intel_side",
+		"en|ch|tc|kr": "Camp"
+	},
+	{
+		"id": "-1000006358",
+		"key": "wanted_intel_realm",
+		"en|ch|tc|kr": "Royaume"
+	},
+	{
+		"id": "-1000006359",
+		"key": "wanted_intel_sex",
+		"en|ch|tc|kr": "Sexe"
+	},
+	{
+		"id": "-1000006360",
+		"key": "wanted_intel_any",
+		"en|ch|tc|kr": "Indifférent"
+	},
+	{
+		"id": "-1000006361",
+		"key": "wanted_intel_righteous",
+		"en|ch|tc|kr": "Juste"
+	},
+	{
+		"id": "-1000006362",
+		"key": "wanted_intel_neutral",
+		"en|ch|tc|kr": "Aucun"
+	},
+	{
+		"id": "-1000006363",
+		"key": "wanted_intel_demonic",
+		"en|ch|tc|kr": "Démoniaque"
+	},
+	{
+		"id": "-1000006364",
+		"key": "wanted_intel_male",
+		"en|ch|tc|kr": "Homme"
+	},
+	{
+		"id": "-1000006365",
+		"key": "wanted_intel_female",
+		"en|ch|tc|kr": "Femme"
+	},
+	{
+		"id": "-1000006366",
+		"key": "wanted_intel_search",
+		"en|ch|tc|kr": "Chercher ({0:#,##0} pierres spirituelles)"
+	},
+	{
+		"id": "-1000006367",
+		"key": "wanted_intel_rule",
+		"en|ch|tc|kr": "Les frais vont à la ville. Cliquez sur un cultivateur trouvé pour en acheter davantage."
+	},
+	{
+		"id": "-1000006368",
+		"key": "wanted_intel_empty",
+		"en|ch|tc|kr": "Dites aux informateurs ce qu'ils doivent chercher."
+	},
+	{
+		"id": "-1000006369",
+		"key": "wanted_intel_none",
+		"en|ch|tc|kr": "Les informateurs n'ont trouvé personne de correspondant."
+	},
+	{
+		"id": "-1000006370",
+		"key": "wanted_intel_found",
+		"en|ch|tc|kr": "Les informateurs ont trouvé {0} cultivateurs (les plus proches d'abord). Cliquez sur l'un d'eux pour acheter des renseignements."
+	},
+	{
+		"id": "-1000006371",
+		"key": "wanted_intel_shop",
+		"en|ch|tc|kr": "Informateurs : renseignements à vendre"
+	},
+	{
+		"id": "-1000006372",
+		"key": "wanted_intel_buy_name",
+		"en|ch|tc|kr": "Nom ({0:#,##0})"
+	},
+	{
+		"id": "-1000006373",
+		"key": "wanted_intel_buy_realm",
+		"en|ch|tc|kr": "Royaume ({0:#,##0})"
+	},
+	{
+		"id": "-1000006374",
+		"key": "wanted_intel_buy_side",
+		"en|ch|tc|kr": "Camp, position ({0:#,##0})"
+	},
+	{
+		"id": "-1000006375",
+		"key": "wanted_intel_buy_hobbies",
+		"en|ch|tc|kr": "Passions ({0:#,##0})"
+	},
+	{
+		"id": "-1000006376",
+		"key": "wanted_intel_buy_traits",
+		"en|ch|tc|kr": "Traits ({0:#,##0})"
+	},
+	{
+		"id": "-1000006377",
+		"key": "wanted_intel_buy_skills",
+		"en|ch|tc|kr": "Techniques ({0:#,##0})"
+	},
+	{
+		"id": "-1000006378",
+		"key": "wanted_intel_buy_location",
+		"en|ch|tc|kr": "Dernière apparition ({0:#,##0})"
+	},
+	{
+		"id": "-1000006379",
+		"key": "wanted_intel_kind_name",
+		"en|ch|tc|kr": "le nom"
+	},
+	{
+		"id": "-1000006380",
+		"key": "wanted_intel_kind_realm",
+		"en|ch|tc|kr": "le royaume"
+	},
+	{
+		"id": "-1000006381",
+		"key": "wanted_intel_kind_side",
+		"en|ch|tc|kr": "le camp"
+	},
+	{
+		"id": "-1000006382",
+		"key": "wanted_intel_kind_hobbies",
+		"en|ch|tc|kr": "les passions"
+	},
+	{
+		"id": "-1000006383",
+		"key": "wanted_intel_kind_traits",
+		"en|ch|tc|kr": "les traits"
+	},
+	{
+		"id": "-1000006384",
+		"key": "wanted_intel_kind_skills",
+		"en|ch|tc|kr": "les techniques"
+	},
+	{
+		"id": "-1000006385",
+		"key": "wanted_intel_kind_location",
+		"en|ch|tc|kr": "où il a été vu"
+	},
+	{
+		"id": "-1000006386",
+		"key": "wanted_intel_location",
+		"en|ch|tc|kr": "{0} a été vu pour la dernière fois près de {1} ({2}, {3}), à {4} cases de vous."
+	},
+	{
+		"id": "-1000006387",
+		"key": "log_wanted_intel",
+		"en|ch|tc|kr": "Vous avez acheté {1} de {0} aux informateurs ({2:#,##0} pierres spirituelles)."
+	},
+	{
+		"id": "-1000006388",
+		"key": "wanted_intel_sect",
+		"en|ch|tc|kr": "Secte (membre de)"
+	},
+	{
+		"id": "-1000006389",
+		"key": "wanted_intel_place",
+		"en|ch|tc|kr": "Lieu (ville / secte où il se trouve)"
+	},
+	{
+		"id": "-1000006156",
+		"key": "wanted_post_rule",
+		"en|ch|tc|kr": "La récompense quitte maintenant le budget de la ville (avec les frais des mois choisis). Celui qui l'accepte traque la cible ; une récompense plus élevée hâte la chasse. Non réclamée à la fin de ses mois (ou si la cible meurt autrement) : remboursée."
+	},
+	{
+		"id": "-1000006308",
+		"key": "wanted_post_rule_personal",
+		"en|ch|tc|kr": "Vous payez maintenant une caution de {0}% de la récompense (gardée pour le chasseur) et les frais (gardés par la ville). Quand la cible est tuée, vous devez le reste au tueur : celui qui ne paie pas est recherché par le maître de la ville. Non réclamée à la fin de ses mois (ou si la cible meurt autrement) : la caution revient."
+	},
+	{
+		"id": "-1000006390",
+		"key": "wanted_intel_shop_btn",
+		"en|ch|tc|kr": "Acheter des renseignements"
+	},
+	{
+		"id": "-1000006391",
+		"key": "wanted_intel_shop_desc",
+		"en|ch|tc|kr": "Ce que les informateurs savent de {0} (vos pierres spirituelles : {1:#,##0})"
+	},
+	{
+		"id": "-1000006392",
+		"key": "wanted_intel_known",
+		"en|ch|tc|kr": "Connu : {0}"
+	},
+	{
+		"id": "-1000006393",
+		"key": "wanted_intel_who",
+		"en|ch|tc|kr": "Le cultivateur"
+	},
+	{
+		"id": "-1000006394",
+		"key": "wanted_intel_where",
+		"en|ch|tc|kr": "Lieu et camp"
+	},
+	{
+		"id": "-1000006395",
+		"key": "wanted_intel_fee_rule",
+		"en|ch|tc|kr": "Chercher dans une autre ville ou secte coûte x{0}. Au plus {1} cultivateurs, les plus proches d'abord."
+	},
+	{
+		"id": "-1000006396",
+		"key": "wanted_intel_location_need_name",
+		"en|ch|tc|kr": "Vu en dernier : achetez d'abord son nom"
 	}
 ]

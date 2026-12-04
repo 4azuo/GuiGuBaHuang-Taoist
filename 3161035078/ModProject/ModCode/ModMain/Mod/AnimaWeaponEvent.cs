@@ -33,8 +33,10 @@ namespace MOD_nE7UL2.Mod
         /// <summary>Row of the damage calculation window (DamageInfo): not an artifact, a value outside the game's enum.</summary>
         public const int DAMAGE_INFO_ROW = 1000;
         public static GameAnimaWeapon DamageInfoRow => (GameAnimaWeapon)DAMAGE_INFO_ROW;
-        /// <summary>Every binding row: the artifacts, then the damage calculation window.</summary>
-        public static GameAnimaWeapon[] BINDINGS => WEAPONS.Concat(new[] { DamageInfoRow }).ToArray();
+        /// <summary>Rows of the features of the quick panel (QuickFeatures ids, from 1001): values outside the game's enum.</summary>
+        public static GameAnimaWeapon[] FEATURES => QuickFeatures.All.Select(x => (GameAnimaWeapon)x.Id).ToArray();
+        /// <summary>Every binding row: the artifacts, the damage calculation window, the features.</summary>
+        public static GameAnimaWeapon[] BINDINGS => WEAPONS.Concat(new[] { DamageInfoRow }).Concat(FEATURES).ToArray();
         public const string ROW_PREFIX = "Taoist:Key:";
 
         /// <summary>Hotkey (KeyCode value) of the Bagua Jade (Pisces Pendant).</summary>
@@ -45,6 +47,8 @@ namespace MOD_nE7UL2.Mod
         public int DevilDemonKeyCode { get; set; }
         /// <summary>Hotkey (KeyCode value) of the damage calculation window (battle; default F9).</summary>
         public int DamageInfoKeyCode { get; set; } = DamageInfo.DEFAULT_KEY;
+        /// <summary>Hotkeys (KeyCode values) of the features of the quick panel, by QuickFeatures id (none by default).</summary>
+        public Dictionary<int, int> FeatureKeyCodes { get; set; } = new Dictionary<int, int>();
 
         [Newtonsoft.Json.JsonIgnore] public KeyCode PiscesPendantKey { get => (KeyCode)PiscesPendantKeyCode; set => PiscesPendantKeyCode = (int)value; }
         [Newtonsoft.Json.JsonIgnore] public KeyCode GodEyeKey { get => (KeyCode)GodEyeKeyCode; set => GodEyeKeyCode = (int)value; }
@@ -75,6 +79,7 @@ namespace MOD_nE7UL2.Mod
             if (w == GameAnimaWeapon.HootinEye) return GodEyeKey;
             if (w == GameAnimaWeapon.DevilDemon) return DevilDemonKey;
             if (w == DamageInfoRow) return DamageInfoKey;
+            if (QuickFeatures.IsFeature((int)w)) return FeatureKeyCodes.TryGetValue((int)w, out var k) ? (KeyCode)k : KeyCode.None;
             return KeyCode.None;
         }
 
@@ -84,6 +89,11 @@ namespace MOD_nE7UL2.Mod
             else if (w == GameAnimaWeapon.HootinEye) GodEyeKey = key;
             else if (w == GameAnimaWeapon.DevilDemon) DevilDemonKey = key;
             else if (w == DamageInfoRow) DamageInfoKey = key;
+            else if (QuickFeatures.IsFeature((int)w))
+            {
+                if (key == KeyCode.None) FeatureKeyCodes.Remove((int)w);
+                else FeatureKeyCodes[(int)w] = (int)key;
+            }
         }
 
         public static string WeaponName(GameAnimaWeapon w)
@@ -91,6 +101,7 @@ namespace MOD_nE7UL2.Mod
             if (w == GameAnimaWeapon.PiscesPendant) return GameTool.LS("newgame001");
             if (w == GameAnimaWeapon.HootinEye) return GameTool.LS("newgame002");
             if (w == DamageInfoRow) return GameTool.LS("dmginfo_hotkey");
+            if (QuickFeatures.IsFeature((int)w)) return QuickFeatures.Name((int)w);
             return GameTool.LS("newgame003");
         }
 
@@ -172,7 +183,8 @@ namespace MOD_nE7UL2.Mod
             var inBattle = GameHelper.IsInBattlle();
             if (inBattle) MonoTicksInBattle++;
             DamageInfo.Watch();   // window closed by Esc / X: the battle runs again (every frame: the battle may be paused)
-            if (PiscesPendantKey == KeyCode.None && GodEyeKey == KeyCode.None && DevilDemonKey == KeyCode.None && DamageInfoKey == KeyCode.None)
+            if (PiscesPendantKey == KeyCode.None && GodEyeKey == KeyCode.None && DevilDemonKey == KeyCode.None && DamageInfoKey == KeyCode.None
+                && (FeatureKeyCodes == null || FeatureKeyCodes.Count == 0))
                 return;
             if (IsTyping())
                 return;
@@ -205,6 +217,16 @@ namespace MOD_nE7UL2.Mod
                     return false;
                 DamageInfo.Toggle();
                 LastUse = "battle:DamageInfo";
+                return true;
+            }
+            if (QuickFeatures.IsFeature((int)w))
+            {
+                // a feature window: on the map only (not in a battle, a loading screen)
+                if (!GameHelper.IsInGame() || GameHelper.IsInBattlle() || GameHelper.IsLoadingScreen() || GameHelper.IsMaskScreen() || !g.ui.HasUI(UIType.MapMain))
+                    return false;
+                if (!QuickFeatures.Open((int)w))
+                    return false;
+                LastUse = $"map:feature{(int)w}";
                 return true;
             }
             if (!GameHelper.IsInGame() || !GodArtifactHelper.HasAnimaWeapon(w))
@@ -339,8 +361,9 @@ namespace MOD_nE7UL2.Mod
         /// game settings (same look and use: click, then press a key). Without the game settings open: plain buttons.
         /// Returns the next free row.
         /// </summary>
-        public int AddBindingRows(ModLib.Object.UICustomBase ui, int row, IEnumerable<GameAnimaWeapon> bindings = null, bool clear = true)
+        public int AddBindingRows(ModLib.Object.UICustomBase ui, int row, IEnumerable<GameAnimaWeapon> bindings = null, bool clear = true, int col = -1)
         {
+            if (col < 0) col = ui.MidCol;
             if (clear) rows.Clear();
             var template = BindingTemplate();
             foreach (var w in bindings ?? BINDINGS)
@@ -352,13 +375,13 @@ namespace MOD_nE7UL2.Mod
                     go.name = ROW_PREFIX + weapon;
                     var rt = go.GetComponent<RectTransform>();
                     rt.anchorMin = rt.anchorMax = new Vector2(0.5f, 0.5f);
-                    rt.anchoredPosition = new Vector2(ui.Columns[ui.MidCol], ui.Rows[row]);
+                    rt.anchoredPosition = new Vector2(ui.Columns[col], ui.Rows[row]);
                     SetupRow(go, weapon);
                     rows.Add(Tuple.Create(go, (int)weapon));
                 }
                 else
                 {
-                    ui.AddButton(ui.MidCol, row, () => StartCapture(weapon), "{0}").Size(300, 32).SetWork(new ModLib.Object.UIItemWork
+                    ui.AddButton(col, row, () => StartCapture(weapon), "{0}").Size(300, 32).SetWork(new ModLib.Object.UIItemWork
                     {
                         Formatter = ActionHelper.WTracedFunc<ModLib.Object.UIItemBase, object[]>(x => new object[] { $"{WeaponName(weapon)}:  {(Capturing == weapon ? "..." : KeyName(GetKey(weapon)))}" })
                     });

@@ -154,10 +154,10 @@
 	{
 		"id": "-1000013019",
 		"key": "merit_bounty_warn",
-		"en": "[icon:zhandouxiaoguo] Your karma is heavy: every year a righteous cultivator puts a bounty on you.",
-		"ch": "[icon:zhandouxiaoguo] 业障深重：每年都有正道修士悬赏于你。",
-		"tc": "[icon:zhandouxiaoguo] 業障深重：每年都有正道修士懸賞於你。",
-		"kr": "[icon:zhandouxiaoguo] 업장이 무겁다: 매년 정파 수사가 당신에게 현상금을 건다."
+		"en": "[icon:zhandouxiaoguo] Your karma is heavy: every year the righteous masters of the towns around you put a bounty on you (2 towns at Wicked, 4 at Damned).",
+		"ch": "[icon:zhandouxiaoguo] 你业障深重：每年周围城镇的正道城主都会悬赏你（恶业2座城，业障4座城）。",
+		"tc": "[icon:zhandouxiaoguo] 你業障深重：每年周圍城鎮的正道城主都會懸賞你（惡業2座城，業障4座城）。",
+		"kr": "[icon:zhandouxiaoguo] 업장이 무겁다: 매년 주변 마을의 정파 성주들이 너에게 현상금을 건다 (악업 2곳, 업장 4곳)."
 	},
 	{
 		"id": "-1000013020",
@@ -186,10 +186,10 @@
 	{
 		"id": "-1000013023",
 		"key": "merit_help",
-		"en": "Merit: kill beasts and evil cultivators, help people (encounters, donations). Karma: kill righteous ones, rob, walk away.",
-		"ch": "功德：斩妖除魔、诛杀邪修、济世救人（奇遇、捐赠）。业障：杀害正道、劫掠、见死不救。",
-		"tc": "功德：斬妖除魔、誅殺邪修、濟世救人（奇遇、捐贈）。業障：殺害正道、劫掠、見死不救。",
-		"kr": "공덕: 요수와 사파 수사를 베고, 사람을 돕는다 (기연, 기부). 업장: 정파를 죽이고, 약탈하고, 외면한다."
+		"en": "Merit: kill beasts and evil cultivators, help people (encounters, donations). Karma: kill righteous ones, rob, walk away; on the karma way beasts no longer count, your hits drain HP, but lightning strikes harder and the towns post bounties.",
+		"ch": "功德：斩杀妖兽与邪修，助人（奇遇、捐献）。业障：杀害正道、抢夺、见死不救；身负业障时斩杀妖兽不再计功德，攻击可吸取气血，但雷劫更猛，城镇会悬赏你。",
+		"tc": "功德：斬殺妖獸與邪修，助人（奇遇、捐獻）。業障：殺害正道、搶奪、見死不救；身負業障時斬殺妖獸不再計功德，攻擊可吸取氣血，但雷劫更猛，城鎮會懸賞你。",
+		"kr": "공덕: 요수와 사수를 처치하고 사람을 돕는다(기연, 기부). 업장: 정파를 죽이고, 약탈하고, 외면한다. 업장의 길에서는 요수 처치가 공덕이 되지 않고, 공격이 기혈을 흡수하지만, 뇌겁이 더 강해지고 마을들이 현상금을 건다."
 	},
 	{
 		"id": "-1000013024",
@@ -598,5 +598,13 @@
 		"ch": "剧情",
 		"tc": "劇情",
 		"kr": "이야기"
+	},
+	{
+		"id": "-1000013075",
+		"key": "merit_leech",
+		"en": "[icon:zhandouxiaoguo] Karma drain: your hits heal you by {0} % of the damage (at most {1} % of your max HP a hit).",
+		"ch": "[icon:zhandouxiaoguo] 业力吸取：你的攻击按伤害的{0}%恢复气血（每次最多为最大气血的{1}%）。",
+		"tc": "[icon:zhandouxiaoguo] 業力吸取：你的攻擊按傷害的{0}%恢復氣血（每次最多為最大氣血的{1}%）。",
+		"kr": "[icon:zhandouxiaoguo] 업력 흡수: 공격 피해의 {0}%만큼 기혈을 회복한다 (타격당 최대 기혈의 최대 {1}%)."
 	}
 ]

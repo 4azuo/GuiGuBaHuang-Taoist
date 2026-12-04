@@ -458,5 +458,70 @@
 		"id": "-1000008091",
 		"key": "ui_support_info",
 		"en|ch|tc|kr": "Eine ganz neue Kultivierungswelt: neu ausbalancierte Reiche, eine lebendige Wirtschaft, wachsende Sekten und Städte, Handlungsstränge, Handwerker, Körperverfeinerung... über Jahre gebaut und ausbalanciert. Deine Unterstützung bringt immer neue Inhalte."
+	},
+	{
+		"id": "-1000008094",
+		"key": "ui_quick_log",
+		"en|ch|tc|kr": "Taoist-Tagebuch"
+	},
+	{
+		"id": "-1000008097",
+		"key": "ui_quick_team",
+		"en|ch|tc|kr": "Team"
+	},
+	{
+		"id": "-1000008095",
+		"key": "ui_quick_donate",
+		"en|ch|tc|kr": "Spenden"
+	},
+	{
+		"id": "-1000008096",
+		"key": "ui_quick_scan",
+		"en|ch|tc|kr": "Umgebung absuchen"
+	},
+	{
+		"id": "-1000008098",
+		"key": "ui_quick_settings",
+		"en|ch|tc|kr": "Einstellungen"
+	},
+	{
+		"id": "-1000008099",
+		"key": "ui_quick_donated",
+		"en|ch|tc|kr": "Du hast an {0} gespendet: Verdienst +{1}."
+	},
+	{
+		"id": "-1000008100",
+		"key": "ui_quick_title",
+		"en|ch|tc|kr": "Taoist"
+	},
+	{
+		"id": "-1000008101",
+		"key": "ui_quick_ready",
+		"en|ch|tc|kr": "Bereit"
+	},
+	{
+		"id": "-1000008102",
+		"key": "ui_quick_need_town",
+		"en|ch|tc|kr": "Nur in einer Stadt"
+	},
+	{
+		"id": "-1000008103",
+		"key": "ui_quick_done_month",
+		"en|ch|tc|kr": "Diesen Monat erledigt"
+	},
+	{
+		"id": "-1000008104",
+		"key": "ui_quick_wounded",
+		"en|ch|tc|kr": "Geistessinn verletzt"
+	},
+	{
+		"id": "-1000008105",
+		"key": "ui_quick_no_team",
+		"en|ch|tc|kr": "Kein Teammitglied"
+	},
+	{
+		"id": "-1000008106",
+		"key": "ui_quick_off",
+		"en|ch|tc|kr": "Aus"
 	}
 ]

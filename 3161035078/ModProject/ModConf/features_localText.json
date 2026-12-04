@@ -978,10 +978,10 @@
   {
     "id": -1000006156,
     "key": "wanted_post_rule",
-    "en": "The reward leaves the town budget now. Hunters near the target come more often for higher rewards, less often the longer it stays at large. Unclaimed after 36 months (or if the target dies otherwise): refunded.",
-    "ch": "赏金立即从城镇预算中扣除。赏金越高，目标附近的赏金猎人来得越频繁；目标逍遥越久，来得越少。36个月内无人领取（或目标死于他因）则退还。",
-    "tc": "賞金立即從城鎮預算中扣除。賞金越高，目標附近的賞金獵人來得越頻繁；目標逍遙越久，來得越少。36個月內無人領取（或目標死於他因）則退還。",
-    "kr": "현상금은 즉시 마을 예산에서 나간다. 현상금이 높을수록 목표 주변의 현상금 사냥꾼이 더 자주 오고, 목표가 오래 숨을수록 덜 온다. 36개월 안에 아무도 받지 않으면(또는 목표가 다른 이유로 죽으면) 환불된다."
+    "en": "The reward leaves the town budget now (with the fee of the months chosen). The one who takes it hunts the target; higher rewards make the hunt come sooner. Unclaimed when its months end (or if the target dies otherwise): the reward is refunded.",
+    "ch": "赏金现在从城镇资金中扣除（连同所选月数的手续费）。接下悬赏的人会追杀目标；赏金越高，出手越快。期满无人领取（或目标死于他因）：退还赏金。",
+    "tc": "賞金現在從城鎮資金中扣除（連同所選月數的手續費）。接下懸賞的人會追殺目標；賞金越高，出手越快。期滿無人領取（或目標死於他因）：退還賞金。",
+    "kr": "현상금은 지금 마을 자금에서 빠진다 (선택한 개월 수의 수수료 포함). 현상금을 받은 자가 목표를 사냥하며, 현상금이 높을수록 빨리 나선다. 기한이 끝날 때까지 미수령 (또는 목표가 다른 이유로 사망): 현상금 환불."
   },
   {
     "id": -1000006157,
@@ -2114,10 +2114,10 @@
   {
     "id": -1000006308,
     "key": "wanted_post_rule_personal",
-    "en": "You pay now a deposit of {0:0}% of the reward (held for the hunter) and a fee of {1:0}% to the town (kept). When the target is killed you owe the rest to the killer: a poster who does not pay is wanted by the town master. Unclaimed after 36 months (or if the target dies otherwise): the deposit comes back.",
-    "ch": "你现在需支付赏金的{0:0}%作为押金（留给猎人）以及{1:0}%的手续费给城镇（不退）。目标被杀后，你须把余款付给击杀者：拒不支付者将被城主通缉。36个月内无人领取（或目标死于他因）则押金退还。",
-    "tc": "你現在需支付賞金的{0:0}%作為押金（留給獵人）以及{1:0}%的手續費給城鎮（不退）。目標被殺後，你須把餘款付給擊殺者：拒不支付者將被城主通緝。36個月內無人領取（或目標死於他因）則押金退還。",
-    "kr": "지금 현상금의 {0:0}%를 보증금(사냥꾼 몫으로 보관)으로, {1:0}%를 마을 수수료(환불 불가)로 낸다. 목표가 죽으면 나머지를 처치자에게 지불해야 한다: 지불하지 않으면 성주가 현상수배한다. 36개월 안에 아무도 받지 않으면(또는 목표가 다른 이유로 죽으면) 보증금이 돌아온다."
+    "en": "You pay now a deposit of {0}% of the reward (held for the hunter) and the fee (kept by the town). When the target is killed you owe the rest to the killer: a poster who does not pay is wanted by the town master. Unclaimed when its months end (or if the target dies otherwise): the deposit comes back.",
+    "ch": "你现在支付赏金{0}%的押金（为猎人保管）及手续费（归城镇所有）。目标被杀后，你须向击杀者支付余款：不付款的悬赏人会被城主通缉。期满无人领取（或目标死于他因）：退还押金。",
+    "tc": "你現在支付賞金{0}%的押金（為獵人保管）及手續費（歸城鎮所有）。目標被殺後，你須向擊殺者支付餘款：不付款的懸賞人會被城主通緝。期滿無人領取（或目標死於他因）：退還押金。",
+    "kr": "지금 현상금의 {0}%를 보증금(사냥꾼을 위해 보관)으로, 그리고 수수료(마을 소유)를 낸다. 목표가 죽으면 나머지를 처치자에게 빚진다: 지불하지 않는 의뢰인은 성주에게 수배된다. 기한이 끝날 때까지 미수령 (또는 목표가 다른 이유로 사망): 보증금 반환."
   },
   {
     "id": -1000006309,
@@ -2334,5 +2334,493 @@
     "ch": "{0}：你在城中攻击{1}，城主与守卫出手干预。城主会记住此事。",
     "tc": "{0}：你在城中攻擊{1}，城主與守衛出手干預。城主會記住此事。",
     "kr": "{0}: 마을 안에서 {1}을(를) 공격했다; 성주와 수비병들이 개입했다. 성주는 이 일을 기억할 것이다."
+  },
+  {
+    "id": -1000006336,
+    "key": "log_slicelife_level",
+    "en": "Slice of Life: level {0} completed; the next level begins now.",
+    "ch": "生活片段：完成第{0}级，下一级随即开始。",
+    "tc": "生活片段：完成第{0}級，下一級隨即開始。",
+    "kr": "생명의 조각: {0}단계 완료, 다음 단계가 바로 시작된다."
+  },
+  {
+    "id": -1000006337,
+    "key": "log_slicelife_locked",
+    "en": "Slice of Life: level {0} completed; the next level opens in year {1}.",
+    "ch": "生活片段：完成第{0}级，下一级将于第{1}年开启。",
+    "tc": "生活片段：完成第{0}級，下一級將於第{1}年開啟。",
+    "kr": "생명의 조각: {0}단계 완료, 다음 단계는 {1}년에 열린다."
+  },
+  {
+    "id": -1000006338,
+    "key": "log_challenge_level",
+    "en": "Challenge Master: level {0} completed.",
+    "ch": "挑战大师：完成第{0}级。",
+    "tc": "挑戰大師：完成第{0}級。",
+    "kr": "도전의 달인: {0}단계 완료."
+  },
+  {
+    "id": -1000006339,
+    "key": "log_slicelife_done",
+    "en": "Slice of Life: level {0} completed, the last one.",
+    "ch": "生活片段：完成第{0}级，已是最高级。",
+    "tc": "生活片段：完成第{0}級，已是最高級。",
+    "kr": "생명의 조각: 마지막 단계인 {0}단계 완료."
+  },
+  {
+    "id": -1000006340,
+    "key": "wanted_err_town",
+    "en": "Post a bounty at the bounty board of a town: it holds only in the town it is posted in.",
+    "ch": "请在城镇的悬赏榜发布悬赏：悬赏只在发布的城镇有效。",
+    "tc": "請在城鎮的懸賞榜發布懸賞：懸賞只在發布的城鎮有效。",
+    "kr": "마을의 현상금 게시판에서 현상금을 걸어라: 현상금은 건 마을에서만 유효하다."
+  },
+  {
+    "id": -1000006341,
+    "key": "wanted_months",
+    "en": "Months posted",
+    "ch": "悬赏月数",
+    "tc": "懸賞月數",
+    "kr": "게시 개월 수"
+  },
+  {
+    "id": -1000006342,
+    "key": "wanted_cost_town",
+    "en": "Cost now: {0:#,##0} from the budget (reward {1:#,##0} held, fee {2:#,##0})",
+    "ch": "现在花费：城镇资金{0:#,##0}（赏金{1:#,##0}冻结，手续费{2:#,##0}）",
+    "tc": "現在花費：城鎮資金{0:#,##0}（賞金{1:#,##0}凍結，手續費{2:#,##0}）",
+    "kr": "지금 비용: 마을 자금 {0:#,##0} (현상금 {1:#,##0} 예치, 수수료 {2:#,##0})"
+  },
+  {
+    "id": -1000006343,
+    "key": "wanted_cost_purse",
+    "en": "Cost now: {0:#,##0} spirit stones (deposit {1:#,##0}, fee {2:#,##0})",
+    "ch": "现在花费：{0:#,##0}灵石（押金{1:#,##0}，手续费{2:#,##0}）",
+    "tc": "現在花費：{0:#,##0}靈石（押金{1:#,##0}，手續費{2:#,##0}）",
+    "kr": "지금 비용: 영석 {0:#,##0} (보증금 {1:#,##0}, 수수료 {2:#,##0})"
+  },
+  {
+    "id": -1000006344,
+    "key": "wanted_post_rule_local",
+    "en": "The bounty holds only in {0}: only a cultivator standing there may take it (about one chance in ten a month, if someone there is strong and willing enough). Post in more towns to be hunted everywhere. Fee: {1:0.#} % of the reward + {2:0.#} % a month posted.",
+    "ch": "悬赏只在{0}有效：只有身在该城的修士才会接下（若城中有足够强且愿意的人，每月约一成机会）。想让目标处处被追杀，就到更多城镇悬赏。手续费：赏金的{1:0.#}% + 每月{2:0.#}%。",
+    "tc": "懸賞只在{0}有效：只有身在該城的修士才會接下（若城中有足夠強且願意的人，每月約一成機會）。想讓目標處處被追殺，就到更多城鎮懸賞。手續費：賞金的{1:0.#}% + 每月{2:0.#}%。",
+    "kr": "현상금은 {0}에서만 유효하다: 그곳에 있는 수사만 받는다 (충분히 강하고 의지가 있는 자가 있다면 매달 약 10%). 어디서나 쫓기게 하려면 여러 마을에 걸어라. 수수료: 현상금의 {1:0.#}% + 매달 {2:0.#}%."
+  },
+  {
+    "id": -1000006345,
+    "key": "wanted_detail_taker",
+    "en": "Taken by {0} ({1} months ago): on the trail.",
+    "ch": "已由{0}接下（{1}个月前）：正在追踪。",
+    "tc": "已由{0}接下（{1}個月前）：正在追蹤。",
+    "kr": "{0}이(가) 받았다 ({1}개월 전): 추적 중."
+  },
+  {
+    "id": -1000006346,
+    "key": "wanted_detail_open",
+    "en": "Open: nobody of the town has taken it yet.",
+    "ch": "未接：城中尚无人接下。",
+    "tc": "未接：城中尚無人接下。",
+    "kr": "미수락: 아직 마을의 누구도 받지 않았다."
+  },
+  {
+    "id": -1000006347,
+    "key": "log_wanted_taken",
+    "en": "{0} took your bounty on {1} in {2}.",
+    "ch": "{0}在{2}接下了你对{1}的悬赏。",
+    "tc": "{0}在{2}接下了你對{1}的懸賞。",
+    "kr": "{0}이(가) {2}에서 {1}에 대한 너의 현상금을 받았다."
+  },
+  {
+    "id": -1000006348,
+    "key": "log_wanted_taken_on_player",
+    "en": "{0} took the bounty on you in {2}: a hunter is on your trail.",
+    "ch": "{0}在{2}接下了对你的悬赏：有猎人在追踪你。",
+    "tc": "{0}在{2}接下了對你的懸賞：有獵人在追蹤你。",
+    "kr": "{0}이(가) {2}에서 너에 대한 현상금을 받았다: 사냥꾼이 너를 쫓는다."
+  },
+  {
+    "id": -1000006349,
+    "key": "log_wanted_dropped",
+    "en": "{0} gave up the bounty on {1} ({2}): it is open again.",
+    "ch": "{0}放弃了对{1}的悬赏（{2}）：悬赏重新开放。",
+    "tc": "{0}放棄了對{1}的懸賞（{2}）：懸賞重新開放。",
+    "kr": "{0}이(가) {1}에 대한 현상금을 포기했다 ({2}): 다시 열렸다."
+  },
+  {
+    "id": -1000006350,
+    "key": "wanted_intel_button",
+    "en": "Information commission",
+    "ch": "委托打探",
+    "tc": "委託打探",
+    "kr": "정보 의뢰"
+  },
+  {
+    "id": -1000006351,
+    "key": "wanted_intel_title",
+    "en": "Information commission",
+    "ch": "委托打探",
+    "tc": "委託打探",
+    "kr": "정보 의뢰"
+  },
+  {
+    "id": -1000006352,
+    "key": "wanted_intel_desc",
+    "en": "The informants of the town look for a cultivator by what you can tell of it. They only know what you could see yourself: a name never heard, a realm unfathomable or interests never told match nothing. Leave a field empty for any.",
+    "ch": "城中的线人会按你描述的信息寻找修士。他们只知道你自己能看到的：没听过的名字、深不可测的境界、未曾得知的爱好都无法匹配。留空表示不限。",
+    "tc": "城中的線人會按你描述的資訊尋找修士。他們只知道你自己能看到的：沒聽過的名字、深不可測的境界、未曾得知的愛好都無法匹配。留空表示不限。",
+    "kr": "마을의 정보원이 네가 말한 정보로 수사를 찾는다. 네가 직접 볼 수 있는 것만 안다: 들어본 적 없는 이름, 헤아릴 수 없는 경지, 알지 못한 취미는 일치하지 않는다. 비워 두면 제한 없음."
+  },
+  {
+    "id": -1000006353,
+    "key": "wanted_intel_name",
+    "en": "Name",
+    "ch": "姓名",
+    "tc": "姓名",
+    "kr": "이름"
+  },
+  {
+    "id": -1000006354,
+    "key": "wanted_intel_keyword",
+    "en": "Keyword (sect, description)",
+    "ch": "关键词（宗门、描述）",
+    "tc": "關鍵詞（宗門、描述）",
+    "kr": "키워드 (문파, 설명)"
+  },
+  {
+    "id": -1000006355,
+    "key": "wanted_intel_hobby",
+    "en": "Interest",
+    "ch": "爱好",
+    "tc": "愛好",
+    "kr": "취미"
+  },
+  {
+    "id": -1000006356,
+    "key": "wanted_intel_trait",
+    "en": "Trait",
+    "ch": "性格",
+    "tc": "性格",
+    "kr": "성격"
+  },
+  {
+    "id": -1000006357,
+    "key": "wanted_intel_side",
+    "en": "Standing",
+    "ch": "立场",
+    "tc": "立場",
+    "kr": "입장"
+  },
+  {
+    "id": -1000006358,
+    "key": "wanted_intel_realm",
+    "en": "Realm",
+    "ch": "境界",
+    "tc": "境界",
+    "kr": "경지"
+  },
+  {
+    "id": -1000006359,
+    "key": "wanted_intel_sex",
+    "en": "Sex",
+    "ch": "性别",
+    "tc": "性別",
+    "kr": "성별"
+  },
+  {
+    "id": -1000006360,
+    "key": "wanted_intel_any",
+    "en": "Any",
+    "ch": "不限",
+    "tc": "不限",
+    "kr": "무관"
+  },
+  {
+    "id": -1000006361,
+    "key": "wanted_intel_righteous",
+    "en": "Righteous",
+    "ch": "正道",
+    "tc": "正道",
+    "kr": "정파"
+  },
+  {
+    "id": -1000006362,
+    "key": "wanted_intel_neutral",
+    "en": "Neither",
+    "ch": "中立",
+    "tc": "中立",
+    "kr": "중립"
+  },
+  {
+    "id": -1000006363,
+    "key": "wanted_intel_demonic",
+    "en": "Demonic",
+    "ch": "魔道",
+    "tc": "魔道",
+    "kr": "마도"
+  },
+  {
+    "id": -1000006364,
+    "key": "wanted_intel_male",
+    "en": "Male",
+    "ch": "男",
+    "tc": "男",
+    "kr": "남"
+  },
+  {
+    "id": -1000006365,
+    "key": "wanted_intel_female",
+    "en": "Female",
+    "ch": "女",
+    "tc": "女",
+    "kr": "여"
+  },
+  {
+    "id": -1000006366,
+    "key": "wanted_intel_search",
+    "en": "Search ({0:#,##0} spirit stones)",
+    "ch": "打探（{0:#,##0}灵石）",
+    "tc": "打探（{0:#,##0}靈石）",
+    "kr": "탐색 (영석 {0:#,##0})"
+  },
+  {
+    "id": -1000006367,
+    "key": "wanted_intel_rule",
+    "en": "The fee goes to the town. Click a cultivator found to buy more about it.",
+    "ch": "费用归城镇所有。点击找到的修士可购买更多信息。",
+    "tc": "費用歸城鎮所有。點擊找到的修士可購買更多資訊。",
+    "kr": "수수료는 마을에 간다. 찾은 수사를 클릭하면 더 많은 정보를 살 수 있다."
+  },
+  {
+    "id": -1000006368,
+    "key": "wanted_intel_empty",
+    "en": "Tell the informants something to look for.",
+    "ch": "请告诉线人要找什么。",
+    "tc": "請告訴線人要找什麼。",
+    "kr": "정보원에게 찾을 것을 알려라."
+  },
+  {
+    "id": -1000006369,
+    "key": "wanted_intel_none",
+    "en": "The informants found nobody matching.",
+    "ch": "线人没有找到符合的人。",
+    "tc": "線人沒有找到符合的人。",
+    "kr": "정보원이 일치하는 자를 찾지 못했다."
+  },
+  {
+    "id": -1000006370,
+    "key": "wanted_intel_found",
+    "en": "The informants found {0} cultivators (the nearest first). Click one to buy information.",
+    "ch": "线人找到了{0}名修士（由近到远）。点击可购买信息。",
+    "tc": "線人找到了{0}名修士（由近到遠）。點擊可購買資訊。",
+    "kr": "정보원이 수사 {0}명을 찾았다 (가까운 순). 클릭하여 정보를 산다."
+  },
+  {
+    "id": -1000006371,
+    "key": "wanted_intel_shop",
+    "en": "Informants: information for sale",
+    "ch": "线人：出售情报",
+    "tc": "線人：出售情報",
+    "kr": "정보원: 판매 정보"
+  },
+  {
+    "id": -1000006372,
+    "key": "wanted_intel_buy_name",
+    "en": "Name ({0:#,##0})",
+    "ch": "姓名（{0:#,##0}）",
+    "tc": "姓名（{0:#,##0}）",
+    "kr": "이름 ({0:#,##0})"
+  },
+  {
+    "id": -1000006373,
+    "key": "wanted_intel_buy_realm",
+    "en": "Realm ({0:#,##0})",
+    "ch": "境界（{0:#,##0}）",
+    "tc": "境界（{0:#,##0}）",
+    "kr": "경지 ({0:#,##0})"
+  },
+  {
+    "id": -1000006374,
+    "key": "wanted_intel_buy_side",
+    "en": "Standing, position ({0:#,##0})",
+    "ch": "立场、身份（{0:#,##0}）",
+    "tc": "立場、身份（{0:#,##0}）",
+    "kr": "입장, 신분 ({0:#,##0})"
+  },
+  {
+    "id": -1000006375,
+    "key": "wanted_intel_buy_hobbies",
+    "en": "Interests ({0:#,##0})",
+    "ch": "爱好（{0:#,##0}）",
+    "tc": "愛好（{0:#,##0}）",
+    "kr": "취미 ({0:#,##0})"
+  },
+  {
+    "id": -1000006376,
+    "key": "wanted_intel_buy_traits",
+    "en": "Traits ({0:#,##0})",
+    "ch": "性格（{0:#,##0}）",
+    "tc": "性格（{0:#,##0}）",
+    "kr": "성격 ({0:#,##0})"
+  },
+  {
+    "id": -1000006377,
+    "key": "wanted_intel_buy_skills",
+    "en": "Skills ({0:#,##0})",
+    "ch": "功法（{0:#,##0}）",
+    "tc": "功法（{0:#,##0}）",
+    "kr": "공법 ({0:#,##0})"
+  },
+  {
+    "id": -1000006378,
+    "key": "wanted_intel_buy_location",
+    "en": "Where seen last ({0:#,##0})",
+    "ch": "最后出没地点（{0:#,##0}）",
+    "tc": "最後出沒地點（{0:#,##0}）",
+    "kr": "마지막 목격 장소 ({0:#,##0})"
+  },
+  {
+    "id": -1000006379,
+    "key": "wanted_intel_kind_name",
+    "en": "the name",
+    "ch": "姓名",
+    "tc": "姓名",
+    "kr": "이름"
+  },
+  {
+    "id": -1000006380,
+    "key": "wanted_intel_kind_realm",
+    "en": "the realm",
+    "ch": "境界",
+    "tc": "境界",
+    "kr": "경지"
+  },
+  {
+    "id": -1000006381,
+    "key": "wanted_intel_kind_side",
+    "en": "the standing",
+    "ch": "立场",
+    "tc": "立場",
+    "kr": "입장"
+  },
+  {
+    "id": -1000006382,
+    "key": "wanted_intel_kind_hobbies",
+    "en": "the interests",
+    "ch": "爱好",
+    "tc": "愛好",
+    "kr": "취미"
+  },
+  {
+    "id": -1000006383,
+    "key": "wanted_intel_kind_traits",
+    "en": "the traits",
+    "ch": "性格",
+    "tc": "性格",
+    "kr": "성격"
+  },
+  {
+    "id": -1000006384,
+    "key": "wanted_intel_kind_skills",
+    "en": "the skills",
+    "ch": "功法",
+    "tc": "功法",
+    "kr": "공법"
+  },
+  {
+    "id": -1000006385,
+    "key": "wanted_intel_kind_location",
+    "en": "where it was seen",
+    "ch": "出没地点",
+    "tc": "出沒地點",
+    "kr": "목격 장소"
+  },
+  {
+    "id": -1000006386,
+    "key": "wanted_intel_location",
+    "en": "{0} was seen last near {1} ({2}, {3}), {4} cells from you.",
+    "ch": "{0}最后出没于{1}附近（{2}, {3}），距你{4}格。",
+    "tc": "{0}最後出沒於{1}附近（{2}, {3}），距你{4}格。",
+    "kr": "{0}은(는) 마지막으로 {1} 근처 ({2}, {3})에서 목격되었다. 너와 {4}칸 거리."
+  },
+  {
+    "id": -1000006387,
+    "key": "log_wanted_intel",
+    "en": "You bought {1} of {0} from the informants ({2:#,##0} spirit stones).",
+    "ch": "你从线人处买到了{0}的{1}（{2:#,##0}灵石）。",
+    "tc": "你從線人處買到了{0}的{1}（{2:#,##0}靈石）。",
+    "kr": "정보원에게서 {0}의 {1}을(를) 샀다 (영석 {2:#,##0})."
+  },
+  {
+    "id": -1000006388,
+    "key": "wanted_intel_sect",
+    "en": "Sect (member of)",
+    "ch": "所属宗门",
+    "tc": "所屬宗門",
+    "kr": "소속 문파"
+  },
+  {
+    "id": -1000006389,
+    "key": "wanted_intel_place",
+    "en": "Place (town / sect it is in now)",
+    "ch": "所在地（目前所在城镇/宗门）",
+    "tc": "所在地（目前所在城鎮/宗門）",
+    "kr": "현재 위치 (마을 / 문파)"
+  },
+  {
+    "id": -1000006390,
+    "key": "wanted_intel_shop_btn",
+    "en": "Buy information",
+    "ch": "购买情报",
+    "tc": "購買情報",
+    "kr": "정보 구매"
+  },
+  {
+    "id": -1000006391,
+    "key": "wanted_intel_shop_desc",
+    "en": "What the informants know of {0} (your spirit stones: {1:#,##0})",
+    "ch": "线人所知关于{0}的情报（你的灵石：{1:#,##0}）",
+    "tc": "線人所知關於{0}的情報（你的靈石：{1:#,##0}）",
+    "kr": "정보원이 아는 {0}에 대한 정보 (너의 영석: {1:#,##0})"
+  },
+  {
+    "id": -1000006392,
+    "key": "wanted_intel_known",
+    "en": "Known: {0}",
+    "ch": "{0}：已知",
+    "tc": "{0}：已知",
+    "kr": "{0}: 알고 있음"
+  },
+  {
+    "id": -1000006393,
+    "key": "wanted_intel_who",
+    "en": "The cultivator",
+    "ch": "修士",
+    "tc": "修士",
+    "kr": "수사"
+  },
+  {
+    "id": -1000006394,
+    "key": "wanted_intel_where",
+    "en": "Where and standing",
+    "ch": "所在与立场",
+    "tc": "所在與立場",
+    "kr": "위치와 입장"
+  },
+  {
+    "id": -1000006395,
+    "key": "wanted_intel_fee_rule",
+    "en": "Searching another town or sect costs x{0}. At most {1} cultivators, the nearest first.",
+    "ch": "搜索其他城镇或宗门费用x{0}。最多{1}名修士，由近及远。",
+    "tc": "搜索其他城鎮或宗門費用x{0}。最多{1}名修士，由近及遠。",
+    "kr": "다른 마을이나 종문 검색은 비용 x{0}. 최대 {1}명, 가까운 순."
+  },
+  {
+    "id": -1000006396,
+    "key": "wanted_intel_location_need_name",
+    "en": "Where seen last: buy its name first",
+    "ch": "最后出现地点：需先购买其姓名",
+    "tc": "最後出現地點：需先購買其姓名",
+    "kr": "마지막 목격 장소: 먼저 이름을 구매하라"
   }
 ]

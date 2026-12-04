@@ -587,7 +587,7 @@
       "kind": "auto",
       "feature": "SliceLifeQuestEvent/ChallengeQuestEvent",
       "title": "Quest chains have a consistent state",
-      "description": "Quest chains: the slice-of-life quest (months without fighting) and the challenge quest (beat stronger opponents) keep a level and a current task. The test checks the saved state is consistent (levels in range, current task exists).",
+      "description": "Quest chains: the slice-of-life quest (months without fighting) and the challenge quest (beat stronger opponents) keep a level and a current task. The test checks the saved state is consistent (levels in range, current task exists). 6.5.3: a level completed creates the quest of the next level at once (Slice of Life: or logs the year it opens; Challenge: out of a battle), with a Taoist log; levels and lucks restored.",
       "preconditions": "Save loaded",
       "steps": [
         "Read quest levels and tasks"
@@ -1798,6 +1798,24 @@
       ]
     },
     {
+      "id": "TB-21",
+      "kind": "auto",
+      "feature": "MeritEvent",
+      "title": "Karma: the hits of the player drain HP in a battle",
+      "description": "6.5.3: on the karma way the hits drain HP (2 % of the damage a karma level, at most 1 % of the max HP a level a hit). With karma -3 and half its HP, the player hits its opponent in a duel: its HP rise, the drain is counted.",
+      "preconditions": "Save loaded, an NPC",
+      "steps": [
+        "Karma -3, start a duel",
+        "Half HP, hit the opponent",
+        "Win, back to the map, restore"
+      ],
+      "expected": [
+        "Damned",
+        "HP rose by the drain (at most 3 % of the max HP a hit)",
+        "Merit restored"
+      ]
+    },
+    {
       "id": "TG-55",
       "kind": "auto",
       "feature": "EncounterEvent",
@@ -2511,7 +2529,7 @@
       "kind": "auto",
       "feature": "MeritEvent",
       "title": "Merit: levels, bonuses, encounters, karma",
-      "description": "Merit is a path of good deeds. 6 levels (100 / 500 / 2,000 / 6,000 / 15,000 / 40,000 points) give attack +1 %, defense +1.5 % a level and Luck +1 every 2 levels; above the top the points become essence (+0.5 % attack and defense a step of 10,000, Luck +1 every 5 steps). Karma (below -100 / -500 / -2,000) gives attack +2 %, defense -2 % and Luck -1 a level, and a yearly bounty from a righteous cultivator from karma -2. The merit encounters: flood relief and plague in a town, beast raid outside towns.",
+      "description": "Merit is a path of good deeds. 6 levels (100 / 500 / 2,000 / 6,000 / 15,000 / 40,000 points) give attack +1 %, defense +1.5 % a level and Luck +1 every 2 levels; above the top the points become essence (+0.5 % attack and defense a step of 10,000, Luck +1 every 5 steps). Karma (below -100 / -500 / -2,000) gives attack +4 %, defense -2 % a level and a life drain, no Luck lost (6.5.3), lightning +15 % a level, and from karma -2 yearly bounties of the righteous masters of the towns around (2 towns, 4 at -3). The merit encounters: flood relief and plague in a town, beast raid outside towns.",
       "preconditions": "Save loaded (merit, Luck, money and bounties restored)",
       "steps": [
         "Merit 2,000, then above the top",
@@ -2524,7 +2542,7 @@
         "Level 3: Luck +1, attack +3 %, defense +4.5 %, reaching the unit; Taoist log; top: essence 2,000, Luck +3, lightning -30 %",
         "The window",
         "Merit +20 x grade, +15 x grade, -5 x grade; the encounter possible where the player is",
-        "Karma -2: Luck -2, lightning +20 %; a bounty on the player",
+        "Karma -2: Luck unchanged, lightning +30 %, attack +8 %, drain 4 %; bounties on the player in the towns around, Taoist log; the merit window shows the drain",
         "Merit, Luck, money, bounties restored"
       ],
       "promoVersion": "6.0.00",
@@ -3331,6 +3349,86 @@
         "Only sense and realm below; an equal sense slips past; 'Unknown cultivator' on the cards not greeted",
         "A stalker only for a precious item sold openly to a player found (reason MarketSellerShowUp), once",
         "Names hidden, silhouettes, no grade icon"
+      ]
+    },
+    {
+      "id": "TG-104",
+      "kind": "auto",
+      "feature": "WantedEvent",
+      "title": "Bounties of a town: months and fee, takers of the town, dropped",
+      "description": "6.5.3: a bounty holds only in its town. The player posts only in the town it stands in; the post window chooses the reward and the months (the fee is 5 % + 1 % a month of the reward) and shows the cost. A bounty expires after its months. Only a willing cultivator standing in the town takes it (its realm at least the target's, its nature willing): nobody of the town takes a bounty on a stronger target; only the taker is on the trail; a taker who no longer wants the target dead drops it (open again, logged). The town council tooltip has its text.",
+      "preconditions": "Save loaded, bounties on",
+      "steps": [
+        "Travel to a town with a bounty board",
+        "Open the post window",
+        "A purse bounty of 12 months",
+        "A town bounty taken by a cultivator of the town",
+        "A target stronger than the town",
+        "The wanted list details",
+        "The taker drops it",
+        "Restore"
+      ],
+      "expected": [
+        "The player posts in this town; tooltip text",
+        "Reward and months sliders, the rule and the fee a month",
+        "Deposit + fee of 12 months paid, the fee to the town; still posted at 11 months, expired at 12",
+        "All the willing ones stand in the town, none of a lower realm; taken, only the taker on the trail",
+        "Nobody takes it",
+        "The taker shown",
+        "Open again, Taoist log",
+        "Bounties and money restored"
+      ]
+    },
+    {
+      "id": "TG-105",
+      "kind": "auto",
+      "feature": "WantedEvent",
+      "title": "Information commission: search by what is seen (sect, place), buy information",
+      "description": "6.5.3: the bounty board has an information commission. Its window asks for name, keyword, interest, trait, sect, place, standing, realm and sex. With the hidden NPC info on, a search matches only what the player can see: the name of a stranger never greeted matches only once bought (then greeted); the sect of a member of hidden standing matches only once its standing is bought; a place lists everyone standing there (another town costs twice). The results open in the NPC search window as the player perceives them; a cultivator's NPC info sells what is hidden (a piece bought shows from then on) and where it was seen.",
+      "preconditions": "Save loaded, a town with a bounty board",
+      "steps": [
+        "Travel, hidden NPC info on",
+        "Open the bounty board, click the commission",
+        "Search a stranger's name, buy it",
+        "Search a sect, buy a standing",
+        "Search a place, open the results",
+        "Open a result's NPC info, buy its interests",
+        "Buy its location",
+        "Restore"
+      ],
+      "expected": [
+        "A stranger found",
+        "The window with every field",
+        "No match until bought, found after",
+        "Hidden member not found, found after",
+        "Everyone standing there; far town x2; the list masked",
+        "Sale buttons; interests shown after",
+        "Message and Taoist log",
+        "Concealment, intel, money restored"
+      ]
+    },
+    {
+      "id": "TG-106",
+      "kind": "auto",
+      "feature": "QuickPanelEvent",
+      "title": "Taoist panel of the map: rows and states, fold / unfold, a click, hotkeys in Taoist Settings",
+      "description": "6.5.3: a panel at the right edge of the world map: a row per feature on, 'Ready' or greyed with the reason it cannot be used now (Donate: in a town only, once a month); a greyed row and its hotkey do nothing. Folded by its title, no row; a click on a row opens its window. A feature hotkey opens its window on the map and shows on its row; Taoist Settings has the feature hotkeys in its right column.",
+      "preconditions": "World map",
+      "steps": [
+        "Panel open",
+        "Panel closed",
+        "Click 'Taoist log'",
+        "Bind F7 to the log, use it",
+        "Open Feature hotkeys",
+        "Restore"
+      ],
+      "expected": [
+        "A button per feature on, toggle 'close'",
+        "No feature button, toggle 'open'",
+        "The log window",
+        "The log window opens by the hotkey",
+        "A row per feature, F7 shown",
+        "Panel state and keys restored"
       ]
     },
     {

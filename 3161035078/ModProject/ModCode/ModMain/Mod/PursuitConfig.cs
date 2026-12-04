@@ -55,6 +55,15 @@ namespace MOD_nE7UL2.Mod
             public double HunterDeath { get; set; } = 0.2;
             public double DeathMin { get; set; } = 0.02;
             public double DeathMax { get; set; } = 0.95;
+            /// <summary>6.5.3: a bounty is taken only by a cultivator standing in its town: AcceptRate % a month that one of
+            /// the willing ones there takes it (never one of a realm under the target's; a rich one - money over
+            /// RichFactor x the reward - only for the glory: Glory Hound, Power-hungry, Vengeful).</summary>
+            public double AcceptRate { get; set; } = 10;
+            public double RichFactor { get; set; } = 20;
+            /// <summary>6.5.3: the poster chooses how long the bounty stays (MinMonths..ExpireMonths); the fee grows with it:
+            /// FeeRate + FeeMonthRate a month of the reward (a town's bounty: the fee leaves the budget).</summary>
+            public int MinMonths { get; set; } = 3;
+            public double FeeMonthRate { get; set; } = 0.01;
         }
 
         public class _TownLaw

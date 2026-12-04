@@ -110,11 +110,6 @@
 		"en|ch|tc|kr": "[icon:shengwang] Chaque mois, les cultivateurs proches : justes {0:+0;-0;0}, maléfiques {1:+0;-0;0} (amitié ; sous zéro : haine)"
 	},
 	{
-		"id": "-1000013019",
-		"key": "merit_bounty_warn",
-		"en|ch|tc|kr": "[icon:zhandouxiaoguo] Votre karma est lourd : chaque année un cultivateur juste met votre tête à prix."
-	},
-	{
 		"id": "-1000013020",
 		"key": "merit_level_line",
 		"en|ch|tc|kr": "{0} : {1:#,##0} - [icon:gongji] attaque {2:+0.#;-0.#;0} %, [icon:fangyu] défense {3:+0.#;-0.#;0} %, [icon:xingyun] Chance {4:+0;-0;0}"
@@ -128,11 +123,6 @@
 		"id": "-1000013022",
 		"key": "merit_donate_done",
 		"en|ch|tc|kr": "Vous avez déjà fait un don ce mois-ci."
-	},
-	{
-		"id": "-1000013023",
-		"key": "merit_help",
-		"en|ch|tc|kr": "Mérite : tuer des bêtes et des cultivateurs maléfiques, aider les gens (rencontres, dons). Karma : tuer des justes, voler, passer son chemin."
 	},
 	{
 		"id": "-1000013024",
@@ -373,5 +363,20 @@
 		"id": "-1000013074",
 		"key": "merit_story",
 		"en|ch|tc|kr": "une histoire"
+	},
+	{
+		"id": "-1000013019",
+		"key": "merit_bounty_warn",
+		"en|ch|tc|kr": "[icon:zhandouxiaoguo] Votre karma est lourd : chaque année, les maîtres justes des villes alentour mettent votre tête à prix (2 villes à Mauvais, 4 à Damné)."
+	},
+	{
+		"id": "-1000013023",
+		"key": "merit_help",
+		"en|ch|tc|kr": "Mérite : tuez des bêtes et des cultivateurs maléfiques, aidez les gens (rencontres, dons). Karma : tuez des justes, volez, détournez-vous ; sur la voie du karma les bêtes ne comptent plus, vos coups drainent les PV, mais la foudre frappe plus fort et les villes mettent votre tête à prix."
+	},
+	{
+		"id": "-1000013075",
+		"key": "merit_leech",
+		"en|ch|tc|kr": "[icon:zhandouxiaoguo] Drain karmique : vos coups vous soignent de {0} % des dégâts (au plus {1} % de vos PV max par coup)."
 	}
 ]

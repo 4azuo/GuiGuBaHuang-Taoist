@@ -2,7 +2,7 @@
 
 `3161035078/ModProject/ModCode/ModMain/Mod/AnimaWeaponEvent.cs` - cache key `ModConst.ANIMA_WEAPON_EVENT` (Global cache, works everywhere) - group: UI
 
-Several divine artifacts at once (from [NewGameEvent](NewGameEvent.md), the trainer...): the game draws all their buttons at the same place and has one artifact key only. This event lays the buttons side by side and gives each artifact its own hotkey. It also holds the hotkey of the damage calculation window ([DamageInfo](DamageInfo.md)).
+Several divine artifacts at once (from [NewGameEvent](NewGameEvent.md), the trainer...): the game draws all their buttons at the same place and has one artifact key only. This event lays the buttons side by side and gives each artifact its own hotkey. It also holds the hotkey of the damage calculation window ([DamageInfo](DamageInfo.md)) and, since 6.5.3, the hotkeys of the features of the map panel (`FeatureKeyCodes`: feature id -> key; a key opens its feature on the world map only, `QuickFeatures.Open`; [QuickPanelEvent](QuickPanelEvent.md)).
 
 ## Saved data (global, all saves)
 

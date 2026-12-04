@@ -2,10 +2,10 @@
 	{
 		"id": "420041110",
 		"key": "townmaster420041110desc",
-		"en": "townmaster420041110desc",
-		"ch": "townmaster420041110desc",
-		"tc": "townmaster420041110desc",
-		"kr": "townmaster420041110desc"
+		"en": "A seat on the council of a town (its master or one of its guardians). Council members keep the town safe and set its taxes; while in their town they are fully healed every month, and every year they are paid a salary from the town budget.",
+		"ch": "城镇议会的一员（镇长或守护者之一）。议会成员守护城镇、制定税率；身处本镇时每月完全恢复，每年从城镇财库领取俸禄。",
+		"tc": "城鎮議會的一員（鎮長或守護者之一）。議會成員守護城鎮、制定稅率；身處本鎮時每月完全恢復，每年從城鎮財庫領取俸祿。",
+		"kr": "마을 의회의 일원(촌장 또는 수호자 중 하나). 의회 구성원은 마을을 지키고 세율을 정한다. 자기 마을에 있으면 매달 완전히 회복되며, 매년 마을 금고에서 봉급을 받는다."
 	},
 	{
 		"id": "420041111",

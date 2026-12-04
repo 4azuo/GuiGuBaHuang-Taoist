@@ -1,5 +1,6 @@
 ﻿using Microsoft.VisualStudio.TestTools.UnitTesting;
 using MOD_nE7UL2.Mod;
+using ModLib.Enum;
 using System;
 using System.Collections.Generic;
 using System.IO;
@@ -263,13 +264,13 @@ namespace UnitTests.Taoist
             Check.Eq(0.06, Math.Round(MeritEvent.AtkRate(6, 0), 4), "attack +6 % at the top");
             Check.Eq(0.07, Math.Round(MeritEvent.AtkRate(6, 2), 4), "essence 2 steps: +1 %");
             Check.Eq(0.09, Math.Round(MeritEvent.DefRate(6, 0), 4), "defense +9 % at the top");
-            Check.Eq(0.06, Math.Round(MeritEvent.AtkRate(-3, 0), 4), "karma: attack +6 %");
+            Check.Eq(0.12, Math.Round(MeritEvent.AtkRate(-3, 0), 4), "karma: attack +12 % (4 % a level)");
             Check.Eq(-0.06, Math.Round(MeritEvent.DefRate(-3, 0), 4), "karma: defense -6 %");
             Check.Eq(3, MeritEvent.LuckOf(6, 0), "Luck +3 at the top");
             Check.Eq(5, MeritEvent.LuckOf(6, 10), "10 essence steps: Luck +2 more");
-            Check.Eq(-2, MeritEvent.LuckOf(-2, 0), "karma: Luck -2");
+            Check.Eq(0, MeritEvent.LuckOf(-2, 0), "karma: no Luck lost (6.5.3)");
             Check.Eq(0.7, Math.Round(MeritEvent.LightningRateOf(6), 4), "lightning -30 % at the top");
-            Check.Eq(1.3, Math.Round(MeritEvent.LightningRateOf(-3), 4), "lightning +30 % for heavy karma");
+            Check.Eq(1.45, Math.Round(MeritEvent.LightningRateOf(-3), 4), "lightning +45 % for heavy karma");
             Check.Eq(8, MeritEvent.IntimOf(4, true), "righteous NPC: +2 a level");
             Check.Eq(-4, MeritEvent.IntimOf(4, false), "evil NPC: -1 a level");
             Check.Eq(4, MeritEvent.IntimOf(-2, false), "karma: evil NPC likes it");
@@ -282,7 +283,13 @@ namespace UnitTests.Taoist
             Check.Eq(3, MeritEvent.AtkBonus(15, 3, 0), "level 3, attack 15: +3");
             Check.Eq(33, MeritEvent.AtkBonus(1000, 3, 0), "level 3, attack 1,000: +30 +3");
             Check.Eq(-63, MeritEvent.DefBonus(1000, -3, 0), "karma -3, defense 1,000: -60 -3");
-            Check.Eq(66, MeritEvent.AtkBonus(1000, -3, 0), "karma -3, attack 1,000: +60 +6");
+            Check.Eq(129, MeritEvent.AtkBonus(1000, -3, 0), "karma -3, attack 1,000: +120 +9");
+            // karma leech: 2 % of the damage a level, at most 1 % of the max HP a level a hit; none on the merit way
+            Check.Eq(60L, MeritEvent.LeechOf(-3, 1000, 100000), "karma -3: 6 % of a hit of 1,000");
+            Check.Eq(300L, MeritEvent.LeechOf(-3, 100000, 10000), "karma -3: at most 3 % of the max HP");
+            Check.Eq(0L, MeritEvent.LeechOf(2, 1000, 100000), "merit: no leech");
+            Check.Eq(4, MeritEvent.KarmaBountyTowns(-3), "karma -3: wanted in 4 towns");
+            Check.Eq(0, MeritEvent.KarmaBountyTowns(-1), "karma -1: no bounty");
             // the world: town wars, gifts and revenge, town growth, the massacre
             Check.Eq(15, MeritEvent.TownWarMerit(true, 5), "defending a town: +3 x grade");
             Check.Eq(-15, MeritEvent.TownWarMerit(false, 5), "attacking a town: -3 x grade");
@@ -479,6 +486,32 @@ namespace UnitTests.Taoist
             Check.Eq(0.5, WantedEvent.DeathOf(WantedEvent.TARGET_DEATH, 100, 100), 0.0001, "a target beaten by an even hunter: 50 %");
             Check.Eq(0.2, WantedEvent.DeathOf(WantedEvent.HUNTER_DEATH, 100, 100), 0.0001, "a hunter beaten by an even target: 20 %");
             Check.Eq(0.95, WantedEvent.DeathOf(WantedEvent.TARGET_DEATH, 100000, 1), 0.0001, "at most 95 %");
+        }
+
+        [TestMethod, Description("WantedEvent (6.5.3): the fee grows 1 % of the reward a month posted; who takes a bounty (realm, nature, money); the price of the information commission")]
+        public void Wanted_TakersAndIntel()
+        {
+            Check.Eq(170, WantedEvent.Fee(1000, 12), "a year posted: 5 % + 12 x 1 %");
+            Check.Eq(470, WantedEvent.PersonalCost(1000, 12), "deposit + the fee of a year");
+            Check.Eq(1170L, WantedEvent.TownCost(1000, 12), "a town's bounty: the reward held + the fee");
+            Check.Eq(1000L, WantedEvent.TownCost(1000, 0), "an NPC master's bounty: no fee");
+            const int mid = (int)UnitTraitEnum.Middle_Way, kind = (int)UnitTraitEnum.Kind, carefree = (int)UnitTraitEnum.Carefree, glory = (int)UnitTraitEnum.Glory_Hound;
+            Check.Eq(true, WantedEvent.WouldAccept(mid, 0, 0, 0, 0, 10, 10, 0, 1000), "an even realm, middle way: takes it");
+            Check.Eq(false, WantedEvent.WouldAccept(mid, 0, 0, 0, 0, 9, 10, 0, 1000), "a target of a higher realm: refused");
+            Check.Eq(false, WantedEvent.WouldAccept(kind, 0, 0, 0, 0, 10, 5, 0, 1000), "a kind heart: not on a target that is not evil");
+            Check.Eq(true, WantedEvent.WouldAccept(kind, 0, 0, 0, -1, 10, 5, 0, 1000), "a kind heart: on an evil one");
+            Check.Eq(false, WantedEvent.WouldAccept(mid, 0, 0, 1, 1, 10, 5, 0, 1000), "righteous never on righteous");
+            Check.Eq(false, WantedEvent.WouldAccept(mid, carefree, 0, 0, 0, 10, 5, 0, 1000), "Carefree never bothers");
+            Check.Eq(false, WantedEvent.WouldAccept(mid, 0, 0, 0, 0, 10, 5, 30000, 1000), "rich: not for the money");
+            Check.Eq(true, WantedEvent.WouldAccept(mid, glory, 0, 0, 0, 10, 5, 30000, 1000), "rich but a Glory Hound: for the glory");
+            Check.Eq(2, WantedEvent.AcceptWeight(glory, 0), "glory: twice as often");
+            Check.Eq(1, WantedEvent.AcceptWeight(0, 0), "others: once");
+            Check.Eq(600L, WantedEvent.IntelPriceOf(100, 6, 0), "skills: weight 6");
+            Check.Eq(200L, WantedEvent.IntelPriceOf(100, 1, 3), "3 realm steps above the player: x2");
+            Check.Eq(100L, WantedEvent.IntelPriceOf(100, 1, -5), "below the player: no discount");
+            Check.Eq(true, WantedEvent.TextMatches("", new[] { "x" }), "an empty query matches");
+            Check.Eq(true, WantedEvent.TextMatches("li", new[] { "Wang", "Li Mei" }), "a part, case ignored");
+            Check.Eq(false, WantedEvent.TextMatches("zhao", new[] { "Wang", null }), "no match");
         }
 
         [TestMethod, Description("QiCulEvent transfers (6.5.0): strain by the reserve, scheme / empowerment / backfire / detection chances, the outcome picked before and after the transfer")]

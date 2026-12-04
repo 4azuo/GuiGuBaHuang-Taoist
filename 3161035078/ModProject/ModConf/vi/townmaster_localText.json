@@ -1,10 +1,5 @@
 [
 	{
-		"id": "420041110",
-		"key": "townmaster420041110desc",
-		"en|ch|tc|kr": "townmaster420041110desc"
-	},
-	{
 		"id": "420041111",
 		"key": "townmaster420041111",
 		"en|ch|tc|kr": "Chủ thị trấn"
@@ -53,5 +48,10 @@
 		"id": "420041150",
 		"key": "townmaster420041120",
 		"en|ch|tc|kr": "Nhận ấn"
+	},
+	{
+		"id": "420041110",
+		"key": "townmaster420041110desc",
+		"en|ch|tc|kr": "Một ghế trong hội đồng thành (thành chủ hoặc hộ vệ). Thành viên hội đồng giữ yên thành và định thuế; khi ở trong thành họ được hồi phục hoàn toàn mỗi tháng, và mỗi năm nhận bổng lộc từ ngân khố."
 	}
 ]

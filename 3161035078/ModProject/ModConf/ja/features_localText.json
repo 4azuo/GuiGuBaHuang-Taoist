@@ -1315,19 +1315,9 @@
 		"en|ch|tc|kr": "子獣は食べ終えるとあなたの手をなめ、足を引きずりながら茂みへ消えた。それ以上何も起こらないが、心が少し軽くなった。"
 	},
 	{
-		"id": "-1000006156",
-		"key": "wanted_post_rule",
-		"en|ch|tc|kr": "賞金は今すぐ町の予算から支払われる。賞金が高いほど標的の近くの賞金稼ぎがよく現れ、標的が長く逃げ延びるほど現れにくくなる。36か月受け取られなければ（または標的が他の理由で死ねば）返金される。"
-	},
-	{
 		"id": "-1000006307",
 		"key": "wanted_post_purse",
 		"en|ch|tc|kr": "所持霊石：{0:#,##0} — 最低賞金：{1:#,##0}"
-	},
-	{
-		"id": "-1000006308",
-		"key": "wanted_post_rule_personal",
-		"en|ch|tc|kr": "今、賞金の{0:0}%を保証金（賞金稼ぎのために預かる）として、{1:0}%を手数料として町に支払う（返金なし）。標的が討たれたら、残りを討った者に支払わねばならない。支払わない者は町の主に指名手配される。36か月受け取られなければ（または標的が他の理由で死ねば）保証金は戻る。"
 	},
 	{
 		"id": "-1000006309",
@@ -1458,5 +1448,320 @@
 		"id": "-1000006335",
 		"key": "log_town_law",
 		"en|ch|tc|kr": "{0}：町の中で{1}を襲った。町の主と守衛が介入した。町の主はこのことを忘れないだろう。"
+	},
+	{
+		"id": "-1000006336",
+		"key": "log_slicelife_level",
+		"en|ch|tc|kr": "日常の暮らし：レベル{0}達成。次のレベルが今始まります。"
+	},
+	{
+		"id": "-1000006337",
+		"key": "log_slicelife_locked",
+		"en|ch|tc|kr": "日常の暮らし：レベル{0}達成。次のレベルは{1}年目に開放されます。"
+	},
+	{
+		"id": "-1000006338",
+		"key": "log_challenge_level",
+		"en|ch|tc|kr": "挑戦者：レベル{0}達成。"
+	},
+	{
+		"id": "-1000006339",
+		"key": "log_slicelife_done",
+		"en|ch|tc|kr": "日常の暮らし：レベル{0}達成、最後のレベルです。"
+	},
+	{
+		"id": "-1000006340",
+		"key": "wanted_err_town",
+		"en|ch|tc|kr": "町の懸賞掲示板で懸賞を出してください。懸賞は出した町でのみ有効です。"
+	},
+	{
+		"id": "-1000006341",
+		"key": "wanted_months",
+		"en|ch|tc|kr": "掲示月数"
+	},
+	{
+		"id": "-1000006342",
+		"key": "wanted_cost_town",
+		"en|ch|tc|kr": "費用：町の資金から{0:#,##0}（賞金{1:#,##0}を預かり、手数料{2:#,##0}）"
+	},
+	{
+		"id": "-1000006343",
+		"key": "wanted_cost_purse",
+		"en|ch|tc|kr": "費用：霊石{0:#,##0}（保証金{1:#,##0}、手数料{2:#,##0}）"
+	},
+	{
+		"id": "-1000006344",
+		"key": "wanted_post_rule_local",
+		"en|ch|tc|kr": "懸賞は{0}でのみ有効です。そこにいる修士だけが引き受けます（十分に強く、その気のある者がいれば毎月約1割）。標的をどこでも追わせたいなら、多くの町で懸賞を出しましょう。手数料：賞金の{1:0.#}% ＋ 1か月ごとに{2:0.#}%。"
+	},
+	{
+		"id": "-1000006345",
+		"key": "wanted_detail_taker",
+		"en|ch|tc|kr": "{0}が引き受けた（{1}か月前）：追跡中。"
+	},
+	{
+		"id": "-1000006346",
+		"key": "wanted_detail_open",
+		"en|ch|tc|kr": "未受注：町の誰もまだ引き受けていない。"
+	},
+	{
+		"id": "-1000006347",
+		"key": "log_wanted_taken",
+		"en|ch|tc|kr": "{0}が{2}で{1}へのあなたの懸賞を引き受けた。"
+	},
+	{
+		"id": "-1000006348",
+		"key": "log_wanted_taken_on_player",
+		"en|ch|tc|kr": "{0}が{2}であなたへの懸賞を引き受けた：追っ手があなたを追っている。"
+	},
+	{
+		"id": "-1000006349",
+		"key": "log_wanted_dropped",
+		"en|ch|tc|kr": "{0}が{1}への懸賞を放棄した（{2}）：再び受注可能になった。"
+	},
+	{
+		"id": "-1000006350",
+		"key": "wanted_intel_button",
+		"en|ch|tc|kr": "情報収集の依頼"
+	},
+	{
+		"id": "-1000006351",
+		"key": "wanted_intel_title",
+		"en|ch|tc|kr": "情報収集の依頼"
+	},
+	{
+		"id": "-1000006352",
+		"key": "wanted_intel_desc",
+		"en|ch|tc|kr": "町の情報屋が、あなたが伝えられる特徴で修士を探します。彼らが知るのはあなた自身が見られたことだけです。聞いたことのない名前、計り知れない境界、知らない趣味は一致しません。空欄は指定なし。"
+	},
+	{
+		"id": "-1000006353",
+		"key": "wanted_intel_name",
+		"en|ch|tc|kr": "名前"
+	},
+	{
+		"id": "-1000006354",
+		"key": "wanted_intel_keyword",
+		"en|ch|tc|kr": "キーワード（宗門、説明）"
+	},
+	{
+		"id": "-1000006355",
+		"key": "wanted_intel_hobby",
+		"en|ch|tc|kr": "趣味"
+	},
+	{
+		"id": "-1000006356",
+		"key": "wanted_intel_trait",
+		"en|ch|tc|kr": "性格"
+	},
+	{
+		"id": "-1000006357",
+		"key": "wanted_intel_side",
+		"en|ch|tc|kr": "立場"
+	},
+	{
+		"id": "-1000006358",
+		"key": "wanted_intel_realm",
+		"en|ch|tc|kr": "境界"
+	},
+	{
+		"id": "-1000006359",
+		"key": "wanted_intel_sex",
+		"en|ch|tc|kr": "性別"
+	},
+	{
+		"id": "-1000006360",
+		"key": "wanted_intel_any",
+		"en|ch|tc|kr": "指定なし"
+	},
+	{
+		"id": "-1000006361",
+		"key": "wanted_intel_righteous",
+		"en|ch|tc|kr": "正道"
+	},
+	{
+		"id": "-1000006362",
+		"key": "wanted_intel_neutral",
+		"en|ch|tc|kr": "中立"
+	},
+	{
+		"id": "-1000006363",
+		"key": "wanted_intel_demonic",
+		"en|ch|tc|kr": "魔道"
+	},
+	{
+		"id": "-1000006364",
+		"key": "wanted_intel_male",
+		"en|ch|tc|kr": "男"
+	},
+	{
+		"id": "-1000006365",
+		"key": "wanted_intel_female",
+		"en|ch|tc|kr": "女"
+	},
+	{
+		"id": "-1000006366",
+		"key": "wanted_intel_search",
+		"en|ch|tc|kr": "検索（霊石{0:#,##0}）"
+	},
+	{
+		"id": "-1000006367",
+		"key": "wanted_intel_rule",
+		"en|ch|tc|kr": "手数料は町に入ります。見つかった修士をクリックすると、さらに情報を買えます。"
+	},
+	{
+		"id": "-1000006368",
+		"key": "wanted_intel_empty",
+		"en|ch|tc|kr": "情報屋に何を探すか伝えてください。"
+	},
+	{
+		"id": "-1000006369",
+		"key": "wanted_intel_none",
+		"en|ch|tc|kr": "情報屋は該当者を見つけられなかった。"
+	},
+	{
+		"id": "-1000006370",
+		"key": "wanted_intel_found",
+		"en|ch|tc|kr": "情報屋は修士を{0}人見つけた（近い順）。クリックして情報を買えます。"
+	},
+	{
+		"id": "-1000006371",
+		"key": "wanted_intel_shop",
+		"en|ch|tc|kr": "情報屋：売り物の情報"
+	},
+	{
+		"id": "-1000006372",
+		"key": "wanted_intel_buy_name",
+		"en|ch|tc|kr": "名前（{0:#,##0}）"
+	},
+	{
+		"id": "-1000006373",
+		"key": "wanted_intel_buy_realm",
+		"en|ch|tc|kr": "境界（{0:#,##0}）"
+	},
+	{
+		"id": "-1000006374",
+		"key": "wanted_intel_buy_side",
+		"en|ch|tc|kr": "立場・身分（{0:#,##0}）"
+	},
+	{
+		"id": "-1000006375",
+		"key": "wanted_intel_buy_hobbies",
+		"en|ch|tc|kr": "趣味（{0:#,##0}）"
+	},
+	{
+		"id": "-1000006376",
+		"key": "wanted_intel_buy_traits",
+		"en|ch|tc|kr": "性格（{0:#,##0}）"
+	},
+	{
+		"id": "-1000006377",
+		"key": "wanted_intel_buy_skills",
+		"en|ch|tc|kr": "功法（{0:#,##0}）"
+	},
+	{
+		"id": "-1000006378",
+		"key": "wanted_intel_buy_location",
+		"en|ch|tc|kr": "最後に見かけた場所（{0:#,##0}）"
+	},
+	{
+		"id": "-1000006379",
+		"key": "wanted_intel_kind_name",
+		"en|ch|tc|kr": "名前"
+	},
+	{
+		"id": "-1000006380",
+		"key": "wanted_intel_kind_realm",
+		"en|ch|tc|kr": "境界"
+	},
+	{
+		"id": "-1000006381",
+		"key": "wanted_intel_kind_side",
+		"en|ch|tc|kr": "立場"
+	},
+	{
+		"id": "-1000006382",
+		"key": "wanted_intel_kind_hobbies",
+		"en|ch|tc|kr": "趣味"
+	},
+	{
+		"id": "-1000006383",
+		"key": "wanted_intel_kind_traits",
+		"en|ch|tc|kr": "性格"
+	},
+	{
+		"id": "-1000006384",
+		"key": "wanted_intel_kind_skills",
+		"en|ch|tc|kr": "功法"
+	},
+	{
+		"id": "-1000006385",
+		"key": "wanted_intel_kind_location",
+		"en|ch|tc|kr": "目撃場所"
+	},
+	{
+		"id": "-1000006386",
+		"key": "wanted_intel_location",
+		"en|ch|tc|kr": "{0}は最後に{1}付近（{2}, {3}）で目撃された。あなたから{4}マス。"
+	},
+	{
+		"id": "-1000006387",
+		"key": "log_wanted_intel",
+		"en|ch|tc|kr": "情報屋から{0}の{1}を買った（霊石{2:#,##0}）。"
+	},
+	{
+		"id": "-1000006388",
+		"key": "wanted_intel_sect",
+		"en|ch|tc|kr": "宗門（所属）"
+	},
+	{
+		"id": "-1000006389",
+		"key": "wanted_intel_place",
+		"en|ch|tc|kr": "現在地（町／宗門）"
+	},
+	{
+		"id": "-1000006156",
+		"key": "wanted_post_rule",
+		"en|ch|tc|kr": "賞金は今すぐ町の資金から出されます（選んだ月数分の手数料込み）。引き受けた者が標的を追います。賞金が高いほど早く動きます。期限までに受け取られなければ（または標的が他の理由で死ねば）賞金は返されます。"
+	},
+	{
+		"id": "-1000006308",
+		"key": "wanted_post_rule_personal",
+		"en|ch|tc|kr": "今すぐ賞金の{0}%の保証金（追っ手のために預かる）と手数料（町のもの）を支払います。標的が倒されたら残りを討った者に支払う義務があり、払わない依頼人は城主に指名手配されます。期限までに受け取られなければ（または標的が他の理由で死ねば）保証金は戻ります。"
+	},
+	{
+		"id": "-1000006390",
+		"key": "wanted_intel_shop_btn",
+		"en|ch|tc|kr": "情報を買う"
+	},
+	{
+		"id": "-1000006391",
+		"key": "wanted_intel_shop_desc",
+		"en|ch|tc|kr": "情報屋が知る{0}の情報（あなたの霊石：{1:#,##0}）"
+	},
+	{
+		"id": "-1000006392",
+		"key": "wanted_intel_known",
+		"en|ch|tc|kr": "既知：{0}"
+	},
+	{
+		"id": "-1000006393",
+		"key": "wanted_intel_who",
+		"en|ch|tc|kr": "修士"
+	},
+	{
+		"id": "-1000006394",
+		"key": "wanted_intel_where",
+		"en|ch|tc|kr": "所在と立場"
+	},
+	{
+		"id": "-1000006395",
+		"key": "wanted_intel_fee_rule",
+		"en|ch|tc|kr": "他の町や宗門の検索は費用x{0}。最大{1}人、近い順。"
+	},
+	{
+		"id": "-1000006396",
+		"key": "wanted_intel_location_need_name",
+		"en|ch|tc|kr": "最後の目撃場所：先に名前を買う必要あり"
 	}
 ]

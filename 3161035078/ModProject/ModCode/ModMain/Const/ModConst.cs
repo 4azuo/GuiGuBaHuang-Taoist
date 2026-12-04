@@ -5,7 +5,7 @@
     /// </summary>
     public static class ModConst
     {
-        public const string TAOIST_VERSION = "6.5.2";
+        public const string TAOIST_VERSION = "6.5.3";
         public const string MODLIB_REQUIRED_VERSION = "2.3.15";
 
         //Events
@@ -58,6 +58,7 @@
         public const string SM_LOCAL_CONFIGS_EVENT = "SMLocalEvent";
         public const string UI_TITLE_SCREEN_EVENT = "UITitleScreenEvent";
         public const string UI_SETTING_SCREEN_EVENT = "UISettingScreenEvent";
+        public const string QUICK_PANEL_EVENT = "QuickPanelEvent";
         public const string UI_CREATE_PLAYER_EVENT = "UICreatePlayerEvent";
         public const string UI_DIFFICULTY_EVENT = "UIDifficultyEvent";
         public const string NEW_GAME_EVENT = "NewGameEvent";

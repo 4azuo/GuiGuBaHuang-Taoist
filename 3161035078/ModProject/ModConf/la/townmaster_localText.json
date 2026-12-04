@@ -1,10 +1,5 @@
 [
 	{
-		"id": "420041110",
-		"key": "townmaster420041110desc",
-		"en|ch|tc|kr": "townmaster420041110desc"
-	},
-	{
 		"id": "420041111",
 		"key": "townmaster420041111",
 		"en|ch|tc|kr": "Magister villae"
@@ -53,5 +48,10 @@
 		"id": "420041150",
 		"key": "townmaster420041120",
 		"en|ch|tc|kr": "Sigillum accipere"
+	},
+	{
+		"id": "420041110",
+		"key": "townmaster420041110desc",
+		"en|ch|tc|kr": "Sedes in consilio oppidi (dominus vel unus e custodibus). Consiliarii oppidum tutum servant et vectigalia statuunt; in oppido suo quoque mense plene sanantur et quotannis stipendium ex aerario accipiunt."
 	}
 ]

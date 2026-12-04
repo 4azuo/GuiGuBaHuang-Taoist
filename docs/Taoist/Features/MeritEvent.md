@@ -23,12 +23,17 @@ Merit (công đức): a path of cultivation by good deeds, for the player and th
 | 2 | Accumulated Virtue (Tích đức) | 500 | +2 % | +3 % | +1 |
 | 1 | Good Karma (Thiện duyên) | 100 | +1 % | +1.5 % | 0 |
 | 0 | No merit | 0 | - | - | - |
-| -1 | Sinful (Tội nghiệp) | -100 | +2 % | -2 % | -1 |
-| -2 | Wicked (Ác nghiệp) | -500 | +4 % | -4 % | -2 |
-| -3 | Damned (Nghiệp chướng) | -2,000 | +6 % | -6 % | -3 |
+| -1 | Sinful (Tội nghiệp) | -100 | +4 % | -2 % | 0 |
+| -2 | Wicked (Ác nghiệp) | -500 | +8 % | -4 % | 0 |
+| -3 | Damned (Nghiệp chướng) | -2,000 | +12 % | -6 % | 0 |
+
+6.5.3 (karma rework, after a player's report): karma no longer costs Luck (`LuckOf` = 0); its attack is +4 % a level
+(was +2 %) and +3 flat a level (was +2); its hits drain HP (`LeechOf`: 2 % of the damage a level, at most 1 % of the max
+HP a level a hit; `OnBattleUnitHit`, every world unit with karma; merit window: `merit_leech`). The price: beasts give
+no merit on the karma way, lightning +15 % a level (was +10 %), and the bounties of the righteous towns (below).
 
 Attack and defense are shares of the base value (`UnitModifyEvent.GetAdjustAtk / GetAdjustDef`) **plus a flat part** for
-the low grades (`FlatAtk / FlatDef`: attack +1 and defense +1 a level; karma attack +2, defense -1 a level); Luck is a
+the low grades (`FlatAtk / FlatDef`: attack +1 and defense +1 a level; karma attack +3, defense -1 a level); Luck is a
 property moved by `Sync` when the level changes (`LuckGiven`).
 
 **Essence**: at the top the points above 40,000 become essence, without a limit: each 10,000 is a step of +0.5 % attack,
@@ -38,7 +43,7 @@ property moved by `Sync` when the level changes (`LuckGiven`).
 
 | Deed | Points |
 |---|---|
-| a beast killed by the player (not in a spar, the arena, a trial) | +2 x its grade |
+| a beast killed by the player (not in a spar, the arena, a trial; not on the karma way) | +2 x its grade |
 | an evil cultivator killed (StandDown above StandUp) | +5 x its grade |
 | a cultivator of no side killed | -10 x its grade |
 | a righteous cultivator killed | -20 x its grade |
@@ -58,10 +63,12 @@ Taoist log: `log_merit_gain`, `log_merit_loss` (with the deed), `log_merit_level
 - **NPCs around the player** (8 cells, every month): same side as the merit (righteous NPCs for merit, evil ones for karma)
   +2 intimacy a level; the other side -1 a level (as hatred).
 - **Lightning**: the trial of lightning ([RealTrialEvent](RealTrialEvent.md)) and the body tribulation: -5 % damage a
-  merit level (at most -30 %), +10 % a karma level; the NPC body tribulation chance +3 % a merit level.
+  merit level (at most -30 %), +15 % a karma level; the NPC body tribulation chance +3 % a merit level.
 - **Towns**: donations and flood relief go to the town budget ([MapBuildPropertyEvent](MapBuildPropertyEvent.md)).
-- **Karma bounty**: from karma -2, once a year the highest righteous cultivator puts a bounty on the player
-  ([WantedEvent](WantedEvent.md), reward `MinReward x karma level`).
+- **Karma bounty** (`PostKarmaBounties`): from karma -2, once a year the righteous NPC masters of the nearest towns
+  (`KarmaBountyTowns`: 2 towns at -2, 4 at -3; not the player's own towns) put a bounty on the player
+  ([WantedEvent](WantedEvent.md), reward `max(MinReward x karma level, budget / 10)`); a bounty holds only in its town,
+  so the karma of the player is hunted around it. No such master: the highest righteous cultivator posts (`PostKarmaBounty`).
 - NPCs gather merit or karma by their side, so the old righteous cultivators of the world have merit levels (and their
   bonuses); the NPC info shows the level (Paths block of the Stats tab, public: [NpcConcealEvent](NpcConcealEvent.md)).
 - **The world answers** (`MonthlyDeeds`, player): merit 2+: a gift of the grateful (1 % a month a level above 1: a herb
@@ -92,4 +99,4 @@ essence, bonuses, lightning, NPC attitude, karma bounty warning, the table of th
 
 ## Tests
 
-TG-80 (autotest), TG-82 (massacre), `FormulaTests.Merit_Formulas` (unit test).
+TG-80 (autotest), TG-82 (massacre), TB-21 (karma drain in a battle), `FormulaTests.Merit_Formulas` (unit test).

@@ -83,5 +83,15 @@
 		"id": -1000003017,
 		"key": "setting017",
 		"en|ch|tc|kr": "Celare bullam \"Ratio damni\""
+	},
+	{
+		"id": "-1000003018",
+		"key": "setting_feature_keys",
+		"en|ch|tc|kr": "Claves celeres functionum"
+	},
+	{
+		"id": "-1000003019",
+		"key": "setting_feature_keys_help",
+		"en|ch|tc|kr": "Clavis fenestram functionis in tabula mundi aperit (eaedem functiones ac tabula Taoist). Ordinem preme, deinde clavem (Esc abrogat, Backspace delet). Claves a ludo adhibitae recusantur."
 	}
 ]

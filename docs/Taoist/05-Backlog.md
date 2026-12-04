@@ -67,6 +67,36 @@ with the DLLs in place, compare with ModLib's export).
 - **Hidden NPC info: the names outside the NPC window and the lists (2026-12-02)**: the NPC window, the NPC lists (search, the player's cell, hire lists, bounty board, clan elders, spirit sense scan) and the market follow the hidden NPC info, but the real name of a stranger is still shown by the game and by other features of the mod: the name over a unit on the map and in battle, the dialogues of the game (`DramaTool` with the unit as speaker: its name in the title), the monthly log of the game and the Taoist log (`TaoistLogEvent`: every `log_*` text with a unit name, e.g. battles, bounties, clan, family), the dramas of the mod with a unit (`DramaHelper.OpenDrama1` with wunitLeft / wunitRight). To do: one helper (`NpcConcealEvent.NameOf`) for the texts the mod builds (log, dramas, messages); a Harmony postfix on the name of a map / battle unit (to find: the text of the unit's name above its model); the game's own dialogues and monthly log are written by the game (out of reach, or patched text by text). Test: an NPC not greeted, its name in a log line, a drama, on the map.
 - **Hidden item info (ItemConceal, surveyed 2026-12-02, feasible; off by default: an S&M toggle like `NoNpcConceal`; on hold: it touches many features, decide the scope before coding)**: every item is shown masked (name "???", no description / effects / value) until the player knows it. Hooks of the game: `UIPropInfo.UpdateUI` / `InitData` (the tooltip: `textName`, `textType`, `textGrade`, `ptextInfo`, `goEffectRoot`, `textSell` of `UIPropInfoBase`), `UIMartialPropInfo.UpdateUI` (technique books), `UIPropInfoHorse` / `UIPropInfoLotusSword` / `UIPropInfoSoulDevourSword` (special items), `UIIconPropItem.UpdateUI` (the icon of the bag / shops / rewards: dark picture, grade frame), the same postfix pattern as `NpcConcealPatches`; the tiers of the worn items of `NpcConceal.Worn` (kind / grade / full) reused. Known items: a set of item ids in the cache of the save (by id, not by `PropsData`: one copy known = all). Ways to know an item: use it once; appraise it (a bag option, spirit sense or spirit stones, chance by the item grade vs the realm); the crafts (alchemy knows the pills of its grade, refining the equipment, talisman art the talismans, geomancy the formation flags); items far below the realm known at once; buying it in a town market shows its kind and grade; grade 1 common items, quest / breakthrough / storyline items and the mod's own items always known. To decide: what the NPCs see (only the player's view is masked), the item names in the texts of dramas / logs / reward tips (the game writes the name into the text: masked only where the mod builds the text), the mod's own lists (RealMarket, auction, contribution exchange, estate) masked through one helper.
 
+## NewGame+ (asked 2026-12-03, to do later)
+
+Points earned by a finished life (realm reached, S&M score, years, merit / karma, Taoist paths) are spent at the next
+character creation on things that carry over. Rule: everything matters but none makes the character strong at once:
+it saves time or opens choices, never adds raw power, and each pick costs more the more of it is taken.
+
+- **Memory of the world**: towns / sects of the map revealed, the places of the mine veins and herb valleys of the
+  first year, the names of a few NPCs (greeted: hidden NPC info).
+- **Insight of a past life**: one known technique starts as a remnant (grade 1, a level of comprehension), a Taoist
+  path (body, artisan, spirit sense, Dao heart) starts with a share of its exp (e.g. 10 %, capped at level 1).
+- **Heirloom**: one item put in a "past-life chest" before the end comes back sealed; it opens at the realm it was made
+  for (no early power).
+- **Karma / merit residue**: a fraction of the last merit level (a good start with the righteous, or a mark the
+  righteous towns remember: bounties early).
+- **Bonds**: an old friend's descendant or disciple recognises the reborn soul (intimacy start); an old enemy's clan
+  too (a hunt early).
+- **Destiny slot**: one more destiny to pick at creation, of a pool restricted by the points.
+- Costs grow with each pick of the same kind; the total is capped by the S&M score of the new game (harder settings
+  allow more carry-over). A NewGame+ flag in the score records.
+
+## Karma and bounties: ideas not done (2026-12-03, after the 6.5.3 karma rework)
+
+- Karma: righteous sects refuse entry and their services (school shops, tasks); merchants of righteous towns charge
+  more; a higher heart-demon chance at breakthroughs; righteous stalkers joining the player's battles; no town council
+  seat while in karma; the evil sects welcome the player (cheaper services, tasks).
+- Bounties: a hunter party (several takers for a big reward); a hunter's reputation (kills, failures) and the player
+  hiring a famous one; anonymous bounties (higher fee, the poster unknown to the target); the target learning who took
+  the bounty (spirit sense / informants) and striking first; the information commission selling the bounties posted
+  on the player; information that ages (a location bought is stale after a few months).
+
 ## Cultivation paths (decided 2026-11-20: body refining first, the rest later)
 
 Body refining, merit, Artisan Dao, Dao heart and spirit sense are done (`BodyCulEvent`, `MeritEvent`, `ArtisanEvent`,

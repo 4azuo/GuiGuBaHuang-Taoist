@@ -83,5 +83,15 @@
 		"id": -1000003017,
 		"key": "setting017",
 		"en|ch|tc|kr": "Masquer le bouton « Calcul dégâts »"
+	},
+	{
+		"id": "-1000003018",
+		"key": "setting_feature_keys",
+		"en|ch|tc|kr": "Raccourcis des fonctions"
+	},
+	{
+		"id": "-1000003019",
+		"key": "setting_feature_keys_help",
+		"en|ch|tc|kr": "Une touche ouvre la fenêtre d'une fonction sur la carte du monde (les mêmes fonctions que le panneau Taoist de la carte). Cliquez sur une ligne, puis appuyez sur une touche (Échap annule, Retour arrière efface). Les touches utilisées par le jeu sont refusées."
 	}
 ]

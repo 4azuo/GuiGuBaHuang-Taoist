@@ -110,11 +110,6 @@
 		"en|ch|tc|kr": "[icon:shengwang] Jeden Monat die Kultivierenden in deiner Nähe: rechtschaffene {0:+0;-0;0}, böse {1:+0;-0;0} (Freundschaft; unter null: Hass)"
 	},
 	{
-		"id": "-1000013019",
-		"key": "merit_bounty_warn",
-		"en|ch|tc|kr": "[icon:zhandouxiaoguo] Dein Karma ist schwer: jedes Jahr setzt ein rechtschaffener Kultivierender ein Kopfgeld auf dich aus."
-	},
-	{
 		"id": "-1000013020",
 		"key": "merit_level_line",
 		"en|ch|tc|kr": "{0}: {1:#,##0} - [icon:gongji] Angriff {2:+0.#;-0.#;0} %, [icon:fangyu] Verteidigung {3:+0.#;-0.#;0} %, [icon:xingyun] Glück {4:+0;-0;0}"
@@ -128,11 +123,6 @@
 		"id": "-1000013022",
 		"key": "merit_donate_done",
 		"en|ch|tc|kr": "Du hast diesen Monat bereits gespendet."
-	},
-	{
-		"id": "-1000013023",
-		"key": "merit_help",
-		"en|ch|tc|kr": "Verdienst: Bestien und böse Kultivierende töten, Menschen helfen (Begegnungen, Spenden). Karma: Rechtschaffene töten, rauben, weggehen."
 	},
 	{
 		"id": "-1000013024",
@@ -373,5 +363,20 @@
 		"id": "-1000013074",
 		"key": "merit_story",
 		"en|ch|tc|kr": "eine Geschichte"
+	},
+	{
+		"id": "-1000013019",
+		"key": "merit_bounty_warn",
+		"en|ch|tc|kr": "[icon:zhandouxiaoguo] Dein Karma wiegt schwer: Jedes Jahr setzen die rechtschaffenen Meister der Städte um dich herum ein Kopfgeld auf dich aus (2 Städte bei Verrucht, 4 bei Verdammt)."
+	},
+	{
+		"id": "-1000013023",
+		"key": "merit_help",
+		"en|ch|tc|kr": "Verdienst: Töte Bestien und böse Kultivierende, hilf Menschen (Begegnungen, Spenden). Karma: Töte Rechtschaffene, raube, wende dich ab; auf dem Weg des Karmas zählen Bestien nicht mehr, deine Treffer entziehen LP, aber Blitze schlagen härter und die Städte setzen Kopfgelder aus."
+	},
+	{
+		"id": "-1000013075",
+		"key": "merit_leech",
+		"en|ch|tc|kr": "[icon:zhandouxiaoguo] Karma-Entzug: Deine Treffer heilen dich um {0} % des Schadens (höchstens {1} % deiner max. LP pro Treffer)."
 	}
 ]

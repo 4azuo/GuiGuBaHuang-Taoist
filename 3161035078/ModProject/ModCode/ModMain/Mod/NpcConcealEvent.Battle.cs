@@ -105,7 +105,7 @@ namespace MOD_nE7UL2.Mod
         private static void ApplySkills(UINPCInfo ui, View v, WorldUnitBase npc)
         {
             var s = ui.uiSkill;
-            var all = v.Full || v.Tier(5);
+            var all = v.Skills;
             var shown = all ? 1 : 0;
             if (s?.goGroupRoot != null)
             {

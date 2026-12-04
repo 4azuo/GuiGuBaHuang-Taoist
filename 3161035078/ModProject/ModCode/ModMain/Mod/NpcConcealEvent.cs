@@ -55,8 +55,19 @@ namespace MOD_nE7UL2.Mod
         {
             public bool Full, GodEye, Close, Known, PublicName;
             public int DR, D, I;
+            /// <summary>What the player bought of the NPC (the information commission of the bounty board: WantedEvent.IntelFlag).</summary>
+            public int Intel;
+            public bool Bought(WantedEvent.IntelFlag f) => (Intel & (int)f) != 0;
             public NpcConceal.Num Num => Full ? NpcConceal.Num.Exact : NpcConceal.NumOf(D);
-            public NpcConceal.RealmShown Realm => Full ? NpcConceal.RealmShown.Full : NpcConceal.RealmOf(D);
+            public NpcConceal.RealmShown Realm => Full || Bought(WantedEvent.IntelFlag.Realm) ? NpcConceal.RealmShown.Full : NpcConceal.RealmOf(D);
+            /// <summary>Standing (Righteous / Demonic) and position: an acquaintance (I2) or bought.</summary>
+            public bool Side => Tier(2) || Bought(WantedEvent.IntelFlag.Side);
+            /// <summary>Interests: I3 or bought.</summary>
+            public bool Hobbies => Tier(3) || Bought(WantedEvent.IntelFlag.Hobbies);
+            /// <summary>Every trait (inner and outer): I5 for the inner one, or bought.</summary>
+            public bool Traits => Bought(WantedEvent.IntelFlag.Traits);
+            /// <summary>Every skill: I5 or bought.</summary>
+            public bool Skills => Full || Tier(5) || Bought(WantedEvent.IntelFlag.Skills);
             /// <summary>The realm gap hides the face of a stranger or an enemy only (I &lt;= 1): an acquaintance is seen.</summary>
             public NpcConceal.Portrait Portrait => Full || I >= 2 ? NpcConceal.Portrait.Clear : NpcConceal.PortraitOf(DR, GodEye);
             public bool Name => Full || Known || PublicName;
@@ -108,6 +119,7 @@ namespace MOD_nE7UL2.Mod
             v.Known = Instance != null && Instance.Known.Contains(npc.GetUnitId());
             v.PublicName = WantedEvent.IsOpenWantedList || SameSect(p, npc);
             v.GodEye = GodArtifactHelper.IsEnabledGodEye() && !GodArtifactHelper.IsGodEyeDamaged();
+            v.Intel = WantedEvent.IntelOf(npc);
             return v;
         }
 
@@ -240,7 +252,7 @@ namespace MOD_nE7UL2.Mod
 
         /// <summary>What the masks of a window depend on (the window, its unit and the view).</summary>
         private static string Signature(UINPCInfo ui, View v) =>
-            $"{ui.Pointer}|{ui.unit?.GetUnitId()}|{v.Full}|{v.GodEye}|{v.Known}|{v.PublicName}|{v.DR}|{v.D}|{v.I}";
+            $"{ui.Pointer}|{ui.unit?.GetUnitId()}|{v.Full}|{v.GodEye}|{v.Known}|{v.PublicName}|{v.DR}|{v.D}|{v.I}|{v.Intel}";
 
         /// <summary>The game draws the panels of the window again (their postfixes apply the masks of the new view).</summary>
         private static void Redraw(UINPCInfo ui)
@@ -281,14 +293,14 @@ namespace MOD_nE7UL2.Mod
                 if (info.rimgUnit.color != c) info.rimgUnit.color = c;
             }
             // standing (Righteous / Demonic): told only to an acquaintance (I2), never to a stranger or an enemy
-            if (!v.Tier(2))
+            if (!v.Side)
             {
                 SetText(info.textStand1, NpcConceal.Mask(info.textStand1?.text, NpcConceal.Num.Hidden));
                 SetText(info.textStand2, NpcConceal.Mask(info.textStand2?.text, NpcConceal.Num.Hidden));
             }
             // the bar tells the balance (its fill against its background): the whole bar hidden with the numbers
-            SetActive(info.sliStand?.fillRect?.gameObject, v.Tier(2));
-            StandBar(info.sliStand, v.Tier(2));
+            SetActive(info.sliStand?.fillRect?.gameObject, v.Side);
+            StandBar(info.sliStand, v.Side);
         }
 
         /// <summary>The images of the standing bar this event turned off (shown again only by it).</summary>
@@ -322,15 +334,15 @@ namespace MOD_nE7UL2.Mod
             if (rows != null)
             {
                 if (!v.Name) SetText(Row(rows, ROW_NAME), GameTool.LS("conceal_unknown"));
-                if (!v.Tier(2)) SetText(Row(rows, ROW_POSITION), Hidden);
+                if (!v.Side) SetText(Row(rows, ROW_POSITION), Hidden);
                 if (v.Realm != NpcConceal.RealmShown.Full)
                     SetText(Row(rows, ROW_REALM), v.Realm == NpcConceal.RealmShown.BigRealm ? GameTool.LS(npc.GetGradeConf()?.gradeName ?? string.Empty) : GameTool.LS("conceal_unfathomable"));
-                if (!v.Tier(3)) SetText(Row(rows, ROW_INTERESTS), Hidden);
-                SetActive(p.goHobbyRoot, v.Tier(3));
+                if (!v.Hobbies) SetText(Row(rows, ROW_INTERESTS), Hidden);
+                SetActive(p.goHobbyRoot, v.Hobbies);
             }
             // traits: outer ones from I0 (an enemy shows them) / I2 (the first) / I3 (both); the inner one at I5 only
-            if (!v.Tier(5)) SetText(p.textInTrait2, Hidden);
-            var outer = v.Full || v.I == 0 || v.I >= 3 ? 2 : v.I == 2 ? 1 : 0;
+            if (!v.Tier(5) && !v.Traits) SetText(p.textInTrait2, Hidden);
+            var outer = v.Full || v.Traits || v.I == 0 || v.I >= 3 ? 2 : v.I == 2 ? 1 : 0;
             if (outer == 0)
             {
                 SetText(p.textOutTraitA2, Hidden);

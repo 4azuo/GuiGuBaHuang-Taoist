@@ -1315,19 +1315,9 @@
 		"en|ch|tc|kr": "Catulus edit, manum tuam lambit et claudicans in dumeta abit. Nihil amplius fit, sed cor tuum levius est."
 	},
 	{
-		"id": "-1000006156",
-		"key": "wanted_post_rule",
-		"en|ch|tc|kr": "Praemium statim ex aerario oppidi exit. Venatores prope scopum saepius veniunt pro praemio maiore, rarius quo diutius liber manet. Post 36 menses non petitum (aut si scopus aliter moritur): redditur."
-	},
-	{
 		"id": "-1000006307",
 		"key": "wanted_post_purse",
 		"en|ch|tc|kr": "Lapides spirituales tui: {0:#,##0} — praemium minimum: {1:#,##0}"
-	},
-	{
-		"id": "-1000006308",
-		"key": "wanted_post_rule_personal",
-		"en|ch|tc|kr": "Nunc pignus {0:0}% praemii (venatori servatum) et vectigal {1:0}% oppido (retentum) solvis. Cum scopus occiditur, reliquum interfectori debes: qui non solvit, a domino oppidi quaeritur. Post 36 menses non petitum (aut si scopus aliter moritur): pignus redit."
 	},
 	{
 		"id": "-1000006309",
@@ -1458,5 +1448,320 @@
 		"id": "-1000006335",
 		"key": "log_town_law",
 		"en|ch|tc|kr": "{0}: {1} in oppido aggressus es; dominus oppidi et custodes intercesserunt. Dominus hoc meminerit."
+	},
+	{
+		"id": "-1000006336",
+		"key": "log_slicelife_level",
+		"en|ch|tc|kr": "Vita cotidiana: gradus {0} perfectus; gradus proximus nunc incipit."
+	},
+	{
+		"id": "-1000006337",
+		"key": "log_slicelife_locked",
+		"en|ch|tc|kr": "Vita cotidiana: gradus {0} perfectus; gradus proximus anno {1} aperitur."
+	},
+	{
+		"id": "-1000006338",
+		"key": "log_challenge_level",
+		"en|ch|tc|kr": "Provocator: gradus {0} perfectus."
+	},
+	{
+		"id": "-1000006339",
+		"key": "log_slicelife_done",
+		"en|ch|tc|kr": "Vita cotidiana: gradus {0} perfectus, ultimus."
+	},
+	{
+		"id": "-1000006340",
+		"key": "wanted_err_town",
+		"en|ch|tc|kr": "Praemium in tabula praemiorum oppidi propone: valet tantum in oppido ubi propositum est."
+	},
+	{
+		"id": "-1000006341",
+		"key": "wanted_months",
+		"en|ch|tc|kr": "Menses propositum"
+	},
+	{
+		"id": "-1000006342",
+		"key": "wanted_cost_town",
+		"en|ch|tc|kr": "Sumptus: {0:#,##0} ex aerario (praemium {1:#,##0} retentum, merces {2:#,##0})"
+	},
+	{
+		"id": "-1000006343",
+		"key": "wanted_cost_purse",
+		"en|ch|tc|kr": "Sumptus: {0:#,##0} lapides spiritales (pignus {1:#,##0}, merces {2:#,##0})"
+	},
+	{
+		"id": "-1000006344",
+		"key": "wanted_post_rule_local",
+		"en|ch|tc|kr": "Praemium valet tantum in {0}: solus cultor qui ibi versatur id suscipere potest (fere una sors ex decem quoque mense, si quis ibi satis fortis et volens est). In pluribus oppidis propone, ut ubique quaeratur. Merces: {1:0.#} % praemii + {2:0.#} % quoque mense."
+	},
+	{
+		"id": "-1000006345",
+		"key": "wanted_detail_taker",
+		"en|ch|tc|kr": "Susceptum a {0} (ante {1} menses): in vestigiis."
+	},
+	{
+		"id": "-1000006346",
+		"key": "wanted_detail_open",
+		"en|ch|tc|kr": "Apertum: nemo oppidi id adhuc suscepit."
+	},
+	{
+		"id": "-1000006347",
+		"key": "log_wanted_taken",
+		"en|ch|tc|kr": "{0} praemium tuum de {1} in {2} suscepit."
+	},
+	{
+		"id": "-1000006348",
+		"key": "log_wanted_taken_on_player",
+		"en|ch|tc|kr": "{0} praemium de te in {2} suscepit: venator vestigia tua sequitur."
+	},
+	{
+		"id": "-1000006349",
+		"key": "log_wanted_dropped",
+		"en|ch|tc|kr": "{0} praemium de {1} ({2}) omisit: iterum apertum est."
+	},
+	{
+		"id": "-1000006350",
+		"key": "wanted_intel_button",
+		"en|ch|tc|kr": "Mandatum indiciorum"
+	},
+	{
+		"id": "-1000006351",
+		"key": "wanted_intel_title",
+		"en|ch|tc|kr": "Mandatum indiciorum"
+	},
+	{
+		"id": "-1000006352",
+		"key": "wanted_intel_desc",
+		"en|ch|tc|kr": "Indices oppidi cultorem quaerunt ex eis quae de eo dicere potes. Sciunt tantum quae ipse videre potuisti: nomen numquam auditum, regnum imperscrutabile aut studia numquam narrata nihil congruunt. Campum vacuum relinque pro quolibet."
+	},
+	{
+		"id": "-1000006353",
+		"key": "wanted_intel_name",
+		"en|ch|tc|kr": "Nomen"
+	},
+	{
+		"id": "-1000006354",
+		"key": "wanted_intel_keyword",
+		"en|ch|tc|kr": "Verbum clavis (secta, descriptio)"
+	},
+	{
+		"id": "-1000006355",
+		"key": "wanted_intel_hobby",
+		"en|ch|tc|kr": "Studium"
+	},
+	{
+		"id": "-1000006356",
+		"key": "wanted_intel_trait",
+		"en|ch|tc|kr": "Indoles"
+	},
+	{
+		"id": "-1000006357",
+		"key": "wanted_intel_side",
+		"en|ch|tc|kr": "Pars"
+	},
+	{
+		"id": "-1000006358",
+		"key": "wanted_intel_realm",
+		"en|ch|tc|kr": "Regnum"
+	},
+	{
+		"id": "-1000006359",
+		"key": "wanted_intel_sex",
+		"en|ch|tc|kr": "Sexus"
+	},
+	{
+		"id": "-1000006360",
+		"key": "wanted_intel_any",
+		"en|ch|tc|kr": "Quilibet"
+	},
+	{
+		"id": "-1000006361",
+		"key": "wanted_intel_righteous",
+		"en|ch|tc|kr": "Iustus"
+	},
+	{
+		"id": "-1000006362",
+		"key": "wanted_intel_neutral",
+		"en|ch|tc|kr": "Neuter"
+	},
+	{
+		"id": "-1000006363",
+		"key": "wanted_intel_demonic",
+		"en|ch|tc|kr": "Daemonicus"
+	},
+	{
+		"id": "-1000006364",
+		"key": "wanted_intel_male",
+		"en|ch|tc|kr": "Mas"
+	},
+	{
+		"id": "-1000006365",
+		"key": "wanted_intel_female",
+		"en|ch|tc|kr": "Femina"
+	},
+	{
+		"id": "-1000006366",
+		"key": "wanted_intel_search",
+		"en|ch|tc|kr": "Quaere ({0:#,##0} lapides spiritales)"
+	},
+	{
+		"id": "-1000006367",
+		"key": "wanted_intel_rule",
+		"en|ch|tc|kr": "Merces oppido cedit. Cultorem inventum preme ut plura de eo emas."
+	},
+	{
+		"id": "-1000006368",
+		"key": "wanted_intel_empty",
+		"en|ch|tc|kr": "Dic indicibus quid quaerant."
+	},
+	{
+		"id": "-1000006369",
+		"key": "wanted_intel_none",
+		"en|ch|tc|kr": "Indices neminem congruentem invenerunt."
+	},
+	{
+		"id": "-1000006370",
+		"key": "wanted_intel_found",
+		"en|ch|tc|kr": "Indices {0} cultores invenerunt (proximos primum). Unum preme ut indicia emas."
+	},
+	{
+		"id": "-1000006371",
+		"key": "wanted_intel_shop",
+		"en|ch|tc|kr": "Indices: indicia venalia"
+	},
+	{
+		"id": "-1000006372",
+		"key": "wanted_intel_buy_name",
+		"en|ch|tc|kr": "Nomen ({0:#,##0})"
+	},
+	{
+		"id": "-1000006373",
+		"key": "wanted_intel_buy_realm",
+		"en|ch|tc|kr": "Regnum ({0:#,##0})"
+	},
+	{
+		"id": "-1000006374",
+		"key": "wanted_intel_buy_side",
+		"en|ch|tc|kr": "Pars, locus ({0:#,##0})"
+	},
+	{
+		"id": "-1000006375",
+		"key": "wanted_intel_buy_hobbies",
+		"en|ch|tc|kr": "Studia ({0:#,##0})"
+	},
+	{
+		"id": "-1000006376",
+		"key": "wanted_intel_buy_traits",
+		"en|ch|tc|kr": "Indoles ({0:#,##0})"
+	},
+	{
+		"id": "-1000006377",
+		"key": "wanted_intel_buy_skills",
+		"en|ch|tc|kr": "Artes ({0:#,##0})"
+	},
+	{
+		"id": "-1000006378",
+		"key": "wanted_intel_buy_location",
+		"en|ch|tc|kr": "Ubi ultimo visus ({0:#,##0})"
+	},
+	{
+		"id": "-1000006379",
+		"key": "wanted_intel_kind_name",
+		"en|ch|tc|kr": "nomen"
+	},
+	{
+		"id": "-1000006380",
+		"key": "wanted_intel_kind_realm",
+		"en|ch|tc|kr": "regnum"
+	},
+	{
+		"id": "-1000006381",
+		"key": "wanted_intel_kind_side",
+		"en|ch|tc|kr": "partem"
+	},
+	{
+		"id": "-1000006382",
+		"key": "wanted_intel_kind_hobbies",
+		"en|ch|tc|kr": "studia"
+	},
+	{
+		"id": "-1000006383",
+		"key": "wanted_intel_kind_traits",
+		"en|ch|tc|kr": "indolem"
+	},
+	{
+		"id": "-1000006384",
+		"key": "wanted_intel_kind_skills",
+		"en|ch|tc|kr": "artes"
+	},
+	{
+		"id": "-1000006385",
+		"key": "wanted_intel_kind_location",
+		"en|ch|tc|kr": "ubi visus sit"
+	},
+	{
+		"id": "-1000006386",
+		"key": "wanted_intel_location",
+		"en|ch|tc|kr": "{0} ultimo prope {1} ({2}, {3}) visus est, {4} cellas a te."
+	},
+	{
+		"id": "-1000006387",
+		"key": "log_wanted_intel",
+		"en|ch|tc|kr": "{1} de {0} ab indicibus emisti ({2:#,##0} lapides spiritales)."
+	},
+	{
+		"id": "-1000006388",
+		"key": "wanted_intel_sect",
+		"en|ch|tc|kr": "Secta (sodalis)"
+	},
+	{
+		"id": "-1000006389",
+		"key": "wanted_intel_place",
+		"en|ch|tc|kr": "Locus (oppidum / secta ubi nunc est)"
+	},
+	{
+		"id": "-1000006156",
+		"key": "wanted_post_rule",
+		"en|ch|tc|kr": "Praemium nunc ex aerario oppidi exit (cum mercede mensium electorum). Qui id suscipit, scopum venatur; maiora praemia venationem accelerant. Non vindicatum fine mensium (aut si scopus aliter moritur): praemium redditur."
+	},
+	{
+		"id": "-1000006308",
+		"key": "wanted_post_rule_personal",
+		"en|ch|tc|kr": "Nunc solvis pignus {0}% praemii (venatori servatum) et mercedem (oppido manet). Cum scopus necatur, reliquum necatori debes: qui non solvit, a domino oppidi quaeritur. Non vindicatum fine mensium (aut si scopus aliter moritur): pignus redit."
+	},
+	{
+		"id": "-1000006390",
+		"key": "wanted_intel_shop_btn",
+		"en|ch|tc|kr": "Indicia eme"
+	},
+	{
+		"id": "-1000006391",
+		"key": "wanted_intel_shop_desc",
+		"en|ch|tc|kr": "Quae indices de {0} sciunt (lapides tui: {1:#,##0})"
+	},
+	{
+		"id": "-1000006392",
+		"key": "wanted_intel_known",
+		"en|ch|tc|kr": "Notum: {0}"
+	},
+	{
+		"id": "-1000006393",
+		"key": "wanted_intel_who",
+		"en|ch|tc|kr": "Cultor"
+	},
+	{
+		"id": "-1000006394",
+		"key": "wanted_intel_where",
+		"en|ch|tc|kr": "Locus et pars"
+	},
+	{
+		"id": "-1000006395",
+		"key": "wanted_intel_fee_rule",
+		"en|ch|tc|kr": "Quaerere in alio oppido aut secta constat x{0}. Ad summum {1} cultores, proximi primi."
+	},
+	{
+		"id": "-1000006396",
+		"key": "wanted_intel_location_need_name",
+		"en|ch|tc|kr": "Ubi novissime visus: prius nomen eme"
 	}
 ]

@@ -1,6 +1,7 @@
 using ModLib.AutoTest;
 using ModLib.Enum;
 using ModLib.Helper;
+using MOD_nE7UL2.Helper;
 using MOD_nE7UL2.Mod;
 using System.Linq;
 using static MOD_nE7UL2.AutoTest.AutoTestHelper;
@@ -91,17 +92,32 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                     var luck0 = Player.GetProperty<int>(UnitPropertyEnum.Luck) - d.LuckGiven;
                     MeritEvent.Add(Player, -600 - d.Merit, "merit_src_kill_good");
                     c.AssertEqual(-2, MeritEvent.Level(Player), "-600: Wicked (karma -2)");
-                    c.AssertEqual(luck0 - 2, Player.GetProperty<int>(UnitPropertyEnum.Luck), "Luck -2");
-                    c.AssertEqual(1.2f, MeritEvent.LightningRate(Player), "lightning +20 %");
+                    c.AssertEqual(luck0, Player.GetProperty<int>(UnitPropertyEnum.Luck), "no Luck lost on the karma way (6.5.3)");
+                    c.AssertEqual(1.3f, MeritEvent.LightningRate(Player), "lightning +30 % (15 % a level)");
+                    c.AssertEqual(0.08, System.Math.Round(MeritEvent.AtkRate(-2, 0), 4), "attack +8 % (4 % a level)");
+                    c.AssertEqual(40L, MeritEvent.LeechOf(-2, 1000, 1000000), "life drain: 4 % of a hit");
                     if (WantedEvent.Disabled)
                         c.Info("bounties off (S&M): no karma bounty");
                     else
                     {
-                        var err = MeritEvent.PostKarmaBounty();
-                        c.Assert(err == null || err == "wanted_err_already", $"a righteous cultivator put a bounty on the player ({err ?? "posted"})");
-                        c.Assert(WantedEvent.On(Player).Any(), "a bounty on the player");
+                        var towns = MeritEvent.PostKarmaBounties();
+                        var on = WantedEvent.On(Player);
+                        c.Assert(towns >= 1 && on.Any(), $"bounties on the player: {towns} posted ({string.Join(", ", on.Select(x => x.Town?.name).Distinct())})");
+                        c.Assert(on.Select(x => x.TownId).Distinct().Count() <= MeritEvent.KarmaBountyTowns(-2) || towns == 1, $"in {MeritEvent.KarmaBountyTowns(-2)} towns at most around the player");
+                        c.Assert(TaoistLogEvent.Instance.Entries.Any(x => x.Key == "log_merit_bounty"), "Taoist log of the karma bounty");
                     }
                 })
+                .Step("karma window", c =>
+                {
+                    MeritEvent.OpenWindow();
+                }, 2000)
+                .Step("karma window shown", c =>
+                {
+                    var texts = WindowTexts(UIType.TextInfoLong);
+                    var leech = GameTool.LS("merit_leech");
+                    c.Assert(texts.Any(x => x.Contains(leech.Substring(leech.IndexOf(']') + 1, 8).Trim())), "the life drain line in the merit window");
+                    TaoistWindows.CloseMine(true);
+                }, 500)
                 .Step("restore", c =>
                 {
                     var id = Player.GetUnitId();
