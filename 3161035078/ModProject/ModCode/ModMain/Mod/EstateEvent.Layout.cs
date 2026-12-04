@@ -1,4 +1,5 @@
-﻿using System;
+﻿using ModLib.Helper;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 
@@ -68,16 +69,7 @@ namespace MOD_nE7UL2.Mod
         }
 
         /// <summary>A seed that does not change between runs (string.GetHashCode may).</summary>
-        public static int StableSeed(string s)
-        {
-            unchecked
-            {
-                var h = (int)2166136261;
-                foreach (var ch in s ?? string.Empty)
-                    h = (h ^ ch) * 16777619;
-                return h & 0x7fffffff;
-            }
-        }
+        public static int StableSeed(string s) => StableHashHelper.Fnv1a(s);
 
         /// <summary>
         /// Makes the map of a town (the same map for the same seed): a terrain and a road layout of the config weights,

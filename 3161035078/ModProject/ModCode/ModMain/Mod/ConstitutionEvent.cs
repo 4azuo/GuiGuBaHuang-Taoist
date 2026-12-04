@@ -125,15 +125,7 @@ namespace MOD_nE7UL2.Mod
         }
 
         /// <summary>Born with it: an NPC by its id (stable, nothing kept), between 0 and 100.</summary>
-        public static float Roll(string unitId, Kind k)
-        {
-            unchecked
-            {
-                var h = 17;
-                foreach (var ch in (unitId ?? string.Empty) + ":" + (int)k) h = h * 31 + ch;
-                return (Math.Abs(h) % 10000) / 100f;
-            }
-        }
+        public static float Roll(string unitId, Kind k) => StableHashHelper.Roll((unitId ?? string.Empty) + ":" + (int)k, 17);
 
         /// <summary>The kind of a martial constitution grown by hits of the basis (null: none).</summary>
         public static Kind? MartialOf(string basis)
@@ -427,7 +419,7 @@ namespace MOD_nE7UL2.Mod
                 y -= dy * 1.0f;
                 const float gap = 16f;
                 var step = dy * 0.86f;
-                var ch = step * 5.3f; // title, progress, 2 lines of how it grows, effect
+                var ch = step * 6.3f; // title, progress, 2 lines of how it grows, battle stats (6.6.0), effect
                 float Cards(List<Def> list, float top, bool on)
                 {
                     var pos = ModLib.Helper.UIPanelHelper.Grid(list.Count, 2, left, top, width, ch, gap * 0.6f, out var cw);
@@ -456,11 +448,15 @@ namespace MOD_nE7UL2.Mod
                         }
                         Helper.InfoPanel.Text(ui, cx + 10f, ly, progress, on ? Helper.InfoPanel.GOLD : Helper.InfoPanel.BAD, 12);
                         ly -= step;
-                        foreach (var line in Helper.InfoPanel.Wrap(GameTool.LS(d.Key + "_how"), 82).Take(2))
+                        foreach (var line in TextWrapHelper.WrapChars(GameTool.LS(d.Key + "_how"), 82).Take(2))
                         {
                             Helper.InfoPanel.Text(ui, cx + 10f, ly, line, main, 12);
                             ly -= step;
                         }
+                        // the special stats of the battle and the resistances (TaoistSources): now, or what tier 1 gives
+                        var battle = Helper.TaoistSources.ConstitutionText(w, d.Kind, on ? Math.Max(1, tier) : 1);
+                        if (!string.IsNullOrEmpty(battle))
+                            Helper.InfoPanel.Text(ui, cx + 10f, cy - ch + step * 1.55f, battle, on ? new Color(0.1f, 0.4f, 0.18f) : Helper.InfoPanel.GREY, 12);
                         Helper.InfoPanel.Text(ui, cx + 10f, cy - ch + step * 0.55f,
                             on ? GameTool.LS("constluck" + LuckId(d.Kind, tier) + "desc") : GameTool.LS(d.Key + "_gain"), on ? Helper.InfoPanel.GOOD : Helper.InfoPanel.GREY, 12, FontStyle.Bold);
                     }

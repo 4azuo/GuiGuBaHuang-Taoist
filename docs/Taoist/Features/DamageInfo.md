@@ -54,3 +54,7 @@ Monsters on top, cultivators below, 3 cards each (`dmginfo_foes_none` when empty
 ## Tests
 
 TB-17, TG-61, TR-02.
+
+## Page 3: special stats and their sources (6.6.0)
+
+Every special stat of the player (`StatBonus.Breakdown`): the value the battle uses, its base, the refines, each source by name (Taoist's paths, other mods through [TaoistApi](TaoistApi.md)) and the cap when it cut; with Dao of Creation the resistances to its statuses (total, Taoist's part) and the statuses of the player's hits. TG-109.

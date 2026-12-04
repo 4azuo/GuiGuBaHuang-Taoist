@@ -199,7 +199,7 @@ namespace MOD_nE7UL2.Mod
             if (show)
             {
                 DramaTool.OpenDrama(QI_TRANSFER_DRAMA);
-                var lines = new List<string> { ModTextHelper.LSF("ui_qi_change", oldQi, QiOf(from)), string.Format(GameTool.LS("qi_received"), to.GetName(), received) };
+                var lines = new List<string> { LocalTextHelper.LSF("ui_qi_change", oldQi, QiOf(from)), string.Format(GameTool.LS("qi_received"), to.GetName(), received) };
                 if (strain != Outcome.Normal) lines.Add(string.Format(GameTool.LS(strain == Outcome.Injury ? "qi_msg_injury" : "qi_msg_strain"), from.GetName()));
                 if (settle != Outcome.Normal) lines.Add(string.Format(GameTool.LS(settle == Outcome.Backfire ? "qi_msg_backfire" : "qi_msg_empower"), to.GetName()));
                 InfoDialog.Msg(GameTool.LS("ui_qi_transfer"), string.Join("\n", lines));

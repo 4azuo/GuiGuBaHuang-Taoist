@@ -78,5 +78,20 @@
 		"id": "-1000005015",
 		"key": "newgame019",
 		"en|ch|tc|kr": "Puntuación S&M: {0} P - {1} P = {2} P (cada destino elegido la reduce)"
+	},
+	{
+		"id": "-1000005016",
+		"key": "newgame020",
+		"en|ch|tc|kr": "Todos los destinos"
+	},
+	{
+		"id": "-1000005017",
+		"key": "newgame021",
+		"en|ch|tc|kr": "Haz clic en un destino para leerlo entero"
+	},
+	{
+		"id": "-1000005018",
+		"key": "newgame022",
+		"en|ch|tc|kr": "{0} / {1} mostrados"
 	}
 ]

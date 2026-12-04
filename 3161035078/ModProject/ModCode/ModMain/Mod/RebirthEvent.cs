@@ -164,21 +164,21 @@ namespace MOD_nE7UL2.Mod
                 var rx = left + half + 20f;
                 var ly = InfoPanel.Section(ui, left, y, half, "mubiaogeshu", GameTool.LS("rebirth_help_cond"));
                 foreach (var c in conds)
-                    foreach (var line in InfoPanel.Wrap(c.text, 60).Select((t, i) => (t, i)))
+                    foreach (var line in TextWrapHelper.WrapChars(c.text, 60).Select((t, i) => (t, i)))
                     {
                         InfoPanel.Text(ui, left + 10f, ly - dy * 0.5f, (line.i == 0 ? (c.ok ? InfoPanel.I("daodian") : "x  ") : "     ") + line.t, c.ok ? InfoPanel.GOOD : InfoPanel.BAD, 13, line.i == 0 ? UnityEngine.FontStyle.Bold : UnityEngine.FontStyle.Normal);
                         ly -= dy * 0.9f;
                     }
                 var ry = InfoPanel.Section(ui, rx, y, half, "xingyun", GameTool.LS("rebirth_help_gain"));
                 foreach (var g1 in gains)
-                    foreach (var line in InfoPanel.Wrap(g1, 60).Select((t, i) => (t, i)))
+                    foreach (var line in TextWrapHelper.WrapChars(g1, 60).Select((t, i) => (t, i)))
                     {
                         InfoPanel.Text(ui, rx + 10f, ry - dy * 0.5f, (line.i == 0 ? "+ " : "   ") + line.t, InfoPanel.GOOD, 13);
                         ry -= dy * 0.9f;
                     }
                 ry = InfoPanel.Section(ui, rx, ry - dy * 0.2f, half, "shanghaiweili", GameTool.LS("rebirth_help_cost"));
                 foreach (var c1 in costs)
-                    foreach (var line in InfoPanel.Wrap(c1, 60).Select((t, i) => (t, i)))
+                    foreach (var line in TextWrapHelper.WrapChars(c1, 60).Select((t, i) => (t, i)))
                     {
                         InfoPanel.Text(ui, rx + 10f, ry - dy * 0.5f, (line.i == 0 ? "- " : "   ") + line.t, InfoPanel.BAD, 13);
                         ry -= dy * 0.9f;

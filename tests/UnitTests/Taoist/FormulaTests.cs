@@ -318,7 +318,7 @@ namespace UnitTests.Taoist
             Check.True(TaoistApi.SetStatBonus("t_a", "u1", "EvadeChance", 5), "a value set", null);
             TaoistApi.RegisterStatProvider("t_b", "key_b", (u, s) => u == "u1" && s == "EvadeChance" ? -2 : 0);
             Check.Eq(3d, TaoistApi.GetStatBonus("u1", "EvadeChance"), 0.001, "sources summed (5 - 2)");
-            Check.Eq(2, StatBonus.Sources("u1", "EvadeChance").Count, "two sources with a value");
+            Check.Eq(2, StatBonus.Sources("u1", "EvadeChance").Count, "two sources with a value"); Check.Eq(-2d, TaoistApi.GetStatBonus("t_b", "u1", "EvadeChance"), 0.001, "the part of one source");
             TaoistApi.SetStatBonus("t_a", "u1", "EvadeChance", 0);
             TaoistApi.RegisterStatProvider("t_b", null, null);
             Check.Eq(0d, TaoistApi.GetStatBonus("u1", "EvadeChance"), 0.001, "removed");

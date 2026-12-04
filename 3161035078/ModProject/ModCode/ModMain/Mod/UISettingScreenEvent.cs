@@ -73,7 +73,7 @@ namespace MOD_nE7UL2.Mod
                         DebugHelper.IsDebugMode = !v;
                         HideExceptionLogs = v;
                     });
-                    foreach (var line in BankLoanEvent.WrapWords(GameTool.LS("setting004"), WRAP))
+                    foreach (var line in TextWrapHelper.WrapChars(GameTool.LS("setting004"), WRAP))
                         ui.AddText(col, row++, line).Format(null, 13);
                     row++;
                     ui.AddText(col, row++, GameTool.LS("setting011")).Format(null, 17, FontStyle.Italic);
@@ -85,7 +85,7 @@ namespace MOD_nE7UL2.Mod
                     row++;
                     // divine artifact hotkeys, then the damage calculation
                     ui.AddText(col, row++, GameTool.LS("setting005")).Format(null, 17, FontStyle.Italic);
-                    foreach (var line in BankLoanEvent.WrapWords(GameTool.LS("setting006"), WRAP))
+                    foreach (var line in TextWrapHelper.WrapChars(GameTool.LS("setting006"), WRAP))
                         ui.AddText(col, row++, line).Format(null, 13);
                     var weapon = AnimaWeaponEvent.Instance;
                     row = weapon?.AddBindingRows(ui, row, AnimaWeaponEvent.WEAPONS, true, col) ?? row;
@@ -95,7 +95,7 @@ namespace MOD_nE7UL2.Mod
                     var right = ui.MidCol + COL_OFFSET;
                     row = ui.FirstRow + 1;
                     ui.AddText(right, row++, GameTool.LS("setting_feature_keys")).Format(null, 17, FontStyle.Italic);
-                    foreach (var line in BankLoanEvent.WrapWords(GameTool.LS("setting_feature_keys_help"), WRAP))
+                    foreach (var line in TextWrapHelper.WrapChars(GameTool.LS("setting_feature_keys_help"), WRAP))
                         ui.AddText(right, row++, line).Format(null, 13);
                     row++;
                     var features = AnimaWeaponEvent.FEATURES;
@@ -111,7 +111,9 @@ namespace MOD_nE7UL2.Mod
         }
 
         /// <summary>The columns of the settings window (from its middle); the characters of a wrapped help line.</summary>
-        private const int COL_OFFSET = 7, WRAP = 62;
+        private const int COL_OFFSET = 7;
+        /// <summary>Characters of a wrapped line of the window (tests read it).</summary>
+        public const int WRAP = 62;
         /// <summary>The two columns of the feature hotkeys (from the middle; a binding row is about 6 columns wide).</summary>
         private static readonly int[] FEATURE_COLS = { 4, 11 };
 

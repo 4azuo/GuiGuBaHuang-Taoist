@@ -44,8 +44,6 @@
     <Compile Include="Enum\ApprenticeLuckEnum.cs" />
     <Compile Include="Enum\UnitTypeLuckEnum.cs" />
     <Compile Include="Enum\UnitTypeEnum.cs" />
-    <Compile Include="Helper\ItemHelper.cs" />
-    <Compile Include="Helper\FileDialogHelper.cs" />
     <Compile Include="Helper\InfoDialog.cs" />
     <Compile Include="Helper\InfoSheet.cs" />
     <Compile Include="Helper\Pursuit.cs" />
@@ -53,14 +51,13 @@
     <Compile Include="Helper\QuickFeatures.cs" />
     <Compile Include="Helper\StatBonus.cs" />
     <Compile Include="Helper\TaoistApi.cs" />
+    <Compile Include="Helper\TaoistSources.cs" />
     <Compile Include="Helper\TaoistStats.cs" />
-    <Compile Include="Helper\DocHelper.cs" />
+    <Compile Include="Helper\DocBridge.cs" />
     <Compile Include="Helper\TaoistWindows.cs" />
     <Compile Include="Helper\UnitPowerCalHelper.cs" />
-    <Compile Include="Helper\UILocalHelper.cs" />
     <Compile Include="Helper\UnitModifyHelper.cs" />
     <Compile Include="Helper\PriceHelper.cs" />
-    <Compile Include="Helper\GrowTurnHelper.cs" />
     <Compile Include="ModMain.cs" />
     <Compile Include="Mod\BattleAfterEvent.cs" />
     <Compile Include="Mod\DamageInfo.cs" />
@@ -78,7 +75,6 @@
     <Compile Include="Mod\FamilyTree.cs" />
     <Compile Include="Helper\NpcConceal.cs" />
     <Compile Include="Helper\MarketIndex.cs" />
-    <Compile Include="Helper\MemberIndex.cs" />
     <Compile Include="Helper\NpcInfoBar.cs" />
     <Compile Include="Mod\SMScoreEvent.cs" />
     <Compile Include="Mod\ExpertEvent.cs" />
@@ -155,7 +151,6 @@
     <Compile Include="Story\Lines\LineR_LastHeir.cs" />
     <Compile Include="Story\Lines\LineS_MedicineKing.cs" />
     <Compile Include="Mod\RealMarketEvent3.Extra.cs" />
-    <Compile Include="Helper\ModTextHelper.cs" />
     <Compile Include="Mod\UICreatePlayerEvent.cs" />
     <Compile Include="Mod\TimeSkipEvent.cs" />
     <Compile Include="Mod\UISettingScreenEvent.cs" />

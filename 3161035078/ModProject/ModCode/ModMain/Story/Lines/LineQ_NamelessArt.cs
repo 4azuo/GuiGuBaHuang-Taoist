@@ -21,7 +21,7 @@ namespace MOD_nE7UL2.Story
             new StoryRole { Name = "D", NoSect = true, MinLived = 0.1f, MaxLived = 0.6f, MinGradeOffset = -1, MaxGradeOffset = 1, OutTraits = new[] { 8, 15 } },
         };
 
-        public override bool CanOpen(StoryState s) => DocHelper.Ready && Player.GetGradeLvl() >= 3;
+        public override bool CanOpen(StoryState s) => DocBridge.Ready && Player.GetGradeLvl() >= 3;
 
         public override void OnCast(StoryState s) => U(s, "D")?.SetUnitPos(Player.GetUnitPos());
 
@@ -48,7 +48,7 @@ namespace MOD_nE7UL2.Story
         public override void Run(StoryState s)
         {
             // the mod was removed: the line waits for it (the tests of the dialogue go on without)
-            if (!DocHelper.Ready && !StoryEvent.NoGates) { Wait(s, 12); return; }
+            if (!DocBridge.Ready && !StoryEvent.NoGates) { Wait(s, 12); return; }
             var price = EncounterEvent.Cost(10);
             switch (s.Act * 100 + s.Step)
             {
@@ -105,7 +105,7 @@ namespace MOD_nE7UL2.Story
                     Say(s, "D", "endQ_Founder", null, _ =>
                     {
                         Teach(s, Player, s.Has("learnt"));
-                        if (s.Has("kept")) DocHelper.AddEssence(Player.GetUnitId(), 20f);
+                        if (s.Has("kept")) DocBridge.AddEssence(Player.GetUnitId(), 20f);
                         AddIntim(s, "D", 400);
                         End(s, "Q_Founder");
                     });
@@ -142,7 +142,7 @@ namespace MOD_nE7UL2.Story
         /// <summary>Founder: the school of {D} sends its insights every year.</summary>
         public override void Yearly(StoryState s)
         {
-            if (s.Ending == "Q_Founder") DocHelper.AddEssence(Player.GetUnitId(), 5f);
+            if (s.Ending == "Q_Founder") DocBridge.AddEssence(Player.GetUnitId(), 5f);
         }
     }
 }

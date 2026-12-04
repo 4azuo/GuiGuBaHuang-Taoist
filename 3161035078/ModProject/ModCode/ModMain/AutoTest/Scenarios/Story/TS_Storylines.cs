@@ -139,10 +139,10 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Story
         /// <summary>Dao of Creation loaded: the art of the line was created and the player knows it.</summary>
         public static void CheckArt(AutoTestContext c, StoryState s)
         {
-            if (!MOD_nE7UL2.Helper.DocHelper.Ready) { c.Info("Dao of Creation not loaded: no art to check"); return; }
+            if (!MOD_nE7UL2.Helper.DocBridge.Ready) { c.Info("Dao of Creation not loaded: no art to check"); return; }
             c.Assert(s.Roles.TryGetValue(StoryLine.ART, out var art), "the art of the line was created");
-            var known = MOD_nE7UL2.Helper.DocHelper.ArtsOf(Player.GetUnitId()).Length;
-            c.Assert(known > 0, $"art '{MOD_nE7UL2.Helper.DocHelper.BookName(art)}': {known} created art(s) learnt by the player");
+            var known = MOD_nE7UL2.Helper.DocBridge.ArtsOf(Player.GetUnitId()).Length;
+            c.Assert(known > 0, $"art '{MOD_nE7UL2.Helper.DocBridge.BookName(art)}': {known} created art(s) learnt by the player");
         }
 
         public static Scenario Build(string scenarioId, string line, string title, Action<AutoTestContext> before, Action<StoryState> prep, string[] endings, int[] plan = null, Action<AutoTestContext, StoryState> after = null)

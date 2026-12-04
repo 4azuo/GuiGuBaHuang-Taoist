@@ -23,3 +23,7 @@ None: `Picked` is in memory only, cleared when the creation screen opens and aft
 ## Tests
 
 TT-10, TG-99, unit tests `CustomDestinyTests`.
+
+## Window (6.6.0)
+
+The button under the rolled destinies of the Stats tab. Two panels: every destiny (warm paper; one scrolled list, ModLib `UIItemScroll`, no pages; name by quality, its description, the chosen ones marked in gold) and the chosen ones (jade; a scrolled list, a click takes one off) with the whole description of the destiny clicked last under it. TT-10 (scroll, focus).

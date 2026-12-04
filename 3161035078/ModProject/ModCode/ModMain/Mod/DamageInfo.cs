@@ -386,6 +386,8 @@ namespace MOD_nE7UL2.Mod
                 StatsPage(window, me, foe, foeTitle, inBattle);
                 window.AddPage();
                 FoesPage(window, me);
+                window.AddPage();
+                SourcesPage(window, player);
                 window.Pages[Math.Max(0, Math.Min(page, window.Pages.Count - 1))].Active();
             });
         }
@@ -459,6 +461,84 @@ namespace MOD_nE7UL2.Mod
             LText(ui, left, Y(row++), LastLine("dmginfo_last_taken", LastTaken), TAKEN);
             LText(ui, left, Y(row++), GameTool.LS(inBattle ? "dmginfo_paused" : "dmginfo_foes_hint"), NOTE, 12, FontStyle.Italic);
         }
+
+        /// <summary>The value of a special stat in its unit (percent, multiplier, count, flat).</summary>
+        public static string StatValue(string stat, double v, bool sign = false)
+        {
+            var s = sign && v >= 0 ? "+" : string.Empty;
+            switch (StatBonus.UNITS.TryGetValue(stat, out var u) ? u : "flat")
+            {
+                case "percent": return s + v.ToString("0.0#") + "%";
+                case "multiplier": return s + v.ToString("0.00") + "x";
+                case "count": return s + ((int)Math.Round(v)).ToString();
+                default: return s + (Math.Abs(v) >= 100 ? v.ToString(ModConst.FORMAT_NUMBER) : v.ToString("0.##"));
+            }
+        }
+
+        /// <summary>The name of a source of the stats (its localText key; the key of another mod shown as the source when
+        /// that mod's text is missing).</summary>
+        public static string SourceName(string source, string key)
+        {
+            if (string.IsNullOrEmpty(key)) return source;
+            var s = GameTool.LS(key);
+            return string.IsNullOrEmpty(s) || s == key ? source : s;
+        }
+
+        /// <summary>
+        /// Page 3 (6.6.0): the special stats of the player, each made of the base, the refines of the equipment and the
+        /// sources (constitutions, body refining, Dao heart, spirit sense, merit, artisan, storylines, other mods: TaoistApi),
+        /// the cap of the stat; with Dao of Creation the resistances to its statuses and the statuses of the player's hits.
+        /// </summary>
+        private static void SourcesPage(UICustom1 ui, WorldUnitBase player)
+        {
+            var left = ui.Columns[ui.FirstCol + 1];
+            var right = ui.Columns[ui.MidCol + 1];
+            float Y(int r) => ui.Rows[Math.Min(r, ui.LastRow)];
+            var row = ui.FirstRow;
+            LText(ui, left, Y(row), I("zhandouxiaoguo") + GameTool.LS("statsrc_title"), TITLE, 17, FontStyle.Bold);
+            row++;
+            LText(ui, left, Y(row), GameTool.LS("statsrc_hint"), NOTE, 12, FontStyle.Italic);
+            row++;
+            var stats = StatBonus.STATS;
+            var half = (stats.Length + 1) / 2;
+            var first = row;
+            for (var i = 0; i < stats.Length; i++)
+            {
+                var d = StatBonus.Breakdown(player, stats[i]);
+                var parts = new List<string>();
+                if (d.Base != 0) parts.Add(string.Format(GameTool.LS("statsrc_base"), StatValue(d.Stat, d.Base)));
+                if (d.Refine != 0) parts.Add(string.Format(GameTool.LS("statsrc_refine"), StatValue(d.Stat, d.Refine, true)));
+                foreach (var s in d.Sources) parts.Add(SourceName(s.source, s.displayKey) + " " + StatValue(d.Stat, s.value, true));
+                if (d.Cut > 0.0001) parts.Add(string.Format(GameTool.LS("statsrc_cut"), StatValue(d.Stat, d.Cap)));
+                var line = $"{GameTool.LS(StatBonus.Adj(d.Stat).Label)}: {StatValue(d.Stat, d.Final)}" + (parts.Count > 0 ? "  (" + string.Join(", ", parts) + ")" : string.Empty);
+                var extra = d.Sources.Count > 0 || d.Refine != 0;
+                LText(ui, i < half ? left : right, Y(first + (i < half ? i : i - half)), line, extra ? DEALT : Color.black, 12, extra ? FontStyle.Bold : FontStyle.Normal);
+            }
+            row = first + half + 1;
+
+            // Dao of Creation: resistances and the statuses of the hits
+            LText(ui, left, Y(row), I("hudun") + GameTool.LS("statsrc_resist_title"), TITLE, 15, FontStyle.Bold);
+            row++;
+            if (!DocBridge.HasStatusApi)
+            {
+                LText(ui, left, Y(row), GameTool.LS("statsrc_nodoc"), NOTE, 12, FontStyle.Italic);
+                return;
+            }
+            var id = player.GetUnitId();
+            var res = TaoistSources.RESIST_STATUSES.Select(s => (s, total: DocBridge.GetStatusResist(id, s), mine: TaoistSources.Resist(player, s)))
+                .Where(x => x.total > 0 || x.mine > 0)
+                .Select(x => string.Format(GameTool.LS("statsrc_resist"), GameTool.LS("status_" + x.s), x.total, x.mine.ToString("0")))
+                .ToList();
+            LText(ui, left, Y(row++), res.Count == 0 ? GameTool.LS("statsrc_resist_none") : string.Join("   ", res.Take(6)), Color.black, 12);
+            if (res.Count > 6) LText(ui, left, Y(row++), string.Join("   ", res.Skip(6)), Color.black, 12);
+            var hits = TaoistSources.INFLICTS.Select(x => (x, c: TaoistSources.InflictChance(player, x.status))).Where(x => x.c > 0)
+                .Select(x => string.Format(GameTool.LS("statsrc_inflict"), GameTool.LS("status_" + x.x.status), x.c.ToString("0.#"), BasisName(BasisOfElement(x.x.element)), x.x.seconds.ToString("0.#")))
+                .ToList();
+            LText(ui, left, Y(row), hits.Count == 0 ? GameTool.LS("statsrc_inflict_none") : string.Join("   ", hits), hits.Count == 0 ? NOTE : CRIT, 12);
+        }
+
+        /// <summary>The basis name ("Thunder"...) of an element of the hits.</summary>
+        private static string BasisOfElement(ModBattleEvent.DmgTypeEnum e) => e.ToString() == "Frozen" ? "Froze" : e.ToString();
 
         /// <summary>Page 2: the recent monsters (top) and cultivators (bottom), a card each with its picture.</summary>
         private static void FoesPage(UICustom1 ui, Side me)

@@ -197,7 +197,7 @@ namespace MOD_nE7UL2.Mod
                         // action column of the left panel (NpcInfoBar): the button alone (info lines under it ran over the
                         // portrait), its town and salary in its confirmation
                         var salary = IsTownMaster(town, g.world.playerUnit) ? string.Format(GameTool.LS("other500020042"), GetRequiredSpiritStones(town, uiCover.UI.unit)) : null;
-                        var townInfo = ModTextHelper.LSF("ui_town_info", GetGuardTownInfoStr(uiCover.UI.unit));
+                        var townInfo = LocalTextHelper.LSF("ui_town_info", GetGuardTownInfoStr(uiCover.UI.unit));
                         if (isShowManageTeamUI1)
                         {
                             NpcInfoBar.Button(uiCover, () =>
@@ -216,20 +216,20 @@ namespace MOD_nE7UL2.Mod
                     {
                         var town = uiCover.UI.unit.GetMapBuild<MapBuildTown>();
                         var salary = string.Format(GameTool.LS("other500020042"), GetRequiredSpiritStones(town, uiCover.UI.unit));
-                        var rep = ModTextHelper.LSF("ui_reputations_n", GetRequiredReputations(town, uiCover.UI.unit));
+                        var rep = LocalTextHelper.LSF("ui_reputations_n", GetRequiredReputations(town, uiCover.UI.unit));
                         NpcInfoBar.Button(uiCover, () =>
                         {
                             var requiredSpiritStones = GetRequiredSpiritStones(town, uiCover.UI.unit);
                             if (player.GetUnitMoney() < requiredSpiritStones)
                             {
-                                InfoDialog.Msg(GameTool.LS("other500020011"), ModTextHelper.LSF("ui_require_stones", requiredSpiritStones));
+                                InfoDialog.Msg(GameTool.LS("other500020011"), LocalTextHelper.LSF("ui_require_stones", requiredSpiritStones));
                                 return;
                             }
 
                             var requiredReputations = GetRequiredReputations(town, uiCover.UI.unit);
                             if (player.GetDynProperty(UnitDynPropertyEnum.Reputation).value < requiredReputations)
                             {
-                                InfoDialog.Msg(GameTool.LS("other500020011"), ModTextHelper.LSF("ui_require_reputations", requiredReputations));
+                                InfoDialog.Msg(GameTool.LS("other500020011"), LocalTextHelper.LSF("ui_require_reputations", requiredReputations));
                                 return;
                             }
 
@@ -885,11 +885,11 @@ namespace MOD_nE7UL2.Mod
                             {
                                 BuildingArrangeEvent.Build(town, em);
                                 g.ui.CloseUI(ui);
-                                InfoDialog.Msg(GameTool.LS("other500020011"), ModTextHelper.LSF("ui_building_built", GameTool.LS(em.BuildingName)));
+                                InfoDialog.Msg(GameTool.LS("other500020011"), LocalTextHelper.LSF("ui_building_built", GameTool.LS(em.BuildingName)));
                             }
                             else
                             {
-                                InfoDialog.Msg(GameTool.LS("other500020011"), ModTextHelper.LSF("ui_building_no_budget", GetBuildProperty(town)));
+                                InfoDialog.Msg(GameTool.LS("other500020011"), LocalTextHelper.LSF("ui_building_no_budget", GetBuildProperty(town)));
                             }
                         }, GameTool.LS("other500020017")).Format().Align(TextAnchor.MiddleCenter);
                     }

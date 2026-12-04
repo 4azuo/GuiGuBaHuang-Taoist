@@ -235,7 +235,7 @@ namespace MOD_nE7UL2.Mod
             {
                 var ui = new UICustom1(GameTool.LS("wanted_intel_title"));
                 var row = ui.FirstRow + 1;
-                foreach (var line in InfoDialog.Wrap(GameTool.LS("wanted_intel_desc"), InfoDialog.WRAP_CHARS_LONG))
+                foreach (var line in TextWrapHelper.WrapChars(GameTool.LS("wanted_intel_desc"), InfoDialog.WRAP_CHARS_LONG))
                     ui.AddText(ui.MidCol, row++, line).Format(null, 14);
                 row += 2;
                 var q = _lastQuery;

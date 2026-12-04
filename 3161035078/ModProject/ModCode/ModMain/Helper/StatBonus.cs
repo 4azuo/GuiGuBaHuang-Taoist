@@ -149,7 +149,7 @@ namespace MOD_nE7UL2.Helper
         {
             var id = wunit?.GetUnitId();
             if (id == null || !IsStat(stat)) return 0;
-            if (_sources.Count == 0) return 0;
+            TaoistSources.Ensure();
             var month = GameHelper.IsInGame() ? GameHelper.GetGameTotalMonth() : -1;
             if (month != _cacheMonth) { _cache.Clear(); _cacheMonth = month; }
             var player = wunit.IsPlayer() && !GameHelper.IsInBattlle();
@@ -175,6 +175,31 @@ namespace MOD_nE7UL2.Helper
                 extra = Math.Min(extra, Math.Max(0, cap - b - refine));
             }
             return refine + extra;
+        }
+
+        /// <summary>How the value of a stat is made (the window of DamageInfo): the base of the pipeline, the refines, each
+        /// source, what the cap took off, the value the battle uses.</summary>
+        public class Detail
+        {
+            public string Stat;
+            public double Base, Refine, Cut, Final, Cap;
+            public List<(string source, string displayKey, double value)> Sources = new List<(string, string, double)>();
+        }
+
+        public static Detail Breakdown(WorldUnitBase w, string stat)
+        {
+            var d = new Detail { Stat = stat };
+            var adj = Adj(stat);
+            if (w == null || adj == null) return d;
+            TaoistSources.Ensure();
+            d.Base = TaoistApi.PipelineBase(w, stat);
+            d.Refine = CustomRefineEvent.GetCustomAdjValue(w, adj);
+            d.Sources = Sources(w.GetUnitId(), stat);
+            var plus = Plus(w, adj, d.Base);
+            d.Cut = d.Refine + d.Sources.Sum(x => x.value) - plus;
+            d.Final = d.Base + plus;
+            d.Cap = CAPS.TryGetValue(stat, out var c) ? c : 0;
+            return d;
         }
 
         /// <summary>The base of an AdjTypeEnum stat for a unit (what a refine slot scales).</summary>

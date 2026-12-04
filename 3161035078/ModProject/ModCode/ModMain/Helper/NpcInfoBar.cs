@@ -94,7 +94,7 @@ namespace MOD_nE7UL2.Helper
             foreach (var s in lines)
             {
                 if (string.IsNullOrEmpty(s)) continue;
-                foreach (var part in Wrap(s, LINE_WIDTH, LINE_SIZE))
+                foreach (var part in TextWrapHelper.WrapPixels(s, LINE_WIDTH, LINE_SIZE))
                     block.Lines.Add(cover.AddText(0, 0, part).Align(TextAnchor.MiddleCenter).Format(color ?? Color.white, LINE_SIZE)
                         .SetParentTransform(cover.UI.uiUnitInfo.goGroupRoot));
             }
@@ -103,38 +103,6 @@ namespace MOD_nE7UL2.Helper
         /// <summary>Width of an info line (canvas units): the column right of the portrait.</summary>
         public const float LINE_WIDTH = 200f;
 
-        /// <summary>
-        /// Cuts a text into lines of at most <paramref name="width"/> units (a latin letter ~0.55 x the font size, a CJK /
-        /// Thai... character ~1 x), at the spaces, or anywhere in a text without spaces.
-        /// </summary>
-        public static List<string> Wrap(string s, float width, int fontSize)
-        {
-            var r = new List<string>();
-            if (string.IsNullOrEmpty(s)) return r;
-            // a text with icons / rich text tags ([icon:...], <sprite>, <color>) stays whole: a cut would break its tags
-            if (s.IndexOf('<') >= 0 || s.IndexOf('[') >= 0) { r.Add(s); return r; }
-            float W(char ch) => (ch < 0x2E80 ? 0.55f : 1f) * fontSize;
-            var line = new System.Text.StringBuilder();
-            var lineW = 0f;
-            var lastSpace = -1;
-            foreach (var ch in s)
-            {
-                line.Append(ch);
-                lineW += W(ch);
-                if (ch == ' ') lastSpace = line.Length - 1;
-                if (lineW <= width) continue;
-                var cut = lastSpace > 0 ? lastSpace : line.Length - 1;
-                var head = line.ToString(0, cut).TrimEnd();
-                var tail = line.ToString(cut, line.Length - cut).TrimStart();
-                if (head.Length > 0) r.Add(head);
-                line.Clear().Append(tail);
-                lineW = 0f;
-                foreach (var c2 in tail) lineW += W(c2);
-                lastSpace = -1;
-            }
-            if (line.Length > 0) r.Add(line.ToString());
-            return r;
-        }
 
         /// <summary>A line of the Paths block (Stats tab); null when the player cannot see it (needs D >= minD, null: public).</summary>
         public static UIItemBase Path(UICover<UINPCInfo> cover, string text, Color color, int? minD)

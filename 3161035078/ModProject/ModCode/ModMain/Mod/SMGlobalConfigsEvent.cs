@@ -948,7 +948,7 @@ namespace MOD_nE7UL2.Mod
                     slSeclusionRate = uiCustom.AddCompositeSlider(16, 2, GameTool.LS("smcfgs166"), 0f, 3f, SeclusionRate, GameTool.LS("smcfgs103"));
                     // the hint in the free space under the sliders
                     var hintRow = 4;
-                    foreach (var line in WrapText(GameTool.LS("smcfgs155"), WRAP_HINT))
+                    foreach (var line in TextWrapHelper.WrapWidth(GameTool.LS("smcfgs155"), WRAP_HINT))
                         uiCustom.AddText(Math.Min(13, uiCustom.Columns.Count - 1), hintRow++, line).Format(null, 13).Align(TextAnchor.MiddleLeft);
 
                     // the cultivation paths: on / off (left), how fast they grow (right)
@@ -991,14 +991,14 @@ namespace MOD_nE7UL2.Mod
                         slSkills[i] = uiCustom.AddCompositeSlider(col, row++, GameTool.LS(x.key), x.min, x.max, ConfBalance.Rate(this, x.kind), GameTool.LS("smcfgs101"));
                     }
                     row++;
-                    foreach (var line in WrapText(GameTool.LS("smcfgs234"), WRAP_STORY))
+                    foreach (var line in TextWrapHelper.WrapWidth(GameTool.LS("smcfgs234"), WRAP_STORY))
                         uiCustom.AddText(col - 1, row++, line).Format(null, 13).Align(TextAnchor.MiddleLeft);
                     row++;
                     tglNoConstitution = uiCustom.AddCompositeToggle(col, row++, GameTool.LS("smcfgs237"), NoConstitution, GameTool.LS("smcfgs102"));
-                    foreach (var line in WrapText(GameTool.LS("smcfgs238"), WRAP_STORY))
+                    foreach (var line in TextWrapHelper.WrapWidth(GameTool.LS("smcfgs238"), WRAP_STORY))
                         uiCustom.AddText(col - 1, row++, line).Format(null, 13).Align(TextAnchor.MiddleLeft);
                     tglNoNpcConceal = uiCustom.AddCompositeToggle(col, row++, GameTool.LS("smcfgs244"), NoNpcConceal, GameTool.LS("smcfgs102"));
-                    foreach (var line in WrapText(GameTool.LS("smcfgs245"), WRAP_STORY))
+                    foreach (var line in TextWrapHelper.WrapWidth(GameTool.LS("smcfgs245"), WRAP_STORY))
                         uiCustom.AddText(col - 1, row++, line).Format(null, 13).Align(TextAnchor.MiddleLeft);
                     // the balance numbers of the play (not in the score)
                     tglKeepBalanceStats = uiCustom.AddCompositeToggle(col, row++, GameTool.LS("smcfgs239"), KeepBalanceStats, GameTool.LS("smcfgs240"));
@@ -1015,7 +1015,7 @@ namespace MOD_nE7UL2.Mod
                     tglNoStory = uiCustom.AddCompositeToggle(col, row++, GameTool.LS("smcfgs167"), NoStory, GameTool.LS("smcfgs102"));
                     row++;
                     foreach (var key in STORY_DESCRIPTIONS)
-                        foreach (var line in WrapText("- " + GameTool.LS(key), WRAP_STORY))
+                        foreach (var line in TextWrapHelper.WrapWidth("- " + GameTool.LS(key), WRAP_STORY))
                             uiCustom.AddText(col - 1, row++, line).Format(null, 13).Align(TextAnchor.MiddleLeft);
 
                     AddDifButtons();
@@ -1051,7 +1051,7 @@ namespace MOD_nE7UL2.Mod
                 // the note of the schema are drawn here, not by ModOptionsPage (the schema is the one of the mod: put back).
                 var schema = mod.Value;
                 var title = string.IsNullOrEmpty(schema.Title) ? mod.Key : GameTool.LS(schema.Title);
-                var noteLines = string.IsNullOrEmpty(schema.Note) ? new List<string>() : WrapText(GameTool.LS(schema.Note), WRAP_STORY).Take(MOD_NOTE_LINES).ToList();
+                var noteLines = string.IsNullOrEmpty(schema.Note) ? new List<string>() : TextWrapHelper.WrapWidth(GameTool.LS(schema.Note), WRAP_STORY).Take(MOD_NOTE_LINES).ToList();
                 var head = 1 + noteLines.Count + 1;   // banner, note, a free row
                 var (schemaTitle, schemaNote) = (schema.Title, schema.Note);
                 var allRows = uiCustom.Rows.ToList();
@@ -1108,36 +1108,6 @@ namespace MOD_nE7UL2.Mod
             }
         }
 
-        /// <summary>
-        /// Splits a text into lines of about max Latin characters: at spaces, or between two CJK characters (Chinese,
-        /// Japanese have no spaces); a CJK character counts as 2 (it is twice as wide).
-        /// </summary>
-        public static List<string> WrapText(string text, int max)
-        {
-            bool Wide(char c) => c >= 0x2E80 && c <= 0xFFEF;
-            var lines = new List<string>();
-            var cur = new StringBuilder();
-            var width = 0;
-            var lastBreak = -1;   // index in cur after which the line can break (a space or a CJK character)
-            foreach (var c in text ?? string.Empty)
-            {
-                cur.Append(c);
-                width += Wide(c) ? 2 : 1;
-                if (c == ' ' || Wide(c))
-                    lastBreak = cur.Length;
-                if (width > max && lastBreak > 0 && lastBreak < cur.Length)
-                {
-                    lines.Add(cur.ToString(0, lastBreak).TrimEnd());
-                    var rest = cur.ToString(lastBreak, cur.Length - lastBreak);
-                    cur.Clear().Append(rest);
-                    width = rest.Sum(x => Wide(x) ? 2 : 1);
-                    lastBreak = -1;
-                }
-            }
-            if (cur.ToString().Trim().Length > 0)
-                lines.Add(cur.ToString().TrimEnd());
-            return lines;
-        }
 
         /// <summary>
         /// Writes the configs to a file.

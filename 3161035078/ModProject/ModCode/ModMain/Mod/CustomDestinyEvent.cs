@@ -89,7 +89,7 @@ namespace MOD_nE7UL2.Mod
             Picked.Clear();
             var cover = new UICover<UICreatePlayer>(e.ui);
             // under the rolled destinies, on the Stats tab only
-            button = cover.AddButton(UIHelper.GetUIScreenWidth() * 0.2f, UIHelper.GetUIScreenHeight() * -0.06f, OpenPicker, ButtonText);
+            button = cover.AddButton(UIHelper.GetUIScreenWidth() * 0.2f, UIHelper.GetUIScreenHeight() * -0.012f, OpenPicker, ButtonText);
             button.Size(320, 40).Format(Color.black, 15).Align(TextAnchor.MiddleCenter);
             button.SetWork(new UIItemWork { UpdateAct = ActionHelper.WTracedAction<UIItemBase>(x => x.Active(StatsTab(cover.UI))) });
             cover.IsAutoUpdate = true;
@@ -120,7 +120,11 @@ namespace MOD_nE7UL2.Mod
             button?.Set(ButtonText);
         }
 
-        /// <summary>The window: filters, the list by pages, the picked ones in their own column.</summary>
+        /// <summary>
+        /// The window: filters on top; two panels: every destiny (warm paper, a scrolled list: name by quality, its
+        /// description; the chosen ones marked in gold) and the chosen ones (jade, a scrolled list, a click takes one off)
+        /// with the whole description of the destiny clicked last under it.
+        /// </summary>
         public class Picker
         {
             public readonly UICustom1 UI;
@@ -130,15 +134,31 @@ namespace MOD_nE7UL2.Mod
             public string NameFilter = string.Empty, DescFilter = string.Empty;
             /// <summary>The name filter (tests).</summary>
             public UIItemInput NameInput { get; private set; }
+            /// <summary>The two scrolled lists (tests).</summary>
+            public UIItemScroll ListScroll { get; private set; }
+            public UIItemScroll ChosenScroll { get; private set; }
+            /// <summary>The destiny whose whole description is shown (the last one clicked).</summary>
+            public Destiny Focus { get; private set; }
 
             /// <summary>Longest description shown on its line, in Latin characters.</summary>
             private const int DESC_CHARS = 100;
+            /// <summary>Lines of the whole description (wrapped) and their length in Latin characters.</summary>
+            private const int DETAIL_LINES = 7, DETAIL_CHARS = 44;
 
-            private readonly List<UIItemButton> rows = new List<UIItemButton>(), chosenRows = new List<UIItemButton>();
-            private readonly List<UIItemText> descs = new List<UIItemText>();
-            private readonly UIItemText pageText, chosenText, chosenPageText, penaltyText;
-            private readonly int perPage;
-            private int page, chosenPage;
+            public static readonly Color LIST_PANEL = new Color(0.96f, 0.91f, 0.80f, 0.92f);
+            public static readonly Color CHOSEN_PANEL = new Color(0.80f, 0.90f, 0.87f, 0.92f);
+            private static readonly Color PANEL_EDGE = new Color(0.45f, 0.33f, 0.18f, 0.55f);
+            private static readonly Color STRIPE = new Color(1f, 1f, 1f, 0.35f), STRIPE_ODD = new Color(1f, 1f, 1f, 0.12f), STRIPE_ON = new Color(1f, 0.82f, 0.35f, 0.6f);
+            private static readonly Color DETAIL_BACK = new Color(1f, 1f, 1f, 0.55f);
+
+            private class Row { public Destiny D; public UIItemImage Stripe; public UIItemButton Name; public UIItemText Desc; }
+            private readonly List<Row> rows = new List<Row>();
+            private readonly List<UIItemButton> chosenRows = new List<UIItemButton>();
+            private readonly List<UIItemText> detailLines = new List<UIItemText>();
+            private readonly UIItemText countText, chosenText, penaltyText, detailTitle;
+            private readonly float rowH, listW, chosenW, nameX, descLeft;
+
+            private UIItemImage Rect(float x, float y, float w, float h, Color c) => UI.AddRect(x, y, w, h, c);
 
             public Picker()
             {
@@ -146,6 +166,7 @@ namespace MOD_nE7UL2.Mod
                 var left = UI.Columns[0];
                 var w = UI.Columns[UI.LastCol] - left;
                 var dy = UIHelper.GetUIDeltaY();
+                rowH = dy;
                 float X(float share) => left + w * share;
 
                 penaltyText = InfoSheet.LeftText(UI, X(0f), UI.Rows[2], string.Empty, InfoSheet.BAD, 15, FontStyle.Bold);
@@ -157,47 +178,72 @@ namespace MOD_nE7UL2.Mod
                 var descInput = UI.AddInput(X(0.42f), fy, string.Empty);
                 InfoSheet.LeftText(UI, X(0.53f), fy, GameTool.LS("newgame016"), InfoSheet.LABEL, 14);
 
-                // the list (left), the picked ones (right)
-                var first = 3;
-                perPage = Math.Max(5, UI.LastRow - 2 - first);
-                for (var i = 0; i < perPage; i++)
-                {
-                    var n = i;
-                    var y = UI.Rows[first + i];
-                    var b = UI.AddButton(X(0.11f), y, () => Toggle(At(Filtered(), page * perPage + n)), string.Empty);
-                    b.Size(w * 0.21f, dy * 0.95f).Align(TextAnchor.MiddleCenter);
-                    rows.Add(b);
-                    descs.Add(InfoSheet.LeftText(UI, X(0.225f), y, string.Empty, Color.black, 13));
-                    var c = UI.AddButton(X(0.87f), y, () => RemoveChosen(chosenPage * perPage + n), string.Empty);
-                    c.Size(w * 0.25f, dy * 0.95f).Align(TextAnchor.MiddleCenter);
-                    chosenRows.Add(c);
-                }
-                chosenText = UI.AddText(X(0.88f), UI.Rows[2], string.Empty).Format(InfoSheet.LABEL, 15, FontStyle.Bold);
+                // the panels: their frames, headers, then the scrolled lists
+                float top = UI.Rows[4] + dy * 0.5f, bottom = UI.Rows[UI.LastRow - 1] - dy * 0.5f, mid = (top + bottom) / 2f, h = top - bottom;
+                float lx = X(0.335f), cx = X(0.855f);
+                listW = w * 0.67f;
+                chosenW = w * 0.29f;
+                Rect(lx, mid, listW + 4f, h + 4f, PANEL_EDGE);
+                Rect(cx, mid, chosenW + 4f, h + 4f, PANEL_EDGE);
+                UI.AddText(lx - listW * 0.3f, UI.Rows[3], GameTool.LS("newgame020")).Format(InfoSheet.LABEL, 15, FontStyle.Bold);
+                countText = UI.AddText(lx + listW * 0.3f, UI.Rows[3], string.Empty).Format(InfoSheet.LABEL, 13);
+                chosenText = UI.AddText(cx, UI.Rows[3], string.Empty).Format(new Color(0.1f, 0.35f, 0.3f), 15, FontStyle.Bold);
 
-                var py = UI.Rows[UI.LastRow - 1];
-                UI.AddButton(X(0.22f), py, () => { page--; Refresh(); }, "<").Size(60, 34);
-                pageText = UI.AddText(X(0.33f), py, string.Empty);
-                UI.AddButton(X(0.44f), py, () => { page++; Refresh(); }, ">").Size(60, 34);
-                UI.AddButton(X(0.79f), py, () => { chosenPage--; Refresh(); }, "<").Size(60, 34);
-                chosenPageText = UI.AddText(X(0.88f), py, string.Empty);
-                UI.AddButton(X(0.97f), py, () => { chosenPage++; Refresh(); }, ">").Size(60, 34);
+                ListScroll = UI.AddScroll(lx, mid, listW, h, LIST_PANEL);
+                nameX = -listW * 0.34f;       // the name, from the middle of the list
+                descLeft = -listW * 0.17f;    // the left edge of the description
+                foreach (var d in Items)
+                {
+                    var dest = d;
+                    var r = new Row { D = d };
+                    r.Stripe = Rect(0f, 0f, listW - UIItemScroll.THUMB_W - 4f, rowH * 0.92f, STRIPE);
+                    r.Name = UI.AddButton(0f, 0f, () => Toggle(dest), d.Name);
+                    r.Name.Size(listW * 0.29f, rowH * 0.86f).Align(TextAnchor.MiddleCenter);
+                    r.Desc = UI.AddText(0f, 0f, string.Empty).Format(Color.black, 13).Align(TextAnchor.MiddleLeft);
+                    ListScroll.Attach(r.Stripe, -(UIItemScroll.THUMB_W + 4f) / 2f, 0f);
+                    ListScroll.Attach(r.Name, nameX, 0f);
+                    ListScroll.Attach(r.Desc, 0f, 0f);
+                    rows.Add(r);
+                }
+
+                // the chosen ones (top), the whole description of the last one clicked (bottom)
+                var chosenH = h * 0.55f;
+                ChosenScroll = UI.AddScroll(cx, top - chosenH / 2f, chosenW, chosenH, CHOSEN_PANEL);
+                var detailH = h - chosenH - 6f;
+                var detailMid = bottom + detailH / 2f;
+                Rect(cx, detailMid, chosenW, detailH, CHOSEN_PANEL);
+                Rect(cx, detailMid, chosenW - 10f, detailH - 10f, DETAIL_BACK);
+                var dx = cx - chosenW / 2f + 10f;
+                var dTop = bottom + detailH - 14f;
+                detailTitle = InfoSheet.LeftText(UI, dx, dTop, string.Empty, InfoSheet.LABEL, 14, FontStyle.Bold);
+                for (var i = 0; i < DETAIL_LINES; i++)
+                {
+                    var y = dTop - (i + 1) * dy * 0.85f;
+                    if (y < bottom + 8f) break;
+                    detailLines.Add(InfoSheet.LeftText(UI, dx, y, string.Empty, Color.black, 12));
+                }
 
                 // last: its open list stands over the rows
                 var levels = new[] { GameTool.LS("newgame017") }.Concat(Enumerable.Range(27, 6).Select(i => GameTool.LS("smcfgs0" + i))).ToArray();
                 var levelSelect = UI.AddSelect(X(0.68f), fy, levels, 0);
-                levelSelect.SetWork(new UIItemWork { ChangeAct = ActionHelper.WTracedAction<UIItemBase, object>((s, v) => { Level = v.Parse<int>(); page = 0; Refresh(); }) });
-                nameInput.Item.onValueChanged.AddListener(ActionHelper.TracedUnityAction<string>(v => { NameFilter = v; page = 0; Refresh(); }));
-                descInput.Item.onValueChanged.AddListener(ActionHelper.TracedUnityAction<string>(v => { DescFilter = v; page = 0; Refresh(); }));
+                levelSelect.SetWork(new UIItemWork { ChangeAct = ActionHelper.WTracedAction<UIItemBase, object>((s, v) => { Level = v.Parse<int>(); Refilter(); }) });
+                nameInput.Item.onValueChanged.AddListener(ActionHelper.TracedUnityAction<string>(v => { NameFilter = v; Refilter(); }));
+                descInput.Item.onValueChanged.AddListener(ActionHelper.TracedUnityAction<string>(v => { DescFilter = v; Refilter(); }));
                 Refresh();
             }
 
             public List<Destiny> Filtered() => Items.Where(x => Matches(x.Level, x.Name, x.Desc, Level, NameFilter, DescFilter)).ToList();
 
-            private static Destiny At(List<Destiny> list, int i) => i >= 0 && i < list.Count ? list[i] : null;
+            private void Refilter()
+            {
+                Refresh();
+                ListScroll.ScrollToTop();
+            }
 
             public void Toggle(Destiny d)
             {
                 if (d == null) return;
+                Focus = d;
                 if (!Chosen.Remove(d.Id)) Chosen.Add(d.Id);
                 Refresh();
             }
@@ -210,35 +256,57 @@ namespace MOD_nE7UL2.Mod
 
             public void Refresh()
             {
-                var list = Filtered();
-                var pages = Math.Max(1, (list.Count + perPage - 1) / perPage);
-                page = Math.Max(0, Math.Min(pages - 1, page));
-                var chosenPages = Math.Max(1, (Chosen.Count + perPage - 1) / perPage);
-                chosenPage = Math.Max(0, Math.Min(chosenPages - 1, chosenPage));
-                for (var i = 0; i < perPage; i++)
+                // every destiny of the filter, one under the other in the scrolled list
+                var shown = 0;
+                foreach (var r in rows)
                 {
-                    var d = At(list, page * perPage + i);
-                    rows[i].Active(d != null);
-                    descs[i].Active(d != null);
-                    if (d != null)
-                    {
-                        var on = Chosen.Contains(d.Id);
-                        rows[i].Set((on ? "√ " : string.Empty) + d.Name);
-                        rows[i].Format(LevelColor(d.Level), 13, on ? FontStyle.Bold : FontStyle.Normal);
-                        var lines = SMGlobalConfigsEvent.WrapText(d.Desc, DESC_CHARS);
-                        descs[i].Set(lines.Count == 0 ? string.Empty : lines[0] + (lines.Count > 1 ? "…" : string.Empty));
-                    }
-                    var k = chosenPage * perPage + i;
-                    var c = k < Chosen.Count ? Items.FirstOrDefault(x => x.Id == Chosen[k]) : null;
-                    chosenRows[i].Active(c != null);
-                    if (c != null)
-                    {
-                        chosenRows[i].Set($"× {c.Name} (-{Penalty(c.Level).ToString(ModConst.FORMAT_NUMBER)})");
-                        chosenRows[i].Format(LevelColor(c.Level), 12);
-                    }
+                    var on = Matches(r.D.Level, r.D.Name, r.D.Desc, Level, NameFilter, DescFilter);
+                    r.Stripe.Active(on);
+                    r.Name.Active(on);
+                    r.Desc.Active(on);
+                    if (!on) continue;
+                    var y = shown * rowH + rowH / 2f;
+                    var chosen = Chosen.Contains(r.D.Id);
+                    r.Name.Set((chosen ? "√ " : string.Empty) + r.D.Name);
+                    r.Name.Format(LevelColor(r.D.Level), 13, chosen ? FontStyle.Bold : FontStyle.Normal);
+                    var lines = TextWrapHelper.WrapWidth(r.D.Desc, DESC_CHARS);
+                    r.Desc.Set(lines.Count == 0 ? string.Empty : lines[0] + (lines.Count > 1 ? "…" : string.Empty));
+                    r.Stripe.Item.color = chosen ? STRIPE_ON : (shown % 2 == 0 ? STRIPE : STRIPE_ODD);
+                    ListScroll.Move(r.Stripe, -(UIItemScroll.THUMB_W + 4f) / 2f, y);
+                    ListScroll.Move(r.Name, nameX, y);
+                    ListScroll.Move(r.Desc, descLeft + r.Desc.Item.rectTransform.rect.width / 2f, y);
+                    shown++;
                 }
-                pageText.Set($"{page + 1} / {pages} ({list.Count})");
-                chosenPageText.Set($"{chosenPage + 1} / {chosenPages}");
+                ListScroll.ContentHeight = shown * rowH;
+                countText.Set(string.Format(GameTool.LS("newgame022"), shown, Items.Count));
+
+                // the chosen ones (rows made when needed)
+                while (chosenRows.Count < Chosen.Count)
+                {
+                    var n = chosenRows.Count;
+                    var b = UI.AddButton(0f, 0f, () => RemoveChosen(n), string.Empty);
+                    b.Size(chosenW - UIItemScroll.THUMB_W - 12f, rowH * 0.86f).Align(TextAnchor.MiddleCenter);
+                    ChosenScroll.AttachRow(b, -(UIItemScroll.THUMB_W + 4f) / 2f, n, rowH);
+                    chosenRows.Add(b);
+                }
+                for (var i = 0; i < chosenRows.Count; i++)
+                {
+                    var c = i < Chosen.Count ? Items.FirstOrDefault(x => x.Id == Chosen[i]) : null;
+                    chosenRows[i].Active(c != null);
+                    if (c == null) continue;
+                    chosenRows[i].Set($"× {c.Name} (-{Penalty(c.Level).ToString(ModConst.FORMAT_NUMBER)})");
+                    chosenRows[i].Format(LevelColor(c.Level), 12);
+                }
+                ChosenScroll.ContentHeight = Chosen.Count * rowH;
+
+                // the whole description of the destiny clicked last (the first chosen one before any click)
+                var f = Focus ?? (Chosen.Count > 0 ? Items.FirstOrDefault(x => x.Id == Chosen[0]) : null);
+                detailTitle.Set(f == null ? GameTool.LS("newgame021") : f.Name);
+                detailTitle.Format(f == null ? InfoSheet.LABEL : LevelColor(f.Level), 14, FontStyle.Bold);
+                var dl = f == null ? new List<string>() : TextWrapHelper.WrapWidth(f.Desc, DETAIL_CHARS);
+                for (var i = 0; i < detailLines.Count; i++)
+                    detailLines[i].Set(i < dl.Count ? (i == detailLines.Count - 1 && dl.Count > detailLines.Count ? dl[i] + "…" : dl[i]) : string.Empty);
+
                 chosenText.Set(string.Format(GameTool.LS("newgame018"), Chosen.Count));
                 var total = TotalPenalty(Chosen.Select(id => Items.FirstOrDefault(x => x.Id == id)?.Level ?? 1));
                 var p = SMGlobalConfigsEvent.Instance?.Score ?? 0;

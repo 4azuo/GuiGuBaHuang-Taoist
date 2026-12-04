@@ -203,9 +203,9 @@ namespace MOD_nE7UL2.Story
         /// </summary>
         protected static bool Forge(StoryState s, string role)
         {
-            if (s.Roles.ContainsKey(ART) || !DocHelper.Ready) return true;
+            if (s.Roles.ContainsKey(ART) || !DocBridge.Ready) return true;
             var u = U(s, role);
-            var art = u == null ? null : DocHelper.NpcForge(u.GetUnitId());
+            var art = u == null ? null : DocBridge.NpcForge(u.GetUnitId());
             if (art != null) { s.Roles[ART] = art; return true; }
             Count(s, "forge_tries");
             if (u == null || s.Flag("forge_tries") >= FORGE_TRIES) return true;
@@ -215,7 +215,7 @@ namespace MOD_nE7UL2.Story
 
         /// <summary>The art of the line taught to a unit (learnt, or its manual).</summary>
         protected static bool Teach(StoryState s, WorldUnitBase to, bool learn) =>
-            to != null && s.Roles.TryGetValue(ART, out var art) && DocHelper.GiveCopy(art, to.GetUnitId(), learn) != null;
+            to != null && s.Roles.TryGetValue(ART, out var art) && DocBridge.GiveCopy(art, to.GetUnitId(), learn) != null;
 
         /// <summary>Endings of the other lines after which a role creates an art and gives its manual (drama doc_art_&lt;line&gt;).</summary>
         public static readonly Dictionary<string, string> DOC_ARTS = new Dictionary<string, string>
@@ -232,21 +232,21 @@ namespace MOD_nE7UL2.Story
         /// <summary>With Dao of Creation: the epilogue of an ending (an art or Dao Essence). Without it: nothing.</summary>
         private static void DocEpilogue(StoryState s, string ending)
         {
-            if (!DocHelper.Ready) return;
+            if (!DocBridge.Ready) return;
             try
             {
                 if (DOC_ARTS.TryGetValue(ending, out var role))
                 {
                     var u = U(s, role);
                     if (u == null || u.isDie) return;
-                    var art = DocHelper.NpcForge(u.GetUnitId());
+                    var art = DocBridge.NpcForge(u.GetUnitId());
                     if (art == null) return;
                     s.Roles[ART] = art;
                     if (Teach(s, Player, false)) Say(s, role, "doc_art_" + s.Id, null, null);
                 }
                 else if (DOC_ESSENCE.TryGetValue(ending, out var essence))
                 {
-                    DocHelper.AddEssence(Player.GetUnitId(), essence);
+                    DocBridge.AddEssence(Player.GetUnitId(), essence);
                     Tell(s, "doc_essence_" + s.Id, null, null);
                 }
             }
@@ -284,7 +284,7 @@ namespace MOD_nE7UL2.Story
             // a place not set (null id: the game's GetBuild throws on it) is "?"
             ["S"] = s => s.Roles.TryGetValue("S", out var id) && !string.IsNullOrEmpty(id) ? (g.world.build.GetBuild<MapBuildSchool>(id)?.name ?? "?") : "?",
             ["T"] = s => s.Roles.TryGetValue("T", out var id) && !string.IsNullOrEmpty(id) ? (g.world.build.GetBuild(id)?.name ?? "?") : "?",
-            [ART] = s => s.Roles.TryGetValue(ART, out var id) ? (DocHelper.BookName(id) ?? "?") : "?",
+            [ART] = s => s.Roles.TryGetValue(ART, out var id) ? (DocBridge.BookName(id) ?? "?") : "?",
             ["T2"] = s => s.Roles.TryGetValue("T2", out var id) && !string.IsNullOrEmpty(id) ? (g.world.build.GetBuild(id)?.name ?? "?") : "?",
         };
 

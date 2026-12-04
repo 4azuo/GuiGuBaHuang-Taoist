@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-04T14:43:16",
+  "updatedAt": "2026-12-04T17:48:23",
   "counts": {
-    "OK": 184,
-    "NG": 0,
+    "OK": 183,
+    "NG": 1,
     "SKIP": 5,
     "NOT RUN": 2,
     "-": 4
@@ -42,8 +42,8 @@
       "feature": "SMGlobalConfigsEvent",
       "title": "S&M configs window: 3 pages, presets and cancel",
       "result": "OK",
-      "lastRun": "2026-12-04T14:22:14",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-140126",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -142,8 +142,8 @@
       "feature": "SMGlobalConfigsEvent",
       "title": "S&M configs: OK without change keeps every value",
       "result": "OK",
-      "lastRun": "2026-12-04T14:22:14",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-140126",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -361,8 +361,8 @@
       "feature": "CustomDestinyEvent",
       "title": "New game: pick any destinies",
       "result": "OK",
-      "lastRun": "2026-12-02T09:32:16",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261202-093002-s2",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -377,7 +377,11 @@
         "TT-10-09": "OK",
         "TT-10-10": "OK",
         "TT-10-11": "OK",
-        "TT-10-12": "OK"
+        "TT-10-12": "OK",
+        "TT-10-13": "OK",
+        "TT-10-14": "OK",
+        "TT-10-15": "OK",
+        "TT-10-16": "OK"
       }
     },
     {
@@ -386,8 +390,8 @@
       "feature": "Pre-test (new character)",
       "title": "Create a new character (trainer on, CrueltyShura, 3 artifacts, intro skipped)",
       "result": "OK",
-      "lastRun": "2026-12-04T14:43:16",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-142417",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -806,8 +810,8 @@
       "feature": "SliceLifeQuestEvent/ChallengeQuestEvent",
       "title": "Quest chains have a consistent state",
       "result": "OK",
-      "lastRun": "2026-12-04T01:42:13",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-012854",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -904,9 +908,9 @@
       "kind": "auto",
       "feature": "UISettingScreenEvent",
       "title": "Game settings: Taoist settings window and Taoist log",
-      "result": "OK",
-      "lastRun": "2026-12-04T01:42:13",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-012854",
+      "result": "NG",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -915,7 +919,7 @@
         "TG-27-03": "OK",
         "TG-27-04": "OK",
         "TG-27-05": "OK",
-        "TG-27-06": "OK",
+        "TG-27-06": "NG",
         "TG-27-07": "OK",
         "TG-27-08": "OK",
         "TG-27-09": "OK"
@@ -1016,8 +1020,8 @@
       "feature": "MissionDeclareEvent/HirePeopleEvent",
       "title": "Bounty board: commission and hire people",
       "result": "OK",
-      "lastRun": "2026-12-02T08:46:47",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261202-083449-s2",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -1160,8 +1164,8 @@
       "feature": "MissionDeclareEvent",
       "title": "Commission delivered by the monthly handler",
       "result": "OK",
-      "lastRun": "2026-12-01T14:13:50",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-123946",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -1319,8 +1323,8 @@
       "feature": "RealMarketEvent3",
       "title": "Player market: VIP, register, my items, price, deals, sell, buy, barter, buy orders",
       "result": "OK",
-      "lastRun": "2026-12-04T10:31:58",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-100538",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -1685,8 +1689,8 @@
       "feature": "BattleEvent/BattleManashieldEvent/BattleRewardEventV2",
       "title": "NPC duel: start, defeat the NPC, back to the map",
       "result": "OK",
-      "lastRun": "2026-12-03T15:17:01",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261203-150230",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -1840,8 +1844,8 @@
       "feature": "BattleRewardEventV2",
       "title": "Battle lost without body reconstruction item: a coma, the exp kept",
       "result": "OK",
-      "lastRun": "2026-12-04T14:22:14",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-140126",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -1865,8 +1869,8 @@
       "feature": "BattleRewardEventV2",
       "title": "Battle lost with a body reconstruction item: item used, exp kept",
       "result": "OK",
-      "lastRun": "2026-12-04T13:00:40",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-123702",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -1948,8 +1952,8 @@
       "feature": "BattleRewardEventV2",
       "title": "Battle lost with auto save after lost: one month passes and the game saves",
       "result": "OK",
-      "lastRun": "2026-12-04T13:00:40",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-123702",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -2159,8 +2163,8 @@
       "feature": "DamageInfo",
       "title": "Damage calculation in a battle: button, hotkey, pause, last hits, recent foes",
       "result": "OK",
-      "lastRun": "2026-12-01T14:25:59",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-141503",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -2299,8 +2303,8 @@
       "feature": "MeritEvent",
       "title": "Karma: the hits of the player drain HP in a battle",
       "result": "OK",
-      "lastRun": "2026-12-04T02:13:10",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-020445",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -2321,8 +2325,8 @@
       "feature": "BattleRewardEventV2",
       "title": "S&M lose exp when killed, no coma: the exp cleared",
       "result": "OK",
-      "lastRun": "2026-12-04T14:22:14",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-140126",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -2497,8 +2501,8 @@
       "feature": "WantedEvent",
       "title": "Bounties: post (town or purse), hunt, expire, defaulter, wanted player, wanted list",
       "result": "OK",
-      "lastRun": "2026-12-04T02:02:00",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-015037",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -2553,8 +2557,8 @@
       "feature": "SMScoreEvent",
       "title": "S&M score (P): rewards, titles and records, rare encounter, start bonus, inheritance",
       "result": "OK",
-      "lastRun": "2026-12-04T12:11:51",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-115651",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -2625,8 +2629,8 @@
       "feature": "BodyCulEvent",
       "title": "Body refining: realms, breakthrough, bath, bonuses",
       "result": "OK",
-      "lastRun": "2026-12-01T14:13:50",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-123946",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -2689,8 +2693,8 @@
       "feature": "EstateEvent",
       "title": "Town mortals, plots and the player's house",
       "result": "OK",
-      "lastRun": "2026-12-04T12:34:47",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-121649",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -2746,8 +2750,8 @@
       "feature": "EstateEvent",
       "title": "House rooms and the town master's palace",
       "result": "OK",
-      "lastRun": "2026-12-04T12:34:47",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-121649",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -2905,8 +2909,8 @@
       "feature": "BodyCulEvent",
       "title": "Body refining levels and their materials",
       "result": "OK",
-      "lastRun": "2026-12-01T14:13:50",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-123946",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -2943,8 +2947,8 @@
       "feature": "EstateEvent",
       "title": "City master: the wall, a house paid with banknotes",
       "result": "OK",
-      "lastRun": "2026-12-04T01:42:13",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-012854",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -2970,8 +2974,8 @@
       "feature": "EstateEvent",
       "title": "Town map grows: mortal houses, NPC houses",
       "result": "OK",
-      "lastRun": "2026-12-04T12:34:47",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-121649",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -3098,8 +3102,8 @@
       "feature": "EstateEvent",
       "title": "NPC houses in depth: rules, tax, seizure, death",
       "result": "OK",
-      "lastRun": "2026-12-04T13:00:40",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-123702",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -3177,8 +3181,8 @@
       "feature": "MeritEvent",
       "title": "Merit: levels, bonuses, encounters, karma",
       "result": "OK",
-      "lastRun": "2026-12-04T02:13:10",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-020445",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -3249,8 +3253,8 @@
       "feature": "MeritEvent",
       "title": "Merit: the massacre of a town (the evil way)",
       "result": "OK",
-      "lastRun": "2026-12-02T14:44:11",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261202-144008",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -3385,8 +3389,8 @@
       "feature": "ArtisanEvent",
       "title": "Artisan Dao with the game's own gathering, alchemy and craft windows",
       "result": "OK",
-      "lastRun": "2026-12-01T14:13:50",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-123946",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -3526,8 +3530,8 @@
       "feature": "EstateEvent",
       "title": "Estate: buy back a mortal house (text window)",
       "result": "OK",
-      "lastRun": "2026-12-04T11:34:58",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-112651",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -3853,8 +3857,8 @@
       "feature": "NpcConcealEvent",
       "title": "Hidden NPC info: stranger, greeted, confidant, layout",
       "result": "OK",
-      "lastRun": "2026-12-04T01:42:13",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-012854",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4199,8 +4203,8 @@
       "feature": "NpcConcealEvent",
       "title": "Hidden NPC info: backfire of a close look",
       "result": "OK",
-      "lastRun": "2026-12-01T14:13:50",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-123946",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4504,8 +4508,8 @@
       "feature": "WantedEvent",
       "title": "Bounties of a town: months and fee, takers of the town, dropped",
       "result": "OK",
-      "lastRun": "2026-12-04T02:02:00",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-015037",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4535,7 +4539,9 @@
         "TG-104-24": "OK",
         "TG-104-25": "OK",
         "TG-104-26": "OK",
-        "TG-104-27": "OK"
+        "TG-104-27": "OK",
+        "TG-104-28": "OK",
+        "TG-104-29": "OK"
       }
     },
     {
@@ -4544,8 +4550,8 @@
       "feature": "WantedEvent",
       "title": "Information commission: search by what is seen (sect, place), buy information",
       "result": "OK",
-      "lastRun": "2026-12-04T09:44:09",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-093646",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4609,8 +4615,8 @@
       "feature": "QuickPanelEvent",
       "title": "Taoist panel of the map: rows and states, fold / unfold, a click, hotkeys in Taoist Settings",
       "result": "OK",
-      "lastRun": "2026-12-04T09:44:09",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-093646",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4657,8 +4663,8 @@
       "feature": "EstateEvent",
       "title": "District effects of a house",
       "result": "OK",
-      "lastRun": "2026-12-04T12:34:47",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-121649",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4697,8 +4703,8 @@
       "feature": "EstateEvent",
       "title": "House upgrade under construction: scaffolding, months of building",
       "result": "OK",
-      "lastRun": "2026-12-04T12:34:47",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-121649",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4726,8 +4732,8 @@
       "feature": "TaoistApi",
       "title": "TaoistApi: stat sources of other mods in the battle pipeline",
       "result": "OK",
-      "lastRun": "2026-12-04T14:43:16",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-142417",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4743,7 +4749,10 @@
         "TG-109-10": "OK",
         "TG-109-11": "OK",
         "TG-109-12": "OK",
-        "TG-109-13": "OK"
+        "TG-109-13": "OK",
+        "TG-109-14": "OK",
+        "TG-109-15": "OK",
+        "TG-109-16": "OK"
       }
     },
     {
@@ -4959,8 +4968,8 @@
       "feature": "SeclusionEvent",
       "title": "Seclusion stopped by the player: the Stop button of the progress",
       "result": "OK",
-      "lastRun": "2026-12-04T11:26:20",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-110953",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4979,8 +4988,8 @@
       "feature": "StoryEvent",
       "title": "Story A Cold Sword: A0-A5",
       "result": "OK",
-      "lastRun": "2026-12-04T14:22:14",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-140126",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4999,8 +5008,8 @@
       "feature": "StoryEvent",
       "title": "Story B Old Huang's Debt: B0-B5",
       "result": "OK",
-      "lastRun": "2026-12-04T11:26:20",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-110953",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5019,8 +5028,8 @@
       "feature": "StoryEvent",
       "title": "Story C Exploding Furnace: C0-C4 (opens line E)",
       "result": "OK",
-      "lastRun": "2026-12-04T10:31:58",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-100538",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5039,8 +5048,8 @@
       "feature": "StoryEvent",
       "title": "Story D Sworn Brothers: D0-D4",
       "result": "OK",
-      "lastRun": "2026-12-04T14:22:14",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-140126",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5087,8 +5096,8 @@
       "feature": "StoryEvent",
       "title": "Story F Red Lotus: F1-F4 (allies of the good endings join, then are dismissed)",
       "result": "OK",
-      "lastRun": "2026-12-04T11:26:20",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-110953",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5132,8 +5141,8 @@
       "feature": "StoryEvent",
       "title": "Story H Roadside Inn: H0-H5, the wedding, the fire, her son, her last years",
       "result": "OK",
-      "lastRun": "2026-12-04T10:31:58",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-100538",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5154,8 +5163,8 @@
       "feature": "StoryEvent",
       "title": "Story I Sealed Tomb: the map, the halls, Gu's betrayal, the tomb owner",
       "result": "OK",
-      "lastRun": "2026-12-04T14:22:14",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-140126",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5174,8 +5183,8 @@
       "feature": "StoryEvent",
       "title": "Story J Cursed Disciple: the execution ground, 3 lessons, the hunters, the last duel",
       "result": "OK",
-      "lastRun": "2026-12-04T11:26:20",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-110953",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5196,8 +5205,8 @@
       "feature": "StoryEvent",
       "title": "Story K Thunder Remnant: the voice, the platform, his descendants, the second tribulation",
       "result": "OK",
-      "lastRun": "2026-12-04T14:22:14",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-140126",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5218,8 +5227,8 @@
       "feature": "StoryEvent",
       "title": "Story L Heart Demon: dreams of the other lines, the mirror lake, the copy, clear heart",
       "result": "OK",
-      "lastRun": "2026-12-04T11:26:20",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-110953",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5260,8 +5269,8 @@
       "feature": "StoryEvent",
       "title": "Story N House on the Old Street",
       "result": "OK",
-      "lastRun": "2026-12-04T12:34:47",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-121649",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5367,8 +5376,8 @@
       "feature": "StoryEvent",
       "title": "Story S The Medicine King's Testament",
       "result": "OK",
-      "lastRun": "2026-12-04T10:31:58",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-100538",
+      "lastRun": "2026-12-04T17:48:23",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-180000",
       "tester": "autotest",
       "note": null,
       "checks": {

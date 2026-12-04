@@ -33,21 +33,21 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Story
                         ["battleevent480110500"] = 2, ["battleevent480110501"] = 2, ["battleevent480110502"] = 2,
                     };
                     foreach (var kv in expected)
-                        c.AssertEqual(kv.Value, ModTextHelper.Variants(kv.Key).Count, $"{kv.Key} variants");
-                    var texts = ModTextHelper.Variants("battleevent480110100").Select(x => GameTool.LS(x)).ToList();
+                        c.AssertEqual(kv.Value, LocalTextHelper.Variants(kv.Key).Count, $"{kv.Key} variants");
+                    var texts = LocalTextHelper.Variants("battleevent480110100").Select(x => GameTool.LS(x)).ToList();
                     var seen = new HashSet<string>();
-                    for (var i = 0; i < 40; i++) seen.Add(ModTextHelper.RandomLS("battleevent480110100"));
+                    for (var i = 0; i < 40; i++) seen.Add(LocalTextHelper.RandomLS("battleevent480110100"));
                     c.Assert(seen.All(texts.Contains) && seen.Count >= 2, $"random picks among the variants ({seen.Count} different in 40)");
                 })
                 .Step("NPC join drama", c =>
                 {
                     npc = Npcs.FirstOrDefault();
                     if (!c.Assert(npc != null, "an NPC")) return;
-                    ModTextHelper.OpenDrama(BattleEvent.FRIENDLY_JOIN_DRAMA, "battleevent" + BattleEvent.FRIENDLY_JOIN_DRAMA, npc, Player);
+                    LocalTextHelper.OpenDrama(BattleEvent.FRIENDLY_JOIN_DRAMA, "battleevent" + BattleEvent.FRIENDLY_JOIN_DRAMA, npc, Player);
                 }, 1500)
                 .Step("NPC join text", c =>
                 {
-                    var variants = ModTextHelper.Variants("battleevent480110200").Select(x => GameTool.LS(x)).ToList();
+                    var variants = LocalTextHelper.Variants("battleevent480110200").Select(x => GameTool.LS(x)).ToList();
                     var text = DramaText();
                     c.Assert(variants.Contains(text), $"friend drama shows one of its texts: {text}");
                     DismissDramas();

@@ -2966,5 +2966,261 @@
     "ch": "{0}：老街替你付{1}%的房屋税。",
     "tc": "{0}：老街替你付{1}%的房屋稅。",
     "kr": "{0}: 옛 거리가 그대의 가옥세 {1}%를 대신 낸다."
+  },
+  {
+    "id": -1000006415,
+    "key": "statsrc_const",
+    "en": "Constitution",
+    "ch": "体质",
+    "tc": "體質",
+    "kr": "체질"
+  },
+  {
+    "id": -1000006416,
+    "key": "statsrc_body",
+    "en": "Body refining",
+    "ch": "炼体",
+    "tc": "煉體",
+    "kr": "연체"
+  },
+  {
+    "id": -1000006417,
+    "key": "statsrc_heart",
+    "en": "Dao heart",
+    "ch": "道心",
+    "tc": "道心",
+    "kr": "도심"
+  },
+  {
+    "id": -1000006418,
+    "key": "statsrc_sense",
+    "en": "Spirit sense",
+    "ch": "神识",
+    "tc": "神識",
+    "kr": "신식"
+  },
+  {
+    "id": -1000006419,
+    "key": "statsrc_merit",
+    "en": "Merit",
+    "ch": "功德",
+    "tc": "功德",
+    "kr": "공덕"
+  },
+  {
+    "id": -1000006420,
+    "key": "statsrc_artisan",
+    "en": "Artisan Dao",
+    "ch": "艺道",
+    "tc": "藝道",
+    "kr": "예도"
+  },
+  {
+    "id": -1000006421,
+    "key": "statsrc_story",
+    "en": "Storylines",
+    "ch": "剧情",
+    "tc": "劇情",
+    "kr": "스토리"
+  },
+  {
+    "id": -1000006422,
+    "key": "statsrc_title",
+    "en": "Special stats and their sources",
+    "ch": "特殊属性及其来源",
+    "tc": "特殊屬性及其來源",
+    "kr": "특수 능력치와 출처"
+  },
+  {
+    "id": -1000006423,
+    "key": "statsrc_hint",
+    "en": "Value = base + refines + sources (constitutions, body, Dao heart, spirit sense, merit, artisan, storylines, other mods), cut at the cap.",
+    "ch": "数值 = 基础 + 精炼 + 来源（体质、炼体、道心、神识、功德、艺道、剧情、其他模组），超出上限的部分舍去。",
+    "tc": "數值 = 基礎 + 精煉 + 來源（體質、煉體、道心、神識、功德、藝道、劇情、其他模組），超出上限的部分捨去。",
+    "kr": "값 = 기본 + 정련 + 출처(체질, 연체, 도심, 신식, 공덕, 예도, 스토리, 다른 모드), 상한을 넘는 부분은 잘림."
+  },
+  {
+    "id": -1000006424,
+    "key": "statsrc_base",
+    "en": "base {0}",
+    "ch": "基础 {0}",
+    "tc": "基礎 {0}",
+    "kr": "기본 {0}"
+  },
+  {
+    "id": -1000006425,
+    "key": "statsrc_refine",
+    "en": "refines {0}",
+    "ch": "精炼 {0}",
+    "tc": "精煉 {0}",
+    "kr": "정련 {0}"
+  },
+  {
+    "id": -1000006426,
+    "key": "statsrc_cut",
+    "en": "capped at {0}",
+    "ch": "上限 {0}",
+    "tc": "上限 {0}",
+    "kr": "상한 {0}"
+  },
+  {
+    "id": -1000006427,
+    "key": "statsrc_resist_title",
+    "en": "Statuses of Dao of Creation",
+    "ch": "造化之道的状态",
+    "tc": "造化之道的狀態",
+    "kr": "조화지도의 상태 이상"
+  },
+  {
+    "id": -1000006428,
+    "key": "statsrc_nodoc",
+    "en": "Dao of Creation is not loaded: no statuses.",
+    "ch": "未加载造化之道：没有状态效果。",
+    "tc": "未載入造化之道：沒有狀態效果。",
+    "kr": "조화지도가 로드되지 않음: 상태 이상 없음."
+  },
+  {
+    "id": -1000006429,
+    "key": "statsrc_resist",
+    "en": "{0} {1}% (Taoist {2}%)",
+    "ch": "{0} {1}%（道士 {2}%）",
+    "tc": "{0} {1}%（道士 {2}%）",
+    "kr": "{0} {1}% (도사 {2}%)"
+  },
+  {
+    "id": -1000006430,
+    "key": "statsrc_resist_none",
+    "en": "No resistance to its statuses.",
+    "ch": "对其状态没有抗性。",
+    "tc": "對其狀態沒有抗性。",
+    "kr": "상태 이상 저항 없음."
+  },
+  {
+    "id": -1000006431,
+    "key": "statsrc_inflict",
+    "en": "{2} hits: {0} {1}% ({3} s)",
+    "ch": "{2}攻击：{0} {1}%（{3}秒）",
+    "tc": "{2}攻擊：{0} {1}%（{3}秒）",
+    "kr": "{2} 공격: {0} {1}% ({3}초)"
+  },
+  {
+    "id": -1000006432,
+    "key": "statsrc_inflict_none",
+    "en": "Your hits put no status.",
+    "ch": "你的攻击不附加状态。",
+    "tc": "你的攻擊不附加狀態。",
+    "kr": "그대의 공격은 상태 이상을 걸지 않음."
+  },
+  {
+    "id": -1000006433,
+    "key": "status_Poison",
+    "en": "Poison",
+    "ch": "中毒",
+    "tc": "中毒",
+    "kr": "중독"
+  },
+  {
+    "id": -1000006434,
+    "key": "status_Paralyze",
+    "en": "Paralyze",
+    "ch": "麻痹",
+    "tc": "麻痺",
+    "kr": "마비"
+  },
+  {
+    "id": -1000006435,
+    "key": "status_Burn",
+    "en": "Burn",
+    "ch": "灼烧",
+    "tc": "灼燒",
+    "kr": "화상"
+  },
+  {
+    "id": -1000006436,
+    "key": "status_Bleed",
+    "en": "Bleed",
+    "ch": "流血",
+    "tc": "流血",
+    "kr": "출혈"
+  },
+  {
+    "id": -1000006437,
+    "key": "status_Weaken",
+    "en": "Weaken",
+    "ch": "虚弱",
+    "tc": "虛弱",
+    "kr": "약화"
+  },
+  {
+    "id": -1000006438,
+    "key": "status_Knockback",
+    "en": "Knockback",
+    "ch": "击退",
+    "tc": "擊退",
+    "kr": "넉백"
+  },
+  {
+    "id": -1000006439,
+    "key": "status_Root",
+    "en": "Root",
+    "ch": "定身",
+    "tc": "定身",
+    "kr": "속박"
+  },
+  {
+    "id": -1000006440,
+    "key": "status_ArmorBreak",
+    "en": "Armor break",
+    "ch": "破甲",
+    "tc": "破甲",
+    "kr": "방어 파괴"
+  },
+  {
+    "id": -1000006441,
+    "key": "status_Stun",
+    "en": "Stun",
+    "ch": "眩晕",
+    "tc": "眩暈",
+    "kr": "기절"
+  },
+  {
+    "id": -1000006442,
+    "key": "status_Seal",
+    "en": "Seal",
+    "ch": "封印",
+    "tc": "封印",
+    "kr": "봉인"
+  },
+  {
+    "id": -1000006443,
+    "key": "status_Blind",
+    "en": "Blind",
+    "ch": "致盲",
+    "tc": "致盲",
+    "kr": "실명"
+  },
+  {
+    "id": -1000006444,
+    "key": "statsrc_battle",
+    "en": "Battle: {0}",
+    "ch": "战斗：{0}",
+    "tc": "戰鬥：{0}",
+    "kr": "전투: {0}"
+  },
+  {
+    "id": -1000006445,
+    "key": "statsrc_res_part",
+    "en": "{0} resist {1}%",
+    "ch": "{0}抗性{1}%",
+    "tc": "{0}抗性{1}%",
+    "kr": "{0} 저항 {1}%"
+  },
+  {
+    "id": -1000006446,
+    "key": "statsrc_top",
+    "en": "At level {0}: {1}",
+    "ch": "第{0}级时：{1}",
+    "tc": "第{0}級時：{1}",
+    "kr": "{0}단계: {1}"
   }
 ]

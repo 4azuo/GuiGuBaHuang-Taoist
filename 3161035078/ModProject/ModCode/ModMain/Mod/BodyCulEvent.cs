@@ -1027,6 +1027,8 @@ namespace MOD_nE7UL2.Mod
                     Math.Round(BREAK_HP_PER_REALM * Realm(lvl) * 100), Math.Round(BREAK_DEF_PER_REALM * Realm(lvl) * 100), Math.Round(BREAK_ATK_PER_REALM * Realm(lvl) * 100))).Format(null, 14);
                 ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("body_exp_rate"), ExpRate(lvl), d.Absorbed)).Format(new Color(0.5f, 0.15f, 0.1f), 14);
                 ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("body_bonus_qi"), (int)Math.Round((1 - QiRateOf(lvl)) * 100))).Format(new Color(0.5f, 0.15f, 0.1f), 14);
+                // the special stats of the battle (6.6.0, TaoistSources)
+                TaoistSources.AddLines(ui, ref row, TaoistSources.BodyText(Player), TaoistSources.EffectsText(Player, TaoistSources.BODY_STATS, TaoistSources.BODY_RESISTS, REALMS), REALMS);
                 row++;
 
                 if (d.Temper > 0)

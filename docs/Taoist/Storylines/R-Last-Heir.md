@@ -1,6 +1,6 @@
 # Line R — "For One Heir Only"
 
-Dialogue of the line (6.2.0, 2026-11-25, coded: `LineR_LastHeir.cs`, test TS-18). **Needs Dao of Creation** (`DocHelper`). `{O}` the old master, `{W}` the other candidate, `{art}` the art, `{0}` of R4 the pupil (first living family member, else `{W}`). Opens from grade 5. Worth: patience, the duel, the pill, refusing the theft; 2 or more = chosen.
+Dialogue of the line (6.2.0, 2026-11-25, coded: `LineR_LastHeir.cs`, test TS-18). **Needs Dao of Creation** (`DocBridge`). `{O}` the old master, `{W}` the other candidate, `{art}` the art, `{0}` of R4 the pupil (first living family member, else `{W}`). Opens from grade 5. Worth: patience, the duel, the pill, refusing the theft; 2 or more = chosen.
 
 - `R0_1`: {O}: "I have one art left in me. It is not written; I have been afraid to write it."<br>{O}: "When it is, one person will have it. Will you let an old fool look at you for a while?"
   - ▸ "Look as long as you like."

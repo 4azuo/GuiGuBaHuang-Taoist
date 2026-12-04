@@ -207,6 +207,7 @@ namespace MOD_nE7UL2.Mod
                     ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("heart_essence"), d.Essence, steps, Math.Round(SP_STEP * steps * 100, 1))).Format(new Color(0.45f, 0.2f, 0.55f), 14);
                 row++;
                 ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("heart_effects"), Math.Round(SpRateOf(level, steps) * 100, 1), Math.Round(MpRateOf(level) * 100, 1), HeartDemonWinOf(level), BreakBonusOf(level), Math.Round((1 - RiskRateOf(level)) * 100))).Format(null, 15);
+                TaoistSources.AddLines(ui, ref row, TaoistSources.HeartText(Player), TaoistSources.EffectsText(Player, TaoistSources.HEART_STATS, TaoistSources.HEART_RESISTS, MAX_LEVEL), MAX_LEVEL);
                 row++;
                 for (var l = 0; l <= MAX_LEVEL; l++)
                     ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("heart_level_line"), LevelName(l), l == 0 ? 0 : LEVELS[l - 1], Math.Round(SpRateOf(l, 0) * 100), Math.Round(MpRateOf(l) * 100), HeartDemonWinOf(l)))

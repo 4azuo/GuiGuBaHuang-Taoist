@@ -177,10 +177,10 @@ namespace MOD_nE7UL2.Mod
                                 switch (t)
                                 {
                                     case 2:
-                                        ModTextHelper.OpenDrama(enemyUnit.IsRighteous() ? RIGHTEOUS_DRAMA : EVIL_DRAMA, "battleevent" + (enemyUnit.IsRighteous() ? RIGHTEOUS_DRAMA : EVIL_DRAMA), enemyUnit, g.world.playerUnit);
+                                        LocalTextHelper.OpenDrama(enemyUnit.IsRighteous() ? RIGHTEOUS_DRAMA : EVIL_DRAMA, "battleevent" + (enemyUnit.IsRighteous() ? RIGHTEOUS_DRAMA : EVIL_DRAMA), enemyUnit, g.world.playerUnit);
                                         break;
                                     default:
-                                        ModTextHelper.OpenDrama(ENEMY_JOIN_DRAMA, "battleevent" + ENEMY_JOIN_DRAMA, enemyUnit, g.world.playerUnit);
+                                        LocalTextHelper.OpenDrama(ENEMY_JOIN_DRAMA, "battleevent" + ENEMY_JOIN_DRAMA, enemyUnit, g.world.playerUnit);
                                         break;
                                 }
                             }
@@ -197,7 +197,7 @@ namespace MOD_nE7UL2.Mod
                                 AroundUnits.RemoveAll(x => units.Any(y => y.GetUnitId() == x.GetUnitId()));
                                 NPCJoin(UnitType.PlayerNPC, units);
 
-                                ModTextHelper.OpenDrama(FRIENDLY_JOIN_DRAMA, "battleevent" + FRIENDLY_JOIN_DRAMA, friendlyUnit, g.world.playerUnit);
+                                LocalTextHelper.OpenDrama(FRIENDLY_JOIN_DRAMA, "battleevent" + FRIENDLY_JOIN_DRAMA, friendlyUnit, g.world.playerUnit);
                             }
                         }
 
@@ -219,7 +219,7 @@ namespace MOD_nE7UL2.Mod
                                 var ut = IsFriendlyUnit(g.world.playerUnit, sectMember) >= 0 || g.world.playerUnit.IsSameSect(sectMember) ? UnitType.PlayerNPC : UnitType.Monst;
                                 NPCJoin(ut, units);
 
-                                ModTextHelper.OpenDrama(SECT_MEMBER_JOIN_DRAMA, "battleevent" + SECT_MEMBER_JOIN_DRAMA, sectMember, null);
+                                LocalTextHelper.OpenDrama(SECT_MEMBER_JOIN_DRAMA, "battleevent" + SECT_MEMBER_JOIN_DRAMA, sectMember, null);
                             }
                         }
 
@@ -235,7 +235,7 @@ namespace MOD_nE7UL2.Mod
                                 var ut = IsFriendlyUnit(g.world.playerUnit, townguard) >= 0 || g.world.playerUnit.IsSameSect(townguard) ? UnitType.PlayerNPC : UnitType.Monst;
                                 NPCJoin(ut, units);
 
-                                ModTextHelper.OpenDrama(TOWN_GUARD_JOIN_DRAMA, "battleevent" + TOWN_GUARD_JOIN_DRAMA, townguard, null);
+                                LocalTextHelper.OpenDrama(TOWN_GUARD_JOIN_DRAMA, "battleevent" + TOWN_GUARD_JOIN_DRAMA, townguard, null);
                             }
                         }
                     }
@@ -270,10 +270,10 @@ namespace MOD_nE7UL2.Mod
                                     switch (t)
                                     {
                                         case 2:
-                                            ModTextHelper.OpenDrama(wmember.IsRighteous() ? RIGHTEOUS_DRAMA : EVIL_DRAMA, "battleevent" + (wmember.IsRighteous() ? RIGHTEOUS_DRAMA : EVIL_DRAMA), wmember, g.world.playerUnit);
+                                            LocalTextHelper.OpenDrama(wmember.IsRighteous() ? RIGHTEOUS_DRAMA : EVIL_DRAMA, "battleevent" + (wmember.IsRighteous() ? RIGHTEOUS_DRAMA : EVIL_DRAMA), wmember, g.world.playerUnit);
                                             break;
                                         default:
-                                            ModTextHelper.OpenDrama(TEAM_MEMBER_BETRAY_DRAMA, "battleevent" + TEAM_MEMBER_BETRAY_DRAMA, wmember, g.world.playerUnit);
+                                            LocalTextHelper.OpenDrama(TEAM_MEMBER_BETRAY_DRAMA, "battleevent" + TEAM_MEMBER_BETRAY_DRAMA, wmember, g.world.playerUnit);
                                             break;
                                     }
                                 }
@@ -311,7 +311,7 @@ namespace MOD_nE7UL2.Mod
         public static void StalkerDrama(string textKey, WorldUnitBase stalker, List<UnitCtrlBase> joined)
         {
             var fee = StalkerFee(stalker);
-            DramaHelper.OpenDrama1(ModTextHelper.RandomLS(textKey),
+            DramaHelper.OpenDrama1(LocalTextHelper.RandomLS(textKey),
                 new List<string> { GameTool.LS("battleevent480110610"), string.Format(GameTool.LS("battleevent480110611"), fee) },
                 x =>
                 {

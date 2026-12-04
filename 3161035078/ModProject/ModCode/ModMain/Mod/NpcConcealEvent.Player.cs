@@ -356,7 +356,7 @@ namespace MOD_nE7UL2.Mod
                     row += 2; // room for the icons
                 }
                 // the help wrapped to the width of the window (one line ran out of it)
-                var help = NpcInfoBar.Wrap(GameTool.LS("conceal_help"), (ui.Columns[ui.LastCol] - ui.Columns[ui.FirstCol]) * 0.9f, 13);
+                var help = TextWrapHelper.WrapPixels(GameTool.LS("conceal_help"), (ui.Columns[ui.LastCol] - ui.Columns[ui.FirstCol]) * 0.9f, 13);
                 for (var i = 0; i < help.Count; i++)
                     ui.AddText(ui.MidCol, ui.LastRow - 1 - help.Count + i, help[i]).Format(null, 13);
             });

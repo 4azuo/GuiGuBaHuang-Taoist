@@ -44,6 +44,11 @@ namespace MOD_nE7UL2.Helper
         /// <summary>The total of every source for a unit (before the cap).</summary>
         public static double GetStatBonus(string unitId, string stat) => StatBonus.Raw(unitId, stat);
 
+        /// <summary>The part of one source for a unit (its set value + its provider), as DocApi's GetStatusResist(source, ...).
+        /// Two overloads: look the method up by its number of parameters.</summary>
+        public static double GetStatBonus(string source, string unitId, string stat) =>
+            StatBonus.Sources(unitId, stat).Where(x => x.source == source).Sum(x => x.value);
+
         /// <summary>The base of the stat for a unit: what a refine slot scales (AdjTypeEnum), to give "x % of the base".</summary>
         public static double GetStatBase(string unitId, string stat) => StatBonus.Base(Unit(unitId), stat);
 

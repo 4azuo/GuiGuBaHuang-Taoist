@@ -1,6 +1,5 @@
 using ModLib.Helper;
 using System;
-using System.Runtime.CompilerServices;
 
 namespace MOD_nE7UL2.Helper
 {
@@ -17,51 +16,29 @@ namespace MOD_nE7UL2.Helper
     ///   damage multiplier of the time at the end;
     /// - constitution/awaken/&lt;kind&gt;, constitution/tier&lt;n&gt;/&lt;kind&gt;: game months when the player got it;
     /// - rebirth/realm: the realm of a rebirth.
-    /// Every call is safe with an older ModLib (no BalanceStatsHelper: nothing kept).
+    /// The calls are ModLib BalanceStatsClient (2.3.17): they never throw.
     /// </summary>
     public static class TaoistStats
     {
-        private static bool _missing;
-        private static string ModId => ModMain.ModObj?.ModId ?? "nE7UL2";
+        /// <summary>ModLib BalanceStatsClient (2.3.17): the calls that never throw.</summary>
+        public static readonly BalanceStatsClient Client = new BalanceStatsClient(() => ModMain.ModObj?.ModId ?? "nE7UL2", "Taoist");
 
         /// <summary>At the load of the mod and when the S&amp;M option changes.</summary>
-        public static void Init(string modId, string version, bool enabled) => Safe(() => InitNow(modId, version, enabled));
+        public static void Init(string modId, string version, bool enabled) => Client.Init(version, enabled);
 
-        public static void Add(string group, string key, double value) => Safe(() => AddNow(group, key, value));
+        public static void Add(string group, string key, double value) => Client.Add(group, key, value);
 
-        public static void Count(string group, string key) => Add(group, key, 1d);
-
-        private static void Safe(Action a)
-        {
-            if (_missing) return;
-            try { a(); }
-            catch (Exception ex) when (ex is MissingMethodException || ex is TypeLoadException || ex is MissingFieldException)
-            {
-                _missing = true;
-                DebugHelper.WriteLine($"Taoist-Stats: off (ModLib without BalanceStatsHelper: {ex.Message})");
-            }
-            catch (Exception ex) { DebugHelper.WriteLine($"Taoist-Stats: {ex.Message}"); }
-        }
-
-        [MethodImpl(MethodImplOptions.NoInlining)]
-        private static void InitNow(string modId, string version, bool enabled)
-        {
-            BalanceStatsHelper.SetModVersion(modId, version);
-            BalanceStatsHelper.SetEnabled(modId, enabled);
-        }
-
-        [MethodImpl(MethodImplOptions.NoInlining)]
-        private static void AddNow(string group, string key, double value) => BalanceStatsHelper.Add(ModId, group, key, value);
+        public static void Count(string group, string key) => Client.Count(group, key);
 
         // ------------------------------------------------------------------ keys (pure: unit tests)
 
-        public static string Realm(int grade) => "r" + Math.Max(0, grade);
+        public static string Realm(int grade) => BalanceStatsClient.Realm(grade);
+
+        /// <summary>Share (%) of a part in a whole, 0 when the whole is not positive.</summary>
+        public static double Percent(double part, double whole) => BalanceStatsClient.Percent(part, whole);
 
         /// <summary>Key of a hit: who hit (the player or not), the kind of the other side, its realm.</summary>
         public static string HitKey(bool byPlayer, string target, int realm) => $"{(byPlayer ? "player" : "on-player")}/{target}/{Realm(realm)}";
-
-        /// <summary>Share (%) of a part in a whole, 0 when the whole is not positive.</summary>
-        public static double Percent(double part, double whole) => whole <= 0 ? 0d : part * 100d / whole;
 
         // ------------------------------------------------------------------ records
 

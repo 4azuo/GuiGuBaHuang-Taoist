@@ -44,7 +44,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                 {
                     var p = (EstateEvent.Plot)c.Bag["plot"];
                     c.Assert(g.ui.HasUI(InfoDialog.LastUIType), "a text window (UITextInfo / UITextInfoLong), not a message box");
-                    c.Assert(InfoDialog.Wrap(InfoDialog.LastText ?? string.Empty, InfoDialog.WRAP_CHARS_LONG).All(x => x.Count(ch => ch == '<') == x.Count(ch => ch == '>')),
+                    c.Assert(TextWrapHelper.WrapChars(InfoDialog.LastText ?? string.Empty, InfoDialog.WRAP_CHARS_LONG).All(x => x.Count(ch => ch == '<') == x.Count(ch => ch == '>')),
                         "no icon tag cut by the line wrap");
                     c.Assert(InfoDialog.LastText != null && InfoDialog.LastText.Contains(EstateEvent.PlotWhere(p)), $"it tells which plot: {EstateEvent.PlotWhere(p)}");
                     var label = string.Format(GameTool.LS("estate_mortal_buy"), SpiritNoteEvent.NotesFor((long)c.Bag["price"]));

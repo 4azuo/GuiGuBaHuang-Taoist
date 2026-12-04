@@ -243,6 +243,7 @@ namespace MOD_nE7UL2.Mod
                 row++;
                 ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("sense_effects"), Math.Round(SpRateOf(level, steps) * 100, 1), Math.Round(MpRateOf(level) * 100, 1), AmbushChanceOf(level),
                     Math.Round((1 - HeartDemonRateOf(level)) * 100), ScanRange(level), d.Avoided)).Format(null, 15);
+                TaoistSources.AddLines(ui, ref row, TaoistSources.SenseText(Player), TaoistSources.EffectsText(Player, TaoistSources.SENSE_STATS, TaoistSources.SENSE_RESISTS, MAX_LEVEL), MAX_LEVEL);
                 row++;
                 if (NpcConcealEvent.IsSenseWounded)
                     ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("conceal_sense_wounded"), NpcConcealEvent.WoundedMonthsLeft)).Format(new Color(0.6f, 0.1f, 0.1f), 13);

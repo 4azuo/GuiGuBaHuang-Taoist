@@ -755,11 +755,18 @@ namespace MOD_nE7UL2.Mod
             else if (e.uiType.uiName == UIType.TownBounty.uiName)
             {
                 var cover = new UICover<UITownBounty>(e.ui);
-                cover.AddButton(cover.LastCol - 6, cover.FirstRow + 5, () => OpenList(), GameTool.LS("wanted_list")).Size(200, 40);
-                cover.AddButton(cover.LastCol - 6, cover.FirstRow + 7, () => OpenPostList(), GameTool.LS("wanted_post_list")).Size(200, 40);
-                cover.AddButton(cover.LastCol - 6, cover.FirstRow + 9, () => OpenIntel(), GameTool.LS("wanted_intel_button")).Size(200, 40);
+                // a column on the counter of the clerk (right of the board), over "Hire People" (HirePeopleEvent); placed from
+                // the game's Submit button as that one (6.6.0, the player asked for them there)
+                var put = cover.UI.btnTaskPut.transform;
+                cover.AddButton(0, 0, () => OpenList(), GameTool.LS("wanted_list")).Size(COUNTER_W, COUNTER_H).Pos(put, COUNTER_X, COUNTER_DY * 3);
+                cover.AddButton(0, 0, () => OpenPostList(), GameTool.LS("wanted_post_list")).Size(COUNTER_W, COUNTER_H).Pos(put, COUNTER_X, COUNTER_DY * 2);
+                cover.AddButton(0, 0, () => OpenIntel(), GameTool.LS("wanted_intel_button")).Size(COUNTER_W, COUNTER_H).Pos(put, COUNTER_X, COUNTER_DY);
             }
         }
+
+        /// <summary>The buttons of the bounty board on the clerk's counter: from the game's Submit button, x and the step
+        /// between two (the lowest is HirePeopleEvent's "Hire People"), their size.</summary>
+        public const float COUNTER_X = 1000f, COUNTER_DY = 46f, COUNTER_W = 170f, COUNTER_H = 38f;
 
         /// <summary>The town the player posts in: the one it stands in (6.5.3: a bounty holds only in its town).</summary>
         public static MapBuildTown PostTown() => Player.GetMapBuild<MapBuildTown>();
@@ -816,9 +823,9 @@ namespace MOD_nE7UL2.Mod
                         ? string.Format(GameTool.LS("wanted_cost_town"), TownCost(R(), M()), R(), Fee(R(), M()))
                         : string.Format(GameTool.LS("wanted_cost_purse"), PersonalCost(R(), M()), Deposit(R()), Fee(R(), M())) }),
                 });
-                foreach (var line in InfoDialog.Wrap(string.Format(GameTool.LS("wanted_post_rule_local"), town.name, FEE_RATE * 100, FEE_MONTH_RATE * 100), InfoDialog.WRAP_CHARS_LONG))
+                foreach (var line in TextWrapHelper.WrapChars(string.Format(GameTool.LS("wanted_post_rule_local"), town.name, FEE_RATE * 100, FEE_MONTH_RATE * 100), InfoDialog.WRAP_CHARS_LONG))
                     ui.AddText(ui.MidCol, row++, line).Format(null, 13);
-                foreach (var line in InfoDialog.Wrap(funded ? GameTool.LS("wanted_post_rule")
+                foreach (var line in TextWrapHelper.WrapChars(funded ? GameTool.LS("wanted_post_rule")
                     : string.Format(GameTool.LS("wanted_post_rule_personal"), DEPOSIT_RATE * 100, FEE_RATE * 100), InfoDialog.WRAP_CHARS_LONG))
                     ui.AddText(ui.MidCol, row++, line).Format(null, 13);
                 ui.IsAutoUpdate = true;

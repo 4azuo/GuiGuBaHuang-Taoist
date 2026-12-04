@@ -1853,5 +1853,165 @@
 		"id": "-1000006414",
 		"key": "log_story_street_tax",
 		"en|ch|tc|kr": "{0}: Die alte Straße zahlt {1}% deiner Haussteuer."
+	},
+	{
+		"id": "-1000006415",
+		"key": "statsrc_const",
+		"en|ch|tc|kr": "Konstitution"
+	},
+	{
+		"id": "-1000006416",
+		"key": "statsrc_body",
+		"en|ch|tc|kr": "Körperverfeinerung"
+	},
+	{
+		"id": "-1000006417",
+		"key": "statsrc_heart",
+		"en|ch|tc|kr": "Dao-Herz"
+	},
+	{
+		"id": "-1000006418",
+		"key": "statsrc_sense",
+		"en|ch|tc|kr": "Geistsinn"
+	},
+	{
+		"id": "-1000006419",
+		"key": "statsrc_merit",
+		"en|ch|tc|kr": "Verdienst"
+	},
+	{
+		"id": "-1000006420",
+		"key": "statsrc_artisan",
+		"en|ch|tc|kr": "Handwerks-Dao"
+	},
+	{
+		"id": "-1000006421",
+		"key": "statsrc_story",
+		"en|ch|tc|kr": "Geschichten"
+	},
+	{
+		"id": "-1000006422",
+		"key": "statsrc_title",
+		"en|ch|tc|kr": "Sonderwerte und ihre Quellen"
+	},
+	{
+		"id": "-1000006423",
+		"key": "statsrc_hint",
+		"en|ch|tc|kr": "Wert = Basis + Verfeinerungen + Quellen (Konstitutionen, Körper, Dao-Herz, Geistsinn, Verdienst, Handwerk, Geschichten, andere Mods), an der Obergrenze gekappt."
+	},
+	{
+		"id": "-1000006424",
+		"key": "statsrc_base",
+		"en|ch|tc|kr": "Basis {0}"
+	},
+	{
+		"id": "-1000006425",
+		"key": "statsrc_refine",
+		"en|ch|tc|kr": "Verfeinerungen {0}"
+	},
+	{
+		"id": "-1000006426",
+		"key": "statsrc_cut",
+		"en|ch|tc|kr": "gekappt bei {0}"
+	},
+	{
+		"id": "-1000006427",
+		"key": "statsrc_resist_title",
+		"en|ch|tc|kr": "Zustände von Dao of Creation"
+	},
+	{
+		"id": "-1000006428",
+		"key": "statsrc_nodoc",
+		"en|ch|tc|kr": "Dao of Creation ist nicht geladen: keine Zustände."
+	},
+	{
+		"id": "-1000006429",
+		"key": "statsrc_resist",
+		"en|ch|tc|kr": "{0} {1}% (Taoist {2}%)"
+	},
+	{
+		"id": "-1000006430",
+		"key": "statsrc_resist_none",
+		"en|ch|tc|kr": "Keine Resistenz gegen seine Zustände."
+	},
+	{
+		"id": "-1000006431",
+		"key": "statsrc_inflict",
+		"en|ch|tc|kr": "{2}-Treffer: {0} {1}% ({3} s)"
+	},
+	{
+		"id": "-1000006432",
+		"key": "statsrc_inflict_none",
+		"en|ch|tc|kr": "Deine Treffer verursachen keinen Zustand."
+	},
+	{
+		"id": "-1000006433",
+		"key": "status_Poison",
+		"en|ch|tc|kr": "Gift"
+	},
+	{
+		"id": "-1000006434",
+		"key": "status_Paralyze",
+		"en|ch|tc|kr": "Lähmung"
+	},
+	{
+		"id": "-1000006435",
+		"key": "status_Burn",
+		"en|ch|tc|kr": "Verbrennung"
+	},
+	{
+		"id": "-1000006436",
+		"key": "status_Bleed",
+		"en|ch|tc|kr": "Blutung"
+	},
+	{
+		"id": "-1000006437",
+		"key": "status_Weaken",
+		"en|ch|tc|kr": "Schwächung"
+	},
+	{
+		"id": "-1000006438",
+		"key": "status_Knockback",
+		"en|ch|tc|kr": "Rückstoß"
+	},
+	{
+		"id": "-1000006439",
+		"key": "status_Root",
+		"en|ch|tc|kr": "Fesselung"
+	},
+	{
+		"id": "-1000006440",
+		"key": "status_ArmorBreak",
+		"en|ch|tc|kr": "Rüstungsbruch"
+	},
+	{
+		"id": "-1000006441",
+		"key": "status_Stun",
+		"en|ch|tc|kr": "Betäubung"
+	},
+	{
+		"id": "-1000006442",
+		"key": "status_Seal",
+		"en|ch|tc|kr": "Siegel"
+	},
+	{
+		"id": "-1000006443",
+		"key": "status_Blind",
+		"en|ch|tc|kr": "Blendung"
+	},
+	{
+		"id": "-1000006444",
+		"key": "statsrc_battle",
+		"en|ch|tc|kr": "Kampf: {0}"
+	},
+	{
+		"id": "-1000006445",
+		"key": "statsrc_res_part",
+		"en|ch|tc|kr": "{0}-Resistenz {1}%"
+	},
+	{
+		"id": "-1000006446",
+		"key": "statsrc_top",
+		"en|ch|tc|kr": "Auf Stufe {0}: {1}"
 	}
 ]

@@ -88,7 +88,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                     c.Assert(g.ui.HasUI(UIType.NPCInfoPreview), "expertise panel shown again after the skill info reopened");
                     int grade = martial.martialInfo.grade, level = martial.martialInfo.level;
                     var expertLvl = ExpertEvent.GetExpertLvl(martial.data.soleID, grade, level);
-                    var expected = ModTextHelper.LSF("ui_expert_lvl", expertLvl, ExpertEvent.GetExpertExp(martial.data.soleID), ExpertEvent.GetExpertNeedExp(expertLvl + 1, grade, level));
+                    var expected = LocalTextHelper.LSF("ui_expert_lvl", expertLvl, ExpertEvent.GetExpertExp(martial.data.soleID), ExpertEvent.GetExpertNeedExp(expertLvl + 1, grade, level));
                     var shown = g.ui.GetUI<UINPCInfoPreview>(UIType.NPCInfoPreview)?.GetComponentsInChildren<UnityEngine.UI.Text>()
                         .Any(x => x.text == expected) ?? false;
                     c.Assert(shown, $"expertise level text visible: {expected}");

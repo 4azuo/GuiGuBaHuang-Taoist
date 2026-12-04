@@ -332,7 +332,7 @@ namespace MOD_nE7UL2.Mod
             }
         }
 
-        private static int StableSeed(string s) { unchecked { var h = 23; foreach (var ch in s ?? "") h = h * 31 + ch; return h & 0x7fffffff; } }
+        private static int StableSeed(string s) => StableHashHelper.Poly(s, 23) & 0x7fffffff;
 
         /// <summary>The spot cells are rich in their resource (the game's gathering finds more there). Yearly too.</summary>
         public static void Enrich()

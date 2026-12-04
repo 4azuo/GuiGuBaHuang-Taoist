@@ -26,7 +26,7 @@ namespace MOD_nE7UL2.Story
 
         public override IEnumerable<string> VitalRoles => new[] { "O" };
 
-        public override bool CanOpen(StoryState s) => DocHelper.Ready && Player.GetGradeLvl() >= 5;
+        public override bool CanOpen(StoryState s) => DocBridge.Ready && Player.GetGradeLvl() >= 5;
 
         public override void OnCast(StoryState s) => U(s, "O")?.SetUnitPos(Player.GetUnitPos());
 
@@ -45,7 +45,7 @@ namespace MOD_nE7UL2.Story
 
         public override void Run(StoryState s)
         {
-            if (!DocHelper.Ready && !StoryEvent.NoGates) { Wait(s, 12); return; }
+            if (!DocBridge.Ready && !StoryEvent.NoGates) { Wait(s, 12); return; }
             switch (s.Act * 100 + s.Step)
             {
                 // ---- R0 The offer
@@ -124,9 +124,9 @@ namespace MOD_nE7UL2.Story
                         if (i == 0)
                         {
                             Teach(s, pupil, true);
-                            Tell(s, "endR_Lineage", null, _ => { DocHelper.AddEssence(Player.GetUnitId(), 20f); End(s, "R_Lineage"); }, BG, name);
+                            Tell(s, "endR_Lineage", null, _ => { DocBridge.AddEssence(Player.GetUnitId(), 20f); End(s, "R_Lineage"); }, BG, name);
                         }
-                        else Tell(s, "endR_Buried", null, _ => { DocHelper.AddEssence(Player.GetUnitId(), 40f); End(s, "R_Buried"); });
+                        else Tell(s, "endR_Buried", null, _ => { DocBridge.AddEssence(Player.GetUnitId(), 40f); End(s, "R_Buried"); });
                     }, BG, name);
                     break;
 

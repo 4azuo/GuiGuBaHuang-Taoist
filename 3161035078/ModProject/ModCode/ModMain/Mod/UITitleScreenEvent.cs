@@ -17,69 +17,40 @@ namespace MOD_nE7UL2.Mod
     [Cache(ModConst.UI_TITLE_SCREEN_EVENT, CacheType = CacheAttribute.CType.Global, WorkOn = CacheAttribute.WType.Global)]
     public partial class UITitleScreenEvent : ModEvent
     {
+        /// <summary>The title screen of Taoist (ModLib TitleScreenKit): version button, ModLib check, Workshop description
+        /// at every title screen (even with a warning).</summary>
+        public static readonly TitleScreenKit Title = new TitleScreenKit("nE7UL2", () => $"Taoist {ModConst.TAOIST_VERSION}", ModConst.MODLIB_REQUIRED_VERSION,
+            "https://steamcommunity.com/sharedfiles/filedetails/?id=3161035078")
+        {
+            WarningTitle = () => GameTool.LS("other500020022"),
+            ModLibTooOld = (cur, req) => LocalTextHelper.LSF("ui_modlib_too_old", ModConst.TAOIST_VERSION, cur, req),
+            IntroTitle = () => GameTool.LS("other500020046"),
+            IntroEveryTime = true,
+            IntroWithWarnings = true,
+        };
+
         /// <summary>
-        /// Login UI: adds the button, shows news and warns when ModLib is too old.
+        /// Login UI: the version button, the Workshop description, the panel of the other mods, the warning when ModLib is
+        /// too old.
         /// </summary>
         public override void OnOpenUIEnd(OpenUIEnd e)
         {
             base.OnOpenUIEnd(e);
             if (e.uiType.uiName == UIType.Login.uiName)
             {
-                // the version button in the row of the mods at the bottom of the title screen (ModLib TitleModHelper)
-                VersionButton = TitleModHelper.AddModButton($"Taoist {ModConst.TAOIST_VERSION}", () => Process.Start("explorer.exe", CacheHelper.GetCacheFolderName(ModId)));
-                StripGameText(VersionButton);
-
-                // the game's UITextInfoLong / UITextInfo: one of each, so they wait for the windows of the other mods
-                // (the error reports consent of ModLib...) instead of writing over them
-                ShowWorkshopInfo();
+                Title.OnLogin();
                 ShowOtherMods();
-
-                if (!CompareVersion(ModConst.MODLIB_REQUIRED_VERSION, ModMaster.ModObj.Version))
-                {
-                    UICustom2.WhenFree(() =>
-                    {
-                        var uiWarning = g.ui.OpenUISafe<UITextInfo>(UIType.TextInfo);
-                        uiWarning.InitData(GameTool.LS("other500020022"), ModTextHelper.LSF("ui_modlib_too_old", ModConst.TAOIST_VERSION, ModMaster.ModObj.Version, ModConst.MODLIB_REQUIRED_VERSION));
-                    });
-                }
             }
         }
 
         /// <summary>The Workshop description of Taoist ([INFO] window of the title screen), after the window of its type
         /// open now (the error reports consent...). True when shown now (tests).</summary>
-        public static bool ShowWorkshopInfo() => UICustom1.WhenFree(() =>
-        {
-            // the page could not be read (no network, Steam busy: the download gives up after 10 s): no empty window
-            var text = GetWorkshopDescription();
-            if (string.IsNullOrWhiteSpace(text))
-            {
-                DebugHelper.WriteLine("UITitleScreenEvent: Workshop description not read, no [INFO] window");
-                return;
-            }
-            var uiInfo = g.ui.OpenUISafe<UITextInfoLong>(UIType.TextInfoLong);
-            uiInfo.InitData(GameTool.LS("other500020046"), text);
-        });
+        public static bool ShowWorkshopInfo() => Title.ShowIntro();
 
         /// <summary>The version button of the title screen (tests).</summary>
-        public static UIItemButton VersionButton { get; private set; }
+        public static UIItemButton VersionButton => Title.VersionButton;
 
-        /// <summary>
-        /// A button copied from a game button keeps the game's own components on its label (the game sets their text again
-        /// when the title screen comes back from the character creation: the label went blank). Only the Unity ones stay.
-        /// </summary>
-        public static void StripGameText(UIItemButton btn)
-        {
-            var label = btn?.ButtonLabel;
-            if (label == null) return;
-            foreach (var comp in label.gameObject.GetComponents<Component>())
-            {
-                var name = comp.GetIl2CppType().Name;
-                if (name == "Text" || name == "RectTransform" || name == "CanvasRenderer" || name == "Outline" || name == "Shadow" || name.StartsWith("TextMeshPro"))
-                    continue;
-                DebugHelper.WriteLine($"StripGameText: {name} removed from {label.text}");
-                UnityEngine.Object.Destroy(comp);
-            }
-        }
+        public static void StripGameText(UIItemButton btn) => TitleScreenKit.StripGameText(btn);
 
         /// <summary>The labels of the mod's title buttons are set again when the title screen shows (after the character creation).</summary>
         [ModLib.Attributes.ErrorIgnore]
@@ -88,41 +59,10 @@ namespace MOD_nE7UL2.Mod
             base.OnTimeUpdate1000ms();
             if (!g.ui.HasUI(UIType.Login)) return;
             RotateOtherMods();
-            RefreshLabel(VersionButton, $"Taoist {ModConst.TAOIST_VERSION}");
+            Title.Tick();
             RefreshLabel(SMGlobalConfigsEvent.TitleButton, SMGlobalConfigsEvent.TITLE);
         }
 
-        public static void RefreshLabel(UIItemButton btn, string text)
-        {
-            if (btn?.ButtonLabel == null) return;
-            if (string.IsNullOrEmpty(btn.ButtonLabel.text)) btn.Set(text);
-        }
-
-        /// <summary>
-        /// True when curVersion &gt;= reqVersion (numeric parts).
-        /// </summary>
-        private bool CompareVersion(string reqVersion, string curVersion)
-        {
-            var reqIndexes = Regex.Split(reqVersion, @"\D");
-            var curIndexes = Regex.Split(curVersion, @"\D");
-            for (int i = 0; i < reqIndexes.Length && i < curIndexes.Length; i++)
-            {
-                var reqIndex = reqIndexes[i].Parse<int>();
-                var curIndex = curIndexes[i].Parse<int>();
-                if (curIndex < reqIndex)
-                    return false;
-                if (curIndex > reqIndex)
-                    return true;
-            }
-            return true;
-        }
-
-        /// <summary>
-        /// Downloads the Workshop description.
-        /// </summary>
-        private static string GetWorkshopDescription()
-        {
-            return HttpHelper.GetWorkshopDescription("https://steamcommunity.com/sharedfiles/filedetails/?id=3161035078");
-        }
+        public static void RefreshLabel(UIItemButton btn, string text) => TitleScreenKit.RefreshLabel(btn, text);
     }
 }

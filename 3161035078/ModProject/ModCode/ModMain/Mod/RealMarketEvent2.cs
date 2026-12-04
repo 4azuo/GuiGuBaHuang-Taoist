@@ -77,7 +77,7 @@ namespace MOD_nE7UL2.Mod
                     {
                         Formatter = ModLib.Helper.ActionHelper.WTracedFunc<UIItemBase, object[]>((ibase) => new object[] { MapBuildPropertyEvent.GetBuildProperty(uiTownMarketBuy.UI.town) })
                     });
-                    uiTownMarketBuy.AddText(-300f, 190f, ModTextHelper.LSF("ui_price_rate", GetBuyRate(uiTownMarketBuy.UI.town, g.world.playerUnit))).Align().Format(Color.red);
+                    uiTownMarketBuy.AddText(-300f, 190f, LocalTextHelper.LSF("ui_price_rate", GetBuyRate(uiTownMarketBuy.UI.town, g.world.playerUnit))).Align().Format(Color.red);
                 }
                 uiTownMarketBuy.IsAutoUpdate = true;
             }
@@ -92,7 +92,7 @@ namespace MOD_nE7UL2.Mod
 
                 var uiCover = new UICover<UIPropSelectCount>(e.ui);
                 {
-                    uiCover.AddText(0, 0, ModTextHelper.LSF("ui_price_rate", GetBuyRate(uiTownMarketBuy.town, g.world.playerUnit))).Align(TextAnchor.MiddleCenter).Format(Color.red).Pos(uiPropSelectCount.ptextInfo.gameObject, 0f, 20f);
+                    uiCover.AddText(0, 0, LocalTextHelper.LSF("ui_price_rate", GetBuyRate(uiTownMarketBuy.town, g.world.playerUnit))).Align(TextAnchor.MiddleCenter).Format(Color.red).Pos(uiPropSelectCount.ptextInfo.gameObject, 0f, 20f);
                 }
 
                 uiPropSelectCount.btnOK.onClick.m_Calls.m_RuntimeCalls.Insert(0, new InvokableCall(ModLib.Helper.ActionHelper.TracedUnityAction(() =>

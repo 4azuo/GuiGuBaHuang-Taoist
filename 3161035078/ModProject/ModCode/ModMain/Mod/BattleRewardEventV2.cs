@@ -500,10 +500,9 @@ namespace MOD_nE7UL2.Mod
         /// instead when there is no coma: 0 months).</summary>
         public void StartComa(bool lossMonth)
         {
-            // the battle really over too: the map is up while the big loading window of the battle's end still covers it
-            // (a drama opened then was lost, found by autotest TB-10)
-            if ((TimeSkipEvent.Instance?.IsProcessing ?? false) || SeclusionEvent.IsSecluded || DramaHelper.GetOpenDrama() != null
-                || GameHelper.IsLoadingScreen() || GameHelper.IsMaskScreen() || GameHelper.IsInBattlle() || !g.ui.HasUI(UIType.MapMain))
+            // the map quiet (ModLib: no battle, loading / mask screen or drama: a drama opened under the loading window of
+            // the battle's end was lost, found by autotest TB-10), no time skip or seclusion
+            if (!GameHelper.IsMapIdle(() => (TimeSkipEvent.Instance?.IsProcessing ?? false) || SeclusionEvent.IsSecluded))
             {
                 ModDelayEvent.Instance.DelayEvent(this, () => StartComa(lossMonth), 1000);
                 return;

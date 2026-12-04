@@ -84,6 +84,23 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
                     foreach (var d in w.Items.Take(5).ToList()) w.Toggle(d);
                     c.AssertEqual(5, w.Chosen.Count, "5 picked (no limit of 3)");
                 }, 1500)
+                .Step("scroll", c =>
+                {
+                    // 6.6.0: every destiny in one scrolled list (no pages); the chosen ones in their own panel
+                    var w = CustomDestinyEvent.Window;
+                    c.Assert(w.ListScroll.ContentHeight > w.ListScroll.Height * 2, $"the list longer than its panel: {w.ListScroll.ContentHeight:0} / {w.ListScroll.Height:0}");
+                    w.ListScroll.Scroll.verticalNormalizedPosition = 0.5f;
+                    w.ListScroll.UpdateThumb();
+                    c.Assert(System.Math.Abs(w.ListScroll.ScrolledShare - 0.5f) < 0.05f, $"scrolled half way: {w.ListScroll.ScrolledShare:0.00}");
+                    c.Assert(w.Focus != null && w.Focus.Id == w.Items[4].Id, "the whole description of the last destiny clicked");
+                    c.Snap("scrolled");
+                }, 800)
+                .Step("scroll back", c =>
+                {
+                    var w = CustomDestinyEvent.Window;
+                    w.ListScroll.ScrollToTop();
+                    c.Assert(w.ListScroll.ScrolledShare < 0.01f, "back to the top");
+                }, 800)
                 .Step("filters", c =>
                 {
                     var w = CustomDestinyEvent.Window;

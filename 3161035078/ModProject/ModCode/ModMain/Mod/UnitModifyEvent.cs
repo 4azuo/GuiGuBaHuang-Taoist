@@ -32,6 +32,9 @@ namespace MOD_nE7UL2.Mod
         public override void OnLoadGame()
         {
             base.OnLoadGame();
+            // Taoist's own sources of the special stats and of the resistances of Dao of Creation (TaoistSources)
+            try { TaoistSources.Ensure(); }
+            catch (Exception ex) { DebugHelper.WriteLine($"UnitModifyEvent: TaoistSources: {ex.Message}"); }
             foreach (var wunit in ModMain.Store.WUnits)
             {
                 AddWUnitModifier(wunit);

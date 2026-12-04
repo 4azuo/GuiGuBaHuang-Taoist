@@ -78,5 +78,20 @@
 		"id": "-1000005015",
 		"key": "newgame019",
 		"en|ch|tc|kr": "Punctum S&M: {0} P - {1} P = {2} P (quodque fatum electum id minuit)"
+	},
+	{
+		"id": "-1000005016",
+		"key": "newgame020",
+		"en|ch|tc|kr": "Omnia fata"
+	},
+	{
+		"id": "-1000005017",
+		"key": "newgame021",
+		"en|ch|tc|kr": "Fatum preme ut totum legas"
+	},
+	{
+		"id": "-1000005018",
+		"key": "newgame022",
+		"en|ch|tc|kr": "{0} / {1} ostensa"
 	}
 ]

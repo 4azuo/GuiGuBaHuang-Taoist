@@ -1,6 +1,6 @@
 # Line Q — "The Nameless Art"
 
-Dialogue of the line (6.2.0, 2026-11-25, coded: `LineQ_NamelessArt.cs`, test TS-17). **Needs Dao of Creation** (`DocHelper`): without it the line does not open, an open one waits. `{D}` the outcast, `{art}` the martial art created. Opens from grade 3. Q2 late (2 years) or lost: the manual is seized (Lost). Stepping aside: the revenge after 2 years (Traitor). Founder: 5 Dao Essence a year.
+Dialogue of the line (6.2.0, 2026-11-25, coded: `LineQ_NamelessArt.cs`, test TS-17). **Needs Dao of Creation** (`DocBridge`): without it the line does not open, an open one waits. `{D}` the outcast, `{art}` the martial art created. Opens from grade 3. Q2 late (2 years) or lost: the manual is seized (Lost). Stepping aside: the revenge after 2 years (Traitor). Founder: 5 Dao Essence a year.
 
 - `Q0_1`: By the road, {D} repeats one move again and again. Each time the last beat is wrong, and each time different.<br>{D}: "Three hundred years my sect practised this move with a flaw in it. I mended it. They broke my seal and threw me out."
   - ▸ Listen to the whole story

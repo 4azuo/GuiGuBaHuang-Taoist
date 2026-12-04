@@ -7,7 +7,7 @@
 	{
 		"id": -1000018001,
 		"key": "constluck420301001desc",
-		"en|ch|tc|kr": "Constitution, palier 1 : +10% de soin des potions (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 1 : +10% de soin des potions (en combat) · Article CD(%) +1.5% · Dao of Creation: résistance Poison 2 %"
 	},
 	{
 		"id": -1000018002,
@@ -17,7 +17,7 @@
 	{
 		"id": -1000018003,
 		"key": "constluck420301002desc",
-		"en|ch|tc|kr": "Constitution, palier 2 : +20% de soin des potions (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 2 : +20% de soin des potions (en combat) · Article CD(%) +3% · Dao of Creation: résistance Poison 4 %"
 	},
 	{
 		"id": -1000018004,
@@ -27,7 +27,7 @@
 	{
 		"id": -1000018005,
 		"key": "constluck420301003desc",
-		"en|ch|tc|kr": "Constitution, palier 3 : +30% de soin des potions (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 3 : +30% de soin des potions (en combat) · Article CD(%) +4.5% · Dao of Creation: résistance Poison 6 %"
 	},
 	{
 		"id": -1000018006,
@@ -37,7 +37,7 @@
 	{
 		"id": -1000018007,
 		"key": "constluck420301004desc",
-		"en|ch|tc|kr": "Constitution, palier 4 : +40% de soin des potions (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 4 : +40% de soin des potions (en combat) · Article CD(%) +6% · Dao of Creation: résistance Poison 8 %"
 	},
 	{
 		"id": -1000018008,
@@ -47,7 +47,7 @@
 	{
 		"id": -1000018009,
 		"key": "constluck420301005desc",
-		"en|ch|tc|kr": "Constitution, palier 5 : +50% de soin des potions (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 5 : +50% de soin des potions (en combat) · Article CD(%) +7.5% · Dao of Creation: résistance Poison 10 %"
 	},
 	{
 		"id": -1000018010,
@@ -57,7 +57,7 @@
 	{
 		"id": -1000018011,
 		"key": "constluck420301006desc",
-		"en|ch|tc|kr": "Constitution, palier 6 : +60% de soin des potions (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 6 : +60% de soin des potions (en combat) · Article CD(%) +9% · Dao of Creation: résistance Poison 12 %"
 	},
 	{
 		"id": -1000018012,
@@ -67,7 +67,7 @@
 	{
 		"id": -1000018013,
 		"key": "constluck420301007desc",
-		"en|ch|tc|kr": "Constitution, palier 7 : +70% de soin des potions (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 7 : +70% de soin des potions (en combat) · Article CD(%) +10.5% · Dao of Creation: résistance Poison 14 %"
 	},
 	{
 		"id": -1000018014,
@@ -77,7 +77,7 @@
 	{
 		"id": -1000018015,
 		"key": "constluck420301008desc",
-		"en|ch|tc|kr": "Constitution, palier 8 : +80% de soin des potions (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 8 : +80% de soin des potions (en combat) · Article CD(%) +12% · Dao of Creation: résistance Poison 16 %"
 	},
 	{
 		"id": -1000018016,
@@ -87,7 +87,7 @@
 	{
 		"id": -1000018017,
 		"key": "constluck420301009desc",
-		"en|ch|tc|kr": "Constitution, palier 9 : +90% de soin des potions (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 9 : +90% de soin des potions (en combat) · Article CD(%) +13.5% · Dao of Creation: résistance Poison 18 %"
 	},
 	{
 		"id": -1000018018,
@@ -97,7 +97,7 @@
 	{
 		"id": -1000018019,
 		"key": "constluck420301010desc",
-		"en|ch|tc|kr": "Constitution, palier 10 : +100% de soin des potions (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 10 : +100% de soin des potions (en combat) · Article CD(%) +15% · Dao of Creation: résistance Poison 20 %"
 	},
 	{
 		"id": -1000018020,
@@ -107,7 +107,7 @@
 	{
 		"id": -1000018021,
 		"key": "constluck420302001desc",
-		"en|ch|tc|kr": "Constitution, palier 1 : +1% attaque, +5% épée (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 1 : +1% attaque, +5% épée (en combat) · SCrit(%) +0.3% · SCrit(%Dégâts) +0.03x"
 	},
 	{
 		"id": -1000018022,
@@ -117,7 +117,7 @@
 	{
 		"id": -1000018023,
 		"key": "constluck420302002desc",
-		"en|ch|tc|kr": "Constitution, palier 2 : +2% attaque, +10% épée (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 2 : +2% attaque, +10% épée (en combat) · SCrit(%) +0.6% · SCrit(%Dégâts) +0.06x"
 	},
 	{
 		"id": -1000018024,
@@ -127,7 +127,7 @@
 	{
 		"id": -1000018025,
 		"key": "constluck420302003desc",
-		"en|ch|tc|kr": "Constitution, palier 3 : +3% attaque, +15% épée (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 3 : +3% attaque, +15% épée (en combat) · SCrit(%) +0.9% · SCrit(%Dégâts) +0.09x"
 	},
 	{
 		"id": -1000018026,
@@ -137,7 +137,7 @@
 	{
 		"id": -1000018027,
 		"key": "constluck420302004desc",
-		"en|ch|tc|kr": "Constitution, palier 4 : +4% attaque, +20% épée (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 4 : +4% attaque, +20% épée (en combat) · SCrit(%) +1.2% · SCrit(%Dégâts) +0.12x"
 	},
 	{
 		"id": -1000018028,
@@ -147,7 +147,7 @@
 	{
 		"id": -1000018029,
 		"key": "constluck420302005desc",
-		"en|ch|tc|kr": "Constitution, palier 5 : +5% attaque, +25% épée (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 5 : +5% attaque, +25% épée (en combat) · SCrit(%) +1.5% · SCrit(%Dégâts) +0.15x"
 	},
 	{
 		"id": -1000018030,
@@ -157,7 +157,7 @@
 	{
 		"id": -1000018031,
 		"key": "constluck420302006desc",
-		"en|ch|tc|kr": "Constitution, palier 6 : +6% attaque, +30% épée (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 6 : +6% attaque, +30% épée (en combat) · SCrit(%) +1.8% · SCrit(%Dégâts) +0.18x"
 	},
 	{
 		"id": -1000018032,
@@ -167,7 +167,7 @@
 	{
 		"id": -1000018033,
 		"key": "constluck420302007desc",
-		"en|ch|tc|kr": "Constitution, palier 7 : +7% attaque, +35% épée (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 7 : +7% attaque, +35% épée (en combat) · SCrit(%) +2.1% · SCrit(%Dégâts) +0.21x"
 	},
 	{
 		"id": -1000018034,
@@ -177,7 +177,7 @@
 	{
 		"id": -1000018035,
 		"key": "constluck420302008desc",
-		"en|ch|tc|kr": "Constitution, palier 8 : +8% attaque, +40% épée (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 8 : +8% attaque, +40% épée (en combat) · SCrit(%) +2.4% · SCrit(%Dégâts) +0.24x"
 	},
 	{
 		"id": -1000018036,
@@ -187,7 +187,7 @@
 	{
 		"id": -1000018037,
 		"key": "constluck420302009desc",
-		"en|ch|tc|kr": "Constitution, palier 9 : +9% attaque, +45% épée (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 9 : +9% attaque, +45% épée (en combat) · SCrit(%) +2.7% · SCrit(%Dégâts) +0.27x"
 	},
 	{
 		"id": -1000018038,
@@ -197,7 +197,7 @@
 	{
 		"id": -1000018039,
 		"key": "constluck420302010desc",
-		"en|ch|tc|kr": "Constitution, palier 10 : +10% attaque, +50% épée (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 10 : +10% attaque, +50% épée (en combat) · SCrit(%) +3% · SCrit(%Dégâts) +0.30x"
 	},
 	{
 		"id": -1000018040,
@@ -207,7 +207,7 @@
 	{
 		"id": -1000018041,
 		"key": "constluck420303001desc",
-		"en|ch|tc|kr": "Constitution, palier 1 : +3% défense, +2% PV max (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 1 : +3% défense, +2% PV max (en combat) · Bloquer (%Max) +1% · Bloquer (Dmg) +3% de la base · Dao of Creation: résistance Recul 3 %, résistance Brise-armure 3 %, résistance Étourdissement 3 %"
 	},
 	{
 		"id": -1000018042,
@@ -217,7 +217,7 @@
 	{
 		"id": -1000018043,
 		"key": "constluck420303002desc",
-		"en|ch|tc|kr": "Constitution, palier 2 : +6% défense, +4% PV max (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 2 : +6% défense, +4% PV max (en combat) · Bloquer (%Max) +2% · Bloquer (Dmg) +6% de la base · Dao of Creation: résistance Recul 6 %, résistance Brise-armure 6 %, résistance Étourdissement 6 %"
 	},
 	{
 		"id": -1000018044,
@@ -227,7 +227,7 @@
 	{
 		"id": -1000018045,
 		"key": "constluck420303003desc",
-		"en|ch|tc|kr": "Constitution, palier 3 : +9% défense, +6% PV max (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 3 : +9% défense, +6% PV max (en combat) · Bloquer (%Max) +3% · Bloquer (Dmg) +9% de la base · Dao of Creation: résistance Recul 9 %, résistance Brise-armure 9 %, résistance Étourdissement 9 %"
 	},
 	{
 		"id": -1000018046,
@@ -237,7 +237,7 @@
 	{
 		"id": -1000018047,
 		"key": "constluck420303004desc",
-		"en|ch|tc|kr": "Constitution, palier 4 : +12% défense, +8% PV max (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 4 : +12% défense, +8% PV max (en combat) · Bloquer (%Max) +4% · Bloquer (Dmg) +12% de la base · Annuler +1 · Dao of Creation: résistance Recul 12 %, résistance Brise-armure 12 %, résistance Étourdissement 12 %"
 	},
 	{
 		"id": -1000018048,
@@ -247,7 +247,7 @@
 	{
 		"id": -1000018049,
 		"key": "constluck420303005desc",
-		"en|ch|tc|kr": "Constitution, palier 5 : +15% défense, +10% PV max (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 5 : +15% défense, +10% PV max (en combat) · Bloquer (%Max) +5% · Bloquer (Dmg) +15% de la base · Annuler +1 · Dao of Creation: résistance Recul 15 %, résistance Brise-armure 15 %, résistance Étourdissement 15 %"
 	},
 	{
 		"id": -1000018050,
@@ -257,7 +257,7 @@
 	{
 		"id": -1000018051,
 		"key": "constluck420303006desc",
-		"en|ch|tc|kr": "Constitution, palier 6 : +18% défense, +12% PV max (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 6 : +18% défense, +12% PV max (en combat) · Bloquer (%Max) +6% · Bloquer (Dmg) +18% de la base · Annuler +1 · Dao of Creation: résistance Recul 18 %, résistance Brise-armure 18 %, résistance Étourdissement 18 %"
 	},
 	{
 		"id": -1000018052,
@@ -267,7 +267,7 @@
 	{
 		"id": -1000018053,
 		"key": "constluck420303007desc",
-		"en|ch|tc|kr": "Constitution, palier 7 : +21% défense, +14% PV max (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 7 : +21% défense, +14% PV max (en combat) · Bloquer (%Max) +7% · Bloquer (Dmg) +21% de la base · Annuler +1 · Dao of Creation: résistance Recul 21 %, résistance Brise-armure 21 %, résistance Étourdissement 21 %"
 	},
 	{
 		"id": -1000018054,
@@ -277,7 +277,7 @@
 	{
 		"id": -1000018055,
 		"key": "constluck420303008desc",
-		"en|ch|tc|kr": "Constitution, palier 8 : +24% défense, +16% PV max (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 8 : +24% défense, +16% PV max (en combat) · Bloquer (%Max) +8% · Bloquer (Dmg) +24% de la base · Annuler +2 · Dao of Creation: résistance Recul 24 %, résistance Brise-armure 24 %, résistance Étourdissement 24 %"
 	},
 	{
 		"id": -1000018056,
@@ -287,7 +287,7 @@
 	{
 		"id": -1000018057,
 		"key": "constluck420303009desc",
-		"en|ch|tc|kr": "Constitution, palier 9 : +27% défense, +18% PV max (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 9 : +27% défense, +18% PV max (en combat) · Bloquer (%Max) +9% · Bloquer (Dmg) +27% de la base · Annuler +2 · Dao of Creation: résistance Recul 27 %, résistance Brise-armure 27 %, résistance Étourdissement 27 %"
 	},
 	{
 		"id": -1000018058,
@@ -297,7 +297,7 @@
 	{
 		"id": -1000018059,
 		"key": "constluck420303010desc",
-		"en|ch|tc|kr": "Constitution, palier 10 : +30% défense, +20% PV max (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 10 : +30% défense, +20% PV max (en combat) · Bloquer (%Max) +10% · Bloquer (Dmg) +30% de la base · Annuler +2 · Dao of Creation: résistance Recul 30 %, résistance Brise-armure 30 %, résistance Étourdissement 30 %"
 	},
 	{
 		"id": -1000018060,
@@ -307,7 +307,7 @@
 	{
 		"id": -1000018061,
 		"key": "constluck420304001desc",
-		"en|ch|tc|kr": "Constitution, palier 1 : +4% PM max, +1% attaque (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 1 : +4% PM max, +1% attaque (en combat) · Bouclier +3% de la base · Guérison MP +10% de la base · Dao of Creation: résistance Sceau 3 %"
 	},
 	{
 		"id": -1000018062,
@@ -317,7 +317,7 @@
 	{
 		"id": -1000018063,
 		"key": "constluck420304002desc",
-		"en|ch|tc|kr": "Constitution, palier 2 : +8% PM max, +2% attaque (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 2 : +8% PM max, +2% attaque (en combat) · Bouclier +6% de la base · Guérison MP +20% de la base · Dao of Creation: résistance Sceau 6 %"
 	},
 	{
 		"id": -1000018064,
@@ -327,7 +327,7 @@
 	{
 		"id": -1000018065,
 		"key": "constluck420304003desc",
-		"en|ch|tc|kr": "Constitution, palier 3 : +12% PM max, +3% attaque (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 3 : +12% PM max, +3% attaque (en combat) · Bouclier +9% de la base · Guérison MP +30% de la base · Dao of Creation: résistance Sceau 9 %"
 	},
 	{
 		"id": -1000018066,
@@ -337,7 +337,7 @@
 	{
 		"id": -1000018067,
 		"key": "constluck420304004desc",
-		"en|ch|tc|kr": "Constitution, palier 4 : +16% PM max, +4% attaque (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 4 : +16% PM max, +4% attaque (en combat) · Bouclier +12% de la base · Guérison MP +40% de la base · Dao of Creation: résistance Sceau 12 %"
 	},
 	{
 		"id": -1000018068,
@@ -347,7 +347,7 @@
 	{
 		"id": -1000018069,
 		"key": "constluck420304005desc",
-		"en|ch|tc|kr": "Constitution, palier 5 : +20% PM max, +5% attaque (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 5 : +20% PM max, +5% attaque (en combat) · Bouclier +15% de la base · Guérison MP +50% de la base · Dao of Creation: résistance Sceau 15 %"
 	},
 	{
 		"id": -1000018070,
@@ -357,7 +357,7 @@
 	{
 		"id": -1000018071,
 		"key": "constluck420304006desc",
-		"en|ch|tc|kr": "Constitution, palier 6 : +24% PM max, +6% attaque (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 6 : +24% PM max, +6% attaque (en combat) · Bouclier +18% de la base · Guérison MP +60% de la base · Dao of Creation: résistance Sceau 18 %"
 	},
 	{
 		"id": -1000018072,
@@ -367,7 +367,7 @@
 	{
 		"id": -1000018073,
 		"key": "constluck420304007desc",
-		"en|ch|tc|kr": "Constitution, palier 7 : +28% PM max, +7% attaque (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 7 : +28% PM max, +7% attaque (en combat) · Bouclier +21% de la base · Guérison MP +70% de la base · Dao of Creation: résistance Sceau 21 %"
 	},
 	{
 		"id": -1000018074,
@@ -377,7 +377,7 @@
 	{
 		"id": -1000018075,
 		"key": "constluck420304008desc",
-		"en|ch|tc|kr": "Constitution, palier 8 : +32% PM max, +8% attaque (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 8 : +32% PM max, +8% attaque (en combat) · Bouclier +24% de la base · Guérison MP +80% de la base · Dao of Creation: résistance Sceau 24 %"
 	},
 	{
 		"id": -1000018076,
@@ -387,7 +387,7 @@
 	{
 		"id": -1000018077,
 		"key": "constluck420304009desc",
-		"en|ch|tc|kr": "Constitution, palier 9 : +36% PM max, +9% attaque (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 9 : +36% PM max, +9% attaque (en combat) · Bouclier +27% de la base · Guérison MP +90% de la base · Dao of Creation: résistance Sceau 27 %"
 	},
 	{
 		"id": -1000018078,
@@ -397,7 +397,7 @@
 	{
 		"id": -1000018079,
 		"key": "constluck420304010desc",
-		"en|ch|tc|kr": "Constitution, palier 10 : +40% PM max, +10% attaque (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 10 : +40% PM max, +10% attaque (en combat) · Bouclier +30% de la base · Guérison MP +100% de la base · Dao of Creation: résistance Sceau 30 %"
 	},
 	{
 		"id": -1000018080,
@@ -407,7 +407,7 @@
 	{
 		"id": -1000018081,
 		"key": "constluck420305001desc",
-		"en|ch|tc|kr": "Constitution, palier 1 : +4% PV max, +1% attaque (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 1 : +4% PV max, +1% attaque (en combat) · Guérison HP +10% de la base · Voler(HP) +0.2% · Dao of Creation: résistance Saignement 3 %, résistance Affaiblissement 3 %"
 	},
 	{
 		"id": -1000018082,
@@ -417,7 +417,7 @@
 	{
 		"id": -1000018083,
 		"key": "constluck420305002desc",
-		"en|ch|tc|kr": "Constitution, palier 2 : +8% PV max, +2% attaque (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 2 : +8% PV max, +2% attaque (en combat) · Guérison HP +20% de la base · Voler(HP) +0.4% · Dao of Creation: résistance Saignement 6 %, résistance Affaiblissement 6 %"
 	},
 	{
 		"id": -1000018084,
@@ -427,7 +427,7 @@
 	{
 		"id": -1000018085,
 		"key": "constluck420305003desc",
-		"en|ch|tc|kr": "Constitution, palier 3 : +12% PV max, +3% attaque (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 3 : +12% PV max, +3% attaque (en combat) · Guérison HP +30% de la base · Voler(HP) +0.6% · Dao of Creation: résistance Saignement 9 %, résistance Affaiblissement 9 %"
 	},
 	{
 		"id": -1000018086,
@@ -437,7 +437,7 @@
 	{
 		"id": -1000018087,
 		"key": "constluck420305004desc",
-		"en|ch|tc|kr": "Constitution, palier 4 : +16% PV max, +4% attaque (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 4 : +16% PV max, +4% attaque (en combat) · Guérison HP +40% de la base · Voler(HP) +0.8% · Dao of Creation: résistance Saignement 12 %, résistance Affaiblissement 12 %"
 	},
 	{
 		"id": -1000018088,
@@ -447,7 +447,7 @@
 	{
 		"id": -1000018089,
 		"key": "constluck420305005desc",
-		"en|ch|tc|kr": "Constitution, palier 5 : +20% PV max, +5% attaque (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 5 : +20% PV max, +5% attaque (en combat) · Guérison HP +50% de la base · Voler(HP) +1% · Dao of Creation: résistance Saignement 15 %, résistance Affaiblissement 15 %"
 	},
 	{
 		"id": -1000018090,
@@ -457,7 +457,7 @@
 	{
 		"id": -1000018091,
 		"key": "constluck420305006desc",
-		"en|ch|tc|kr": "Constitution, palier 6 : +24% PV max, +6% attaque (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 6 : +24% PV max, +6% attaque (en combat) · Guérison HP +60% de la base · Voler(HP) +1.2% · Dao of Creation: résistance Saignement 18 %, résistance Affaiblissement 18 %"
 	},
 	{
 		"id": -1000018092,
@@ -467,7 +467,7 @@
 	{
 		"id": -1000018093,
 		"key": "constluck420305007desc",
-		"en|ch|tc|kr": "Constitution, palier 7 : +28% PV max, +7% attaque (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 7 : +28% PV max, +7% attaque (en combat) · Guérison HP +70% de la base · Voler(HP) +1.4% · Dao of Creation: résistance Saignement 21 %, résistance Affaiblissement 21 %"
 	},
 	{
 		"id": -1000018094,
@@ -477,7 +477,7 @@
 	{
 		"id": -1000018095,
 		"key": "constluck420305008desc",
-		"en|ch|tc|kr": "Constitution, palier 8 : +32% PV max, +8% attaque (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 8 : +32% PV max, +8% attaque (en combat) · Guérison HP +80% de la base · Voler(HP) +1.6% · Dao of Creation: résistance Saignement 24 %, résistance Affaiblissement 24 %"
 	},
 	{
 		"id": -1000018096,
@@ -487,7 +487,7 @@
 	{
 		"id": -1000018097,
 		"key": "constluck420305009desc",
-		"en|ch|tc|kr": "Constitution, palier 9 : +36% PV max, +9% attaque (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 9 : +36% PV max, +9% attaque (en combat) · Guérison HP +90% de la base · Voler(HP) +1.8% · Dao of Creation: résistance Saignement 27 %, résistance Affaiblissement 27 %"
 	},
 	{
 		"id": -1000018098,
@@ -497,7 +497,7 @@
 	{
 		"id": -1000018099,
 		"key": "constluck420305010desc",
-		"en|ch|tc|kr": "Constitution, palier 10 : +40% PV max, +10% attaque (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 10 : +40% PV max, +10% attaque (en combat) · Guérison HP +100% de la base · Voler(HP) +2% · Dao of Creation: résistance Saignement 30 %, résistance Affaiblissement 30 %"
 	},
 	{
 		"id": -1000018100,
@@ -507,7 +507,7 @@
 	{
 		"id": -1000018101,
 		"key": "constluck420306001desc",
-		"en|ch|tc|kr": "Constitution, palier 1 : +1% attaque, +5% foudre (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 1 : +1% attaque, +5% foudre (en combat) · SCrit(%) +0.2% · Dao of Creation: résistance Paralysie 5 %"
 	},
 	{
 		"id": -1000018102,
@@ -517,7 +517,7 @@
 	{
 		"id": -1000018103,
 		"key": "constluck420306002desc",
-		"en|ch|tc|kr": "Constitution, palier 2 : +2% attaque, +10% foudre (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 2 : +2% attaque, +10% foudre (en combat) · SCrit(%) +0.4% · Dao of Creation: résistance Paralysie 10 %"
 	},
 	{
 		"id": -1000018104,
@@ -527,7 +527,7 @@
 	{
 		"id": -1000018105,
 		"key": "constluck420306003desc",
-		"en|ch|tc|kr": "Constitution, palier 3 : +3% attaque, +15% foudre (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 3 : +3% attaque, +15% foudre (en combat) · SCrit(%) +0.6% · Dao of Creation: résistance Paralysie 15 %"
 	},
 	{
 		"id": -1000018106,
@@ -537,7 +537,7 @@
 	{
 		"id": -1000018107,
 		"key": "constluck420306004desc",
-		"en|ch|tc|kr": "Constitution, palier 4 : +4% attaque, +20% foudre (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 4 : +4% attaque, +20% foudre (en combat) · SCrit(%) +0.8% · Dao of Creation: résistance Paralysie 20 %"
 	},
 	{
 		"id": -1000018108,
@@ -547,7 +547,7 @@
 	{
 		"id": -1000018109,
 		"key": "constluck420306005desc",
-		"en|ch|tc|kr": "Constitution, palier 5 : +5% attaque, +25% foudre (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 5 : +5% attaque, +25% foudre (en combat) · SCrit(%) +1% · Dao of Creation: résistance Paralysie 25 %"
 	},
 	{
 		"id": -1000018110,
@@ -557,7 +557,7 @@
 	{
 		"id": -1000018111,
 		"key": "constluck420306006desc",
-		"en|ch|tc|kr": "Constitution, palier 6 : +6% attaque, +30% foudre (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 6 : +6% attaque, +30% foudre (en combat) · SCrit(%) +1.2% · Dao of Creation: résistance Paralysie 30 %"
 	},
 	{
 		"id": -1000018112,
@@ -567,7 +567,7 @@
 	{
 		"id": -1000018113,
 		"key": "constluck420306007desc",
-		"en|ch|tc|kr": "Constitution, palier 7 : +7% attaque, +35% foudre (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 7 : +7% attaque, +35% foudre (en combat) · SCrit(%) +1.4% · Dao of Creation: résistance Paralysie 35 %"
 	},
 	{
 		"id": -1000018114,
@@ -577,7 +577,7 @@
 	{
 		"id": -1000018115,
 		"key": "constluck420306008desc",
-		"en|ch|tc|kr": "Constitution, palier 8 : +8% attaque, +40% foudre (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 8 : +8% attaque, +40% foudre (en combat) · SCrit(%) +1.6% · Dao of Creation: résistance Paralysie 40 %"
 	},
 	{
 		"id": -1000018116,
@@ -587,7 +587,7 @@
 	{
 		"id": -1000018117,
 		"key": "constluck420306009desc",
-		"en|ch|tc|kr": "Constitution, palier 9 : +9% attaque, +45% foudre (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 9 : +9% attaque, +45% foudre (en combat) · SCrit(%) +1.8% · Dao of Creation: résistance Paralysie 45 %"
 	},
 	{
 		"id": -1000018118,
@@ -597,7 +597,7 @@
 	{
 		"id": -1000018119,
 		"key": "constluck420306010desc",
-		"en|ch|tc|kr": "Constitution, palier 10 : +10% attaque, +50% foudre (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 10 : +10% attaque, +50% foudre (en combat) · SCrit(%) +2% · Dao of Creation: résistance Paralysie 50 %"
 	},
 	{
 		"id": -1000018120,
@@ -607,7 +607,7 @@
 	{
 		"id": -1000018121,
 		"key": "constluck420307001desc",
-		"en|ch|tc|kr": "Constitution, palier 1 : +2% défense, +5% bois (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 1 : +2% défense, +5% bois (en combat) · Dao of Creation: résistance Poison 6 %"
 	},
 	{
 		"id": -1000018122,
@@ -617,7 +617,7 @@
 	{
 		"id": -1000018123,
 		"key": "constluck420307002desc",
-		"en|ch|tc|kr": "Constitution, palier 2 : +4% défense, +10% bois (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 2 : +4% défense, +10% bois (en combat) · Dao of Creation: résistance Poison 12 %"
 	},
 	{
 		"id": -1000018124,
@@ -627,7 +627,7 @@
 	{
 		"id": -1000018125,
 		"key": "constluck420307003desc",
-		"en|ch|tc|kr": "Constitution, palier 3 : +6% défense, +15% bois (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 3 : +6% défense, +15% bois (en combat) · Dao of Creation: résistance Poison 18 %"
 	},
 	{
 		"id": -1000018126,
@@ -637,7 +637,7 @@
 	{
 		"id": -1000018127,
 		"key": "constluck420307004desc",
-		"en|ch|tc|kr": "Constitution, palier 4 : +8% défense, +20% bois (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 4 : +8% défense, +20% bois (en combat) · Dao of Creation: résistance Poison 24 %"
 	},
 	{
 		"id": -1000018128,
@@ -647,7 +647,7 @@
 	{
 		"id": -1000018129,
 		"key": "constluck420307005desc",
-		"en|ch|tc|kr": "Constitution, palier 5 : +10% défense, +25% bois (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 5 : +10% défense, +25% bois (en combat) · Annuler (sans Dao of Creation) +1 · Dao of Creation: résistance Poison 30 %"
 	},
 	{
 		"id": -1000018130,
@@ -657,7 +657,7 @@
 	{
 		"id": -1000018131,
 		"key": "constluck420307006desc",
-		"en|ch|tc|kr": "Constitution, palier 6 : +12% défense, +30% bois (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 6 : +12% défense, +30% bois (en combat) · Annuler (sans Dao of Creation) +1 · Dao of Creation: résistance Poison 36 %"
 	},
 	{
 		"id": -1000018132,
@@ -667,7 +667,7 @@
 	{
 		"id": -1000018133,
 		"key": "constluck420307007desc",
-		"en|ch|tc|kr": "Constitution, palier 7 : +14% défense, +35% bois (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 7 : +14% défense, +35% bois (en combat) · Annuler (sans Dao of Creation) +1 · Dao of Creation: résistance Poison 42 %"
 	},
 	{
 		"id": -1000018134,
@@ -677,7 +677,7 @@
 	{
 		"id": -1000018135,
 		"key": "constluck420307008desc",
-		"en|ch|tc|kr": "Constitution, palier 8 : +16% défense, +40% bois (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 8 : +16% défense, +40% bois (en combat) · Annuler (sans Dao of Creation) +1 · Dao of Creation: résistance Poison 48 %"
 	},
 	{
 		"id": -1000018136,
@@ -687,7 +687,7 @@
 	{
 		"id": -1000018137,
 		"key": "constluck420307009desc",
-		"en|ch|tc|kr": "Constitution, palier 9 : +18% défense, +45% bois (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 9 : +18% défense, +45% bois (en combat) · Annuler (sans Dao of Creation) +1 · Dao of Creation: résistance Poison 54 %"
 	},
 	{
 		"id": -1000018138,
@@ -697,6 +697,6 @@
 	{
 		"id": -1000018139,
 		"key": "constluck420307010desc",
-		"en|ch|tc|kr": "Constitution, palier 10 : +20% défense, +50% bois (en combat)"
+		"en|ch|tc|kr": "Constitution, palier 10 : +20% défense, +50% bois (en combat) · Annuler (sans Dao of Creation) +2 · Dao of Creation: résistance Poison 60 %"
 	}
 ]

@@ -51,6 +51,7 @@ namespace MOD_nE7UL2.Mod
             {
                 _nullify.Clear();
                 _regenLeft.Clear();
+                TaoistSources.ClearBattle();
             }
             else
             if (e.uiType.uiName == UIType.BattleInfo.uiName)
@@ -415,6 +416,13 @@ namespace MOD_nE7UL2.Mod
                 //steal sp
                 ModBattleEvent.AttackingUnit.data.AddSP(
                     ((double)e.dynV.baseValue * (GetStealSpBase(ModBattleEvent.AttackingWorldUnit) + GetStealSpPlus(ModBattleEvent.AttackingWorldUnit))).ToIntClamp());
+            }
+
+            // a status of the element of the hit (constitutions, storylines; with Dao of Creation: TaoistSources)
+            if (ModBattleEvent.IsWorldUnitAttacking && e.dynV.baseValue > 0)
+            {
+                try { TaoistSources.OnHit(ModBattleEvent.AttackingUnit, ModBattleEvent.HitUnit, ModBattleEvent.AttackingWorldUnit, dType, e.dynV.baseValue); }
+                catch (Exception ex) { DebugHelper.WriteLine($"BattleModifyEvent: status of the hit: {ex.Message}"); }
             }
         }
 

@@ -508,6 +508,7 @@ namespace MOD_nE7UL2.Mod
                 ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("merit_bonus"),
                     Math.Round(AtkRate(level, steps) * 100, 1), Math.Round(DefRate(level, steps) * 100, 1), LuckOf(level, steps))).Format(null, 15);
                 ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("merit_flat"), FlatAtk(level), FlatDef(level))).Format(null, 14);
+                TaoistSources.AddLines(ui, ref row, TaoistSources.MeritText(Player), TaoistSources.EffectsText(Player, TaoistSources.MERIT_STATS, TaoistSources.MERIT_RESISTS, 6), 6);
                 if (level < 0)
                     ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("merit_leech"), Math.Round(KARMA_LEECH * -level * 100, 1), Math.Round(KARMA_LEECH_CAP * -level * 100, 1))).Format(new Color(0.6f, 0.1f, 0.1f), 14);
                 ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("merit_lightning"), (int)Math.Round((LightningRateOf(level) - 1) * 100))).Format(null, 15);

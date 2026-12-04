@@ -502,7 +502,7 @@ namespace MOD_nE7UL2.Mod
             {
                 var area = areas[k];
                 var count = builds.Count(x => x.gridData.areaBaseID == area);
-                var btn = ui.AddButton(ax, top - k * (AREA_BTN_HEIGHT + 6f), () => SelectTeleArea(area), $"{ModTextHelper.LSF("trainer_lbl_area", area).TrimEnd(':', '：')} ({count})");
+                var btn = ui.AddButton(ax, top - k * (AREA_BTN_HEIGHT + 6f), () => SelectTeleArea(area), $"{LocalTextHelper.LSF("trainer_lbl_area", area).TrimEnd(':', '：')} ({count})");
                 btn.Format(Color.black, PAGE2_FONT_SIZE + 1).Size(AREA_BTN_WIDTH, AREA_BTN_HEIGHT);
                 TeleAreaButtons[area] = btn;
             }

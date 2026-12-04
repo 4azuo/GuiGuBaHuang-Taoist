@@ -44,6 +44,8 @@ namespace MOD_nE7UL2.Mod
                 var steps = TotalEssenceSteps(Player);
                 if (steps > 0)
                     ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("artisan_essence_bonus"), Math.Round(StatRate(steps) * 100, 1))).Format(new Color(0.45f, 0.2f, 0.55f), 13);
+                TaoistSources.AddLines(ui, ref row, TaoistSources.ArtisanText(Player),
+                    string.Join(" ", new[] { TaoistSources.EffectsText(Player, TaoistSources.ALCHEMY_STATS, null, MAX_RANK), TaoistSources.EffectsText(Player, TaoistSources.TALISMAN_STATS, null, MAX_RANK) }), MAX_RANK);
                 var returned = ReturnedCrafts(Player);
                 if (returned.Count > 0)
                     ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("artisan_returned"), string.Join(", ", returned.Select(CraftName)))).Format(new Color(0.55f, 0.4f, 0f), 14);

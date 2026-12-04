@@ -963,40 +963,7 @@ namespace MOD_nE7UL2.Mod
 
         // ------------------------------------------------------------------ pictures
 
-        /// <summary>Loaded atlases (a nested class: its Unity types load only when a picture is needed, not in unit tests).</summary>
-        private static class Atlases
-        {
-            public static readonly Dictionary<string, UnityEngine.U2D.SpriteAtlas> Loaded = new Dictionary<string, UnityEngine.U2D.SpriteAtlas>();
-        }
-
-        /// <summary>A sprite of the game's atlases (null when not found).</summary>
-        public static Sprite GameSprite(string atlas, string name)
-        {
-            // the game's own loader first (it knows the atlases loaded by its atlas manager, e.g. TownCommon)
-            try
-            {
-                var s = SpriteTool.GetSprite(atlas, name);
-                if (s != null)
-                    return s;
-            }
-            catch (Exception ex)
-            {
-                DebugHelper.WriteLine($"EstateEvent.GameSprite SpriteTool {atlas}/{name}: {ex.Message}");
-            }
-            try
-            {
-                if (!Atlases.Loaded.TryGetValue(atlas, out var a) || a == null)
-                {
-                    a = g.res.Load<UnityEngine.U2D.SpriteAtlas>("SpriteAtlas/" + atlas);
-                    Atlases.Loaded[atlas] = a;
-                }
-                return a?.GetSprite(name);
-            }
-            catch (Exception ex)
-            {
-                DebugHelper.WriteLine($"EstateEvent.GameSprite {atlas}/{name}: {ex.Message}");
-                return null;
-            }
-        }
+        /// <summary>A sprite of the game's atlases (null when not found): ModLib SpriteHelper.GameSprite.</summary>
+        public static Sprite GameSprite(string atlas, string name) => SpriteHelper.GameSprite(atlas, name);
     }
 }

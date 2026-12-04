@@ -21,6 +21,8 @@ namespace MOD_nE7UL2.Mod
         public override void OnLoadClass(bool isNew, string modId, CacheAttribute attr)
         {
             base.OnLoadClass(isNew, modId, attr);
+            // the NPC growth turns of ModLib follow the S&M GrowUpSpeed of the save
+            GrowTurnHelper.PeriodOf = () => Instance?.Configs?.GrowUpSpeed ?? 1;
             // a new save, or a save without its copy (older save, broken file): the global configs
             if (isNew || Configs == null)
             {

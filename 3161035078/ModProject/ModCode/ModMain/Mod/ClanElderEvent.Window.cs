@@ -35,7 +35,7 @@ namespace MOD_nE7UL2.Mod
                 // the elders serve the player: he knows them (hidden NPC info)
                 foreach (var e0 in list) NpcConcealEvent.Greet(Unit(e0.UnitId));
                 var max = MaxElders(town, Player);
-                foreach (var line in InfoDialog.Wrap(string.Format(GameTool.LS("elder_rules"), MinGrade(town), Conf.HeadVotes), InfoDialog.WRAP_CHARS_LONG))
+                foreach (var line in TextWrapHelper.WrapChars(string.Format(GameTool.LS("elder_rules"), MinGrade(town), Conf.HeadVotes), InfoDialog.WRAP_CHARS_LONG))
                     ui.AddText(ui.MidCol, row++, line).Format(new Color(0.3f, 0.3f, 0.3f), 13);
                 var cands = Candidates(town, Player, 6);
                 // two sections of cards (a header, the portrait, 3 lines, a button): the portrait takes what is left
@@ -130,7 +130,7 @@ namespace MOD_nE7UL2.Mod
                 var left = ui.Columns[ui.FirstCol];
                 var width = ui.Columns[ui.LastCol] - left;
                 var row = ui.FirstRow;
-                foreach (var line in InfoDialog.Wrap(string.Format(GameTool.LS("elder_hunts_rules"), Conf.HuntMonths), InfoDialog.WRAP_CHARS_LONG))
+                foreach (var line in TextWrapHelper.WrapChars(string.Format(GameTool.LS("elder_hunts_rules"), Conf.HuntMonths), InfoDialog.WRAP_CHARS_LONG))
                     ui.AddText(ui.MidCol, row++, line).Format(new Color(0.3f, 0.3f, 0.3f), 13);
                 var hunts = Instance.Hunts.Where(x => x.TownId == town.buildData.id && Alive(Unit(x.TargetId))).OrderByDescending(x => x.Kills).ThenByDescending(x => x.Since).Take(HUNTS_SHOWN).ToList();
                 if (hunts.Count == 0)
@@ -187,7 +187,7 @@ namespace MOD_nE7UL2.Mod
                 var ui = new UICustom1(string.Format(GameTool.LS("elder_council_title"), ClanEvent.ClanName(Player), town.name));
                 var row = ui.FirstRow;
                 var elders = Of(town, Player).Count;
-                foreach (var line in InfoDialog.Wrap(string.Format(GameTool.LS("elder_council_rules"), Conf.HeadVotes, elders, Conf.HeadVotes + elders), InfoDialog.WRAP_CHARS_LONG))
+                foreach (var line in TextWrapHelper.WrapChars(string.Format(GameTool.LS("elder_council_rules"), Conf.HeadVotes, elders, Conf.HeadVotes + elders), InfoDialog.WRAP_CHARS_LONG))
                     ui.AddText(ui.MidCol, row++, line).Format(null, 14);
                 row++;
                 var foes = ClanEvent.Heads(town).Where(x => !ClanEvent.IsPlayerClan(x)).Select(Unit)

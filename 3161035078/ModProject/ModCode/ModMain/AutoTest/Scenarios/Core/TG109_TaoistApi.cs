@@ -68,6 +68,23 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Core
                         TaoistApi.SetStatBonus("tg109_item", nid, "Nullify", 0);
                     }
                 })
+                .Step("sources page", c =>
+                {
+                    // the page of DamageInfo (6.6.0): every special stat, its base, refines and sources by name
+                    TaoistApi.RegisterStatProvider("tg109_race", "statsrc_story", (u, s) => u == Player.GetUnitId() && s == "EvadeChance" ? 3 : 0);
+                    TaoistApi.InvalidateStats(Player.GetUnitId());
+                    DamageInfo.Open(2);
+                }, 1500)
+                .Step("sources shown", c =>
+                {
+                    var texts = ScreenTexts();
+                    c.Assert(texts.Any(x => x.Contains(GameTool.LS("statsrc_title"))), "the page of the special stats");
+                    var evade = GameTool.LS(StatBonus.Adj("EvadeChance").Label);
+                    c.Assert(texts.Any(x => x.StartsWith(evade + ":") && x.Contains(GameTool.LS("statsrc_story") + " +3")), $"evasion with its source '{GameTool.LS("statsrc_story")} +3'");
+                    c.Assert(texts.Any(x => x.Contains(GameTool.LS("statsrc_resist_title"))), "the statuses of Dao of Creation (or that it is not loaded)");
+                    c.Snap("sources-page");
+                    DamageInfo.Close();
+                }, 800)
                 .Step("restore", c =>
                 {
                     var id = Player.GetUnitId();

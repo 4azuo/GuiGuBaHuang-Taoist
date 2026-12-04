@@ -73,7 +73,7 @@ namespace MOD_nE7UL2.Mod
 
                 //add component
                 var txtInfo = uiPropSell.textMoney.Copy().Pos(-310, 250).Align().Format(Color.red);
-                txtInfo.Set(ModTextHelper.LSF("ui_price_rate", GetSellRate(curMainTown, g.world.playerUnit)));
+                txtInfo.Set(LocalTextHelper.LSF("ui_price_rate", GetSellRate(curMainTown, g.world.playerUnit)));
 
                 txtMarketST = uiPropSell.textMoney.Copy().Pos(-310, 270).Align();
                 txtPrice2 = uiPropSell.textPrice.Copy().Pos(uiPropSell.textPrice, 0, -20);
@@ -101,11 +101,11 @@ namespace MOD_nE7UL2.Mod
                 var budget = MapBuildPropertyEvent.GetBuildProperty(curMainTown);
                 var totalPrice = GetTotalPrice(uiPropSell);
                 var cashback = (totalPrice * ((GetSellRate(curMainTown, g.world.playerUnit) - 100.00f) / 100.00f)).Parse<int>();
-                uiPropSell.textMoney.Set(ModTextHelper.LSF("ui_market_owned", g.world.playerUnit.GetUnitMoney()));
-                uiPropSell.textPrice.Set(ModTextHelper.LSF("ui_market_total", totalPrice + cashback, cashback));
+                uiPropSell.textMoney.Set(LocalTextHelper.LSF("ui_market_owned", g.world.playerUnit.GetUnitMoney()));
+                uiPropSell.textPrice.Set(LocalTextHelper.LSF("ui_market_total", totalPrice + cashback, cashback));
                 uiPropSell.btnOK.gameObject.SetActive(totalPrice <= budget);
-                txtMarketST.Set(ModTextHelper.LSF("ui_market_budget", budget));
-                txtPrice2.Set(ModTextHelper.LSF("ui_market_budget_max", budget));
+                txtMarketST.Set(LocalTextHelper.LSF("ui_market_budget", budget));
+                txtPrice2.Set(LocalTextHelper.LSF("ui_market_budget_max", budget));
                 txtWarningMsg.gameObject.SetActive(totalPrice > budget);
             }
         }

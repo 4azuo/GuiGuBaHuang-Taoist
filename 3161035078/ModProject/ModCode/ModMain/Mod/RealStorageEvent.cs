@@ -54,11 +54,11 @@ namespace MOD_nE7UL2.Mod
                 {
                     var txtWarning1 = uiTownStorageProps.textTip.Copy().Align(TextAnchor.MiddleCenter).Format(Color.red, 17)
                         .Pos(uiTownStorageProps.btnSearch1.gameObject, -300, 0)
-                        .Set(ModTextHelper.LSF("ui_storage_debt", Debt));
+                        .Set(LocalTextHelper.LSF("ui_storage_debt", Debt));
 
                     var txtWarning2 = uiTownStorageProps.textTip.Copy().Align(TextAnchor.MiddleCenter).Format(Color.red, 17)
                         .Pos(uiTownStorageProps.btnSearch2.gameObject, -300, 0)
-                        .Set(ModTextHelper.LSF("ui_storage_debt", Debt));
+                        .Set(LocalTextHelper.LSF("ui_storage_debt", Debt));
 
                     foreach (var item in uiTownStorageProps.GetComponentsInChildren<ScrollRect>().SelectMany(x => x.GetComponentsInChildren<Image>()))
                     {
@@ -80,7 +80,7 @@ namespace MOD_nE7UL2.Mod
             {
                 var storageValue = GetStorageValue();
                 var spValue = GetStorageSpiritStones();
-                txtStorageMoney.Set(ModTextHelper.LSF("ui_storage_value", storageValue, spValue, storageValue - spValue));
+                txtStorageMoney.Set(LocalTextHelper.LSF("ui_storage_value", storageValue, spValue, storageValue - spValue));
                 //FreeStorage
                 if (UnitTypeEvent.GetUnitTypeEnum(g.world.playerUnit) == UnitTypeEnum.Merchant || 
                     MapBuildPropertyEvent.IsTownGuardian(g.world.playerUnit.GetMapBuild<MapBuildTown>(), g.world.playerUnit))
@@ -89,7 +89,7 @@ namespace MOD_nE7UL2.Mod
                 }
                 else
                 {
-                    txtFee.Set(ModTextHelper.LSF("ui_storage_fee", FeeRate() * 100, (storageValue * FeeRate()).Parse<int>()));
+                    txtFee.Set(LocalTextHelper.LSF("ui_storage_fee", FeeRate() * 100, (storageValue * FeeRate()).Parse<int>()));
                 }
             }
         }

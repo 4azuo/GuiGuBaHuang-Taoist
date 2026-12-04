@@ -62,10 +62,10 @@ namespace MOD_nE7UL2.Mod
                 var ui = new UICover<UIFateFeature>(e.ui);
                 {
                     ui.AddToolTipButton(ui.MidCol - 4, ui.MidRow - 9, GameTool.LS("other500020019"));
-                    ui.AddText(ui.MidCol, ui.MidRow - 9, ModTextHelper.LSF("ui_qi", Qi[g.world.playerUnit.GetUnitId()])).Format(Color.black, 16).SetParentTransform(ui.UI.gradeInfo.goBgProTop);
-                    ui.AddText(ui.MidCol, ui.MidRow - 8, ModTextHelper.LSF("ui_atk", UnitModifyHelper.GetQiAdjAtk(g.world.playerUnit))).Format(Color.black, 16).SetParentTransform(ui.UI.gradeInfo.goBgProTop);
-                    ui.AddText(ui.MidCol, ui.MidRow - 7, ModTextHelper.LSF("ui_hp", UnitModifyHelper.GetQiAdjHp(g.world.playerUnit))).Format(Color.black, 16).SetParentTransform(ui.UI.gradeInfo.goBgProTop);
-                    ui.AddText(ui.MidCol, ui.MidRow - 6, ModTextHelper.LSF("ui_mp", UnitModifyHelper.GetQiAdjMp(g.world.playerUnit))).Format(Color.black, 16).SetParentTransform(ui.UI.gradeInfo.goBgProTop);
+                    ui.AddText(ui.MidCol, ui.MidRow - 9, LocalTextHelper.LSF("ui_qi", Qi[g.world.playerUnit.GetUnitId()])).Format(Color.black, 16).SetParentTransform(ui.UI.gradeInfo.goBgProTop);
+                    ui.AddText(ui.MidCol, ui.MidRow - 8, LocalTextHelper.LSF("ui_atk", UnitModifyHelper.GetQiAdjAtk(g.world.playerUnit))).Format(Color.black, 16).SetParentTransform(ui.UI.gradeInfo.goBgProTop);
+                    ui.AddText(ui.MidCol, ui.MidRow - 7, LocalTextHelper.LSF("ui_hp", UnitModifyHelper.GetQiAdjHp(g.world.playerUnit))).Format(Color.black, 16).SetParentTransform(ui.UI.gradeInfo.goBgProTop);
+                    ui.AddText(ui.MidCol, ui.MidRow - 6, LocalTextHelper.LSF("ui_mp", UnitModifyHelper.GetQiAdjMp(g.world.playerUnit))).Format(Color.black, 16).SetParentTransform(ui.UI.gradeInfo.goBgProTop);
                 }
                 ui.UpdateUI();
             }
@@ -79,9 +79,9 @@ namespace MOD_nE7UL2.Mod
                     var ui = new UICover<UINPCInfo>(uiBase);
                     {
                         // Paths block of the Stats tab (seen at D >= +6), buttons on the action bar (NpcInfoBar)
-                        NpcInfoBar.Path(ui, ModTextHelper.LSF("ui_qi", Qi[unitId].ToString(ModConst.FORMAT_NUMBER)), Color.white, NpcConceal.PATH_INNER);
-                        NpcInfoBar.Path(ui, string.Join("  ", ModTextHelper.LSF("ui_atk", UnitModifyHelper.GetQiAdjAtk(uiBase.unit)), ModTextHelper.LSF("ui_hp", UnitModifyHelper.GetQiAdjHp(uiBase.unit)),
-                            ModTextHelper.LSF("ui_mp", UnitModifyHelper.GetQiAdjMp(uiBase.unit))), Color.white, NpcConceal.PATH_INNER);
+                        NpcInfoBar.Path(ui, LocalTextHelper.LSF("ui_qi", Qi[unitId].ToString(ModConst.FORMAT_NUMBER)), Color.white, NpcConceal.PATH_INNER);
+                        NpcInfoBar.Path(ui, string.Join("  ", LocalTextHelper.LSF("ui_atk", UnitModifyHelper.GetQiAdjAtk(uiBase.unit)), LocalTextHelper.LSF("ui_hp", UnitModifyHelper.GetQiAdjHp(uiBase.unit)),
+                            LocalTextHelper.LSF("ui_mp", UnitModifyHelper.GetQiAdjMp(uiBase.unit))), Color.white, NpcConceal.PATH_INNER);
                         NpcInfoBar.Button(ui, () =>
                         {
                             var npc = uiBase.unit;

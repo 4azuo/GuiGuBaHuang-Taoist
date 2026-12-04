@@ -77,27 +77,10 @@ namespace MOD_nE7UL2.Mod
         private static WorldUnitBase Player => g.world.playerUnit;
 
         /// <summary>An image without sprite (a colored rectangle) that does not catch the clicks.</summary>
-        private static UIItemImage Rect(UICustom1 ui, float x, float y, float w, float h, Color c)
-        {
-            var img = ui.AddImage(x, y, null);
-            img.Item.color = c;
-            img.Size(w, h);
-            img.Item.raycastTarget = false;
-            return img;
-        }
+        private static UIItemImage Rect(UICustom1 ui, float x, float y, float w, float h, Color c) => ui.AddRect(x, y, w, h, c);
 
         /// <summary>A game picture fitted into a box (keeps its ratio); also for other windows (town management).</summary>
-        public static UIItemImage Picture(UICustomBase ui, string[] sprite, float x, float y, float w, float h)
-        {
-            var s = sprite == null ? null : GameSprite(sprite[0], sprite[1]);
-            if (s == null)
-                return null;
-            var k = Math.Min(w / s.rect.width, h / s.rect.height);
-            var img = ui.AddImage(x, y, s);
-            img.Size(s.rect.width * k, s.rect.height * k);
-            img.Item.raycastTarget = false;
-            return img;
-        }
+        public static UIItemImage Picture(UICustomBase ui, string[] sprite, float x, float y, float w, float h) => UIPanelHelper.Picture(ui, sprite, x, y, w, h);
 
         private static void Clickable(UIItemImage img, Action act)
         {
@@ -396,10 +379,8 @@ namespace MOD_nE7UL2.Mod
                 for (var j = 0; j < floors; j++)
                 {
                     float cx = left + bayW * (i + 0.5f), cy = bottom + floorH * (j + 0.5f);
-                    var len = (float)Math.Sqrt(bayW * bayW + floorH * floorH);
-                    var angle = (float)(Math.Atan2(floorH, bayW) * 180.0 / Math.PI) * ((i + j) % 2 == 0 ? 1 : -1);
-                    var b = Rect(ui, cx, cy, len, t * 0.7f, brace);
-                    b.Item.rectTransform.localEulerAngles = new Vector3(0, 0, angle);
+                    var up = (i + j) % 2 == 0 ? 1f : -1f;
+                    ui.AddLine(cx - bayW / 2f, cy - up * floorH / 2f, cx + bayW / 2f, cy + up * floorH / 2f, t * 0.7f, brace);
                 }
             // planks (the floors) and poles (a little above the top)
             for (var j = 0; j <= floors; j++)
