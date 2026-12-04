@@ -1,6 +1,7 @@
 ﻿using EBattleTypeData;
 using MOD_nE7UL2.Const;
 using MOD_nE7UL2.Enum;
+using MOD_nE7UL2.Helper;
 using ModLib.Attributes;
 using ModLib.Enum;
 using ModLib.Mod;
@@ -130,7 +131,7 @@ namespace MOD_nE7UL2.Mod
                 {
                     var summoner = e.GetOriginSummoner();
                     var petbuffRatio = 1d + ((summoner != null && summoner.IsWorldUnit()) ?
-                        (CustomRefineEvent.GetCustomAdjValue(summoner.GetWorldUnit(), AdjTypeEnum.SummonPower) / 100d) :
+                        (StatBonus.Plus(summoner.GetWorldUnit(), AdjTypeEnum.SummonPower) / 100d) :
                         0d);
 
                     monstData.attack.baseValue = ValueHelper.SafeAddInt(monstData.attack.baseValue, ModBattleEvent.PlayerUnit.data.attack.value * (Configs.PlayerAffectSummon["Atk"] * petbuffRatio));

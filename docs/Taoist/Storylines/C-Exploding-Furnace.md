@@ -41,7 +41,7 @@ Voice of `{X}`: quick, jokes, trouble; calls herself "little sister".
    - **{X}** *(no jokes for once)*: "Grandmaster {G} presented my recipe to the Guild. My recipe. He laughed when I said so."
 2. **Proof.** Two Guild apprentices will speak; each wants a favor (an item, or beating the bully who torments them).
 3. **Confrontation.**
-   - ▸ Expose him before the Guild (both apprentices, or 500 reputation) ▸ Duel him ▸ "Let it go. You'll make better ones."
+   - ▸ Expose him before the Guild (both apprentices, or 500 reputation) ▸ Duel him (an alchemy duel: a spar, he lives) ▸ "Let it go. You'll make better ones."
    - → Exposed / duel won: C4. Let go: intimacy -100, Last Explosion.
 
 ## C4. Grand Gathering (the year after C3)

@@ -30,6 +30,15 @@ namespace MOD_nE7UL2.Mod
                 Url = "https://discord.gg/XKaP3EYfw",
                 Button = "ui_othermods_discord",
             },
+            new OtherMod
+            {
+                ModId = "tzPClH",
+                Name = "Myriad Races",
+                Text = "ui_othermods_mr",
+                Image = "othermods_mr.jpg",
+                Url = "https://discord.gg/XKaP3EYfw",
+                Button = "ui_othermods_discord",
+            },
         };
 
         protected override void Fix(TitleOtherModsConfig d)

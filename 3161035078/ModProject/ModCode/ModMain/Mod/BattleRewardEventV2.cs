@@ -473,6 +473,66 @@ namespace MOD_nE7UL2.Mod
         public static bool PendingOneLifeDeath { get; set; }
         /// <summary>Lost battle with one-life / auto save: one month passes (and the game is saved) once back on the map.</summary>
         public static bool PendingLossMonth { get; set; }
+        /// <summary>Killed in a real battle without a body reconstruction item: a coma once back on the map (the exp kept).</summary>
+        public static bool PendingComa { get; set; }
+
+        public const int COMA_BASE_MONTHS = 2;   // + the grade (grade 1: 3 months, grade 10: 12 months)
+        public const int COMA_ROB_CHANCE = 50;   // % robbed while unconscious
+        public const int COMA_ROB_MIN = 10;      // % of the spirit stones taken
+        public const int COMA_ROB_MAX = 30;
+        /// <summary>Months of a coma after a defeat.</summary>
+        public static int ComaMonths(int grade) => COMA_BASE_MONTHS + Math.Max(1, grade);
+        /// <summary>The months of a coma, at most the lifespan left - 1 (0: no coma).</summary>
+        public static int ComaCap(int months, int lifeLeft) => Math.Max(0, Math.Min(months, lifeLeft - 1));
+        /// <summary>Tests only: months of the coma instead of ComaMonths (0: no coma); null: the rule.</summary>
+        public static int? ComaMonthsOverride { get; set; }
+        /// <summary>Last coma (tests): months, spirit stones robbed.</summary>
+        public static (int months, int robbed) LastComa { get; private set; }
+
+        /// <summary>
+        /// The coma after a defeat: waits for the end of a time skip / seclusion it interrupted and for the open dramas,
+        /// then may be robbed (COMA_ROB_CHANCE %: COMA_ROB_MIN..MAX % of the spirit stones), a drama tells it, and the
+        /// months pass (TimeSkipEvent). The cultivation exp is kept.
+        /// </summary>
+        public void StartComa() => StartComa(false);
+
+        /// <summary>The coma; lossMonth: AutoSaveAfterLostInBattle / One life asked for the month of healing (passed
+        /// instead when there is no coma: 0 months).</summary>
+        public void StartComa(bool lossMonth)
+        {
+            // the battle really over too: the map is up while the big loading window of the battle's end still covers it
+            // (a drama opened then was lost, found by autotest TB-10)
+            if ((TimeSkipEvent.Instance?.IsProcessing ?? false) || SeclusionEvent.IsSecluded || DramaHelper.GetOpenDrama() != null
+                || GameHelper.IsLoadingScreen() || GameHelper.IsMaskScreen() || GameHelper.IsInBattlle() || !g.ui.HasUI(UIType.MapMain))
+            {
+                ModDelayEvent.Instance.DelayEvent(this, () => StartComa(lossMonth), 1000);
+                return;
+            }
+            var player = g.world.playerUnit;
+            if (player == null || player.isDie) return;
+            var months = ComaMonthsOverride ?? ComaMonths(player.GetGradeLvl());
+            // never in the coma to the end of the lifespan (S&M lifespan lost when killed, an old character): the player
+            // wakes up with a month left at least
+            months = ComaCap(months, player.GetProperty<int>(UnitPropertyEnum.Life) - player.GetProperty<int>(UnitPropertyEnum.Age));
+            if (months <= 0)
+            {
+                LastComa = (0, 0);
+                if (lossMonth) TimeSkipEvent.Instance.SkipTime(1);   // no coma: the month of the auto save as before
+                return;
+            }
+            var robbed = 0;
+            if (CommonTool.Random(0, 100) < COMA_ROB_CHANCE)
+            {
+                robbed = (int)((long)player.GetUnitMoney() * CommonTool.Random(COMA_ROB_MIN, COMA_ROB_MAX + 1) / 100);
+                if (robbed > 0) player.AddUnitMoney(-robbed);
+            }
+            LastComa = (months, robbed);
+            DebugHelper.WriteLine($"BattleRewardEvent: coma {months} months, robbed {robbed}");
+            TaoistLogEvent.Log(robbed > 0 ? "log_coma_robbed" : "log_coma", months, robbed);
+            var text = string.Format(GameTool.LS("coma_text"), months) + (robbed > 0 ? "\n" + string.Format(GameTool.LS("coma_robbed"), robbed) : string.Empty);
+            // queued by ModLib when another drama / the game's action course popup is up: opens after it
+            DramaHelper.OpenDrama2(text, new List<string> { GameTool.LS("coma_o1") }, x => TimeSkipEvent.Instance.SkipTime(months), "hundengshangren");
+        }
 
         /// <summary>
         /// Back on the map after a lost battle: one-life death, or the month skip + save of AutoSaveAfterLostInBattle.
@@ -480,12 +540,20 @@ namespace MOD_nE7UL2.Mod
         public override void OnOpenUIEnd(OpenUIEnd e)
         {
             base.OnOpenUIEnd(e);
-            if (e.uiType.uiName != UIType.MapMain.uiName || (!PendingOneLifeDeath && !PendingLossMonth))
+            if (e.uiType.uiName != UIType.MapMain.uiName || (!PendingOneLifeDeath && !PendingLossMonth && !PendingComa))
                 return;
             var die = PendingOneLifeDeath;
             var skip = PendingLossMonth;
+            var coma = PendingComa;
             PendingOneLifeDeath = false;
             PendingLossMonth = false;
+            PendingComa = false;
+            if (coma && !die)
+            {
+                // the coma passes months (and saves): it stands for the month of AutoSaveAfterLostInBattle
+                ModDelayEvent.Instance.DelayEvent(this, () => StartComa(skip), 500);
+                return;
+            }
             ModDelayEvent.Instance.DelayEvent(this, () =>
             {
                 var player = g.world.playerUnit;
@@ -639,7 +707,14 @@ namespace MOD_nE7UL2.Mod
                         var bodyReconstructionItemId = BodyReconstructions.ContainsKey(gradeLvl) ? BodyReconstructions[gradeLvl] : new int[0];
                         if (bodyReconstructionItemId.Length == 0 || bodyReconstructionItemId.All(x => player.GetUnitPropCount(x) <= 0))
                         {
-                            player.ClearExp();
+                            // S&M: a coma of some months once back on the map (robbed maybe, the exp kept; default on) and / or
+                            // the exp of the phase lost (the rule before 6.6.0). One life: the character dies.
+                            var cfg = SMLocalConfigsEvent.Instance.Configs;
+                            if (!cfg.Onelife)
+                            {
+                                if (cfg.ComaWhenDie) PendingComa = true;
+                                if (cfg.LostExpWhenDie) player.ClearExp();
+                            }
                         }
                         else
                         {
@@ -752,6 +827,9 @@ namespace MOD_nE7UL2.Mod
 
                     if (dieUnitWUnit.IsPlayer() && isKillerWUnit)
                     {
+                        // line D Three Sworn: a sworn brother puts a bounty on the killer
+                        try { Story.LineD_SwornBrothers.Avenge(killerWUnit); }
+                        catch (Exception ex) { DebugHelper.WriteLine($"BattleRewardEventV2: D avenge: {ex.Message}"); }
                         var teamData = HirePeopleEvent.GetTeamDetailData(g.world.playerUnit);
                         var rewardItems = ModBattleEvent.SceneBattle.battleData.allDropRewardItem.ToArray();
                         foreach (var item in rewardItems)

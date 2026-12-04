@@ -239,7 +239,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Story
                 var other = (ModMain.Store?.Towns ?? new MapBuildTown[0]).FirstOrDefault(x => x != null && x.buildData.id != t);
                 if (other != null) StoryDriver.GoToTown(other.buildData.id);
             }
-        }, new[] { "B_MerchantPrince", "B_Betrayed" });
+        }, new[] { "B_MerchantPrince", "B_Betrayed", "B_Tribute" });
     }
 
     public class TS03_ExplodingFurnace : IScenarioDefinition
@@ -254,7 +254,34 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Story
     {
         public string Id => "TS-04";
         public Scenario Create() => StoryDriver.Build(Id, "D", "Story D Sworn Brothers: D0-D4 to an ending", c => StoryDriver.GoToTown(), null,
-            new[] { "D_ThreeSworn", "D_BrotherLost", "D_MurongCompanion", "D_Rivals" });
+            new[] { "D_ThreeSworn", "D_BrotherLost", "D_MurongCompanion", "D_Rivals" }, null, (c, s) =>
+            {
+                if (s.Ending != "D_ThreeSworn") return;
+                // 6.6.0: both brothers join the team; the player struck down, a brother puts a bounty on the killer
+                var n = StoryLine.U(s, "N");
+                var g2 = StoryLine.U(s, "C");
+                c.Assert(n != null && HirePeopleEvent.IsHired(n) && g2 != null && HirePeopleEvent.IsHired(g2), $"{n?.GetName()} and {g2?.GetName()} joined the team");
+                var killer = Npcs.FirstOrDefault(x => x != n && x != g2 && !x.isDie && !HirePeopleEvent.IsHired(x));
+                if (killer != null && n != null && g2 != null && WantedEvent.Instance != null && !WantedEvent.Disabled)
+                {
+                    int mn = n.GetUnitMoney(), mc = g2.GetUnitMoney();
+                    // the bounty comes from their purses: empty, none
+                    n.SetUnitMoney(0); g2.SetUnitMoney(0);
+                    var before = WantedEvent.Instance.Bounties.Count;
+                    LineD_SwornBrothers.Avenge(killer);
+                    c.AssertEqual(before, WantedEvent.Instance.Bounties.Count, "brothers without stones: no bounty");
+                    // the richer brother pays it, at most half of his stones
+                    var cost = WantedEvent.PersonalCost(WantedEvent.MinReward(killer) * 2, StoryLine.BOUNTY_MONTHS);
+                    n.SetUnitMoney(cost * 3);
+                    LineD_SwornBrothers.Avenge(killer);
+                    var b = WantedEvent.Instance.Bounties.LastOrDefault();
+                    c.Assert(WantedEvent.Instance.Bounties.Count == before + 1 && b.TargetId == killer.GetUnitId() && b.PosterId == n.GetUnitId(), $"{n.GetName()} puts a bounty on the killer {killer.GetName()}");
+                    c.AssertEqual(cost * 3 - cost, n.GetUnitMoney(), $"paid from his purse: {cost:#,##0}");
+                    if (b != null && b.TargetId == killer.GetUnitId()) WantedEvent.Instance.Bounties.Remove(b);
+                    n.SetUnitMoney(mn); g2.SetUnitMoney(mc);
+                }
+                foreach (var u in new[] { n, g2 }) if (u != null && HirePeopleEvent.IsHired(u)) HirePeopleEvent.Dismiss(Player, u);
+            });
     }
 
     public class TS05_HerbGarden : IScenarioDefinition
@@ -299,12 +326,33 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Story
     public class TS06_RedLotus : IScenarioDefinition
     {
         public string Id => "TS-06";
-        public Scenario Create() => StoryDriver.Build(Id, "F", "Story F Red Lotus: allies, the Lotus Pavilion, victory", null, null, new[] { "F_Victory" }, null, (c, s) =>
+        // line G ended as friends (an ally of 6.6.0) and line J with a demon disciple (an enemy at the pavilion)
+        public Scenario Create() => StoryDriver.Build(Id, "F", "Story F Red Lotus: allies, the Lotus Pavilion, victory", c => Ended(c), null, new[] { "F_Victory" }, null, (c, s) =>
         {
+            c.Assert(s.Has("ally_W"), "Lan Qiu (G, Lifelong Friend) joined the allies");
+            c.Assert(s.Flag("F3_foe") != 0, "Xiao Ye (J, Demon Disciple) fought at the pavilion");
             var hired = s.Roles.Keys.Where(k => k.StartsWith("ally_") && s.Has("hired_" + k.Substring(5))).Select(k => FamilyEvent.Unit(s.Roles[k])).Where(u => u != null).ToList();
             var team = HirePeopleEvent.Instance.TeamData.TryGetValue(Player.GetUnitId(), out var t) ? t : new List<string>();
             c.Assert(!hired.Any(u => team.Contains(u.GetUnitId())), $"allies hired for the battle dismissed ({hired.Count} hired)");
         });
+
+        /// <summary>Lines G (G_Friend) and J (J_Demon) ended, with living NPCs of their roles.</summary>
+        private static void Ended(AutoTestContext c)
+        {
+            var npcs = Npcs.Where(x => !x.isDie && !HirePeopleEvent.IsHired(x) && !StoryEvent.Instance.TakenUnits().Contains(x.GetUnitId())).Take(2).ToList();
+            if (!c.Assert(npcs.Count == 2, "two NPCs for the endings of G and J")) return;
+            foreach (var (line, role, ending, u) in new[] { ("G", "W", "G_Friend", npcs[0]), ("J", "J", "J_Demon", npcs[1]) })
+            {
+                StoryEvent.Instance.Lines.Remove(line);
+                var st = StoryEvent.Instance.State(line);
+                st.Roles[role] = u.GetUnitId();
+                st.Ending = ending;
+                st.Closed = true;
+                st.Open = false;
+            }
+            c.Info($"G_Friend: {npcs[0].GetName()}, J_Demon: {npcs[1].GetName()}");
+            c.AssertEqual(1, LineF_RedLotus.Enemies().Count(x => x.line == "J"), "the demon disciple stands with the Lady");
+        }
     }
 
     // ---- the long lines G-L (their acts open at once in the tests: StoryEvent.NoGates)
@@ -340,14 +388,29 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Story
         // J1: mercy twice (option 0), J5: side by side against the sect master (option 0)
         public Scenario Create() => StoryDriver.Build(Id, "J", "Story J Cursed Disciple: the execution ground, 3 lessons, the hunters, the last duel", c => StoryDriver.GoToTown(), null,
             new[] { "J_Righteous", "J_Demon", "J_Sealed" }, null, (c, s) =>
-                c.Assert(s.Flag("mercy") + s.Flag("strength") + s.Flag("freedom") >= 3, $"3 lessons taught (mercy {s.Flag("mercy")}, strength {s.Flag("strength")}, freedom {s.Flag("freedom")})"));
+            {
+                c.Assert(s.Flag("mercy") + s.Flag("strength") + s.Flag("freedom") >= 3, $"3 lessons taught (mercy {s.Flag("mercy")}, strength {s.Flag("strength")}, freedom {s.Flag("freedom")})");
+                // the righteous disciple walks with his master (6.6.0)
+                var j = StoryLine.U(s, "J");
+                if (s.Ending == "J_Righteous") c.Assert(j != null && HirePeopleEvent.IsHired(j), $"{j?.GetName()} joined the team");
+                if (j != null && HirePeopleEvent.IsHired(j)) HirePeopleEvent.Dismiss(Player, j);
+            });
     }
 
     public class TS11_ThunderRemnant : IScenarioDefinition
     {
         public string Id => "TS-11";
         public Scenario Create() => StoryDriver.Build(Id, "K", "Story K Thunder Remnant: the voice, the platform, his descendants, the second tribulation", null, null,
-            new[] { "K_Guided", "K_Devourer", "K_SecondChance" });
+            new[] { "K_Guided", "K_Devourer", "K_SecondChance" }, null, (c, s) =>
+            {
+                // Guided (6.6.0): the next trial of lightning strikes at 70 %, once
+                if (s.Ending == "K_Guided")
+                {
+                    c.AssertEqual(LineK_ThunderRemnant.GUIDED_RATE, LineK_ThunderRemnant.LightningRate(), "the next trial of lightning at 70 %");
+                    LineK_ThunderRemnant.TrialDone();
+                    c.AssertEqual(1f, LineK_ThunderRemnant.LightningRate(), "used once");
+                }
+            });
     }
 
     public class TS12_HeartDemon : IScenarioDefinition
@@ -376,6 +439,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Story
             {
                 StoryDriver.GoToTown();
                 var town = Player.GetMapBuild<MapBuildTown>();
+                if (town != null) c.Bag["ts14_estate"] = Newtonsoft.Json.JsonConvert.SerializeObject(EstateEvent.Get(town));
                 if (town != null && !EstateEvent.HasHouse(town, Player))
                 {
                     // a free plot, else a mortal house (a town grown for years has no free plot): lent, given back after
@@ -387,7 +451,20 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Story
             }, null,
             new[] { "N_Home", "N_Manor", "N_Empty" }, null, (c, s) =>
             {
-                if (c.Bag.TryGetValue("ts14_plot", out var o)) { var p = (EstateEvent.Plot)o; p.OwnerId = null; p.Level = (int)c.Bag["ts14_level"]; }
+                // the estate (6.6.0): Manor raises the house (or its garden, or the land in stones); Home: half the house tax
+                var town = LineN_HouseSeven.Town(s);
+                var h = town == null ? null : EstateEvent.HouseOf(town, Player);
+                if (s.Ending == "N_Manor")
+                    c.Assert(s.Flag("manor_level") >= LineN_HouseSeven.MANOR || s.Flag("manor_garden") > 0 || s.Flag("manor_stones") > 0,
+                        $"the street pulled down: house level {h?.Level} (flag {s.Flag("manor_level")}), garden {s.Flag("manor_garden")}, stones {s.Flag("manor_stones")}");
+                if (s.Ending == "N_Home" && h != null)
+                    c.AssertEqual(LineN_HouseSeven.HOME_TAX, (float)LineN_HouseSeven.HouseTaxRate(town, h), "the street pays half of the house tax");
+                if (town != null && c.Bag.TryGetValue("ts14_estate", out var est))
+                {
+                    EstateEvent.Instance.Towns[town.buildData.id] = Newtonsoft.Json.JsonConvert.DeserializeObject<EstateEvent.TownEstate>((string)est);
+                    EstateEvent.Touch();
+                }
+                else if (c.Bag.TryGetValue("ts14_plot", out var o)) { var p = (EstateEvent.Plot)o; p.OwnerId = null; p.Level = (int)c.Bag["ts14_level"]; }
             });
     }
 

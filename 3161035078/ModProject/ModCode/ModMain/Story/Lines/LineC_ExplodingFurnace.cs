@@ -147,7 +147,7 @@ namespace MOD_nE7UL2.Story
                     Say(s, "X", "C3_4", new[] { "C3_4_o1", "C3_4_o2", "C3_4_o3" }, i =>
                     {
                         if (i == 0) { if (Require(s, canExpose, "need_proof_C", null, s.Flag("proof"), Player.GetProperty<int>(UnitPropertyEnum.Reputation))) Tell(s, "C3_exposed", null, _ => Act(s, 4, 12)); }
-                        else if (i == 1) Fight(s, U(s, "G"), "C3_duel");
+                        else if (i == 1) Spar(s, U(s, "G"), "C3_duel"); // an alchemy duel: the guild master speaks again in C4
                         else { AddIntim(s, "X", -100); LastExplosion(s); }
                     });
                     break;

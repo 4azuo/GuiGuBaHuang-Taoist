@@ -838,5 +838,13 @@
 		"ch": "未开启",
 		"tc": "未開啟",
 		"kr": "꺼짐"
+	},
+	{
+		"id": -1000008107,
+		"key": "ui_othermods_mr",
+		"en": "Play as one of six races: human, demon beast, devil, spirit, dragon or ghost, each with its strengths, weaknesses and lifespan; the races of the world live, befriend and hate each other.",
+		"ch": "化身六大种族之一：人族、妖族、魔族、灵族、龙族、鬼族，各有长处、短处与寿元；世间诸族彼此交好或敌视。",
+		"tc": "化身六大種族之一：人族、妖族、魔族、靈族、龍族、鬼族，各有長處、短處與壽元；世間諸族彼此交好或敵視。",
+		"kr": "여섯 종족 중 하나로 플레이하세요: 인족, 요족, 마족, 영족, 용족, 귀족. 저마다 장점과 약점, 수명이 다르며 세상의 종족들은 서로 친해지거나 미워합니다."
 	}
 ]

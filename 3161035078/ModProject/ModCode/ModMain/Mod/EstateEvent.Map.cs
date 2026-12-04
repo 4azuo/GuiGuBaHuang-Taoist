@@ -269,6 +269,13 @@ namespace MOD_nE7UL2.Mod
                     var parts = PartsOf(e, p);
                     float minX = parts.Min(v => v.X), maxX = parts.Max(v => v.X), minY = parts.Min(v => v.Y), maxY = parts.Max(v => v.Y);
                     var img = Picture(ui, SpriteOf(p), X((minX + maxX) / 2f), Y((minY + maxY) / 2f), (maxX - minX + 1) * cw - 4f, (maxY - minY + 1) * ch - 4f);
+                    // a house being built: the old house faded under scaffolding, the months left
+                    if (IsBuilding(p))
+                    {
+                        if (img != null) img.Item.color = new Color(0.85f, 0.82f, 0.76f, 0.8f);
+                        Scaffold(ui, X((minX + maxX) / 2f), Y((minY + maxY) / 2f), (maxX - minX + 1) * cw - 4f, (maxY - minY + 1) * ch - 4f);
+                        Label(ui, X((minX + maxX) / 2f), Y(maxY) - ch * 0.3f, string.Format(GameTool.LS("estate_building_label"), p.BuildLeft), new Color(0.35f, 0.22f, 0.08f, 0.85f));
+                    }
                     // a ruined mansion: the house greyed and faded, "Ruins" over it
                     if (IsRuin(p) && p.MainIndex == null)
                     {
@@ -367,6 +374,38 @@ namespace MOD_nE7UL2.Mod
                 Rect(ui, x + roadWidth / 2f + 3f, ey, 6f, 8f, post);
                 Rect(ui, x - roadWidth / 2f - 3f, ey, 6f, 8f, post);
             }
+        }
+
+        /// <summary>
+        /// Scaffolding over a house being built (a box centered on x, y): bamboo poles, planks and cross braces drawn as
+        /// thin bars (no picture of the game has one).
+        /// </summary>
+        public static void Scaffold(UICustom1 ui, float x, float y, float w, float h)
+        {
+            var pole = new Color(0.47f, 0.33f, 0.16f, 0.92f);
+            var plank = new Color(0.62f, 0.46f, 0.25f, 0.92f);
+            var brace = new Color(0.40f, 0.28f, 0.14f, 0.80f);
+            float t = Math.Max(2f, Math.Min(w, h) / 40f);
+            float left = x - w * 0.46f, right = x + w * 0.46f, bottom = y - h * 0.44f, top = y + h * 0.40f;
+            var bays = Math.Max(1, (int)Math.Round((right - left) / Math.Max(24f, h * 0.45f)));
+            var bayW = (right - left) / bays;
+            var floors = Math.Max(1, (int)Math.Round((top - bottom) / Math.Max(18f, w * 0.25f)));
+            var floorH = (top - bottom) / floors;
+            // cross braces first (under the poles): one a bay and a floor, turned one way then the other
+            for (var i = 0; i < bays; i++)
+                for (var j = 0; j < floors; j++)
+                {
+                    float cx = left + bayW * (i + 0.5f), cy = bottom + floorH * (j + 0.5f);
+                    var len = (float)Math.Sqrt(bayW * bayW + floorH * floorH);
+                    var angle = (float)(Math.Atan2(floorH, bayW) * 180.0 / Math.PI) * ((i + j) % 2 == 0 ? 1 : -1);
+                    var b = Rect(ui, cx, cy, len, t * 0.7f, brace);
+                    b.Item.rectTransform.localEulerAngles = new Vector3(0, 0, angle);
+                }
+            // planks (the floors) and poles (a little above the top)
+            for (var j = 0; j <= floors; j++)
+                Rect(ui, x, bottom + floorH * j, right - left + t * 4f, t, plank);
+            for (var i = 0; i <= bays; i++)
+                Rect(ui, left + bayW * i, (bottom + top + h * 0.06f) / 2f, t, top - bottom + h * 0.06f, pole);
         }
 
         /// <summary>A small white text on a dark band.</summary>

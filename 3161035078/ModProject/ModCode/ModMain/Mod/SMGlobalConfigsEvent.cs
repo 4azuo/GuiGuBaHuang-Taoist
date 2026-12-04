@@ -138,6 +138,12 @@ namespace MOD_nE7UL2.Mod
         public float SeclusionRate { get; set; } = 0.5f;
         public bool LostLifespanWhenDie { get; set; } = false;
         public bool LostMoneyWhenDie { get; set; } = true;
+        /// <summary>Killed in a real battle without a body reconstruction item (BattleRewardEventV2, 6.6.0): a coma of some
+        /// months (the exp kept) and / or the exp of the phase lost (the rule before 6.6.0). Both off: no penalty.</summary>
+        public bool ComaWhenDie { get; set; } = true;
+        public bool LostExpWhenDie { get; set; } = false;
+        private UIItemComposite tglComaWhenDie;
+        private UIItemComposite tglLostExpWhenDie;
         public float MaxSellersEachTown { get; set; } = 8;
         public float MaxItemsOnSeller { get; set; } = 4;
         public float MaxBuyersOnSellingItem { get; set; } = 4;
@@ -581,6 +587,13 @@ namespace MOD_nE7UL2.Mod
             Register(() => tglLostMoneyWhenDie,
                 funcCal: s => 1000,
                 funcCond: s => s.Get().Parse<bool>());
+            // killed in battle (One life: the character dies, not counted): the coma (default) 0 P, off -1000; the exp lost +2000
+            Register(() => tglComaWhenDie,
+                funcCal: s => -1000,
+                funcCond: s => !s.Get().Parse<bool>() && !tglSysOnelife.Get().Parse<bool>());
+            Register(() => tglLostExpWhenDie,
+                funcCal: s => 2000,
+                funcCond: s => s.Get().Parse<bool>() && !tglSysOnelife.Get().Parse<bool>());
             Register(() => slMaxSellersEachTown,
                 funcCal: s => 0,
                 funcFormatter: s =>
@@ -837,6 +850,8 @@ namespace MOD_nE7UL2.Mod
                     tglLostItemWhenDie = uiCustom.AddCompositeToggle(col, row++, GameTool.LS("smcfgs056"), LostItemWhenDie, GameTool.LS("smcfgs102"));
                     tglLostMoneyWhenDie = uiCustom.AddCompositeToggle(col, row++, GameTool.LS("smcfgs139"), LostMoneyWhenDie, GameTool.LS("smcfgs102"));
                     tglLostLifespanWhenDie = uiCustom.AddCompositeToggle(col, row++, GameTool.LS("smcfgs129"), LostLifespanWhenDie, GameTool.LS("smcfgs102"));
+                    tglComaWhenDie = uiCustom.AddCompositeToggle(col, row++, GameTool.LS("smcfgs248"), ComaWhenDie, GameTool.LS("smcfgs102"));
+                    tglLostExpWhenDie = uiCustom.AddCompositeToggle(col, row++, GameTool.LS("smcfgs249"), LostExpWhenDie, GameTool.LS("smcfgs102"));
                     tglSysOnelife = uiCustom.AddCompositeToggle(col, row++, GameTool.LS("smcfgs023"), Onelife, GameTool.LS("smcfgs102"));
                     tglAutoSaveAfterLostInBattle = uiCustom.AddCompositeToggle(col, row++, GameTool.LS("smcfgs059"), AutoSaveAfterLostInBattle, GameTool.LS("smcfgs102"));
                     uiCustom.AddText(col - 1, row++, GameTool.LS("smcfgs060")).Format(null, 13).Align(TextAnchor.MiddleLeft);
@@ -1349,6 +1364,8 @@ namespace MOD_nE7UL2.Mod
             slSeclusionRate.Set(0.5f);
             tglLostLifespanWhenDie.Set(false);
             tglLostMoneyWhenDie.Set(true);
+            tglComaWhenDie.Set(true);
+            tglLostExpWhenDie.Set(false);
             slMaxSellersEachTown.Set(8f);
             slMaxItemsOnSeller.Set(4f);
             slMaxBuyersOnSellingItem.Set(4f);
@@ -1441,6 +1458,8 @@ namespace MOD_nE7UL2.Mod
             tglAllowRepairGodWeapon.Set(false);
             tglAllFunctionsApplyToNearestUnits.Set(false);
             tglLostMoneyWhenDie.Set(level > 0);
+            tglComaWhenDie.Set(true);       // the presets keep the coma (the exp lost: the player's choice)
+            tglLostExpWhenDie.Set(false);
             foreach (var s in slSkills) s.Set(0f);   // as in mod_configs.json: the presets keep their scores
             tglNoConstitution.Set(false);
             tglNoNpcConceal.Set(true);   // the hidden NPC info is off by default (the player turns it on)
@@ -1483,6 +1502,8 @@ namespace MOD_nE7UL2.Mod
             BossHasShield = tglSysBossHasShield.Get().Parse<bool>();
             NoGrowupFromBattles = tglNoGrowupFromBattles.Get().Parse<bool>();
             PriorityDestinyLevel = cbPriorityDestinyLevel.Get().Parse<int>();
+            ComaWhenDie = tglComaWhenDie.Get().Parse<bool>();
+            LostExpWhenDie = tglLostExpWhenDie.Get().Parse<bool>();
             AllowUpgradeNaturally = tglAllowUpgradeNaturally.Get().Parse<bool>();
             EnableTrainer = tglEnableTrainer.Get().Parse<bool>();
             NPCAmount = slNPCAmount.Get().Parse<int>();

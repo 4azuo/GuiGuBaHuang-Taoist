@@ -292,8 +292,25 @@ namespace MOD_nE7UL2.Story
                     if (won) Act(s, 3, 1);
                     else { s.Set("abandoned"); Act(s, 9, 60); }
                     break;
-                case "A3_killers": if (won) Next(s); else { s.Set("lu_dead"); s.Step = 10; Wait(s, 1); } break;
-                case "A3_ledger": if (won) Act(s, 4, CommonTool.Random(60, 121)); else Wait(s, 3); break;
+                case "A3_killers":
+                    if (won) Next(s);
+                    else
+                    {
+                        // the killers reached the witness: Old Lu really dies (the ledger is all that is left)
+                        var lu = U(s, "L");
+                        if (lu != null && !lu.isDie) lu.Die();
+                        s.Set("lu_dead"); s.Step = 10; Wait(s, 1);
+                    }
+                    break;
+                case "A3_ledger":
+                    if (won)
+                    {
+                        // the treasury robbed: her master puts a price on the thief
+                        if (Bounty(s, U(s, "M"), Player)) TaoistLogEvent.Log("log_story_bounty", T(s, "name_A"), Name(s, "M"));
+                        Act(s, 4, CommonTool.Random(60, 121));
+                    }
+                    else Wait(s, 3);
+                    break;
                 case "A4_spar":
                     if (won) { AddIntim(s, "A", 50); U(s, "A")?.AddExp(U(s, "A").GetGradeLvl() * 1000); }
                     Next(s);
@@ -339,7 +356,12 @@ namespace MOD_nE7UL2.Story
                 a.SetProperty<int>(UnitPropertyEnum.StandDown, 500);
                 AddIntim(s, "A", -300);
             }
-            Say(s, "A", "endA_Fallen", null, _ => End(s, "A_Fallen"));
+            Say(s, "A", "endA_Fallen", null, _ =>
+            {
+                // the one who failed her: a bounty of hers on the player
+                if (Bounty(s, a, Player, 3)) TaoistLogEvent.Log("log_story_bounty", T(s, "name_A"), Name(s, "A"));
+                End(s, "A_Fallen");
+            });
         }
 
         private void Sacrifice(StoryState s) => Tell(s, "endA_Sacrifice", null, _ =>

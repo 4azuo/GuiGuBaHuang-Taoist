@@ -4033,5 +4033,105 @@
 		"id": -1000007806,
 		"key": "story_end_S_Fragment",
 		"en|ch|tc|kr": "Trang giấy trắng"
+	},
+	{
+		"id": "-1000007816",
+		"key": "story_F3_foe_o1",
+		"en|ch|tc|kr": "Đánh"
+	},
+	{
+		"id": "-1000007807",
+		"key": "story_endB_Tribute",
+		"en|ch|tc|kr": "Mỗi mùa xuân, {H} run tay đếm tiền nộp cho Hồng Liên. \"{0} năm nhục nhã, mà {T} vẫn đứng vững. Thương nhân biết giá của mọi thứ — kể cả giá của thái bình.\""
+	},
+	{
+		"id": "-1000007808",
+		"key": "story_end_B_Tribute",
+		"en|ch|tc|kr": "Mua lấy thái bình"
+	},
+	{
+		"id": "-1000007809",
+		"key": "story_F2_W",
+		"en|ch|tc|kr": "\"Một trận ngươi có thể thua? Ta không bỏ lỡ đâu, đối thủ.\""
+	},
+	{
+		"id": "-1000007810",
+		"key": "story_F2_J",
+		"en|ch|tc|kr": "\"Bên cạnh người, sư phụ. Như mọi khi.\""
+	},
+	{
+		"id": "-1000007811",
+		"key": "story_F2_B",
+		"en|ch|tc|kr": "\"Thứ gì đánh ngươi cũng là đánh ta. Đi thôi, huynh đệ.\""
+	},
+	{
+		"id": "-1000007812",
+		"key": "story_F3_foe_A",
+		"en|ch|tc|kr": "{A} đứng bên cạnh phu nhân, thanh kiếm giờ đã đen.\n{A}: \"Ngươi từng bỏ rơi ta một lần. Giờ ta chẳng để lại gì cho ngươi.\""
+	},
+	{
+		"id": "-1000007813",
+		"key": "story_F3_foe_Y",
+		"en|ch|tc|kr": "{Y} bước ra trong áo đỏ.\n{Y}: \"Không ai đến tìm ta. Chỉ có bà ấy. Nhớ không?\""
+	},
+	{
+		"id": "-1000007814",
+		"key": "story_F3_foe_C",
+		"en|ch|tc|kr": "{C} gảy một hợp âm gãy.\n{C}: \"Ta đã nói sẽ gặp nhau trên chiến trường. Ta giữ lời thơ của mình.\""
+	},
+	{
+		"id": "-1000007815",
+		"key": "story_F3_foe_J",
+		"en|ch|tc|kr": "{J} đợi trên bậc thềm, ma ấn phủ nửa gương mặt.\n{J}: \"Sư phụ. Cho con xem ai mới đúng.\""
+	},
+	{
+		"id": "-1000007817",
+		"key": "story_need_L_accept",
+		"en|ch|tc|kr": "Tâm ma chỉ cười: một trái tim chối bỏ hối hận không thể chấp nhận nó. (hối hận đã nhận ở hồ: {0} / {1})"
+	},
+	{
+		"id": "-1000007818",
+		"key": "story_K2_1_o3",
+		"en|ch|tc|kr": "Cho họ xem lời khắc trên thạch đài"
+	},
+	{
+		"id": "-1000007819",
+		"key": "story_K2_words",
+		"en|ch|tc|kr": "Ngươi đọc lời khắc trên thạch đài: \"Ta đã leo lên một mình.\" Các tế sư im lặng, rồi lần lượt quỳ xuống. Họ rời đi không một lời."
+	},
+	{
+		"id": "-1000007820",
+		"key": "story_K3_1_o3",
+		"en|ch|tc|kr": "\"Đương nhiên. Lấy thân thể ta đi.\" (nói dối)"
+	},
+	{
+		"id": "-1000007821",
+		"key": "story_endK_SecondChance_lie",
+		"en|ch|tc|kr": "Tia sét gấp lại thành một đốm lửa — và đốm lửa nhớ cánh cửa ngươi chưa từng định mở. Đâu đó, một đứa trẻ mắt màu mây giông ra đời trong giận dữ."
+	},
+	{
+		"id": "-1000007822",
+		"key": "story_J4_ask",
+		"en|ch|tc|kr": "{J} đột phá. Giọng tâm ma hứa cho cậu tất cả. Cậu quay sang ngươi, chứ không phải nó.\n{J}: \"Người dạy con rằng con được tự do. Nên con hỏi người, sư phụ. Người sẽ làm gì?\""
+	},
+	{
+		"id": "-1000007823",
+		"key": "story_J4_ask_o1",
+		"en|ch|tc|kr": "\"Từ chối nó.\""
+	},
+	{
+		"id": "-1000007824",
+		"key": "story_J4_ask_o2",
+		"en|ch|tc|kr": "\"Nhận lấy. Con mạnh hơn nó.\""
+	},
+	{
+		"id": "-1000007825",
+		"key": "story_J4_ask_o3",
+		"en|ch|tc|kr": "\"Tùy con chọn.\""
+	},
+	{
+		"id": "-1000007826",
+		"key": "story_J4_mastered",
+		"en|ch|tc|kr": "{J} nhận lấy sức mạnh — và ghì nó xuống như ghìm ngựa hoang. Ma ấn nhạt dần thành một đường đen mảnh.\n{J}: \"Giờ là của con. Không phải của nó.\""
 	}
 ]

@@ -5,6 +5,7 @@ using ModLib.Enum;
 using System.Collections.Generic;
 using ModLib.Helper;
 using MOD_nE7UL2.Enum;
+using MOD_nE7UL2.Helper;
 using System;
 using Newtonsoft.Json;
 using ModLib.Attributes;
@@ -785,7 +786,7 @@ namespace MOD_nE7UL2.Mod
             var rs = 0;
             var wunit = cunit.GetWorldUnit();
 
-            rs += Convert.ToInt32((CustomRefineEvent.GetCustomAdjValue(wunit, AdjTypeEnum.ItemCD) / 100d) * baseValue.value);
+            rs += Convert.ToInt32((StatBonus.Plus(wunit, AdjTypeEnum.ItemCD) / 100d) * baseValue.value);
 
             return rs;
         }
@@ -801,7 +802,7 @@ namespace MOD_nE7UL2.Mod
             var rs = 0;
             var wunit = cunit.GetWorldUnit();
 
-            rs += Convert.ToInt32((CustomRefineEvent.GetCustomAdjValue(wunit, AdjTypeEnum.SkillCD) / 100d) * baseValue.value);
+            rs += Convert.ToInt32((StatBonus.Plus(wunit, AdjTypeEnum.SkillCD) / 100d) * baseValue.value);
 
             return rs;
         }

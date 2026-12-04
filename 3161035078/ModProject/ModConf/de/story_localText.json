@@ -4033,5 +4033,105 @@
 		"id": -1000007806,
 		"key": "story_end_S_Fragment",
 		"en|ch|tc|kr": "Eine leere Seite"
+	},
+	{
+		"id": "-1000007816",
+		"key": "story_F3_foe_o1",
+		"en|ch|tc|kr": "Kämpfen"
+	},
+	{
+		"id": "-1000007807",
+		"key": "story_endB_Tribute",
+		"en|ch|tc|kr": "{H} zählt jeden Frühling mit zitternden Händen die Münzen für den Roten Lotus. \"{0} Jahre Schande, und {T} steht noch. Ein Händler kennt den Preis von allem — sogar des Friedens.\""
+	},
+	{
+		"id": "-1000007808",
+		"key": "story_end_B_Tribute",
+		"en|ch|tc|kr": "Erkaufter Frieden"
+	},
+	{
+		"id": "-1000007809",
+		"key": "story_F2_W",
+		"en|ch|tc|kr": "\"Ein Kampf, den du verlieren könntest? Den lasse ich mir nicht entgehen, Rivale.\""
+	},
+	{
+		"id": "-1000007810",
+		"key": "story_F2_J",
+		"en|ch|tc|kr": "\"An Eurer Seite, Meister. Wie immer.\""
+	},
+	{
+		"id": "-1000007811",
+		"key": "story_F2_B",
+		"en|ch|tc|kr": "\"Was dich trifft, trifft auch mich. Gehen wir, Bruder.\""
+	},
+	{
+		"id": "-1000007812",
+		"key": "story_F3_foe_A",
+		"en|ch|tc|kr": "{A} steht an der Seite der Dame, ihr Schwert ist nun schwarz.\n{A}: \"Du hast mich einmal verlassen. Jetzt lasse ich dir nichts.\""
+	},
+	{
+		"id": "-1000007813",
+		"key": "story_F3_foe_Y",
+		"en|ch|tc|kr": "{Y} tritt in roten Gewändern hervor.\n{Y}: \"Niemand kam für mich. Sie schon. Weißt du noch?\""
+	},
+	{
+		"id": "-1000007814",
+		"key": "story_F3_foe_C",
+		"en|ch|tc|kr": "{C} schlägt einen einzigen gebrochenen Akkord an.\n{C}: \"Ich sagte, wir sehen uns auf dem Schlachtfeld. Ich halte meine Verse.\""
+	},
+	{
+		"id": "-1000007815",
+		"key": "story_F3_foe_J",
+		"en|ch|tc|kr": "{J} wartet auf der Treppe, das Mal über seinem halben Gesicht.\n{J}: \"Meister. Zeig mir, wer recht hatte.\""
+	},
+	{
+		"id": "-1000007817",
+		"key": "story_need_L_accept",
+		"en|ch|tc|kr": "Der Dämon lacht nur: Ein Herz, das seine Reue leugnet, kann ihn nicht annehmen. (am See angenommene Reue: {0} / {1})"
+	},
+	{
+		"id": "-1000007818",
+		"key": "story_K2_1_o3",
+		"en|ch|tc|kr": "Zeig ihnen die Worte der Plattform"
+	},
+	{
+		"id": "-1000007819",
+		"key": "story_K2_words",
+		"en|ch|tc|kr": "Du sprichst die in die Plattform gehauenen Worte: \"Ich stieg allein.\" Die Priester verstummen und knien nieder, einer nach dem anderen. Wortlos gehen sie."
+	},
+	{
+		"id": "-1000007820",
+		"key": "story_K3_1_o3",
+		"en|ch|tc|kr": "\"Natürlich. Nimm meinen Körper.\" (eine Lüge)"
+	},
+	{
+		"id": "-1000007821",
+		"key": "story_endK_SecondChance_lie",
+		"en|ch|tc|kr": "Der Blitz faltet sich zu einem einzigen Funken — und der Funke erinnert sich an die Tür, die du nie öffnen wolltest. Irgendwo wird ein Kind mit sturmgrauen Augen zornig geboren."
+	},
+	{
+		"id": "-1000007822",
+		"key": "story_J4_ask",
+		"en|ch|tc|kr": "{J} bricht durch. Die Stimme des Dämons bietet ihm alles. Er wendet sich dir zu, nicht ihm.\n{J}: \"Ihr habt mich gelehrt, dass ich frei bin. Also frage ich Euch, Meister. Was würdet Ihr tun?\""
+	},
+	{
+		"id": "-1000007823",
+		"key": "story_J4_ask_o1",
+		"en|ch|tc|kr": "\"Lehne ihn ab.\""
+	},
+	{
+		"id": "-1000007824",
+		"key": "story_J4_ask_o2",
+		"en|ch|tc|kr": "\"Nimm sie. Du bist stärker als er.\""
+	},
+	{
+		"id": "-1000007825",
+		"key": "story_J4_ask_o3",
+		"en|ch|tc|kr": "\"Es ist deine Wahl.\""
+	},
+	{
+		"id": "-1000007826",
+		"key": "story_J4_mastered",
+		"en|ch|tc|kr": "{J} nimmt die Macht — und hält sie nieder wie ein wildes Pferd. Das Mal verblasst zu einer dünnen schwarzen Linie.\n{J}: \"Jetzt meine. Nicht seine.\""
 	}
 ]

@@ -38,7 +38,8 @@ namespace MOD_nE7UL2.Mod
                     )).ToIntClamp()
                     - (int)((long)def * basisThunder / 100);
                 // merit weakens the lightning, karma strengthens it (MeritEvent)
-                data.attack.baseValue = (int)Math.Round(baseDmg * (double)MeritEvent.LightningRate(g.world.playerUnit));
+                // and the guidance of the thunder remnant (story K, Guided: once)
+                data.attack.baseValue = (int)Math.Round(baseDmg * (double)MeritEvent.LightningRate(g.world.playerUnit) * Story.LineK_ThunderRemnant.LightningRate());
             }
         }
 
@@ -50,6 +51,7 @@ namespace MOD_nE7UL2.Mod
             base.OnBattleEndHandler(e);
 
             // a body tribulation (BodyCulEvent) is a breakthrough, not the trial: no trial properties
+            if (IsInTrial && !BodyCulEvent.InTribulation && !BodyCulEvent.TribulationEnded) Story.LineK_ThunderRemnant.TrialDone();
             if (IsInTrial && !ModBattleEvent.PlayerUnit.isDie && !BodyCulEvent.InTribulation && !BodyCulEvent.TribulationEnded)
             {
                 foreach (var p in UnitTypeEnum.Trial.PropIncRatio)

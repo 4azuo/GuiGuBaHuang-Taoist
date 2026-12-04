@@ -302,7 +302,7 @@
 	{
 		"id": -1000001060,
 		"key": "smcfgs060",
-		"en|ch|tc|kr": "(Thời gian sẽ được chuyển sang tháng sau để chữa bệnh)"
+		"en|ch|tc|kr": "(Lưu sau khi dưỡng thương: thời gian hôn mê hoặc một tháng)"
 	},
 	{
 		"id": -1000001101,
@@ -988,5 +988,15 @@
 		"id": -1000001247,
 		"key": "smcfgs247",
 		"en|ch|tc|kr": "(Chợ chỉ trong 2 vùng. Tắt: ~+3% thời gian/tháng, RAM +3%)"
+	},
+	{
+		"id": "-1000001248",
+		"key": "smcfgs248",
+		"en|ch|tc|kr": "Hôn mê khi bị giết"
+	},
+	{
+		"id": "-1000001249",
+		"key": "smcfgs249",
+		"en|ch|tc|kr": "Mất kinh nghiệm khi bị giết"
 	}
 ]

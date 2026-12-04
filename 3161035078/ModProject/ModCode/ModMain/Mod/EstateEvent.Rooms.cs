@@ -115,7 +115,8 @@ namespace MOD_nE7UL2.Mod
         {
             var quiet = RoomLevel(p, RoomKind.Quiet);
             if (quiet > 0)
-                wunit.AddExp(QuietExp(wunit.GetMaxExpCurrentPhase() - wunit.GetMinExpCurrentPhase(), quiet, months));
+                // the outskirts are quieter (DistrictFx.QuietBonus)
+                wunit.AddExp((int)Math.Min(int.MaxValue, Math.Round(QuietExp(wunit.GetMaxExpCurrentPhase() - wunit.GetMinExpCurrentPhase(), quiet, months) * (double)QuietFactor(p.District))));
             var training = RoomLevel(p, RoomKind.Training);
             if (training > 0 && BodyCulEvent.Get(wunit) != null)
                 BodyCulEvent.AddExp(wunit, R.TrainingExp * training * months);
@@ -134,7 +135,8 @@ namespace MOD_nE7UL2.Mod
         public static float UpkeepRate()
         {
             var best = HousesOf(g.world.playerUnit).Select(x => RoomLevel(x, RoomKind.Hall)).DefaultIfEmpty(0).Max();
-            return UpkeepRateOfHall(best);
+            // and a house in a residential district (DistrictFx.ResidentialUpkeep)
+            return UpkeepRateOfHall(best) * ResidentialRate(HasResidentialHouse(g.world.playerUnit));
         }
 
         // ------------------------------------------------------------------ window
@@ -150,14 +152,26 @@ namespace MOD_nE7UL2.Mod
                 var py = ui.Rows[ui.FirstRow + 3];
                 Rect(ui, px, py, 250f, 150f, DistrictColor(p.District));
                 Picture(ui, EstateConfig.SplitSprite(HouseConf(p.Level).Sprite), px, py, 240f, 140f);
+                if (IsBuilding(p))
+                {
+                    // the new house being built: scaffolding over the old one
+                    Scaffold(ui, px, py, 240f, 140f);
+                    Label(ui, px, py - 62f, string.Format(GameTool.LS("estate_building_label"), p.BuildLeft), new Color(0.35f, 0.22f, 0.08f, 0.9f));
+                }
                 var row = ui.FirstRow;
                 var col = ui.MidCol + 4;
                 var used = p.Rooms?.Count(x => x.Value > 0) ?? 0;
                 ui.AddText(col, row++, string.Format(GameTool.LS("estate_house_facts"), DistrictName(p.District), p.Prosperity, p.Level, HouseTax(town, p))).Format(null, 14);
                 ui.AddText(col, row++, string.Format(GameTool.LS("estate_house_rooms"), used, RoomSlots(p.Level))).Format(null, 14);
+                ui.AddText(col, row++, DistrictFxText(p.District)).Format(new Color(0.35f, 0.3f, 0.2f), 12);
                 row++;
-                // upgrade of the house
-                if (p.Level < MAX_LEVEL)
+                // upgrade of the house (being built: the months left)
+                if (IsBuilding(p))
+                {
+                    ui.AddText(col, row, string.Format(GameTool.LS("estate_building"), HouseName(p.BuildTo), p.BuildLeft)).Format(new Color(0.55f, 0.35f, 0f), 14);
+                    row += 2;
+                }
+                else if (p.Level < MAX_LEVEL)
                 {
                     var (add, land, cost) = UpgradeCost(town, p);
                     if (add == null)
@@ -171,7 +185,12 @@ namespace MOD_nE7UL2.Mod
                         var up = ui.AddButton(col, row, () =>
                         {
                             var rs = Upgrade(town, p, Player);
-                            if (rs == BuildResult.Ok) { OpenHouse(town, p); InfoDialog.Msg(HouseName(p.Level), string.Format(GameTool.LS("estate_done"), HouseName(p.Level))); }
+                            if (rs == BuildResult.Ok)
+                            {
+                                OpenHouse(town, p);
+                                if (IsBuilding(p)) InfoDialog.Msg(HouseName(p.BuildTo), string.Format(GameTool.LS("estate_building"), HouseName(p.BuildTo), p.BuildLeft));
+                                else InfoDialog.Msg(HouseName(p.Level), string.Format(GameTool.LS("estate_done"), HouseName(p.Level)));
+                            }
                             else Result(town, p, rs, cost, p.Level + 1);
                         }, string.Format(GameTool.LS("estate_upgrade_btn"), HouseName(p.Level + 1), SpiritNoteEvent.NotesFor(cost), RequiredGrade(p.Level + 1))).Size(480, 36);
                         SpiritNoteEvent.WithIcon(ui, up, ui.Columns[col], ui.Rows[row]);

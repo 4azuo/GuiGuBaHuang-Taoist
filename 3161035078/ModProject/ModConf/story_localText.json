@@ -6454,5 +6454,165 @@
 		"ch": "空白的一页",
 		"tc": "空白的一頁",
 		"kr": "빈 장"
+	},
+	{
+		"id": -1000007807,
+		"key": "story_endB_Tribute",
+		"en": "{H} counts the coins for the Red Lotus every spring, his hands shaking. \"{0} years of shame, and {T} still stands. A merchant knows the price of everything — even of peace.\"",
+		"ch": "每年春天，{H}都颤着手为红莲数钱。“{0}年的屈辱，{T}还站着。商人知道一切的价钱——连太平也一样。”",
+		"tc": "每年春天，{H}都顫著手為紅蓮數錢。「{0}年的屈辱，{T}還站著。商人知道一切的價錢——連太平也一樣。」",
+		"kr": "매년 봄, {H}는 떨리는 손으로 홍련에 바칠 돈을 센다. \"{0}년의 수치, 그래도 {T}는 서 있소. 장사꾼은 모든 것의 값을 알지 — 평화의 값까지도.\""
+	},
+	{
+		"id": -1000007808,
+		"key": "story_end_B_Tribute",
+		"en": "Bought Peace",
+		"ch": "花钱买平安",
+		"tc": "花錢買平安",
+		"kr": "돈으로 산 평화"
+	},
+	{
+		"id": -1000007809,
+		"key": "story_F2_W",
+		"en": "\"A battle you might lose? Wouldn't miss it, rival.\"",
+		"ch": "“一场你可能会输的仗？我可不能错过，对手。”",
+		"tc": "「一場你可能會輸的仗？我可不能錯過，對手。」",
+		"kr": "\"네가 질지도 모르는 싸움? 놓칠 수 없지, 맞수.\""
+	},
+	{
+		"id": -1000007810,
+		"key": "story_F2_J",
+		"en": "\"Beside you, Master. As always.\"",
+		"ch": "“在您身边，师父。一如既往。”",
+		"tc": "「在您身邊，師父。一如既往。」",
+		"kr": "\"곁에 있겠습니다, 사부님. 언제나처럼.\""
+	},
+	{
+		"id": -1000007811,
+		"key": "story_F2_B",
+		"en": "\"Whatever hits you hits me too. Let's go, brother.\"",
+		"ch": "“打你的就是打我。走吧，兄弟。”",
+		"tc": "「打你的就是打我。走吧，兄弟。」",
+		"kr": "\"당신을 치는 건 나를 치는 거요. 갑시다, 형제여.\""
+	},
+	{
+		"id": -1000007812,
+		"key": "story_F3_foe_A",
+		"en": "{A} stands at the Lady's side, her sword black now.\n{A}: \"You left me once. Now I leave you nothing.\"",
+		"ch": "{A}站在夫人身侧，剑已漆黑。\n{A}：“你抛下过我一次。如今我什么也不留给你。”",
+		"tc": "{A}站在夫人身側，劍已漆黑。\n{A}：「你拋下過我一次。如今我什麼也不留給你。」",
+		"kr": "{A}가 부인의 곁에 서 있다. 그녀의 검은 이제 검다.\n{A}: \"한 번 날 버렸지. 이제 너에게 남길 건 없어.\""
+	},
+	{
+		"id": -1000007813,
+		"key": "story_F3_foe_Y",
+		"en": "{Y} steps out in red robes.\n{Y}: \"Nobody came for me. She did. Remember?\"",
+		"ch": "{Y}身着红袍走出。\n{Y}：“没人来找我。只有她来了。还记得吗？”",
+		"tc": "{Y}身著紅袍走出。\n{Y}：「沒人來找我。只有她來了。還記得嗎？」",
+		"kr": "{Y}가 붉은 옷을 입고 걸어 나온다.\n{Y}: \"아무도 날 찾아오지 않았어요. 그녀만 왔죠. 기억해요?\""
+	},
+	{
+		"id": -1000007814,
+		"key": "story_F3_foe_C",
+		"en": "{C} strums a single broken chord.\n{C}: \"I said we'd meet on the battlefield. I keep my verses.\"",
+		"ch": "{C}拨出一个断裂的和弦。\n{C}：“我说过我们会在战场上相见。我守我的诗。”",
+		"tc": "{C}撥出一個斷裂的和弦。\n{C}：「我說過我們會在戰場上相見。我守我的詩。」",
+		"kr": "{C}가 끊어진 화음 하나를 튕긴다.\n{C}: \"전장에서 만나자고 했지. 난 내 시를 지킨다.\""
+	},
+	{
+		"id": -1000007815,
+		"key": "story_F3_foe_J",
+		"en": "{J} waits on the stairs, the mark over half his face.\n{J}: \"Master. Show me who was right.\"",
+		"ch": "{J}在台阶上等着，魔印爬满半张脸。\n{J}：“师父。让我看看谁是对的。”",
+		"tc": "{J}在台階上等著，魔印爬滿半張臉。\n{J}：「師父。讓我看看誰是對的。」",
+		"kr": "{J}가 계단 위에서 기다린다. 인이 얼굴 절반을 덮었다.\n{J}: \"사부님. 누가 옳았는지 보여 주세요.\""
+	},
+	{
+		"id": -1000007816,
+		"key": "story_F3_foe_o1",
+		"en": "Fight",
+		"ch": "交战",
+		"tc": "交戰",
+		"kr": "싸운다"
+	},
+	{
+		"id": -1000007817,
+		"key": "story_need_L_accept",
+		"en": "The demon only laughs: a heart that denies its regrets cannot accept it. (regrets accepted at the lake: {0} / {1})",
+		"ch": "心魔只是大笑：否认悔恨的心，接纳不了它。（湖边承认的悔恨：{0} / {1}）",
+		"tc": "心魔只是大笑：否認悔恨的心，接納不了它。（湖邊承認的悔恨：{0} / {1}）",
+		"kr": "심마는 웃기만 한다: 후회를 부정하는 마음은 그것을 받아들일 수 없다. (호수에서 인정한 후회: {0} / {1})"
+	},
+	{
+		"id": -1000007818,
+		"key": "story_K2_1_o3",
+		"en": "Show them the platform's words",
+		"ch": "给他们看石台上的字",
+		"tc": "給他們看石台上的字",
+		"kr": "제단의 글귀를 보여 준다"
+	},
+	{
+		"id": -1000007819,
+		"key": "story_K2_words",
+		"en": "You recite the words cut into the platform: \"I climbed alone.\" The priests fall silent, then kneel, one by one. They leave without a word.",
+		"ch": "你念出刻在石台上的字：“我独自攀登。”祭司们沉默了，随后一个接一个跪下。他们一言不发地离开了。",
+		"tc": "你念出刻在石台上的字：「我獨自攀登。」祭司們沉默了，隨後一個接一個跪下。他們一言不發地離開了。",
+		"kr": "제단에 새겨진 글귀를 읊는다: \"나는 홀로 올랐다.\" 사제들은 말을 잃더니, 하나둘 무릎을 꿇는다. 그들은 아무 말 없이 떠난다."
+	},
+	{
+		"id": -1000007820,
+		"key": "story_K3_1_o3",
+		"en": "\"Of course. Take my body.\" (a lie)",
+		"ch": "“当然。拿去我的身体。”（谎言）",
+		"tc": "「當然。拿去我的身體。」（謊言）",
+		"kr": "\"물론이오. 내 몸을 가져가시오.\" (거짓말)"
+	},
+	{
+		"id": -1000007821,
+		"key": "story_endK_SecondChance_lie",
+		"en": "The lightning folds into a single spark — and the spark remembers the door you never meant to open. Somewhere, a child with storm-grey eyes is born angry.",
+		"ch": "雷光收成一点火星——那火星记得你从未打算打开的那扇门。某处，一个眼如雷云的孩子带着怒火降生。",
+		"tc": "雷光收成一點火星——那火星記得你從未打算打開的那扇門。某處，一個眼如雷雲的孩子帶著怒火降生。",
+		"kr": "번개가 한 점 불씨로 접힌다 — 그 불씨는 그대가 열 생각이 없던 문을 기억한다. 어딘가에서, 폭풍빛 눈의 아이가 분노를 안고 태어난다."
+	},
+	{
+		"id": -1000007822,
+		"key": "story_J4_ask",
+		"en": "{J} breaks through. The demon's voice offers him everything. He turns to you, not to it.\n{J}: \"You taught me I'm free. So I'm asking you, Master. What would you do?\"",
+		"ch": "{J}突破了。心魔的声音许他一切。他转向你，而不是它。\n{J}：“您教过我，我是自由的。所以我问您，师父。您会怎么做？”",
+		"tc": "{J}突破了。心魔的聲音許他一切。他轉向你，而不是它。\n{J}：「您教過我，我是自由的。所以我問您，師父。您會怎麼做？」",
+		"kr": "{J}가 돌파한다. 마의 목소리가 그에게 모든 것을 약속한다. 그는 그것이 아닌 그대를 돌아본다.\n{J}: \"제가 자유롭다고 가르치셨죠. 그러니 묻겠습니다, 사부님. 어떻게 하시겠어요?\""
+	},
+	{
+		"id": -1000007823,
+		"key": "story_J4_ask_o1",
+		"en": "\"Refuse it.\"",
+		"ch": "“拒绝它。”",
+		"tc": "「拒絕它。」",
+		"kr": "\"거절해라.\""
+	},
+	{
+		"id": -1000007824,
+		"key": "story_J4_ask_o2",
+		"en": "\"Take it. You're stronger than it.\"",
+		"ch": "“拿下它。你比它强。”",
+		"tc": "「拿下它。你比它強。」",
+		"kr": "\"가져라. 넌 그것보다 강하다.\""
+	},
+	{
+		"id": -1000007825,
+		"key": "story_J4_ask_o3",
+		"en": "\"It's your choice.\"",
+		"ch": "“你自己选。”",
+		"tc": "「你自己選。」",
+		"kr": "\"네 선택이다.\""
+	},
+	{
+		"id": -1000007826,
+		"key": "story_J4_mastered",
+		"en": "{J} takes the power — and holds it down like a wild horse. The mark fades to a thin black line.\n{J}: \"Mine now. Not its.\"",
+		"ch": "{J}接下了力量——像驯野马一样把它压住。魔印淡成一道细细的黑线。\n{J}：“现在是我的了。不是它的。”",
+		"tc": "{J}接下了力量——像馴野馬一樣把它壓住。魔印淡成一道細細的黑線。\n{J}：「現在是我的了。不是它的。」",
+		"kr": "{J}가 힘을 받아들인다 — 그리고 야생마처럼 짓눌러 길들인다. 인이 가는 검은 선으로 옅어진다.\n{J}: \"이젠 내 거예요. 그것의 것이 아니라.\""
 	}
 ]

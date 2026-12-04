@@ -7,11 +7,12 @@ namespace MOD_nE7UL2.Story
 {
     /// <summary>
     /// Line B "Old Huang's Debt" (docs/Taoist/Storylines/B-Old-Huang-Debt.md): Old Huang {H}, merchant of {T} in
-    /// debt to the Red Lotus. Acts B0-B5, endings MerchantPrince / Heir / FallenTown / Betrayed / Benefactor.
+    /// debt to the Red Lotus. Acts B0-B5, endings MerchantPrince / Heir / FallenTown / Betrayed / Benefactor / Tribute.
     /// </summary>
     public class LineB_OldHuangDebt : StoryLine
     {
         public override string Id => "B";
+        public const int TRIBUTE_YEARS = 5;
         public override int Acts => 6;
         public override float MonthlyChance => 1f;
 
@@ -218,6 +219,9 @@ namespace MOD_nE7UL2.Story
                         MapBuildPropertyEvent.Instance.TaxRate[town.buildData.id] *= 2;
                     End(s, "B_FallenTown");
                 });
+            else if (s.Has("tribute"))
+                // the town bought its peace: it pays the Red Lotus 5 years (Yearly), Huang keeps his shop and his shame
+                Say(s, "H", "endB_Tribute", null, _ => End(s, "B_Tribute"), TRIBUTE_YEARS);
             else if (s.Has("lent") && !s.Has("defended"))
                 Say(s, "H", "endB_Benefactor", null, _ => { Player.AddUnitMoney(s.Flag("lent") * 11 / 10); End(s, "B_Benefactor"); });
             else
@@ -227,6 +231,12 @@ namespace MOD_nE7UL2.Story
         /// <summary>Merchant Prince: goods every year. Benefactor: once, pays off a bounty on the player.</summary>
         public override void Yearly(StoryState s)
         {
+            // the tribute of B4: 30 % of the town's budget a year, 5 years in all (the first paid in B4)
+            if (s.Has("tribute") && s.Flag("tribute_paid") < TRIBUTE_YEARS - 1 && Town(s) is MapBuildTown t)
+            {
+                s.Set("tribute_paid", s.Flag("tribute_paid") + 1);
+                MapBuildPropertyEvent.AddBuildProperty(t, -MapBuildPropertyEvent.GetBuildProperty(t) * 3 / 10);
+            }
             if (s.Ending == "B_MerchantPrince" && U(s, "H") != null && !U(s, "H").isDie)
                 TaoistLogEvent.Log("log_story_gift", Name(s, "H"), Give(x => x.IsHerbItem() != null || x.IsMineItem() != null, Player.GetGradeLvl()));
             if (s.Ending == "B_Benefactor" && !s.Has("bounty_cleared") && WantedEvent.Instance != null)

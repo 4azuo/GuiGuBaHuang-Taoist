@@ -302,7 +302,7 @@
 	{
 		"id": -1000001060,
 		"key": "smcfgs060",
-		"en|ch|tc|kr": "(El tiempo pasará al próximo mes para la curación)"
+		"en|ch|tc|kr": "(Guardado tras la curación: el coma o un mes)"
 	},
 	{
 		"id": -1000001101,
@@ -988,5 +988,15 @@
 		"id": -1000001247,
 		"key": "smcfgs247",
 		"en|ch|tc|kr": "(Mercados solo a 2 zonas. Desact.: ~+3% tiempo al mes, RAM +3%)"
+	},
+	{
+		"id": "-1000001248",
+		"key": "smcfgs248",
+		"en|ch|tc|kr": "Coma al morir en combate"
+	},
+	{
+		"id": "-1000001249",
+		"key": "smcfgs249",
+		"en|ch|tc|kr": "Perder exp al morir en combate"
 	}
 ]

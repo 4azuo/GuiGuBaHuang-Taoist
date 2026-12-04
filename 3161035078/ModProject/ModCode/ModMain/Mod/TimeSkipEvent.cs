@@ -123,6 +123,7 @@ namespace MOD_nE7UL2.Mod
             }
             IsProcessing = true;
             Interrupted = false;
+            StoppedByPlayer = false;
             if (HidePlayer) Hide(true);
             Total = months;
             Done = 0;
@@ -433,11 +434,63 @@ namespace MOD_nE7UL2.Mod
                 _loading?.InitData(text);
                 if (_loading?.textTip != null) _loading.textTip.text = text;
                 if (_loading?.goTip != null) _loading.goTip.SetActive(true);
+                AddStopButton();
             }
             catch (Exception ex)
             {
                 DebugHelper.WriteLine($"TimeSkipEvent.ShowProgress: {ex.Message}");
             }
+        }
+
+        /// <summary>The player stopped the skip (the "Stop" button of the progress): a seclusion ends early.</summary>
+        [JsonIgnore]
+        public bool StoppedByPlayer { get; private set; }
+
+        /// <summary>
+        /// The player stops the skip: after the month in progress (and its save point) it ends; a seclusion gives the
+        /// rewards of the months passed (SeclusionEvent.End). Stops even with NoInterrupt (a choice of the player).
+        /// </summary>
+        public void Stop()
+        {
+            if (!IsProcessing || Interrupted) return;
+            StoppedByPlayer = true;
+            Interrupt("stopped by the player", always: true);
+        }
+
+        /// <summary>Tests: the "Stop" button is on the progress window.</summary>
+        public static bool StopButtonShown => GameObject.Find(STOP_BUTTON) != null;
+
+        public const string STOP_BUTTON = "Taoist_SkipStop";
+
+        /// <summary>A "Stop" button at the bottom of the loading window (once per window).</summary>
+        private void AddStopButton()
+        {
+            if (_loading == null || _loading.transform.Find(STOP_BUTTON) != null) return;
+            var go = new GameObject(STOP_BUTTON);
+            go.transform.SetParent(_loading.transform, false);
+            var rt = go.AddComponent<RectTransform>();
+            rt.anchorMin = rt.anchorMax = new Vector2(0.5f, 0f);
+            rt.sizeDelta = new Vector2(220f, 44f);
+            rt.anchoredPosition = new Vector2(0f, 90f);
+            var img = go.AddComponent<UnityEngine.UI.Image>();
+            img.color = new Color(0.25f, 0.12f, 0.08f, 0.85f);
+            var b = go.AddComponent<UnityEngine.UI.Button>();
+            b.targetGraphic = img;
+            b.onClick.AddListener(ActionHelper.TracedUnityAction(() => Stop()));
+            var tgo = new GameObject(STOP_BUTTON + "Text");
+            tgo.transform.SetParent(go.transform, false);
+            var t = tgo.AddComponent<UnityEngine.UI.Text>();
+            t.font = UISampleHelper.TextSample?.font ?? Resources.GetBuiltinResource<Font>("Arial.ttf");
+            t.fontSize = 18;
+            t.fontStyle = FontStyle.Bold;
+            t.alignment = TextAnchor.MiddleCenter;
+            t.color = new Color(1f, 0.9f, 0.7f);
+            t.text = GameTool.LS("skip_stop");
+            tgo.AddComponent<UnityEngine.UI.Outline>().effectColor = Color.black;
+            var trt = tgo.GetComponent<RectTransform>();
+            trt.anchorMin = Vector2.zero;
+            trt.anchorMax = Vector2.one;
+            trt.offsetMin = trt.offsetMax = Vector2.zero;
         }
 
         private void HideProgress()

@@ -608,6 +608,48 @@ namespace MOD_nE7UL2.Story
         /// <summary>Is the player in a town (any, or this one)?</summary>
         protected static MapBuildTown PlayerTown() => Player.GetMapBuild<MapBuildTown>();
 
+        /// <summary>
+        /// A bounty of a storyline (WantedEvent): the poster posts on the target in its town (where it stands, else the
+        /// nearest), from its purse; the story gives it the cost first (the deposit and the fee of BOUNTY_MONTHS), so
+        /// the post never fails for money. The reward: <paramref name="times"/> x the minimum of the target. True when posted.
+        /// </summary>
+        public static bool Bounty(StoryState s, WorldUnitBase poster, WorldUnitBase target, int times = 2)
+        {
+            if (WantedEvent.Instance == null || WantedEvent.Disabled || poster == null || target == null || poster.isDie || target.isDie) return false;
+            var town = WantedEvent.TownOf(poster);
+            if (town == null) return false;
+            // from the poster's own purse: at most BOUNTY_SPEND of its stones, the reward lowered to what it can pay
+            // (down to the least one); a poster too poor posts nothing
+            var t = BountyTimes(poster, target, times);
+            if (t <= 0)
+            {
+                DebugHelper.WriteLine($"Story {s.Id}: {poster.GetName()} cannot afford a bounty on {target.GetName()} ({poster.GetUnitMoney()} stones)");
+                return false;
+            }
+            var reward = WantedEvent.MinReward(target) * t;
+            var err = WantedEvent.Instance.Post(town, poster, target, reward, true, BOUNTY_MONTHS);
+            DebugHelper.WriteLine($"Story {s.Id}: bounty of {poster.GetName()} on {target.GetName()} in {town.name} ({reward}): {err ?? "posted"}");
+            return err == null;
+        }
+
+        /// <summary>Share of its spirit stones an NPC spends at most on a bounty of a storyline.</summary>
+        public const double BOUNTY_SPEND = 0.5;
+
+        /// <summary>The times of the least reward a poster can pay (deposit + fee of BOUNTY_MONTHS) with BOUNTY_SPEND of its
+        /// stones, at most <paramref name="times"/>; 0 when not even the least one.</summary>
+        public static int BountyTimes(WorldUnitBase poster, WorldUnitBase target, int times)
+        {
+            if (poster == null || target == null) return 0;
+            var purse = poster.GetUnitMoney() * BOUNTY_SPEND;
+            var min = WantedEvent.MinReward(target);
+            for (var t = Math.Max(1, times); t >= 1; t--)
+                if (WantedEvent.PersonalCost(min * t, BOUNTY_MONTHS) <= purse) return t;
+            return 0;
+        }
+
+        /// <summary>Months a storyline bounty stays posted.</summary>
+        public const int BOUNTY_MONTHS = 36;
+
         /// <summary>Gives an item of a kind at a grade (EncounterEvent.PickItem); its name.</summary>
         protected static string Give(Func<ConfItemPropsItem, bool> kind, int grade) => EncounterEvent.GiveItem(kind, grade);
 

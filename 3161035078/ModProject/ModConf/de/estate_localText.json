@@ -1133,5 +1133,95 @@
 		"id": "-1000015317",
 		"key": "elder_hunts_line",
 		"en|ch|tc|kr": "{0} Monate, abgewehrt {1}, gefallen {2}, {3:0.0}%/Monat, {4} Jäger in der Nähe"
+	},
+	{
+		"id": "-1000015320",
+		"key": "estate_row_district_fx",
+		"en|ch|tc|kr": "Bezirk"
+	},
+	{
+		"id": "-1000015321",
+		"key": "estate_fx_M",
+		"en|ch|tc|kr": "+ Ladenmiete {0:0}% der Steuer · - Diebe {1:0.#}% im Monat (−{2:0.#}% der Steine)"
+	},
+	{
+		"id": "-1000015322",
+		"key": "estate_fx_N",
+		"en|ch|tc|kr": "+ Ansehen {0} im Monat je Hausstufe, Geschenke {1:0.#}% im Monat · - ein Monat unbezahlt: −{2} Ansehen je Stufe"
+	},
+	{
+		"id": "-1000015323",
+		"key": "estate_fx_R",
+		"en|ch|tc|kr": "+ Haushaltskosten −{0:0}%, Nachbarn {1:0.#}% im Monat (Laune, ein Kraut) · normale Steuer"
+	},
+	{
+		"id": "-1000015324",
+		"key": "estate_fx_C",
+		"en|ch|tc|kr": "+ Handwerks-EP {0:0.#}% des Rangs im Monat je Stufe · - Brände {1:0.#}% im Monat (ein Raum −1 Stufe)"
+	},
+	{
+		"id": "-1000015325",
+		"key": "estate_fx_O",
+		"en|ch|tc|kr": "+ am billigsten, Ruheraum +{0:0}% EP · - Überfälle {1:0.#}% im Monat (Kräuter des Gartens, −{2:0.#}% der Steine)"
+	},
+	{
+		"id": "-1000015326",
+		"key": "log_estate_rent",
+		"en|ch|tc|kr": "{0}: Der Laden deines Hauses zahlte {1:#,##0} Geistessteine Miete."
+	},
+	{
+		"id": "-1000015327",
+		"key": "log_estate_theft",
+		"en|ch|tc|kr": "{0}: Ein Dieb des Marktes nahm dir {1:#,##0} Geistessteine."
+	},
+	{
+		"id": "-1000015328",
+		"key": "log_estate_noble_gift",
+		"en|ch|tc|kr": "{0}: Eine Adelsfamilie des Viertels schickte dir ein Geschenk: {1}."
+	},
+	{
+		"id": "-1000015329",
+		"key": "log_estate_noble_shame",
+		"en|ch|tc|kr": "{0}: Das Adelsviertel spricht von deiner unbezahlten Steuer (Ansehen −{1})."
+	},
+	{
+		"id": "-1000015330",
+		"key": "log_estate_neighbours",
+		"en|ch|tc|kr": "{0}: Die Nachbarn brachten eine Mahlzeit und {1}."
+	},
+	{
+		"id": "-1000015331",
+		"key": "log_estate_fire",
+		"en|ch|tc|kr": "{0}: Ein Brand in den Werkstätten nebenan beschädigte deinen Raum {1} (−1 Stufe)."
+	},
+	{
+		"id": "-1000015332",
+		"key": "log_estate_raid",
+		"en|ch|tc|kr": "{0}: Plünderer im Außenbezirk: {1:#,##0} Geistessteine und {2} Kräuter deines Gartens fort."
+	},
+	{
+		"id": "-1000015333",
+		"key": "estate_building",
+		"en|ch|tc|kr": "Baue ein(e) {0}: noch {1} Monate"
+	},
+	{
+		"id": "-1000015334",
+		"key": "estate_building_label",
+		"en|ch|tc|kr": "Im Bau · {0} Mon."
+	},
+	{
+		"id": "-1000015335",
+		"key": "estate_row_building",
+		"en|ch|tc|kr": "Bau"
+	},
+	{
+		"id": "-1000015336",
+		"key": "log_estate_building",
+		"en|ch|tc|kr": "{0}: Bau eines {1} begonnen ({2:#,##0} Geistessteine, {3} Monate)."
+	},
+	{
+		"id": "-1000015337",
+		"key": "log_estate_built",
+		"en|ch|tc|kr": "{0}: Dein {1} ist fertig."
 	}
 ]

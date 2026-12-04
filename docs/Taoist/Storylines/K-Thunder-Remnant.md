@@ -32,6 +32,11 @@ Voice of `{U}`: ancient, weary, half-mad, grandiose; speaks in the thunder (narr
 2. ▸ Let him guide you (he lends his power) ▸ Fight his remnant inside the storm ▸ Refuse him
 3. **{U}** (last words, whatever the choice): "Tell her— no. There is no one left to tell."
 
+6.6.0: K2 "Show them the platform's words" (once its puppets were beaten): they kneel and leave; K3 a third answer, a
+lie ("Of course. Take my body."); Guided: the next trial of lightning at 70 % (`RealTrialEvent`, once); Second Chance:
+the remnant reborn as a young NPC of the lightning (`{U}`): a friend, or after the lie an enemy with a bounty on the
+player.
+
 ## Endings K
 - **Guided**: the next breakthrough is easier (tribulation damage -30 %, once).
 - **Devourer Defeated**: his remnant destroyed; a lightning technique bonus and thunder resistance.

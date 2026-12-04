@@ -4033,5 +4033,105 @@
 		"id": -1000007806,
 		"key": "story_end_S_Fragment",
 		"en|ch|tc|kr": "Pagina vacua"
+	},
+	{
+		"id": "-1000007816",
+		"key": "story_F3_foe_o1",
+		"en|ch|tc|kr": "Pugnare"
+	},
+	{
+		"id": "-1000007807",
+		"key": "story_endB_Tribute",
+		"en|ch|tc|kr": "{H} quoque vere nummos pro Loto Rubro tremulis manibus numerat. \"{0} anni dedecoris, et {T} adhuc stat. Mercator pretium omnium novit — etiam pacis.\""
+	},
+	{
+		"id": "-1000007808",
+		"key": "story_end_B_Tribute",
+		"en|ch|tc|kr": "Pax empta"
+	},
+	{
+		"id": "-1000007809",
+		"key": "story_F2_W",
+		"en|ch|tc|kr": "\"Proelium quod perdere possis? Non omittam, aemule.\""
+	},
+	{
+		"id": "-1000007810",
+		"key": "story_F2_J",
+		"en|ch|tc|kr": "\"Tecum, Magister. Ut semper.\""
+	},
+	{
+		"id": "-1000007811",
+		"key": "story_F2_B",
+		"en|ch|tc|kr": "\"Quod te ferit, me quoque ferit. Eamus, frater.\""
+	},
+	{
+		"id": "-1000007812",
+		"key": "story_F3_foe_A",
+		"en|ch|tc|kr": "{A} iuxta Dominam stat, gladio nunc nigro.\n{A}: \"Me semel reliquisti. Nunc tibi nihil relinquo.\""
+	},
+	{
+		"id": "-1000007813",
+		"key": "story_F3_foe_Y",
+		"en|ch|tc|kr": "{Y} rubris vestibus prodit.\n{Y}: \"Nemo pro me venit. Illa venit. Meministine?\""
+	},
+	{
+		"id": "-1000007814",
+		"key": "story_F3_foe_C",
+		"en|ch|tc|kr": "{C} unum fractum concentum pulsat.\n{C}: \"Dixi nos in acie conventuros. Versus meos servo.\""
+	},
+	{
+		"id": "-1000007815",
+		"key": "story_F3_foe_J",
+		"en|ch|tc|kr": "{J} in gradibus exspectat, nota dimidium vultus tegente.\n{J}: \"Magister. Ostende mihi quis rectus fuerit.\""
+	},
+	{
+		"id": "-1000007817",
+		"key": "story_need_L_accept",
+		"en|ch|tc|kr": "Daemon tantum ridet: cor quod paenitentias suas negat eum accipere non potest. (paenitentiae ad lacum acceptae: {0} / {1})"
+	},
+	{
+		"id": "-1000007818",
+		"key": "story_K2_1_o3",
+		"en|ch|tc|kr": "Ostende eis verba suggesti"
+	},
+	{
+		"id": "-1000007819",
+		"key": "story_K2_words",
+		"en|ch|tc|kr": "Verba in suggesto incisa recitas: \"Solus ascendi.\" Sacerdotes tacent, deinde singuli genua flectunt. Sine verbo discedunt."
+	},
+	{
+		"id": "-1000007820",
+		"key": "story_K3_1_o3",
+		"en|ch|tc|kr": "\"Certe. Corpus meum cape.\" (mendacium)"
+	},
+	{
+		"id": "-1000007821",
+		"key": "story_endK_SecondChance_lie",
+		"en|ch|tc|kr": "Fulgur in unam scintillam se complicat — et scintilla portae meminit quam numquam aperire voluisti. Alicubi infans oculis procellae colore iratus nascitur."
+	},
+	{
+		"id": "-1000007822",
+		"key": "story_J4_ask",
+		"en|ch|tc|kr": "{J} limen perrumpit. Vox daemonis ei omnia offert. Ad te se vertit, non ad eum.\n{J}: \"Me liberum esse docuisti. Itaque te rogo, Magister. Quid faceres?\""
+	},
+	{
+		"id": "-1000007823",
+		"key": "story_J4_ask_o1",
+		"en|ch|tc|kr": "\"Recusa.\""
+	},
+	{
+		"id": "-1000007824",
+		"key": "story_J4_ask_o2",
+		"en|ch|tc|kr": "\"Cape. Fortior es quam ille.\""
+	},
+	{
+		"id": "-1000007825",
+		"key": "story_J4_ask_o3",
+		"en|ch|tc|kr": "\"Tua est electio.\""
+	},
+	{
+		"id": "-1000007826",
+		"key": "story_J4_mastered",
+		"en|ch|tc|kr": "{J} vim capit — eamque ut equum ferum premit. Nota in tenuem lineam nigram evanescit.\n{J}: \"Nunc mea. Non illius.\""
 	}
 ]

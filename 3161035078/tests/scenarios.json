@@ -1452,15 +1452,18 @@
       "id": "TB-10",
       "kind": "auto",
       "feature": "BattleRewardEventV2",
-      "title": "Battle lost without body reconstruction item: exp lost",
-      "description": "Real duel lost by the player (the player unit is killed by the opponent). Every lose option off and no body reconstruction item for the grade: the cultivation exp falls to the phase minimum. Player state restored.",
+      "title": "Battle lost without body reconstruction item: a coma, the exp kept",
+      "description": "Real duel lost by the player (the player unit is killed by the opponent). Every lose option off and no body reconstruction item for the grade: the cultivation exp is kept; back on the map the player falls into a coma (2 + grade months by the rule, 1 for the test): a drama tells the months and the spirit stones robbed (50 %: 10-30 %), the Taoist log too, then the months pass. Player state restored.",
       "preconditions": "Save loaded",
       "steps": [
-        "All lose options off, exp 500 above the minimum",
-        "Lose a duel"
+        "All lose options off, exp 500 above the minimum, a coma of 1 month",
+        "Lose a duel",
+        "Wake up from the coma"
       ],
       "expected": [
-        "Exp = phase minimum"
+        "Exp kept",
+        "Coma drama, robbed stones taken from the money, Taoist log",
+        "A month passed"
       ]
     },
     {
@@ -1816,6 +1819,22 @@
       ]
     },
     {
+      "id": "TB-22",
+      "kind": "auto",
+      "feature": "BattleRewardEventV2",
+      "title": "S&M lose exp when killed, no coma: the exp cleared",
+      "description": "S&M 'Lost Exp When Killed' on and 'Coma When Killed' off (the rule before 6.6.0): a lost real duel (no body reconstruction item) clears the exp of the phase and no coma follows (no drama, no month passed). Lose options set for the test only; the player state restored.",
+      "preconditions": "Save loaded",
+      "steps": [
+        "S&M: lose exp on, coma off; exp 500 above the minimum",
+        "Lose a duel"
+      ],
+      "expected": [
+        "Exp of the phase lost",
+        "No coma, no month passed"
+      ]
+    },
+    {
       "id": "TG-55",
       "kind": "auto",
       "feature": "EncounterEvent",
@@ -2041,7 +2060,7 @@
       "kind": "auto",
       "feature": "EstateEvent",
       "title": "Town mortals, plots and the player's house",
-      "description": "Every town has mortals (10,000 - 100,000 by size and area, more with the budget, fewer with high taxes) who pay a monthly tax to the budget, and a map of plots in districts (market, noble, residential, craftsmen, outskirts) between roads, the town master's palace in the middle; the district sets the land price and the house tax. The player buys a free plot and builds a house of 6 levels (pictures of the game's buildings), pays a fixed monthly house tax and in exchange enters the town without the entry tax (the tax button reads 'free') and rests fully every month spent there; 6 unpaid months take the house back. The test drives every rule and opens the town map from the town window.",
+      "description": "Every town has mortals (10,000 - 100,000 by size and area, more with the budget, fewer with high taxes) who pay a monthly tax to the budget, and a map of plots in districts (market, noble, residential, craftsmen, outskirts) between roads, the town master's palace in the middle; the district sets the land price and the house tax. The player buys a free plot and builds a house of 6 levels (pictures of the game's buildings), pays a fixed monthly house tax and in exchange enters the town without the entry tax (the tax button reads 'free') and rests fully every month spent there; 6 unpaid months take the house back. The test drives every rule and opens the town map from the town window. The upgrade takes months of building (6.6.0).",
       "preconditions": "Save loaded (estate, budget, tax rate and money of the town restored)",
       "steps": [
         "Travel to a town",
@@ -3432,6 +3451,58 @@
       ]
     },
     {
+      "id": "TG-107",
+      "kind": "auto",
+      "feature": "EstateEvent",
+      "title": "District effects of a house",
+      "description": "The player's house moved to each district in turn, a month of its effects with every chance hit: market shop rent (60 % of the tax) and a thief (2 % of the stones); noble quarter reputation (2 a house level), a gift, and -5 a level for a month unpaid; residential household upkeep -20 % and the neighbours (mood full, a herb); craftsmen exp of the best craft and a fire (a room -1 level); outskirts quiet room +50 % and a raid (the garden's herbs, 1 % of the stones). The house window shows the line of its district (6.6.0). Changes the save (restored).",
+      "preconditions": "Save loaded (changes the save, restored)",
+      "steps": [
+        "Buy a house (quiet room, herb garden)",
+        "A month in each district M, N, R, C, O",
+        "Open the house"
+      ],
+      "expected": [
+        "Each district gives and costs as its config says, Taoist log entries",
+        "The district line in the house window"
+      ]
+    },
+    {
+      "id": "TG-108",
+      "kind": "auto",
+      "feature": "EstateEvent",
+      "title": "House upgrade under construction: scaffolding, months of building",
+      "description": "A house upgrade takes months (estate_configs BuildMonths: tiled 1, courtyard 2, mansion 3, manor 6, immortal palace 12): the old house stays under scaffolding on the town map and in the house window ('Building: n months'), no second upgrade meanwhile; the months pass (MonthTown) and the new house is built (Taoist log). Changes the save (restored).",
+      "preconditions": "Save loaded (changes the save, restored)",
+      "steps": [
+        "A courtyard house, a mansion ordered",
+        "Town map and house window",
+        "The months pass"
+      ],
+      "expected": [
+        "Scaffolding and the months left on the map and in the house",
+        "No second upgrade while building",
+        "The mansion built, the scaffolding gone"
+      ]
+    },
+    {
+      "id": "TG-109",
+      "kind": "auto",
+      "feature": "TaoistApi",
+      "title": "TaoistApi: stat sources of other mods in the battle pipeline",
+      "description": "TaoistApi (6.6.0, read by reflection as another mod would): a provider and a set value of other mods reach the special stats of the battle pipeline (evade, mana shield...), the sources are summed, cut to the hard cap of the stat, a broken provider counts 0, an NPC's cached value refreshed by InvalidateStats. Nothing saved; the sources removed.",
+      "preconditions": "Save loaded",
+      "steps": [
+        "Read the API by reflection",
+        "Register a provider and set values",
+        "Remove them"
+      ],
+      "expected": [
+        "The bonuses in the pipeline, summed and capped",
+        "A broken provider counts 0, InvalidateStats refreshes"
+      ]
+    },
+    {
       "id": "TX-07",
       "kind": "auto",
       "feature": "TaoistLogEvent",
@@ -3575,6 +3646,22 @@
       "freshGameAfter": true
     },
     {
+      "id": "TX-14",
+      "kind": "auto",
+      "feature": "SeclusionEvent",
+      "title": "Seclusion stopped by the player: the Stop button of the progress",
+      "description": "A seclusion of a spirit vein (3 years) shows a Stop button on the progress window of the time skip; pressed, the skip ends after the month in progress, the seclusion ends early and its summary says the player rose of its own will, with the exp of the months passed. Changes the save (restored by run-autotest.ps1).",
+      "preconditions": "Save loaded (changes the save, restored)",
+      "steps": [
+        "Start a 3-year seclusion (the player hidden: no NPC drama)",
+        "Press Stop on the progress window"
+      ],
+      "expected": [
+        "Stop button shown",
+        "Ended before 36 months, summary 'rose of your own will', exp gained"
+      ]
+    },
+    {
       "id": "TS-01",
       "kind": "auto",
       "feature": "StoryEvent",
@@ -3651,7 +3738,7 @@
       "kind": "auto",
       "feature": "StoryEvent",
       "title": "Story D Sworn Brothers: D0-D4",
-      "description": "Opens line D (its NPCs cast or created) and drives it to an ending: every drama answered with its first option, waits skipped, battles won at once (StoryEvent.NoBattles), step conditions met by the test (towns, Granny's lifespan). Dialogue: docs/Taoist/Storylines/.",
+      "description": "Opens line D (its NPCs cast or created) and drives it to an ending: every drama answered with its first option, waits skipped, battles won at once (StoryEvent.NoBattles), step conditions met by the test (towns, Granny's lifespan). Dialogue: docs/Taoist/Storylines/. Three Sworn: both brothers join the team; the player struck down, a brother puts a bounty on the killer (6.6.0).",
       "preconditions": "Save loaded (changes the save, restored)",
       "steps": [
         "Open the line",
@@ -3705,7 +3792,7 @@
       "kind": "auto",
       "feature": "StoryEvent",
       "title": "Story F Red Lotus: F1-F4 (allies of the good endings join, then are dismissed)",
-      "description": "Opens line F (its NPCs cast or created) and drives it to an ending: every drama answered with its first option, waits skipped, battles won at once (StoryEvent.NoBattles), step conditions met by the test (towns, Granny's lifespan). Dialogue: docs/Taoist/Storylines/.",
+      "description": "Opens line F (its NPCs cast or created) and drives it to an ending: every drama answered with its first option, waits skipped, battles won at once (StoryEvent.NoBattles), step conditions met by the test (towns, Granny's lifespan). Dialogue: docs/Taoist/Storylines/. Lines G (Lifelong Friend) and J (Demon Disciple) ended before: Lan Qiu joins the allies, Xiao Ye fights for the Lady at the pavilion (6.6.0).",
       "preconditions": "Save loaded (changes the save, restored)",
       "steps": [
         "Open the line",
@@ -3786,7 +3873,7 @@
       "kind": "auto",
       "feature": "StoryEvent",
       "title": "Story J Cursed Disciple: the execution ground, 3 lessons, the hunters, the last duel",
-      "description": "The cursed boy Xiao Ye (Origin Spirit): saved or bought, 3 lessons (mercy / strength / freedom), the mark wakes (Mei Niang's inn as a hiding place when line H keeps it), the hunters and the truth, the demon's offer decided by the lessons, the last duel. The test opens the line, answers every drama (first option; an option whose condition is not met: the next one), wins the battles at once (StoryEvent.NoBattles) and opens every act without waiting for its years / realm (StoryEvent.NoGates).",
+      "description": "The cursed boy Xiao Ye (Origin Spirit): saved or bought, 3 lessons (mercy / strength / freedom), the mark wakes (Mei Niang's inn as a hiding place when line H keeps it), the hunters and the truth, the demon's offer decided by the lessons, the last duel. The test opens the line, answers every drama (first option; an option whose condition is not met: the next one), wins the battles at once (StoryEvent.NoBattles) and opens every act without waiting for its years / realm (StoryEvent.NoGates). A Righteous Disciple joins the team (6.6.0).",
       "preconditions": "Save loaded (the save is restored after the run)",
       "steps": [
         "Open the line, its quest",
@@ -3804,7 +3891,7 @@
       "kind": "auto",
       "feature": "StoryEvent",
       "title": "Story K Thunder Remnant: the voice, the platform, his descendants, the second tribulation",
-      "description": "The voice in the thunder (Soul Formation): the broken platform, the sect of his descendants, the truth of his failure, the second tribulation (Lan Qiu of line G comes as a friend or with the remnant). The test opens the line, answers every drama (first option; an option whose condition is not met: the next one), wins the battles at once (StoryEvent.NoBattles) and opens every act without waiting for its years / realm (StoryEvent.NoGates).",
+      "description": "The voice in the thunder (Soul Formation): the broken platform, the sect of his descendants, the truth of his failure, the second tribulation (Lan Qiu of line G comes as a friend or with the remnant). The test opens the line, answers every drama (first option; an option whose condition is not met: the next one), wins the battles at once (StoryEvent.NoBattles) and opens every act without waiting for its years / realm (StoryEvent.NoGates). Guided: the next trial of lightning strikes at 70 %, once (6.6.0).",
       "preconditions": "Save loaded (the save is restored after the run)",
       "steps": [
         "Open the line, its quest",
@@ -3867,7 +3954,7 @@
       "kind": "auto",
       "feature": "StoryEvent",
       "title": "Story N House on the Old Street",
-      "description": "The estates line: the cellar under the player's house (its puppet), the bandits of the street and the neighbour, the old master's notes (buy the street out or burn the page), the attack on the town (hold the gate / pay for the wall), the street's verdict. Endings Home / Manor / Empty. A house is lent to the player for the test.",
+      "description": "The estates line: the cellar under the player's house (its puppet), the bandits of the street and the neighbour, the old master's notes (buy the street out or burn the page), the attack on the town (hold the gate / pay for the wall), the street's verdict. Endings Home / Manor / Empty. A house is lent to the player for the test. Manor: the house raised to a manor for free over the street (a manor already: herb garden +1, else the land in stones); Home: the street pays half of the house tax (6.6.0).",
       "preconditions": "Save loaded (battles won at once, acts open without waiting)",
       "steps": [
         "Open the line, its quest in the Mission window",

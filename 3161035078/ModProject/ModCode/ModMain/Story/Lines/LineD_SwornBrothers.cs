@@ -7,7 +7,8 @@ namespace MOD_nE7UL2.Story
 {
     /// <summary>
     /// Line D "Sworn Brothers" (docs/Taoist/Storylines/D-Sworn-Brothers.md): Iron Ox {N}, Murong Ge {C} and the woman
-    /// Ge courts {L}. Acts D0-D4, endings ThreeSworn / MurongCompanion / BrotherLost / Rivals.
+    /// Ge courts {L}. Acts D0-D4, endings ThreeSworn (both join the team; a bounty on the player's killer) /
+    /// MurongCompanion / BrotherLost / Rivals.
     /// </summary>
     public class LineD_SwornBrothers : StoryLine
     {
@@ -208,8 +209,27 @@ namespace MOD_nE7UL2.Story
                 {
                     AddIntim(s, "N", 200);
                     AddIntim(s, "C", 200);
+                    // 6.6.0: both join the player's team (they fight beside the player)
+                    foreach (var b in new[] { n, c })
+                        if (b != null && !b.isDie && !HirePeopleEvent.IsHired(b)) HirePeopleEvent.Hire(Player, b);
                     End(s, "D_ThreeSworn");
                 });
+        }
+
+        /// <summary>
+        /// Three Sworn (6.6.0): the player killed in a battle by a cultivator, a brother alive posts a bounty on the
+        /// killer in his town (twice the least reward, StoryLine.Bounty). Called by BattleRewardEventV2.
+        /// </summary>
+        public static void Avenge(WorldUnitBase killer)
+        {
+            var s = StoryEvent.Instance?.State("D");
+            if (s == null || s.Ending != "D_ThreeSworn" || killer == null || killer.IsPlayer() || killer.isDie) return;
+            // the brother alive with the most stones pays it (StoryLine.Bounty: from his purse, none when too poor)
+            var poster = new[] { U(s, "N"), U(s, "C") }.Where(x => x != null && !x.isDie && x.GetUnitId() != killer.GetUnitId())
+                .OrderByDescending(x => x.GetUnitMoney()).FirstOrDefault();
+            if (poster == null) return;
+            if (Bounty(s, poster, killer, 2))
+                TaoistLogEvent.Log("log_story_avenge", poster.GetName(), killer.GetName());
         }
     }
 }

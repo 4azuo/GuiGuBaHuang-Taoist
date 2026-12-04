@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-04T09:44:09",
+  "updatedAt": "2026-12-04T14:43:16",
   "counts": {
-    "OK": 179,
+    "OK": 184,
     "NG": 0,
     "SKIP": 5,
     "NOT RUN": 2,
@@ -42,8 +42,8 @@
       "feature": "SMGlobalConfigsEvent",
       "title": "S&M configs window: 3 pages, presets and cancel",
       "result": "OK",
-      "lastRun": "2026-12-01T14:13:50",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-123946",
+      "lastRun": "2026-12-04T14:22:14",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-140126",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -142,8 +142,8 @@
       "feature": "SMGlobalConfigsEvent",
       "title": "S&M configs: OK without change keeps every value",
       "result": "OK",
-      "lastRun": "2026-12-01T14:13:50",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-123946",
+      "lastRun": "2026-12-04T14:22:14",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-140126",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -386,8 +386,8 @@
       "feature": "Pre-test (new character)",
       "title": "Create a new character (trainer on, CrueltyShura, 3 artifacts, intro skipped)",
       "result": "OK",
-      "lastRun": "2026-12-04T09:44:09",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-093646",
+      "lastRun": "2026-12-04T14:43:16",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-142417",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -1319,8 +1319,8 @@
       "feature": "RealMarketEvent3",
       "title": "Player market: VIP, register, my items, price, deals, sell, buy, barter, buy orders",
       "result": "OK",
-      "lastRun": "2026-12-02T12:02:47",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261202-115805",
+      "lastRun": "2026-12-04T10:31:58",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-100538",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -1838,10 +1838,10 @@
       "id": "TB-10",
       "kind": "auto",
       "feature": "BattleRewardEventV2",
-      "title": "Battle lost without body reconstruction item: exp lost",
+      "title": "Battle lost without body reconstruction item: a coma, the exp kept",
       "result": "OK",
-      "lastRun": "2026-12-01T14:13:50",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-123946",
+      "lastRun": "2026-12-04T14:22:14",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-140126",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -1850,7 +1850,13 @@
         "TB-10-03": "OK",
         "TB-10-04": "OK",
         "TB-10-05": "OK",
-        "TB-10-06": "OK"
+        "TB-10-06": "OK",
+        "TB-10-07": "OK",
+        "TB-10-08": "OK",
+        "TB-10-09": "OK",
+        "TB-10-10": "OK",
+        "TB-10-11": "OK",
+        "TB-10-12": "OK"
       }
     },
     {
@@ -1859,8 +1865,8 @@
       "feature": "BattleRewardEventV2",
       "title": "Battle lost with a body reconstruction item: item used, exp kept",
       "result": "OK",
-      "lastRun": "2026-12-01T14:25:59",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-141503",
+      "lastRun": "2026-12-04T13:00:40",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-123702",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -1942,8 +1948,8 @@
       "feature": "BattleRewardEventV2",
       "title": "Battle lost with auto save after lost: one month passes and the game saves",
       "result": "OK",
-      "lastRun": "2026-12-01T14:13:50",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-123946",
+      "lastRun": "2026-12-04T13:00:40",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-123702",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -2310,6 +2316,28 @@
       }
     },
     {
+      "id": "TB-22",
+      "kind": "auto",
+      "feature": "BattleRewardEventV2",
+      "title": "S&M lose exp when killed, no coma: the exp cleared",
+      "result": "OK",
+      "lastRun": "2026-12-04T14:22:14",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-140126",
+      "tester": "autotest",
+      "note": null,
+      "checks": {
+        "TB-22-01": "OK",
+        "TB-22-02": "OK",
+        "TB-22-03": "OK",
+        "TB-22-04": "OK",
+        "TB-22-05": "OK",
+        "TB-22-06": "OK",
+        "TB-22-07": "OK",
+        "TB-22-08": "OK",
+        "TB-22-09": "OK"
+      }
+    },
+    {
       "id": "TG-55",
       "kind": "auto",
       "feature": "EncounterEvent",
@@ -2525,8 +2553,8 @@
       "feature": "SMScoreEvent",
       "title": "S&M score (P): rewards, titles and records, rare encounter, start bonus, inheritance",
       "result": "OK",
-      "lastRun": "2026-12-01T14:13:50",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-123946",
+      "lastRun": "2026-12-04T12:11:51",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-115651",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -2661,8 +2689,8 @@
       "feature": "EstateEvent",
       "title": "Town mortals, plots and the player's house",
       "result": "OK",
-      "lastRun": "2026-12-01T14:46:09",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-143959",
+      "lastRun": "2026-12-04T12:34:47",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-121649",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -2706,7 +2734,10 @@
         "TG-63-38": "OK",
         "TG-63-39": "OK",
         "TG-63-40": "OK",
-        "TG-63-41": "OK"
+        "TG-63-41": "OK",
+        "TG-63-42": "OK",
+        "TG-63-43": "OK",
+        "TG-63-44": "OK"
       }
     },
     {
@@ -2715,8 +2746,8 @@
       "feature": "EstateEvent",
       "title": "House rooms and the town master's palace",
       "result": "OK",
-      "lastRun": "2026-12-01T14:25:59",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-141503",
+      "lastRun": "2026-12-04T12:34:47",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-121649",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -2939,8 +2970,8 @@
       "feature": "EstateEvent",
       "title": "Town map grows: mortal houses, NPC houses",
       "result": "OK",
-      "lastRun": "2026-12-01T14:13:50",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-123946",
+      "lastRun": "2026-12-04T12:34:47",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-121649",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -3067,8 +3098,8 @@
       "feature": "EstateEvent",
       "title": "NPC houses in depth: rules, tax, seizure, death",
       "result": "OK",
-      "lastRun": "2026-12-01T14:13:50",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-123946",
+      "lastRun": "2026-12-04T13:00:40",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-123702",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -3495,8 +3526,8 @@
       "feature": "EstateEvent",
       "title": "Estate: buy back a mortal house (text window)",
       "result": "OK",
-      "lastRun": "2026-12-01T14:13:50",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-123946",
+      "lastRun": "2026-12-04T11:34:58",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-112651",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4621,6 +4652,101 @@
       }
     },
     {
+      "id": "TG-107",
+      "kind": "auto",
+      "feature": "EstateEvent",
+      "title": "District effects of a house",
+      "result": "OK",
+      "lastRun": "2026-12-04T12:34:47",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-121649",
+      "tester": "autotest",
+      "note": null,
+      "checks": {
+        "TG-107-01": "OK",
+        "TG-107-02": "OK",
+        "TG-107-03": "OK",
+        "TG-107-04": "OK",
+        "TG-107-05": "OK",
+        "TG-107-06": "OK",
+        "TG-107-07": "OK",
+        "TG-107-08": "OK",
+        "TG-107-09": "OK",
+        "TG-107-10": "OK",
+        "TG-107-11": "OK",
+        "TG-107-12": "OK",
+        "TG-107-13": "OK",
+        "TG-107-14": "OK",
+        "TG-107-15": "OK",
+        "TG-107-16": "OK",
+        "TG-107-17": "OK",
+        "TG-107-18": "OK",
+        "TG-107-19": "OK",
+        "TG-107-20": "OK",
+        "TG-107-21": "OK",
+        "TG-107-22": "OK",
+        "TG-107-23": "OK",
+        "TG-107-24": "OK",
+        "TG-107-25": "OK",
+        "TG-107-26": "OK",
+        "TG-107-27": "OK"
+      }
+    },
+    {
+      "id": "TG-108",
+      "kind": "auto",
+      "feature": "EstateEvent",
+      "title": "House upgrade under construction: scaffolding, months of building",
+      "result": "OK",
+      "lastRun": "2026-12-04T12:34:47",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-121649",
+      "tester": "autotest",
+      "note": null,
+      "checks": {
+        "TG-108-01": "OK",
+        "TG-108-02": "OK",
+        "TG-108-03": "OK",
+        "TG-108-04": "OK",
+        "TG-108-05": "OK",
+        "TG-108-06": "OK",
+        "TG-108-07": "OK",
+        "TG-108-08": "OK",
+        "TG-108-09": "OK",
+        "TG-108-10": "OK",
+        "TG-108-11": "OK",
+        "TG-108-12": "OK",
+        "TG-108-13": "OK",
+        "TG-108-14": "OK",
+        "TG-108-15": "OK",
+        "TG-108-16": "OK"
+      }
+    },
+    {
+      "id": "TG-109",
+      "kind": "auto",
+      "feature": "TaoistApi",
+      "title": "TaoistApi: stat sources of other mods in the battle pipeline",
+      "result": "OK",
+      "lastRun": "2026-12-04T14:43:16",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-142417",
+      "tester": "autotest",
+      "note": null,
+      "checks": {
+        "TG-109-01": "OK",
+        "TG-109-02": "OK",
+        "TG-109-03": "OK",
+        "TG-109-04": "OK",
+        "TG-109-05": "OK",
+        "TG-109-06": "OK",
+        "TG-109-07": "OK",
+        "TG-109-08": "OK",
+        "TG-109-09": "OK",
+        "TG-109-10": "OK",
+        "TG-109-11": "OK",
+        "TG-109-12": "OK",
+        "TG-109-13": "OK"
+      }
+    },
+    {
       "id": "TX-07",
       "kind": "auto",
       "feature": "TaoistLogEvent",
@@ -4828,13 +4954,33 @@
       }
     },
     {
+      "id": "TX-14",
+      "kind": "auto",
+      "feature": "SeclusionEvent",
+      "title": "Seclusion stopped by the player: the Stop button of the progress",
+      "result": "OK",
+      "lastRun": "2026-12-04T11:26:20",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-110953",
+      "tester": "autotest",
+      "note": null,
+      "checks": {
+        "TX-14-01": "OK",
+        "TX-14-02": "OK",
+        "TX-14-03": "OK",
+        "TX-14-04": "OK",
+        "TX-14-05": "OK",
+        "TX-14-06": "OK",
+        "TX-14-07": "OK"
+      }
+    },
+    {
       "id": "TS-01",
       "kind": "auto",
       "feature": "StoryEvent",
       "title": "Story A Cold Sword: A0-A5",
       "result": "OK",
-      "lastRun": "2026-12-01T14:13:50",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-123946",
+      "lastRun": "2026-12-04T14:22:14",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-140126",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4853,8 +4999,8 @@
       "feature": "StoryEvent",
       "title": "Story B Old Huang's Debt: B0-B5",
       "result": "OK",
-      "lastRun": "2026-12-01T14:13:50",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-123946",
+      "lastRun": "2026-12-04T11:26:20",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-110953",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4873,8 +5019,8 @@
       "feature": "StoryEvent",
       "title": "Story C Exploding Furnace: C0-C4 (opens line E)",
       "result": "OK",
-      "lastRun": "2026-12-01T14:13:50",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-123946",
+      "lastRun": "2026-12-04T10:31:58",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-100538",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4893,8 +5039,8 @@
       "feature": "StoryEvent",
       "title": "Story D Sworn Brothers: D0-D4",
       "result": "OK",
-      "lastRun": "2026-12-01T14:13:50",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-123946",
+      "lastRun": "2026-12-04T14:22:14",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-140126",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4941,8 +5087,8 @@
       "feature": "StoryEvent",
       "title": "Story F Red Lotus: F1-F4 (allies of the good endings join, then are dismissed)",
       "result": "OK",
-      "lastRun": "2026-12-01T14:13:50",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-123946",
+      "lastRun": "2026-12-04T11:26:20",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-110953",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4953,7 +5099,11 @@
         "TS-06-05": "OK",
         "TS-06-06": "OK",
         "TS-06-07": "OK",
-        "TS-06-08": "OK"
+        "TS-06-08": "OK",
+        "TS-06-09": "OK",
+        "TS-06-10": "OK",
+        "TS-06-11": "OK",
+        "TS-06-12": "OK"
       }
     },
     {
@@ -4982,8 +5132,8 @@
       "feature": "StoryEvent",
       "title": "Story H Roadside Inn: H0-H5, the wedding, the fire, her son, her last years",
       "result": "OK",
-      "lastRun": "2026-12-01T14:13:50",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-123946",
+      "lastRun": "2026-12-04T10:31:58",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-100538",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5004,8 +5154,8 @@
       "feature": "StoryEvent",
       "title": "Story I Sealed Tomb: the map, the halls, Gu's betrayal, the tomb owner",
       "result": "OK",
-      "lastRun": "2026-12-01T14:13:50",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-123946",
+      "lastRun": "2026-12-04T14:22:14",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-140126",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5024,8 +5174,8 @@
       "feature": "StoryEvent",
       "title": "Story J Cursed Disciple: the execution ground, 3 lessons, the hunters, the last duel",
       "result": "OK",
-      "lastRun": "2026-12-01T14:13:50",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-123946",
+      "lastRun": "2026-12-04T11:26:20",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-110953",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5036,7 +5186,8 @@
         "TS-10-05": "OK",
         "TS-10-06": "OK",
         "TS-10-07": "OK",
-        "TS-10-08": "OK"
+        "TS-10-08": "OK",
+        "TS-10-09": "OK"
       }
     },
     {
@@ -5045,8 +5196,8 @@
       "feature": "StoryEvent",
       "title": "Story K Thunder Remnant: the voice, the platform, his descendants, the second tribulation",
       "result": "OK",
-      "lastRun": "2026-12-01T14:13:50",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-123946",
+      "lastRun": "2026-12-04T14:22:14",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-140126",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5056,7 +5207,9 @@
         "TS-11-04": "OK",
         "TS-11-05": "OK",
         "TS-11-06": "OK",
-        "TS-11-07": "OK"
+        "TS-11-07": "OK",
+        "TS-11-08": "OK",
+        "TS-11-09": "OK"
       }
     },
     {
@@ -5065,8 +5218,8 @@
       "feature": "StoryEvent",
       "title": "Story L Heart Demon: dreams of the other lines, the mirror lake, the copy, clear heart",
       "result": "OK",
-      "lastRun": "2026-12-01T14:13:50",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-123946",
+      "lastRun": "2026-12-04T11:26:20",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-110953",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5107,8 +5260,8 @@
       "feature": "StoryEvent",
       "title": "Story N House on the Old Street",
       "result": "OK",
-      "lastRun": "2026-12-01T14:13:50",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-123946",
+      "lastRun": "2026-12-04T12:34:47",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-121649",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5119,7 +5272,8 @@
         "TS-14-05": "OK",
         "TS-14-06": "OK",
         "TS-14-07": "OK",
-        "TS-14-08": "OK"
+        "TS-14-08": "OK",
+        "TS-14-09": "OK"
       }
     },
     {
@@ -5213,8 +5367,8 @@
       "feature": "StoryEvent",
       "title": "Story S The Medicine King's Testament",
       "result": "OK",
-      "lastRun": "2026-12-01T14:13:50",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261201-123946",
+      "lastRun": "2026-12-04T10:31:58",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261204-100538",
       "tester": "autotest",
       "note": null,
       "checks": {

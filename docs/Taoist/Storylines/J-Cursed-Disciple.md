@@ -39,6 +39,10 @@ Voice of `{J}`: silent at first, then fierce; mirrors how he is raised (`mercy`,
 2. **{J}:** "You never asked what I wanted to be. …I wanted to be like you. Annoying, isn't it?"
 3. → Ending.
 
+6.6.0: raised mostly to be free (freedom the most taught), he asks the player in J4 ("Refuse it" / "Take it": he masters
+it, +20 % attack / "Your choice": strength over mercy → demon); "Let it burn out" costs the town 10 % of its budget; the
+hunters lost: they come back 6 months later; a Righteous Disciple joins the team.
+
 ## Endings J
 - **Righteous Disciple**: joins your team for free; a preferred heir option.
 - **Demon Disciple**: he leaves for the demonic path; a recurring enemy, boss of a town war. *"Thank you, master. For everything."*

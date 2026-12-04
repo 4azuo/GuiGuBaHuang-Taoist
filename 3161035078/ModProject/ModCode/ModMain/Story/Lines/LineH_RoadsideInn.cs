@@ -82,6 +82,9 @@ namespace MOD_nE7UL2.Story
                 // ---- H2 The fire (25 years; 2 years)
                 case 201:
                     if (!Gate(s, 25, 0)) return;
+                    // "my husband... he was in the way": the bandits killed him
+                    var husband = U(s, "R");
+                    if (husband != null && !husband.isDie && !husband.IsPlayer()) husband.Die();
                     var rebuild = EncounterEvent.Cost(10);
                     Tell(s, "H2_1", new[] { "H2_1_o1", "H2_1_o2", "H2_1_o3" }, i =>
                     {

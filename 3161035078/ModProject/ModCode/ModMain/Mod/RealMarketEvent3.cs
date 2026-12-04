@@ -44,8 +44,9 @@ namespace MOD_nE7UL2.Mod
         /// <summary>A trade through the anonymous part of the market: an anonymous listing or the VIP market.</summary>
         public static bool IsAnonymousTrade(MarketItem item) => item == null || item.IsHidden || IsOpenVipMarket;
 
-        /// <summary>The merchant guild stands between the two (an anonymous listing, hidden NPC info on): nobody seen.</summary>
-        public static bool Veiled(MarketItem item) => item != null && item.IsHidden && NpcConcealEvent.Enabled;
+        /// <summary>The merchant guild stands between the two (an anonymous listing, with the hidden NPC info on or off):
+        /// nobody seen, no relation toward the anonymous seller.</summary>
+        public static bool Veiled(MarketItem item) => item != null && item.IsHidden;
 
         /// <summary>
         /// The name of the other one of a trade as the player knows it: "Unknown cultivator" through the merchant guild
@@ -467,7 +468,8 @@ namespace MOD_nE7UL2.Mod
             var dealPropInfo = item.GetPropInfo();
             if (seller == null || buyer == null || item == null || dealPropInfo == null)
                 return;
-            buyer.data.unitData.relationData.AddHate(seller.GetUnitId(), dealPropInfo.grade * 10);
+            // the buyer of an anonymous listing does not know whom to hate (the seller still knows the buyer)
+            if (!Veiled(item)) buyer.data.unitData.relationData.AddHate(seller.GetUnitId(), dealPropInfo.grade * 10);
             if (seller.IsPlayer() || buyer.IsPlayer())
                 MarketDrama(item, "other500020080", buyer, seller);
         }
@@ -481,7 +483,7 @@ namespace MOD_nE7UL2.Mod
             var dealPropInfo = item.GetPropInfo();
             if (seller == null || buyer == null || item == null || dealPropInfo == null)
                 return;
-            buyer.data.unitData.relationData.AddHate(seller.GetUnitId(), dealPropInfo.grade * 10);
+            if (!Veiled(item)) buyer.data.unitData.relationData.AddHate(seller.GetUnitId(), dealPropInfo.grade * 10);
             if (seller.IsPlayer() || buyer.IsPlayer())
                 MarketDrama(item, "other500020081", buyer, seller);
         }
@@ -537,7 +539,7 @@ namespace MOD_nE7UL2.Mod
             if (seller == null || buyer == null || item == null || dealPropInfo == null)
                 return;
             seller.data.unitData.relationData.AddIntim(buyer.GetUnitId(), dealPropInfo.grade * 5);
-            buyer.data.unitData.relationData.AddIntim(seller.GetUnitId(), dealPropInfo.grade * 5);
+            if (!Veiled(item)) buyer.data.unitData.relationData.AddIntim(seller.GetUnitId(), dealPropInfo.grade * 5);
             if (seller.IsPlayer() || buyer.IsPlayer())
             {
                 MarketDrama(item, "other500020079", seller, buyer);
@@ -1598,15 +1600,6 @@ namespace MOD_nE7UL2.Mod
                 IsOpenRegister = false;
             }));
 
-            // Thêm text hướng dẫn
-            //uiCover.AddText(uiCover.MidCol, uiCover.MidRow + 12, GameTool.LS("other500020097")).Align(TextAnchor.MiddleCenter) // "Anonymous fee = 10% of selling price"
-            //    .SetWork(new UIItemWork
-            //    {
-            //        UpdateAct = x =>
-            //        {
-            //            x.Active(hiddenToggle.Get().Parse<bool>());
-            //        }
-            //    });
 
             uiCover.IsAutoUpdate = true;
             ui.UpdateUI();

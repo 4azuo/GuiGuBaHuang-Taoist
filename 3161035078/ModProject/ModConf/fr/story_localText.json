@@ -4033,5 +4033,105 @@
 		"id": -1000007806,
 		"key": "story_end_S_Fragment",
 		"en|ch|tc|kr": "Une page blanche"
+	},
+	{
+		"id": "-1000007816",
+		"key": "story_F3_foe_o1",
+		"en|ch|tc|kr": "Se battre"
+	},
+	{
+		"id": "-1000007807",
+		"key": "story_endB_Tribute",
+		"en|ch|tc|kr": "{H} compte chaque printemps les pièces pour le Lotus Rouge, les mains tremblantes. « {0} ans de honte, et {T} tient toujours debout. Un marchand connaît le prix de tout — même de la paix. »"
+	},
+	{
+		"id": "-1000007808",
+		"key": "story_end_B_Tribute",
+		"en|ch|tc|kr": "Paix achetée"
+	},
+	{
+		"id": "-1000007809",
+		"key": "story_F2_W",
+		"en|ch|tc|kr": "« Une bataille que tu pourrais perdre ? Je ne la manquerais pour rien, rival. »"
+	},
+	{
+		"id": "-1000007810",
+		"key": "story_F2_J",
+		"en|ch|tc|kr": "« À vos côtés, Maître. Comme toujours. »"
+	},
+	{
+		"id": "-1000007811",
+		"key": "story_F2_B",
+		"en|ch|tc|kr": "« Ce qui te frappe me frappe aussi. Allons-y, frère. »"
+	},
+	{
+		"id": "-1000007812",
+		"key": "story_F3_foe_A",
+		"en|ch|tc|kr": "{A} se tient aux côtés de la Dame, son épée désormais noire.\n{A} : « Tu m'as abandonnée une fois. Maintenant, je ne te laisse rien. »"
+	},
+	{
+		"id": "-1000007813",
+		"key": "story_F3_foe_Y",
+		"en|ch|tc|kr": "{Y} s'avance en robe rouge.\n{Y} : « Personne n'est venu pour moi. Elle, si. Tu te souviens ? »"
+	},
+	{
+		"id": "-1000007814",
+		"key": "story_F3_foe_C",
+		"en|ch|tc|kr": "{C} gratte un unique accord brisé.\n{C} : « J'ai dit qu'on se reverrait sur le champ de bataille. Je tiens mes vers. »"
+	},
+	{
+		"id": "-1000007815",
+		"key": "story_F3_foe_J",
+		"en|ch|tc|kr": "{J} attend dans l'escalier, la marque sur la moitié du visage.\n{J} : « Maître. Montrez-moi qui avait raison. »"
+	},
+	{
+		"id": "-1000007817",
+		"key": "story_need_L_accept",
+		"en|ch|tc|kr": "Le démon ne fait que rire : un cœur qui nie ses regrets ne peut l'accepter. (regrets acceptés au lac : {0} / {1})"
+	},
+	{
+		"id": "-1000007818",
+		"key": "story_K2_1_o3",
+		"en|ch|tc|kr": "Leur montrer les mots de la plateforme"
+	},
+	{
+		"id": "-1000007819",
+		"key": "story_K2_words",
+		"en|ch|tc|kr": "Tu récites les mots gravés dans la plateforme : « J'ai grimpé seul. » Les prêtres se taisent, puis s'agenouillent, un à un. Ils partent sans un mot."
+	},
+	{
+		"id": "-1000007820",
+		"key": "story_K3_1_o3",
+		"en|ch|tc|kr": "« Bien sûr. Prends mon corps. » (un mensonge)"
+	},
+	{
+		"id": "-1000007821",
+		"key": "story_endK_SecondChance_lie",
+		"en|ch|tc|kr": "La foudre se replie en une seule étincelle — et l'étincelle se souvient de la porte que tu n'as jamais voulu ouvrir. Quelque part, un enfant aux yeux gris d'orage naît en colère."
+	},
+	{
+		"id": "-1000007822",
+		"key": "story_J4_ask",
+		"en|ch|tc|kr": "{J} franchit un palier. La voix du démon lui offre tout. Il se tourne vers toi, pas vers elle.\n{J} : « Vous m'avez appris que je suis libre. Alors je vous le demande, Maître. Que feriez-vous ? »"
+	},
+	{
+		"id": "-1000007823",
+		"key": "story_J4_ask_o1",
+		"en|ch|tc|kr": "« Refuse-le. »"
+	},
+	{
+		"id": "-1000007824",
+		"key": "story_J4_ask_o2",
+		"en|ch|tc|kr": "« Prends-le. Tu es plus fort que lui. »"
+	},
+	{
+		"id": "-1000007825",
+		"key": "story_J4_ask_o3",
+		"en|ch|tc|kr": "« C'est ton choix. »"
+	},
+	{
+		"id": "-1000007826",
+		"key": "story_J4_mastered",
+		"en|ch|tc|kr": "{J} prend le pouvoir — et le maîtrise comme un cheval sauvage. La marque pâlit en une fine ligne noire.\n{J} : « À moi, maintenant. Pas à lui. »"
 	}
 ]

@@ -1133,5 +1133,95 @@
 		"id": "-1000015317",
 		"key": "elder_hunts_line",
 		"en|ch|tc|kr": "{0} tháng, đẩy lui {1}, tử trận {2}, {3:0.0}%/tháng, {4} kẻ truy sát ở gần"
+	},
+	{
+		"id": "-1000015320",
+		"key": "estate_row_district_fx",
+		"en|ch|tc|kr": "Khu phố"
+	},
+	{
+		"id": "-1000015321",
+		"key": "estate_fx_M",
+		"en|ch|tc|kr": "+ tiền thuê cửa hàng {0:0}% tiền thuế · - trộm {1:0.#}% mỗi tháng (−{2:0.#}% linh thạch)"
+	},
+	{
+		"id": "-1000015322",
+		"key": "estate_fx_N",
+		"en|ch|tc|kr": "+ danh vọng {0} mỗi tháng mỗi cấp nhà, quà {1:0.#}% mỗi tháng · - nợ thuế một tháng: −{2} danh vọng mỗi cấp"
+	},
+	{
+		"id": "-1000015323",
+		"key": "estate_fx_R",
+		"en|ch|tc|kr": "+ chi phí gia đình −{0:0}%, hàng xóm {1:0.#}% mỗi tháng (tâm trạng, thảo dược) · thuế thường"
+	},
+	{
+		"id": "-1000015324",
+		"key": "estate_fx_C",
+		"en|ch|tc|kr": "+ kinh nghiệm nghề {0:0.#}% của phẩm mỗi tháng mỗi cấp · - hỏa hoạn {1:0.#}% mỗi tháng (một phòng −1 cấp)"
+	},
+	{
+		"id": "-1000015325",
+		"key": "estate_fx_O",
+		"en|ch|tc|kr": "+ rẻ nhất, tĩnh thất +{0:0}% kinh nghiệm · - cướp phá {1:0.#}% mỗi tháng (thảo dược vườn, −{2:0.#}% linh thạch)"
+	},
+	{
+		"id": "-1000015326",
+		"key": "log_estate_rent",
+		"en|ch|tc|kr": "{0}: cửa hàng trong nhà ngươi trả {1:#,##0} linh thạch tiền thuê."
+	},
+	{
+		"id": "-1000015327",
+		"key": "log_estate_theft",
+		"en|ch|tc|kr": "{0}: kẻ trộm ở chợ lấy mất {1:#,##0} linh thạch của ngươi."
+	},
+	{
+		"id": "-1000015328",
+		"key": "log_estate_noble_gift",
+		"en|ch|tc|kr": "{0}: một gia tộc quý tộc trong khu gửi quà: {1}."
+	},
+	{
+		"id": "-1000015329",
+		"key": "log_estate_noble_shame",
+		"en|ch|tc|kr": "{0}: khu quý tộc bàn tán về khoản thuế ngươi còn nợ (danh vọng −{1})."
+	},
+	{
+		"id": "-1000015330",
+		"key": "log_estate_neighbours",
+		"en|ch|tc|kr": "{0}: hàng xóm mang đến một bữa ăn và {1}."
+	},
+	{
+		"id": "-1000015331",
+		"key": "log_estate_fire",
+		"en|ch|tc|kr": "{0}: xưởng bên cạnh cháy làm hư hại {1} của ngươi (−1 cấp)."
+	},
+	{
+		"id": "-1000015332",
+		"key": "log_estate_raid",
+		"en|ch|tc|kr": "{0}: cướp tràn vào ngoại thành: mất {1:#,##0} linh thạch và {2} cây thảo dược trong vườn."
+	},
+	{
+		"id": "-1000015333",
+		"key": "estate_building",
+		"en|ch|tc|kr": "Đang xây {0}: còn {1} tháng"
+	},
+	{
+		"id": "-1000015334",
+		"key": "estate_building_label",
+		"en|ch|tc|kr": "Đang xây · {0} th"
+	},
+	{
+		"id": "-1000015335",
+		"key": "estate_row_building",
+		"en|ch|tc|kr": "Đang xây"
+	},
+	{
+		"id": "-1000015336",
+		"key": "log_estate_building",
+		"en|ch|tc|kr": "{0}: bắt đầu xây {1} ({2:#,##0} linh thạch, {3} tháng)."
+	},
+	{
+		"id": "-1000015337",
+		"key": "log_estate_built",
+		"en|ch|tc|kr": "{0}: {1} của ngươi đã xây xong."
 	}
 ]

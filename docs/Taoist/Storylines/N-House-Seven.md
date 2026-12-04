@@ -37,8 +37,12 @@ Voice of `{N}`: a mortal widow, plain and warm, a little afraid of cultivators.
 
 ## Effects of the endings
 
-- **Manor** (the street bought out in N2): an artifact of grade +1; the neighbours leave.
-- **Home** (2 of: the street protected, the bandits beaten, the gate held / the wall paid; not absent): merit, a herb every year.
+- **Manor** (the street bought out in N2): an artifact of grade +1; the neighbours leave. The estate (6.6.0): the house in {T}
+  below a manor becomes a manor for free, taking the plots of the street (`EstateEvent.GrantLevel`, as far as there is
+  room); a manor or an immortal palace already: its herb garden +1 level (a free room slot or the garden there); else
+  (no room, no house, the garden at its top) the land of the street in spirit stones (3 x its land price).
+- **Home** (2 of: the street protected, the bandits beaten, the gate held / the wall paid; not absent): merit, a herb every year;
+  the street pays half of the player's house tax in {T} (6.6.0, `HouseTaxRate`).
 - **Empty**: nothing; the street empties.
 
 Opens when the player owns a house (EstateEvent). The wall money goes to the town budget.

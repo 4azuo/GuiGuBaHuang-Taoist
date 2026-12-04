@@ -1763,5 +1763,95 @@
 		"id": "-1000006396",
 		"key": "wanted_intel_location_need_name",
 		"en|ch|tc|kr": "Vu en dernier : achetez d'abord son nom"
+	},
+	{
+		"id": "-1000006397",
+		"key": "log_story_lost",
+		"en|ch|tc|kr": "L'histoire « {0} » s'est terminée trop tôt : {1} n'est plus."
+	},
+	{
+		"id": "-1000006398",
+		"key": "log_story_lost_anon",
+		"en|ch|tc|kr": "L'histoire « {0} » s'est terminée trop tôt : l'un de ses personnages n'est plus."
+	},
+	{
+		"id": "-1000006399",
+		"key": "skip_stop",
+		"en|ch|tc|kr": "Arrêter"
+	},
+	{
+		"id": "-1000006400",
+		"key": "secl_stopped",
+		"en|ch|tc|kr": "Tu es sorti de ta retraite après {0} mois, de ta propre volonté."
+	},
+	{
+		"id": "-1000006401",
+		"key": "coma_text",
+		"en|ch|tc|kr": "Ton corps lâche. Tu restes inconscient {0} mois, à demi enseveli là où tu es tombé ; ta cultivation tient."
+	},
+	{
+		"id": "-1000006402",
+		"key": "coma_robbed",
+		"en|ch|tc|kr": "Quelqu'un a vidé ta bourse pendant ton sommeil : {0:#,##0} pierres spirituelles envolées."
+	},
+	{
+		"id": "-1000006403",
+		"key": "coma_o1",
+		"en|ch|tc|kr": "Se réveiller"
+	},
+	{
+		"id": "-1000006404",
+		"key": "log_coma",
+		"en|ch|tc|kr": "Vaincu : {0} mois de coma, la cultivation préservée."
+	},
+	{
+		"id": "-1000006405",
+		"key": "log_coma_robbed",
+		"en|ch|tc|kr": "Vaincu : {0} mois de coma, la cultivation préservée ; {1:#,##0} pierres spirituelles volées."
+	},
+	{
+		"id": "-1000006406",
+		"key": "log_story_bounty",
+		"en|ch|tc|kr": "Histoire « {0} » : {1} a mis ta tête à prix."
+	},
+	{
+		"id": "-1000006407",
+		"key": "log_story_guided",
+		"en|ch|tc|kr": "Le guide du vestige du tonnerre : cette épreuve de la foudre a frappé plus doucement."
+	},
+	{
+		"id": "-1000006408",
+		"key": "log_story_reborn",
+		"en|ch|tc|kr": "Le vestige du tonnerre renaît : {0}, un ami."
+	},
+	{
+		"id": "-1000006409",
+		"key": "log_story_reborn_enemy",
+		"en|ch|tc|kr": "Le vestige du tonnerre renaît : {0}, qui se souvient de ton mensonge."
+	},
+	{
+		"id": "-1000006410",
+		"key": "log_story_avenge",
+		"en|ch|tc|kr": "{0} a juré vengeance : une prime sur {1}, qui t'a abattu."
+	},
+	{
+		"id": "-1000006411",
+		"key": "log_story_manor",
+		"en|ch|tc|kr": "{0} : la vieille rue rasée, ta maison est désormais un(e) {1}."
+	},
+	{
+		"id": "-1000006412",
+		"key": "log_story_manor_garden",
+		"en|ch|tc|kr": "{0} : le domaine de ton manoir s'étend sur la vieille rue : jardin d'herbes niveau {1}."
+	},
+	{
+		"id": "-1000006413",
+		"key": "log_story_manor_stones",
+		"en|ch|tc|kr": "{0} : le terrain de la vieille rue vendu pour toi : {1:#,##0} pierres spirituelles."
+	},
+	{
+		"id": "-1000006414",
+		"key": "log_story_street_tax",
+		"en|ch|tc|kr": "{0} : la vieille rue paie {1} % de ton impôt de maison."
 	}
 ]

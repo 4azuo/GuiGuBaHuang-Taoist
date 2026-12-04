@@ -302,7 +302,7 @@
 	{
 		"id": -1000001060,
 		"key": "smcfgs060",
-		"en|ch|tc|kr": "(Die Zeit zur Heilung wird auf den nächsten Monat verschoben.)"
+		"en|ch|tc|kr": "(Gespeichert nach der Heilung: das Koma oder ein Monat)"
 	},
 	{
 		"id": -1000001101,
@@ -988,5 +988,15 @@
 		"id": -1000001247,
 		"key": "smcfgs247",
 		"en|ch|tc|kr": "(Märkte nur bis 2 Gebiete. Aus: ~+3% Monatszeit, RAM +3%)"
+	},
+	{
+		"id": "-1000001248",
+		"key": "smcfgs248",
+		"en|ch|tc|kr": "Koma beim Tod im Kampf"
+	},
+	{
+		"id": "-1000001249",
+		"key": "smcfgs249",
+		"en|ch|tc|kr": "EP-Verlust beim Tod im Kampf"
 	}
 ]

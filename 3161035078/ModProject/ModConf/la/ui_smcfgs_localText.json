@@ -302,7 +302,7 @@
 	{
 		"id": -1000001060,
 		"key": "smcfgs060",
-		"en|ch|tc|kr": "(Tempus skip erit proximo mense ad sanitatem)"
+		"en|ch|tc|kr": "(Servatur post sanationem: coma aut mensis)"
 	},
 	{
 		"id": -1000001101,
@@ -988,5 +988,15 @@
 		"id": -1000001247,
 		"key": "smcfgs247",
 		"en|ch|tc|kr": "(Fora solum intra 2 regiones. Clausum: ~+3% temporis mensis, RAM +3%)"
+	},
+	{
+		"id": "-1000001248",
+		"key": "smcfgs248",
+		"en|ch|tc|kr": "Coma si in proelio occisus"
+	},
+	{
+		"id": "-1000001249",
+		"key": "smcfgs249",
+		"en|ch|tc|kr": "Peritia amissa si occisus"
 	}
 ]

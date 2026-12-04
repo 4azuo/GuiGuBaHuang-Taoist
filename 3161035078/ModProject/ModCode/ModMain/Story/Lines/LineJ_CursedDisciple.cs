@@ -25,6 +25,9 @@ namespace MOD_nE7UL2.Story
 
         public override void OnCast(StoryState s) => U(s, "J")?.SetUnitPos(Player.GetUnitPos());
 
+        /// <summary>% of the town's budget burned when the black fire is left to burn out (J2).</summary>
+        public const int BURN_SHARE = 10;
+
         public override int TimeLimit(int act) => act == 2 ? 12 : act == 3 ? 24 : 0;
 
         /// <summary>The inn of line H stands: a place to hide him.</summary>
@@ -70,7 +73,14 @@ namespace MOD_nE7UL2.Story
                         if (i == 0) { if (!Require(s, TakeItem(x => x.IsPill() != null, 1), "no_pill", null)) return; s.Set("suppressed"); Act(s, 3, 12); }
                         else if (i == 1) Spar(s, U(s, "J"), "J2_fight");
                         else if (i == 3) { s.Set("inn"); Act(s, 3, 12); }
-                        else { Count(s, "strength"); Act(s, 3, 12); }
+                        else
+                        {
+                            // the black fire burns out on its own: the market of the town pays for it (a tenth of its budget)
+                            Count(s, "strength");
+                            var town = PlayerTown();
+                            if (town != null) MapBuildPropertyEvent.AddBuildProperty(town, -MapBuildPropertyEvent.GetBuildProperty(town) * BURN_SHARE / 100);
+                            Act(s, 3, 12);
+                        }
                     });
                     break;
 
@@ -84,6 +94,17 @@ namespace MOD_nE7UL2.Story
 
                 // ---- J4 The heart of the boy: the lessons decide
                 case 401:
+                    // raised to be free (freedom the most taught): he asks his master
+                    if (s.Flag("freedom") > s.Flag("mercy") && s.Flag("freedom") >= s.Flag("strength"))
+                    {
+                        Say(s, "J", "J4_ask", new[] { "J4_ask_o1", "J4_ask_o2", "J4_ask_o3" }, i =>
+                        {
+                            if (i == 1) { s.Set("mastered"); Say(s, "J", "J4_mastered", null, _ => Act(s, 5, 6)); }
+                            else if (i == 2 && s.Flag("strength") > s.Flag("mercy")) { s.Set("demon"); Say(s, "J", "J4_demon", null, _ => Act(s, 5, 6)); }
+                            else Say(s, "J", "J4_1", null, _ => Act(s, 5, 6));
+                        });
+                        return;
+                    }
                     var demon = s.Flag("strength") > s.Flag("mercy") + s.Flag("freedom");
                     if (demon) s.Set("demon");
                     Say(s, "J", demon ? "J4_demon" : "J4_1", null, _ => Act(s, 5, 6));
@@ -108,13 +129,24 @@ namespace MOD_nE7UL2.Story
             switch (tag)
             {
                 case "J0_save": if (won) Next(s); else Close(s, "lost"); break;
+                // the hunters lost: they withdraw to come back stronger (the boy stays hidden meanwhile)
+                case "J3_hunters": if (won) Next(s); else Wait(s, 6); break;
                 case "J2_fight": Count(s, "mercy"); Act(s, 3, 12); break;
                 case "J5_master":
                 case "J5_duel":
                     if (s.Has("demon") && !(tag == "J5_duel" && won))
                         Say(s, "J", "endJ_Demon", null, _ => End(s, "J_Demon"));
                     else
-                        Say(s, "J", "endJ_Righteous", null, _ => { AddIntim(s, "J", 300); End(s, "J_Righteous"); });
+                        Say(s, "J", "endJ_Righteous", null, _ =>
+                        {
+                            AddIntim(s, "J", 300);
+                            // he walks beside his master: a member of the team, never paid
+                            var j = U(s, "J");
+                            if (j != null && !j.isDie && !HirePeopleEvent.IsHired(j)) HirePeopleEvent.Hire(Player, j);
+                            // mastered the demon's power: stronger
+                            if (s.Has("mastered") && j != null) j.AddProperty<int>(UnitPropertyEnum.Attack, j.GetProperty<int>(UnitPropertyEnum.Attack) / 5);
+                            End(s, "J_Righteous");
+                        });
                     break;
                 default: Next(s); break;
             }

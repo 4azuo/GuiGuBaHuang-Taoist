@@ -8,6 +8,7 @@ Mods for Gui Gu Ba Huang (鬼谷八荒), C# (.NET Framework 4.7.2) + MelonLoader
 - **3161035078** - Taoist mod (uses ModLib, also the reference example mod)
 - **GuiGuBaHuang-ModCreator** - WPF tool for creating/editing mod projects (submodule; development on hold indefinitely)
 - **GuiGuBaHuang-DaoOfCreation** - Dao of Creation mod (private submodule, may be absent): source for reference and for the optional Taoist features that only run when both mods are used; Taoist must build and run without it. `update = none` in `.gitmodules`: clones and CI skip it; with access: `git submodule update --init --checkout GuiGuBaHuang-DaoOfCreation`
+- **GuiGuBaHuang-MyriadRaces** - Myriad Races mod (private submodule, may be absent; mod id `tzPClH`, project `3849553033`): the races, a user of `TaoistApi` (`Helper/TaoistApi.cs`, its battle stats) and of DocApi; Taoist must build and run without it. `update = none` as Dao of Creation: `git submodule update --init --checkout GuiGuBaHuang-MyriadRaces`
 
 ## Structure
 

@@ -51,6 +51,8 @@
     <Compile Include="Helper\Pursuit.cs" />
     <Compile Include="Helper\InfoPanel.cs" />
     <Compile Include="Helper\QuickFeatures.cs" />
+    <Compile Include="Helper\StatBonus.cs" />
+    <Compile Include="Helper\TaoistApi.cs" />
     <Compile Include="Helper\TaoistStats.cs" />
     <Compile Include="Helper\DocHelper.cs" />
     <Compile Include="Helper\TaoistWindows.cs" />
@@ -108,6 +110,7 @@
     <Compile Include="Mod\EstateEvent.Map.cs" />
     <Compile Include="Mod\EstateEvent.Mortal.cs" />
     <Compile Include="Mod\EstateEvent.Rooms.cs" />
+    <Compile Include="Mod\EstateEvent.Districts.cs" />
     <Compile Include="Mod\RealMarketEvent3.cs" />
     <Compile Include="Mod\SliceLifeQuestEvent.cs" />
     <Compile Include="Mod\ChallengeQuestEvent.cs" />
@@ -220,6 +223,7 @@
     <Compile Include="AutoTest\Scenarios\Town\TG105_IntelCommission.cs" />
     <Compile Include="AutoTest\Scenarios\UI\TG106_QuickPanel.cs" />
     <Compile Include="AutoTest\Scenarios\Battle\TB21_KarmaLeech.cs" />
+    <Compile Include="AutoTest\Scenarios\Battle\TB22_DefeatPenaltyExp.cs" />
     <Compile Include="AutoTest\Scenarios\Story\TG55_Encounters.cs" />
     <Compile Include="AutoTest\Scenarios\Story\TG56_DramaTexts.cs" />
     <Compile Include="AutoTest\Scenarios\Story\TS_Storylines.cs" />
@@ -300,6 +304,7 @@
     <Compile Include="AutoTest\Scenarios\Tool\TI12_BugsplatProbe.cs" />
     <Compile Include="AutoTest\Scenarios\Tool\TI06_MonthlyBench.cs" />
     <Compile Include="AutoTest\Scenarios\Core\TG101_PerfEquivalence.cs" />
+    <Compile Include="AutoTest\Scenarios\Core\TG109_TaoistApi.cs" />
     <Compile Include="AutoTest\Scenarios\Town\TG102_TownLaw.cs" />
     <Compile Include="AutoTest\Scenarios\Unit\TG95_NpcConceal.cs" />
     <Compile Include="AutoTest\Scenarios\Unit\TG96_NpcConcealTiers.cs" />
@@ -313,6 +318,7 @@
     <Compile Include="AutoTest\Scenarios\Time\TX11_HeavenVeiling.cs" />
     <Compile Include="AutoTest\Scenarios\Time\TX12_SaveResultAware.cs" />
     <Compile Include="AutoTest\Scenarios\Time\TX13_SeclusionSaveMatrix.cs" />
+    <Compile Include="AutoTest\Scenarios\Time\TX14_SeclusionStop.cs" />
     <Compile Include="AutoTest\NpcConcealTestHelper.cs" />
     <Compile Include="AutoTest\PerfProbe.cs" />
     <Compile Include="AutoTest\Scenarios\Title\TP02_Performance.cs" />
@@ -327,6 +333,8 @@
     <Compile Include="AutoTest\Scenarios\Unit\TG68_BodyLevels.cs" />
     <Compile Include="AutoTest\Scenarios\Town\TG63_Estate.cs" />
     <Compile Include="AutoTest\Scenarios\Town\TG64_HouseRooms.cs" />
+    <Compile Include="AutoTest\Scenarios\Town\TG107_DistrictEffects.cs" />
+    <Compile Include="AutoTest\Scenarios\Town\TG108_HouseBuilding.cs" />
     <Compile Include="AutoTest\Scenarios\Town\TG66_SpiritNotes.cs" />
     <Compile Include="AutoTest\Scenarios\Town\TG67_TownMapStyles.cs" />
     <Compile Include="AutoTest\Scenarios\Town\TG69_CityMaster.cs" />

@@ -181,7 +181,15 @@ namespace MOD_nE7UL2.Story
                 if (s.Has("dead_" + role)) continue;
                 s.Set("dead_" + role);
                 DebugHelper.WriteLine($"Story {s.Id}: role {role} died");
+                var wasOpen = s.Open;
                 line.OnRoleDead(s, role);
+                // closed without an ending by the death: the player learns why in the Taoist log
+                if (wasOpen && s.Closed && s.Ending == null)
+                {
+                    var name = u?.GetName();
+                    if (string.IsNullOrEmpty(name)) TaoistLogEvent.Log("log_story_lost_anon", StoryLine.T(s, "name_" + s.Id));
+                    else TaoistLogEvent.Log("log_story_lost", StoryLine.T(s, "name_" + s.Id), name);
+                }
                 return true;
             }
             return false;

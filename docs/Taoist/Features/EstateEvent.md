@@ -149,6 +149,29 @@ wide, alleys a quarter), the rest of the cell is ground.
 | [MapBuildPropertyEvent](MapBuildPropertyEvent.md) `OnOpenUIEnd(Town)` | no entry tax (`CheckIn`) in a town where the player has a house |
 | [UIEvent](UIEvent.md) town window | the tax button reads "Tax: free (your house)" |
 
+## Building time (6.6.0)
+
+An upgrade (player or NPC) pays and takes the plots at once, but the new house takes `BuildMonths` (config, by the level
+built: tiled 1, courtyard 2, mansion 3, manor 6, immortal palace 12) to build: `BuildTo` / `BuildLeft` of the plot, the
+old level stays (its rooms, tax, picture) meanwhile, no second upgrade (`BuildResult.Building`). `MonthTown` counts the
+months (`BuildStep`); done: the new level, log `log_estate_built`. The town map draws the old house faded under
+scaffolding (`Scaffold`: poles, planks and cross braces of thin bars) with "Building · n mo"; the house window the same and
+"Building a {house}: n months left" instead of the upgrade button; the plot window a row. TG-108.
+
+## District effects (`EstateEvent.Districts.cs`, 6.6.0)
+
+Every month, for each house (its main plot) after its tax (`DistrictMonth`, config `DistrictFx`; chances rolled once a month passed):
+
+| District | Gives | Costs |
+|---|---|---|
+| M market | shop rent `MarketIncome` 60 % of the house tax (tax paid; owner NPCs too) | thieves `TheftChance` 4 % a month: `TheftShare` 2 % of the spirit stones (NPCs too) |
+| N noble | reputation `NobleReputation` 2 a house level a month; a gift of a noble family `NobleGiftChance` 3 % (a pill / herb / artifact of the grade) | tax x1.6; a month unpaid: reputation -`NobleShame` 5 a level (player only) |
+| R residential | household upkeep x0.8 (`ResidentialUpkeep`, FamilyFundEvent, any house of the player in R); neighbours `NeighbourChance` 5 %: mood full + a herb of grade 1 | nothing (plain tax x1.0) |
+| C craftsmen | exp of the best craft (rank 1+) `CraftShare` 1 % of the rank's need a house level a month | fire `FireChance` 1 %: a room of the house loses a level (NPCs too) |
+| O outskirts | the cheapest (land and tax x0.5); quiet room exp x1.5 (`QuietBonus`) | raids `RaidChance` 3 %: the herbs of the garden and `RaidShare` 1 % of the stones (NPCs too) |
+
+The plot window and the house window show one line of the district (`DistrictFxText`, `estate_fx_<code>`); Taoist log `log_estate_rent`, `_theft`, `_noble_gift`, `_noble_shame`, `_neighbours`, `_fire`, `_raid`.
+
 ## Windows
 
 - "Plots" button of the town window and of the town management window (which also shows "Mortals: n -> target, mortal
@@ -185,7 +208,7 @@ Taoist log: `log_estate_buy`, `log_estate_upgrade`, `log_estate_unpaid`, `log_es
 
 ## Tests
 
-TG-87 (buy back a mortal house from its window); TG-63 (map, plots, house, taxes), TG-64 (bigger houses on more plots, rooms, palace) (autotests); `FormulaTests.Estate_Formulas`, `Estate_Maps` (60 seeds: size, palace, districts, roads one network, plots near a road), `Estate_Footprints`, `Estate_Config` (unit tests).
+TG-87 (buy back a mortal house from its window); TG-107 (district effects, every chance hit); TG-63 (map, plots, house, taxes), TG-64 (bigger houses on more plots, rooms, palace) (autotests); `FormulaTests.Estate_Formulas`, `Estate_Maps` (60 seeds: size, palace, districts, roads one network, plots near a road), `Estate_Footprints`, `Estate_Config` (unit tests).
 
 ## Map kinds, walls, a town grown into a city (2026-11-20)
 

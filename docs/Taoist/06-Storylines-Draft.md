@@ -18,7 +18,7 @@ the game texts (`GuiGuBaHuang-ModLib/Translate/ai_bridge.py`). Code: `3161035078
 6. Every line has 5-6 acts of at least 3 steps each.
 7. Tone, dialogue, fail branches, the "Peace" ending (A), the secret "Kneel" ending (final battle) and the numbers
    (chances 0.3-1 %, time limits, rewards) are approved.
-8. Still open (not storyline): "coma instead of exp loss" when the player loses a battle.
+8. Decided 2026-12-04 (not storyline): a coma instead of the exp loss when the player is killed in a battle (BattleRewardEventV2, 6.6.0).
 
 ## 1. Casting
 

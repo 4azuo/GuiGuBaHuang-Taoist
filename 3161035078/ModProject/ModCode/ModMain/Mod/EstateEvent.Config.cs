@@ -336,6 +336,9 @@ namespace MOD_nE7UL2.Mod
         public _Population Population { get; set; } = new _Population();
         public _Prices Prices { get; set; } = new _Prices();
         public int MaxUnpaidMonths { get; set; } = 6;
+        /// <summary>Months of building of a house upgrade, by the level built (index 0 unused): the old house stays,
+        /// under scaffolding, until done (6.6.0).</summary>
+        public int[] BuildMonths { get; set; } = { 0, 0, 1, 2, 3, 6, 12 };
 
         /// <summary>The player's house, levels 1-6.</summary>
         public List<_House> Houses { get; set; } = new List<_House>
@@ -373,6 +376,36 @@ namespace MOD_nE7UL2.Mod
                 Sprites = new List<string> { "CommonMapGrid/cunzhuangmaowu1", "CommonMapGrid/chuzhuangmaowu2" } },
         };
 
+        /// <summary>Effects of the district of a house (EstateEvent.Districts.cs): what it gives, what it costs.</summary>
+        public _DistrictFx DistrictFx { get; set; } = new _DistrictFx();
+
+        public class _DistrictFx
+        {
+            /// <summary>Market: shop rent a month = this share of the house tax (the shop on the ground floor).</summary>
+            public float MarketIncome { get; set; } = 0.6f;
+            /// <summary>Market: chance a month of a thief, who takes TheftShare of the owner's spirit stones.</summary>
+            public float TheftChance { get; set; } = 0.04f;
+            public float TheftShare { get; set; } = 0.02f;
+            /// <summary>Noble quarter: reputation a month a house level (the player); lost x NobleShame a month unpaid.</summary>
+            public int NobleReputation { get; set; } = 2;
+            public int NobleShame { get; set; } = 5;
+            /// <summary>Noble quarter: chance a month a noble family sends a gift (an item of the owner's grade).</summary>
+            public float NobleGiftChance { get; set; } = 0.03f;
+            /// <summary>Residential: the household upkeep (FamilyFundEvent) x (1 - this) with a house there.</summary>
+            public float ResidentialUpkeep { get; set; } = 0.2f;
+            /// <summary>Residential: chance a month the neighbours bring a meal or herbs (mood, a herb of grade 1).</summary>
+            public float NeighbourChance { get; set; } = 0.05f;
+            /// <summary>Craftsmen: exp a month a house level of the best craft of the player, share of its rank's need.</summary>
+            public float CraftShare { get; set; } = 0.01f;
+            /// <summary>Craftsmen: chance a month of a fire of the workshops next door (a room loses a level).</summary>
+            public float FireChance { get; set; } = 0.01f;
+            /// <summary>Outskirts: the quiet room gives this much more exp (far from the noise).</summary>
+            public float QuietBonus { get; set; } = 0.5f;
+            /// <summary>Outskirts: chance a month of a raid of bandits / beasts (the herbs of the garden, RaidShare of the stones).</summary>
+            public float RaidChance { get; set; } = 0.03f;
+            public float RaidShare { get; set; } = 0.01f;
+        }
+
         public _Map Map { get; set; } = new _Map();
         public _Rooms Rooms { get; set; } = new _Rooms();
         public _Growth Growth { get; set; } = new _Growth();
@@ -400,6 +433,7 @@ namespace MOD_nE7UL2.Mod
             Prices = Prices ?? d.Prices;
             Map = Map ?? d.Map;
             Rooms = Rooms ?? d.Rooms;
+            DistrictFx = DistrictFx ?? d.DistrictFx;
             Growth = Growth ?? d.Growth;
             Clans = Clans ?? d.Clans;
             if (Clans.StartRelation == null || Clans.StartRelation.Length != 2 || Clans.StartRelation[0] > Clans.StartRelation[1])
@@ -471,6 +505,8 @@ namespace MOD_nE7UL2.Mod
                 if (!Map.Colors.ContainsKey(kv.Key)) Map.Colors[kv.Key] = kv.Value;
             Rooms.MaxLevel = Math.Max(1, Rooms.MaxLevel);
             MaxUnpaidMonths = Math.Max(1, MaxUnpaidMonths);
+            if (BuildMonths == null || BuildMonths.Length != d.BuildMonths.Length) BuildMonths = d.BuildMonths;
+            BuildMonths = BuildMonths.Select(x => Math.Max(0, x)).ToArray();
             Population.MortalTaxDivisor = Math.Max(1, Population.MortalTaxDivisor);
             if (Population.NpcTaxRate == null || Population.NpcTaxRate.Length != 2 || Population.NpcTaxRate[0] > Population.NpcTaxRate[1])
                 Population.NpcTaxRate = d.Population.NpcTaxRate;

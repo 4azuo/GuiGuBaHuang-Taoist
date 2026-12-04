@@ -1133,5 +1133,95 @@
 		"id": "-1000015317",
 		"key": "elder_hunts_line",
 		"en|ch|tc|kr": "{0} mois, repoussées {1}, tombés {2}, {3:0.0} %/mois, {4} chasseurs proches"
+	},
+	{
+		"id": "-1000015320",
+		"key": "estate_row_district_fx",
+		"en|ch|tc|kr": "Quartier"
+	},
+	{
+		"id": "-1000015321",
+		"key": "estate_fx_M",
+		"en|ch|tc|kr": "+ loyer de la boutique {0:0}% de l'impôt · - voleurs {1:0.#}% par mois (−{2:0.#}% des pierres)"
+	},
+	{
+		"id": "-1000015322",
+		"key": "estate_fx_N",
+		"en|ch|tc|kr": "+ réputation {0} par mois et par niveau, cadeaux {1:0.#}% par mois · - un mois impayé : −{2} réputation par niveau"
+	},
+	{
+		"id": "-1000015323",
+		"key": "estate_fx_R",
+		"en|ch|tc|kr": "+ entretien du foyer −{0:0}%, voisins {1:0.#}% par mois (humeur, une herbe) · impôt ordinaire"
+	},
+	{
+		"id": "-1000015324",
+		"key": "estate_fx_C",
+		"en|ch|tc|kr": "+ exp d'artisanat {0:0.#}% du rang par mois et par niveau · - incendies {1:0.#}% par mois (une pièce −1 niveau)"
+	},
+	{
+		"id": "-1000015325",
+		"key": "estate_fx_O",
+		"en|ch|tc|kr": "+ le moins cher, salle calme +{0:0}% exp · - pillages {1:0.#}% par mois (herbes du jardin, −{2:0.#}% des pierres)"
+	},
+	{
+		"id": "-1000015326",
+		"key": "log_estate_rent",
+		"en|ch|tc|kr": "{0} : la boutique de ta maison a payé {1:#,##0} pierres spirituelles de loyer."
+	},
+	{
+		"id": "-1000015327",
+		"key": "log_estate_theft",
+		"en|ch|tc|kr": "{0} : un voleur du marché t'a pris {1:#,##0} pierres spirituelles."
+	},
+	{
+		"id": "-1000015328",
+		"key": "log_estate_noble_gift",
+		"en|ch|tc|kr": "{0} : une famille noble du quartier t'a envoyé un cadeau : {1}."
+	},
+	{
+		"id": "-1000015329",
+		"key": "log_estate_noble_shame",
+		"en|ch|tc|kr": "{0} : le quartier noble parle de ton impôt impayé (réputation −{1})."
+	},
+	{
+		"id": "-1000015330",
+		"key": "log_estate_neighbours",
+		"en|ch|tc|kr": "{0} : les voisins ont apporté un repas et {1}."
+	},
+	{
+		"id": "-1000015331",
+		"key": "log_estate_fire",
+		"en|ch|tc|kr": "{0} : un incendie dans les ateliers voisins a endommagé ta pièce {1} (−1 niveau)."
+	},
+	{
+		"id": "-1000015332",
+		"key": "log_estate_raid",
+		"en|ch|tc|kr": "{0} : des pillards ont frappé les faubourgs : {1:#,##0} pierres spirituelles et {2} herbes de ton jardin perdues."
+	},
+	{
+		"id": "-1000015333",
+		"key": "estate_building",
+		"en|ch|tc|kr": "Construction d'un(e) {0} : encore {1} mois"
+	},
+	{
+		"id": "-1000015334",
+		"key": "estate_building_label",
+		"en|ch|tc|kr": "En chantier · {0} m"
+	},
+	{
+		"id": "-1000015335",
+		"key": "estate_row_building",
+		"en|ch|tc|kr": "Chantier"
+	},
+	{
+		"id": "-1000015336",
+		"key": "log_estate_building",
+		"en|ch|tc|kr": "{0} : construction d'un(e) {1} commencée ({2:#,##0} pierres spirituelles, {3} mois)."
+	},
+	{
+		"id": "-1000015337",
+		"key": "log_estate_built",
+		"en|ch|tc|kr": "{0} : ton/ta {1} est construit(e)."
 	}
 ]

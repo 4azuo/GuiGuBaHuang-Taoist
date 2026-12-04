@@ -1763,5 +1763,95 @@
 		"id": "-1000006396",
 		"key": "wanted_intel_location_need_name",
 		"en|ch|tc|kr": "Nơi thấy lần cuối: cần mua tên trước"
+	},
+	{
+		"id": "-1000006397",
+		"key": "log_story_lost",
+		"en|ch|tc|kr": "Cốt truyện \"{0}\" kết thúc sớm: {1} đã không còn."
+	},
+	{
+		"id": "-1000006398",
+		"key": "log_story_lost_anon",
+		"en|ch|tc|kr": "Cốt truyện \"{0}\" kết thúc sớm: một người trong truyện đã không còn."
+	},
+	{
+		"id": "-1000006399",
+		"key": "skip_stop",
+		"en|ch|tc|kr": "Dừng lại"
+	},
+	{
+		"id": "-1000006400",
+		"key": "secl_stopped",
+		"en|ch|tc|kr": "Sau {0} tháng, ngươi tự mình xuất quan."
+	},
+	{
+		"id": "-1000006401",
+		"key": "coma_text",
+		"en|ch|tc|kr": "Thân thể ngươi gục ngã. Ngươi hôn mê {0} tháng, nửa người vùi nơi mình ngã xuống; tu vi vẫn còn nguyên."
+	},
+	{
+		"id": "-1000006402",
+		"key": "coma_robbed",
+		"en|ch|tc|kr": "Có kẻ vét sạch túi tiền khi ngươi hôn mê: mất {0:#,##0} linh thạch."
+	},
+	{
+		"id": "-1000006403",
+		"key": "coma_o1",
+		"en|ch|tc|kr": "Tỉnh dậy"
+	},
+	{
+		"id": "-1000006404",
+		"key": "log_coma",
+		"en|ch|tc|kr": "Thất bại: hôn mê {0} tháng, tu vi giữ nguyên."
+	},
+	{
+		"id": "-1000006405",
+		"key": "log_coma_robbed",
+		"en|ch|tc|kr": "Thất bại: hôn mê {0} tháng, tu vi giữ nguyên; bị cướp {1:#,##0} linh thạch."
+	},
+	{
+		"id": "-1000006406",
+		"key": "log_story_bounty",
+		"en|ch|tc|kr": "Cốt truyện \"{0}\": {1} đã treo thưởng ngươi."
+	},
+	{
+		"id": "-1000006407",
+		"key": "log_story_guided",
+		"en|ch|tc|kr": "Sự dẫn dắt của tàn hồn sấm: lần lôi kiếp này đánh xuống nhẹ hơn."
+	},
+	{
+		"id": "-1000006408",
+		"key": "log_story_reborn",
+		"en|ch|tc|kr": "Tàn hồn sấm đã chuyển thế: {0}, một người bạn."
+	},
+	{
+		"id": "-1000006409",
+		"key": "log_story_reborn_enemy",
+		"en|ch|tc|kr": "Tàn hồn sấm đã chuyển thế: {0}, kẻ nhớ lời dối của ngươi."
+	},
+	{
+		"id": "-1000006410",
+		"key": "log_story_avenge",
+		"en|ch|tc|kr": "{0} thề báo thù: treo thưởng {1}, kẻ đã hạ gục ngươi."
+	},
+	{
+		"id": "-1000006411",
+		"key": "log_story_manor",
+		"en|ch|tc|kr": "{0}: phố cũ bị dỡ, nhà ngươi giờ là {1}."
+	},
+	{
+		"id": "-1000006412",
+		"key": "log_story_manor_garden",
+		"en|ch|tc|kr": "{0}: khuôn viên trang viên lan sang phố cũ: vườn thuốc cấp {1}."
+	},
+	{
+		"id": "-1000006413",
+		"key": "log_story_manor_stones",
+		"en|ch|tc|kr": "{0}: đất phố cũ đã bán giúp ngươi: {1:#,##0} linh thạch."
+	},
+	{
+		"id": "-1000006414",
+		"key": "log_story_street_tax",
+		"en|ch|tc|kr": "{0}: phố cũ trả giúp {1}% thuế nhà của ngươi."
 	}
 ]

@@ -1133,5 +1133,95 @@
 		"id": "-1000015317",
 		"key": "elder_hunts_line",
 		"en|ch|tc|kr": "{0} meses, rechazados {1}, caídos {2}, {3:0.0}%/mes, {4} cazadores cerca"
+	},
+	{
+		"id": "-1000015320",
+		"key": "estate_row_district_fx",
+		"en|ch|tc|kr": "Distrito"
+	},
+	{
+		"id": "-1000015321",
+		"key": "estate_fx_M",
+		"en|ch|tc|kr": "+ alquiler de tienda {0:0}% del impuesto · - ladrones {1:0.#}% al mes (−{2:0.#}% de las piedras)"
+	},
+	{
+		"id": "-1000015322",
+		"key": "estate_fx_N",
+		"en|ch|tc|kr": "+ reputación {0} al mes por nivel de casa, regalos {1:0.#}% al mes · - un mes impagado: −{2} reputación por nivel"
+	},
+	{
+		"id": "-1000015323",
+		"key": "estate_fx_R",
+		"en|ch|tc|kr": "+ gastos del hogar −{0:0}%, vecinos {1:0.#}% al mes (ánimo, una hierba) · impuesto normal"
+	},
+	{
+		"id": "-1000015324",
+		"key": "estate_fx_C",
+		"en|ch|tc|kr": "+ exp de oficio {0:0.#}% del rango al mes por nivel · - incendios {1:0.#}% al mes (una sala −1 nivel)"
+	},
+	{
+		"id": "-1000015325",
+		"key": "estate_fx_O",
+		"en|ch|tc|kr": "+ lo más barato, sala tranquila +{0:0}% exp · - saqueos {1:0.#}% al mes (hierbas del jardín, −{2:0.#}% de las piedras)"
+	},
+	{
+		"id": "-1000015326",
+		"key": "log_estate_rent",
+		"en|ch|tc|kr": "{0}: la tienda de tu casa pagó {1:#,##0} piedras espirituales de alquiler."
+	},
+	{
+		"id": "-1000015327",
+		"key": "log_estate_theft",
+		"en|ch|tc|kr": "{0}: un ladrón del mercado te quitó {1:#,##0} piedras espirituales."
+	},
+	{
+		"id": "-1000015328",
+		"key": "log_estate_noble_gift",
+		"en|ch|tc|kr": "{0}: una familia noble del barrio te envió un regalo: {1}."
+	},
+	{
+		"id": "-1000015329",
+		"key": "log_estate_noble_shame",
+		"en|ch|tc|kr": "{0}: el barrio noble habla de tu impuesto impagado (reputación −{1})."
+	},
+	{
+		"id": "-1000015330",
+		"key": "log_estate_neighbours",
+		"en|ch|tc|kr": "{0}: los vecinos trajeron una comida y {1}."
+	},
+	{
+		"id": "-1000015331",
+		"key": "log_estate_fire",
+		"en|ch|tc|kr": "{0}: un incendio en los talleres vecinos dañó tu {1} (−1 nivel)."
+	},
+	{
+		"id": "-1000015332",
+		"key": "log_estate_raid",
+		"en|ch|tc|kr": "{0}: saqueadores en las afueras: {1:#,##0} piedras espirituales y {2} hierbas de tu jardín perdidas."
+	},
+	{
+		"id": "-1000015333",
+		"key": "estate_building",
+		"en|ch|tc|kr": "Construyendo un(a) {0}: faltan {1} meses"
+	},
+	{
+		"id": "-1000015334",
+		"key": "estate_building_label",
+		"en|ch|tc|kr": "En obras · {0} m"
+	},
+	{
+		"id": "-1000015335",
+		"key": "estate_row_building",
+		"en|ch|tc|kr": "Obras"
+	},
+	{
+		"id": "-1000015336",
+		"key": "log_estate_building",
+		"en|ch|tc|kr": "{0}: se empieza a construir un(a) {1} ({2:#,##0} piedras espirituales, {3} meses)."
+	},
+	{
+		"id": "-1000015337",
+		"key": "log_estate_built",
+		"en|ch|tc|kr": "{0}: tu {1} está terminado."
 	}
 ]

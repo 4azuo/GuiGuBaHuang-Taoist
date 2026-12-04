@@ -1133,5 +1133,95 @@
 		"id": "-1000015317",
 		"key": "elder_hunts_line",
 		"en|ch|tc|kr": "{0} menses, repulsi {1}, caesi {2}, {3:0.0}%/mense, {4} venatores prope"
+	},
+	{
+		"id": "-1000015320",
+		"key": "estate_row_district_fx",
+		"en|ch|tc|kr": "Regio"
+	},
+	{
+		"id": "-1000015321",
+		"key": "estate_fx_M",
+		"en|ch|tc|kr": "+ merces tabernae {0:0}% tributi · - fures {1:0.#}% in mense (−{2:0.#}% lapidum)"
+	},
+	{
+		"id": "-1000015322",
+		"key": "estate_fx_N",
+		"en|ch|tc|kr": "+ fama {0} in mense per gradum domus, dona {1:0.#}% in mense · - mensis non solutus: −{2} famae per gradum"
+	},
+	{
+		"id": "-1000015323",
+		"key": "estate_fx_R",
+		"en|ch|tc|kr": "+ sumptus familiae −{0:0}%, vicini {1:0.#}% in mense (animus, herba) · tributum commune"
+	},
+	{
+		"id": "-1000015324",
+		"key": "estate_fx_C",
+		"en|ch|tc|kr": "+ peritia artis {0:0.#}% gradus in mense per gradum · - incendia {1:0.#}% in mense (conclave −1 gradus)"
+	},
+	{
+		"id": "-1000015325",
+		"key": "estate_fx_O",
+		"en|ch|tc|kr": "+ vilissima, conclave quietum +{0:0}% peritiae · - incursiones {1:0.#}% in mense (herbae horti, −{2:0.#}% lapidum)"
+	},
+	{
+		"id": "-1000015326",
+		"key": "log_estate_rent",
+		"en|ch|tc|kr": "{0}: taberna domus tuae {1:#,##0} lapides spiritales mercedis solvit."
+	},
+	{
+		"id": "-1000015327",
+		"key": "log_estate_theft",
+		"en|ch|tc|kr": "{0}: fur fori {1:#,##0} lapides spiritales tibi abstulit."
+	},
+	{
+		"id": "-1000015328",
+		"key": "log_estate_noble_gift",
+		"en|ch|tc|kr": "{0}: familia nobilis regionis donum misit: {1}."
+	},
+	{
+		"id": "-1000015329",
+		"key": "log_estate_noble_shame",
+		"en|ch|tc|kr": "{0}: regio nobilium de tributo tuo non soluto loquitur (fama −{1})."
+	},
+	{
+		"id": "-1000015330",
+		"key": "log_estate_neighbours",
+		"en|ch|tc|kr": "{0}: vicini cenam et {1} attulerunt."
+	},
+	{
+		"id": "-1000015331",
+		"key": "log_estate_fire",
+		"en|ch|tc|kr": "{0}: incendium officinarum vicinarum {1} tuum laesit (−1 gradus)."
+	},
+	{
+		"id": "-1000015332",
+		"key": "log_estate_raid",
+		"en|ch|tc|kr": "{0}: praedones suburbia invaserunt: {1:#,##0} lapides spiritales et {2} herbae horti tui ablatae."
+	},
+	{
+		"id": "-1000015333",
+		"key": "estate_building",
+		"en|ch|tc|kr": "Aedificatur {0}: {1} menses restant"
+	},
+	{
+		"id": "-1000015334",
+		"key": "estate_building_label",
+		"en|ch|tc|kr": "In aedificando · {0} m"
+	},
+	{
+		"id": "-1000015335",
+		"key": "estate_row_building",
+		"en|ch|tc|kr": "Aedificatio"
+	},
+	{
+		"id": "-1000015336",
+		"key": "log_estate_building",
+		"en|ch|tc|kr": "{0}: {1} aedificari coeptum ({2:#,##0} lapides spiritales, {3} menses)."
+	},
+	{
+		"id": "-1000015337",
+		"key": "log_estate_built",
+		"en|ch|tc|kr": "{0}: {1} tuum aedificatum est."
 	}
 ]

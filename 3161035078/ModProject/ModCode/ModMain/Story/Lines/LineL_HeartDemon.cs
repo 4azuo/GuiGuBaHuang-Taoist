@@ -19,6 +19,12 @@ namespace MOD_nE7UL2.Story
 
         public override bool CanOpen(StoryState s) => Player.GetGradeLvl() >= 8;
 
+        /// <summary>Regrets accepted at the mirror lake ("I was wrong") needed for a clear heart.</summary>
+        public const int CLEAR_ACCEPTED = 2;
+
+        /// <summary>Regrets denied at the mirror lake (of 3): the copy is stronger, the embrace gives more.</summary>
+        public static int Denied(StoryState s) => 3 - System.Math.Min(3, s.Flag("accepted"));
+
         /// <summary>The endings reached by the other lines, by name (the dreams).</summary>
         public static string Dreams()
         {
@@ -55,14 +61,21 @@ namespace MOD_nE7UL2.Story
                     Tell(s, "L2_1", new[] { "L2_1_o1" }, _ => Fight(s, Foe(s, false, 1), "L2_ghosts"));
                     break;
                 case 301:
-                    Tell(s, "L3_1", new[] { "L3_1_o1" }, _ => Fight(s, Foe(s, null, 0), "L3_copy"));
+                    // a heart that denies its regrets feeds the copy: a realm stronger with 2 or 3 denied
+                    Tell(s, "L3_1", new[] { "L3_1_o1" }, _ => Fight(s, Foe(s, null, Denied(s) >= 2 ? 1 : 0), "L3_copy"));
                     break;
                 case 401:
                     Tell(s, "L4_1", new[] { "L4_1_o1", "L4_1_o2", "L4_1_o3" }, i =>
                     {
-                        if (i == 0) Tell(s, "endL_ClearHeart", null, _ => { Player.AddProperty<int>(UnitPropertyEnum.Talent, 10); End(s, "L_ClearHeart"); }, BG, Dreams());
+                        if (i == 0)
+                        {
+                            // accepting the demon needs a heart that accepted its regrets at the lake
+                            if (!Require(s, s.Flag("accepted") >= CLEAR_ACCEPTED, "need_L_accept", null, s.Flag("accepted"), CLEAR_ACCEPTED)) return;
+                            Tell(s, "endL_ClearHeart", null, _ => { Player.AddProperty<int>(UnitPropertyEnum.Talent, 10); End(s, "L_ClearHeart"); }, BG, Dreams());
+                        }
                         else if (i == 1) Tell(s, "endL_Scarred", null, _ => End(s, "L_Scarred"));
-                        else Tell(s, "endL_Embraced", null, _ => { Player.AddProperty<int>(UnitPropertyEnum.Attack, Player.GetProperty<int>(UnitPropertyEnum.Attack) / 10); End(s, "L_Embraced"); });
+                        // the embrace: +5 % attack, +5 % more by regret denied (5-20 %)
+                        else Tell(s, "endL_Embraced", null, _ => { Player.AddProperty<int>(UnitPropertyEnum.Attack, Player.GetProperty<int>(UnitPropertyEnum.Attack) * (1 + Denied(s)) / 20); End(s, "L_Embraced"); });
                     });
                     break;
             }

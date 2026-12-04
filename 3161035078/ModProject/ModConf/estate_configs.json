@@ -53,6 +53,7 @@
 		"MaxPrice": 1000000000000
 	},
 	"MaxUnpaidMonths": 6,
+	"BuildMonths": [ 0, 0, 1, 2, 3, 6, 12 ],
 	"Houses": [
 		{ "Sprite": "CommonMapGrid/cunzhuangmaowu1", "Width": 1, "Height": 1, "Tax": 1.0, "Grade": 1 },
 		{ "Sprite": "TownCommon/Build2005", "Width": 1, "Height": 1, "Tax": 1.5, "Grade": 1 },
@@ -79,6 +80,21 @@
 			"Sprites": [ "TownCommon/Build2008", "TownCommon/Build2008_1" ] },
 		"O": { "Prosperity": 15, "Price": 0.5, "MortalLevel": 1, "Color": "#949E8573",
 			"Sprites": [ "CommonMapGrid/cunzhuangmaowu1", "CommonMapGrid/chuzhuangmaowu2" ] }
+	},
+	"DistrictFx": {
+		"MarketIncome": 0.6,
+		"TheftChance": 0.04,
+		"TheftShare": 0.02,
+		"NobleReputation": 2,
+		"NobleShame": 5,
+		"NobleGiftChance": 0.03,
+		"ResidentialUpkeep": 0.2,
+		"NeighbourChance": 0.05,
+		"CraftShare": 0.01,
+		"FireChance": 0.01,
+		"QuietBonus": 0.5,
+		"RaidChance": 0.03,
+		"RaidShare": 0.01
 	},
 	"Map": {
 		"TownSize": [ 24, 16 ],

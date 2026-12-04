@@ -15,10 +15,11 @@ on the way: the line goes on, told (no vital role).
 ## S1. The plague village (6 months later, time limit 2 years)
 1. *Coughing behind every door.* **{O}** reads: "A healer who walks past is no healer."
    ▸ Give a potion (a recovery potion of the bag; +100 intimacy with {O}) ▸ Pay a doctor (`Cost(20)` spirit stones) ▸ Walk on (flag `S1_left`)
+   - Late (2 years): the plague took the village, as walking on.
 
 ## S2. The test of the poison (6 months later)
 1. *The third page is a dried black paste.* **{O}:** "The cure is written in the poison. Someone has to taste it."
-   ▸ Taste it yourself (-30 % HP) ▸ Let {O} taste it (-60 months of his life) ▸ Nobody tastes it (flag `S2_none`)
+   ▸ Taste it yourself (-30 % HP) ▸ Let {O} taste it (-60 months of his life) ▸ Nobody tastes it (flag `S2_none`); {O} dead: only the first and the last
 
 ## S3. The last page (3 months later)
 - Village left or nobody tasted: **Fragment** — the page stays blank; {O} gives a potion of the player's realm. No perk.

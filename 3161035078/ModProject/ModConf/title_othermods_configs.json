@@ -15,6 +15,14 @@
 			"Image": "othermods_doc.jpg",
 			"Url": "https://discord.gg/XKaP3EYfw",
 			"Button": "ui_othermods_discord"
+		},
+		{
+			"ModId": "tzPClH",
+			"Name": "Myriad Races",
+			"Text": "ui_othermods_mr",
+			"Image": "othermods_mr.jpg",
+			"Url": "https://discord.gg/XKaP3EYfw",
+			"Button": "ui_othermods_discord"
 		}
 	]
 }

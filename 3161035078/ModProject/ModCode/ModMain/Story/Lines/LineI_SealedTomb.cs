@@ -26,17 +26,18 @@ namespace MOD_nE7UL2.Story
 
         public override int TimeLimit(int act) => act == 1 ? 12 : act == 2 ? 24 : 0;
 
-        /// <summary>I1 late: he goes with the player alone; I2 late: another sect opened the tomb first.</summary>
+        /// <summary>I2 late: another sect opened the tomb first.</summary>
         public override void OnLate(StoryState s)
         {
-            if (s.Act == 2) { s.Set("looted"); Tell(s, "endI_Looted", null, _ => { Give(x => x.IsHerbItem() != null, Player.GetGradeLvl()); End(s, "I_Looted"); }); }
+            if (s.Act == 2) Looted(s);
         }
 
         /// <summary>Gu dies before the betrayal: the line goes on without him (the tomb owner at the end).</summary>
         public override void OnRoleDead(StoryState s, string role)
         {
             s.Set("Q_dead");
-            if (s.Act < 3) Close(s, "dead");
+            // before the tomb (his talks of I0-I1): no partner, no map; inside (I2 on), the halls go on without him
+            if (s.Act < 2) Close(s, "dead");
         }
 
         public override void Run(StoryState s)
@@ -115,12 +116,23 @@ namespace MOD_nE7UL2.Story
             s.Set(tag, won ? 1 : -1);
             if (tag == "I3_gu" && !won)
             {
-                s.Set("looted");
-                Tell(s, "endI_Looted", null, _ => { Give(x => x.IsHerbItem() != null, Player.GetGradeLvl()); End(s, "I_Looted"); });
+                Looted(s);
                 return;
             }
             if (tag == "I3_gu") { Act(s, 4); return; }
             Next(s);
+        }
+
+        /// <summary>Looted Tomb: only the outer treasure; Gu (alive) puts a bounty on the player who knows his secret.</summary>
+        private static void Looted(StoryState s)
+        {
+            s.Set("looted");
+            Tell(s, "endI_Looted", null, _ =>
+            {
+                Give(x => x.IsHerbItem() != null, Player.GetGradeLvl());
+                if (Bounty(s, U(s, "Q"), Player)) TaoistLogEvent.Log("log_story_bounty", T(s, "name_I"), Name(s, "Q"));
+                End(s, "I_Looted");
+            });
         }
 
         /// <summary>Heir of the Tomb: +5 to the player's best weapon basis.</summary>

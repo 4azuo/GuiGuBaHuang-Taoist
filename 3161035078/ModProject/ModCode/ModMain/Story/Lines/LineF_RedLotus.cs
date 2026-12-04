@@ -55,6 +55,28 @@ namespace MOD_nE7UL2.Story
             Add("D", "C", "D_ThreeSworn", "D_MurongCompanion");
             Add("E", "Y", "E_Successor", "E_GardenOfGenerations");
             Add("C", "X", "C_Companion", "C_MasterAlchemist");
+            Add("G", "W", "G_Friend");
+            Add("J", "J", "J_Righteous");
+            Add("P", "B", "P_Brothers");
+            return rs;
+        }
+
+        /// <summary>Enemies: the units of the bad endings (alive), who stand with the Lady at her pavilion.</summary>
+        public static List<(string line, string role)> Enemies()
+        {
+            var ev = StoryEvent.Instance;
+            var rs = new List<(string, string)>();
+            void Add(string line, string role, params string[] endings)
+            {
+                var st = ev.State(line);
+                if (st.Ending == null || !endings.Contains(st.Ending)) return;
+                var u = StoryLine.U(st, role);
+                if (u != null && !u.isDie) rs.Add((line, role));
+            }
+            Add("A", "A", "A_Fallen", "A_Traitor");
+            Add("E", "Y", "E_LostChild");
+            Add("D", "C", "D_Rivals");
+            Add("J", "J", "J_Demon");
             return rs;
         }
 
@@ -104,6 +126,18 @@ namespace MOD_nE7UL2.Story
 
         private void Act3(StoryState s)
         {
+            // the enemies of the bad endings, one by one after the gate (steps 10+)
+            if (s.Step >= 10)
+            {
+                var enemies = Enemies();
+                var n = s.Step - 10;
+                if (n >= enemies.Count) { s.Step = 2; Act3(s); return; }
+                var (line, role) = enemies[n];
+                var st = StoryEvent.Instance.State(line);
+                var u = U(st, role);
+                DramaHelper.OpenDrama1(T(st, "F3_foe_" + role), new List<string> { T(s, "F3_foe_o1") }, _ => Fight(s, u, "F3_foe"), u, Player, 1);
+                return;
+            }
             switch (s.Step)
             {
                 case 1:
@@ -137,6 +171,8 @@ namespace MOD_nE7UL2.Story
                     var b = StoryEvent.Instance.State("B");
                     if (b.Ending == "B_FallenTown" && b.Roles.TryGetValue("T", out var tid) && MapBuildPropertyEvent.Instance.TaxRate.ContainsKey(tid))
                         MapBuildPropertyEvent.Instance.TaxRate[tid] /= 2;
+                    // a town paying tribute (B_Tribute) pays no more
+                    if (b.Ending == "B_Tribute") b.Set("tribute_paid", LineB_OldHuangDebt.TRIBUTE_YEARS);
                     Tell(s, "F4_2", null, _ => Next(s), BG, mirror);
                     break;
                 case 3:
@@ -149,7 +185,8 @@ namespace MOD_nE7UL2.Story
         public override void OnBattle(StoryState s, string tag, bool won)
         {
             s.Set(tag, won ? 1 : -1);
-            if (tag == "F3_gate") { if (won) Next(s); else Wait(s, 6); }
+            if (tag == "F3_gate") { if (won) { s.Step = 9; Next(s); } else Wait(s, 6); }
+            else if (tag == "F3_foe") { if (won) Next(s); else Wait(s, 6); }
             else if (tag == "F3_lady")
             {
                 if (won) { s.Set("dead_R"); U(s, "R")?.Die(); Act(s, 4); } // killed here: not "died elsewhere" (OnRoleDead)
@@ -185,7 +222,6 @@ namespace MOD_nE7UL2.Story
             Yearly(s);
         }
 
-        /// <summary>Lady Honglian dies otherwise (old age, killed): the line closes.</summary>
         /// <summary>The Lady died elsewhere (not in the last battle): the line ends, the allies go home.</summary>
         public override void OnRoleDead(StoryState s, string role)
         {

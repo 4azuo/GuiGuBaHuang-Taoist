@@ -73,9 +73,13 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     var e = EstateEvent.Get(town);
                     c.Assert(EstateEvent.NpcHouse(npc, 1, () => 0) != "buy", "no second house");
                     c.AssertEqual(1, e.Plots.Count(x => x.OwnerId == npc.GetUnitId() && x.MainIndex == null && x.Level > 0), "one house");
-                    // upgrades until its grade, the room around or half of its stones stop it
+                    // upgrades until its grade, the room around or half of its stones stop it (each building done at once)
+                    EstateEvent.FinishBuilding(town, house);
                     for (var i = 0; i < EstateEvent.MAX_LEVEL; i++)
+                    {
                         if (EstateEvent.NpcHouse(npc, 1, () => 0) == null) break;
+                        EstateEvent.FinishBuilding(town, house);   // the months of building (6.6.0) at once
+                    }
                     var next = System.Math.Min(EstateEvent.MAX_LEVEL, house.Level + 1);
                     var (add, _, price) = EstateEvent.UpgradeCost(town, house);
                     var why = house.Level >= EstateEvent.MAX_LEVEL ? "the highest level" : npc.GetGradeLvl() < EstateEvent.RequiredGrade(next) ? $"grade {npc.GetGradeLvl()} < {EstateEvent.RequiredGrade(next)}"
@@ -93,6 +97,8 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     if (npc == null) return;
                     CloseAll(UIType.TextInfoLong);
                     var e = EstateEvent.Get(town);
+                    // no building ends this month (its new level would change the tax: 6.6.0)
+                    foreach (var p in e.Plots.Where(EstateEvent.IsBuilding).ToList()) EstateEvent.FinishBuilding(town, p);
                     var house = EstateEvent.HouseOf(town, npc);
                     var tax = EstateEvent.HouseTax(town, house);
                     var money = npc.GetUnitMoney();

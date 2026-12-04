@@ -1,6 +1,7 @@
 ﻿using EBattleTypeData;
 using MOD_nE7UL2.Const;
 using MOD_nE7UL2.Enum;
+using MOD_nE7UL2.Helper;
 using ModLib.Attributes;
 using ModLib.Enum;
 using ModLib.Mod;
@@ -115,7 +116,7 @@ namespace MOD_nE7UL2.Mod
         /// </summary>
         public static int GetManashieldBasePlus(WorldUnitBase wunit)
         {
-            return Convert.ToInt32(CustomRefineEvent.GetCustomAdjValue(wunit, AdjTypeEnum.Manashield));
+            return Convert.ToInt32(StatBonus.Plus(wunit, AdjTypeEnum.Manashield));
         }
     }
 }

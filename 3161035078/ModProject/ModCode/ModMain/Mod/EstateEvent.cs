@@ -189,6 +189,9 @@ namespace MOD_nE7UL2.Mod
             public Dictionary<int, int> Rooms { get; set; } = new Dictionary<int, int>();
             /// <summary>Herbs of the herb garden waiting to be collected (item ids).</summary>
             public List<int> Herbs { get; set; } = new List<int>();
+            /// <summary>A house being upgraded (6.6.0): the level built (0: none) and the months left; the old level stays.</summary>
+            public int BuildTo { get; set; }
+            public int BuildLeft { get; set; }
             /// <summary>A plot taken by a bigger house: the index of the house's own plot (null: none).</summary>
             public int? MainIndex { get; set; }
             /// <summary>A ruined mansion (OwnerId RUIN): the clan that fell, the game month it fell.</summary>
@@ -222,7 +225,7 @@ namespace MOD_nE7UL2.Mod
             foreach (var p in PartsOf(e, main))
             {
                 p.OwnerId = RUIN; p.Unpaid = 0;
-                p.Rooms = new Dictionary<int, int>(); p.Herbs = new List<int>();
+                p.Rooms = new Dictionary<int, int>(); p.Herbs = new List<int>(); p.BuildTo = 0; p.BuildLeft = 0;
                 p.RuinSince = GameHelper.GetGameTotalMonth();
                 p.RuinOf = clanName;
             }
@@ -284,7 +287,7 @@ namespace MOD_nE7UL2.Mod
             foreach (var p in PartsOf(e, main))
             {
                 p.OwnerId = null; p.Unpaid = 0; p.MainIndex = null; p.RuinOf = null; p.RuinSince = -1;
-                p.Rooms = new Dictionary<int, int>(); p.Herbs = new List<int>();
+                p.Rooms = new Dictionary<int, int>(); p.Herbs = new List<int>(); p.BuildTo = 0; p.BuildLeft = 0;
                 p.Level = mortals ? DistrictOf(p.District).MortalLevel : 0;
             }
         }
@@ -376,7 +379,7 @@ namespace MOD_nE7UL2.Mod
                     var add = Expansion(e, to, level, _ => 0);
                     if (add == null) continue;
                     to.OwnerId = h.OwnerId; to.Level = level; to.Unpaid = h.Unpaid; to.MainIndex = null; to.RuinOf = h.RuinOf; to.RuinSince = h.RuinSince;
-                    to.Rooms = h.Rooms ?? new Dictionary<int, int>(); to.Herbs = h.Herbs ?? new List<int>();
+                    to.Rooms = h.Rooms ?? new Dictionary<int, int>(); to.Herbs = h.Herbs ?? new List<int>(); to.BuildTo = h.BuildTo; to.BuildLeft = h.BuildLeft;
                     foreach (var a in add) Take(a, to);
                     return;
                 }
@@ -462,7 +465,8 @@ namespace MOD_nE7UL2.Mod
         public static long LandPrice(Plot p, int priceTax, double priceRate) => Payable((long)Math.Round(BaseLandPrice(priceTax, DistrictOf(p.District).Code, p.Prosperity) * priceRate));
         public static long BuildCost(MapBuildTown town, int level) => Payable((long)Math.Round(BaseBuildCost(PriceTax(town), level) * PriceRate));
         public static long HouseTax(MapBuildTown town, Plot p, int level = 0) =>
-            (long)Math.Round(HouseTax(MapBuildPropertyEvent.GetBaseTax(town), level > 0 ? level : p.Level, DistrictOf(p.District).Code) * TaxRate);
+            (long)Math.Round(HouseTax(MapBuildPropertyEvent.GetBaseTax(town), level > 0 ? level : p.Level, DistrictOf(p.District).Code) * TaxRate
+                * Story.LineN_HouseSeven.HouseTaxRate(town, p));   // line N Home: the street pays half
         /// <summary>Yearly budget of a town (MapBuildPropertyEvent): x this, +25 % a palace level above 1.</summary>
         public static float PalaceBudgetRate(MapBuildTown town)
         {
@@ -500,7 +504,34 @@ namespace MOD_nE7UL2.Mod
             return Math.Max(1, price);
         }
 
-        public enum BuildResult { Ok, NotFree, HasHouse, NoMoney, GradeTooLow, MaxLevel, NotOwner, NoSlot, NoRoom }
+        public enum BuildResult { Ok, NotFree, HasHouse, NoMoney, GradeTooLow, MaxLevel, NotOwner, NoSlot, NoRoom, Building }
+
+        /// <summary>Months of building of a level (config BuildMonths).</summary>
+        public static int BuildMonths(int level) => Conf.BuildMonths[Math.Max(0, Math.Min(Conf.BuildMonths.Length - 1, level))];
+        /// <summary>The house is being built (the old level stays until done).</summary>
+        public static bool IsBuilding(Plot p) => p != null && p.BuildTo > p.Level;
+
+        /// <summary>A month of building: the months left go down; done, the house is of the new level. True when done.</summary>
+        public static bool BuildStep(MapBuildTown town, Plot p, int months)
+        {
+            if (!IsBuilding(p)) { if (p != null) { p.BuildTo = 0; p.BuildLeft = 0; } return false; }
+            p.BuildLeft -= Math.Max(1, months);
+            if (p.BuildLeft > 0) return false;
+            FinishBuilding(town, p);
+            return true;
+        }
+
+        /// <summary>The building done at once (the month it ends; tests).</summary>
+        public static void FinishBuilding(MapBuildTown town, Plot p)
+        {
+            if (!IsBuilding(p)) return;
+            p.Level = p.BuildTo;
+            p.BuildTo = 0;
+            p.BuildLeft = 0;
+            Touch();
+            if (town != null && p.OwnerId != null && p.OwnerId == g.world?.playerUnit?.GetUnitId())
+                TaoistLogEvent.Log("log_estate_built", town.name, HouseName(p.Level));
+        }
 
         /// <summary>Buys a free plot and builds a level 1 house on it; the money goes to the town budget.</summary>
         public static BuildResult Buy(MapBuildTown town, Plot p, WorldUnitBase wunit)
@@ -521,9 +552,29 @@ namespace MOD_nE7UL2.Mod
             p.MainIndex = null;
             p.Rooms = new Dictionary<int, int>();
             p.Herbs = new List<int>();
+            p.BuildTo = 0; p.BuildLeft = 0;
             if (wunit.IsPlayer())
                 TaoistLogEvent.Log("log_estate_buy", town.name, cost);
             return BuildResult.Ok;
+        }
+
+        /// <summary>
+        /// A house raised for free up to a level (a storyline: line N, the street pulled down for a manor), level by level
+        /// while there is room around it (the plots taken, the mortals moved out; no grade needed). Returns the level reached.
+        /// </summary>
+        public static int GrantLevel(MapBuildTown town, Plot p, int level)
+        {
+            var e = Get(town);
+            if (e == null || p == null) return p?.Level ?? 0;
+            while (p.Level < Math.Min(MAX_LEVEL, level))
+            {
+                var add = Expansion(e, p, p.Level + 1, x => AcquirePrice(town, x));
+                if (add == null) break;
+                foreach (var a in add) Take(a, p);
+                p.Level++;
+            }
+            Touch();
+            return p.Level;
         }
 
         /// <summary>Upgrades the house of the unit one level, buying the plots around it a bigger house needs.</summary>
@@ -533,6 +584,8 @@ namespace MOD_nE7UL2.Mod
                 return BuildResult.NotOwner;
             if (p.Level >= MAX_LEVEL)
                 return BuildResult.MaxLevel;
+            if (IsBuilding(p))
+                return BuildResult.Building;
             if (wunit.GetGradeLvl() < RequiredGrade(p.Level + 1))
                 return BuildResult.GradeTooLow;
             var (add, _, price) = UpgradeCost(town, p);
@@ -544,9 +597,13 @@ namespace MOD_nE7UL2.Mod
             MapBuildPropertyEvent.AddBuildProperty(town, cost);
             foreach (var a in add)
                 Take(a, p);
-            p.Level++;
+            // the new house takes months to build (6.6.0): the old one stays, under scaffolding, until done
+            var months = BuildMonths(p.Level + 1);
+            if (months > 0) { p.BuildTo = p.Level + 1; p.BuildLeft = months; }
+            else p.Level++;
+            Touch();
             if (wunit.IsPlayer())
-                TaoistLogEvent.Log("log_estate_upgrade", town.name, HouseName(p.Level), cost);
+                TaoistLogEvent.Log(months > 0 ? "log_estate_building" : "log_estate_upgrade", town.name, HouseName(months > 0 ? p.BuildTo : p.Level), cost, months);
             return BuildResult.Ok;
         }
 
@@ -669,6 +726,7 @@ namespace MOD_nE7UL2.Mod
                     if (!ClanEvent.Succeed(town, e, main, p.OwnerId)) Ruin(e, main, ClanEvent.ClanName(owner));
                     continue;
                 }
+                BuildStep(town, p, months);
                 Garden(p, owner, months);
                 var tax = HouseTax(town, p) * months;
                 if (SpiritNoteEvent.Pay(owner, tax))
@@ -676,8 +734,11 @@ namespace MOD_nE7UL2.Mod
                     MapBuildPropertyEvent.AddBuildProperty(town, tax);
                     MapBuildPropertyEvent.RecordTax(town, (int)Math.Min(int.MaxValue, tax), true);
                     p.Unpaid = 0;
+                    // the district of the house: rent, reputation, neighbours, craft, raids (EstateEvent.Districts.cs)
+                    DistrictMonth(town, p, owner, months, roll, true);
                     continue;
                 }
+                DistrictMonth(town, p, owner, months, roll, false);
                 p.Unpaid += months;
                 if (p.Unpaid >= MaxUnpaid)
                 {

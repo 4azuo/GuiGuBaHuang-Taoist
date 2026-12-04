@@ -58,6 +58,9 @@ namespace MOD_nE7UL2.Mod
             else who = GameTool.LS("estate_val_free");
             rows.Add(new InfoSheet.Row(GameTool.LS("estate_row_who"), who));
             rows.Add(new InfoSheet.Row(GameTool.LS("estate_row_district"), string.Format(GameTool.LS("estate_val_district"), DistrictName(p.District), p.Prosperity)));
+            rows.Add(new InfoSheet.Row(GameTool.LS("estate_row_district_fx"), DistrictFxText(p.District)));
+            if (IsBuilding(p))
+                rows.Add(new InfoSheet.Row(GameTool.LS("estate_row_building"), string.Format(GameTool.LS("estate_building"), HouseName(p.BuildTo), p.BuildLeft)));
             rows.Add(new InfoSheet.Row(GameTool.LS("estate_row_land"), LandPrice(town, p).ToString("#,##0")));
             return rows;
         }

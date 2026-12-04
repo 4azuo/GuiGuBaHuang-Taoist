@@ -5,23 +5,12 @@ features not finished yet. Remove an item once it is done.
 
 ## From TODO notes
 
-### Market: anonymous listings (`RealMarketEvent3`, note "Todo: IsHidden, xử lý drama")
+### Market: anonymous listings (`RealMarketEvent3`)
 
-A listing registered with "Hidden" (`MarketItem.IsHidden`, 10 % fee, also `HiddenRate` for NPC listings) is shown only
-in the VIP market. Done (6.5.0, with the hidden NPC info on: `RealMarketEvent3.Veiled`): the VIP market and the offers of
-an anonymous listing show nobody (anonymous view), the deal dramas open without the portraits (`MarketDrama`), the Taoist
-log and the offer messages write "Unknown cultivator" (`NameIn`), no contact and no stalker through the merchant guild.
-Left:
-
-- intimacy / hatred of the deal (`AddIntim` / `AddHate` between seller and buyer) still targets the seller: for a
-  hidden listing the buyer should not gain hatred or friendship toward a seller they do not know (the seller still
-  knows the buyer);
-- the commented hint "Anonymous fee = 10% of selling price" in `OpenRegister` (key `other500020097`) can be shown
-  under the Hidden toggle (`UIItemWork.UpdateAct` with the toggle state);
-- with the hidden NPC info off (S&M `NoNpcConceal`, the default) an anonymous listing still shows the seller in the
-  dramas and the log (as before 6.5.0).
-
-Test: TG-46 (anonymous listing, deal) and TG-97 (`Veiled`, `NameIn`) check what is done; add the relation change.
+Done (6.5.0, 6.6.0): `Veiled` = `IsHidden` (whatever the hidden NPC info), anonymous view, dramas without portraits,
+"Unknown cultivator" in the log, the 10 % fee shown in the register info, and the buyer gains no hatred / friendship
+toward a seller it does not know. Left: a step of TG-46 checking that relation (an anonymous deal, the buyer's
+intimacy toward the seller unchanged).
 
 ## Game loader errors: 14 NullReferenceException of GGBH_MOD at every start (Dao of Creation)
 
@@ -40,13 +29,36 @@ with the DLLs in place, compare with ModLib's export).
 
 ## Features not finished
 
-- NPC storylines: coded in `ModMain/Story/` (lines A-L, tests TS-01..TS-12). Simplified against the design (`06-Storylines-Draft.md`), to extend later:
-  - A: the sect-master perk is a yearly pill; the duel with the elder is a single real battle.
-  - B: the siege of the town is a single battle (no town damage / budget loss modelled).
-  - D: the "Ox Fist" reward is +10 fist basis (no new technique item).
-  - E: "visit A Li within a year" is not enforced (moments come by time only); A Li becomes an NPC at the adult age of `FamilyEvent.ADULT_YEARS` (`GrowUpALi`).
+- NPC storylines: coded in `ModMain/Story/` (lines A-S, tests TS-01..TS-19; Q and R only with Dao of Creation).
+  Reviewed against the design on 2026-12-04 (fixed then: a role's death that closes a line is written in the Taoist
+  log; A3 lost: Old Lu dies; C3 the duel with the guild master is a spar; B4 tribute taken 5 years; H2 the husband
+  dies in the fire; I Gu's death inside the tomb no longer closes the line; S1 late = the village left, S2 no
+  "let him test it" once he died). Still simplified, to extend:
+  - Done 2026-12-04 (6.6.0): bounties (A ledger theft by `{M}`, A Fallen by her, I Looted by Gu, K the reborn lied
+    to: `StoryLine.Bounty`); B Bought Peace ending (`B_Tribute`); F allies of G / J / P and the enemies of the bad
+    endings at the pavilion; L the lake's answers decide L3 / L4; J freedom asks in J4, Righteous joins the team, the
+    black fire costs the town, the hunters come back; K the platform's words, the lie, Guided = lightning at 70 %,
+    the reborn NPC; G Friend with 1 debt of life (design changed).
+  - A: the sect-master perk is a yearly pill; Blue Silk / the sword are flags only.
+  - B: the debt does not double in "Vanished Debtor"; the stolen ledger has no use; Merchant Prince has no market
+    discount; Fallen Town has no hostile guards; the siege is a single battle.
+  - C: C2 not aligned to the next spring; Master Alchemist gives a yearly pill (design: pills -30 %); the exam answer
+    "burn it through" when the pill turns black is debatable.
+  - D: "Ox Fist" is +10 fist basis; Rivals: Ge does not join the enemy of town wars. (Three Sworn: both join the team
+    and avenge the player with a bounty: done 6.6.0.)
+  - E: "visit A Li within a year" not enforced; Granny does not die sooner when A Li stays with her.
+  - F: Kneel: no towns ruled.
+  - G: the G5 lightning trial changes nothing; the lightning trials of G5 / K are beast battles (not `RealTrialEvent`);
+    Eternal Rival's duel every 10 years is a letter with exp.
+  - H: the son is an NPC cast (not a child born of her), the grandchild `{K3}` is not cast; Lineage is a flag (no
+    disciple relation).
+  - I: after the betrayal no "spare / end him" choice; the poisoned treasure has no weakness.
+  - J: the lessons cannot be missed (no "he runs away").
+  - L: L3 lost costs no exp; the copy is a foe of the player's grade (not the player's looks and arts); Scarred: a mood
+    loss every 20 years (design: L3 again).
   - No "Stories" page in Taoist Settings (only the `NoStory` toggle); the story log uses the Taoist log.
-- Seclusion "stop early" button, "coma instead of exp loss" and a manual seclusion (Taoist Settings) were proposed; not decided.
+- Seclusion: the "Stop" button of the time skip and the coma instead of the exp loss are done (6.6.0); a manual
+  seclusion from Taoist Settings was dropped (2026-12-04).
 - Time skip (measured, TX-09): the mods run every N months for N years (12 runs + 4 month runs of the game whatever the length): 1 year ~1.5 min, 10 years ~2.3 min; 100 years not measured (a run of the mods gets heavier with the months it stands for: 3.6 s for 1 month, 6.5 s for 10). The run end call of the game (`AddRunEndCall`) never came in tests: `WatchRun` goes on when `g.world.run.isRunning` turns false, 20 s after the save of the run, or after 2 min (a run stuck by an error of the game's AI).
 
 - A month run of the game during a time skip logged once `NullReferenceException at WorldUnitMgr.AddAreaUnit` (UpdateAreaUnits) after a "continue as a descendant" (heir removed with `DelUnitSecret`) and grown-up children (`npc.AddUnit`) in TX-08; the run went on. To check whether the removed heir stays in an area list.
@@ -110,9 +122,13 @@ Body refining, merit, Artisan Dao, Dao heart and spirit sense are done (`BodyCul
 ## Town estates, mortals and the clan (decided 2026-11-20, step by step with autotests)
 
 - **B1 town mortals and plots**: done (`EstateEvent`, TG-63): town map with districts and roads, the town master's palace
-  (5 levels, TG-64). To extend: NPCs buying houses too, selling / renting the house, the town master setting plot
+  (5 levels, TG-64). NPCs buy houses too (`EstateEvent.NpcHouse`). To extend: selling / renting the house, the town master setting plot
   prices, a house upgrade taking months (building time) instead of at once.
-- **District effects** (proposed 2026-11-20, to decide): market - a house there earns rent / shop income, more NPC
+- **District effects**: done 2026-12-04 (6.6.0, `EstateEvent.Districts.cs`, TG-107): market rent / thieves, noble
+  reputation / gifts / shame, residential upkeep -20 % / neighbours, craftsmen craft exp / fires, outskirts quiet room
+  +50 % / raids. Not done of the proposal below: more NPC visitors, marriage proposals, higher NPC grades, forge /
+  alchemy discounts, district events (market fire, festival, banquet).
+  Proposal (2026-11-20): market - a house there earns rent / shop income, more NPC
   visitors, thieves; noble quarter - reputation every month, NPC nobles visit with gifts / marriage proposals, higher
   NPC grades nearby; residential - neutral, cheap upkeep of the family living there; craftsmen - discounts at the forge
   / alchemy of the town, crafting exp (Artisan Dao); outskirts - cheap, beast and bandit raids (B3), quiet seclusion
@@ -170,14 +186,6 @@ Body refining, merit, Artisan Dao, Dao heart and spirit sense are done (`BodyCul
 - The example hit uses ATK as the base damage of a skill (the game's own skill formula is not reproduced) and the
   strongest basis of the attacker as the damage type. Sample monsters of TR-02 use the base numbers of their config
   x the player's grade, not a real battle.
-
-## Storylines G-L
-
-- Coded 2026-11-19 (lines, links, 12 languages, TS-07..TS-12). Simplified from the design, to extend later: the
-  lightning trials of G5 / K are beast battles (not the `RealTrialEvent` dungeon), the heart demon's copy is a foe of
-  the player's grade (not a copy of the player's looks and arts), the son of Mei Niang is a young NPC cast (not a
-  child record born of her), Eternal Rival's "duel every 10 years" is a letter with exp, Guided is a one-time exp gift
-  (no tribulation damage -30 %).
 
 ## Autotest: games side by side
 

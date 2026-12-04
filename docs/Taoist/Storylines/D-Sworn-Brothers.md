@@ -50,7 +50,7 @@ Dialogue of the line (approved 2026-11-16). Design: `../06-Storylines-Draft.md`;
 ## Endings D
 | Ending | Line | Effect |
 |---|---|---|
-| Three Sworn | "Heaven above, earth below — three of us, one life!" | Both help in battles; they put a bounty on the player's killer. |
+| Three Sworn | "Heaven above, earth below — three of us, one life!" | Both join the player's team (6.6.0); the player struck down by a cultivator, the brother alive with the most stones puts a bounty on the killer (twice the least reward, lowered to what half of his stones pay, none when too poor, `LineD_SwornBrothers.Avenge`, log `log_story_avenge`). |
 | Murong as Companion | "Forty-three poems. This one, you'll read." | Female player or same-sex option; his Romantic trait becomes Faithful. |
 | A Brother Lost | *A slow song drifts over the grave.* "He always said the noodles here were the best." | "Ox Fist" technique. |
 | Rivals | "You won her. Next time we meet, it's on the battlefield." | Ge fights on the enemy side of town wars. |

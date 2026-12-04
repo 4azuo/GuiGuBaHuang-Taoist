@@ -302,7 +302,7 @@
 	{
 		"id": -1000001060,
 		"key": "smcfgs060",
-		"en|ch|tc|kr": "(Le temps sera passé au mois prochain pour la guérison)"
+		"en|ch|tc|kr": "(Sauvegardé après la guérison : le coma ou un mois)"
 	},
 	{
 		"id": -1000001101,
@@ -988,5 +988,15 @@
 		"id": -1000001247,
 		"key": "smcfgs247",
 		"en|ch|tc|kr": "(Marchés seulement à 2 zones. Désactivé : ~+3% temps/mois, RAM +3%)"
+	},
+	{
+		"id": "-1000001248",
+		"key": "smcfgs248",
+		"en|ch|tc|kr": "Coma si tué au combat"
+	},
+	{
+		"id": "-1000001249",
+		"key": "smcfgs249",
+		"en|ch|tc|kr": "Perte d'exp si tué au combat"
 	}
 ]

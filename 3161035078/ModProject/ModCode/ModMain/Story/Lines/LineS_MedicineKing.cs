@@ -35,6 +35,14 @@ namespace MOD_nE7UL2.Story
 
         public override int TimeLimit(int act) => act == 1 ? 24 : 0;
 
+        /// <summary>S1 late: the plague took the village (as walking on).</summary>
+        public override void OnLate(StoryState s)
+        {
+            if (s.Act != 1) return;
+            s.Set("S1_left");
+            Act(s, 2, 6);
+        }
+
         /// <summary>{O} speaks when alive, else the step is told.</summary>
         private static void SayOrTell(StoryState s, string key, string[] opts, System.Action<int> pick, params object[] args)
         {
@@ -81,8 +89,11 @@ namespace MOD_nE7UL2.Story
 
                 // ---- S2 The test of the poison
                 case 201:
-                    SayOrTell(s, "S2_1", new[] { "S2_1_o1", "S2_1_o2", "S2_1_o3" }, i =>
+                    // {O} dead: nobody but the player can test it
+                    var alive = U(s, "O") is WorldUnitBase old && !old.isDie;
+                    SayOrTell(s, "S2_1", alive ? new[] { "S2_1_o1", "S2_1_o2", "S2_1_o3" } : new[] { "S2_1_o1", "S2_1_o3" }, pick =>
                     {
+                        var i = alive || pick == 0 ? pick : 2;
                         if (i == 0)
                         {
                             var hp = Player.GetProperty<int>(UnitPropertyEnum.Hp);

@@ -8,3 +8,7 @@
 	path = GuiGuBaHuang-DaoOfCreation
 	url = https://github.com/4azuo/GuiGuBaHuang-DaoOfCreation.git
 	update = none
+[submodule "GuiGuBaHuang-MyriadRaces"]
+	path = GuiGuBaHuang-MyriadRaces
+	url = https://github.com/4azuo/GuiGuBaHuang-MyriadRaces.git
+	update = none

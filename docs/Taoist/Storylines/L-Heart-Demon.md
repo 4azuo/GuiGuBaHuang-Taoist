@@ -35,6 +35,9 @@ from the story log (endings of A-K): a missing line is skipped, so the line work
 2. ▸ "A part of me. Stay quiet." (accept) ▸ "Nothing. Go." (deny) ▸ "Everything I need." (embrace)
 3. *The lake goes still. The stars go back to the night.* → Ending; an epilogue line for every finished storyline in the log.
 
+6.6.0: the answers of the lake count (`accepted`): 2 or 3 regrets denied make the copy a realm stronger; "accept" (Clear
+Heart) needs at least 2 regrets accepted; "embrace" gives +5 % attack and 5 % more per regret denied (5-20 %).
+
 ## Endings L
 - **Clear Heart** (accept): a permanent breakthrough bonus; the log epilogue of every line.
 - **Scarred Heart** (deny): the demon returns every 20 years (L3 again).

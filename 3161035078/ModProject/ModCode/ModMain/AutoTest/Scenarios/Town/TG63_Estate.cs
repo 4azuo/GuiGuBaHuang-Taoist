@@ -101,14 +101,19 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     c.AssertEqual(EstateEvent.BuildResult.Ok, EstateEvent.Upgrade(town, plot, Player), "tiled house (banknotes)");
                     c.AssertEqual(0, SpiritNoteEvent.Notes(Player), "the banknotes of the upgrade paid");
                     SetNotes(100000);
-                    c.AssertEqual(2, plot.Level, "level 2");
+                    // 6.6.0: the tiled house takes months to build, the hut stays meanwhile (scaffolding on the map)
+                    c.Assert(EstateEvent.IsBuilding(plot) && plot.BuildTo == 2 && plot.BuildLeft == EstateEvent.BuildMonths(2), $"building a tiled house: {plot.BuildLeft} months (level {plot.Level})");
+                    c.AssertEqual(EstateEvent.BuildResult.Building, EstateEvent.Upgrade(town, plot, Player), "no second upgrade while building");
+                    EstateEvent.BuildStep(town, plot, EstateEvent.BuildMonths(2));
+                    c.AssertEqual(2, plot.Level, "level 2 once built");
+                    c.Assert(!EstateEvent.IsBuilding(plot), "building done");
                     Player.SetUnitMoney(int.MaxValue / 2);
                     if (Player.GetGradeLvl() < EstateEvent.RequiredGrade(3))
                         c.AssertEqual(EstateEvent.BuildResult.GradeTooLow, EstateEvent.Upgrade(town, plot, Player), "a courtyard house needs grade 2");
                     else
                         c.Info($"grade {Player.GetGradeLvl()}: no grade gate to test");
                     var keys = TaoistLogEvent.Instance.Entries.Select(x => x.Key).ToList();
-                    c.Assert(keys.Contains("log_estate_buy") && keys.Contains("log_estate_upgrade"), "Taoist log entries");
+                    c.Assert(keys.Contains("log_estate_buy") && keys.Contains("log_estate_building") && keys.Contains("log_estate_built"), "Taoist log entries");
                 })
                 .Step("house tax", c =>
                 {

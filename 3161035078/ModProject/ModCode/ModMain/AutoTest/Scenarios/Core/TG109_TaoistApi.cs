@@ -1,0 +1,81 @@
+using ModLib.AutoTest;
+using ModLib.Helper;
+using MOD_nE7UL2.Enum;
+using MOD_nE7UL2.Helper;
+using MOD_nE7UL2.Mod;
+using System;
+using System.Linq;
+using static MOD_nE7UL2.AutoTest.AutoTestHelper;
+
+namespace MOD_nE7UL2.AutoTest.Scenarios.Core
+{
+    /// <summary>
+    /// TG-109 (TaoistApi / StatBonus, 6.6.0): a source of another mod (a provider and a set value) reaches the battle
+    /// pipeline of Taoist (BattleModifyEvent / BattleManashieldEvent bonuses), the sources are summed, cut to the hard cap
+    /// of the stat, a broken provider counts 0, InvalidateStats refreshes a unit; the API read by reflection as another mod
+    /// would. Nothing saved: the sources are removed at the end.
+    /// </summary>
+    public class TG109_TaoistApi : IScenarioDefinition
+    {
+        /// <summary>Scenario id (see 3161035078/tests/scenarios.json).</summary>
+        public string Id => "TG-109";
+
+        /// <summary>Builds the scenario and its steps.</summary>
+        public Scenario Create()
+        {
+            return new Scenario { Id = "TG-109", Feature = "TaoistApi", Title = "TaoistApi: stat sources of other mods in the battle pipeline", Overlay = false }
+                .Step("reflection", c =>
+                {
+                    var t = Type.GetType("MOD_nE7UL2.Helper.TaoistApi, " + typeof(TaoistApi).Assembly.GetName().Name);
+                    c.Assert(t != null, "MOD_nE7UL2.Helper.TaoistApi found by name");
+                    c.AssertEqual(TaoistApi.VERSION, (int)t.GetField("VERSION").GetValue(null), "VERSION read by reflection");
+                    c.Assert((bool)t.GetProperty("IsReady").GetValue(null), "IsReady in a game");
+                    var reg = t.GetMethod("RegisterStatProvider");
+                    c.Assert(reg != null && reg.GetParameters().Length == 3, "RegisterStatProvider(source, displayKey, provider)");
+                })
+                .Step("sources", c =>
+                {
+                    var id = Player.GetUnitId();
+                    var evade0 = BattleModifyEvent.GetEvadePlus(Player);
+                    var shield0 = BattleManashieldEvent.GetManashieldBasePlus(Player);
+                    var stat0 = TaoistApi.GetStat(id, "EvadeChance");
+                    c.Info($"evade plus {evade0:0.###}, stat {stat0:0.###}, base (refine) {TaoistApi.GetStatBase(id, "EvadeChance"):0.###}, cap {TaoistApi.StatCap("EvadeChance")}");
+                    TaoistApi.RegisterStatProvider("tg109_race", "tg109", (u, s) => u == id && s == "EvadeChance" ? 3 : u == id && s == "Manashield" ? 500 : 0);
+                    TaoistApi.SetStatBonus("tg109_item", id, "EvadeChance", 2);
+                    c.AssertEqual(5d, TaoistApi.GetStatBonus(id, "EvadeChance"), "two sources summed: 3 + 2");
+                    c.AssertEqual(evade0 + 5, BattleModifyEvent.GetEvadePlus(Player), "the pipeline's evade bonus +5");
+                    c.AssertEqual(shield0 + 500, BattleManashieldEvent.GetManashieldBasePlus(Player), "the mana shield bonus +500");
+                    c.AssertEqual(stat0 + 5, TaoistApi.GetStat(id, "EvadeChance"), "GetStat: base + refines + sources");
+                    // the hard cap: a huge bonus is cut so the total stays at the cap
+                    TaoistApi.SetStatBonus("tg109_item", id, "EvadeChance", 500);
+                    c.Assert(Math.Abs(TaoistApi.GetStat(id, "EvadeChance") - Math.Max(stat0, TaoistApi.StatCap("EvadeChance"))) < 0.001,
+                        $"capped at {TaoistApi.StatCap("EvadeChance")}: {TaoistApi.GetStat(id, "EvadeChance"):0.###}");
+                    // a broken provider counts 0
+                    TaoistApi.RegisterStatProvider("tg109_broken", null, (u, s) => throw new Exception("broken on purpose"));
+                    TaoistApi.SetStatBonus("tg109_item", id, "EvadeChance", 2);
+                    c.AssertEqual(5d, TaoistApi.GetStatBonus(id, "EvadeChance"), "a broken provider counts 0");
+                    // an NPC: cached for the month, InvalidateStats refreshes it
+                    var npc = g.world.unit.GetUnits().ToArray().FirstOrDefault(x => !x.IsPlayer() && !x.isDie);
+                    if (npc != null)
+                    {
+                        var nid = npc.GetUnitId();
+                        var before = StatBonus.Of(npc, "Nullify");
+                        TaoistApi.SetStatBonus("tg109_item", nid, "Nullify", 3);
+                        c.AssertEqual(before + 3, StatBonus.Of(npc, "Nullify"), "an NPC's nullify charges +3");
+                        TaoistApi.RegisterStatProvider("tg109_race", "tg109", (u, s) => u == nid && s == "Nullify" ? 2 : 0);
+                        TaoistApi.InvalidateStats(nid);
+                        c.AssertEqual(before + 5, StatBonus.Of(npc, "Nullify"), "after InvalidateStats: + the provider's 2");
+                        TaoistApi.SetStatBonus("tg109_item", nid, "Nullify", 0);
+                    }
+                })
+                .Step("restore", c =>
+                {
+                    var id = Player.GetUnitId();
+                    TaoistApi.SetStatBonus("tg109_item", id, "EvadeChance", 0);
+                    TaoistApi.RegisterStatProvider("tg109_race", null, null);
+                    TaoistApi.RegisterStatProvider("tg109_broken", null, null);
+                    c.AssertEqual(0d, TaoistApi.GetStatBonus(id, "EvadeChance"), "sources removed");
+                });
+        }
+    }
+}

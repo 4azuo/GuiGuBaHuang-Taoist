@@ -16,7 +16,7 @@ None (all `[JsonIgnore]`): `IsProcessing`, `Total`, `Done`, `Interrupted`, `Last
 
 `OnOpenUIEnd(MapMain)`: two buttons bottom left, "Skip 1 year" / "Skip 10 years" (`other500020030`), each with a Yes/No confirmation (`other500020029`) -> `SkipTime(12)` / `SkipTime(120)`.
 
-While skipping, the game's loading window shows `skip_progress` ("n / N months", year, month).
+While skipping, the game's loading window shows `skip_progress` ("n / N months", year, month) and a **Stop** button (6.6.0, `skip_stop`, `AddStopButton`): `Stop()` sets `StoppedByPlayer` and interrupts the skip after the month in progress (even with `NoInterrupt`); a seclusion ends early with `secl_stopped` and the rewards of the months passed (TX-14).
 
 ## Algorithm (`SkipTime(months, done)`)
 

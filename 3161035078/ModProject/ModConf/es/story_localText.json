@@ -4033,5 +4033,105 @@
 		"id": -1000007806,
 		"key": "story_end_S_Fragment",
 		"en|ch|tc|kr": "Una página en blanco"
+	},
+	{
+		"id": "-1000007816",
+		"key": "story_F3_foe_o1",
+		"en|ch|tc|kr": "Luchar"
+	},
+	{
+		"id": "-1000007807",
+		"key": "story_endB_Tribute",
+		"en|ch|tc|kr": "{H} cuenta cada primavera las monedas para el Loto Rojo, con las manos temblando. \"{0} años de vergüenza, y {T} sigue en pie. Un mercader conoce el precio de todo — incluso de la paz.\""
+	},
+	{
+		"id": "-1000007808",
+		"key": "story_end_B_Tribute",
+		"en|ch|tc|kr": "Paz comprada"
+	},
+	{
+		"id": "-1000007809",
+		"key": "story_F2_W",
+		"en|ch|tc|kr": "\"¿Una batalla que podrías perder? No me la pierdo, rival.\""
+	},
+	{
+		"id": "-1000007810",
+		"key": "story_F2_J",
+		"en|ch|tc|kr": "\"A tu lado, Maestro. Como siempre.\""
+	},
+	{
+		"id": "-1000007811",
+		"key": "story_F2_B",
+		"en|ch|tc|kr": "\"Lo que te golpea a ti me golpea a mí. Vamos, hermano.\""
+	},
+	{
+		"id": "-1000007812",
+		"key": "story_F3_foe_A",
+		"en|ch|tc|kr": "{A} está al lado de la Dama, su espada ahora negra.\n{A}: \"Me abandonaste una vez. Ahora no te dejo nada.\""
+	},
+	{
+		"id": "-1000007813",
+		"key": "story_F3_foe_Y",
+		"en|ch|tc|kr": "{Y} sale con túnicas rojas.\n{Y}: \"Nadie vino por mí. Ella sí. ¿Recuerdas?\""
+	},
+	{
+		"id": "-1000007814",
+		"key": "story_F3_foe_C",
+		"en|ch|tc|kr": "{C} rasguea un único acorde roto.\n{C}: \"Dije que nos veríamos en el campo de batalla. Cumplo mis versos.\""
+	},
+	{
+		"id": "-1000007815",
+		"key": "story_F3_foe_J",
+		"en|ch|tc|kr": "{J} espera en la escalera, la marca sobre media cara.\n{J}: \"Maestro. Muéstrame quién tenía razón.\""
+	},
+	{
+		"id": "-1000007817",
+		"key": "story_need_L_accept",
+		"en|ch|tc|kr": "El demonio solo ríe: un corazón que niega sus remordimientos no puede aceptarlo. (remordimientos aceptados en el lago: {0} / {1})"
+	},
+	{
+		"id": "-1000007818",
+		"key": "story_K2_1_o3",
+		"en|ch|tc|kr": "Muéstrales las palabras de la plataforma"
+	},
+	{
+		"id": "-1000007819",
+		"key": "story_K2_words",
+		"en|ch|tc|kr": "Recitas las palabras grabadas en la plataforma: \"Subí solo.\" Los sacerdotes callan y se arrodillan, uno a uno. Se van sin decir palabra."
+	},
+	{
+		"id": "-1000007820",
+		"key": "story_K3_1_o3",
+		"en|ch|tc|kr": "\"Claro. Toma mi cuerpo.\" (una mentira)"
+	},
+	{
+		"id": "-1000007821",
+		"key": "story_endK_SecondChance_lie",
+		"en|ch|tc|kr": "El rayo se pliega en una sola chispa — y la chispa recuerda la puerta que nunca quisiste abrir. En algún lugar, un niño de ojos gris tormenta nace furioso."
+	},
+	{
+		"id": "-1000007822",
+		"key": "story_J4_ask",
+		"en|ch|tc|kr": "{J} rompe su límite. La voz del demonio le ofrece todo. Él se vuelve hacia ti, no hacia ella.\n{J}: \"Me enseñaste que soy libre. Así que te lo pregunto, Maestro. ¿Qué harías tú?\""
+	},
+	{
+		"id": "-1000007823",
+		"key": "story_J4_ask_o1",
+		"en|ch|tc|kr": "\"Recházalo.\""
+	},
+	{
+		"id": "-1000007824",
+		"key": "story_J4_ask_o2",
+		"en|ch|tc|kr": "\"Tómalo. Eres más fuerte que él.\""
+	},
+	{
+		"id": "-1000007825",
+		"key": "story_J4_ask_o3",
+		"en|ch|tc|kr": "\"Es tu elección.\""
+	},
+	{
+		"id": "-1000007826",
+		"key": "story_J4_mastered",
+		"en|ch|tc|kr": "{J} toma el poder — y lo doma como a un caballo salvaje. La marca se desvanece en una fina línea negra.\n{J}: \"Ahora es mío. No suyo.\""
 	}
 ]

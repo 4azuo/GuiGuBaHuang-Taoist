@@ -2,6 +2,8 @@
 
 Dialogue of the line (approved 2026-11-16). Design: `../06-Storylines-Draft.md`; conventions: `00-Conventions.md`; code: `3161035078/ModProject/ModCode/ModMain/Story/`.
 
+A town paying tribute (B, Bought Peace) pays no more after the victory.
+
 Opens when line A or B reached act 4 and at least 2 other lines ended. Time limit 5 years; late → "Spreading Demon
 Realm" (2 more fallen towns a year, harder battle).
 
@@ -17,8 +19,11 @@ Realm" (2 more fallen towns a year, harder battle).
 - **{C}:** "For my family."
 - **{Y}:** "For my village."
 - **{X}:** "I made explosive pills! On purpose this time!"
+- **{W}** (G, Lifelong Friend; 6.6.0): "A battle you might lose? Wouldn't miss it, rival."
+- **{J}** (J, Righteous Disciple): "Beside you, Master. As always."
+- **{B}** (P, Brothers): "Whatever hits you hits me too. Let's go, brother."
 
-Enemies of bad endings (Fallen Yue Han, Lost A Li, Rival Murong) join her.
+Enemies of bad endings join her (6.6.0: Fallen / Traitor Yue Han, Lost A Li, Rival Murong, Demon Disciple Xiao Ye): after the gate, one battle each (`F3_foe_<role>`; lost: again 6 months later).
 
 ## F3. Lotus Pavilion
 1. **The gate.** Battle with her guardians and the enemies from the lines.

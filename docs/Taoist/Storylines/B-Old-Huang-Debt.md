@@ -71,3 +71,4 @@ Voice of `{H}`: talkative, whiny, flattering, comic; sincere in danger.
 | Fallen Town | *The banners stay red.* | Demonic town: tax ×2, hostile guards. |
 | Betrayed | *A note on an empty desk:* "Sorry, friend. A man must live." | Vouched and he fled: the player owes; bounty on him. |
 | Benefactor | "You trusted a fool. The fool will not forget." | Lent and repaid: once, he pays off a bounty on the player. |
+| Bought Peace (6.6.0) | "{0} years of shame, and {T} still stands. A merchant knows the price of everything — even of peace." | Tribute negotiated in B4: the town pays 30 % of its budget a year for 5 years (freed by the victory of the final battle). |

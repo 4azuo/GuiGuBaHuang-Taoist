@@ -2,6 +2,7 @@
 using EGameTypeData;
 using MOD_nE7UL2.Const;
 using MOD_nE7UL2.Enum;
+using MOD_nE7UL2.Helper;
 using ModLib.Attributes;
 using ModLib.Enum;
 using ModLib.Mod;
@@ -105,7 +106,7 @@ namespace MOD_nE7UL2.Mod
                 humanData.defense.baseValue = ValueHelper.SafeAddInt(humanData.defense.baseValue, (double)adjustDef1 + adjustDef2);
                 var adjustMs = (humanData.basisWind.value / 100.00f).ToIntClamp();
                 humanData.moveSpeed.baseValue = ValueHelper.SafeAddInt(humanData.moveSpeed.baseValue, adjustMs);
-                _nullify[humanData.worldUnitData.unit.GetUnitId()] = Convert.ToInt32(CustomRefineEvent.GetCustomAdjValue(humanData.worldUnitData.unit, AdjTypeEnum.Nullify));
+                _nullify[humanData.worldUnitData.unit.GetUnitId()] = Convert.ToInt32(StatBonus.Plus(humanData.worldUnitData.unit, AdjTypeEnum.Nullify));
             }
         }
 
@@ -615,7 +616,7 @@ namespace MOD_nE7UL2.Mod
         /// </summary>
         public static double GetSkillAdjDmgPlus(WorldUnitBase wunit)
         {
-            return CustomRefineEvent.GetCustomAdjValue(wunit, AdjTypeEnum.SkillDamage);
+            return StatBonus.Plus(wunit, AdjTypeEnum.SkillDamage);
         }
 
         /// <summary>
@@ -674,7 +675,7 @@ namespace MOD_nE7UL2.Mod
         /// </summary>
         public static int GetMinDmgPlus(WorldUnitBase wunit)
         {
-            return Convert.ToInt32(CustomRefineEvent.GetCustomAdjValue(wunit, AdjTypeEnum.MinDamage));
+            return Convert.ToInt32(StatBonus.Plus(wunit, AdjTypeEnum.MinDamage));
         }
 
         //Block Max
@@ -699,7 +700,7 @@ namespace MOD_nE7UL2.Mod
         /// </summary>
         public static double GetBlockMaxPlus(WorldUnitBase wunit)
         {
-            return CustomRefineEvent.GetCustomAdjValue(wunit, AdjTypeEnum.BlockChanceMax);
+            return StatBonus.Plus(wunit, AdjTypeEnum.BlockChanceMax);
         }
 
         //Block Dmg
@@ -724,7 +725,7 @@ namespace MOD_nE7UL2.Mod
         /// </summary>
         public static double GetBlockDmgPlus(WorldUnitBase wunit)
         {
-            return CustomRefineEvent.GetCustomAdjValue(wunit, AdjTypeEnum.BlockDmg);
+            return StatBonus.Plus(wunit, AdjTypeEnum.BlockDmg);
         }
 
         //Evade Max
@@ -749,7 +750,7 @@ namespace MOD_nE7UL2.Mod
         /// </summary>
         public static double GetEvadeMaxPlus(WorldUnitBase wunit)
         {
-            return CustomRefineEvent.GetCustomAdjValue(wunit, AdjTypeEnum.EvadeChanceMax);
+            return StatBonus.Plus(wunit, AdjTypeEnum.EvadeChanceMax);
         }
 
         //Evade
@@ -775,16 +776,18 @@ namespace MOD_nE7UL2.Mod
         public static double GetEvadePlus(WorldUnitBase wunit)
         {
             var stepData = wunit.GetMartialStep();
-            if (stepData == null)
-                return 0;
             var plusValue = 0d;
-            //step
-            var stepId = stepData.data.soleID;
-            var stepGrade = stepData.data.propsInfoBase.grade;
-            var stepLevel = stepData.data.propsInfoBase.level;
-            plusValue += UnitModifyHelper.GetStepExpertEvade(ExpertEvent.GetExpertLvl(stepId, stepGrade, stepLevel), stepGrade, stepLevel);
+            //step (the expertise of the movement art equipped; none without one: the refines and the sources still count,
+            // found by autotest TG-109)
+            if (stepData != null)
+            {
+                var stepId = stepData.data.soleID;
+                var stepGrade = stepData.data.propsInfoBase.grade;
+                var stepLevel = stepData.data.propsInfoBase.level;
+                plusValue += UnitModifyHelper.GetStepExpertEvade(ExpertEvent.GetExpertLvl(stepId, stepGrade, stepLevel), stepGrade, stepLevel);
+            }
             //adj
-            plusValue += CustomRefineEvent.GetCustomAdjValue(wunit, AdjTypeEnum.EvadeChance);
+            plusValue += StatBonus.Plus(wunit, AdjTypeEnum.EvadeChance);
             return plusValue;
         }
 
@@ -802,7 +805,7 @@ namespace MOD_nE7UL2.Mod
         /// </summary>
         public static double GetSCritChanceMaxPlus(WorldUnitBase wunit)
         {
-            return CustomRefineEvent.GetCustomAdjValue(wunit, AdjTypeEnum.SCritChanceMax);
+            return StatBonus.Plus(wunit, AdjTypeEnum.SCritChanceMax);
         }
 
         //SCrit Chance
@@ -819,7 +822,7 @@ namespace MOD_nE7UL2.Mod
         /// </summary>
         public static double GetSCritChancePlus(WorldUnitBase wunit)
         {
-            return CustomRefineEvent.GetCustomAdjValue(wunit, AdjTypeEnum.SCritChance);
+            return StatBonus.Plus(wunit, AdjTypeEnum.SCritChance);
         }
 
         //SCrit Damage
@@ -836,7 +839,7 @@ namespace MOD_nE7UL2.Mod
         /// </summary>
         public static double GetSCritDamagePlus(WorldUnitBase wunit)
         {
-            return CustomRefineEvent.GetCustomAdjValue(wunit, AdjTypeEnum.SCritDamage);
+            return StatBonus.Plus(wunit, AdjTypeEnum.SCritDamage);
         }
 
         //Hp Recovery
@@ -853,7 +856,7 @@ namespace MOD_nE7UL2.Mod
         /// </summary>
         public static double GetHpRecoveryPlus(WorldUnitBase wunit)
         {
-            return CustomRefineEvent.GetCustomAdjValue(wunit, AdjTypeEnum.RHp);
+            return StatBonus.Plus(wunit, AdjTypeEnum.RHp);
         }
 
         //Mp Recovery
@@ -870,7 +873,7 @@ namespace MOD_nE7UL2.Mod
         /// </summary>
         public static double GetMpRecoveryPlus(WorldUnitBase wunit)
         {
-            return CustomRefineEvent.GetCustomAdjValue(wunit, AdjTypeEnum.RMp);
+            return StatBonus.Plus(wunit, AdjTypeEnum.RMp);
         }
 
         //Sp Recovery
@@ -887,7 +890,7 @@ namespace MOD_nE7UL2.Mod
         /// </summary>
         public static double GetSpRecoveryPlus(WorldUnitBase wunit)
         {
-            return CustomRefineEvent.GetCustomAdjValue(wunit, AdjTypeEnum.RSp);
+            return StatBonus.Plus(wunit, AdjTypeEnum.RSp);
         }
 
         //Dp Recovery
@@ -904,7 +907,7 @@ namespace MOD_nE7UL2.Mod
         /// </summary>
         public static double GetDpRecoveryPlus(WorldUnitBase wunit)
         {
-            return CustomRefineEvent.GetCustomAdjValue(wunit, AdjTypeEnum.RDp);
+            return StatBonus.Plus(wunit, AdjTypeEnum.RDp);
         }
 
         //Steal Hp
@@ -929,7 +932,7 @@ namespace MOD_nE7UL2.Mod
         /// </summary>
         public static double GetStealHpPlus(WorldUnitBase wunit)
         {
-            return CustomRefineEvent.GetCustomAdjValue(wunit, AdjTypeEnum.StealHp);
+            return StatBonus.Plus(wunit, AdjTypeEnum.StealHp);
         }
 
         //Steal Mp
@@ -954,7 +957,7 @@ namespace MOD_nE7UL2.Mod
         /// </summary>
         public static double GetStealMpPlus(WorldUnitBase wunit)
         {
-            return CustomRefineEvent.GetCustomAdjValue(wunit, AdjTypeEnum.StealMp);
+            return StatBonus.Plus(wunit, AdjTypeEnum.StealMp);
         }
 
         //Steal Sp
@@ -979,7 +982,7 @@ namespace MOD_nE7UL2.Mod
         /// </summary>
         public static double GetStealSpPlus(WorldUnitBase wunit)
         {
-            return CustomRefineEvent.GetCustomAdjValue(wunit, AdjTypeEnum.StealSp);
+            return StatBonus.Plus(wunit, AdjTypeEnum.StealSp);
         }
 
         //Instant Kill

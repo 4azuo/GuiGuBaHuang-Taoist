@@ -2822,5 +2822,149 @@
     "ch": "最后出现地点：需先购买其姓名",
     "tc": "最後出現地點：需先購買其姓名",
     "kr": "마지막 목격 장소: 먼저 이름을 구매하라"
+  },
+  {
+    "id": -1000006397,
+    "key": "log_story_lost",
+    "en": "Story \"{0}\" ended early: {1} is gone.",
+    "ch": "故事“{0}”提前结束：{1}已不在人世。",
+    "tc": "故事「{0}」提前結束：{1}已不在人世。",
+    "kr": "이야기 \"{0}\"이(가) 일찍 끝났습니다: {1}이(가) 세상을 떠났습니다."
+  },
+  {
+    "id": -1000006398,
+    "key": "log_story_lost_anon",
+    "en": "Story \"{0}\" ended early: one of its people is gone.",
+    "ch": "故事“{0}”提前结束：其中一人已不在人世。",
+    "tc": "故事「{0}」提前結束：其中一人已不在人世。",
+    "kr": "이야기 \"{0}\"이(가) 일찍 끝났습니다: 등장인물 중 한 명이 세상을 떠났습니다."
+  },
+  {
+    "id": -1000006399,
+    "key": "skip_stop",
+    "en": "Stop",
+    "ch": "停止",
+    "tc": "停止",
+    "kr": "멈추기"
+  },
+  {
+    "id": -1000006400,
+    "key": "secl_stopped",
+    "en": "You rose from your seclusion after {0} months, of your own will.",
+    "ch": "闭关{0}个月后，你自行出关。",
+    "tc": "閉關{0}個月後，你自行出關。",
+    "kr": "{0}개월 만에 스스로 폐관을 마쳤다."
+  },
+  {
+    "id": -1000006401,
+    "key": "coma_text",
+    "en": "Your body gives out. You lie unconscious for {0} months, half-buried where you fell; your cultivation holds.",
+    "ch": "你的身体撑不住了。你在倒下的地方昏迷了{0}个月，半身被埋；修为却未散去。",
+    "tc": "你的身體撐不住了。你在倒下的地方昏迷了{0}個月，半身被埋；修為卻未散去。",
+    "kr": "몸이 버티지 못한다. 쓰러진 자리에 반쯤 묻힌 채 {0}개월 동안 의식을 잃는다. 수위는 흩어지지 않았다."
+  },
+  {
+    "id": -1000006402,
+    "key": "coma_robbed",
+    "en": "Someone emptied your purse while you slept: {0:#,##0} spirit stones gone.",
+    "ch": "你昏睡时有人掏空了你的钱袋：少了{0:#,##0}灵石。",
+    "tc": "你昏睡時有人掏空了你的錢袋：少了{0:#,##0}靈石。",
+    "kr": "잠든 사이 누군가 주머니를 털었다: 영석 {0:#,##0}개가 사라졌다."
+  },
+  {
+    "id": -1000006403,
+    "key": "coma_o1",
+    "en": "Wake up",
+    "ch": "醒来",
+    "tc": "醒來",
+    "kr": "깨어난다"
+  },
+  {
+    "id": -1000006404,
+    "key": "log_coma",
+    "en": "Defeated: {0} months in a coma, the cultivation kept.",
+    "ch": "战败：昏迷{0}个月，修为未失。",
+    "tc": "戰敗：昏迷{0}個月，修為未失。",
+    "kr": "패배: {0}개월간 혼수, 수위는 지켰다."
+  },
+  {
+    "id": -1000006405,
+    "key": "log_coma_robbed",
+    "en": "Defeated: {0} months in a coma, the cultivation kept; robbed of {1:#,##0} spirit stones.",
+    "ch": "战败：昏迷{0}个月，修为未失；被抢走{1:#,##0}灵石。",
+    "tc": "戰敗：昏迷{0}個月，修為未失；被搶走{1:#,##0}靈石。",
+    "kr": "패배: {0}개월간 혼수, 수위는 지켰다. 영석 {1:#,##0}개를 도둑맞았다."
+  },
+  {
+    "id": -1000006406,
+    "key": "log_story_bounty",
+    "en": "Story \"{0}\": {1} put a bounty on you.",
+    "ch": "故事“{0}”：{1}悬赏了你。",
+    "tc": "故事「{0}」：{1}懸賞了你。",
+    "kr": "이야기 \"{0}\": {1}이(가) 그대에게 현상금을 걸었다."
+  },
+  {
+    "id": -1000006407,
+    "key": "log_story_guided",
+    "en": "The thunder remnant's guidance: this trial of lightning struck softer.",
+    "ch": "雷之残魂的指引：这次雷劫落得更轻。",
+    "tc": "雷之殘魂的指引：這次雷劫落得更輕。",
+    "kr": "뇌전 잔혼의 인도: 이번 뇌겁은 더 약하게 내리쳤다."
+  },
+  {
+    "id": -1000006408,
+    "key": "log_story_reborn",
+    "en": "The thunder remnant is reborn: {0}, a friend.",
+    "ch": "雷之残魂转世：{0}，一位朋友。",
+    "tc": "雷之殘魂轉世：{0}，一位朋友。",
+    "kr": "뇌전 잔혼이 환생했다: 벗 {0}."
+  },
+  {
+    "id": -1000006409,
+    "key": "log_story_reborn_enemy",
+    "en": "The thunder remnant is reborn: {0}, who remembers your lie.",
+    "ch": "雷之残魂转世：{0}，记得你的谎言。",
+    "tc": "雷之殘魂轉世：{0}，記得你的謊言。",
+    "kr": "뇌전 잔혼이 환생했다: 그대의 거짓을 기억하는 {0}."
+  },
+  {
+    "id": -1000006410,
+    "key": "log_story_avenge",
+    "en": "{0} swore vengeance: a bounty on {1}, who struck you down.",
+    "ch": "{0}发誓复仇：悬赏击倒你的{1}。",
+    "tc": "{0}發誓復仇：懸賞擊倒你的{1}。",
+    "kr": "{0}이(가) 복수를 맹세했다: 그대를 쓰러뜨린 {1}에게 현상금."
+  },
+  {
+    "id": -1000006411,
+    "key": "log_story_manor",
+    "en": "{0}: the old street pulled down, your house is now a {1}.",
+    "ch": "{0}：老街拆除，你的房屋成了{1}。",
+    "tc": "{0}：老街拆除，你的房屋成了{1}。",
+    "kr": "{0}: 옛 거리가 헐리고 그대의 집은 이제 {1}이다."
+  },
+  {
+    "id": -1000006412,
+    "key": "log_story_manor_garden",
+    "en": "{0}: your manor's grounds spread over the old street: herb garden level {1}.",
+    "ch": "{0}：你的庄园扩展到老街：药园{1}级。",
+    "tc": "{0}：你的莊園擴展到老街：藥園{1}級。",
+    "kr": "{0}: 장원이 옛 거리로 넓어졌다: 약초밭 {1}등급."
+  },
+  {
+    "id": -1000006413,
+    "key": "log_story_manor_stones",
+    "en": "{0}: the land of the old street sold for you: {1:#,##0} spirit stones.",
+    "ch": "{0}：老街的地为你卖出：{1:#,##0}灵石。",
+    "tc": "{0}：老街的地為你賣出：{1:#,##0}靈石。",
+    "kr": "{0}: 옛 거리의 땅을 팔아 주었다: 영석 {1:#,##0}개."
+  },
+  {
+    "id": -1000006414,
+    "key": "log_story_street_tax",
+    "en": "{0}: the old street pays {1}% of your house tax.",
+    "ch": "{0}：老街替你付{1}%的房屋税。",
+    "tc": "{0}：老街替你付{1}%的房屋稅。",
+    "kr": "{0}: 옛 거리가 그대의 가옥세 {1}%를 대신 낸다."
   }
 ]

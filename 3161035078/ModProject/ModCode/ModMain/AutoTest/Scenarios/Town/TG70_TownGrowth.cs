@@ -80,7 +80,10 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     c.AssertEqual(null, EstateEvent.NpcHouse(npc, 1, () => 1), "no upgrade without the chance");
                     // upgrades as far as its grade and stones go (one level a hit)
                     for (var i = 0; i < EstateEvent.MAX_LEVEL; i++)
+                    {
                         if (EstateEvent.NpcHouse(npc, 1, () => 0) == null) break;
+                        EstateEvent.FinishBuilding(town, house);   // the months of building (6.6.0) at once
+                    }
                     c.Assert(house.Level >= 2, $"upgraded to a {EstateEvent.HouseName(house.Level)} (level {house.Level}, grade {npc.GetGradeLvl()})");
                     c.AssertEqual(EstateEvent.FootprintSize(house.Level), EstateEvent.PartsOf(e, house).Count, "on the plots of its level");
                     EstateEvent.OpenPlots(town);

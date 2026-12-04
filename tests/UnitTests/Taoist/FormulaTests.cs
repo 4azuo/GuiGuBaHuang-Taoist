@@ -1,4 +1,5 @@
 ﻿using Microsoft.VisualStudio.TestTools.UnitTesting;
+using MOD_nE7UL2.Helper;
 using MOD_nE7UL2.Mod;
 using ModLib.Enum;
 using System;
@@ -306,6 +307,23 @@ namespace UnitTests.Taoist
             Check.Eq(1L, MeritEvent.Survivors(10), "at least one");
         }
 
+        [TestMethod, Description("StatBonus / TaoistApi: the sources of the special stats (providers, values, sum, removal, errors)")]
+        public void StatBonus_Sources()
+        {
+            Check.True(TaoistApi.VERSION >= 1 && TaoistApi.StatNames.Contains("Nullify") && !TaoistApi.StatNames.Contains("InstantKill"), "stats open to the sources", string.Join(",", TaoistApi.StatNames));
+            Check.True(TaoistApi.StatNames.All(x => TaoistApi.StatUnit(x) != null), "every stat has a unit", null);
+            Check.Eq("count", TaoistApi.StatUnit("Nullify"), "nullify: charges");
+            Check.Eq(40d, TaoistApi.StatCap("EvadeChance"), 0.001, "evade capped at 40");
+            Check.True(!TaoistApi.SetStatBonus("t_a", "u1", "Atk", 5), "a base stat refused", null);
+            Check.True(TaoistApi.SetStatBonus("t_a", "u1", "EvadeChance", 5), "a value set", null);
+            TaoistApi.RegisterStatProvider("t_b", "key_b", (u, s) => u == "u1" && s == "EvadeChance" ? -2 : 0);
+            Check.Eq(3d, TaoistApi.GetStatBonus("u1", "EvadeChance"), 0.001, "sources summed (5 - 2)");
+            Check.Eq(2, StatBonus.Sources("u1", "EvadeChance").Count, "two sources with a value");
+            TaoistApi.SetStatBonus("t_a", "u1", "EvadeChance", 0);
+            TaoistApi.RegisterStatProvider("t_b", null, null);
+            Check.Eq(0d, TaoistApi.GetStatBonus("u1", "EvadeChance"), 0.001, "removed");
+        }
+
         [TestMethod, Description("EstateEvent: base population, budget / tax effects, population move, mortal tax, plots, prices, house tax")]
         public void Estate_Formulas()
         {
@@ -315,6 +333,22 @@ namespace UnitTests.Taoist
             Check.Eq(100000L, EstateEvent.BasePopulation(true, 20), "city: at most 100,000");
             Check.Eq(5000L, EstateEvent.BudgetBonus(10000, 10, 10000), "budget 10,000 / base tax 10 x 5");
             Check.Eq(10000L, EstateEvent.BudgetBonus(10000000, 10, 10000), "budget bonus at most the base");
+            // the coma after a defeat (BattleRewardEventV2, 6.6.0): 2 + grade months, never to the end of the lifespan
+            Check.Eq(3, BattleRewardEventV2.ComaMonths(1), "coma grade 1: 3 months");
+            Check.Eq(12, BattleRewardEventV2.ComaMonths(10), "coma grade 10: 12 months");
+            Check.Eq(5, BattleRewardEventV2.ComaCap(5, 100), "coma: lifespan far");
+            Check.Eq(3, BattleRewardEventV2.ComaCap(5, 4), "coma: wakes with a month left");
+            Check.Eq(0, BattleRewardEventV2.ComaCap(5, 1), "coma: no month left, no coma");
+            // district effects (6.6.0)
+            Check.Eq(600L, EstateEvent.MarketRent(1000, 1), "market: shop rent 60 % of the tax");
+            Check.Eq(1800L, EstateEvent.MarketRent(1000, 3), "market: rent x months");
+            Check.Eq(200L, EstateEvent.ShareOf(10000, 0.02f), "theft: 2 % of the stones");
+            Check.Eq(1L, EstateEvent.ShareOf(10, 0.02f), "theft: at least 1 when there is money");
+            Check.Eq(0L, EstateEvent.ShareOf(0, 0.02f), "theft: nothing to take");
+            Check.Eq(0.8f, EstateEvent.ResidentialRate(true), 0.0001, "residential: upkeep -20 %");
+            Check.Eq(1f, EstateEvent.ResidentialRate(false), 0.0001, "no residential house: full upkeep");
+            Check.Eq(1.5f, EstateEvent.QuietFactor("O"), 0.0001, "outskirts: quiet room +50 %");
+            Check.Eq(1f, EstateEvent.QuietFactor("M"), 0.0001, "market: quiet room as usual");
             Check.Eq(1.0f, EstateEvent.TaxFactor(1f), 0.0001, "tax rate 1");
             Check.Eq(0.03f, EstateEvent.TaxFactor(10f), 0.0001, "tax rate 10: at least 0.03");
             // the mortal tax (rate x factor) is best at a rate about 2, not at the highest rates

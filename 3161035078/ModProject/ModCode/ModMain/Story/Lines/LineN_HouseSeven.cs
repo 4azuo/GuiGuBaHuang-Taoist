@@ -9,6 +9,9 @@ namespace MOD_nE7UL2.Story
     /// town {T} hides the cellar of a cultivator who lived there before; the neighbour {N} and the street. Acts N0-N4: the
     /// cellar (open it: its puppet / seal it), the bandits of the street, the cellar's notes (pull the street down for a
     /// manor / keep it), the attack on the town (the wall), the street's verdict. Endings Home / Manor / Empty.
+    /// The estate (6.6.0): Manor raises the house of {T} to a manor for free over the street (EstateEvent.GrantLevel); a
+    /// manor already: its grounds take the street (herb garden +1 level, else the street's land in spirit stones). Home:
+    /// the street pays half of the house tax in {T} (HouseTaxRate).
     /// </summary>
     public class LineN_HouseSeven : StoryLine
     {
@@ -43,7 +46,7 @@ namespace MOD_nE7UL2.Story
             Act(s, 4);
         }
 
-        private static MapBuildTown Town(StoryState s) => s.Roles.TryGetValue("T", out var id) ? g.world.build.GetBuild(id)?.TryCast<MapBuildTown>() : null;
+        public static MapBuildTown Town(StoryState s) => s.Roles.TryGetValue("T", out var id) ? g.world.build.GetBuild(id)?.TryCast<MapBuildTown>() : null;
 
         public override void Run(StoryState s)
         {
@@ -106,9 +109,15 @@ namespace MOD_nE7UL2.Story
                 case 401:
                     var good = (s.Has("street") ? 1 : 0) + (s.Flag("N1_bandits") > 0 ? 1 : 0) + (s.Flag("N3_raid") > 0 || s.Has("wall") ? 1 : 0);
                     if (s.Has("manor"))
-                        Tell(s, "endN_Manor", null, _ => { Give(x => x.IsArtifact() != null, grade + 1); End(s, "N_Manor"); });
+                        Tell(s, "endN_Manor", null, _ => { Give(x => x.IsArtifact() != null, grade + 1); Manor(s); End(s, "N_Manor"); });
                     else if (good >= 2 && !s.Has("absent"))
-                        Say(s, "N", "endN_Home", null, _ => { AddIntim(s, "N", 300); if (MeritEvent.Enabled) MeritEvent.Add(Player, 300, "merit_story"); End(s, "N_Home"); });
+                        Say(s, "N", "endN_Home", null, _ =>
+                        {
+                            AddIntim(s, "N", 300);
+                            if (MeritEvent.Enabled) MeritEvent.Add(Player, 300, "merit_story");
+                            TaoistLogEvent.Log("log_story_street_tax", Town(s)?.name ?? "?", (int)System.Math.Round((1 - HOME_TAX) * 100));
+                            End(s, "N_Home");
+                        });
                     else
                         Tell(s, "endN_Empty", null, _ => End(s, "N_Empty"));
                     break;
@@ -131,6 +140,58 @@ namespace MOD_nE7UL2.Story
                 case "N3_raid": Act(s, 4, 3); break;
                 default: Next(s); break;
             }
+        }
+
+        /// <summary>The level of a manor (house level 5).</summary>
+        public const int MANOR = 5;
+        /// <summary>Home: the house tax in the town of the line x this.</summary>
+        public const float HOME_TAX = 0.5f;
+
+        /// <summary>
+        /// Manor: the street pulled down. A house below a manor becomes one for free as far as there is room; a manor
+        /// already: its herb garden +1 level (a free room slot or the garden there), else the land of the street (3 plots)
+        /// in spirit stones; the house gone: the same stones.
+        /// </summary>
+        public static void Manor(StoryState s)
+        {
+            var t = Town(s);
+            var h = t == null || EstateEvent.Instance == null ? null : EstateEvent.HouseOf(t, Player);
+            if (h != null && h.Level < MANOR)
+            {
+                var from = h.Level;
+                var to = EstateEvent.GrantLevel(t, h, MANOR);
+                s.Set("manor_level", to);
+                if (to > from)
+                {
+                    TaoistLogEvent.Log("log_story_manor", t.name, EstateEvent.HouseName(to));
+                    if (to >= MANOR) return;
+                }
+            }
+            else if (h != null)
+            {
+                var garden = EstateEvent.RoomLevel(h, EstateEvent.RoomKind.Garden);
+                var used = h.Rooms?.Count(x => x.Value > 0) ?? 0;
+                if (garden < EstateEvent.RoomMax && (garden > 0 || used < EstateEvent.RoomSlots(h.Level)))
+                {
+                    h.Rooms[(int)EstateEvent.RoomKind.Garden] = garden + 1;
+                    s.Set("manor_garden", garden + 1);
+                    TaoistLogEvent.Log("log_story_manor_garden", t.name, garden + 1);
+                    return;
+                }
+            }
+            // no room / no house / the garden at its top: the land of the street sold for the player
+            var land = t == null || h == null ? EncounterEvent.Cost(10) : (int)System.Math.Min(int.MaxValue, EstateEvent.LandPrice(t, h) * 3);
+            Player.AddUnitMoney(land);
+            s.Set("manor_stones", land);
+            TaoistLogEvent.Log("log_story_manor_stones", t?.name ?? "?", land);
+        }
+
+        /// <summary>Home: the house tax of the player in the town of the line x HOME_TAX (EstateEvent.HouseTax).</summary>
+        public static double HouseTaxRate(MapBuildTown town, EstateEvent.Plot p)
+        {
+            if (town == null || p == null || p.OwnerId == null || StoryEvent.Instance == null) return 1;
+            if (!StoryEvent.Instance.Lines.TryGetValue("N", out var s) || s.Ending != "N_Home" || p.OwnerId != Player?.GetUnitId()) return 1;
+            return s.Roles.TryGetValue("T", out var id) && id == town.buildData.id ? HOME_TAX : 1;
         }
 
         /// <summary>Home: the street brings a gift every year (a herb or a pill).</summary>

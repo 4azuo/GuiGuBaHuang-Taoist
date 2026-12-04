@@ -267,7 +267,9 @@ namespace MOD_nE7UL2.Mod
             var passed = Math.Max(0, GameHelper.GetGameTotalMonth() - r.StartMonth);
             var interrupted = passed < r.Months;
             r.Months = Math.Min(r.Months, passed);
-            var result = (interrupted ? string.Format(GameTool.LS("secl_interrupted"), passed) + "\n\n" : string.Empty) + Reward(r);
+            // stopped by the player ("Stop" on the progress) or by an event: the rewards of the months passed only
+            var stopped = interrupted && (TimeSkipEvent.Instance?.StoppedByPlayer ?? false);
+            var result = (interrupted ? string.Format(GameTool.LS(stopped ? "secl_stopped" : "secl_interrupted"), passed) + "\n\n" : string.Empty) + Reward(r);
             // a seclusion steadies the heart and widens the spirit sense
             DaoHeartEvent.Add(Player, DaoHeartEvent.SECLUSION_YEAR * Math.Max(1, r.Months / 12), "heart_src_seclusion");
             SpiritSenseEvent.AddExp(Player, SpiritSenseEvent.SECLUSION_MONTH * r.Months);

@@ -59,7 +59,7 @@ An act opens at the later of its year (since G0) and its realm.
 3. → Ending by the counts (below).
 
 ## Endings G
-- **Lifelong Friend** (`saved_p + saved_w` ≥ 2 and G3 helped): he joins your battles; his sect / disciples are friendly. *"Rival. Friend. Same word, really."*
+- **Lifelong Friend** (`saved_p + saved_w` ≥ 1 and G3 helped; decided 2026-12-04: one debt of life is enough): he joins your battles; his sect / disciples are friendly. *"Rival. Friend. Same word, really."*
 - **Eternal Rival** (`wins_w` > `wins_p`, or walked away in G2): a duel every 10 years; a technique scroll for each one you win.
 - **Surpassed** (he reached every wager's realm first): a letter and a breakthrough pill. *"I waited at the top. It's lonely up here. Hurry."*
 - **The Grave** (he died before G5): his sword and his disciple, who calls you "uncle". *On the gravestone, in his hand: "Here lies the winner."*
