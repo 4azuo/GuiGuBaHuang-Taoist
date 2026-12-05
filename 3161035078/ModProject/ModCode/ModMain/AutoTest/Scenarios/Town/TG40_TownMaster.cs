@@ -30,12 +30,17 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     var town = BagTown(c);
                     c.Bag["masters"] = MapBuildPropertyEvent.Instance.TownMasters.TryGetValue(town.buildData.id, out var m) ? m.ToList() : null;
                     c.Bag["luck"] = Player.GetLuck(MapBuildPropertyEvent.TOWN_MASTER_LUCK_ID) != null;
-                    c.Bag["rate"] = RealMarketEvent2.GetBuyRate(town, Player);
+                    // the rate without the guardian/master part (a scenario before in the same game may have made the player
+                    // master or guardian already: the rate "before" had it)
+                    var rate0 = RealMarketEvent2.GetBuyRate(town, Player);
+                    if (MapBuildPropertyEvent.IsTownMaster(town, Player)) rate0 -= RealMarketEvent2.TownMReduceBuyRate;
+                    else if (MapBuildPropertyEvent.IsTownGuardian(town, Player)) rate0 -= RealMarketEvent2.TownGReduceBuyRate;
+                    c.Bag["rate"] = rate0;
                     new TrainerEvent { Parent = ModMain.ModObj }.BecomeTownMaster();
                     c.Assert(MapBuildPropertyEvent.IsTownMaster(town, Player), $"player is master of {town.name}");
                     c.Assert(MapBuildPropertyEvent.IsTownGuardian(town, Player), "masters are guardians");
                     var rate = RealMarketEvent2.GetBuyRate(town, Player);
-                    c.AssertEqual((float)c.Bag["rate"] + RealMarketEvent2.TownMReduceBuyRate, rate, $"master shop rate {c.Bag["rate"]:0.00}% -> {rate:0.00}%");
+                    c.AssertEqual((float)c.Bag["rate"] + RealMarketEvent2.TownMReduceBuyRate, rate, $"master shop rate {c.Bag["rate"]:0.00}% (no guardian part) -> {rate:0.00}%");
                     // a building taken down (put back at the end): its "build" button shows in the window
                     var removed = BuildingCostEnum.GetAllEnums<BuildingCostEnum>().FirstOrDefault(x => !x.IsSchool && BuildingArrangeEvent.IsDestroyable(town, x));
                     c.Bag["removed"] = removed;

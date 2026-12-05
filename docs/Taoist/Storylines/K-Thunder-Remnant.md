@@ -23,7 +23,7 @@ Voice of `{U}`: ancient, weary, half-mad, grandiose; speaks in the thunder (narr
 3. **{U}:** "Children of my children. They pray to me. I never answered. I could not."
 
 ## K3. The truth
-1. *In the ruins, a second name under his: {V2}.*
+1. *In the ruins, a second name under his: {V2}.* (`{V2}` = Su Wan, a name in the text: she died long ago)
 2. **{U}:** "She held the ladder while I climbed. I kicked it away so the heavens would see only me. They saw. They struck. I deserved it."
 3. **{U}:** "Give me your body for one tribulation and I will climb again — properly. Or only stand with me while I try. Or send me to sleep."
 

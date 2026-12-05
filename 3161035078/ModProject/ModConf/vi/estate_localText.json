@@ -560,667 +560,667 @@
 		"en|ch|tc|kr": "Đóng"
 	},
 	{
-		"id": "-1000015220",
+		"id": "-1000021019",
 		"key": "elder_hunt_fight",
 		"en|ch|tc|kr": "Đánh"
 	},
 	{
-		"id": "-1000015230",
+		"id": "-1000021027",
 		"key": "elder_dismiss",
 		"en|ch|tc|kr": "Loại bỏ"
 	},
 	{
-		"id": "-1000015201",
+		"id": "-1000021000",
 		"key": "elder_err_dead",
 		"en|ch|tc|kr": "{0} không thể nhận chức: không còn gia tộc để bảo hộ."
 	},
 	{
-		"id": "-1000015202",
+		"id": "-1000021001",
 		"key": "elder_err_kin",
 		"en|ch|tc|kr": "{0} là người thân của gia tộc: trưởng lão phải là người ngoài, không chung huyết thống."
 	},
 	{
-		"id": "-1000015203",
+		"id": "-1000021002",
 		"key": "elder_err_grade",
 		"en|ch|tc|kr": "{0} chưa đủ mạnh: trưởng lão ở vùng này cần cảnh giới cao hơn."
 	},
 	{
-		"id": "-1000015204",
+		"id": "-1000021003",
 		"key": "elder_err_busy",
 		"en|ch|tc|kr": "{0} đã là trưởng lão của một gia tộc khác."
 	},
 	{
-		"id": "-1000015205",
+		"id": "-1000021004",
 		"key": "elder_err_head",
 		"en|ch|tc|kr": "{0} là gia chủ của một gia tộc trong thành này."
 	},
 	{
-		"id": "-1000015206",
+		"id": "-1000021005",
 		"key": "elder_err_hunted",
 		"en|ch|tc|kr": "{0} từng phản bội gia tộc: chỉ bị truy sát, không được mời."
 	},
 	{
-		"id": "-1000015207",
+		"id": "-1000021006",
 		"key": "elder_err_full",
 		"en|ch|tc|kr": "{1} đã đủ số trưởng lão mà phủ đệ có thể cung phụng: phủ đệ lớn hơn nuôi được nhiều hơn."
 	},
 	{
-		"id": "-1000015208",
+		"id": "-1000021007",
 		"key": "elder_err_asked",
 		"en|ch|tc|kr": "{0} đã trả lời trong năm nay rồi."
 	},
 	{
-		"id": "-1000015209",
+		"id": "-1000021008",
 		"key": "elder_refused",
 		"en|ch|tc|kr": "{0} từ chối bảo hộ {1}. Năm sau hãy mời lại: thân thiết hơn, danh vọng cao hơn hoặc phủ đệ lớn hơn sẽ giúp ích."
 	},
 	{
-		"id": "-1000015210",
+		"id": "-1000021009",
 		"key": "elder_accepted",
 		"en|ch|tc|kr": "{0} nhận lời: từ nay là trưởng lão bảo hộ {1}."
 	},
 	{
-		"id": "-1000015211",
+		"id": "-1000021010",
 		"key": "elder_council_ask",
 		"en|ch|tc|kr": "{0}: {1} mở chiến nghị đánh {2}. Là trưởng lão, ngươi có một phiếu (gia chủ có {3}). Khai chiến chứ?"
 	},
 	{
-		"id": "-1000015212",
+		"id": "-1000021011",
 		"key": "elder_vote_yes",
 		"en|ch|tc|kr": "Tán thành khai chiến"
 	},
 	{
-		"id": "-1000015213",
+		"id": "-1000021012",
 		"key": "elder_vote_no",
 		"en|ch|tc|kr": "Phản đối khai chiến"
 	},
 	{
-		"id": "-1000015214",
+		"id": "-1000021013",
 		"key": "elder_deserted",
 		"en|ch|tc|kr": "Ngươi đứng ngoài cuộc chiến của {0}, gia tộc ngươi đã thề bảo hộ. Giờ ngươi là kẻ phản bội: người của họ sẽ tìm đến truy sát."
 	},
 	{
-		"id": "-1000015215",
+		"id": "-1000021014",
 		"key": "elder_invited",
 		"en|ch|tc|kr": "{0} của {1} tin tưởng ngươi: mời ngươi làm trưởng lão bảo hộ gia tộc. Bổng lộc {2:#,##0} linh thạch mỗi tháng, mỗi năm thêm {3} tháng cung phụng. Ngươi không được can dự việc nội bộ, nhưng có phiếu khi bàn chiến sự (gia chủ có {4}); bỏ chạy khỏi chiến tranh của gia tộc sẽ thành kẻ phản bội, bị truy sát."
 	},
 	{
-		"id": "-1000015216",
+		"id": "-1000021015",
 		"key": "elder_accept",
 		"en|ch|tc|kr": "Nhận lời"
 	},
 	{
-		"id": "-1000015217",
+		"id": "-1000021016",
 		"key": "elder_decline",
 		"en|ch|tc|kr": "Từ chối"
 	},
 	{
-		"id": "-1000015218",
+		"id": "-1000021017",
 		"key": "elder_joined",
 		"en|ch|tc|kr": "Ngươi đã trở thành trưởng lão bảo hộ của {0} (bổng lộc {1:#,##0} mỗi tháng)."
 	},
 	{
-		"id": "-1000015221",
+		"id": "-1000021020",
 		"key": "elder_hunt_pay",
 		"en|ch|tc|kr": "Bồi thường {0:#,##0} linh thạch để giải hòa"
 	},
 	{
-		"id": "-1000015224",
+		"id": "-1000021022",
 		"key": "elder_hunt_lost",
 		"en|ch|tc|kr": "Kẻ truy sát của {0} đã đánh bại ngươi: cuộc truy sát vẫn tiếp tục."
 	},
 	{
-		"id": "-1000015225",
+		"id": "-1000021023",
 		"key": "elder_title",
 		"en|ch|tc|kr": "{0} ở {1} - trưởng lão"
 	},
 	{
-		"id": "-1000015226",
+		"id": "-1000021024",
 		"key": "elder_rules",
 		"en|ch|tc|kr": "Trưởng lão bảo hộ gia tộc: người ngoài không thân thích, ở đây cần cảnh giới {0} trở lên. Họ không can dự việc nội bộ; họ bỏ phiếu khi bàn chiến sự (ngươi có {1} phiếu) và ra trận. Nhận bổng mỗi tháng, cung phụng mỗi năm; nợ bổng thì lòng trung giảm, trưởng lão bất trung có thể bỏ chạy khi có chiến tranh."
 	},
 	{
-		"id": "-1000015227",
+		"id": "-1000021025",
 		"key": "elder_current",
 		"en|ch|tc|kr": "Trưởng lão: {0} / {1}"
 	},
 	{
-		"id": "-1000015228",
+		"id": "-1000021026",
 		"key": "elder_none",
 		"en|ch|tc|kr": "Chưa có trưởng lão nào bảo hộ gia tộc."
 	},
 	{
-		"id": "-1000015231",
+		"id": "-1000021028",
 		"key": "elder_candidates",
 		"en|ch|tc|kr": "Tu sĩ trong vùng có thể nhận chức (cảnh giới {0} trở lên)"
 	},
 	{
-		"id": "-1000015232",
+		"id": "-1000021029",
 		"key": "elder_no_candidate",
 		"en|ch|tc|kr": "Hiện không có tu sĩ nào trong vùng có thể nhận chức."
 	},
 	{
-		"id": "-1000015234",
+		"id": "-1000021030",
 		"key": "elder_invite",
 		"en|ch|tc|kr": "Mời"
 	},
 	{
-		"id": "-1000015235",
+		"id": "-1000021031",
 		"key": "elder_hint",
 		"en|ch|tc|kr": "Người đã từ chối thì một năm sau mới mời lại được. Thân thiết, danh vọng và phủ đệ lớn hơn khiến họ dễ nhận lời."
 	},
 	{
-		"id": "-1000015236",
+		"id": "-1000021032",
 		"key": "elder_council_title",
 		"en|ch|tc|kr": "{1} - chiến nghị của {0}"
 	},
 	{
-		"id": "-1000015237",
+		"id": "-1000021033",
 		"key": "elder_council_rules",
 		"en|ch|tc|kr": "Tuyên chiến phải qua chiến nghị: ngươi có {0} phiếu, mỗi trưởng lão trong {1} người có một phiếu; cần quá nửa trong {2} phiếu. Trưởng lão kém trung thành có thể bỏ chạy khi chiến tranh."
 	},
 	{
-		"id": "-1000015238",
+		"id": "-1000021034",
 		"key": "elder_council_none",
 		"en|ch|tc|kr": "Không có gia tộc nào trong thành thù địch với gia tộc ngươi."
 	},
 	{
-		"id": "-1000015239",
+		"id": "-1000021035",
 		"key": "elder_council_line",
 		"en|ch|tc|kr": "{0}: quan hệ {1}, {2} thành viên, {3} trưởng lão, thắng {4}%"
 	},
 	{
-		"id": "-1000015240",
+		"id": "-1000021036",
 		"key": "elder_declare",
 		"en|ch|tc|kr": "Tuyên chiến"
 	},
 	{
-		"id": "-1000015241",
+		"id": "-1000021037",
 		"key": "elder_ballot_head",
 		"en|ch|tc|kr": "{0} khai chiến với {1}: chiến nghị bỏ phiếu."
 	},
 	{
-		"id": "-1000015242",
+		"id": "-1000021038",
 		"key": "elder_ballot_line_head",
 		"en|ch|tc|kr": "Gia chủ {0} ({1} phiếu): {2}"
 	},
 	{
-		"id": "-1000015243",
+		"id": "-1000021039",
 		"key": "elder_ballot_line",
 		"en|ch|tc|kr": "Trưởng lão {0} ({1} phiếu): {2}"
 	},
 	{
-		"id": "-1000015244",
+		"id": "-1000021040",
 		"key": "elder_ballot_for",
 		"en|ch|tc|kr": "tán thành"
 	},
 	{
-		"id": "-1000015245",
+		"id": "-1000021041",
 		"key": "elder_ballot_against",
 		"en|ch|tc|kr": "phản đối"
 	},
 	{
-		"id": "-1000015246",
+		"id": "-1000021042",
 		"key": "elder_ballot_passed",
 		"en|ch|tc|kr": "{0} trên {1} phiếu tán thành: tuyên chiến!"
 	},
 	{
-		"id": "-1000015247",
+		"id": "-1000021043",
 		"key": "elder_ballot_failed",
 		"en|ch|tc|kr": "{0} trên {1} phiếu tán thành: khai chiến bị bác bỏ."
 	},
 	{
-		"id": "-1000015248",
+		"id": "-1000021044",
 		"key": "elder_to_war",
 		"en|ch|tc|kr": "Xuất chinh"
 	},
 	{
-		"id": "-1000015249",
+		"id": "-1000021045",
 		"key": "elder_button",
 		"en|ch|tc|kr": "Trưởng lão ({0}/{1})"
 	},
 	{
-		"id": "-1000015250",
+		"id": "-1000021046",
 		"key": "elder_council_button",
 		"en|ch|tc|kr": "Chiến nghị"
 	},
 	{
-		"id": "-1000015251",
+		"id": "-1000021047",
 		"key": "elder_post",
 		"en|ch|tc|kr": "Ngươi là trưởng lão bảo hộ {0}: {1:#,##0} linh thạch mỗi tháng."
 	},
 	{
-		"id": "-1000015252",
+		"id": "-1000021048",
 		"key": "elder_resign",
 		"en|ch|tc|kr": "Từ chức"
 	},
 	{
-		"id": "-1000015253",
+		"id": "-1000021049",
 		"key": "elder_resign_confirm",
 		"en|ch|tc|kr": "Từ bỏ chức trưởng lão của {0} trong lúc thái bình?"
 	},
 	{
-		"id": "-1000015255",
+		"id": "-1000021050",
 		"key": "log_clan_elder_join",
 		"en|ch|tc|kr": "{0}: {1} trở thành trưởng lão của {2}."
 	},
 	{
-		"id": "-1000015256",
+		"id": "-1000021051",
 		"key": "log_clan_elder_fled",
 		"en|ch|tc|kr": "{0}: trưởng lão {1} bỏ chạy khỏi cuộc chiến của {2}; gia tộc truy sát kẻ phản bội."
 	},
 	{
-		"id": "-1000015257",
+		"id": "-1000021052",
 		"key": "log_clan_elder_voted_down",
 		"en|ch|tc|kr": "{0}: các trưởng lão của {1} đã bác bỏ cuộc chiến với {2}."
 	},
 	{
-		"id": "-1000015258",
+		"id": "-1000021053",
 		"key": "log_clan_elder_clan_gone",
 		"en|ch|tc|kr": "{0}: {1} không còn là trưởng lão: {2} đã không còn."
 	},
 	{
-		"id": "-1000015259",
+		"id": "-1000021054",
 		"key": "log_clan_elder_left_unpaid",
 		"en|ch|tc|kr": "{0}: trưởng lão {1} rời {2} vì bị nợ bổng."
 	},
 	{
-		"id": "-1000015260",
+		"id": "-1000021055",
 		"key": "log_clan_elder_dismissed",
 		"en|ch|tc|kr": "{0}: trưởng lão {1} bị {2} bãi chức."
 	},
 	{
-		"id": "-1000015261",
+		"id": "-1000021056",
 		"key": "log_clan_elder_resigned",
 		"en|ch|tc|kr": "{0}: {1} từ chức trưởng lão của {2}."
 	},
 	{
-		"id": "-1000015262",
+		"id": "-1000021057",
 		"key": "log_clan_elder_offering",
 		"en|ch|tc|kr": "{0}: {1} nhận cung phụng hằng năm của {2}: {3:#,##0} linh thạch."
 	},
 	{
-		"id": "-1000015263",
+		"id": "-1000021058",
 		"key": "log_clan_elder_hunted_down",
 		"en|ch|tc|kr": "{0}: kẻ phản bội {1} đã bị {3} của {2} truy sát đến chết."
 	},
 	{
-		"id": "-1000015264",
+		"id": "-1000021059",
 		"key": "log_clan_elder_hunt_over",
 		"en|ch|tc|kr": "{0}: {2} từ bỏ việc truy sát {1}."
 	},
 	{
-		"id": "-1000015265",
+		"id": "-1000021060",
 		"key": "log_clan_elder_hunt_paid",
 		"en|ch|tc|kr": "{0}: ngươi đã bồi thường cho {1} {2:#,##0} linh thạch; cuộc truy sát chấm dứt."
 	},
 	{
-		"id": "-1000015266",
+		"id": "-1000021061",
 		"key": "log_clan_succession",
 		"en|ch|tc|kr": "{0}: {1} kế vị gia chủ: {2} tiếp tục hương hỏa."
 	},
 	{
-		"id": "-1000015267",
+		"id": "-1000021062",
 		"key": "clan_succession_player",
 		"en|ch|tc|kr": "Gia chủ đã qua đời: {0} giờ thuộc về ngươi, ngươi trở thành gia chủ của {1}. Quan hệ với các gia tộc khác, các trưởng lão và mối thù cũng do ngươi kế thừa."
 	},
 	{
-		"id": "-1000015268",
+		"id": "-1000021063",
 		"key": "clan_inherit_head",
 		"en|ch|tc|kr": "{0}: là gia chủ đời kế, {1} tiếp tục dẫn dắt gia tộc; người nhà vẫn ở lại."
 	},
 	{
-		"id": "-1000015269",
+		"id": "-1000021064",
 		"key": "clan_inherit_member",
 		"en|ch|tc|kr": "{0}: {1} là gia chủ đời kế và tiếp quản {3}; ngươi trở thành một thành viên của {2}."
 	},
 	{
-		"id": "-1000015270",
+		"id": "-1000021065",
 		"key": "estate_ruin_label",
 		"en|ch|tc|kr": "Phế trạch"
 	},
 	{
-		"id": "-1000015271",
+		"id": "-1000021066",
 		"key": "clan_ruin_info",
 		"en|ch|tc|kr": "Phế tích {0} của {1}: gia tộc diệt vong {2} năm trước, không còn ai nối dõi. Cỏ dại mọc đầy sảnh đường; sau {3} tháng đất sẽ bị chia thành lô cho phàm nhân, trừ khi có gia tộc nhận làm phủ đệ."
 	},
 	{
-		"id": "-1000015272",
+		"id": "-1000021067",
 		"key": "clan_ruin_buy_info",
 		"en|ch|tc|kr": "Tu sửa làm phủ đệ của ngươi với {0} linh phiếu (ngươi có {1})."
 	},
 	{
-		"id": "-1000015273",
+		"id": "-1000021068",
 		"key": "clan_ruin_buy",
 		"en|ch|tc|kr": "Tu sửa ({0} linh phiếu)"
 	},
 	{
-		"id": "-1000015274",
+		"id": "-1000021069",
 		"key": "clan_ruin_bought",
 		"en|ch|tc|kr": "{0} đã là của ngươi: tu sửa khang trang, thành phủ đệ của gia tộc."
 	},
 	{
-		"id": "-1000015275",
+		"id": "-1000021070",
 		"key": "log_clan_ruin_split",
 		"en|ch|tc|kr": "{0}: phế trạch của {1} đã bị chia thành lô đất cho phàm nhân."
 	},
 	{
-		"id": "-1000015276",
+		"id": "-1000021071",
 		"key": "log_clan_ruin_taken",
 		"en|ch|tc|kr": "{0}: {1} thu phế trạch của {2} làm phủ đệ ({3})."
 	},
 	{
-		"id": "-1000015277",
+		"id": "-1000021072",
 		"key": "elder_betray_ours",
 		"en|ch|tc|kr": "Giữa trận, {0} – trưởng lão của {1} – trở giáo, quay sang đánh ngươi vì {2}!"
 	},
 	{
-		"id": "-1000015278",
+		"id": "-1000021073",
 		"key": "elder_betray_theirs",
 		"en|ch|tc|kr": "Giữa trận, {0} – trưởng lão của {1} – phản lại chính gia tộc mình, quay sang chiến đấu cho {2}!"
 	},
 	{
-		"id": "-1000015279",
+		"id": "-1000021074",
 		"key": "elder_betray_fight",
 		"en|ch|tc|kr": "Tiếp tục chiến đấu"
 	},
 	{
-		"id": "-1000015280",
+		"id": "-1000021075",
 		"key": "log_clan_elder_betrayed",
 		"en|ch|tc|kr": "{0}: trưởng lão {1} phản bội {2} giữa cuộc chiến với {3}; gia tộc truy sát kẻ phản bội."
 	},
 	{
-		"id": "-1000015281",
+		"id": "-1000021076",
 		"key": "log_clan_elder_turncoat",
 		"en|ch|tc|kr": "{0}: kẻ trở giáo {1} trở thành trưởng lão của {2}."
 	},
 	{
-		"id": "-1000015282",
+		"id": "-1000021077",
 		"key": "elder_turncoat_joined",
 		"en|ch|tc|kr": "{0}, người đã trở giáo về phe ngươi trong trận chiến, nay làm trưởng lão bảo vệ gia tộc ngươi."
 	},
 	{
-		"id": "-1000015283",
+		"id": "-1000021078",
 		"key": "estate_row_who",
 		"en|ch|tc|kr": "Người ở"
 	},
 	{
-		"id": "-1000015284",
+		"id": "-1000021079",
 		"key": "estate_row_district",
 		"en|ch|tc|kr": "Khu"
 	},
 	{
-		"id": "-1000015285",
+		"id": "-1000021080",
 		"key": "estate_row_land",
 		"en|ch|tc|kr": "Giá đất"
 	},
 	{
-		"id": "-1000015286",
+		"id": "-1000021081",
 		"key": "estate_row_house",
 		"en|ch|tc|kr": "Nhà"
 	},
 	{
-		"id": "-1000015287",
+		"id": "-1000021082",
 		"key": "estate_row_price",
 		"en|ch|tc|kr": "Giá"
 	},
 	{
-		"id": "-1000015288",
+		"id": "-1000021083",
 		"key": "estate_row_have",
 		"en|ch|tc|kr": "Ngươi có"
 	},
 	{
-		"id": "-1000015289",
+		"id": "-1000021084",
 		"key": "estate_row_tax",
 		"en|ch|tc|kr": "Thuế nhà"
 	},
 	{
-		"id": "-1000015290",
+		"id": "-1000021085",
 		"key": "estate_val_mortals",
 		"en|ch|tc|kr": "Phàm nhân"
 	},
 	{
-		"id": "-1000015291",
+		"id": "-1000021086",
 		"key": "estate_val_shop",
 		"en|ch|tc|kr": "Cửa hàng phàm nhân (phố đông đúc, buôn bán thịnh vượng)"
 	},
 	{
-		"id": "-1000015292",
+		"id": "-1000021087",
 		"key": "estate_val_free",
 		"en|ch|tc|kr": "Đất trống"
 	},
 	{
-		"id": "-1000015293",
+		"id": "-1000021088",
 		"key": "estate_val_owner",
 		"en|ch|tc|kr": "Tu sĩ {0}"
 	},
 	{
-		"id": "-1000015294",
+		"id": "-1000021089",
 		"key": "estate_val_district",
 		"en|ch|tc|kr": "{0} · phồn vinh {1}"
 	},
 	{
-		"id": "-1000015295",
+		"id": "-1000021090",
 		"key": "estate_val_grade",
 		"en|ch|tc|kr": "{0} (cần cảnh giới {1})"
 	},
 	{
-		"id": "-1000015296",
+		"id": "-1000021091",
 		"key": "estate_val_price",
 		"en|ch|tc|kr": "{0:#,##0} linh phiếu (= {1:#,##0} [icon:zm_lingshi])"
 	},
 	{
-		"id": "-1000015297",
+		"id": "-1000021092",
 		"key": "estate_val_notes",
 		"en|ch|tc|kr": "{0:#,##0} linh phiếu"
 	},
 	{
-		"id": "-1000015298",
+		"id": "-1000021093",
 		"key": "estate_val_tax",
 		"en|ch|tc|kr": "{0:#,##0}/tháng, thay cho thuế vào thành"
 	},
 	{
-		"id": "-1000015299",
+		"id": "-1000021094",
 		"key": "estate_val_tax_town",
 		"en|ch|tc|kr": "{0:#,##0}/tháng nộp cho thành"
 	},
 	{
-		"id": "-1000015300",
+		"id": "-1000021095",
 		"key": "estate_val_hut",
 		"en|ch|tc|kr": "Mái nhà tranh (xây cùng mảnh đất)"
 	},
 	{
-		"id": "-1000015301",
+		"id": "-1000021096",
 		"key": "estate_note_grow",
 		"en|ch|tc|kr": "Sau này nhà lớn hơn sẽ lấn sang các lô xung quanh: chúng được mua cùng lúc nâng cấp (đất trống, hoặc nhà phàm nhân theo giá đất cộng nửa giá nhà)."
 	},
 	{
-		"id": "-1000015302",
+		"id": "-1000021097",
 		"key": "estate_buy_plot",
 		"en|ch|tc|kr": "Mua lô đất này ({0:#,##0} linh phiếu)"
 	},
 	{
-		"id": "-1000015303",
+		"id": "-1000021098",
 		"key": "clan_card_members",
 		"en|ch|tc|kr": "{0} thành viên · {1}"
 	},
 	{
-		"id": "-1000015304",
+		"id": "-1000021099",
 		"key": "clan_card_elders",
 		"en|ch|tc|kr": "Trưởng lão: {0}"
 	},
 	{
-		"id": "-1000015305",
+		"id": "-1000021100",
 		"key": "clan_relations",
 		"en|ch|tc|kr": "Quan hệ giữa các gia tộc"
 	},
 	{
-		"id": "-1000015306",
+		"id": "-1000021101",
 		"key": "elder_card_line",
 		"en|ch|tc|kr": "Cảnh giới {0} · {1:#,##0}/tháng"
 	},
 	{
-		"id": "-1000015307",
+		"id": "-1000021102",
 		"key": "elder_card_loyalty",
 		"en|ch|tc|kr": "Trung thành {0}"
 	},
 	{
-		"id": "-1000015308",
+		"id": "-1000021103",
 		"key": "elder_card_cand",
 		"en|ch|tc|kr": "Cảnh giới {0} · thân mật {1}"
 	},
 	{
-		"id": "-1000015309",
+		"id": "-1000021104",
 		"key": "elder_card_accept",
 		"en|ch|tc|kr": "{0:#,##0}/tháng · nhận lời {1}%"
 	},
 	{
-		"id": "-1000015319",
+		"id": "-1000021114",
 		"key": "elder_hunt_no_money",
 		"en|ch|tc|kr": "Ngươi không đủ linh thạch."
 	},
 	{
-		"id": "-1000015219",
+		"id": "-1000021018",
 		"key": "elder_hunt_ask",
 		"en|ch|tc|kr": "{0} của {1} chặn đường ngươi: \"Phản đồ! Gia tộc không tha thứ.\" (đã đẩy lui: {2}, kẻ truy sát đã ngã xuống: {3})"
 	},
 	{
-		"id": "-1000015222",
+		"id": "-1000021021",
 		"key": "elder_hunt_won",
 		"en|ch|tc|kr": "Ngươi đã đẩy lui những kẻ truy sát của {0} (đẩy lui {1} lần, {2} kẻ truy sát đã chết). Chúng sẽ quay lại, đông hơn."
 	},
 	{
-		"id": "-1000015310",
+		"id": "-1000021105",
 		"key": "log_clan_elder_hunter_fell",
 		"en|ch|tc|kr": "{0}: {1} của {2} đã tử trận khi truy sát phản đồ {3}; thù hận của gia tộc càng sâu."
 	},
 	{
-		"id": "-1000015311",
+		"id": "-1000021106",
 		"key": "log_clan_elder_pardoned",
 		"en|ch|tc|kr": "{0}: {1} tha thứ cho {2}; cuộc truy sát chấm dứt."
 	},
 	{
-		"id": "-1000015312",
+		"id": "-1000021107",
 		"key": "elder_hunts_button",
 		"en|ch|tc|kr": "Phản đồ bị truy sát ({0})"
 	},
 	{
-		"id": "-1000015313",
+		"id": "-1000021108",
 		"key": "elder_hunts_title",
 		"en|ch|tc|kr": "Phản đồ bị các gia tộc ở {0} truy sát"
 	},
 	{
-		"id": "-1000015315",
+		"id": "-1000021110",
 		"key": "elder_hunts_none",
 		"en|ch|tc|kr": "Không gia tộc nào ở thành này đang truy sát ai."
 	},
 	{
-		"id": "-1000015316",
+		"id": "-1000021111",
 		"key": "elder_hunts_by",
 		"en|ch|tc|kr": "Bị {0} truy sát"
 	},
 	{
-		"id": "-1000015318",
+		"id": "-1000021113",
 		"key": "elder_hunt_pardon",
 		"en|ch|tc|kr": "Tha thứ"
 	},
 	{
-		"id": "-1000015314",
+		"id": "-1000021109",
 		"key": "elder_hunts_rules",
 		"en|ch|tc|kr": "Gia tộc truy sát phản đồ (kẻ đào ngũ, kẻ trở giáo) cho đến khi {0} tháng trôi qua mà không kẻ truy sát nào bị giết. Muốn tấn công phải có kẻ truy sát ở gần phản đồ và muốn lấy mạng hắn (không phải thân nhân, không phải bạn bè). Mỗi lần bị đẩy lui, lần sau sẽ đến đông hơn; mỗi kẻ truy sát bị giết khiến thù hận gia tộc sâu thêm và cuộc truy sát bắt đầu lại. Phản đồ càng ẩn náu lâu, càng khó bị tìm ra."
 	},
 	{
-		"id": "-1000015317",
+		"id": "-1000021112",
 		"key": "elder_hunts_line",
 		"en|ch|tc|kr": "{0} tháng, đẩy lui {1}, tử trận {2}, {3:0.0}%/tháng, {4} kẻ truy sát ở gần"
 	},
 	{
-		"id": "-1000015320",
+		"id": "-1000021115",
 		"key": "estate_row_district_fx",
 		"en|ch|tc|kr": "Khu phố"
 	},
 	{
-		"id": "-1000015321",
+		"id": "-1000021116",
 		"key": "estate_fx_M",
 		"en|ch|tc|kr": "+ tiền thuê cửa hàng {0:0}% tiền thuế · - trộm {1:0.#}% mỗi tháng (−{2:0.#}% linh thạch)"
 	},
 	{
-		"id": "-1000015322",
+		"id": "-1000021117",
 		"key": "estate_fx_N",
 		"en|ch|tc|kr": "+ danh vọng {0} mỗi tháng mỗi cấp nhà, quà {1:0.#}% mỗi tháng · - nợ thuế một tháng: −{2} danh vọng mỗi cấp"
 	},
 	{
-		"id": "-1000015323",
+		"id": "-1000021118",
 		"key": "estate_fx_R",
 		"en|ch|tc|kr": "+ chi phí gia đình −{0:0}%, hàng xóm {1:0.#}% mỗi tháng (tâm trạng, thảo dược) · thuế thường"
 	},
 	{
-		"id": "-1000015324",
+		"id": "-1000021119",
 		"key": "estate_fx_C",
 		"en|ch|tc|kr": "+ kinh nghiệm nghề {0:0.#}% của phẩm mỗi tháng mỗi cấp · - hỏa hoạn {1:0.#}% mỗi tháng (một phòng −1 cấp)"
 	},
 	{
-		"id": "-1000015325",
+		"id": "-1000021120",
 		"key": "estate_fx_O",
 		"en|ch|tc|kr": "+ rẻ nhất, tĩnh thất +{0:0}% kinh nghiệm · - cướp phá {1:0.#}% mỗi tháng (thảo dược vườn, −{2:0.#}% linh thạch)"
 	},
 	{
-		"id": "-1000015326",
+		"id": "-1000021121",
 		"key": "log_estate_rent",
 		"en|ch|tc|kr": "{0}: cửa hàng trong nhà ngươi trả {1:#,##0} linh thạch tiền thuê."
 	},
 	{
-		"id": "-1000015327",
+		"id": "-1000021122",
 		"key": "log_estate_theft",
 		"en|ch|tc|kr": "{0}: kẻ trộm ở chợ lấy mất {1:#,##0} linh thạch của ngươi."
 	},
 	{
-		"id": "-1000015328",
+		"id": "-1000021123",
 		"key": "log_estate_noble_gift",
 		"en|ch|tc|kr": "{0}: một gia tộc quý tộc trong khu gửi quà: {1}."
 	},
 	{
-		"id": "-1000015329",
+		"id": "-1000021124",
 		"key": "log_estate_noble_shame",
 		"en|ch|tc|kr": "{0}: khu quý tộc bàn tán về khoản thuế ngươi còn nợ (danh vọng −{1})."
 	},
 	{
-		"id": "-1000015330",
+		"id": "-1000021125",
 		"key": "log_estate_neighbours",
 		"en|ch|tc|kr": "{0}: hàng xóm mang đến một bữa ăn và {1}."
 	},
 	{
-		"id": "-1000015331",
+		"id": "-1000021126",
 		"key": "log_estate_fire",
 		"en|ch|tc|kr": "{0}: xưởng bên cạnh cháy làm hư hại {1} của ngươi (−1 cấp)."
 	},
 	{
-		"id": "-1000015332",
+		"id": "-1000021127",
 		"key": "log_estate_raid",
 		"en|ch|tc|kr": "{0}: cướp tràn vào ngoại thành: mất {1:#,##0} linh thạch và {2} cây thảo dược trong vườn."
 	},
 	{
-		"id": "-1000015333",
+		"id": "-1000021128",
 		"key": "estate_building",
 		"en|ch|tc|kr": "Đang xây {0}: còn {1} tháng"
 	},
 	{
-		"id": "-1000015334",
+		"id": "-1000021129",
 		"key": "estate_building_label",
 		"en|ch|tc|kr": "Đang xây · {0} th"
 	},
 	{
-		"id": "-1000015335",
+		"id": "-1000021130",
 		"key": "estate_row_building",
 		"en|ch|tc|kr": "Đang xây"
 	},
 	{
-		"id": "-1000015336",
+		"id": "-1000021131",
 		"key": "log_estate_building",
 		"en|ch|tc|kr": "{0}: bắt đầu xây {1} ({2:#,##0} linh thạch, {3} tháng)."
 	},
 	{
-		"id": "-1000015337",
+		"id": "-1000021132",
 		"key": "log_estate_built",
 		"en|ch|tc|kr": "{0}: {1} của ngươi đã xây xong."
 	}

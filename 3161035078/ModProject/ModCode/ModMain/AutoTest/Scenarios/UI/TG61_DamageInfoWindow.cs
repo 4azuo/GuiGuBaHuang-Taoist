@@ -11,7 +11,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.UI
     /// <summary>
     /// TG-61 (DamageInfo, TaoistLogEvent, RealMarketEvent3): the damage calculation window before a battle and the
     /// polished windows. The player info has the "Damage Calc" button on the top edge (left of the close button) and the
-    /// S&amp;M score at the top left; the window has 2 pages: the stats with icons, then the recent monsters and cultivators as cards
+    /// S&amp;M score at the top left; the window has 3 pages: the stats with icons, the recent monsters and cultivators as cards, the special stats and their sources
     /// with their picture, their numbers of that time and the damage both ways. The Taoist log writes "Year 1, Month 2"
     /// with an icon per entry; the buy orders list shows the icon of each item. Recent foes and orders restored.
     /// </summary>
@@ -74,7 +74,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.UI
                 .Step("stats page", c =>
                 {
                     if (!c.Assert(DamageInfo.IsOpen, "the button opens the window")) return;
-                    c.AssertEqual(2, DamageInfo.Window.Pages.Count, "2 pages: stats, recent foes");
+                    c.AssertEqual(3, DamageInfo.Window.Pages.Count, "3 pages: stats, recent foes, special stats and their sources (6.6.0)");
                     var shown = DamageInfo.Window.Items.OfType<ModLib.Object.UIItemText>().Where(x => x.IsActive()).Select(x => TextIconHelper.GetShownText(x.Item)).ToList();
                     c.Assert(shown.Any(x => x.Contains(GameTool.LS("dmginfo_attack"))) && shown.Any(x => x.Contains(GameTool.LS("dmginfo_defense"))), "attack and defense columns");
                     c.Assert(shown.Count(x => x.Contains("<sprite")) >= 15, $"lines with icons ({shown.Count(x => x.Contains("<sprite"))})");
@@ -92,6 +92,16 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.UI
                     c.Assert(pictures >= DamageInfo.RecentFoes(true).Count, $"pictures of the foes ({pictures} shown)");
                     c.Assert(shown.Any(x => x.Contains(string.Format(GameTool.LS("dmginfo_foe_dealt"), 0, 0, 0).Split(' ')[0])), "damage both ways on the cards");
                     c.Snap("foes");
+                }, 1500)
+                .Step("sources page", c =>
+                {
+                    // page 3 (6.6.0): every special stat with its base, refines and sources by name
+                    if (!DamageInfo.IsOpen) return;
+                    DamageInfo.Window.NextPage();
+                    var shown = DamageInfo.Window.Items.OfType<ModLib.Object.UIItemText>().Where(x => x.IsActive()).Select(x => TextIconHelper.GetShownText(x.Item)).ToList();
+                    c.Assert(shown.Any(x => x.Contains(GameTool.LS("statsrc_title"))), "page 3: special stats and their sources");
+                    c.Assert(shown.Count > 10, $"its lines ({shown.Count})");
+                    c.Snap("sources");
                 }, 1500)
                 .Step("close", c =>
                 {

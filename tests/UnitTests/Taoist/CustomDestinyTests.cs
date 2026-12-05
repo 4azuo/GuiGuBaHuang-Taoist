@@ -9,10 +9,10 @@ namespace UnitTests.Taoist
         [TestMethod]
         public void Penalty_ByQuality()
         {
-            Assert.AreEqual(3000, CustomDestinyEvent.Penalty(1));
-            Assert.AreEqual(8000, CustomDestinyEvent.Penalty(6));
-            Assert.AreEqual(3000, CustomDestinyEvent.Penalty(-5), "outside 1..6: brought into it");
-            Assert.AreEqual(11000, CustomDestinyEvent.TotalPenalty(new[] { 1, 6 }));
+            Assert.AreEqual(1000, CustomDestinyEvent.Penalty(1));
+            Assert.AreEqual(3500, CustomDestinyEvent.Penalty(6));
+            Assert.AreEqual(1000, CustomDestinyEvent.Penalty(-5), "outside 1..6: brought into it");
+            Assert.AreEqual(4500, CustomDestinyEvent.TotalPenalty(new[] { 1, 6 }));
         }
 
         [TestMethod]

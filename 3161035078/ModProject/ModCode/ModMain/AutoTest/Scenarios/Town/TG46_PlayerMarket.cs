@@ -352,7 +352,10 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     CloseAll(UIType.NPCSearch);
                     c.Assert(!RealMarketEvent3.IsOpenAnonymousDeals && !RealMarketEvent3.IsAnonymousView, "offers closed: the anonymous view ends");
                     var money = Player.GetUnitMoney();
+                    // the buyer does not know the seller (merchant guild): no friendship / hatred toward the player
+                    var intim0 = npc2.data.unitData.relationData.GetIntim(Player.GetUnitId());
                     NoCancel(() => RealMarketEvent3.AcceptDeal(hidden, RealMarketEvent3.GetNegotiatingHighestValue(hidden)));
+                    c.AssertEqual(intim0, npc2.data.unitData.relationData.GetIntim(Player.GetUnitId()), "an anonymous deal: the buyer's intimacy toward the seller unchanged");
                     c.AssertEqual(money + OFFER, Player.GetUnitMoney(), "anonymous sale: the player is paid through the guild");
                     c.Assert(!Known(npc2), "a deal through the merchant guild: the buyer stays unknown");
                     c.Assert(!BattleAfterEvent.Instance.Stalkers.ContainsKey(npc2.GetUnitId()) || BattleAfterEvent.Instance.Stalkers[npc2.GetUnitId()] != StalkReasonEnum.MarketSellerShowUp, "an anonymous sale: no seller stalker");

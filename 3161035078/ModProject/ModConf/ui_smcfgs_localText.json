@@ -1362,10 +1362,10 @@
 	{
 		"id": -1000001220,
 		"key": "smcfgs220",
-		"en": "Months of one growth turn (you, NPCs and monsters).\n- Lower: everything grows faster, harder game, longer monthly processing.\n- Higher: slower growth, easier game, shorter monthly processing.\nEach turn raises attack, defense and HP of the monsters (x realm x difficulty), even with the sliders above at 0.",
-		"ch": "一次成长所需的月数（你、NPC与怪物）。\n- 越低：成长越快，游戏更难，每月处理时间更长。\n- 越高：成长越慢，游戏更易，每月处理时间更短。\n每次成长提升怪物的攻击、防御与体力（x 境界 x 难度），即使上方滑块为0。",
-		"tc": "一次成長所需的月數（你、NPC與怪物）。\n- 越低：成長越快，遊戲更難，每月處理時間更長。\n- 越高：成長越慢，遊戲更易，每月處理時間更短。\n每次成長提升怪物的攻擊、防禦與體力（x 境界 x 難度），即使上方滑塊為0。",
-		"kr": "성장 1회에 걸리는 개월 수 (당신, NPC, 몬스터).\n- 낮음: 성장이 빠르고 어려우며 월 처리 시간이 깁니다.\n- 높음: 성장이 느리고 쉬우며 월 처리 시간이 짧습니다.\n위 슬라이더가 0이어도 성장마다 몬스터의 공격, 방어, HP가 오릅니다 (x 경지 x 난이도)."
+		"en": "Months of one growth turn (you, NPCs and monsters).\n- Lower: everything grows faster, harder game, longer monthly processing.\n- Higher: slower growth, easier game, shorter monthly processing.\nEach turn raises attack, defense and HP of the monsters (x realm x difficulty), even with the sliders above at 0. Summons do not grow by themselves: they follow their owner.",
+		"ch": "一次成长所需的月数（你、NPC与怪物）。\n- 越低：成长越快，游戏更难，每月处理时间更长。\n- 越高：成长越慢，游戏更易，每月处理时间更短。\n每次成长提升怪物的攻击、防御与体力（x 境界 x 难度），即使上方滑块为0。召唤物不会单独成长：随其主人。",
+		"tc": "一次成長所需的月數（你、NPC與怪物）。\n- 越低：成長越快，遊戲更難，每月處理時間更長。\n- 越高：成長越慢，遊戲更易，每月處理時間更短。\n每次成長提升怪物的攻擊、防禦與體力（x 境界 x 難度），即使上方滑塊為0。召喚物不會單獨成長：隨其主人。",
+		"kr": "성장 1회에 걸리는 개월 수 (당신, NPC, 몬스터).\n- 낮음: 성장이 빠르고 어려우며 월 처리 시간이 깁니다.\n- 높음: 성장이 느리고 쉬우며 월 처리 시간이 짧습니다.\n위 슬라이더가 0이어도 성장마다 몬스터의 공격, 방어, HP가 오릅니다 (x 경지 x 난이도). 소환수는 스스로 성장하지 않고 주인을 따른다."
 	},
 	{
 		"id": -1000001221,
@@ -1606,5 +1606,13 @@
 		"ch": "无怪物特性",
 		"tc": "無怪物特性",
 		"kr": "몬스터 특성 없음"
+	},
+	{
+		"id": -1000001251,
+		"key": "smcfgs253",
+		"en": "Attack, defense and HP of the monsters (common, elites, bosses, NPC-type).\nSummons do not take these rates: boss minions, the artifacts and skills of cultivators, sect guardians and your pet are a share of their owner, who already has them (SummonBalance of monst_stronger_configs.json).",
+		"ch": "怪物（普通、精英、首领、NPC型）的攻击、防御与生命。\n召唤物不受这些倍率影响：首领的随从、修士的法宝与技能召唤、宗门守护与你的宠物，按其主人的比例（主人已含这些倍率；见 monst_stronger_configs.json 的 SummonBalance）。",
+		"tc": "怪物（普通、精英、首領、NPC型）的攻擊、防禦與生命。\n召喚物不受這些倍率影響：首領的隨從、修士的法寶與技能召喚、宗門守護與你的寵物，按其主人的比例（主人已含這些倍率；見 monst_stronger_configs.json 的 SummonBalance）。",
+		"kr": "몬스터(일반, 정예, 보스, NPC형)의 공격, 방어, 체력.\n소환수는 이 배율을 받지 않는다: 보스의 졸개, 수사의 법보와 기술 소환, 종문 수호자, 그대의 펫은 주인의 일정 비율이다 (주인이 이미 배율을 가짐; monst_stronger_configs.json 의 SummonBalance)."
 	}
 ]

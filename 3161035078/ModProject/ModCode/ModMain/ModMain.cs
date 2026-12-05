@@ -37,6 +37,10 @@ namespace MOD_nE7UL2
         /// level exp, attribute limits, artifact stats, skill mastery exp, skill MP cost/CD/requirements,
         /// item prices by item type (PriceHelper), pill effects, furnace durability, recipe/refine prices, skill prices and pet (potmon) stats.
         /// </summary>
+        /// <summary>The achievements of Taoist (ModLib AchievementHelper, 6.6.0): the game's ones and their tiers.</summary>
+        public override System.Collections.Generic.IEnumerable<ModLib.Object.AchievementDef> DeclareAchievements() =>
+            System.Linq.Enumerable.Concat(MOD_nE7UL2.Helper.TaoistAchievements.Declare(), MOD_nE7UL2.Helper.TaoistOwnAchievements.Declare());
+
         public override void OnLoadClass(bool isNew, string modId, CacheAttribute attr)
         {
             base.OnLoadClass(isNew, modId, attr);

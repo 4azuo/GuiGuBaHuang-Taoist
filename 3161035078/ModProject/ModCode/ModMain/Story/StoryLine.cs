@@ -294,13 +294,33 @@ namespace MOD_nE7UL2.Story
         {
             var unit = U(s, role);
             StoryEvent.Log(s, key);
-            ShowFrames(s, key, args, unit, unit == null, Bg(key), Options(s, opts, args), Answer(s, pick));
+            var options = Options(s, opts, args);
+            ShowFrames(s, key, args, unit, unit == null, Bg(key), options, Answer(s, pick, opts == null ? null : options));
         }
 
         private static List<string> Options(StoryState s, string[] opts, object[] args) => (opts ?? new[] { "continue" }).Select(o => T(s, o, args)).ToList();
 
-        private static Action<ConfDramaOptionsItem> Answer(StoryState s, Action<int> pick) =>
-            x => { try { pick?.Invoke(x.id % 10); } catch (Exception ex) { DebugHelper.WriteLine($"Story {s.Id}{s.Act}.{s.Step}: {ex}"); } };
+        private static Action<ConfDramaOptionsItem> Answer(StoryState s, Action<int> pick, List<string> choices = null) =>
+            x =>
+            {
+                // a real choice (not "Continue") goes to the history of the line
+                var i = x.id % 10;
+                if (choices != null && i >= 0 && i < choices.Count) History(s, "p", Player.GetName(), choices[i], true);
+                try { pick?.Invoke(i); } catch (Exception ex) { DebugHelper.WriteLine($"Story {s.Id}{s.Act}.{s.Step}: {ex}"); }
+            };
+
+        /// <summary>A line of the history of the storyline (the "Stories" window), dated now.</summary>
+        public static void History(StoryState s, string role, string name, string text, bool choice = false) =>
+            s?.AddHistory(new StoryLogEntry { Year = GameHelper.GetGameYear(), Month = GameHelper.GetGameMonth(), Role = role, Name = name, Text = text, Choice = choice });
+
+        /// <summary>The role key of a unit in the line ("p" the player, "~" a third person).</summary>
+        private static string RoleOf(StoryState s, WorldUnitBase u)
+        {
+            if (u == null) return string.Empty;
+            if (u.IsPlayer()) return "p";
+            var id = u.GetUnitId();
+            return s.Roles.Where(x => !Places.ContainsKey(x.Key) && x.Value == id).Select(x => x.Key).FirstOrDefault() ?? "~";
+        }
 
         /// <summary>One frame of a drama: who speaks (null: narration) and the text.</summary>
         public class Frame
@@ -393,6 +413,8 @@ namespace MOD_nE7UL2.Story
         private static void ShowFrames(StoryState s, string key, object[] args, WorldUnitBase main, bool narrationOnBackground, string background, List<string> options, Action<ConfDramaOptionsItem> answer)
         {
             var frames = Frames(s, key, args, narrationOnBackground ? null : main);
+            foreach (var f in frames)
+                History(s, RoleOf(s, f.Who), f.Who?.GetName() ?? string.Empty, f.Text);
             var cont = new List<string> { T(s, "continue") };
             // the player chooses (options other than "Continue"): a narration frame lights the player's portrait
             var choice = !(options.Count == 1 && options[0] == cont[0]);
@@ -429,7 +451,8 @@ namespace MOD_nE7UL2.Story
         protected static void Tell(StoryState s, string key, string[] opts, Action<int> pick, string background = BG, params object[] args)
         {
             StoryEvent.Log(s, key);
-            ShowFrames(s, key, args, null, true, background == BG ? Bg(key) : background, Options(s, opts, args), Answer(s, pick));
+            var options = Options(s, opts, args);
+            ShowFrames(s, key, args, null, true, background == BG ? Bg(key) : background, options, Answer(s, pick, opts == null ? null : options));
         }
 
         /// <summary>
@@ -524,6 +547,7 @@ namespace MOD_nE7UL2.Story
             s.Closed = true;
             s.Open = false;
             s.LastPerkMonth = Now;
+            History(s, "!", string.Empty, T(s, "end_" + ending));
             TaoistLogEvent.Log("log_story_end", T(s, "name_" + s.Id), T(s, "end_" + ending));
             DebugHelper.WriteLine($"Story {s.Id}: ending {ending}");
             DocEpilogue(s, ending);
@@ -534,6 +558,7 @@ namespace MOD_nE7UL2.Story
         {
             s.Closed = true;
             s.Open = false;
+            History(s, "!", string.Empty, T(s, "hist_closed"));
             DebugHelper.WriteLine($"Story {s.Id}: closed ({why})");
         }
 
@@ -652,6 +677,82 @@ namespace MOD_nE7UL2.Story
 
         /// <summary>Gives an item of a kind at a grade (EncounterEvent.PickItem); its name.</summary>
         protected static string Give(Func<ConfItemPropsItem, bool> kind, int grade) => EncounterEvent.GiveItem(kind, grade);
+
+        // ------------------------------------------------------------------ story items (story_itemProps.json)
+
+        public const int ITEM_BLUE_SILK = 484410501, ITEM_POUCH_TOKEN = 484410502, ITEM_THUNDER_SCAR = 484410503,
+            ITEM_RED_LOTUS_MIRROR = 484410504, ITEM_RED_LEDGER = 484410505;
+
+        /// <summary>A story item given to the player (once: not when it has one), in the Taoist log.</summary>
+        public static void GiveStory(int id)
+        {
+            if (Player.GetUnitPropCount(id) > 0) return;
+            Player.AddUnitProp(id, 1);
+            TaoistLogEvent.Log("log_story_item", GameTool.LS("story_item_n" + id));
+        }
+
+        public static bool HasStory(int id) => Player.GetUnitPropCount(id) > 0;
+
+        /// <summary>A story item taken back (given away, returned); true when the player had it.</summary>
+        public static bool TakeStory(int id)
+        {
+            if (Player.GetUnitPropCount(id) <= 0) return false;
+            Player.RemoveUnitProp(id, Player.GetUnitPropCount(id));
+            return true;
+        }
+
+        /// <summary>
+        /// The player gives an item of the kind (grade ≥ minGrade) to a role, who keeps it in its bag (an answer of a
+        /// step: false + a message box when none, like Offer).
+        /// </summary>
+        protected static bool OfferTo(StoryState s, Func<ConfItemPropsItem, bool> kind, int minGrade, string what, WorldUnitBase to)
+        {
+            var p = Player.GetUnequippedProps().FirstOrDefault(x => x.propsItem != null && kind(x.propsItem) && x.propsItem.Grade() >= minGrade);
+            if (p == null) { Refuse(s, T(s, "no_" + what, minGrade)); return false; }
+            var id = p.propsID;
+            Player.RemoveUnitProp(p.soleID, 1);
+            to?.AddUnitProp(id, 1);
+            if (to != null) s.Roles["gift"] = id.ToString();
+            return true;
+        }
+
+        /// <summary>
+        /// A town war of a line: the town defended by the player against an attacker town (the nearest other town led by a
+        /// demonic master, else the nearest town); result in OnBattle(tag) (won: the attack held off).
+        /// </summary>
+        protected static void TownWar(StoryState s, MapBuildTown town, string tag)
+        {
+            s.Battle = tag;
+            if (StoryEvent.NoBattles || town == null) { StoryEvent.Instance.BattleEnded(s, tag, true); return; }
+            var others = (ModMain.Store?.Towns ?? new MapBuildTown[0]).Where(t => t != null && t.buildData.id != town.buildData.id).ToList();
+            var atk = others.OrderBy(t => (MapBuildPropertyEvent.GetTownMaster(t)?.GetProperty<int>(UnitPropertyEnum.StandDown) ?? 0) > 0 ? 0 : 1)
+                .ThenBy(t => Math.Abs(t.gridData.areaBaseID - town.gridData.areaBaseID)).FirstOrDefault();
+            if (atk == null) { StoryEvent.Instance.BattleEnded(s, tag, true); return; }
+            BattleEvent.TownLawExempt = true;
+            MapBuildBattleEvent.JoinTownWar(town, atk, MapBuildBattleEvent.TeamSideEnum.TeamA);
+        }
+
+        /// <summary>The trial of lightning of the game (dungeon 110081, RealTrialEvent) as a story battle: result in OnBattle(tag).</summary>
+        protected static void LightningTrial(StoryState s, string tag, int extraLevel = 0)
+        {
+            s.Battle = tag;
+            if (StoryEvent.NoBattles) { StoryEvent.Instance.BattleEnded(s, tag, true); return; }
+            g.world.battle.IntoBattle(new DataMap.MonstData { id = LIGHTNING_TRIAL_ID, level = Math.Max(1, Player.GetGradeLvl() * 5 + extraLevel) });
+        }
+
+        public const int LIGHTNING_TRIAL_ID = 110081;
+
+        /// <summary>A technique of the game given to the player (an attack technique of a basis: "basFist"..., any when
+        /// null), of a quality near the player's realm; its name ("" when none).</summary>
+        public static string GiveTechnique(string basType = null)
+        {
+            var all = g.conf.battleSkillAttack._allConfList.ToArray().Where(x => basType == null ? x.basType != "0" : x.basType == basType).ToList();
+            if (all.Count == 0) return string.Empty;
+            var conf = all[CommonTool.Random(0, all.Count * 100) % all.Count];
+            var grade = Math.Max(1, Math.Min(6, Player.GetGradeLvl() / 2 + 1));
+            var m = Player.AddUnitProp(MartialType.SkillLeft, conf.id, grade);
+            return GameTool.LS(m?.martialInfo?.name ?? conf.name);
+        }
 
         /// <summary>Takes one unequipped item of the kind with a grade ≥ minGrade; false when none.</summary>
         protected static bool TakeItem(Func<ConfItemPropsItem, bool> kind, int minGrade)

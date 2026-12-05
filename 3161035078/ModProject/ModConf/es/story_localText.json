@@ -2032,52 +2032,52 @@
 	{
 		"id": -1000007406,
 		"key": "story_H0_1",
-		"en|ch|tc|kr": "Un tejado con goteras, tres mesas y un usurero en la puerta.\n{K}: «Come primero, cultivador. Las preocupaciones, después. ...¿A menos que quieras ayudarme a preocuparme menos? (el préstamo: {0:#,##0} [icon:zm_lingshi])»"
+		"en|ch|tc|kr": "La lluvia repiquetea en el techo de una posada a medio construir. Una joven viuda la recoge en ollas.\n{K}: \"No hemos abierto. ...Oh, siéntate igual, me estás mojando el suelo.\"\nUn hombre gordo con dos matones abre la puerta de una patada. \"Toca pagar, Mei Niang.\" (su deuda: {0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": -1000007407,
 		"key": "story_H0_1_o1",
-		"en|ch|tc|kr": "Pagar su préstamo"
+		"en|ch|tc|kr": "Pagar su deuda"
 	},
 	{
 		"id": -1000007408,
 		"key": "story_H0_1_o2",
-		"en|ch|tc|kr": "Echar al usurero"
+		"en|ch|tc|kr": "Echarlos"
 	},
 	{
 		"id": -1000007409,
 		"key": "story_H0_1_o3",
-		"en|ch|tc|kr": "Comer e irte"
+		"en|ch|tc|kr": "Terminar la sopa e irse"
 	},
 	{
 		"id": -1000007410,
 		"key": "story_H0_2",
-		"en|ch|tc|kr": "{K}: «Eres un tipo raro. Vuelve cuando quieras: aquí siempre habrá un cuenco para ti.»"
+		"en|ch|tc|kr": "{K}: \"La llamaré la Posada del Camino. Nombre grande, posada pequeña. Tu cuenco es gratis, para siempre. No discutas.\""
 	},
 	{
 		"id": -1000007411,
 		"key": "story_H0_small",
-		"en|ch|tc|kr": "Te vas. Un año después la posada abre de todos modos: más pequeña, pero cálida.\n{K}: «¡Vaya, el que comió y se fue! Siéntate. Esta vez pagas.»"
+		"en|ch|tc|kr": "Te vas. Un año después la posada abre de todos modos, más pequeña, y sin cuenco gratis para ti.\n{K}: \"Vaya, el que comió y huyó. Siéntate. Esta vez pagas.\""
 	},
 	{
 		"id": -1000007412,
 		"key": "story_H1_1",
-		"en|ch|tc|kr": "La posada está llena de farolillos. {K} se casa con {R}, un guardia de caravana de mirada amable.\n{K}: «¡Viniste! Toma, bebe, bebe. (un regalo: {0:#,##0} [icon:zm_lingshi])»"
+		"en|ch|tc|kr": "Un papel rojo en la puerta: \"Cerrado por boda - amigos bienvenidos.\"\n{K}: \"Escolta caravanas. Huele a caballo. Se ríe demasiado alto. Me gusta.\" (un regalo: {0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": -1000007413,
 		"key": "story_H1_1_o1",
-		"en|ch|tc|kr": "Dar un regalo de boda"
+		"en|ch|tc|kr": "Un regalo"
 	},
 	{
 		"id": -1000007414,
 		"key": "story_H1_1_o2",
-		"en|ch|tc|kr": "Brindar"
+		"en|ch|tc|kr": "Un brindis"
 	},
 	{
 		"id": -1000007415,
 		"key": "story_H2_1",
-		"en|ch|tc|kr": "Humo sobre {T}. La posada de {K} arde; los bandidos ríen en el camino. (reconstrucción: {0:#,##0} [icon:zm_lingshi])"
+		"en|ch|tc|kr": "La posada es un cascarón negro. {K} está sentada en los escalones con un niño dormido en brazos.\n{K}: \"Bandidos. Querían el cofre. Mi marido... estaba en medio.\" (reconstrucción: {0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": -1000007416,
@@ -2092,22 +2092,22 @@
 	{
 		"id": -1000007418,
 		"key": "story_H2_1_o3",
-		"en|ch|tc|kr": "Consolarla y seguir"
+		"en|ch|tc|kr": "Sentarte con ella un rato y luego irte"
 	},
 	{
 		"id": -1000007419,
 		"key": "story_H2_saved",
-		"en|ch|tc|kr": "Vigas nuevas, el mismo cartel viejo.\n{K}: «Testarudo. Esta posada ya es medio tuya, ¿sabes?»"
+		"en|ch|tc|kr": "Un techo nuevo, un letrero nuevo. El niño corre entre las mesas.\n{K}: \"Saluda a tu tío, pequeño.\""
 	},
 	{
 		"id": -1000007420,
 		"key": "story_H2_ashes",
-		"en|ch|tc|kr": "Solo cenizas y un cartel ennegrecido.\n{K}: «Solo es madera. ...Solo era madera.»"
+		"en|ch|tc|kr": "Solo cenizas y un letrero ennegrecido. Se marcha; una carta por década te encontrará.\n{K}: \"Solo es madera. ...Solo era madera.\""
 	},
 	{
 		"id": -1000007421,
 		"key": "story_H3_1",
-		"en|ch|tc|kr": "Un muchacho alto con los ojos de su madre te corta el paso.\n{K2}: «Madre dice que eres cultivador. Enséñame. No quiero servir vino toda mi vida.»"
+		"en|ch|tc|kr": "{K2}, ya con dieciséis años, te cierra el paso en la puerta.\n{K2}: \"Enséñame. He leído todos los libros de cultivo de este pueblo. Dos veces.\""
 	},
 	{
 		"id": -1000007422,
@@ -2122,12 +2122,12 @@
 	{
 		"id": -1000007424,
 		"key": "story_H3_1_o3",
-		"en|ch|tc|kr": "Disuadirlo"
+		"en|ch|tc|kr": "Convencerlo de que no"
 	},
 	{
 		"id": -1000007425,
 		"key": "story_H4_1",
-		"en|ch|tc|kr": "{K} ya tiene el pelo blanco, envuelta en una manta junto al fogón.\n{K}: «Prométeme que seguirás viniendo. Alguien tiene que comerse el arroz quemado.»"
+		"en|ch|tc|kr": "Ahora le tiemblan las manos al servir. Sigue rechazando ayuda.\n{K}: \"Sesenta años y aún pareces de veinte. Qué grosero.\""
 	},
 	{
 		"id": -1000007426,
@@ -2137,7 +2137,7 @@
 	{
 		"id": -1000007427,
 		"key": "story_H4_2",
-		"en|ch|tc|kr": "Se duerme sonriendo y no despierta. La posada cierra un día; a la mañana siguiente el fogón vuelve a arder."
+		"en|ch|tc|kr": "La última comida. Cocina todo lo que alguna vez pediste, de una vez.\n{K}: \"Sigue viniendo. Aunque yo no esté. Sobre todo entonces.\""
 	},
 	{
 		"id": -1000007428,
@@ -2147,7 +2147,7 @@
 	{
 		"id": -1000007429,
 		"key": "story_H5_1",
-		"en|ch|tc|kr": "Cien años desde el tejado con goteras. La posada está llena: {0}: la gente de tu vida, o sus historias, reunidas en una larga mesa."
+		"en|ch|tc|kr": "El banquete. Todos los que siguen vivos de tu larga vida se sientan a la mesa larga: {0}."
 	},
 	{
 		"id": -1000007430,
@@ -2232,12 +2232,12 @@
 	{
 		"id": -1000007446,
 		"key": "story_I0_1_o1",
-		"en|ch|tc|kr": "«Socios.»"
+		"en|ch|tc|kr": "\"Socios.\""
 	},
 	{
 		"id": -1000007447,
 		"key": "story_I0_1_o2",
-		"en|ch|tc|kr": "«Rivales. Que gane el más rápido.»"
+		"en|ch|tc|kr": "\"Iré solo.\""
 	},
 	{
 		"id": -1000007448,
@@ -2247,7 +2247,7 @@
 	{
 		"id": -1000007449,
 		"key": "story_I1_1_o1",
-		"en|ch|tc|kr": "Llevar a mi equipo"
+		"en|ch|tc|kr": "Llevar a dos miembros del equipo"
 	},
 	{
 		"id": -1000007450,
@@ -2262,7 +2262,7 @@
 	{
 		"id": -1000007452,
 		"key": "story_I2_1",
-		"en|ch|tc|kr": "Salas de piedra. Los guardianes marioneta giran la cabeza a la vez."
+		"en|ch|tc|kr": "Las marionetas. Guardianes de bronce despiertan al agrietarse el sello."
 	},
 	{
 		"id": -1000007453,
@@ -2272,7 +2272,7 @@
 	{
 		"id": -1000007454,
 		"key": "story_I2_2",
-		"en|ch|tc|kr": "Tres puertas. Tallado encima: «Los codiciosos, a la izquierda. Los temerosos, a la derecha. Quien se conoce sigue adelante.»"
+		"en|ch|tc|kr": "Tres puertas. Tallado encima: \"El agua fluye hacia abajo; el sabio miró hacia arriba.\""
 	},
 	{
 		"id": -1000007455,
@@ -2292,17 +2292,17 @@
 	{
 		"id": -1000007458,
 		"key": "story_I2_3",
-		"en|ch|tc|kr": "Un armero brilla en la oscuridad: precioso, con un leve olor a veneno."
+		"en|ch|tc|kr": "El tesoro envenenado. Un montón de piedras espirituales brilla en una sala lateral. ({0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": -1000007459,
 		"key": "story_I2_3_o1",
-		"en|ch|tc|kr": "Tomar un arma"
+		"en|ch|tc|kr": "Tomarlo"
 	},
 	{
 		"id": -1000007460,
 		"key": "story_I2_3_o2",
-		"en|ch|tc|kr": "Dejarla"
+		"en|ch|tc|kr": "Dejarlo"
 	},
 	{
 		"id": -1000007461,
@@ -2322,7 +2322,7 @@
 	{
 		"id": -1000007464,
 		"key": "story_I4_1",
-		"en|ch|tc|kr": "La última sala. Una figura pálida en un trono de huesos abre los ojos.\nEl dueño de la tumba, «Diez mil años. ¿Tomarás mi legado, me liberarás o me sellarás de nuevo?»"
+		"en|ch|tc|kr": "Un ataúd de jade verde. Una voz cansada desde dentro, \"Nueve mil años. ¿Quién llama?\""
 	},
 	{
 		"id": -1000007465,
@@ -2332,12 +2332,12 @@
 	{
 		"id": -1000007466,
 		"key": "story_I4_1_o2",
-		"en|ch|tc|kr": "Liberar su alma"
+		"en|ch|tc|kr": "Liberarlo"
 	},
 	{
 		"id": -1000007467,
 		"key": "story_I4_1_o3",
-		"en|ch|tc|kr": "Sellarlo de nuevo"
+		"en|ch|tc|kr": "Volver a sellarlo"
 	},
 	{
 		"id": -1000007468,
@@ -2347,12 +2347,12 @@
 	{
 		"id": -1000007469,
 		"key": "story_endI_FreedSoul",
-		"en|ch|tc|kr": "La figura pálida sonríe y se desvanece.\nEl dueño de la tumba, «Gracias. Lo recordaré. Una vez al año, busca mi regalo.»"
+		"en|ch|tc|kr": "La tapa de jade se desliza. Un anciano sale parpadeando al cielo. Vaga por el mundo, un viejo curioso, y una vez al año te encuentra un regalo suyo."
 	},
 	{
 		"id": -1000007470,
 		"key": "story_endI_Sealer",
-		"en|ch|tc|kr": "El sello se cierra con un sonido de campana. Las sectas justas lo oyen y se inclinan ante ti en los caminos."
+		"en|ch|tc|kr": "El sello se cierra con un sonido de campana, y el mundo olvida al Sabio Azur. Las sectas justas lo oyen y se inclinan ante ti en los caminos."
 	},
 	{
 		"id": -1000007471,
@@ -2432,12 +2432,12 @@
 	{
 		"id": -1000007486,
 		"key": "story_J0_1_o1",
-		"en|ch|tc|kr": "Salvarlo"
+		"en|ch|tc|kr": "Detener la ejecución"
 	},
 	{
 		"id": -1000007487,
 		"key": "story_J0_1_o2",
-		"en|ch|tc|kr": "Comprar su vida"
+		"en|ch|tc|kr": "Comprarlo"
 	},
 	{
 		"id": -1000007488,
@@ -2632,12 +2632,12 @@
 	{
 		"id": -1000007526,
 		"key": "story_K0_1",
-		"en|ch|tc|kr": "Tu avance. El cielo se parte y, dentro del rayo, una voz más antigua que las montañas susurra, «Treinta mil años... por fin alguien que me oye.»\nCuando pasa la tormenta, una cicatriz de rayo te recorre el brazo."
+		"en|ch|tc|kr": "El noveno rayo cuelga del cielo y no cae. Algo mira hacia abajo a través de él.\nLa voz: \"Otra más. Otra velita trepando hacia la tormenta.\""
 	},
 	{
 		"id": -1000007527,
 		"key": "story_K1_1",
-		"en|ch|tc|kr": "La cicatriz te arrastra a un pico muerto. Una plataforma rota y marionetas de rayo que despiertan cuando la pisas."
+		"en|ch|tc|kr": "La cicatriz tira hacia el lejano norte. Una plataforma de piedra partida en dos, ennegrecida. Despiertan marionetas de rayo."
 	},
 	{
 		"id": -1000007528,
@@ -2657,27 +2657,27 @@
 	{
 		"id": -1000007531,
 		"key": "story_K2_1_o2",
-		"en|ch|tc|kr": "Pagarles"
+		"en|ch|tc|kr": "Negociar"
 	},
 	{
 		"id": -1000007532,
 		"key": "story_K3_1",
-		"en|ch|tc|kr": "La voz vuelve a hablar, más baja, «No le fallé al cielo. Le fallé a ella. Mi compañera del dao estaba detrás de mí en el rayo, y me aparté para salvarme.» Un largo silencio. «Déjame intentarlo otra vez. Préstame tu cuerpo, o solo quédate y mira.»"
+		"en|ch|tc|kr": "En las ruinas, un segundo nombre bajo el suyo: Su Wan."
 	},
 	{
 		"id": -1000007533,
 		"key": "story_K3_1_o1",
-		"en|ch|tc|kr": "«Me quedaré y miraré.»"
+		"en|ch|tc|kr": "\"Me quedaré a tu lado.\""
 	},
 	{
 		"id": -1000007534,
 		"key": "story_K3_1_o2",
-		"en|ch|tc|kr": "«Mi cuerpo es mío.»"
+		"en|ch|tc|kr": "\"Mi cuerpo es mío.\""
 	},
 	{
 		"id": -1000007535,
 		"key": "story_K4_1",
-		"en|ch|tc|kr": "La segunda tribulación. Nueve nubes, nueve colores de rayo, y en cada uno la voz del remanente, «Ahora. Ayúdame o acaba conmigo.»"
+		"en|ch|tc|kr": "El cielo sobre la plataforma se vuelve blanco. La segunda tribulación, y la voz del remanente en cada rayo.\nLa voz: \"Ahora. Ayúdame, o acaba conmigo.\""
 	},
 	{
 		"id": -1000007536,
@@ -2697,27 +2697,27 @@
 	{
 		"id": -1000007539,
 		"key": "story_K4_1_o2",
-		"en|ch|tc|kr": "Destruirlo dentro del rayo"
+		"en|ch|tc|kr": "Luchar contra su remanente dentro de la tormenta"
 	},
 	{
 		"id": -1000007540,
 		"key": "story_K4_1_o3",
-		"en|ch|tc|kr": "Dejar que renazca"
+		"en|ch|tc|kr": "Rechazarlo"
 	},
 	{
 		"id": -1000007541,
 		"key": "story_endK_Guided",
-		"en|ch|tc|kr": "El rayo te rodea como agua. Cuando termina, la voz se ha ido, y tu próximo avance será como cruzar una puerta abierta."
+		"en|ch|tc|kr": "El rayo se curva a tu alrededor como agua. Al terminar, la voz se ha ido, y tu próximo avance será más fácil (su rayo -30 %, una vez)."
 	},
 	{
 		"id": -1000007542,
 		"key": "story_endK_Devourer",
-		"en|ch|tc|kr": "Destrozas al remanente dentro de su propio rayo. Lo que queda de su poder se asienta en tus meridianos, chisporroteando."
+		"en|ch|tc|kr": "Despedazas su remanente dentro de su propio rayo. Lo que queda de su poder se asienta en tus meridianos, crepitando."
 	},
 	{
 		"id": -1000007543,
 		"key": "story_endK_SecondChance",
-		"en|ch|tc|kr": "El rayo se pliega en una sola chispa y cae a la tierra como una semilla. En algún lugar nacerá un niño de ojos gris tormenta. Le dejas una píldora al pie de la montaña."
+		"en|ch|tc|kr": "Rechazado, el rayo se pliega en una sola chispa y cae a la tierra como una semilla. En algún lugar nacerá un niño de ojos gris tormenta. Le dejas una píldora al pie de la montaña."
 	},
 	{
 		"id": -1000007544,
@@ -2777,7 +2777,7 @@
 	{
 		"id": -1000007555,
 		"key": "story_L0_none",
-		"en|ch|tc|kr": "rostros que apenas recuerdas"
+		"en|ch|tc|kr": "Rostros que apenas recuerdas se sientan y no dicen nada."
 	},
 	{
 		"id": -1000007556,
@@ -2802,27 +2802,27 @@
 	{
 		"id": -1000007560,
 		"key": "story_L1_o1",
-		"en|ch|tc|kr": "«Sí. Y lo llevo conmigo.»"
+		"en|ch|tc|kr": "\"Me equivoqué.\""
 	},
 	{
 		"id": -1000007561,
 		"key": "story_L1_o2",
-		"en|ch|tc|kr": "«No. Era el único camino.»"
+		"en|ch|tc|kr": "\"Lo volvería a hacer.\""
 	},
 	{
 		"id": -1000007562,
 		"key": "story_L2_1",
-		"en|ch|tc|kr": "El lago hierve. De él salen los enemigos que te hiciste: formas grises con los rostros de cada final que salió mal."
+		"en|ch|tc|kr": "El lago se llena de figuras: los enemigos que crearon tus decisiones - {0}."
 	},
 	{
 		"id": -1000007563,
 		"key": "story_L2_1_o1",
-		"en|ch|tc|kr": "Luchar contra los fantasmas"
+		"en|ch|tc|kr": "Luchar contra sus sombras"
 	},
 	{
 		"id": -1000007564,
 		"key": "story_L3_1",
-		"en|ch|tc|kr": "La última figura sale del agua: tú. Tu rostro, tu espada, tus técnicas, y una sonrisa que nunca has tenido."
+		"en|ch|tc|kr": "Tu reflejo desenvaina tu espada. Tu postura, tu técnica, tu respiración."
 	},
 	{
 		"id": -1000007565,
@@ -2832,22 +2832,22 @@
 	{
 		"id": -1000007566,
 		"key": "story_L4_1",
-		"en|ch|tc|kr": "La copia se arrodilla en el agua, desvaneciéndose.\nEl demonio susurra, «Soy cada miedo que nunca miraste. Acéptame, niégame, o conviértete en mí.»"
+		"en|ch|tc|kr": "El lago se calma. Tu reflejo se arrodilla en el agua, o se ríe, no sabrías decirlo.\nTu reflejo: \"¿Y bien? ¿Qué soy yo para ti?\""
 	},
 	{
 		"id": -1000007567,
 		"key": "story_L4_1_o1",
-		"en|ch|tc|kr": "Aceptarlo"
+		"en|ch|tc|kr": "\"Una parte de mí. Quédate en silencio.\""
 	},
 	{
 		"id": -1000007568,
 		"key": "story_L4_1_o2",
-		"en|ch|tc|kr": "Negarlo"
+		"en|ch|tc|kr": "\"Nada. Vete.\""
 	},
 	{
 		"id": -1000007569,
 		"key": "story_L4_1_o3",
-		"en|ch|tc|kr": "Convertirte en él"
+		"en|ch|tc|kr": "\"Todo lo que necesito.\""
 	},
 	{
 		"id": -1000007570,
@@ -2857,12 +2857,12 @@
 	{
 		"id": -1000007571,
 		"key": "story_endL_Scarred",
-		"en|ch|tc|kr": "Te alejas. El lago está en calma, pero en algún lugar bajo él, el demonio espera los próximos veinte años."
+		"en|ch|tc|kr": "El lago se aquieta. Las estrellas vuelven a la noche, pero en algún lugar bajo el agua, la copia espera los próximos veinte años."
 	},
 	{
 		"id": -1000007572,
 		"key": "story_endL_Embraced",
-		"en|ch|tc|kr": "Abres los brazos. El demonio fluye en ti y el mundo parece más pequeño. Los justos te llamarán monstruo; que lo hagan."
+		"en|ch|tc|kr": "Abres los brazos. Tu reflejo fluye hacia ti, y el mundo parece más pequeño. Los justos te llamarán monstruo; que lo hagan."
 	},
 	{
 		"id": -1000007573,
@@ -4133,5 +4133,415 @@
 		"id": "-1000007826",
 		"key": "story_J4_mastered",
 		"en|ch|tc|kr": "{J} toma el poder — y lo doma como a un caballo salvaje. La marca se desvanece en una fina línea negra.\n{J}: \"Ahora es mío. No suyo.\""
+	},
+	{
+		"id": "-1000007827",
+		"key": "story_hist_title",
+		"en|ch|tc|kr": "Historias"
+	},
+	{
+		"id": "-1000007828",
+		"key": "story_hist_empty",
+		"en|ch|tc|kr": "Aún no hay historias: la gente del mundo todavía no se ha cruzado en tu camino."
+	},
+	{
+		"id": "-1000007829",
+		"key": "story_hist_ended",
+		"en|ch|tc|kr": "Final: {0}"
+	},
+	{
+		"id": "-1000007830",
+		"key": "story_hist_closed_title",
+		"en|ch|tc|kr": "Cerrada"
+	},
+	{
+		"id": "-1000007831",
+		"key": "story_hist_act",
+		"en|ch|tc|kr": "Acto {0} en curso"
+	},
+	{
+		"id": "-1000007832",
+		"key": "story_hist_none",
+		"en|ch|tc|kr": "No se registró ningún diálogo de esta historia (comenzó antes de Taoist 6.6.0)."
+	},
+	{
+		"id": "-1000007833",
+		"key": "story_hist_closed",
+		"en|ch|tc|kr": "La historia termina aquí."
+	},
+	{
+		"id": "-1000007844",
+		"key": "story_H1_3",
+		"en|ch|tc|kr": "Te sirve la primera copa a ti, antes que al novio.\n{K}: \"Por quien arregló mi techo.\""
+	},
+	{
+		"id": "-1000007845",
+		"key": "story_H3_2",
+		"en|ch|tc|kr": "{K} (desde la cocina): \"Ni hablar. Los cultivadores mueren. Los cultivadores se van.\""
+	},
+	{
+		"id": "-1000007846",
+		"key": "story_H3_3",
+		"en|ch|tc|kr": "{K}: \"...Si se va, lo traes a casa en Año Nuevo. Cada año. Promételo.\""
+	},
+	{
+		"id": "-1000007847",
+		"key": "story_H3_3_stay",
+		"en|ch|tc|kr": "{K2} se queda a llevar la posada, enfurruñado toda una estación.\n{K}: \"Gracias. Para Año Nuevo te habrá perdonado. Quizá.\""
+	},
+	{
+		"id": "-1000007848",
+		"key": "story_H4_3",
+		"en|ch|tc|kr": "Muere dormida en el cuarto sobre la cocina. Una tumba tras la posada; a la mañana siguiente el fogón vuelve a arder."
+	},
+	{
+		"id": "-1000007849",
+		"key": "story_H5_host",
+		"en|ch|tc|kr": "Una pancarta: \"La Posada del Camino - 100 años.\" {K3}, su nieto, te saluda por tu nombre antes de que hables.\n{K3}: \"La abuela dijo que vendrías. Dijo: 'el que nunca envejece y nunca paga.'\""
+	},
+	{
+		"id": "-1000007850",
+		"key": "story_H5_1_o1",
+		"en|ch|tc|kr": "Un discurso"
+	},
+	{
+		"id": "-1000007851",
+		"key": "story_H5_1_o2",
+		"en|ch|tc|kr": "Un brindis por Mei Niang"
+	},
+	{
+		"id": "-1000007852",
+		"key": "story_H5_1_o3",
+		"en|ch|tc|kr": "Pagar por todos, al fin"
+	},
+	{
+		"id": "-1000007853",
+		"key": "story_I0_2",
+		"en|ch|tc|kr": "Una voz a tu espalda.\n{Q}: \"Ah. Encontraste a mi colega. Me debía la otra mitad de eso.\"\nLevanta su propia mitad.\n{Q}: \"¿Socios, entonces? La tumba del Sabio Azur, sellada nueve mil años. Hay de sobra para dos.\""
+	},
+	{
+		"id": "-1000007854",
+		"key": "story_I0_1_o3",
+		"en|ch|tc|kr": "Quitarle su mitad por la fuerza"
+	},
+	{
+		"id": "-1000007855",
+		"key": "story_I1_1_o3",
+		"en|ch|tc|kr": "Contratar a dos en el pueblo"
+	},
+	{
+		"id": "-1000007856",
+		"key": "story_I1_3",
+		"en|ch|tc|kr": "La noche antes de la tumba. {Q} lee junto al fuego y nunca duerme."
+	},
+	{
+		"id": "-1000007857",
+		"key": "story_I1_3_o1",
+		"en|ch|tc|kr": "Preguntar por su secta"
+	},
+	{
+		"id": "-1000007858",
+		"key": "story_I1_3_o2",
+		"en|ch|tc|kr": "Vigilarlo"
+	},
+	{
+		"id": "-1000007859",
+		"key": "story_I3_after",
+		"en|ch|tc|kr": "La tablilla de jade de Gu enumera a seis 'socios' anteriores."
+	},
+	{
+		"id": "-1000007860",
+		"key": "story_I3_after_o1",
+		"en|ch|tc|kr": "Perdonarle la vida"
+	},
+	{
+		"id": "-1000007861",
+		"key": "story_I3_after_o2",
+		"en|ch|tc|kr": "Acabar con él"
+	},
+	{
+		"id": "-1000007862",
+		"key": "story_I3_robbed",
+		"en|ch|tc|kr": "Despiertas fuera de la tumba, robado. Gu está dentro."
+	},
+	{
+		"id": "-1000007863",
+		"key": "story_I4_gu",
+		"en|ch|tc|kr": "De nuevo la tumba. {Q} está solo ante el ataúd de jade.\n{Q}: \"¿Sigues vivo? Entonces eres mejor socio que los seis anteriores.\""
+	},
+	{
+		"id": "-1000007864",
+		"key": "story_I4_2",
+		"en|ch|tc|kr": "La voz, \"Me sellé para escapar de la mirada del cielo. Toma mi legado y por fin me desvaneceré. Libérame y volveré a caminar. O vuelve a sellarme, y el mundo me olvidará.\""
+	},
+	{
+		"id": "-1000007865",
+		"key": "story_I_gu_returns",
+		"en|ch|tc|kr": "Una túnica de erudito conocida en el camino.\n{Q}: \"Me perdonaste. Nadie me perdona dos veces.\""
+	},
+	{
+		"id": "-1000007866",
+		"key": "story_J1_1_o1",
+		"en|ch|tc|kr": "Enseñar compasión"
+	},
+	{
+		"id": "-1000007867",
+		"key": "story_J1_1_o2",
+		"en|ch|tc|kr": "Enseñar fuerza"
+	},
+	{
+		"id": "-1000007868",
+		"key": "story_J1_1_o3",
+		"en|ch|tc|kr": "Dejarle elegir"
+	},
+	{
+		"id": "-1000007869",
+		"key": "story_J1_2_o1",
+		"en|ch|tc|kr": "\"Perdónalo.\""
+	},
+	{
+		"id": "-1000007870",
+		"key": "story_J1_2_o2",
+		"en|ch|tc|kr": "\"Devuélvele el golpe más fuerte.\""
+	},
+	{
+		"id": "-1000007871",
+		"key": "story_J1_2_o3",
+		"en|ch|tc|kr": "\"Vete; no le debes nada a nadie.\""
+	},
+	{
+		"id": "-1000007872",
+		"key": "story_J1_3_o1",
+		"en|ch|tc|kr": "\"Eres mío. Con eso basta.\""
+	},
+	{
+		"id": "-1000007873",
+		"key": "story_J1_3_o2",
+		"en|ch|tc|kr": "\"Sí. Úsalo.\""
+	},
+	{
+		"id": "-1000007874",
+		"key": "story_J1_3_o3",
+		"en|ch|tc|kr": "\"Eres lo que tú decidas.\""
+	},
+	{
+		"id": "-1000007875",
+		"key": "story_J2_3",
+		"en|ch|tc|kr": "{J} (después): \"Oí voces. Sabían mi nombre. Sabían el tuyo.\""
+	},
+	{
+		"id": "-1000007876",
+		"key": "story_J5_2",
+		"en|ch|tc|kr": "{J}: \"Nunca preguntaste qué quería ser. ...Quería ser como tú. Molesto, ¿verdad?\""
+	},
+	{
+		"id": "-1000007877",
+		"key": "story_F3_1_ledger",
+		"en|ch|tc|kr": "Las puertas del Pabellón del Loto. Sus guardianes salen, pero la mitad mira el Libro Rojo en tu mano y baja la vista. Sus nombres están en él."
+	},
+	{
+		"id": "-1000007878",
+		"key": "story_G0_2_default",
+		"en|ch|tc|kr": "{W}: \"¿No apuestas? Entonces apuesto por los dos. Toma: guarda la ficha de mi bolsa hasta que uno de los dos la gane.\""
+	},
+	{
+		"id": "-1000007879",
+		"key": "story_G2_scarred",
+		"en|ch|tc|kr": "Sigues tu camino. Días después {W} sale solo del pozo, lleno de cicatrices, y no te mira cuando volvéis a veros."
+	},
+	{
+		"id": "-1000007880",
+		"key": "story_G_rival_duel",
+		"en|ch|tc|kr": "{W} te corta el camino, como cada diez años.\n{W}: \"Otra década. Otro duelo. Ni se te ocurra contenerte.\""
+	},
+	{
+		"id": "-1000007881",
+		"key": "story_G_rival_duel_o1",
+		"en|ch|tc|kr": "Duelo"
+	},
+	{
+		"id": "-1000007882",
+		"key": "story_J1_ran",
+		"en|ch|tc|kr": "No estabas. {J} se escapó dejando una nota: \"Dijiste que soy libre.\" Los cazadores lo encontrarán antes."
+	},
+	{
+		"id": "-1000007834",
+		"key": "story_item_n484410501",
+		"en|ch|tc|kr": "Seda azul"
+	},
+	{
+		"id": "-1000007835",
+		"key": "story_item_d484410501",
+		"en|ch|tc|kr": "Una tira arrancada de la manga de Yue Han. \"Si vuelves a oír mi nombre, no creas lo que digan.\""
+	},
+	{
+		"id": "-1000007836",
+		"key": "story_item_n484410502",
+		"en|ch|tc|kr": "Ficha de la bolsa de Lan Qiu"
+	},
+	{
+		"id": "-1000007837",
+		"key": "story_item_d484410502",
+		"en|ch|tc|kr": "La apuesta de cien años: quien alcance primero el reino se queda la bolsa. Se devuelve en la última apuesta."
+	},
+	{
+		"id": "-1000007838",
+		"key": "story_item_n484410503",
+		"en|ch|tc|kr": "Cicatriz del trueno"
+	},
+	{
+		"id": "-1000007839",
+		"key": "story_item_d484410503",
+		"en|ch|tc|kr": "Una cicatriz de rayo en tu brazo, dejada por la voz del noveno rayo. Zumba antes de las tormentas."
+	},
+	{
+		"id": "-1000007840",
+		"key": "story_item_n484410504",
+		"en|ch|tc|kr": "Espejo del Loto Rojo"
+	},
+	{
+		"id": "-1000007841",
+		"key": "story_item_d484410504",
+		"en|ch|tc|kr": "El espejo de la Dama Honglian. En él, cada deuda que compró está escrita en rojo, y quemada."
+	},
+	{
+		"id": "-1000007842",
+		"key": "story_item_n484410505",
+		"en|ch|tc|kr": "Libro Rojo"
+	},
+	{
+		"id": "-1000007843",
+		"key": "story_item_d484410505",
+		"en|ch|tc|kr": "El libro de la enviada del Loto Rojo: la mitad de los mercaderes de la región le deben. Con él, te deben un favor a ti."
+	},
+	{
+		"id": "-1000007883",
+		"key": "story_K0_2",
+		"en|ch|tc|kr": "El rayo cae, más suave de lo que debería.\nLa voz: \"Vive. Tengo curiosidad.\""
+	},
+	{
+		"id": "-1000007884",
+		"key": "story_K0_3",
+		"en|ch|tc|kr": "Una cicatriz de rayo queda en tu brazo. Zumba antes de las tormentas."
+	},
+	{
+		"id": "-1000007885",
+		"key": "story_K1_3",
+		"en|ch|tc|kr": "Palabras talladas en la piedra: \"Subí solo.\"\nLa voz: \"Así fue. Recuérdalo, velita.\""
+	},
+	{
+		"id": "-1000007886",
+		"key": "story_K2_3",
+		"en|ch|tc|kr": "La voz: \"Hijos de mis hijos. Me rezan. Nunca respondí. No podía.\""
+	},
+	{
+		"id": "-1000007887",
+		"key": "story_K3_2",
+		"en|ch|tc|kr": "La voz: \"Ella sostenía la escalera mientras yo subía. La aparté de una patada para que el cielo me viera solo a mí. Lo vio. Golpeó. Me lo merecía.\""
+	},
+	{
+		"id": "-1000007888",
+		"key": "story_K3_3",
+		"en|ch|tc|kr": "La voz: \"Préstame tu cuerpo para una tribulación y volveré a subir, como es debido. O solo quédate a mi lado mientras lo intento. O mándame a dormir.\""
+	},
+	{
+		"id": "-1000007889",
+		"key": "story_K4_last",
+		"en|ch|tc|kr": "La voz, últimas palabras: \"Dile... no. No queda nadie a quien decírselo.\""
+	},
+	{
+		"id": "-1000007890",
+		"key": "story_L0_dream_A",
+		"en|ch|tc|kr": "Yue Han: \"Nunca me dijiste por qué me ayudaste. Dejé de preguntar.\""
+	},
+	{
+		"id": "-1000007891",
+		"key": "story_L0_dream_B",
+		"en|ch|tc|kr": "El viejo Huang: \"¿Aún contando monedas, eh? Cuenta los años, cultivador.\""
+	},
+	{
+		"id": "-1000007892",
+		"key": "story_L0_dream_G",
+		"en|ch|tc|kr": "Lan Qiu: \"Rival. ¿Sigues subiendo? ¿Por quién?\""
+	},
+	{
+		"id": "-1000007893",
+		"key": "story_L0_dream_H",
+		"en|ch|tc|kr": "Mei Niang: \"Siéntate. Come. Te ves delgado, incluso en un sueño.\""
+	},
+	{
+		"id": "-1000007894",
+		"key": "story_L0_2",
+		"en|ch|tc|kr": "Cada mañana el sueño es más claro, y uno de los rostros es el tuyo."
+	},
+	{
+		"id": "-1000007895",
+		"key": "story_L0_3",
+		"en|ch|tc|kr": "En el último sueño, el que tiene tu rostro se inclina sobre la mesa.\nTu reflejo: \"Deberíamos hablar. Llevas unos siglos evitándome.\""
+	},
+	{
+		"id": "-1000007896",
+		"key": "story_L1_0",
+		"en|ch|tc|kr": "Un lago tan quieto que muestra las estrellas a mediodía. Tu reflejo sale de él.\nTu reflejo: \"Tres decisiones. Las tres en las que piensas de noche.\""
+	},
+	{
+		"id": "-1000007897",
+		"key": "story_L1_A",
+		"en|ch|tc|kr": "El lago muestra a Yue Han, el día que fue entregada, o el día que le fallaste."
+	},
+	{
+		"id": "-1000007898",
+		"key": "story_L1_G",
+		"en|ch|tc|kr": "El lago muestra a Lan Qiu, la mano que no tomaste."
+	},
+	{
+		"id": "-1000007899",
+		"key": "story_L1_H",
+		"en|ch|tc|kr": "El lago muestra una posada quemada, y una viuda sentada sola en los escalones."
+	},
+	{
+		"id": "-1000007900",
+		"key": "story_L1_J",
+		"en|ch|tc|kr": "El lago muestra a un chico con una marca negra, alejándose en la oscuridad."
+	},
+	{
+		"id": "-1000007901",
+		"key": "story_L1_B",
+		"en|ch|tc|kr": "El lago muestra el libro del viejo Huang, y la ciudad que pagó por tu decisión."
+	},
+	{
+		"id": "-1000007902",
+		"key": "story_L1_D",
+		"en|ch|tc|kr": "El lago muestra el juramento de tres hermanos, y al que ya no está."
+	},
+	{
+		"id": "-1000007903",
+		"key": "story_L1_F",
+		"en|ch|tc|kr": "El lago te muestra arrodillado ante el Loto Rojo."
+	},
+	{
+		"id": "-1000007904",
+		"key": "story_L1_o3",
+		"en|ch|tc|kr": "\"Ya no importa.\""
+	},
+	{
+		"id": "-1000007905",
+		"key": "story_L2_nameless",
+		"en|ch|tc|kr": "figuras grises sin nombre"
+	},
+	{
+		"id": "-1000007906",
+		"key": "story_L2_3",
+		"en|ch|tc|kr": "Tu reflejo: \"No son reales. De un modo u otro, luchas contra ti mismo.\""
+	},
+	{
+		"id": "-1000007907",
+		"key": "story_L_scar_returns",
+		"en|ch|tc|kr": "Veinte años. El lago vuelve a tus sueños, y la copia sale de él, sonriendo.\nTu reflejo: \"¿Creías que 'Vete' era un lugar?\""
+	},
+	{
+		"id": "-1000007908",
+		"key": "story_L0_faces",
+		"en|ch|tc|kr": "rostros que apenas recuerdas"
 	}
 ]

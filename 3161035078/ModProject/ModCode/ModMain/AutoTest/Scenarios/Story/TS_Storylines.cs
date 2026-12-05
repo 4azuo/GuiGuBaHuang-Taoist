@@ -87,6 +87,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Story
                 var n = c.Bag.TryGetValue("dramas_" + id, out var v) ? (int)v : 0;
                 c.Bag["dramas_" + id] = n + 1;
                 var pick = plan != null && n < plan.Length ? Math.Min(plan[n], labels.Count - 1) : 0;
+                if (Answers.TryGetValue($"{s.Id}{s.Act}.{s.Step}", out var fixedPick)) pick = Math.Min(fixedPick, labels.Count - 1);
                 if (c.Bag.TryGetValue("skip_" + key, out var skip)) pick = Math.Min(Math.Max(pick, (int)skip), labels.Count - 1);
                 c.Bag["picked_" + key] = pick;
                 c.Info($"{s.Id}{s.Act}.{s.Step}: {string.Join(" | ", labels)} -> {labels[pick]}");
@@ -145,13 +146,17 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Story
             c.Assert(known > 0, $"art '{MOD_nE7UL2.Helper.DocBridge.BookName(art)}': {known} created art(s) learnt by the player");
         }
 
-        public static Scenario Build(string scenarioId, string line, string title, Action<AutoTestContext> before, Action<StoryState> prep, string[] endings, int[] plan = null, Action<AutoTestContext, StoryState> after = null)
+        /// <summary>Answers fixed for some steps ("C2.3": act 2 step 3 of line C -> option index), on top of the plan.</summary>
+        public static Dictionary<string, int> Answers = new Dictionary<string, int>();
+
+        public static Scenario Build(string scenarioId, string line, string title, Action<AutoTestContext> before, Action<StoryState> prep, string[] endings, int[] plan = null, Action<AutoTestContext, StoryState> after = null, Dictionary<string, int> answers = null)
         {
             var sc = new Scenario { Id = scenarioId, Feature = "StoryEvent", Title = title, Overlay = false }
                 .Step("open", c =>
                 {
                     DismissDramas();
                     StoryEvent.NoBattles = true;
+                    Answers = answers ?? new Dictionary<string, int>();
                     StoryEvent.NoGates = true;   // the long lines (G-L): their acts open without waiting for years / realms
                     Mod.AutoTestEvent.DramaTimeoutSec = 20; // every drama is read and captured before its answer
                     Supply();
@@ -214,7 +219,33 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Story
                     StoryEvent.Instance.UpdateTasks();
                     c.Assert(!Player.GetTask(StoryEvent.TaskId(line)).ToArray().Any(), "quest of the line removed at the end");
                     after?.Invoke(c, s);
-                });
+                    // the history of the line (6.6.0): what was said, the player's choices, the ending last
+                    var h = s.History;
+                    c.Assert(h.Any(x => x.Role != "p" && x.Role != "!"), $"history: {h.Count} lines, {h.Count(x => x.Role != "p" && x.Role != "" && x.Role != "!")} of NPCs, {h.Count(x => x.Role == "")} of narration");
+                    c.Assert(h.Any(x => x.Choice && x.Role == "p"), $"history: the player's choices ({h.Count(x => x.Choice)})");
+                    // the ending in the history (an epilogue of Dao of Creation may follow it)
+                    var endText = StoryLine.T(s, "end_" + s.Ending);
+                    var endAt = h.FindLastIndex(x => x.Role == "!" && x.Text == endText);
+                    c.Assert(endAt >= 0 && h.Skip(endAt + 1).All(x => x.Role != "!"), $"history: the ending ({endText}), {h.Count - 1 - Math.Max(0, endAt)} line(s) of epilogue after it");
+                    c.Assert(h.All(x => x.Year > 0 && x.Month > 0 && !x.Text.Contains("{")), "history: every line dated, no token left");
+                    StoryHistoryWindow.Open();
+                }, 1500)
+                .Step("stories window", c =>
+                {
+                    // the page of the line: a chat of its history (NPCs left, the player right, dates), the ending in its title
+                    var w = StoryHistoryWindow.Window;
+                    var s = StoryEvent.Instance.State(line);
+                    var idx = StoryHistoryWindow.Lines().IndexOf(s);
+                    if (!c.Assert(w != null && g.ui.HasUI(UIType.TextInfoLong) && idx >= 0, $"Stories window, page {idx + 1} of {w?.Pages.Count}")) return;
+                    w.Pages[idx].Active();
+                    var shown = w.Items.OfType<ModLib.Object.UIItemText>().Where(x => x.IsActive()).Select(x => x.Item.text).ToList();
+                    c.Assert(shown.Any(x => x.Contains(StoryHistoryWindow.Status(s))), $"title: {StoryLine.T(s, "name_" + line)} - {StoryHistoryWindow.Status(s)}");
+                    var choice = s.History.LastOrDefault(x => x.Choice);
+                    c.Assert(choice == null || shown.Any(x => choice.Text.StartsWith(x.Trim()) || x.Trim().Length > 3 && choice.Text.Contains(x.Trim())), "a choice of the player shown");
+                    c.Assert(StoryHistoryWindow.SpeakerColors(s).Values.Distinct().Count() == StoryHistoryWindow.SpeakerColors(s).Count || StoryHistoryWindow.SpeakerColors(s).Count > 8, $"a color per speaker ({StoryHistoryWindow.SpeakerColors(s).Count})");
+                    c.Snap("stories");
+                }, 1500)
+                .Step("stories closed", c => CloseAll());
         }
     }
 
@@ -245,9 +276,9 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Story
     public class TS03_ExplodingFurnace : IScenarioDefinition
     {
         public string Id => "TS-03";
-        // C2 fire control with the first options: 2 of 3 right (big fire is wrong for q1), the exam is passed
+        // C2 fire control: the right answers (small fire, put the fire out, the lotus now) given by the exam steps' plan
         public Scenario Create() => StoryDriver.Build(Id, "C", "Story C Exploding Furnace: C0-C4 to an ending", c => StoryDriver.GoToTown(), null,
-            new[] { "C_MasterAlchemist", "C_Companion", "C_LastExplosion" });
+            new[] { "C_MasterAlchemist", "C_Companion", "C_LastExplosion" }, null, null, new Dictionary<string, int> { ["C2.2"] = 1, ["C2.3"] = 1, ["C2.4"] = 0 });
     }
 
     public class TS04_SwornBrothers : IScenarioDefinition
@@ -403,6 +434,8 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Story
         public Scenario Create() => StoryDriver.Build(Id, "K", "Story K Thunder Remnant: the voice, the platform, his descendants, the second tribulation", null, null,
             new[] { "K_Guided", "K_Devourer", "K_SecondChance" }, null, (c, s) =>
             {
+                // K0 (script): the scar of the ninth bolt, a story item
+                c.Assert(Player.GetUnitPropCount(StoryLine.ITEM_THUNDER_SCAR) > 0, "the Thunder Scar (story item) given in K0");
                 // Guided (6.6.0): the next trial of lightning strikes at 70 %, once
                 if (s.Ending == "K_Guided")
                 {
@@ -418,7 +451,14 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Story
         public string Id => "TS-12";
         public Scenario Create() => StoryDriver.Build(Id, "L", "Story L Heart Demon: dreams of the other lines, the mirror lake, the copy, clear heart", null, null,
             new[] { "L_ClearHeart", "L_Scarred", "L_Embraced" }, null, (c, s) =>
-                c.Assert(!string.IsNullOrEmpty(LineL_HeartDemon.Dreams()), $"dreams of the other lines: {LineL_HeartDemon.Dreams()}"));
+            {
+                c.Assert(!string.IsNullOrEmpty(LineL_HeartDemon.Dreams()), $"dreams of the other lines: {LineL_HeartDemon.Dreams()}");
+                // L1 (script): three regrets shown, read from the endings of the other lines when there are some
+                var regrets = new[] { 1, 2, 3 }.Select(n => s.Flag("regret" + n) - 1).ToArray();
+                c.Assert(regrets.All(i => i >= 0 && i < LineL_HeartDemon.REGRETS.Length), $"3 regrets at the lake: {string.Join(", ", regrets.Select(i => i >= 0 && i < LineL_HeartDemon.REGRETS.Length ? LineL_HeartDemon.REGRETS[i].key : "?"))}");
+                // L3: the copy fought (the player's looks and arts) and gone back into the mirror
+                c.Assert(s.Flag("L3_copy") != 0, "the copy of the player fought in L3");
+            });
     }
 
     // ---- the lines of 6.0 (the new cultivation paths and the estates)

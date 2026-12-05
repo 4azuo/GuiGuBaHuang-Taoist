@@ -183,6 +183,19 @@ namespace MOD_nE7UL2.Story
             }
         }
 
+        /// <summary>The fist technique Iron Ox leaves (a technique of the game with the fist basis, of a grade near the
+        /// player's): its name.</summary>
+        private static string OxFist() => GiveTechnique("basFist");
+
+        /// <summary>Rivals: Murong Ge fights on the other side of the player's town wars (StoryEvent.OnBattleStart).</summary>
+        public static WorldUnitBase RivalOfTownWars()
+        {
+            var s = StoryEvent.Instance?.State("D");
+            if (s?.Ending != "D_Rivals") return null;
+            var c = U(s, "C");
+            return c == null || c.isDie || HirePeopleEvent.IsHired(c) ? null : c;
+        }
+
         private void Ending(StoryState s)
         {
             var n = U(s, "N");
@@ -193,7 +206,8 @@ namespace MOD_nE7UL2.Story
             else if (n == null || n.isDie)
                 Say(s, "C", "endD_BrotherLost", null, _ =>
                 {
-                    Player.AddProperty<int>(UnitPropertyEnum.BasisFist, 10);
+                    // "Ox Fist": the fist technique he leaves (the script: a technique, not basis)
+                    TaoistLogEvent.Log("log_story_oxfist", OxFist());
                     End(s, "D_BrotherLost");
                 });
             else if (femaleOrSameSex && Intim(s, "C") >= 500 && string.IsNullOrEmpty(FamilyEvent.Spouse(Player)) && c != null && string.IsNullOrEmpty(FamilyEvent.Spouse(c)))

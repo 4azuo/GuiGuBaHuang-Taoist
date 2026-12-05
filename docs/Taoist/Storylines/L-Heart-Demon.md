@@ -28,7 +28,7 @@ from the story log (endings of A-K): a missing line is skipped, so the line work
 ## L3. The copy
 1. *{Z} draws your sword. Your stance, your technique, your breath.*
 2. → Battle: a copy of you (same stats, same arts).
-3. Won → L4. Lost → *You wake in your cave, a year gone, a realm's worth of exp lost.* (retry after 1 year)
+3. Won → L4. Lost → *You wake in your cave, a year gone; the copy waits in the mirror.* (the coma of a lost battle, 6.6.0, instead of an exp loss; retry after 1 year)
 
 ## L4. Clear heart
 1. **{Z}** (kneeling, or laughing): "So. What am I to you?"
@@ -37,6 +37,11 @@ from the story log (endings of A-K): a missing line is skipped, so the line work
 
 6.6.0: the answers of the lake count (`accepted`): 2 or 3 regrets denied make the copy a realm stronger; "accept" (Clear
 Heart) needs at least 2 regrets accepted; "embrace" gives +5 % attack and 5 % more per regret denied (5-20 %).
+
+Code (6.6.0): the regrets of L1 come from the endings reached (`LineL_HeartDemon.REGRETS`, one a line, generic ones
+to fill 3); the ghosts of L2 are named from the bad endings (`GHOSTS`); the copy of L3 is a new NPC with clones of the
+player's looks, the player's stats and equipped techniques (removed after the battle); Scarred: the copy comes back
+every 20 years.
 
 ## Endings L
 - **Clear Heart** (accept): a permanent breakthrough bonus; the log epilogue of every line.

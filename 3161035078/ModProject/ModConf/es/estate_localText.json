@@ -560,667 +560,667 @@
 		"en|ch|tc|kr": "Cerrar"
 	},
 	{
-		"id": "-1000015220",
+		"id": "-1000021019",
 		"key": "elder_hunt_fight",
 		"en|ch|tc|kr": "Luchar"
 	},
 	{
-		"id": "-1000015230",
+		"id": "-1000021027",
 		"key": "elder_dismiss",
 		"en|ch|tc|kr": "Descartar"
 	},
 	{
-		"id": "-1000015201",
+		"id": "-1000021000",
 		"key": "elder_err_dead",
 		"en|ch|tc|kr": "{0} no puede servir: no queda clan que proteger."
 	},
 	{
-		"id": "-1000015202",
+		"id": "-1000021001",
 		"key": "elder_err_kin",
 		"en|ch|tc|kr": "{0} es pariente del clan: un anciano es un forastero sin lazos de sangre."
 	},
 	{
-		"id": "-1000015203",
+		"id": "-1000021002",
 		"key": "elder_err_grade",
 		"en|ch|tc|kr": "{0} no es lo bastante fuerte: un anciano de esta zona necesita un reino más alto."
 	},
 	{
-		"id": "-1000015204",
+		"id": "-1000021003",
 		"key": "elder_err_busy",
 		"en|ch|tc|kr": "{0} ya protege a un clan."
 	},
 	{
-		"id": "-1000015205",
+		"id": "-1000021004",
 		"key": "elder_err_head",
 		"en|ch|tc|kr": "{0} encabeza un clan de esta ciudad."
 	},
 	{
-		"id": "-1000015206",
+		"id": "-1000021005",
 		"key": "elder_err_hunted",
 		"en|ch|tc|kr": "{0} desertó del clan: se le caza, no se le invita."
 	},
 	{
-		"id": "-1000015207",
+		"id": "-1000021006",
 		"key": "elder_err_full",
 		"en|ch|tc|kr": "{1} tiene tantos ancianos como su casa puede mantener: una casa más grande mantiene más."
 	},
 	{
-		"id": "-1000015208",
+		"id": "-1000021007",
 		"key": "elder_err_asked",
 		"en|ch|tc|kr": "{0} ya dio una respuesta este año."
 	},
 	{
-		"id": "-1000015209",
+		"id": "-1000021008",
 		"key": "elder_refused",
 		"en|ch|tc|kr": "{0} declina proteger a {1}. Pregunta de nuevo el año que viene: más intimidad, más renombre o una casa más grande ayudarán."
 	},
 	{
-		"id": "-1000015210",
+		"id": "-1000021009",
 		"key": "elder_accepted",
 		"en|ch|tc|kr": "{0} acepta: desde ahora es un anciano que protege a {1}."
 	},
 	{
-		"id": "-1000015211",
+		"id": "-1000021010",
 		"key": "elder_council_ask",
 		"en|ch|tc|kr": "{0}: {1} celebra un consejo de guerra contra {2}. Como uno de sus ancianos tienes un voto (el líder tiene {3}). ¿Guerra?"
 	},
 	{
-		"id": "-1000015212",
+		"id": "-1000021011",
 		"key": "elder_vote_yes",
 		"en|ch|tc|kr": "A favor de la guerra"
 	},
 	{
-		"id": "-1000015213",
+		"id": "-1000021012",
 		"key": "elder_vote_no",
 		"en|ch|tc|kr": "En contra de la guerra"
 	},
 	{
-		"id": "-1000015214",
+		"id": "-1000021013",
 		"key": "elder_deserted",
 		"en|ch|tc|kr": "Te mantuviste al margen de la guerra de {0}, el clan que juraste proteger. Ahora eres un desertor: sus cazadores vendrán a por ti."
 	},
 	{
-		"id": "-1000015215",
+		"id": "-1000021014",
 		"key": "elder_invited",
 		"en|ch|tc|kr": "{0} de {1} confía en ti: te piden que seas un anciano guardián del clan. Salario de {2:#,##0} piedras espirituales al mes y {3} meses más como ofrenda anual. No tendrás voz en sus asuntos, pero sí voto en sus guerras (el líder tiene {4}); huir de una guerra del clan te convierte en desertor, perseguido."
 	},
 	{
-		"id": "-1000015216",
+		"id": "-1000021015",
 		"key": "elder_accept",
 		"en|ch|tc|kr": "Aceptar"
 	},
 	{
-		"id": "-1000015217",
+		"id": "-1000021016",
 		"key": "elder_decline",
 		"en|ch|tc|kr": "Declinar"
 	},
 	{
-		"id": "-1000015218",
+		"id": "-1000021017",
 		"key": "elder_joined",
 		"en|ch|tc|kr": "Ahora eres un anciano guardián de {0} (salario de {1:#,##0} al mes)."
 	},
 	{
-		"id": "-1000015221",
+		"id": "-1000021020",
 		"key": "elder_hunt_pay",
 		"en|ch|tc|kr": "Pagar {0:#,##0} piedras espirituales para zanjarlo"
 	},
 	{
-		"id": "-1000015224",
+		"id": "-1000021022",
 		"key": "elder_hunt_lost",
 		"en|ch|tc|kr": "El cazador de {0} te venció: la caza continúa."
 	},
 	{
-		"id": "-1000015225",
+		"id": "-1000021023",
 		"key": "elder_title",
 		"en|ch|tc|kr": "{0} de {1} - ancianos"
 	},
 	{
-		"id": "-1000015226",
+		"id": "-1000021024",
 		"key": "elder_rules",
 		"en|ch|tc|kr": "Los ancianos protegen el clan: forasteros sin parentesco, aquí de reino {0} o más. No tienen voz en sus asuntos; votan sus guerras (tú tienes {1} votos) y luchan en ellas. Se les paga cada mes y una ofrenda al año; sin pago pierden lealtad, y un anciano desleal puede huir de una guerra."
 	},
 	{
-		"id": "-1000015227",
+		"id": "-1000021025",
 		"key": "elder_current",
 		"en|ch|tc|kr": "Ancianos: {0} / {1}"
 	},
 	{
-		"id": "-1000015228",
+		"id": "-1000021026",
 		"key": "elder_none",
 		"en|ch|tc|kr": "Ningún anciano protege aún el clan."
 	},
 	{
-		"id": "-1000015231",
+		"id": "-1000021028",
 		"key": "elder_candidates",
 		"en|ch|tc|kr": "Cultivadores de la zona que podrían servir (reino {0} o más)"
 	},
 	{
-		"id": "-1000015232",
+		"id": "-1000021029",
 		"key": "elder_no_candidate",
 		"en|ch|tc|kr": "Ningún cultivador de la zona podría servir ahora."
 	},
 	{
-		"id": "-1000015234",
+		"id": "-1000021030",
 		"key": "elder_invite",
 		"en|ch|tc|kr": "Invitar"
 	},
 	{
-		"id": "-1000015235",
+		"id": "-1000021031",
 		"key": "elder_hint",
 		"en|ch|tc|kr": "Quien rechaza no puede ser invitado de nuevo en un año. La intimidad, el renombre y una casa más grande ayudan a que acepten."
 	},
 	{
-		"id": "-1000015236",
+		"id": "-1000021032",
 		"key": "elder_council_title",
 		"en|ch|tc|kr": "{1} - consejo de guerra de {0}"
 	},
 	{
-		"id": "-1000015237",
+		"id": "-1000021033",
 		"key": "elder_council_rules",
 		"en|ch|tc|kr": "Una guerra la declara el consejo: tienes {0} votos, cada uno de tus {1} ancianos uno; hace falta más de la mitad de los {2} votos. Los ancianos de poca lealtad pueden huir de la guerra."
 	},
 	{
-		"id": "-1000015238",
+		"id": "-1000021034",
 		"key": "elder_council_none",
 		"en|ch|tc|kr": "Ningún clan de la ciudad es hostil al tuyo."
 	},
 	{
-		"id": "-1000015239",
+		"id": "-1000021035",
 		"key": "elder_council_line",
 		"en|ch|tc|kr": "{0}: relación {1}, {2} miembro(s), {3} anciano(s), victoria {4}%"
 	},
 	{
-		"id": "-1000015240",
+		"id": "-1000021036",
 		"key": "elder_declare",
 		"en|ch|tc|kr": "Declarar la guerra"
 	},
 	{
-		"id": "-1000015241",
+		"id": "-1000021037",
 		"key": "elder_ballot_head",
 		"en|ch|tc|kr": "Guerra de {0} contra {1}: el consejo vota."
 	},
 	{
-		"id": "-1000015242",
+		"id": "-1000021038",
 		"key": "elder_ballot_line_head",
 		"en|ch|tc|kr": "Líder {0} ({1} votos): {2}"
 	},
 	{
-		"id": "-1000015243",
+		"id": "-1000021039",
 		"key": "elder_ballot_line",
 		"en|ch|tc|kr": "Anciano {0} ({1} voto): {2}"
 	},
 	{
-		"id": "-1000015244",
+		"id": "-1000021040",
 		"key": "elder_ballot_for",
 		"en|ch|tc|kr": "a favor"
 	},
 	{
-		"id": "-1000015245",
+		"id": "-1000021041",
 		"key": "elder_ballot_against",
 		"en|ch|tc|kr": "en contra"
 	},
 	{
-		"id": "-1000015246",
+		"id": "-1000021042",
 		"key": "elder_ballot_passed",
 		"en|ch|tc|kr": "{0} de {1} votos a favor: se declara la guerra."
 	},
 	{
-		"id": "-1000015247",
+		"id": "-1000021043",
 		"key": "elder_ballot_failed",
 		"en|ch|tc|kr": "{0} de {1} votos a favor: la guerra queda rechazada."
 	},
 	{
-		"id": "-1000015248",
+		"id": "-1000021044",
 		"key": "elder_to_war",
 		"en|ch|tc|kr": "A la guerra"
 	},
 	{
-		"id": "-1000015249",
+		"id": "-1000021045",
 		"key": "elder_button",
 		"en|ch|tc|kr": "Ancianos ({0}/{1})"
 	},
 	{
-		"id": "-1000015250",
+		"id": "-1000021046",
 		"key": "elder_council_button",
 		"en|ch|tc|kr": "Consejo de guerra"
 	},
 	{
-		"id": "-1000015251",
+		"id": "-1000021047",
 		"key": "elder_post",
 		"en|ch|tc|kr": "Proteges a {0} como anciano: {1:#,##0} piedras espirituales al mes."
 	},
 	{
-		"id": "-1000015252",
+		"id": "-1000021048",
 		"key": "elder_resign",
 		"en|ch|tc|kr": "Dimitir"
 	},
 	{
-		"id": "-1000015253",
+		"id": "-1000021049",
 		"key": "elder_resign_confirm",
 		"en|ch|tc|kr": "¿Dejar en paz tu puesto de anciano de {0}?"
 	},
 	{
-		"id": "-1000015255",
+		"id": "-1000021050",
 		"key": "log_clan_elder_join",
 		"en|ch|tc|kr": "{0}: {1} se convirtió en anciano de {2}."
 	},
 	{
-		"id": "-1000015256",
+		"id": "-1000021051",
 		"key": "log_clan_elder_fled",
 		"en|ch|tc|kr": "{0}: el anciano {1} huyó de la guerra de {2}; el clan caza al desertor."
 	},
 	{
-		"id": "-1000015257",
+		"id": "-1000021052",
 		"key": "log_clan_elder_voted_down",
 		"en|ch|tc|kr": "{0}: los ancianos de {1} rechazaron una guerra contra {2}."
 	},
 	{
-		"id": "-1000015258",
+		"id": "-1000021053",
 		"key": "log_clan_elder_clan_gone",
 		"en|ch|tc|kr": "{0}: {1} ya no es anciano: {2} ha desaparecido."
 	},
 	{
-		"id": "-1000015259",
+		"id": "-1000021054",
 		"key": "log_clan_elder_left_unpaid",
 		"en|ch|tc|kr": "{0}: el anciano {1} dejó {2}, sin pago."
 	},
 	{
-		"id": "-1000015260",
+		"id": "-1000021055",
 		"key": "log_clan_elder_dismissed",
 		"en|ch|tc|kr": "{0}: el anciano {1} fue destituido por {2}."
 	},
 	{
-		"id": "-1000015261",
+		"id": "-1000021056",
 		"key": "log_clan_elder_resigned",
 		"en|ch|tc|kr": "{0}: {1} dimitió como anciano de {2}."
 	},
 	{
-		"id": "-1000015262",
+		"id": "-1000021057",
 		"key": "log_clan_elder_offering",
 		"en|ch|tc|kr": "{0}: {1} recibió la ofrenda anual de {2}: {3:#,##0} piedras espirituales."
 	},
 	{
-		"id": "-1000015263",
+		"id": "-1000021058",
 		"key": "log_clan_elder_hunted_down",
 		"en|ch|tc|kr": "{0}: el desertor {1} fue cazado por {3} de {2}."
 	},
 	{
-		"id": "-1000015264",
+		"id": "-1000021059",
 		"key": "log_clan_elder_hunt_over",
 		"en|ch|tc|kr": "{0}: {2} abandonó la caza de {1}."
 	},
 	{
-		"id": "-1000015265",
+		"id": "-1000021060",
 		"key": "log_clan_elder_hunt_paid",
 		"en|ch|tc|kr": "{0}: pagaste a {1} {2:#,##0} piedras espirituales; la caza ha terminado."
 	},
 	{
-		"id": "-1000015266",
+		"id": "-1000021061",
 		"key": "log_clan_succession",
 		"en|ch|tc|kr": "{0}: {1} pasó a ser el cabeza de familia: {2} continúa."
 	},
 	{
-		"id": "-1000015267",
+		"id": "-1000021062",
 		"key": "clan_succession_player",
 		"en|ch|tc|kr": "El cabeza de tu familia ha muerto: la {0} es tuya ahora y encabezas {1}. Sus relaciones con los demás clanes, sus ancianos y sus enemistades también son tuyos."
 	},
 	{
-		"id": "-1000015268",
+		"id": "-1000021063",
 		"key": "clan_inherit_head",
 		"en|ch|tc|kr": "{0}: como próximo cabeza de familia, {1} sigue al frente del clan; la familia permanece con él."
 	},
 	{
-		"id": "-1000015269",
+		"id": "-1000021064",
 		"key": "clan_inherit_member",
 		"en|ch|tc|kr": "{0}: {1} es el próximo cabeza de familia y se queda con la {3}; tú sigues como miembro de {2}."
 	},
 	{
-		"id": "-1000015270",
+		"id": "-1000021065",
 		"key": "estate_ruin_label",
 		"en|ch|tc|kr": "Ruinas"
 	},
 	{
-		"id": "-1000015271",
+		"id": "-1000021066",
 		"key": "clan_ruin_info",
 		"en|ch|tc|kr": "Las ruinas de la {0} de {1}: el clan cayó hace {2} año(s), sin nadie que lo continuara. La maleza crece en los salones; en {3} mes(es) el terreno se dividirá en parcelas para los mortales, salvo que un clan lo tome como sede."
 	},
 	{
-		"id": "-1000015272",
+		"id": "-1000021067",
 		"key": "clan_ruin_buy_info",
 		"en|ch|tc|kr": "Restaurarla como tu propia sede por {0} billete(s) (tienes {1})."
 	},
 	{
-		"id": "-1000015273",
+		"id": "-1000021068",
 		"key": "clan_ruin_buy",
 		"en|ch|tc|kr": "Restaurar ({0} billetes)"
 	},
 	{
-		"id": "-1000015274",
+		"id": "-1000021069",
 		"key": "clan_ruin_bought",
 		"en|ch|tc|kr": "La {0} es tuya: restaurada, la sede de tu familia."
 	},
 	{
-		"id": "-1000015275",
+		"id": "-1000021070",
 		"key": "log_clan_ruin_split",
 		"en|ch|tc|kr": "{0}: las ruinas de {1} se dividieron en parcelas para los mortales."
 	},
 	{
-		"id": "-1000015276",
+		"id": "-1000021071",
 		"key": "log_clan_ruin_taken",
 		"en|ch|tc|kr": "{0}: {1} tomó las ruinas de {2} como sede ({3})."
 	},
 	{
-		"id": "-1000015277",
+		"id": "-1000021072",
 		"key": "elder_betray_ours",
 		"en|ch|tc|kr": "¡En plena batalla, {0}, anciano de {1}, se vuelve contra ti y lucha por {2}!"
 	},
 	{
-		"id": "-1000015278",
+		"id": "-1000021073",
 		"key": "elder_betray_theirs",
 		"en|ch|tc|kr": "¡En plena batalla, {0}, anciano de {1}, se vuelve contra su propio clan y lucha por {2}!"
 	},
 	{
-		"id": "-1000015279",
+		"id": "-1000021074",
 		"key": "elder_betray_fight",
 		"en|ch|tc|kr": "Seguir luchando"
 	},
 	{
-		"id": "-1000015280",
+		"id": "-1000021075",
 		"key": "log_clan_elder_betrayed",
 		"en|ch|tc|kr": "{0}: el anciano {1} traicionó a {2} en plena guerra contra {3}; el clan persigue al traidor."
 	},
 	{
-		"id": "-1000015281",
+		"id": "-1000021076",
 		"key": "log_clan_elder_turncoat",
 		"en|ch|tc|kr": "{0}: el desertor {1} se convierte en anciano de {2}."
 	},
 	{
-		"id": "-1000015282",
+		"id": "-1000021077",
 		"key": "elder_turncoat_joined",
 		"en|ch|tc|kr": "{0}, que se pasó a tu bando en la batalla, protege ahora a tu clan como anciano."
 	},
 	{
-		"id": "-1000015283",
+		"id": "-1000021078",
 		"key": "estate_row_who",
 		"en|ch|tc|kr": "Quién vive aquí"
 	},
 	{
-		"id": "-1000015284",
+		"id": "-1000021079",
 		"key": "estate_row_district",
 		"en|ch|tc|kr": "Barrio"
 	},
 	{
-		"id": "-1000015285",
+		"id": "-1000021080",
 		"key": "estate_row_land",
 		"en|ch|tc|kr": "Valor del terreno"
 	},
 	{
-		"id": "-1000015286",
+		"id": "-1000021081",
 		"key": "estate_row_house",
 		"en|ch|tc|kr": "Casa"
 	},
 	{
-		"id": "-1000015287",
+		"id": "-1000021082",
 		"key": "estate_row_price",
 		"en|ch|tc|kr": "Precio"
 	},
 	{
-		"id": "-1000015288",
+		"id": "-1000021083",
 		"key": "estate_row_have",
 		"en|ch|tc|kr": "Tienes"
 	},
 	{
-		"id": "-1000015289",
+		"id": "-1000021084",
 		"key": "estate_row_tax",
 		"en|ch|tc|kr": "Impuesto de la casa"
 	},
 	{
-		"id": "-1000015290",
+		"id": "-1000021085",
 		"key": "estate_val_mortals",
 		"en|ch|tc|kr": "Mortales"
 	},
 	{
-		"id": "-1000015291",
+		"id": "-1000021086",
 		"key": "estate_val_shop",
 		"en|ch|tc|kr": "Una tienda de mortales (la calle concurrida trae comercio)"
 	},
 	{
-		"id": "-1000015292",
+		"id": "-1000021087",
 		"key": "estate_val_free",
 		"en|ch|tc|kr": "Terreno libre"
 	},
 	{
-		"id": "-1000015293",
+		"id": "-1000021088",
 		"key": "estate_val_owner",
 		"en|ch|tc|kr": "El cultivador {0}"
 	},
 	{
-		"id": "-1000015294",
+		"id": "-1000021089",
 		"key": "estate_val_district",
 		"en|ch|tc|kr": "{0} · prosperidad {1}"
 	},
 	{
-		"id": "-1000015295",
+		"id": "-1000021090",
 		"key": "estate_val_grade",
 		"en|ch|tc|kr": "{0} (requiere grado {1})"
 	},
 	{
-		"id": "-1000015296",
+		"id": "-1000021091",
 		"key": "estate_val_price",
 		"en|ch|tc|kr": "{0:#,##0} billetes espirituales (= {1:#,##0} [icon:zm_lingshi])"
 	},
 	{
-		"id": "-1000015297",
+		"id": "-1000021092",
 		"key": "estate_val_notes",
 		"en|ch|tc|kr": "{0:#,##0} billetes espirituales"
 	},
 	{
-		"id": "-1000015298",
+		"id": "-1000021093",
 		"key": "estate_val_tax",
 		"en|ch|tc|kr": "{0:#,##0}/mes, en lugar del impuesto de entrada"
 	},
 	{
-		"id": "-1000015299",
+		"id": "-1000021094",
 		"key": "estate_val_tax_town",
 		"en|ch|tc|kr": "{0:#,##0}/mes para la ciudad"
 	},
 	{
-		"id": "-1000015300",
+		"id": "-1000021095",
 		"key": "estate_val_hut",
 		"en|ch|tc|kr": "Una choza de paja (construida con el terreno)"
 	},
 	{
-		"id": "-1000015301",
+		"id": "-1000021096",
 		"key": "estate_note_grow",
 		"en|ch|tc|kr": "Una casa mayor ocupará luego las parcelas de alrededor: se compran con la mejora (terreno libre, o casas de mortales por su terreno y la mitad de la casa)."
 	},
 	{
-		"id": "-1000015302",
+		"id": "-1000021097",
 		"key": "estate_buy_plot",
 		"en|ch|tc|kr": "Comprar esta parcela ({0:#,##0} billetes)"
 	},
 	{
-		"id": "-1000015303",
+		"id": "-1000021098",
 		"key": "clan_card_members",
 		"en|ch|tc|kr": "{0} miembro(s) · {1}"
 	},
 	{
-		"id": "-1000015304",
+		"id": "-1000021099",
 		"key": "clan_card_elders",
 		"en|ch|tc|kr": "Ancianos: {0}"
 	},
 	{
-		"id": "-1000015305",
+		"id": "-1000021100",
 		"key": "clan_relations",
 		"en|ch|tc|kr": "Relaciones entre los clanes"
 	},
 	{
-		"id": "-1000015306",
+		"id": "-1000021101",
 		"key": "elder_card_line",
 		"en|ch|tc|kr": "Grado {0} · {1:#,##0}/mes"
 	},
 	{
-		"id": "-1000015307",
+		"id": "-1000021102",
 		"key": "elder_card_loyalty",
 		"en|ch|tc|kr": "Lealtad {0}"
 	},
 	{
-		"id": "-1000015308",
+		"id": "-1000021103",
 		"key": "elder_card_cand",
 		"en|ch|tc|kr": "Grado {0} · afinidad {1}"
 	},
 	{
-		"id": "-1000015309",
+		"id": "-1000021104",
 		"key": "elder_card_accept",
 		"en|ch|tc|kr": "{0:#,##0}/mes · acepta {1}%"
 	},
 	{
-		"id": "-1000015319",
+		"id": "-1000021114",
 		"key": "elder_hunt_no_money",
 		"en|ch|tc|kr": "No tienes suficientes piedras espirituales."
 	},
 	{
-		"id": "-1000015219",
+		"id": "-1000021018",
 		"key": "elder_hunt_ask",
 		"en|ch|tc|kr": "{0} de {1} te cierran el paso: \"¡Traidor! El clan no perdona.\" (ataques rechazados: {2}, cazadores caídos: {3})"
 	},
 	{
-		"id": "-1000015222",
+		"id": "-1000021021",
 		"key": "elder_hunt_won",
 		"en|ch|tc|kr": "Rechazaste a los cazadores de {0} ({1} ataques rechazados, {2} cazadores caídos). Volverán, y serán más."
 	},
 	{
-		"id": "-1000015310",
+		"id": "-1000021105",
 		"key": "log_clan_elder_hunter_fell",
 		"en|ch|tc|kr": "{0}: {1} de {2} cayó cazando al traidor {3}; el odio del clan crece."
 	},
 	{
-		"id": "-1000015311",
+		"id": "-1000021106",
 		"key": "log_clan_elder_pardoned",
 		"en|ch|tc|kr": "{0}: {1} perdona a {2}; la cacería ha terminado."
 	},
 	{
-		"id": "-1000015312",
+		"id": "-1000021107",
 		"key": "elder_hunts_button",
 		"en|ch|tc|kr": "Traidores perseguidos ({0})"
 	},
 	{
-		"id": "-1000015313",
+		"id": "-1000021108",
 		"key": "elder_hunts_title",
 		"en|ch|tc|kr": "Traidores perseguidos por los clanes de {0}"
 	},
 	{
-		"id": "-1000015315",
+		"id": "-1000021110",
 		"key": "elder_hunts_none",
 		"en|ch|tc|kr": "Ningún clan de esta ciudad persigue a nadie."
 	},
 	{
-		"id": "-1000015316",
+		"id": "-1000021111",
 		"key": "elder_hunts_by",
 		"en|ch|tc|kr": "Perseguido por {0}"
 	},
 	{
-		"id": "-1000015318",
+		"id": "-1000021113",
 		"key": "elder_hunt_pardon",
 		"en|ch|tc|kr": "Perdonar"
 	},
 	{
-		"id": "-1000015314",
+		"id": "-1000021109",
 		"key": "elder_hunts_rules",
 		"en|ch|tc|kr": "Un clan persigue a un traidor (desertor, renegado) hasta que pasen {0} meses sin que muera ningún cazador. Un ataque necesita cazadores cerca del traidor que lo quieran muerto (ni parientes ni amigos). Cada ataque rechazado trae más cazadores; cada cazador muerto aumenta el odio del clan y reinicia la cacería. Cuanto más tiempo se oculta el traidor, más difícil es encontrarlo."
 	},
 	{
-		"id": "-1000015317",
+		"id": "-1000021112",
 		"key": "elder_hunts_line",
 		"en|ch|tc|kr": "{0} meses, rechazados {1}, caídos {2}, {3:0.0}%/mes, {4} cazadores cerca"
 	},
 	{
-		"id": "-1000015320",
+		"id": "-1000021115",
 		"key": "estate_row_district_fx",
 		"en|ch|tc|kr": "Distrito"
 	},
 	{
-		"id": "-1000015321",
+		"id": "-1000021116",
 		"key": "estate_fx_M",
 		"en|ch|tc|kr": "+ alquiler de tienda {0:0}% del impuesto · - ladrones {1:0.#}% al mes (−{2:0.#}% de las piedras)"
 	},
 	{
-		"id": "-1000015322",
+		"id": "-1000021117",
 		"key": "estate_fx_N",
 		"en|ch|tc|kr": "+ reputación {0} al mes por nivel de casa, regalos {1:0.#}% al mes · - un mes impagado: −{2} reputación por nivel"
 	},
 	{
-		"id": "-1000015323",
+		"id": "-1000021118",
 		"key": "estate_fx_R",
 		"en|ch|tc|kr": "+ gastos del hogar −{0:0}%, vecinos {1:0.#}% al mes (ánimo, una hierba) · impuesto normal"
 	},
 	{
-		"id": "-1000015324",
+		"id": "-1000021119",
 		"key": "estate_fx_C",
 		"en|ch|tc|kr": "+ exp de oficio {0:0.#}% del rango al mes por nivel · - incendios {1:0.#}% al mes (una sala −1 nivel)"
 	},
 	{
-		"id": "-1000015325",
+		"id": "-1000021120",
 		"key": "estate_fx_O",
 		"en|ch|tc|kr": "+ lo más barato, sala tranquila +{0:0}% exp · - saqueos {1:0.#}% al mes (hierbas del jardín, −{2:0.#}% de las piedras)"
 	},
 	{
-		"id": "-1000015326",
+		"id": "-1000021121",
 		"key": "log_estate_rent",
 		"en|ch|tc|kr": "{0}: la tienda de tu casa pagó {1:#,##0} piedras espirituales de alquiler."
 	},
 	{
-		"id": "-1000015327",
+		"id": "-1000021122",
 		"key": "log_estate_theft",
 		"en|ch|tc|kr": "{0}: un ladrón del mercado te quitó {1:#,##0} piedras espirituales."
 	},
 	{
-		"id": "-1000015328",
+		"id": "-1000021123",
 		"key": "log_estate_noble_gift",
 		"en|ch|tc|kr": "{0}: una familia noble del barrio te envió un regalo: {1}."
 	},
 	{
-		"id": "-1000015329",
+		"id": "-1000021124",
 		"key": "log_estate_noble_shame",
 		"en|ch|tc|kr": "{0}: el barrio noble habla de tu impuesto impagado (reputación −{1})."
 	},
 	{
-		"id": "-1000015330",
+		"id": "-1000021125",
 		"key": "log_estate_neighbours",
 		"en|ch|tc|kr": "{0}: los vecinos trajeron una comida y {1}."
 	},
 	{
-		"id": "-1000015331",
+		"id": "-1000021126",
 		"key": "log_estate_fire",
 		"en|ch|tc|kr": "{0}: un incendio en los talleres vecinos dañó tu {1} (−1 nivel)."
 	},
 	{
-		"id": "-1000015332",
+		"id": "-1000021127",
 		"key": "log_estate_raid",
 		"en|ch|tc|kr": "{0}: saqueadores en las afueras: {1:#,##0} piedras espirituales y {2} hierbas de tu jardín perdidas."
 	},
 	{
-		"id": "-1000015333",
+		"id": "-1000021128",
 		"key": "estate_building",
 		"en|ch|tc|kr": "Construyendo un(a) {0}: faltan {1} meses"
 	},
 	{
-		"id": "-1000015334",
+		"id": "-1000021129",
 		"key": "estate_building_label",
 		"en|ch|tc|kr": "En obras · {0} m"
 	},
 	{
-		"id": "-1000015335",
+		"id": "-1000021130",
 		"key": "estate_row_building",
 		"en|ch|tc|kr": "Obras"
 	},
 	{
-		"id": "-1000015336",
+		"id": "-1000021131",
 		"key": "log_estate_building",
 		"en|ch|tc|kr": "{0}: se empieza a construir un(a) {1} ({2:#,##0} piedras espirituales, {3} meses)."
 	},
 	{
-		"id": "-1000015337",
+		"id": "-1000021132",
 		"key": "log_estate_built",
 		"en|ch|tc|kr": "{0}: tu {1} está terminado."
 	}

@@ -2032,52 +2032,52 @@
 	{
 		"id": -1000007406,
 		"key": "story_H0_1",
-		"en|ch|tc|kr": "Un toit qui fuit, trois tables et un usurier à la porte.\n{K} : « Mangez d'abord, cultivateur. Les soucis après. ...Sauf si vous voulez m'en ôter un peu ? (le prêt : {0:#,##0} [icon:zm_lingshi]) »"
+		"en|ch|tc|kr": "La pluie tambourine sur le toit d'une auberge à moitié construite. Une jeune veuve la recueille dans des marmites.\n{K} : \"On n'est pas ouverts. ...Oh, assieds-toi quand même, tu mouilles mon plancher.\"\nUn gros homme et deux brutes enfoncent la porte. \"C'est l'échéance, Mei Niang.\" (sa dette : {0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": -1000007407,
 		"key": "story_H0_1_o1",
-		"en|ch|tc|kr": "Payer son prêt"
+		"en|ch|tc|kr": "Payer sa dette"
 	},
 	{
 		"id": -1000007408,
 		"key": "story_H0_1_o2",
-		"en|ch|tc|kr": "Chasser l'usurier"
+		"en|ch|tc|kr": "Les chasser"
 	},
 	{
 		"id": -1000007409,
 		"key": "story_H0_1_o3",
-		"en|ch|tc|kr": "Manger et partir"
+		"en|ch|tc|kr": "Finir sa soupe et partir"
 	},
 	{
 		"id": -1000007410,
 		"key": "story_H0_2",
-		"en|ch|tc|kr": "{K} : « Vous êtes un drôle de numéro. Revenez quand vous voulez - il y aura toujours un bol pour vous. »"
+		"en|ch|tc|kr": "{K} : \"Je l'appellerai l'Auberge du Bord de la Route. Grand nom, petite auberge. Ton bol est gratuit, pour toujours. Ne discute pas.\""
 	},
 	{
 		"id": -1000007411,
 		"key": "story_H0_small",
-		"en|ch|tc|kr": "Vous partez. Un an plus tard, l'auberge ouvre quand même - plus petite, mais chaleureuse.\n{K} : « Tiens, celui qui a mangé et filé ! Asseyez-vous. Cette fois, vous payez. »"
+		"en|ch|tc|kr": "Tu pars. Un an plus tard l'auberge ouvre quand même - plus petite, et sans bol gratuit pour toi.\n{K} : \"Tiens, celui qui a mangé et filé. Assieds-toi. Cette fois tu paies.\""
 	},
 	{
 		"id": -1000007412,
 		"key": "story_H1_1",
-		"en|ch|tc|kr": "L'auberge est pleine de lanternes. {K} épouse {R}, un garde de caravane au regard doux.\n{K} : « Vous êtes venu ! Tenez - buvez, buvez. (un cadeau : {0:#,##0} [icon:zm_lingshi]) »"
+		"en|ch|tc|kr": "Un papier rouge sur la porte : \"Fermé pour un mariage - amis bienvenus.\"\n{K} : \"Il garde les caravanes. Sent le cheval. Rit trop fort. Je l'aime bien.\" (un cadeau : {0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": -1000007413,
 		"key": "story_H1_1_o1",
-		"en|ch|tc|kr": "Offrir un cadeau de noces"
+		"en|ch|tc|kr": "Un cadeau"
 	},
 	{
 		"id": -1000007414,
 		"key": "story_H1_1_o2",
-		"en|ch|tc|kr": "Porter un toast"
+		"en|ch|tc|kr": "Un toast"
 	},
 	{
 		"id": -1000007415,
 		"key": "story_H2_1",
-		"en|ch|tc|kr": "De la fumée sur {T}. L'auberge de {K} brûle ; les bandits rient sur la route. (reconstruction : {0:#,##0} [icon:zm_lingshi])"
+		"en|ch|tc|kr": "L'auberge n'est qu'une coque noire. {K} est assise sur les marches, un garçon endormi dans les bras.\n{K} : \"Des bandits. Ils voulaient le coffre. Mon mari... il était sur leur chemin.\" (reconstruction : {0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": -1000007416,
@@ -2092,27 +2092,27 @@
 	{
 		"id": -1000007418,
 		"key": "story_H2_1_o3",
-		"en|ch|tc|kr": "La consoler et partir"
+		"en|ch|tc|kr": "S'asseoir un moment avec elle, puis partir"
 	},
 	{
 		"id": -1000007419,
 		"key": "story_H2_saved",
-		"en|ch|tc|kr": "De nouvelles poutres, la même vieille enseigne.\n{K} : « Têtu que vous êtes. Cette auberge est à moitié à vous, maintenant. »"
+		"en|ch|tc|kr": "Un toit neuf, une enseigne neuve. Le garçon court entre les tables.\n{K} : \"Dis bonjour à ton oncle, petit.\""
 	},
 	{
 		"id": -1000007420,
 		"key": "story_H2_ashes",
-		"en|ch|tc|kr": "Seulement des cendres et une enseigne noircie.\n{K} : « Ce n'est que du bois. ...Ce n'était que du bois. »"
+		"en|ch|tc|kr": "Rien que des cendres et une enseigne noircie. Elle s'en va ; une lettre par décennie te trouvera.\n{K} : \"Ce n'est que du bois. ...Ce n'était que du bois.\""
 	},
 	{
 		"id": -1000007421,
 		"key": "story_H3_1",
-		"en|ch|tc|kr": "Un grand garçon aux yeux de sa mère vous barre la route.\n{K2} : « Mère dit que vous êtes cultivateur. Enseignez-moi. Je ne veux pas servir du vin toute ma vie. »"
+		"en|ch|tc|kr": "{K2}, seize ans maintenant, te barre la route à la porte.\n{K2} : \"Enseigne-moi. J'ai lu tous les livres de cultivation de cette ville. Deux fois.\""
 	},
 	{
 		"id": -1000007422,
 		"key": "story_H3_1_o1",
-		"en|ch|tc|kr": "Le prendre pour disciple"
+		"en|ch|tc|kr": "Le prendre comme disciple"
 	},
 	{
 		"id": -1000007423,
@@ -2127,7 +2127,7 @@
 	{
 		"id": -1000007425,
 		"key": "story_H4_1",
-		"en|ch|tc|kr": "{K} a les cheveux blancs, enveloppée d'une couverture près du poêle.\n{K} : « Promettez-moi de revenir. Il faut bien que quelqu'un mange le riz brûlé. »"
+		"en|ch|tc|kr": "Ses mains tremblent maintenant quand elle sert. Elle refuse toujours qu'on l'aide.\n{K} : \"Soixante ans et tu as toujours l'air d'en avoir vingt. Malpoli.\""
 	},
 	{
 		"id": -1000007426,
@@ -2137,7 +2137,7 @@
 	{
 		"id": -1000007427,
 		"key": "story_H4_2",
-		"en|ch|tc|kr": "Elle s'endort en souriant et ne se réveille pas. L'auberge ferme un jour ; le lendemain, le poêle est rallumé."
+		"en|ch|tc|kr": "Le dernier repas. Elle cuisine tout ce que tu as jamais commandé, d'un coup.\n{K} : \"Continue de venir. Même quand je ne serai plus là. Surtout à ce moment-là.\""
 	},
 	{
 		"id": -1000007428,
@@ -2147,7 +2147,7 @@
 	{
 		"id": -1000007429,
 		"key": "story_H5_1",
-		"en|ch|tc|kr": "Cent ans depuis le toit qui fuyait. L'auberge est pleine : {0} - les gens de votre vie, ou leurs histoires, réunis autour d'une longue table."
+		"en|ch|tc|kr": "Le festin. Tous ceux de ta longue vie encore en vie sont assis à la longue table : {0}."
 	},
 	{
 		"id": -1000007430,
@@ -2232,12 +2232,12 @@
 	{
 		"id": -1000007446,
 		"key": "story_I0_1_o1",
-		"en|ch|tc|kr": "« Associés. »"
+		"en|ch|tc|kr": "\"Associés.\""
 	},
 	{
 		"id": -1000007447,
 		"key": "story_I0_1_o2",
-		"en|ch|tc|kr": "« Rivaux. Que le plus rapide gagne. »"
+		"en|ch|tc|kr": "\"J'irai seul.\""
 	},
 	{
 		"id": -1000007448,
@@ -2247,7 +2247,7 @@
 	{
 		"id": -1000007449,
 		"key": "story_I1_1_o1",
-		"en|ch|tc|kr": "Amener mon équipe"
+		"en|ch|tc|kr": "Amener deux membres de l'équipe"
 	},
 	{
 		"id": -1000007450,
@@ -2262,7 +2262,7 @@
 	{
 		"id": -1000007452,
 		"key": "story_I2_1",
-		"en|ch|tc|kr": "Des salles de pierre. Les gardiens marionnettes tournent la tête d'un même geste."
+		"en|ch|tc|kr": "Les marionnettes. Des gardiens de bronze s'éveillent quand le sceau se fend."
 	},
 	{
 		"id": -1000007453,
@@ -2272,7 +2272,7 @@
 	{
 		"id": -1000007454,
 		"key": "story_I2_2",
-		"en|ch|tc|kr": "Trois portes. Gravé au-dessus : « Les avides vont à gauche. Les craintifs à droite. Celui qui se connaît va tout droit. »"
+		"en|ch|tc|kr": "Trois portes. Gravé au-dessus : \"L'eau coule vers le bas ; le sage regarda en haut.\""
 	},
 	{
 		"id": -1000007455,
@@ -2292,17 +2292,17 @@
 	{
 		"id": -1000007458,
 		"key": "story_I2_3",
-		"en|ch|tc|kr": "Un râtelier d'armes scintille dans le noir - superbe, avec une légère odeur de poison."
+		"en|ch|tc|kr": "Le trésor empoisonné. Un tas de pierres spirituelles scintille dans une pièce latérale. ({0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": -1000007459,
 		"key": "story_I2_3_o1",
-		"en|ch|tc|kr": "Prendre une arme"
+		"en|ch|tc|kr": "Le prendre"
 	},
 	{
 		"id": -1000007460,
 		"key": "story_I2_3_o2",
-		"en|ch|tc|kr": "La laisser"
+		"en|ch|tc|kr": "Le laisser"
 	},
 	{
 		"id": -1000007461,
@@ -2322,7 +2322,7 @@
 	{
 		"id": -1000007464,
 		"key": "story_I4_1",
-		"en|ch|tc|kr": "La dernière salle. Une silhouette pâle sur un trône d'os ouvre les yeux.\nLe maître du tombeau, « Dix mille ans. Prendras-tu mon héritage, me libéreras-tu - ou me scelleras-tu à nouveau ? »"
+		"en|ch|tc|kr": "Un cercueil de jade vert. Une voix lasse de l'intérieur, \"Neuf mille ans. Qui frappe ?\""
 	},
 	{
 		"id": -1000007465,
@@ -2332,7 +2332,7 @@
 	{
 		"id": -1000007466,
 		"key": "story_I4_1_o2",
-		"en|ch|tc|kr": "Libérer son âme"
+		"en|ch|tc|kr": "Le libérer"
 	},
 	{
 		"id": -1000007467,
@@ -2347,12 +2347,12 @@
 	{
 		"id": -1000007469,
 		"key": "story_endI_FreedSoul",
-		"en|ch|tc|kr": "La silhouette pâle sourit et s'efface.\nLe maître du tombeau, « Merci. Je m'en souviendrai. Une fois l'an, guettez mon présent. »"
+		"en|ch|tc|kr": "Le couvercle de jade glisse. Un vieil homme en sort, clignant des yeux vers le ciel. Il parcourt le monde, vieillard curieux - et une fois l'an, un cadeau de lui te trouve."
 	},
 	{
 		"id": -1000007470,
 		"key": "story_endI_Sealer",
-		"en|ch|tc|kr": "Le sceau se referme dans un son de cloche. Les sectes vertueuses l'apprennent et s'inclinent devant vous sur les routes."
+		"en|ch|tc|kr": "Le sceau se referme avec un son de cloche, et le monde oublie le Sage d'Azur. Les sectes vertueuses l'apprennent et s'inclinent devant toi sur les routes."
 	},
 	{
 		"id": -1000007471,
@@ -2432,12 +2432,12 @@
 	{
 		"id": -1000007486,
 		"key": "story_J0_1_o1",
-		"en|ch|tc|kr": "Le sauver"
+		"en|ch|tc|kr": "Arrêter l'exécution"
 	},
 	{
 		"id": -1000007487,
 		"key": "story_J0_1_o2",
-		"en|ch|tc|kr": "Acheter sa vie"
+		"en|ch|tc|kr": "L'acheter"
 	},
 	{
 		"id": -1000007488,
@@ -2632,12 +2632,12 @@
 	{
 		"id": -1000007526,
 		"key": "story_K0_1",
-		"en|ch|tc|kr": "Votre percée. Le ciel se fend - et dans la foudre, une voix plus ancienne que les montagnes murmure, « Trente mille ans... enfin, quelqu'un qui m'entend. »\nQuand l'orage s'éloigne, une cicatrice de foudre court le long de votre bras."
+		"en|ch|tc|kr": "Le neuvième éclair reste suspendu dans le ciel et ne tombe pas. Quelque chose regarde à travers lui.\nLa voix : \"Encore une. Encore une petite bougie qui grimpe vers l'orage.\""
 	},
 	{
 		"id": -1000007527,
 		"key": "story_K1_1",
-		"en|ch|tc|kr": "La cicatrice vous attire vers un pic mort. Une plateforme brisée, et des marionnettes de foudre qui s'éveillent quand vous y posez le pied."
+		"en|ch|tc|kr": "La cicatrice tire vers le grand nord. Une plateforme de pierre fendue en deux, noircie. Des marionnettes de foudre s'éveillent."
 	},
 	{
 		"id": -1000007528,
@@ -2657,27 +2657,27 @@
 	{
 		"id": -1000007531,
 		"key": "story_K2_1_o2",
-		"en|ch|tc|kr": "Les payer"
+		"en|ch|tc|kr": "Négocier"
 	},
 	{
 		"id": -1000007532,
 		"key": "story_K3_1",
-		"en|ch|tc|kr": "La voix reparle, plus bas, « Je n'ai pas échoué face au ciel. J'ai failli envers elle. Ma compagne de dao se tenait derrière moi dans la foudre, et je me suis écarté pour me sauver. » Un long silence. « Laisse-moi réessayer. Prête-moi ton corps - ou contente-toi de regarder. »"
+		"en|ch|tc|kr": "Dans les ruines, un second nom sous le sien : Su Wan."
 	},
 	{
 		"id": -1000007533,
 		"key": "story_K3_1_o1",
-		"en|ch|tc|kr": "« Je resterai et regarderai. »"
+		"en|ch|tc|kr": "\"Je resterai à tes côtés.\""
 	},
 	{
 		"id": -1000007534,
 		"key": "story_K3_1_o2",
-		"en|ch|tc|kr": "« Mon corps est à moi. »"
+		"en|ch|tc|kr": "\"Mon corps est à moi.\""
 	},
 	{
 		"id": -1000007535,
 		"key": "story_K4_1",
-		"en|ch|tc|kr": "La seconde tribulation. Neuf nuages, neuf couleurs de foudre - et dans chaque éclair la voix du vestige, « Maintenant. Aide-moi, ou achève-moi. »"
+		"en|ch|tc|kr": "Le ciel au-dessus de la plateforme devient blanc. La seconde tribulation - et la voix du vestige dans chaque éclair.\nLa voix : \"Maintenant. Aide-moi, ou achève-moi.\""
 	},
 	{
 		"id": -1000007536,
@@ -2697,27 +2697,27 @@
 	{
 		"id": -1000007539,
 		"key": "story_K4_1_o2",
-		"en|ch|tc|kr": "Le détruire dans la foudre"
+		"en|ch|tc|kr": "Combattre son vestige au cœur de l'orage"
 	},
 	{
 		"id": -1000007540,
 		"key": "story_K4_1_o3",
-		"en|ch|tc|kr": "Le laisser renaître"
+		"en|ch|tc|kr": "Le refuser"
 	},
 	{
 		"id": -1000007541,
 		"key": "story_endK_Guided",
-		"en|ch|tc|kr": "La foudre vous contourne comme de l'eau. Quand c'est fini, la voix a disparu - et votre prochaine percée sera comme franchir une porte ouverte."
+		"en|ch|tc|kr": "La foudre s'écarte de toi comme de l'eau. Quand elle cesse, la voix a disparu - et ta prochaine percée sera plus facile (sa foudre -30 %, une fois)."
 	},
 	{
 		"id": -1000007542,
 		"key": "story_endK_Devourer",
-		"en|ch|tc|kr": "Vous déchirez le vestige au cœur de sa propre foudre. Ce qui reste de sa puissance se loge dans vos méridiens, crépitant."
+		"en|ch|tc|kr": "Tu déchires son vestige au cœur de sa propre foudre. Ce qui reste de son pouvoir se dépose dans tes méridiens, crépitant."
 	},
 	{
 		"id": -1000007543,
 		"key": "story_endK_SecondChance",
-		"en|ch|tc|kr": "La foudre se replie en une seule étincelle et tombe sur la terre comme une graine. Quelque part naîtra un enfant aux yeux gris d'orage. Vous lui laissez une pilule au pied de la montagne."
+		"en|ch|tc|kr": "Refusée, la foudre se replie en une seule étincelle et tombe sur la terre comme une graine. Quelque part naîtra un enfant aux yeux gris d'orage. Tu lui laisses une pilule au pied de la montagne."
 	},
 	{
 		"id": -1000007544,
@@ -2777,7 +2777,7 @@
 	{
 		"id": -1000007555,
 		"key": "story_L0_none",
-		"en|ch|tc|kr": "des visages dont vous vous souvenez à peine"
+		"en|ch|tc|kr": "Des visages dont tu te souviens à peine s'assoient, et ne disent rien."
 	},
 	{
 		"id": -1000007556,
@@ -2802,52 +2802,52 @@
 	{
 		"id": -1000007560,
 		"key": "story_L1_o1",
-		"en|ch|tc|kr": "« Oui. Et je le porte. »"
+		"en|ch|tc|kr": "\"J'avais tort.\""
 	},
 	{
 		"id": -1000007561,
 		"key": "story_L1_o2",
-		"en|ch|tc|kr": "« Non. C'était le seul chemin. »"
+		"en|ch|tc|kr": "\"Je le referais.\""
 	},
 	{
 		"id": -1000007562,
 		"key": "story_L2_1",
-		"en|ch|tc|kr": "Le lac bouillonne. En sortent les ennemis que vous vous êtes faits - des formes grises aux visages de chaque fin ratée."
+		"en|ch|tc|kr": "Le lac se remplit de formes : les ennemis que tes choix ont faits - {0}."
 	},
 	{
 		"id": -1000007563,
 		"key": "story_L2_1_o1",
-		"en|ch|tc|kr": "Combattre les fantômes"
+		"en|ch|tc|kr": "Combattre leurs ombres"
 	},
 	{
 		"id": -1000007564,
 		"key": "story_L3_1",
-		"en|ch|tc|kr": "La dernière forme sort de l'eau : vous. Votre visage, votre épée, vos techniques - et un sourire que vous n'avez jamais eu."
+		"en|ch|tc|kr": "Ton reflet tire ton épée. Ta posture, ta technique, ton souffle."
 	},
 	{
 		"id": -1000007565,
 		"key": "story_L3_1_o1",
-		"en|ch|tc|kr": "Vous combattre vous-même"
+		"en|ch|tc|kr": "Te combattre toi-même"
 	},
 	{
 		"id": -1000007566,
 		"key": "story_L4_1",
-		"en|ch|tc|kr": "La copie s'agenouille dans l'eau, s'effaçant.\nLe démon murmure, « Je suis chaque peur que tu n'as jamais regardée. Accepte-moi, renie-moi - ou deviens-moi. »"
+		"en|ch|tc|kr": "Le lac s'apaise. Ton reflet s'agenouille dans l'eau - ou rit, tu ne saurais dire.\nTon reflet : \"Alors. Que suis-je pour toi ?\""
 	},
 	{
 		"id": -1000007567,
 		"key": "story_L4_1_o1",
-		"en|ch|tc|kr": "L'accepter"
+		"en|ch|tc|kr": "\"Une part de moi. Reste tranquille.\""
 	},
 	{
 		"id": -1000007568,
 		"key": "story_L4_1_o2",
-		"en|ch|tc|kr": "Le renier"
+		"en|ch|tc|kr": "\"Rien. Va-t'en.\""
 	},
 	{
 		"id": -1000007569,
 		"key": "story_L4_1_o3",
-		"en|ch|tc|kr": "Devenir lui"
+		"en|ch|tc|kr": "\"Tout ce dont j'ai besoin.\""
 	},
 	{
 		"id": -1000007570,
@@ -2857,12 +2857,12 @@
 	{
 		"id": -1000007571,
 		"key": "story_endL_Scarred",
-		"en|ch|tc|kr": "Vous partez. Le lac est calme - mais quelque part en dessous, le démon attend les vingt prochaines années."
+		"en|ch|tc|kr": "Le lac s'immobilise. Les étoiles retournent à la nuit - mais quelque part sous l'eau, la copie attend les vingt prochaines années."
 	},
 	{
 		"id": -1000007572,
 		"key": "story_endL_Embraced",
-		"en|ch|tc|kr": "Vous ouvrez les bras. Le démon se déverse en vous, et le monde paraît plus petit. Les vertueux vous traiteront de monstre ; qu'ils le fassent."
+		"en|ch|tc|kr": "Tu ouvres les bras. Ton reflet coule en toi, et le monde paraît plus petit. Les vertueux te traiteront de monstre ; qu'ils le fassent."
 	},
 	{
 		"id": -1000007573,
@@ -4133,5 +4133,415 @@
 		"id": "-1000007826",
 		"key": "story_J4_mastered",
 		"en|ch|tc|kr": "{J} prend le pouvoir — et le maîtrise comme un cheval sauvage. La marque pâlit en une fine ligne noire.\n{J} : « À moi, maintenant. Pas à lui. »"
+	},
+	{
+		"id": "-1000007827",
+		"key": "story_hist_title",
+		"en|ch|tc|kr": "Histoires"
+	},
+	{
+		"id": "-1000007828",
+		"key": "story_hist_empty",
+		"en|ch|tc|kr": "Pas encore d'histoire : les gens du monde n'ont pas encore croisé votre chemin."
+	},
+	{
+		"id": "-1000007829",
+		"key": "story_hist_ended",
+		"en|ch|tc|kr": "Fin : {0}"
+	},
+	{
+		"id": "-1000007830",
+		"key": "story_hist_closed_title",
+		"en|ch|tc|kr": "Close"
+	},
+	{
+		"id": "-1000007831",
+		"key": "story_hist_act",
+		"en|ch|tc|kr": "Acte {0} en cours"
+	},
+	{
+		"id": "-1000007832",
+		"key": "story_hist_none",
+		"en|ch|tc|kr": "Aucun dialogue n'a été enregistré pour cette histoire (elle a commencé avant Taoist 6.6.0)."
+	},
+	{
+		"id": "-1000007833",
+		"key": "story_hist_closed",
+		"en|ch|tc|kr": "L'histoire s'arrête ici."
+	},
+	{
+		"id": "-1000007844",
+		"key": "story_H1_3",
+		"en|ch|tc|kr": "Elle te sert la première coupe, avant le marié.\n{K} : \"Pour celui qui a réparé mon toit.\""
+	},
+	{
+		"id": "-1000007845",
+		"key": "story_H3_2",
+		"en|ch|tc|kr": "{K} (depuis la cuisine) : \"Pas question. Les cultivateurs meurent. Les cultivateurs partent.\""
+	},
+	{
+		"id": "-1000007846",
+		"key": "story_H3_3",
+		"en|ch|tc|kr": "{K} : \"...S'il part, tu le ramènes pour le Nouvel An. Chaque année. Promets-le.\""
+	},
+	{
+		"id": "-1000007847",
+		"key": "story_H3_3_stay",
+		"en|ch|tc|kr": "{K2} reste tenir l'auberge, boudeur pendant une saison.\n{K} : \"Merci. Il te pardonnera d'ici le Nouvel An. Peut-être.\""
+	},
+	{
+		"id": "-1000007848",
+		"key": "story_H4_3",
+		"en|ch|tc|kr": "Elle meurt dans son sommeil, dans la chambre au-dessus de la cuisine. Une tombe derrière l'auberge ; le lendemain matin, le fourneau est rallumé."
+	},
+	{
+		"id": "-1000007849",
+		"key": "story_H5_host",
+		"en|ch|tc|kr": "Une bannière : \"L'Auberge du Bord de la Route - 100 ans.\" {K3}, son petit-enfant, t'accueille par ton nom avant que tu parles.\n{K3} : \"Grand-mère disait que tu viendrais. Elle disait : 'celui qui ne vieillit jamais et ne paie jamais.'\""
+	},
+	{
+		"id": "-1000007850",
+		"key": "story_H5_1_o1",
+		"en|ch|tc|kr": "Un discours"
+	},
+	{
+		"id": "-1000007851",
+		"key": "story_H5_1_o2",
+		"en|ch|tc|kr": "Un toast à Mei Niang"
+	},
+	{
+		"id": "-1000007852",
+		"key": "story_H5_1_o3",
+		"en|ch|tc|kr": "Payer pour tout le monde, enfin"
+	},
+	{
+		"id": "-1000007853",
+		"key": "story_I0_2",
+		"en|ch|tc|kr": "Une voix derrière toi.\n{Q} : \"Ah. Tu as trouvé mon collègue. Il me devait l'autre moitié.\"\nIl lève sa propre moitié.\n{Q} : \"Associés, alors ? Le tombeau du Sage d'Azur, scellé depuis neuf mille ans. Assez pour deux.\""
+	},
+	{
+		"id": "-1000007854",
+		"key": "story_I0_1_o3",
+		"en|ch|tc|kr": "Prendre sa moitié par la force"
+	},
+	{
+		"id": "-1000007855",
+		"key": "story_I1_1_o3",
+		"en|ch|tc|kr": "En engager deux en ville"
+	},
+	{
+		"id": "-1000007856",
+		"key": "story_I1_3",
+		"en|ch|tc|kr": "La nuit avant le tombeau. {Q} lit près du feu et ne dort jamais."
+	},
+	{
+		"id": "-1000007857",
+		"key": "story_I1_3_o1",
+		"en|ch|tc|kr": "L'interroger sur sa secte"
+	},
+	{
+		"id": "-1000007858",
+		"key": "story_I1_3_o2",
+		"en|ch|tc|kr": "L'observer"
+	},
+	{
+		"id": "-1000007859",
+		"key": "story_I3_after",
+		"en|ch|tc|kr": "La tablette de jade de Gu énumère six 'associés' précédents."
+	},
+	{
+		"id": "-1000007860",
+		"key": "story_I3_after_o1",
+		"en|ch|tc|kr": "L'épargner"
+	},
+	{
+		"id": "-1000007861",
+		"key": "story_I3_after_o2",
+		"en|ch|tc|kr": "L'achever"
+	},
+	{
+		"id": "-1000007862",
+		"key": "story_I3_robbed",
+		"en|ch|tc|kr": "Tu te réveilles hors du tombeau, dépouillé. Gu est à l'intérieur."
+	},
+	{
+		"id": "-1000007863",
+		"key": "story_I4_gu",
+		"en|ch|tc|kr": "Le tombeau de nouveau. {Q} se tient seul devant le cercueil de jade.\n{Q} : \"Encore vivant ? Alors tu es un meilleur associé que les six avant toi.\""
+	},
+	{
+		"id": "-1000007864",
+		"key": "story_I4_2",
+		"en|ch|tc|kr": "La voix, \"Je me suis scellé pour échapper au regard du ciel. Prends mon héritage et je m'efface enfin. Libère-moi et je marche à nouveau. Ou scelle-moi de nouveau, et le monde m'oubliera.\""
+	},
+	{
+		"id": "-1000007865",
+		"key": "story_I_gu_returns",
+		"en|ch|tc|kr": "Une robe de lettré familière sur la route.\n{Q} : \"Tu m'as épargné. Personne ne m'épargne deux fois.\""
+	},
+	{
+		"id": "-1000007866",
+		"key": "story_J1_1_o1",
+		"en|ch|tc|kr": "Enseigner la miséricorde"
+	},
+	{
+		"id": "-1000007867",
+		"key": "story_J1_1_o2",
+		"en|ch|tc|kr": "Enseigner la force"
+	},
+	{
+		"id": "-1000007868",
+		"key": "story_J1_1_o3",
+		"en|ch|tc|kr": "Le laisser choisir"
+	},
+	{
+		"id": "-1000007869",
+		"key": "story_J1_2_o1",
+		"en|ch|tc|kr": "\"Pardonne-lui.\""
+	},
+	{
+		"id": "-1000007870",
+		"key": "story_J1_2_o2",
+		"en|ch|tc|kr": "\"Rends-lui plus fort.\""
+	},
+	{
+		"id": "-1000007871",
+		"key": "story_J1_2_o3",
+		"en|ch|tc|kr": "\"Va-t'en ; tu ne dois rien à personne.\""
+	},
+	{
+		"id": "-1000007872",
+		"key": "story_J1_3_o1",
+		"en|ch|tc|kr": "\"Tu es à moi. Cela suffit.\""
+	},
+	{
+		"id": "-1000007873",
+		"key": "story_J1_3_o2",
+		"en|ch|tc|kr": "\"Oui. Sers-t'en.\""
+	},
+	{
+		"id": "-1000007874",
+		"key": "story_J1_3_o3",
+		"en|ch|tc|kr": "\"Tu es ce que tu décides d'être.\""
+	},
+	{
+		"id": "-1000007875",
+		"key": "story_J2_3",
+		"en|ch|tc|kr": "{J} (après) : \"J'ai entendu des voix. Elles connaissaient mon nom. Elles connaissaient le tien.\""
+	},
+	{
+		"id": "-1000007876",
+		"key": "story_J5_2",
+		"en|ch|tc|kr": "{J} : \"Tu ne m'as jamais demandé ce que je voulais devenir. ...Je voulais être comme toi. Agaçant, non ?\""
+	},
+	{
+		"id": "-1000007877",
+		"key": "story_F3_1_ledger",
+		"en|ch|tc|kr": "Les portes du Pavillon du Lotus. Ses gardiens sortent - mais la moitié jette un œil au Registre Rouge dans ta main et baisse les yeux. Leurs noms y figurent."
+	},
+	{
+		"id": "-1000007878",
+		"key": "story_G0_2_default",
+		"en|ch|tc|kr": "{W} : \"Pas de pari ? Alors je parie pour nous deux. Tiens - garde le jeton de ma bourse jusqu'à ce que l'un de nous le gagne.\""
+	},
+	{
+		"id": "-1000007879",
+		"key": "story_G2_scarred",
+		"en|ch|tc|kr": "Tu passes ton chemin. Quelques jours plus tard, {W} sort seul de la fosse, couvert de cicatrices, et ne te regarde pas quand vous vous revoyez."
+	},
+	{
+		"id": "-1000007880",
+		"key": "story_G_rival_duel",
+		"en|ch|tc|kr": "{W} te barre la route, comme tous les dix ans.\n{W} : \"Une autre décennie. Un autre duel. N'ose pas me ménager.\""
+	},
+	{
+		"id": "-1000007881",
+		"key": "story_G_rival_duel_o1",
+		"en|ch|tc|kr": "Duel"
+	},
+	{
+		"id": "-1000007882",
+		"key": "story_J1_ran",
+		"en|ch|tc|kr": "Tu n'étais pas là. {J} s'est enfui en laissant un mot : \"Tu as dit que j'étais libre.\" Les chasseurs le trouveront plus tôt."
+	},
+	{
+		"id": "-1000007834",
+		"key": "story_item_n484410501",
+		"en|ch|tc|kr": "Soie bleue"
+	},
+	{
+		"id": "-1000007835",
+		"key": "story_item_d484410501",
+		"en|ch|tc|kr": "Une bande arrachée à la manche de Yue Han. \"Si tu entends encore mon nom, ne crois pas ce qu'on dit.\""
+	},
+	{
+		"id": "-1000007836",
+		"key": "story_item_n484410502",
+		"en|ch|tc|kr": "Jeton de bourse de Lan Qiu"
+	},
+	{
+		"id": "-1000007837",
+		"key": "story_item_d484410502",
+		"en|ch|tc|kr": "L'enjeu d'un pari de cent ans : qui atteint le premier le royaume garde la bourse. Elle est rendue au dernier pari."
+	},
+	{
+		"id": "-1000007838",
+		"key": "story_item_n484410503",
+		"en|ch|tc|kr": "Cicatrice du tonnerre"
+	},
+	{
+		"id": "-1000007839",
+		"key": "story_item_d484410503",
+		"en|ch|tc|kr": "Une cicatrice d'éclair sur ton bras, laissée par la voix du neuvième éclair. Elle bourdonne avant les orages."
+	},
+	{
+		"id": "-1000007840",
+		"key": "story_item_n484410504",
+		"en|ch|tc|kr": "Miroir du Lotus Rouge"
+	},
+	{
+		"id": "-1000007841",
+		"key": "story_item_d484410504",
+		"en|ch|tc|kr": "Le miroir de Dame Honglian. Chaque dette qu'elle a achetée y est écrite en rouge - et brûlée."
+	},
+	{
+		"id": "-1000007842",
+		"key": "story_item_n484410505",
+		"en|ch|tc|kr": "Registre Rouge"
+	},
+	{
+		"id": "-1000007843",
+		"key": "story_item_d484410505",
+		"en|ch|tc|kr": "Le registre de l'émissaire du Lotus Rouge : la moitié des marchands de la région lui doivent. Avec lui, c'est à toi qu'ils doivent une faveur."
+	},
+	{
+		"id": "-1000007883",
+		"key": "story_K0_2",
+		"en|ch|tc|kr": "L'éclair tombe - plus doux qu'il ne devrait.\nLa voix : \"Vis. Je suis curieux.\""
+	},
+	{
+		"id": "-1000007884",
+		"key": "story_K0_3",
+		"en|ch|tc|kr": "Une cicatrice d'éclair reste sur ton bras. Elle bourdonne avant les orages."
+	},
+	{
+		"id": "-1000007885",
+		"key": "story_K1_3",
+		"en|ch|tc|kr": "Des mots gravés dans la pierre : \"J'ai grimpé seul.\"\nLa voix : \"C'est vrai. Souviens-t'en, petite bougie.\""
+	},
+	{
+		"id": "-1000007886",
+		"key": "story_K2_3",
+		"en|ch|tc|kr": "La voix : \"Les enfants de mes enfants. Ils me prient. Je n'ai jamais répondu. Je ne pouvais pas.\""
+	},
+	{
+		"id": "-1000007887",
+		"key": "story_K3_2",
+		"en|ch|tc|kr": "La voix : \"Elle tenait l'échelle pendant que je grimpais. Je l'ai repoussée d'un coup de pied pour que le ciel ne voie que moi. Il a vu. Il a frappé. Je l'avais mérité.\""
+	},
+	{
+		"id": "-1000007888",
+		"key": "story_K3_3",
+		"en|ch|tc|kr": "La voix : \"Prête-moi ton corps pour une tribulation et je grimperai de nouveau - comme il faut. Ou tiens-toi seulement à mes côtés pendant que j'essaie. Ou endors-moi.\""
+	},
+	{
+		"id": "-1000007889",
+		"key": "story_K4_last",
+		"en|ch|tc|kr": "La voix, derniers mots : \"Dis-lui- non. Il ne reste personne à qui le dire.\""
+	},
+	{
+		"id": "-1000007890",
+		"key": "story_L0_dream_A",
+		"en|ch|tc|kr": "Yue Han : \"Tu ne m'as jamais dit pourquoi tu m'as aidée. J'ai cessé de demander.\""
+	},
+	{
+		"id": "-1000007891",
+		"key": "story_L0_dream_B",
+		"en|ch|tc|kr": "Le vieux Huang : \"Toujours à compter les pièces, hein ? Compte les années, cultivateur.\""
+	},
+	{
+		"id": "-1000007892",
+		"key": "story_L0_dream_G",
+		"en|ch|tc|kr": "Lan Qiu : \"Rival. Tu grimpes encore ? Pour qui ?\""
+	},
+	{
+		"id": "-1000007893",
+		"key": "story_L0_dream_H",
+		"en|ch|tc|kr": "Mei Niang : \"Assieds-toi. Mange. Tu as l'air maigre, même en rêve.\""
+	},
+	{
+		"id": "-1000007894",
+		"key": "story_L0_2",
+		"en|ch|tc|kr": "Chaque matin le rêve est plus net, et l'un des visages est le tien."
+	},
+	{
+		"id": "-1000007895",
+		"key": "story_L0_3",
+		"en|ch|tc|kr": "Dans le dernier rêve, celui qui a ton visage se penche par-dessus la table.\nTon reflet : \"On devrait parler. Ça fait quelques siècles que tu m'évites.\""
+	},
+	{
+		"id": "-1000007896",
+		"key": "story_L1_0",
+		"en|ch|tc|kr": "Un lac si calme qu'il montre les étoiles à midi. Ton reflet en sort.\nTon reflet : \"Trois choix. Les trois auxquels tu penses la nuit.\""
+	},
+	{
+		"id": "-1000007897",
+		"key": "story_L1_A",
+		"en|ch|tc|kr": "Le lac montre Yue Han, le jour où elle fut livrée - ou le jour où tu l'as abandonnée."
+	},
+	{
+		"id": "-1000007898",
+		"key": "story_L1_G",
+		"en|ch|tc|kr": "Le lac montre Lan Qiu, la main que tu n'as pas prise."
+	},
+	{
+		"id": "-1000007899",
+		"key": "story_L1_H",
+		"en|ch|tc|kr": "Le lac montre une auberge brûlée, et une veuve assise seule sur les marches."
+	},
+	{
+		"id": "-1000007900",
+		"key": "story_L1_J",
+		"en|ch|tc|kr": "Le lac montre un garçon à la marque noire, s'éloignant dans l'obscurité."
+	},
+	{
+		"id": "-1000007901",
+		"key": "story_L1_B",
+		"en|ch|tc|kr": "Le lac montre le registre du vieux Huang, et la ville qui a payé pour ton choix."
+	},
+	{
+		"id": "-1000007902",
+		"key": "story_L1_D",
+		"en|ch|tc|kr": "Le lac montre le serment de trois frères, et celui qui n'est plus là."
+	},
+	{
+		"id": "-1000007903",
+		"key": "story_L1_F",
+		"en|ch|tc|kr": "Le lac te montre agenouillé devant le Lotus Rouge."
+	},
+	{
+		"id": "-1000007904",
+		"key": "story_L1_o3",
+		"en|ch|tc|kr": "\"Ça n'a plus d'importance.\""
+	},
+	{
+		"id": "-1000007905",
+		"key": "story_L2_nameless",
+		"en|ch|tc|kr": "des formes grises sans nom"
+	},
+	{
+		"id": "-1000007906",
+		"key": "story_L2_3",
+		"en|ch|tc|kr": "Ton reflet : \"Ils ne sont pas réels. D'une façon ou d'une autre, tu te bats contre toi-même.\""
+	},
+	{
+		"id": "-1000007907",
+		"key": "story_L_scar_returns",
+		"en|ch|tc|kr": "Vingt ans. Le lac revient dans tes rêves, et la copie en sort, souriante.\nTon reflet : \"Tu croyais que 'Va-t'en' était un endroit ?\""
+	},
+	{
+		"id": "-1000007908",
+		"key": "story_L0_faces",
+		"en|ch|tc|kr": "des visages dont tu te souviens à peine"
 	}
 ]

@@ -10,7 +10,7 @@ None: `Picked` is in memory only, cleared when the creation screen opens and aft
 
 ## Penalty
 
-`Penalty(level) = 2,000 + 1,000 x quality` (1 white = 3,000 .. 6 red = 8,000), each. A destiny also rolled by the game is not given twice and not paid.
+`Penalty(level) = 500 + 500 x quality` (1 white = 1,000 .. 6 red = 3,500; until 2026-12-05 2,000 + 1,000 x quality), each. A destiny also rolled by the game is not given twice and not paid.
 
 ## Flow
 

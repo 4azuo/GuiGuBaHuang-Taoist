@@ -80,6 +80,7 @@ namespace MOD_nE7UL2.Story
                     {
                         AddIntim(s, "A", s.Flag("A0_fight") > 0 ? 100 : 50);
                         s.Set("silk");
+                        GiveStory(ITEM_BLUE_SILK);
                         Next(s, CommonTool.Random(1, 4));
                     });
                     break;
@@ -234,8 +235,15 @@ namespace MOD_nE7UL2.Story
                     var price = EncounterEvent.Cost(20);
                     Say(s, "A", "A4_2", new[] { "A4_2_o1", "A4_2_o2", "A4_2_o3" }, i =>
                     {
-                        if (i == 0) { if (!Offer(s, x => x.IsArtifact() != null, a?.GetGradeLvl() ?? 1, "artifact")) return; s.Set("sword"); AddIntim(s, "A", 100); }
-                        else if (i == 1) { if (!Pay(s, price)) return; s.Set("sword"); AddIntim(s, "A", 50); }
+                        // the sword is hers (in her bag: she wields it; her Sacrifice gives it back)
+                        if (i == 0) { if (!OfferTo(s, x => x.IsArtifact() != null, a?.GetGradeLvl() ?? 1, "artifact", a)) return; s.Set("sword"); AddIntim(s, "A", 100); }
+                        else if (i == 1)
+                        {
+                            if (!Pay(s, price)) return;
+                            var forged = EncounterEvent.PickItem(x => x.IsArtifact() != null, a?.GetGradeLvl() ?? Player.GetGradeLvl());
+                            if (forged != null && a != null) { a.AddUnitProp(forged.id, 1); s.Roles["gift"] = forged.id.ToString(); }
+                            s.Set("sword"); AddIntim(s, "A", 50);
+                        }
                         Next(s, 12);
                     }, price);
                     break;
@@ -343,7 +351,23 @@ namespace MOD_nE7UL2.Story
             End(s, "A_Companion");
         });
 
-        private void SectMaster(StoryState s) => Say(s, "A", "endA_SectMaster", null, _ => End(s, "A_SectMaster"));
+        /// <summary>Sect Master: her sect; two of its disciples join the player's team (they help in battles), the sect
+        /// exchange gives 20 % more contribution (StoryEffects.ExchangeFactor).</summary>
+        private void SectMaster(StoryState s) => Say(s, "A", "endA_SectMaster", null, _ =>
+        {
+            var a = U(s, "A");
+            var sect = s.Roles.TryGetValue("S", out var sid) ? sid : null;
+            var disciples = StoryEvent.Units().Where(u => !u.isDie && !u.IsPlayer() && u != a && !HirePeopleEvent.IsHired(u)
+                    && (sect == null || u.data.unitData.schoolID == sect) && u.GetGradeLvl() <= Player.GetGradeLvl())
+                .OrderByDescending(u => u.GetGradeLvl()).Take(2).ToList();
+            foreach (var d in disciples)
+            {
+                HirePeopleEvent.Hire(Player, d);
+                s.Roles["disciple" + disciples.IndexOf(d)] = d.GetUnitId();
+            }
+            TaoistLogEvent.Log("log_story_disciples", Name(s, "A"), disciples.Count);
+            End(s, "A_SectMaster");
+        });
         private void Peace(StoryState s) => Say(s, "A", "endA_Peace", null, _ => End(s, "A_Peace"));
         private void Traitor(StoryState s) => End(s, "A_Traitor");
 
@@ -367,20 +391,25 @@ namespace MOD_nE7UL2.Story
         private void Sacrifice(StoryState s) => Tell(s, "endA_Sacrifice", null, _ =>
         {
             var a = U(s, "A");
-            var sword = Give(x => x.IsArtifact() != null, a?.GetGradeLvl() ?? Player.GetGradeLvl());
+            // her sword: the one the player gave or paid for (A4), else a blade of her grade
+            string sword;
+            if (s.Roles.TryGetValue("gift", out var gid) && int.TryParse(gid, out var id) && g.conf.itemProps.GetItem(id) != null)
+            {
+                Player.AddUnitProp(id, 1);
+                sword = GameTool.LS(g.conf.itemProps.GetItem(id).name);
+            }
+            else sword = Give(x => x.IsArtifact() != null, a?.GetGradeLvl() ?? Player.GetGradeLvl());
             a?.Die();
             TaoistLogEvent.Log("log_story_item", sword);
             End(s, "A_Sacrifice");
         });
 
-        /// <summary>Yearly perks: Sect Master a pill, Peace a sword, Fallen / Traitor a hunt every 3-5 years.</summary>
+        /// <summary>Yearly perks: Peace a sword, Fallen / Traitor a hunt every 3-5 years (Sect Master: StoryEffects and the
+        /// disciples of its ending).</summary>
         public override void Yearly(StoryState s)
         {
             switch (s.Ending)
             {
-                case "A_SectMaster":
-                    TaoistLogEvent.Log("log_story_gift", Name(s, "A"), Give(x => x.IsPill() != null, Player.GetGradeLvl()));
-                    break;
                 case "A_Peace":
                     TaoistLogEvent.Log("log_story_gift", Name(s, "A"), Give(x => x.IsArtifact() != null, Player.GetGradeLvl()));
                     break;

@@ -56,20 +56,48 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
         }
 
         /// <summary>MP of a cast of the attack skill of the unit (the equipped one, else its dearest one: NPCs choose theirs in the battle).</summary>
+        /// <summary>Why a cost read 0 (the first reason), written in the evidence.</summary>
+        public static string SkillMpNote;
+        /// <summary>Where the MP cost of the first skill read 0 is lost (its data, key, config row).</summary>
+        public static string SkillMpDetail;
+
         public static int SkillMp(WorldUnitBase w)
         {
+            // the equipped attack and every technique learnt: the dearest one (the equipped one is often a technique 4xxxx,
+            // the only ones the game gives no MP cost: the column read 0 for every NPC)
             var list = new List<DataProps.PropsData>();
             var left = w.GetMartialAttack()?.data;
             if (left != null) list.Add(left);
-            else
-                foreach (var m in w.data.unitData.allActionMartial)
-                    if (m.Value?.data != null) list.Add(m.Value.data);
+            foreach (var m in w.data.unitData.allActionMartial)
+                if (m.Value?.data != null) list.Add(m.Value.data);
             var best = 0;
             foreach (var s in list)
             {
-                try { best = Math.Max(best, s.GetSkillMpCost() + BattleModifyEvent.GetSkillAdjMpCost(w, s)); }
-                catch { /* a step or an ability: no attack MP cost */ }
+                // the base cost and the adjustment of Taoist apart: one failing must not hide the other (the column read 0
+                // for every NPC: why is written once in SkillMpNote)
+                int baseMp;
+                try { baseMp = s.GetSkillMpCost(); }
+                catch (Exception ex) { SkillMpNote = SkillMpNote ?? $"base cost of {s.propsID}: {ex.GetType().Name} {ex.Message}"; continue; }
+                if (baseMp == 0 && SkillMpDetail == null)
+                {
+                    // where the cost is lost: the skill data, its mpCost key, the config row, the value of the grade
+                    try
+                    {
+                        var md = s.propsType == DataProps.PropsDataType.Martial ? s.To<DataProps.MartialData>() : null;
+                        var sd = md == null ? s.To<DataProps.PropsSkillData>() : null;
+                        var key = md != null ? g.conf.battleSkillAttack.GetItem(md.baseID)?.mpCost : sd?.skillAttackItem?.mpCost;
+                        var row = key == null ? null : g.conf.battleSkillValue.GetItem(key);
+                        SkillMpDetail = $"props {s.propsID} type {s.propsType} grade {s.propsInfoBase.grade}: {(md != null ? $"technique base {md.baseID}" : $"skill item {sd?.skillAttackItem?.id}")}, " +
+                            $"mpCost key '{key}', row {(row == null ? "null" : $"value1 {row.value1} value{s.propsInfoBase.grade} {row.GetValue($"value{s.propsInfoBase.grade}", true)}")}";
+                    }
+                    catch (Exception ex) { SkillMpDetail = $"props {s.propsID}: {ex.GetType().Name} {ex.Message}"; }
+                }
+                var adj = 0;
+                try { adj = BattleModifyEvent.GetSkillAdjMpCost(w, s); }
+                catch (Exception ex) { SkillMpNote = SkillMpNote ?? $"Taoist adjustment of {s.propsID}: {ex.GetType().Name} {ex.Message}"; }
+                best = Math.Max(best, baseMp + adj);
             }
+            if (best == 0) SkillMpNote = SkillMpNote ?? $"{w.GetName()}: {list.Count} technique(s), attack {(left != null ? "equipped" : "none equipped")}, no MP cost read";
             return best;
         }
 
@@ -163,6 +191,10 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
                 c.Info($"realm {r.Grade} {r.Name}: atk {r.Atk:#,0} def {r.Def:#,0} HP {r.HpMax:#,0} MP {r.MpMax:#,0}, basis {r.MaxBasis:#,0}, {r.Items} items ({r.Potions} potions, {r.Artifacts} artifacts); " +
                     $"hit {r.HitDmg:#,0} = {r.HitsToKill} hits to kill (MP block -{r.BlockedByMp:#,0}); skill {r.SkillMp:#,0} MP = {r.CastsOfMp} casts; regen {r.HpRegenSec:0.#} HP/s {r.MpRegenSec:0.#} MP/s; " +
                     $"potion {r.PotionHp:#,0} HP = {r.PotionHpShare:P1} of max (top level {r.PotionHpMax:#,0} = {r.PotionHpMaxShare:P0}), {r.PotionsOfFocus} potions of focus; skill basis {r.ZizhiBase:#,0}; monster basis x{r.MonstBasisNew:0.##} (was x{r.MonstBasisOld}), growth +{r.MonstGrowth:P1}; constitutions [{r.Constitutions}]");
+            if (SkillMpNote != null) c.Info($"skill MP: {SkillMpNote}");
+            if (SkillMpDetail != null) c.Info($"skill MP detail: {SkillMpDetail}");
+            // a cost read 0 must be the game's own 0 (the techniques 4xxxx cost no MP), never a config not found
+            c.Assert(rows.Any(r => r.SkillMp > 0), $"the MP cost of the attack skills read ({rows.Count(r => r.SkillMp > 0)} of {rows.Count} NPCs above 0)");
             c.Assert(grades >= 3, $"NPCs of {grades} realms (at least 3)");
             c.Assert(rows.All(r => r.Atk > 0 && r.HpMax > 0), "every NPC has attack and max HP");
             c.Assert(rows.All(r => r.HitDmg > 0 && r.HitsToKill >= 1), "every example hit does damage");

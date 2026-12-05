@@ -67,6 +67,9 @@ namespace MOD_nE7UL2.Mod
         }
 
         /// <summary>Value after a step of the pipeline (BattleModifyEvent.Trace).</summary>
+        /// <summary>A hit of / on the player is being recorded (the steps of the other hits are not kept).</summary>
+        public static bool Recording => current != null;
+
         public static void Step(string step, int value)
         {
             current?.Steps.Add(Tuple.Create(step, value));

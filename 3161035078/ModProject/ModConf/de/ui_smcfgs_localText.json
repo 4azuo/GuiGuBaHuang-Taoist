@@ -852,7 +852,7 @@
 	{
 		"id": -1000001220,
 		"key": "smcfgs220",
-		"en|ch|tc|kr": "Monate pro Wachstumsrunde (du, NPCs und Monster).\n- Niedriger: schnelleres Wachstum, schwerer, längere Monatsberechnung.\n- Höher: langsameres Wachstum, leichter, kürzere Monatsberechnung.\nJede Runde erhöht Angriff, Verteidigung und HP der Monster (x Reich x Schwierigkeit), auch wenn die Regler oben auf 0 stehen."
+		"en|ch|tc|kr": "Monate pro Wachstumsrunde (du, NPCs und Monster).\n- Niedriger: schnelleres Wachstum, schwerer, längere Monatsberechnung.\n- Höher: langsameres Wachstum, leichter, kürzere Monatsberechnung.\nJede Runde erhöht Angriff, Verteidigung und HP der Monster (x Reich x Schwierigkeit), auch wenn die Regler oben auf 0 stehen. Beschwörungen wachsen nicht selbst: sie folgen ihrem Besitzer."
 	},
 	{
 		"id": -1000001221,
@@ -1003,5 +1003,10 @@
 		"id": "-1000001250",
 		"key": "smcfgs252",
 		"en|ch|tc|kr": "Keine Monster-Eigenschaften"
+	},
+	{
+		"id": "-1000001251",
+		"key": "smcfgs253",
+		"en|ch|tc|kr": "Angriff, Verteidigung und LP der Monster (normal, Elite, Bosse, NPC-Typ).\nBeschwörungen erhalten diese Raten nicht: Bossdiener, Artefakte und Techniken von Kultivierenden, Sektenwächter und dein Haustier sind ein Anteil ihres Besitzers, der sie schon hat (SummonBalance in monst_stronger_configs.json)."
 	}
 ]

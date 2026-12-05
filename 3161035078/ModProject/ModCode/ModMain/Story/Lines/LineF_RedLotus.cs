@@ -141,7 +141,10 @@ namespace MOD_nE7UL2.Story
             switch (s.Step)
             {
                 case 1:
-                    Tell(s, "F3_1", new[] { "F3_1_o1" }, _ => Fight(s, Foe(s, false, s.Has("alone") ? 2 : 1), "F3_gate"));
+                    // the guardians: stronger alone or when the demon realm spread (late), weaker when the player holds the
+                    // Red Ledger of line B (half her debtors turned)
+                    var offset = (s.Has("alone") ? 2 : 1) + (s.Has("spread") ? 1 : 0) - (HasStory(ITEM_RED_LEDGER) ? 1 : 0);
+                    Tell(s, HasStory(ITEM_RED_LEDGER) ? "F3_1_ledger" : "F3_1", new[] { "F3_1_o1" }, _ => Fight(s, Foe(s, false, System.Math.Max(0, offset)), "F3_gate"));
                     break;
                 case 2:
                     U(s, "R")?.SetUnitPos(Player.GetUnitPos());
@@ -165,7 +168,12 @@ namespace MOD_nE7UL2.Story
                     Tell(s, "F4_1", null, _ => Next(s));
                     break;
                 case 2:
-                    var mirror = Give(x => x.IsArtifact() != null, Player.GetGradeLvl() + 1);
+                    // the Red Lotus Mirror (unique) and her treasure
+                    GiveStory(ITEM_RED_LOTUS_MIRROR);
+                    TaoistLogEvent.Log("log_story_item", Give(x => x.IsArtifact() != null, Player.GetGradeLvl() + 1));
+                    var mirror = GameTool.LS("story_item_n" + ITEM_RED_LOTUS_MIRROR);
+                    // her towns freed
+                    foreach (var ft in FallenTowns(s)) if (MapBuildPropertyEvent.Instance.TaxRate.ContainsKey(ft.buildData.id)) MapBuildPropertyEvent.Instance.TaxRate[ft.buildData.id] /= 2;
                     if (s.Has("alone")) TaoistLogEvent.Log("log_story_item", Give(x => x.IsPill() != null, Player.GetGradeLvl() + 1));
                     // the towns taken by the Red Lotus are freed
                     var b = StoryEvent.Instance.State("B");
@@ -195,11 +203,40 @@ namespace MOD_nE7UL2.Story
             else Next(s);
         }
 
-        /// <summary>Late: the demon realm spreads (taxes of two towns doubled), once a year until the battle.</summary>
+        /// <summary>Late: "Spreading Demon Realm": two more towns fall (taxes doubled) now and every year until the battle
+        /// (Yearly), and the guardians of the pavilion are stronger.</summary>
         public override void OnLate(StoryState s)
         {
             s.Set("spread");
+            Spread(s);
             Tell(s, "F_spread", null, _ => Wait(s, 0));
+        }
+
+        /// <summary>Two more towns raise red banners (the nearest ones not fallen yet, never the same ones twice): taxes
+        /// doubled (at most 20). At the late (OnLate) and every year while the battle waits (StoryEvent).</summary>
+        public static void Spread(StoryState s)
+        {
+            if (s == null || !s.Has("spread") || s.Ending != null || s.Closed || s.Act >= 4) return;
+            var fallen = new HashSet<string>(FallenTowns(s).Select(t => t.buildData.id));
+            var next = (ModMain.Store?.Towns ?? new MapBuildTown[0]).Where(t => t != null && !fallen.Contains(t.buildData.id))
+                .OrderBy(t => t.GetOrigiPoint().CalRange(Player.GetUnitPos())).Take(2).ToList();
+            foreach (var t in next)
+            {
+                fallen.Add(t.buildData.id);
+                if (MapBuildPropertyEvent.Instance.TaxRate.ContainsKey(t.buildData.id))
+                    MapBuildPropertyEvent.Instance.TaxRate[t.buildData.id] = System.Math.Min(20f, MapBuildPropertyEvent.Instance.TaxRate[t.buildData.id] * 2);
+                TaoistLogEvent.Log("log_story_spread", t.name);
+            }
+            s.Roles["fallen"] = string.Join(",", fallen);
+        }
+
+        /// <summary>The towns of the Red Lotus: spread to (late) and {T} of line B when it fell.</summary>
+        public static List<MapBuildTown> FallenTowns(StoryState s)
+        {
+            var ids = new HashSet<string>((s.Roles.TryGetValue("fallen", out var f) ? f : string.Empty).Split(',').Where(x => x.Length > 0));
+            var b = StoryEvent.Instance.State("B");
+            if (b.Ending == "B_FallenTown" && b.Roles.TryGetValue("T", out var tid)) ids.Add(tid);
+            return ids.Select(id => g.world.build.GetBuild(id)?.TryCast<MapBuildTown>()).Where(t => t != null).ToList();
         }
 
         /// <summary>The demon realm spreads every year while late; Kneel: bounties of the towns on the player.</summary>
@@ -218,6 +255,24 @@ namespace MOD_nE7UL2.Story
         {
             Player.SetProperty<int>(UnitPropertyEnum.StandUp, 0);
             Player.SetProperty<int>(UnitPropertyEnum.StandDown, 500);
+            // the player rules her towns (their master; the council removed)
+            var ruled = FallenTowns(s);
+            if (ruled.Count == 0 && U(s, "R") != null)
+            {
+                var home = U(s, "R").GetMapBuild<MapBuildTown>() ?? (ModMain.Store?.Towns ?? new MapBuildTown[0]).FirstOrDefault(t => t != null && MapBuildPropertyEvent.GetTownMaster(t) != null && !MapBuildPropertyEvent.GetTownMaster(t).IsPlayer());
+                if (home != null) ruled.Add(home);
+            }
+            foreach (var t in ruled)
+            {
+                foreach (var gd in MapBuildPropertyEvent.GetTownGuardians(t).ToList()) MapBuildPropertyEvent.RemoveFromTownGuardians(gd.GetUnitId(), gd);
+                MapBuildPropertyEvent.Instance.TownMasters[t.buildData.id] = new List<string> { Player.GetUnitId() };
+                TaoistLogEvent.Log("log_story_ruled", t.name);
+            }
+            if (ruled.Count > 0)
+            {
+                if (Player.GetLuck(MapBuildPropertyEvent.TOWN_MASTER_LUCK_ID) == null) Player.AddLuck(MapBuildPropertyEvent.TOWN_MASTER_LUCK_ID);
+                MapBuildPropertyEvent.ResetCaches();
+            }
             End(s, "F_Kneel");
             Yearly(s);
         }
@@ -240,12 +295,5 @@ namespace MOD_nE7UL2.Story
             }
         }
 
-        /// <summary>Spreading demon realm while late: yearly, two towns' taxes doubled.</summary>
-        public static void Spread(StoryState s)
-        {
-            if (!s.Open || !s.Has("spread") || s.Act >= 4) return;
-            foreach (var t in (ModMain.Store?.Towns ?? new MapBuildTown[0]).Where(t => t != null && MapBuildPropertyEvent.Instance.TaxRate.ContainsKey(t.buildData.id)).Take(2))
-                MapBuildPropertyEvent.Instance.TaxRate[t.buildData.id] = System.Math.Min(20f, MapBuildPropertyEvent.Instance.TaxRate[t.buildData.id] * 2);
-        }
     }
 }

@@ -429,7 +429,7 @@ namespace MOD_nE7UL2.Mod
         /// </summary>
         public string GetRatioKey(MultiValue p)
         {
-            return $"{p.Value0}{RATIO_KEY}";
+            return KeysOf(p).ratio;
         }
         /// <summary>
         /// Key of the growth ratio.
@@ -444,7 +444,7 @@ namespace MOD_nE7UL2.Mod
         /// </summary>
         public string GetFactorKey(MultiValue p)
         {
-            return $"{p.Value0}{FACTOR_KEY}";
+            return KeysOf(p).factor;
         }
         /// <summary>
         /// Key of the growth factor.
@@ -459,7 +459,7 @@ namespace MOD_nE7UL2.Mod
         /// </summary>
         public string GetLimitKey(MultiValue p)
         {
-            return $"{p.Value0}{LIMIT_KEY}";
+            return KeysOf(p).limit;
         }
         /// <summary>
         /// Key of the threshold.
@@ -577,6 +577,7 @@ namespace MOD_nE7UL2.Mod
         public override void OnLoadGame()
         {
             base.OnLoadGame();
+            MOD_nE7UL2.Helper.CultivateSpeed.Reset();
             foreach (var prop in PLAYER_TRAINING_PROPERTIES)
             {
                 if (!TraningValues.ContainsKey(GetLimitKey(prop)))
@@ -588,18 +589,47 @@ namespace MOD_nE7UL2.Mod
             }
         }
 
+        // the cost of a hit (measured by Dao of Creation TB-13: ~3.5 ms a hit with every property scanned on every hit, monster
+        // against monster too): the damage totals only move on a hit of / on the player (ModLib ModBattleEvent), the battle
+        // checks are made once at its start, the keys once, the unlocked properties once and again after a growth
+        private static readonly Dictionary<MultiValue, (string ratio, string factor, string limit)> _keys = new Dictionary<MultiValue, (string, string, string)>();
+        private bool _growHere;
+        private List<MultiValue> _unlocked;
+
+        private static (string ratio, string factor, string limit) KeysOf(MultiValue prop)
+        {
+            if (!_keys.TryGetValue(prop, out var k))
+                _keys[prop] = k = ($"{prop.Value0}{RATIO_KEY}", $"{prop.Value0}{FACTOR_KEY}", $"{prop.Value0}{LIMIT_KEY}");
+            return k;
+        }
+
+        /// <summary>The properties whose condition (grade, basis) is met now.</summary>
+        private List<MultiValue> Unlocked() =>
+            _unlocked ?? (_unlocked = PLAYER_TRAINING_PROPERTIES.Where(x => ((Func<BattleRewardEventV2, bool>)x.Values[P_INVOKE_COND]).Invoke(this)).ToList());
+
+        public override void OnBattleStart(ETypeData e)
+        {
+            base.OnBattleStart(e);
+            _growHere = !SMLocalConfigsEvent.Instance.Configs.NoGrowupFromBattles && DungeonHelper.IsRealBattle();
+            _unlocked = null;
+        }
+
         /// <summary>
-        /// Applies all property growths reached.
+        /// Applies all property growths reached (only a hit of or on the player moves the damage totals).
         /// </summary>
         public override void OnBattleUnitHit(UnitHit e)
         {
             base.OnBattleUnitHit(e);
-
-            if (!SMLocalConfigsEvent.Instance.Configs.NoGrowupFromBattles)
+            if (!_growHere)
+                return;
+            var me = ModBattleEvent.PlayerUnit;
+            if (me == null || e?.hitData == null)
+                return;
+            var mine = (e.hitUnit != null && e.hitUnit.Pointer == me.Pointer) || (e.hitData.attackUnit != null && e.hitData.attackUnit.Pointer == me.Pointer);
+            if (!mine)
+                return;
+            while (UpProperty(e))
             {
-                while (UpProperty(e))
-                {
-                }
             }
         }
 
@@ -608,27 +638,21 @@ namespace MOD_nE7UL2.Mod
         /// </summary>
         private bool UpProperty(UnitHit e)
         {
-            if (!DungeonHelper.IsRealBattle())
-                return false;
-
             var player = g.world.playerUnit;
-            foreach (var prop in PLAYER_TRAINING_PROPERTIES)
+            foreach (var prop in Unlocked())
             {
-                var condFunc = (Func<BattleRewardEventV2, bool>)prop.Values[P_INVOKE_COND];
-                if (condFunc.Invoke(this))
+                var checkFunc = (Func<BattleRewardEventV2, MultiValue, bool>)prop.Values[P_UPPROP_COND];
+                if (checkFunc.Invoke(this, prop))
                 {
                     var propEnum = prop.Values[P_PROP] as UnitDynPropertyEnum;
-                    var checkFunc = (Func<BattleRewardEventV2, MultiValue, bool>)prop.Values[P_UPPROP_COND];
-                    var ratioKey = GetRatioKey(prop);
-                    var factorKey = GetFactorKey(prop);
-                    var limitKey = GetLimitKey(prop);
-                    if (checkFunc.Invoke(this, prop))
-                    {
-                        player.AddProperty<int>(propEnum.GetPropertyEnum(), 1);
-                        TraningValues[factorKey] *= TraningValues[ratioKey];
-                        TraningValues[limitKey] += TraningValues[factorKey];
-                        return true;
-                    }
+                    var k = KeysOf(prop);
+                    player.AddProperty<int>(propEnum.GetPropertyEnum(), 1);
+                    TraningValues[k.factor] *= TraningValues[k.ratio];
+                    // the next threshold nearer with the cultivation speed (CultivateSpeed)
+                    TraningValues[k.limit] += MOD_nE7UL2.Helper.CultivateSpeed.Step(TraningValues[k.factor], MOD_nE7UL2.Helper.CultivateSpeed.Rate(player));
+                    // a basis grown may unlock other properties
+                    _unlocked = null;
+                    return true;
                 }
             }
             return false;
@@ -689,7 +713,8 @@ namespace MOD_nE7UL2.Mod
                     var rewardExp2 = Math.Max((double)localDmgRecv * BattleRewardConfig.Conf.ExpPerDmgRecv, 1).ToIntClamp();
                     var rewardExp = ValueHelper.SafeAddInt(rewardExp1, rewardExp2);
 
-                    var myRewardExp = SMScoreEvent.ScaleExp(((double)rewardExp * (insight / 100d)).ToIntClamp());
+                    // + cultivation speed (CultivateSpeed, 6.6.0)
+                    var myRewardExp = MOD_nE7UL2.Helper.CultivateSpeed.Battle(player, SMScoreEvent.ScaleExp(((double)rewardExp * (insight / 100d)).ToIntClamp()));
                     player.AddExp(myRewardExp);
                     DebugHelper.WriteLine($"BattleRewardEvent: +{myRewardExp}exp");
                 }
@@ -772,7 +797,7 @@ namespace MOD_nE7UL2.Mod
                 if (isKillerWUnit && !killerWUnit.IsPlayer())
                 {
                     var insight = killerWUnit.GetDynProperty(UnitDynPropertyEnum.Talent).value;
-                    var rewardExp = (((double)dieUnit.data.maxHP.value + killer.data.maxHP.value) * (insight / 100d)).ToIntClamp();
+                    var rewardExp = MOD_nE7UL2.Helper.CultivateSpeed.Battle(killerWUnit, (((double)dieUnit.data.maxHP.value + killer.data.maxHP.value) * (insight / 100d)).ToIntClamp());
                     killerWUnit.AddExp(rewardExp);
                 }
 

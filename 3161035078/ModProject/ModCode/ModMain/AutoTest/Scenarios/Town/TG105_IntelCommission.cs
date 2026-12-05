@@ -91,7 +91,9 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     var q = new WantedEvent.IntelQuery { Sect = WantedEvent.SectName(sectStranger) };
                     var found = WantedEvent.Search(q);
                     c.Assert(!found.Contains(sectStranger), $"its sect is hidden: not in the {found.Count} member(s) found");
-                    c.Assert(found.All(x => NpcConcealEvent.ViewOf(x).Side && WantedEvent.SectName(x) == q.Sect), "every one found is a member of known standing");
+                    // the search matches a part of the sect name (TextMatches: "Canopy Sect" finds "Perfect Canopy Sect" too)
+                    var wrong = found.Where(x => !NpcConcealEvent.ViewOf(x).Side || !WantedEvent.TextMatches(q.Sect, new[] { WantedEvent.SectName(x) })).ToList();
+                    c.Assert(wrong.Count == 0, $"every one found is a member of known standing{(wrong.Count == 0 ? string.Empty : ": not " + string.Join(", ", wrong.Select(x => $"{x.GetName()} ({WantedEvent.SectName(x)}, standing known {NpcConcealEvent.ViewOf(x).Side})")))}");
                     W.Buy(sectStranger, WantedEvent.IntelFlag.Side, WantedEvent.IntelPrice(sectStranger, WantedEvent.IntelFlag.Side));
                     c.Assert(WantedEvent.Search(q).Contains(sectStranger), "its standing bought: found among the members");
                 })

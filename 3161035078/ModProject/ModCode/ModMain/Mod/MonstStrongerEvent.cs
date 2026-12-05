@@ -15,7 +15,7 @@ namespace MOD_nE7UL2.Mod
     /// Monsters get stronger over time, with kills, area, game level, rebirths and S&amp;M rates; summons/guardians scale with their owner.
     /// </summary>
     [Cache(ModConst.MONST_STRONGER_EVENT)]
-    public class MonstStrongerEvent : ModEvent
+    public partial class MonstStrongerEvent : ModEvent
     {
         public static MonstStrongerEvent Instance { get; set; }
         public static MonstStrongerConfig Configs => MonstStrongerConfig.Conf;
@@ -103,6 +103,16 @@ namespace MOD_nE7UL2.Mod
             {
                 //DebugHelper.WriteLine("3");
                 var monstData = e?.data?.TryCast<UnitDataMonst>();
+                // a summon: by its owner (MonstStrongerEvent.Summons.cs), not the growth of the monsters; Dao of Creation
+                // sets its own summons
+                var kind = LegacySummons ? SummonRules.SummonKind.None : KindOf(e);
+                if (kind == SummonRules.SummonKind.Doc) return;
+                if (kind != SummonRules.SummonKind.None && monstData != null)
+                {
+                    ApplySummon(e, monstData, kind);
+                    e.data.hp = e.data.maxHP.value;
+                    return;
+                }
                 var gameLvl = GameHelper.GetGameLevel().Parse<int>();
                 var atk = monstData.attack.baseValue;
                 var def = monstData.defense.baseValue;

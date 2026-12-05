@@ -24,7 +24,7 @@ namespace MOD_nE7UL2.Helper
         {
             "Nullify", "EvadeChance", "EvadeChanceMax", "BlockChanceMax", "BlockDmg", "SCritChance", "SCritChanceMax",
             "SCritDamage", "StealHp", "StealMp", "StealSp", "Manashield", "SkillCD", "ItemCD", "MinDamage", "SkillDamage",
-            "RHp", "RMp", "RSp", "RDp", "SummonPower",
+            "RHp", "RMp", "RSp", "RDp", "SummonPower", "CultivateSpeed",
         };
 
         /// <summary>Units of the stats: "count" (nullify: the first N hits do no damage), "percent" (points of %),
@@ -36,7 +36,7 @@ namespace MOD_nE7UL2.Helper
             ["EvadeChance"] = "percent", ["EvadeChanceMax"] = "percent", ["BlockChanceMax"] = "percent",
             ["SCritChance"] = "percent", ["SCritChanceMax"] = "percent", ["SCritDamage"] = "multiplier",
             ["StealHp"] = "percent", ["StealMp"] = "percent", ["StealSp"] = "percent",
-            ["SkillCD"] = "percent", ["ItemCD"] = "percent", ["SkillDamage"] = "percent", ["SummonPower"] = "percent",
+            ["SkillCD"] = "percent", ["ItemCD"] = "percent", ["SkillDamage"] = "percent", ["SummonPower"] = "percent", ["CultivateSpeed"] = "percent",
             ["BlockDmg"] = "flat", ["Manashield"] = "flat", ["MinDamage"] = "flat",
             ["RHp"] = "flat", ["RMp"] = "flat", ["RSp"] = "flat", ["RDp"] = "flat",
         };
@@ -47,7 +47,7 @@ namespace MOD_nE7UL2.Helper
             ["EvadeChance"] = 40, ["EvadeChanceMax"] = 40, ["BlockChanceMax"] = 50,
             ["SCritChance"] = 30, ["SCritChanceMax"] = 30,
             ["StealHp"] = 30, ["StealMp"] = 30, ["StealSp"] = 30,
-            ["SkillCD"] = 50, ["ItemCD"] = 50,
+            ["SkillCD"] = 50, ["ItemCD"] = 50, ["CultivateSpeed"] = 100,
         };
 
         private class Source

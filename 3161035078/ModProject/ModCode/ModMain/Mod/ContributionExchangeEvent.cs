@@ -143,7 +143,8 @@ namespace MOD_nE7UL2.Mod
         {
             if (spiritStones == 0)
                 return 0;
-            return Math.Max(1, spiritStones / CurMonthRatio);
+            // A Sect Master: more contribution for the same goods
+            return Math.Max(1, (int)(spiritStones / Math.Max(1, CurMonthRatio * MOD_nE7UL2.Story.StoryEffects.ExchangeFactor())));
         }
     }
 }

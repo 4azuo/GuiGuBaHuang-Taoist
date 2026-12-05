@@ -23,7 +23,28 @@ namespace MOD_nE7UL2.Story
 
         public override bool CanOpen(StoryState s) => Player.GetGradeLvl() >= 5 && PlayerTown() != null;
 
-        public override void OnCast(StoryState s) => U(s, "J")?.SetUnitPos(Player.GetUnitPos());
+        public override void OnCast(StoryState s)
+        {
+            U(s, "J")?.SetUnitPos(Player.GetUnitPos());
+            // where he lives (J1: the player comes to teach him there)
+            if (PlayerTown() != null) s.Roles["T"] = PlayerTown().buildData.id;
+        }
+
+        public const int VISIT_MONTHS = 12;
+
+        /// <summary>A lesson of J1 needs the player in his town (or anywhere when he has no town) within a year of its time;
+        /// missed, he runs away and the hunters (J3) come earlier. True when the lesson can be given now.</summary>
+        private bool Visit(StoryState s)
+        {
+            var due = "due_" + s.Step;
+            if (!s.Has(due)) s.Set(due, Now + 1);
+            var there = !s.Roles.TryGetValue("T", out var home) || PlayerTown()?.buildData.id == home;
+            if (there) return true;
+            if (Now + 1 - s.Flag(due) < VISIT_MONTHS) { Wait(s, 1); return false; }
+            s.Set("ran_away");
+            Tell(s, "J1_ran", null, _ => Act(s, 3, 1));
+            return false;
+        }
 
         /// <summary>% of the town's budget burned when the black fire is left to burn out (J2).</summary>
         public const int BURN_SHARE = 10;
@@ -55,9 +76,11 @@ namespace MOD_nE7UL2.Story
                 case 101:
                 case 102:
                 case 103:
+                    if (!Visit(s)) return;
                     U(s, "J")?.SetUnitPos(Player.GetUnitPos());
                     var n = s.Step;
-                    Say(s, "J", $"J1_{n}", new[] { "J1_o1", "J1_o2", "J1_o3" }, i =>
+                    // the options of each moment (script): mercy, strength, freedom
+                    Say(s, "J", $"J1_{n}", new[] { $"J1_{n}_o1", $"J1_{n}_o2", $"J1_{n}_o3" }, i =>
                     {
                         Count(s, i == 0 ? "mercy" : i == 1 ? "strength" : "freedom");
                         AddIntim(s, "J", 100);
@@ -70,16 +93,16 @@ namespace MOD_nE7UL2.Story
                     var opts = Inn ? new[] { "J2_1_o1", "J2_1_o2", "J2_1_o3", "J2_1_inn" } : new[] { "J2_1_o1", "J2_1_o2", "J2_1_o3" };
                     Tell(s, "J2_1", opts, i =>
                     {
-                        if (i == 0) { if (!Require(s, TakeItem(x => x.IsPill() != null, 1), "no_pill", null)) return; s.Set("suppressed"); Act(s, 3, 12); }
+                        if (i == 0) { if (!Require(s, TakeItem(x => x.IsPill() != null, 1), "no_pill", null)) return; s.Set("suppressed"); Voices(s); }
                         else if (i == 1) Spar(s, U(s, "J"), "J2_fight");
-                        else if (i == 3) { s.Set("inn"); Act(s, 3, 12); }
+                        else if (i == 3) { s.Set("inn"); Voices(s); }
                         else
                         {
                             // the black fire burns out on its own: the market of the town pays for it (a tenth of its budget)
                             Count(s, "strength");
                             var town = PlayerTown();
                             if (town != null) MapBuildPropertyEvent.AddBuildProperty(town, -MapBuildPropertyEvent.GetBuildProperty(town) * BURN_SHARE / 100);
-                            Act(s, 3, 12);
+                            Voices(s);
                         }
                     });
                     break;
@@ -131,7 +154,23 @@ namespace MOD_nE7UL2.Story
                 case "J0_save": if (won) Next(s); else Close(s, "lost"); break;
                 // the hunters lost: they withdraw to come back stronger (the boy stays hidden meanwhile)
                 case "J3_hunters": if (won) Next(s); else Wait(s, 6); break;
-                case "J2_fight": Count(s, "mercy"); Act(s, 3, 12); break;
+                case "J2_fight": Count(s, "mercy"); Voices(s); break;
+                case "J5_master":
+                case "J5_duel":
+                    // what he wanted to be, then the ending
+                    Say(s, "J", "J5_2", null, _ => J5Ending(s, tag, won));
+                    break;
+                default: Next(s); break;
+            }
+        }
+
+        /// <summary>After the mark woke (J2): "I heard voices. They knew my name. They knew yours." Then the hunters.</summary>
+        private void Voices(StoryState s) => Say(s, "J", "J2_3", null, _ => Act(s, 3, 12));
+
+        private void J5Ending(StoryState s, string tag, bool won)
+        {
+            switch (tag)
+            {
                 case "J5_master":
                 case "J5_duel":
                     if (s.Has("demon") && !(tag == "J5_duel" && won))

@@ -253,7 +253,63 @@ namespace MOD_nE7UL2.Story
             }
         }
 
+        /// <summary>The heirs the storylines prefer (FamilyEvent.Heirs: first): A Li (E Successor), {K2} (H Lineage), Xiao
+        /// Ye (J Righteous).</summary>
+        public static List<WorldUnitBase> PreferredHeirs()
+        {
+            var rs = new List<WorldUnitBase>();
+            if (Instance == null) return rs;
+            void Add(string line, string ending, string role)
+            {
+                var st = Instance.State(line);
+                if (st.Ending == ending && StoryLine.U(st, role) is WorldUnitBase u && !u.isDie) rs.Add(u);
+            }
+            Add("E", "E_Successor", "Y");
+            Add("H", "H_Lineage", "K2");
+            Add("J", "J_Righteous", "J");
+            return rs;
+        }
+
+        // ------------------------------------------------------------------ hostile towns (B Fallen Town)
+
+        public const float HOSTILE_GUARD_CHANCE = 40f;
+        private int _hostileMonth = -1;
+
+        /// <summary>The town fallen to the Red Lotus (B Fallen Town): its guards attack the player who opens it (40 %, once
+        /// a month at most).</summary>
+        [ModLib.Attributes.EventCondition(IsInGame = ModLib.Enum.HandleEnum.True, IsInBattle = ModLib.Enum.HandleEnum.False)]
+        public override void OnOpenUIEnd(OpenUIEnd e)
+        {
+            base.OnOpenUIEnd(e);
+            if (e.uiType.uiName != UIType.Town.uiName || NoBattles) return;
+            var town = g.world.playerUnit?.GetMapBuild<MapBuildTown>();
+            if (!StoryEffects.HostileTown(town) || _hostileMonth == GameHelper.GetGameTotalMonth()) return;
+            if (CommonTool.Random(0f, 100f) >= HOSTILE_GUARD_CHANCE) return;
+            var guard = MapBuildPropertyEvent.GetTownGuardians(town).FirstOrDefault(x => x != null && !x.isDie && !x.IsPlayer());
+            if (guard == null) return;
+            _hostileMonth = GameHelper.GetGameTotalMonth();
+            TaoistLogEvent.Log("log_story_hostile_town", town.name);
+            g.ui.CloseUI(UIType.Town);
+            g.world.battle.IntoBattle(guard, MapBuildPropertyEvent.CATCH_SNEAKY_DUNGEON_ID, battleData: new WorldBattleData { npcUnit = guard });
+        }
+
         // ------------------------------------------------------------------ battles
+
+        /// <summary>A town war of the player: Murong Ge of the Rivals ending (line D) joins the enemy side.</summary>
+        public override void OnBattleStart(ETypeData e)
+        {
+            base.OnBattleStart(e);
+            try
+            {
+                if (MapBuildBattleEvent.JoinBattleFlg != GameHelper.GetGameTotalMonth() || MapBuildBattleEvent.BuildBaseA == null) return;
+                if (g.world.battle.data?.dungeonBaseItem?.id != MapBuildBattleEvent.TOWN_WAR_DUNGEON_BASE_ID) return;
+                var rival = LineD_SwornBrothers.RivalOfTownWars();
+                if (rival == null) return;
+                BattleEvent.NPCJoin(UnitType.Monst, rival);
+                TaoistLogEvent.Log("log_story_rival_war", rival.GetName());
+            }
+            catch (Exception ex) { DebugHelper.WriteLine($"StoryEvent.OnBattleStart: {ex.Message}"); }
+        }
 
         public override void OnBattleEndHandler(BattleEndHandler e)
         {

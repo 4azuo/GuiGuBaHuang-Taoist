@@ -2078,5 +2078,295 @@
 		"id": "-1000006458",
 		"key": "monst_trait_Frost",
 		"en|ch|tc|kr": "寒霜"
+	},
+	{
+		"id": "-1000006460",
+		"key": "ach_title",
+		"en|ch|tc|kr": "実績"
+	},
+	{
+		"id": "-1000006467",
+		"key": "statsrc_achieve",
+		"en|ch|tc|kr": "実績"
+	},
+	{
+		"id": "-1000006461",
+		"key": "ach_button",
+		"en|ch|tc|kr": "実績：{0}個オン（-{1} P）"
+	},
+	{
+		"id": "-1000006462",
+		"key": "ach_cost",
+		"en|ch|tc|kr": "オンの実績のコスト：-{0} P"
+	},
+	{
+		"id": "-1000006463",
+		"key": "ach_tier_name",
+		"en|ch|tc|kr": "{0}・第{1}段"
+	},
+	{
+		"id": "-1000006464",
+		"key": "ach_tier_cond",
+		"en|ch|tc|kr": "難易度{1}以上、S&Mスコア{2} P以上のセーブで「{0}」を達成する。"
+	},
+	{
+		"id": "-1000006465",
+		"key": "ach_resist",
+		"en|ch|tc|kr": "{0}耐性 +{1} %"
+	},
+	{
+		"id": "-1000006466",
+		"key": "ach_stat_grade",
+		"en|ch|tc|kr": "{0} +{1} x 境界"
+	},
+	{
+		"id": "-1000006468",
+		"key": "log_achievements",
+		"en|ch|tc|kr": "前世の実績{0}個がこの生に効果を持つ（S&Mスコア -{1} P）。"
+	},
+	{
+		"id": "-1000006469",
+		"key": "log_story_disciples",
+		"en|ch|tc|kr": "{0}が宗門の弟子{1}人を送ってきた。あなたの仲間になる。"
+	},
+	{
+		"id": "-1000006470",
+		"key": "log_story_hostile_town",
+		"en|ch|tc|kr": "{0}の守衛は町を陥落させたのが誰か覚えている。あなたに襲いかかる。"
+	},
+	{
+		"id": "-1000006471",
+		"key": "log_story_spread",
+		"en|ch|tc|kr": "紅蓮が広がる：{0}が彼女の支配下に落ちた（税率二倍）。"
+	},
+	{
+		"id": "-1000006472",
+		"key": "log_story_ruled",
+		"en|ch|tc|kr": "あなたは紅蓮の名のもとに{0}を治める。"
+	},
+	{
+		"id": "-1000006473",
+		"key": "log_story_oxfist",
+		"en|ch|tc|kr": "彼は自分の「牛拳」をあなたに遺した：{0}。"
+	},
+	{
+		"id": "-1000006474",
+		"key": "log_story_rival_war",
+		"en|ch|tc|kr": "宿敵{0}がこの城戦の敵側に加わった。"
+	},
+	{
+		"id": "-1000006475",
+		"key": "log_story_missed",
+		"en|ch|tc|kr": "物語「{0}」：あなたは来なかった。その時はあなた抜きで過ぎた。"
+	},
+	{
+		"id": "-1000006476",
+		"key": "log_story_disciple_uncle",
+		"en|ch|tc|kr": "{1}の弟子{0}があなたを「師叔」と呼ぶ。"
+	},
+	{
+		"id": "-1000006477",
+		"key": "log_story_poisoned",
+		"en|ch|tc|kr": "物語「{0}」：霊石には毒があった。健康とHPが半分になる。"
+	},
+	{
+		"id": "-1000006478",
+		"key": "ach_group_story",
+		"en|ch|tc|kr": "Taoist - 物語"
+	},
+	{
+		"id": "-1000006479",
+		"key": "ach_group_path",
+		"en|ch|tc|kr": "Taoist - 道程"
+	},
+	{
+		"id": "-1000006480",
+		"key": "ach_own_story_first_n",
+		"en|ch|tc|kr": "むかしむかし"
+	},
+	{
+		"id": "-1000006481",
+		"key": "ach_own_story_first_c",
+		"en|ch|tc|kr": "物語を一つ終える（結末不問）。"
+	},
+	{
+		"id": "-1000006482",
+		"key": "ach_own_story_line_n",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000006483",
+		"key": "ach_own_story_line_c",
+		"en|ch|tc|kr": "物語「{0}」を終える（結末不問）。"
+	},
+	{
+		"id": "-1000006484",
+		"key": "ach_own_story_all_n",
+		"en|ch|tc|kr": "すべての物語"
+	},
+	{
+		"id": "-1000006485",
+		"key": "ach_own_story_all_c",
+		"en|ch|tc|kr": "一つのセーブで全物語を終える（Q と R は Dao of Creation 使用時のみ）。"
+	},
+	{
+		"id": "-1000006486",
+		"key": "ach_own_best_n",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000006487",
+		"key": "ach_own_best_c",
+		"en|ch|tc|kr": "「{1}」の結末「{0}」に到達する。"
+	},
+	{
+		"id": "-1000006488",
+		"key": "ach_own_endings_n",
+		"en|ch|tc|kr": "結末 {0}"
+	},
+	{
+		"id": "-1000006489",
+		"key": "ach_own_endings_c",
+		"en|ch|tc|kr": "一つのセーブで物語の結末に {0} 回到達する。"
+	},
+	{
+		"id": "-1000006490",
+		"key": "ach_own_craft_n",
+		"en|ch|tc|kr": "{0}の宗師"
+	},
+	{
+		"id": "-1000006491",
+		"key": "ach_own_craft_c",
+		"en|ch|tc|kr": "技芸{0}の第 {1} 位に達する。"
+	},
+	{
+		"id": "-1000006492",
+		"key": "ach_own_grand_artisan_n",
+		"en|ch|tc|kr": "百芸通"
+	},
+	{
+		"id": "-1000006493",
+		"key": "ach_own_grand_artisan_c",
+		"en|ch|tc|kr": "すべての技芸で最高位に達する。"
+	},
+	{
+		"id": "-1000006494",
+		"key": "ach_own_estate_first_n",
+		"en|ch|tc|kr": "わが家"
+	},
+	{
+		"id": "-1000006495",
+		"key": "ach_own_estate_first_c",
+		"en|ch|tc|kr": "町に家を一軒持つ。"
+	},
+	{
+		"id": "-1000006496",
+		"key": "ach_own_estate_manor_n",
+		"en|ch|tc|kr": "荘園の主"
+	},
+	{
+		"id": "-1000006497",
+		"key": "ach_own_estate_manor_c",
+		"en|ch|tc|kr": "最高段階の家を持つ。"
+	},
+	{
+		"id": "-1000006498",
+		"key": "ach_own_estate_three_n",
+		"en|ch|tc|kr": "三つの邸宅"
+	},
+	{
+		"id": "-1000006499",
+		"key": "ach_own_estate_three_c",
+		"en|ch|tc|kr": "家を 3 軒持つ。"
+	},
+	{
+		"id": "-1000006500",
+		"key": "ach_own_town_master_n",
+		"en|ch|tc|kr": "城主"
+	},
+	{
+		"id": "-1000006501",
+		"key": "ach_own_town_master_c",
+		"en|ch|tc|kr": "町の城主になる。"
+	},
+	{
+		"id": "-1000006502",
+		"key": "ach_own_town_masters3_n",
+		"en|ch|tc|kr": "三城の主"
+	},
+	{
+		"id": "-1000006503",
+		"key": "ach_own_town_masters3_c",
+		"en|ch|tc|kr": "同時に 3 つの町の城主になる。"
+	},
+	{
+		"id": "-1000006504",
+		"key": "ach_own_merit_first_n",
+		"en|ch|tc|kr": "ひとつの善行"
+	},
+	{
+		"id": "-1000006505",
+		"key": "ach_own_merit_first_c",
+		"en|ch|tc|kr": "功徳の第一段階に達する。"
+	},
+	{
+		"id": "-1000006506",
+		"key": "ach_own_merit_max_n",
+		"en|ch|tc|kr": "功徳無量"
+	},
+	{
+		"id": "-1000006507",
+		"key": "ach_own_merit_max_c",
+		"en|ch|tc|kr": "功徳の最高段階に達する。"
+	},
+	{
+		"id": "-1000006508",
+		"key": "ach_own_constitution_n",
+		"en|ch|tc|kr": "覚醒の身"
+	},
+	{
+		"id": "-1000006509",
+		"key": "ach_own_constitution_c",
+		"en|ch|tc|kr": "特殊体質を一つ覚醒する。"
+	},
+	{
+		"id": "-1000006510",
+		"key": "ach_own_constitutions_all_n",
+		"en|ch|tc|kr": "万道の体"
+	},
+	{
+		"id": "-1000006511",
+		"key": "ach_own_constitutions_all_c",
+		"en|ch|tc|kr": "すべての特殊体質を覚醒する。"
+	},
+	{
+		"id": "-1000006512",
+		"key": "ach_own_family_gen3_n",
+		"en|ch|tc|kr": "三代目"
+	},
+	{
+		"id": "-1000006513",
+		"key": "ach_own_family_gen3_c",
+		"en|ch|tc|kr": "子孫として 3 代目まで続ける。"
+	},
+	{
+		"id": "-1000006514",
+		"key": "ach_own_family_gen5_n",
+		"en|ch|tc|kr": "千秋の家"
+	},
+	{
+		"id": "-1000006515",
+		"key": "ach_own_family_gen5_c",
+		"en|ch|tc|kr": "子孫として 5 代目まで続ける。"
+	},
+	{
+		"id": "-1000006516",
+		"key": "ach_own_team5_n",
+		"en|ch|tc|kr": "同行者"
+	},
+	{
+		"id": "-1000006517",
+		"key": "ach_own_team5_c",
+		"en|ch|tc|kr": "仲間を 5 人持つ。"
 	}
 ]

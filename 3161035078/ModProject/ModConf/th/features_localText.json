@@ -2078,5 +2078,295 @@
 		"id": "-1000006458",
 		"key": "monst_trait_Frost",
 		"en|ch|tc|kr": "น้ำค้างแข็ง"
+	},
+	{
+		"id": "-1000006460",
+		"key": "ach_title",
+		"en|ch|tc|kr": "ความสำเร็จ"
+	},
+	{
+		"id": "-1000006467",
+		"key": "statsrc_achieve",
+		"en|ch|tc|kr": "ความสำเร็จ"
+	},
+	{
+		"id": "-1000006461",
+		"key": "ach_button",
+		"en|ch|tc|kr": "ความสำเร็จ: เปิด {0} (-{1} P)"
+	},
+	{
+		"id": "-1000006462",
+		"key": "ach_cost",
+		"en|ch|tc|kr": "ค่าใช้จ่ายของที่เปิด: -{0} P"
+	},
+	{
+		"id": "-1000006463",
+		"key": "ach_tier_name",
+		"en|ch|tc|kr": "{0} · ขั้น {1}"
+	},
+	{
+		"id": "-1000006464",
+		"key": "ach_tier_cond",
+		"en|ch|tc|kr": "ทำ \"{0}\" ให้สำเร็จในเซฟที่ความยาก {1} ขึ้นไป และคะแนน S&M อย่างน้อย {2} P"
+	},
+	{
+		"id": "-1000006465",
+		"key": "ach_resist",
+		"en|ch|tc|kr": "ต้านทาน{0} +{1} %"
+	},
+	{
+		"id": "-1000006466",
+		"key": "ach_stat_grade",
+		"en|ch|tc|kr": "{0} +{1} x ขอบเขต"
+	},
+	{
+		"id": "-1000006468",
+		"key": "log_achievements",
+		"en|ch|tc|kr": "ความสำเร็จ {0} รายการจากเกมก่อนมีผลในชาตินี้ (คะแนน S&M -{1} P)"
+	},
+	{
+		"id": "-1000006469",
+		"key": "log_story_disciples",
+		"en|ch|tc|kr": "{0} ส่งศิษย์สำนัก {1} คนมาให้ท่าน พวกเขาเข้าร่วมทีมของท่าน"
+	},
+	{
+		"id": "-1000006470",
+		"key": "log_story_hostile_town",
+		"en|ch|tc|kr": "ทหารรักษาเมือง {0} จำได้ว่าใครทำให้เมืองล่มสลาย พวกเขาโจมตีท่าน"
+	},
+	{
+		"id": "-1000006471",
+		"key": "log_story_spread",
+		"en|ch|tc|kr": "บัวแดงแผ่ขยาย: {0} ตกอยู่ใต้การปกครองของนาง (ภาษีเพิ่มเป็นสองเท่า)"
+	},
+	{
+		"id": "-1000006472",
+		"key": "log_story_ruled",
+		"en|ch|tc|kr": "ท่านปกครอง {0} ในนามของบัวแดง"
+	},
+	{
+		"id": "-1000006473",
+		"key": "log_story_oxfist",
+		"en|ch|tc|kr": "เขาทิ้ง \"หมัดวัว\" ไว้ให้ท่าน: {0}"
+	},
+	{
+		"id": "-1000006474",
+		"key": "log_story_rival_war",
+		"en|ch|tc|kr": "{0} คู่ปรับของท่าน เข้าร่วมฝ่ายศัตรูในสงครามเมืองนี้"
+	},
+	{
+		"id": "-1000006475",
+		"key": "log_story_missed",
+		"en|ch|tc|kr": "เรื่องราว \"{0}\": ท่านไม่ได้มา ช่วงเวลานั้นผ่านไปโดยไม่มีท่าน"
+	},
+	{
+		"id": "-1000006476",
+		"key": "log_story_disciple_uncle",
+		"en|ch|tc|kr": "{0} ศิษย์ของ {1} เรียกท่านว่า \"อาจารย์อา\""
+	},
+	{
+		"id": "-1000006477",
+		"key": "log_story_poisoned",
+		"en|ch|tc|kr": "เรื่องราว \"{0}\": ศิลาวิญญาณมีพิษ ท่านเสียสุขภาพและพลังชีวิตไปครึ่งหนึ่ง"
+	},
+	{
+		"id": "-1000006478",
+		"key": "ach_group_story",
+		"en|ch|tc|kr": "Taoist - เรื่องราว"
+	},
+	{
+		"id": "-1000006479",
+		"key": "ach_group_path",
+		"en|ch|tc|kr": "Taoist - เส้นทาง"
+	},
+	{
+		"id": "-1000006480",
+		"key": "ach_own_story_first_n",
+		"en|ch|tc|kr": "กาลครั้งหนึ่ง"
+	},
+	{
+		"id": "-1000006481",
+		"key": "ach_own_story_first_c",
+		"en|ch|tc|kr": "จบเรื่องราวหนึ่งเรื่อง (ตอนจบใดก็ได้)"
+	},
+	{
+		"id": "-1000006482",
+		"key": "ach_own_story_line_n",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000006483",
+		"key": "ach_own_story_line_c",
+		"en|ch|tc|kr": "จบเรื่องราว \"{0}\" (ตอนจบใดก็ได้)"
+	},
+	{
+		"id": "-1000006484",
+		"key": "ach_own_story_all_n",
+		"en|ch|tc|kr": "ทุกเรื่องเล่าจบลง"
+	},
+	{
+		"id": "-1000006485",
+		"key": "ach_own_story_all_c",
+		"en|ch|tc|kr": "จบทุกเรื่องราวในเซฟเดียว (Q และ R นับเฉพาะเมื่อใช้ Dao of Creation)"
+	},
+	{
+		"id": "-1000006486",
+		"key": "ach_own_best_n",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000006487",
+		"key": "ach_own_best_c",
+		"en|ch|tc|kr": "ไปถึงตอนจบ \"{0}\" ของ \"{1}\""
+	},
+	{
+		"id": "-1000006488",
+		"key": "ach_own_endings_n",
+		"en|ch|tc|kr": "{0} ตอนจบ"
+	},
+	{
+		"id": "-1000006489",
+		"key": "ach_own_endings_c",
+		"en|ch|tc|kr": "ไปถึงตอนจบของเรื่องราว {0} ครั้งในเซฟเดียว"
+	},
+	{
+		"id": "-1000006490",
+		"key": "ach_own_craft_n",
+		"en|ch|tc|kr": "ปรมาจารย์{0}"
+	},
+	{
+		"id": "-1000006491",
+		"key": "ach_own_craft_c",
+		"en|ch|tc|kr": "ไปถึงขั้น {1} ของวิชา {0}"
+	},
+	{
+		"id": "-1000006492",
+		"key": "ach_own_grand_artisan_n",
+		"en|ch|tc|kr": "ร้อยวิชา"
+	},
+	{
+		"id": "-1000006493",
+		"key": "ach_own_grand_artisan_c",
+		"en|ch|tc|kr": "ไปถึงขั้นสูงสุดของทุกวิชา"
+	},
+	{
+		"id": "-1000006494",
+		"key": "ach_own_estate_first_n",
+		"en|ch|tc|kr": "หลังคาของตนเอง"
+	},
+	{
+		"id": "-1000006495",
+		"key": "ach_own_estate_first_c",
+		"en|ch|tc|kr": "มีบ้านในเมืองหนึ่งหลัง"
+	},
+	{
+		"id": "-1000006496",
+		"key": "ach_own_estate_manor_n",
+		"en|ch|tc|kr": "เจ้าของคฤหาสน์"
+	},
+	{
+		"id": "-1000006497",
+		"key": "ach_own_estate_manor_c",
+		"en|ch|tc|kr": "มีบ้านระดับสูงสุด"
+	},
+	{
+		"id": "-1000006498",
+		"key": "ach_own_estate_three_n",
+		"en|ch|tc|kr": "บ้านสามหลัง"
+	},
+	{
+		"id": "-1000006499",
+		"key": "ach_own_estate_three_c",
+		"en|ch|tc|kr": "มีบ้าน 3 หลัง"
+	},
+	{
+		"id": "-1000006500",
+		"key": "ach_own_town_master_n",
+		"en|ch|tc|kr": "เจ้าเมือง"
+	},
+	{
+		"id": "-1000006501",
+		"key": "ach_own_town_master_c",
+		"en|ch|tc|kr": "เป็นเจ้าเมืองของเมืองหนึ่ง"
+	},
+	{
+		"id": "-1000006502",
+		"key": "ach_own_town_masters3_n",
+		"en|ch|tc|kr": "เจ้าสามเมือง"
+	},
+	{
+		"id": "-1000006503",
+		"key": "ach_own_town_masters3_c",
+		"en|ch|tc|kr": "เป็นเจ้าเมือง 3 เมืองพร้อมกัน"
+	},
+	{
+		"id": "-1000006504",
+		"key": "ach_own_merit_first_n",
+		"en|ch|tc|kr": "ความดีหนึ่งครั้ง"
+	},
+	{
+		"id": "-1000006505",
+		"key": "ach_own_merit_first_c",
+		"en|ch|tc|kr": "ไปถึงระดับบุญแรก"
+	},
+	{
+		"id": "-1000006506",
+		"key": "ach_own_merit_max_n",
+		"en|ch|tc|kr": "บุญไร้ขอบเขต"
+	},
+	{
+		"id": "-1000006507",
+		"key": "ach_own_merit_max_c",
+		"en|ch|tc|kr": "ไปถึงระดับบุญสูงสุด"
+	},
+	{
+		"id": "-1000006508",
+		"key": "ach_own_constitution_n",
+		"en|ch|tc|kr": "กายที่ตื่นรู้"
+	},
+	{
+		"id": "-1000006509",
+		"key": "ach_own_constitution_c",
+		"en|ch|tc|kr": "ปลุกกายพิเศษหนึ่งชนิด"
+	},
+	{
+		"id": "-1000006510",
+		"key": "ach_own_constitutions_all_n",
+		"en|ch|tc|kr": "กายหมื่นวิถี"
+	},
+	{
+		"id": "-1000006511",
+		"key": "ach_own_constitutions_all_c",
+		"en|ch|tc|kr": "ปลุกกายพิเศษทุกชนิด"
+	},
+	{
+		"id": "-1000006512",
+		"key": "ach_own_family_gen3_n",
+		"en|ch|tc|kr": "รุ่นที่สาม"
+	},
+	{
+		"id": "-1000006513",
+		"key": "ach_own_family_gen3_c",
+		"en|ch|tc|kr": "เล่นต่อเป็นทายาทจนถึงรุ่นที่ 3"
+	},
+	{
+		"id": "-1000006514",
+		"key": "ach_own_family_gen5_n",
+		"en|ch|tc|kr": "ตระกูลพันปี"
+	},
+	{
+		"id": "-1000006515",
+		"key": "ach_own_family_gen5_c",
+		"en|ch|tc|kr": "เล่นต่อเป็นทายาทจนถึงรุ่นที่ 5"
+	},
+	{
+		"id": "-1000006516",
+		"key": "ach_own_team5_n",
+		"en|ch|tc|kr": "สหายร่วมทาง"
+	},
+	{
+		"id": "-1000006517",
+		"key": "ach_own_team5_c",
+		"en|ch|tc|kr": "มีสมาชิกในทีม 5 คน"
 	}
 ]

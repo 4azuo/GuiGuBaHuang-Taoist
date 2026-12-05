@@ -560,667 +560,667 @@
 		"en|ch|tc|kr": "Schließen"
 	},
 	{
-		"id": "-1000015220",
+		"id": "-1000021019",
 		"key": "elder_hunt_fight",
 		"en|ch|tc|kr": "Kämpfen"
 	},
 	{
-		"id": "-1000015230",
+		"id": "-1000021027",
 		"key": "elder_dismiss",
 		"en|ch|tc|kr": "Entlassen"
 	},
 	{
-		"id": "-1000015201",
+		"id": "-1000021000",
 		"key": "elder_err_dead",
 		"en|ch|tc|kr": "{0} kann nicht dienen: kein Clan mehr zu beschützen."
 	},
 	{
-		"id": "-1000015202",
+		"id": "-1000021001",
 		"key": "elder_err_kin",
 		"en|ch|tc|kr": "{0} ist mit dem Clan verwandt: ein Ältester ist ein Außenstehender ohne Blutsbande."
 	},
 	{
-		"id": "-1000015203",
+		"id": "-1000021002",
 		"key": "elder_err_grade",
 		"en|ch|tc|kr": "{0} ist nicht stark genug: ein Ältester dieser Gegend braucht ein höheres Reich."
 	},
 	{
-		"id": "-1000015204",
+		"id": "-1000021003",
 		"key": "elder_err_busy",
 		"en|ch|tc|kr": "{0} beschützt bereits einen Clan."
 	},
 	{
-		"id": "-1000015205",
+		"id": "-1000021004",
 		"key": "elder_err_head",
 		"en|ch|tc|kr": "{0} führt einen Clan dieser Stadt."
 	},
 	{
-		"id": "-1000015206",
+		"id": "-1000021005",
 		"key": "elder_err_hunted",
 		"en|ch|tc|kr": "{0} hat den Clan verraten: er wird gejagt, nicht eingeladen."
 	},
 	{
-		"id": "-1000015207",
+		"id": "-1000021006",
 		"key": "elder_err_full",
 		"en|ch|tc|kr": "{1} hat so viele Älteste, wie sein Haus versorgen kann: ein größeres Haus versorgt mehr."
 	},
 	{
-		"id": "-1000015208",
+		"id": "-1000021007",
 		"key": "elder_err_asked",
 		"en|ch|tc|kr": "{0} hat dieses Jahr schon geantwortet."
 	},
 	{
-		"id": "-1000015209",
+		"id": "-1000021008",
 		"key": "elder_refused",
 		"en|ch|tc|kr": "{0} lehnt ab, {1} zu beschützen. Frag nächstes Jahr wieder: mehr Vertrautheit, mehr Ruhm oder ein größeres Haus helfen."
 	},
 	{
-		"id": "-1000015210",
+		"id": "-1000021009",
 		"key": "elder_accepted",
 		"en|ch|tc|kr": "{0} nimmt an: ab jetzt ein Ältester, der {1} beschützt."
 	},
 	{
-		"id": "-1000015211",
+		"id": "-1000021010",
 		"key": "elder_council_ask",
 		"en|ch|tc|kr": "{0}: {1} hält einen Kriegsrat gegen {2}. Als einer seiner Ältesten hast du eine Stimme (das Oberhaupt hat {3}). Krieg?"
 	},
 	{
-		"id": "-1000015212",
+		"id": "-1000021011",
 		"key": "elder_vote_yes",
 		"en|ch|tc|kr": "Für den Krieg"
 	},
 	{
-		"id": "-1000015213",
+		"id": "-1000021012",
 		"key": "elder_vote_no",
 		"en|ch|tc|kr": "Gegen den Krieg"
 	},
 	{
-		"id": "-1000015214",
+		"id": "-1000021013",
 		"key": "elder_deserted",
 		"en|ch|tc|kr": "Du hast dich aus dem Krieg von {0} herausgehalten, dem Clan, den zu beschützen du geschworen hast. Jetzt bist du ein Deserteur: seine Jäger werden dich holen."
 	},
 	{
-		"id": "-1000015215",
+		"id": "-1000021014",
 		"key": "elder_invited",
 		"en|ch|tc|kr": "{0} von {1} vertraut dir: man bittet dich, Schutzältester des Clans zu werden. Sold {2:#,##0} Geistersteine im Monat und jährlich {3} Monate mehr als Opfergabe. Du hast nichts in ihren Angelegenheiten zu sagen, aber eine Stimme über ihre Kriege (das Oberhaupt hat {4}); wer aus einem Krieg des Clans flieht, wird als Deserteur gejagt."
 	},
 	{
-		"id": "-1000015216",
+		"id": "-1000021015",
 		"key": "elder_accept",
 		"en|ch|tc|kr": "Annehmen"
 	},
 	{
-		"id": "-1000015217",
+		"id": "-1000021016",
 		"key": "elder_decline",
 		"en|ch|tc|kr": "Ablehnen"
 	},
 	{
-		"id": "-1000015218",
+		"id": "-1000021017",
 		"key": "elder_joined",
 		"en|ch|tc|kr": "Du bist jetzt Schutzältester von {0} (Sold {1:#,##0} im Monat)."
 	},
 	{
-		"id": "-1000015221",
+		"id": "-1000021020",
 		"key": "elder_hunt_pay",
 		"en|ch|tc|kr": "{0:#,##0} Geistersteine zahlen und die Sache beilegen"
 	},
 	{
-		"id": "-1000015224",
+		"id": "-1000021022",
 		"key": "elder_hunt_lost",
 		"en|ch|tc|kr": "Der Jäger von {0} hat dich besiegt: die Jagd geht weiter."
 	},
 	{
-		"id": "-1000015225",
+		"id": "-1000021023",
 		"key": "elder_title",
 		"en|ch|tc|kr": "{0} von {1} - Älteste"
 	},
 	{
-		"id": "-1000015226",
+		"id": "-1000021024",
 		"key": "elder_rules",
 		"en|ch|tc|kr": "Älteste beschützen den Clan: Außenstehende ohne Verwandtschaft, hier ab Reich {0}. Sie haben in seinen Angelegenheiten nichts zu sagen; sie stimmen über seine Kriege ab (du hast {1} Stimmen) und kämpfen darin. Monatlich bezahlt, eine Opfergabe im Jahr; unbezahlt verlieren sie Treue, ein untreuer Ältester kann aus einem Krieg fliehen."
 	},
 	{
-		"id": "-1000015227",
+		"id": "-1000021025",
 		"key": "elder_current",
 		"en|ch|tc|kr": "Älteste: {0} / {1}"
 	},
 	{
-		"id": "-1000015228",
+		"id": "-1000021026",
 		"key": "elder_none",
 		"en|ch|tc|kr": "Noch beschützt kein Ältester den Clan."
 	},
 	{
-		"id": "-1000015231",
+		"id": "-1000021028",
 		"key": "elder_candidates",
 		"en|ch|tc|kr": "Kultivierende der Gegend, die dienen könnten (Reich {0} oder höher)"
 	},
 	{
-		"id": "-1000015232",
+		"id": "-1000021029",
 		"key": "elder_no_candidate",
 		"en|ch|tc|kr": "Kein Kultivierender der Gegend könnte jetzt dienen."
 	},
 	{
-		"id": "-1000015234",
+		"id": "-1000021030",
 		"key": "elder_invite",
 		"en|ch|tc|kr": "Einladen"
 	},
 	{
-		"id": "-1000015235",
+		"id": "-1000021031",
 		"key": "elder_hint",
 		"en|ch|tc|kr": "Wer abgelehnt hat, kann erst nach einem Jahr wieder gefragt werden. Vertrautheit, Ruhm und ein größeres Haus helfen."
 	},
 	{
-		"id": "-1000015236",
+		"id": "-1000021032",
 		"key": "elder_council_title",
 		"en|ch|tc|kr": "{1} - Kriegsrat von {0}"
 	},
 	{
-		"id": "-1000015237",
+		"id": "-1000021033",
 		"key": "elder_council_rules",
 		"en|ch|tc|kr": "Ein Krieg wird vom Rat erklärt: du hast {0} Stimmen, jeder deiner {1} Ältesten eine; mehr als die Hälfte der {2} Stimmen ist nötig. Älteste mit geringer Treue können aus dem Krieg fliehen."
 	},
 	{
-		"id": "-1000015238",
+		"id": "-1000021034",
 		"key": "elder_council_none",
 		"en|ch|tc|kr": "Kein Clan der Stadt ist deinem feindlich gesinnt."
 	},
 	{
-		"id": "-1000015239",
+		"id": "-1000021035",
 		"key": "elder_council_line",
 		"en|ch|tc|kr": "{0}: Beziehung {1}, {2} Mitglied(er), {3} Älteste(r), Sieg {4}%"
 	},
 	{
-		"id": "-1000015240",
+		"id": "-1000021036",
 		"key": "elder_declare",
 		"en|ch|tc|kr": "Krieg erklären"
 	},
 	{
-		"id": "-1000015241",
+		"id": "-1000021037",
 		"key": "elder_ballot_head",
 		"en|ch|tc|kr": "Krieg von {0} gegen {1}: der Rat stimmt ab."
 	},
 	{
-		"id": "-1000015242",
+		"id": "-1000021038",
 		"key": "elder_ballot_line_head",
 		"en|ch|tc|kr": "Oberhaupt {0} ({1} Stimmen): {2}"
 	},
 	{
-		"id": "-1000015243",
+		"id": "-1000021039",
 		"key": "elder_ballot_line",
 		"en|ch|tc|kr": "Ältester {0} ({1} Stimme): {2}"
 	},
 	{
-		"id": "-1000015244",
+		"id": "-1000021040",
 		"key": "elder_ballot_for",
 		"en|ch|tc|kr": "dafür"
 	},
 	{
-		"id": "-1000015245",
+		"id": "-1000021041",
 		"key": "elder_ballot_against",
 		"en|ch|tc|kr": "dagegen"
 	},
 	{
-		"id": "-1000015246",
+		"id": "-1000021042",
 		"key": "elder_ballot_passed",
 		"en|ch|tc|kr": "{0} von {1} Stimmen dafür: der Krieg ist erklärt."
 	},
 	{
-		"id": "-1000015247",
+		"id": "-1000021043",
 		"key": "elder_ballot_failed",
 		"en|ch|tc|kr": "{0} von {1} Stimmen dafür: der Krieg ist abgelehnt."
 	},
 	{
-		"id": "-1000015248",
+		"id": "-1000021044",
 		"key": "elder_to_war",
 		"en|ch|tc|kr": "In den Krieg"
 	},
 	{
-		"id": "-1000015249",
+		"id": "-1000021045",
 		"key": "elder_button",
 		"en|ch|tc|kr": "Älteste ({0}/{1})"
 	},
 	{
-		"id": "-1000015250",
+		"id": "-1000021046",
 		"key": "elder_council_button",
 		"en|ch|tc|kr": "Kriegsrat"
 	},
 	{
-		"id": "-1000015251",
+		"id": "-1000021047",
 		"key": "elder_post",
 		"en|ch|tc|kr": "Du beschützt {0} als Ältester: {1:#,##0} Geistersteine im Monat."
 	},
 	{
-		"id": "-1000015252",
+		"id": "-1000021048",
 		"key": "elder_resign",
 		"en|ch|tc|kr": "Zurücktreten"
 	},
 	{
-		"id": "-1000015253",
+		"id": "-1000021049",
 		"key": "elder_resign_confirm",
 		"en|ch|tc|kr": "Deinen Posten als Ältester von {0} in Frieden aufgeben?"
 	},
 	{
-		"id": "-1000015255",
+		"id": "-1000021050",
 		"key": "log_clan_elder_join",
 		"en|ch|tc|kr": "{0}: {1} wurde Ältester von {2}."
 	},
 	{
-		"id": "-1000015256",
+		"id": "-1000021051",
 		"key": "log_clan_elder_fled",
 		"en|ch|tc|kr": "{0}: Ältester {1} floh aus dem Krieg von {2}; der Clan jagt den Deserteur."
 	},
 	{
-		"id": "-1000015257",
+		"id": "-1000021052",
 		"key": "log_clan_elder_voted_down",
 		"en|ch|tc|kr": "{0}: die Ältesten von {1} lehnten einen Krieg gegen {2} ab."
 	},
 	{
-		"id": "-1000015258",
+		"id": "-1000021053",
 		"key": "log_clan_elder_clan_gone",
 		"en|ch|tc|kr": "{0}: {1} ist kein Ältester mehr: {2} existiert nicht mehr."
 	},
 	{
-		"id": "-1000015259",
+		"id": "-1000021054",
 		"key": "log_clan_elder_left_unpaid",
 		"en|ch|tc|kr": "{0}: Ältester {1} hat {2} verlassen, unbezahlt."
 	},
 	{
-		"id": "-1000015260",
+		"id": "-1000021055",
 		"key": "log_clan_elder_dismissed",
 		"en|ch|tc|kr": "{0}: Ältester {1} wurde von {2} entlassen."
 	},
 	{
-		"id": "-1000015261",
+		"id": "-1000021056",
 		"key": "log_clan_elder_resigned",
 		"en|ch|tc|kr": "{0}: {1} trat als Ältester von {2} zurück."
 	},
 	{
-		"id": "-1000015262",
+		"id": "-1000021057",
 		"key": "log_clan_elder_offering",
 		"en|ch|tc|kr": "{0}: {1} erhielt die jährliche Opfergabe von {2}: {3:#,##0} Geistersteine."
 	},
 	{
-		"id": "-1000015263",
+		"id": "-1000021058",
 		"key": "log_clan_elder_hunted_down",
 		"en|ch|tc|kr": "{0}: der Deserteur {1} wurde von {3} von {2} zur Strecke gebracht."
 	},
 	{
-		"id": "-1000015264",
+		"id": "-1000021059",
 		"key": "log_clan_elder_hunt_over",
 		"en|ch|tc|kr": "{0}: {2} gab die Jagd auf {1} auf."
 	},
 	{
-		"id": "-1000015265",
+		"id": "-1000021060",
 		"key": "log_clan_elder_hunt_paid",
 		"en|ch|tc|kr": "{0}: du hast {1} {2:#,##0} Geistersteine gezahlt; die Jagd ist vorbei."
 	},
 	{
-		"id": "-1000015266",
+		"id": "-1000021061",
 		"key": "log_clan_succession",
 		"en|ch|tc|kr": "{0}: {1} wurde Familienoberhaupt: {2} lebt weiter."
 	},
 	{
-		"id": "-1000015267",
+		"id": "-1000021062",
 		"key": "clan_succession_player",
 		"en|ch|tc|kr": "Das Oberhaupt deiner Familie ist gestorben: die {0} gehört jetzt dir, und du führst {1}. Seine Beziehungen zu den anderen Clans, seine Ältesten und seine Fehden gehören dir auch."
 	},
 	{
-		"id": "-1000015268",
+		"id": "-1000021063",
 		"key": "clan_inherit_head",
 		"en|ch|tc|kr": "{0}: als nächstes Familienoberhaupt führt {1} den Clan weiter; die Familie bleibt bei ihm."
 	},
 	{
-		"id": "-1000015269",
+		"id": "-1000021064",
 		"key": "clan_inherit_member",
 		"en|ch|tc|kr": "{0}: {1} ist das nächste Familienoberhaupt und übernimmt die {3}; du bleibst ein Mitglied von {2}."
 	},
 	{
-		"id": "-1000015270",
+		"id": "-1000021065",
 		"key": "estate_ruin_label",
 		"en|ch|tc|kr": "Ruinen"
 	},
 	{
-		"id": "-1000015271",
+		"id": "-1000021066",
 		"key": "clan_ruin_info",
 		"en|ch|tc|kr": "Die Ruinen der {0} von {1}: der Clan fiel vor {2} Jahr(en), niemand blieb, ihn fortzuführen. Unkraut wächst in den Hallen; in {3} Monat(en) wird das Land in Parzellen für die Sterblichen aufgeteilt, wenn kein Clan es als Sitz übernimmt."
 	},
 	{
-		"id": "-1000015272",
+		"id": "-1000021067",
 		"key": "clan_ruin_buy_info",
 		"en|ch|tc|kr": "Für {0} Banknote(n) als deinen eigenen Sitz wiederherstellen (du hast {1})."
 	},
 	{
-		"id": "-1000015273",
+		"id": "-1000021068",
 		"key": "clan_ruin_buy",
 		"en|ch|tc|kr": "Wiederherstellen ({0} Banknoten)"
 	},
 	{
-		"id": "-1000015274",
+		"id": "-1000021069",
 		"key": "clan_ruin_bought",
 		"en|ch|tc|kr": "Die {0} gehört dir: wiederhergestellt, der Sitz deiner Familie."
 	},
 	{
-		"id": "-1000015275",
+		"id": "-1000021070",
 		"key": "log_clan_ruin_split",
 		"en|ch|tc|kr": "{0}: die Ruinen von {1} wurden in Parzellen für die Sterblichen aufgeteilt."
 	},
 	{
-		"id": "-1000015276",
+		"id": "-1000021071",
 		"key": "log_clan_ruin_taken",
 		"en|ch|tc|kr": "{0}: {1} nahm die Ruinen von {2} als Sitz ({3})."
 	},
 	{
-		"id": "-1000015277",
+		"id": "-1000021072",
 		"key": "elder_betray_ours",
 		"en|ch|tc|kr": "Mitten im Kampf wendet sich {0}, ein Ältester von {1}, gegen dich und kämpft für {2}!"
 	},
 	{
-		"id": "-1000015278",
+		"id": "-1000021073",
 		"key": "elder_betray_theirs",
 		"en|ch|tc|kr": "Mitten im Kampf wendet sich {0}, ein Ältester von {1}, gegen den eigenen Clan und kämpft für {2}!"
 	},
 	{
-		"id": "-1000015279",
+		"id": "-1000021074",
 		"key": "elder_betray_fight",
 		"en|ch|tc|kr": "Weiterkämpfen"
 	},
 	{
-		"id": "-1000015280",
+		"id": "-1000021075",
 		"key": "log_clan_elder_betrayed",
 		"en|ch|tc|kr": "{0}: Ältester {1} verriet {2} mitten im Krieg gegen {3}; der Clan jagt den Verräter."
 	},
 	{
-		"id": "-1000015281",
+		"id": "-1000021076",
 		"key": "log_clan_elder_turncoat",
 		"en|ch|tc|kr": "{0}: Der Überläufer {1} wird Ältester von {2}."
 	},
 	{
-		"id": "-1000015282",
+		"id": "-1000021077",
 		"key": "elder_turncoat_joined",
 		"en|ch|tc|kr": "{0}, der im Kampf zu dir übergelaufen ist, schützt deinen Clan nun als Ältester."
 	},
 	{
-		"id": "-1000015283",
+		"id": "-1000021078",
 		"key": "estate_row_who",
 		"en|ch|tc|kr": "Bewohner"
 	},
 	{
-		"id": "-1000015284",
+		"id": "-1000021079",
 		"key": "estate_row_district",
 		"en|ch|tc|kr": "Viertel"
 	},
 	{
-		"id": "-1000015285",
+		"id": "-1000021080",
 		"key": "estate_row_land",
 		"en|ch|tc|kr": "Bodenwert"
 	},
 	{
-		"id": "-1000015286",
+		"id": "-1000021081",
 		"key": "estate_row_house",
 		"en|ch|tc|kr": "Haus"
 	},
 	{
-		"id": "-1000015287",
+		"id": "-1000021082",
 		"key": "estate_row_price",
 		"en|ch|tc|kr": "Preis"
 	},
 	{
-		"id": "-1000015288",
+		"id": "-1000021083",
 		"key": "estate_row_have",
 		"en|ch|tc|kr": "Du hast"
 	},
 	{
-		"id": "-1000015289",
+		"id": "-1000021084",
 		"key": "estate_row_tax",
 		"en|ch|tc|kr": "Haussteuer"
 	},
 	{
-		"id": "-1000015290",
+		"id": "-1000021085",
 		"key": "estate_val_mortals",
 		"en|ch|tc|kr": "Sterbliche"
 	},
 	{
-		"id": "-1000015291",
+		"id": "-1000021086",
 		"key": "estate_val_shop",
 		"en|ch|tc|kr": "Ein Laden der Sterblichen (die belebte Straße bringt Handel)"
 	},
 	{
-		"id": "-1000015292",
+		"id": "-1000021087",
 		"key": "estate_val_free",
 		"en|ch|tc|kr": "Freies Land"
 	},
 	{
-		"id": "-1000015293",
+		"id": "-1000021088",
 		"key": "estate_val_owner",
 		"en|ch|tc|kr": "Der Kultivierende {0}"
 	},
 	{
-		"id": "-1000015294",
+		"id": "-1000021089",
 		"key": "estate_val_district",
 		"en|ch|tc|kr": "{0} · Wohlstand {1}"
 	},
 	{
-		"id": "-1000015295",
+		"id": "-1000021090",
 		"key": "estate_val_grade",
 		"en|ch|tc|kr": "{0} (braucht Stufe {1})"
 	},
 	{
-		"id": "-1000015296",
+		"id": "-1000021091",
 		"key": "estate_val_price",
 		"en|ch|tc|kr": "{0:#,##0} Geistbanknoten (= {1:#,##0} [icon:zm_lingshi])"
 	},
 	{
-		"id": "-1000015297",
+		"id": "-1000021092",
 		"key": "estate_val_notes",
 		"en|ch|tc|kr": "{0:#,##0} Geistbanknoten"
 	},
 	{
-		"id": "-1000015298",
+		"id": "-1000021093",
 		"key": "estate_val_tax",
 		"en|ch|tc|kr": "{0:#,##0}/Monat statt der Eintrittssteuer"
 	},
 	{
-		"id": "-1000015299",
+		"id": "-1000021094",
 		"key": "estate_val_tax_town",
 		"en|ch|tc|kr": "{0:#,##0}/Monat an die Stadt"
 	},
 	{
-		"id": "-1000015300",
+		"id": "-1000021095",
 		"key": "estate_val_hut",
 		"en|ch|tc|kr": "Eine Strohhütte (mit dem Land gebaut)"
 	},
 	{
-		"id": "-1000015301",
+		"id": "-1000021096",
 		"key": "estate_note_grow",
 		"en|ch|tc|kr": "Ein größeres Haus nimmt später die Parzellen ringsum ein: Sie werden mit dem Ausbau gekauft (freies Land oder Häuser der Sterblichen zum Bodenwert und dem halben Hauswert)."
 	},
 	{
-		"id": "-1000015302",
+		"id": "-1000021097",
 		"key": "estate_buy_plot",
 		"en|ch|tc|kr": "Diese Parzelle kaufen ({0:#,##0} Banknoten)"
 	},
 	{
-		"id": "-1000015303",
+		"id": "-1000021098",
 		"key": "clan_card_members",
 		"en|ch|tc|kr": "{0} Mitglied(er) · {1}"
 	},
 	{
-		"id": "-1000015304",
+		"id": "-1000021099",
 		"key": "clan_card_elders",
 		"en|ch|tc|kr": "Älteste: {0}"
 	},
 	{
-		"id": "-1000015305",
+		"id": "-1000021100",
 		"key": "clan_relations",
 		"en|ch|tc|kr": "Beziehungen der Clans"
 	},
 	{
-		"id": "-1000015306",
+		"id": "-1000021101",
 		"key": "elder_card_line",
 		"en|ch|tc|kr": "Stufe {0} · {1:#,##0}/Monat"
 	},
 	{
-		"id": "-1000015307",
+		"id": "-1000021102",
 		"key": "elder_card_loyalty",
 		"en|ch|tc|kr": "Loyalität {0}"
 	},
 	{
-		"id": "-1000015308",
+		"id": "-1000021103",
 		"key": "elder_card_cand",
 		"en|ch|tc|kr": "Stufe {0} · Nähe {1}"
 	},
 	{
-		"id": "-1000015309",
+		"id": "-1000021104",
 		"key": "elder_card_accept",
 		"en|ch|tc|kr": "{0:#,##0}/Monat · nimmt an: {1}%"
 	},
 	{
-		"id": "-1000015319",
+		"id": "-1000021114",
 		"key": "elder_hunt_no_money",
 		"en|ch|tc|kr": "Du hast nicht genug Geistersteine."
 	},
 	{
-		"id": "-1000015219",
+		"id": "-1000021018",
 		"key": "elder_hunt_ask",
 		"en|ch|tc|kr": "{0} von {1} versperren dir den Weg: \"Verräter! Der Clan vergibt nicht.\" (abgewehrte Angriffe: {2}, gefallene Jäger: {3})"
 	},
 	{
-		"id": "-1000015222",
+		"id": "-1000021021",
 		"key": "elder_hunt_won",
 		"en|ch|tc|kr": "Du hast die Jäger von {0} abgewehrt ({1} Angriffe abgewehrt, {2} Jäger gefallen). Sie werden wiederkommen, und zwar mehr."
 	},
 	{
-		"id": "-1000015310",
+		"id": "-1000021105",
 		"key": "log_clan_elder_hunter_fell",
 		"en|ch|tc|kr": "{0}: {1} von {2} fiel bei der Jagd auf den Verräter {3}; der Hass des Clans wächst."
 	},
 	{
-		"id": "-1000015311",
+		"id": "-1000021106",
 		"key": "log_clan_elder_pardoned",
 		"en|ch|tc|kr": "{0}: {1} begnadigt {2}; die Jagd ist vorbei."
 	},
 	{
-		"id": "-1000015312",
+		"id": "-1000021107",
 		"key": "elder_hunts_button",
 		"en|ch|tc|kr": "Gejagte Verräter ({0})"
 	},
 	{
-		"id": "-1000015313",
+		"id": "-1000021108",
 		"key": "elder_hunts_title",
 		"en|ch|tc|kr": "Von den Clans von {0} gejagte Verräter"
 	},
 	{
-		"id": "-1000015315",
+		"id": "-1000021110",
 		"key": "elder_hunts_none",
 		"en|ch|tc|kr": "Kein Clan dieser Stadt jagt jemanden."
 	},
 	{
-		"id": "-1000015316",
+		"id": "-1000021111",
 		"key": "elder_hunts_by",
 		"en|ch|tc|kr": "Gejagt von {0}"
 	},
 	{
-		"id": "-1000015318",
+		"id": "-1000021113",
 		"key": "elder_hunt_pardon",
 		"en|ch|tc|kr": "Begnadigen"
 	},
 	{
-		"id": "-1000015314",
+		"id": "-1000021109",
 		"key": "elder_hunts_rules",
 		"en|ch|tc|kr": "Ein Clan jagt einen Verräter (Deserteur, Überläufer), bis {0} Monate ohne getöteten Jäger vergehen. Ein Angriff braucht Jäger in der Nähe des Verräters, die ihn tot sehen wollen (keine Verwandten, keine Freunde). Jeder abgewehrte Angriff bringt mehr Jäger; jeder getötete Jäger lässt den Hass des Clans wachsen und die Jagd von vorn beginnen. Je länger der Verräter verborgen bleibt, desto schwerer wird die Jagd."
 	},
 	{
-		"id": "-1000015317",
+		"id": "-1000021112",
 		"key": "elder_hunts_line",
 		"en|ch|tc|kr": "{0} Monate, abgewehrt {1}, gefallen {2}, {3:0.0}%/Monat, {4} Jäger in der Nähe"
 	},
 	{
-		"id": "-1000015320",
+		"id": "-1000021115",
 		"key": "estate_row_district_fx",
 		"en|ch|tc|kr": "Bezirk"
 	},
 	{
-		"id": "-1000015321",
+		"id": "-1000021116",
 		"key": "estate_fx_M",
 		"en|ch|tc|kr": "+ Ladenmiete {0:0}% der Steuer · - Diebe {1:0.#}% im Monat (−{2:0.#}% der Steine)"
 	},
 	{
-		"id": "-1000015322",
+		"id": "-1000021117",
 		"key": "estate_fx_N",
 		"en|ch|tc|kr": "+ Ansehen {0} im Monat je Hausstufe, Geschenke {1:0.#}% im Monat · - ein Monat unbezahlt: −{2} Ansehen je Stufe"
 	},
 	{
-		"id": "-1000015323",
+		"id": "-1000021118",
 		"key": "estate_fx_R",
 		"en|ch|tc|kr": "+ Haushaltskosten −{0:0}%, Nachbarn {1:0.#}% im Monat (Laune, ein Kraut) · normale Steuer"
 	},
 	{
-		"id": "-1000015324",
+		"id": "-1000021119",
 		"key": "estate_fx_C",
 		"en|ch|tc|kr": "+ Handwerks-EP {0:0.#}% des Rangs im Monat je Stufe · - Brände {1:0.#}% im Monat (ein Raum −1 Stufe)"
 	},
 	{
-		"id": "-1000015325",
+		"id": "-1000021120",
 		"key": "estate_fx_O",
 		"en|ch|tc|kr": "+ am billigsten, Ruheraum +{0:0}% EP · - Überfälle {1:0.#}% im Monat (Kräuter des Gartens, −{2:0.#}% der Steine)"
 	},
 	{
-		"id": "-1000015326",
+		"id": "-1000021121",
 		"key": "log_estate_rent",
 		"en|ch|tc|kr": "{0}: Der Laden deines Hauses zahlte {1:#,##0} Geistessteine Miete."
 	},
 	{
-		"id": "-1000015327",
+		"id": "-1000021122",
 		"key": "log_estate_theft",
 		"en|ch|tc|kr": "{0}: Ein Dieb des Marktes nahm dir {1:#,##0} Geistessteine."
 	},
 	{
-		"id": "-1000015328",
+		"id": "-1000021123",
 		"key": "log_estate_noble_gift",
 		"en|ch|tc|kr": "{0}: Eine Adelsfamilie des Viertels schickte dir ein Geschenk: {1}."
 	},
 	{
-		"id": "-1000015329",
+		"id": "-1000021124",
 		"key": "log_estate_noble_shame",
 		"en|ch|tc|kr": "{0}: Das Adelsviertel spricht von deiner unbezahlten Steuer (Ansehen −{1})."
 	},
 	{
-		"id": "-1000015330",
+		"id": "-1000021125",
 		"key": "log_estate_neighbours",
 		"en|ch|tc|kr": "{0}: Die Nachbarn brachten eine Mahlzeit und {1}."
 	},
 	{
-		"id": "-1000015331",
+		"id": "-1000021126",
 		"key": "log_estate_fire",
 		"en|ch|tc|kr": "{0}: Ein Brand in den Werkstätten nebenan beschädigte deinen Raum {1} (−1 Stufe)."
 	},
 	{
-		"id": "-1000015332",
+		"id": "-1000021127",
 		"key": "log_estate_raid",
 		"en|ch|tc|kr": "{0}: Plünderer im Außenbezirk: {1:#,##0} Geistessteine und {2} Kräuter deines Gartens fort."
 	},
 	{
-		"id": "-1000015333",
+		"id": "-1000021128",
 		"key": "estate_building",
 		"en|ch|tc|kr": "Baue ein(e) {0}: noch {1} Monate"
 	},
 	{
-		"id": "-1000015334",
+		"id": "-1000021129",
 		"key": "estate_building_label",
 		"en|ch|tc|kr": "Im Bau · {0} Mon."
 	},
 	{
-		"id": "-1000015335",
+		"id": "-1000021130",
 		"key": "estate_row_building",
 		"en|ch|tc|kr": "Bau"
 	},
 	{
-		"id": "-1000015336",
+		"id": "-1000021131",
 		"key": "log_estate_building",
 		"en|ch|tc|kr": "{0}: Bau eines {1} begonnen ({2:#,##0} Geistessteine, {3} Monate)."
 	},
 	{
-		"id": "-1000015337",
+		"id": "-1000021132",
 		"key": "log_estate_built",
 		"en|ch|tc|kr": "{0}: Dein {1} ist fertig."
 	}

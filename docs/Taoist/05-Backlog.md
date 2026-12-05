@@ -3,16 +3,14 @@
 Open work collected from the TODO notes of the code (the notes were removed, this file replaces them) and from the
 features not finished yet. Remove an item once it is done.
 
-## From TODO notes
+## Game loader errors: 14 NullReferenceException of GGBH_MOD at every start per mod of Dao of Creation / Myriad Races
 
-### Market: anonymous listings (`RealMarketEvent3`)
+Checked again on 2026-12-04 (slot game log, Myriad Races installed too): **28** errors, 14 right after the DLLs of the
+mods before Taoist and 14 after Taoist's: one per DLL of Dao of Creation (3844723387, 14 DLLs) and of Myriad Races
+(3849553033, 14 DLLs), whose DLLs are never listed as loaded by MelonLoader (every other mod's are: "No Compatibility
+Layer for ..."); both have a `ModAssets` folder that Taoist and ModLib do not have. To fix in those two repositories
+(their export from the mod editor).
 
-Done (6.5.0, 6.6.0): `Veiled` = `IsHidden` (whatever the hidden NPC info), anonymous view, dramas without portraits,
-"Unknown cultivator" in the log, the 10 % fee shown in the register info, and the buyer gains no hatred / friendship
-toward a seller it does not know. Left: a step of TG-46 checking that relation (an anonymous deal, the buyer's
-intimacy toward the seller unchanged).
-
-## Game loader errors: 14 NullReferenceException of GGBH_MOD at every start (Dao of Creation)
 
 Every game start logs 14 `NullReferenceException` at `GGBH_MOD.ModMain.OnGameCMDMelonLoader` (the game's
 `Mods\GGBH_MOD.dll`). They are **not Taoist's**: they come between the mod 2989358025 and Taoist in the load order, one
@@ -39,29 +37,32 @@ with the DLLs in place, compare with ModLib's export).
     endings at the pavilion; L the lake's answers decide L3 / L4; J freedom asks in J4, Righteous joins the team, the
     black fire costs the town, the hunters come back; K the platform's words, the lie, Guided = lightning at 70 %,
     the reborn NPC; G Friend with 1 debt of life (design changed).
-  - A: the sect-master perk is a yearly pill; Blue Silk / the sword are flags only.
-  - B: the debt does not double in "Vanished Debtor"; the stolen ledger has no use; Merchant Prince has no market
-    discount; Fallen Town has no hostile guards; the siege is a single battle.
-  - C: C2 not aligned to the next spring; Master Alchemist gives a yearly pill (design: pills -30 %); the exam answer
-    "burn it through" when the pill turns black is debatable.
-  - D: "Ox Fist" is +10 fist basis; Rivals: Ge does not join the enemy of town wars. (Three Sworn: both join the team
-    and avenge the player with a bounty: done 6.6.0.)
-  - E: "visit A Li within a year" not enforced; Granny does not die sooner when A Li stays with her.
-  - F: Kneel: no towns ruled.
-  - G: the G5 lightning trial changes nothing; the lightning trials of G5 / K are beast battles (not `RealTrialEvent`);
-    Eternal Rival's duel every 10 years is a letter with exp.
-  - H: the son is an NPC cast (not a child born of her), the grandchild `{K3}` is not cast; Lineage is a flag (no
-    disciple relation).
-  - I: after the betrayal no "spare / end him" choice; the poisoned treasure has no weakness.
-  - J: the lessons cannot be missed (no "he runs away").
-  - L: L3 lost costs no exp; the copy is a foe of the player's grade (not the player's looks and arts); Scarred: a mood
-    loss every 20 years (design: L3 again).
-  - No "Stories" page in Taoist Settings (only the `NoStory` toggle); the story log uses the Taoist log.
+  - Done 2026-12-05 (6.6.0), every line on its script (`Storylines/`), one drama a step, the approved dialogue in 12
+    languages: A Blue Silk (story item), the sword into her bag, Sect Master hires 2 disciples (no yearly pill); B the
+    siege a real town war, the Red Ledger (story item: F gate easier), the debt doubles when vanished, Merchant Prince
+    -10 % prices in his town, Fallen Town's guards attack; C C2 on the next spring, the exam answers per script, Master
+    Alchemist -30 % pill prices; D "Ox Fist" a fist technique, Ge of Rivals joins the enemy of town wars; E the visits
+    of A Li (missed after 12 months, 3 missed: Lost Child), Granny's life shorter when A Li stays; F Kneel rules the
+    fallen towns, the Red Lotus Mirror; G the Pouch Token, the G5 trial a real trial of lightning, Eternal Rival a spar
+    every 10 years (a technique a win), Grave: his disciple calls the player "uncle"; H the son born at H2 and the
+    grandchild at H4 (born of her), the steps H1-H5 of the script, K3 hosts the feast; I "by force" in I0, the night
+    before the tomb, spare / end Gu, the poisoned treasure (half health and HP), Gu returns; J the lessons per moment,
+    missed visits: he runs away, "I heard voices", "I wanted to be like you"; K opens within 2 months of a
+    breakthrough or a trial of lightning, the Thunder Scar, {V2} = Su Wan, K4 a trial of lightning, the last words; L
+    opens after the first seclusion / time skip of 5+ years at a realm (or 1 % a month), the dreams of A / B / G / H,
+    the 3 regrets read from the endings reached, the ghosts named, the copy with the player's looks, stats and arts
+    (`WorldUnitData.SetModelData` on clones, the techniques studied and equipped), Scarred: the copy again every 20
+    years. Unit tests `StoryScriptTests`; TS-01..TS-12 to run again.
+  - **A line for realms 9-10** (asked 2026-12-05 by the user, to write later): L opens at 8 and the end of the game
+    has no story. To design: the script first (`Storylines/`, approved), then the code; ideas: the ascension of the
+    player (what the heavens ask), the remnants of lines K / L coming back, the people of every finished line at the
+    last tribulation.
+  - "Stories" window in Taoist Settings: done 2026-12-05 (`Story/StoryHistoryWindow.cs`: a page a line, its dialogue as a
+    chat, NPCs left in their colours, the player right, dated; checked by every TS-xx). Saves older than 6.6.0 have no
+    dialogue recorded.
 - Seclusion: the "Stop" button of the time skip and the coma instead of the exp loss are done (6.6.0); a manual
   seclusion from Taoist Settings was dropped (2026-12-04).
 - Time skip (measured, TX-09): the mods run every N months for N years (12 runs + 4 month runs of the game whatever the length): 1 year ~1.5 min, 10 years ~2.3 min; 100 years not measured (a run of the mods gets heavier with the months it stands for: 3.6 s for 1 month, 6.5 s for 10). The run end call of the game (`AddRunEndCall`) never came in tests: `WatchRun` goes on when `g.world.run.isRunning` turns false, 20 s after the save of the run, or after 2 min (a run stuck by an error of the game's AI).
-
-- A month run of the game during a time skip logged once `NullReferenceException at WorldUnitMgr.AddAreaUnit` (UpdateAreaUnits) after a "continue as a descendant" (heir removed with `DelUnitSecret`) and grown-up children (`npc.AddUnit`) in TX-08; the run went on. To check whether the removed heir stays in an area list.
 
 - Continue as a descendant **by switching the player unit** (instead of copying the heir onto the player, the current way). Possible with the game data, not done because of the risks:
   - the player unit is `g.data.world.playerUnitID` (`DataWorld.World`) and `g.world.playerUnit` (`WorldMgr`, settable), `WorldUnitMgr.InitPlayer()` builds the player; set both to the heir, save, then reload the save (many systems cache the player);
@@ -73,31 +74,16 @@ with the DLLs in place, compare with ModLib's export).
 
 - **Custom skills**: let the player create / edit skills.
 - **Clans: betrayal and trust (asked 2026-12-01, after the 6.5.0 hunts)**: today only elders betray (in the battle of a clan war) or desert (flee a war; the player: stay out of a war of the clan it guards); the player cannot betray its clan actively, a head never betrays or flees, and the only trust value is the elders' loyalty (0..100; members and the clan's view of the player: intimacy and the relation of the clans only). To discuss: the player betraying in a war battle (switch sides) or selling out its clan; a head who flees a lost war (the heir takes over, the clan hunts the head?); a trust score of the clan for its members and the player (what moves it, what it opens: votes, posts, the inheritance).
-- **LocalText ids of `estate_localText.json`**: the file ran past its block into the one of `mind_localText.json` (estate uses -1000011000..-1000015319, of them -1000015201..-1000015319 in the block of mind; mind -1000015000..-1000015070): no id is used twice today, but mind reaches estate's ids after 130 more texts. Move those estate rows to a free block (or give mind a new one) before mind grows that far.
 - **Demonic possession (đoạt xá)**: a demonic art to take over the body of another cultivator; usable by the player and by NPCs; can be discovered, then the whole world hunts the possessor (bounties in every town, sects and families hostile). Conditions to use it (art, realm, target weaker / dying, cost...) to be discussed. Technically close to "continue as a descendant" (`FamilyEvent.Inherit` copies the base properties of a unit onto the player).
 - **Hidden NPC info ([NpcConcealEvent](Features/NpcConcealEvent.md), design `09-NpcInfo-Concealment-Draft.md`): left**: the tooltips of the worn items masked line by line (now: no tooltip below I3 / D +6: the tooltip of the game opens on hover, not patched); the "public events" of the log at I2 (the game does not mark them: "with me" only below I3).
 - **Hidden NPC info: the names outside the NPC window and the lists (2026-12-02)**: the NPC window, the NPC lists (search, the player's cell, hire lists, bounty board, clan elders, spirit sense scan) and the market follow the hidden NPC info, but the real name of a stranger is still shown by the game and by other features of the mod: the name over a unit on the map and in battle, the dialogues of the game (`DramaTool` with the unit as speaker: its name in the title), the monthly log of the game and the Taoist log (`TaoistLogEvent`: every `log_*` text with a unit name, e.g. battles, bounties, clan, family), the dramas of the mod with a unit (`DramaHelper.OpenDrama1` with wunitLeft / wunitRight). To do: one helper (`NpcConcealEvent.NameOf`) for the texts the mod builds (log, dramas, messages); a Harmony postfix on the name of a map / battle unit (to find: the text of the unit's name above its model); the game's own dialogues and monthly log are written by the game (out of reach, or patched text by text). Test: an NPC not greeted, its name in a log line, a drama, on the map.
 - **Hidden item info (ItemConceal, surveyed 2026-12-02, feasible; off by default: an S&M toggle like `NoNpcConceal`; on hold: it touches many features, decide the scope before coding)**: every item is shown masked (name "???", no description / effects / value) until the player knows it. Hooks of the game: `UIPropInfo.UpdateUI` / `InitData` (the tooltip: `textName`, `textType`, `textGrade`, `ptextInfo`, `goEffectRoot`, `textSell` of `UIPropInfoBase`), `UIMartialPropInfo.UpdateUI` (technique books), `UIPropInfoHorse` / `UIPropInfoLotusSword` / `UIPropInfoSoulDevourSword` (special items), `UIIconPropItem.UpdateUI` (the icon of the bag / shops / rewards: dark picture, grade frame), the same postfix pattern as `NpcConcealPatches`; the tiers of the worn items of `NpcConceal.Worn` (kind / grade / full) reused. Known items: a set of item ids in the cache of the save (by id, not by `PropsData`: one copy known = all). Ways to know an item: use it once; appraise it (a bag option, spirit sense or spirit stones, chance by the item grade vs the realm); the crafts (alchemy knows the pills of its grade, refining the equipment, talisman art the talismans, geomancy the formation flags); items far below the realm known at once; buying it in a town market shows its kind and grade; grade 1 common items, quest / breakthrough / storyline items and the mod's own items always known. To decide: what the NPCs see (only the player's view is masked), the item names in the texts of dramas / logs / reward tips (the game writes the name into the text: masked only where the mod builds the text), the mod's own lists (RealMarket, auction, contribution exchange, estate) masked through one helper.
 
-## NewGame+ (asked 2026-12-03, to do later)
+## Achievements (done 2026-12-05, 6.6.0: [AchievementEvent](Features/AchievementEvent.md), ModLib AchievementHelper)
 
-Points earned by a finished life (realm reached, S&M score, years, merit / karma, Taoist paths) are spent at the next
-character creation on things that carry over. Rule: everything matters but none makes the character strong at once:
-it saves time or opens choices, never adds raw power, and each pick costs more the more of it is taken.
-
-- **Memory of the world**: towns / sects of the map revealed, the places of the mine veins and herb valleys of the
-  first year, the names of a few NPCs (greeted: hidden NPC info).
-- **Insight of a past life**: one known technique starts as a remnant (grade 1, a level of comprehension), a Taoist
-  path (body, artisan, spirit sense, Dao heart) starts with a share of its exp (e.g. 10 %, capped at level 1).
-- **Heirloom**: one item put in a "past-life chest" before the end comes back sealed; it opens at the realm it was made
-  for (no early power).
-- **Karma / merit residue**: a fraction of the last merit level (a good start with the righteous, or a mark the
-  righteous towns remember: bounties early).
-- **Bonds**: an old friend's descendant or disciple recognises the reborn soul (intimacy start); an old enemy's clan
-  too (a hunt early).
-- **Destiny slot**: one more destiny to pick at creation, of a pool restricted by the points.
-- Costs grow with each pick of the same kind; the total is capped by the S&M score of the new game (harder settings
-  allow more carry-over). A NewGame+ flag in the score records.
+- Custom achievements of Taoist of their own: done 2026-12-05 (`Helper/TaoistOwnAchievements.cs`: storylines,
+  crafts, estates, town masters, merit, constitutions, family, team; `Features/AchievementEvent.md`). Left: the
+  game's achievements read by reflection (TG-112 prints the members found: check them after a game update).
 
 ## Karma and bounties: ideas not done (2026-12-03, after the 6.5.3 karma rework)
 
@@ -194,19 +180,14 @@ Body refining, merit, Artisan Dao, Dao heart and spirit sense are done (`BodyCul
   would remove it); the extra save folders left in a slot by interrupted character creations are not cleaned.
 
 
-## Release CI (2026-11-19)
-
-- **Manual install path**: the release notes say to copy `Mod_xxx` into `<game>\ModExportData\`.
-  Not checked in the game yet: unsubscribe (or rename the Workshop folders), copy both zips' folders there, run
-  `GuiGuBaHuang-ModLib/scripts/game/run-game.ps1 -UntilModLoaded -StopGame` and look for `加载模组：...ModExportData...` in the log.
-
 ## Balance pass 6.3 (2026-11-26): open points
 
 - High realms last long (accepted by the user on 2026-11-26: realms 9-10 stay as they are): TB-19 (two NPCs of a realm, real hits, guard cap 80 %) gives about 12 hits to kill at realms
   1-3, 30-50 at realms 5-8 and about 165 at realms 9-10 (a hit 0.6 % of the max HP; at realm 10 half the hits are the
   minimum damage). The guard cap is not the cause there: the basis defense and the HP of realms 9-10 are. To decide:
   lower the basis defense (`BASIS_ON_DEF`) or the HP growth of the high realms, then measure again with TB-19.
-- TB-19 sees few hits between the two NPCs in 20 s (1-11): their AI also targets the player and the first opponent.
-  More reliable numbers: a longer fight, or the player and the opponent out of the room.
-- TG-91: the MP cost of the skills of the NPCs reads 0 (their `skillLeft` is empty out of a battle): the column
-  "skill MP" of balance-*.csv is not measured.
+- TB-19: fixed 2026-12-05, a pair fights until 20 hits between them (at most 60 s): 20-67 hits a realm. It averages
+  both directions: a pair far apart (realm 9: DEF 27,259 against ATK 4,314) gives odd averages.
+- TG-91: "skill MP" reads 0 because the NPCs sampled hold techniques 4xxxx, the only ones the game gives no MP cost
+  (`BattleSkillValue` `&4xxxx_mpCost` all 0); ModLib `SkillHelper.GetSkillMpCost` reads a technique by its base id
+  since 2.4.0. To measure the column: sample NPCs with other techniques.

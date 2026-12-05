@@ -2032,52 +2032,52 @@
 	{
 		"id": -1000007406,
 		"key": "story_H0_1",
-		"en|ch|tc|kr": "Ein undichtes Dach, drei Tische und ein Kredithai an der Tür.\n{K}: „Iss zuerst, Kultivierender. Sorgen kommen danach. ...Außer du willst mir helfen, mich weniger zu sorgen? (der Kredit: {0:#,##0} [icon:zm_lingshi])“"
+		"en|ch|tc|kr": "Regen trommelt durch das Dach eines halbfertigen Gasthauses. Eine junge Witwe fängt ihn in Kochtöpfen auf.\n{K}: \"Wir haben noch nicht geöffnet. ...Ach, setz dich trotzdem, du tropfst mir auf den Boden.\"\nEin dicker Mann mit zwei Schlägern tritt die Tür auf. \"Zahltag, Mei Niang.\" (ihre Schuld: {0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": -1000007407,
 		"key": "story_H0_1_o1",
-		"en|ch|tc|kr": "Ihren Kredit zahlen"
+		"en|ch|tc|kr": "Ihre Schuld bezahlen"
 	},
 	{
 		"id": -1000007408,
 		"key": "story_H0_1_o2",
-		"en|ch|tc|kr": "Den Kredithai verjagen"
+		"en|ch|tc|kr": "Sie verjagen"
 	},
 	{
 		"id": -1000007409,
 		"key": "story_H0_1_o3",
-		"en|ch|tc|kr": "Essen und gehen"
+		"en|ch|tc|kr": "Die Suppe austrinken und gehen"
 	},
 	{
 		"id": -1000007410,
 		"key": "story_H0_2",
-		"en|ch|tc|kr": "{K}: „Du bist ein seltsamer Mensch. Komm, wann du willst - hier gibt es immer eine Schale für dich.“"
+		"en|ch|tc|kr": "{K}: \"Ich nenne es das Gasthaus am Wegesrand. Großer Name, kleines Gasthaus. Deine Schale ist umsonst - für immer. Keine Widerrede.\""
 	},
 	{
 		"id": -1000007411,
 		"key": "story_H0_small",
-		"en|ch|tc|kr": "Du gehst. Ein Jahr später öffnet das Gasthaus trotzdem - kleiner, aber warm.\n{K}: „Oh, der, der aß und davonlief! Setz dich. Diesmal zahlst du.“"
+		"en|ch|tc|kr": "Du gehst. Ein Jahr später öffnet das Gasthaus trotzdem - kleiner, und ohne freie Schale für dich.\n{K}: \"Ach, der, der aß und davonlief. Setz dich. Diesmal zahlst du.\""
 	},
 	{
 		"id": -1000007412,
 		"key": "story_H1_1",
-		"en|ch|tc|kr": "Das Gasthaus ist voller Laternen. {K} heiratet {R}, einen Karawanenwächter mit gütigen Augen.\n{K}: „Du bist gekommen! Hier - trink, trink. (ein Geschenk: {0:#,##0} [icon:zm_lingshi])“"
+		"en|ch|tc|kr": "Ein rotes Papier an der Tür: \"Geschlossen wegen Hochzeit - Freunde willkommen.\"\n{K}: \"Er bewacht Karawanen. Riecht nach Pferden. Lacht zu laut. Ich mag ihn.\" (ein Geschenk: {0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": -1000007413,
 		"key": "story_H1_1_o1",
-		"en|ch|tc|kr": "Ein Hochzeitsgeschenk geben"
+		"en|ch|tc|kr": "Ein Geschenk"
 	},
 	{
 		"id": -1000007414,
 		"key": "story_H1_1_o2",
-		"en|ch|tc|kr": "Einen Trinkspruch ausbringen"
+		"en|ch|tc|kr": "Ein Trinkspruch"
 	},
 	{
 		"id": -1000007415,
 		"key": "story_H2_1",
-		"en|ch|tc|kr": "Rauch über {T}. Das Gasthaus von {K} brennt; die Banditen lachen auf der Straße. (Wiederaufbau: {0:#,##0} [icon:zm_lingshi])"
+		"en|ch|tc|kr": "Das Gasthaus ist eine schwarze Hülle. {K} sitzt auf den Stufen, einen schlafenden Jungen im Arm.\n{K}: \"Banditen. Sie wollten die Geldkiste. Mein Mann... er stand im Weg.\" (Wiederaufbau: {0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": -1000007416,
@@ -2092,27 +2092,27 @@
 	{
 		"id": -1000007418,
 		"key": "story_H2_1_o3",
-		"en|ch|tc|kr": "Sie trösten und weiterziehen"
+		"en|ch|tc|kr": "Eine Weile bei ihr sitzen, dann gehen"
 	},
 	{
 		"id": -1000007419,
 		"key": "story_H2_saved",
-		"en|ch|tc|kr": "Neue Balken, das alte Schild.\n{K}: „Du Sturkopf. Dieses Gasthaus gehört jetzt halb dir, weißt du.“"
+		"en|ch|tc|kr": "Ein neues Dach, ein neues Schild. Der Junge rennt zwischen den Tischen.\n{K}: \"Sag deinem Onkel Hallo, Kleiner.\""
 	},
 	{
 		"id": -1000007420,
 		"key": "story_H2_ashes",
-		"en|ch|tc|kr": "Nur Asche und ein geschwärztes Schild.\n{K}: „Es ist nur Holz. ...Es war nur Holz.“"
+		"en|ch|tc|kr": "Nur Asche und ein geschwärztes Schild. Sie zieht fort; alle zehn Jahre findet dich ein Brief.\n{K}: \"Es ist nur Holz. ...Es war nur Holz.\""
 	},
 	{
 		"id": -1000007421,
 		"key": "story_H3_1",
-		"en|ch|tc|kr": "Ein großer Junge mit den Augen seiner Mutter versperrt dir den Weg.\n{K2}: „Mutter sagt, du bist ein Kultivierender. Lehre mich. Ich will nicht mein ganzes Leben Wein einschenken.“"
+		"en|ch|tc|kr": "{K2}, jetzt sechzehn, versperrt dir an der Tür den Weg.\n{K2}: \"Lehr mich. Ich habe jedes Kultivierungsbuch dieser Stadt gelesen. Zweimal.\""
 	},
 	{
 		"id": -1000007422,
 		"key": "story_H3_1_o1",
-		"en|ch|tc|kr": "Ihn als Schüler annehmen"
+		"en|ch|tc|kr": "Ihn als Schüler nehmen"
 	},
 	{
 		"id": -1000007423,
@@ -2127,7 +2127,7 @@
 	{
 		"id": -1000007425,
 		"key": "story_H4_1",
-		"en|ch|tc|kr": "{K} ist jetzt weißhaarig, in eine Decke gehüllt am Ofen.\n{K}: „Versprich mir, dass du weiter kommst. Jemand muss den angebrannten Reis essen.“"
+		"en|ch|tc|kr": "Ihre Hände zittern jetzt beim Einschenken. Hilfe lehnt sie immer noch ab.\n{K}: \"Sechzig Jahre, und du siehst immer noch aus wie zwanzig. Unverschämt.\""
 	},
 	{
 		"id": -1000007426,
@@ -2137,7 +2137,7 @@
 	{
 		"id": -1000007427,
 		"key": "story_H4_2",
-		"en|ch|tc|kr": "Sie schläft lächelnd ein und erwacht nicht mehr. Das Gasthaus schließt einen Tag; am nächsten Morgen brennt der Ofen wieder."
+		"en|ch|tc|kr": "Das letzte Mahl. Sie kocht alles, was du je bestellt hast, auf einmal.\n{K}: \"Komm weiter her. Auch wenn ich nicht mehr da bin. Gerade dann.\""
 	},
 	{
 		"id": -1000007428,
@@ -2147,7 +2147,7 @@
 	{
 		"id": -1000007429,
 		"key": "story_H5_1",
-		"en|ch|tc|kr": "Hundert Jahre seit dem undichten Dach. Das Gasthaus ist voll: {0} - die Menschen deines Lebens, oder ihre Geschichten, an einer langen Tafel."
+		"en|ch|tc|kr": "Das Festmahl. Alle aus deinem langen Leben, die noch leben, sitzen an der langen Tafel: {0}."
 	},
 	{
 		"id": -1000007430,
@@ -2232,12 +2232,12 @@
 	{
 		"id": -1000007446,
 		"key": "story_I0_1_o1",
-		"en|ch|tc|kr": "„Partner.“"
+		"en|ch|tc|kr": "\"Partner.\""
 	},
 	{
 		"id": -1000007447,
 		"key": "story_I0_1_o2",
-		"en|ch|tc|kr": "„Rivalen. Der Schnellere gewinnt.“"
+		"en|ch|tc|kr": "\"Ich gehe allein.\""
 	},
 	{
 		"id": -1000007448,
@@ -2247,7 +2247,7 @@
 	{
 		"id": -1000007449,
 		"key": "story_I1_1_o1",
-		"en|ch|tc|kr": "Mein Team mitnehmen"
+		"en|ch|tc|kr": "Zwei Teammitglieder mitbringen"
 	},
 	{
 		"id": -1000007450,
@@ -2262,7 +2262,7 @@
 	{
 		"id": -1000007452,
 		"key": "story_I2_1",
-		"en|ch|tc|kr": "Steinerne Hallen. Puppenwächter drehen gleichzeitig die Köpfe."
+		"en|ch|tc|kr": "Die Puppen. Bronzene Wächter erwachen, als das Siegel bricht."
 	},
 	{
 		"id": -1000007453,
@@ -2272,7 +2272,7 @@
 	{
 		"id": -1000007454,
 		"key": "story_I2_2",
-		"en|ch|tc|kr": "Drei Türen. Darüber gemeißelt: „Die Gierigen gehen links. Die Ängstlichen rechts. Wer sich selbst kennt, geht weiter.“"
+		"en|ch|tc|kr": "Drei Türen. Darüber eingemeißelt: \"Wasser fließt nach unten; der Weise blickte nach oben.\""
 	},
 	{
 		"id": -1000007455,
@@ -2292,12 +2292,12 @@
 	{
 		"id": -1000007458,
 		"key": "story_I2_3",
-		"en|ch|tc|kr": "Ein Waffenständer glänzt im Dunkeln - wunderschön, mit leichtem Giftgeruch."
+		"en|ch|tc|kr": "Der vergiftete Schatz. In einem Nebenraum glitzert ein Haufen Geistersteine. ({0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": -1000007459,
 		"key": "story_I2_3_o1",
-		"en|ch|tc|kr": "Eine Waffe nehmen"
+		"en|ch|tc|kr": "Nehmen"
 	},
 	{
 		"id": -1000007460,
@@ -2322,7 +2322,7 @@
 	{
 		"id": -1000007464,
 		"key": "story_I4_1",
-		"en|ch|tc|kr": "Die letzte Halle. Eine bleiche Gestalt auf einem Knochenthron öffnet die Augen.\nDer Grabherr, „Zehntausend Jahre. Nimmst du mein Erbe, befreist du mich - oder versiegelst du mich erneut?“"
+		"en|ch|tc|kr": "Ein Sarg aus grüner Jade. Eine müde Stimme von drinnen, \"Neuntausend Jahre. Wer klopft?\""
 	},
 	{
 		"id": -1000007465,
@@ -2332,12 +2332,12 @@
 	{
 		"id": -1000007466,
 		"key": "story_I4_1_o2",
-		"en|ch|tc|kr": "Seine Seele befreien"
+		"en|ch|tc|kr": "Ihn befreien"
 	},
 	{
 		"id": -1000007467,
 		"key": "story_I4_1_o3",
-		"en|ch|tc|kr": "Ihn erneut versiegeln"
+		"en|ch|tc|kr": "Ihn wieder versiegeln"
 	},
 	{
 		"id": -1000007468,
@@ -2347,12 +2347,12 @@
 	{
 		"id": -1000007469,
 		"key": "story_endI_FreedSoul",
-		"en|ch|tc|kr": "Die bleiche Gestalt lächelt und verblasst.\nDer Grabherr, „Danke. Ich werde es nicht vergessen. Einmal im Jahr, achte auf mein Geschenk.“"
+		"en|ch|tc|kr": "Der Jadedeckel gleitet auf. Ein alter Mann klettert heraus und blinzelt in den Himmel. Er wandert durch die Welt, ein neugieriger alter Mann - und einmal im Jahr findet dich ein Geschenk von ihm."
 	},
 	{
 		"id": -1000007470,
 		"key": "story_endI_Sealer",
-		"en|ch|tc|kr": "Das Siegel schließt sich mit einem Glockenklang. Die rechtschaffenen Sekten hören davon und verneigen sich auf den Straßen vor dir."
+		"en|ch|tc|kr": "Das Siegel schließt sich mit einem Klang wie eine Glocke, und die Welt vergisst den Azurweisen. Die rechtschaffenen Sekten hören davon und verneigen sich auf den Straßen vor dir."
 	},
 	{
 		"id": -1000007471,
@@ -2432,12 +2432,12 @@
 	{
 		"id": -1000007486,
 		"key": "story_J0_1_o1",
-		"en|ch|tc|kr": "Ihn retten"
+		"en|ch|tc|kr": "Die Hinrichtung verhindern"
 	},
 	{
 		"id": -1000007487,
 		"key": "story_J0_1_o2",
-		"en|ch|tc|kr": "Sein Leben kaufen"
+		"en|ch|tc|kr": "Ihn kaufen"
 	},
 	{
 		"id": -1000007488,
@@ -2632,12 +2632,12 @@
 	{
 		"id": -1000007526,
 		"key": "story_K0_1",
-		"en|ch|tc|kr": "Dein Durchbruch. Der Himmel reißt auf - und im Blitz flüstert eine Stimme, älter als die Berge, „Dreißigtausend Jahre... endlich jemand, der mich hört.“\nAls der Sturm vorbei ist, zieht sich eine Blitznarbe über deinen Arm."
+		"en|ch|tc|kr": "Der neunte Blitz hängt am Himmel und fällt nicht. Etwas blickt durch ihn herab.\nDie Stimme: \"Noch eine. Noch eine kleine Kerze, die zum Sturm hinaufklettert.\""
 	},
 	{
 		"id": -1000007527,
 		"key": "story_K1_1",
-		"en|ch|tc|kr": "Die Narbe zieht dich zu einem toten Gipfel. Eine zerbrochene Plattform, und Puppen aus Blitzen, die erwachen, als du sie betrittst."
+		"en|ch|tc|kr": "Die Narbe zieht nach dem fernen Norden. Eine steinerne Plattform, entzweigespalten, geschwärzt. Blitzpuppen erwachen."
 	},
 	{
 		"id": -1000007528,
@@ -2657,27 +2657,27 @@
 	{
 		"id": -1000007531,
 		"key": "story_K2_1_o2",
-		"en|ch|tc|kr": "Sie bezahlen"
+		"en|ch|tc|kr": "Verhandeln"
 	},
 	{
 		"id": -1000007532,
 		"key": "story_K3_1",
-		"en|ch|tc|kr": "Die Stimme spricht wieder, leiser, „Ich bin nicht am Himmel gescheitert. Ich habe sie verraten. Meine Dao-Gefährtin stand im Blitz hinter mir, und ich trat beiseite, um mich zu retten.“ Langes Schweigen. „Lass es mich noch einmal versuchen. Leih mir deinen Körper - oder steh nur da und sieh zu.“"
+		"en|ch|tc|kr": "In den Ruinen, ein zweiter Name unter seinem: Su Wan."
 	},
 	{
 		"id": -1000007533,
 		"key": "story_K3_1_o1",
-		"en|ch|tc|kr": "„Ich stehe und sehe zu.“"
+		"en|ch|tc|kr": "\"Ich stehe bei dir.\""
 	},
 	{
 		"id": -1000007534,
 		"key": "story_K3_1_o2",
-		"en|ch|tc|kr": "„Mein Körper gehört mir.“"
+		"en|ch|tc|kr": "\"Mein Körper gehört mir.\""
 	},
 	{
 		"id": -1000007535,
 		"key": "story_K4_1",
-		"en|ch|tc|kr": "Die zweite Trübsal. Neun Wolken, neun Farben von Blitzen - und in jedem die Stimme des Rests, „Jetzt. Hilf mir oder beende mich.“"
+		"en|ch|tc|kr": "Der Himmel über der Plattform wird weiß. Die zweite Trübsal - und die Stimme des Überrests in jedem Blitz.\nDie Stimme: \"Jetzt. Hilf mir, oder beende mich.\""
 	},
 	{
 		"id": -1000007536,
@@ -2697,27 +2697,27 @@
 	{
 		"id": -1000007539,
 		"key": "story_K4_1_o2",
-		"en|ch|tc|kr": "Ihn im Blitz vernichten"
+		"en|ch|tc|kr": "Seinen Überrest im Sturm bekämpfen"
 	},
 	{
 		"id": -1000007540,
 		"key": "story_K4_1_o3",
-		"en|ch|tc|kr": "Ihn wiedergeboren werden lassen"
+		"en|ch|tc|kr": "Ihn abweisen"
 	},
 	{
 		"id": -1000007541,
 		"key": "story_endK_Guided",
-		"en|ch|tc|kr": "Der Blitz biegt sich um dich wie Wasser. Als es endet, ist die Stimme fort - und dein nächster Durchbruch wird sein wie durch eine offene Tür zu gehen."
+		"en|ch|tc|kr": "Der Blitz biegt sich um dich wie Wasser. Als er endet, ist die Stimme fort - und dein nächster Durchbruch wird leichter (sein Blitz -30 %, einmal)."
 	},
 	{
 		"id": -1000007542,
 		"key": "story_endK_Devourer",
-		"en|ch|tc|kr": "Du zerreißt den Rest in seinem eigenen Blitz. Was von seiner Kraft bleibt, setzt sich knisternd in deinen Meridianen fest."
+		"en|ch|tc|kr": "Du zerreißt seinen Überrest in seinem eigenen Blitz. Was von seiner Macht bleibt, setzt sich knisternd in deinen Meridianen fest."
 	},
 	{
 		"id": -1000007543,
 		"key": "story_endK_SecondChance",
-		"en|ch|tc|kr": "Der Blitz faltet sich zu einem einzigen Funken und fällt wie ein Samen zur Erde. Irgendwo wird ein Kind mit sturmgrauen Augen geboren. Du lässt am Fuß des Berges eine Pille für es."
+		"en|ch|tc|kr": "Abgewiesen faltet sich der Blitz zu einem einzigen Funken und fällt wie ein Samen zur Erde. Irgendwo wird ein Kind mit sturmgrauen Augen geboren. Du lässt am Fuß des Berges eine Pille für es zurück."
 	},
 	{
 		"id": -1000007544,
@@ -2777,7 +2777,7 @@
 	{
 		"id": -1000007555,
 		"key": "story_L0_none",
-		"en|ch|tc|kr": "Gesichter, an die du dich kaum erinnerst"
+		"en|ch|tc|kr": "Gesichter, an die du dich kaum erinnerst, setzen sich und sagen nichts."
 	},
 	{
 		"id": -1000007556,
@@ -2802,27 +2802,27 @@
 	{
 		"id": -1000007560,
 		"key": "story_L1_o1",
-		"en|ch|tc|kr": "„Ja. Und ich trage es.“"
+		"en|ch|tc|kr": "\"Ich lag falsch.\""
 	},
 	{
 		"id": -1000007561,
 		"key": "story_L1_o2",
-		"en|ch|tc|kr": "„Nein. Es war der einzige Weg.“"
+		"en|ch|tc|kr": "\"Ich würde es wieder tun.\""
 	},
 	{
 		"id": -1000007562,
 		"key": "story_L2_1",
-		"en|ch|tc|kr": "Der See kocht. Heraus treten die Feinde, die du dir gemacht hast - graue Gestalten mit den Gesichtern jedes schiefgegangenen Endes."
+		"en|ch|tc|kr": "Der See füllt sich mit Gestalten: die Feinde, die deine Entscheidungen schufen - {0}."
 	},
 	{
 		"id": -1000007563,
 		"key": "story_L2_1_o1",
-		"en|ch|tc|kr": "Die Geister bekämpfen"
+		"en|ch|tc|kr": "Gegen ihre Schatten kämpfen"
 	},
 	{
 		"id": -1000007564,
 		"key": "story_L3_1",
-		"en|ch|tc|kr": "Die letzte Gestalt steigt aus dem Wasser: du. Dein Gesicht, dein Schwert, deine Techniken - und ein Lächeln, das du nie getragen hast."
+		"en|ch|tc|kr": "Dein Spiegelbild zieht dein Schwert. Deine Haltung, deine Technik, dein Atem."
 	},
 	{
 		"id": -1000007565,
@@ -2832,22 +2832,22 @@
 	{
 		"id": -1000007566,
 		"key": "story_L4_1",
-		"en|ch|tc|kr": "Die Kopie kniet im Wasser und verblasst.\nDer Dämon flüstert, „Ich bin jede Angst, die du nie angesehen hast. Nimm mich an, verleugne mich - oder werde ich.“"
+		"en|ch|tc|kr": "Der See wird still. Dein Spiegelbild kniet im Wasser - oder lacht, du kannst es nicht sagen.\nDein Spiegelbild: \"Also. Was bin ich für dich?\""
 	},
 	{
 		"id": -1000007567,
 		"key": "story_L4_1_o1",
-		"en|ch|tc|kr": "Ihn annehmen"
+		"en|ch|tc|kr": "\"Ein Teil von mir. Bleib still.\""
 	},
 	{
 		"id": -1000007568,
 		"key": "story_L4_1_o2",
-		"en|ch|tc|kr": "Ihn verleugnen"
+		"en|ch|tc|kr": "\"Nichts. Geh.\""
 	},
 	{
 		"id": -1000007569,
 		"key": "story_L4_1_o3",
-		"en|ch|tc|kr": "Er werden"
+		"en|ch|tc|kr": "\"Alles, was ich brauche.\""
 	},
 	{
 		"id": -1000007570,
@@ -2857,12 +2857,12 @@
 	{
 		"id": -1000007571,
 		"key": "story_endL_Scarred",
-		"en|ch|tc|kr": "Du gehst. Der See ist ruhig - doch irgendwo darunter wartet der Dämon auf die nächsten zwanzig Jahre."
+		"en|ch|tc|kr": "Der See wird still. Die Sterne kehren in die Nacht zurück - doch irgendwo unter dem Wasser wartet die Kopie auf die nächsten zwanzig Jahre."
 	},
 	{
 		"id": -1000007572,
 		"key": "story_endL_Embraced",
-		"en|ch|tc|kr": "Du öffnest die Arme. Der Dämon strömt in dich, und die Welt wirkt kleiner. Die Rechtschaffenen werden dich ein Monster nennen; sollen sie."
+		"en|ch|tc|kr": "Du öffnest die Arme. Dein Spiegelbild fließt in dich, und die Welt wirkt kleiner. Die Rechtschaffenen werden dich ein Ungeheuer nennen; sollen sie."
 	},
 	{
 		"id": -1000007573,
@@ -4133,5 +4133,415 @@
 		"id": "-1000007826",
 		"key": "story_J4_mastered",
 		"en|ch|tc|kr": "{J} nimmt die Macht — und hält sie nieder wie ein wildes Pferd. Das Mal verblasst zu einer dünnen schwarzen Linie.\n{J}: \"Jetzt meine. Nicht seine.\""
+	},
+	{
+		"id": "-1000007827",
+		"key": "story_hist_title",
+		"en|ch|tc|kr": "Geschichten"
+	},
+	{
+		"id": "-1000007828",
+		"key": "story_hist_empty",
+		"en|ch|tc|kr": "Noch keine Geschichte: Die Menschen der Welt haben deinen Weg noch nicht gekreuzt."
+	},
+	{
+		"id": "-1000007829",
+		"key": "story_hist_ended",
+		"en|ch|tc|kr": "Ende: {0}"
+	},
+	{
+		"id": "-1000007830",
+		"key": "story_hist_closed_title",
+		"en|ch|tc|kr": "Abgeschlossen"
+	},
+	{
+		"id": "-1000007831",
+		"key": "story_hist_act",
+		"en|ch|tc|kr": "Akt {0} läuft"
+	},
+	{
+		"id": "-1000007832",
+		"key": "story_hist_none",
+		"en|ch|tc|kr": "Für diese Geschichte wurde kein Dialog aufgezeichnet (sie begann vor Taoist 6.6.0)."
+	},
+	{
+		"id": "-1000007833",
+		"key": "story_hist_closed",
+		"en|ch|tc|kr": "Hier endet die Geschichte."
+	},
+	{
+		"id": "-1000007844",
+		"key": "story_H1_3",
+		"en|ch|tc|kr": "Sie schenkt den ersten Becher dir ein, noch vor dem Bräutigam.\n{K}: \"Für den, der mein Dach geflickt hat.\""
+	},
+	{
+		"id": "-1000007845",
+		"key": "story_H3_2",
+		"en|ch|tc|kr": "{K} (aus der Küche): \"Auf keinen Fall. Kultivierende sterben. Kultivierende gehen fort.\""
+	},
+	{
+		"id": "-1000007846",
+		"key": "story_H3_3",
+		"en|ch|tc|kr": "{K}: \"...Wenn er geht, bringst du ihn zu Neujahr nach Hause. Jedes Jahr. Versprich es.\""
+	},
+	{
+		"id": "-1000007847",
+		"key": "story_H3_3_stay",
+		"en|ch|tc|kr": "{K2} bleibt, um das Gasthaus zu führen, und schmollt eine Saison lang.\n{K}: \"Danke. Bis Neujahr verzeiht er dir. Vielleicht.\""
+	},
+	{
+		"id": "-1000007848",
+		"key": "story_H4_3",
+		"en|ch|tc|kr": "Sie stirbt im Schlaf im Zimmer über der Küche. Ein Grab hinter dem Gasthaus; am nächsten Morgen brennt der Herd wieder."
+	},
+	{
+		"id": "-1000007849",
+		"key": "story_H5_host",
+		"en|ch|tc|kr": "Ein Banner: \"Das Gasthaus am Wegesrand - 100 Jahre.\" {K3}, ihr Enkel, begrüßt dich beim Namen, bevor du sprichst.\n{K3}: \"Großmutter sagte, du würdest kommen. Sie sagte: 'der, der nie altert und nie zahlt.'\""
+	},
+	{
+		"id": "-1000007850",
+		"key": "story_H5_1_o1",
+		"en|ch|tc|kr": "Eine Rede"
+	},
+	{
+		"id": "-1000007851",
+		"key": "story_H5_1_o2",
+		"en|ch|tc|kr": "Ein Trinkspruch auf Mei Niang"
+	},
+	{
+		"id": "-1000007852",
+		"key": "story_H5_1_o3",
+		"en|ch|tc|kr": "Endlich für alle bezahlen"
+	},
+	{
+		"id": "-1000007853",
+		"key": "story_I0_2",
+		"en|ch|tc|kr": "Eine Stimme hinter dir.\n{Q}: \"Ah. Du hast meinen Kollegen gefunden. Er schuldete mir die andere Hälfte davon.\"\nEr hält seine eigene Hälfte hoch.\n{Q}: \"Partner also? Das Grab des Azurweisen, neuntausend Jahre versiegelt. Genug für zwei.\""
+	},
+	{
+		"id": "-1000007854",
+		"key": "story_I0_1_o3",
+		"en|ch|tc|kr": "Seine Hälfte mit Gewalt nehmen"
+	},
+	{
+		"id": "-1000007855",
+		"key": "story_I1_1_o3",
+		"en|ch|tc|kr": "Zwei in der Stadt anheuern"
+	},
+	{
+		"id": "-1000007856",
+		"key": "story_I1_3",
+		"en|ch|tc|kr": "Die Nacht vor dem Grab. {Q} liest am Feuer und schläft nie."
+	},
+	{
+		"id": "-1000007857",
+		"key": "story_I1_3_o1",
+		"en|ch|tc|kr": "Nach seiner Sekte fragen"
+	},
+	{
+		"id": "-1000007858",
+		"key": "story_I1_3_o2",
+		"en|ch|tc|kr": "Ihn beobachten"
+	},
+	{
+		"id": "-1000007859",
+		"key": "story_I3_after",
+		"en|ch|tc|kr": "Gus Jadestreifen listet sechs frühere 'Partner'."
+	},
+	{
+		"id": "-1000007860",
+		"key": "story_I3_after_o1",
+		"en|ch|tc|kr": "Ihn verschonen"
+	},
+	{
+		"id": "-1000007861",
+		"key": "story_I3_after_o2",
+		"en|ch|tc|kr": "Ihn töten"
+	},
+	{
+		"id": "-1000007862",
+		"key": "story_I3_robbed",
+		"en|ch|tc|kr": "Du erwachst vor dem Grab, ausgeraubt. Gu ist drinnen."
+	},
+	{
+		"id": "-1000007863",
+		"key": "story_I4_gu",
+		"en|ch|tc|kr": "Wieder das Grab. {Q} steht allein vor dem Jadesarg.\n{Q}: \"Noch am Leben? Dann bist du ein besserer Partner als die sechs vor dir.\""
+	},
+	{
+		"id": "-1000007864",
+		"key": "story_I4_2",
+		"en|ch|tc|kr": "Die Stimme, \"Ich versiegelte mich, um dem Blick des Himmels zu entgehen. Nimm mein Erbe, und ich vergehe endlich. Befreie mich, und ich wandle wieder. Oder versiegle mich erneut, und die Welt vergisst mich.\""
+	},
+	{
+		"id": "-1000007865",
+		"key": "story_I_gu_returns",
+		"en|ch|tc|kr": "Ein vertrautes Gelehrtengewand auf dem Weg vor dir.\n{Q}: \"Du hast mich verschont. Niemand verschont mich zweimal.\""
+	},
+	{
+		"id": "-1000007866",
+		"key": "story_J1_1_o1",
+		"en|ch|tc|kr": "Barmherzigkeit lehren"
+	},
+	{
+		"id": "-1000007867",
+		"key": "story_J1_1_o2",
+		"en|ch|tc|kr": "Stärke lehren"
+	},
+	{
+		"id": "-1000007868",
+		"key": "story_J1_1_o3",
+		"en|ch|tc|kr": "Ihn wählen lassen"
+	},
+	{
+		"id": "-1000007869",
+		"key": "story_J1_2_o1",
+		"en|ch|tc|kr": "\"Vergib ihm.\""
+	},
+	{
+		"id": "-1000007870",
+		"key": "story_J1_2_o2",
+		"en|ch|tc|kr": "\"Schlag härter zurück.\""
+	},
+	{
+		"id": "-1000007871",
+		"key": "story_J1_2_o3",
+		"en|ch|tc|kr": "\"Geh weg; du schuldest niemandem etwas.\""
+	},
+	{
+		"id": "-1000007872",
+		"key": "story_J1_3_o1",
+		"en|ch|tc|kr": "\"Du gehörst zu mir. Das genügt.\""
+	},
+	{
+		"id": "-1000007873",
+		"key": "story_J1_3_o2",
+		"en|ch|tc|kr": "\"Ja. Nutze es.\""
+	},
+	{
+		"id": "-1000007874",
+		"key": "story_J1_3_o3",
+		"en|ch|tc|kr": "\"Du bist, wofür du dich entscheidest.\""
+	},
+	{
+		"id": "-1000007875",
+		"key": "story_J2_3",
+		"en|ch|tc|kr": "{J} (danach): \"Ich hörte Stimmen. Sie kannten meinen Namen. Sie kannten deinen.\""
+	},
+	{
+		"id": "-1000007876",
+		"key": "story_J5_2",
+		"en|ch|tc|kr": "{J}: \"Du hast nie gefragt, was ich werden wollte. ...Ich wollte sein wie du. Ärgerlich, oder?\""
+	},
+	{
+		"id": "-1000007877",
+		"key": "story_F3_1_ledger",
+		"en|ch|tc|kr": "Die Tore des Lotuspavillons. Ihre Wächter treten hervor - doch die Hälfte blickt auf das Rote Hauptbuch in deiner Hand und senkt den Blick. Ihre Namen stehen darin."
+	},
+	{
+		"id": "-1000007878",
+		"key": "story_G0_2_default",
+		"en|ch|tc|kr": "{W}: \"Keine Wette? Dann wette ich für uns beide. Hier - halt meine Beutelmarke, bis einer von uns sie gewinnt.\""
+	},
+	{
+		"id": "-1000007879",
+		"key": "story_G2_scarred",
+		"en|ch|tc|kr": "Du gehst weiter. Tage später klettert {W} allein und vernarbt aus der Grube und sieht dich beim nächsten Treffen nicht an."
+	},
+	{
+		"id": "-1000007880",
+		"key": "story_G_rival_duel",
+		"en|ch|tc|kr": "{W} versperrt den Weg, wie alle zehn Jahre.\n{W}: \"Wieder ein Jahrzehnt. Wieder ein Duell. Wag es nicht, mich zu schonen.\""
+	},
+	{
+		"id": "-1000007881",
+		"key": "story_G_rival_duel_o1",
+		"en|ch|tc|kr": "Duell"
+	},
+	{
+		"id": "-1000007882",
+		"key": "story_J1_ran",
+		"en|ch|tc|kr": "Du warst nicht da. {J} lief fort und hinterließ einen Zettel: \"Du hast gesagt, ich bin frei.\" Die Jäger werden ihn jetzt früher finden."
+	},
+	{
+		"id": "-1000007834",
+		"key": "story_item_n484410501",
+		"en|ch|tc|kr": "Blaue Seide"
+	},
+	{
+		"id": "-1000007835",
+		"key": "story_item_d484410501",
+		"en|ch|tc|kr": "Ein Streifen, abgerissen von Yue Hans Ärmel. \"Wenn du meinen Namen wieder hörst, glaube nicht, was sie sagen.\""
+	},
+	{
+		"id": "-1000007836",
+		"key": "story_item_n484410502",
+		"en|ch|tc|kr": "Lan Qius Beutelmarke"
+	},
+	{
+		"id": "-1000007837",
+		"key": "story_item_d484410502",
+		"en|ch|tc|kr": "Der Einsatz einer hundertjährigen Wette: Wer zuerst das Reich erreicht, behält den Beutel. Er wird bei der letzten Wette zurückgegeben."
+	},
+	{
+		"id": "-1000007838",
+		"key": "story_item_n484410503",
+		"en|ch|tc|kr": "Donnernarbe"
+	},
+	{
+		"id": "-1000007839",
+		"key": "story_item_d484410503",
+		"en|ch|tc|kr": "Eine Blitznarbe auf deinem Arm, hinterlassen von der Stimme im neunten Blitz. Sie summt vor Stürmen."
+	},
+	{
+		"id": "-1000007840",
+		"key": "story_item_n484410504",
+		"en|ch|tc|kr": "Spiegel des Roten Lotus"
+	},
+	{
+		"id": "-1000007841",
+		"key": "story_item_d484410504",
+		"en|ch|tc|kr": "Der Spiegel von Lady Honglian. Darin steht jede Schuld, die sie je kaufte, in Rot geschrieben - und verbrannt."
+	},
+	{
+		"id": "-1000007842",
+		"key": "story_item_n484410505",
+		"en|ch|tc|kr": "Rotes Hauptbuch"
+	},
+	{
+		"id": "-1000007843",
+		"key": "story_item_d484410505",
+		"en|ch|tc|kr": "Das Hauptbuch der Gesandten des Roten Lotus: die Hälfte der Händler der Region schuldet ihr. Damit schulden sie stattdessen dir einen Gefallen."
+	},
+	{
+		"id": "-1000007883",
+		"key": "story_K0_2",
+		"en|ch|tc|kr": "Der Blitz fällt - sanfter, als er sollte.\nDie Stimme: \"Lebe. Ich bin neugierig.\""
+	},
+	{
+		"id": "-1000007884",
+		"key": "story_K0_3",
+		"en|ch|tc|kr": "Eine Blitznarbe bleibt auf deinem Arm. Sie summt vor Stürmen."
+	},
+	{
+		"id": "-1000007885",
+		"key": "story_K1_3",
+		"en|ch|tc|kr": "In den Stein gehauene Worte: \"Ich stieg allein.\"\nDie Stimme: \"Das tat ich. Merk dir das, kleine Kerze.\""
+	},
+	{
+		"id": "-1000007886",
+		"key": "story_K2_3",
+		"en|ch|tc|kr": "Die Stimme: \"Kinder meiner Kinder. Sie beten zu mir. Ich habe nie geantwortet. Ich konnte nicht.\""
+	},
+	{
+		"id": "-1000007887",
+		"key": "story_K3_2",
+		"en|ch|tc|kr": "Die Stimme: \"Sie hielt die Leiter, während ich stieg. Ich trat sie weg, damit der Himmel nur mich sähe. Er sah. Er schlug zu. Ich hatte es verdient.\""
+	},
+	{
+		"id": "-1000007888",
+		"key": "story_K3_3",
+		"en|ch|tc|kr": "Die Stimme: \"Leih mir deinen Körper für eine Trübsal, und ich steige erneut - richtig. Oder steh nur bei mir, während ich es versuche. Oder schick mich schlafen.\""
+	},
+	{
+		"id": "-1000007889",
+		"key": "story_K4_last",
+		"en|ch|tc|kr": "Die Stimme, letzte Worte: \"Sag ihr- nein. Es ist niemand mehr da, dem man es sagen könnte.\""
+	},
+	{
+		"id": "-1000007890",
+		"key": "story_L0_dream_A",
+		"en|ch|tc|kr": "Yue Han: \"Du hast mir nie gesagt, warum du mir geholfen hast. Ich habe aufgehört zu fragen.\""
+	},
+	{
+		"id": "-1000007891",
+		"key": "story_L0_dream_B",
+		"en|ch|tc|kr": "Der alte Huang: \"Zählst immer noch Münzen, was? Zähl die Jahre, Kultivierender.\""
+	},
+	{
+		"id": "-1000007892",
+		"key": "story_L0_dream_G",
+		"en|ch|tc|kr": "Lan Qiu: \"Rivale. Kletterst du noch? Für wen?\""
+	},
+	{
+		"id": "-1000007893",
+		"key": "story_L0_dream_H",
+		"en|ch|tc|kr": "Mei Niang: \"Setz dich. Iss. Du siehst dünn aus, sogar im Traum.\""
+	},
+	{
+		"id": "-1000007894",
+		"key": "story_L0_2",
+		"en|ch|tc|kr": "Jeden Morgen ist der Traum klarer, und ein Gesicht darin ist dein eigenes."
+	},
+	{
+		"id": "-1000007895",
+		"key": "story_L0_3",
+		"en|ch|tc|kr": "Im letzten Traum beugt sich der mit deinem Gesicht über den Tisch.\nDein Spiegelbild: \"Wir sollten reden. Du gehst mir seit ein paar Jahrhunderten aus dem Weg.\""
+	},
+	{
+		"id": "-1000007896",
+		"key": "story_L1_0",
+		"en|ch|tc|kr": "Ein See so still, dass er mittags die Sterne zeigt. Dein Spiegelbild tritt heraus.\nDein Spiegelbild: \"Drei Entscheidungen. Die drei, an die du nachts denkst.\""
+	},
+	{
+		"id": "-1000007897",
+		"key": "story_L1_A",
+		"en|ch|tc|kr": "Der See zeigt Yue Han, an dem Tag, an dem sie ausgeliefert wurde - oder an dem du sie im Stich gelassen hast."
+	},
+	{
+		"id": "-1000007898",
+		"key": "story_L1_G",
+		"en|ch|tc|kr": "Der See zeigt Lan Qiu, die Hand, die du nicht ergriffen hast."
+	},
+	{
+		"id": "-1000007899",
+		"key": "story_L1_H",
+		"en|ch|tc|kr": "Der See zeigt ein verbranntes Gasthaus und eine Witwe, die allein auf den Stufen sitzt."
+	},
+	{
+		"id": "-1000007900",
+		"key": "story_L1_J",
+		"en|ch|tc|kr": "Der See zeigt einen Jungen mit einem schwarzen Mal, der ins Dunkel geht."
+	},
+	{
+		"id": "-1000007901",
+		"key": "story_L1_B",
+		"en|ch|tc|kr": "Der See zeigt das Hauptbuch des alten Huang und die Stadt, die für deine Entscheidung bezahlte."
+	},
+	{
+		"id": "-1000007902",
+		"key": "story_L1_D",
+		"en|ch|tc|kr": "Der See zeigt den Schwur dreier Brüder, und den, der nicht mehr da ist."
+	},
+	{
+		"id": "-1000007903",
+		"key": "story_L1_F",
+		"en|ch|tc|kr": "Der See zeigt dich, wie du vor dem Roten Lotus kniest."
+	},
+	{
+		"id": "-1000007904",
+		"key": "story_L1_o3",
+		"en|ch|tc|kr": "\"Es spielt jetzt keine Rolle mehr.\""
+	},
+	{
+		"id": "-1000007905",
+		"key": "story_L2_nameless",
+		"en|ch|tc|kr": "graue Gestalten ohne Namen"
+	},
+	{
+		"id": "-1000007906",
+		"key": "story_L2_3",
+		"en|ch|tc|kr": "Dein Spiegelbild: \"Sie sind nicht echt. So oder so kämpfst du gegen dich selbst.\""
+	},
+	{
+		"id": "-1000007907",
+		"key": "story_L_scar_returns",
+		"en|ch|tc|kr": "Zwanzig Jahre. Der See ist wieder in deinen Träumen, und die Kopie tritt lächelnd heraus.\nDein Spiegelbild: \"Dachtest du, 'Geh' sei ein Ort?\""
+	},
+	{
+		"id": "-1000007908",
+		"key": "story_L0_faces",
+		"en|ch|tc|kr": "Gesichter, an die du dich kaum erinnerst"
 	}
 ]

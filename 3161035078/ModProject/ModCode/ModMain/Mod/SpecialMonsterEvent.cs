@@ -156,12 +156,12 @@ namespace MOD_nE7UL2.Mod
         {
             base.OnBattleUnitInto(e);
 
-            if (e.IsMonster() && !e.IsPotmon() && !e.IsSummoned())
+            if (e.IsMonster() && !e.IsPotmon() && !e.IsSummoned() && !DocBridge.IsSummoning)
             {
                 var monstData0 = e?.data?.TryCast<UnitDataMonst>();
                 if (monstData0 != null) RollTrait(monstData0, GameHelper.GetGameLevel().Parse<int>());
             }
-            if (e.IsMonster() && !e.IsPotmon() && !e.IsSummoned() && !SMLocalConfigsEvent.Instance.Configs.NoMonsterShield)
+            if (e.IsMonster() && !e.IsPotmon() && !e.IsSummoned() && !DocBridge.IsSummoning && !SMLocalConfigsEvent.Instance.Configs.NoMonsterShield)
             {
                 var gameLvl = GameHelper.GetGameLevel().Parse<int>();
                 var monstData = e?.data?.TryCast<UnitDataMonst>();

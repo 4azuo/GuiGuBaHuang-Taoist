@@ -82,6 +82,7 @@
         public const string USE_SPIRIT_STONE_CUL_EVENT = "UseSpiritStoneCulEvent";
         public const string REPAIR_SHINKI_EVENT = "RepairShinkiEvent";
         public const string AUTOTEST_EVENT = "AutoTestEvent";
+        public const string ACHIEVEMENT_EVENT = "AchievementEvent";
 
         //Others
         public const string UTYPE_LUCK_EFX_FREE_STORAGE = "FreeStorage";

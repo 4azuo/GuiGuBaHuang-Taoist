@@ -263,7 +263,7 @@ Opens: grade 8+, at the first seclusion / time skip of 5+ years at that realm (o
 | L0 Dreams | Dreams of the people of the player's lines (endings read from the story log: Yue Han, Old Huang, Lan Qiu, Mei Niang...) | — |
 | L1 The mirror lake | The demon shows the choices the player regrets (3 past choices from the log); answer each | — |
 | L2 The ghosts | Fight the shadows of the enemies of bad endings (Traitor Yue Han, Demon Disciple, Lady Honglian if Kneel) | — |
-| L3 The copy | `{Z}`, a copy of the player, fights the player (real battle, same stats) | Lost → retry after 1 year, exp loss |
+| L3 The copy | `{Z}`, a copy of the player, fights the player (real battle, same stats) | Lost → the coma of a lost battle (6.6.0), retry after 1 year |
 | L4 Clear heart | Accept, deny or embrace the demon | — |
 
 Endings: **Clear Heart** (a permanent bonus to breakthrough and a log epilogue of every line), **Scarred Heart**

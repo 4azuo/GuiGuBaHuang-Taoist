@@ -896,7 +896,7 @@
 		"kr": "닫기"
 	},
 	{
-		"id": "-1000015201",
+		"id": "-1000021000",
 		"key": "elder_err_dead",
 		"en": "{0} cannot serve: no clan to guard.",
 		"ch": "{0}无法任职：没有可守护的世家。",
@@ -904,7 +904,7 @@
 		"kr": "{0}은(는) 맡을 수 없다: 지킬 가문이 없다."
 	},
 	{
-		"id": "-1000015202",
+		"id": "-1000021001",
 		"key": "elder_err_kin",
 		"en": "{0} is kin of the clan: an elder is an outsider of no blood tie.",
 		"ch": "{0}与该世家有亲缘：长老须是毫无血亲的外人。",
@@ -912,7 +912,7 @@
 		"kr": "{0}은(는) 가문의 혈족이다: 장로는 혈연이 없는 외부인이어야 한다."
 	},
 	{
-		"id": "-1000015203",
+		"id": "-1000021002",
 		"key": "elder_err_grade",
 		"en": "{0} is not strong enough: an elder of this area needs a higher realm.",
 		"ch": "{0}修为不足：此地区的长老需要更高的境界。",
@@ -920,7 +920,7 @@
 		"kr": "{0}의 수위가 부족하다: 이 지역의 장로는 더 높은 경지가 필요하다."
 	},
 	{
-		"id": "-1000015204",
+		"id": "-1000021003",
 		"key": "elder_err_busy",
 		"en": "{0} already guards a clan.",
 		"ch": "{0}已是其他世家的长老。",
@@ -928,7 +928,7 @@
 		"kr": "{0}은(는) 이미 다른 가문의 장로다."
 	},
 	{
-		"id": "-1000015205",
+		"id": "-1000021004",
 		"key": "elder_err_head",
 		"en": "{0} heads a clan of this town.",
 		"ch": "{0}是本城一个世家的家主。",
@@ -936,7 +936,7 @@
 		"kr": "{0}은(는) 이 마을 가문의 가주다."
 	},
 	{
-		"id": "-1000015206",
+		"id": "-1000021005",
 		"key": "elder_err_hunted",
 		"en": "{0} deserted the clan: it is hunted, not invited.",
 		"ch": "{0}曾背弃该世家：只会被追杀，不会被延请。",
@@ -944,7 +944,7 @@
 		"kr": "{0}은(는) 가문을 배신했다: 초빙이 아니라 추살 대상이다."
 	},
 	{
-		"id": "-1000015207",
+		"id": "-1000021006",
 		"key": "elder_err_full",
 		"en": "{1} has as many elders as its house can keep: a bigger house keeps more.",
 		"ch": "{1}的长老已满：宅邸越大，可供养的长老越多。",
@@ -952,7 +952,7 @@
 		"kr": "{1}의 장로가 가득 찼다: 집이 클수록 더 많은 장로를 둘 수 있다."
 	},
 	{
-		"id": "-1000015208",
+		"id": "-1000021007",
 		"key": "elder_err_asked",
 		"en": "{0} already gave an answer this year.",
 		"ch": "{0}今年已经答复过了。",
@@ -960,7 +960,7 @@
 		"kr": "{0}은(는) 올해 이미 대답했다."
 	},
 	{
-		"id": "-1000015209",
+		"id": "-1000021008",
 		"key": "elder_refused",
 		"en": "{0} declines to guard {1}. Ask again next year: more intimacy, more renown or a bigger house will help.",
 		"ch": "{0}婉拒守护{1}。明年可再请：更深的交情、更高的声望或更大的宅邸都有帮助。",
@@ -968,7 +968,7 @@
 		"kr": "{0}은(는) {1}을(를) 지키는 것을 거절했다. 내년에 다시 청하라: 친밀도, 명성, 더 큰 집이 도움이 된다."
 	},
 	{
-		"id": "-1000015210",
+		"id": "-1000021009",
 		"key": "elder_accepted",
 		"en": "{0} accepts: from now on an elder who guards {1}.",
 		"ch": "{0}应允：从此成为守护{1}的长老。",
@@ -976,7 +976,7 @@
 		"kr": "{0}이(가) 수락했다: 이제부터 {1}을(를) 지키는 장로다."
 	},
 	{
-		"id": "-1000015211",
+		"id": "-1000021010",
 		"key": "elder_council_ask",
 		"en": "{0}: {1} holds a war council against {2}. As one of its elders you have a vote (the head has {3}). War?",
 		"ch": "{0}：{1}召开战议，欲对{2}开战。身为长老你有一票（家主{3}票）。是否开战？",
@@ -984,7 +984,7 @@
 		"kr": "{0}: {1}이(가) {2}에 대한 전쟁 회의를 연다. 장로인 당신에게 한 표가 있다 (가주는 {3}표). 전쟁인가?"
 	},
 	{
-		"id": "-1000015212",
+		"id": "-1000021011",
 		"key": "elder_vote_yes",
 		"en": "For the war",
 		"ch": "赞成开战",
@@ -992,7 +992,7 @@
 		"kr": "전쟁 찬성"
 	},
 	{
-		"id": "-1000015213",
+		"id": "-1000021012",
 		"key": "elder_vote_no",
 		"en": "Against the war",
 		"ch": "反对开战",
@@ -1000,7 +1000,7 @@
 		"kr": "전쟁 반대"
 	},
 	{
-		"id": "-1000015214",
+		"id": "-1000021013",
 		"key": "elder_deserted",
 		"en": "You stayed out of the war of {0}, the clan you swore to guard. You are a deserter now: its hunters will come for you.",
 		"ch": "你在{0}的战争中袖手旁观，背弃了守护之誓。你已成叛逃者：其族人将来追杀你。",
@@ -1008,7 +1008,7 @@
 		"kr": "당신은 지키기로 맹세한 {0}의 전쟁을 외면했다. 이제 배신자다: 그 가문의 추격자들이 올 것이다."
 	},
 	{
-		"id": "-1000015215",
+		"id": "-1000021014",
 		"key": "elder_invited",
 		"en": "{0} of {1} trusts you: they ask you to become a guardian elder of the clan. Salary {2:#,##0} spirit stones a month and {3} months more as a yearly offering. You will have no say in their affairs, but a vote on their wars (the head has {4}); fleeing a war of the clan makes you a deserter, hunted.",
 		"ch": "{1}的{0}信任你，延请你成为本族的守护长老。月俸{2:#,##0}灵石，每年另有{3}个月的供奉。你不得干涉族中内务，但可就战事投票（家主{4}票）；临阵脱逃者视为叛徒，必遭追杀。",
@@ -1016,7 +1016,7 @@
 		"kr": "{1}의 {0}이(가) 당신을 신뢰하여 가문의 수호 장로가 되어 달라고 청한다. 월급 영석 {2:#,##0}, 매년 {3}개월분의 공봉. 가문 내부 일에는 발언권이 없지만 전쟁에는 투표권이 있다 (가주는 {4}표); 전쟁에서 도망치면 배신자로 추살당한다."
 	},
 	{
-		"id": "-1000015216",
+		"id": "-1000021015",
 		"key": "elder_accept",
 		"en": "Accept",
 		"ch": "应允",
@@ -1024,7 +1024,7 @@
 		"kr": "수락"
 	},
 	{
-		"id": "-1000015217",
+		"id": "-1000021016",
 		"key": "elder_decline",
 		"en": "Decline",
 		"ch": "婉拒",
@@ -1032,7 +1032,7 @@
 		"kr": "거절"
 	},
 	{
-		"id": "-1000015218",
+		"id": "-1000021017",
 		"key": "elder_joined",
 		"en": "You are now a guardian elder of {0} (salary {1:#,##0} a month).",
 		"ch": "你已成为{0}的守护长老（月俸{1:#,##0}）。",
@@ -1040,7 +1040,7 @@
 		"kr": "당신은 이제 {0}의 수호 장로다 (월급 {1:#,##0})."
 	},
 	{
-		"id": "-1000015219",
+		"id": "-1000021018",
 		"key": "elder_hunt_ask",
 		"en": "{0} of {1} block your way: \"Traitor! The clan does not forgive.\" (attacks beaten off: {2}, hunters fallen: {3})",
 		"ch": "{1}的{0}拦住去路：「叛徒！本族绝不宽恕。」（已击退{2}次，追杀者阵亡{3}人）",
@@ -1048,7 +1048,7 @@
 		"kr": "{1}의 {0}이(가) 길을 막는다: \"배신자! 가문은 용서하지 않는다.\" (격퇴 {2}회, 쓰러진 추격자 {3}명)"
 	},
 	{
-		"id": "-1000015220",
+		"id": "-1000021019",
 		"key": "elder_hunt_fight",
 		"en": "Fight",
 		"ch": "迎战",
@@ -1056,7 +1056,7 @@
 		"kr": "맞서 싸운다"
 	},
 	{
-		"id": "-1000015221",
+		"id": "-1000021020",
 		"key": "elder_hunt_pay",
 		"en": "Pay {0:#,##0} spirit stones to settle",
 		"ch": "赔偿{0:#,##0}灵石了结恩怨",
@@ -1064,7 +1064,7 @@
 		"kr": "영석 {0:#,##0}을(를) 배상하고 끝낸다"
 	},
 	{
-		"id": "-1000015222",
+		"id": "-1000021021",
 		"key": "elder_hunt_won",
 		"en": "You beat off the hunters of {0} ({1} attacks beaten off, {2} hunters fallen). They will come back, more of them.",
 		"ch": "你击退了{0}的追杀者（已击退{1}次，阵亡{2}人）。他们还会再来，人会更多。",
@@ -1072,7 +1072,7 @@
 		"kr": "{0}의 추격자들을 물리쳤다 (격퇴 {1}회, 쓰러진 추격자 {2}명). 그들은 더 많은 수로 다시 올 것이다."
 	},
 	{
-		"id": "-1000015224",
+		"id": "-1000021022",
 		"key": "elder_hunt_lost",
 		"en": "The hunter of {0} beat you: the hunt goes on.",
 		"ch": "你败于{0}的追杀者：追杀仍在继续。",
@@ -1080,7 +1080,7 @@
 		"kr": "{0}의 추격자에게 패했다: 추살은 계속된다."
 	},
 	{
-		"id": "-1000015225",
+		"id": "-1000021023",
 		"key": "elder_title",
 		"en": "{0} of {1} - elders",
 		"ch": "{1} {0} - 长老",
@@ -1088,7 +1088,7 @@
 		"kr": "{1} {0} - 장로"
 	},
 	{
-		"id": "-1000015226",
+		"id": "-1000021024",
 		"key": "elder_rules",
 		"en": "Elders guard the clan: outsiders of no kin, realm {0} or more here. They have no say in its affairs; they vote on its wars (you have {1} votes) and fight in them. Paid every month, an offering a year; unpaid they lose loyalty, a disloyal elder may flee a war.",
 		"ch": "长老守护世家：须是毫无亲缘的外人，此地需境界{0}以上。长老不干涉族中内务，但就战事投票（你有{1}票）并出战。每月发俸，每年供奉；欠俸则忠诚下降，不忠的长老可能临阵脱逃。",
@@ -1096,7 +1096,7 @@
 		"kr": "장로는 가문을 지킨다: 혈연이 없는 외부인이며 이곳에서는 경지 {0} 이상. 내부 일에는 발언권이 없고 전쟁에 투표(당신은 {1}표)하고 출전한다. 매달 봉급, 매년 공봉; 봉급이 밀리면 충성이 떨어지고 불충한 장로는 전쟁에서 도망칠 수 있다."
 	},
 	{
-		"id": "-1000015227",
+		"id": "-1000021025",
 		"key": "elder_current",
 		"en": "Elders: {0} / {1}",
 		"ch": "长老：{0} / {1}",
@@ -1104,7 +1104,7 @@
 		"kr": "장로: {0} / {1}"
 	},
 	{
-		"id": "-1000015228",
+		"id": "-1000021026",
 		"key": "elder_none",
 		"en": "No elder guards the clan yet.",
 		"ch": "尚无长老守护本族。",
@@ -1112,7 +1112,7 @@
 		"kr": "아직 가문을 지키는 장로가 없다."
 	},
 	{
-		"id": "-1000015230",
+		"id": "-1000021027",
 		"key": "elder_dismiss",
 		"en": "Dismiss",
 		"ch": "辞退",
@@ -1120,7 +1120,7 @@
 		"kr": "해임"
 	},
 	{
-		"id": "-1000015231",
+		"id": "-1000021028",
 		"key": "elder_candidates",
 		"en": "Cultivators of the area who could serve (realm {0} or more)",
 		"ch": "本地区可任长老的修士（境界{0}以上）",
@@ -1128,7 +1128,7 @@
 		"kr": "이 지역에서 장로가 될 수 있는 수사 (경지 {0} 이상)"
 	},
 	{
-		"id": "-1000015232",
+		"id": "-1000021029",
 		"key": "elder_no_candidate",
 		"en": "No cultivator of the area could serve now.",
 		"ch": "本地区暂无可任长老的修士。",
@@ -1136,7 +1136,7 @@
 		"kr": "지금 이 지역에는 장로가 될 수사가 없다."
 	},
 	{
-		"id": "-1000015234",
+		"id": "-1000021030",
 		"key": "elder_invite",
 		"en": "Invite",
 		"ch": "延请",
@@ -1144,7 +1144,7 @@
 		"kr": "초빙"
 	},
 	{
-		"id": "-1000015235",
+		"id": "-1000021031",
 		"key": "elder_hint",
 		"en": "A cultivator asked declines for a year. Intimacy, renown and a bigger house make them accept.",
 		"ch": "被拒后一年内不可再请。好感、声望与更大的宅邸能让人应允。",
@@ -1152,7 +1152,7 @@
 		"kr": "거절한 수사는 1년간 다시 청할 수 없다. 친밀도, 명성, 더 큰 집이 수락을 돕는다."
 	},
 	{
-		"id": "-1000015236",
+		"id": "-1000021032",
 		"key": "elder_council_title",
 		"en": "{1} - war council of {0}",
 		"ch": "{1} - {0}战议",
@@ -1160,7 +1160,7 @@
 		"kr": "{1} - {0} 전쟁 회의"
 	},
 	{
-		"id": "-1000015237",
+		"id": "-1000021033",
 		"key": "elder_council_rules",
 		"en": "A war is declared by the council: you have {0} votes, each of your {1} elders one; more than half of the {2} votes are needed. Elders of low loyalty may flee the war.",
 		"ch": "宣战须经战议：你有{0}票，{1}位长老各一票；需超过总数{2}票的一半。忠诚低的长老可能临阵脱逃。",
@@ -1168,7 +1168,7 @@
 		"kr": "전쟁은 회의로 선포한다: 당신은 {0}표, 장로 {1}명은 각 한 표; 총 {2}표의 과반이 필요하다. 충성이 낮은 장로는 도망칠 수 있다."
 	},
 	{
-		"id": "-1000015238",
+		"id": "-1000021034",
 		"key": "elder_council_none",
 		"en": "No clan of the town is hostile to yours.",
 		"ch": "城中没有与你为敌的世家。",
@@ -1176,7 +1176,7 @@
 		"kr": "마을에 당신 가문과 적대하는 가문이 없다."
 	},
 	{
-		"id": "-1000015239",
+		"id": "-1000021035",
 		"key": "elder_council_line",
 		"en": "{0}: relation {1}, {2} member(s), {3} elder(s), win {4}%",
 		"ch": "{0}：关系{1}，成员{2}，长老{3}，胜算{4}%",
@@ -1184,7 +1184,7 @@
 		"kr": "{0}: 관계 {1}, 구성원 {2}, 장로 {3}, 승산 {4}%"
 	},
 	{
-		"id": "-1000015240",
+		"id": "-1000021036",
 		"key": "elder_declare",
 		"en": "Declare war",
 		"ch": "宣战",
@@ -1192,7 +1192,7 @@
 		"kr": "선전포고"
 	},
 	{
-		"id": "-1000015241",
+		"id": "-1000021037",
 		"key": "elder_ballot_head",
 		"en": "War of {0} against {1}: the council votes.",
 		"ch": "{0}对{1}之战：战议投票。",
@@ -1200,7 +1200,7 @@
 		"kr": "{0} 대 {1}의 전쟁: 회의가 투표한다."
 	},
 	{
-		"id": "-1000015242",
+		"id": "-1000021038",
 		"key": "elder_ballot_line_head",
 		"en": "Head {0} ({1} votes): {2}",
 		"ch": "家主{0}（{1}票）：{2}",
@@ -1208,7 +1208,7 @@
 		"kr": "가주 {0} ({1}표): {2}"
 	},
 	{
-		"id": "-1000015243",
+		"id": "-1000021039",
 		"key": "elder_ballot_line",
 		"en": "Elder {0} ({1} vote): {2}",
 		"ch": "长老{0}（{1}票）：{2}",
@@ -1216,7 +1216,7 @@
 		"kr": "장로 {0} ({1}표): {2}"
 	},
 	{
-		"id": "-1000015244",
+		"id": "-1000021040",
 		"key": "elder_ballot_for",
 		"en": "for",
 		"ch": "赞成",
@@ -1224,7 +1224,7 @@
 		"kr": "찬성"
 	},
 	{
-		"id": "-1000015245",
+		"id": "-1000021041",
 		"key": "elder_ballot_against",
 		"en": "against",
 		"ch": "反对",
@@ -1232,7 +1232,7 @@
 		"kr": "반대"
 	},
 	{
-		"id": "-1000015246",
+		"id": "-1000021042",
 		"key": "elder_ballot_passed",
 		"en": "{0} of {1} votes for: war is declared.",
 		"ch": "{1}票中{0}票赞成：宣战！",
@@ -1240,7 +1240,7 @@
 		"kr": "{1}표 중 {0}표 찬성: 전쟁이 선포되었다."
 	},
 	{
-		"id": "-1000015247",
+		"id": "-1000021043",
 		"key": "elder_ballot_failed",
 		"en": "{0} of {1} votes for: the war is voted down.",
 		"ch": "{1}票中{0}票赞成：开战被否决。",
@@ -1248,7 +1248,7 @@
 		"kr": "{1}표 중 {0}표 찬성: 전쟁이 부결되었다."
 	},
 	{
-		"id": "-1000015248",
+		"id": "-1000021044",
 		"key": "elder_to_war",
 		"en": "To war",
 		"ch": "出征",
@@ -1256,7 +1256,7 @@
 		"kr": "출정"
 	},
 	{
-		"id": "-1000015249",
+		"id": "-1000021045",
 		"key": "elder_button",
 		"en": "Elders ({0}/{1})",
 		"ch": "长老（{0}/{1}）",
@@ -1264,7 +1264,7 @@
 		"kr": "장로 ({0}/{1})"
 	},
 	{
-		"id": "-1000015250",
+		"id": "-1000021046",
 		"key": "elder_council_button",
 		"en": "War council",
 		"ch": "战议",
@@ -1272,7 +1272,7 @@
 		"kr": "전쟁 회의"
 	},
 	{
-		"id": "-1000015251",
+		"id": "-1000021047",
 		"key": "elder_post",
 		"en": "You guard {0} as an elder: {1:#,##0} spirit stones a month.",
 		"ch": "你是{0}的守护长老：月俸{1:#,##0}灵石。",
@@ -1280,7 +1280,7 @@
 		"kr": "당신은 {0}의 수호 장로다: 월 영석 {1:#,##0}."
 	},
 	{
-		"id": "-1000015252",
+		"id": "-1000021048",
 		"key": "elder_resign",
 		"en": "Resign",
 		"ch": "辞任",
@@ -1288,7 +1288,7 @@
 		"kr": "사임"
 	},
 	{
-		"id": "-1000015253",
+		"id": "-1000021049",
 		"key": "elder_resign_confirm",
 		"en": "Leave your post of elder of {0} in peace?",
 		"ch": "是否在太平时辞去{0}的长老之职？",
@@ -1296,7 +1296,7 @@
 		"kr": "평화로이 {0}의 장로직을 사임하겠는가?"
 	},
 	{
-		"id": "-1000015255",
+		"id": "-1000021050",
 		"key": "log_clan_elder_join",
 		"en": "{0}: {1} became an elder of {2}.",
 		"ch": "{0}：{1}成为{2}的长老。",
@@ -1304,7 +1304,7 @@
 		"kr": "{0}: {1}이(가) {2}의 장로가 되었다."
 	},
 	{
-		"id": "-1000015256",
+		"id": "-1000021051",
 		"key": "log_clan_elder_fled",
 		"en": "{0}: elder {1} fled the war of {2}; the clan hunts the deserter.",
 		"ch": "{0}：长老{1}临阵脱逃，{2}追杀叛徒。",
@@ -1312,7 +1312,7 @@
 		"kr": "{0}: 장로 {1}이(가) {2}의 전쟁에서 도망쳤다; 가문이 배신자를 추살한다."
 	},
 	{
-		"id": "-1000015257",
+		"id": "-1000021052",
 		"key": "log_clan_elder_voted_down",
 		"en": "{0}: the elders of {1} voted down a war against {2}.",
 		"ch": "{0}：{1}的长老否决了对{2}的战争。",
@@ -1320,7 +1320,7 @@
 		"kr": "{0}: {1}의 장로들이 {2}와의 전쟁을 부결했다."
 	},
 	{
-		"id": "-1000015258",
+		"id": "-1000021053",
 		"key": "log_clan_elder_clan_gone",
 		"en": "{0}: {1} is no longer an elder: {2} is gone.",
 		"ch": "{0}：{2}已不复存在，{1}卸下长老之职。",
@@ -1328,7 +1328,7 @@
 		"kr": "{0}: {2}이(가) 사라져 {1}은(는) 더 이상 장로가 아니다."
 	},
 	{
-		"id": "-1000015259",
+		"id": "-1000021054",
 		"key": "log_clan_elder_left_unpaid",
 		"en": "{0}: elder {1} left {2}, unpaid.",
 		"ch": "{0}：长老{1}因欠俸离开了{2}。",
@@ -1336,7 +1336,7 @@
 		"kr": "{0}: 장로 {1}이(가) 봉급을 받지 못해 {2}을(를) 떠났다."
 	},
 	{
-		"id": "-1000015260",
+		"id": "-1000021055",
 		"key": "log_clan_elder_dismissed",
 		"en": "{0}: elder {1} was dismissed by {2}.",
 		"ch": "{0}：长老{1}被{2}辞退。",
@@ -1344,7 +1344,7 @@
 		"kr": "{0}: 장로 {1}이(가) {2}에서 해임되었다."
 	},
 	{
-		"id": "-1000015261",
+		"id": "-1000021056",
 		"key": "log_clan_elder_resigned",
 		"en": "{0}: {1} resigned as an elder of {2}.",
 		"ch": "{0}：{1}辞去了{2}的长老之职。",
@@ -1352,7 +1352,7 @@
 		"kr": "{0}: {1}이(가) {2}의 장로직을 사임했다."
 	},
 	{
-		"id": "-1000015262",
+		"id": "-1000021057",
 		"key": "log_clan_elder_offering",
 		"en": "{0}: {1} received the yearly offering of {2}: {3:#,##0} spirit stones.",
 		"ch": "{0}：{1}收到{2}的年度供奉：{3:#,##0}灵石。",
@@ -1360,7 +1360,7 @@
 		"kr": "{0}: {1}이(가) {2}의 연간 공봉 영석 {3:#,##0}을(를) 받았다."
 	},
 	{
-		"id": "-1000015263",
+		"id": "-1000021058",
 		"key": "log_clan_elder_hunted_down",
 		"en": "{0}: the deserter {1} was hunted down by {3} of {2}.",
 		"ch": "{0}：叛徒{1}被{2}的{3}追杀身亡。",
@@ -1368,7 +1368,7 @@
 		"kr": "{0}: 배신자 {1}이(가) {2}의 {3}에게 추살당했다."
 	},
 	{
-		"id": "-1000015264",
+		"id": "-1000021059",
 		"key": "log_clan_elder_hunt_over",
 		"en": "{0}: {2} gave up hunting {1}.",
 		"ch": "{0}：{2}放弃了对{1}的追杀。",
@@ -1376,7 +1376,7 @@
 		"kr": "{0}: {2}이(가) {1}에 대한 추살을 포기했다."
 	},
 	{
-		"id": "-1000015265",
+		"id": "-1000021060",
 		"key": "log_clan_elder_hunt_paid",
 		"en": "{0}: you paid {1} {2:#,##0} spirit stones; the hunt is over.",
 		"ch": "{0}：你向{1}赔偿了{2:#,##0}灵石，追杀就此了结。",
@@ -1384,7 +1384,7 @@
 		"kr": "{0}: {1}에 영석 {2:#,##0}을(를) 배상했다; 추살이 끝났다."
 	},
 	{
-		"id": "-1000015266",
+		"id": "-1000021061",
 		"key": "log_clan_succession",
 		"en": "{0}: {1} became the head of the family: {2} goes on.",
 		"ch": "{0}：{1}继任家主，{2}薪火相传。",
@@ -1392,7 +1392,7 @@
 		"kr": "{0}: {1}이(가) 가주를 이었다: {2}은(는) 계속된다."
 	},
 	{
-		"id": "-1000015267",
+		"id": "-1000021062",
 		"key": "clan_succession_player",
 		"en": "The head of your family has died: the {0} is yours now, and you head {1}. Its relations with the other clans, its elders and its feuds are yours too.",
 		"ch": "家主已逝：{0}归你所有，你成为{1}的家主。与各世家的关系、族中长老与宿怨也一并由你继承。",
@@ -1400,7 +1400,7 @@
 		"kr": "가주가 세상을 떠났다: {0}은(는) 이제 당신의 것이며 당신이 {1}의 가주다. 다른 가문과의 관계, 장로, 원한도 이어받는다."
 	},
 	{
-		"id": "-1000015268",
+		"id": "-1000021063",
 		"key": "clan_inherit_head",
 		"en": "{0}: as the next head of the family, {1} goes on heading the clan; the family stays with it.",
 		"ch": "{0}：{1}身为下一代家主，继续执掌世家，族人一如既往。",
@@ -1408,7 +1408,7 @@
 		"kr": "{0}: 다음 가주인 {1}이(가) 가문을 계속 이끈다; 가족은 그대로 남는다."
 	},
 	{
-		"id": "-1000015269",
+		"id": "-1000021064",
 		"key": "clan_inherit_member",
 		"en": "{0}: {1} is the next head of the family and takes the {3}; you go on as a member of {2}.",
 		"ch": "{0}：{1}继任家主并接掌{3}；你成为{2}的一名族人。",
@@ -1416,7 +1416,7 @@
 		"kr": "{0}: {1}이(가) 다음 가주가 되어 {3}을(를) 물려받는다; 당신은 {2}의 구성원으로 남는다."
 	},
 	{
-		"id": "-1000015270",
+		"id": "-1000021065",
 		"key": "estate_ruin_label",
 		"en": "Ruins",
 		"ch": "废宅",
@@ -1424,7 +1424,7 @@
 		"kr": "폐가"
 	},
 	{
-		"id": "-1000015271",
+		"id": "-1000021066",
 		"key": "clan_ruin_info",
 		"en": "The ruins of the {0} of {1}: the clan fell {2} year(s) ago, no one left to carry it on. Weeds grow in the halls; in {3} month(s) the land is split into plots for the mortals, unless a clan takes it as its seat.",
 		"ch": "{1}的{0}废墟：{2}年前该族覆灭，后继无人。厅堂荒草丛生；{3}个月后此地将被分割给凡人建房，除非有世家将其收为府邸。",
@@ -1432,7 +1432,7 @@
 		"kr": "{1}의 {0} 폐허: {2}년 전 가문이 멸족하여 이을 사람이 없다. 대청에 잡초가 무성하다; {3}개월 후 땅은 범인들의 집터로 나뉜다, 어느 가문이 저택으로 삼지 않는 한."
 	},
 	{
-		"id": "-1000015272",
+		"id": "-1000021067",
 		"key": "clan_ruin_buy_info",
 		"en": "Restore it as your own seat for {0} banknote(s) (you have {1}).",
 		"ch": "可花费{0}张灵票将其修缮为自家府邸（你有{1}张）。",
@@ -1440,7 +1440,7 @@
 		"kr": "영표 {0}장으로 수리하여 당신의 저택으로 삼을 수 있다 (보유 {1}장)."
 	},
 	{
-		"id": "-1000015273",
+		"id": "-1000021068",
 		"key": "clan_ruin_buy",
 		"en": "Restore ({0} banknotes)",
 		"ch": "修缮（{0}张灵票）",
@@ -1448,7 +1448,7 @@
 		"kr": "수리 (영표 {0}장)"
 	},
 	{
-		"id": "-1000015274",
+		"id": "-1000021069",
 		"key": "clan_ruin_bought",
 		"en": "The {0} is yours: restored, the seat of your family.",
 		"ch": "{0}已归你所有：修缮一新，成为你家族的府邸。",
@@ -1456,7 +1456,7 @@
 		"kr": "{0}은(는) 이제 당신의 것이다: 새로 수리되어 가문의 저택이 되었다."
 	},
 	{
-		"id": "-1000015275",
+		"id": "-1000021070",
 		"key": "log_clan_ruin_split",
 		"en": "{0}: the ruins of {1} were split into plots for the mortals.",
 		"ch": "{0}：{1}的废宅被分割给凡人建房。",
@@ -1464,7 +1464,7 @@
 		"kr": "{0}: {1}의 폐가가 범인들의 집터로 나뉘었다."
 	},
 	{
-		"id": "-1000015276",
+		"id": "-1000021071",
 		"key": "log_clan_ruin_taken",
 		"en": "{0}: {1} took the ruins of {2} as its seat ({3}).",
 		"ch": "{0}：{1}收下{2}的废宅作为府邸（{3}）。",
@@ -1472,7 +1472,7 @@
 		"kr": "{0}: {1}이(가) {2}의 폐가를 저택으로 삼았다 ({3})."
 	},
 	{
-		"id": "-1000015277",
+		"id": "-1000021072",
 		"key": "elder_betray_ours",
 		"en": "In the middle of the battle {0}, an elder of {1}, turns on you and fights for {2}!",
 		"ch": "激战正酣，{1}的长老{0}突然倒戈，转而为{2}向你出手！",
@@ -1480,7 +1480,7 @@
 		"kr": "전투가 한창일 때 {1}의 장로 {0}이(가) 등을 돌려 {2}을(를) 위해 너를 공격한다!"
 	},
 	{
-		"id": "-1000015278",
+		"id": "-1000021073",
 		"key": "elder_betray_theirs",
 		"en": "In the middle of the battle {0}, an elder of {1}, turns on its own clan and fights for {2}!",
 		"ch": "激战正酣，{1}的长老{0}临阵倒戈，转而为{2}而战！",
@@ -1488,7 +1488,7 @@
 		"kr": "전투가 한창일 때 {1}의 장로 {0}이(가) 자기 가문을 배신하고 {2}을(를) 위해 싸운다!"
 	},
 	{
-		"id": "-1000015279",
+		"id": "-1000021074",
 		"key": "elder_betray_fight",
 		"en": "Fight on",
 		"ch": "继续战斗",
@@ -1496,7 +1496,7 @@
 		"kr": "계속 싸운다"
 	},
 	{
-		"id": "-1000015280",
+		"id": "-1000021075",
 		"key": "log_clan_elder_betrayed",
 		"en": "{0}: elder {1} betrayed {2} in the middle of its war with {3}; the clan hunts the traitor.",
 		"ch": "{0}：长老{1}在{2}与{3}的战争中临阵倒戈，{2}追杀叛徒。",
@@ -1504,7 +1504,7 @@
 		"kr": "{0}: 장로 {1}이(가) {3}와(과)의 전쟁 도중 {2}을(를) 배신했다; 가문이 배신자를 추살한다."
 	},
 	{
-		"id": "-1000015281",
+		"id": "-1000021076",
 		"key": "log_clan_elder_turncoat",
 		"en": "{0}: the turncoat {1} becomes an elder of {2}.",
 		"ch": "{0}：倒戈者{1}成为{2}的长老。",
@@ -1512,7 +1512,7 @@
 		"kr": "{0}: 변절자 {1}이(가) {2}의 장로가 되었다."
 	},
 	{
-		"id": "-1000015282",
+		"id": "-1000021077",
 		"key": "elder_turncoat_joined",
 		"en": "{0}, who changed sides for you in the battle, now guards your clan as an elder.",
 		"ch": "在战斗中为你倒戈的{0}，如今成为你家族的长老。",
@@ -1520,7 +1520,7 @@
 		"kr": "전투에서 너의 편으로 돌아선 {0}이(가) 이제 장로로서 너의 가문을 지킨다."
 	},
 	{
-		"id": "-1000015283",
+		"id": "-1000021078",
 		"key": "estate_row_who",
 		"en": "Who lives here",
 		"ch": "居住者",
@@ -1528,7 +1528,7 @@
 		"kr": "거주자"
 	},
 	{
-		"id": "-1000015284",
+		"id": "-1000021079",
 		"key": "estate_row_district",
 		"en": "District",
 		"ch": "街区",
@@ -1536,7 +1536,7 @@
 		"kr": "구역"
 	},
 	{
-		"id": "-1000015285",
+		"id": "-1000021080",
 		"key": "estate_row_land",
 		"en": "Land worth",
 		"ch": "地价",
@@ -1544,7 +1544,7 @@
 		"kr": "땅값"
 	},
 	{
-		"id": "-1000015286",
+		"id": "-1000021081",
 		"key": "estate_row_house",
 		"en": "House",
 		"ch": "房屋",
@@ -1552,7 +1552,7 @@
 		"kr": "집"
 	},
 	{
-		"id": "-1000015287",
+		"id": "-1000021082",
 		"key": "estate_row_price",
 		"en": "Price",
 		"ch": "价格",
@@ -1560,7 +1560,7 @@
 		"kr": "가격"
 	},
 	{
-		"id": "-1000015288",
+		"id": "-1000021083",
 		"key": "estate_row_have",
 		"en": "You have",
 		"ch": "你持有",
@@ -1568,7 +1568,7 @@
 		"kr": "보유"
 	},
 	{
-		"id": "-1000015289",
+		"id": "-1000021084",
 		"key": "estate_row_tax",
 		"en": "House tax",
 		"ch": "房产税",
@@ -1576,7 +1576,7 @@
 		"kr": "주택세"
 	},
 	{
-		"id": "-1000015290",
+		"id": "-1000021085",
 		"key": "estate_val_mortals",
 		"en": "Mortals",
 		"ch": "凡人",
@@ -1584,7 +1584,7 @@
 		"kr": "범인"
 	},
 	{
-		"id": "-1000015291",
+		"id": "-1000021086",
 		"key": "estate_val_shop",
 		"en": "A mortal shop (the busy street brings trade)",
 		"ch": "凡人商铺（街市繁华，生意兴隆）",
@@ -1592,7 +1592,7 @@
 		"kr": "범인의 상점 (번화한 거리가 장사를 부른다)"
 	},
 	{
-		"id": "-1000015292",
+		"id": "-1000021087",
 		"key": "estate_val_free",
 		"en": "Free land",
 		"ch": "空地",
@@ -1600,7 +1600,7 @@
 		"kr": "빈 땅"
 	},
 	{
-		"id": "-1000015293",
+		"id": "-1000021088",
 		"key": "estate_val_owner",
 		"en": "The cultivator {0}",
 		"ch": "修士{0}",
@@ -1608,7 +1608,7 @@
 		"kr": "수사 {0}"
 	},
 	{
-		"id": "-1000015294",
+		"id": "-1000021089",
 		"key": "estate_val_district",
 		"en": "{0} · prosperity {1}",
 		"ch": "{0} · 繁荣度{1}",
@@ -1616,7 +1616,7 @@
 		"kr": "{0} · 번영도 {1}"
 	},
 	{
-		"id": "-1000015295",
+		"id": "-1000021090",
 		"key": "estate_val_grade",
 		"en": "{0} (needs grade {1})",
 		"ch": "{0}（需境界{1}）",
@@ -1624,7 +1624,7 @@
 		"kr": "{0} (경지 {1} 필요)"
 	},
 	{
-		"id": "-1000015296",
+		"id": "-1000021091",
 		"key": "estate_val_price",
 		"en": "{0:#,##0} spirit banknotes (= {1:#,##0} [icon:zm_lingshi])",
 		"ch": "{0:#,##0}张灵票（= {1:#,##0} [icon:zm_lingshi]）",
@@ -1632,7 +1632,7 @@
 		"kr": "영표 {0:#,##0}장 (= {1:#,##0} [icon:zm_lingshi])"
 	},
 	{
-		"id": "-1000015297",
+		"id": "-1000021092",
 		"key": "estate_val_notes",
 		"en": "{0:#,##0} spirit banknotes",
 		"ch": "{0:#,##0}张灵票",
@@ -1640,7 +1640,7 @@
 		"kr": "영표 {0:#,##0}장"
 	},
 	{
-		"id": "-1000015298",
+		"id": "-1000021093",
 		"key": "estate_val_tax",
 		"en": "{0:#,##0}/month, instead of the entry tax",
 		"ch": "每月{0:#,##0}，取代入城税",
@@ -1648,7 +1648,7 @@
 		"kr": "월 {0:#,##0}, 입성세 대신"
 	},
 	{
-		"id": "-1000015299",
+		"id": "-1000021094",
 		"key": "estate_val_tax_town",
 		"en": "{0:#,##0}/month to the town",
 		"ch": "每月{0:#,##0}，交给城镇",
@@ -1656,7 +1656,7 @@
 		"kr": "월 {0:#,##0}, 마을에 납부"
 	},
 	{
-		"id": "-1000015300",
+		"id": "-1000021095",
 		"key": "estate_val_hut",
 		"en": "A thatched hut (built with the land)",
 		"ch": "茅屋（连同土地一并建造）",
@@ -1664,7 +1664,7 @@
 		"kr": "초가집 (땅과 함께 지음)"
 	},
 	{
-		"id": "-1000015301",
+		"id": "-1000021096",
 		"key": "estate_note_grow",
 		"en": "A bigger house later takes the plots around it: they are bought with the upgrade (free land, or mortal houses at their land and half their house).",
 		"ch": "日后扩建会占用周围地块：随升级一并购买（空地，或按地价加半价房屋收购凡人住宅）。",
@@ -1672,7 +1672,7 @@
 		"kr": "나중에 더 큰 집은 주변 땅을 차지한다: 업그레이드와 함께 구입한다 (빈 땅, 또는 땅값과 집값의 절반으로 범인의 집)."
 	},
 	{
-		"id": "-1000015302",
+		"id": "-1000021097",
 		"key": "estate_buy_plot",
 		"en": "Buy this plot ({0:#,##0} banknotes)",
 		"ch": "购买此地块（{0:#,##0}张灵票）",
@@ -1680,7 +1680,7 @@
 		"kr": "이 땅 구입 (영표 {0:#,##0}장)"
 	},
 	{
-		"id": "-1000015303",
+		"id": "-1000021098",
 		"key": "clan_card_members",
 		"en": "{0} member(s) · {1}",
 		"ch": "{0}名成员 · {1}",
@@ -1688,7 +1688,7 @@
 		"kr": "구성원 {0}명 · {1}"
 	},
 	{
-		"id": "-1000015304",
+		"id": "-1000021099",
 		"key": "clan_card_elders",
 		"en": "Elders: {0}",
 		"ch": "长老：{0}",
@@ -1696,7 +1696,7 @@
 		"kr": "장로: {0}"
 	},
 	{
-		"id": "-1000015305",
+		"id": "-1000021100",
 		"key": "clan_relations",
 		"en": "Relations between the clans",
 		"ch": "各家族关系",
@@ -1704,7 +1704,7 @@
 		"kr": "가문 간의 관계"
 	},
 	{
-		"id": "-1000015306",
+		"id": "-1000021101",
 		"key": "elder_card_line",
 		"en": "Realm {0} · {1:#,##0}/month",
 		"ch": "境界{0} · 每月{1:#,##0}",
@@ -1712,7 +1712,7 @@
 		"kr": "경지 {0} · 월 {1:#,##0}"
 	},
 	{
-		"id": "-1000015307",
+		"id": "-1000021102",
 		"key": "elder_card_loyalty",
 		"en": "Loyalty {0}",
 		"ch": "忠诚{0}",
@@ -1720,7 +1720,7 @@
 		"kr": "충성 {0}"
 	},
 	{
-		"id": "-1000015308",
+		"id": "-1000021103",
 		"key": "elder_card_cand",
 		"en": "Realm {0} · intimacy {1}",
 		"ch": "境界{0} · 好感{1}",
@@ -1728,7 +1728,7 @@
 		"kr": "경지 {0} · 호감 {1}"
 	},
 	{
-		"id": "-1000015309",
+		"id": "-1000021104",
 		"key": "elder_card_accept",
 		"en": "{0:#,##0}/month · accepts {1}%",
 		"ch": "每月{0:#,##0} · 应允{1}%",
@@ -1736,7 +1736,7 @@
 		"kr": "월 {0:#,##0} · 수락 {1}%"
 	},
 	{
-		"id": "-1000015310",
+		"id": "-1000021105",
 		"key": "log_clan_elder_hunter_fell",
 		"en": "{0}: {1} of {2} fell hunting the traitor {3}; the clan's hatred grows.",
 		"ch": "{0}：{2}的{1}在追杀叛徒{3}时身亡，该族仇恨更深。",
@@ -1744,7 +1744,7 @@
 		"kr": "{0}: {2}의 {1}이(가) 배신자 {3}을(를) 쫓다 쓰러졌다; 가문의 증오가 깊어진다."
 	},
 	{
-		"id": "-1000015311",
+		"id": "-1000021106",
 		"key": "log_clan_elder_pardoned",
 		"en": "{0}: {1} pardons {2}; the hunt is over.",
 		"ch": "{0}：{1}赦免了{2}，追杀就此了结。",
@@ -1752,7 +1752,7 @@
 		"kr": "{0}: {1}이(가) {2}을(를) 용서했다; 추살이 끝났다."
 	},
 	{
-		"id": "-1000015312",
+		"id": "-1000021107",
 		"key": "elder_hunts_button",
 		"en": "Hunted traitors ({0})",
 		"ch": "追杀名单（{0}）",
@@ -1760,7 +1760,7 @@
 		"kr": "추살 명단 ({0})"
 	},
 	{
-		"id": "-1000015313",
+		"id": "-1000021108",
 		"key": "elder_hunts_title",
 		"en": "Traitors hunted by the clans of {0}",
 		"ch": "{0}各家族追杀的叛徒",
@@ -1768,7 +1768,7 @@
 		"kr": "{0} 가문들이 쫓는 배신자"
 	},
 	{
-		"id": "-1000015314",
+		"id": "-1000021109",
 		"key": "elder_hunts_rules",
 		"en": "A clan hunts a traitor (a deserter, a turncoat) until {0} months pass without a hunter killed. An attack needs hunters near the traitor who want it dead (not its kin, not its friends). Each attack beaten off brings more hunters; each hunter killed makes the clan's hatred grow and the hunt start again. The hunt grows harder each month the traitor stays hidden.",
 		"ch": "家族会追杀叛徒（逃兵、倒戈者），直到{0}个月内再无追杀者阵亡。只有叛徒附近有欲取其性命的追杀者（非其亲属、非其好友）时才会出手。每击退一次，下次来的追杀者就更多；每杀一名追杀者，该族仇恨更深，追杀重新开始。叛徒藏得越久，追杀越难。",
@@ -1776,7 +1776,7 @@
 		"kr": "가문은 배신자(탈영자, 변절자)를 추격자가 죽지 않은 채 {0}개월이 지날 때까지 쫓는다. 공격하려면 배신자 근처에 그의 목숨을 노리는 추격자(친족도 친구도 아닌 자)가 있어야 한다. 격퇴할 때마다 더 많은 추격자가 오고, 추격자를 죽일 때마다 가문의 증오가 깊어져 추살이 다시 시작된다. 배신자가 오래 숨을수록 찾기 어려워진다."
 	},
 	{
-		"id": "-1000015315",
+		"id": "-1000021110",
 		"key": "elder_hunts_none",
 		"en": "No clan of this town hunts anyone.",
 		"ch": "本城没有家族在追杀任何人。",
@@ -1784,7 +1784,7 @@
 		"kr": "이 마을의 가문은 아무도 쫓고 있지 않다."
 	},
 	{
-		"id": "-1000015316",
+		"id": "-1000021111",
 		"key": "elder_hunts_by",
 		"en": "Hunted by {0}",
 		"ch": "被{0}追杀",
@@ -1792,7 +1792,7 @@
 		"kr": "{0}이(가) 추살 중"
 	},
 	{
-		"id": "-1000015317",
+		"id": "-1000021112",
 		"key": "elder_hunts_line",
 		"en": "{0} months, beaten off {1}, fallen {2}, {3:0.0}%/month, {4} hunters near",
 		"ch": "{0}个月，击退{1}，阵亡{2}，每月{3:0.0}%，附近追杀者{4}",
@@ -1800,7 +1800,7 @@
 		"kr": "{0}개월, 격퇴 {1}, 사망 {2}, 월 {3:0.0}%, 근처 추격자 {4}"
 	},
 	{
-		"id": "-1000015318",
+		"id": "-1000021113",
 		"key": "elder_hunt_pardon",
 		"en": "Pardon",
 		"ch": "赦免",
@@ -1808,7 +1808,7 @@
 		"kr": "용서"
 	},
 	{
-		"id": "-1000015319",
+		"id": "-1000021114",
 		"key": "elder_hunt_no_money",
 		"en": "You do not have enough spirit stones.",
 		"ch": "你的灵石不够。",
@@ -1816,7 +1816,7 @@
 		"kr": "영석이 부족하다."
 	},
 	{
-		"id": "-1000015320",
+		"id": "-1000021115",
 		"key": "estate_row_district_fx",
 		"en": "District",
 		"ch": "街区效果",
@@ -1824,7 +1824,7 @@
 		"kr": "구역 효과"
 	},
 	{
-		"id": "-1000015321",
+		"id": "-1000021116",
 		"key": "estate_fx_M",
 		"en": "+ shop rent {0:0}% of the tax · - thieves {1:0.#}% a month (−{2:0.#}% of the stones)",
 		"ch": "+ 铺面租金为税的{0:0}% · - 每月{1:0.#}%遭窃（失去{2:0.#}%灵石）",
@@ -1832,7 +1832,7 @@
 		"kr": "+ 상가 임대료 세금의 {0:0}% · - 매달 {1:0.#}% 도둑 (영석 −{2:0.#}%)"
 	},
 	{
-		"id": "-1000015322",
+		"id": "-1000021117",
 		"key": "estate_fx_N",
 		"en": "+ reputation {0} a month a house level, gifts {1:0.#}% a month · - a month unpaid: −{2} reputation a level",
 		"ch": "+ 每月每级房屋声望{0}，每月{1:0.#}%收到礼物 · - 欠税一月：每级声望−{2}",
@@ -1840,7 +1840,7 @@
 		"kr": "+ 매달 가옥 등급당 명성 {0}, 매달 {1:0.#}% 선물 · - 세금 체납 한 달: 등급당 명성 −{2}"
 	},
 	{
-		"id": "-1000015323",
+		"id": "-1000021118",
 		"key": "estate_fx_R",
 		"en": "+ household upkeep −{0:0}%, neighbours {1:0.#}% a month (mood, a herb) · plain tax",
 		"ch": "+ 家用开销−{0:0}%，每月{1:0.#}%邻里来访（心情、药草） · 普通税额",
@@ -1848,7 +1848,7 @@
 		"kr": "+ 가계 유지비 −{0:0}%, 매달 {1:0.#}% 이웃 방문 (기분, 약초) · 보통 세금"
 	},
 	{
-		"id": "-1000015324",
+		"id": "-1000021119",
 		"key": "estate_fx_C",
 		"en": "+ craft exp {0:0.#}% of the rank a month a level · - fires {1:0.#}% a month (a room −1 level)",
 		"ch": "+ 每月每级获得当前品阶{0:0.#}%技艺经验 · - 每月{1:0.#}%失火（一间房降一级）",
@@ -1856,7 +1856,7 @@
 		"kr": "+ 매달 등급당 현재 품계의 {0:0.#}% 기예 경험 · - 매달 {1:0.#}% 화재 (방 하나 −1등급)"
 	},
 	{
-		"id": "-1000015325",
+		"id": "-1000021120",
 		"key": "estate_fx_O",
 		"en": "+ cheapest, quiet room +{0:0}% exp · - raids {1:0.#}% a month (the garden's herbs, −{2:0.#}% of the stones)",
 		"ch": "+ 最便宜，静室经验+{0:0}% · - 每月{1:0.#}%遭袭（药园药草、−{2:0.#}%灵石）",
@@ -1864,7 +1864,7 @@
 		"kr": "+ 가장 저렴, 정실 경험 +{0:0}% · - 매달 {1:0.#}% 습격 (약초밭 약초, 영석 −{2:0.#}%)"
 	},
 	{
-		"id": "-1000015326",
+		"id": "-1000021121",
 		"key": "log_estate_rent",
 		"en": "{0}: the shop of your house paid {1:#,##0} spirit stones of rent.",
 		"ch": "{0}：你房子的铺面交了{1:#,##0}灵石租金。",
@@ -1872,7 +1872,7 @@
 		"kr": "{0}: 가옥의 상가가 영석 {1:#,##0}개를 임대료로 냈다."
 	},
 	{
-		"id": "-1000015327",
+		"id": "-1000021122",
 		"key": "log_estate_theft",
 		"en": "{0}: a thief of the market took {1:#,##0} spirit stones from you.",
 		"ch": "{0}：集市的小偷偷走了你{1:#,##0}灵石。",
@@ -1880,7 +1880,7 @@
 		"kr": "{0}: 시장 도둑이 영석 {1:#,##0}개를 훔쳐 갔다."
 	},
 	{
-		"id": "-1000015328",
+		"id": "-1000021123",
 		"key": "log_estate_noble_gift",
 		"en": "{0}: a noble family of the quarter sent you a gift: {1}.",
 		"ch": "{0}：街区的一户名门送来礼物：{1}。",
@@ -1888,7 +1888,7 @@
 		"kr": "{0}: 구역의 명문가가 선물을 보냈다: {1}."
 	},
 	{
-		"id": "-1000015329",
+		"id": "-1000021124",
 		"key": "log_estate_noble_shame",
 		"en": "{0}: the noble quarter talks of your unpaid tax (reputation −{1}).",
 		"ch": "{0}：名门街区议论你欠下的税（声望−{1}）。",
@@ -1896,7 +1896,7 @@
 		"kr": "{0}: 귀족 구역이 그대의 체납 세금을 수군댄다 (명성 −{1})."
 	},
 	{
-		"id": "-1000015330",
+		"id": "-1000021125",
 		"key": "log_estate_neighbours",
 		"en": "{0}: the neighbours brought a meal and {1}.",
 		"ch": "{0}：邻居送来一顿饭和{1}。",
@@ -1904,7 +1904,7 @@
 		"kr": "{0}: 이웃이 식사와 {1}을(를) 가져왔다."
 	},
 	{
-		"id": "-1000015331",
+		"id": "-1000021126",
 		"key": "log_estate_fire",
 		"en": "{0}: a fire in the workshops next door damaged your {1} (−1 level).",
 		"ch": "{0}：隔壁作坊失火，殃及你的{1}（降一级）。",
@@ -1912,7 +1912,7 @@
 		"kr": "{0}: 옆 공방의 화재로 그대의 {1}이(가) 손상되었다 (−1등급)."
 	},
 	{
-		"id": "-1000015332",
+		"id": "-1000021127",
 		"key": "log_estate_raid",
 		"en": "{0}: raiders hit the outskirts: {1:#,##0} spirit stones and {2} herbs of your garden gone.",
 		"ch": "{0}：城郊遭袭：失去{1:#,##0}灵石和药园里的{2}株药草。",
@@ -1920,7 +1920,7 @@
 		"kr": "{0}: 성 밖이 습격당했다: 영석 {1:#,##0}개와 약초밭 약초 {2}포기를 잃었다."
 	},
 	{
-		"id": "-1000015333",
+		"id": "-1000021128",
 		"key": "estate_building",
 		"en": "Building a {0}: {1} months left",
 		"ch": "正在建造{0}：还剩{1}个月",
@@ -1928,7 +1928,7 @@
 		"kr": "{0} 건축 중: {1}개월 남음"
 	},
 	{
-		"id": "-1000015334",
+		"id": "-1000021129",
 		"key": "estate_building_label",
 		"en": "Building · {0} mo",
 		"ch": "建造中·{0}月",
@@ -1936,7 +1936,7 @@
 		"kr": "건축 중 · {0}개월"
 	},
 	{
-		"id": "-1000015335",
+		"id": "-1000021130",
 		"key": "estate_row_building",
 		"en": "Building",
 		"ch": "建造",
@@ -1944,7 +1944,7 @@
 		"kr": "건축"
 	},
 	{
-		"id": "-1000015336",
+		"id": "-1000021131",
 		"key": "log_estate_building",
 		"en": "{0}: building a {1} ({2:#,##0} spirit stones, {3} months).",
 		"ch": "{0}：开始建造{1}（{2:#,##0}灵石，{3}个月）。",
@@ -1952,7 +1952,7 @@
 		"kr": "{0}: {1} 건축 시작 (영석 {2:#,##0}개, {3}개월)."
 	},
 	{
-		"id": "-1000015337",
+		"id": "-1000021132",
 		"key": "log_estate_built",
 		"en": "{0}: your {1} is built.",
 		"ch": "{0}：你的{1}建成了。",

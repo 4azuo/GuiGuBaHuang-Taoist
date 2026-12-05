@@ -104,6 +104,28 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Core
                         TaoistApi.InvalidateStats(id);
                     }
                 })
+                .Step("cultivation speed", c =>
+                {
+                    // CultivateSpeed (6.6.0): a source of +50 % gives battle exp x1.5 and a growth threshold step / 1.5
+                    var id = Player.GetUnitId();
+                    try
+                    {
+                        TaoistApi.SetStatBonus("tg110", id, CultivateSpeed.STAT, 50);
+                        TaoistApi.InvalidateStats(id);
+                        var rate = CultivateSpeed.Rate(Player);
+                        c.Assert(rate >= 0.5 - 0.0001, $"rate {rate:P0} (+50 % of the source)");
+                        c.AssertEqual(CultivateSpeed.Boost(1000, rate), CultivateSpeed.Battle(Player, 1000), "battle exp with the bonus");
+                        c.Assert(CultivateSpeed.Step(300, rate) < 300, "the next stat grown by battles sooner");
+                        var npc = g.world.unit.GetUnits().ToArray().FirstOrDefault(x => !x.IsPlayer() && !x.isDie);
+                        if (npc != null) c.AssertEqual(1000, CultivateSpeed.Battle(npc, 1000), "an NPC without the stat: no bonus");
+                    }
+                    finally
+                    {
+                        TaoistApi.SetStatBonus("tg110", id, CultivateSpeed.STAT, 0);
+                        TaoistApi.InvalidateStats(id);
+                        CultivateSpeed.Reset();
+                    }
+                })
                 .Step("win chance", c =>
                 {
                     var npcs = g.world.unit.GetUnits().ToArray().Where(x => !x.IsPlayer() && !x.isDie).Take(20).ToList();

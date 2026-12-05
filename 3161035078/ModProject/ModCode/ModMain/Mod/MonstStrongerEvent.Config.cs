@@ -69,6 +69,12 @@ namespace MOD_nE7UL2.Mod
             [12] = 0.16f,
             [13] = 0.20f,
         };
+        /// <summary>
+        /// The summons (6.6.0, MonstStrongerEvent.Summons.cs): "Minion" (a summon of the game with its own stats) and
+        /// "Guardian" (a sect guardian: of the strongest cultivator of the sect) get these shares of their owner's Atk /
+        /// Def / MHp / basis (Bas); "Cap": no summon of the game above these shares of its owner.
+        /// </summary>
+        public Dictionary<string, Dictionary<string, double>> SummonBalance { get; set; } = MOD_nE7UL2.Helper.SummonRules.DefaultBalance();
         /// <summary>Summons of the player: share of the player's Atk / Def / MHp / basis (Bas).</summary>
         public Dictionary<string, double> PlayerAffectSummon { get; set; } = new Dictionary<string, double>
         {
@@ -108,6 +114,9 @@ namespace MOD_nE7UL2.Mod
             AreaBonus = AreaBonus ?? d.AreaBonus;
             // read as PlayerAffectSummon["Atk"]...
             PlayerAffectSummon = Fill(PlayerAffectSummon, d.PlayerAffectSummon);
+            SummonBalance = SummonBalance ?? d.SummonBalance;
+            foreach (var k in d.SummonBalance.Keys)
+                SummonBalance[k] = SummonBalance.TryGetValue(k, out var v) && v != null ? Fill(v, d.SummonBalance[k]) : d.SummonBalance[k];
             RebirthAffect = Math.Max(0f, RebirthAffect);
         }
     }

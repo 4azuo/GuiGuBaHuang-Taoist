@@ -1217,7 +1217,9 @@ namespace MOD_nE7UL2.Mod
             var me = ModBattleEvent.PlayerUnit;
             if (me == null)
                 return;
-            var enemies = ModBattleEvent.BattleUnits.ToArray().Where(x => x.IsEnemy(me)).ToList();
+            // the dead included: BattleUnits leaves them out, so the last enemy killed left an empty list, taken for a battle
+            // still loading: the battle never ended (TB-20)
+            var enemies = ModBattleEvent.BattleUnitsIncludeDie.ToArray().Where(x => x.IsEnemy(me)).ToList();
             if (me.isDie || (enemies.Count > 0 && enemies.All(x => x.isDie)))
                 ModBattleEvent.SceneBattle.battleEnd.BattleEnd(!me.isDie);
         }

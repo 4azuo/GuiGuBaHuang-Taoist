@@ -81,7 +81,11 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                     c.Assert(BodyCulEvent.InTribulation, $"battle is the body tribulation (dungeon {g.world.battle.data.dungeonBaseItem.id})");
                     var h = ModBattleEvent.PlayerUnit?.data?.TryCast<UnitDataHuman>();
                     if (h != null)
-                        c.Assert(h.mp <= (int)(h.maxMP.value * BodyCulEvent.TRIBULATION_MP), $"MP {h.mp} <= 20 % of {h.maxMP.value}");
+                    {
+                        // capped every 200 ms (OnTimeUpdate200ms): the MP regenerated since the last cap is allowed (seen: 48 of a cap of 47)
+                        var cap = (int)(h.maxMP.value * BodyCulEvent.TRIBULATION_MP);
+                        c.Assert(h.mp <= cap + System.Math.Max(2, (int)(h.maxMP.value * 0.02f)), $"MP {h.mp} held at 20 % of {h.maxMP.value} ({cap}, + the regeneration of 200 ms)");
+                    }
                 }, 2000)
                 .Step("survive", c => { if (InBattle) EndBattle(true); }, 1500)
                 .Wait("back to the map", c => LeaveBattle(), 90000, 2000)

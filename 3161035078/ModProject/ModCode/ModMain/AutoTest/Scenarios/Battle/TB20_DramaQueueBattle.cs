@@ -114,8 +114,9 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
                     var foe = ModBattleEvent.BattleUnits.ToArray().FirstOrDefault(x => !x.isDie && x.data.unitType == UnitType.Monst);
                     if (foe != null) BattleHelper.Hit(p, p.data.hp + p.data.maxHP.value * 3, foe);
                     c.Assert(!p.isDie, $"the player alive after a deadly hit (hp {p.data.hp})");
-                    foreach (var u in ModBattleEvent.BattleUnits.ToArray().Where(x => !x.isDie && x.data.unitType == UnitType.Monst))
-                        c.Info($"kill {u.data.unitType}: {PlayerKill(u)}");
+                    // every enemy (the NPC of the battle too, not only the monsters): the battle ends when all are dead
+                    foreach (var u in ModBattleEvent.BattleUnits.ToArray().Where(x => !x.isDie && x.IsEnemy(p)))
+                        c.Info($"kill {u.data.unitType} {(u.IsWorldUnit() ? u.GetWorldUnit().GetName() : string.Empty)}: {PlayerKill(u)} (dead {u.isDie})");
                 }, 6000)
                 .Step("held: no end while B2 waits", c =>
                 {
@@ -128,7 +129,22 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
                     c.Bag["opened"] = DramaHelper.OpenedDramas;
                 }, 100)
                 .Wait("B2 opens", c => npc == null || !c.Bag.ContainsKey("lock0") || DramaHelper.OpenedDramas > (int)c.Bag["opened"], 15000, 200)
-                .Wait("released: the game ends the battle", c => npc == null || !c.Bag.ContainsKey("lock0") || !InBattle || ModBattleEvent.SceneBattle.battleEnd.isEnd, 15000, 200)
+                .Wait("released: the game ends the battle", c =>
+                {
+                    if (npc == null || !c.Bag.ContainsKey("lock0") || !InBattle || ModBattleEvent.SceneBattle.battleEnd.isEnd) return true;
+                    // an enemy alive again (a revive of another mod: seen lying with a golden ring): named in the evidence
+                    if (!c.Bag.ContainsKey("alive"))
+                    {
+                        var me = ModBattleEvent.PlayerUnit;
+                        var alive = ModBattleEvent.BattleUnits.ToArray().Where(x => !x.isDie && me != null && x.IsEnemy(me)).ToList();
+                        if (alive.Count > 0)
+                        {
+                            c.Bag["alive"] = true;
+                            c.Info($"enemies alive after the release: {string.Join(", ", alive.Select(x => $"{x.data.unitType} {(x.IsWorldUnit() ? x.GetWorldUnit().GetName() : string.Empty)} hp {x.data.hp}"))}");
+                        }
+                    }
+                    return false;
+                }, 15000, 200)
                 .Step("released", c =>
                 {
                     DramaHelper.QueueBusyChecks.Remove(HoldQueue);

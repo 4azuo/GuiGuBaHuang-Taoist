@@ -123,6 +123,16 @@ namespace MOD_nE7UL2.Mod
         /// <summary>The hits between cultivators are added here while it is not null (autotest TB-19).</summary>
         public static List<HitRecord> RecordedHits { get; set; }
 
+        /// <summary>A hit on the player by any unit (autotest TB-24: monsters and summons too).</summary>
+        public class PlayerHitRecord
+        {
+            public UnitCtrlBase Attacker;
+            public int Raw, Final;
+        }
+
+        /// <summary>The hits on the player are added here while it is not null (autotest TB-24).</summary>
+        public static List<PlayerHitRecord> RecordedPlayerHits { get; set; }
+
         /// <summary>Logs the damage after each step of OnBattleUnitHitDynIntHandler (debug, e.g. autotest TB-04).</summary>
         public static bool TraceDamage { get; set; } = false;
 
@@ -134,13 +144,16 @@ namespace MOD_nE7UL2.Mod
             ["nullified"] = "nullified", ["kill"] = "kill", ["evaded"] = "evaded",
         };
 
-        private static void Trace(string step, UnitHitDynIntHandler e)
+        // a step of a hit: kept only for a hit of / on the player (damage window) or when the trace is on; nothing read
+        // or built for the other hits (the cost of a hit, Dao of Creation TB-13)
+        private static void Trace(string step, UnitHitDynIntHandler e, int minDmg = -1)
         {
-            var key = step.StartsWith("final") ? "final" : step;
-            if (STEP_NAMES.TryGetValue(key, out var name))
+            if (!TraceDamage && !DamageInfo.Recording)
+                return;
+            if (STEP_NAMES.TryGetValue(step, out var name))
                 DamageInfo.Step(name, e.dynV.baseValue);
             if (TraceDamage)
-                DebugHelper.WriteLine($"BattleModifyEvent dmg {step}: {e.dynV.baseValue} (evade {e.hitData.isEvade}, crit {e.hitData.isCrit}, world unit hit {ModBattleEvent.IsWorldUnitHit}, attacking {ModBattleEvent.IsWorldUnitAttacking})");
+                DebugHelper.WriteLine($"BattleModifyEvent dmg {step}{(minDmg >= 0 ? $" (min {minDmg})" : string.Empty)}: {e.dynV.baseValue} (evade {e.hitData.isEvade}, crit {e.hitData.isCrit}, world unit hit {ModBattleEvent.IsWorldUnitHit}, attacking {ModBattleEvent.IsWorldUnitAttacking})");
         }
 
         /// <summary>
@@ -400,7 +413,7 @@ namespace MOD_nE7UL2.Mod
             //min-dmg
             if (e.dynV.baseValue <= minDmg)
                 e.dynV.baseValue = minDmg;
-            Trace($"final (min {minDmg})", e);
+            Trace("final", e, minDmg);
             if (RecordedHits != null && ModBattleEvent.IsWorldUnitAttacking && ModBattleEvent.IsWorldUnitHit)
                 RecordedHits.Add(new HitRecord
                 {
@@ -408,6 +421,8 @@ namespace MOD_nE7UL2.Mod
                     Raw = rawDmg, PreGuard = preGuard, Guard = GuardCap(preGuard) - guardLeft, Final = e.dynV.baseValue, Min = minDmg,
                     HitHpMax = ModBattleEvent.HitUnit.data.maxHP.value, Crit = e.hitData.isCrit,
                 });
+            if (RecordedPlayerHits != null && ModBattleEvent.IsWorldUnitHit && ModBattleEvent.HitWorldUnit.IsPlayer())
+                RecordedPlayerHits.Add(new PlayerHitRecord { Attacker = ModBattleEvent.AttackingUnit, Raw = rawDmg, Final = e.dynV.baseValue });
             RecordStats(e.dynV.baseValue, preGuard, GuardCap(preGuard) - guardLeft, GuardCap(preGuard), minDmg);
 
             //steal

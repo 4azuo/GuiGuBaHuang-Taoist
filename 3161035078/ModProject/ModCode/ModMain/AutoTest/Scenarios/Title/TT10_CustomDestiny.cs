@@ -1,5 +1,6 @@
 using ModLib.AutoTest;
 using ModLib.Helper;
+using MOD_nE7UL2.Helper;
 using MOD_nE7UL2.Mod;
 using System;
 using System.Linq;
@@ -124,6 +125,37 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
                     c.AssertEqual(5, CustomDestinyEvent.Picked.Count, "5 destinies kept");
                     c.Info($"cost {CustomDestinyEvent.TotalPenalty(w.Items.Take(5).Select(x => x.Level))} P");
                 }, 1500)
+                // the achievements beside the destinies (6.6.0): a toggle window out of a game, for the new save
+                .Step("achievements button", c =>
+                {
+                    if (g.ui.HasUI(UIType.TextInfoLong)) g.ui.CloseUI(UIType.TextInfoLong);
+                    var b = CustomDestinyEvent.AchievementsButton;
+                    c.Assert(b != null && b.IsActive(), "the achievements button beside the destinies");
+                    c.Assert(b?.ButtonLabel != null && b.ButtonLabel.text == CustomDestinyEvent.AchievementsText, $"its text: {b?.ButtonLabel?.text}");
+                    c.Bag["pendingOff"] = new System.Collections.Generic.HashSet<string>(ModLib.Mod.ModAchievementEvent.Instance?.PendingOff ?? new System.Collections.Generic.HashSet<string>());
+                    CustomDestinyEvent.OpenAchievements();
+                }, 1500)
+                .Step("achievements toggles", c =>
+                {
+                    var all = AchievementHelper.All();
+                    c.Assert(AchievementWindow.Window != null && g.ui.HasUI(UIType.TextInfoLong), $"the window in its toggle mode: {all.Count} achievements, {AchievementWindow.Cards.Count} cards");
+                    c.AssertEqual(all.Count, AchievementWindow.Cards.Count, "a card per achievement");
+                    var got = all.FirstOrDefault(x => AchievementHelper.IsUnlocked(x.Id));
+                    if (got == null) { c.Info("no achievement achieved on this machine: the toggle is checked in TG-112"); c.Snap("achievements"); return; }
+                    var p0 = TaoistAchievements.PendingPenalty();
+                    var off0 = AchievementHelper.IsOff(got.Id);
+                    AchievementWindow.Click(got.Id);
+                    c.AssertEqual(!off0, AchievementHelper.IsOff(got.Id), $"{got.Id} turned {(off0 ? "on" : "off")} for the new save");
+                    c.AssertEqual(p0 + (off0 ? 1 : -1) * TaoistAchievements.Penalty(got.SafeLevel), TaoistAchievements.PendingPenalty(), "its P counted / no more");
+                    c.Snap("achievements");
+                    AchievementWindow.Click(got.Id);
+                }, 1000)
+                .Step("achievements closed", c =>
+                {
+                    if (g.ui.HasUI(UIType.TextInfoLong)) g.ui.CloseUI(UIType.TextInfoLong);
+                    var ev = ModLib.Mod.ModAchievementEvent.Instance;
+                    if (ev != null && c.Bag.ContainsKey("pendingOff")) { ev.PendingOff = (System.Collections.Generic.HashSet<string>)c.Bag["pendingOff"]; CacheHelper.SaveGlobalCache(ev); }
+                }, 500)
                 .Step("close", c =>
                 {
                     if (g.ui.HasUI(UIType.TextInfoLong)) g.ui.CloseUI(UIType.TextInfoLong);

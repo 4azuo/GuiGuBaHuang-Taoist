@@ -81,7 +81,7 @@ One `<feature>_localText.json` per feature, key prefix = feature, one block of i
 | Taoist | `ui_localText.json` | `ui_` (labels of the UIs: market, storage, team, town, stats…) | `-1000008000`… |
 | Taoist | `dmginfo_localText.json` | `dmginfo_` (damage calculation window) | `-1000009000`… |
 | Taoist | `body_localText.json` | `body_`, `log_body_` (body refining) | `-1000010000`… |
-| Taoist | `estate_localText.json` | `estate_`, `log_estate_` (town estates) | `-1000011000`… |
+| Taoist | `estate_localText.json` | `estate_`, `log_estate_` (town estates) | `-1000011000`…`-1000014999`, then `-1000021000`… (moved there on 2026-12-05: it ran into the block of mind) |
 | Taoist | `note_localText.json` | `note_` (spirit banknotes) | `-1000012000`… |
 | Taoist | `merit_localText.json` | `merit_`, `log_merit_`, merit encounters `enc_flood/plague/raid` | `-1000013000`… |
 | Taoist | `artisan_localText.json` | `artisan_`, `log_artisan_` (Artisan Dao) | `-1000014000`… |

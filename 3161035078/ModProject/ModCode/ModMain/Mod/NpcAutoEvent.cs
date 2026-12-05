@@ -24,6 +24,9 @@ namespace MOD_nE7UL2.Mod
         public override void OnMonthlyForEachWUnit(WorldUnitBase wunit)
         {
             base.OnMonthlyForEachWUnit(wunit);
+            // the player's exp of the month + the cultivation speed (CultivateSpeed, 6.6.0)
+            if (wunit.IsPlayer())
+                MOD_nE7UL2.Helper.CultivateSpeed.PlayerMonth(wunit);
             if (!wunit.IsPlayer())
             {
                 // grows on its turn only (GrowUpSpeed: one NPC group a month)
@@ -58,7 +61,8 @@ namespace MOD_nE7UL2.Mod
                     var exp = SMLocalConfigsEvent.Instance.Calculate(CommonTool.Random(10.00f, 200.00f) * wunit.GetGradeLvl() * wunit.GetDynProperty(UnitDynPropertyEnum.Talent).value / 100f, SMLocalConfigsEvent.Instance.Configs.AddNpcGrowRate);
                     if (wunit.IsHero())
                         exp *= CommonTool.Random(0.50f, 2.00f);
-                    wunit.AddExp((exp * turns).Parse<int>());
+                    // + the cultivation speed of the NPC (its refines, sources)
+                    wunit.AddExp(MOD_nE7UL2.Helper.CultivateSpeed.Boost((exp * turns).Parse<int>(), MOD_nE7UL2.Helper.CultivateSpeed.Rate(wunit)));
                 }
             }
         }

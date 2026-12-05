@@ -25,8 +25,9 @@ namespace MOD_nE7UL2.Mod
         public static CustomDestinyEvent Instance { get; set; }
 
         /// <summary>P of one destiny: PENALTY_BASE + PENALTY_PER_LEVEL x its quality (1 white .. 6 red).</summary>
-        public const int PENALTY_BASE = 2000;
-        public const int PENALTY_PER_LEVEL = 1000;
+        // lowered on 2026-12-05 (was 2000 + 1000 x quality: 5 red destinies cost 40,000 P, much more than any S&M option)
+        public const int PENALTY_BASE = 500;
+        public const int PENALTY_PER_LEVEL = 500;
 
         /// <summary>The destinies picked for the character being created (not saved: a new creation starts empty).</summary>
         public static List<int> Picked { get; } = new List<int>();
@@ -92,8 +93,24 @@ namespace MOD_nE7UL2.Mod
             button = cover.AddButton(UIHelper.GetUIScreenWidth() * 0.2f, UIHelper.GetUIScreenHeight() * -0.012f, OpenPicker, ButtonText);
             button.Size(320, 40).Format(Color.black, 15).Align(TextAnchor.MiddleCenter);
             button.SetWork(new UIItemWork { UpdateAct = ActionHelper.WTracedAction<UIItemBase>(x => x.Active(StatsTab(cover.UI))) });
+            // beside it: the achievements of the earlier games to use in this save (all on by default; P a level)
+            achButton = cover.AddButton(UIHelper.GetUIScreenWidth() * 0.2f + 340f, UIHelper.GetUIScreenHeight() * -0.012f, OpenAchievements, AchievementsText);
+            achButton.Size(320, 40).Format(Color.black, 15).Align(TextAnchor.MiddleCenter);
+            achButton.SetWork(new UIItemWork { UpdateAct = ActionHelper.WTracedAction<UIItemBase>(x => x.Active(StatsTab(cover.UI))) });
             cover.IsAutoUpdate = true;
             cover.UpdateUI();
+        }
+
+        private static UIItemButton achButton;
+        public static UIItemButton AchievementsButton => achButton;
+
+        /// <summary>"Achievements: 3 on (-4,500 P)".</summary>
+        public static string AchievementsText => string.Format(GameTool.LS("ach_button"), TaoistAchievements.PendingCount(), TaoistAchievements.PendingPenalty().ToString(ModConst.FORMAT_NUMBER));
+
+        /// <summary>The achievements window in its toggle mode (the new save): a click turns one on / off.</summary>
+        public static void OpenAchievements()
+        {
+            ModLib.Helper.AchievementWindow.Create(true, () => achButton?.Set(AchievementsText), () => string.Format(GameTool.LS("ach_cost"), TaoistAchievements.PendingPenalty().ToString(ModConst.FORMAT_NUMBER)));
         }
 
         /// <summary>The Stats tab (the destinies) is shown.</summary>
@@ -151,12 +168,15 @@ namespace MOD_nE7UL2.Mod
             private static readonly Color STRIPE = new Color(1f, 1f, 1f, 0.35f), STRIPE_ODD = new Color(1f, 1f, 1f, 0.12f), STRIPE_ON = new Color(1f, 0.82f, 0.35f, 0.6f);
             private static readonly Color DETAIL_BACK = new Color(1f, 1f, 1f, 0.55f);
 
-            private class Row { public Destiny D; public UIItemImage Stripe; public UIItemButton Name; public UIItemText Desc; }
+            private class Row { public Destiny D; public UIItemImage Stripe; public UIItemText Mark; public UIItemButton Name; public UIItemText Desc; }
             private readonly List<Row> rows = new List<Row>();
             private readonly List<UIItemButton> chosenRows = new List<UIItemButton>();
+            private readonly List<UIItemText> chosenMarks = new List<UIItemText>();
+            private const string MARK_ON = "√", MARK_REMOVE = "×";
+            private static readonly Color MARK_ON_COLOR = new Color(0.1f, 0.5f, 0.15f), MARK_REMOVE_COLOR = new Color(0.7f, 0.12f, 0.1f);
             private readonly List<UIItemText> detailLines = new List<UIItemText>();
             private readonly UIItemText countText, chosenText, penaltyText, detailTitle;
-            private readonly float rowH, listW, chosenW, nameX, descLeft;
+            private readonly float rowH, listW, chosenW, nameX, markX, descLeft;
 
             private UIItemImage Rect(float x, float y, float w, float h, Color c) => UI.AddRect(x, y, w, h, c);
 
@@ -190,17 +210,21 @@ namespace MOD_nE7UL2.Mod
                 chosenText = UI.AddText(cx, UI.Rows[3], string.Empty).Format(new Color(0.1f, 0.35f, 0.3f), 15, FontStyle.Bold);
 
                 ListScroll = UI.AddScroll(lx, mid, listW, h, LIST_PANEL);
-                nameX = -listW * 0.34f;       // the name, from the middle of the list
+                markX = -listW * 0.465f;      // the mark of a chosen one, at the left edge
+                nameX = -listW * 0.315f;      // the name, from the middle of the list
                 descLeft = -listW * 0.17f;    // the left edge of the description
                 foreach (var d in Items)
                 {
                     var dest = d;
                     var r = new Row { D = d };
                     r.Stripe = Rect(0f, 0f, listW - UIItemScroll.THUMB_W - 4f, rowH * 0.92f, STRIPE);
+                    // the mark (chosen) in front of the button, not in its label
+                    r.Mark = UI.AddText(0f, 0f, string.Empty).Format(MARK_ON_COLOR, 16, FontStyle.Bold).Align(TextAnchor.MiddleCenter);
                     r.Name = UI.AddButton(0f, 0f, () => Toggle(dest), d.Name);
-                    r.Name.Size(listW * 0.29f, rowH * 0.86f).Align(TextAnchor.MiddleCenter);
+                    r.Name.Size(listW * 0.25f, rowH * 0.86f).Align(TextAnchor.MiddleCenter);
                     r.Desc = UI.AddText(0f, 0f, string.Empty).Format(Color.black, 13).Align(TextAnchor.MiddleLeft);
                     ListScroll.Attach(r.Stripe, -(UIItemScroll.THUMB_W + 4f) / 2f, 0f);
+                    ListScroll.Attach(r.Mark, markX, 0f);
                     ListScroll.Attach(r.Name, nameX, 0f);
                     ListScroll.Attach(r.Desc, 0f, 0f);
                     rows.Add(r);
@@ -263,16 +287,21 @@ namespace MOD_nE7UL2.Mod
                     var on = Matches(r.D.Level, r.D.Name, r.D.Desc, Level, NameFilter, DescFilter);
                     r.Stripe.Active(on);
                     r.Name.Active(on);
+                    r.Mark.Active(on);
                     r.Desc.Active(on);
                     if (!on) continue;
                     var y = shown * rowH + rowH / 2f;
                     var chosen = Chosen.Contains(r.D.Id);
-                    r.Name.Set((chosen ? "√ " : string.Empty) + r.D.Name);
-                    r.Name.Format(LevelColor(r.D.Level), 13, chosen ? FontStyle.Bold : FontStyle.Normal);
+                    r.Mark.Set(chosen ? MARK_ON : string.Empty);
+                    r.Name.Set(r.D.Name);
+                    // a long name in a smaller font (the button is a quarter of the list: "Celestial Sovereign's Constitution")
+                    var len = TextWrapHelper.Untagged(r.D.Name).Sum(ch => ch >= 0x2E80 ? 2 : 1);
+                    r.Name.Format(LevelColor(r.D.Level), len > 30 ? 10 : len > 24 ? 11 : 13, chosen ? FontStyle.Bold : FontStyle.Normal);
                     var lines = TextWrapHelper.WrapWidth(r.D.Desc, DESC_CHARS);
                     r.Desc.Set(lines.Count == 0 ? string.Empty : lines[0] + (lines.Count > 1 ? "…" : string.Empty));
                     r.Stripe.Item.color = chosen ? STRIPE_ON : (shown % 2 == 0 ? STRIPE : STRIPE_ODD);
                     ListScroll.Move(r.Stripe, -(UIItemScroll.THUMB_W + 4f) / 2f, y);
+                    ListScroll.Move(r.Mark, markX, y);
                     ListScroll.Move(r.Name, nameX, y);
                     ListScroll.Move(r.Desc, descLeft + r.Desc.Item.rectTransform.rect.width / 2f, y);
                     shown++;
@@ -284,17 +313,23 @@ namespace MOD_nE7UL2.Mod
                 while (chosenRows.Count < Chosen.Count)
                 {
                     var n = chosenRows.Count;
+                    // the remove mark in front of the button (a click on the button removes it)
+                    var inner = chosenW - UIItemScroll.THUMB_W - 12f;
+                    var m = UI.AddText(0f, 0f, MARK_REMOVE).Format(MARK_REMOVE_COLOR, 16, FontStyle.Bold).Align(TextAnchor.MiddleCenter);
+                    ChosenScroll.AttachRow(m, -(UIItemScroll.THUMB_W + 4f) / 2f - inner / 2f + 8f, n, rowH);
                     var b = UI.AddButton(0f, 0f, () => RemoveChosen(n), string.Empty);
-                    b.Size(chosenW - UIItemScroll.THUMB_W - 12f, rowH * 0.86f).Align(TextAnchor.MiddleCenter);
-                    ChosenScroll.AttachRow(b, -(UIItemScroll.THUMB_W + 4f) / 2f, n, rowH);
+                    b.Size(inner - 22f, rowH * 0.86f).Align(TextAnchor.MiddleCenter);
+                    ChosenScroll.AttachRow(b, -(UIItemScroll.THUMB_W + 4f) / 2f + 11f, n, rowH);
+                    chosenMarks.Add(m);
                     chosenRows.Add(b);
                 }
                 for (var i = 0; i < chosenRows.Count; i++)
                 {
                     var c = i < Chosen.Count ? Items.FirstOrDefault(x => x.Id == Chosen[i]) : null;
                     chosenRows[i].Active(c != null);
+                    chosenMarks[i].Active(c != null);
                     if (c == null) continue;
-                    chosenRows[i].Set($"× {c.Name} (-{Penalty(c.Level).ToString(ModConst.FORMAT_NUMBER)})");
+                    chosenRows[i].Set($"{c.Name} (-{Penalty(c.Level).ToString(ModConst.FORMAT_NUMBER)})");
                     chosenRows[i].Format(LevelColor(c.Level), 12);
                 }
                 ChosenScroll.ContentHeight = Chosen.Count * rowH;
@@ -323,6 +358,8 @@ namespace MOD_nE7UL2.Mod
             // an older save loaded for the first time with the mod is not the character just created
             if (Picked.Count > 0 && GameHelper.GetGameTotalMonth() <= 1) Apply(g.world.playerUnit, Picked.ToList());
             Picked.Clear();
+            // the achievements turned on at the new save screen (6.6.0): their stats and their P
+            if (GameHelper.GetGameTotalMonth() <= 1) AchievementEvent.Instance?.ApplyNewGame();
         }
 
         /// <summary>Gives the destinies to a unit as born ones, and takes their P from the score of the save.</summary>

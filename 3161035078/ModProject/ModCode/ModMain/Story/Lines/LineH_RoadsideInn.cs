@@ -75,8 +75,12 @@ namespace MOD_nE7UL2.Story
                     {
                         if (i == 0) { if (!Pay(s, gift)) return; AddIntim(s, "K", 150); }
                         else AddIntim(s, "K", 50);
-                        Act(s, 2, 12);
+                        Next(s);
                     }, gift);
+                    break;
+                case 102:
+                    // the first cup, before the groom
+                    Say(s, "K", "H1_3", null, _ => Act(s, 2, 12));
                     break;
 
                 // ---- H2 The fire (25 years; 2 years)
@@ -84,6 +88,8 @@ namespace MOD_nE7UL2.Story
                     if (!Gate(s, 25, 0)) return;
                     // "my husband... he was in the way": the bandits killed him
                     var husband = U(s, "R");
+                    // their son {K2} is born before the fire (16 at H3): a child of the family system, an NPC at 16
+                    BornSon(s);
                     if (husband != null && !husband.isDie && !husband.IsPlayer()) husband.Die();
                     var rebuild = EncounterEvent.Cost(10);
                     Tell(s, "H2_1", new[] { "H2_1_o1", "H2_1_o2", "H2_1_o3" }, i =>
@@ -100,14 +106,22 @@ namespace MOD_nE7UL2.Story
                 // ---- H3 The son who wants to fly (40 years)
                 case 301:
                     if (!Gate(s, 40, 0)) return;
-                    if (!s.Roles.ContainsKey("K2") && !CastSon(s)) { Wait(s, 6); return; }
+                    if (!s.Roles.ContainsKey("K2") && !GrownSon(s) && !CastSon(s)) { Wait(s, 6); return; }
                     U(s, "K2")?.SetUnitPos(Player.GetUnitPos());
-                    Say(s, "K2", "H3_1", new[] { "H3_1_o1", "H3_1_o2", "H3_1_o3" }, i =>
+                    Say(s, "K2", "H3_1", null, _ => Next(s));
+                    break;
+                case 302:
+                    // his mother, from the kitchen
+                    U(s, "K")?.SetUnitPos(Player.GetUnitPos());
+                    Say(s, "K", "H3_2", new[] { "H3_1_o1", "H3_1_o2", "H3_1_o3" }, i =>
                     {
-                        if (i == 0) s.Set("disciple");
+                        if (i == 0) { s.Set("disciple"); Disciple(U(s, "K2")); }
                         else if (i == 1) s.Set("sect");
-                        Act(s, 4, 12);
+                        Next(s);
                     });
+                    break;
+                case 303:
+                    Say(s, "K", s.Has("disciple") || s.Has("sect") ? "H3_3" : "H3_3_stay", null, _ => Act(s, 4, 12));
                     break;
 
                 // ---- H4 Mei Niang grows old (60 years, or her last years)
@@ -117,10 +131,16 @@ namespace MOD_nE7UL2.Story
                     if (k != null && !k.isDie && !old && !Gate(s, 60, 0)) return;
                     if (k == null || k.isDie) { Tell(s, "H4_gone", null, _ => Act(s, 5, 12)); return; }
                     k.SetUnitPos(Player.GetUnitPos());
-                    Say(s, "K", "H4_1", new[] { "H4_1_o1" }, _ => Next(s));
+                    // the grandchild {K3}: a child of {K2} (grown up by the hundredth year)
+                    BornGrandchild(s);
+                    Say(s, "K", "H4_1", null, _ => Next(s));
                     break;
                 case 402:
-                    Tell(s, "H4_2", null, _ =>
+                    // the last meal: everything the player ever ordered
+                    Say(s, "K", "H4_2", new[] { "H4_1_o1" }, _ => Next(s));
+                    break;
+                case 403:
+                    Tell(s, "H4_3", null, _ =>
                     {
                         var kk = U(s, "K");
                         if (kk != null && !kk.isDie) kk.Die();
@@ -131,7 +151,22 @@ namespace MOD_nE7UL2.Story
                 // ---- H5 The hundredth year: a feast with the people of the player's life
                 case 501:
                     if (!Gate(s, 100, 0)) return;
-                    Tell(s, "H5_1", null, _ => Ending(s), BG, Guests());
+                    GrownGrandchild(s);
+                    // the grandchild runs the inn (or {K2}'s sect hall) and hosts the feast
+                    if (U(s, "K3") is WorldUnitBase k3 && !k3.isDie)
+                    {
+                        k3.SetUnitPos(Player.GetUnitPos());
+                        Say(s, "K3", "H5_host", null, _ => Next(s));
+                    }
+                    else Next(s);
+                    break;
+                case 502:
+                    // the feast, and a last word for the table
+                    Tell(s, "H5_1", new[] { "H5_1_o1", "H5_1_o2", "H5_1_o3" }, i =>
+                    {
+                        if (i == 2) Player.AddUnitMoney(-System.Math.Min(Player.GetUnitMoney(), EncounterEvent.Cost(5)));
+                        Ending(s);
+                    }, BG, Guests());
                     break;
             }
         }
@@ -183,7 +218,62 @@ namespace MOD_nE7UL2.Story
             if (string.IsNullOrEmpty(FamilyEvent.Spouse(k))) FamilyEvent.SetMarried(r, k);
         }
 
-        /// <summary>{K2}: her son, 16 (a young man of the world), her child in the relations.</summary>
+        /// <summary>{K2} born to {K} and {R} (a child record of the family system: an NPC at 16).</summary>
+        private static void BornSon(StoryState s)
+        {
+            if (s.Roles.ContainsKey("K2rec") || FamilyEvent.Instance == null || FamilyEvent.Disabled) return;
+            var k = U(s, "K");
+            var r = U(s, "R");
+            if (k == null) return;
+            var c = new FamilyEvent.Child { FatherId = r?.GetUnitId(), MotherId = k.GetUnitId(), FatherName = r?.GetName(), MotherName = k.GetName(), BirthMonth = Now, Sex = (int)UnitSexType.Man };
+            FamilyEvent.Instance.Children.Add(c);
+            s.Roles["K2rec"] = c.Id;
+        }
+
+        /// <summary>The son grown up (16: an NPC of the family system) as {K2}.</summary>
+        private static bool GrownSon(StoryState s)
+        {
+            if (!s.Roles.TryGetValue("K2rec", out var id)) return false;
+            var c = FamilyEvent.Instance?.Children.FirstOrDefault(x => x.Id == id);
+            if (c == null || !c.Grown) return false;
+            s.Roles["K2"] = c.UnitId;
+            return true;
+        }
+
+        /// <summary>{K3}, the child of {K2} (H4).</summary>
+        private static void BornGrandchild(StoryState s)
+        {
+            var k2 = U(s, "K2");
+            if (k2 == null || s.Roles.ContainsKey("K3rec") || FamilyEvent.Instance == null || FamilyEvent.Disabled) return;
+            var mate = FamilyEvent.Unit(FamilyEvent.Spouse(k2));
+            var man = FamilyEvent.IsMan(k2);
+            var c = new FamilyEvent.Child
+            {
+                FatherId = man ? k2.GetUnitId() : mate?.GetUnitId(), MotherId = man ? mate?.GetUnitId() : k2.GetUnitId(),
+                FatherName = man ? k2.GetName() : mate?.GetName(), MotherName = man ? mate?.GetName() : k2.GetName(), BirthMonth = Now,
+            };
+            FamilyEvent.Instance.Children.Add(c);
+            s.Roles["K3rec"] = c.Id;
+        }
+
+        private static void GrownGrandchild(StoryState s)
+        {
+            if (s.Roles.ContainsKey("K3") || !s.Roles.TryGetValue("K3rec", out var id)) return;
+            var c = FamilyEvent.Instance?.Children.FirstOrDefault(x => x.Id == id);
+            if (c != null && c.Grown) s.Roles["K3"] = c.UnitId;
+        }
+
+        /// <summary>Lineage: {K2} the player's disciple in the relations of the game (master / student lists).</summary>
+        public static void Disciple(WorldUnitBase d)
+        {
+            if (d == null) return;
+            var pr = Player.data.unitData.relationData;
+            var dr = d.data.unitData.relationData;
+            if (pr.student != null && !pr.student.Contains(d.GetUnitId())) pr.student.Add(d.GetUnitId());
+            if (dr.master != null && !dr.master.Contains(Player.GetUnitId())) dr.master.Add(Player.GetUnitId());
+        }
+
+        /// <summary>{K2}: her son, 16 (a young man of the world), her child in the relations (the family system off).</summary>
         private static bool CastSon(StoryState s)
         {
             var role = new StoryRole { Name = "K2", Sex = UnitSexType.Man, MaxLived = 0.06f, Filter = u => u.GetGradeLvl() <= 2 };

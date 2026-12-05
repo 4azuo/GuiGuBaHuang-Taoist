@@ -203,5 +203,10 @@
 		"id": "500010040",
 		"key": "adjType500010040",
 		"en|ch|tc|kr": "Peritia CD(%)"
+	},
+	{
+		"id": "500010041",
+		"key": "adjType500010041",
+		"en|ch|tc|kr": "Celeritas Cultus(%)"
 	}
 ]

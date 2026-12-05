@@ -46,16 +46,23 @@ namespace MOD_nE7UL2.Story
             {
                 // ---- I0 A map in a corpse
                 case 1:
-                    Say(s, "Q", "I0_1", new[] { "I0_1_o1", "I0_1_o2" }, i =>
+                    Tell(s, "I0_1", null, _ => Next(s));
+                    break;
+                case 2:
+                    U(s, "Q")?.SetUnitPos(Player.GetUnitPos());
+                    Say(s, "Q", "I0_2", new[] { "I0_1_o1", "I0_1_o2", "I0_1_o3" }, i =>
                     {
-                        if (i == 0) AddIntim(s, "Q", 100); else { s.Set("rival"); AddIntim(s, "Q", -100); }
-                        Act(s, 1, 3);
+                        // partners; alone (a rival: the outer halls harder); his half by force (a real battle)
+                        if (i == 0) { AddIntim(s, "Q", 100); Act(s, 1, 3); }
+                        else if (i == 1) { s.Set("rival"); AddIntim(s, "Q", -100); Act(s, 1, 3); }
+                        else { s.Set("rival"); Fight(s, U(s, "Q"), "I0_force"); }
                     });
                     break;
 
                 // ---- I1 The team (1 year)
                 case 101:
-                    Say(s, "Q", "I1_1", new[] { "I1_1_o1", "I1_1_o2" }, i =>
+                    var hire = EncounterEvent.Cost(10);
+                    Say(s, "Q", "I1_1", new[] { "I1_1_o1", "I1_1_o3", "I1_1_o2" }, i =>
                     {
                         if (i == 0)
                         {
@@ -63,13 +70,22 @@ namespace MOD_nE7UL2.Story
                             if (!Require(s, team >= 2, "need_team", null, team)) return;
                             s.Set("team");
                         }
+                        else if (i == 1) { if (!Pay(s, hire)) return; s.Set("team"); }
+                        Next(s);
+                    }, hire);
+                    break;
+                case 102:
+                    // the night before the tomb: ask about his sect, or watch him (ready for his knife: I3)
+                    Tell(s, "I1_3", new[] { "I1_3_o1", "I1_3_o2" }, i =>
+                    {
+                        if (i == 0) AddIntim(s, "Q", 50); else s.Set("wary");
                         Act(s, 2, 3);
                     });
                     break;
 
                 // ---- I2 The outer halls (2 years)
                 case 201:
-                    Tell(s, "I2_1", new[] { "I2_1_o1" }, _ => FightBeast(s, "I2_puppets", 3));
+                    Tell(s, "I2_1", new[] { "I2_1_o1" }, _ => FightBeast(s, "I2_puppets", s.Has("rival") ? 6 : 3)); // a rival racing you: harder
                     break;
                 case 202:
                     Tell(s, "I2_2", new[] { "I2_2_o1", "I2_2_o2", "I2_2_o3" }, i =>
@@ -80,11 +96,20 @@ namespace MOD_nE7UL2.Story
                     });
                     break;
                 case 203:
+                    var stones = EncounterEvent.Cost(15);
                     Tell(s, "I2_3", new[] { "I2_3_o1", "I2_3_o2" }, i =>
                     {
-                        if (i == 0) { s.Set("poison"); Give(x => x.IsArtifact() != null, Player.GetGradeLvl()); }
+                        // the poisoned treasure: its spirit stones, and a month of weakness (health and HP halved)
+                        if (i == 0)
+                        {
+                            s.Set("poison");
+                            Player.AddUnitMoney(stones);
+                            Player.SetProperty<int>(UnitPropertyEnum.Health, System.Math.Max(1, Player.GetProperty<int>(UnitPropertyEnum.Health) / 2));
+                            Player.SetProperty<int>(UnitPropertyEnum.Hp, System.Math.Max(1, Player.GetProperty<int>(UnitPropertyEnum.Hp) / 2));
+                            TaoistLogEvent.Log("log_story_poisoned", T(s, "name_I"));
+                        }
                         Act(s, 3, 1);
-                    });
+                    }, BG, stones);
                     break;
 
                 // ---- I3 The knife in the back
@@ -92,12 +117,44 @@ namespace MOD_nE7UL2.Story
                     var q = U(s, "Q");
                     if (q == null || q.isDie) { Act(s, 4); return; }
                     q.SetUnitPos(Player.GetUnitPos());
-                    Say(s, "Q", s.Has("team") ? "I3_team" : "I3_1", new[] { "I3_1_o1" }, _ => Fight(s, q, "I3_gu"));
+                    Say(s, "Q", s.Has("team") || s.Has("wary") ? "I3_team" : "I3_1", new[] { "I3_1_o1" }, _ => Fight(s, q, "I3_gu"));
+                    break;
+                case 302:
+                    // won: his jade slip of six earlier "partners"; spare him (his sect hostile, he comes back) or end him
+                    Tell(s, "I3_after", new[] { "I3_after_o1", "I3_after_o2" }, i =>
+                    {
+                        var gu = U(s, "Q");
+                        if (i == 1) gu?.Die();
+                        else { s.Set("spared"); AddIntim(s, "Q", -500); }
+                        Act(s, 4);
+                    });
+                    break;
+                case 310:
+                    // lost: robbed, woken outside; Gu is inside: the tomb owner later, against him first
+                    Tell(s, "I3_robbed", null, _ =>
+                    {
+                        Player.AddUnitMoney(-Player.GetUnitMoney() / 3);
+                        s.Set("robbed");
+                        Act(s, 4, 12);
+                    });
                     break;
 
-                // ---- I4 The tomb owner
+                // ---- I4 The tomb owner (robbed in I3: Gu first, inside)
                 case 401:
-                    Tell(s, "I4_1", new[] { "I4_1_o1", "I4_1_o2", "I4_1_o3" }, i =>
+                    if (s.Has("robbed") && !s.Has("I4_gu"))
+                    {
+                        var gq = U(s, "Q");
+                        if (gq != null && !gq.isDie)
+                        {
+                            gq.SetUnitPos(Player.GetUnitPos());
+                            Say(s, "Q", "I4_gu", new[] { "I3_1_o1" }, _ => { s.Set("I4_gu"); Fight(s, gq, "I4_gu"); });
+                            return;
+                        }
+                    }
+                    Tell(s, "I4_1", null, _ => Next(s));
+                    break;
+                case 402:
+                    Tell(s, "I4_2", new[] { "I4_1_o1", "I4_1_o2", "I4_1_o3" }, i =>
                     {
                         if (i == 0) Tell(s, "endI_Heir", null, _ => { HeirBonus(); End(s, "I_Heir"); });
                         else if (i == 1) Tell(s, "endI_FreedSoul", null, _ => End(s, "I_FreedSoul"));
@@ -114,12 +171,12 @@ namespace MOD_nE7UL2.Story
         public override void OnBattle(StoryState s, string tag, bool won)
         {
             s.Set(tag, won ? 1 : -1);
-            if (tag == "I3_gu" && !won)
-            {
-                Looted(s);
-                return;
-            }
-            if (tag == "I3_gu") { Act(s, 4); return; }
+            if (tag == "I_gu_returns") { if (won) U(s, "Q")?.Die(); return; }
+            // his half taken by force: on alone (lost: he keeps racing you)
+            if (tag == "I0_force") { Act(s, 1, 3); return; }
+            if (tag == "I3_gu") { s.Step = won ? 2 : 10; Wait(s, 0); return; }
+            // robbed, he held the tomb: lost again, only the outer treasure is left (Looted)
+            if (tag == "I4_gu") { if (won) { U(s, "Q")?.Die(); Wait(s, 0); } else Looted(s); return; }
             Next(s);
         }
 
@@ -145,6 +202,17 @@ namespace MOD_nE7UL2.Story
         /// <summary>Freed Soul: a yearly counsel (a pill of the player's grade).</summary>
         public override void Yearly(StoryState s)
         {
+            // spared in I3, Gu comes back (once, 3-5 years later): a duel to the end
+            if (s.Has("spared") && !s.Has("returned") && s.Ending != null && Now - s.LastPerkMonth >= 36 && !StoryEvent.Busy() && CommonTool.Random(0, 100) < 50)
+            {
+                var gu = U(s, "Q");
+                if (gu != null && !gu.isDie)
+                {
+                    s.Set("returned");
+                    gu.SetUnitPos(Player.GetUnitPos());
+                    Say(s, "Q", "I_gu_returns", new[] { "I3_1_o1" }, _ => Fight(s, gu, "I_gu_returns"));
+                }
+            }
             if (s.Ending != "I_FreedSoul") return;
             var item = Give(x => x.IsPill() != null, Player.GetGradeLvl());
             TaoistLogEvent.Log("log_story_gift", T(s, "I_owner"), item);

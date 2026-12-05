@@ -120,6 +120,8 @@ namespace MOD_nE7UL2.Mod
                 else
                     r += TownGReduceBuyRate;
             }
+            // the endings of the storylines (Master Alchemist, Merchant Prince, the Red Ledger)
+            if (wunit != null && wunit.IsPlayer()) r += MOD_nE7UL2.Story.StoryEffects.BuyRateDelta(town);
             return r;
         }
     }

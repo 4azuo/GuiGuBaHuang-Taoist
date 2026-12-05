@@ -54,6 +54,8 @@ namespace MOD_nE7UL2.Enum
         public static AdjTypeEnum SummonPower { get; } = new AdjTypeEnum("adjType500010036", 1, "0.000", (wunit) => wunit.GetGradeLvl() * 0.5);
         public static AdjTypeEnum ItemCD { get; } = new AdjTypeEnum("adjType500010039", 1, "0.000", (wunit) => wunit.GetGradeLvl() * 1);
         public static AdjTypeEnum SkillCD { get; } = new AdjTypeEnum("adjType500010040", 3, "0.000", (wunit) => wunit.GetGradeLvl() * 1);
+        /// <summary>Cultivation speed (%): exp of battles and of cultivation, stats grown by battles sooner (Helper/CultivateSpeed, 6.6.0).</summary>
+        public static AdjTypeEnum CultivateSpeed { get; } = new AdjTypeEnum("adjType500010041", 1, "0.000", (wunit) => wunit.GetGradeLvl() * 1);
 
         public string Label { get; private set; }
         public int MinGradeLvl { get; private set; }

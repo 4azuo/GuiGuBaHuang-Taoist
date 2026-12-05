@@ -26,7 +26,17 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
         public string Id => "TB-19";
 
         /// <summary>Time a pair fights (ms).</summary>
-        public const int FIGHT_MS = 20000;
+        /// <summary>The fight of a pair: until MIN_HITS hits between the two (their AI also targets the player and the first
+        /// opponent: 1-11 hits in a fixed 20 s, too few to measure), at most FIGHT_MS.</summary>
+        public const int FIGHT_MS = 60000, MIN_HITS = 20;
+
+        private static int DuelHits(Pair p)
+        {
+            var hits = BattleModifyEvent.RecordedHits;
+            if (p == null || hits == null) return 0;
+            var ida = p.A.GetUnitId(); var idb = p.B.GetUnitId();
+            return hits.Count(x => (x.AtkId == ida && x.HitId == idb) || (x.AtkId == idb && x.HitId == ida));
+        }
 
         public static readonly string[] COLUMNS = { "realm", "a", "b", "atkA", "defA", "hpA", "atkB", "defB", "hpB", "hits", "crits",
             "avgRaw", "avgPreGuard", "avgGuardShare", "cappedShare", "avgFinal", "avgFinalHpShare", "minShare", "hitsToKill", "timeMult" };
@@ -87,7 +97,14 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
                         BattleModifyEvent.RecordedHits = new List<BattleModifyEvent.HitRecord>();
                         c.Info($"realm {grade}: {a.GetName()} (ATK {ca.data.attack.baseValue}, DEF {ca.data.defense.baseValue}, HP {ca.data.maxHP.value}) vs " +
                             $"{b.GetName()} (ATK {cb.data.attack.baseValue}, DEF {cb.data.defense.baseValue}, HP {cb.data.maxHP.value})");
-                    }, FIGHT_MS)
+                    }, 500)
+                    // enough hits, or FIGHT_MS over (then the hits there are, no failure: a timeout of a Wait fails the scenario)
+                    .Wait($"realm {grade}: fight", c =>
+                    {
+                        if (!c.Bag.ContainsKey($"fight{grade}")) c.Bag[$"fight{grade}"] = UnityEngine.Time.realtimeSinceStartup;
+                        return current == null || !InBattle || DuelHits(current) >= MIN_HITS
+                            || UnityEngine.Time.realtimeSinceStartup - (float)c.Bag[$"fight{grade}"] >= FIGHT_MS / 1000f;
+                    }, FIGHT_MS + 15000, 1000)
                     .Step($"realm {grade}: hits", c =>
                     {
                         var p = current;

@@ -83,7 +83,7 @@ namespace MOD_nE7UL2.Mod
         public int NPCAmount { get; set; } = 2000;
         public bool AllowTownBuildupOverTime { get; set; } = false;
         public bool AllowTownBuildupOverTime_IncludeFirstTown { get; set; } = false;
-        public int GrowUpSpeed { get; set; } = 3;
+        public int GrowUpSpeed { get; set; } = 5;
         public bool LostItemWhenDie { get; set; } = false;
         public bool MonsterPropertiesDependOnPlayerProperties { get; set; } = false;
         public bool AutoSaveAfterLostInBattle { get; set; } = false;
@@ -796,6 +796,8 @@ namespace MOD_nE7UL2.Mod
                     slMonstDef = uiCustom.AddCompositeSlider(col, row++, GameTool.LS("smcfgs002"), -0.50f, 8.00f, AddDefRate, GameTool.LS("smcfgs101"));
                     slMonstHp = uiCustom.AddCompositeSlider(col, row++, GameTool.LS("smcfgs003"), -0.50f, 8.00f, AddHpRate, GameTool.LS("smcfgs101"));
                     slMonstBasis = uiCustom.AddCompositeSlider(col, row++, GameTool.LS("smcfgs004"), -0.50f, 8.00f, AddBasisRate, GameTool.LS("smcfgs101"));
+                    // the monster rates: not the summons (6.6.0: a summon is a share of its owner)
+                    AddRowHelp(row - 2, GameTool.LS("smcfgs253"));
                     AddRowHelp(row - 1, GameTool.LS("smcfgs218"));
                     AddRowHelp(row, SpecialMonsterHelp());
                     slMonstShieldRate = uiCustom.AddCompositeSlider(col, row++, GameTool.LS("smcfgs214"), -1.00f, 1.00f, AddMonstShieldRate, GameTool.LS("smcfgs101"));
@@ -819,7 +821,7 @@ namespace MOD_nE7UL2.Mod
                     row++;
                     uiCustom.AddText(col, row++, SectionTitle("smcfgs018")).Format(SECTION_COLOR, 18, FontStyle.Bold).Align(TextAnchor.MiddleRight);
                     slMiscLevelupExp = uiCustom.AddCompositeSlider(col, row++, GameTool.LS("smcfgs019"), 0.00f, 1.00f, AddLevelupExpRate, GameTool.LS("smcfgs101"));
-                    slGrowUpSpeed = uiCustom.AddCompositeSlider(col, row++, GameTool.LS("smcfgs051"), 1, 24, GrowUpSpeed, GameTool.LS("smcfgs053"));
+                    slGrowUpSpeed = uiCustom.AddCompositeSlider(col, row++, GameTool.LS("smcfgs051"), 3, 24, GrowUpSpeed, GameTool.LS("smcfgs053"));
                     AddRowHelp(row - 1, GameTool.LS("smcfgs220"));
                     //
                     row++;
@@ -1307,7 +1309,7 @@ namespace MOD_nE7UL2.Mod
             slNPCAmount.Set(2000f);
             tglAllowTownBuildupOverTime.Set(false);
             tglAllowTownBuildupOverTime_IncludeFirstTown.Set(false);
-            slGrowUpSpeed.Set(3f);
+            slGrowUpSpeed.Set(5f);
             tglLostItemWhenDie.Set(false);
             tglMonsterPropertiesDependOnPlayerProperties.Set(false);
             tglAutoSaveAfterLostInBattle.Set(false);
@@ -1395,7 +1397,7 @@ namespace MOD_nE7UL2.Mod
             slNPCAmount.SetPercent(level * 0.05000f, 800f, 3200);
             tglAllowTownBuildupOverTime.Set(level > 0);
             tglAllowTownBuildupOverTime_IncludeFirstTown.Set(false);
-            slGrowUpSpeed.SetPercent(1.0000f - (level * 0.10000f), 2, 12);
+            slGrowUpSpeed.SetPercent(1.0000f - (level * 0.10000f), 3, 24);
             tglLostItemWhenDie.Set(level > 4);
             tglMonsterPropertiesDependOnPlayerProperties.Set(level > 3);
             tglAutoSaveAfterLostInBattle.Set(level > 6);

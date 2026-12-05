@@ -2032,42 +2032,42 @@
 	{
 		"id": -1000007406,
 		"key": "story_H0_1",
-		"en|ch|tc|kr": "Tectum perfluens, tres mensae, et faenerator ad ianuam.\n{K}: \"Prius ede, cultor. Curae postea. ...Nisi me curis levare vis? (mutuum: {0:#,##0} [icon:zm_lingshi])\""
+		"en|ch|tc|kr": "Pluvia tectum cauponae semiaedificatae pulsat. Vidua iuvenis eam ollis excipit.\n{K}: \"Nondum aperimus. ...O, sede tamen, pavimentum meum madefacis.\"\nVir obesus cum duobus latronibus ianuam calce aperit. \"Dies solutionis, Mei Niang.\" (debitum eius: {0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": -1000007407,
 		"key": "story_H0_1_o1",
-		"en|ch|tc|kr": "Mutuum eius solvere"
+		"en|ch|tc|kr": "Debitum eius solvere"
 	},
 	{
 		"id": -1000007408,
 		"key": "story_H0_1_o2",
-		"en|ch|tc|kr": "Faeneratorem abigere"
+		"en|ch|tc|kr": "Eos fugare"
 	},
 	{
 		"id": -1000007409,
 		"key": "story_H0_1_o3",
-		"en|ch|tc|kr": "Edere et abire"
+		"en|ch|tc|kr": "Ius consumere et abire"
 	},
 	{
 		"id": -1000007410,
 		"key": "story_H0_2",
-		"en|ch|tc|kr": "{K}: \"Mirus homo es. Redi cum voles - semper hic tibi patella erit.\""
+		"en|ch|tc|kr": "{K}: \"Cauponam Viae appellabo. Nomen magnum, caupona parva. Patera tua gratis est - in aeternum. Noli disputare.\""
 	},
 	{
 		"id": -1000007411,
 		"key": "story_H0_small",
-		"en|ch|tc|kr": "Abis. Post annum caupona tamen aperitur - minor, sed tepida.\n{K}: \"Ecce qui edit et fugit! Sede. Hoc tempore solves.\""
+		"en|ch|tc|kr": "Abis. Anno post caupona tamen aperitur - minor, nec patera gratis tibi est.\n{K}: \"O, qui edit et fugit. Sede. Hoc tempore solves.\""
 	},
 	{
 		"id": -1000007412,
 		"key": "story_H1_1",
-		"en|ch|tc|kr": "Caupona lucernis plena est. {K} nubit {R}, custodi commeatuum oculis benignis.\n{K}: \"Venisti! Ecce - bibe, bibe. (donum: {0:#,##0} [icon:zm_lingshi])\""
+		"en|ch|tc|kr": "Charta rubra in ianua: \"Clausum propter nuptias - amici grati.\"\n{K}: \"Commeatus custodit. Equos olet. Nimis clare ridet. Mihi placet.\" (donum: {0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": -1000007413,
 		"key": "story_H1_1_o1",
-		"en|ch|tc|kr": "Donum nuptiale dare"
+		"en|ch|tc|kr": "Donum"
 	},
 	{
 		"id": -1000007414,
@@ -2077,42 +2077,42 @@
 	{
 		"id": -1000007415,
 		"key": "story_H2_1",
-		"en|ch|tc|kr": "Fumus super {T}. Caupona {K} ardet; latrones in via rident. (refectio: {0:#,##0} [icon:zm_lingshi])"
+		"en|ch|tc|kr": "Caupona testa nigra est. {K} in gradibus sedet, puerum dormientem in bracchiis tenens.\n{K}: \"Latrones. Arcam volebant. Maritus meus... in via stabat.\" (reaedificatio: {0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": -1000007416,
 		"key": "story_H2_1_o1",
-		"en|ch|tc|kr": "Latrones persequi"
+		"en|ch|tc|kr": "Latrones venari"
 	},
 	{
 		"id": -1000007417,
 		"key": "story_H2_1_o2",
-		"en|ch|tc|kr": "Refectionem solvere"
+		"en|ch|tc|kr": "Reaedificationem solvere"
 	},
 	{
 		"id": -1000007418,
 		"key": "story_H2_1_o3",
-		"en|ch|tc|kr": "Eam solari et pergere"
+		"en|ch|tc|kr": "Paulisper cum ea sedere, deinde abire"
 	},
 	{
 		"id": -1000007419,
 		"key": "story_H2_saved",
-		"en|ch|tc|kr": "Trabes novae, titulus vetus.\n{K}: \"Pertinax. Haec caupona dimidia tua iam est, scis.\""
+		"en|ch|tc|kr": "Tectum novum, signum novum. Puer inter mensas currit.\n{K}: \"Salutato avunculum tuum, parvule.\""
 	},
 	{
 		"id": -1000007420,
 		"key": "story_H2_ashes",
-		"en|ch|tc|kr": "Cinis tantum et titulus niger.\n{K}: \"Lignum tantum est. ...Lignum tantum erat.\""
+		"en|ch|tc|kr": "Solum cinis et signum nigratum. Abit; epistula singulis decenniis te inveniet.\n{K}: \"Lignum tantum est. ...Lignum tantum erat.\""
 	},
 	{
 		"id": -1000007421,
 		"key": "story_H3_1",
-		"en|ch|tc|kr": "Puer procerus oculis matris viam tibi obstruit.\n{K2}: \"Mater dicit te cultorem esse. Doce me. Nolo per totam vitam vinum fundere.\""
+		"en|ch|tc|kr": "{K2}, iam sedecim annorum, tibi in ianua viam obstruit.\n{K2}: \"Doce me. Omnes libros cultus huius oppidi legi. Bis.\""
 	},
 	{
 		"id": -1000007422,
 		"key": "story_H3_1_o1",
-		"en|ch|tc|kr": "Discipulum eum accipere"
+		"en|ch|tc|kr": "Eum discipulum sumere"
 	},
 	{
 		"id": -1000007423,
@@ -2127,7 +2127,7 @@
 	{
 		"id": -1000007425,
 		"key": "story_H4_1",
-		"en|ch|tc|kr": "{K} iam cana est, stragulo involuta ad focum.\n{K}: \"Promitte te rediturum. Aliquis oryzam adustam edat oportet.\""
+		"en|ch|tc|kr": "Manus eius nunc tremunt cum infundit. Auxilium tamen recusat.\n{K}: \"Sexaginta anni, et adhuc viginti annos natus videris. Inurbanum.\""
 	},
 	{
 		"id": -1000007426,
@@ -2137,7 +2137,7 @@
 	{
 		"id": -1000007427,
 		"key": "story_H4_2",
-		"en|ch|tc|kr": "Subridens obdormit nec expergiscitur. Caupona unum diem clauditur; postero mane focus iterum accenditur."
+		"en|ch|tc|kr": "Cena ultima. Omnia quae umquam poposcisti simul coquit.\n{K}: \"Veni semper. Etiam cum hic non ero. Praesertim tum.\""
 	},
 	{
 		"id": -1000007428,
@@ -2147,7 +2147,7 @@
 	{
 		"id": -1000007429,
 		"key": "story_H5_1",
-		"en|ch|tc|kr": "Centum anni ab illo tecto perfluente. Caupona plena est: {0} - homines vitae tuae, aut fabulae eorum, ad unam longam mensam."
+		"en|ch|tc|kr": "Epulae. Omnes vitae tuae longae qui adhuc vivunt ad mensam longam sedent: {0}."
 	},
 	{
 		"id": -1000007430,
@@ -2237,7 +2237,7 @@
 	{
 		"id": -1000007447,
 		"key": "story_I0_1_o2",
-		"en|ch|tc|kr": "\"Aemuli. Celerior vincat.\""
+		"en|ch|tc|kr": "\"Solus ibo.\""
 	},
 	{
 		"id": -1000007448,
@@ -2247,7 +2247,7 @@
 	{
 		"id": -1000007449,
 		"key": "story_I1_1_o1",
-		"en|ch|tc|kr": "Turmam meam ducere"
+		"en|ch|tc|kr": "Duos socios adducere"
 	},
 	{
 		"id": -1000007450,
@@ -2262,7 +2262,7 @@
 	{
 		"id": -1000007452,
 		"key": "story_I2_1",
-		"en|ch|tc|kr": "Atria lapidea. Custodes pupae capita simul vertunt."
+		"en|ch|tc|kr": "Pupae. Custodes aenei expergiscuntur dum sigillum finditur."
 	},
 	{
 		"id": -1000007453,
@@ -2272,7 +2272,7 @@
 	{
 		"id": -1000007454,
 		"key": "story_I2_2",
-		"en|ch|tc|kr": "Tres portae. Supra insculptum: \"Avari sinistrorsum. Timidi dextrorsum. Qui se novit, porro.\""
+		"en|ch|tc|kr": "Tres ianuae. Supra insculptum: \"Aqua deorsum fluit; sapiens sursum aspexit.\""
 	},
 	{
 		"id": -1000007455,
@@ -2292,12 +2292,12 @@
 	{
 		"id": -1000007458,
 		"key": "story_I2_3",
-		"en|ch|tc|kr": "Armamentarium in tenebris micat - pulchrum, leviter veneno olens."
+		"en|ch|tc|kr": "Thesaurus venenatus. Acervus lapidum spiritualium in conclavi laterali fulget. ({0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": -1000007459,
 		"key": "story_I2_3_o1",
-		"en|ch|tc|kr": "Arma sumere"
+		"en|ch|tc|kr": "Capere"
 	},
 	{
 		"id": -1000007460,
@@ -2322,22 +2322,22 @@
 	{
 		"id": -1000007464,
 		"key": "story_I4_1",
-		"en|ch|tc|kr": "Ultimum atrium. Figura pallida in solio ossium oculos aperit.\nDominus sepulcri, \"Decem milia annorum. Hereditatem meam accipies, me liberabis - an iterum signabis?\""
+		"en|ch|tc|kr": "Loculus ex iaspide viridi. Vox fessa ab intus, \"Novem milia annorum. Quis pulsat?\""
 	},
 	{
 		"id": -1000007465,
 		"key": "story_I4_1_o1",
-		"en|ch|tc|kr": "Hereditatem accipere"
+		"en|ch|tc|kr": "Hereditatem capere"
 	},
 	{
 		"id": -1000007466,
 		"key": "story_I4_1_o2",
-		"en|ch|tc|kr": "Animam eius liberare"
+		"en|ch|tc|kr": "Eum liberare"
 	},
 	{
 		"id": -1000007467,
 		"key": "story_I4_1_o3",
-		"en|ch|tc|kr": "Iterum signare"
+		"en|ch|tc|kr": "Eum rursus signare"
 	},
 	{
 		"id": -1000007468,
@@ -2347,12 +2347,12 @@
 	{
 		"id": -1000007469,
 		"key": "story_endI_FreedSoul",
-		"en|ch|tc|kr": "Figura pallida subridet et evanescit.\nDominus sepulcri, \"Gratias. Meminero. Semel in anno donum meum exspecta.\""
+		"en|ch|tc|kr": "Operculum iaspideum labitur. Senex egreditur, ad caelum nictans. Mundum peragrat, senex curiosus - et semel in anno donum eius te invenit."
 	},
 	{
 		"id": -1000007470,
 		"key": "story_endI_Sealer",
-		"en|ch|tc|kr": "Sigillum sono campanae clauditur. Sectae iustae audiunt et tibi in viis se inclinant."
+		"en|ch|tc|kr": "Sigillum sono campanae clauditur, et mundus Sapientis Caerulei obliviscitur. Sectae iustae audiunt et tibi in viis se inclinant."
 	},
 	{
 		"id": -1000007471,
@@ -2432,12 +2432,12 @@
 	{
 		"id": -1000007486,
 		"key": "story_J0_1_o1",
-		"en|ch|tc|kr": "Eum servare"
+		"en|ch|tc|kr": "Supplicium prohibere"
 	},
 	{
 		"id": -1000007487,
 		"key": "story_J0_1_o2",
-		"en|ch|tc|kr": "Vitam eius emere"
+		"en|ch|tc|kr": "Eum emere"
 	},
 	{
 		"id": -1000007488,
@@ -2632,12 +2632,12 @@
 	{
 		"id": -1000007526,
 		"key": "story_K0_1",
-		"en|ch|tc|kr": "Perruptio tua. Caelum finditur - et in fulmine vox montibus antiquior susurrat, \"Triginta milia annorum... tandem aliquis me audit.\"\nCum tempestas abit, cicatrix fulminis per bracchium tuum currit."
+		"en|ch|tc|kr": "Nonum fulmen in caelo pendet nec cadit. Aliquid per id despicit.\nVox: \"Alia. Alia candelula ad tempestatem ascendens.\""
 	},
 	{
 		"id": -1000007527,
 		"key": "story_K1_1",
-		"en|ch|tc|kr": "Cicatrix te ad verticem mortuum trahit. Suggestum fractum, et pupae fulmineae quae, cum ingrederis, expergiscuntur."
+		"en|ch|tc|kr": "Cicatrix ad septentriones remotos trahit. Suggestus lapideus in duo fissus, nigratus. Pupae fulminis expergiscuntur."
 	},
 	{
 		"id": -1000007528,
@@ -2657,17 +2657,17 @@
 	{
 		"id": -1000007531,
 		"key": "story_K2_1_o2",
-		"en|ch|tc|kr": "Pecunia dimittere"
+		"en|ch|tc|kr": "Pacisci"
 	},
 	{
 		"id": -1000007532,
 		"key": "story_K3_1",
-		"en|ch|tc|kr": "Vox iterum loquitur, submissius, \"Non caelo cessi. Illam prodidi. Socia dao mea post me in fulmine stabat, et ego me servaturus decessi.\" Longum silentium. \"Sine me iterum conari. Corpus tuum commoda - aut tantum sta et specta.\""
+		"en|ch|tc|kr": "In ruinis, alterum nomen sub eius: Su Wan."
 	},
 	{
 		"id": -1000007533,
 		"key": "story_K3_1_o1",
-		"en|ch|tc|kr": "\"Stabo et spectabo.\""
+		"en|ch|tc|kr": "\"Tecum stabo.\""
 	},
 	{
 		"id": -1000007534,
@@ -2677,7 +2677,7 @@
 	{
 		"id": -1000007535,
 		"key": "story_K4_1",
-		"en|ch|tc|kr": "Tribulatio altera. Novem nubes, novem colores fulminum - et in omni fulmine vox reliquiarum, \"Nunc. Adiuva me, aut conficie.\""
+		"en|ch|tc|kr": "Caelum super suggestum album fit. Tribulatio altera - et vox reliquiarum in omni fulmine.\nVox: \"Nunc. Adiuva me, aut fini me.\""
 	},
 	{
 		"id": -1000007536,
@@ -2697,27 +2697,27 @@
 	{
 		"id": -1000007539,
 		"key": "story_K4_1_o2",
-		"en|ch|tc|kr": "Eum in fulmine delere"
+		"en|ch|tc|kr": "Reliquias eius in tempestate oppugnare"
 	},
 	{
 		"id": -1000007540,
 		"key": "story_K4_1_o3",
-		"en|ch|tc|kr": "Eum renasci sinere"
+		"en|ch|tc|kr": "Eum recusare"
 	},
 	{
 		"id": -1000007541,
 		"key": "story_endK_Guided",
-		"en|ch|tc|kr": "Fulmen circa te ut aqua flectitur. Cum desinit, vox abest - et perruptio tua proxima erit quasi per portam apertam ire."
+		"en|ch|tc|kr": "Fulmen circa te ut aqua flectitur. Cum finitur, vox abiit - et proxima perruptio facilior erit (fulmen eius -30 %, semel)."
 	},
 	{
 		"id": -1000007542,
 		"key": "story_endK_Devourer",
-		"en|ch|tc|kr": "Reliquias in ipso fulmine eius discerpis. Quod de vi eius superest in meridianis tuis crepitans considit."
+		"en|ch|tc|kr": "Reliquias eius in fulmine suo discerpis. Quod potentiae superest in meridianis tuis crepitans consistit."
 	},
 	{
 		"id": -1000007543,
 		"key": "story_endK_SecondChance",
-		"en|ch|tc|kr": "Fulmen in unam scintillam plicatur et in terram ut semen cadit. Alicubi puer oculis tempestatis canis nascetur. Pilulam ei ad radices montis relinquis."
+		"en|ch|tc|kr": "Recusatum fulmen in unam scintillam contrahitur et ut semen in terram cadit. Alicubi puer oculis tempestatis cinereis nascetur. Ei pilulam ad radices montis relinquis."
 	},
 	{
 		"id": -1000007544,
@@ -2777,7 +2777,7 @@
 	{
 		"id": -1000007555,
 		"key": "story_L0_none",
-		"en|ch|tc|kr": "vultus quos vix meministi"
+		"en|ch|tc|kr": "Vultus quos vix meministi considunt, nec quicquam dicunt."
 	},
 	{
 		"id": -1000007556,
@@ -2802,27 +2802,27 @@
 	{
 		"id": -1000007560,
 		"key": "story_L1_o1",
-		"en|ch|tc|kr": "\"Etiam. Et id fero.\""
+		"en|ch|tc|kr": "\"Erravi.\""
 	},
 	{
 		"id": -1000007561,
 		"key": "story_L1_o2",
-		"en|ch|tc|kr": "\"Minime. Sola via erat.\""
+		"en|ch|tc|kr": "\"Iterum facerem.\""
 	},
 	{
 		"id": -1000007562,
 		"key": "story_L2_1",
-		"en|ch|tc|kr": "Lacus fervet. Ex eo prodeunt hostes quos tibi fecisti - figurae griseae vultibus omnium finium male versorum."
+		"en|ch|tc|kr": "Lacus formis impletur: hostes quos electiones tuae fecerunt - {0}."
 	},
 	{
 		"id": -1000007563,
 		"key": "story_L2_1_o1",
-		"en|ch|tc|kr": "Cum umbris pugnare"
+		"en|ch|tc|kr": "Umbras eorum oppugnare"
 	},
 	{
 		"id": -1000007564,
 		"key": "story_L3_1",
-		"en|ch|tc|kr": "Ultima figura ex aqua exit: tu. Vultus tuus, gladius tuus, artes tuae - et risus quem numquam habuisti."
+		"en|ch|tc|kr": "Imago tua gladium tuum stringit. Habitus tuus, ars tua, spiritus tuus."
 	},
 	{
 		"id": -1000007565,
@@ -2832,22 +2832,22 @@
 	{
 		"id": -1000007566,
 		"key": "story_L4_1",
-		"en|ch|tc|kr": "Imago in aqua genua flectit, evanescens.\nDaemon susurrat, \"Ego sum omnis timor quem numquam aspexisti. Accipe me, nega me - aut fias me.\""
+		"en|ch|tc|kr": "Lacus tranquillatur. Imago tua in aqua genua flectit - aut ridet, discernere non potes.\nImago tua: \"Ergo. Quid tibi sum?\""
 	},
 	{
 		"id": -1000007567,
 		"key": "story_L4_1_o1",
-		"en|ch|tc|kr": "Accipere"
+		"en|ch|tc|kr": "\"Pars mei. Tace.\""
 	},
 	{
 		"id": -1000007568,
 		"key": "story_L4_1_o2",
-		"en|ch|tc|kr": "Negare"
+		"en|ch|tc|kr": "\"Nihil. Abi.\""
 	},
 	{
 		"id": -1000007569,
 		"key": "story_L4_1_o3",
-		"en|ch|tc|kr": "Eum fieri"
+		"en|ch|tc|kr": "\"Omnia quibus egeo.\""
 	},
 	{
 		"id": -1000007570,
@@ -2857,12 +2857,12 @@
 	{
 		"id": -1000007571,
 		"key": "story_endL_Scarred",
-		"en|ch|tc|kr": "Abis. Lacus tranquillus est - sed alicubi sub eo daemon proximos viginti annos exspectat."
+		"en|ch|tc|kr": "Lacus quiescit. Stellae ad noctem redeunt - sed alicubi sub aqua exemplar proximos viginti annos exspectat."
 	},
 	{
 		"id": -1000007572,
 		"key": "story_endL_Embraced",
-		"en|ch|tc|kr": "Bracchia pandis. Daemon in te influit, et mundus minor videtur. Iusti te monstrum vocabunt; sinantur."
+		"en|ch|tc|kr": "Bracchia pandis. Imago tua in te influit, et mundus minor videtur. Iusti te monstrum appellabunt; sinito."
 	},
 	{
 		"id": -1000007573,
@@ -4133,5 +4133,415 @@
 		"id": "-1000007826",
 		"key": "story_J4_mastered",
 		"en|ch|tc|kr": "{J} vim capit — eamque ut equum ferum premit. Nota in tenuem lineam nigram evanescit.\n{J}: \"Nunc mea. Non illius.\""
+	},
+	{
+		"id": "-1000007827",
+		"key": "story_hist_title",
+		"en|ch|tc|kr": "Fabulae"
+	},
+	{
+		"id": "-1000007828",
+		"key": "story_hist_empty",
+		"en|ch|tc|kr": "Nulla adhuc fabula: homines mundi viam tuam nondum transierunt."
+	},
+	{
+		"id": "-1000007829",
+		"key": "story_hist_ended",
+		"en|ch|tc|kr": "Exitus: {0}"
+	},
+	{
+		"id": "-1000007830",
+		"key": "story_hist_closed_title",
+		"en|ch|tc|kr": "Clausa"
+	},
+	{
+		"id": "-1000007831",
+		"key": "story_hist_act",
+		"en|ch|tc|kr": "Actus {0} agitur"
+	},
+	{
+		"id": "-1000007832",
+		"key": "story_hist_none",
+		"en|ch|tc|kr": "Nullus sermo huius fabulae servatus est (ante Taoist 6.6.0 coepit)."
+	},
+	{
+		"id": "-1000007833",
+		"key": "story_hist_closed",
+		"en|ch|tc|kr": "Hic fabula finitur."
+	},
+	{
+		"id": "-1000007844",
+		"key": "story_H1_3",
+		"en|ch|tc|kr": "Primum poculum tibi infundit, ante sponsum.\n{K}: \"Ei qui tectum meum refecit.\""
+	},
+	{
+		"id": "-1000007845",
+		"key": "story_H3_2",
+		"en|ch|tc|kr": "{K} (e culina): \"Nullo modo. Cultores moriuntur. Cultores abeunt.\""
+	},
+	{
+		"id": "-1000007846",
+		"key": "story_H3_3",
+		"en|ch|tc|kr": "{K}: \"...Si abit, eum domum ad Novum Annum reduces. Quotannis. Promitte.\""
+	},
+	{
+		"id": "-1000007847",
+		"key": "story_H3_3_stay",
+		"en|ch|tc|kr": "{K2} manet ut cauponam regat, per tempus anni stomachans.\n{K}: \"Gratias. Ante Novum Annum tibi ignoscet. Fortasse.\""
+	},
+	{
+		"id": "-1000007848",
+		"key": "story_H4_3",
+		"en|ch|tc|kr": "In somno moritur in cubiculo super culinam. Sepulcrum post cauponam; postero mane focus iterum accenditur."
+	},
+	{
+		"id": "-1000007849",
+		"key": "story_H5_host",
+		"en|ch|tc|kr": "Vexillum: \"Caupona Viae - centum anni.\" {K3}, nepos eius, te nomine salutat antequam loqueris.\n{K3}: \"Avia dixit te venturum. Dixit: 'qui numquam senescit, numquam solvit.'\""
+	},
+	{
+		"id": "-1000007850",
+		"key": "story_H5_1_o1",
+		"en|ch|tc|kr": "Oratio"
+	},
+	{
+		"id": "-1000007851",
+		"key": "story_H5_1_o2",
+		"en|ch|tc|kr": "Propinare Mei Niang"
+	},
+	{
+		"id": "-1000007852",
+		"key": "story_H5_1_o3",
+		"en|ch|tc|kr": "Pro omnibus tandem solvere"
+	},
+	{
+		"id": "-1000007853",
+		"key": "story_I0_2",
+		"en|ch|tc|kr": "Vox post te.\n{Q}: \"Ah. Collegam meum invenisti. Alteram dimidiam mihi debebat.\"\nSuam dimidiam tollit.\n{Q}: \"Socii igitur? Sepulcrum Sapientis Caerulei, novem milia annorum signatum. Satis duobus.\""
+	},
+	{
+		"id": "-1000007854",
+		"key": "story_I0_1_o3",
+		"en|ch|tc|kr": "Dimidiam eius vi capere"
+	},
+	{
+		"id": "-1000007855",
+		"key": "story_I1_1_o3",
+		"en|ch|tc|kr": "Duos in oppido conducere"
+	},
+	{
+		"id": "-1000007856",
+		"key": "story_I1_3",
+		"en|ch|tc|kr": "Nox ante sepulcrum. {Q} ad ignem legit nec umquam dormit."
+	},
+	{
+		"id": "-1000007857",
+		"key": "story_I1_3_o1",
+		"en|ch|tc|kr": "De secta eius quaerere"
+	},
+	{
+		"id": "-1000007858",
+		"key": "story_I1_3_o2",
+		"en|ch|tc|kr": "Eum observare"
+	},
+	{
+		"id": "-1000007859",
+		"key": "story_I3_after",
+		"en|ch|tc|kr": "Tabella iaspidea Gu sex 'socios' priores enumerat."
+	},
+	{
+		"id": "-1000007860",
+		"key": "story_I3_after_o1",
+		"en|ch|tc|kr": "Ei parcere"
+	},
+	{
+		"id": "-1000007861",
+		"key": "story_I3_after_o2",
+		"en|ch|tc|kr": "Eum conficere"
+	},
+	{
+		"id": "-1000007862",
+		"key": "story_I3_robbed",
+		"en|ch|tc|kr": "Extra sepulcrum expergisceris, spoliatus. Gu intus est."
+	},
+	{
+		"id": "-1000007863",
+		"key": "story_I4_gu",
+		"en|ch|tc|kr": "Rursus sepulcrum. {Q} solus ante loculum iaspideum stat.\n{Q}: \"Adhuc vivis? Melior ergo socius es quam sex priores.\""
+	},
+	{
+		"id": "-1000007864",
+		"key": "story_I4_2",
+		"en|ch|tc|kr": "Vox, \"Me ipse signavi ut caeli conspectum effugerem. Hereditatem meam cape, et tandem evanesco. Libera me, et iterum ambulo. Aut me rursus signa, et mundus mei obliviscetur.\""
+	},
+	{
+		"id": "-1000007865",
+		"key": "story_I_gu_returns",
+		"en|ch|tc|kr": "Toga docti nota in via ante te.\n{Q}: \"Mihi pepercisti. Nemo mihi bis parcit.\""
+	},
+	{
+		"id": "-1000007866",
+		"key": "story_J1_1_o1",
+		"en|ch|tc|kr": "Misericordiam docere"
+	},
+	{
+		"id": "-1000007867",
+		"key": "story_J1_1_o2",
+		"en|ch|tc|kr": "Fortitudinem docere"
+	},
+	{
+		"id": "-1000007868",
+		"key": "story_J1_1_o3",
+		"en|ch|tc|kr": "Eum eligere sinere"
+	},
+	{
+		"id": "-1000007869",
+		"key": "story_J1_2_o1",
+		"en|ch|tc|kr": "\"Ignosce ei.\""
+	},
+	{
+		"id": "-1000007870",
+		"key": "story_J1_2_o2",
+		"en|ch|tc|kr": "\"Fortius repercute.\""
+	},
+	{
+		"id": "-1000007871",
+		"key": "story_J1_2_o3",
+		"en|ch|tc|kr": "\"Abi; nemini quicquam debes.\""
+	},
+	{
+		"id": "-1000007872",
+		"key": "story_J1_3_o1",
+		"en|ch|tc|kr": "\"Meus es. Satis est.\""
+	},
+	{
+		"id": "-1000007873",
+		"key": "story_J1_3_o2",
+		"en|ch|tc|kr": "\"Ita. Eo utere.\""
+	},
+	{
+		"id": "-1000007874",
+		"key": "story_J1_3_o3",
+		"en|ch|tc|kr": "\"Es quidquid decernis.\""
+	},
+	{
+		"id": "-1000007875",
+		"key": "story_J2_3",
+		"en|ch|tc|kr": "{J} (postea): \"Voces audivi. Nomen meum noverant. Tuum noverant.\""
+	},
+	{
+		"id": "-1000007876",
+		"key": "story_J5_2",
+		"en|ch|tc|kr": "{J}: \"Numquam rogasti quid esse vellem. ...Similis tui esse volebam. Molestum, nonne?\""
+	},
+	{
+		"id": "-1000007877",
+		"key": "story_F3_1_ledger",
+		"en|ch|tc|kr": "Portae Pavilionis Loti. Custodes eius prodeunt - sed dimidia pars Rationarium Rubrum in manu tua aspicit et oculos demittit. Nomina eorum in eo sunt."
+	},
+	{
+		"id": "-1000007878",
+		"key": "story_G0_2_default",
+		"en|ch|tc|kr": "{W}: \"Nulla sponsio? Ergo pro ambobus spondeo. Ecce - tesseram crumenae meae tene donec alter nostrum eam vincat.\""
+	},
+	{
+		"id": "-1000007879",
+		"key": "story_G2_scarred",
+		"en|ch|tc|kr": "Pergis. Paucis diebus post {W} solus e fovea ascendit, cicatricibus notatus, nec te aspicit cum iterum convenitis."
+	},
+	{
+		"id": "-1000007880",
+		"key": "story_G_rival_duel",
+		"en|ch|tc|kr": "{W} viam obstruit, ut singulis decenniis.\n{W}: \"Aliud decennium. Aliud certamen. Ne audeas mihi parcere.\""
+	},
+	{
+		"id": "-1000007881",
+		"key": "story_G_rival_duel_o1",
+		"en|ch|tc|kr": "Certare"
+	},
+	{
+		"id": "-1000007882",
+		"key": "story_J1_ran",
+		"en|ch|tc|kr": "Non aderas. {J} aufugit, schedulam relinquens: \"Dixisti me liberum esse.\" Venatores eum citius invenient."
+	},
+	{
+		"id": "-1000007834",
+		"key": "story_item_n484410501",
+		"en|ch|tc|kr": "Sericum caeruleum"
+	},
+	{
+		"id": "-1000007835",
+		"key": "story_item_d484410501",
+		"en|ch|tc|kr": "Lacinia e manica Yue Han avulsa. \"Si nomen meum iterum audies, ne credas quae dicunt.\""
+	},
+	{
+		"id": "-1000007836",
+		"key": "story_item_n484410502",
+		"en|ch|tc|kr": "Tessera crumenae Lan Qiu"
+	},
+	{
+		"id": "-1000007837",
+		"key": "story_item_d484410502",
+		"en|ch|tc|kr": "Pignus sponsionis centum annorum: qui prior gradum attingit crumenam retinet. In ultima sponsione redditur."
+	},
+	{
+		"id": "-1000007838",
+		"key": "story_item_n484410503",
+		"en|ch|tc|kr": "Cicatrix tonitrus"
+	},
+	{
+		"id": "-1000007839",
+		"key": "story_item_d484410503",
+		"en|ch|tc|kr": "Cicatrix fulminis in bracchio tuo, a voce in nono fulmine relicta. Ante tempestates susurrat."
+	},
+	{
+		"id": "-1000007840",
+		"key": "story_item_n484410504",
+		"en|ch|tc|kr": "Speculum Loti Rubrae"
+	},
+	{
+		"id": "-1000007841",
+		"key": "story_item_d484410504",
+		"en|ch|tc|kr": "Speculum Dominae Honglian. In eo omne debitum quod umquam emit rubro scriptum est - et crematum."
+	},
+	{
+		"id": "-1000007842",
+		"key": "story_item_n484410505",
+		"en|ch|tc|kr": "Rationarium Rubrum"
+	},
+	{
+		"id": "-1000007843",
+		"key": "story_item_d484410505",
+		"en|ch|tc|kr": "Rationarium legatae Loti Rubrae: dimidia pars mercatorum regionis ei debet. Eo habito, tibi gratiam debent."
+	},
+	{
+		"id": "-1000007883",
+		"key": "story_K0_2",
+		"en|ch|tc|kr": "Fulmen cadit - mollius quam deberet.\nVox: \"Vive. Curiosus sum.\""
+	},
+	{
+		"id": "-1000007884",
+		"key": "story_K0_3",
+		"en|ch|tc|kr": "Cicatrix fulminis in bracchio tuo manet. Ante tempestates susurrat."
+	},
+	{
+		"id": "-1000007885",
+		"key": "story_K1_3",
+		"en|ch|tc|kr": "Verba in lapide insculpta: \"Solus ascendi.\"\nVox: \"Ita feci. Memento, candelula.\""
+	},
+	{
+		"id": "-1000007886",
+		"key": "story_K2_3",
+		"en|ch|tc|kr": "Vox: \"Liberi liberorum meorum. Ad me precantur. Numquam respondi. Non poteram.\""
+	},
+	{
+		"id": "-1000007887",
+		"key": "story_K3_2",
+		"en|ch|tc|kr": "Vox: \"Scalam tenebat dum ascendebam. Eam calce reppuli ut caelum me solum videret. Vidit. Percussit. Merui.\""
+	},
+	{
+		"id": "-1000007888",
+		"key": "story_K3_3",
+		"en|ch|tc|kr": "Vox: \"Da mihi corpus tuum unam per tribulationem et iterum ascendam - recte. Aut tantum mecum sta dum conor. Aut me ad somnum mitte.\""
+	},
+	{
+		"id": "-1000007889",
+		"key": "story_K4_last",
+		"en|ch|tc|kr": "Vox, verba ultima: \"Dic ei- non. Nemo superest cui dicatur.\""
+	},
+	{
+		"id": "-1000007890",
+		"key": "story_L0_dream_A",
+		"en|ch|tc|kr": "Yue Han: \"Numquam mihi dixisti cur me adiuvisses. Rogare desii.\""
+	},
+	{
+		"id": "-1000007891",
+		"key": "story_L0_dream_B",
+		"en|ch|tc|kr": "Senex Huang: \"Adhuc nummos numeras, eh? Annos numera, cultor.\""
+	},
+	{
+		"id": "-1000007892",
+		"key": "story_L0_dream_G",
+		"en|ch|tc|kr": "Lan Qiu: \"Aemule. Adhuc ascendis? Cui?\""
+	},
+	{
+		"id": "-1000007893",
+		"key": "story_L0_dream_H",
+		"en|ch|tc|kr": "Mei Niang: \"Sede. Ede. Macer videris, etiam in somnio.\""
+	},
+	{
+		"id": "-1000007894",
+		"key": "story_L0_2",
+		"en|ch|tc|kr": "Quoque mane somnium clarius est, et unus vultus in eo tuus est."
+	},
+	{
+		"id": "-1000007895",
+		"key": "story_L0_3",
+		"en|ch|tc|kr": "In ultimo somnio, is qui vultum tuum habet trans mensam se inclinat.\nImago tua: \"Colloquendum est. Me per aliquot saecula vitas.\""
+	},
+	{
+		"id": "-1000007896",
+		"key": "story_L1_0",
+		"en|ch|tc|kr": "Lacus tam tranquillus ut meridie stellas ostendat. Imago tua ex eo egreditur.\nImago tua: \"Tres electiones. Tres de quibus noctu cogitas.\""
+	},
+	{
+		"id": "-1000007897",
+		"key": "story_L1_A",
+		"en|ch|tc|kr": "Lacus Yue Han ostendit, die quo tradita est - aut die quo eam defecisti."
+	},
+	{
+		"id": "-1000007898",
+		"key": "story_L1_G",
+		"en|ch|tc|kr": "Lacus Lan Qiu ostendit, manum quam non prehendisti."
+	},
+	{
+		"id": "-1000007899",
+		"key": "story_L1_H",
+		"en|ch|tc|kr": "Lacus cauponam combustam ostendit, et viduam solam in gradibus sedentem."
+	},
+	{
+		"id": "-1000007900",
+		"key": "story_L1_J",
+		"en|ch|tc|kr": "Lacus puerum nota nigra ostendit, in tenebras abeuntem."
+	},
+	{
+		"id": "-1000007901",
+		"key": "story_L1_B",
+		"en|ch|tc|kr": "Lacus rationarium senis Huang ostendit, et oppidum quod pro electione tua solvit."
+	},
+	{
+		"id": "-1000007902",
+		"key": "story_L1_D",
+		"en|ch|tc|kr": "Lacus iusiurandum trium fratrum ostendit, et eum qui iam non adest."
+	},
+	{
+		"id": "-1000007903",
+		"key": "story_L1_F",
+		"en|ch|tc|kr": "Lacus te ostendit ante Lotum Rubram genua flectentem."
+	},
+	{
+		"id": "-1000007904",
+		"key": "story_L1_o3",
+		"en|ch|tc|kr": "\"Iam nihil refert.\""
+	},
+	{
+		"id": "-1000007905",
+		"key": "story_L2_nameless",
+		"en|ch|tc|kr": "formae cinereae sine nominibus"
+	},
+	{
+		"id": "-1000007906",
+		"key": "story_L2_3",
+		"en|ch|tc|kr": "Imago tua: \"Veri non sunt. Utroque modo tecum ipso pugnas.\""
+	},
+	{
+		"id": "-1000007907",
+		"key": "story_L_scar_returns",
+		"en|ch|tc|kr": "Viginti anni. Lacus iterum in somniis tuis est, et exemplar subridens egreditur.\nImago tua: \"Putabasne 'Abi' locum esse?\""
+	},
+	{
+		"id": "-1000007908",
+		"key": "story_L0_faces",
+		"en|ch|tc|kr": "vultus quos vix meministi"
 	}
 ]

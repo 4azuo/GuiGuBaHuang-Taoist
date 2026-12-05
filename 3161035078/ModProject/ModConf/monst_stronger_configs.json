@@ -8,7 +8,8 @@
 		"AreaBonus: growth by area 1-13. RebirthAffect: growth per total grade of the rebirths.",
 		"Basis of a monster: x (1 + BasisGradeRate x (grade - 1)) x (1 + BasisGameLvlRate x (game level - 1)).",
 		"Growth with time: GrowRate x counter^GrowExponent (+ KillGrowRate x kills), x (1 + GrowGradeRate x (grade - 1)) x (1 + GrowGameLvlRate x (game level - 1)).",
-		"PlayerAffectSummon: summons of the player get this share of the player's Atk, Def, MHp and basis (Bas)."
+		"PlayerAffectSummon: the pet of the player (devil demon) gets this share of the player's Atk, Def, MHp and basis (Bas), x the SummonPower of the player.",
+		"SummonBalance (6.6.0, a summon = its owner x a share; summons never take the growth of the monsters): Minion (a summon of the game with its own stats) and Guardian (a sect guardian, of the strongest cultivator of the sect) get these shares of their owner's Atk, Def, MHp and basis (Bas); a summon that copies its owner keeps the game's copy; Cap: no summon of the game above these shares of its owner. The owner's SummonPower raises Minion and copied summons (player and NPC alike)."
 	],
 	"AtkR": 1.05,
 	"DefR": 0.5,
@@ -58,5 +59,10 @@
 		"Def": 0.01,
 		"MHp": 0.10,
 		"Bas": 0.01
+	},
+	"SummonBalance": {
+		"Minion": { "Atk": 0.25, "Def": 0.5, "MHp": 0.3, "Bas": 0.5 },
+		"Guardian": { "Atk": 0.6, "Def": 0.8, "MHp": 1.5, "Bas": 0.8 },
+		"Cap": { "Atk": 1.0, "Def": 1.0, "MHp": 1.5 }
 	}
 }

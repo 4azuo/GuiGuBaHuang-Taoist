@@ -117,6 +117,23 @@ namespace UnitTests.Taoist
             Check.Eq(0d, UnitPowerCalHelper.SpecialShare(-50, 0, 0, 0, 0, 0), 0.0001, "a malus never below 0");
         }
 
+        [TestMethod, Description("CultivateSpeed: exp x (1 + bonus), a growth threshold step / (1 + bonus), nothing without a bonus or for a loss; a stat of the sources (percent, cap 100)")]
+        public void CultivateSpeed_Formulas()
+        {
+            Check.Eq(150, CultivateSpeed.Boost(100, 0.5), "exp +50 %");
+            Check.Eq(100, CultivateSpeed.Boost(100, 0), "no bonus");
+            Check.Eq(-30, CultivateSpeed.Boost(-30, 0.5), "a loss is not raised");
+            Check.Eq(int.MaxValue, CultivateSpeed.Boost(int.MaxValue, 1), "no overflow");
+            Check.Eq(50d, CultivateSpeed.Step(100, 1), 0.0001, "the next threshold twice as near at +100 %");
+            Check.Eq(100d, CultivateSpeed.Step(100, -0.5), 0.0001, "a malus never moves it farther");
+            Check.True(StatBonus.IsStat(CultivateSpeed.STAT), "open to the sources", null);
+            Check.Eq("percent", StatBonus.UNITS[CultivateSpeed.STAT], "percent");
+            Check.Eq(100d, StatBonus.CAPS[CultivateSpeed.STAT], 0.0001, "cap 100 %");
+            var conf = Path.Combine(TestSetup.RepoRoot, "3161035078", "ModProject", "ModConf");
+            foreach (var dir in new[] { conf }.Concat(new[] { "de", "es", "fr", "ja", "la", "ru", "th", "vi" }.Select(l => Path.Combine(conf, l))))
+                Check.True(string.Join("\n", Directory.GetFiles(dir, "*localText*.json").Select(File.ReadAllText)).Contains("\"key\": \"adjType500010041\""), $"its name in {Path.GetFileName(dir)}", null);
+        }
+
         [TestMethod, Description("Texts of 6.6.0: every key the code shows exists in the main localText (and its 8 languages)")]
         public void Texts()
         {

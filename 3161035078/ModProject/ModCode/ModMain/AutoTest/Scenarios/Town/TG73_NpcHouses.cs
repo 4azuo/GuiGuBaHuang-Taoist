@@ -35,7 +35,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     c.Bag["estate"] = JsonConvert.SerializeObject(e);
                     c.Bag["budget"] = MapBuildPropertyEvent.GetBuildProperty(town);
                     c.Bag["growth"] = JsonConvert.SerializeObject(EstateEvent.Conf.Growth);
-                    var free = Npcs.Where(x => !HirePeopleEvent.IsHired(x) && !EstateEvent.HousesOf(x).Any() && !MapBuildPropertyEvent.IsTownGuardian(town, x)).ToList();
+                    var free = Npcs.Where(x => !HirePeopleEvent.IsHired(x) && !EstateEvent.HousesOf(x).Any() && !MapBuildPropertyEvent.IsTownGuardian(town, x) && EstateEvent.FamilyHome(x).town == null).ToList();
                     // a grade-1 NPC (its house stops at level 2: the next one needs grade 2) and another one
                     npc = free.Where(x => x.GetGradeLvl() < EstateEvent.RequiredGrade(3)).FirstOrDefault() ?? free.FirstOrDefault();
                     other = free.FirstOrDefault(x => x != npc);

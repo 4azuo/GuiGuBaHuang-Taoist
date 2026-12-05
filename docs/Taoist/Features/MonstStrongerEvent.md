@@ -26,8 +26,31 @@ S&M: `AddAtkRate`, `AddDefRate`, `AddHpRate`, `AddBasisRate`, `MonsterProperties
 | `KillGrowRate` (per kill) | Common 0.000005, Elite 0.00005, BOSS 0.0001, NPC 0.00005 |
 | `PlayerAtk2Hp` | Common 1, Elite 10, BOSS 100, NPC 50 |
 | `AreaBonus` (area 1..13) | 0.001, 0.005, 0.01, 0.015, 0.02, 0.03, 0.045, 0.06, 0.08, 0.10, 0.13, 0.16, 0.20 |
-| `PlayerAffectSummon` | Atk 0.05, Def 0.01, MHp 0.10, Bas 0.01 |
+| `PlayerAffectSummon` | Atk 0.05, Def 0.01, MHp 0.10, Bas 0.01 (the player's pet only, x SummonPower) |
+| `SummonBalance` | Minion Atk 0.25 / Def 0.5 / MHp 0.3 / Bas 0.5; Guardian 0.6 / 0.8 / 1.5 / 0.8; Cap 1.0 / 1.0 / 1.5 |
 | `Additionnal` | 0.02 (unused) |
+
+## Summons (6.6.0)
+
+One rule for every source, "a summon = its owner x a share" (`MonstStrongerEvent.Summons.cs`, pure part
+`Helper/SummonRules.cs`): a summon no longer takes the growth of the monsters (the owner already carries the
+difficulty, time, area, S&M rates and the stats of Dao of Creation / Myriad Races / constitutions of a cultivator).
+Before 6.6.0 a summon that copies its owner (`inheritAttr` of `BattleHaloSummon`: 111 of the 275 summons of the game,
+the artifacts like the Horn of Desolation, most boss summons) was grown a second time and took the player's stats:
+up to ~10 x its owner (player report, difficulty Chaos).
+
+| Kind | How it is found | Stats |
+|---|---|---|
+| Pet | `IsPotmon` (the player's devil demon pet) | its stats + the player's x `PlayerAffectSummon` x SummonPower |
+| Inherited | `monstSummon` with `inheritAttr` (else: attack already ≥ 30 % of the owner's) | the game's copy x the owner's SummonPower, capped |
+| Minion | `monstSummon` without `inheritAttr` | the owner x `SummonBalance.Minion` x SummonPower, capped |
+| Doc | `DocApi.IsSummoning` (Dao of Creation 1.2.0, DocApi 4) | set by Dao of Creation (its shares of the caster); no traits / shields (SpecialMonsterEvent) |
+| Guardian | `IsSectGuardian` (9371) | the strongest cultivator of the sect x `SummonBalance.Guardian` |
+
+Cap: no Inherited / Minion above `SummonBalance.Cap` x its owner. Player and NPC owners alike (SummonPower of any
+cultivator). Texts: the difficulty cards (`smcfgs222`), the monster rates of the S&M configs (help `smcfgs253`), the
+growth turn (`smcfgs220`), Monster Depend On Player (`smcfgs219`). Measured by TB-24 (summon-balance.csv: old and new
+rules by realm and kind, real hits on the player); unit tests `SummonBalanceTests`.
 
 ## Flow
 

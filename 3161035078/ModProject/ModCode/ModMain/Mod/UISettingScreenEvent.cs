@@ -82,6 +82,10 @@ namespace MOD_nE7UL2.Mod
                     row++;
                     ui.AddButton(col - 3, row, () => TaoistLogEvent.Instance?.OpenLog(), GameTool.LS("setting013")).Size(220, 40);
                     ui.AddButton(col + 3, row++, SMScoreEvent.OpenRecords, GameTool.LS("setting016")).Size(220, 40);
+                    // the history of the storylines (6.6.0)
+                    ui.AddButton(col - 3, row, MOD_nE7UL2.Story.StoryHistoryWindow.Open, GameTool.LS("setting_stories")).Size(220, 40);
+                    // the achievements of every game (ModLib, 6.6.0)
+                    ui.AddButton(col + 3, row++, () => TaoistWindows.Open1(() => ModLib.Helper.AchievementWindow.Create()), GameTool.LS("ach_title")).Size(220, 40);
                     row++;
                     // divine artifact hotkeys, then the damage calculation
                     ui.AddText(col, row++, GameTool.LS("setting005")).Format(null, 17, FontStyle.Italic);

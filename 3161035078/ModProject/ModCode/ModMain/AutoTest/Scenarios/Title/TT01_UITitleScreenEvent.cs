@@ -6,6 +6,7 @@ using ModLib.Enum;
 using ModLib.Helper;
 using ModLib.Mod;
 using ModLib.Object;
+using MOD_nE7UL2.Helper;
 using System;
 using System.Linq;
 using static MOD_nE7UL2.AutoTest.AutoTestHelper;
@@ -68,7 +69,33 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
                     TitleOtherModsConfig.Load(ModMain.ModObj?.ModId ?? "nE7UL2");
                     UITitleScreenEvent.ShowOtherMods();
                     c.AssertEqual(UITitleScreenEvent.OtherModsToShow().Count > 0, UITitleScreenEvent.OtherModsShown, "the panel of the config again");
-                }, 300);
+                }, 300)
+                .Step("achievements button", c =>
+                {
+                    // the achievements of every mod (ModLib 2.4.0): a corner button of the title screen, a page a mod
+                    var btn = ModTitleEvent.AchievementButton;
+                    if (!c.Assert(btn != null && btn.IsActive(), "the achievements button on the title screen")) return;
+                    c.AssertEqual(GameTool.LS("libtxt999990082"), btn.Get()?.ToString(), "its text");
+                    c.Snap("achievements-button");
+                    ((UnityEngine.UI.Button)btn.Component).onClick.Invoke();
+                }, 300)
+                .Step("achievements window", c =>
+                {
+                    var all = AchievementHelper.All();
+                    var pages = AchievementWindow.Pages(all);
+                    c.Assert(g.ui.HasUI(UIType.TextInfoLong) && AchievementWindow.Window != null, "the window opened from the title screen");
+                    c.Info($"pages: {string.Join(", ", pages.Select(x => AchievementWindow.PageName(x, all)))}");
+                    c.Assert(pages.Contains(TaoistAchievements.MOD), "a page of Taoist");
+                    c.AssertEqual(pages.Count > 1 ? pages.Count : 0, AchievementWindow.PageButtons.Count, "a page button a mod");
+                    c.Snap("achievements-title");
+                    if (pages.Count > 1)
+                    {
+                        AchievementWindow.ShowPage(pages.IndexOf(TaoistAchievements.MOD));
+                        c.AssertEqual(all.Count(x => x.ModId == TaoistAchievements.MOD), AchievementWindow.Cards.Count, "the page of Taoist: its cards only");
+                        c.Snap("achievements-taoist");
+                    }
+                    g.ui.CloseUI(UIType.TextInfoLong);
+                }, 1500);
         }
     }
 }

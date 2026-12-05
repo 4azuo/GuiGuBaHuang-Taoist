@@ -151,7 +151,8 @@ namespace MOD_nE7UL2.Story
                     });
                     break;
                 case 403:
-                    Tell(s, "B4_3", new[] { "B4_3_o1" }, _ => Fight(s, Foe(s, false, 1), "B4_siege"));
+                    // the defense: a town war of {T} (the attackers: the nearest town of a demonic master)
+                    Tell(s, "B4_3", new[] { "B4_3_o1" }, _ => TownWar(s, Town(s), "B4_siege"));
                     break;
 
                 // ---- B5 Aftermath
@@ -181,7 +182,11 @@ namespace MOD_nE7UL2.Story
             {
                 case "B0_fight": Next(s); break;
                 case "B2_ambush": if (won) Next(s); else { s.Step = 10; Wait(s, 0); } break;
-                case "B3_ledger": Next(s); break;
+                case "B3_ledger":
+                    // the ledger: the indebted merchants owe the player (StoryEffects), Lady Honglian's hold weaker (F)
+                    if (won) GiveStory(ITEM_RED_LEDGER);
+                    Next(s);
+                    break;
                 case "B4_siege": if (!won) s.Set("fallen"); else s.Set("defended"); Act(s, 5, 1); break;
                 default: Next(s); break;
             }
@@ -204,7 +209,9 @@ namespace MOD_nE7UL2.Story
             if (s.Has("vouched") && CommonTool.Random(0, 2) == 0)
                 Tell(s, "endB_Betrayed", null, _ =>
                 {
-                    Player.AddUnitMoney(-System.Math.Min(Player.GetUnitMoney(), Debt));
+                    // the debt the player vouched for, doubled when he vanished (B2 late)
+                    var debt = s.Has("vanished") ? Debt * 2 : Debt;
+                    Player.AddUnitMoney(-System.Math.Min(Player.GetUnitMoney(), debt));
                     var town = Town(s);
                     var master = town == null ? null : MapBuildPropertyEvent.GetTownMaster(town);
                     if (town != null && master != null && !master.IsPlayer() && U(s, "H") != null)

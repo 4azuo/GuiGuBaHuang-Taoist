@@ -3258,26 +3258,26 @@
   {
     "id": -1000007407,
     "key": "story_H0_1_o1",
-    "en": "Pay her loan",
+    "en": "Pay her debt",
     "ch": "替她还债",
     "tc": "替她還債",
-    "kr": "빚을 갚아 준다"
+    "kr": "빚을 대신 갚는다"
   },
   {
     "id": -1000007408,
     "key": "story_H0_1_o2",
-    "en": "Chase off the loan shark",
-    "ch": "赶走放债的",
-    "tc": "趕走放債的",
-    "kr": "고리대금업자를 쫓아낸다"
+    "en": "Chase them off",
+    "ch": "把他们赶走",
+    "tc": "把他們趕走",
+    "kr": "그들을 쫓아낸다"
   },
   {
     "id": -1000007409,
     "key": "story_H0_1_o3",
-    "en": "Eat and leave",
-    "ch": "吃完就走",
-    "tc": "吃完就走",
-    "kr": "먹고 떠난다"
+    "en": "Finish your soup and leave",
+    "ch": "喝完汤就走",
+    "tc": "喝完湯就走",
+    "kr": "국을 다 먹고 떠난다"
   },
   {
     "id": -1000007410,
@@ -3306,18 +3306,18 @@
   {
     "id": -1000007413,
     "key": "story_H1_1_o1",
-    "en": "Give a wedding gift",
-    "ch": "送上贺礼",
-    "tc": "送上賀禮",
-    "kr": "축의금을 낸다"
+    "en": "A gift",
+    "ch": "送一份礼",
+    "tc": "送一份禮",
+    "kr": "선물"
   },
   {
     "id": -1000007414,
     "key": "story_H1_1_o2",
-    "en": "Raise a toast",
-    "ch": "举杯祝福",
-    "tc": "舉杯祝福",
-    "kr": "축배를 든다"
+    "en": "A toast",
+    "ch": "敬一杯酒",
+    "tc": "敬一杯酒",
+    "kr": "건배"
   },
   {
     "id": -1000007415,
@@ -3333,12 +3333,12 @@
     "en": "Hunt the bandits",
     "ch": "追杀山贼",
     "tc": "追殺山賊",
-    "kr": "산적을 쫓는다"
+    "kr": "산적을 추격한다"
   },
   {
     "id": -1000007417,
     "key": "story_H2_1_o2",
-    "en": "Pay for the rebuilding",
+    "en": "Pay to rebuild",
     "ch": "出钱重建",
     "tc": "出錢重建",
     "kr": "재건 비용을 낸다"
@@ -3346,10 +3346,10 @@
   {
     "id": -1000007418,
     "key": "story_H2_1_o3",
-    "en": "Comfort her and move on",
-    "ch": "安慰她后离开",
-    "tc": "安慰她後離開",
-    "kr": "위로하고 떠난다"
+    "en": "Sit with her a while, then go",
+    "ch": "陪她坐一会儿，然后离开",
+    "tc": "陪她坐一會兒，然後離開",
+    "kr": "잠시 곁에 앉았다가 떠난다"
   },
   {
     "id": -1000007419,
@@ -3389,7 +3389,7 @@
     "en": "Send him to a sect",
     "ch": "送他去宗门",
     "tc": "送他去宗門",
-    "kr": "종문에 보낸다"
+    "kr": "종문으로 보낸다"
   },
   {
     "id": -1000007424,
@@ -3397,7 +3397,7 @@
     "en": "Talk him out of it",
     "ch": "劝他打消念头",
     "tc": "勸他打消念頭",
-    "kr": "단념하라고 설득한다"
+    "kr": "단념시킨다"
   },
   {
     "id": -1000007425,
@@ -3418,7 +3418,7 @@
   {
     "id": -1000007427,
     "key": "story_H4_2",
-    "en": "She falls asleep smiling and does not wake. The inn closes for a day; the next morning the stove is lit again.",
+    "en": "The last meal. She cooks everything you ever ordered, all at once.\n{K}: \"Keep coming. Even when I'm not here. Especially then.\"",
     "ch": "她微笑着睡去，再没醒来。客栈歇业一天；第二天早上，灶火又点了起来。",
     "tc": "她微笑著睡去，再沒醒來。客棧歇業一天；第二天早上，灶火又點了起來。",
     "kr": "그녀는 미소 지으며 잠들고 다시 깨어나지 않는다. 객잔은 하루 문을 닫고, 이튿날 아침 화로에 다시 불이 지펴진다."
@@ -3571,17 +3571,17 @@
     "id": -1000007446,
     "key": "story_I0_1_o1",
     "en": "\"Partners.\"",
-    "ch": "“做伙伴。”",
-    "tc": "“做夥伴。”",
-    "kr": "\"동업자로.\""
+    "ch": "“合作。”",
+    "tc": "「合作。」",
+    "kr": "\"동업하지.\""
   },
   {
     "id": -1000007447,
     "key": "story_I0_1_o2",
-    "en": "\"Rivals. May the faster win.\"",
-    "ch": "“对手。快者为胜。”",
-    "tc": "“對手。快者為勝。”",
-    "kr": "\"경쟁자다. 빠른 쪽이 이기는 거지.\""
+    "en": "\"I'll go alone.\"",
+    "ch": "“我自己去。”",
+    "tc": "「我自己去。」",
+    "kr": "\"혼자 가겠소.\""
   },
   {
     "id": -1000007448,
@@ -3594,10 +3594,10 @@
   {
     "id": -1000007449,
     "key": "story_I1_1_o1",
-    "en": "Bring my team",
-    "ch": "带上我的队伍",
-    "tc": "帶上我的隊伍",
-    "kr": "내 동료들을 데려간다"
+    "en": "Bring two team members",
+    "ch": "带两名队员",
+    "tc": "帶兩名隊員",
+    "kr": "동료 둘을 데려간다"
   },
   {
     "id": -1000007450,
@@ -3618,10 +3618,10 @@
   {
     "id": -1000007452,
     "key": "story_I2_1",
-    "en": "Stone halls. Puppet guardians turn their heads as one.",
-    "ch": "石殿之中，傀儡守卫齐齐转过头来。",
-    "tc": "石殿之中，傀儡守衛齊齊轉過頭來。",
-    "kr": "돌로 된 전각. 꼭두각시 수호자들이 일제히 고개를 돌린다."
+    "en": "The puppets. Bronze guardians wake as the seal cracks.",
+    "ch": "傀儡。封印裂开，青铜守卫苏醒过来。",
+    "tc": "傀儡。封印裂開，青銅守衛甦醒過來。",
+    "kr": "꼭두각시. 봉인이 갈라지자 청동 수호자들이 깨어난다."
   },
   {
     "id": -1000007453,
@@ -3634,10 +3634,10 @@
   {
     "id": -1000007454,
     "key": "story_I2_2",
-    "en": "Three doors. Carved above them: \"The greedy go left. The fearful go right. The one who knows himself goes on.\"",
-    "ch": "三扇门。门上刻着：“贪者向左。惧者向右。知己者前行。”",
-    "tc": "三扇門。門上刻著：“貪者向左。懼者向右。知己者前行。”",
-    "kr": "문 세 개. 위에 새겨져 있다: \"탐욕스러운 자는 왼쪽. 두려운 자는 오른쪽. 자신을 아는 자는 앞으로.\""
+    "en": "Three doors. Carved above them: \"Water flows down; the sage looked up.\"",
+    "ch": "三扇门。门上刻着：“水向下流；圣人抬头望。”",
+    "tc": "三扇門。門上刻著：「水向下流；聖人抬頭望。」",
+    "kr": "문 세 개. 위에 새겨진 글귀: \"물은 아래로 흐르고, 성인은 위를 보았다.\""
   },
   {
     "id": -1000007455,
@@ -3666,7 +3666,7 @@
   {
     "id": -1000007458,
     "key": "story_I2_3",
-    "en": "A weapon rack glitters in the dark - beautiful, and smelling faintly of poison.",
+    "en": "The poisoned treasure. A pile of spirit stones glitters in a side room. ({0:#,##0} [icon:zm_lingshi])",
     "ch": "黑暗中，一座兵器架闪闪发光——很美，却隐约带着毒气。",
     "tc": "黑暗中，一座兵器架閃閃發光——很美，卻隱約帶著毒氣。",
     "kr": "어둠 속에서 무기 걸이가 반짝인다. 아름답지만 희미하게 독 냄새가 난다."
@@ -3674,10 +3674,10 @@
   {
     "id": -1000007459,
     "key": "story_I2_3_o1",
-    "en": "Take a weapon",
-    "ch": "取一件兵器",
-    "tc": "取一件兵器",
-    "kr": "무기를 챙긴다"
+    "en": "Take it",
+    "ch": "拿走",
+    "tc": "拿走",
+    "kr": "가져간다"
   },
   {
     "id": -1000007460,
@@ -3685,7 +3685,7 @@
     "en": "Leave it",
     "ch": "不碰",
     "tc": "不碰",
-    "kr": "그냥 둔다"
+    "kr": "두고 간다"
   },
   {
     "id": -1000007461,
@@ -3714,33 +3714,33 @@
   {
     "id": -1000007464,
     "key": "story_I4_1",
-    "en": "The last hall. A pale figure on a throne of bones opens its eyes.\nThe tomb owner, \"Ten thousand years. Will you take my legacy, free me - or seal me again?\"",
-    "ch": "最后一座大殿。白骨王座上，一个苍白的身影睁开了眼。\n墓主，“一万年了。你要继承我的传承，放我离开——还是再次封印我？”",
-    "tc": "最後一座大殿。白骨王座上，一個蒼白的身影睜開了眼。\n墓主，“一萬年了。你要繼承我的傳承，放我離開——還是再次封印我？”",
-    "kr": "마지막 전각. 해골 옥좌의 창백한 형체가 눈을 뜬다.\n고분 주인, \"만 년이로다. 내 유산을 받겠느냐, 나를 풀어 주겠느냐, 아니면 다시 봉인하겠느냐?\""
+    "en": "A coffin of green jade. A tired voice from inside, \"Nine thousand years. Who knocks?\"",
+    "ch": "一口青玉棺。棺中传来疲惫的声音，“九千年了。谁在敲门？”",
+    "tc": "一口青玉棺。棺中傳來疲憊的聲音，「九千年了。誰在敲門？」",
+    "kr": "푸른 옥으로 만든 관. 안에서 지친 목소리가 들린다, \"구천 년. 누가 두드리는가?\""
   },
   {
     "id": -1000007465,
     "key": "story_I4_1_o1",
     "en": "Take the legacy",
-    "ch": "继承传承",
-    "tc": "繼承傳承",
-    "kr": "유산을 받는다"
+    "ch": "取走传承",
+    "tc": "取走傳承",
+    "kr": "유산을 가져간다"
   },
   {
     "id": -1000007466,
     "key": "story_I4_1_o2",
-    "en": "Free his soul",
-    "ch": "放他的魂魄离去",
-    "tc": "放他的魂魄離去",
-    "kr": "혼을 풀어 준다"
+    "en": "Free him",
+    "ch": "放他出来",
+    "tc": "放他出來",
+    "kr": "그를 풀어 준다"
   },
   {
     "id": -1000007467,
     "key": "story_I4_1_o3",
     "en": "Seal him again",
-    "ch": "再次封印",
-    "tc": "再次封印",
+    "ch": "重新封印他",
+    "tc": "重新封印他",
     "kr": "다시 봉인한다"
   },
   {
@@ -3754,18 +3754,18 @@
   {
     "id": -1000007469,
     "key": "story_endI_FreedSoul",
-    "en": "The pale figure smiles and fades.\nThe tomb owner, \"Thank you. I will remember. Once a year, look for my gift.\"",
-    "ch": "苍白的身影微笑着消散。\n墓主，“谢谢你。我会记得。每年留意我的礼物。”",
-    "tc": "蒼白的身影微笑著消散。\n墓主，“謝謝你。我會記得。每年留意我的禮物。”",
-    "kr": "창백한 형체가 미소 지으며 사라진다.\n고분 주인, \"고맙구나. 잊지 않으마. 해마다 내 선물을 찾아보거라.\""
+    "en": "The jade lid slides open. An old man climbs out, blinking at the sky. He wanders the world, a curious old man - and once a year, a gift of his finds you.",
+    "ch": "玉棺盖缓缓滑开。一位老人爬了出来，眯眼望着天空。他云游四方，成了个好奇的老头——每年总有一份他的礼物找到你。",
+    "tc": "玉棺蓋緩緩滑開。一位老人爬了出來，瞇眼望著天空。他雲遊四方，成了個好奇的老頭——每年總有一份他的禮物找到你。",
+    "kr": "옥 뚜껑이 미끄러지며 열린다. 한 노인이 기어 나와 하늘을 보며 눈을 끔뻑인다. 그는 호기심 많은 노인이 되어 세상을 떠돌고 - 해마다 그의 선물이 당신을 찾아온다."
   },
   {
     "id": -1000007470,
     "key": "story_endI_Sealer",
-    "en": "The seal closes with a sound like a bell. The righteous sects hear of it and bow to you on the roads.",
-    "ch": "封印闭合，声如钟鸣。正道各宗听闻此事，在路上向你行礼。",
-    "tc": "封印閉合，聲如鐘鳴。正道各宗聽聞此事，在路上向你行禮。",
-    "kr": "봉인이 종소리처럼 닫힌다. 정파 종문들이 소문을 듣고 길에서 그대에게 예를 표한다."
+    "en": "The seal closes with a sound like a bell, and the world forgets the Azure Sage. The righteous sects hear of it and bow to you on the roads.",
+    "ch": "封印合上，声如钟鸣，世间从此遗忘了青玄圣人。正道各宗听闻此事，路上见你都躬身行礼。",
+    "tc": "封印合上，聲如鐘鳴，世間從此遺忘了青玄聖人。正道各宗聽聞此事，路上見你都躬身行禮。",
+    "kr": "봉인이 종소리처럼 닫히고, 세상은 청현 성인을 잊는다. 정파 종문들이 이를 듣고 길에서 당신에게 고개 숙인다."
   },
   {
     "id": -1000007471,
@@ -3890,18 +3890,18 @@
   {
     "id": -1000007486,
     "key": "story_J0_1_o1",
-    "en": "Save him",
-    "ch": "救下他",
-    "tc": "救下他",
-    "kr": "그를 구한다"
+    "en": "Stop the execution",
+    "ch": "阻止行刑",
+    "tc": "阻止行刑",
+    "kr": "처형을 막는다"
   },
   {
     "id": -1000007487,
     "key": "story_J0_1_o2",
-    "en": "Buy his life",
-    "ch": "买下他的命",
-    "tc": "買下他的命",
-    "kr": "목숨값을 치른다"
+    "en": "Buy him",
+    "ch": "买下他",
+    "tc": "買下他",
+    "kr": "그를 산다"
   },
   {
     "id": -1000007488,
@@ -4210,18 +4210,18 @@
   {
     "id": -1000007526,
     "key": "story_K0_1",
-    "en": "Your breakthrough. The sky splits - and inside the lightning, a voice older than the mountains whispers, \"Thirty thousand years... at last, someone who can hear me.\"\nWhen the storm is gone, a scar of lightning runs down your arm.",
-    "ch": "你在突破。天空裂开——雷光中，一个比群山还古老的声音低语着，“三万年……终于有人能听见我了。”\n风暴散去后，一道雷痕顺着你的手臂蜿蜒而下。",
-    "tc": "你在突破。天空裂開——雷光中，一個比群山還古老的聲音低語著，“三萬年……終於有人能聽見我了。”\n風暴散去後，一道雷痕順著你的手臂蜿蜒而下。",
-    "kr": "돌파의 순간. 하늘이 갈라지고, 번개 속에서 산보다 오래된 목소리가 속삭인다, \"삼만 년... 마침내 내 목소리를 듣는 자가.\"\n폭풍이 걷히자 번개 흉터가 팔을 따라 흐른다."
+    "en": "The ninth bolt hangs in the sky and does not fall. Something looks down through it.\nThe voice: \"Another one. Another little candle climbing toward the storm.\"",
+    "ch": "第九道雷悬在空中，迟迟不落。有什么东西透过它向下望来。\n那声音：“又一个。又一根往风暴里爬的小蜡烛。”",
+    "tc": "第九道雷懸在空中，遲遲不落。有什麼東西透過它向下望來。\n那聲音：「又一個。又一根往風暴裡爬的小蠟燭。」",
+    "kr": "아홉 번째 벼락이 하늘에 걸린 채 떨어지지 않는다. 무언가가 그 너머에서 내려다본다.\n목소리: \"또 하나. 폭풍을 향해 기어오르는 작은 촛불이 또 하나.\""
   },
   {
     "id": -1000007527,
     "key": "story_K1_1",
-    "en": "The scar pulls you to a dead peak. A broken platform, and puppets made of lightning that wake as you step on it.",
-    "ch": "雷痕把你引到一座死寂的山峰。一座残破的高台，你一踏上去，雷电化成的傀儡便苏醒了。",
-    "tc": "雷痕把你引到一座死寂的山峰。一座殘破的高台，你一踏上去，雷電化成的傀儡便甦醒了。",
-    "kr": "흉터가 그대를 죽은 봉우리로 이끈다. 부서진 대 위에 발을 딛자 번개로 만든 꼭두각시들이 깨어난다."
+    "en": "The scar pulls toward the far north. A stone platform split in two, blackened. Lightning puppets wake.",
+    "ch": "雷痕牵引着你往遥远的北方去。一座裂成两半、焦黑的石台。雷电傀儡苏醒了。",
+    "tc": "雷痕牽引著你往遙遠的北方去。一座裂成兩半、焦黑的石台。雷電傀儡甦醒了。",
+    "kr": "흉터가 먼 북쪽으로 당긴다. 둘로 갈라지고 검게 그을린 돌 제단. 번개 꼭두각시들이 깨어난다."
   },
   {
     "id": -1000007528,
@@ -4250,42 +4250,42 @@
   {
     "id": -1000007531,
     "key": "story_K2_1_o2",
-    "en": "Pay them off",
-    "ch": "花钱打发",
-    "tc": "花錢打發",
-    "kr": "돈으로 돌려보낸다"
+    "en": "Bargain",
+    "ch": "讨价还价",
+    "tc": "討價還價",
+    "kr": "흥정한다"
   },
   {
     "id": -1000007532,
     "key": "story_K3_1",
-    "en": "The voice speaks again, quieter, \"I did not fail the heavens. I failed her. My dao companion stood behind me in the lightning, and I stepped aside to save myself.\" A long silence. \"Let me try again. Lend me your body - or only stand and watch.\"",
-    "ch": "那个声音再次响起，更轻了，“我没有输给上天。我负了她。我的道侣在雷劫中站在我身后，而我为了自保闪开了。”良久的沉默。“让我再试一次。借我你的身体——或者只站在一旁看着。”",
-    "tc": "那個聲音再次響起，更輕了，“我沒有輸給上天。我負了她。我的道侶在雷劫中站在我身後，而我為了自保閃開了。”良久的沉默。“讓我再試一次。借我你的身體——或者只站在一旁看著。”",
-    "kr": "목소리가 다시, 더 조용히 말한다, \"나는 하늘에 진 것이 아니다. 그녀를 저버렸지. 도반이 번개 속에서 내 뒤에 섰는데, 나는 살려고 비켜섰다.\" 긴 침묵. \"다시 해 보게 해 다오. 네 몸을 빌려 주거나, 그저 서서 지켜봐 다오.\""
+    "en": "In the ruins, a second name under his: Su Wan.",
+    "ch": "废墟中，他的名字下方还有第二个名字：苏婉。",
+    "tc": "廢墟中，他的名字下方還有第二個名字：蘇婉。",
+    "kr": "폐허 속, 그의 이름 아래 두 번째 이름: 소완."
   },
   {
     "id": -1000007533,
     "key": "story_K3_1_o1",
-    "en": "\"I'll stand and watch.\"",
-    "ch": "“我会站着看着。”",
-    "tc": "“我會站著看著。”",
-    "kr": "\"서서 지켜보마.\""
+    "en": "\"I'll stand with you.\"",
+    "ch": "“我会站在你身边。”",
+    "tc": "「我會站在你身邊。」",
+    "kr": "\"곁에 서 있겠소.\""
   },
   {
     "id": -1000007534,
     "key": "story_K3_1_o2",
     "en": "\"My body is mine.\"",
     "ch": "“我的身体是我的。”",
-    "tc": "“我的身體是我的。”",
-    "kr": "\"내 몸은 내 것이다.\""
+    "tc": "「我的身體是我的。」",
+    "kr": "\"내 몸은 내 것이오.\""
   },
   {
     "id": -1000007535,
     "key": "story_K4_1",
-    "en": "The second tribulation. Nine clouds, nine colours of lightning - and the remnant's voice inside every bolt, \"Now. Help me, or end me.\"",
-    "ch": "第二次天劫。九朵云，九色雷光——每一道雷中都有残魂的声音，“就是现在。帮我，或者了结我。”",
-    "tc": "第二次天劫。九朵雲，九色雷光——每一道雷中都有殘魂的聲音，“就是現在。幫我，或者了結我。”",
-    "kr": "두 번째 천겁. 아홉 구름, 아홉 빛깔의 번개, 그리고 모든 번개 속 잔혼의 목소리, \"지금이다. 날 돕든가, 끝내든가.\""
+    "en": "The sky over the platform turns white. The second tribulation - and the remnant's voice inside every bolt.\nThe voice: \"Now. Help me, or end me.\"",
+    "ch": "石台上方的天空变得一片惨白。第二次天劫——每一道雷里都有那残魂的声音。\n那声音：“就是现在。帮我，或者了结我。”",
+    "tc": "石台上方的天空變得一片慘白。第二次天劫——每一道雷裡都有那殘魂的聲音。\n那聲音：「就是現在。幫我，或者了結我。」",
+    "kr": "제단 위 하늘이 하얗게 변한다. 두 번째 천겁 - 모든 벼락 속에 잔혼의 목소리가 있다.\n목소리: \"지금이다. 나를 도와라, 아니면 끝내라.\""
   },
   {
     "id": -1000007536,
@@ -4314,42 +4314,42 @@
   {
     "id": -1000007539,
     "key": "story_K4_1_o2",
-    "en": "Destroy him inside the lightning",
-    "ch": "在雷中毁灭他",
-    "tc": "在雷中毀滅他",
-    "kr": "번개 속에서 그를 소멸시킨다"
+    "en": "Fight his remnant inside the storm",
+    "ch": "在风暴中与他的残魂一战",
+    "tc": "在風暴中與他的殘魂一戰",
+    "kr": "폭풍 속에서 그의 잔혼과 싸운다"
   },
   {
     "id": -1000007540,
     "key": "story_K4_1_o3",
-    "en": "Let him be reborn",
-    "ch": "让他转世重生",
-    "tc": "讓他轉世重生",
-    "kr": "그를 환생하게 한다"
+    "en": "Refuse him",
+    "ch": "拒绝他",
+    "tc": "拒絕他",
+    "kr": "그를 거절한다"
   },
   {
     "id": -1000007541,
     "key": "story_endK_Guided",
-    "en": "The lightning bends around you like water. When it ends, the voice is gone - and your next breakthrough will feel like walking through an open door.",
-    "ch": "雷光如水般绕开了你。天劫结束后，那个声音消失了——你的下一次突破将如同走过一扇敞开的门。",
-    "tc": "雷光如水般繞開了你。天劫結束後，那個聲音消失了——你的下一次突破將如同走過一扇敞開的門。",
-    "kr": "번개가 물처럼 그대를 비켜 흐른다. 끝나고 나니 목소리는 사라졌고, 다음 돌파는 열린 문을 지나는 듯하리라."
+    "en": "The lightning bends around you like water. When it ends, the voice is gone - and your next breakthrough will be easier (its lightning -30 %, once).",
+    "ch": "雷电如水般绕你而行。结束时，那声音已然消失——你的下一次突破会更容易（雷劫伤害-30%，一次）。",
+    "tc": "雷電如水般繞你而行。結束時，那聲音已然消失——你的下一次突破會更容易（雷劫傷害-30%，一次）。",
+    "kr": "번개가 물처럼 그대를 비켜 흐른다. 끝났을 때 목소리는 사라졌고 - 다음 돌파는 더 쉬울 것이다 (뇌겁 -30%, 한 번)."
   },
   {
     "id": -1000007542,
     "key": "story_endK_Devourer",
-    "en": "You tear the remnant apart inside his own lightning. What is left of his power settles in your meridians, crackling.",
-    "ch": "你在他自己的雷光中撕碎了残魂。他残存的力量沉入你的经脉，噼啪作响。",
-    "tc": "你在他自己的雷光中撕碎了殘魂。他殘存的力量沉入你的經脈，劈啪作響。",
-    "kr": "그대는 그의 번개 속에서 잔혼을 찢어발긴다. 남은 힘이 경맥에 자리 잡으며 지지직거린다."
+    "en": "You tear his remnant apart inside his own lightning. What is left of his power settles in your meridians, crackling.",
+    "ch": "你在他自己的雷电中将残魂撕碎。他残存的力量沉入你的经脉，噼啪作响。",
+    "tc": "你在他自己的雷電中將殘魂撕碎。他殘存的力量沉入你的經脈，劈啪作響。",
+    "kr": "그대는 그의 번개 속에서 잔혼을 찢어발긴다. 남은 힘이 경맥에 자리 잡으며 지직거린다."
   },
   {
     "id": -1000007543,
     "key": "story_endK_SecondChance",
-    "en": "The lightning folds into a single spark and falls to the earth like a seed. Somewhere, a child with storm-grey eyes will be born. You leave a pill for him at the foot of the mountain.",
-    "ch": "雷光收拢成一点火花，像种子一样落向大地。某个地方，一个有着风暴灰色眼睛的孩子将会出生。你在山脚为他留下一颗丹药。",
-    "tc": "雷光收攏成一點火花，像種子一樣落向大地。某個地方，一個有著風暴灰色眼睛的孩子將會出生。你在山腳為他留下一顆丹藥。",
-    "kr": "번개가 한 점 불씨로 접혀 씨앗처럼 땅에 떨어진다. 어딘가에서 폭풍빛 회색 눈의 아이가 태어나리라. 그대는 산기슭에 그를 위한 단약 하나를 남긴다."
+    "en": "Refused, the lightning folds into a single spark and falls to the earth like a seed. Somewhere, a child with storm-grey eyes will be born. You leave a pill for him at the foot of the mountain.",
+    "ch": "被拒绝后，雷电收成一点火花，像种子一样落入大地。某处，一个有着风暴灰眼睛的孩子将会降生。你在山脚为他留下一枚丹药。",
+    "tc": "被拒絕後，雷電收成一點火花，像種子一樣落入大地。某處，一個有著風暴灰眼睛的孩子將會降生。你在山腳為他留下一枚丹藥。",
+    "kr": "거절당한 번개는 하나의 불꽃으로 접혀 씨앗처럼 땅에 떨어진다. 어딘가에서 폭풍빛 회색 눈의 아이가 태어날 것이다. 그대는 산기슭에 그를 위한 단약 하나를 남긴다."
   },
   {
     "id": -1000007544,
@@ -4442,10 +4442,10 @@
   {
     "id": -1000007555,
     "key": "story_L0_none",
-    "en": "faces you barely remember",
-    "ch": "你几乎记不起的面孔",
-    "tc": "你幾乎記不起的面孔",
-    "kr": "거의 기억나지 않는 얼굴들"
+    "en": "Faces you barely remember sit down, and say nothing.",
+    "ch": "几张你几乎记不起的面孔坐下来，一言不发。",
+    "tc": "幾張你幾乎記不起的面孔坐下來，一言不發。",
+    "kr": "기억도 잘 나지 않는 얼굴들이 앉아 아무 말도 하지 않는다."
   },
   {
     "id": -1000007556,
@@ -4482,23 +4482,23 @@
   {
     "id": -1000007560,
     "key": "story_L1_o1",
-    "en": "\"Yes. And I carry it.\"",
-    "ch": "“后悔。我背负着它。”",
-    "tc": "“後悔。我背負著它。”",
-    "kr": "\"그래. 그리고 짊어지고 간다.\""
+    "en": "\"I was wrong.\"",
+    "ch": "“我错了。”",
+    "tc": "「我錯了。」",
+    "kr": "\"내가 틀렸다.\""
   },
   {
     "id": -1000007561,
     "key": "story_L1_o2",
-    "en": "\"No. It was the only way.\"",
-    "ch": "“不。那是唯一的路。”",
-    "tc": "“不。那是唯一的路。”",
-    "kr": "\"아니. 그것뿐이었다.\""
+    "en": "\"I'd do it again.\"",
+    "ch": "“我还会这么做。”",
+    "tc": "「我還會這麼做。」",
+    "kr": "\"다시 해도 그렇게 하겠다.\""
   },
   {
     "id": -1000007562,
     "key": "story_L2_1",
-    "en": "The lake boils. Out of it walk the enemies you made - grey shapes with the faces of every ending gone wrong.",
+    "en": "The lake fills with shapes: the enemies your choices made - {0}.",
     "ch": "湖水沸腾了。从中走出你树下的敌人——灰色的身影，带着每一个走错的结局的面孔。",
     "tc": "湖水沸騰了。從中走出你樹下的敵人——灰色的身影，帶著每一個走錯的結局的面孔。",
     "kr": "호수가 끓어오른다. 그 속에서 그대가 만든 적들이 걸어 나온다. 잘못된 결말마다의 얼굴을 한 잿빛 형체들."
@@ -4506,58 +4506,58 @@
   {
     "id": -1000007563,
     "key": "story_L2_1_o1",
-    "en": "Fight the ghosts",
-    "ch": "与幽魂交战",
-    "tc": "與幽魂交戰",
-    "kr": "망령과 싸운다"
+    "en": "Fight their shadows",
+    "ch": "与他们的影子一战",
+    "tc": "與他們的影子一戰",
+    "kr": "그들의 그림자와 싸운다"
   },
   {
     "id": -1000007564,
     "key": "story_L3_1",
-    "en": "The last shape steps out of the water: you. Your face, your sword, your techniques - and a smile you have never worn.",
-    "ch": "最后一个身影从水中走出：是你。你的脸，你的剑，你的功法——还有一个你从未有过的笑容。",
-    "tc": "最後一個身影從水中走出：是你。你的臉，你的劍，你的功法——還有一個你從未有過的笑容。",
-    "kr": "마지막 형체가 물에서 나온다. 그대다. 그대의 얼굴, 그대의 검, 그대의 공법, 그리고 지어 본 적 없는 미소."
+    "en": "Your reflection draws your sword. Your stance, your technique, your breath.",
+    "ch": "你的倒影拔出了你的剑。你的架势，你的功法，你的呼吸。",
+    "tc": "你的倒影拔出了你的劍。你的架勢，你的功法，你的呼吸。",
+    "kr": "그대의 그림자가 그대의 검을 뽑는다. 그대의 자세, 그대의 무공, 그대의 숨결."
   },
   {
     "id": -1000007565,
     "key": "story_L3_1_o1",
     "en": "Fight yourself",
-    "ch": "与自己交战",
-    "tc": "與自己交戰",
+    "ch": "与自己一战",
+    "tc": "與自己一戰",
     "kr": "자신과 싸운다"
   },
   {
     "id": -1000007566,
     "key": "story_L4_1",
-    "en": "The copy kneels in the water, fading.\nThe demon whispers, \"I am every fear you never looked at. Accept me, deny me - or become me.\"",
-    "ch": "复制体跪在水中，渐渐消散。\n心魔低语道，“我是你从未正视过的每一份恐惧。接纳我，否定我——或者成为我。”",
-    "tc": "複製體跪在水中，漸漸消散。\n心魔低語道，“我是你從未正視過的每一份恐懼。接納我，否定我——或者成為我。”",
-    "kr": "복제체가 물속에 무릎 꿇고 희미해진다.\n심마가 속삭인다, \"나는 네가 한 번도 마주하지 않은 모든 두려움이다. 받아들이든, 부정하든, 나가 되든.\""
+    "en": "The lake goes quiet. Your reflection kneels in the water - or laughs, you cannot tell.\nYour reflection: \"So. What am I to you?\"",
+    "ch": "湖面静了下来。你的倒影跪在水中——或是在笑，你分辨不出。\n你的倒影：“那么。我对你而言是什么？”",
+    "tc": "湖面靜了下來。你的倒影跪在水中——或是在笑，你分辨不出。\n你的倒影：「那麼。我對你而言是什麼？」",
+    "kr": "호수가 잠잠해진다. 그대의 그림자가 물속에 무릎 꿇는다 - 아니면 웃는 건지, 알 수 없다.\n그대의 그림자: \"그래서. 나는 그대에게 무엇이지?\""
   },
   {
     "id": -1000007567,
     "key": "story_L4_1_o1",
-    "en": "Accept him",
-    "ch": "接纳",
-    "tc": "接納",
-    "kr": "받아들인다"
+    "en": "\"A part of me. Stay quiet.\"",
+    "ch": "“我的一部分。安静待着。”",
+    "tc": "「我的一部分。安靜待著。」",
+    "kr": "\"나의 일부. 조용히 있어라.\""
   },
   {
     "id": -1000007568,
     "key": "story_L4_1_o2",
-    "en": "Deny him",
-    "ch": "否定",
-    "tc": "否定",
-    "kr": "부정한다"
+    "en": "\"Nothing. Go.\"",
+    "ch": "“什么都不是。走吧。”",
+    "tc": "「什麼都不是。走吧。」",
+    "kr": "\"아무것도 아니다. 가라.\""
   },
   {
     "id": -1000007569,
     "key": "story_L4_1_o3",
-    "en": "Become him",
-    "ch": "成为他",
-    "tc": "成為他",
-    "kr": "그가 된다"
+    "en": "\"Everything I need.\"",
+    "ch": "“我所需的一切。”",
+    "tc": "「我所需的一切。」",
+    "kr": "\"내게 필요한 전부.\""
   },
   {
     "id": -1000007570,
@@ -4570,18 +4570,18 @@
   {
     "id": -1000007571,
     "key": "story_endL_Scarred",
-    "en": "You walk away. The lake is calm - but somewhere under it, the demon waits for the next twenty years.",
-    "ch": "你转身离开。湖面平静——但在湖底某处，心魔在等待下一个二十年。",
-    "tc": "你轉身離開。湖面平靜——但在湖底某處，心魔在等待下一個二十年。",
-    "kr": "그대는 떠난다. 호수는 잔잔하지만, 그 밑 어딘가에서 심마가 다음 이십 년을 기다린다."
+    "en": "The lake goes still. The stars go back to the night - but somewhere under the water, the copy waits for the next twenty years.",
+    "ch": "湖面平静。星辰回到了夜空——但在水下某处，那个复制品等待着下一个二十年。",
+    "tc": "湖面平靜。星辰回到了夜空——但在水下某處，那個複製品等待著下一個二十年。",
+    "kr": "호수가 고요해진다. 별들이 밤으로 돌아간다 - 하지만 물 아래 어딘가에서, 그 복제는 다음 이십 년을 기다린다."
   },
   {
     "id": -1000007572,
     "key": "story_endL_Embraced",
-    "en": "You open your arms. The demon flows into you, and the world looks smaller. The righteous will call you a monster; let them.",
-    "ch": "你张开双臂。心魔涌入你的身体，世界顿时显得渺小。正道会称你为魔头；随他们去吧。",
-    "tc": "你張開雙臂。心魔湧入你的身體，世界頓時顯得渺小。正道會稱你為魔頭；隨他們去吧。",
-    "kr": "그대가 팔을 벌린다. 심마가 흘러들고, 세상이 작아 보인다. 정파는 그대를 괴물이라 부르리라. 그러라지."
+    "en": "You open your arms. Your reflection flows into you, and the world looks smaller. The righteous will call you a monster; let them.",
+    "ch": "你张开双臂。你的倒影流入你的身体，世界变得渺小。正道会称你为怪物；随他们去吧。",
+    "tc": "你張開雙臂。你的倒影流入你的身體，世界變得渺小。正道會稱你為怪物；隨他們去吧。",
+    "kr": "그대는 팔을 벌린다. 그림자가 그대 안으로 흘러들고, 세상은 작아 보인다. 정파는 그대를 괴물이라 부르겠지. 부르라지."
   },
   {
     "id": -1000007573,
@@ -6614,5 +6614,661 @@
 		"ch": "{J}接下了力量——像驯野马一样把它压住。魔印淡成一道细细的黑线。\n{J}：“现在是我的了。不是它的。”",
 		"tc": "{J}接下了力量——像馴野馬一樣把它壓住。魔印淡成一道細細的黑線。\n{J}：「現在是我的了。不是它的。」",
 		"kr": "{J}가 힘을 받아들인다 — 그리고 야생마처럼 짓눌러 길들인다. 인이 가는 검은 선으로 옅어진다.\n{J}: \"이젠 내 거예요. 그것의 것이 아니라.\""
+	},
+	{
+		"id": -1000007827,
+		"key": "story_hist_title",
+		"en": "Stories",
+		"ch": "故事",
+		"tc": "故事",
+		"kr": "이야기"
+	},
+	{
+		"id": -1000007828,
+		"key": "story_hist_empty",
+		"en": "No story yet: the people of the world have not crossed your path.",
+		"ch": "尚无故事：世间之人还未与你的道路相交。",
+		"tc": "尚無故事：世間之人還未與你的道路相交。",
+		"kr": "아직 이야기가 없습니다. 세상 사람들이 아직 당신의 길과 엇갈리지 않았습니다."
+	},
+	{
+		"id": -1000007829,
+		"key": "story_hist_ended",
+		"en": "Ending: {0}",
+		"ch": "结局：{0}",
+		"tc": "結局：{0}",
+		"kr": "결말: {0}"
+	},
+	{
+		"id": -1000007830,
+		"key": "story_hist_closed_title",
+		"en": "Closed",
+		"ch": "已终结",
+		"tc": "已終結",
+		"kr": "종료됨"
+	},
+	{
+		"id": -1000007831,
+		"key": "story_hist_act",
+		"en": "Act {0} in progress",
+		"ch": "第{0}幕进行中",
+		"tc": "第{0}幕進行中",
+		"kr": "{0}막 진행 중"
+	},
+	{
+		"id": -1000007832,
+		"key": "story_hist_none",
+		"en": "No dialogue was recorded for this story (it began before Taoist 6.6.0).",
+		"ch": "此故事没有记录对话（始于道士6.6.0之前）。",
+		"tc": "此故事沒有記錄對話（始於道士6.6.0之前）。",
+		"kr": "이 이야기의 대화는 기록되지 않았습니다 (Taoist 6.6.0 이전에 시작됨)."
+	},
+	{
+		"id": -1000007833,
+		"key": "story_hist_closed",
+		"en": "The story ends here.",
+		"ch": "故事到此为止。",
+		"tc": "故事到此為止。",
+		"kr": "이야기는 여기서 끝납니다."
+	},
+	{
+		"id": -1000007834,
+		"key": "story_item_n484410501",
+		"en": "Blue Silk",
+		"ch": "蓝丝绸",
+		"tc": "藍絲綢",
+		"kr": "푸른 비단"
+	},
+	{
+		"id": -1000007835,
+		"key": "story_item_d484410501",
+		"en": "A strip torn from Yue Han's sleeve. \"If you hear my name again, do not believe what they say.\"",
+		"ch": "从岳寒衣袖上撕下的一条丝绸。“若再听到我的名字，别信他们说的话。”",
+		"tc": "從岳寒衣袖上撕下的一條絲綢。「若再聽到我的名字，別信他們說的話。」",
+		"kr": "월한의 소매에서 찢어 낸 비단 한 조각. \"다시 내 이름을 듣거든, 그들의 말을 믿지 마.\""
+	},
+	{
+		"id": -1000007836,
+		"key": "story_item_n484410502",
+		"en": "Lan Qiu's Pouch Token",
+		"ch": "蓝秋的锦囊信物",
+		"tc": "藍秋的錦囊信物",
+		"kr": "란추의 주머니 증표"
+	},
+	{
+		"id": -1000007837,
+		"key": "story_item_d484410502",
+		"en": "The stake of a hundred-year wager: whoever reaches the realm first keeps the pouch. It is returned at the last wager.",
+		"ch": "百年赌约的赌注：谁先突破谁拿走锦囊。最后一次赌约时归还。",
+		"tc": "百年賭約的賭注：誰先突破誰拿走錦囊。最後一次賭約時歸還。",
+		"kr": "백 년 내기의 판돈: 먼저 경지에 오른 자가 주머니를 갖는다. 마지막 내기에서 돌려준다."
+	},
+	{
+		"id": -1000007838,
+		"key": "story_item_n484410503",
+		"en": "Thunder Scar",
+		"ch": "雷痕",
+		"tc": "雷痕",
+		"kr": "뇌흔"
+	},
+	{
+		"id": -1000007839,
+		"key": "story_item_d484410503",
+		"en": "A scar of lightning on your arm, left by the voice in the ninth bolt. It hums before storms.",
+		"ch": "第九道雷劫中那个声音留在你手臂上的雷痕。暴雨来临前会嗡嗡作响。",
+		"tc": "第九道雷劫中那個聲音留在你手臂上的雷痕。暴雨來臨前會嗡嗡作響。",
+		"kr": "아홉 번째 벼락 속 목소리가 팔에 남긴 번개 흉터. 폭풍 전에 웅웅 울린다."
+	},
+	{
+		"id": -1000007840,
+		"key": "story_item_n484410504",
+		"en": "Red Lotus Mirror",
+		"ch": "红莲镜",
+		"tc": "紅蓮鏡",
+		"kr": "홍련경"
+	},
+	{
+		"id": -1000007841,
+		"key": "story_item_d484410504",
+		"en": "Lady Honglian's mirror. In it, every debt she ever bought is written in red - and burned.",
+		"ch": "红莲夫人的镜子。镜中写满她买下的每一笔债，皆已焚尽。",
+		"tc": "紅蓮夫人的鏡子。鏡中寫滿她買下的每一筆債，皆已焚盡。",
+		"kr": "홍련 부인의 거울. 그녀가 사들인 모든 빚이 붉게 적혀 있고, 모두 불타 버렸다."
+	},
+	{
+		"id": -1000007842,
+		"key": "story_item_n484410505",
+		"en": "Red Ledger",
+		"ch": "红色账簿",
+		"tc": "紅色賬簿",
+		"kr": "붉은 장부"
+	},
+	{
+		"id": -1000007843,
+		"key": "story_item_d484410505",
+		"en": "The Red Lotus envoy's ledger: half the merchants of the region owe her. With it, they owe you a favor instead.",
+		"ch": "红莲使者的账簿：本地半数商人都欠她的债。有了它，他们转而欠你一个人情。",
+		"tc": "紅蓮使者的賬簿：本地半數商人都欠她的債。有了它，他們轉而欠你一個人情。",
+		"kr": "홍련 사자의 장부: 이 지역 상인 절반이 그녀에게 빚졌다. 이것이 있으면 그들은 대신 당신에게 신세를 진다."
+	},
+	{
+		"id": -1000007844,
+		"key": "story_H1_3",
+		"en": "She pours the first cup for you, before the groom.\n{K}: \"For the one who fixed my roof.\"",
+		"ch": "她把第一杯酒先倒给你，在新郎之前。\n{K}：“敬那个帮我修屋顶的人。”",
+		"tc": "她把第一杯酒先倒給你，在新郎之前。\n{K}：「敬那個幫我修屋頂的人。」",
+		"kr": "그녀는 신랑보다 먼저 당신에게 첫 잔을 따른다.\n{K}: \"내 지붕을 고쳐 준 사람에게.\""
+	},
+	{
+		"id": -1000007845,
+		"key": "story_H3_2",
+		"en": "{K} (from the kitchen): \"Absolutely not. Cultivators die. Cultivators leave.\"",
+		"ch": "{K}（从厨房里）：“绝对不行。修士会死。修士会走。”",
+		"tc": "{K}（從廚房裡）：「絕對不行。修士會死。修士會走。」",
+		"kr": "{K} (부엌에서): \"절대 안 돼. 수사는 죽어. 수사는 떠나.\""
+	},
+	{
+		"id": -1000007846,
+		"key": "story_H3_3",
+		"en": "{K}: \"...If he goes, you bring him home for New Year. Every year. Promise.\"",
+		"ch": "{K}：“……他要是走了，每年过年你都得带他回家。年年如此。答应我。”",
+		"tc": "{K}：「……他要是走了，每年過年你都得帶他回家。年年如此。答應我。」",
+		"kr": "{K}: \"...그 애가 간다면, 설에는 집에 데려와요. 해마다. 약속해요.\""
+	},
+	{
+		"id": -1000007847,
+		"key": "story_H3_3_stay",
+		"en": "{K2} stays to run the inn, sulking for a season.\n{K}: \"Thank you. He'll forgive you by New Year. Maybe.\"",
+		"ch": "{K2}留下来打理客栈，闷闷不乐了一整季。\n{K}：“谢谢你。他过年前大概会原谅你。大概吧。”",
+		"tc": "{K2}留下來打理客棧，悶悶不樂了一整季。\n{K}：「謝謝你。他過年前大概會原諒你。大概吧。」",
+		"kr": "{K2}는 객잔을 맡아 남고, 한 철 내내 시무룩하다.\n{K}: \"고마워요. 설 전엔 용서해 줄 거예요. 아마도.\""
+	},
+	{
+		"id": -1000007848,
+		"key": "story_H4_3",
+		"en": "She dies in her sleep in the room above the kitchen. A grave behind the inn; the stove is lit again the next morning.",
+		"ch": "她在厨房楼上的房间里安详长眠。客栈后多了一座坟；第二天清晨，灶火又点了起来。",
+		"tc": "她在廚房樓上的房間裡安詳長眠。客棧後多了一座墳；第二天清晨，灶火又點了起來。",
+		"kr": "그녀는 부엌 위 방에서 잠든 채 세상을 떠난다. 객잔 뒤에 무덤 하나; 다음 날 아침 아궁이에 다시 불이 지펴진다."
+	},
+	{
+		"id": -1000007849,
+		"key": "story_H5_host",
+		"en": "A banner: \"The Roadside Inn - 100 years.\" {K3}, her grandchild, greets you by name before you speak.\n{K3}: \"Grandma said you'd come. She said: 'the one who never ages, never pays.'\"",
+		"ch": "一面横幅：“路边客栈——百年。”她的孙辈{K3}在你开口前就叫出了你的名字。\n{K3}：“奶奶说你会来。她说：‘那个永远不老、永远不付钱的人。’”",
+		"tc": "一面橫幅：「路邊客棧——百年。」她的孫輩{K3}在你開口前就叫出了你的名字。\n{K3}：「奶奶說你會來。她說：『那個永遠不老、永遠不付錢的人。』」",
+		"kr": "현수막: \"길가 객잔 - 100년.\" 그녀의 손주 {K3}가 당신이 말하기도 전에 이름을 부르며 맞이한다.\n{K3}: \"할머니가 오실 거라 했어요. '절대 늙지 않고, 절대 돈 안 내는 사람'이라고요.\""
+	},
+	{
+		"id": -1000007850,
+		"key": "story_H5_1_o1",
+		"en": "A speech",
+		"ch": "致辞",
+		"tc": "致辭",
+		"kr": "연설"
+	},
+	{
+		"id": -1000007851,
+		"key": "story_H5_1_o2",
+		"en": "A toast to Mei Niang",
+		"ch": "敬梅娘一杯",
+		"tc": "敬梅娘一杯",
+		"kr": "메이냥을 위한 건배"
+	},
+	{
+		"id": -1000007852,
+		"key": "story_H5_1_o3",
+		"en": "Pay for everyone, at last",
+		"ch": "终于为所有人买单",
+		"tc": "終於為所有人買單",
+		"kr": "마침내 모두의 값을 치른다"
+	},
+	{
+		"id": -1000007853,
+		"key": "story_I0_2",
+		"en": "A voice behind you.\n{Q}: \"Ah. You found my colleague. He owed me the other half of that.\"\nHe holds up his own half.\n{Q}: \"Partners, then? The tomb of the Azure Sage, sealed for nine thousand years. Plenty for two.\"",
+		"ch": "身后传来一个声音。\n{Q}：“啊。你找到我的同伴了。他欠我另外半张。”\n他举起自己手中的那半张。\n{Q}：“那就合作吧？青玄圣人之墓，封了九千年。两个人分绰绰有余。”",
+		"tc": "身後傳來一個聲音。\n{Q}：「啊。你找到我的同伴了。他欠我另外半張。」\n他舉起自己手中的那半張。\n{Q}：「那就合作吧？青玄聖人之墓，封了九千年。兩個人分綽綽有餘。」",
+		"kr": "뒤에서 목소리가 들린다.\n{Q}: \"아. 내 동료를 찾았군. 그가 나머지 반쪽을 내게 빚졌지.\"\n그가 자신의 반쪽을 들어 보인다.\n{Q}: \"그럼 동업하겠나? 구천 년 동안 봉인된 청현 성인의 묘. 둘이 나눠도 넉넉하네.\""
+	},
+	{
+		"id": -1000007854,
+		"key": "story_I0_1_o3",
+		"en": "Take his half by force",
+		"ch": "强夺他那半张",
+		"tc": "強奪他那半張",
+		"kr": "그의 반쪽을 힘으로 빼앗는다"
+	},
+	{
+		"id": -1000007855,
+		"key": "story_I1_1_o3",
+		"en": "Hire two from the town",
+		"ch": "在镇上雇两人",
+		"tc": "在鎮上僱兩人",
+		"kr": "마을에서 둘을 고용한다"
+	},
+	{
+		"id": -1000007856,
+		"key": "story_I1_3",
+		"en": "Night before the tomb. {Q} reads by the fire and never sleeps.",
+		"ch": "入墓前一夜。{Q}在火边读书，一夜未眠。",
+		"tc": "入墓前一夜。{Q}在火邊讀書，一夜未眠。",
+		"kr": "묘에 들어가기 전날 밤. {Q}는 불가에서 책을 읽으며 한숨도 자지 않는다."
+	},
+	{
+		"id": -1000007857,
+		"key": "story_I1_3_o1",
+		"en": "Ask about his sect",
+		"ch": "问起他的宗门",
+		"tc": "問起他的宗門",
+		"kr": "그의 종문에 대해 묻는다"
+	},
+	{
+		"id": -1000007858,
+		"key": "story_I1_3_o2",
+		"en": "Watch him",
+		"ch": "暗中盯着他",
+		"tc": "暗中盯著他",
+		"kr": "그를 지켜본다"
+	},
+	{
+		"id": -1000007859,
+		"key": "story_I3_after",
+		"en": "Gu's jade slip lists six earlier 'partners'.",
+		"ch": "顾老的玉简上列着六个之前的“搭档”。",
+		"tc": "顧老的玉簡上列著六個之前的「搭檔」。",
+		"kr": "구 노인의 옥간에는 이전 '동업자' 여섯 명이 적혀 있다."
+	},
+	{
+		"id": -1000007860,
+		"key": "story_I3_after_o1",
+		"en": "Spare him",
+		"ch": "饶他一命",
+		"tc": "饒他一命",
+		"kr": "살려 준다"
+	},
+	{
+		"id": -1000007861,
+		"key": "story_I3_after_o2",
+		"en": "End him",
+		"ch": "了结他",
+		"tc": "了結他",
+		"kr": "끝장낸다"
+	},
+	{
+		"id": -1000007862,
+		"key": "story_I3_robbed",
+		"en": "You wake outside the tomb, robbed. Gu is inside.",
+		"ch": "你在墓外醒来，身上被洗劫一空。顾老在墓里。",
+		"tc": "你在墓外醒來，身上被洗劫一空。顧老在墓裡。",
+		"kr": "당신은 묘 밖에서 깨어난다. 모두 털렸다. 구 노인은 안에 있다."
+	},
+	{
+		"id": -1000007863,
+		"key": "story_I4_gu",
+		"en": "The tomb again. {Q} stands before the jade coffin, alone.\n{Q}: \"Still alive? Then you are a better partner than the six before you.\"",
+		"ch": "再次来到墓中。{Q}独自站在玉棺前。\n{Q}：“还活着？那你比之前那六个搭档都强。”",
+		"tc": "再次來到墓中。{Q}獨自站在玉棺前。\n{Q}：「還活著？那你比之前那六個搭檔都強。」",
+		"kr": "다시 묘. {Q}가 홀로 옥관 앞에 서 있다.\n{Q}: \"아직 살아 있나? 그렇다면 앞선 여섯보다는 나은 동업자군.\""
+	},
+	{
+		"id": -1000007864,
+		"key": "story_I4_2",
+		"en": "The voice, \"I sealed myself to escape the heavens' notice. Take my legacy and I fade at last. Free me and I walk again. Or seal me back, and the world forgets me.\"",
+		"ch": "那声音说，“我自封于此，以避天道注目。取走我的传承，我便终于消散。放我出去，我便重行于世。或者再封住我，让世间将我遗忘。”",
+		"tc": "那聲音說，「我自封於此，以避天道注目。取走我的傳承，我便終於消散。放我出去，我便重行於世。或者再封住我，讓世間將我遺忘。」",
+		"kr": "그 목소리가 말한다, \"하늘의 눈을 피하려 스스로를 봉인했지. 내 유산을 가져가면 나는 마침내 사라지네. 나를 풀어 주면 다시 걷게 되고. 아니면 다시 봉인하게, 세상이 나를 잊도록.\""
+	},
+	{
+		"id": -1000007865,
+		"key": "story_I_gu_returns",
+		"en": "A familiar scholar's robe on the road ahead.\n{Q}: \"You spared me. Nobody spares me twice.\"",
+		"ch": "前方路上出现一件熟悉的儒袍。\n{Q}：“你饶过我一次。没人能饶我两次。”",
+		"tc": "前方路上出現一件熟悉的儒袍。\n{Q}：「你饒過我一次。沒人能饒我兩次。」",
+		"kr": "앞길에 낯익은 선비 도포가 보인다.\n{Q}: \"자네는 날 살려 주었지. 날 두 번 살려 줄 수는 없네.\""
+	},
+	{
+		"id": -1000007866,
+		"key": "story_J1_1_o1",
+		"en": "Teach mercy",
+		"ch": "教他仁慈",
+		"tc": "教他仁慈",
+		"kr": "자비를 가르친다"
+	},
+	{
+		"id": -1000007867,
+		"key": "story_J1_1_o2",
+		"en": "Teach strength",
+		"ch": "教他强大",
+		"tc": "教他強大",
+		"kr": "힘을 가르친다"
+	},
+	{
+		"id": -1000007868,
+		"key": "story_J1_1_o3",
+		"en": "Let him choose",
+		"ch": "让他自己选择",
+		"tc": "讓他自己選擇",
+		"kr": "스스로 고르게 한다"
+	},
+	{
+		"id": -1000007869,
+		"key": "story_J1_2_o1",
+		"en": "\"Forgive him.\"",
+		"ch": "“原谅他。”",
+		"tc": "「原諒他。」",
+		"kr": "\"용서해 주렴.\""
+	},
+	{
+		"id": -1000007870,
+		"key": "story_J1_2_o2",
+		"en": "\"Hit back harder.\"",
+		"ch": "“更狠地打回去。”",
+		"tc": "「更狠地打回去。」",
+		"kr": "\"더 세게 되갚아라.\""
+	},
+	{
+		"id": -1000007871,
+		"key": "story_J1_2_o3",
+		"en": "\"Walk away; you owe no one.\"",
+		"ch": "“走开就是；你谁也不欠。”",
+		"tc": "「走開就是；你誰也不欠。」",
+		"kr": "\"그냥 가거라. 넌 누구에게도 빚진 게 없다.\""
+	},
+	{
+		"id": -1000007872,
+		"key": "story_J1_3_o1",
+		"en": "\"You're mine. That's enough.\"",
+		"ch": "“你是我的徒弟。这就够了。”",
+		"tc": "「你是我的徒弟。這就夠了。」",
+		"kr": "\"넌 내 제자다. 그거면 충분해.\""
+	},
+	{
+		"id": -1000007873,
+		"key": "story_J1_3_o2",
+		"en": "\"Yes. Use it.\"",
+		"ch": "“是。那就用它。”",
+		"tc": "「是。那就用它。」",
+		"kr": "\"그래. 그걸 써라.\""
+	},
+	{
+		"id": -1000007874,
+		"key": "story_J1_3_o3",
+		"en": "\"You're whatever you decide.\"",
+		"ch": "“你决定自己是什么，就是什么。”",
+		"tc": "「你決定自己是什麼，就是什麼。」",
+		"kr": "\"네가 정하는 대로의 네가 되는 거다.\""
+	},
+	{
+		"id": -1000007875,
+		"key": "story_J2_3",
+		"en": "{J} (after): \"I heard voices. They knew my name. They knew yours.\"",
+		"ch": "{J}（事后）：“我听见了声音。它们知道我的名字。也知道你的。”",
+		"tc": "{J}（事後）：「我聽見了聲音。它們知道我的名字。也知道你的。」",
+		"kr": "{J} (그 뒤): \"목소리가 들렸어요. 제 이름을 알고 있었어요. 사부님 이름도요.\""
+	},
+	{
+		"id": -1000007876,
+		"key": "story_J5_2",
+		"en": "{J}: \"You never asked what I wanted to be. ...I wanted to be like you. Annoying, isn't it?\"",
+		"ch": "{J}：“你从来没问过我想成为什么。……我想成为你那样的人。很烦人吧？”",
+		"tc": "{J}：「你從來沒問過我想成為什麼。……我想成為你那樣的人。很煩人吧？」",
+		"kr": "{J}: \"사부님은 제가 뭐가 되고 싶은지 한 번도 묻지 않으셨죠. ...사부님처럼 되고 싶었어요. 짜증 나죠?\""
+	},
+	{
+		"id": -1000007877,
+		"key": "story_F3_1_ledger",
+		"en": "The gates of the Lotus Pavilion. Her guardians step out - but half of them glance at the Red Ledger in your hand and lower their eyes. Their names are in it.",
+		"ch": "莲阁之门。她的守卫走了出来——但其中一半瞥见你手中的红账簿，便垂下了眼。账上有他们的名字。",
+		"tc": "蓮閣之門。她的守衛走了出來——但其中一半瞥見你手中的紅帳簿，便垂下了眼。帳上有他們的名字。",
+		"kr": "연각의 문. 그녀의 수호자들이 나선다 - 하지만 절반은 그대 손의 붉은 장부를 보고 눈을 내리깐다. 그들의 이름이 거기 있다."
+	},
+	{
+		"id": -1000007878,
+		"key": "story_G0_2_default",
+		"en": "{W}: \"No bet? Then I'll bet for both of us. Here - hold my pouch token until one of us wins it.\"",
+		"ch": "{W}：“不赌？那我替我们俩赌。拿着——我的钱袋信物先放你那儿，等我们中有人赢了再说。”",
+		"tc": "{W}：「不賭？那我替我們倆賭。拿著——我的錢袋信物先放你那兒，等我們中有人贏了再說。」",
+		"kr": "{W}: \"내기 안 해? 그럼 내가 둘 몫으로 걸지. 자 - 우리 중 누가 이길 때까지 내 주머니 증표를 맡아 둬.\""
+	},
+	{
+		"id": -1000007879,
+		"key": "story_G2_scarred",
+		"en": "You walk on. Days later {W} climbs out of the pit alone, scarred, and does not look at you when you meet again.",
+		"ch": "你继续前行。几天后，{W}独自从深坑爬了出来，满身伤疤；再见面时，他看也不看你。",
+		"tc": "你繼續前行。幾天後，{W}獨自從深坑爬了出來，滿身傷疤；再見面時，他看也不看你。",
+		"kr": "그대는 계속 걸었다. 며칠 뒤 {W}는 홀로 구덩이에서 기어 나왔고, 흉터투성이가 되어 다시 만났을 때 그대를 쳐다보지도 않는다."
+	},
+	{
+		"id": -1000007880,
+		"key": "story_G_rival_duel",
+		"en": "{W} blocks the road, as every ten years.\n{W}: \"Another decade. Another duel. Don't you dare go easy on me.\"",
+		"ch": "{W}拦在路上，一如每个十年。\n{W}：“又一个十年。又一场比试。你敢手下留情试试。”",
+		"tc": "{W}攔在路上，一如每個十年。\n{W}：「又一個十年。又一場比試。你敢手下留情試試。」",
+		"kr": "{W}가 십 년마다 그렇듯 길을 막는다.\n{W}: \"또 십 년. 또 한 번의 결투. 봐주기만 해 봐.\""
+	},
+	{
+		"id": -1000007881,
+		"key": "story_G_rival_duel_o1",
+		"en": "Duel",
+		"ch": "比试",
+		"tc": "比試",
+		"kr": "결투"
+	},
+	{
+		"id": -1000007882,
+		"key": "story_J1_ran",
+		"en": "You were not there. {J} ran away, leaving a note: \"You said I'm free.\" The hunters will find him sooner now.",
+		"ch": "你不在。{J}跑掉了，留下一张字条：“你说过我是自由的。”猎人们会更早找到他。",
+		"tc": "你不在。{J}跑掉了，留下一張字條：「你說過我是自由的。」獵人們會更早找到他。",
+		"kr": "그대는 그곳에 없었다. {J}는 쪽지를 남기고 달아났다: \"제가 자유롭다고 하셨잖아요.\" 이제 추격자들이 더 빨리 그를 찾을 것이다."
+	},
+	{
+		"id": -1000007883,
+		"key": "story_K0_2",
+		"en": "The bolt falls - softer than it should.\nThe voice: \"Live. I am curious.\"",
+		"ch": "雷落下了——比本该的要轻。\n那声音：“活下去。我很好奇。”",
+		"tc": "雷落下了——比本該的要輕。\n那聲音：「活下去。我很好奇。」",
+		"kr": "벼락이 떨어진다 - 마땅한 것보다 부드럽게.\n목소리: \"살아라. 궁금하구나.\""
+	},
+	{
+		"id": -1000007884,
+		"key": "story_K0_3",
+		"en": "A scar of lightning stays on your arm. It hums before storms.",
+		"ch": "一道雷痕留在你的手臂上。每逢风暴来临前，它便嗡嗡作响。",
+		"tc": "一道雷痕留在你的手臂上。每逢風暴來臨前，它便嗡嗡作響。",
+		"kr": "팔에 번개 흉터가 남는다. 폭풍이 오기 전이면 웅웅 울린다."
+	},
+	{
+		"id": -1000007885,
+		"key": "story_K1_3",
+		"en": "Words cut into the stone: \"I climbed alone.\"\nThe voice: \"I did. Remember that, little candle.\"",
+		"ch": "石上刻着字：“我独自攀登。”\n那声音：“我确实是。记住这一点，小蜡烛。”",
+		"tc": "石上刻著字：「我獨自攀登。」\n那聲音：「我確實是。記住這一點，小蠟燭。」",
+		"kr": "돌에 새겨진 글귀: \"나는 홀로 올랐다.\"\n목소리: \"그랬지. 기억해 두어라, 작은 촛불아.\""
+	},
+	{
+		"id": -1000007886,
+		"key": "story_K2_3",
+		"en": "The voice: \"Children of my children. They pray to me. I never answered. I could not.\"",
+		"ch": "那声音：“我子孙的子孙。他们向我祈祷。我从未回应。我做不到。”",
+		"tc": "那聲音：「我子孫的子孫。他們向我祈禱。我從未回應。我做不到。」",
+		"kr": "목소리: \"내 자손의 자손들. 그들은 내게 기도하지. 나는 한 번도 답하지 않았다. 답할 수 없었다.\""
+	},
+	{
+		"id": -1000007887,
+		"key": "story_K3_2",
+		"en": "The voice: \"She held the ladder while I climbed. I kicked it away so the heavens would see only me. They saw. They struck. I deserved it.\"",
+		"ch": "那声音：“我攀登时，她替我扶着梯子。我一脚把梯子踢开，好让上天只看见我。上天看见了。降下了雷。我罪有应得。”",
+		"tc": "那聲音：「我攀登時，她替我扶著梯子。我一腳把梯子踢開，好讓上天只看見我。上天看見了。降下了雷。我罪有應得。」",
+		"kr": "목소리: \"내가 오를 때 그녀가 사다리를 붙잡아 주었다. 나는 하늘이 나만 보도록 사다리를 걷어찼지. 하늘은 보았다. 내리쳤다. 마땅한 일이었다.\""
+	},
+	{
+		"id": -1000007888,
+		"key": "story_K3_3",
+		"en": "The voice: \"Give me your body for one tribulation and I will climb again - properly. Or only stand with me while I try. Or send me to sleep.\"",
+		"ch": "那声音：“把你的身体借我渡一次劫，我会重新攀登——堂堂正正地。或者只是在我尝试时站在我身边。或者让我长眠。”",
+		"tc": "那聲音：「把你的身體借我渡一次劫，我會重新攀登——堂堂正正地。或者只是在我嘗試時站在我身邊。或者讓我長眠。」",
+		"kr": "목소리: \"한 번의 천겁 동안 네 몸을 빌려다오. 다시 오르겠다 - 제대로. 아니면 내가 시도하는 동안 곁에 서 있어 주기만 해라. 아니면 나를 잠재워라.\""
+	},
+	{
+		"id": -1000007889,
+		"key": "story_K4_last",
+		"en": "The voice, last words: \"Tell her- no. There is no one left to tell.\"",
+		"ch": "那声音，最后的话：“告诉她——不。已经没有人可以告诉了。”",
+		"tc": "那聲音，最後的話：「告訴她——不。已經沒有人可以告訴了。」",
+		"kr": "목소리, 마지막 말: \"그녀에게 전해- 아니. 전할 사람이 아무도 남지 않았구나.\""
+	},
+	{
+		"id": -1000007890,
+		"key": "story_L0_dream_A",
+		"en": "Yue Han: \"You never told me why you helped me. I stopped asking.\"",
+		"ch": "月寒：“你从没告诉我为什么帮我。我也不再问了。”",
+		"tc": "月寒：「你從沒告訴我為什麼幫我。我也不再問了。」",
+		"kr": "월한: \"왜 나를 도왔는지 끝내 말해 주지 않았지. 나도 더는 묻지 않았어.\""
+	},
+	{
+		"id": -1000007891,
+		"key": "story_L0_dream_B",
+		"en": "Old Huang: \"Still counting coins, eh? Count the years, cultivator.\"",
+		"ch": "黄老：“还在数铜板，嗯？数数年头吧，修士。”",
+		"tc": "黃老：「還在數銅板，嗯？數數年頭吧，修士。」",
+		"kr": "황 노인: \"아직도 동전을 세나? 세월을 세게, 수사.\""
+	},
+	{
+		"id": -1000007892,
+		"key": "story_L0_dream_G",
+		"en": "Lan Qiu: \"Rival. Are you still climbing? Who for?\"",
+		"ch": "蓝秋：“对手。你还在往上爬吗？为了谁？”",
+		"tc": "藍秋：「對手。你還在往上爬嗎？為了誰？」",
+		"kr": "남추: \"라이벌. 아직도 오르고 있나? 누구를 위해?\""
+	},
+	{
+		"id": -1000007893,
+		"key": "story_L0_dream_H",
+		"en": "Mei Niang: \"Sit. Eat. You look thin, even in a dream.\"",
+		"ch": "梅娘：“坐。吃。连在梦里你都瘦了。”",
+		"tc": "梅娘：「坐。吃。連在夢裡你都瘦了。」",
+		"kr": "메이냥: \"앉아요. 먹어요. 꿈에서도 말라 보이네요.\""
+	},
+	{
+		"id": -1000007894,
+		"key": "story_L0_2",
+		"en": "Each morning the dream is clearer, and one face in it is your own.",
+		"ch": "每天早晨，梦都更清晰一些，梦中有一张脸是你自己的。",
+		"tc": "每天早晨，夢都更清晰一些，夢中有一張臉是你自己的。",
+		"kr": "아침마다 꿈은 더 선명해지고, 그 속의 한 얼굴은 그대 자신이다."
+	},
+	{
+		"id": -1000007895,
+		"key": "story_L0_3",
+		"en": "In the last dream, the one with your face leans across the table.\nYour reflection: \"We should talk. You've been avoiding me for a few centuries.\"",
+		"ch": "在最后一个梦里，那个长着你面孔的人隔着桌子探过身来。\n你的倒影：“我们该谈谈了。你躲了我好几百年了。”",
+		"tc": "在最後一個夢裡，那個長著你面孔的人隔著桌子探過身來。\n你的倒影：「我們該談談了。你躲了我好幾百年了。」",
+		"kr": "마지막 꿈에서, 그대의 얼굴을 한 자가 탁자 너머로 몸을 기울인다.\n그대의 그림자: \"우리 얘기 좀 하지. 몇 세기째 나를 피하고 있잖아.\""
+	},
+	{
+		"id": -1000007896,
+		"key": "story_L1_0",
+		"en": "A lake so still it shows the stars at noon. Your reflection steps out of it.\nYour reflection: \"Three choices. The three you think about at night.\"",
+		"ch": "一片静得在正午也映出星辰的湖。你的倒影从中走了出来。\n你的倒影：“三个选择。你夜里会想起的那三个。”",
+		"tc": "一片靜得在正午也映出星辰的湖。你的倒影從中走了出來。\n你的倒影：「三個選擇。你夜裡會想起的那三個。」",
+		"kr": "한낮에도 별이 비칠 만큼 고요한 호수. 그대의 그림자가 그 속에서 걸어 나온다.\n그대의 그림자: \"세 가지 선택. 밤마다 떠올리는 그 세 가지.\""
+	},
+	{
+		"id": -1000007897,
+		"key": "story_L1_A",
+		"en": "The lake shows Yue Han, the day she was handed over - or the day you failed her.",
+		"ch": "湖中映出月寒——她被交出去的那天，或是你辜负她的那天。",
+		"tc": "湖中映出月寒——她被交出去的那天，或是你辜負她的那天。",
+		"kr": "호수는 월한을 비춘다 - 그녀가 넘겨진 날, 혹은 그대가 그녀를 저버린 날."
+	},
+	{
+		"id": -1000007898,
+		"key": "story_L1_G",
+		"en": "The lake shows Lan Qiu, the hand you did not take.",
+		"ch": "湖中映出蓝秋，那只你没有握住的手。",
+		"tc": "湖中映出藍秋，那隻你沒有握住的手。",
+		"kr": "호수는 남추를 비춘다, 그대가 잡지 않은 그 손을."
+	},
+	{
+		"id": -1000007899,
+		"key": "story_L1_H",
+		"en": "The lake shows a burned inn, and a widow sitting on its steps alone.",
+		"ch": "湖中映出一间烧毁的客栈，一个寡妇独自坐在台阶上。",
+		"tc": "湖中映出一間燒毀的客棧，一個寡婦獨自坐在台階上。",
+		"kr": "호수는 불탄 객잔과, 그 계단에 홀로 앉은 과부를 비춘다."
+	},
+	{
+		"id": -1000007900,
+		"key": "story_L1_J",
+		"en": "The lake shows a boy with a black mark, walking away into the dark.",
+		"ch": "湖中映出一个带着黑印的少年，走进了黑暗。",
+		"tc": "湖中映出一個帶著黑印的少年，走進了黑暗。",
+		"kr": "호수는 검은 낙인의 소년이 어둠 속으로 걸어가는 모습을 비춘다."
+	},
+	{
+		"id": -1000007901,
+		"key": "story_L1_B",
+		"en": "The lake shows Old Huang's ledger, and the town that paid for your choice.",
+		"ch": "湖中映出黄老的账本，以及为你的选择付出代价的城镇。",
+		"tc": "湖中映出黃老的帳本，以及為你的選擇付出代價的城鎮。",
+		"kr": "호수는 황 노인의 장부와, 그대의 선택 값을 치른 마을을 비춘다."
+	},
+	{
+		"id": -1000007902,
+		"key": "story_L1_D",
+		"en": "The lake shows the oath of three brothers, and the one who is no longer there.",
+		"ch": "湖中映出三兄弟的誓言，和那个已不在的人。",
+		"tc": "湖中映出三兄弟的誓言，和那個已不在的人。",
+		"kr": "호수는 세 형제의 맹세와, 이제는 없는 한 사람을 비춘다."
+	},
+	{
+		"id": -1000007903,
+		"key": "story_L1_F",
+		"en": "The lake shows you kneeling to the Red Lotus.",
+		"ch": "湖中映出你向红莲下跪的模样。",
+		"tc": "湖中映出你向紅蓮下跪的模樣。",
+		"kr": "호수는 붉은 연꽃 앞에 무릎 꿇은 그대를 비춘다."
+	},
+	{
+		"id": -1000007904,
+		"key": "story_L1_o3",
+		"en": "\"It doesn't matter now.\"",
+		"ch": "“现在已经无所谓了。”",
+		"tc": "「現在已經無所謂了。」",
+		"kr": "\"이제는 상관없다.\""
+	},
+	{
+		"id": -1000007905,
+		"key": "story_L2_nameless",
+		"en": "grey shapes without names",
+		"ch": "无名的灰色身影",
+		"tc": "無名的灰色身影",
+		"kr": "이름 없는 잿빛 형체들"
+	},
+	{
+		"id": -1000007906,
+		"key": "story_L2_3",
+		"en": "Your reflection: \"They are not real. You are fighting yourself either way.\"",
+		"ch": "你的倒影：“他们不是真的。无论如何，你都是在和自己战斗。”",
+		"tc": "你的倒影：「他們不是真的。無論如何，你都是在和自己戰鬥。」",
+		"kr": "그대의 그림자: \"그들은 진짜가 아니야. 어느 쪽이든 그대는 자신과 싸우고 있는 거지.\""
+	},
+	{
+		"id": -1000007907,
+		"key": "story_L_scar_returns",
+		"en": "Twenty years. The lake is in your dreams again, and the copy steps out of it, smiling.\nYour reflection: \"Did you think 'Go' was a place?\"",
+		"ch": "二十年了。那片湖又出现在你的梦里，复制品微笑着从中走出。\n你的倒影：“你以为‘走吧’是个地方吗？”",
+		"tc": "二十年了。那片湖又出現在你的夢裡，複製品微笑著從中走出。\n你的倒影：「你以為『走吧』是個地方嗎？」",
+		"kr": "이십 년. 호수가 다시 꿈에 나타나고, 복제가 미소 지으며 걸어 나온다.\n그대의 그림자: \"'가라'가 어디 갈 곳이라도 되는 줄 알았나?\""
+	},
+	{
+		"id": -1000007908,
+		"key": "story_L0_faces",
+		"en": "faces you barely remember",
+		"ch": "几张你几乎记不起的面孔",
+		"tc": "幾張你幾乎記不起的面孔",
+		"kr": "기억도 잘 나지 않는 얼굴들"
 	}
 ]

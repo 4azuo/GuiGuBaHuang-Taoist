@@ -18,6 +18,12 @@ namespace MOD_nE7UL2.Helper
 
         /// <summary>DocApi 3 (Dao of Creation 1.1.6): resistances by source, Inflict.</summary>
         public const int STATUS_API_VERSION = 3;
+        /// <summary>DocApi 4 (Dao of Creation 1.2.0): IsSummoning, the summons of the forged arts set by their caster.</summary>
+        public const int SUMMON_API_VERSION = 4;
+        /// <summary>Dao of Creation is making the summon of a forged art now (DocApi.IsSummoning; false without it): the unit
+        /// entering the battle is its summon, set by it (MonstStrongerEvent / SpecialMonsterEvent leave it alone).</summary>
+        public static bool IsSummoning => ModApiHelper.Has(API_TYPE, SUMMON_API_VERSION) && ModApiHelper.Get(API_TYPE, "IsSummoning", false);
+
         public static bool HasStatusApi => ModApiHelper.Has(API_TYPE, STATUS_API_VERSION) && ModApiHelper.Get(API_TYPE, "IsReady", false);
 
         /// <summary>A provider of resistances of Taoist (unit id, status name -> %), combined by Dao of Creation with the

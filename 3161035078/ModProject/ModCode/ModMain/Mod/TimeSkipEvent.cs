@@ -236,6 +236,8 @@ namespace MOD_nE7UL2.Mod
                     {
                         if (Done >= Total || Interrupted)
                         {
+                            // a long seclusion at a high realm calls the heart demon (story L)
+                            Story.LineL_HeartDemon.Secluded(Done);
                             LastTiming.Months = Done;
                             LastTiming.TotalMs = _watch.ElapsedMilliseconds;
                             DebugHelper.WriteLine($"TimeSkipEvent: {(Interrupted ? "interrupted" : "done")}, {LastTiming}");

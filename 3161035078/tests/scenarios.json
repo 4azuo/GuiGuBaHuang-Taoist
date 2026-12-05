@@ -1855,6 +1855,25 @@
       ]
     },
     {
+     "id": "TB-24",
+     "kind": "auto",
+     "feature": "MonstStrongerEvent",
+     "title": "Summons of every kind and realm: old and new rules, real hits",
+     "description": "6.6.0: for every realm 1-10 found in the world, real owners in a battle (an NPC cultivator on the enemy side, a boss of the game, a plain monster of the realm) and each kind of summon worked out by the rules of 6.5 (the growth of the monsters on the copy, the player's stats added) and of 6.6.0 ('a summon = its owner x a share': Inherited, Minion, Dao of Creation, sect Guardian, the player's Pet). Two summons by the new rules fight the player (who cannot die): their real hits are compared with the owner's. The summons the game makes by itself are listed. Table summon-balance.csv in the evidence.",
+     "preconditions": "Save loaded, NPCs of several realms in the world",
+     "steps": [
+      "Start a battle",
+      "For each realm: owners (cultivator, boss, monster), the rules old / new, two summons fight the player",
+      "Summons made by the game",
+      "Write the table, win the battle"
+     ],
+     "expected": [
+      "New rules: no Inherited / Minion above its owner (Cap)",
+      "A summon's hit on the player not over its owner's (+25 %)",
+      "summon-balance.csv written"
+     ]
+    },
+    {
       "id": "TG-55",
       "kind": "auto",
       "feature": "EncounterEvent",
@@ -3543,6 +3562,31 @@
       ]
     },
     {
+      "id": "TG-112",
+      "kind": "auto",
+      "feature": "AchievementHelper/TaoistAchievements",
+      "title": "Achievements: declared, achieved, applied, chosen at the new save",
+      "description": "6.6.0 (ModLib AchievementHelper, TaoistAchievements): the game's achievements read (117 of 170 achieved on the test machine: g.data.globle.achievement) and declared (level by the game's Difficulty) with 3 tiers of Taoist each (levels 3/5/6: difficulty 3/4/5 and S&M score 0/50,000/100,000, achieved in this save); a mod's achievement declared by the test is achieved by its condition (a record with the character and the date, once only), not when its condition is false, skipped when it throws; turned off in the save it is not active (the next new game's choice untouched); applied, it adds its stat to StatBonus (x realm for the flat ones, not for NPCs, shown as a source) and, with Dao of Creation, its resistance; a new game applies the active ones and takes 100 P a level (Taoist log); the windows: a card per achievement, on / off only on the achieved ones, the toggle mode, the buttons of Taoist Settings. Everything put back.",
+      "preconditions": "Save loaded",
+      "steps": [
+        "Read and declare",
+        "Achieve test achievements",
+        "Turn one off in the save",
+        "Apply them",
+        "New game P",
+        "Tiers",
+        "Windows and buttons",
+        "Restore"
+      ],
+      "expected": [
+        "Declared with their tiers",
+        "Achieved by their conditions only",
+        "Stats and resistance applied to the player only",
+        "P taken by level",
+        "Cards and toggles shown"
+      ]
+    },
+    {
       "id": "TX-07",
       "kind": "auto",
       "feature": "TaoistLogEvent",
@@ -4359,6 +4403,21 @@
         "Units with a bag not initialized (infos)",
         "Places whose UpdateAllUI fails (infos); player back home",
         "Hits raised by AddMP (infos)"
+      ]
+    },
+    {
+      "id": "TI-13",
+      "kind": "tool",
+      "feature": "Autotest",
+      "title": "Investigation: achievements of the game",
+      "description": "Tool, not a test (runs only with -Scenario TI-13): can the mod read the achievements of the game? Every row of g.conf.achievement with its fields and texts, the objects of the game keeping what is achieved, and whether each row is achieved; written to achievements.json of the evidence. For the idea of achievements carried to the next games (05-Backlog).",
+      "preconditions": "Save loaded",
+      "steps": [
+        "Find the holders of the achievements",
+        "Read the config table and the achieved state"
+      ],
+      "expected": [
+        "The table read (count, fields), the achieved state of each row"
       ]
     },
     {

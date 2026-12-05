@@ -24,6 +24,7 @@ namespace MOD_nE7UL2.Helper
         {
             [CONSTITUTION] = "statsrc_const", [BODY] = "statsrc_body", [HEART] = "statsrc_heart", [SENSE] = "statsrc_sense",
             [MERIT] = "statsrc_merit", [ARTISAN] = "statsrc_artisan", [STORY] = "statsrc_story",
+            [TaoistAchievements.SOURCE] = "statsrc_achieve",
         };
 
         private static bool _registered, _docRegistered;
@@ -41,6 +42,7 @@ namespace MOD_nE7UL2.Helper
                 StatBonus.Register(MERIT, NAMES[MERIT], Safe(Merit));
                 StatBonus.Register(ARTISAN, NAMES[ARTISAN], Safe(Artisan));
                 StatBonus.Register(STORY, NAMES[STORY], Safe(Story));
+                StatBonus.Register(TaoistAchievements.SOURCE, NAMES[TaoistAchievements.SOURCE], Safe(TaoistAchievements.Stat));
             }
             if (!_docRegistered && DocBridge.HasStatusApi)
                 _docRegistered = DocBridge.RegisterStatusResistProvider("Taoist", (u, s) => (int)Math.Round(Resist(Unit(u), s)));
@@ -233,6 +235,8 @@ namespace MOD_nE7UL2.Helper
             if (w.IsPlayer())
                 foreach (var e in STORY_RESISTS)
                     if (e.status == status && Ended(e.ending)) rs += e.percent;
+            // the achievements applied in the save (6.6.0)
+            rs += TaoistAchievements.Resist(w, status);
             return Math.Max(0, Math.Min(100, rs));
         }
 

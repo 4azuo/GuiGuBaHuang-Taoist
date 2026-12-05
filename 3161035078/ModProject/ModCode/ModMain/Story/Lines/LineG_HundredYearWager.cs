@@ -41,11 +41,7 @@ namespace MOD_nE7UL2.Story
             if (role != "W") return;
             s.Set("W_dead");
             if (s.Act == 0) { Close(s, "dead"); return; }
-            Tell(s, "endG_Grave", null, _ =>
-            {
-                Give(x => x.IsArtifact() != null, Player.GetGradeLvl());
-                End(s, "G_Grave");
-            });
+            Grave(s);
         }
 
         public override void Run(StoryState s)
@@ -61,7 +57,12 @@ namespace MOD_nE7UL2.Story
                     });
                     break;
                 case 2:
-                    Say(s, "W", "G0_2", new[] { "G0_2_o1", "G0_2_o2" }, i => { s.Set("bet", i == 0 ? 1 : 0); Next(s); });
+                    Say(s, "W", "G0_2", new[] { "G0_2_o1", "G0_2_o2" }, i =>
+                    {
+                        s.Set("bet", i == 0 ? 1 : 0);
+                        if (i == 1) Say(s, "W", "G0_2_default", null, __ => { GiveStory(ITEM_POUCH_TOKEN); Next(s); });
+                        else { GiveStory(ITEM_POUCH_TOKEN); Next(s); }
+                    });
                     break;
                 case 3:
                     Say(s, "W", "G0_3", null, _ => Act(s, 1, 12));
@@ -70,6 +71,7 @@ namespace MOD_nE7UL2.Story
                 // ---- G1 First rematch (15 years / Qi Condensation)
                 case 101:
                     if (!Gate(s, 15, 3)) return;
+                    Ahead(s);
                     U(s, "W")?.SetUnitPos(Player.GetUnitPos());
                     Say(s, "W", "G1_1", new[] { "G1_1_o1" }, _ => Spar(s, U(s, "W"), "G1_duel"));
                     break;
@@ -83,6 +85,7 @@ namespace MOD_nE7UL2.Story
                 // ---- G2 A life owed (30 years / Golden Core): whoever is weaker falls in
                 case 201:
                     if (!Gate(s, 30, 4)) return;
+                    Ahead(s);
                     var w = U(s, "W");
                     if (w != null && w.GetGradeLvl() > Player.GetGradeLvl())
                     {
@@ -93,7 +96,14 @@ namespace MOD_nE7UL2.Story
                         Tell(s, "G2_he", new[] { "G2_he_o1", "G2_he_o2", "G2_he_o3" }, i =>
                         {
                             if (i == 0) FightBeast(s, "G2_beast");
-                            else { if (i == 2) s.Set("walked"); Next(s); }
+                            else if (i == 2)
+                            {
+                                // he climbs out alone, scarred: the line leans to Eternal Rival
+                                s.Set("walked");
+                                AddIntim(s, "W", -200);
+                                Tell(s, "G2_scarred", null, __ => Next(s));
+                            }
+                            else Next(s);
                         });
                     break;
                 case 202:
@@ -103,6 +113,7 @@ namespace MOD_nE7UL2.Story
                 // ---- G3 His sect burns (45 years / Origin Spirit; 2 years)
                 case 301:
                     if (!Gate(s, 45, 5)) return;
+                    Ahead(s);
                     Say(s, "W", "G3_1", new[] { "G3_1_o1", "G3_1_o2", "G3_1_o3" }, i =>
                     {
                         if (i == 0) Fight(s, Foe(s, false, 1), "G3_fight");
@@ -124,6 +135,7 @@ namespace MOD_nE7UL2.Story
                 // ---- G4 Two old men (70 years / Nascent Soul)
                 case 401:
                     if (!Gate(s, 70, 6)) return;
+                    Ahead(s);
                     Say(s, "W", "G4_1", new[] { "G4_1_o1", "G4_1_o2", "G4_1_o3" }, i =>
                     {
                         if (i == 0) Spar(s, U(s, "W"), "G4_duel");
@@ -139,14 +151,26 @@ namespace MOD_nE7UL2.Story
                     var last = U(s, "W");
                     var dying = last != null && last.GetProperty<int>(UnitPropertyEnum.Life) - last.GetProperty<int>(UnitPropertyEnum.Age) <= 5 * 12;
                     if (!dying && !Gate(s, 100, 7)) return;
-                    Say(s, "W", dying ? "G5_dying" : "G5_1", new[] { "G5_1_o1", "G5_1_o2" }, i =>
-                    {
-                        if (i == 0) { s.Set("trial"); FightBeast(s, "G5_trial", 5); }
-                        else Next(s);
-                    });
+                    if (!dying) Ahead(s);
+                    // breaking through: stand in his lightning (the trial of lightning of the game) or watch; dying: no trial
+                    if (dying)
+                        Say(s, "W", "G5_dying", null, _ => { s.Set("dying"); Next(s); });
+                    else
+                        Say(s, "W", "G5_1", new[] { "G5_1_o1", "G5_1_o2" }, i =>
+                        {
+                            if (i == 0) { s.Set("trial"); LightningTrial(s, "G5_trial", 5); }
+                            else { s.Set("watched"); Next(s); }
+                        });
                     break;
                 case 502:
-                    Tell(s, "G5_2", null, _ => Ending(s));
+                    // the pouch of G0, a century of interest in it
+                    var interest = EncounterEvent.Cost(50);
+                    Tell(s, "G5_2", null, _ =>
+                    {
+                        TakeStory(ITEM_POUCH_TOKEN);
+                        Player.AddUnitMoney(interest);
+                        Ending(s);
+                    }, BG, interest);
                     break;
             }
         }
@@ -165,6 +189,22 @@ namespace MOD_nE7UL2.Story
                 case "G1_bandits": Act(s, 2, 12); break;
                 case "G2_beast": if (won) { Count(s, "saved_p"); AddIntim(s, "W", 200); } Next(s); break;
                 case "G3_fight": s.Set("helped"); AddIntim(s, "W", 200); Next(s); break;
+                case "G5_trial":
+                    // through his tribulation side by side: a life saved, he breaks through; lost: he survives it, barely
+                    if (won)
+                    {
+                        Count(s, "saved_p");
+                        var wt = U(s, "W");
+                        var next = wt?.GetNextPhaseConf();
+                        if (next != null) wt.SetProperty<int>(UnitPropertyEnum.GradeID, next.id);
+                    }
+                    Next(s);
+                    break;
+                case "G_rival_duel":
+                    // Eternal Rival: a technique scroll for each duel the player wins
+                    if (won) { Count(s, "wins_p"); TaoistLogEvent.Log("log_story_gift", Name(s, "W"), GiveTechnique()); }
+                    else Count(s, "wins_w");
+                    break;
                 default: Next(s); break;
             }
         }
@@ -173,21 +213,47 @@ namespace MOD_nE7UL2.Story
         {
             var w = U(s, "W");
             if (w == null || w.isDie)
-                Tell(s, "endG_Grave", null, _ => { Give(x => x.IsArtifact() != null, Player.GetGradeLvl()); End(s, "G_Grave"); });
-            else if (s.Flag("saved_p") + s.Flag("saved_w") >= 1 && s.Has("helped"))
+                Grave(s);
+            else if (s.Flag("saved_p") + s.Flag("saved_w") >= 1 && s.Has("helped") && !s.Has("walked"))
                 Say(s, "W", "endG_Friend", null, _ => { AddIntim(s, "W", 300); End(s, "G_Friend"); });
-            else if (w.GetGradeLvl() > Player.GetGradeLvl())
+            // he reached the realm of every wager first (G1-G5)
+            else if (s.Flag("ahead") >= 5 || (s.Flag("ahead") >= 4 && w.GetGradeLvl() > Player.GetGradeLvl()))
                 Say(s, "W", "endG_Surpassed", null, _ => { Give(x => x.IsPill() != null, Player.GetGradeLvl() + 1); End(s, "G_Surpassed"); });
             else
                 Say(s, "W", "endG_Rival", null, _ => End(s, "G_Rival"));
         }
 
-        /// <summary>Eternal Rival: every 10 years a duel letter and a technique lesson (exp).</summary>
+        /// <summary>He was at the realm of a wager before the player (Surpassed: every wager).</summary>
+        private static void Ahead(StoryState s)
+        {
+            var w = U(s, "W");
+            if (w != null && w.GetGradeLvl() > Player.GetGradeLvl()) Count(s, "ahead");
+        }
+
+        /// <summary>The Grave: his sword, and his disciple who calls the player "uncle" (a young NPC, friendly).</summary>
+        private void Grave(StoryState s) => Tell(s, "endG_Grave", null, _ =>
+        {
+            TaoistLogEvent.Log("log_story_item", Give(x => x.IsArtifact() != null, Player.GetGradeLvl()));
+            var d = StoryCasting.Create(new StoryRole { Name = "D", MaxLived = 0.1f, MinGradeOffset = -2, MaxGradeOffset = -1 }, Player);
+            if (d != null)
+            {
+                s.Roles["D"] = d.GetUnitId();
+                d.SetUnitPos(Player.GetUnitPos());
+                AddIntim(s, "D", 300);
+                TaoistLogEvent.Log("log_story_disciple_uncle", d.GetName(), Name(s, "W"));
+            }
+            End(s, "G_Grave");
+        });
+
+        /// <summary>Eternal Rival: a duel every 10 years (a real sparring battle); a technique scroll for each one won.</summary>
         public override void Yearly(StoryState s)
         {
-            if (s.Ending != "G_Rival" || (Now - s.Flag("opened")) / 12 % 10 != 0) return;
-            Player.AddExp(500 * System.Math.Max(1, Player.GetGradeLvl()));
-            TaoistLogEvent.Log("log_story_gift", Name(s, "W"), T(s, "G_rival_letter"));
+            if (s.Ending != "G_Rival" || StoryEvent.Busy() || (Now - s.LastPerkMonth) < 120) return;
+            var w = U(s, "W");
+            if (w == null || w.isDie) return;
+            s.LastPerkMonth = Now;
+            w.SetUnitPos(Player.GetUnitPos());
+            Say(s, "W", "G_rival_duel", new[] { "G_rival_duel_o1" }, _ => Spar(s, w, "G_rival_duel"));
         }
     }
 }

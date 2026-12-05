@@ -85,13 +85,13 @@ namespace MOD_nE7UL2.Story
                         // Granny Shi: line E opens from here
                         StoryEvent.Instance.State("E").Set("fromC");
                         StoryEvent.Instance.Open("E", true);
-                        Act(s, 2, 4);
+                        Act(s, 2, NextSpring()); // the exam: next spring
                     });
                     break;
                 case 110: // "Failed Exam"
                     Say(s, "X", "C1_failed", new[] { "C1_failed_o1", "C1_failed_o2" }, i =>
                     {
-                        if (i == 0) { if (Offer(s, p => p.IsPill() != null, 1, "pill")) { AddIntim(s, "X", 100); Act(s, 2, 12); } }
+                        if (i == 0) { if (Offer(s, p => p.IsPill() != null, 1, "pill")) { AddIntim(s, "X", 100); Act(s, 2, NextSpring() + 12); } }
                         else LastExplosion(s);
                     });
                     break;
@@ -109,17 +109,18 @@ namespace MOD_nE7UL2.Story
                 case 202:
                 case 203:
                 case 204:
-                    var q = s.Step - 1; // 1..3; right answers: small fire, big fire, add the lotus
+                    var q = s.Step - 1; // 1..3; right answers: small fire (it bubbles), put the fire out (it burns black at the
+                                        // bottom: "burn it through" was taken as right before 2026-12-05), the lotus now
                     Say(s, "X", "C2_q" + q, new[] { "C2_q" + q + "_o1", "C2_q" + q + "_o2" }, i =>
                     {
-                        var right = q == 2 ? 0 : (q == 1 ? 1 : 0);
+                        var right = q == 3 ? 0 : 1;
                         if (i == right) s.Set("right", s.Flag("right") + 1);
                         Next(s);
                     });
                     break;
                 case 205:
                     if (s.Flag("right") >= 2) Say(s, "X", "C2_pass", null, _ => { AddIntim(s, "X", 100); Act(s, 3, 6); });
-                    else Say(s, "X", "C2_fail", null, _ => Act(s, 2, 12));
+                    else Say(s, "X", "C2_fail", null, _ => Act(s, 2, NextSpring()));
                     break;
 
                 // ---- C3 Stolen recipe
@@ -192,13 +193,14 @@ namespace MOD_nE7UL2.Story
 
         private void LastExplosion(StoryState s) => Tell(s, "endC_LastExplosion", null, _ => End(s, "C_LastExplosion"));
 
-        /// <summary>Master Alchemist: a pill a year. Last Explosion: food that restores mood.</summary>
+        /// <summary>Months to the first month of the next year (the exam is held in spring).</summary>
+        public static int NextSpring() => System.Math.Max(1, 13 - GameHelper.GetGameMonth());
+
+        /// <summary>Last Explosion: food that restores mood (Master Alchemist: her pills -30 %, StoryEffects).</summary>
         public override void Yearly(StoryState s)
         {
             if (U(s, "X") == null || U(s, "X").isDie) return;
-            if (s.Ending == "C_MasterAlchemist")
-                TaoistLogEvent.Log("log_story_gift", Name(s, "X"), Give(p => p.IsPill() != null, Player.GetGradeLvl()));
-            else if (s.Ending == "C_LastExplosion")
+            if (s.Ending == "C_LastExplosion")
             {
                 Player.AddProperty<int>(UnitPropertyEnum.Mood, 20);
                 TaoistLogEvent.Log("log_story_tea", Name(s, "X"));

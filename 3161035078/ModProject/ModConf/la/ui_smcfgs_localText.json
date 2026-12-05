@@ -852,7 +852,7 @@
 	{
 		"id": -1000001220,
 		"key": "smcfgs220",
-		"en|ch|tc|kr": "Menses unius incrementi (tu, NPC, monstra).\n- Minus: omnia celerius crescunt, difficilius, longior processus mensis.\n- Plus: tardius crescunt, facilius, brevior processus mensis.\nQuodque incrementum auget impetum, defensionem, HP monstrorum (x regnum x difficultas), etiam si supra 0 est."
+		"en|ch|tc|kr": "Menses unius incrementi (tu, NPC, monstra).\n- Minus: omnia celerius crescunt, difficilius, longior processus mensis.\n- Plus: tardius crescunt, facilius, brevior processus mensis.\nQuodque incrementum auget impetum, defensionem, HP monstrorum (x regnum x difficultas), etiam si supra 0 est. Evocati per se non crescunt: dominum suum sequuntur."
 	},
 	{
 		"id": -1000001221,
@@ -1003,5 +1003,10 @@
 		"id": "-1000001250",
 		"key": "smcfgs252",
 		"en|ch|tc|kr": "Nullae proprietates monstrorum"
+	},
+	{
+		"id": "-1000001251",
+		"key": "smcfgs253",
+		"en|ch|tc|kr": "Impetus, defensio et vita monstrorum (communium, electorum, ducum, generis NPC).\nEvocati has rationes non accipiunt: satellites ducum, artefacta et artes cultorum, custodes sectarum et bestia tua pars domini sui sunt, qui eas iam habet (SummonBalance in monst_stronger_configs.json)."
 	}
 ]

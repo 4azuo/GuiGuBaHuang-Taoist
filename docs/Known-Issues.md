@@ -3,10 +3,11 @@
 Open issues of ModLib and Taoist. Fixed issues are removed from this file (cleared on 2026-11-19: BUG-01 .. BUG-21 and the fixes found while testing; on 2026-12-02: BUG-22 (not reproduced) and BUG-23 (fixed; its autotest-only rest dropped); their history is in git, `git log -p -- docs/Known-Issues.md`). Fixes of behaviour found while documenting the features are listed in [Taoist/Features/README.md](Taoist/Features/README.md).
 
 Status: `Open` (to check) · `Confirmed` · `Fixed` · `Won't fix`. Severity: High = wrong behaviour players will see, Medium = feature partly broken, Low = robustness / cosmetic.
-`Test` = unit test reproducing the issue (`tests/UnitTests/KnownIssues.cs`, run with `GuiGuBaHuang-ModLib\scripts\run-unittests.ps1 -IncludeKnownIssues`); when an issue is fixed, move its test to the normal tests, remove it from the allow-lists in `KnownIssues` and remove the row here. New ids continue from BUG-25.
+`Test` = unit test reproducing the issue (`tests/UnitTests/KnownIssues.cs`, run with `GuiGuBaHuang-ModLib\scripts\run-unittests.ps1 -IncludeKnownIssues`); when an issue is fixed, move its test to the normal tests, remove it from the allow-lists in `KnownIssues` and remove the row here. New ids continue from BUG-26.
 
 | Id | Severity | Status | Where | Issue | Suggested fix | Test |
 |---|---|---|---|---|---|---|
+| BUG-25 | Low | Open | autotest slots: the test character (TP-01) | The first new character created in a slot game after a deploy (`-Deploy`) often stalls in the world generation ("Pangu is generating the world", the game's timers stopped 300 s; no exception in the mod or MelonLoader logs); the retry of the runner then works (seen 4 times in a row on slot 2 on 2026-12-05, once on slot 3 on 2026-12-04). Not seen in a normal game. Ruled out on 2026-12-05: an exception (none in the mod / MelonLoader logs), the deploy itself (the full run deployed at 09:30 created both characters first time), a normal game of another session at the same time (none then). A creation that works takes ~97 s; the runner calls it stalled at 300 s. Every game writes the same `Player.log` (slots and normal game). | Run a creation with `-StallSeconds 900` to see if it is only slow or hung; look at the save folders a stalled creation leaves in the slot (05-Backlog, games side by side) and whether the first start after new DLLs is slower; the runner already retries | - |
 
 ## Limitations (not bugs)
 

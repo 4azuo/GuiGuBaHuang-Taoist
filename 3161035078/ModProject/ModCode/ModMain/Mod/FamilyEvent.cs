@@ -476,8 +476,11 @@ namespace MOD_nE7UL2.Mod
             rs.AddRange(children);
             foreach (var c in children)
                 rs.AddRange(Family(c).Children.Select(Unit).Where(Alive));
-            return rs.Where(x => !x.IsPlayer()).GroupBy(x => x.GetUnitId()).Select(x => x.First())
+            // the preferred heirs of the storylines first (A Li of E Successor, {K2} of H Lineage, Xiao Ye of J Righteous)
+            var preferred = MOD_nE7UL2.Story.StoryEvent.PreferredHeirs().Where(Alive).ToList();
+            var ordered = rs.Where(x => !x.IsPlayer()).GroupBy(x => x.GetUnitId()).Select(x => x.First())
                 .OrderByDescending(x => x.GetGradeLvl()).ThenByDescending(x => x.GetProperty<int>(UnitPropertyEnum.Exp)).ToList();
+            return preferred.Concat(ordered).Where(x => !x.IsPlayer()).GroupBy(x => x.GetUnitId()).Select(x => x.First()).ToList();
         }
 
         /// <summary>

@@ -109,20 +109,27 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
                 }, 500)
                 .Step("battle info", c =>
                 {
+                    // in a battle the window pauses the game (timeScale 0): opened, read and closed in one step, else the
+                    // runner's next step never comes (seen: stalled)
                     var m = ModBattleEvent.BattleMonsters.FirstOrDefault(IsMonster);
                     if (m == null) { c.Skip("no monster"); return; }
                     SpecialMonsterEvent.SetTrait(m, SpecialMonsterEvent.Trait.Swift);
                     BattleHelper.Hit(m, 1, ModBattleEvent.PlayerUnit);
-                    c.Bag["foe"] = m;
-                    DamageInfo.Open(1);
-                }, 1500)
-                .Step("battle info shown", c =>
-                {
-                    var texts = ScreenTexts();
-                    var name = GameTool.LS("monst_trait_Swift");
-                    if (DamageInfo.LastFoe == null) c.Skip("the last hit had no foe recorded (evaded)");
-                    else c.Assert(texts.Any(t => t.Contains(name)), $"the trait \"{name}\" shown with the foe");
-                    CloseAll();
+                    if (DamageInfo.LastFoe == null || DamageInfo.LastFoe.Pointer != m.Pointer) { c.Skip("the last hit had no foe recorded (evaded)"); SpecialMonsterEvent.SetTrait(m, SpecialMonsterEvent.Trait.None); return; }
+                    try
+                    {
+                        DamageInfo.Open(0);
+                        if (!c.Assert(DamageInfo.IsOpen, "the battle info opens")) return;
+                        var name = GameTool.LS("monst_trait_Swift");
+                        var shown = DamageInfo.Window.Items.OfType<ModLib.Object.UIItemText>().Where(x => x.IsActive()).Select(x => TextIconHelper.GetShownText(x.Item)).ToList();
+                        c.Assert(shown.Any(x => x.Contains(name)), $"the trait \"{name}\" shown with the foe");
+                        c.Snap("battle info");
+                    }
+                    finally
+                    {
+                        if (DamageInfo.IsOpen) DamageInfo.Close();
+                        SpecialMonsterEvent.SetTrait(m, SpecialMonsterEvent.Trait.None);
+                    }
                 }, 500)
                 .Step("statuses + ward pill", c =>
                 {

@@ -3326,5 +3326,469 @@
     "ch": "雷霆",
     "tc": "雷霆",
     "kr": "뇌전"
+  },
+  {
+    "id": -1000006460,
+    "key": "ach_title",
+    "en": "Achievements",
+    "ch": "成就",
+    "tc": "成就",
+    "kr": "업적"
+  },
+  {
+    "id": -1000006461,
+    "key": "ach_button",
+    "en": "Achievements: {0} on (-{1} P)",
+    "ch": "成就：开启 {0} 个（-{1} P）",
+    "tc": "成就：開啟 {0} 個（-{1} P）",
+    "kr": "업적: {0}개 켜짐 (-{1} P)"
+  },
+  {
+    "id": -1000006462,
+    "key": "ach_cost",
+    "en": "Cost of the ones on: -{0} P",
+    "ch": "开启的成就花费：-{0} P",
+    "tc": "開啟的成就花費：-{0} P",
+    "kr": "켜진 업적 비용: -{0} P"
+  },
+  {
+    "id": -1000006463,
+    "key": "ach_tier_name",
+    "en": "{0} · Tier {1}",
+    "ch": "{0}·第{1}阶",
+    "tc": "{0}·第{1}階",
+    "kr": "{0} · {1}단계"
+  },
+  {
+    "id": -1000006464,
+    "key": "ach_tier_cond",
+    "en": "Achieve \"{0}\" in a save on difficulty {1} or harder with an S&M score of at least {2} P.",
+    "ch": "在难度{1}或更高、S&M分数至少{2} P的存档中达成「{0}」。",
+    "tc": "在難度{1}或更高、S&M分數至少{2} P的存檔中達成「{0}」。",
+    "kr": "난이도 {1} 이상, S&M 점수 {2} P 이상인 저장에서 \"{0}\"을(를) 달성하십시오."
+  },
+  {
+    "id": -1000006465,
+    "key": "ach_resist",
+    "en": "{0} resistance +{1} %",
+    "ch": "{0}抗性 +{1} %",
+    "tc": "{0}抗性 +{1} %",
+    "kr": "{0} 저항 +{1} %"
+  },
+  {
+    "id": -1000006466,
+    "key": "ach_stat_grade",
+    "en": "{0} +{1} x realm",
+    "ch": "{0} +{1} x 境界",
+    "tc": "{0} +{1} x 境界",
+    "kr": "{0} +{1} x 경지"
+  },
+  {
+    "id": -1000006467,
+    "key": "statsrc_achieve",
+    "en": "Achievements",
+    "ch": "成就",
+    "tc": "成就",
+    "kr": "업적"
+  },
+  {
+    "id": -1000006468,
+    "key": "log_achievements",
+    "en": "{0} achievements of earlier games apply to this life (S&M score -{1} P).",
+    "ch": "往世的{0}个成就作用于此生（S&M分数 -{1} P）。",
+    "tc": "往世的{0}個成就作用於此生（S&M分數 -{1} P）。",
+    "kr": "이전 게임의 업적 {0}개가 이번 생에 적용됩니다 (S&M 점수 -{1} P)."
+  },
+  {
+    "id": -1000006469,
+    "key": "log_story_disciples",
+    "en": "{0} sent you {1} disciples of her sect; they join your team.",
+    "ch": "{0}派来了{1}名本宗弟子，加入了你的队伍。",
+    "tc": "{0}派來了{1}名本宗弟子，加入了你的隊伍。",
+    "kr": "{0}이(가) 종문 제자 {1}명을 보냈다. 그대의 동료가 된다."
+  },
+  {
+    "id": -1000006470,
+    "key": "log_story_hostile_town",
+    "en": "The guards of {0} remember who let the town fall: they attack you.",
+    "ch": "{0}的守卫记得是谁让城镇沦陷的：他们向你发起了攻击。",
+    "tc": "{0}的守衛記得是誰讓城鎮淪陷的：他們向你發起了攻擊。",
+    "kr": "{0}의 수비병들은 누가 마을을 무너지게 했는지 기억한다. 그대를 공격한다."
+  },
+  {
+    "id": -1000006471,
+    "key": "log_story_spread",
+    "en": "The Red Lotus spreads: {0} falls under her rule (taxes doubled).",
+    "ch": "红莲蔓延：{0}落入她的统治（税率翻倍）。",
+    "tc": "紅蓮蔓延：{0}落入她的統治（稅率翻倍）。",
+    "kr": "붉은 연꽃이 퍼진다: {0}이(가) 그녀의 지배에 들어갔다 (세금 두 배)."
+  },
+  {
+    "id": -1000006472,
+    "key": "log_story_ruled",
+    "en": "You rule {0} in the Red Lotus' name.",
+    "ch": "你以红莲之名统治着{0}。",
+    "tc": "你以紅蓮之名統治著{0}。",
+    "kr": "그대는 붉은 연꽃의 이름으로 {0}을(를) 다스린다."
+  },
+  {
+    "id": -1000006473,
+    "key": "log_story_oxfist",
+    "en": "He left you his \"Ox Fist\": {0}.",
+    "ch": "他把他的“牛拳”留给了你：{0}。",
+    "tc": "他把他的「牛拳」留給了你：{0}。",
+    "kr": "그는 자신의 \"소 주먹\"을 남겼다: {0}."
+  },
+  {
+    "id": -1000006474,
+    "key": "log_story_rival_war",
+    "en": "{0}, your rival, joins the enemies of this town war.",
+    "ch": "你的宿敌{0}加入了这场城战的敌方。",
+    "tc": "你的宿敵{0}加入了這場城戰的敵方。",
+    "kr": "그대의 경쟁자 {0}이(가) 이 공성전의 적군에 합류했다."
+  },
+  {
+    "id": -1000006475,
+    "key": "log_story_missed",
+    "en": "Story \"{0}\": you did not come; the moment passed without you.",
+    "ch": "故事“{0}”：你没有来；那一刻在你缺席中过去了。",
+    "tc": "故事「{0}」：你沒有來；那一刻在你缺席中過去了。",
+    "kr": "이야기 \"{0}\": 그대는 오지 않았다. 그 순간은 그대 없이 지나갔다."
+  },
+  {
+    "id": -1000006476,
+    "key": "log_story_disciple_uncle",
+    "en": "{0}, the disciple of {1}, calls you \"uncle\".",
+    "ch": "{1}的弟子{0}称你为“师叔”。",
+    "tc": "{1}的弟子{0}稱你為「師叔」。",
+    "kr": "{1}의 제자 {0}이(가) 그대를 \"사숙\"이라 부른다."
+  },
+  {
+    "id": -1000006477,
+    "key": "log_story_poisoned",
+    "en": "Story \"{0}\": the spirit stones were poisoned; you lose half your health and HP.",
+    "ch": "故事“{0}”：灵石有毒；你失去了一半的健康和生命。",
+    "tc": "故事「{0}」：靈石有毒；你失去了一半的健康和生命。",
+    "kr": "이야기 \"{0}\": 영석에 독이 있었다. 건강과 체력의 절반을 잃는다."
+  },
+  {
+    "id": -1000006478,
+    "key": "ach_group_story",
+    "en": "Taoist - Storylines",
+    "ch": "Taoist - 故事",
+    "tc": "Taoist - 故事",
+    "kr": "Taoist - 이야기"
+  },
+  {
+    "id": -1000006479,
+    "key": "ach_group_path",
+    "en": "Taoist - Paths",
+    "ch": "Taoist - 道途",
+    "tc": "Taoist - 道途",
+    "kr": "Taoist - 도의 길"
+  },
+  {
+    "id": -1000006480,
+    "key": "ach_own_story_first_n",
+    "en": "Once Upon a Time",
+    "ch": "从前",
+    "tc": "從前",
+    "kr": "옛날 옛적에"
+  },
+  {
+    "id": -1000006481,
+    "key": "ach_own_story_first_c",
+    "en": "Finish a storyline (any ending).",
+    "ch": "完成一条故事线（任意结局）。",
+    "tc": "完成一條故事線（任意結局）。",
+    "kr": "이야기 하나를 끝낸다 (결말 무관)."
+  },
+  {
+    "id": -1000006482,
+    "key": "ach_own_story_line_n",
+    "en": "{0}",
+    "ch": "{0}",
+    "tc": "{0}",
+    "kr": "{0}"
+  },
+  {
+    "id": -1000006483,
+    "key": "ach_own_story_line_c",
+    "en": "Finish the storyline \"{0}\" (any ending).",
+    "ch": "完成故事线“{0}”（任意结局）。",
+    "tc": "完成故事線「{0}」（任意結局）。",
+    "kr": "이야기 \"{0}\"을(를) 끝낸다 (결말 무관)."
+  },
+  {
+    "id": -1000006484,
+    "key": "ach_own_story_all_n",
+    "en": "Every Tale Told",
+    "ch": "万事皆有终",
+    "tc": "萬事皆有終",
+    "kr": "모든 이야기의 끝"
+  },
+  {
+    "id": -1000006485,
+    "key": "ach_own_story_all_c",
+    "en": "Finish every storyline in one save (Q and R count only with Dao of Creation).",
+    "ch": "在一个存档中完成所有故事线（Q 与 R 仅在使用造化之道时计入）。",
+    "tc": "在一個存檔中完成所有故事線（Q 與 R 僅在使用造化之道時計入）。",
+    "kr": "한 세이브에서 모든 이야기를 끝낸다 (Q와 R은 Dao of Creation이 있을 때만)."
+  },
+  {
+    "id": -1000006486,
+    "key": "ach_own_best_n",
+    "en": "{0}",
+    "ch": "{0}",
+    "tc": "{0}",
+    "kr": "{0}"
+  },
+  {
+    "id": -1000006487,
+    "key": "ach_own_best_c",
+    "en": "Reach the ending \"{0}\" of \"{1}\".",
+    "ch": "达成“{1}”的结局“{0}”。",
+    "tc": "達成「{1}」的結局「{0}」。",
+    "kr": "\"{1}\"의 결말 \"{0}\"에 도달한다."
+  },
+  {
+    "id": -1000006488,
+    "key": "ach_own_endings_n",
+    "en": "{0} Endings",
+    "ch": "{0} 个结局",
+    "tc": "{0} 個結局",
+    "kr": "결말 {0}개"
+  },
+  {
+    "id": -1000006489,
+    "key": "ach_own_endings_c",
+    "en": "Reach {0} storyline endings in one save.",
+    "ch": "在一个存档中达成 {0} 个故事结局。",
+    "tc": "在一個存檔中達成 {0} 個故事結局。",
+    "kr": "한 세이브에서 이야기 결말 {0}개에 도달한다."
+  },
+  {
+    "id": -1000006490,
+    "key": "ach_own_craft_n",
+    "en": "Grandmaster of {0}",
+    "ch": "{0}宗师",
+    "tc": "{0}宗師",
+    "kr": "{0}의 대가"
+  },
+  {
+    "id": -1000006491,
+    "key": "ach_own_craft_c",
+    "en": "Reach rank {1} of the craft {0}.",
+    "ch": "将技艺{0}提升至第 {1} 阶。",
+    "tc": "將技藝{0}提升至第 {1} 階。",
+    "kr": "기예 {0}의 {1}단계에 도달한다."
+  },
+  {
+    "id": -1000006492,
+    "key": "ach_own_grand_artisan_n",
+    "en": "Hundred Crafts",
+    "ch": "百艺通",
+    "tc": "百藝通",
+    "kr": "백예통달"
+  },
+  {
+    "id": -1000006493,
+    "key": "ach_own_grand_artisan_c",
+    "en": "Reach the last rank of every craft.",
+    "ch": "所有技艺都达到最高阶。",
+    "tc": "所有技藝都達到最高階。",
+    "kr": "모든 기예의 마지막 단계에 도달한다."
+  },
+  {
+    "id": -1000006494,
+    "key": "ach_own_estate_first_n",
+    "en": "A Roof of One's Own",
+    "ch": "安身之所",
+    "tc": "安身之所",
+    "kr": "내 집 마련"
+  },
+  {
+    "id": -1000006495,
+    "key": "ach_own_estate_first_c",
+    "en": "Own a house in a town.",
+    "ch": "在城镇中拥有一座房屋。",
+    "tc": "在城鎮中擁有一座房屋。",
+    "kr": "마을에 집을 한 채 소유한다."
+  },
+  {
+    "id": -1000006496,
+    "key": "ach_own_estate_manor_n",
+    "en": "Lord of the Manor",
+    "ch": "庄园之主",
+    "tc": "莊園之主",
+    "kr": "장원의 주인"
+  },
+  {
+    "id": -1000006497,
+    "key": "ach_own_estate_manor_c",
+    "en": "Own a house of the highest level.",
+    "ch": "拥有一座最高等级的房屋。",
+    "tc": "擁有一座最高等級的房屋。",
+    "kr": "최고 등급의 집을 소유한다."
+  },
+  {
+    "id": -1000006498,
+    "key": "ach_own_estate_three_n",
+    "en": "Three Homes",
+    "ch": "三处宅邸",
+    "tc": "三處宅邸",
+    "kr": "세 채의 집"
+  },
+  {
+    "id": -1000006499,
+    "key": "ach_own_estate_three_c",
+    "en": "Own 3 houses.",
+    "ch": "拥有 3 座房屋。",
+    "tc": "擁有 3 座房屋。",
+    "kr": "집 3채를 소유한다."
+  },
+  {
+    "id": -1000006500,
+    "key": "ach_own_town_master_n",
+    "en": "Town Master",
+    "ch": "城主",
+    "tc": "城主",
+    "kr": "성주"
+  },
+  {
+    "id": -1000006501,
+    "key": "ach_own_town_master_c",
+    "en": "Become the master of a town.",
+    "ch": "成为一座城镇的城主。",
+    "tc": "成為一座城鎮的城主。",
+    "kr": "마을의 성주가 된다."
+  },
+  {
+    "id": -1000006502,
+    "key": "ach_own_town_masters3_n",
+    "en": "Lord of Three Towns",
+    "ch": "三城之主",
+    "tc": "三城之主",
+    "kr": "세 마을의 주인"
+  },
+  {
+    "id": -1000006503,
+    "key": "ach_own_town_masters3_c",
+    "en": "Be the master of 3 towns at once.",
+    "ch": "同时担任 3 座城镇的城主。",
+    "tc": "同時擔任 3 座城鎮的城主。",
+    "kr": "동시에 마을 3곳의 성주가 된다."
+  },
+  {
+    "id": -1000006504,
+    "key": "ach_own_merit_first_n",
+    "en": "A Good Deed",
+    "ch": "一件善事",
+    "tc": "一件善事",
+    "kr": "선행 하나"
+  },
+  {
+    "id": -1000006505,
+    "key": "ach_own_merit_first_c",
+    "en": "Reach the first level of merit.",
+    "ch": "功德达到第一级。",
+    "tc": "功德達到第一級。",
+    "kr": "공덕 1단계에 도달한다."
+  },
+  {
+    "id": -1000006506,
+    "key": "ach_own_merit_max_n",
+    "en": "Boundless Merit",
+    "ch": "功德无量",
+    "tc": "功德無量",
+    "kr": "공덕무량"
+  },
+  {
+    "id": -1000006507,
+    "key": "ach_own_merit_max_c",
+    "en": "Reach the last level of merit.",
+    "ch": "功德达到最高级。",
+    "tc": "功德達到最高級。",
+    "kr": "공덕의 마지막 단계에 도달한다."
+  },
+  {
+    "id": -1000006508,
+    "key": "ach_own_constitution_n",
+    "en": "Awakened Body",
+    "ch": "觉醒之躯",
+    "tc": "覺醒之軀",
+    "kr": "각성한 육체"
+  },
+  {
+    "id": -1000006509,
+    "key": "ach_own_constitution_c",
+    "en": "Awaken a special constitution.",
+    "ch": "觉醒一种特殊体质。",
+    "tc": "覺醒一種特殊體質。",
+    "kr": "특수 체질 하나를 각성한다."
+  },
+  {
+    "id": -1000006510,
+    "key": "ach_own_constitutions_all_n",
+    "en": "Body of Myriad Ways",
+    "ch": "万道之体",
+    "tc": "萬道之體",
+    "kr": "만도의 몸"
+  },
+  {
+    "id": -1000006511,
+    "key": "ach_own_constitutions_all_c",
+    "en": "Awaken every special constitution.",
+    "ch": "觉醒所有特殊体质。",
+    "tc": "覺醒所有特殊體質。",
+    "kr": "모든 특수 체질을 각성한다."
+  },
+  {
+    "id": -1000006512,
+    "key": "ach_own_family_gen3_n",
+    "en": "Third Generation",
+    "ch": "三代传承",
+    "tc": "三代傳承",
+    "kr": "삼대 계승"
+  },
+  {
+    "id": -1000006513,
+    "key": "ach_own_family_gen3_c",
+    "en": "Continue as a descendant until the 3rd generation.",
+    "ch": "以后代身份延续至第 3 代。",
+    "tc": "以後代身份延續至第 3 代。",
+    "kr": "후손으로 이어 3대에 이른다."
+  },
+  {
+    "id": -1000006514,
+    "key": "ach_own_family_gen5_n",
+    "en": "Clan of Ages",
+    "ch": "千秋世家",
+    "tc": "千秋世家",
+    "kr": "천추세가"
+  },
+  {
+    "id": -1000006515,
+    "key": "ach_own_family_gen5_c",
+    "en": "Continue as a descendant until the 5th generation.",
+    "ch": "以后代身份延续至第 5 代。",
+    "tc": "以後代身份延續至第 5 代。",
+    "kr": "후손으로 이어 5대에 이른다."
+  },
+  {
+    "id": -1000006516,
+    "key": "ach_own_team5_n",
+    "en": "Fellowship",
+    "ch": "同行者",
+    "tc": "同行者",
+    "kr": "동행"
+  },
+  {
+    "id": -1000006517,
+    "key": "ach_own_team5_c",
+    "en": "Have 5 members in your team.",
+    "ch": "队伍中有 5 名成员。",
+    "tc": "隊伍中有 5 名成員。",
+    "kr": "동료 5명을 거느린다."
   }
 ]

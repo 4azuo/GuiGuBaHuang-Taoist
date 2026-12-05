@@ -65,6 +65,13 @@ namespace MOD_nE7UL2.Story
                     {
                         s.Set("Y_born", Now - 8 * 12);
                         s.Set("Y_path", i); // 0 adopted, 1 sect, 2 granny
+                        // with Granny: the child wears her out, she dies 10 years sooner (at least 4 years left)
+                        var granny = U(s, "O");
+                        if (i == 2 && granny != null)
+                        {
+                            var left = granny.GetProperty<int>(UnitPropertyEnum.Life) - granny.GetProperty<int>(UnitPropertyEnum.Age);
+                            granny.AddProperty<int>(UnitPropertyEnum.Life, -System.Math.Max(0, System.Math.Min(120, left - 48)));
+                        }
                         if (i == 0)
                         {
                             var spouse = FamilyEvent.Unit(FamilyEvent.Spouse(Player));
@@ -83,7 +90,45 @@ namespace MOD_nE7UL2.Story
                     });
                     break;
 
-                // ---- E2 A Li grows up (8, 12, 15)
+                // ---- E2 A Li grows up (8, 12, 15): each moment needs a visit within a year, else it is missed
+                case 201:
+                case 202:
+                case 203:
+                    if (!Visit(s)) return;
+                    Moment(s);
+                    break;
+                default:
+                    Moment(s); // E3, E4
+                    break;
+            }
+        }
+
+        public const int VISIT_MONTHS = 12;
+
+        /// <summary>
+        /// The player is where A Li lives for a moment of E2: adopted (with the player: always), at a sect (in a town), with
+        /// Granny (at the garden). Not there: waits; a year after the moment is due it is missed (all three missed: Lost
+        /// Child). True when the moment can be shown now.
+        /// </summary>
+        private bool Visit(StoryState s)
+        {
+            var due = "due_" + s.Step;
+            if (!s.Has(due)) s.Set(due, Now + 1);
+            var path = s.Flag("Y_path");
+            var there = path == 0 || (path == 1 && PlayerTown() != null) || (path == 2 && StoryEvent.AtGarden(s));
+            if (there) return true;
+            if (Now + 1 - s.Flag(due) < VISIT_MONTHS) { Wait(s, 1); return false; }
+            s.Set("missed", s.Flag("missed") + 1);
+            TaoistLogEvent.Log("log_story_missed", T(s, "name_Y"));
+            if (s.Step < 3) Next(s, s.Step == 1 ? 36 : 24);
+            else Act(s, 3, 1);
+            return false;
+        }
+
+        private void Moment(StoryState s)
+        {
+            switch (s.Act * 100 + s.Step)
+            {
                 case 201:
                     Tell(s, "E2_8", new[] { "E2_8_o1", "E2_8_o2" }, i => { s.Set("Y_alch", s.Flag("Y_alch") + (i == 0 ? 1 : 0)); s.Set("Y_sword", s.Flag("Y_sword") + (i == 1 ? 1 : 0)); Next(s, 48); });
                     break;
@@ -165,7 +210,8 @@ namespace MOD_nE7UL2.Story
 
         private void Ending(StoryState s)
         {
-            var lost = s.Flag("Y_path") == 2 && s.Has("O_early");
+            // Lost Child: left with Granny who died early, or every moment of E2 missed
+            var lost = (s.Flag("Y_path") == 2 && s.Has("O_early")) || s.Flag("missed") >= 3;
             if (lost)
                 Tell(s, "endE_LostChild", null, _ => End(s, "E_LostChild"));
             else if (s.Flag("give_Y") == 1)

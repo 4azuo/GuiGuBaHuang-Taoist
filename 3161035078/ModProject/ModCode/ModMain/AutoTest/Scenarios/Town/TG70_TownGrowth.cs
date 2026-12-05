@@ -60,7 +60,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                 {
                     if (town == null) return;
                     var e = EstateEvent.Get(town);
-                    npc = Npcs.FirstOrDefault(x => !HirePeopleEvent.IsHired(x) && !EstateEvent.HousesOf(x).Any() && !MapBuildPropertyEvent.IsTownGuardian(town, x));
+                    npc = Npcs.FirstOrDefault(x => !HirePeopleEvent.IsHired(x) && !EstateEvent.HousesOf(x).Any() && !MapBuildPropertyEvent.IsTownGuardian(town, x) && EstateEvent.FamilyHome(x).town == null);
                     if (!c.Assert(npc != null, "an NPC without a house")) return;
                     c.Bag["npcPos"] = npc.GetUnitPos();
                     c.Bag["npcMoney"] = npc.GetUnitMoney();
