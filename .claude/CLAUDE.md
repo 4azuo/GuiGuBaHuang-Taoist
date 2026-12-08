@@ -18,7 +18,7 @@ Mods for Gui Gu Ba Huang (鬼谷八荒), C# (.NET Framework 4.7.2) + MelonLoader
 - **GuiGuBaHuang-ModLib/3385996759/SampleConfs/** - Templates for all game config types
 - **debug/Mod_xxxxx/** - Build output (`ModCode/dll/`, `ModConf/`, `ModImg/`)
 - **<ProjectId>/scripts/** - Per-project `settings.json` + 2-line wrappers of the shared build/deploy scripts (`GuiGuBaHuang-ModLib/scripts/project/`)
-- **scripts/** - `settings.json` (projects, dependencies, and the mod for the shared tools: `modProject`, `modName`, `modId`), `setup/` (Taoist steps of the first-time install: install, clone, ModCreator resources), `game/export-scenarios-doc.py`; every other script is shared in `GuiGuBaHuang-ModLib/scripts/` (run from this repository: it works on the git repository of the current folder)
+- **scripts/** - `settings.json` (projects, dependencies, and the mod for the shared tools: `modProject`, `modName`, `modId`), `setup/` (Taoist steps of the first-time install: install, clone, ModCreator resources), `game/export-scenarios-doc.py`, `game/balance.ps1` + `game/calibrate-balance.py` (the balance process: `docs/Taoist/10-Balance.md`); every other script is shared in `GuiGuBaHuang-ModLib/scripts/` (run from this repository: it works on the git repository of the current folder)
 - **Shared tools in ModLib** (used by every mod repository holding ModLib, e.g. Dao of Creation; the data stays in the mod repository): `GuiGuBaHuang-ModLib/scripts/game/` (game runs, autotest, game slots, promo, effect galleries), `scripts/project/` (build/deploy), `test-viewer/` + `promo-viewer/` (pages generated into `logs/test-viewer/` / `logs/promo-viewer/` here), `Translate/` (cache in `.translate-cache/` here), `tests/` (shared unit test setup `tests/UnitTests.props`; the ModLib tests run in ModLib), `tools/SlotDataPath/`, `ModLib/AutoTest/` (the in-game autotest runner: `Mod/AutoTestEvent.cs` here is its Taoist subclass), `docs/guide/` (writing a mod with ModLib). A change there is a ModLib change (commit + push in the submodule)
 
 ## Guidelines
@@ -59,7 +59,7 @@ Read the relevant doc from `docs/` before answering questions or making non-triv
 
 - `README.md` - Map of the documentation (tree, where to look)
 - `Known-Issues.md` - open bugs to check
-- `Taoist/00-Overview.md` - Taoist structure and event order (`01` features per event + known issues, `Features/<Class>.md` one detailed page per Mod class, `02` configs + LocalText files / id blocks, `03` test scenarios, `04` autotest/evidence/unit tests, `05` backlog: open work and former TODO notes, `06` storyline design, `Storylines/` dialogue per line, `08` build / deploy / release of Taoist)
+- `Taoist/00-Overview.md` - Taoist structure and event order (`01` features per event + known issues, `Features/<Class>.md` one detailed page per Mod class, `02` configs + LocalText files / id blocks, `03` test scenarios, `04` autotest/evidence/unit tests, `05` backlog: open work and former TODO notes, `06` storyline design, `Storylines/` dialogue per line, `08` build / deploy / release of Taoist, `10` balance of the monsters: the standard, the formula, the process)
 
 Docs of the submodules (in their own repositories):
 

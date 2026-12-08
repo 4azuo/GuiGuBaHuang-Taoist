@@ -307,7 +307,7 @@ namespace MOD_nE7UL2.Mod
         private static void AddFateButton(OpenUIEnd e)
         {
             var ui = new UICover<UIFateFeature>(e.ui);
-            ui.AddButton(ui.MidCol - 8, ui.MidRow + 2, OpenWindow, GameTool.LS("conceal_button")).Size(160f, 30f);
+            MOD_nE7UL2.Helper.FateScreenLayout.Place(ui.AddButton(ui.MidCol, ui.MidRow, OpenWindow, GameTool.LS("conceal_button")).Size(MOD_nE7UL2.Helper.FateScreenLayout.BUTTON_W, MOD_nE7UL2.Helper.FateScreenLayout.BUTTON_H), MOD_nE7UL2.Helper.FateScreenLayout.Slot.Concealment);
             ui.UpdateUI();
         }
 

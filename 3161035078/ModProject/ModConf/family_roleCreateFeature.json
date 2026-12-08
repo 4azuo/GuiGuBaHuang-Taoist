@@ -1,0 +1,19 @@
+[
+	{
+		"__name": "Family-Pregnant",
+		"id": "420308001",
+		"type": "2",
+		"group": "420308000",
+		"level": "3",
+		"duration": "-1",
+		"refreshType": "2",
+		"conceal": "0",
+		"name": "family_pregnant",
+		"effect": "420308011|420308012|420308013|420308014",
+		"tips": "family_pregnant_desc",
+		"iconAndDesc": "0",
+		"lockLuck": "0",
+		"introduceText": "0",
+		"weight": "0"
+	}
+]

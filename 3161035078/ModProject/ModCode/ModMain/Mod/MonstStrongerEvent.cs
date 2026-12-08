@@ -6,6 +6,7 @@ using ModLib.Attributes;
 using ModLib.Enum;
 using ModLib.Mod;
 using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 using ModLib.Helper;
 
@@ -83,6 +84,7 @@ namespace MOD_nE7UL2.Mod
         public override void OnBattleUnitDie(UnitDie e)
         {
             base.OnBattleUnitDie(e);
+            ForgetUnit(e?.unit);
 
             var monstData = e?.unit?.data?.TryCast<UnitDataMonst>();
             if (monstData != null && Configs.KillGrowRate.ContainsKey(monstData.monstType))
@@ -106,6 +108,7 @@ namespace MOD_nE7UL2.Mod
                 // a summon: by its owner (MonstStrongerEvent.Summons.cs), not the growth of the monsters; Dao of Creation
                 // sets its own summons
                 var kind = LegacySummons ? SummonRules.SummonKind.None : KindOf(e);
+                RecordSummon(e, kind);
                 if (kind == SummonRules.SummonKind.Doc) return;
                 if (kind != SummonRules.SummonKind.None && monstData != null)
                 {
@@ -117,6 +120,8 @@ namespace MOD_nE7UL2.Mod
                 var atk = monstData.attack.baseValue;
                 var def = monstData.defense.baseValue;
                 var mhp = monstData.maxHP.baseValue;
+                // the max HP before every growth: the growth of the monster = after / before (the measure, TW-xx)
+                var hpStart = System.Math.Max(1, mhp);
 
                 //S&M
                 //DebugHelper.WriteLine($"4: {atk}, {def}, {mhp}");
@@ -259,11 +264,44 @@ namespace MOD_nE7UL2.Mod
                 var adjustMs = ((monstData.basisWind.value / 100.00f)).ToIntClamp();
                 monstData.moveSpeed.baseValue = ValueHelper.SafeAddInt(monstData.moveSpeed.baseValue, adjustMs);
 
+                // the max HP calibrated by the game difficulty (Helper/HpCalibration: a common monster 5 hits of a
+                // cultivator at difficulty 1, 10, 20, 32, 45 at 5, the S&M Level 2; elites, bosses, tortoises by their ratio):
+                // its own HP (every monster keeps its own) x the multiplier of its kind, difficulty and grade
+                var calKind = CalibrationKind(e, monstData);
+                if (calKind != null)
+                {
+                    // its HP before / after its growths: read by the measure (TW-xx) to set the multipliers
+                    RecordHpGrowth(e, monstData.maxHP.baseValue / (double)hpStart, hpStart);
+                    monstData.maxHP.baseValue = ValueHelper.SafeMulInt(monstData.maxHP.baseValue, Configs.HpMultiplier(calKind, gameLvl, monstData.grade.value));
+                    // its own attack x the multiplier of its kind (BalanceTargetsOut: the hits it needs to bring the
+                    // standard cultivator down)
+                    var atkMul = Configs.AtkMultiplier(calKind, gameLvl, monstData.grade.value);
+                    RecordAtkMultiplier(e, atkMul);
+                    monstData.attack.baseValue = ValueHelper.SafeMulInt(monstData.attack.baseValue, atkMul);
+                }
+
+                // in the int range once shown (attack / defense show base x 100: difficulty 5, S&M Level 10, a long game)
+                ClampToIntRange(monstData);
+
                 //heal fullhp
                 //DebugHelper.WriteLine("14");
                 e.data.hp = e.data.maxHP.value;
             }
             //DebugHelper.Save();
+        }
+
+        /// <summary>The kind of HpCalibration of a monster: null for the summons, the pets, the sect guardians and the NPC monsters.</summary>
+        public static string CalibrationKind(UnitCtrlBase e, UnitDataMonst monstData)
+        {
+            if (e == null || monstData == null || e.IsSummoned() || e.IsPotmon() || e.IsSectGuardian()) return null;
+            if (SpiritlockEvent.VENERABLE_TORTOISES.Contains(monstData.unitAttrItem?.id ?? 0)) return HpCalibration.TORTOISE;
+            switch (monstData.monstType)
+            {
+                case MonstType.Common: return HpCalibration.COMMON;
+                case MonstType.Elite: return HpCalibration.ELITE;
+                case MonstType.BOSS: return HpCalibration.BOSS;
+                default: return null;
+            }
         }
 
         //BattleModifyEventに参照してください。

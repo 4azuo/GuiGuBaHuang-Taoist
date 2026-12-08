@@ -166,6 +166,8 @@ namespace MOD_nE7UL2.Helper
         /// </summary>
         public static double Plus(WorldUnitBase wunit, AdjTypeEnum adj, double baseValue = double.NaN)
         {
+            // a unit of the base stats (the balance measure): nothing on top
+            if (MOD_nE7UL2.Mod.UnitModifyEvent.IsBare(wunit)) return 0;
             var refine = CustomRefineEvent.GetCustomAdjValue(wunit, adj);
             var stat = NameOf(adj);
             var extra = Of(wunit, stat);

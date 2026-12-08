@@ -1,6 +1,7 @@
 using EBattleTypeData;
 using EGameTypeData;
 using MOD_nE7UL2.Const;
+using MOD_nE7UL2.Helper;
 using ModLib.Attributes;
 using ModLib.Enum;
 using ModLib.Helper;
@@ -22,6 +23,8 @@ namespace MOD_nE7UL2.Mod
     ///   first; opposite sex unless S&M "Same-sex dao companions" is on.
     /// - Children (yearly): a couple of opposite sexes (the player and the companion included) has a child with a chance
     ///   that falls with age and with grade (high cultivators rarely have children); at most MAX_CHILDREN each.
+    ///   A success: the mother is pregnant (destiny "Pregnant": lower stats) for 10 months, then one child is born, or
+    ///   twins (3 %). Other mods change the chance, the gestation and the twins by race (TaoistApi.RegisterBirthProvider).
     ///   The child is only a record until 16 years later (a cultivator starts at 16, the game has adult portraits only):
     ///   then a grade-1 NPC is created next to the parents, 16 years old, with the surname of the father / mother /
     ///   either (S&M), the talent and the alignment of the parents, linked as their child.
@@ -64,8 +67,28 @@ namespace MOD_nE7UL2.Mod
             public int YearsToAdult(int cur) => Math.Max(0, (BirthMonth + ADULT_YEARS * 12 - cur + 11) / 12);
         }
 
+        /// <summary>A mother carrying a child (6.6.0): born at Due (PregnancyRules; twins rolled at the conception).</summary>
+        public class Pregnancy
+        {
+            public string FatherId { get; set; }
+            public string MotherId { get; set; }
+            public string FatherName { get; set; }
+            public string MotherName { get; set; }
+            public int Conceived { get; set; }
+            public int Due { get; set; }
+            public bool Twins { get; set; }
+        }
+
+        /// <summary>The destiny of a pregnant mother (family_roleCreateFeature.json: attack -20 %, defense -15 %, max HP
+        /// -10 %, max MP -10 %), taken away at the birth.</summary>
+        public const int PREGNANT_LUCK_ID = 420308001;
+
         public List<Child> Children { get; set; } = new List<Child>();
+        public List<Pregnancy> Pregnancies { get; set; } = new List<Pregnancy>();
         public int Marriages { get; set; }
+        public int TwinBirths { get; set; }
+
+        public Pregnancy PregnancyOf(string motherId) => string.IsNullOrEmpty(motherId) ? null : Pregnancies.FirstOrDefault(x => x.MotherId == motherId);
 
         private static WorldUnitBase Player => g.world.playerUnit;
         private static SMGlobalConfigsEvent Cfg => SMLocalConfigsEvent.Instance?.Configs;
@@ -129,10 +152,15 @@ namespace MOD_nE7UL2.Mod
             if (Disabled)
                 return;
             // one dispatch may stand for several years (time skip): a round of marriages and births a year
-            for (var y = 0; y < Math.Max(1, ModLib.Mod.ModMaster.YearsPassed); y++)
+            // (the pregnancies of a year end before the next round: the month of each round is the one it stands for)
+            var years = Math.Max(1, ModLib.Mod.ModMaster.YearsPassed);
+            var cur = GameHelper.GetGameTotalMonth();
+            for (var y = 0; y < years; y++)
             {
+                var month = cur - (years - 1 - y) * 12;
+                DeliverDue(month);
                 try { Marry(); } catch (Exception ex) { DebugHelper.WriteLine($"FamilyEvent.Marry: {ex}"); }
-                try { Births(); } catch (Exception ex) { DebugHelper.WriteLine($"FamilyEvent.Births: {ex}"); }
+                try { Births(month); } catch (Exception ex) { DebugHelper.WriteLine($"FamilyEvent.Births: {ex}"); }
             }
         }
 
@@ -158,6 +186,7 @@ namespace MOD_nE7UL2.Mod
             foreach (var c in Children.Where(x => !x.Grown && x.Name == null))
                 NameChild(c);
             var cur = GameHelper.GetGameTotalMonth();
+            DeliverDue(cur);
             foreach (var c in Children.Where(x => !x.Grown && cur - x.BirthMonth >= ADULT_YEARS * 12).ToList())
             {
                 try { GrowUp(c); } catch (Exception ex) { DebugHelper.WriteLine($"FamilyEvent.GrowUp: {ex}"); c.UnitId = "-"; }
@@ -250,10 +279,20 @@ namespace MOD_nE7UL2.Mod
             TaoistLogEvent.LogIf(a.IsPlayer() || b.IsPlayer() || IsFamilyOfPlayer(a) || IsFamilyOfPlayer(b), "log_family_married", a.GetName(), b.GetName());
         }
 
-        public void Births()
+        /// <summary>The pregnancies due by the month: born.</summary>
+        public void DeliverDue(int month)
         {
-            var cur = GameHelper.GetGameTotalMonth();
-            if (Children.Count(x => !x.Grown) >= MAX_PENDING)
+            foreach (var p in Pregnancies.Where(x => x.Due <= month).ToList())
+            {
+                try { Deliver(p); } catch (Exception ex) { DebugHelper.WriteLine($"FamilyEvent.Deliver: {ex}"); Pregnancies.Remove(p); }
+            }
+        }
+
+        /// <summary>A round of births (yearly): the couples roll; a success makes the mother pregnant (Conceive).</summary>
+        public void Births(int cur = -1)
+        {
+            if (cur < 0) cur = GameHelper.GetGameTotalMonth();
+            if (Children.Count(x => !x.Grown) + Pregnancies.Count >= MAX_PENDING)
                 return;
             var done = new HashSet<string>();
             var count = 0;
@@ -266,28 +305,102 @@ namespace MOD_nE7UL2.Mod
                 done.Add(u.GetUnitId()); done.Add(s.GetUnitId());
                 var father = IsMan(u) ? u : s;
                 var mother = IsMan(u) ? s : u;
+                // a mother already carrying a child: no new roll
+                if (PregnancyOf(mother.GetUnitId()) != null)
+                    continue;
                 var lived = Math.Max(AgeYears(u) / (float)Math.Max(1, LifeYears(u)), AgeYears(s) / (float)Math.Max(1, LifeYears(s)));
                 var born = Children.Count(x => x.FatherId == father.GetUnitId() && x.MotherId == mother.GetUnitId());
-                if (!CommonTool.Random(0f, 100f).IsBetween(0f, BirthChance(lived, (u.GetGradeLvl() + s.GetGradeLvl()) / 2f, born)))
+                var rules = PregnancyRules.Of(father.GetUnitId(), mother.GetUnitId());
+                if (!CommonTool.Random(0f, 100f).IsBetween(0f, BirthChance(lived, (u.GetGradeLvl() + s.GetGradeLvl()) / 2f, born) * rules.ChanceMultiplier))
                     continue;
-                Birth(father, mother, cur);
+                Conceive(father, mother, cur, rules);
                 count++;
             }
         }
 
-        /// <summary>A child is born (a record; the NPC comes 16 years later).</summary>
+        private static bool Quiet => (TimeSkipEvent.Instance?.IsProcessing ?? false) || GameHelper.IsInBattlle();
+
+        /// <summary>The mother conceives: pregnant (the destiny) until the due month; twins rolled now.</summary>
+        public Pregnancy Conceive(WorldUnitBase father, WorldUnitBase mother, int month, PregnancyRules.Birth? birth = null)
+        {
+            var old = PregnancyOf(mother.GetUnitId());
+            if (old != null) return old;
+            var b = birth ?? PregnancyRules.Of(father.GetUnitId(), mother.GetUnitId());
+            var p = new Pregnancy
+            {
+                FatherId = father.GetUnitId(), MotherId = mother.GetUnitId(), FatherName = father.GetName(), MotherName = mother.GetName(),
+                Conceived = month, Due = PregnancyRules.Due(month, b), Twins = PregnancyRules.Twins(b, CommonTool.Random(0f, 100f)),
+            };
+            Pregnancies.Add(p);
+            SetPregnant(mother, true);
+            var mine = father.IsPlayer() || mother.IsPlayer();
+            TaoistLogEvent.LogIf(mine || IsFamilyOfPlayer(father) || IsFamilyOfPlayer(mother), "log_family_pregnant", mother.GetName(), father.GetName());
+            if (mine && !Quiet)
+                DramaHelper.OpenDrama2(mother.IsPlayer()
+                        ? string.Format(GameTool.LS("family_pregnant_self"), father.GetName(), Math.Max(1, p.Due - GameHelper.GetGameTotalMonth()))
+                        : string.Format(GameTool.LS("family_pregnant_news"), mother.GetName(), Math.Max(1, p.Due - GameHelper.GetGameTotalMonth())),
+                    new List<string> { GameTool.LS("family_birth_o1") }, null, "shimengzhai_denglong");
+            return p;
+        }
+
+        /// <summary>The destiny "Pregnant" given / taken away.</summary>
+        public static void SetPregnant(WorldUnitBase mother, bool on)
+        {
+            if (mother == null) return;
+            try
+            {
+                if (on && mother.GetLuck(PREGNANT_LUCK_ID) == null) mother.AddLuck(PREGNANT_LUCK_ID);
+                else if (!on && mother.GetLuck(PREGNANT_LUCK_ID) != null) mother.DelLuck(PREGNANT_LUCK_ID);
+            }
+            catch (Exception ex) { DebugHelper.WriteLine($"FamilyEvent.SetPregnant: {ex.Message}"); }
+        }
+
+        /// <summary>The due month: the child (or the twins) born, the destiny taken away; a mother dead: nothing born.</summary>
+        public List<Child> Deliver(Pregnancy p)
+        {
+            Pregnancies.Remove(p);
+            var mother = Unit(p.MotherId);
+            var father = Unit(p.FatherId);
+            SetPregnant(mother, false);
+            var rs = new List<Child>();
+            if (!Alive(mother))
+                return rs;
+            for (var i = 0; i < (p.Twins ? 2 : 1); i++)
+                rs.Add(Record(p.FatherId, p.FatherName, p.MotherId, p.MotherName, p.Due));
+            if (p.Twins) TwinBirths++;
+            var mine = (father?.IsPlayer() ?? false) || mother.IsPlayer();
+            TaoistLogEvent.LogIf(mine || IsFamilyOfPlayer(father) || IsFamilyOfPlayer(mother), p.Twins ? "log_family_twins" : "log_family_birth", p.FatherName, p.MotherName);
+            if (mine) BirthDrama(mother.IsPlayer(), mother.IsPlayer() ? p.FatherName : p.MotherName, rs);
+            return rs;
+        }
+
+        /// <summary>A child is born at once (no pregnancy: the tests, the old saves); a record, the NPC comes 16 years later.</summary>
         public Child Birth(WorldUnitBase father, WorldUnitBase mother, int month)
         {
-            var c = new Child { FatherId = father.GetUnitId(), MotherId = mother.GetUnitId(), FatherName = father.GetName(), MotherName = mother.GetName(), BirthMonth = month };
-            NameChild(c);
-            Children.Add(c);
+            var c = Record(father.GetUnitId(), father.GetName(), mother.GetUnitId(), mother.GetName(), month);
             var mine = father.IsPlayer() || mother.IsPlayer();
             TaoistLogEvent.LogIf(mine || IsFamilyOfPlayer(father) || IsFamilyOfPlayer(mother), "log_family_birth", father.GetName(), mother.GetName());
-            if (mine && !(TimeSkipEvent.Instance?.IsProcessing ?? false) && !GameHelper.IsInBattlle())
-                DramaHelper.OpenDrama2(string.Format(GameTool.LS("family_birth"), (father.IsPlayer() ? mother : father).GetName(), ADULT_YEARS)
-                    + "\n" + string.Format(GameTool.LS("family_child_named"), ChildName(c)),
-                    new List<string> { GameTool.LS("family_birth_o1") }, null, "shimengzhai_denglong");
+            if (mine) BirthDrama(mother.IsPlayer(), (father.IsPlayer() ? mother : father).GetName(), new List<Child> { c });
             return c;
+        }
+
+        private Child Record(string fatherId, string fatherName, string motherId, string motherName, int month)
+        {
+            var c = new Child { FatherId = fatherId, MotherId = motherId, FatherName = fatherName, MotherName = motherName, BirthMonth = month };
+            NameChild(c);
+            Children.Add(c);
+            return c;
+        }
+
+        /// <summary>The birth told to the player: "X has given birth to your child" or "You have given birth to X's child",
+        /// the names of the children.</summary>
+        private static void BirthDrama(bool playerMother, string other, List<Child> born)
+        {
+            if (Quiet || born.Count == 0) return;
+            var key = (playerMother ? "family_birth_self" : "family_birth") + (born.Count > 1 ? "_twins" : string.Empty);
+            DramaHelper.OpenDrama2(string.Format(GameTool.LS(key), other, ADULT_YEARS)
+                + "\n" + string.Join("\n", born.Select(c => string.Format(GameTool.LS("family_child_named"), ChildName(c)))),
+                new List<string> { GameTool.LS("family_birth_o1") }, null, "shimengzhai_denglong");
         }
 
         /// <summary>The child turns 16: a grade-1 NPC next to the parents, linked to them.</summary>
@@ -319,6 +432,10 @@ namespace MOD_nE7UL2.Mod
                 try { u.SetUnitRandomPos(near.GetUnitPos(), 3); } catch { }
             }
             LinkParents(u, father, mother, c);
+            // other mods (TaoistApi.RegisterChildCallback: Myriad Races gives the race of a parent)
+            PregnancyRules.ChildGrown(u.GetUnitId(), c.FatherId, c.MotherId, (src, ex) => DebugHelper.WriteLine($"FamilyEvent: child callback {src}: {ex.Message}"));
+            // a child of a clan: the arts of its last row as its default techniques (ClanArtsEvent)
+            try { ClanArtsEvent.OnGrown(u); } catch (Exception ex) { DebugHelper.WriteLine($"ClanArtsEvent.OnGrown: {ex.Message}"); }
             var mine = (father?.IsPlayer() ?? false) || (mother?.IsPlayer() ?? false);
             if (mine) ChangeIntim(Rel(u), Player.GetUnitId(), 200f);
             TaoistLogEvent.LogIf(mine || IsFamilyOfPlayer(u), "log_family_grown", u.GetName(), c.FatherName, c.MotherName);
@@ -632,6 +749,18 @@ namespace MOD_nE7UL2.Mod
                 if (c.UnitId == hid) c.UnitId = pid;
             }
             ChildrenChanged();
+            // the pregnancies: the old player's end with it (a mother gone: nothing born); the heir's follow the player
+            foreach (var p in Pregnancies)
+            {
+                if (p.FatherId == pid) p.FatherId = ancestor;
+                if (p.MotherId == pid) p.MotherId = ancestor;
+            }
+            foreach (var p in Pregnancies)
+            {
+                if (p.FatherId == hid) p.FatherId = pid;
+                if (p.MotherId == hid) p.MotherId = pid;
+            }
+            SetPregnant(Player, PregnancyOf(pid) != null);
 
             // 7. S&M score: with easy settings (P < 0) the descendant keeps only a share of the spirit stones
             var share = SMScoreEvent.InheritShare(SMScoreEvent.P);

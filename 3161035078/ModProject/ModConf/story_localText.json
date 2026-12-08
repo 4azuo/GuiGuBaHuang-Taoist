@@ -3250,10 +3250,10 @@
   {
     "id": -1000007406,
     "key": "story_H0_1",
-    "en": "A leaking roof, three tables, and a loan shark at the door.\n{K}: \"Eat first, cultivator. Worrying comes after. ...Unless you want to help me worry less? (the loan: {0:#,##0} [icon:zm_lingshi])\"",
-    "ch": "漏雨的屋顶，三张桌子，门口站着一个放债的。\n{K}：“先吃饭，修士。发愁的事待会儿再说。……除非你肯帮我少愁一点？（借款：{0:#,##0} [icon:zm_lingshi]）”",
-    "tc": "漏雨的屋頂，三張桌子，門口站著一個放債的。\n{K}：“先吃飯，修士。發愁的事待會兒再說。……除非你肯幫我少愁一點？（借款：{0:#,##0} [icon:zm_lingshi]）”",
-    "kr": "새는 지붕, 탁자 셋, 그리고 문 앞의 고리대금업자.\n{K}: \"먼저 드세요, 수사님. 걱정은 나중에. ...제 걱정을 덜어 주실 거면 몰라도요? (빚: [icon:zm_lingshi] {0:#,##0})\""
+    "en": "Rain drums through the roof of a half-built inn. A young widow is catching it in cooking pots.\n{K}: \"We're not open. ...Oh, sit anyway, you're dripping on my floor.\"\nA fat man with two thugs kicks the door open. \"Payment's due, Mei Niang.\" (her debt: {0:#,##0} [icon:zm_lingshi])",
+    "ch": "雨水敲打着一间未完工客栈的屋顶。一位年轻寡妇正用锅碗接着漏下的雨。\n{K}：“还没开张呢。……哎，坐吧坐吧，你都把我地板滴湿了。”\n一个胖子带着两个打手踹开了门。“该还钱了，梅娘。”（她的债：{0:#,##0} [icon:zm_lingshi]）",
+    "tc": "雨水敲打著一間未完工客棧的屋頂。一位年輕寡婦正用鍋碗接著漏下的雨。\n{K}：「還沒開張呢。……哎，坐吧坐吧，你都把我地板滴濕了。」\n一個胖子帶著兩個打手踹開了門。「該還錢了，梅娘。」（她的債：{0:#,##0} [icon:zm_lingshi]）",
+    "kr": "반쯤 지은 객잔 지붕을 빗물이 두드린다. 젊은 과부가 냄비로 새는 비를 받고 있다.\n{K}: \"아직 장사 안 해요. ...아, 그냥 앉아요. 바닥에 물 떨어지잖아요.\"\n뚱뚱한 사내가 깡패 둘을 데리고 문을 걷어찬다. \"돈 갚을 날이야, 메이냥.\" (그녀의 빚: {0:#,##0} [icon:zm_lingshi])"
   },
   {
     "id": -1000007407,
@@ -3282,26 +3282,26 @@
   {
     "id": -1000007410,
     "key": "story_H0_2",
-    "en": "{K}: \"You're a strange one. Come back whenever you like - there'll always be a bowl for you here.\"",
-    "ch": "{K}：“你这人真怪。想来就来——这里永远有你一碗饭。”",
-    "tc": "{K}：“你這人真怪。想來就來——這裡永遠有你一碗飯。”",
-    "kr": "{K}: \"참 이상한 분이네요. 언제든 오세요. 여긴 늘 당신 몫의 한 그릇이 있을 테니.\""
+    "en": "{K}: \"I'll call it the Roadside Inn. Grand name, small inn. Your bowl is free - forever. Don't argue.\"",
+    "ch": "{K}：“就叫它路边客栈吧。名字大，店小。你那碗饭永远免费。别争。”",
+    "tc": "{K}：「就叫它路邊客棧吧。名字大，店小。你那碗飯永遠免費。別爭。」",
+    "kr": "{K}: \"길가 객잔이라고 부를래요. 이름은 거창하고 객잔은 작고. 당신 몫의 한 그릇은 평생 공짜예요. 토 달지 마요.\""
   },
   {
     "id": -1000007411,
     "key": "story_H0_small",
-    "en": "You leave. A year later the inn opens anyway - smaller, but warm.\n{K}: \"Oh, the one who ate and ran! Sit. This time you pay.\"",
-    "ch": "你走了。一年后客栈还是开了——小了些，却很暖。\n{K}：“哟，那个吃完就跑的！坐。这回你得付钱。”",
-    "tc": "你走了。一年後客棧還是開了——小了些，卻很暖。\n{K}：“喲，那個吃完就跑的！坐。這回你得付錢。”",
-    "kr": "그대는 떠난다. 일 년 뒤 객잔은 그래도 문을 연다. 작지만 따뜻하게.\n{K}: \"어머, 먹고 도망간 분이네! 앉으세요. 이번엔 내셔야 해요.\""
+    "en": "You leave. A year later the inn opens anyway - smaller, and there is no free bowl for you.\n{K}: \"Oh, the one who ate and ran. Sit. This time you pay.\"",
+    "ch": "你离开了。一年后客栈还是开张了——小了些，也没有你的免费饭碗。\n{K}：“哟，吃完就跑的那位。坐吧，这回你得付钱。”",
+    "tc": "你離開了。一年後客棧還是開張了——小了些，也沒有你的免費飯碗。\n{K}：「喲，吃完就跑的那位。坐吧，這回你得付錢。」",
+    "kr": "당신은 떠난다. 일 년 뒤 객잔은 결국 문을 연다 - 더 작고, 당신의 공짜 한 그릇도 없다.\n{K}: \"어머, 먹고 튄 사람이네. 앉아요. 이번엔 돈 내요.\""
   },
   {
     "id": -1000007412,
     "key": "story_H1_1",
-    "en": "The inn is full of lanterns. {K} marries {R}, a caravan guard with kind eyes.\n{K}: \"You came! Here - drink, drink. (a gift: {0:#,##0} [icon:zm_lingshi])\"",
-    "ch": "客栈挂满了灯笼。{K}嫁给了{R}，一个眼神温和的商队护卫。\n{K}：“你来了！来——喝，喝。（贺礼：{0:#,##0} [icon:zm_lingshi]）”",
-    "tc": "客棧掛滿了燈籠。{K}嫁給了{R}，一個眼神溫和的商隊護衛。\n{K}：“你來了！來——喝，喝。（賀禮：{0:#,##0} [icon:zm_lingshi]）”",
-    "kr": "객잔에 등롱이 가득하다. {K}가 눈매가 선한 상단 호위 {R}에게 시집간다.\n{K}: \"오셨군요! 자, 드세요, 드세요. (축의금: [icon:zm_lingshi] {0:#,##0})\""
+    "en": "A red paper on the inn door: \"Closed for a wedding - friends welcome.\"\n{K}: \"He guards caravans. Smells of horses. Laughs too loud. I like him.\" (a gift: {0:#,##0} [icon:zm_lingshi])",
+    "ch": "客栈门上贴着红纸：“喜事歇业——朋友欢迎。”\n{K}：“他是押镖的。一身马味儿，笑声太大。我喜欢他。”（贺礼：{0:#,##0} [icon:zm_lingshi]）",
+    "tc": "客棧門上貼著紅紙：「喜事歇業——朋友歡迎。」\n{K}：「他是押鏢的。一身馬味兒，笑聲太大。我喜歡他。」（賀禮：{0:#,##0} [icon:zm_lingshi]）",
+    "kr": "객잔 문에 붉은 종이가 붙어 있다: \"혼례로 휴업 - 친구는 환영.\"\n{K}: \"상단 호위예요. 말 냄새 나고, 너무 크게 웃어요. 마음에 들어요.\" (축의금: {0:#,##0} [icon:zm_lingshi])"
   },
   {
     "id": -1000007413,
@@ -3322,10 +3322,10 @@
   {
     "id": -1000007415,
     "key": "story_H2_1",
-    "en": "Smoke over {T}. The inn of {K} is burning; the bandits laugh on the road. (rebuilding: {0:#,##0} [icon:zm_lingshi])",
-    "ch": "{T}上空浓烟滚滚。{K}的客栈在燃烧；山贼在路上狂笑。（重建：{0:#,##0} [icon:zm_lingshi]）",
-    "tc": "{T}上空濃煙滾滾。{K}的客棧在燃燒；山賊在路上狂笑。（重建：{0:#,##0} [icon:zm_lingshi]）",
-    "kr": "{T} 위로 연기가 솟는다. {K}의 객잔이 불타고, 산적들은 길에서 웃는다. (재건: [icon:zm_lingshi] {0:#,##0})"
+    "en": "The inn is a black shell. {K} sits on the steps with a sleeping boy in her arms.\n{K}: \"Bandits. They wanted the strongbox. My husband... he was in the way.\" (rebuilding: {0:#,##0} [icon:zm_lingshi])",
+    "ch": "客栈只剩焦黑的空壳。{K}坐在台阶上，怀里抱着熟睡的男孩。\n{K}：“是山贼。他们要钱箱。我丈夫……挡了他们的路。”（重建：{0:#,##0} [icon:zm_lingshi]）",
+    "tc": "客棧只剩焦黑的空殼。{K}坐在台階上，懷裡抱著熟睡的男孩。\n{K}：「是山賊。他們要錢箱。我丈夫……擋了他們的路。」（重建：{0:#,##0} [icon:zm_lingshi]）",
+    "kr": "객잔은 검게 탄 껍데기만 남았다. {K}가 잠든 사내아이를 안고 계단에 앉아 있다.\n{K}: \"산적이에요. 금고를 노렸죠. 남편은... 길을 막고 있었어요.\" (재건: {0:#,##0} [icon:zm_lingshi])"
   },
   {
     "id": -1000007416,
@@ -3354,26 +3354,26 @@
   {
     "id": -1000007419,
     "key": "story_H2_saved",
-    "en": "New beams, the same old sign.\n{K}: \"You stubborn thing. This inn is half yours now, you know.\"",
-    "ch": "新的梁木，还是那块旧招牌。\n{K}：“你这倔脾气。这客栈现在有一半是你的了，你知道吗。”",
-    "tc": "新的樑木，還是那塊舊招牌。\n{K}：“你這倔脾氣。這客棧現在有一半是你的了，你知道嗎。”",
-    "kr": "새 들보, 그대로의 옛 간판.\n{K}: \"고집쟁이. 이 객잔 절반은 이제 당신 거예요, 알죠?\""
+    "en": "A new roof, a new sign. The boy runs between the tables.\n{K}: \"Say hello to your uncle, little one.\"",
+    "ch": "新的屋顶，新的招牌。男孩在桌子之间跑来跑去。\n{K}：“小家伙，快叫叔叔。”",
+    "tc": "新的屋頂，新的招牌。男孩在桌子之間跑來跑去。\n{K}：「小傢伙，快叫叔叔。」",
+    "kr": "새 지붕, 새 간판. 사내아이가 탁자 사이를 뛰어다닌다.\n{K}: \"꼬마야, 삼촌께 인사하렴.\""
   },
   {
     "id": -1000007420,
     "key": "story_H2_ashes",
-    "en": "Only ashes and a blackened sign.\n{K}: \"It's only wood. ...It was only wood.\"",
-    "ch": "只剩灰烬和一块熏黑的招牌。\n{K}：“不过是些木头。……不过是些木头而已。”",
-    "tc": "只剩灰燼和一塊燻黑的招牌。\n{K}：“不過是些木頭。……不過是些木頭而已。”",
-    "kr": "재와 그을린 간판만 남았다.\n{K}: \"그냥 나무예요. ...그냥 나무였을 뿐이에요.\""
+    "en": "Only ashes and a blackened sign. She moves away; one letter a decade will find you.\n{K}: \"It's only wood. ...It was only wood.\"",
+    "ch": "只剩灰烬和一块熏黑的招牌。她搬走了；每十年会有一封信找到你。\n{K}：“只是木头而已。……只是木头。”",
+    "tc": "只剩灰燼和一塊燻黑的招牌。她搬走了；每十年會有一封信找到你。\n{K}：「只是木頭而已。……只是木頭。」",
+    "kr": "재와 그을린 간판뿐이다. 그녀는 떠나고, 십 년에 한 통씩 편지가 당신을 찾아온다.\n{K}: \"그냥 나무일 뿐이에요. ...그냥 나무였어요.\""
   },
   {
     "id": -1000007421,
     "key": "story_H3_1",
-    "en": "A tall boy with his mother's eyes blocks your way.\n{K2}: \"Mother says you're a cultivator. Teach me. I don't want to pour wine my whole life.\"",
-    "ch": "一个长着母亲眼睛的高个少年拦住了你。\n{K2}：“娘说你是修士。教我吧。我不想一辈子都在倒酒。”",
-    "tc": "一個長著母親眼睛的高個少年攔住了你。\n{K2}：“娘說你是修士。教我吧。我不想一輩子都在倒酒。”",
-    "kr": "어머니의 눈을 닮은 키 큰 소년이 길을 막는다.\n{K2}: \"어머니가 수사님이래요. 가르쳐 주세요. 평생 술만 따르고 싶진 않아요.\""
+    "en": "{K2}, now sixteen, blocks your way at the door.\n{K2}: \"Teach me. I've read every cultivation book in this town. Twice.\"",
+    "ch": "已经十六岁的{K2}在门口拦住了你。\n{K2}：“教我吧。这镇上的修炼书我都读过了。两遍。”",
+    "tc": "已經十六歲的{K2}在門口攔住了你。\n{K2}：「教我吧。這鎮上的修煉書我都讀過了。兩遍。」",
+    "kr": "이제 열여섯이 된 {K2}가 문 앞에서 당신을 막아선다.\n{K2}: \"가르쳐 주세요. 이 마을 수련서는 다 읽었어요. 두 번씩.\""
   },
   {
     "id": -1000007422,
@@ -3402,10 +3402,10 @@
   {
     "id": -1000007425,
     "key": "story_H4_1",
-    "en": "{K} is white-haired now, wrapped in a blanket by the stove.\n{K}: \"Promise me you'll keep coming. Someone has to eat the burnt rice.\"",
-    "ch": "{K}已经满头白发，裹着毯子坐在灶边。\n{K}：“答应我，你还会常来。总得有人吃锅巴。”",
-    "tc": "{K}已經滿頭白髮，裹著毯子坐在灶邊。\n{K}：“答應我，你還會常來。總得有人吃鍋巴。”",
-    "kr": "{K}는 이제 백발이 되어 담요를 두르고 화로 곁에 앉아 있다.\n{K}: \"계속 와 주겠다고 약속해요. 누룽지는 누가 먹어야 하잖아요.\""
+    "en": "Her hands shake when she pours now. She still refuses help.\n{K}: \"Sixty years and you still look twenty. Rude.\"",
+    "ch": "如今她倒酒时手会抖，但仍然不要人帮。\n{K}：“六十年了，你还是二十岁的样子。真没礼貌。”",
+    "tc": "如今她倒酒時手會抖，但仍然不要人幫。\n{K}：「六十年了，你還是二十歲的樣子。真沒禮貌。」",
+    "kr": "이제 술을 따를 때 그녀의 손이 떨린다. 그래도 도움은 마다한다.\n{K}: \"육십 년이 지났는데 아직 스무 살처럼 보이다니. 무례하네.\""
   },
   {
     "id": -1000007426,
@@ -3419,9 +3419,9 @@
     "id": -1000007427,
     "key": "story_H4_2",
     "en": "The last meal. She cooks everything you ever ordered, all at once.\n{K}: \"Keep coming. Even when I'm not here. Especially then.\"",
-    "ch": "她微笑着睡去，再没醒来。客栈歇业一天；第二天早上，灶火又点了起来。",
-    "tc": "她微笑著睡去，再沒醒來。客棧歇業一天；第二天早上，灶火又點了起來。",
-    "kr": "그녀는 미소 지으며 잠들고 다시 깨어나지 않는다. 객잔은 하루 문을 닫고, 이튿날 아침 화로에 다시 불이 지펴진다."
+    "ch": "最后一顿饭。她把你点过的每道菜一次全做了出来。\n{K}：“要常来。就算我不在了也要来。尤其是那时候。”",
+    "tc": "最後一頓飯。她把你點過的每道菜一次全做了出來。\n{K}：「要常來。就算我不在了也要來。尤其是那時候。」",
+    "kr": "마지막 식사. 그녀는 당신이 시켰던 모든 음식을 한꺼번에 만든다.\n{K}: \"계속 와요. 내가 없을 때도. 특히 그때는.\""
   },
   {
     "id": -1000007428,
@@ -3434,10 +3434,10 @@
   {
     "id": -1000007429,
     "key": "story_H5_1",
-    "en": "A hundred years since the leaking roof. The inn is full: {0} - the people of your life, or their stories, gathered at one long table.",
-    "ch": "离那个漏雨的屋顶已经一百年了。客栈坐满了人：{0}——你一生中的人，或他们的故事，围坐在一张长桌旁。",
-    "tc": "離那個漏雨的屋頂已經一百年了。客棧坐滿了人：{0}——你一生中的人，或他們的故事，圍坐在一張長桌旁。",
-    "kr": "새던 지붕으로부터 백 년. 객잔이 가득하다: {0} - 그대 삶의 사람들, 혹은 그들의 이야기가 긴 식탁 하나에 모였다."
+    "en": "The feast. Everyone still alive from your long life sits at the long table: {0}.",
+    "ch": "盛宴。你漫长一生中仍在世的人都坐在长桌旁：{0}。",
+    "tc": "盛宴。你漫長一生中仍在世的人都坐在長桌旁：{0}。",
+    "kr": "잔치. 당신의 긴 생애에서 아직 살아 있는 이들이 긴 식탁에 앉아 있다: {0}."
   },
   {
     "id": -1000007430,
@@ -3562,10 +3562,10 @@
   {
     "id": -1000007445,
     "key": "story_I0_1",
-    "en": "A dead cultivator by the road, half a map clenched in his fist. An old man steps out of the trees with the other half.\n{Q}: \"Ah. Then fate wants two of us. Partners - or shall we see whose half is worth more?\"",
-    "ch": "路边一具修士的尸体，拳中攥着半张地图。一个老人从林中走出，拿着另一半。\n{Q}：“啊。那么天意要我们两人同行。做个伙伴——还是比比谁的那一半更值钱？”",
-    "tc": "路邊一具修士的屍體，拳中攥著半張地圖。一個老人從林中走出，拿著另一半。\n{Q}：“啊。那麼天意要我們兩人同行。做個夥伴——還是比比誰的那一半更值錢？”",
-    "kr": "길가에 죽은 수사, 주먹에 지도 반쪽을 쥐고 있다. 한 노인이 나무 사이에서 나머지 반쪽을 들고 나온다.\n{Q}: \"아. 하늘이 우리 둘을 원하나 보군. 동업자로 할까, 아니면 누구 반쪽이 더 값진지 겨뤄 볼까?\""
+    "en": "A dead cultivator under a pine, a torn half-map in his fist.",
+    "ch": "松树下躺着一具修士的尸体，手里攥着半张撕破的地图。",
+    "tc": "松樹下躺著一具修士的屍體，手裡攥著半張撕破的地圖。",
+    "kr": "소나무 아래 수사의 시신이 찢어진 지도 반쪽을 움켜쥐고 있다."
   },
   {
     "id": -1000007446,
@@ -3586,10 +3586,10 @@
   {
     "id": -1000007448,
     "key": "story_I1_1",
-    "en": "{Q}: \"The tomb eats the careless. Bring two companions you trust - or trust only me.\"",
-    "ch": "{Q}：“古墓专吞粗心之人。带上两个你信得过的同伴——或者只信我。”",
-    "tc": "{Q}：“古墓專吞粗心之人。帶上兩個你信得過的同伴——或者只信我。”",
-    "kr": "{Q}: \"고분은 부주의한 자를 삼키지. 믿을 만한 동료 둘을 데려오게. 아니면 나만 믿든지.\""
+    "en": "{Q}: \"The outer halls need four. Bring two you trust - or two you can afford to lose.\" (hiring two in town: {0:#,##0} [icon:zm_lingshi])",
+    "ch": "{Q}：“外殿需要四个人。带两个你信得过的——或者两个你损失得起的。”（在镇上雇两人：{0:#,##0} [icon:zm_lingshi]）",
+    "tc": "{Q}：「外殿需要四個人。帶兩個你信得過的——或者兩個你損失得起的。」（在鎮上僱兩人：{0:#,##0} [icon:zm_lingshi]）",
+    "kr": "{Q}: \"외전에는 넷이 필요하네. 믿을 만한 둘을 데려오게 - 아니면 잃어도 괜찮은 둘을.\" (마을에서 둘 고용: {0:#,##0} [icon:zm_lingshi])"
   },
   {
     "id": -1000007449,
@@ -3602,10 +3602,10 @@
   {
     "id": -1000007450,
     "key": "story_I1_1_o2",
-    "en": "Go with {Q} alone",
-    "ch": "只与{Q}同行",
-    "tc": "只與{Q}同行",
-    "kr": "{Q}와 단둘이 간다"
+    "en": "Go with Gu alone",
+    "ch": "只和顾老同行",
+    "tc": "只和顧老同行",
+    "kr": "구 노인과 둘이서만 간다"
   },
   {
     "id": -1000007451,
@@ -3667,9 +3667,9 @@
     "id": -1000007458,
     "key": "story_I2_3",
     "en": "The poisoned treasure. A pile of spirit stones glitters in a side room. ({0:#,##0} [icon:zm_lingshi])",
-    "ch": "黑暗中，一座兵器架闪闪发光——很美，却隐约带着毒气。",
-    "tc": "黑暗中，一座兵器架閃閃發光——很美，卻隱約帶著毒氣。",
-    "kr": "어둠 속에서 무기 걸이가 반짝인다. 아름답지만 희미하게 독 냄새가 난다."
+    "ch": "淬毒的宝藏。侧室里一堆灵石闪闪发光。（{0:#,##0} [icon:zm_lingshi]）",
+    "tc": "淬毒的寶藏。側室裡一堆靈石閃閃發光。（{0:#,##0} [icon:zm_lingshi]）",
+    "kr": "독이 깃든 보물. 곁방에서 영석 더미가 반짝인다. ({0:#,##0} [icon:zm_lingshi])"
   },
   {
     "id": -1000007459,
@@ -3690,18 +3690,18 @@
   {
     "id": -1000007461,
     "key": "story_I3_1",
-    "en": "The inner gate opens. {Q} smiles and steps back - his men come out of the shadows.\n{Q}: \"A map needs two halves. A treasure needs only one owner.\"",
-    "ch": "内门开了。{Q}微笑着退后一步——他的手下从阴影中走出。\n{Q}：“地图要两半。宝物只要一个主人。”",
-    "tc": "內門開了。{Q}微笑著退後一步——他的手下從陰影中走出。\n{Q}：“地圖要兩半。寶物只要一個主人。”",
-    "kr": "내문이 열린다. {Q}가 웃으며 물러서자 부하들이 그림자에서 나온다.\n{Q}: \"지도는 두 쪽이 필요하지. 보물은 주인 하나면 족하고.\""
+    "en": "At the inner gate, {Q} smiles for the first time.\n{Q}: \"The seal needs a sacrifice. One of you. I did say 'afford to lose'.\"",
+    "ch": "在内门前，{Q}第一次露出了笑容。\n{Q}：“封印需要一个祭品。你们中的一个。我说过‘损失得起’的。”",
+    "tc": "在內門前，{Q}第一次露出了笑容。\n{Q}：「封印需要一個祭品。你們中的一個。我說過『損失得起』的。」",
+    "kr": "안쪽 문 앞에서 {Q}가 처음으로 미소 짓는다.\n{Q}: \"봉인에는 제물이 필요하네. 자네들 중 하나. 내가 '잃어도 괜찮은'이라 했지.\""
   },
   {
     "id": -1000007462,
     "key": "story_I3_team",
-    "en": "The inner gate opens. {Q} smiles - but your companions already have their hands on their hilts.\n{Q}: \"...Clever. Then let us settle it the old way.\"",
-    "ch": "内门开了。{Q}微笑着——但你的同伴们早已按住了剑柄。\n{Q}：“……聪明。那就按老规矩了断吧。”",
-    "tc": "內門開了。{Q}微笑著——但你的同伴們早已按住了劍柄。\n{Q}：“……聰明。那就按老規矩了斷吧。”",
-    "kr": "내문이 열린다. {Q}가 웃지만 동료들은 이미 칼자루에 손을 얹고 있다.\n{Q}: \"...영리하군. 그럼 옛날 방식으로 결판내지.\""
+    "en": "At the inner gate, {Q} smiles for the first time - but you were watching for it, and your companions' hands are already on their hilts.\n{Q}: \"The seal needs a sacrifice. ...Clever. Then let us settle it the old way.\"",
+    "ch": "在内门前，{Q}第一次露出了笑容——但你早有防备，同伴的手已按在剑柄上。\n{Q}：“封印需要一个祭品。……聪明。那就按老规矩解决吧。”",
+    "tc": "在內門前，{Q}第一次露出了笑容——但你早有防備，同伴的手已按在劍柄上。\n{Q}：「封印需要一個祭品。……聰明。那就按老規矩解決吧。」",
+    "kr": "안쪽 문 앞에서 {Q}가 처음으로 미소 짓는다 - 하지만 당신은 이미 대비했고, 동료들의 손은 칼자루에 가 있다.\n{Q}: \"봉인에는 제물이 필요하네. ...영리하군. 그럼 옛 방식대로 결판을 내세.\""
   },
   {
     "id": -1000007463,
@@ -3746,10 +3746,10 @@
   {
     "id": -1000007468,
     "key": "story_endI_Heir",
-    "en": "The legacy pours into your meridians like a river of fire. Somewhere, the sect of {Q} curses your name.",
-    "ch": "传承如一条火河涌入你的经脉。远方，{Q}的宗门在诅咒你的名字。",
-    "tc": "傳承如一條火河湧入你的經脈。遠方，{Q}的宗門在詛咒你的名字。",
-    "kr": "유산이 불의 강처럼 경맥으로 쏟아진다. 어딘가에서 {Q}의 종문이 그대의 이름을 저주한다."
+    "en": "The legacy pours into your meridians like a river of fire. The voice, fading, \"Use it better than I did.\" Somewhere, the sect of {Q} curses your name.",
+    "ch": "传承如火之河涌入你的经脉。那声音渐渐消散，“用得比我好些。”远处，{Q}的宗门在咒骂你的名字。",
+    "tc": "傳承如火之河湧入你的經脈。那聲音漸漸消散，「用得比我好些。」遠處，{Q}的宗門在咒罵你的名字。",
+    "kr": "유산이 불의 강처럼 경맥으로 쏟아진다. 사라져 가는 목소리, \"나보다 잘 쓰게.\" 어딘가에서 {Q}의 종문이 당신의 이름을 저주한다."
   },
   {
     "id": -1000007469,
@@ -3882,10 +3882,10 @@
   {
     "id": -1000007485,
     "key": "story_J0_1",
-    "en": "An execution ground. A thin boy kneels in chains, a black mark burning on his neck. Sect elders raise their swords. (his price: {0:#,##0} [icon:zm_lingshi])",
-    "ch": "刑场上，一个瘦弱的少年戴着锁链跪着，脖子上一道黑印在燃烧。宗门长老举起了剑。（赎价：{0:#,##0} [icon:zm_lingshi]）",
-    "tc": "刑場上，一個瘦弱的少年戴著鎖鏈跪著，脖子上一道黑印在燃燒。宗門長老舉起了劍。（贖價：{0:#,##0} [icon:zm_lingshi]）",
-    "kr": "처형장. 쇠사슬에 묶인 마른 소년이 꿇어앉아 있고, 목에 검은 인이 타오른다. 종문 장로들이 검을 든다. (몸값: [icon:zm_lingshi] {0:#,##0})"
+    "en": "A crowd in the square. A boy of thirteen kneels on the stones, a black mark crawling up his neck.\nA sect elder: \"A demon seed. Better now than when he is grown.\"\nThe boy looks at no one. Then at you. (his price: {0:#,##0} [icon:zm_lingshi])",
+    "ch": "广场上人头攒动。一个十三岁的少年跪在石板上，一道黑印正沿着他的脖子往上爬。\n宗门长老：“魔种。趁他还没长大，早除为好。”\n少年谁也不看。然后看向了你。（他的身价：{0:#,##0} [icon:zm_lingshi]）",
+    "tc": "廣場上人頭攢動。一個十三歲的少年跪在石板上，一道黑印正沿著他的脖子往上爬。\n宗門長老：「魔種。趁他還沒長大，早除為好。」\n少年誰也不看。然後看向了你。（他的身價：{0:#,##0} [icon:zm_lingshi]）",
+    "kr": "광장에 사람들이 모여 있다. 열세 살 소년이 돌바닥에 꿇어앉아 있고, 검은 낙인이 목을 타고 기어오른다.\n종문 장로: \"마종이다. 다 자라기 전에 없애는 게 낫지.\"\n소년은 아무도 보지 않는다. 그러다 당신을 본다. (몸값: {0:#,##0} [icon:zm_lingshi])"
   },
   {
     "id": -1000007486,
@@ -3914,34 +3914,34 @@
   {
     "id": -1000007489,
     "key": "story_J0_2",
-    "en": "The boy rubs his wrists and looks at you for a long time.\n{J}: \"...Why?\"",
-    "ch": "少年揉着手腕，久久地看着你。\n{J}：“……为什么？”",
-    "tc": "少年揉著手腕，久久地看著你。\n{J}：“……為什麼？”",
-    "kr": "소년이 손목을 문지르며 한참 그대를 본다.\n{J}: \"...왜요?\""
+    "en": "{J}: \"...\"\nHe follows you without a word.",
+    "ch": "{J}：“……”\n他一言不发地跟在你身后。",
+    "tc": "{J}：「……」\n他一言不發地跟在你身後。",
+    "kr": "{J}: \"...\"\n그는 말없이 당신을 따라온다."
   },
   {
     "id": -1000007490,
     "key": "story_J1_1",
-    "en": "{J} has caught a thief stealing from an old woman. He holds the thief's arm, ready to break it.\n{J}: \"Master. What do I do?\"",
-    "ch": "{J}抓住了一个偷老婆婆东西的小贼，抓着他的胳膊，正要拧断。\n{J}：“师父。我该怎么做？”",
-    "tc": "{J}抓住了一個偷老婆婆東西的小賊，抓著他的胳膊，正要擰斷。\n{J}：“師父。我該怎麼做？”",
-    "kr": "{J}가 노파의 물건을 훔친 도둑을 붙잡았다. 팔을 비틀어 부러뜨리려 한다.\n{J}: \"사부님. 어떻게 할까요?\""
+    "en": "The bird. {J} breaks a wounded bird's neck.\n{J}: \"So it stops hurting.\"",
+    "ch": "小鸟。{J}拧断了一只受伤小鸟的脖子。\n{J}：“这样它就不疼了。”",
+    "tc": "小鳥。{J}擰斷了一隻受傷小鳥的脖子。\n{J}：「這樣牠就不疼了。」",
+    "kr": "새. {J}가 다친 새의 목을 부러뜨린다.\n{J}: \"이제 안 아플 거예요.\""
   },
   {
     "id": -1000007491,
     "key": "story_J1_2",
-    "en": "A bigger boy from a sect mocks the mark on {J}'s neck in front of everyone.\n{J}: \"Master. He laughs at me.\"",
-    "ch": "一个宗门的大孩子当众嘲笑{J}脖子上的印记。\n{J}：“师父。他在笑我。”",
-    "tc": "一個宗門的大孩子當眾嘲笑{J}脖子上的印記。\n{J}：“師父。他在笑我。”",
-    "kr": "종문의 덩치 큰 아이가 모두 앞에서 {J}의 목에 있는 인을 비웃는다.\n{J}: \"사부님. 저 녀석이 절 비웃어요.\""
+    "en": "The bully. A sect boy throws stones at {J}.\n{J}: \"Master. He laughs at me.\"",
+    "ch": "欺凌。一个宗门少年朝{J}扔石头。\n{J}：“师父。他在笑我。”",
+    "tc": "欺凌。一個宗門少年朝{J}扔石頭。\n{J}：「師父。他在笑我。」",
+    "kr": "괴롭힘. 종문의 소년이 {J}에게 돌을 던진다.\n{J}: \"사부님. 저 애가 절 비웃어요.\""
   },
   {
     "id": -1000007492,
     "key": "story_J1_3",
-    "en": "{J} sits on a cliff at night, staring at the stars.\n{J}: \"Master. Am I a demon? Must I stay hidden all my life?\"",
-    "ch": "{J}夜里坐在崖边望着星星。\n{J}：“师父。我是魔吗？我一辈子都得躲着吗？”",
-    "tc": "{J}夜裡坐在崖邊望著星星。\n{J}：“師父。我是魔嗎？我一輩子都得躲著嗎？”",
-    "kr": "{J}가 밤에 절벽에 앉아 별을 바라본다.\n{J}: \"사부님. 저는 마인가요? 평생 숨어 살아야 하나요?\""
+    "en": "The question. {J} sits on a cliff at night, staring at the stars.\n{J}: \"Am I a demon?\"",
+    "ch": "疑问。{J}夜里坐在崖边，望着星星。\n{J}：“我是魔吗？”",
+    "tc": "疑問。{J}夜裡坐在崖邊，望著星星。\n{J}：「我是魔嗎？」",
+    "kr": "물음. {J}가 밤에 절벽에 앉아 별을 바라본다.\n{J}: \"저는 마인가요?\""
   },
   {
     "id": -1000007493,
@@ -3970,10 +3970,10 @@
   {
     "id": -1000007496,
     "key": "story_J2_1",
-    "en": "In a crowded street the mark on {J}'s neck flares black. People scream; his eyes are not his own.",
-    "ch": "熙攘的街上，{J}脖子上的印记黑光大作。人们尖叫；他的眼神已不是他自己的。",
-    "tc": "熙攘的街上，{J}脖子上的印記黑光大作。人們尖叫；他的眼神已不是他自己的。",
-    "kr": "붐비는 거리에서 {J}의 목에 있는 인이 검게 타오른다. 사람들이 비명을 지르고, 그의 눈은 더 이상 그의 것이 아니다."
+    "en": "A message from the town: \"Your boy is burning the market.\" Black fire. {J} in the middle of it, eyes white.",
+    "ch": "镇上传来消息：“你家那孩子在烧市集。”黑色的火焰。{J}站在火中央，双眼发白。",
+    "tc": "鎮上傳來消息：「你家那孩子在燒市集。」黑色的火焰。{J}站在火中央，雙眼發白。",
+    "kr": "마을에서 전갈이 온다: \"당신네 아이가 시장을 태우고 있소.\" 검은 불길. 그 한가운데 {J}, 눈이 하얗게 뒤집혀 있다."
   },
   {
     "id": -1000007497,
@@ -4010,18 +4010,18 @@
   {
     "id": -1000007501,
     "key": "story_J3_1",
-    "en": "Elders in grey robes surround you, the same who marked him.\n{J}: \"They didn't come for justice. They came to bury something.\"",
-    "ch": "灰袍长老们包围了你们——正是当年给他种下印记的那些人。\n{J}：“他们不是为公道而来。他们是来埋掉什么东西的。”",
-    "tc": "灰袍長老們包圍了你們——正是當年給他種下印記的那些人。\n{J}：“他們不是為公道而來。他們是來埋掉什麼東西的。”",
-    "kr": "회색 도포의 장로들이 그대들을 에워싼다. 그에게 인을 새긴 자들이다.\n{J}: \"정의 때문에 온 게 아니에요. 뭔가를 묻으러 온 거예요.\""
+    "en": "Sect elders at your gate.\nAn elder: \"Hand him over. The mark has woken; we know.\"",
+    "ch": "宗门长老堵在你门前。\n长老：“把他交出来。印记已经醒了；我们知道。”",
+    "tc": "宗門長老堵在你門前。\n長老：「把他交出來。印記已經醒了；我們知道。」",
+    "kr": "종문 장로들이 문 앞에 와 있다.\n장로: \"그 아이를 내놓으시오. 낙인이 깨어난 걸 우리는 알고 있소.\""
   },
   {
     "id": -1000007502,
     "key": "story_J3_inn",
-    "en": "They found him at the inn of {K}. She stands at the door with a ladle, between the elders and the boy.\n{J}: \"Master - don't let them hurt her.\"",
-    "ch": "他们在{K}的客栈找到了他。她拿着汤勺站在门口，挡在长老和少年之间。\n{J}：“师父——别让他们伤到她。”",
-    "tc": "他們在{K}的客棧找到了他。她拿著湯勺站在門口，擋在長老和少年之間。\n{J}：“師父——別讓他們傷到她。”",
-    "kr": "그들은 {K}의 객잔에서 그를 찾아냈다. 그녀가 국자를 들고 문간에서 장로들과 소년 사이를 막아선다.\n{J}: \"사부님, 저분은 다치게 하지 마세요.\""
+    "en": "They found him at the inn of {K}. She stands at the door with a ladle, between the elders and the boy.\nAn elder: \"Hand him over. The mark has woken; we know.\"",
+    "ch": "他们在{K}的客栈找到了他。她拿着汤勺站在门口，挡在长老和少年之间。\n长老：“把他交出来。印记已经醒了；我们知道。”",
+    "tc": "他們在{K}的客棧找到了他。她拿著湯勺站在門口，擋在長老和少年之間。\n長老：「把他交出來。印記已經醒了；我們知道。」",
+    "kr": "그들은 {K}의 객잔에서 그를 찾아냈다. 그녀는 국자를 든 채 문간에 서서 장로들과 소년 사이를 막는다.\n장로: \"그 아이를 내놓으시오. 낙인이 깨어난 걸 우리는 알고 있소.\""
   },
   {
     "id": -1000007503,
@@ -4034,42 +4034,42 @@
   {
     "id": -1000007504,
     "key": "story_J3_2",
-    "en": "Among the fallen elders' letters, the truth: the mark was their sect master's own sin, passed onto a nameless child.\n{J}: \"So I was never the demon. Just the place they hid one.\"",
-    "ch": "倒下的长老们留下的信件里藏着真相：那道印记是他们宗主自己的罪孽，被转嫁到一个无名孩子身上。\n{J}：“所以我从来就不是魔。我只是他们藏魔的地方。”",
-    "tc": "倒下的長老們留下的信件裡藏著真相：那道印記是他們宗主自己的罪孽，被轉嫁到一個無名孩子身上。\n{J}：“所以我從來就不是魔。我只是他們藏魔的地方。”",
-    "kr": "쓰러진 장로들의 서신 속에 진실이 있다. 그 인은 종주 자신의 죄였고, 이름 없는 아이에게 떠넘겨진 것이었다.\n{J}: \"그러니까 전 마가 아니었어요. 마를 숨겨 둔 곳이었을 뿐.\""
+    "en": "The truth. A dying elder laughs.\nThe elder: \"You fool. The mark is our sect master's own sin - he cut it out of himself and put it in a child.\"",
+    "ch": "真相。一个垂死的长老大笑起来。\n长老：“蠢货。那印记是我们宗主自己的罪孽——他把它从自己身上剜出来，放进了一个孩子体内。”",
+    "tc": "真相。一個垂死的長老大笑起來。\n長老：「蠢貨。那印記是我們宗主自己的罪孽——他把它從自己身上剜出來，放進了一個孩子體內。」",
+    "kr": "진실. 죽어 가는 장로가 웃는다.\n장로: \"어리석은 자. 그 낙인은 우리 종주 자신의 죄업이오 - 자기 몸에서 도려내 아이에게 넣은 것이지.\""
   },
   {
     "id": -1000007505,
     "key": "story_J4_1",
-    "en": "{J} breaks through. The demon's voice offers him everything - and he laughs.\n{J}: \"My master taught me better. Go back to the man who made you.\"",
-    "ch": "{J}突破了。心魔的声音许诺给他一切——他却笑了。\n{J}：“我师父教得比你好。回到造出你的那个人那里去吧。”",
-    "tc": "{J}突破了。心魔的聲音許諾給他一切——他卻笑了。\n{J}：“我師父教得比你好。回到造出你的那個人那裡去吧。”",
-    "kr": "{J}가 돌파한다. 마의 목소리가 모든 것을 주겠다고 하지만 그는 웃는다.\n{J}: \"우리 사부님이 더 잘 가르쳐 주셨어. 널 만든 놈한테나 돌아가.\""
+    "en": "{J}'s breakthrough. The demon speaks through his mouth, \"Take my power, boy. Your master will die one day. I won't.\"\n{J}: \"No. My master taught me better. Go back to the man who made you.\"",
+    "ch": "{J}突破了。魔借他的嘴说道，“拿走我的力量，孩子。你师父总有一天会死。我不会。”\n{J}：“不。师父教过我更好的。回到造出你的那个人那儿去吧。”",
+    "tc": "{J}突破了。魔藉他的嘴說道，「拿走我的力量，孩子。你師父總有一天會死。我不會。」\n{J}：「不。師父教過我更好的。回到造出你的那個人那兒去吧。」",
+    "kr": "{J}의 돌파. 마가 그의 입을 빌려 말한다, \"내 힘을 가져라, 아이야. 네 사부는 언젠가 죽는다. 나는 안 죽지.\"\n{J}: \"싫어. 사부님은 더 나은 걸 가르쳐 주셨어. 널 만든 자에게 돌아가.\""
   },
   {
     "id": -1000007506,
     "key": "story_J4_demon",
-    "en": "{J} breaks through. The demon's voice offers him everything - and he listens.\n{J}: \"Strength. You always said strength, Master. Here it is.\"",
-    "ch": "{J}突破了。心魔的声音许诺给他一切——他听了进去。\n{J}：“力量。师父，您总说要力量。这就是。”",
-    "tc": "{J}突破了。心魔的聲音許諾給他一切——他聽了進去。\n{J}：“力量。師父，您總說要力量。這就是。”",
-    "kr": "{J}가 돌파한다. 마의 목소리가 모든 것을 주겠다 하고, 그는 귀를 기울인다.\n{J}: \"힘. 사부님은 늘 힘이라고 하셨죠. 여기 있어요.\""
+    "en": "{J}'s breakthrough. The demon speaks through his mouth, \"Take my power, boy. Your master will die one day. I won't.\"\n{J}: \"Strength. You always said strength, Master. Here it is.\"",
+    "ch": "{J}突破了。魔借他的嘴说道，“拿走我的力量，孩子。你师父总有一天会死。我不会。”\n{J}：“力量。师父，你总说要力量。就在这儿。”",
+    "tc": "{J}突破了。魔藉他的嘴說道，「拿走我的力量，孩子。你師父總有一天會死。我不會。」\n{J}：「力量。師父，你總說要力量。就在這兒。」",
+    "kr": "{J}의 돌파. 마가 그의 입을 빌려 말한다, \"내 힘을 가져라, 아이야. 네 사부는 언젠가 죽는다. 나는 안 죽지.\"\n{J}: \"힘. 사부님은 늘 힘이라고 하셨죠. 여기 있어요.\""
   },
   {
     "id": -1000007507,
     "key": "story_J5_1",
-    "en": "The sect master himself comes, the black mark on his own hand.\n{J}: \"Master. Side by side, one last time?\"",
-    "ch": "宗主亲自来了，黑印就在他自己的手上。\n{J}：“师父。最后一次，并肩作战？”",
-    "tc": "宗主親自來了，黑印就在他自己的手上。\n{J}：“師父。最後一次，並肩作戰？”",
-    "kr": "종주가 직접 온다. 검은 인이 그 자신의 손에 있다.\n{J}: \"사부님. 마지막으로, 나란히 싸울까요?\""
+    "en": "The sect master comes himself, the scar of the cut mark on his own hand.\n{J}: \"Master. Side by side, one last time?\"",
+    "ch": "宗主亲自来了，手上留着剜去印记的疤。\n{J}：“师父。最后一次，并肩作战？”",
+    "tc": "宗主親自來了，手上留著剜去印記的疤。\n{J}：「師父。最後一次，並肩作戰？」",
+    "kr": "종주가 직접 온다. 그의 손에는 낙인을 도려낸 흉터가 있다.\n{J}: \"사부님. 마지막으로, 함께 싸울까요?\""
   },
   {
     "id": -1000007508,
     "key": "story_J5_demon",
-    "en": "{J} stands beside the sect master now, the mark spread over half his face.\n{J}: \"Master. Show me who was right.\"",
-    "ch": "{J}如今站在宗主身旁，魔印已爬满半张脸。\n{J}：“师父。让我看看谁是对的。”",
-    "tc": "{J}如今站在宗主身旁，魔印已爬滿半張臉。\n{J}：“師父。讓我看看誰是對的。”",
-    "kr": "{J}가 이제 종주 곁에 서 있다. 인이 얼굴의 절반을 덮었다.\n{J}: \"사부님. 누가 옳았는지 보여 주세요.\""
+    "en": "{J} stands beside the sect master now, the mark spread over half his face.\n{J}: \"Master. A final duel. Show me who was right.\"",
+    "ch": "{J}如今站在宗主身旁，印记爬满了半张脸。\n{J}：“师父。最后一战。让我看看谁是对的。”",
+    "tc": "{J}如今站在宗主身旁，印記爬滿了半張臉。\n{J}：「師父。最後一戰。讓我看看誰是對的。」",
+    "kr": "{J}는 이제 종주 곁에 서 있다. 낙인이 얼굴 절반을 덮었다.\n{J}: \"사부님. 마지막 결투입니다. 누가 옳았는지 보여 주세요.\""
   },
   {
     "id": -1000007509,
@@ -4106,10 +4106,10 @@
   {
     "id": -1000007513,
     "key": "story_endJ_Demon",
-    "en": "{J} walks away into the dark, the mark glowing.\n{J}: \"We'll meet again, Master. On the other side of a war.\"",
-    "ch": "{J}走进黑暗，魔印闪着光。\n{J}：“我们会再见的，师父。在一场战争的另一边。”",
-    "tc": "{J}走進黑暗，魔印閃著光。\n{J}：“我們會再見的，師父。在一場戰爭的另一邊。”",
-    "kr": "{J}가 빛나는 인과 함께 어둠 속으로 걸어간다.\n{J}: \"다시 만나겠죠, 사부님. 전쟁의 반대편에서.\""
+    "en": "{J} walks away into the dark, the mark glowing.\n{J}: \"Thank you, master. For everything.\"",
+    "ch": "{J}走入黑暗，印记发着光。\n{J}：“谢谢你，师父。谢谢你的一切。”",
+    "tc": "{J}走入黑暗，印記發著光。\n{J}：「謝謝你，師父。謝謝你的一切。」",
+    "kr": "{J}가 빛나는 낙인과 함께 어둠 속으로 걸어간다.\n{J}: \"고맙습니다, 사부님. 모든 것에.\""
   },
   {
     "id": -1000007514,
@@ -4234,10 +4234,10 @@
   {
     "id": -1000007529,
     "key": "story_K2_1",
-    "en": "Priests in storm-blue robes block the road, staring at your arm.\nA priest says, \"The scar belongs to our ancestor. Give it to us - with the arm, if need be.\" (their price to leave you: {0:#,##0} [icon:zm_lingshi])",
-    "ch": "身着风暴蓝袍的祭司拦住了路，盯着你的手臂。\n一个祭司说道，“这道雷痕属于我们的先祖。交出来——必要的话，连手臂一起。”（打发他们的价钱：{0:#,##0} [icon:zm_lingshi]）",
-    "tc": "身著風暴藍袍的祭司攔住了路，盯著你的手臂。\n一個祭司說道，“這道雷痕屬於我們的先祖。交出來——必要的話，連手臂一起。”（打發他們的價錢：{0:#,##0} [icon:zm_lingshi]）",
-    "kr": "폭풍빛 푸른 도포의 사제들이 길을 막고 그대의 팔을 노려본다.\n한 사제가 말한다, \"그 흉터는 우리 조상의 것이다. 내놓아라. 필요하다면 팔째로.\" (그들을 돌려보낼 값: [icon:zm_lingshi] {0:#,##0})"
+    "en": "A sect in white robes kneels when it sees your scar.\nA priest: \"The Ancestor's mark! Give it to us - or give yourself.\" (their price to leave you: {0:#,##0} [icon:zm_lingshi])",
+    "ch": "一群白袍宗门弟子看见你的雷痕便跪了下来。\n祭司：“是祖师的印记！把它交给我们——或者把你自己交出来。”（打发他们的代价：{0:#,##0} [icon:zm_lingshi]）",
+    "tc": "一群白袍宗門弟子看見你的雷痕便跪了下來。\n祭司：「是祖師的印記！把它交給我們——或者把你自己交出來。」（打發他們的代價：{0:#,##0} [icon:zm_lingshi]）",
+    "kr": "흰 도포를 입은 종문이 그대의 흉터를 보자 무릎을 꿇는다.\n사제: \"조사의 표식이다! 그것을 내놓아라 - 아니면 그대 자신을.\" (그들을 돌려보낼 값: {0:#,##0} [icon:zm_lingshi])"
   },
   {
     "id": -1000007530,
@@ -4434,10 +4434,10 @@
   {
     "id": -1000007554,
     "key": "story_L0_1",
-    "en": "You sleep - and they come, one by one, as you left them: {0}.\nAt the end of the dream, a figure with your own face smiles at you.",
-    "ch": "你睡着了——他们一个接一个地来了，就像你离开时那样：{0}。\n梦的尽头，一个长着你的脸的身影对你微笑。",
-    "tc": "你睡著了——他們一個接一個地來了，就像你離開時那樣：{0}。\n夢的盡頭，一個長著你的臉的身影對你微笑。",
-    "kr": "잠이 들자 그들이 하나씩 찾아온다. 그대가 떠나보낸 그 모습으로: {0}.\n꿈의 끝에서 그대와 같은 얼굴의 형체가 그대에게 미소 짓는다."
+    "en": "You dream of a tea house that no longer exists. One by one, they sit down at your table:\n{0}",
+    "ch": "你梦见一间早已不存在的茶馆。他们一个接一个，在你桌旁坐下：\n{0}",
+    "tc": "你夢見一間早已不存在的茶館。他們一個接一個，在你桌旁坐下：\n{0}",
+    "kr": "그대는 이제는 없는 찻집을 꿈꾼다. 하나둘, 그들이 그대의 탁자에 앉는다:\n{0}"
   },
   {
     "id": -1000007555,
@@ -4499,9 +4499,9 @@
     "id": -1000007562,
     "key": "story_L2_1",
     "en": "The lake fills with shapes: the enemies your choices made - {0}.",
-    "ch": "湖水沸腾了。从中走出你树下的敌人——灰色的身影，带着每一个走错的结局的面孔。",
-    "tc": "湖水沸騰了。從中走出你樹下的敵人——灰色的身影，帶著每一個走錯的結局的面孔。",
-    "kr": "호수가 끓어오른다. 그 속에서 그대가 만든 적들이 걸어 나온다. 잘못된 결말마다의 얼굴을 한 잿빛 형체들."
+    "ch": "湖中浮现出一个个身影：你的选择所造就的敌人——{0}。",
+    "tc": "湖中浮現出一個個身影：你的選擇所造就的敵人——{0}。",
+    "kr": "호수가 형체들로 가득 찬다: 그대의 선택이 만든 적들 - {0}."
   },
   {
     "id": -1000007563,
@@ -4562,10 +4562,10 @@
   {
     "id": -1000007570,
     "key": "story_endL_ClearHeart",
-    "en": "The lake is only a lake again. You see them all once more, at peace: {0}. Your heart is clear as water.",
-    "ch": "湖又只是一片湖了。你再次看见了他们，安详平和：{0}。你的心清澈如水。",
-    "tc": "湖又只是一片湖了。你再次看見了他們，安詳平和：{0}。你的心清澈如水。",
-    "kr": "호수는 다시 그저 호수가 된다. 평온한 그들을 한 번 더 본다: {0}. 그대의 마음은 물처럼 맑다."
+    "en": "The lake goes still. The stars go back to the night. You see them all once more, at peace: {0}. Your heart is clear as water.",
+    "ch": "湖面平静。星辰回到了夜空。你再一次看见了他们，安然无恙：{0}。你的心清澈如水。",
+    "tc": "湖面平靜。星辰回到了夜空。你再一次看見了他們，安然無恙：{0}。你的心清澈如水。",
+    "kr": "호수가 고요해진다. 별들이 밤으로 돌아간다. 그대는 다시 한번 평온한 그들을 본다: {0}. 그대의 마음은 물처럼 맑다."
   },
   {
     "id": -1000007571,
@@ -6578,10 +6578,10 @@
 	{
 		"id": -1000007822,
 		"key": "story_J4_ask",
-		"en": "{J} breaks through. The demon's voice offers him everything. He turns to you, not to it.\n{J}: \"You taught me I'm free. So I'm asking you, Master. What would you do?\"",
-		"ch": "{J}突破了。心魔的声音许他一切。他转向你，而不是它。\n{J}：“您教过我，我是自由的。所以我问您，师父。您会怎么做？”",
-		"tc": "{J}突破了。心魔的聲音許他一切。他轉向你，而不是它。\n{J}：「您教過我，我是自由的。所以我問您，師父。您會怎麼做？」",
-		"kr": "{J}가 돌파한다. 마의 목소리가 그에게 모든 것을 약속한다. 그는 그것이 아닌 그대를 돌아본다.\n{J}: \"제가 자유롭다고 가르치셨죠. 그러니 묻겠습니다, 사부님. 어떻게 하시겠어요?\""
+		"en": "{J}'s breakthrough. The demon speaks through his mouth, \"Take my power, boy. Your master will die one day. I won't.\"\nHe turns to you, not to it.\n{J}: \"You taught me I'm free. So I'm asking you, Master.\"",
+		"ch": "{J}突破了。魔借他的嘴说道，“拿走我的力量，孩子。你师父总有一天会死。我不会。”\n他转向你，而不是它。\n{J}：“你教过我，我是自由的。所以我问你，师父。”",
+		"tc": "{J}突破了。魔藉他的嘴說道，「拿走我的力量，孩子。你師父總有一天會死。我不會。」\n他轉向你，而不是它。\n{J}：「你教過我，我是自由的。所以我問你，師父。」",
+		"kr": "{J}의 돌파. 마가 그의 입을 빌려 말한다, \"내 힘을 가져라, 아이야. 네 사부는 언젠가 죽는다. 나는 안 죽지.\"\n그는 마가 아닌 당신을 돌아본다.\n{J}: \"사부님은 제가 자유롭다고 가르치셨죠. 그래서 여쭙니다, 사부님.\""
 	},
 	{
 		"id": -1000007823,
@@ -6682,18 +6682,18 @@
 	{
 		"id": -1000007835,
 		"key": "story_item_d484410501",
-		"en": "A strip torn from Yue Han's sleeve. \"If you hear my name again, do not believe what they say.\"",
-		"ch": "从岳寒衣袖上撕下的一条丝绸。“若再听到我的名字，别信他们说的话。”",
-		"tc": "從岳寒衣袖上撕下的一條絲綢。「若再聽到我的名字，別信他們說的話。」",
-		"kr": "월한의 소매에서 찢어 낸 비단 한 조각. \"다시 내 이름을 듣거든, 그들의 말을 믿지 마.\""
+		"en": "A strip torn from her sleeve. \"If you hear my name again, do not believe what they say.\"",
+		"ch": "从她衣袖上撕下的一条布。“若再听到我的名字，别信他们说的话。”",
+		"tc": "從她衣袖上撕下的一條布。「若再聽到我的名字，別信他們說的話。」",
+		"kr": "그녀의 소매에서 찢어낸 천 조각. \"내 이름을 다시 듣게 되면, 그들의 말을 믿지 마.\""
 	},
 	{
 		"id": -1000007836,
 		"key": "story_item_n484410502",
-		"en": "Lan Qiu's Pouch Token",
-		"ch": "蓝秋的锦囊信物",
-		"tc": "藍秋的錦囊信物",
-		"kr": "란추의 주머니 증표"
+		"en": "Rival's Pouch Token",
+		"ch": "宿敌的钱袋信物",
+		"tc": "宿敵的錢袋信物",
+		"kr": "라이벌의 주머니 증표"
 	},
 	{
 		"id": -1000007837,
@@ -6810,10 +6810,10 @@
 	{
 		"id": -1000007851,
 		"key": "story_H5_1_o2",
-		"en": "A toast to Mei Niang",
-		"ch": "敬梅娘一杯",
-		"tc": "敬梅娘一杯",
-		"kr": "메이냥을 위한 건배"
+		"en": "A toast to {K}",
+		"ch": "敬{K}一杯",
+		"tc": "敬{K}一杯",
+		"kr": "{K}을(를) 위한 건배"
 	},
 	{
 		"id": -1000007852,
@@ -6874,10 +6874,10 @@
 	{
 		"id": -1000007859,
 		"key": "story_I3_after",
-		"en": "Gu's jade slip lists six earlier 'partners'.",
-		"ch": "顾老的玉简上列着六个之前的“搭档”。",
-		"tc": "顧老的玉簡上列著六個之前的「搭檔」。",
-		"kr": "구 노인의 옥간에는 이전 '동업자' 여섯 명이 적혀 있다."
+		"en": "The jade slip of {Q} lists six earlier 'partners'.",
+		"ch": "{Q}的玉简上列着六个之前的“搭档”。",
+		"tc": "{Q}的玉簡上列著六個之前的「搭檔」。",
+		"kr": "{Q}의 옥간에는 이전 '동업자' 여섯 명이 적혀 있다."
 	},
 	{
 		"id": -1000007860,
@@ -6898,10 +6898,10 @@
 	{
 		"id": -1000007862,
 		"key": "story_I3_robbed",
-		"en": "You wake outside the tomb, robbed. Gu is inside.",
-		"ch": "你在墓外醒来，身上被洗劫一空。顾老在墓里。",
-		"tc": "你在墓外醒來，身上被洗劫一空。顧老在墓裡。",
-		"kr": "당신은 묘 밖에서 깨어난다. 모두 털렸다. 구 노인은 안에 있다."
+		"en": "You wake outside the tomb, robbed. {Q} is inside.",
+		"ch": "你在墓外醒来，身上被洗劫一空。{Q}在墓里。",
+		"tc": "你在墓外醒來，身上被洗劫一空。{Q}在墓裡。",
+		"kr": "당신은 묘 밖에서 깨어난다. 모두 털렸다. {Q}는 안에 있다."
 	},
 	{
 		"id": -1000007863,
@@ -7122,34 +7122,34 @@
 	{
 		"id": -1000007890,
 		"key": "story_L0_dream_A",
-		"en": "Yue Han: \"You never told me why you helped me. I stopped asking.\"",
-		"ch": "月寒：“你从没告诉我为什么帮我。我也不再问了。”",
-		"tc": "月寒：「你從沒告訴我為什麼幫我。我也不再問了。」",
-		"kr": "월한: \"왜 나를 도왔는지 끝내 말해 주지 않았지. 나도 더는 묻지 않았어.\""
+		"en": "{0}: \"You never told me why you helped me. I stopped asking.\"",
+		"ch": "{0}：“你从没告诉我为什么帮我。我也不再问了。”",
+		"tc": "{0}：「你從沒告訴我為什麼幫我。我也不再問了。」",
+		"kr": "{0}: \"왜 나를 도왔는지 끝내 말해 주지 않았지. 나도 더는 묻지 않았어.\""
 	},
 	{
 		"id": -1000007891,
 		"key": "story_L0_dream_B",
-		"en": "Old Huang: \"Still counting coins, eh? Count the years, cultivator.\"",
-		"ch": "黄老：“还在数铜板，嗯？数数年头吧，修士。”",
-		"tc": "黃老：「還在數銅板，嗯？數數年頭吧，修士。」",
-		"kr": "황 노인: \"아직도 동전을 세나? 세월을 세게, 수사.\""
+		"en": "{0}: \"Still counting coins, eh? Count the years, cultivator.\"",
+		"ch": "{0}：“还在数铜板，嗯？数数年头吧，修士。”",
+		"tc": "{0}：「還在數銅板，嗯？數數年頭吧，修士。」",
+		"kr": "{0}: \"아직도 동전을 세나? 세월을 세게, 수사.\""
 	},
 	{
 		"id": -1000007892,
 		"key": "story_L0_dream_G",
-		"en": "Lan Qiu: \"Rival. Are you still climbing? Who for?\"",
-		"ch": "蓝秋：“对手。你还在往上爬吗？为了谁？”",
-		"tc": "藍秋：「對手。你還在往上爬嗎？為了誰？」",
-		"kr": "남추: \"라이벌. 아직도 오르고 있나? 누구를 위해?\""
+		"en": "{0}: \"Rival. Are you still climbing? Who for?\"",
+		"ch": "{0}：“对手。你还在往上爬吗？为了谁？”",
+		"tc": "{0}：「對手。你還在往上爬嗎？為了誰？」",
+		"kr": "{0}: \"라이벌. 아직도 오르고 있나? 누구를 위해?\""
 	},
 	{
 		"id": -1000007893,
 		"key": "story_L0_dream_H",
-		"en": "Mei Niang: \"Sit. Eat. You look thin, even in a dream.\"",
-		"ch": "梅娘：“坐。吃。连在梦里你都瘦了。”",
-		"tc": "梅娘：「坐。吃。連在夢裡你都瘦了。」",
-		"kr": "메이냥: \"앉아요. 먹어요. 꿈에서도 말라 보이네요.\""
+		"en": "{0}: \"Sit. Eat. You look thin, even in a dream.\"",
+		"ch": "{0}：“坐。吃。连在梦里你都瘦了。”",
+		"tc": "{0}：「坐。吃。連在夢裡你都瘦了。」",
+		"kr": "{0}: \"앉아요. 먹어요. 꿈에서도 말라 보이네요.\""
 	},
 	{
 		"id": -1000007894,
@@ -7178,18 +7178,18 @@
 	{
 		"id": -1000007897,
 		"key": "story_L1_A",
-		"en": "The lake shows Yue Han, the day she was handed over - or the day you failed her.",
-		"ch": "湖中映出月寒——她被交出去的那天，或是你辜负她的那天。",
-		"tc": "湖中映出月寒——她被交出去的那天，或是你辜負她的那天。",
-		"kr": "호수는 월한을 비춘다 - 그녀가 넘겨진 날, 혹은 그대가 그녀를 저버린 날."
+		"en": "The lake shows {0}, the day she was handed over - or the day you failed her.",
+		"ch": "湖中映出{0}——她被交出去的那天，或是你辜负她的那天。",
+		"tc": "湖中映出{0}——她被交出去的那天，或是你辜負她的那天。",
+		"kr": "호수는 {0}을(를) 비춘다 - 그녀가 넘겨진 날, 혹은 그대가 그녀를 저버린 날."
 	},
 	{
 		"id": -1000007898,
 		"key": "story_L1_G",
-		"en": "The lake shows Lan Qiu, the hand you did not take.",
-		"ch": "湖中映出蓝秋，那只你没有握住的手。",
-		"tc": "湖中映出藍秋，那隻你沒有握住的手。",
-		"kr": "호수는 남추를 비춘다, 그대가 잡지 않은 그 손을."
+		"en": "The lake shows {0}, the hand you did not take.",
+		"ch": "湖中映出{0}，那只你没有握住的手。",
+		"tc": "湖中映出{0}，那隻你沒有握住的手。",
+		"kr": "호수는 {0}을(를) 비춘다, 그대가 잡지 않은 그 손을."
 	},
 	{
 		"id": -1000007899,
@@ -7210,10 +7210,10 @@
 	{
 		"id": -1000007901,
 		"key": "story_L1_B",
-		"en": "The lake shows Old Huang's ledger, and the town that paid for your choice.",
-		"ch": "湖中映出黄老的账本，以及为你的选择付出代价的城镇。",
-		"tc": "湖中映出黃老的帳本，以及為你的選擇付出代價的城鎮。",
-		"kr": "호수는 황 노인의 장부와, 그대의 선택 값을 치른 마을을 비춘다."
+		"en": "The lake shows the ledger of {0}, and the town that paid for your choice.",
+		"ch": "湖中映出{0}的账本，以及为你的选择付出代价的城镇。",
+		"tc": "湖中映出{0}的帳本，以及為你的選擇付出代價的城鎮。",
+		"kr": "호수는 {0}의 장부와, 그대의 선택 값을 치른 마을을 비춘다."
 	},
 	{
 		"id": -1000007902,
@@ -7270,5 +7270,21 @@
 		"ch": "几张你几乎记不起的面孔",
 		"tc": "幾張你幾乎記不起的面孔",
 		"kr": "기억도 잘 나지 않는 얼굴들"
+	},
+	{
+		"id": -1000007909,
+		"key": "story_L_someone",
+		"en": "someone",
+		"ch": "某人",
+		"tc": "某人",
+		"kr": "누군가"
+	},
+	{
+		"id": -1000007910,
+		"key": "story_I3_wary",
+		"en": "At the inner gate, {Q} smiles for the first time - but you were watching for it, and your hand is already on your weapon.\n{Q}: \"The seal needs a sacrifice. ...You were not asleep last night either. Then let us settle it the old way.\"",
+		"ch": "在内门前，{Q}第一次露出了笑容——但你早有防备，手已按在兵器上。\n{Q}：“封印需要一个祭品。……昨夜你也没睡啊。那就按老规矩解决吧。”",
+		"tc": "在內門前，{Q}第一次露出了笑容——但你早有防備，手已按在兵器上。\n{Q}：「封印需要一個祭品。……昨夜你也沒睡啊。那就按老規矩解決吧。」",
+		"kr": "안쪽 문 앞에서 {Q}가 처음으로 미소 짓는다 - 하지만 그대는 이미 대비했고, 손은 무기에 가 있다.\n{Q}: \"봉인에는 제물이 필요하네. ...어젯밤 자네도 자지 않았군. 그럼 옛 방식대로 결판을 내세.\""
 	}
 ]

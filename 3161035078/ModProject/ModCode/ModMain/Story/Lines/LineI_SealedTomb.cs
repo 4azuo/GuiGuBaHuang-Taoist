@@ -117,7 +117,7 @@ namespace MOD_nE7UL2.Story
                     var q = U(s, "Q");
                     if (q == null || q.isDie) { Act(s, 4); return; }
                     q.SetUnitPos(Player.GetUnitPos());
-                    Say(s, "Q", s.Has("team") || s.Has("wary") ? "I3_team" : "I3_1", new[] { "I3_1_o1" }, _ => Fight(s, q, "I3_gu"));
+                    Say(s, "Q", s.Has("team") ? "I3_team" : s.Has("wary") ? "I3_wary" : "I3_1", new[] { "I3_1_o1" }, _ => Fight(s, q, "I3_gu"));
                     break;
                 case 302:
                     // won: his jade slip of six earlier "partners"; spare him (his sect hostile, he comes back) or end him

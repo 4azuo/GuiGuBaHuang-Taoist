@@ -52,6 +52,44 @@ namespace MOD_nE7UL2.Mod
             [MonstType.BOSS] = 100.0f,
             [MonstType.NPC] = 50.0f,
         };
+        /// <summary>
+        /// The hits a cultivator should need to bring a monster down at the S&amp;M Level 2, by game difficulty 1-5 (6.6.0,
+        /// Helper/HpCalibration): "Common" a common monster, "Tortoise" the hits of the monsters on a venerable tortoise.
+        /// Read by scripts/game/calibrate-balance.py and the Balance tab of the test viewer, not in the game.
+        /// </summary>
+        public Dictionary<string, double[]> BalanceTargets { get; set; } = MOD_nE7UL2.Helper.HpCalibration.DefaultTargets();
+        /// <summary>The hits of an elite / a boss: this many times those of a common monster.</summary>
+        public Dictionary<string, double> BalanceRatio { get; set; } = MOD_nE7UL2.Helper.HpCalibration.DefaultRatio();
+        /// <summary>
+        /// The hits a monster should need to bring the standard cultivator down (the bare NPCs of its realm at p40), at
+        /// the S&amp;M Level 2, by game difficulty 1-5: "Common" 30 / 25 / 20 / 10 / 5. Read by the script and the viewer,
+        /// not in the game (the attack of the monsters: AtkFormula, no cap).
+        /// </summary>
+        public Dictionary<string, double[]> BalanceTargetsOut { get; set; } = MOD_nE7UL2.Helper.HpCalibration.DefaultTargetsOut();
+        /// <summary>
+        /// The multiplier of the max HP of a monster after its growths (every monster keeps its own HP), by kind (Common,
+        /// Elite, BOSS, Tortoise: its type in the game): A x Q ^ (grade - 1) x D[difficulty] (Helper/HpCalibration.Formula).
+        /// Written by scripts/game/calibrate-balance.py (docs/Taoist/10-Balance.md); a kind missing: 1.
+        /// </summary>
+        public Dictionary<string, MOD_nE7UL2.Helper.HpCalibration.Formula> HpFormula { get; set; } = new Dictionary<string, MOD_nE7UL2.Helper.HpCalibration.Formula>();
+        /// <summary>The multiplier of the attack of a monster after its growths (every monster keeps its own attack), by kind: the same formula.</summary>
+        public Dictionary<string, MOD_nE7UL2.Helper.HpCalibration.Formula> AtkFormula { get; set; } = new Dictionary<string, MOD_nE7UL2.Helper.HpCalibration.Formula>();
+        /// <summary>
+        /// The max HP of a sect guardian: A x Q ^ (grade - 1) x D[difficulty] (30 times the hits of a common monster, a sect
+        /// war; its attack, defense and basis: the strongest cultivator of the sect x SummonBalance["Guardian"]); null: the
+        /// HP of the summon balance.
+        /// </summary>
+        public MOD_nE7UL2.Helper.HpCalibration.Formula GuardianHp { get; set; }
+
+        /// <summary>The max HP of a sect guardian (GuardianHp), 0: none.</summary>
+        public double GuardianHpOf(int gameLvl, int grade) => MOD_nE7UL2.Helper.HpCalibration.Value(GuardianHp, gameLvl, grade);
+
+        /// <summary>The multiplier of the attack of a monster (AtkFormula).</summary>
+        public double AtkMultiplier(string kind, int gameLvl, int grade) => MOD_nE7UL2.Helper.HpCalibration.Multiplier(AtkFormula, kind, gameLvl, grade);
+
+        /// <summary>The multiplier of the max HP of a monster (HpFormula).</summary>
+        public double HpMultiplier(string kind, int gameLvl, int grade) => MOD_nE7UL2.Helper.HpCalibration.Multiplier(HpFormula, kind, gameLvl, grade);
+
         /// <summary>Growth by area.</summary>
         public Dictionary<int, float> AreaBonus { get; set; } = new Dictionary<int, float>
         {
@@ -118,6 +156,11 @@ namespace MOD_nE7UL2.Mod
             foreach (var k in d.SummonBalance.Keys)
                 SummonBalance[k] = SummonBalance.TryGetValue(k, out var v) && v != null ? Fill(v, d.SummonBalance[k]) : d.SummonBalance[k];
             RebirthAffect = Math.Max(0f, RebirthAffect);
+            BalanceTargets = Fill(BalanceTargets, d.BalanceTargets);
+            BalanceRatio = Fill(BalanceRatio, d.BalanceRatio);
+            BalanceTargetsOut = Fill(BalanceTargetsOut, d.BalanceTargetsOut);
+            HpFormula = HpFormula ?? new Dictionary<string, MOD_nE7UL2.Helper.HpCalibration.Formula>();
+            AtkFormula = AtkFormula ?? new Dictionary<string, MOD_nE7UL2.Helper.HpCalibration.Formula>();
         }
     }
 }

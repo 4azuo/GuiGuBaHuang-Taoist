@@ -57,5 +57,22 @@ namespace UnitTests.Taoist
             Assert.AreEqual(5000, SummonRules.CapOf(5000, 0, 1), 0.01);
             Assert.AreEqual(1000, SummonRules.CapOf(5000, 1000, 1), 0.01);
         }
+
+        [TestMethod, Description("Damage: a summon hits between its share and twice its share of its owner's average hit (none yet: unchanged); the default shares")]
+        public void Damage_Share()
+        {
+            var b = SummonRules.DefaultBalance();
+            Assert.AreEqual(0.5, SummonRules.DamageShare(K.Inherited, b), 1e-9, "a copy: half");
+            Assert.AreEqual(0.3, SummonRules.DamageShare(K.Minion, b), 1e-9);
+            Assert.AreEqual(0.6, SummonRules.DamageShare(K.Guardian, b), 1e-9);
+            Assert.AreEqual(0, SummonRules.DamageShare(K.None, b), 1e-9);
+            Assert.AreEqual(500, SummonRules.SummonHit(20, 1000, 0.5), 1e-9, "raised to half the owner's average hit");
+            Assert.AreEqual(700, SummonRules.SummonHit(700, 1000, 0.5), 1e-9, "inside the range: unchanged");
+            Assert.AreEqual(1000, SummonRules.SummonHit(6000, 1000, 0.5), 1e-9, "cut to twice its share");
+            Assert.AreEqual(20, SummonRules.SummonHit(20, 0, 0.5), 1e-9, "no hit of the owner yet: unchanged");
+            Assert.AreEqual(20, SummonRules.SummonHit(20, 1000, 0), 1e-9, "share 0: off");
+            b["Damage"]["Minion"] = 0;
+            Assert.AreEqual(0, SummonRules.DamageShare(K.Minion, b), 1e-9, "configured off");
+        }
     }
 }

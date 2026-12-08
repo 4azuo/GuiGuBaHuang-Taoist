@@ -154,10 +154,10 @@
 	{
 		"id": "480112884",
 		"key": "monstwave480112884name",
-		"en": "Darkwood Hammer",
-		"ch": "黑木锤",
-		"tc": "黑木錘",
-		"kr": "흑목 망치"
+		"en": "Desert Wind Wraith",
+		"ch": "沙漠风鬼",
+		"tc": "沙漠風鬼",
+		"kr": "사막 풍귀"
 	},
 	{
 		"id": "480112885",
@@ -170,10 +170,10 @@
 	{
 		"id": "480112886",
 		"key": "monstwave480112886name",
-		"en": "Terra Maul",
-		"ch": "泰拉之锤",
-		"tc": "泰拉之鎚",
-		"kr": "테라 마울"
+		"en": "Frost Bear",
+		"ch": "寒熊",
+		"tc": "寒熊",
+		"kr": "한웅"
 	},
 	{
 		"id": "480112887",
@@ -186,18 +186,18 @@
 	{
 		"id": "480112888",
 		"key": "monstwave480112888name",
-		"en": "Dark Sow",
-		"ch": "黑母猪",
-		"tc": "黑母豬",
-		"kr": "다크 소우"
+		"en": "Moonwind Hound",
+		"ch": "月风狗",
+		"tc": "月風狗",
+		"kr": "월풍구"
 	},
 	{
 		"id": "480112889",
 		"key": "monstwave480112889name",
-		"en": "Scaled Terror",
-		"ch": "鳞片恐怖",
-		"tc": "鱗片恐怖",
-		"kr": "확장된 공포"
+		"en": "Chaos Spirit",
+		"ch": "混沌之灵",
+		"tc": "混沌之靈",
+		"kr": "혼돈의 영"
 	},
 	{
 		"id": "480112890",

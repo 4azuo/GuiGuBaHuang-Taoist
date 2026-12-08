@@ -186,6 +186,9 @@ Body refining, merit, Artisan Dao, Dao heart and spirit sense are done (`BodyCul
   1-3, 30-50 at realms 5-8 and about 165 at realms 9-10 (a hit 0.6 % of the max HP; at realm 10 half the hits are the
   minimum damage). The guard cap is not the cause there: the basis defense and the HP of realms 9-10 are. To decide:
   lower the basis defense (`BASIS_ON_DEF`) or the HP growth of the high realms, then measure again with TB-19.
+  6.6.0 (2026-12-06): the basis defense and the block take a share of the hit (`DamageRules`, chosen by the user from
+  the TV-xx balance reports); a cap of the stats of elites / bosses / tortoises against the realm's cultivator is
+  decided after the next TV-01..TV-30 measure.
 - TB-19: fixed 2026-12-05, a pair fights until 20 hits between them (at most 60 s): 20-67 hits a realm. It averages
   both directions: a pair far apart (realm 9: DEF 27,259 against ATK 4,314) gives odd averages.
 - TG-91: "skill MP" reads 0 because the NPCs sampled hold techniques 4xxxx, the only ones the game gives no MP cost

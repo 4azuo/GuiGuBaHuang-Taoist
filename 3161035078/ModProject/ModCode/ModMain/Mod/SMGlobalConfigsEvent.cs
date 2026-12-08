@@ -1360,6 +1360,29 @@ namespace MOD_nE7UL2.Mod
         /// <summary>
         /// Applies a difficulty preset.
         /// </summary>
+        /// <summary>The settings of a Level preset (SetLevel) that change the monsters in a battle, set on a configs object
+        /// (TV-xx balance reports: the standard is Level 2): the same values as the sliders of SetLevel (SetPercent over their
+        /// ranges: -0.5..8 for atk / def / basis, 0..8 for hp, -0.5..1 for the shield / explode / multiply rates).</summary>
+        public static void ApplyMonsterLevel(SMGlobalConfigsEvent cfg, int level)
+        {
+            if (cfg == null) return;
+            cfg.AddAtkRate = -0.5f + 8.5f * level * 0.04f;
+            cfg.AddDefRate = -0.5f + 8.5f * level * 0.01f;
+            cfg.AddHpRate = 8f * level * 0.05f;
+            cfg.AddBasisRate = -0.5f + 8.5f * level * 0.04f;
+            cfg.AddMonstShieldRate = -0.5f + 1.5f * level * 0.1f;
+            cfg.AddMonstExplodeRate = -0.5f + 1.5f * level * 0.1f;
+            cfg.AddMonstMultiplyRate = -0.5f + 1.5f * level * 0.1f;
+            cfg.NoMonsterShield = false;
+            cfg.NoMonsterTraits = false;
+            cfg.BossHasShield = level > 4;
+            cfg.MonsterPropertiesDependOnPlayerProperties = level > 3;
+        }
+
+        /// <summary>The names of the settings ApplyMonsterLevel sets (to keep and put them back).</summary>
+        public static readonly string[] MONSTER_LEVEL_SETTINGS = { nameof(AddAtkRate), nameof(AddDefRate), nameof(AddHpRate), nameof(AddBasisRate), nameof(AddMonstShieldRate),
+            nameof(AddMonstExplodeRate), nameof(AddMonstMultiplyRate), nameof(NoMonsterShield), nameof(NoMonsterTraits), nameof(BossHasShield), nameof(MonsterPropertiesDependOnPlayerProperties) };
+
         private void SetLevel(int level)
         {
             slMonstAtk.SetPercent(level * 0.04000f);

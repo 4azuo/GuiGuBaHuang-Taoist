@@ -27,7 +27,28 @@ namespace MOD_nE7UL2.Helper
             ["Minion"] = new Dictionary<string, double> { ["Atk"] = 0.25, ["Def"] = 0.5, ["MHp"] = 0.3, ["Bas"] = 0.5 },
             ["Guardian"] = new Dictionary<string, double> { ["Atk"] = 0.6, ["Def"] = 0.8, ["MHp"] = 1.5, ["Bas"] = 0.8 },
             ["Cap"] = new Dictionary<string, double> { ["Atk"] = 1.0, ["Def"] = 1.0, ["MHp"] = 1.5 },
+            // a hit of a summon: at least this share of its owner's average hit in the battle (the skills of a monster
+            // body hit far below a cultivator's techniques: a copy with its owner's attack hit 1-13 % of it, TB-24)
+            ["Damage"] = new Dictionary<string, double> { ["Inherited"] = 0.5, ["Minion"] = 0.3, ["Pet"] = 0.3, ["Guardian"] = 0.6, ["Doc"] = 0.3 },
         };
+
+        /// <summary>The share of its owner's average hit a summon of this kind hits at least (0: none).</summary>
+        public static double DamageShare(SummonKind kind, Dictionary<string, Dictionary<string, double>> balance) =>
+            kind == SummonKind.None ? 0 : Math.Max(0, Share(Of(balance, "Damage"), kind.ToString(), 0));
+
+        /// <summary>How far above its share a summon may hit (x the share): the skills of a monster body hit up to 6x its
+        /// owner with the same attack (TB-25).</summary>
+        public const double DAMAGE_SPREAD = 2.0;
+
+        /// <summary>The raw damage of a hit of a summon: between share and share x DAMAGE_SPREAD of its owner's average hit
+        /// in the battle; unchanged while its owner has not hit yet (its attack is far above its hits: a floor on it made
+        /// every summon hit hard at the start).</summary>
+        public static double SummonHit(double raw, double ownerAvgHit, double share)
+        {
+            if (share <= 0 || !(ownerAvgHit > 0)) return raw;
+            var lo = ownerAvgHit * share;
+            return Math.Min(Math.Max(raw, lo), lo * DAMAGE_SPREAD);
+        }
 
         /// <summary>The default PlayerAffectSummon: the pet's share of the player's stats.</summary>
         public static Dictionary<string, double> DefaultPlayerAffect() => new Dictionary<string, double> { ["Atk"] = 0.05, ["Def"] = 0.01, ["MHp"] = 0.10, ["Bas"] = 0.01 };

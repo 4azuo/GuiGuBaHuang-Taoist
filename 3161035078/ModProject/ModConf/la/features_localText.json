@@ -2368,5 +2368,50 @@
 		"id": "-1000006517",
 		"key": "ach_own_team5_c",
 		"en|ch|tc|kr": "Quinque socios in turma habe."
+	},
+	{
+		"id": "-1000006518",
+		"key": "family_pregnant",
+		"en|ch|tc|kr": "Gravida"
+	},
+	{
+		"id": "-1000006519",
+		"key": "family_pregnant_desc",
+		"en|ch|tc|kr": "Infantem fert: impetus -20%, defensio -15%, vita maxima -10%, mana maxima -10% usque ad partum."
+	},
+	{
+		"id": "-1000006520",
+		"key": "family_pregnant_self",
+		"en|ch|tc|kr": "Infantem {0} fers. Circiter {1} mensibus nascetur; interea vires tuae minuuntur."
+	},
+	{
+		"id": "-1000006521",
+		"key": "family_pregnant_news",
+		"en|ch|tc|kr": "Bonus nuntius! {0} infantem tuum fert. Circiter {1} mensibus nascetur."
+	},
+	{
+		"id": "-1000006522",
+		"key": "family_birth_twins",
+		"en|ch|tc|kr": "Bonus nuntius! {0} geminos, liberos tuos, peperit. Post {1} annos viam cultus inire poterunt."
+	},
+	{
+		"id": "-1000006523",
+		"key": "family_birth_self",
+		"en|ch|tc|kr": "Infantem {0} peperisti. Post {1} annos viam cultus inire poterit."
+	},
+	{
+		"id": "-1000006524",
+		"key": "family_birth_self_twins",
+		"en|ch|tc|kr": "Geminos, liberos {0}, peperisti. Post {1} annos viam cultus inire poterunt."
+	},
+	{
+		"id": "-1000006525",
+		"key": "log_family_pregnant",
+		"en|ch|tc|kr": "{0} infantem {1} fert"
+	},
+	{
+		"id": "-1000006526",
+		"key": "log_family_twins",
+		"en|ch|tc|kr": "{0} et {1} geminos habuerunt"
 	}
 ]

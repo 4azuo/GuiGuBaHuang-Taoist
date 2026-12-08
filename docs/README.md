@@ -24,6 +24,7 @@ docs/
     ├── 07-Paths-Feasibility.md   feasibility of the side cultivation paths (Artisan Dao, spirit sense, Dao heart, merit)
     ├── 08-Build-Release.md       what is specific to Taoist in build / deploy / release (projects, ModLib.dll, tags, Nexus)
     ├── 09-NpcInfo-Concealment-Draft.md   design of the hidden NPC info (perception / intimacy tiers, backfire)
+    ├── 10-Balance.md             balance of the monsters: the standard, the formula, the process (scripts/game/balance.ps1)
     ├── Features/                 one page per class of ModMain/Mod (saved data, switches, flow, formulas, UI)
     │   └── README.md             index by group + points found while documenting
     └── Storylines/               dialogue of every line
@@ -57,6 +58,7 @@ GuiGuBaHuang-ModCreator/docs/     docs of the ModCreator submodule (on hold): 00
 | find a config type of the game and its fields | `../GuiGuBaHuang-ModLib/docs/ModConf/00-SampleConfs-List.md` |
 | know what a Taoist feature does, its hooks and tests | `Taoist/01-Features.md` (summary), `Taoist/Features/<Class>.md` (details, formulas) |
 | run / read the autotests, the viewers, the promo pictures, the video | `Taoist/04-Autotest.md` |
+| balance the monsters (hits to bring them down) | `Taoist/10-Balance.md` (process: `scripts/game/balance.ps1`) |
 | see open work | `Taoist/05-Backlog.md`, `Known-Issues.md` |
 | write or change a storyline | `Taoist/06-Storylines-Draft.md`, `Taoist/Storylines/` |
 | pick an icon, an item icon or a drama background | `../GuiGuBaHuang-ModLib/docs/GameAssets/index.html` |

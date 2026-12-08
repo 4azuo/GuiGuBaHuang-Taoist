@@ -2227,7 +2227,7 @@
 	{
 		"id": -1000007445,
 		"key": "story_I0_1",
-		"en|ch|tc|kr": "Un cultivateur mort au bord de la route, une moitié de carte dans le poing. Un vieil homme sort des arbres avec l'autre moitié.\n{Q} : « Ah. Le destin nous veut donc tous les deux. Associés - ou voyons-nous quelle moitié vaut le plus ? »"
+		"en|ch|tc|kr": "Un cultivateur mort sous un pin, une moitié de carte déchirée dans le poing."
 	},
 	{
 		"id": -1000007446,
@@ -2242,7 +2242,7 @@
 	{
 		"id": -1000007448,
 		"key": "story_I1_1",
-		"en|ch|tc|kr": "{Q} : « Le tombeau dévore les imprudents. Amenez deux compagnons de confiance - ou ne faites confiance qu'à moi. »"
+		"en|ch|tc|kr": "{Q} : \"Les salles extérieures en demandent quatre. Amène deux personnes de confiance - ou deux que tu peux te permettre de perdre.\" (en engager deux en ville : {0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": -1000007449,
@@ -2252,7 +2252,7 @@
 	{
 		"id": -1000007450,
 		"key": "story_I1_1_o2",
-		"en|ch|tc|kr": "Partir seul avec {Q}"
+		"en|ch|tc|kr": "Partir seul avec Gu"
 	},
 	{
 		"id": -1000007451,
@@ -2307,12 +2307,12 @@
 	{
 		"id": -1000007461,
 		"key": "story_I3_1",
-		"en|ch|tc|kr": "La porte intérieure s'ouvre. {Q} sourit et recule - ses hommes sortent de l'ombre.\n{Q} : « Une carte a besoin de deux moitiés. Un trésor, d'un seul propriétaire. »"
+		"en|ch|tc|kr": "À la porte intérieure, {Q} sourit pour la première fois.\n{Q} : \"Le sceau exige un sacrifice. L'un de vous. J'avais bien dit 'te permettre de perdre'.\""
 	},
 	{
 		"id": -1000007462,
 		"key": "story_I3_team",
-		"en|ch|tc|kr": "La porte intérieure s'ouvre. {Q} sourit - mais vos compagnons ont déjà la main sur la garde.\n{Q} : « ...Malin. Réglons cela à l'ancienne, alors. »"
+		"en|ch|tc|kr": "À la porte intérieure, {Q} sourit pour la première fois - mais tu t'y attendais, et tes compagnons ont déjà la main sur la garde.\n{Q} : \"Le sceau exige un sacrifice. ...Malin. Réglons cela à l'ancienne, alors.\""
 	},
 	{
 		"id": -1000007463,
@@ -2342,7 +2342,7 @@
 	{
 		"id": -1000007468,
 		"key": "story_endI_Heir",
-		"en|ch|tc|kr": "L'héritage se déverse dans vos méridiens comme un fleuve de feu. Quelque part, la secte de {Q} maudit votre nom."
+		"en|ch|tc|kr": "L'héritage se déverse dans tes méridiens comme un fleuve de feu. La voix, s'éteignant, \"Fais-en meilleur usage que moi.\" Quelque part, la secte de {Q} maudit ton nom."
 	},
 	{
 		"id": -1000007469,
@@ -2427,7 +2427,7 @@
 	{
 		"id": -1000007485,
 		"key": "story_J0_1",
-		"en|ch|tc|kr": "Un lieu d'exécution. Un garçon maigre est à genoux, enchaîné, une marque noire brûlant sur sa nuque. Les anciens lèvent leurs épées. (son prix : {0:#,##0} [icon:zm_lingshi])"
+		"en|ch|tc|kr": "Une foule sur la place. Un garçon de treize ans est agenouillé sur les pavés, une marque noire rampant le long de son cou.\nUn ancien de la secte : \"Une graine de démon. Mieux vaut maintenant que lorsqu'il sera grand.\"\nLe garçon ne regarde personne. Puis toi. (son prix : {0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": -1000007486,
@@ -2447,22 +2447,22 @@
 	{
 		"id": -1000007489,
 		"key": "story_J0_2",
-		"en|ch|tc|kr": "Le garçon se frotte les poignets et vous regarde longuement.\n{J} : « ...Pourquoi ? »"
+		"en|ch|tc|kr": "{J} : \"...\"\nIl te suit sans un mot."
 	},
 	{
 		"id": -1000007490,
 		"key": "story_J1_1",
-		"en|ch|tc|kr": "{J} a attrapé un voleur qui dépouillait une vieille femme. Il lui tient le bras, prêt à le briser.\n{J} : « Maître. Que dois-je faire ? »"
+		"en|ch|tc|kr": "L'oiseau. {J} brise le cou d'un oiseau blessé.\n{J} : \"Pour qu'il n'ait plus mal.\""
 	},
 	{
 		"id": -1000007491,
 		"key": "story_J1_2",
-		"en|ch|tc|kr": "Un garçon plus grand d'une secte se moque devant tous de la marque au cou de {J}.\n{J} : « Maître. Il se moque de moi. »"
+		"en|ch|tc|kr": "La brute. Un garçon d'une secte lance des pierres sur {J}.\n{J} : \"Maître. Il se moque de moi.\""
 	},
 	{
 		"id": -1000007492,
 		"key": "story_J1_3",
-		"en|ch|tc|kr": "{J} est assis sur une falaise la nuit, fixant les étoiles.\n{J} : « Maître. Suis-je un démon ? Dois-je rester caché toute ma vie ? »"
+		"en|ch|tc|kr": "La question. {J} est assis sur une falaise la nuit, fixant les étoiles.\n{J} : \"Suis-je un démon ?\""
 	},
 	{
 		"id": -1000007493,
@@ -2482,7 +2482,7 @@
 	{
 		"id": -1000007496,
 		"key": "story_J2_1",
-		"en|ch|tc|kr": "Dans une rue bondée, la marque au cou de {J} s'embrase de noir. Les gens hurlent ; ses yeux ne sont plus les siens."
+		"en|ch|tc|kr": "Un message de la ville : \"Ton garçon brûle le marché.\" Un feu noir. {J} au milieu, les yeux blancs."
 	},
 	{
 		"id": -1000007497,
@@ -2507,12 +2507,12 @@
 	{
 		"id": -1000007501,
 		"key": "story_J3_1",
-		"en|ch|tc|kr": "Des anciens en robe grise vous encerclent - ceux-là mêmes qui l'ont marqué.\n{J} : « Ils ne sont pas venus pour la justice. Ils sont venus enterrer quelque chose. »"
+		"en|ch|tc|kr": "Des anciens de la secte à ta porte.\nUn ancien : \"Livre-le. La marque s'est éveillée ; nous le savons.\""
 	},
 	{
 		"id": -1000007502,
 		"key": "story_J3_inn",
-		"en|ch|tc|kr": "Ils l'ont trouvé à l'auberge de {K}. Elle se tient à la porte, une louche à la main, entre les anciens et le garçon.\n{J} : « Maître - ne les laissez pas lui faire de mal. »"
+		"en|ch|tc|kr": "Ils l'ont trouvé à l'auberge de {K}. Elle se tient à la porte, une louche à la main, entre les anciens et le garçon.\nUn ancien : \"Livre-le. La marque s'est éveillée ; nous le savons.\""
 	},
 	{
 		"id": -1000007503,
@@ -2522,27 +2522,27 @@
 	{
 		"id": -1000007504,
 		"key": "story_J3_2",
-		"en|ch|tc|kr": "Dans les lettres des anciens tombés, la vérité : la marque était le propre péché de leur maître de secte, transmis à un enfant sans nom.\n{J} : « Je n'ai donc jamais été le démon. Juste l'endroit où ils en cachaient un. »"
+		"en|ch|tc|kr": "La vérité. Un ancien mourant éclate de rire.\nL'ancien : \"Imbécile. La marque est le péché de notre maître de secte - il l'a arrachée de lui-même et l'a mise dans un enfant.\""
 	},
 	{
 		"id": -1000007505,
 		"key": "story_J4_1",
-		"en|ch|tc|kr": "{J} perce. La voix du démon lui offre tout - et il rit.\n{J} : « Mon maître m'a mieux appris. Retourne à celui qui t'a créé. »"
+		"en|ch|tc|kr": "La percée de {J}. Le démon parle par sa bouche, \"Prends mon pouvoir, petit. Ton maître mourra un jour. Pas moi.\"\n{J} : \"Non. Mon maître m'a appris mieux. Retourne auprès de celui qui t'a fait.\""
 	},
 	{
 		"id": -1000007506,
 		"key": "story_J4_demon",
-		"en|ch|tc|kr": "{J} perce. La voix du démon lui offre tout - et il écoute.\n{J} : « La force. Vous disiez toujours la force, Maître. La voici. »"
+		"en|ch|tc|kr": "La percée de {J}. Le démon parle par sa bouche, \"Prends mon pouvoir, petit. Ton maître mourra un jour. Pas moi.\"\n{J} : \"La force. Tu as toujours dit la force, maître. La voici.\""
 	},
 	{
 		"id": -1000007507,
 		"key": "story_J5_1",
-		"en|ch|tc|kr": "Le maître de secte en personne arrive, la marque noire sur sa propre main.\n{J} : « Maître. Côte à côte, une dernière fois ? »"
+		"en|ch|tc|kr": "Le maître de la secte vient en personne, la cicatrice de la marque arrachée sur sa propre main.\n{J} : \"Maître. Côte à côte, une dernière fois ?\""
 	},
 	{
 		"id": -1000007508,
 		"key": "story_J5_demon",
-		"en|ch|tc|kr": "{J} se tient désormais aux côtés du maître de secte, la marque sur la moitié du visage.\n{J} : « Maître. Montrez-moi qui avait raison. »"
+		"en|ch|tc|kr": "{J} se tient maintenant aux côtés du maître de la secte, la marque étalée sur la moitié de son visage.\n{J} : \"Maître. Un dernier duel. Montre-moi qui avait raison.\""
 	},
 	{
 		"id": -1000007509,
@@ -2567,7 +2567,7 @@
 	{
 		"id": -1000007513,
 		"key": "story_endJ_Demon",
-		"en|ch|tc|kr": "{J} s'éloigne dans l'obscurité, la marque luisante.\n{J} : « Nous nous reverrons, Maître. De l'autre côté d'une guerre. »"
+		"en|ch|tc|kr": "{J} s'éloigne dans l'obscurité, la marque luisante.\n{J} : \"Merci, maître. Pour tout.\""
 	},
 	{
 		"id": -1000007514,
@@ -2647,7 +2647,7 @@
 	{
 		"id": -1000007529,
 		"key": "story_K2_1",
-		"en|ch|tc|kr": "Des prêtres en robes bleu d'orage barrent la route, fixant votre bras.\nUn prêtre dit, « La cicatrice appartient à notre ancêtre. Donnez-la-nous - avec le bras, s'il le faut. » (leur prix pour vous laisser : {0:#,##0} [icon:zm_lingshi])"
+		"en|ch|tc|kr": "Une secte en robes blanches s'agenouille en voyant ta cicatrice.\nUn prêtre : \"La marque de l'Ancêtre ! Donne-la-nous - ou donne-toi toi-même.\" (leur prix pour te laisser : {0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": -1000007530,
@@ -2772,7 +2772,7 @@
 	{
 		"id": -1000007554,
 		"key": "story_L0_1",
-		"en|ch|tc|kr": "Vous dormez - et ils viennent, un à un, tels que vous les avez quittés : {0}.\nAu bout du rêve, une silhouette à votre visage vous sourit."
+		"en|ch|tc|kr": "Tu rêves d'une maison de thé qui n'existe plus. Un à un, ils s'assoient à ta table :\n{0}"
 	},
 	{
 		"id": -1000007555,
@@ -2852,7 +2852,7 @@
 	{
 		"id": -1000007570,
 		"key": "story_endL_ClearHeart",
-		"en|ch|tc|kr": "Le lac n'est plus qu'un lac. Vous les revoyez tous, en paix : {0}. Votre cœur est clair comme l'eau."
+		"en|ch|tc|kr": "Le lac s'immobilise. Les étoiles retournent à la nuit. Tu les revois tous une dernière fois, en paix : {0}. Ton cœur est clair comme l'eau."
 	},
 	{
 		"id": -1000007571,
@@ -4112,7 +4112,7 @@
 	{
 		"id": "-1000007822",
 		"key": "story_J4_ask",
-		"en|ch|tc|kr": "{J} franchit un palier. La voix du démon lui offre tout. Il se tourne vers toi, pas vers elle.\n{J} : « Vous m'avez appris que je suis libre. Alors je vous le demande, Maître. Que feriez-vous ? »"
+		"en|ch|tc|kr": "La percée de {J}. Le démon parle par sa bouche, \"Prends mon pouvoir, petit. Ton maître mourra un jour. Pas moi.\"\nIl se tourne vers toi, pas vers lui.\n{J} : \"Tu m'as appris que je suis libre. Alors je te le demande, maître.\""
 	},
 	{
 		"id": "-1000007823",
@@ -4207,7 +4207,7 @@
 	{
 		"id": "-1000007851",
 		"key": "story_H5_1_o2",
-		"en|ch|tc|kr": "Un toast à Mei Niang"
+		"en|ch|tc|kr": "Un toast à {K}"
 	},
 	{
 		"id": "-1000007852",
@@ -4247,7 +4247,7 @@
 	{
 		"id": "-1000007859",
 		"key": "story_I3_after",
-		"en|ch|tc|kr": "La tablette de jade de Gu énumère six 'associés' précédents."
+		"en|ch|tc|kr": "La tablette de jade de {Q} énumère six 'associés' précédents."
 	},
 	{
 		"id": "-1000007860",
@@ -4262,7 +4262,7 @@
 	{
 		"id": "-1000007862",
 		"key": "story_I3_robbed",
-		"en|ch|tc|kr": "Tu te réveilles hors du tombeau, dépouillé. Gu est à l'intérieur."
+		"en|ch|tc|kr": "Tu te réveilles hors du tombeau, dépouillé. {Q} est à l'intérieur."
 	},
 	{
 		"id": "-1000007863",
@@ -4372,12 +4372,12 @@
 	{
 		"id": "-1000007835",
 		"key": "story_item_d484410501",
-		"en|ch|tc|kr": "Une bande arrachée à la manche de Yue Han. \"Si tu entends encore mon nom, ne crois pas ce qu'on dit.\""
+		"en|ch|tc|kr": "Une bande arrachée à sa manche. \"Si tu entends encore mon nom, ne crois pas ce qu'on dit.\""
 	},
 	{
 		"id": "-1000007836",
 		"key": "story_item_n484410502",
-		"en|ch|tc|kr": "Jeton de bourse de Lan Qiu"
+		"en|ch|tc|kr": "Jeton de bourse du rival"
 	},
 	{
 		"id": "-1000007837",
@@ -4452,22 +4452,22 @@
 	{
 		"id": "-1000007890",
 		"key": "story_L0_dream_A",
-		"en|ch|tc|kr": "Yue Han : \"Tu ne m'as jamais dit pourquoi tu m'as aidée. J'ai cessé de demander.\""
+		"en|ch|tc|kr": "{0} : \"Tu ne m'as jamais dit pourquoi tu m'as aidée. J'ai cessé de demander.\""
 	},
 	{
 		"id": "-1000007891",
 		"key": "story_L0_dream_B",
-		"en|ch|tc|kr": "Le vieux Huang : \"Toujours à compter les pièces, hein ? Compte les années, cultivateur.\""
+		"en|ch|tc|kr": "{0} : \"Toujours à compter les pièces, hein ? Compte les années, cultivateur.\""
 	},
 	{
 		"id": "-1000007892",
 		"key": "story_L0_dream_G",
-		"en|ch|tc|kr": "Lan Qiu : \"Rival. Tu grimpes encore ? Pour qui ?\""
+		"en|ch|tc|kr": "{0} : \"Rival. Tu grimpes encore ? Pour qui ?\""
 	},
 	{
 		"id": "-1000007893",
 		"key": "story_L0_dream_H",
-		"en|ch|tc|kr": "Mei Niang : \"Assieds-toi. Mange. Tu as l'air maigre, même en rêve.\""
+		"en|ch|tc|kr": "{0} : \"Assieds-toi. Mange. Tu as l'air maigre, même en rêve.\""
 	},
 	{
 		"id": "-1000007894",
@@ -4487,12 +4487,12 @@
 	{
 		"id": "-1000007897",
 		"key": "story_L1_A",
-		"en|ch|tc|kr": "Le lac montre Yue Han, le jour où elle fut livrée - ou le jour où tu l'as abandonnée."
+		"en|ch|tc|kr": "Le lac montre {0}, le jour où elle fut livrée - ou le jour où tu l'as abandonnée."
 	},
 	{
 		"id": "-1000007898",
 		"key": "story_L1_G",
-		"en|ch|tc|kr": "Le lac montre Lan Qiu, la main que tu n'as pas prise."
+		"en|ch|tc|kr": "Le lac montre {0}, la main que tu n'as pas prise."
 	},
 	{
 		"id": "-1000007899",
@@ -4507,7 +4507,7 @@
 	{
 		"id": "-1000007901",
 		"key": "story_L1_B",
-		"en|ch|tc|kr": "Le lac montre le registre du vieux Huang, et la ville qui a payé pour ton choix."
+		"en|ch|tc|kr": "Le lac montre le registre de {0}, et la ville qui a payé pour ton choix."
 	},
 	{
 		"id": "-1000007902",
@@ -4543,5 +4543,15 @@
 		"id": "-1000007908",
 		"key": "story_L0_faces",
 		"en|ch|tc|kr": "des visages dont tu te souviens à peine"
+	},
+	{
+		"id": "-1000007909",
+		"key": "story_L_someone",
+		"en|ch|tc|kr": "quelqu'un"
+	},
+	{
+		"id": "-1000007910",
+		"key": "story_I3_wary",
+		"en|ch|tc|kr": "À la porte intérieure, {Q} sourit pour la première fois - mais tu t'y attendais, et ta main est déjà sur ton arme.\n{Q} : \"Le sceau exige un sacrifice. ...Tu n'as pas dormi non plus cette nuit. Réglons cela à l'ancienne, alors.\""
 	}
 ]

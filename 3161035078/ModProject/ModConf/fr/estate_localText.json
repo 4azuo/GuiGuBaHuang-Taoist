@@ -1223,5 +1223,95 @@
 		"id": "-1000021132",
 		"key": "log_estate_built",
 		"en|ch|tc|kr": "{0} : ton/ta {1} est construit(e)."
+	},
+	{
+		"id": "-1000021133",
+		"key": "clanarts_button",
+		"en|ch|tc|kr": "Arts du clan"
+	},
+	{
+		"id": "-1000021134",
+		"key": "clanarts_title",
+		"en|ch|tc|kr": "{0} : arts"
+	},
+	{
+		"id": "-1000021135",
+		"key": "clanarts_empty",
+		"en|ch|tc|kr": "Vide"
+	},
+	{
+		"id": "-1000021136",
+		"key": "clanarts_grade",
+		"en|ch|tc|kr": "Rang {0}"
+	},
+	{
+		"id": "-1000021137",
+		"key": "clanarts_tier1",
+		"en|ch|tc|kr": "Le chef seul"
+	},
+	{
+		"id": "-1000021138",
+		"key": "clanarts_tier2",
+		"en|ch|tc|kr": "Anciens et plus"
+	},
+	{
+		"id": "-1000021139",
+		"key": "clanarts_tier3",
+		"en|ch|tc|kr": "Chaque membre"
+	},
+	{
+		"id": "-1000021140",
+		"key": "clanarts_hint_head",
+		"en|ch|tc|kr": "Clique sur une place pour y mettre l'une de tes techniques. Les membres apprennent les arts de leur rang ; un enfant du clan devenu adulte les utilise comme les siens."
+	},
+	{
+		"id": "-1000021141",
+		"key": "clanarts_hint_member",
+		"en|ch|tc|kr": "Clique sur un art de tes rangs pour l'apprendre."
+	},
+	{
+		"id": "-1000021142",
+		"key": "clanarts_not_allowed_1",
+		"en|ch|tc|kr": "Seul le chef du clan peut apprendre cet art."
+	},
+	{
+		"id": "-1000021143",
+		"key": "clanarts_not_allowed_2",
+		"en|ch|tc|kr": "Seuls les anciens et le chef peuvent apprendre cet art."
+	},
+	{
+		"id": "-1000021144",
+		"key": "clanarts_not_allowed_3",
+		"en|ch|tc|kr": "Seuls les membres du clan peuvent apprendre cet art."
+	},
+	{
+		"id": "-1000021145",
+		"key": "clanarts_known",
+		"en|ch|tc|kr": "Tu connais déjà {0}."
+	},
+	{
+		"id": "-1000021146",
+		"key": "clanarts_learn_confirm",
+		"en|ch|tc|kr": "Apprendre {0} parmi les arts du clan ?"
+	},
+	{
+		"id": "-1000021147",
+		"key": "clanarts_pick_title",
+		"en|ch|tc|kr": "Place {0} ({1}) : choisis un art"
+	},
+	{
+		"id": "-1000021148",
+		"key": "clanarts_clear",
+		"en|ch|tc|kr": "Vider la place"
+	},
+	{
+		"id": "-1000021149",
+		"key": "log_clanarts_learnt",
+		"en|ch|tc|kr": "{0} a appris {1}, parmi les arts : {2}."
+	},
+	{
+		"id": "-1000021150",
+		"key": "log_clanarts_set",
+		"en|ch|tc|kr": "Arts du clan : {0} placé ({1})."
 	}
 ]

@@ -847,7 +847,7 @@
 	{
 		"id": -1000001219,
 		"key": "smcfgs219",
-		"en|ch|tc|kr": "Addit monstris HP maximum ex impetu tuo:\nimpetus tuus x difficultas (Normalis 1 - Chaos 5) x\n- {0} communibus\n- {1} electis\n- {2} ducibus\n- {3} monstris NPC\nQuo fortior es, eo plus HP habent."
+		"en|ch|tc|kr": "Addit monstris HP maximum ex impetu tuo:\nimpetus tuus x difficultas (Normalis 1 - Chaos 5) x\n- {0} communibus\n- {1} electis\n- {2} ducibus\n- {3} monstris NPC\nQuo fortior es, eo plus HP habent.\nNon evocati: dominum suum sequuntur."
 	},
 	{
 		"id": -1000001220,
@@ -862,7 +862,7 @@
 	{
 		"id": -1000001222,
 		"key": "smcfgs222",
-		"en|ch|tc|kr": "Difficultas etiam vires NPC et monstrorum auget (sine S&M Configs).\n\nMonstra, Taoist:\n- Basis x{0}\n- Incrementum (tempus, caedes, regio, renascentiae) x{0}\n- Scutum, displosio, divisio x{0}\n- Damnum minimum x{0}"
+		"en|ch|tc|kr": "Difficultas etiam vires NPC et monstrorum auget (sine S&M Configs).\n\nMonstra, Taoist:\n- Basis x{0}\n- Incrementum (tempus, caedes, regio, renascentiae) x{0}\n- Scutum, displosio, divisio x{0}\n- Damnum minimum x{0}\n- Evocati: nullum incrementum proprium, pars domini sui (qui iam habet)"
 	},
 	{
 		"id": -1000001223,

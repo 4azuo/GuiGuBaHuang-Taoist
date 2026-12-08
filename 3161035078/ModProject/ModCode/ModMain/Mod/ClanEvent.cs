@@ -441,6 +441,8 @@ namespace MOD_nE7UL2.Mod
         public static void Transfer(MapBuildTown town, EstateEvent.TownEstate e, string oldId, WorldUnitBase heir, IEnumerable<string> members)
         {
             var hid = heir.GetUnitId();
+            // the arts of the clan go with it (ClanArtsEvent)
+            ClanArtsEvent.Transfer(oldId, hid);
             foreach (var p in e.Plots.Where(x => x.OwnerId == oldId))
             {
                 p.OwnerId = hid;

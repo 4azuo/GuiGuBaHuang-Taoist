@@ -19,6 +19,9 @@ namespace MOD_nE7UL2.Mod
         public float SectNpcJoinRate { get; set; } = 1.00f;
         public float TownGuardNpcJoinRate { get; set; } = 3.00f;
         public float TeamMemberJoinRate { get; set; } = 5.00f;
+        /// <summary>Chance in % a team member is there from the start of the battle (6.6.0: no drama, checked once at the
+        /// start; the others may still join later at TeamMemberJoinRate a second).</summary>
+        public float TeamMemberStartJoinRate { get; set; } = 50.00f;
         public float TeamMemberBetrayRate { get; set; } = 0.20f;
         public float StalkerJoinRate { get; set; } = 1.00f;
         /// <summary>Intimacy (250 to -250) from which an NPC is a friend / an enemy.</summary>
@@ -34,6 +37,7 @@ namespace MOD_nE7UL2.Mod
             SectNpcJoinRate = Rate(SectNpcJoinRate);
             TownGuardNpcJoinRate = Rate(TownGuardNpcJoinRate);
             TeamMemberJoinRate = Rate(TeamMemberJoinRate);
+            TeamMemberStartJoinRate = Rate(TeamMemberStartJoinRate);
             TeamMemberBetrayRate = Rate(TeamMemberBetrayRate);
             StalkerJoinRate = Rate(StalkerJoinRate);
             DifferenceRighteous = Math.Max(0, DifferenceRighteous);

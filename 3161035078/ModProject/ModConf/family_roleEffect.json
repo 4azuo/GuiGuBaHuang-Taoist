@@ -1,0 +1,26 @@
+[
+	{
+		"__name": "Pregnant: attack -20%",
+		"id": "420308011",
+		"effectType": "1",
+		"value": "atk_0_-20"
+	},
+	{
+		"__name": "Pregnant: defense -15%",
+		"id": "420308012",
+		"effectType": "1",
+		"value": "def_0_-15"
+	},
+	{
+		"__name": "Pregnant: hpMax -10%",
+		"id": "420308013",
+		"effectType": "1",
+		"value": "hpMax_0_-10"
+	},
+	{
+		"__name": "Pregnant: mpMax -10%",
+		"id": "420308014",
+		"effectType": "1",
+		"value": "mpMax_0_-10"
+	}
+]

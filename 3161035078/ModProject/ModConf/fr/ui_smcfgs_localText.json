@@ -847,7 +847,7 @@
 	{
 		"id": -1000001219,
 		"key": "smcfgs219",
-		"en|ch|tc|kr": "Ajoute des PV max aux monstres selon votre attaque :\nvotre attaque x difficulté (Normal 1 - Chaos 5) x\n- {0} communs\n- {1} élites\n- {2} boss\n- {3} monstres de type PNJ\nPlus vous frappez fort, plus ils ont de PV."
+		"en|ch|tc|kr": "Ajoute des PV max aux monstres selon votre attaque :\nvotre attaque x difficulté (Normal 1 - Chaos 5) x\n- {0} communs\n- {1} élites\n- {2} boss\n- {3} monstres de type PNJ\nPlus vous frappez fort, plus ils ont de PV.\nPas les invocations : elles suivent leur maître."
 	},
 	{
 		"id": -1000001220,
@@ -862,7 +862,7 @@
 	{
 		"id": -1000001222,
 		"key": "smcfgs222",
-		"en|ch|tc|kr": "La difficulté augmente aussi les stats des PNJ et des monstres (hors S&M Configs).\n\nMonstres, Taoist :\n- Base x{0}\n- Croissance (temps, morts, zone, renaissances) x{0}\n- Bouclier, explosion, division x{0}\n- Dégâts min x{0}"
+		"en|ch|tc|kr": "La difficulté augmente aussi les stats des PNJ et des monstres (hors S&M Configs).\n\nMonstres, Taoist :\n- Base x{0}\n- Croissance (temps, morts, zone, renaissances) x{0}\n- Bouclier, explosion, division x{0}\n- Dégâts min x{0}\n- Invocations : pas de croissance propre, une part de leur maître (qui l'a déjà)"
 	},
 	{
 		"id": -1000001223,

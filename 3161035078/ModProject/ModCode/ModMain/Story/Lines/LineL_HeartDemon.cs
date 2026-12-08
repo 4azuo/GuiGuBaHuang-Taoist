@@ -90,12 +90,26 @@ namespace MOD_nE7UL2.Story
             return parts.Count == 0 ? GameTool.LS("story_L0_faces") : string.Join(", ", parts);
         }
 
-        /// <summary>The dream lines (L0): one for each of the people of lines A, B, G, H whose line ended.</summary>
+        /// <summary>The person of a line in the dreams / at the lake: its role (A: Yue Han, B: Old Huang, G: Lan Qiu, H: Mei Niang).</summary>
+        public static readonly Dictionary<string, string> PERSON = new Dictionary<string, string> { ["A"] = "A", ["B"] = "H", ["G"] = "W", ["H"] = "K" };
+
+        /// <summary>The name of a role of a line: the unit's, else the name written in the history of the line (a dead
+        /// one), else "someone".</summary>
+        public static string KnownName(string line, string role)
+        {
+            var st = StoryEvent.Instance.State(line);
+            var n = U(st, role)?.GetName();
+            if (!string.IsNullOrEmpty(n)) return n;
+            n = st.History?.LastOrDefault(x => x.Role == role && !string.IsNullOrEmpty(x.Name))?.Name;
+            return string.IsNullOrEmpty(n) ? GameTool.LS("story_L_someone") : n;
+        }
+
+        /// <summary>The dream lines (L0): one for each of the people of lines A, B, G, H whose line ended (their real names).</summary>
         public static string DreamLines()
         {
             var lines = new List<string>();
             foreach (var id in new[] { "A", "B", "G", "H" })
-                if (StoryEvent.Instance.State(id).Ending != null) lines.Add(GameTool.LS("story_L0_dream_" + id));
+                if (StoryEvent.Instance.State(id).Ending != null) lines.Add(string.Format(GameTool.LS("story_L0_dream_" + id), KnownName(id, PERSON[id])));
             return lines.Count == 0 ? GameTool.LS("story_L0_none") : string.Join("\n", lines);
         }
 
@@ -143,12 +157,14 @@ namespace MOD_nE7UL2.Story
                     var n = s.Step - 1;
                     var idx = s.Flag("regret" + n) - 1;
                     var key = idx >= 0 && idx < REGRETS.Length ? REGRETS[idx].key : $"L1_{n}";
+                    // the person of the regret by name ({0}: Yue Han, Lan Qiu, Old Huang of the lines A, G, B)
+                    var who = key.Length == 4 && PERSON.ContainsKey(key.Substring(3)) ? KnownName(key.Substring(3), PERSON[key.Substring(3)]) : string.Empty;
                     Tell(s, key, new[] { "L1_o1", "L1_o2", "L1_o3" }, i =>
                     {
                         // "I was wrong" accepts the regret; "I'd do it again" and "It doesn't matter now" deny it
                         if (i == 0) Count(s, "accepted");
                         if (n < 3) Next(s); else Act(s, 2, 6);
-                    });
+                    }, BG, who);
                     break;
 
                 // ---- L2 The ghosts

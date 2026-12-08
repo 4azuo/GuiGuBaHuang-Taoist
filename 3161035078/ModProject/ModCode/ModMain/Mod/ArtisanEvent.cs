@@ -443,11 +443,11 @@ namespace MOD_nE7UL2.Mod
             if (name == UIType.FateFeature.uiName)
             {
                 var ui = new UICover<UIFateFeature>(e.ui);
-                ui.AddButton(ui.MidCol - 8, ui.MidRow - 7, OpenWindow, GameTool.LS("artisan_button")).Size(160f, 30f);
-                ui.AddText(ui.MidCol - 8, ui.MidRow - 6, "{0}").Format(Color.black, 13).SetWork(new UIItemWork
+                MOD_nE7UL2.Helper.FateScreenLayout.Place(ui.AddButton(ui.MidCol, ui.MidRow, OpenWindow, GameTool.LS("artisan_button")).Size(MOD_nE7UL2.Helper.FateScreenLayout.BUTTON_W, MOD_nE7UL2.Helper.FateScreenLayout.BUTTON_H), MOD_nE7UL2.Helper.FateScreenLayout.Slot.Artisan);
+                MOD_nE7UL2.Helper.FateScreenLayout.Place(ui.AddText(ui.MidCol - 8, ui.MidRow - 6, "{0}").Format(Color.black, 13).SetWork(new UIItemWork
                 {
                     Formatter = ActionHelper.WTracedFunc<UIItemBase, object[]>(x => new object[] { BestTitle(Player) }),
-                });
+                }), MOD_nE7UL2.Helper.FateScreenLayout.Slot.Artisan, true);
                 ui.IsAutoUpdate = true;
                 ui.UpdateUI();
             }

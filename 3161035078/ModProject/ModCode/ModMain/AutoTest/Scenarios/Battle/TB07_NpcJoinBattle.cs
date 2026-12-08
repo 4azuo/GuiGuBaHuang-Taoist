@@ -42,8 +42,8 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
                 {
                     var cfg = BattleEvent.Configs;
                     saved["random"] = cfg.RandomNpcJoinRate; saved["stalker"] = cfg.StalkerJoinRate;
-                    saved["team"] = cfg.TeamMemberJoinRate; saved["betray"] = cfg.TeamMemberBetrayRate;
-                    cfg.RandomNpcJoinRate = 100f; cfg.StalkerJoinRate = 100f; cfg.TeamMemberJoinRate = 100f; cfg.TeamMemberBetrayRate = 0f;
+                    saved["team"] = cfg.TeamMemberJoinRate; saved["teamStart"] = cfg.TeamMemberStartJoinRate; saved["betray"] = cfg.TeamMemberBetrayRate;
+                    cfg.RandomNpcJoinRate = 100f; cfg.StalkerJoinRate = 100f; cfg.TeamMemberJoinRate = 100f; cfg.TeamMemberStartJoinRate = 100f; cfg.TeamMemberBetrayRate = 0f;
                     var pid = Player.GetUnitId();
                     var pg = Player.GetGradeLvl();
                     opponent = Npcs.Where(x => !HirePeopleEvent.IsHired(x) && x.GetGradeLvl() > pg).OrderBy(x => x.GetGradeLvl()).FirstOrDefault()
@@ -209,7 +209,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
                 {
                     var cfg = BattleEvent.Configs;
                     cfg.RandomNpcJoinRate = saved["random"]; cfg.StalkerJoinRate = saved["stalker"];
-                    cfg.TeamMemberJoinRate = saved["team"]; cfg.TeamMemberBetrayRate = saved["betray"];
+                    cfg.TeamMemberJoinRate = saved["team"]; cfg.TeamMemberStartJoinRate = saved["teamStart"]; cfg.TeamMemberBetrayRate = saved["betray"];
                     if (member != null && HirePeopleEvent.IsTeam(Player, member)) HirePeopleEvent.Dismiss(Player, member);
                     c.Assert(member == null || !HirePeopleEvent.IsTeam(Player, member), "team member dismissed");
                 });

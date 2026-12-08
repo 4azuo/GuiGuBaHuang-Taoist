@@ -496,6 +496,23 @@ namespace MOD_nE7UL2.Mod
                 text.Set(s);
         }
 
+        /// <summary>The width the images of a button cover, in the units of its parent (0: none drawn).</summary>
+        private static float DrawnWidth(RectTransform rt)
+        {
+            var parent = rt.parent;
+            var scale = parent != null ? Mathf.Abs(parent.lossyScale.x) : 1f;
+            if (scale <= 0f) return 0f;
+            float min = float.MaxValue, max = float.MinValue;
+            foreach (var img in rt.GetComponentsInChildren<Image>(false))
+            {
+                if (img == null || !img.enabled || img.sprite == null) continue;
+                var corners = UIHelper.GetWorldCorners(img.rectTransform);
+                min = Mathf.Min(min, corners[0].x);
+                max = Mathf.Max(max, corners[2].x);
+            }
+            return max > min ? (max - min) / scale : 0f;
+        }
+
         /// <summary>
         /// Active buttons from the original place to the right, one button width apart (one active button: not moved).
         /// </summary>
@@ -517,9 +534,11 @@ namespace MOD_nE7UL2.Mod
                 else
                     rt.anchoredPosition = basePositions[id];
             }
+            // the drawn width of a button (its images), not the width of its object: the battle buttons draw wider than
+            // their object (step too small: the buttons overlapped by half)
             var step = 0f;
             foreach (var rt in actives)
-                step = Mathf.Max(step, rt.rect.width);
+                step = Mathf.Max(step, Mathf.Max(rt.rect.width, DrawnWidth(rt)));
             if (step <= 1f) step = 60f;
             step *= 1.05f;
             for (var i = 0; i < actives.Count; i++)

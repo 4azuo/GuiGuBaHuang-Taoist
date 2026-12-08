@@ -28,6 +28,10 @@ S&M: `AddAtkRate`, `AddDefRate`, `AddHpRate`, `AddBasisRate`, `MonsterProperties
 | `AreaBonus` (area 1..13) | 0.001, 0.005, 0.01, 0.015, 0.02, 0.03, 0.045, 0.06, 0.08, 0.10, 0.13, 0.16, 0.20 |
 | `PlayerAffectSummon` | Atk 0.05, Def 0.01, MHp 0.10, Bas 0.01 (the player's pet only, x SummonPower) |
 | `SummonBalance` | Minion Atk 0.25 / Def 0.5 / MHp 0.3 / Bas 0.5; Guardian 0.6 / 0.8 / 1.5 / 0.8; Cap 1.0 / 1.0 / 1.5 |
+| `SummonBalance.Damage` | a hit of a summon between its share and twice it of its owner's average hit: Inherited 0.5, Minion 0.3, Pet 0.3, Guardian 0.6, Doc 0.3 |
+| `BalanceTargets` / `BalanceRatio` | hits a cultivator should need at the S&M Level 2, by game difficulty 1-5: a common monster 5 / 10 / 20 / 32 / 45, an elite x4, a boss x15; the hits of the monsters on a venerable tortoise 500 / 300 / 200 / 120 / 60 (read by `scripts/game/calibrate-balance.py` and the test viewer) |
+| `HpFormula` / `AtkFormula` | the multiplier of the max HP / the attack of a monster after every growth (every monster keeps its own stats), by kind (its type in the game: Common, Elite, BOSS, Tortoise; `CalibrationKind`: not the summons, pets, sect guardians, NPC monsters): A x Q ^ (grade - 1) x D[difficulty] (`Helper/HpCalibration.Formula`); set by the balance process (`docs/Taoist/10-Balance.md`, `scripts/game/balance.ps1`) |
+| `GuardianHp` | the max HP of a sect guardian, the same formula (`GuardianHp`; 30 times the hits of a common monster); its attack, defense, basis: the strongest of the sect x `SummonBalance` Guardian |
 | `Additionnal` | 0.02 (unused) |
 
 ## Summons (6.6.0)

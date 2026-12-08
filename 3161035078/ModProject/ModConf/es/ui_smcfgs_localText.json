@@ -847,7 +847,7 @@
 	{
 		"id": -1000001219,
 		"key": "smcfgs219",
-		"en|ch|tc|kr": "Añade HP máximo a los monstruos según tu ataque:\ntu ataque x dificultad (Normal 1 - Caos 5) x\n- {0} comunes\n- {1} élites\n- {2} jefes\n- {3} monstruos tipo NPC\nCuanto más fuerte golpeas, más HP tienen."
+		"en|ch|tc|kr": "Añade HP máximo a los monstruos según tu ataque:\ntu ataque x dificultad (Normal 1 - Caos 5) x\n- {0} comunes\n- {1} élites\n- {2} jefes\n- {3} monstruos tipo NPC\nCuanto más fuerte golpeas, más HP tienen.\nNo las invocaciones: siguen a su dueño."
 	},
 	{
 		"id": -1000001220,
@@ -862,7 +862,7 @@
 	{
 		"id": -1000001222,
 		"key": "smcfgs222",
-		"en|ch|tc|kr": "La dificultad también sube las estadísticas de NPC y monstruos (sin contar S&M Configs).\n\nMonstruos, Taoist:\n- Base x{0}\n- Crecimiento (tiempo, muertes, zona, renacimientos) x{0}\n- Escudo, explosión, división x{0}\n- Daño mínimo x{0}"
+		"en|ch|tc|kr": "La dificultad también sube las estadísticas de NPC y monstruos (sin contar S&M Configs).\n\nMonstruos, Taoist:\n- Base x{0}\n- Crecimiento (tiempo, muertes, zona, renacimientos) x{0}\n- Escudo, explosión, división x{0}\n- Daño mínimo x{0}\n- Invocaciones: sin crecimiento propio, una parte de su dueño (que ya lo tiene)"
 	},
 	{
 		"id": -1000001223,

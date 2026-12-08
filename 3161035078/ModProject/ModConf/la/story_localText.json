@@ -2227,7 +2227,7 @@
 	{
 		"id": -1000007445,
 		"key": "story_I0_1",
-		"en|ch|tc|kr": "Cultor mortuus ad viam, dimidiam chartam pugno tenens. Senex e silva prodit cum altera.\n{Q}: \"Ah. Fatum igitur nos ambos vult. Socii - an videbimus cuius dimidium pluris sit?\""
+		"en|ch|tc|kr": "Cultor mortuus sub pinu, dimidiam mappam laceram pugno tenens."
 	},
 	{
 		"id": -1000007446,
@@ -2242,7 +2242,7 @@
 	{
 		"id": -1000007448,
 		"key": "story_I1_1",
-		"en|ch|tc|kr": "{Q}: \"Sepulcrum incautos devorat. Duos socios fidos adduc - aut mihi soli crede.\""
+		"en|ch|tc|kr": "{Q}: \"Aulae exteriores quattuor postulant. Duos adduc quibus confidis - aut duos quos amittere potes.\" (duos in oppido conducere: {0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": -1000007449,
@@ -2252,7 +2252,7 @@
 	{
 		"id": -1000007450,
 		"key": "story_I1_1_o2",
-		"en|ch|tc|kr": "Solus cum {Q} ire"
+		"en|ch|tc|kr": "Cum Gu solo ire"
 	},
 	{
 		"id": -1000007451,
@@ -2307,12 +2307,12 @@
 	{
 		"id": -1000007461,
 		"key": "story_I3_1",
-		"en|ch|tc|kr": "Porta interior aperitur. {Q} subridet et recedit - viri eius e tenebris prodeunt.\n{Q}: \"Charta duas partes requirit. Thesaurus unum dominum.\""
+		"en|ch|tc|kr": "Ad portam interiorem {Q} primum ridet.\n{Q}: \"Sigillum sacrificium postulat. Unum vestrum. Dixi 'amittere potes'.\""
 	},
 	{
 		"id": -1000007462,
 		"key": "story_I3_team",
-		"en|ch|tc|kr": "Porta interior aperitur. {Q} subridet - sed socii tui iam manus in capulis habent.\n{Q}: \"...Callide. Rem igitur more antiquo dirimamus.\""
+		"en|ch|tc|kr": "Ad portam interiorem {Q} primum ridet - sed tu exspectabas, et manus sociorum iam in capulis sunt.\n{Q}: \"Sigillum sacrificium postulat. ...Callide. Rem more antiquo decernamus.\""
 	},
 	{
 		"id": -1000007463,
@@ -2342,7 +2342,7 @@
 	{
 		"id": -1000007468,
 		"key": "story_endI_Heir",
-		"en|ch|tc|kr": "Hereditas in meridianos tuos ut flumen ignis influit. Alicubi secta {Q} nomen tuum exsecratur."
+		"en|ch|tc|kr": "Hereditas in meridianos tuos ut flumen ignis influit. Vox evanescens, \"Melius ea utere quam ego.\" Alicubi secta {Q} nomen tuum exsecratur."
 	},
 	{
 		"id": -1000007469,
@@ -2427,7 +2427,7 @@
 	{
 		"id": -1000007485,
 		"key": "story_J0_1",
-		"en|ch|tc|kr": "Locus supplicii. Puer macer catenatus genua flectit, nota nigra in collo ardet. Seniores sectae gladios tollunt. (pretium eius: {0:#,##0} [icon:zm_lingshi])"
+		"en|ch|tc|kr": "Turba in foro. Puer tredecim annorum in lapidibus genibus nititur, nota nigra collum eius ascendens.\nSenior sectae: \"Semen daemonis. Melius nunc quam cum adoleverit.\"\nPuer neminem aspicit. Deinde te. (pretium eius: {0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": -1000007486,
@@ -2447,22 +2447,22 @@
 	{
 		"id": -1000007489,
 		"key": "story_J0_2",
-		"en|ch|tc|kr": "Puer carpos fricat et diu te intuetur.\n{J}: \"...Cur?\""
+		"en|ch|tc|kr": "{J}: \"...\"\nTe sine verbo sequitur."
 	},
 	{
 		"id": -1000007490,
 		"key": "story_J1_1",
-		"en|ch|tc|kr": "{J} furem anui furantem cepit; bracchium eius tenet, frangere paratus.\n{J}: \"Magister. Quid faciam?\""
+		"en|ch|tc|kr": "Avis. {J} collum avis vulneratae frangit.\n{J}: \"Ut dolere desinat.\""
 	},
 	{
 		"id": -1000007491,
 		"key": "story_J1_2",
-		"en|ch|tc|kr": "Puer maior sectae coram omnibus notam in collo {J} irridet.\n{J}: \"Magister. Me ridet.\""
+		"en|ch|tc|kr": "Molestus. Puer sectae lapides in {J} iacit.\n{J}: \"Magister. Me ridet.\""
 	},
 	{
 		"id": -1000007492,
 		"key": "story_J1_3",
-		"en|ch|tc|kr": "{J} noctu in rupe sedet et sidera intuetur.\n{J}: \"Magister. Daemonne sum? Num per totam vitam latere debeo?\""
+		"en|ch|tc|kr": "Quaestio. {J} noctu in rupe sedet, stellas intuens.\n{J}: \"Daemonne sum?\""
 	},
 	{
 		"id": -1000007493,
@@ -2482,7 +2482,7 @@
 	{
 		"id": -1000007496,
 		"key": "story_J2_1",
-		"en|ch|tc|kr": "In via frequenti nota in collo {J} nigra ardet. Homines clamant; oculi eius iam non sui sunt."
+		"en|ch|tc|kr": "Nuntius ex oppido: \"Puer tuus forum incendit.\" Ignis niger. {J} in medio, oculis albis."
 	},
 	{
 		"id": -1000007497,
@@ -2507,12 +2507,12 @@
 	{
 		"id": -1000007501,
 		"key": "story_J3_1",
-		"en|ch|tc|kr": "Seniores togis griseis vos circumdant - iidem qui eum notaverunt.\n{J}: \"Non propter iustitiam venerunt. Aliquid sepelire venerunt.\""
+		"en|ch|tc|kr": "Seniores sectae ad portam tuam.\nSenior: \"Trade eum. Nota experrecta est; scimus.\""
 	},
 	{
 		"id": -1000007502,
 		"key": "story_J3_inn",
-		"en|ch|tc|kr": "Eum in caupona {K} invenerunt. Illa cum trulla in ianua stat, inter seniores et puerum.\n{J}: \"Magister - ne eam laedant.\""
+		"en|ch|tc|kr": "Eum in caupona {K} invenerunt. Illa cum trulla in ianua stat, inter seniores et puerum.\nSenior: \"Trade eum. Nota experrecta est; scimus.\""
 	},
 	{
 		"id": -1000007503,
@@ -2522,27 +2522,27 @@
 	{
 		"id": -1000007504,
 		"key": "story_J3_2",
-		"en|ch|tc|kr": "In litteris seniorum caesorum veritas: nota peccatum ipsius magistri sectae erat, in puerum sine nomine translatum.\n{J}: \"Ergo numquam daemon fui. Locus tantum ubi unum celabant.\""
+		"en|ch|tc|kr": "Veritas. Senior moriens ridet.\nSenior: \"Stulte. Nota peccatum ipsius magistri sectae nostrae est - eam ex se excidit et in puerum posuit.\""
 	},
 	{
 		"id": -1000007505,
 		"key": "story_J4_1",
-		"en|ch|tc|kr": "{J} perrumpit. Vox daemonis omnia ei offert - et ridet.\n{J}: \"Magister me melius docuit. Redi ad eum qui te fecit.\""
+		"en|ch|tc|kr": "{J} perrumpit. Daemon per os eius loquitur, \"Cape potentiam meam, puer. Magister tuus aliquando morietur. Ego non.\"\n{J}: \"Non. Magister meus me melius docuit. Redi ad eum qui te fecit.\""
 	},
 	{
 		"id": -1000007506,
 		"key": "story_J4_demon",
-		"en|ch|tc|kr": "{J} perrumpit. Vox daemonis omnia ei offert - et audit.\n{J}: \"Vis. Semper vim dixisti, magister. Ecce.\""
+		"en|ch|tc|kr": "{J} perrumpit. Daemon per os eius loquitur, \"Cape potentiam meam, puer. Magister tuus aliquando morietur. Ego non.\"\n{J}: \"Fortitudo. Semper fortitudinem dicebas, magister. Ecce.\""
 	},
 	{
 		"id": -1000007507,
 		"key": "story_J5_1",
-		"en|ch|tc|kr": "Ipse magister sectae venit, nota nigra in manu sua.\n{J}: \"Magister. Latus ad latus, ultimum?\""
+		"en|ch|tc|kr": "Magister sectae ipse venit, cicatrice notae excisae in manu sua.\n{J}: \"Magister. Latus ad latus, ultimum?\""
 	},
 	{
 		"id": -1000007508,
 		"key": "story_J5_demon",
-		"en|ch|tc|kr": "{J} nunc iuxta magistrum sectae stat, nota dimidium vultum tegit.\n{J}: \"Magister. Ostende quis recte senserit.\""
+		"en|ch|tc|kr": "{J} nunc iuxta magistrum sectae stat, nota per dimidiam faciem diffusa.\n{J}: \"Magister. Certamen ultimum. Ostende mihi quis recte senserit.\""
 	},
 	{
 		"id": -1000007509,
@@ -2567,7 +2567,7 @@
 	{
 		"id": -1000007513,
 		"key": "story_endJ_Demon",
-		"en|ch|tc|kr": "{J} in tenebras abit, nota lucente.\n{J}: \"Iterum conveniemus, magister. In altera parte belli.\""
+		"en|ch|tc|kr": "{J} in tenebras abit, nota fulgente.\n{J}: \"Gratias, magister. Pro omnibus.\""
 	},
 	{
 		"id": -1000007514,
@@ -2647,7 +2647,7 @@
 	{
 		"id": -1000007529,
 		"key": "story_K2_1",
-		"en|ch|tc|kr": "Sacerdotes togis caeruleis viam obstruunt et bracchium tuum intuentur.\nSacerdos ait, \"Cicatrix maiori nostro est. Trade eam - cum bracchio, si opus est.\" (pretium ut abeant: {0:#,##0} [icon:zm_lingshi])"
+		"en|ch|tc|kr": "Secta vestibus albis cicatricem tuam videns genua flectit.\nSacerdos: \"Nota Maioris! Da eam nobis - aut te ipsum.\" (pretium ut te dimittant: {0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": -1000007530,
@@ -2772,7 +2772,7 @@
 	{
 		"id": -1000007554,
 		"key": "story_L0_1",
-		"en|ch|tc|kr": "Dormis - et veniunt, singuli, quales eos reliquisti: {0}.\nIn fine somnii figura vultu tuo tibi subridet."
+		"en|ch|tc|kr": "Somnias de taberna theae quae iam non est. Singuli ad mensam tuam considunt:\n{0}"
 	},
 	{
 		"id": -1000007555,
@@ -2852,7 +2852,7 @@
 	{
 		"id": -1000007570,
 		"key": "story_endL_ClearHeart",
-		"en|ch|tc|kr": "Lacus iterum lacus tantum est. Omnes iterum vides, in pace: {0}. Cor tuum ut aqua purum est."
+		"en|ch|tc|kr": "Lacus quiescit. Stellae ad noctem redeunt. Omnes iterum vides, in pace: {0}. Cor tuum ut aqua clarum est."
 	},
 	{
 		"id": -1000007571,
@@ -4112,7 +4112,7 @@
 	{
 		"id": "-1000007822",
 		"key": "story_J4_ask",
-		"en|ch|tc|kr": "{J} limen perrumpit. Vox daemonis ei omnia offert. Ad te se vertit, non ad eum.\n{J}: \"Me liberum esse docuisti. Itaque te rogo, Magister. Quid faceres?\""
+		"en|ch|tc|kr": "{J} perrumpit. Daemon per os eius loquitur, \"Cape potentiam meam, puer. Magister tuus aliquando morietur. Ego non.\"\nAd te se vertit, non ad eum.\n{J}: \"Me liberum esse docuisti. Itaque te rogo, magister.\""
 	},
 	{
 		"id": "-1000007823",
@@ -4207,7 +4207,7 @@
 	{
 		"id": "-1000007851",
 		"key": "story_H5_1_o2",
-		"en|ch|tc|kr": "Propinare Mei Niang"
+		"en|ch|tc|kr": "Propinare {K}"
 	},
 	{
 		"id": "-1000007852",
@@ -4247,7 +4247,7 @@
 	{
 		"id": "-1000007859",
 		"key": "story_I3_after",
-		"en|ch|tc|kr": "Tabella iaspidea Gu sex 'socios' priores enumerat."
+		"en|ch|tc|kr": "Tabella iaspidea {Q} sex 'socios' priores enumerat."
 	},
 	{
 		"id": "-1000007860",
@@ -4262,7 +4262,7 @@
 	{
 		"id": "-1000007862",
 		"key": "story_I3_robbed",
-		"en|ch|tc|kr": "Extra sepulcrum expergisceris, spoliatus. Gu intus est."
+		"en|ch|tc|kr": "Extra sepulcrum expergisceris, spoliatus. {Q} intus est."
 	},
 	{
 		"id": "-1000007863",
@@ -4372,12 +4372,12 @@
 	{
 		"id": "-1000007835",
 		"key": "story_item_d484410501",
-		"en|ch|tc|kr": "Lacinia e manica Yue Han avulsa. \"Si nomen meum iterum audies, ne credas quae dicunt.\""
+		"en|ch|tc|kr": "Lacinia e manica eius avulsa. \"Si nomen meum iterum audies, ne credas quae dicunt.\""
 	},
 	{
 		"id": "-1000007836",
 		"key": "story_item_n484410502",
-		"en|ch|tc|kr": "Tessera crumenae Lan Qiu"
+		"en|ch|tc|kr": "Tessera crumenae aemuli"
 	},
 	{
 		"id": "-1000007837",
@@ -4452,22 +4452,22 @@
 	{
 		"id": "-1000007890",
 		"key": "story_L0_dream_A",
-		"en|ch|tc|kr": "Yue Han: \"Numquam mihi dixisti cur me adiuvisses. Rogare desii.\""
+		"en|ch|tc|kr": "{0}: \"Numquam mihi dixisti cur me adiuvisses. Rogare desii.\""
 	},
 	{
 		"id": "-1000007891",
 		"key": "story_L0_dream_B",
-		"en|ch|tc|kr": "Senex Huang: \"Adhuc nummos numeras, eh? Annos numera, cultor.\""
+		"en|ch|tc|kr": "{0}: \"Adhuc nummos numeras, eh? Annos numera, cultor.\""
 	},
 	{
 		"id": "-1000007892",
 		"key": "story_L0_dream_G",
-		"en|ch|tc|kr": "Lan Qiu: \"Aemule. Adhuc ascendis? Cui?\""
+		"en|ch|tc|kr": "{0}: \"Aemule. Adhuc ascendis? Cui?\""
 	},
 	{
 		"id": "-1000007893",
 		"key": "story_L0_dream_H",
-		"en|ch|tc|kr": "Mei Niang: \"Sede. Ede. Macer videris, etiam in somnio.\""
+		"en|ch|tc|kr": "{0}: \"Sede. Ede. Macer videris, etiam in somnio.\""
 	},
 	{
 		"id": "-1000007894",
@@ -4487,12 +4487,12 @@
 	{
 		"id": "-1000007897",
 		"key": "story_L1_A",
-		"en|ch|tc|kr": "Lacus Yue Han ostendit, die quo tradita est - aut die quo eam defecisti."
+		"en|ch|tc|kr": "Lacus {0} ostendit, die quo tradita est - aut die quo eam defecisti."
 	},
 	{
 		"id": "-1000007898",
 		"key": "story_L1_G",
-		"en|ch|tc|kr": "Lacus Lan Qiu ostendit, manum quam non prehendisti."
+		"en|ch|tc|kr": "Lacus {0} ostendit, manum quam non prehendisti."
 	},
 	{
 		"id": "-1000007899",
@@ -4507,7 +4507,7 @@
 	{
 		"id": "-1000007901",
 		"key": "story_L1_B",
-		"en|ch|tc|kr": "Lacus rationarium senis Huang ostendit, et oppidum quod pro electione tua solvit."
+		"en|ch|tc|kr": "Lacus rationarium {0} ostendit, et oppidum quod pro electione tua solvit."
 	},
 	{
 		"id": "-1000007902",
@@ -4543,5 +4543,15 @@
 		"id": "-1000007908",
 		"key": "story_L0_faces",
 		"en|ch|tc|kr": "vultus quos vix meministi"
+	},
+	{
+		"id": "-1000007909",
+		"key": "story_L_someone",
+		"en|ch|tc|kr": "aliquis"
+	},
+	{
+		"id": "-1000007910",
+		"key": "story_I3_wary",
+		"en|ch|tc|kr": "Ad portam interiorem {Q} primum ridet - sed tu exspectabas, et manus tua iam in telo est.\n{Q}: \"Sigillum sacrificium postulat. ...Ne tu quidem heri dormivisti. Rem more antiquo decernamus.\""
 	}
 ]

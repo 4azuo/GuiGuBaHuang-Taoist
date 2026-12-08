@@ -2,6 +2,7 @@ using System.Linq;
 using ModLib.AutoTest;
 using ModLib.Helper;
 using ModLib.Mod;
+using MOD_nE7UL2.Helper;
 using MOD_nE7UL2.Mod;
 using static MOD_nE7UL2.AutoTest.AutoTestHelper;
 using static MOD_nE7UL2.AutoTest.TownTestHelper;
@@ -51,7 +52,14 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
                     // share of the damage dealt (raising its max HP raises its shield too: no damage at all)
                     var ehp0 = enemy.data.hp;
                     var dmg = System.Math.Max(10, enemy.data.maxHP.value / 3);
-                    for (var i = 0; i < 8 && !enemy.isDie && enemy.data.hp > enemy.data.maxHP.value / 4; i++) PlayerHit(enemy, dmg);
+                    BattleModifyEvent.RecordedHits = new System.Collections.Generic.List<BattleModifyEvent.HitRecord>();
+                    var ew = enemy.GetWorldUnit();
+                    c.Info($"opponent {ew?.GetName()}: hp {enemy.data.hp}/{enemy.data.maxHP.value}, def {enemy.data.defense.value}, nullify {(ew == null ? 0 : StatBonus.Of(ew, "Nullify"))}, evade {(ew == null ? 0 : BattleModifyEvent.GetEvadeBase(ew) + BattleModifyEvent.GetEvadePlus(ew)):0.#} %");
+                    var tries = 0;
+                    for (var i = 0; i < 8 && !enemy.isDie && enemy.data.hp > enemy.data.maxHP.value / 4; i++) { PlayerHit(enemy, dmg); tries++; }
+                    var recs = BattleModifyEvent.RecordedHits;
+                    BattleModifyEvent.RecordedHits = null;
+                    c.Info($"{tries} hit(s), {recs.Count} through the pipeline (the others nullified / evaded): " + string.Join(" | ", recs.Select(x => $"raw {x.Raw} -> {x.Final} (guard {x.Guard})")));
                     var drained = MeritEvent.LeechTotal - drain0;
                     c.Info($"hit {dmg:#,##0}: opponent {ehp0:#,##0} -> {enemy.data.hp:#,##0}, player {hp0:#,##0} -> {me.data.hp:#,##0} / {me.data.maxHP.value:#,##0}");
                     c.Assert(drained > 0, $"HP drained: {drained:#,##0}");

@@ -53,9 +53,19 @@ namespace MOD_nE7UL2.Mod
         private static readonly Dictionary<string, float> recordedAt = new Dictionary<string, float>();
 
         /// <summary>Start of a hit (BattleModifyEvent): recorded when the player deals or takes it.</summary>
+        /// <summary>Tests (TV-xx): the steps of the next hit are kept in Probe, whoever deals or takes it.</summary>
+        public static bool ProbeNext { get; set; }
+        public static Hit Probe { get; private set; }
+
         public static void BeginHit()
         {
             current = null;
+            if (ProbeNext)
+            {
+                ProbeNext = false;
+                current = Probe = new Hit { Attacker = UnitName(ModBattleEvent.AttackingUnit), Target = UnitName(ModBattleEvent.HitUnit) };
+                return;
+            }
             var atkPlayer = ModBattleEvent.IsWorldUnitAttacking && ModBattleEvent.AttackingWorldUnit.IsPlayer();
             var hitPlayer = ModBattleEvent.IsWorldUnitHit && ModBattleEvent.HitWorldUnit.IsPlayer();
             if (!atkPlayer && !hitPlayer) return;
@@ -255,7 +265,8 @@ namespace MOD_nE7UL2.Mod
             : Math.Min(12d, Math.Sqrt(s.BasisOf("Wind") / 18d));
         public static double BlockMax(Side s) => s.Snap != null ? s.Snap.BlockMax : s.World != null ? BattleModifyEvent.GetBlockMaxBase(s.World) + BattleModifyEvent.GetBlockMaxPlus(s.World) : 18d;
         public static double BlockChance(Side s, string basis) => Math.Min(BlockMax(s), Math.Sqrt(s.BasisOf(basis) / 12d));
-        public static double BlockDmg(Side s) => s.Snap != null ? s.Snap.BlockDmg : s.World != null ? s.Def + BattleModifyEvent.GetBlockDmgPlus(s.World) : s.Def;
+        /// <summary>The bonus of a block over its share of the hit (DamageRules.BLOCK_SHARE): the refines of the equipment.</summary>
+        public static double BlockDmg(Side s) => s.Snap != null ? s.Snap.BlockDmg : s.World != null ? BattleModifyEvent.GetBlockDmgPlus(s.World) : 0;
         public static float BlockRatio(Side s) => s.Snap != null ? s.Snap.BlockRatio : s.World == null || !BattleModifyEvent.BlockRatio.ContainsKey(s.Grade) ? 0f
             : BattleModifyEvent.BlockRatio[s.Grade] + s.World.GetBasisMagicSum() / BattleModifyEvent.BASIS_ON_BLOCK_RATIO;
         public static double CritChance(Side s) => s.Snap != null ? s.Snap.CritChance : s.World == null ? 0d
@@ -295,7 +306,7 @@ namespace MOD_nE7UL2.Mod
                 if (crit) { v += v * CritDamage(a); steps.Add(Tuple.Create("crit", Clamp(v))); }
             }
             var min = (double)MinDmgPerGrade(a) * d.Grade;
-            if (v > min) { v -= (double)d.Def * d.BasisOf(basis) / BattleModifyEvent.BASIS_ON_DEF; steps.Add(Tuple.Create("basisdef", Clamp(v))); }
+            if (v > min) { v -= v * DamageRules.BasisDefShare(d.BasisOf(basis)); steps.Add(Tuple.Create("basisdef", Clamp(v))); }
             var guard = (double)BattleModifyEvent.GuardCap(Clamp(v));
             if (d.Human && d.MpMax > 0 && d.Mp > d.MpMax / 5)
             {
@@ -439,8 +450,9 @@ namespace MOD_nE7UL2.Mod
             {
                 I("fangyu") + string.Format(GameTool.LS("dmginfo_def"), me.Def),
                 I("shanbiD") + string.Format(GameTool.LS("dmginfo_evade"), EvadeChance(me).ToString("0.0"), (BattleModifyEvent.GetEvadeMaxBase(me.World) + BattleModifyEvent.GetEvadeMaxPlus(me.World)).ToString("0.0"), BattleModifyEvent.GetEvadePlus(me.World).ToString("0.0")),
-                I("hudun") + string.Format(GameTool.LS("dmginfo_block"), BlockChance(me, foe.MainBasis).ToString("0.0"), BlockMax(me).ToString("0.0"), (int)BlockDmg(me)),
-                BasisIcon(foe.MainBasis) + string.Format(GameTool.LS("dmginfo_basisdef"), BasisName(foe.MainBasis), me.BasisOf(foe.MainBasis), (long)me.Def * me.BasisOf(foe.MainBasis) / BattleModifyEvent.BASIS_ON_DEF),
+                I("hudun") + string.Format(GameTool.LS("dmginfo_block"), BlockChance(me, foe.MainBasis).ToString("0.0"), BlockMax(me).ToString("0.0"),
+                    $"{DamageRules.BLOCK_SHARE * 100:0}%" + (BlockDmg(me) > 0 ? $" + {(int)BlockDmg(me)}" : string.Empty)),
+                BasisIcon(foe.MainBasis) + string.Format(GameTool.LS("dmginfo_basisdef"), BasisName(foe.MainBasis), me.BasisOf(foe.MainBasis), $"{DamageRules.BasisDefShare(me.BasisOf(foe.MainBasis)) * 100:0.#}%"),
                 I("lingli") + string.Format(GameTool.LS("dmginfo_mpblock"), (int)(Ratio(me.Mp, me.MpMax) * me.Grade), (int)(me.Def * Ratio(me.Mp, me.MpMax) * BlockRatio(me)), BlockRatio(me).ToString("0.00")),
                 I("nianli") + string.Format(GameTool.LS("dmginfo_spblock"), me.Grade >= 4 ? (int)(me.Def * Ratio(me.Sp, me.SpMax) * BlockRatio(me)) : 0),
                 I("daoli") + string.Format(GameTool.LS("dmginfo_dpblock"), me.Grade >= 8 ? (int)(me.Def * Ratio(me.Dp, me.DpMax) * BlockRatio(me)) : 0),

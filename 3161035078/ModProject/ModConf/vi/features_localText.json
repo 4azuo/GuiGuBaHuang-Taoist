@@ -2368,5 +2368,50 @@
 		"id": "-1000006517",
 		"key": "ach_own_team5_c",
 		"en|ch|tc|kr": "Có 5 thành viên trong đội."
+	},
+	{
+		"id": "-1000006518",
+		"key": "family_pregnant",
+		"en|ch|tc|kr": "Mang thai"
+	},
+	{
+		"id": "-1000006519",
+		"key": "family_pregnant_desc",
+		"en|ch|tc|kr": "Đang mang thai: công -20%, thủ -15%, sinh mệnh tối đa -10%, linh lực tối đa -10% cho tới khi sinh."
+	},
+	{
+		"id": "-1000006520",
+		"key": "family_pregnant_self",
+		"en|ch|tc|kr": "Ngươi đã mang thai con của {0}. Khoảng {1} tháng nữa sẽ sinh; trước đó thực lực của ngươi bị suy giảm."
+	},
+	{
+		"id": "-1000006521",
+		"key": "family_pregnant_news",
+		"en|ch|tc|kr": "Tin vui! {0} đã mang thai con của ngươi. Khoảng {1} tháng nữa sẽ sinh."
+	},
+	{
+		"id": "-1000006522",
+		"key": "family_birth_twins",
+		"en|ch|tc|kr": "Tin vui! {0} đã sinh cho ngươi một cặp song sinh. {1} năm nữa, chúng sẽ đủ tuổi bước lên con đường tu luyện."
+	},
+	{
+		"id": "-1000006523",
+		"key": "family_birth_self",
+		"en|ch|tc|kr": "Ngươi đã sinh con cho {0}. {1} năm nữa, đứa trẻ sẽ đủ tuổi bước lên con đường tu luyện."
+	},
+	{
+		"id": "-1000006524",
+		"key": "family_birth_self_twins",
+		"en|ch|tc|kr": "Ngươi đã sinh cho {0} một cặp song sinh. {1} năm nữa, chúng sẽ đủ tuổi bước lên con đường tu luyện."
+	},
+	{
+		"id": "-1000006525",
+		"key": "log_family_pregnant",
+		"en|ch|tc|kr": "{0} mang thai con của {1}"
+	},
+	{
+		"id": "-1000006526",
+		"key": "log_family_twins",
+		"en|ch|tc|kr": "{0} và {1} sinh được một cặp song sinh"
 	}
 ]

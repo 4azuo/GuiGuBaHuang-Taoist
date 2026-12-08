@@ -1354,10 +1354,10 @@
 	{
 		"id": -1000001219,
 		"key": "smcfgs219",
-		"en": "Adds max HP to the monsters from your attack:\nyour attack x difficulty (Normal 1 - Chaos 5) x\n- {0} for common monsters\n- {1} for elites\n- {2} for bosses\n- {3} for NPC-type monsters\nThe stronger you hit, the more HP they have.",
-		"ch": "根据你的攻击增加怪物体力上限：\n你的攻击 x 难度（普通1 - 洪荒5）x\n- 普通怪 {0}\n- 精英 {1}\n- 首领 {2}\n- NPC型怪物 {3}\n你的攻击越高，它们的体力越多。",
-		"tc": "根據你的攻擊增加怪物體力上限：\n你的攻擊 x 難度（普通1 - 洪荒5）x\n- 普通怪 {0}\n- 精英 {1}\n- 首領 {2}\n- NPC型怪物 {3}\n你的攻擊越高，它們的體力越多。",
-		"kr": "당신의 공격력에 따라 몬스터 최대 HP가 증가합니다:\n공격력 x 난이도(보통 1 - 홍황 5) x\n- 일반 {0}\n- 정예 {1}\n- 보스 {2}\n- NPC형 몬스터 {3}\n공격력이 높을수록 HP가 많아집니다."
+		"en": "Adds max HP to the monsters from your attack:\nyour attack x difficulty (Normal 1 - Chaos 5) x\n- {0} for common monsters\n- {1} for elites\n- {2} for bosses\n- {3} for NPC-type monsters\nThe stronger you hit, the more HP they have.\nNot the summons: they follow their owner.",
+		"ch": "根据你的攻击增加怪物体力上限：\n你的攻击 x 难度（普通1 - 洪荒5）x\n- 普通怪 {0}\n- 精英 {1}\n- 首领 {2}\n- NPC型怪物 {3}\n你的攻击越高，它们的体力越多。\n不含召唤物：随其主人。",
+		"tc": "根據你的攻擊增加怪物體力上限：\n你的攻擊 x 難度（普通1 - 洪荒5）x\n- 普通怪 {0}\n- 精英 {1}\n- 首領 {2}\n- NPC型怪物 {3}\n你的攻擊越高，它們的體力越多。\n不含召喚物：隨其主人。",
+		"kr": "당신의 공격력에 따라 몬스터 최대 HP가 증가합니다:\n공격력 x 난이도(보통 1 - 홍황 5) x\n- 일반 {0}\n- 정예 {1}\n- 보스 {2}\n- NPC형 몬스터 {3}\n공격력이 높을수록 HP가 많아집니다.\n소환수 제외: 주인을 따른다."
 	},
 	{
 		"id": -1000001220,
@@ -1378,10 +1378,10 @@
 	{
 		"id": -1000001222,
 		"key": "smcfgs222",
-		"en": "The difficulty also raises the stats of NPCs and monsters (S&M Configs not included).\n\nMonsters, Taoist:\n- Basis x{0}\n- Growth (time, kills, area, rebirths) x{0}\n- Shield, explode, multiply chances x{0}\n- Min damage x{0}",
-		"ch": "难度也会提升NPC与怪物的属性（不含S&M设置）。\n\n怪物（Taoist）：\n- 资质 x{0}\n- 成长（时间、击杀、区域、转生）x{0}\n- 护盾、爆炸、分裂几率 x{0}\n- 最低伤害 x{0}",
-		"tc": "難度也會提升NPC與怪物的屬性（不含S&M設置）。\n\n怪物（Taoist）：\n- 資質 x{0}\n- 成長（時間、擊殺、區域、轉生）x{0}\n- 護盾、爆炸、分裂機率 x{0}\n- 最低傷害 x{0}",
-		"kr": "난이도는 NPC와 몬스터의 능력치도 올립니다 (S&M 설정 미포함).\n\n몬스터 (Taoist):\n- 자질 x{0}\n- 성장(시간, 처치, 지역, 환생) x{0}\n- 보호막, 폭발, 분열 확률 x{0}\n- 최소 피해 x{0}"
+		"en": "The difficulty also raises the stats of NPCs and monsters (S&M Configs not included).\n\nMonsters, Taoist:\n- Basis x{0}\n- Growth (time, kills, area, rebirths) x{0}\n- Shield, explode, multiply chances x{0}\n- Min damage x{0}\n- Summons: no growth of their own, a share of their owner (who already has it)",
+		"ch": "难度也会提升NPC与怪物的属性（不含S&M设置）。\n\n怪物（Taoist）：\n- 资质 x{0}\n- 成长（时间、击杀、区域、转生）x{0}\n- 护盾、爆炸、分裂几率 x{0}\n- 最低伤害 x{0}\n- 召唤物：不再单独成长，按其主人的比例（主人已含难度加成）",
+		"tc": "難度也會提升NPC與怪物的屬性（不含S&M設置）。\n\n怪物（Taoist）：\n- 資質 x{0}\n- 成長（時間、擊殺、區域、轉生）x{0}\n- 護盾、爆炸、分裂機率 x{0}\n- 最低傷害 x{0}\n- 召喚物：不再單獨成長，按其主人的比例（主人已含難度加成）",
+		"kr": "난이도는 NPC와 몬스터의 능력치도 올립니다 (S&M 설정 미포함).\n\n몬스터 (Taoist):\n- 자질 x{0}\n- 성장(시간, 처치, 지역, 환생) x{0}\n- 보호막, 폭발, 분열 확률 x{0}\n- 최소 피해 x{0}\n- 소환수: 자체 성장 없음, 주인의 일정 비율 (주인이 이미 난이도를 반영)"
 	},
 	{
 		"id": -1000001223,

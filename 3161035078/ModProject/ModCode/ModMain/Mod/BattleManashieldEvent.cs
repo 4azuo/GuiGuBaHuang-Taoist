@@ -72,6 +72,8 @@ namespace MOD_nE7UL2.Mod
             if (e.IsHuman())
             {
                 var humanData = e?.data?.TryCast<UnitDataHuman>();
+                // a unit of the base stats (the balance measure): no manashield, a feature of Taoist
+                if (UnitModifyEvent.IsBare(humanData?.worldUnitData?.unit)) return;
                 var shield = GetInitShield(humanData.worldUnitData.unit);
                 var maxShield = humanData.maxHP.value;
                 ShieldUp(humanData.unit, shield, maxShield);

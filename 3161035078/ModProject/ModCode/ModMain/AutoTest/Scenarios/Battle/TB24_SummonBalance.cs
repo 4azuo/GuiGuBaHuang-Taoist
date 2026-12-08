@@ -18,7 +18,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
     /// <summary>
     /// TB-24 (MonstStrongerEvent summons, 6.6.0: "a summon = its owner x a share", measured to balance them): for every
     /// realm 1-10 found in the world, a real owner of each kind in a battle - an NPC cultivator (enemy side), a boss of
-    /// the game and a plain monster of the realm (MapBuildBattleEvent.monstList, its growth by MonstStrongerEvent) - and
+    /// the game and a plain monster of the realm (MapBuildBattleEvent.monstWaves: the first of the realm, its growth by MonstStrongerEvent) - and
     /// each kind of summon worked out two ways from the real stats: the rules of 6.5 (the growth of the monsters on the
     /// copy, the player's stats added: LegacySummons) and the rules of 6.6.0 (MonstStrongerEvent.Scale). Inherited (a copy
     /// of its owner: artifacts like the Horn of Desolation, most boss summons), Minion (own stats), Dao of Creation (its
@@ -125,12 +125,12 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
                             if (m.IsBoss()) { r.Boss = m; break; }
                             try { ModBattleEvent.SceneBattle.unit.RemoveUnit(m); m.Destroy(false); } catch { }
                         }
-                        r.Monster = ModBattleEvent.SceneBattle.unit.CreateUnitMonst(MapBuildBattleEvent.monstList[grade - 1], pos + new UnityEngine.Vector2(-8f, 3f), UnitType.Monst, level);
+                        r.Monster = ModBattleEvent.SceneBattle.unit.CreateUnitMonst(MapBuildBattleEvent.monstWaves[grade - 1][0], pos + new UnityEngine.Vector2(-8f, 3f), UnitType.Monst, level);
                         foreach (var u in new[] { r.Cultivator, r.Boss, r.Monster }) u?.AddState(UnitStateType.NotDie, float.MaxValue);
                         if (!c.Assert(r.Cultivator != null && r.Monster != null, $"realm {grade}: a cultivator and a monster of the realm")) { Remove(r); return; }
                         // the plain monster before the growth of the monsters: its config stats (the body of a Minion)
                         var mm = r.Monster.data.TryCast<UnitDataMonst>();
-                        r.MonsterBase = new SummonRules.Power(mm.attack.baseValue, mm.defense.baseValue, mm.maxHP.baseValue);
+                        r.MonsterBase = new SummonRules.Power(MonstStrongerEvent.Shown(mm.attack), MonstStrongerEvent.Shown(mm.defense), MonstStrongerEvent.Shown(mm.maxHP));
                         cur = r;
                         c.Info($"realm {grade}: {w.GetName()} {P(r.Cultivator)}, boss {(r.Boss == null ? "none" : P(r.Boss).ToString())}, monster {P(r.Monster)} (grade {mm.grade.value})");
                     }, 1500)
@@ -183,13 +183,15 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
                         // two summons by the new rules, next to the player: a copy of the cultivator, a minion of the cultivator
                         UnitCtrlBase Make(SummonRules.SummonKind kind, UnityEngine.Vector2 at)
                         {
-                            var u = ModBattleEvent.SceneBattle.unit.CreateUnitMonst(MapBuildBattleEvent.monstList[grade - 1], at, UnitType.Monst, level);
+                            var u = ModBattleEvent.SceneBattle.unit.CreateUnitMonst(MapBuildBattleEvent.monstWaves[grade - 1][0], at, UnitType.Monst, level);
                             if (u == null) return null;
                             var m = u.data.TryCast<UnitDataMonst>();
                             var cul = P(r.Cultivator);
                             var v = MonstStrongerEvent.Scale(kind, kind == SummonRules.SummonKind.Inherited ? cul : r.MonsterBase, cul, StatBonus.Plus(r.Npc, AdjTypeEnum.SummonPower) / 100d);
-                            m.attack.baseValue = (int)v.Atk; m.defense.baseValue = (int)v.Def; m.maxHP.baseValue = (int)v.Hp; m.hp = m.maxHP.value;
+                            MonstStrongerEvent.FitPower(m, v); m.hp = m.maxHP.value;
                             u.AddState(UnitStateType.NotDie, float.MaxValue);
+                            MonstStrongerEvent.RecordSummon(u, kind, r.Cultivator);
+                            c.Info($"realm {grade}: test {kind}: target {v}, atk [{MonstStrongerEvent.DynState(m.attack)}] def [{MonstStrongerEvent.DynState(m.defense)}] hp [{MonstStrongerEvent.DynState(m.maxHP)}]");
                             return u;
                         }
                         r.SumA = Make(SummonRules.SummonKind.Inherited, pos + new UnityEngine.Vector2(2f, 0f));
@@ -216,6 +218,16 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
                         rows.Add(string.Join(",", new object[] { grade, "cultivator", "fight", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", $"{a:0}/{b:0}", $"{owner:0}" }));
                         if (!double.IsNaN(owner) && !double.IsNaN(a)) c.Assert(a <= owner * 1.25 + 1, $"realm {grade}: a copy hits the player at most about as hard as its owner ({a:0} vs {owner:0})");
                         if (!double.IsNaN(owner) && !double.IsNaN(b)) c.Assert(b <= owner * 1.25 + 1, $"realm {grade}: a minion hits the player at most about as hard as its owner ({b:0} vs {owner:0})");
+                        // the raw damage (before the defense): at least the share of the owner's (SummonBalance "Damage")
+                        double RawAvg(UnitCtrlBase u) { var l = hits.Where(x => u != null && x.Attacker != null && x.Attacker.Pointer == u.Pointer).ToList(); return l.Count == 0 ? double.NaN : l.Average(x => x.Raw); }
+                        var oRaw = RawAvg(r.Cultivator); var aRaw = RawAvg(r.SumA); var bRaw = RawAvg(r.SumB);
+                        var dmg = MonstStrongerEvent.Configs.SummonBalance.TryGetValue("Damage", out var ds) ? ds : new Dictionary<string, double>();
+                        // the floor is a share of the owner's average hit on any target (MonstStrongerEvent.AvgHit), not only on the player
+                        var oAvg = MonstStrongerEvent.AvgHit(r.Cultivator);
+                        if (!double.IsNaN(oAvg)) oRaw = oAvg;
+                        c.Info($"realm {grade}: raw hits: cultivator {oRaw:0} (its average hit), copy {aRaw:0} (share {SummonRules.Share(dmg, "Inherited", 0):0.##}), minion {bRaw:0} (share {SummonRules.Share(dmg, "Minion", 0):0.##})");
+                        if (!double.IsNaN(oRaw) && !double.IsNaN(aRaw)) c.Assert(aRaw >= oRaw * SummonRules.Share(dmg, "Inherited", 0) * 0.8, $"realm {grade}: a copy hits about its share of its owner (raw {aRaw:0} vs {oRaw:0})");
+                        if (!double.IsNaN(oRaw) && !double.IsNaN(bRaw)) c.Assert(bRaw >= oRaw * SummonRules.Share(dmg, "Minion", 0) * 0.8, $"realm {grade}: a minion hits about its share of its owner (raw {bRaw:0} vs {oRaw:0})");
                     }, 500);
             }
 
@@ -227,6 +239,10 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
                     foreach (var x in log.Take(30))
                     {
                         c.Info($"{x.Kind} {x.Name} (grade {x.Grade}) of {x.Owner}: owner {x.OwnerAtk}/{x.OwnerDef}/{x.OwnerHp}, entered {x.BeforeAtk}/{x.BeforeDef}/{x.BeforeHp}, set {x.AfterAtk}/{x.AfterDef}/{x.AfterHp}");
+                        c.Info($"{x.Kind} {x.Name}: {x.Diag}");
+                        // later in the battle: does the game change a summon after it entered (a copy taking its owner's stats)?
+                        var now = x.Unit?.data;
+                        if (now != null) c.Info($"{x.Kind} {x.Name} now: {now.attack.value}/{now.defense.value}/{now.maxHP.value}");
                         rows.Add(string.Join(",", new object[] { x.Grade, "\"" + x.Owner + "\"", "game-" + x.Kind, x.OwnerAtk, x.OwnerDef, x.OwnerHp, "", "", "", x.BeforeAtk, x.BeforeDef, x.BeforeHp, x.AfterAtk, x.AfterDef, x.AfterHp,
                             "", (x.AfterAtk / (double)Math.Max(1, x.OwnerAtk)).ToString("0.00"), "", (x.AfterHp / (double)Math.Max(1, x.OwnerHp)).ToString("0.00"), "", "" }));
                         if (x.Kind == "Inherited" || x.Kind == "Minion")

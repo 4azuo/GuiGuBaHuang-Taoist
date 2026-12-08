@@ -1223,5 +1223,95 @@
 		"id": "-1000021132",
 		"key": "log_estate_built",
 		"en|ch|tc|kr": "{0}: Dein {1} ist fertig."
+	},
+	{
+		"id": "-1000021133",
+		"key": "clanarts_button",
+		"en|ch|tc|kr": "Clan-Künste"
+	},
+	{
+		"id": "-1000021134",
+		"key": "clanarts_title",
+		"en|ch|tc|kr": "Künste: {0}"
+	},
+	{
+		"id": "-1000021135",
+		"key": "clanarts_empty",
+		"en|ch|tc|kr": "Leer"
+	},
+	{
+		"id": "-1000021136",
+		"key": "clanarts_grade",
+		"en|ch|tc|kr": "Grad {0}"
+	},
+	{
+		"id": "-1000021137",
+		"key": "clanarts_tier1",
+		"en|ch|tc|kr": "Nur das Oberhaupt"
+	},
+	{
+		"id": "-1000021138",
+		"key": "clanarts_tier2",
+		"en|ch|tc|kr": "Älteste und höher"
+	},
+	{
+		"id": "-1000021139",
+		"key": "clanarts_tier3",
+		"en|ch|tc|kr": "Jedes Mitglied"
+	},
+	{
+		"id": "-1000021140",
+		"key": "clanarts_hint_head",
+		"en|ch|tc|kr": "Klicke auf einen Platz, um eine deiner Techniken dorthin zu setzen. Die Mitglieder lernen die Künste ihrer Reihe; ein erwachsenes Kind des Clans nutzt sie als eigene."
+	},
+	{
+		"id": "-1000021141",
+		"key": "clanarts_hint_member",
+		"en|ch|tc|kr": "Klicke auf eine Kunst deiner Reihen, um sie zu lernen."
+	},
+	{
+		"id": "-1000021142",
+		"key": "clanarts_not_allowed_1",
+		"en|ch|tc|kr": "Nur das Oberhaupt des Clans darf diese Kunst lernen."
+	},
+	{
+		"id": "-1000021143",
+		"key": "clanarts_not_allowed_2",
+		"en|ch|tc|kr": "Nur die Ältesten und das Oberhaupt dürfen diese Kunst lernen."
+	},
+	{
+		"id": "-1000021144",
+		"key": "clanarts_not_allowed_3",
+		"en|ch|tc|kr": "Nur die Mitglieder des Clans dürfen diese Kunst lernen."
+	},
+	{
+		"id": "-1000021145",
+		"key": "clanarts_known",
+		"en|ch|tc|kr": "Du kennst {0} bereits."
+	},
+	{
+		"id": "-1000021146",
+		"key": "clanarts_learn_confirm",
+		"en|ch|tc|kr": "{0} aus den Künsten des Clans lernen?"
+	},
+	{
+		"id": "-1000021147",
+		"key": "clanarts_pick_title",
+		"en|ch|tc|kr": "Platz {0} ({1}): eine Kunst wählen"
+	},
+	{
+		"id": "-1000021148",
+		"key": "clanarts_clear",
+		"en|ch|tc|kr": "Platz leeren"
+	},
+	{
+		"id": "-1000021149",
+		"key": "log_clanarts_learnt",
+		"en|ch|tc|kr": "{0} hat {1} aus den Künsten von {2} gelernt."
+	},
+	{
+		"id": "-1000021150",
+		"key": "log_clanarts_set",
+		"en|ch|tc|kr": "Clan-Künste: {0} gesetzt ({1})."
 	}
 ]

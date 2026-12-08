@@ -11,7 +11,8 @@ namespace MOD_nE7UL2.Helper
     /// </summary>
     public static class TaoistApi
     {
-        public const int VERSION = 1;
+        /// <summary>1: the battle stats; 2: births (RegisterBirthProvider, RegisterChildCallback, PregnantUntil).</summary>
+        public const int VERSION = 2;
 
         /// <summary>Taoist is loaded and a game is open (its events and configs ready).</summary>
         public static bool IsReady => ModMain.ModObj != null && SMLocalConfigsEvent.Instance?.Configs != null;
@@ -64,6 +65,25 @@ namespace MOD_nE7UL2.Helper
 
         /// <summary>Drops the cached values of a unit (a source changed for it: a race chosen...).</summary>
         public static void InvalidateStats(string unitId) => StatBonus.Invalidate(unitId);
+
+        // ------------------------------------------------------------------ births (VERSION 2)
+
+        /// <summary>
+        /// A birth provider of a source (VERSION 2): (father id, mother id) -> { chance multiplier, gestation months, twin
+        /// multiplier }, asked when a couple rolls for a child (yearly) and when the mother conceives. 0, a negative value
+        /// or a missing element: unchanged (1x, 10 months, 1x). Several sources: the multipliers multiply (cut to 10x),
+        /// the longest gestation wins (1..120 months). Registering again replaces it; a null provider removes it.
+        /// </summary>
+        public static bool RegisterBirthProvider(string source, Func<string, string, double[]> provider) =>
+            PregnancyRules.Register(source, provider);
+
+        /// <summary>A callback of a source (VERSION 2): a child of the family system grown up (an NPC of 16 now):
+        /// (child unit id, father id, mother id; a parent id may be of a dead unit). Errors are caught.</summary>
+        public static bool RegisterChildCallback(string source, Action<string, string, string> callback) =>
+            PregnancyRules.RegisterChildCallback(source, callback);
+
+        /// <summary>The month the mother gives birth, -1 when she is not pregnant (VERSION 2).</summary>
+        public static int PregnantUntil(string motherId) => FamilyEvent.Instance?.PregnancyOf(motherId)?.Due ?? -1;
 
         /// <summary>The base the battle pipeline starts from (not the refine base): the caps of the chances, the evade of
         /// the wind basis...; 0 for the stats that are only bonuses.</summary>

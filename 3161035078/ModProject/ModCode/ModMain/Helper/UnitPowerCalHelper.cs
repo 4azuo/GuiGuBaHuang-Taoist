@@ -25,15 +25,13 @@ public static class UnitPowerCalHelper
         });
     }
 
-    /// <summary>The special stats as power: the stats part (ATK, DEF, HP, MP, SP) x SpecialShare of the stats.</summary>
+    /// <summary>The special stats as power: the stats part (ATK, DEF, HP, MP, SP, the strongest basis) x SpecialShare of the stats.</summary>
     public static double SpecialPower(WorldUnitBase w)
     {
         if (w == null || !MOD_nE7UL2.Helper.TaoistApi.IsReady) return 0;
         var id = w.GetUnitId();
         double S(string stat) => MOD_nE7UL2.Helper.StatBonus.Plus(w, MOD_nE7UL2.Helper.StatBonus.Adj(stat));
-        var stats = BattlePowerHelper.Stats(w.GetDynProperty(ModLib.Enum.UnitDynPropertyEnum.Attack).value, w.GetDynProperty(ModLib.Enum.UnitDynPropertyEnum.Defense).value,
-            w.GetDynProperty(ModLib.Enum.UnitDynPropertyEnum.HpMax).value, w.GetDynProperty(ModLib.Enum.UnitDynPropertyEnum.MpMax).value, w.GetDynProperty(ModLib.Enum.UnitDynPropertyEnum.SpMax).value);
-        return stats * SpecialShare(S("EvadeChance"), S("BlockChanceMax"), S("Nullify"), S("SCritChance"), S("SCritDamage"), S("StealHp"));
+        return BattlePowerHelper.StatsOf(w) * SpecialShare(S("EvadeChance"), S("BlockChanceMax"), S("Nullify"), S("SCritChance"), S("SCritDamage"), S("StealHp"));
     }
 
     /// <summary>

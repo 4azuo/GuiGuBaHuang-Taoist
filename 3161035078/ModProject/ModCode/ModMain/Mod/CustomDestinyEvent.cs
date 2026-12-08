@@ -89,12 +89,14 @@ namespace MOD_nE7UL2.Mod
             if (e.uiType.uiName != UIType.CreatePlayer.uiName) return;
             Picked.Clear();
             var cover = new UICover<UICreatePlayer>(e.ui);
-            // under the rolled destinies, on the Stats tab only
-            button = cover.AddButton(UIHelper.GetUIScreenWidth() * 0.2f, UIHelper.GetUIScreenHeight() * -0.012f, OpenPicker, ButtonText);
+            // under the rolled destinies, on the Stats tab only; placed in the 16:9 box of the panel (by the canvas they slid
+            // off the panel on a window of another shape)
+            var box = MOD_nE7UL2.Helper.FateScreenLayout.Box();
+            button = cover.AddButton(box.x * 0.2f, box.y * -0.012f, OpenPicker, ButtonText);
             button.Size(320, 40).Format(Color.black, 15).Align(TextAnchor.MiddleCenter);
             button.SetWork(new UIItemWork { UpdateAct = ActionHelper.WTracedAction<UIItemBase>(x => x.Active(StatsTab(cover.UI))) });
             // beside it: the achievements of the earlier games to use in this save (all on by default; P a level)
-            achButton = cover.AddButton(UIHelper.GetUIScreenWidth() * 0.2f + 340f, UIHelper.GetUIScreenHeight() * -0.012f, OpenAchievements, AchievementsText);
+            achButton = cover.AddButton(box.x * 0.2f + 340f, box.y * -0.012f, OpenAchievements, AchievementsText);
             achButton.Size(320, 40).Format(Color.black, 15).Align(TextAnchor.MiddleCenter);
             achButton.SetWork(new UIItemWork { UpdateAct = ActionHelper.WTracedAction<UIItemBase>(x => x.Active(StatsTab(cover.UI))) });
             cover.IsAutoUpdate = true;

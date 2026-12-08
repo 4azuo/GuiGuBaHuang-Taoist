@@ -2227,7 +2227,7 @@
 	{
 		"id": -1000007445,
 		"key": "story_I0_1",
-		"en|ch|tc|kr": "Un cultivador muerto junto al camino, medio mapa en el puño. Un anciano sale de los árboles con la otra mitad.\n{Q}: «Ah. Entonces el destino nos quiere a los dos. ¿Socios, o vemos qué mitad vale más?»"
+		"en|ch|tc|kr": "Un cultivador muerto bajo un pino, con medio mapa roto en el puño."
 	},
 	{
 		"id": -1000007446,
@@ -2242,7 +2242,7 @@
 	{
 		"id": -1000007448,
 		"key": "story_I1_1",
-		"en|ch|tc|kr": "{Q}: «La tumba devora a los descuidados. Trae dos compañeros de confianza, o confía solo en mí.»"
+		"en|ch|tc|kr": "{Q}: \"Las salas exteriores necesitan cuatro. Trae a dos en quienes confíes, o a dos que puedas permitirte perder.\" (contratar a dos en el pueblo: {0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": -1000007449,
@@ -2252,7 +2252,7 @@
 	{
 		"id": -1000007450,
 		"key": "story_I1_1_o2",
-		"en|ch|tc|kr": "Ir solo con {Q}"
+		"en|ch|tc|kr": "Ir solo con Gu"
 	},
 	{
 		"id": -1000007451,
@@ -2307,12 +2307,12 @@
 	{
 		"id": -1000007461,
 		"key": "story_I3_1",
-		"en|ch|tc|kr": "La puerta interior se abre. {Q} sonríe y retrocede; sus hombres salen de las sombras.\n{Q}: «Un mapa necesita dos mitades. Un tesoro, un solo dueño.»"
+		"en|ch|tc|kr": "En la puerta interior, {Q} sonríe por primera vez.\n{Q}: \"El sello necesita un sacrificio. Uno de vosotros. Ya dije 'permitirte perder'.\""
 	},
 	{
 		"id": -1000007462,
 		"key": "story_I3_team",
-		"en|ch|tc|kr": "La puerta interior se abre. {Q} sonríe, pero tus compañeros ya tienen la mano en la empuñadura.\n{Q}: «...Listo. Entonces resolvámoslo a la antigua.»"
+		"en|ch|tc|kr": "En la puerta interior, {Q} sonríe por primera vez, pero tú lo esperabas y tus compañeros ya tienen la mano en la empuñadura.\n{Q}: \"El sello necesita un sacrificio. ...Listo. Entonces resolvámoslo a la antigua.\""
 	},
 	{
 		"id": -1000007463,
@@ -2342,7 +2342,7 @@
 	{
 		"id": -1000007468,
 		"key": "story_endI_Heir",
-		"en|ch|tc|kr": "El legado inunda tus meridianos como un río de fuego. En algún lugar, la secta de {Q} maldice tu nombre."
+		"en|ch|tc|kr": "El legado entra en tus meridianos como un río de fuego. La voz, desvaneciéndose, \"Úsalo mejor que yo.\" En algún lugar, la secta de {Q} maldice tu nombre."
 	},
 	{
 		"id": -1000007469,
@@ -2427,7 +2427,7 @@
 	{
 		"id": -1000007485,
 		"key": "story_J0_1",
-		"en|ch|tc|kr": "Un patíbulo. Un muchacho delgado está arrodillado y encadenado, una marca negra le arde en el cuello. Los ancianos alzan sus espadas. (su precio: {0:#,##0} [icon:zm_lingshi])"
+		"en|ch|tc|kr": "Una multitud en la plaza. Un niño de trece años está arrodillado sobre las piedras, una marca negra le trepa por el cuello.\nUn anciano de la secta: \"Una semilla demoníaca. Mejor ahora que cuando crezca.\"\nEl niño no mira a nadie. Luego te mira a ti. (su precio: {0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": -1000007486,
@@ -2447,22 +2447,22 @@
 	{
 		"id": -1000007489,
 		"key": "story_J0_2",
-		"en|ch|tc|kr": "El muchacho se frota las muñecas y te mira largo rato.\n{J}: «...¿Por qué?»"
+		"en|ch|tc|kr": "{J}: \"...\"\nTe sigue sin decir palabra."
 	},
 	{
 		"id": -1000007490,
 		"key": "story_J1_1",
-		"en|ch|tc|kr": "{J} ha atrapado a un ladrón que robaba a una anciana. Le sujeta el brazo, a punto de rompérselo.\n{J}: «Maestro. ¿Qué hago?»"
+		"en|ch|tc|kr": "El pájaro. {J} le rompe el cuello a un pájaro herido.\n{J}: \"Para que deje de dolerle.\""
 	},
 	{
 		"id": -1000007491,
 		"key": "story_J1_2",
-		"en|ch|tc|kr": "Un chico mayor de una secta se burla ante todos de la marca en el cuello de {J}.\n{J}: «Maestro. Se ríe de mí.»"
+		"en|ch|tc|kr": "El abusón. Un chico de una secta le tira piedras a {J}.\n{J}: \"Maestro. Se ríe de mí.\""
 	},
 	{
 		"id": -1000007492,
 		"key": "story_J1_3",
-		"en|ch|tc|kr": "{J} se sienta de noche en un acantilado, mirando las estrellas.\n{J}: «Maestro. ¿Soy un demonio? ¿Debo esconderme toda la vida?»"
+		"en|ch|tc|kr": "La pregunta. {J} está sentado en un acantilado de noche, mirando las estrellas.\n{J}: \"¿Soy un demonio?\""
 	},
 	{
 		"id": -1000007493,
@@ -2482,7 +2482,7 @@
 	{
 		"id": -1000007496,
 		"key": "story_J2_1",
-		"en|ch|tc|kr": "En una calle concurrida la marca del cuello de {J} arde en negro. La gente grita; sus ojos ya no son suyos."
+		"en|ch|tc|kr": "Un mensaje del pueblo: \"Tu chico está quemando el mercado.\" Fuego negro. {J} en medio, con los ojos en blanco."
 	},
 	{
 		"id": -1000007497,
@@ -2507,12 +2507,12 @@
 	{
 		"id": -1000007501,
 		"key": "story_J3_1",
-		"en|ch|tc|kr": "Ancianos de túnica gris os rodean: los mismos que lo marcaron.\n{J}: «No vinieron por justicia. Vinieron a enterrar algo.»"
+		"en|ch|tc|kr": "Ancianos de la secta ante tu puerta.\nUn anciano: \"Entréganoslo. La marca ha despertado; lo sabemos.\""
 	},
 	{
 		"id": -1000007502,
 		"key": "story_J3_inn",
-		"en|ch|tc|kr": "Lo encontraron en la posada de {K}. Ella se planta en la puerta con un cucharón, entre los ancianos y el muchacho.\n{J}: «Maestro, no dejes que le hagan daño.»"
+		"en|ch|tc|kr": "Lo encontraron en la posada de {K}. Ella está en la puerta con un cucharón, entre los ancianos y el chico.\nUn anciano: \"Entréganoslo. La marca ha despertado; lo sabemos.\""
 	},
 	{
 		"id": -1000007503,
@@ -2522,27 +2522,27 @@
 	{
 		"id": -1000007504,
 		"key": "story_J3_2",
-		"en|ch|tc|kr": "En las cartas de los ancianos caídos, la verdad: la marca era el pecado de su propio maestro de secta, pasado a un niño sin nombre.\n{J}: «Así que nunca fui el demonio. Solo el lugar donde escondieron uno.»"
+		"en|ch|tc|kr": "La verdad. Un anciano moribundo se ríe.\nEl anciano: \"Necio. La marca es el pecado de nuestro maestro de secta: se la arrancó y la puso en un niño.\""
 	},
 	{
 		"id": -1000007505,
 		"key": "story_J4_1",
-		"en|ch|tc|kr": "{J} rompe sus límites. La voz del demonio se lo ofrece todo, y él se ríe.\n{J}: «Mi maestro me enseñó mejor. Vuelve con quien te creó.»"
+		"en|ch|tc|kr": "El avance de {J}. El demonio habla por su boca, \"Toma mi poder, chico. Tu maestro morirá algún día. Yo no.\"\n{J}: \"No. Mi maestro me enseñó algo mejor. Vuelve con quien te creó.\""
 	},
 	{
 		"id": -1000007506,
 		"key": "story_J4_demon",
-		"en|ch|tc|kr": "{J} rompe sus límites. La voz del demonio se lo ofrece todo, y él escucha.\n{J}: «Fuerza. Siempre dijiste fuerza, maestro. Aquí la tienes.»"
+		"en|ch|tc|kr": "El avance de {J}. El demonio habla por su boca, \"Toma mi poder, chico. Tu maestro morirá algún día. Yo no.\"\n{J}: \"Fuerza. Siempre dijiste fuerza, maestro. Aquí la tienes.\""
 	},
 	{
 		"id": -1000007507,
 		"key": "story_J5_1",
-		"en|ch|tc|kr": "Llega el propio maestro de secta, con la marca negra en su mano.\n{J}: «Maestro. ¿Codo con codo, una última vez?»"
+		"en|ch|tc|kr": "El maestro de la secta viene en persona, con la cicatriz de la marca arrancada en su mano.\n{J}: \"Maestro. ¿Codo con codo, una última vez?\""
 	},
 	{
 		"id": -1000007508,
 		"key": "story_J5_demon",
-		"en|ch|tc|kr": "{J} está ahora junto al maestro de secta, la marca le cubre media cara.\n{J}: «Maestro. Muéstrame quién tenía razón.»"
+		"en|ch|tc|kr": "{J} está ahora junto al maestro de la secta, la marca extendida por media cara.\n{J}: \"Maestro. Un duelo final. Muéstrame quién tenía razón.\""
 	},
 	{
 		"id": -1000007509,
@@ -2567,7 +2567,7 @@
 	{
 		"id": -1000007513,
 		"key": "story_endJ_Demon",
-		"en|ch|tc|kr": "{J} se aleja en la oscuridad, con la marca brillando.\n{J}: «Nos volveremos a ver, maestro. Al otro lado de una guerra.»"
+		"en|ch|tc|kr": "{J} se aleja en la oscuridad, la marca brillando.\n{J}: \"Gracias, maestro. Por todo.\""
 	},
 	{
 		"id": -1000007514,
@@ -2647,7 +2647,7 @@
 	{
 		"id": -1000007529,
 		"key": "story_K2_1",
-		"en|ch|tc|kr": "Sacerdotes con túnicas azul tormenta cortan el camino y miran tu brazo.\nUn sacerdote dice, «La cicatriz pertenece a nuestro ancestro. Entrégala, con el brazo si hace falta.» (su precio por dejarte: {0:#,##0} [icon:zm_lingshi])"
+		"en|ch|tc|kr": "Una secta de túnicas blancas se arrodilla al ver tu cicatriz.\nUn sacerdote: \"¡La marca del Ancestro! Dánosla, o entrégate tú.\" (su precio por dejarte ir: {0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": -1000007530,
@@ -2772,7 +2772,7 @@
 	{
 		"id": -1000007554,
 		"key": "story_L0_1",
-		"en|ch|tc|kr": "Duermes, y vienen uno a uno, tal como los dejaste: {0}.\nAl final del sueño, una figura con tu propio rostro te sonríe."
+		"en|ch|tc|kr": "Sueñas con una casa de té que ya no existe. Uno a uno, se sientan a tu mesa:\n{0}"
 	},
 	{
 		"id": -1000007555,
@@ -2852,7 +2852,7 @@
 	{
 		"id": -1000007570,
 		"key": "story_endL_ClearHeart",
-		"en|ch|tc|kr": "El lago vuelve a ser solo un lago. Los ves a todos una vez más, en paz: {0}. Tu corazón es claro como el agua."
+		"en|ch|tc|kr": "El lago se aquieta. Las estrellas vuelven a la noche. Los ves a todos una vez más, en paz: {0}. Tu corazón es claro como el agua."
 	},
 	{
 		"id": -1000007571,
@@ -4112,7 +4112,7 @@
 	{
 		"id": "-1000007822",
 		"key": "story_J4_ask",
-		"en|ch|tc|kr": "{J} rompe su límite. La voz del demonio le ofrece todo. Él se vuelve hacia ti, no hacia ella.\n{J}: \"Me enseñaste que soy libre. Así que te lo pregunto, Maestro. ¿Qué harías tú?\""
+		"en|ch|tc|kr": "El avance de {J}. El demonio habla por su boca, \"Toma mi poder, chico. Tu maestro morirá algún día. Yo no.\"\nSe vuelve hacia ti, no hacia él.\n{J}: \"Me enseñaste que soy libre. Así que te lo pregunto a ti, maestro.\""
 	},
 	{
 		"id": "-1000007823",
@@ -4207,7 +4207,7 @@
 	{
 		"id": "-1000007851",
 		"key": "story_H5_1_o2",
-		"en|ch|tc|kr": "Un brindis por Mei Niang"
+		"en|ch|tc|kr": "Un brindis por {K}"
 	},
 	{
 		"id": "-1000007852",
@@ -4247,7 +4247,7 @@
 	{
 		"id": "-1000007859",
 		"key": "story_I3_after",
-		"en|ch|tc|kr": "La tablilla de jade de Gu enumera a seis 'socios' anteriores."
+		"en|ch|tc|kr": "La tablilla de jade de {Q} enumera a seis 'socios' anteriores."
 	},
 	{
 		"id": "-1000007860",
@@ -4262,7 +4262,7 @@
 	{
 		"id": "-1000007862",
 		"key": "story_I3_robbed",
-		"en|ch|tc|kr": "Despiertas fuera de la tumba, robado. Gu está dentro."
+		"en|ch|tc|kr": "Despiertas fuera de la tumba, robado. {Q} está dentro."
 	},
 	{
 		"id": "-1000007863",
@@ -4372,12 +4372,12 @@
 	{
 		"id": "-1000007835",
 		"key": "story_item_d484410501",
-		"en|ch|tc|kr": "Una tira arrancada de la manga de Yue Han. \"Si vuelves a oír mi nombre, no creas lo que digan.\""
+		"en|ch|tc|kr": "Una tira arrancada de su manga. \"Si vuelves a oír mi nombre, no creas lo que digan.\""
 	},
 	{
 		"id": "-1000007836",
 		"key": "story_item_n484410502",
-		"en|ch|tc|kr": "Ficha de la bolsa de Lan Qiu"
+		"en|ch|tc|kr": "Ficha de la bolsa del rival"
 	},
 	{
 		"id": "-1000007837",
@@ -4452,22 +4452,22 @@
 	{
 		"id": "-1000007890",
 		"key": "story_L0_dream_A",
-		"en|ch|tc|kr": "Yue Han: \"Nunca me dijiste por qué me ayudaste. Dejé de preguntar.\""
+		"en|ch|tc|kr": "{0}: \"Nunca me dijiste por qué me ayudaste. Dejé de preguntar.\""
 	},
 	{
 		"id": "-1000007891",
 		"key": "story_L0_dream_B",
-		"en|ch|tc|kr": "El viejo Huang: \"¿Aún contando monedas, eh? Cuenta los años, cultivador.\""
+		"en|ch|tc|kr": "{0}: \"¿Aún contando monedas, eh? Cuenta los años, cultivador.\""
 	},
 	{
 		"id": "-1000007892",
 		"key": "story_L0_dream_G",
-		"en|ch|tc|kr": "Lan Qiu: \"Rival. ¿Sigues subiendo? ¿Por quién?\""
+		"en|ch|tc|kr": "{0}: \"Rival. ¿Sigues subiendo? ¿Por quién?\""
 	},
 	{
 		"id": "-1000007893",
 		"key": "story_L0_dream_H",
-		"en|ch|tc|kr": "Mei Niang: \"Siéntate. Come. Te ves delgado, incluso en un sueño.\""
+		"en|ch|tc|kr": "{0}: \"Siéntate. Come. Te ves delgado, incluso en un sueño.\""
 	},
 	{
 		"id": "-1000007894",
@@ -4487,12 +4487,12 @@
 	{
 		"id": "-1000007897",
 		"key": "story_L1_A",
-		"en|ch|tc|kr": "El lago muestra a Yue Han, el día que fue entregada, o el día que le fallaste."
+		"en|ch|tc|kr": "El lago muestra a {0}, el día que fue entregada, o el día que le fallaste."
 	},
 	{
 		"id": "-1000007898",
 		"key": "story_L1_G",
-		"en|ch|tc|kr": "El lago muestra a Lan Qiu, la mano que no tomaste."
+		"en|ch|tc|kr": "El lago muestra a {0}, la mano que no tomaste."
 	},
 	{
 		"id": "-1000007899",
@@ -4507,7 +4507,7 @@
 	{
 		"id": "-1000007901",
 		"key": "story_L1_B",
-		"en|ch|tc|kr": "El lago muestra el libro del viejo Huang, y la ciudad que pagó por tu decisión."
+		"en|ch|tc|kr": "El lago muestra el libro de {0}, y la ciudad que pagó por tu decisión."
 	},
 	{
 		"id": "-1000007902",
@@ -4543,5 +4543,15 @@
 		"id": "-1000007908",
 		"key": "story_L0_faces",
 		"en|ch|tc|kr": "rostros que apenas recuerdas"
+	},
+	{
+		"id": "-1000007909",
+		"key": "story_L_someone",
+		"en|ch|tc|kr": "alguien"
+	},
+	{
+		"id": "-1000007910",
+		"key": "story_I3_wary",
+		"en|ch|tc|kr": "En la puerta interior, {Q} sonríe por primera vez, pero tú lo esperabas y ya tienes la mano en el arma.\n{Q}: \"El sello necesita un sacrificio. ...Tú tampoco dormiste anoche. Entonces resolvámoslo a la antigua.\""
 	}
 ]

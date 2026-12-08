@@ -2368,5 +2368,50 @@
 		"id": "-1000006517",
 		"key": "ach_own_team5_c",
 		"en|ch|tc|kr": "Aie 5 membres dans ton équipe."
+	},
+	{
+		"id": "-1000006518",
+		"key": "family_pregnant",
+		"en|ch|tc|kr": "Enceinte"
+	},
+	{
+		"id": "-1000006519",
+		"key": "family_pregnant_desc",
+		"en|ch|tc|kr": "Porte un enfant : attaque -20 %, défense -15 %, PV max -10 %, PM max -10 % jusqu'à la naissance."
+	},
+	{
+		"id": "-1000006520",
+		"key": "family_pregnant_self",
+		"en|ch|tc|kr": "Tu portes l'enfant de {0}. Il naîtra dans environ {1} mois ; d'ici là, ta force est diminuée."
+	},
+	{
+		"id": "-1000006521",
+		"key": "family_pregnant_news",
+		"en|ch|tc|kr": "Bonne nouvelle ! {0} porte ton enfant. Il naîtra dans environ {1} mois."
+	},
+	{
+		"id": "-1000006522",
+		"key": "family_birth_twins",
+		"en|ch|tc|kr": "Bonne nouvelle ! {0} a donné naissance à des jumeaux, tes enfants. Dans {1} ans, ils pourront s'engager sur la voie de la cultivation."
+	},
+	{
+		"id": "-1000006523",
+		"key": "family_birth_self",
+		"en|ch|tc|kr": "Tu as donné naissance à l'enfant de {0}. Dans {1} ans, il pourra s'engager sur la voie de la cultivation."
+	},
+	{
+		"id": "-1000006524",
+		"key": "family_birth_self_twins",
+		"en|ch|tc|kr": "Tu as donné naissance à des jumeaux, les enfants de {0}. Dans {1} ans, ils pourront s'engager sur la voie de la cultivation."
+	},
+	{
+		"id": "-1000006525",
+		"key": "log_family_pregnant",
+		"en|ch|tc|kr": "{0} porte l'enfant de {1}"
+	},
+	{
+		"id": "-1000006526",
+		"key": "log_family_twins",
+		"en|ch|tc|kr": "{0} et {1} ont eu des jumeaux"
 	}
 ]

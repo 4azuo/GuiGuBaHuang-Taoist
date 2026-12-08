@@ -18,6 +18,7 @@ Battles are not closed rooms: cultivators near the player may join during the fi
 | `RandomNpcJoinRate` | 0.10 (enemy roll and friend roll, separate) |
 | `SectNpcJoinRate` / `TownGuardNpcJoinRate` | 1.00 / 3.00 |
 | `TeamMemberJoinRate` | 5.00 per member |
+| `TeamMemberStartJoinRate` | 50.00 per member, once at the start of the battle (6.6.0, no drama) |
 | `TeamMemberBetrayRate` | 0.20 per joined member |
 | `StalkerJoinRate` | 1.00 |
 | `FriendlyIntim` / `EnemyIntim` | 160 / -160 |

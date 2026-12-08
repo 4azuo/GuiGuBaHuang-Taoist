@@ -947,11 +947,11 @@ namespace MOD_nE7UL2.Mod
                 // left of the Qi lines (QiCulEvent), where the screen is empty
                 var ui = new UICover<UIFateFeature>(e.ui);
                 // bottom left corner, under the grades
-                ui.AddButton(ui.MidCol - 8, ui.MidRow - 13, OpenWindow, GameTool.LS("body_button")).Size(160f, 30f);
-                ui.AddText(ui.MidCol - 8, ui.MidRow - 12, "{0}").Format(Color.black, 13).SetWork(new UIItemWork
+                MOD_nE7UL2.Helper.FateScreenLayout.Place(ui.AddButton(ui.MidCol, ui.MidRow, OpenWindow, GameTool.LS("body_button")).Size(MOD_nE7UL2.Helper.FateScreenLayout.BUTTON_W, MOD_nE7UL2.Helper.FateScreenLayout.BUTTON_H), MOD_nE7UL2.Helper.FateScreenLayout.Slot.BodyRefining);
+                MOD_nE7UL2.Helper.FateScreenLayout.Place(ui.AddText(ui.MidCol - 8, ui.MidRow - 12, "{0}").Format(Color.black, 13).SetWork(new UIItemWork
                 {
                     Formatter = ActionHelper.WTracedFunc<UIItemBase, object[]>(x => new object[] { RealmName(GetLevel(Player)) }),
-                });
+                }), MOD_nE7UL2.Helper.FateScreenLayout.Slot.BodyRefining, true);
                 ui.IsAutoUpdate = true;
                 ui.UpdateUI();
             }

@@ -42,12 +42,18 @@ namespace MOD_nE7UL2.Helper
 
         public static int Penalty(int level) => PENALTY_PER_LEVEL * Math.Max(1, Math.Min(6, level));
 
-        /// <summary>The stat of an achievement (the same for an achievement of the game and its tiers): stable by its id;
-        /// the resistances of Dao of Creation join the pool when it is loaded (doc).</summary>
+        /// <summary>The stat of an achievement (the same for an achievement of the game and its tiers), stable by its id
+        /// whatever the mods loaded: drawn from the stats of Taoist and the resistances of Dao of Creation together; a
+        /// resistance drawn without Dao of Creation (doc false) gives the stat of Taoist of a second draw instead. So
+        /// adding or removing Dao of Creation in a save changes only the achievements of a resistance (before 6.6.0: the
+        /// pool changed size and almost every achievement changed its stat).</summary>
         public static string StatOf(string baseId, bool doc)
         {
-            var pool = STAT_STEPS.Select(x => x.stat).Concat(doc ? TaoistSources.RESIST_STATUSES.Select(s => RESIST + s) : Enumerable.Empty<string>()).ToArray();
-            return pool[(int)(StableHashHelper.Fnv1aU(baseId ?? string.Empty) % (uint)pool.Length)];
+            var id = baseId ?? string.Empty;
+            var pool = STAT_STEPS.Select(x => x.stat).Concat(TaoistSources.RESIST_STATUSES.Select(s => RESIST + s)).ToArray();
+            var stat = pool[(int)(StableHashHelper.Fnv1aU(id) % (uint)pool.Length)];
+            if (doc || !stat.StartsWith(RESIST)) return stat;
+            return STAT_STEPS[(int)(StableHashHelper.Fnv1aU(id + "#taoist") % (uint)STAT_STEPS.Length)].stat;
         }
 
         /// <summary>The value of a stat at a level (pure: unit tests); a stat per realm is x the realm later; nullify whole charges.</summary>

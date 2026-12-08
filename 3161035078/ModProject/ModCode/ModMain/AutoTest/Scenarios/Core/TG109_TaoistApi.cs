@@ -39,10 +39,12 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Core
                     var evade0 = BattleModifyEvent.GetEvadePlus(Player);
                     var shield0 = BattleManashieldEvent.GetManashieldBasePlus(Player);
                     var stat0 = TaoistApi.GetStat(id, "EvadeChance");
+                    // the sources of other mods loaded (Myriad Races: the race of the player) are counted as they are
+                    var other0 = TaoistApi.GetStatBonus(id, "EvadeChance");
                     c.Info($"evade plus {evade0:0.###}, stat {stat0:0.###}, base (refine) {TaoistApi.GetStatBase(id, "EvadeChance"):0.###}, cap {TaoistApi.StatCap("EvadeChance")}");
                     TaoistApi.RegisterStatProvider("tg109_race", "tg109", (u, s) => u == id && s == "EvadeChance" ? 3 : u == id && s == "Manashield" ? 500 : 0);
                     TaoistApi.SetStatBonus("tg109_item", id, "EvadeChance", 2);
-                    c.AssertEqual(5d, TaoistApi.GetStatBonus(id, "EvadeChance"), "two sources summed: 3 + 2");
+                    c.AssertEqual(other0 + 5, TaoistApi.GetStatBonus(id, "EvadeChance"), "two sources summed: 3 + 2 (+ other mods)");
                     c.AssertEqual(evade0 + 5, BattleModifyEvent.GetEvadePlus(Player), "the pipeline's evade bonus +5");
                     c.AssertEqual(shield0 + 500, BattleManashieldEvent.GetManashieldBasePlus(Player), "the mana shield bonus +500");
                     c.AssertEqual(stat0 + 5, TaoistApi.GetStat(id, "EvadeChance"), "GetStat: base + refines + sources");
@@ -53,7 +55,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Core
                     // a broken provider counts 0
                     TaoistApi.RegisterStatProvider("tg109_broken", null, (u, s) => throw new Exception("broken on purpose"));
                     TaoistApi.SetStatBonus("tg109_item", id, "EvadeChance", 2);
-                    c.AssertEqual(5d, TaoistApi.GetStatBonus(id, "EvadeChance"), "a broken provider counts 0");
+                    c.AssertEqual(other0 + 5, TaoistApi.GetStatBonus(id, "EvadeChance"), "a broken provider counts 0");
                     // an NPC: cached for the month, InvalidateStats refreshes it
                     var npc = g.world.unit.GetUnits().ToArray().FirstOrDefault(x => !x.IsPlayer() && !x.isDie);
                     if (npc != null)
@@ -88,10 +90,11 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Core
                 .Step("restore", c =>
                 {
                     var id = Player.GetUnitId();
+                    var withOurs = TaoistApi.GetStatBonus(id, "EvadeChance") - TaoistApi.GetStatBonus("tg109_item", id, "EvadeChance") - TaoistApi.GetStatBonus("tg109_race", id, "EvadeChance");
                     TaoistApi.SetStatBonus("tg109_item", id, "EvadeChance", 0);
                     TaoistApi.RegisterStatProvider("tg109_race", null, null);
                     TaoistApi.RegisterStatProvider("tg109_broken", null, null);
-                    c.AssertEqual(0d, TaoistApi.GetStatBonus(id, "EvadeChance"), "sources removed");
+                    c.AssertEqual(withOurs, TaoistApi.GetStatBonus(id, "EvadeChance"), "sources removed (the other mods' left)");
                 });
         }
     }

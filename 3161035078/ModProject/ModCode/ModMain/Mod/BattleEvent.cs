@@ -18,6 +18,9 @@ namespace MOD_nE7UL2.Mod
     public partial class BattleEvent : ModEvent
     {
         public static BattleEvent Instance { get; set; }
+
+        /// <summary>The start of the battle checked for the team members (TeamMemberStartJoinRate).</summary>
+        private static bool _startJoinDone;
         public static BattleConfig Configs => BattleConfig.Conf;
 
         public const int ENEMY_JOIN_DRAMA = 480110100;
@@ -55,6 +58,7 @@ namespace MOD_nE7UL2.Mod
             AroundUnits.Clear();
             TeamMembers.Clear();
             JointTeamMembers.Clear();
+            _startJoinDone = false;
             if (DungeonHelper.IsRealBattle() && IsJoinableBattle())
             {
                 var player = g.world.playerUnit;
@@ -241,9 +245,12 @@ namespace MOD_nE7UL2.Mod
                     }
                     if (TeamMembers.Count > 0)
                     {
+                        // the first second of the battle: a member may be there from the start (no drama)
+                        var start = !_startJoinDone;
+                        _startJoinDone = true;
                         foreach (var wmember in TeamMembers.ToArray())
                         {
-                            if (CommonTool.Random(0.00f, 100.00f).IsBetween(0.00f, Configs.TeamMemberJoinRate))
+                            if (CommonTool.Random(0.00f, 100.00f).IsBetween(0.00f, start ? Configs.TeamMemberStartJoinRate : Configs.TeamMemberJoinRate))
                             {
                                 DebugHelper.WriteLine($"Team-member ({HirePeopleEvent.GetTeamInfoStr(g.world.playerUnit)}) join: {wmember.GetName()} ({wmember.GetUnitId()})");
                                 JointTeamMembers.AddRange(NPCJoin(UnitType.PlayerNPC, wmember));

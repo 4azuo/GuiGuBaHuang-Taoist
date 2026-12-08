@@ -2368,5 +2368,50 @@
 		"id": "-1000006517",
 		"key": "ach_own_team5_c",
 		"en|ch|tc|kr": "Ten 5 miembros en tu equipo."
+	},
+	{
+		"id": "-1000006518",
+		"key": "family_pregnant",
+		"en|ch|tc|kr": "Embarazada"
+	},
+	{
+		"id": "-1000006519",
+		"key": "family_pregnant_desc",
+		"en|ch|tc|kr": "Lleva un hijo: ataque -20%, defensa -15%, PV máx. -10%, PM máx. -10% hasta el parto."
+	},
+	{
+		"id": "-1000006520",
+		"key": "family_pregnant_self",
+		"en|ch|tc|kr": "Llevas el hijo de {0}. Nacerá en unos {1} mes(es); hasta entonces tu fuerza disminuye."
+	},
+	{
+		"id": "-1000006521",
+		"key": "family_pregnant_news",
+		"en|ch|tc|kr": "¡Buenas noticias! {0} lleva a tu hijo. Nacerá en unos {1} mes(es)."
+	},
+	{
+		"id": "-1000006522",
+		"key": "family_birth_twins",
+		"en|ch|tc|kr": "¡Buenas noticias! {0} ha dado a luz gemelos, tus hijos. En {1} años podrán emprender el camino del cultivo."
+	},
+	{
+		"id": "-1000006523",
+		"key": "family_birth_self",
+		"en|ch|tc|kr": "Has dado a luz al hijo de {0}. En {1} años podrá emprender el camino del cultivo."
+	},
+	{
+		"id": "-1000006524",
+		"key": "family_birth_self_twins",
+		"en|ch|tc|kr": "Has dado a luz gemelos, hijos de {0}. En {1} años podrán emprender el camino del cultivo."
+	},
+	{
+		"id": "-1000006525",
+		"key": "log_family_pregnant",
+		"en|ch|tc|kr": "{0} lleva el hijo de {1}"
+	},
+	{
+		"id": "-1000006526",
+		"key": "log_family_twins",
+		"en|ch|tc|kr": "{0} y {1} tuvieron gemelos"
 	}
 ]

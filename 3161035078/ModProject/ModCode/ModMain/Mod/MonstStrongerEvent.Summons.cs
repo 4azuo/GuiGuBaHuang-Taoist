@@ -37,6 +37,17 @@ namespace MOD_nE7UL2.Mod
             public int Grade;
             public long OwnerAtk, OwnerDef, OwnerHp, BeforeAtk, BeforeDef, BeforeHp, AfterAtk, AfterDef, AfterHp;
             public UnitCtrlBase Unit;
+            /// <summary>The state of the DynInts of the game (attack, defense, max HP) as entered and as set: what makes the
+            /// value differ from the base (a locked value, a scale, rates, a fixed offset).</summary>
+            public string Diag;
+        }
+
+        /// <summary>A DynInt as the game keeps it (TB-24 evidence).</summary>
+        public static string DynState(DynInt d)
+        {
+            if (d == null) return "null";
+            try { return $"base {d.baseValue} value {d.value} lock {d.lockValue} last {d.lastValue} scale {d.scaleGetValue} change {d.changeRate:0.###} eff {d.effectiveRate:0.###} fix {d.offestFixValue} min {d.minValue} max {d.maxValue}"; }
+            catch (Exception ex) { return ex.Message; }
         }
 
         [JsonIgnore]
@@ -71,7 +82,7 @@ namespace MOD_nE7UL2.Mod
             return owner?.data != null && e.data.attack.value >= owner.data.attack.value * 0.3;
         }
 
-        private static DynInt[] Basis(UnitDataBase d) => new[] { d.basisBlade, d.basisEarth, d.basisFinger, d.basisFire, d.basisFist, d.basisFroze, d.basisPalm, d.basisSpear, d.basisSword, d.basisThunder, d.basisWind, d.basisWood };
+        public static DynInt[] Basis(UnitDataBase d) => new[] { d.basisBlade, d.basisEarth, d.basisFinger, d.basisFire, d.basisFist, d.basisFroze, d.basisPalm, d.basisSpear, d.basisSword, d.basisThunder, d.basisWind, d.basisWood };
 
         private static readonly UnitDynPropertyEnum[] BASIS_DYN =
         {
@@ -79,6 +90,123 @@ namespace MOD_nE7UL2.Mod
             UnitDynPropertyEnum.BasisFist, UnitDynPropertyEnum.BasisFroze, UnitDynPropertyEnum.BasisPalm, UnitDynPropertyEnum.BasisSpear,
             UnitDynPropertyEnum.BasisSword, UnitDynPropertyEnum.BasisThunder, UnitDynPropertyEnum.BasisWind, UnitDynPropertyEnum.BasisWood,
         };
+
+        // ------------------------------------------------------------------ the damage of the summons
+
+        /// <summary>A summon of the battle: its kind, its owner (null: not in the battle, a sect guardian's), the owner's
+        /// attack when it entered.</summary>
+        private sealed class SummonOf { public SummonKind Kind; public UnitCtrlBase Owner; public double OwnerAtk; }
+
+        private static readonly Dictionary<IntPtr, SummonOf> _summons = new Dictionary<IntPtr, SummonOf>();
+        /// <summary>The raw hits of each unit of the battle (sum, count): the base of its summons' hits.</summary>
+        private static readonly Dictionary<IntPtr, KeyValuePair<double, int>> _hits = new Dictionary<IntPtr, KeyValuePair<double, int>>();
+        private static long _battleKey = -1;
+
+        /// <summary>A new battle: the records of the last one dropped.</summary>
+        private static void NewBattleIfNeeded()
+        {
+            var key = ModBattleEvent.SceneBattle == null ? -1 : ModBattleEvent.SceneBattle.Pointer.ToInt64();
+            if (key == _battleKey) return;
+            _battleKey = key;
+            _summons.Clear();
+            _hits.Clear();
+            _hpGrowth.Clear();
+            _hpBase.Clear();
+            _atkMul.Clear();
+        }
+
+        /// <summary>The growth of the max HP of each monster of the battle (after / before its growths): read by the measure (TV-xx).</summary>
+        private static readonly Dictionary<IntPtr, double> _hpGrowth = new Dictionary<IntPtr, double>();
+
+        /// <summary>The max HP of each monster of the battle before its growths (its own, of the game's configs).</summary>
+        private static readonly Dictionary<IntPtr, double> _hpBase = new Dictionary<IntPtr, double>();
+
+        public static void RecordHpGrowth(UnitCtrlBase e, double growth, double hpBase)
+        {
+            if (e == null) return;
+            NewBattleIfNeeded();
+            _hpGrowth[e.Pointer] = growth;
+            _hpBase[e.Pointer] = hpBase;
+        }
+
+        /// <summary>The growth of the max HP of a monster of the battle (NaN: not recorded).</summary>
+        public static double HpGrowthOf(UnitCtrlBase e) => e != null && _hpGrowth.TryGetValue(e.Pointer, out var g) ? g : double.NaN;
+
+        /// <summary>The multiplier of the attack of each monster of the battle (AtkFormula): read by the measure.</summary>
+        private static readonly Dictionary<IntPtr, double> _atkMul = new Dictionary<IntPtr, double>();
+
+        public static void RecordAtkMultiplier(UnitCtrlBase e, double mul)
+        {
+            if (e == null) return;
+            NewBattleIfNeeded();
+            _atkMul[e.Pointer] = mul;
+        }
+
+        /// <summary>The multiplier of the attack of a monster of the battle (1: not recorded).</summary>
+        public static double AtkMultiplierOf(UnitCtrlBase e) => e != null && _atkMul.TryGetValue(e.Pointer, out var m) ? m : 1;
+
+        /// <summary>The max HP of a monster of the battle before its growths (NaN: not recorded).</summary>
+        public static double HpBaseOf(UnitCtrlBase e) => e != null && _hpBase.TryGetValue(e.Pointer, out var b) ? b : double.NaN;
+
+        /// <summary>A summon entered the battle (any kind, Dao of Creation's too).</summary>
+        public static void RecordSummon(UnitCtrlBase e, SummonKind kind)
+        {
+            if (e == null || kind == SummonKind.None) return;
+            NewBattleIfNeeded();
+            UnitCtrlBase o = null; double atk = 0;
+            try
+            {
+                if (kind == SummonKind.Guardian) atk = SectStrongest()?.GetDynProperty(UnitDynPropertyEnum.Attack).value ?? 0;
+                else
+                {
+                    o = kind == SummonKind.Pet ? ModBattleEvent.PlayerUnit : e.GetOriginSummoner();
+                    atk = o?.data?.attack.value ?? 0;
+                }
+            }
+            catch { }
+            _summons[e.Pointer] = new SummonOf { Kind = kind, Owner = o, OwnerAtk = atk };
+        }
+
+        /// <summary>A summon of a known owner (tests: a monster made to stand for a summon).</summary>
+        public static void RecordSummon(UnitCtrlBase e, SummonKind kind, UnitCtrlBase owner)
+        {
+            if (e == null || kind == SummonKind.None) return;
+            NewBattleIfNeeded();
+            _summons[e.Pointer] = new SummonOf { Kind = kind, Owner = owner, OwnerAtk = owner?.data?.attack.value ?? 0 };
+        }
+
+        /// <summary>The average raw hit of a unit in this battle, on any target (NaN: none yet): the base of its summons.</summary>
+        public static double AvgHit(UnitCtrlBase u) => u != null && _hits.TryGetValue(u.Pointer, out var h) && h.Value > 0 ? h.Key / h.Value : double.NaN;
+
+        /// <summary>A unit died: its records go (a new unit may take its place in memory).</summary>
+        public static void ForgetUnit(UnitCtrlBase u)
+        {
+            if (u == null) return;
+            _summons.Remove(u.Pointer);
+            _hpGrowth.Remove(u.Pointer);
+            _hpBase.Remove(u.Pointer);
+            _atkMul.Remove(u.Pointer);
+            _hits.Remove(u.Pointer);
+        }
+
+        /// <summary>
+        /// The raw damage of a hit (BattleModifyEvent, before its pipeline): a summon's is kept between its share and twice its
+        /// share of its owner's average hit (SummonBalance "Damage"); any other unit's is recorded as the base of its summons.
+        /// </summary>
+        public static int OnHitRaw(UnitCtrlBase attacker, int raw)
+        {
+            if (attacker == null || raw <= 0 || LegacySummons) return raw;
+            NewBattleIfNeeded();
+            if (_summons.TryGetValue(attacker.Pointer, out var s))
+            {
+                var avg = 0d;
+                if (s.Owner != null && _hits.TryGetValue(s.Owner.Pointer, out var h) && h.Value > 0) avg = h.Key / h.Value;
+                return ValueHelper.SafeAddInt(0, SummonRules.SummonHit(raw, avg, SummonRules.DamageShare(s.Kind, Configs.SummonBalance)));
+            }
+            _hits.TryGetValue(attacker.Pointer, out var r);
+            _hits[attacker.Pointer] = new KeyValuePair<double, int>(r.Key + raw, r.Value + 1);
+            return raw;
+        }
 
         /// <summary>The strongest cultivator of the sect of the battle (the owner of its guardian).</summary>
         private static WorldUnitBase SectStrongest()
@@ -88,10 +216,84 @@ namespace MOD_nE7UL2.Mod
         }
 
         /// <summary>Sets a summon by the rule of its kind (OnBattleUnitInto, instead of the growth of the monsters).</summary>
+        /// <summary>
+        /// Sets a value of a summon so that the game shows the target. The DynInts of the monsters show their base times a
+        /// factor (attack and defense x100, max HP x1; the base of the cultivators is shown as it is) and the factor read
+        /// (scaleGetValue) was not always the one applied (TB-24: x10000 then): so the factor is measured (value / base),
+        /// the base set, the value read again and the base corrected once.
+        /// </summary>
+        public static void Fit(DynInt d, double target, double factor = 0)
+        {
+            if (d == null) return;
+            var k = factor > 0 ? factor : FactorOf(d);
+            d.baseValue = Math.Max(0, ValueHelper.SafeAddInt(0, Math.Min(Math.Round(target / k), MaxBase(d))));
+            var v = (double)d.value;
+            if (d.baseValue > 0 && v > 0 && Math.Abs(v - target) > Math.Max(1, target * 0.02))
+                d.baseValue = Math.Max(0, ValueHelper.SafeAddInt(0, Math.Round(d.baseValue * target / v)));
+        }
+
+        /// <summary>Attack, defense and max HP of a monster set to be shown as the power (the defense of base 0 takes the
+        /// attack's factor); its HP full.</summary>
+        public static void FitPower(UnitDataMonst m, Power p)
+        {
+            if (m == null) return;
+            var kAtk = FactorOf(m.attack);
+            Fit(m.attack, p.Atk, kAtk);
+            Fit(m.defense, p.Def, m.defense.baseValue > 0 ? 0 : kAtk);
+            Fit(m.maxHP, Math.Max(1, p.Hp));
+        }
+
+        /// <summary>
+        /// The highest base of a DynInt whose shown value stays in the int range with room for the buffs of a battle (a
+        /// monster shows its attack / defense as base x 100: a base above int.MaxValue / 100 came out negative): half of
+        /// int.MaxValue / its scale.
+        /// </summary>
+        public static double MaxBase(DynInt d) => d == null ? int.MaxValue : int.MaxValue / 2d / Math.Max(1, d.scaleGetValue);
+
+        /// <summary>Every stat of a monster kept inside MaxBase (the end of its growth: difficulty 5, S&amp;M Level 10, the
+        /// boss rage of the game added).</summary>
+        public static void ClampToIntRange(UnitDataMonst m)
+        {
+            if (m == null) return;
+            foreach (var d in new[] { m.attack, m.defense, m.maxHP, m.moveSpeed }.Concat(Basis(m)))
+            {
+                if (d == null) continue;
+                var max = MaxBase(d);
+                if (d.baseValue > max) d.baseValue = (int)max;
+                if (d.baseValue < 0) d.baseValue = (int)max;
+            }
+        }
+
+        /// <summary>The factor of a DynInt: value / base (its scale when the base is 0).</summary>
+        public static double FactorOf(DynInt d)
+        {
+            if (d == null) return 1;
+            if (d.baseValue > 0 && d.value > 0) return (double)d.value / d.baseValue;
+            return Math.Max(1, d.scaleGetValue);
+        }
+
+        /// <summary>The value a DynInt shows.</summary>
+        public static double Shown(DynInt d) => d == null ? 0 : d.value;
+
+        /// <summary>
+        /// A sect guardian: its max HP is GuardianHp of the difficulty and its grade (the general formula, a sect war:
+        /// the cultivators gang up on it), whatever the strongest of its sect; its HP before kept for the measure (TW-xx).
+        /// </summary>
+        public static void GuardianHp(UnitCtrlBase e, UnitDataMonst m)
+        {
+            if (e == null || m == null) return;
+            var hp0 = Shown(m.maxHP);
+            RecordHpGrowth(e, 1, hp0);
+            var hp = Configs?.GuardianHpOf(GameHelper.GetGameLevel().Parse<int>(), m.grade.value) ?? 0;
+            if (hp > 0) Fit(m.maxHP, hp);
+            e.data.hp = e.data.maxHP.value;
+        }
+
         public static void ApplySummon(UnitCtrlBase e, UnitDataMonst m, SummonKind kind)
         {
-            var rec = SummonLog == null ? null : new SummonRecord { Kind = kind.ToString(), Unit = e, Name = m.unitAttrItem?.id.ToString(), Grade = m.grade.value, BeforeAtk = m.attack.value, BeforeDef = m.defense.value, BeforeHp = m.maxHP.value };
-            var self = new Power(m.attack.baseValue, m.defense.baseValue, m.maxHP.baseValue);
+            var rec = SummonLog == null ? null : new SummonRecord { Kind = kind.ToString(), Unit = e, Name = m.unitAttrItem?.id.ToString(), Grade = m.grade.value, BeforeAtk = m.attack.value, BeforeDef = m.defense.value, BeforeHp = m.maxHP.value,
+                Diag = $"entered: atk [{DynState(m.attack)}] def [{DynState(m.defense)}] hp [{DynState(m.maxHP)}]" };
+            var self = new Power(Shown(m.attack), Shown(m.defense), Shown(m.maxHP));
             Power owner; double sp = 0; long[] ownerBasis = null;
             if (kind == SummonKind.Guardian)
             {
@@ -112,9 +314,8 @@ namespace MOD_nE7UL2.Mod
                 if (rec != null) rec.Owner = ow?.GetName() ?? o.data?.TryCast<UnitDataMonst>()?.unitAttrItem?.id.ToString();
             }
             var r = Scale(kind, self, owner, sp);
-            m.attack.baseValue = ValueHelper.SafeAddInt(0, r.Atk);
-            m.defense.baseValue = ValueHelper.SafeAddInt(0, r.Def);
-            m.maxHP.baseValue = Math.Max(1, ValueHelper.SafeAddInt(0, r.Hp));
+            FitPower(m, r);
+            if (kind == SummonKind.Guardian) GuardianHp(e, m);
             var bs = SummonRules.BasisShare(kind, Configs.SummonBalance);
             if (ownerBasis != null)
             {
@@ -122,14 +323,15 @@ namespace MOD_nE7UL2.Mod
                 var petShare = SummonRules.Share(Configs.PlayerAffectSummon, "Bas", 0) * (1 + sp);
                 for (var i = 0; i < basis.Length; i++)
                 {
-                    if (bs > 0) basis[i].baseValue = ValueHelper.SafeAddInt(0, ownerBasis[i] * bs);
-                    else if (kind == SummonKind.Pet) basis[i].baseValue = ValueHelper.SafeAddInt(basis[i].baseValue, ownerBasis[i] * petShare);
+                    if (bs > 0) Fit(basis[i], ownerBasis[i] * bs);
+                    else if (kind == SummonKind.Pet) Fit(basis[i], Shown(basis[i]) + ownerBasis[i] * petShare);
                 }
             }
             if (rec != null)
             {
                 rec.OwnerAtk = (long)owner.Atk; rec.OwnerDef = (long)owner.Def; rec.OwnerHp = (long)owner.Hp;
                 rec.AfterAtk = m.attack.value; rec.AfterDef = m.defense.value; rec.AfterHp = m.maxHP.value;
+                rec.Diag += $" | set: atk [{DynState(m.attack)}] def [{DynState(m.defense)}] hp [{DynState(m.maxHP)}]";
                 SummonLog.Add(rec);
             }
         }

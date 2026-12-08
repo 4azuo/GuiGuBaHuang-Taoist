@@ -1855,23 +1855,46 @@
       ]
     },
     {
-     "id": "TB-24",
-     "kind": "auto",
-     "feature": "MonstStrongerEvent",
-     "title": "Summons of every kind and realm: old and new rules, real hits",
-     "description": "6.6.0: for every realm 1-10 found in the world, real owners in a battle (an NPC cultivator on the enemy side, a boss of the game, a plain monster of the realm) and each kind of summon worked out by the rules of 6.5 (the growth of the monsters on the copy, the player's stats added) and of 6.6.0 ('a summon = its owner x a share': Inherited, Minion, Dao of Creation, sect Guardian, the player's Pet). Two summons by the new rules fight the player (who cannot die): their real hits are compared with the owner's. The summons the game makes by itself are listed. Table summon-balance.csv in the evidence.",
-     "preconditions": "Save loaded, NPCs of several realms in the world",
-     "steps": [
-      "Start a battle",
-      "For each realm: owners (cultivator, boss, monster), the rules old / new, two summons fight the player",
-      "Summons made by the game",
-      "Write the table, win the battle"
-     ],
-     "expected": [
-      "New rules: no Inherited / Minion above its owner (Cap)",
-      "A summon's hit on the player not over its owner's (+25 %)",
-      "summon-balance.csv written"
-     ]
+      "id": "TB-24",
+      "kind": "auto",
+      "feature": "MonstStrongerEvent",
+      "title": "Summons of every kind and realm: old and new rules, real hits",
+      "description": "6.6.0: for every realm 1-10 found in the world, real owners in a battle (an NPC cultivator on the enemy side, a boss of the game, a plain monster of the realm) and each kind of summon worked out by the rules of 6.5 (the growth of the monsters on the copy, the player's stats added) and of 6.6.0 ('a summon = its owner x a share': Inherited, Minion, Dao of Creation, sect Guardian, the player's Pet). Two summons by the new rules fight the player (who cannot die): their real hits are compared with the owner's. The summons the game makes by itself are listed. Table summon-balance.csv in the evidence.",
+      "preconditions": "Save loaded, NPCs of several realms in the world",
+      "steps": [
+        "Start a battle",
+        "For each realm: owners (cultivator, boss, monster), the rules old / new, two summons fight the player",
+        "Summons made by the game",
+        "Write the table, win the battle"
+      ],
+      "expected": [
+        "New rules: no Inherited / Minion above its owner (Cap)",
+        "A summon's hit on the player not over its owner's (+25 %)",
+        "summon-balance.csv written"
+      ]
+    },
+    {
+      "id": "TG-113",
+      "kind": "auto",
+      "feature": "ClanArtsEvent",
+      "title": "Clan arts: the pyramid, who learns, NPCs learning, grown children",
+      "description": "6.6.0: an NPC clan of the world: its head sets its strongest techniques in the 6 places (rows 1 / 2 / 3, the best first, one per technique); who may learn each row (head: all; elders: rows 2-3; members: row 3; an outsider: nothing); a year at a sure roll: the NPCs of the clan learn the stronger arts of their rows and use them; a child grown up learns the arts of its row; a succession moves the arts to the new head; the window shows 6 places and refuses a player outside the clan. The arts are put back.",
+      "preconditions": "Save loaded, a clan of NPCs in a town (estates)",
+      "steps": [
+        "Find an NPC clan",
+        "The head sets its arts",
+        "Who may learn",
+        "A year: NPCs learn",
+        "A child grown up",
+        "Succession",
+        "The window"
+      ],
+      "expected": [
+        "Places filled by the strongest techniques",
+        "Rows learnt only by their people",
+        "No member left weaker than an art of its rows",
+        "6 places shown; an outsider refused"
+      ]
     },
     {
       "id": "TG-55",
@@ -3746,6 +3769,24 @@
       ]
     },
     {
+      "id": "TX-15",
+      "kind": "auto",
+      "feature": "FamilyEvent",
+      "title": "Pregnancy: the destiny, the due month, twins, birth providers",
+      "description": "6.6.0: an NPC couple conceives: the mother gets the destiny Pregnant (attack -20 %, defense -15 %, max HP / MP -10 %), one pregnancy at a time, born 10 months on (TaoistApi.PregnantUntil); not born before the due month, born at it, the destiny gone; a birth provider of another mod (TaoistApi.RegisterBirthProvider, Myriad Races by race) sets 3 months; twins give two children. The records are put back.",
+      "preconditions": "Save loaded",
+      "steps": [
+        "Conceive",
+        "Birth at the due month",
+        "Twins and a birth provider"
+      ],
+      "expected": [
+        "Destiny on the mother, attack lower, due 10 months on",
+        "One child at the due month, destiny gone",
+        "Provider: due 3 months on; twins: two children"
+      ]
+    },
+    {
       "id": "TS-01",
       "kind": "auto",
       "feature": "StoryEvent",
@@ -4678,6 +4719,1621 @@
           "name": "taoist-log",
           "caption": "Taoist log: everything that happened to you"
         }
+      ]
+    },
+    {
+      "id": "TV-01",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 1 (base)",
+      "description": "6.6.0, a tool (run with -ConfirmTools; TV-01..TV-10 side by side): realm 1. An NPC cultivator of the realm, its copy and its minion (Taoist's rules), a summon of Dao of Creation (its shares), the player's pet, a monster, an elite, a boss, a venerable tortoise, a sect guardian, and the player as a target. They fight the player (kept alive) for 15 s: each one's average raw hit. Then the matrix: that hit of each attacker dealt to each target through the damage pipeline (5 hits): damage a hit and hits to bring the target down. Evidence balance-units-TV-01.csv, balance-matrix-TV-01.csv, balance-report-TV-01.md: the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of realm 1",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The units, a fight of 15 s (raw hits), the matrix of hits",
+        "The report"
+      ],
+      "expected": [
+        "Every kind measured",
+        "The evidence files written"
+      ]
+    },
+    {
+      "id": "TV-02",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 2 (base)",
+      "description": "6.6.0, a tool (run with -ConfirmTools; TV-01..TV-10 side by side): realm 2. An NPC cultivator of the realm, its copy and its minion (Taoist's rules), a summon of Dao of Creation (its shares), the player's pet, a monster, an elite, a boss, a venerable tortoise, a sect guardian, and the player as a target. They fight the player (kept alive) for 15 s: each one's average raw hit. Then the matrix: that hit of each attacker dealt to each target through the damage pipeline (5 hits): damage a hit and hits to bring the target down. Evidence balance-units-TV-02.csv, balance-matrix-TV-02.csv, balance-report-TV-02.md: the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of realm 2",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The units, a fight of 15 s (raw hits), the matrix of hits",
+        "The report"
+      ],
+      "expected": [
+        "Every kind measured",
+        "The evidence files written"
+      ]
+    },
+    {
+      "id": "TV-03",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 3 (base)",
+      "description": "6.6.0, a tool (run with -ConfirmTools; TV-01..TV-10 side by side): realm 3. An NPC cultivator of the realm, its copy and its minion (Taoist's rules), a summon of Dao of Creation (its shares), the player's pet, a monster, an elite, a boss, a venerable tortoise, a sect guardian, and the player as a target. They fight the player (kept alive) for 15 s: each one's average raw hit. Then the matrix: that hit of each attacker dealt to each target through the damage pipeline (5 hits): damage a hit and hits to bring the target down. Evidence balance-units-TV-03.csv, balance-matrix-TV-03.csv, balance-report-TV-03.md: the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of realm 3",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The units, a fight of 15 s (raw hits), the matrix of hits",
+        "The report"
+      ],
+      "expected": [
+        "Every kind measured",
+        "The evidence files written"
+      ]
+    },
+    {
+      "id": "TV-04",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 4 (base)",
+      "description": "6.6.0, a tool (run with -ConfirmTools; TV-01..TV-10 side by side): realm 4. An NPC cultivator of the realm, its copy and its minion (Taoist's rules), a summon of Dao of Creation (its shares), the player's pet, a monster, an elite, a boss, a venerable tortoise, a sect guardian, and the player as a target. They fight the player (kept alive) for 15 s: each one's average raw hit. Then the matrix: that hit of each attacker dealt to each target through the damage pipeline (5 hits): damage a hit and hits to bring the target down. Evidence balance-units-TV-04.csv, balance-matrix-TV-04.csv, balance-report-TV-04.md: the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of realm 4",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The units, a fight of 15 s (raw hits), the matrix of hits",
+        "The report"
+      ],
+      "expected": [
+        "Every kind measured",
+        "The evidence files written"
+      ]
+    },
+    {
+      "id": "TV-05",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 5 (base)",
+      "description": "6.6.0, a tool (run with -ConfirmTools; TV-01..TV-10 side by side): realm 5. An NPC cultivator of the realm, its copy and its minion (Taoist's rules), a summon of Dao of Creation (its shares), the player's pet, a monster, an elite, a boss, a venerable tortoise, a sect guardian, and the player as a target. They fight the player (kept alive) for 15 s: each one's average raw hit. Then the matrix: that hit of each attacker dealt to each target through the damage pipeline (5 hits): damage a hit and hits to bring the target down. Evidence balance-units-TV-05.csv, balance-matrix-TV-05.csv, balance-report-TV-05.md: the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of realm 5",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The units, a fight of 15 s (raw hits), the matrix of hits",
+        "The report"
+      ],
+      "expected": [
+        "Every kind measured",
+        "The evidence files written"
+      ]
+    },
+    {
+      "id": "TV-06",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 6 (base)",
+      "description": "6.6.0, a tool (run with -ConfirmTools; TV-01..TV-10 side by side): realm 6. An NPC cultivator of the realm, its copy and its minion (Taoist's rules), a summon of Dao of Creation (its shares), the player's pet, a monster, an elite, a boss, a venerable tortoise, a sect guardian, and the player as a target. They fight the player (kept alive) for 15 s: each one's average raw hit. Then the matrix: that hit of each attacker dealt to each target through the damage pipeline (5 hits): damage a hit and hits to bring the target down. Evidence balance-units-TV-06.csv, balance-matrix-TV-06.csv, balance-report-TV-06.md: the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of realm 6",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The units, a fight of 15 s (raw hits), the matrix of hits",
+        "The report"
+      ],
+      "expected": [
+        "Every kind measured",
+        "The evidence files written"
+      ]
+    },
+    {
+      "id": "TV-07",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 7 (base)",
+      "description": "6.6.0, a tool (run with -ConfirmTools; TV-01..TV-10 side by side): realm 7. An NPC cultivator of the realm, its copy and its minion (Taoist's rules), a summon of Dao of Creation (its shares), the player's pet, a monster, an elite, a boss, a venerable tortoise, a sect guardian, and the player as a target. They fight the player (kept alive) for 15 s: each one's average raw hit. Then the matrix: that hit of each attacker dealt to each target through the damage pipeline (5 hits): damage a hit and hits to bring the target down. Evidence balance-units-TV-07.csv, balance-matrix-TV-07.csv, balance-report-TV-07.md: the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of realm 7",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The units, a fight of 15 s (raw hits), the matrix of hits",
+        "The report"
+      ],
+      "expected": [
+        "Every kind measured",
+        "The evidence files written"
+      ]
+    },
+    {
+      "id": "TV-08",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 8 (base)",
+      "description": "6.6.0, a tool (run with -ConfirmTools; TV-01..TV-10 side by side): realm 8. An NPC cultivator of the realm, its copy and its minion (Taoist's rules), a summon of Dao of Creation (its shares), the player's pet, a monster, an elite, a boss, a venerable tortoise, a sect guardian, and the player as a target. They fight the player (kept alive) for 15 s: each one's average raw hit. Then the matrix: that hit of each attacker dealt to each target through the damage pipeline (5 hits): damage a hit and hits to bring the target down. Evidence balance-units-TV-08.csv, balance-matrix-TV-08.csv, balance-report-TV-08.md: the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of realm 8",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The units, a fight of 15 s (raw hits), the matrix of hits",
+        "The report"
+      ],
+      "expected": [
+        "Every kind measured",
+        "The evidence files written"
+      ]
+    },
+    {
+      "id": "TV-09",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 9 (base)",
+      "description": "6.6.0, a tool (run with -ConfirmTools; TV-01..TV-10 side by side): realm 9. An NPC cultivator of the realm, its copy and its minion (Taoist's rules), a summon of Dao of Creation (its shares), the player's pet, a monster, an elite, a boss, a venerable tortoise, a sect guardian, and the player as a target. They fight the player (kept alive) for 15 s: each one's average raw hit. Then the matrix: that hit of each attacker dealt to each target through the damage pipeline (5 hits): damage a hit and hits to bring the target down. Evidence balance-units-TV-09.csv, balance-matrix-TV-09.csv, balance-report-TV-09.md: the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of realm 9",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The units, a fight of 15 s (raw hits), the matrix of hits",
+        "The report"
+      ],
+      "expected": [
+        "Every kind measured",
+        "The evidence files written"
+      ]
+    },
+    {
+      "id": "TV-10",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 10 (base)",
+      "description": "6.6.0, a tool (run with -ConfirmTools; TV-01..TV-10 side by side): realm 10. An NPC cultivator of the realm, its copy and its minion (Taoist's rules), a summon of Dao of Creation (its shares), the player's pet, a monster, an elite, a boss, a venerable tortoise, a sect guardian, and the player as a target. They fight the player (kept alive) for 15 s: each one's average raw hit. Then the matrix: that hit of each attacker dealt to each target through the damage pipeline (5 hits): damage a hit and hits to bring the target down. Evidence balance-units-TV-10.csv, balance-matrix-TV-10.csv, balance-report-TV-10.md: the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of realm 10",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The units, a fight of 15 s (raw hits), the matrix of hits",
+        "The report"
+      ],
+      "expected": [
+        "Every kind measured",
+        "The evidence files written"
+      ]
+    },
+    {
+      "id": "TV-11",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 1 (gear)",
+      "description": "6.6.0, a tool (run with -ConfirmTools, side by side with the other TV-xx): realm 1, variant gear: the NPC cultivator wears the best ring, outfit and divine artifact of its realm (refined 40 levels a realm). Then the same measures as TV-01 (every kind of unit of the realm against the NPC cultivator, 15 s of fight, the matrix of hits). Evidence balance-*-TV-11: the Balance tab of the test viewer. What the variant changed is put back.",
+      "preconditions": "Save loaded, NPCs of realm 1",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The NPC set up for the variant, the units, a fight of 15 s, the matrix of hits",
+        "The report, the NPC put back"
+      ],
+      "expected": [
+        "Every kind measured",
+        "The evidence files written"
+      ]
+    },
+    {
+      "id": "TV-12",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 2 (gear)",
+      "description": "6.6.0, a tool (run with -ConfirmTools, side by side with the other TV-xx): realm 2, variant gear: the NPC cultivator wears the best ring, outfit and divine artifact of its realm (refined 40 levels a realm). Then the same measures as TV-02 (every kind of unit of the realm against the NPC cultivator, 15 s of fight, the matrix of hits). Evidence balance-*-TV-12: the Balance tab of the test viewer. What the variant changed is put back.",
+      "preconditions": "Save loaded, NPCs of realm 2",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The NPC set up for the variant, the units, a fight of 15 s, the matrix of hits",
+        "The report, the NPC put back"
+      ],
+      "expected": [
+        "Every kind measured",
+        "The evidence files written"
+      ]
+    },
+    {
+      "id": "TV-13",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 3 (gear)",
+      "description": "6.6.0, a tool (run with -ConfirmTools, side by side with the other TV-xx): realm 3, variant gear: the NPC cultivator wears the best ring, outfit and divine artifact of its realm (refined 40 levels a realm). Then the same measures as TV-03 (every kind of unit of the realm against the NPC cultivator, 15 s of fight, the matrix of hits). Evidence balance-*-TV-13: the Balance tab of the test viewer. What the variant changed is put back.",
+      "preconditions": "Save loaded, NPCs of realm 3",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The NPC set up for the variant, the units, a fight of 15 s, the matrix of hits",
+        "The report, the NPC put back"
+      ],
+      "expected": [
+        "Every kind measured",
+        "The evidence files written"
+      ]
+    },
+    {
+      "id": "TV-14",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 4 (gear)",
+      "description": "6.6.0, a tool (run with -ConfirmTools, side by side with the other TV-xx): realm 4, variant gear: the NPC cultivator wears the best ring, outfit and divine artifact of its realm (refined 40 levels a realm). Then the same measures as TV-04 (every kind of unit of the realm against the NPC cultivator, 15 s of fight, the matrix of hits). Evidence balance-*-TV-14: the Balance tab of the test viewer. What the variant changed is put back.",
+      "preconditions": "Save loaded, NPCs of realm 4",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The NPC set up for the variant, the units, a fight of 15 s, the matrix of hits",
+        "The report, the NPC put back"
+      ],
+      "expected": [
+        "Every kind measured",
+        "The evidence files written"
+      ]
+    },
+    {
+      "id": "TV-15",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 5 (gear)",
+      "description": "6.6.0, a tool (run with -ConfirmTools, side by side with the other TV-xx): realm 5, variant gear: the NPC cultivator wears the best ring, outfit and divine artifact of its realm (refined 40 levels a realm). Then the same measures as TV-05 (every kind of unit of the realm against the NPC cultivator, 15 s of fight, the matrix of hits). Evidence balance-*-TV-15: the Balance tab of the test viewer. What the variant changed is put back.",
+      "preconditions": "Save loaded, NPCs of realm 5",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The NPC set up for the variant, the units, a fight of 15 s, the matrix of hits",
+        "The report, the NPC put back"
+      ],
+      "expected": [
+        "Every kind measured",
+        "The evidence files written"
+      ]
+    },
+    {
+      "id": "TV-16",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 6 (gear)",
+      "description": "6.6.0, a tool (run with -ConfirmTools, side by side with the other TV-xx): realm 6, variant gear: the NPC cultivator wears the best ring, outfit and divine artifact of its realm (refined 40 levels a realm). Then the same measures as TV-06 (every kind of unit of the realm against the NPC cultivator, 15 s of fight, the matrix of hits). Evidence balance-*-TV-16: the Balance tab of the test viewer. What the variant changed is put back.",
+      "preconditions": "Save loaded, NPCs of realm 6",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The NPC set up for the variant, the units, a fight of 15 s, the matrix of hits",
+        "The report, the NPC put back"
+      ],
+      "expected": [
+        "Every kind measured",
+        "The evidence files written"
+      ]
+    },
+    {
+      "id": "TV-17",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 7 (gear)",
+      "description": "6.6.0, a tool (run with -ConfirmTools, side by side with the other TV-xx): realm 7, variant gear: the NPC cultivator wears the best ring, outfit and divine artifact of its realm (refined 40 levels a realm). Then the same measures as TV-07 (every kind of unit of the realm against the NPC cultivator, 15 s of fight, the matrix of hits). Evidence balance-*-TV-17: the Balance tab of the test viewer. What the variant changed is put back.",
+      "preconditions": "Save loaded, NPCs of realm 7",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The NPC set up for the variant, the units, a fight of 15 s, the matrix of hits",
+        "The report, the NPC put back"
+      ],
+      "expected": [
+        "Every kind measured",
+        "The evidence files written"
+      ]
+    },
+    {
+      "id": "TV-18",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 8 (gear)",
+      "description": "6.6.0, a tool (run with -ConfirmTools, side by side with the other TV-xx): realm 8, variant gear: the NPC cultivator wears the best ring, outfit and divine artifact of its realm (refined 40 levels a realm). Then the same measures as TV-08 (every kind of unit of the realm against the NPC cultivator, 15 s of fight, the matrix of hits). Evidence balance-*-TV-18: the Balance tab of the test viewer. What the variant changed is put back.",
+      "preconditions": "Save loaded, NPCs of realm 8",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The NPC set up for the variant, the units, a fight of 15 s, the matrix of hits",
+        "The report, the NPC put back"
+      ],
+      "expected": [
+        "Every kind measured",
+        "The evidence files written"
+      ]
+    },
+    {
+      "id": "TV-19",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 9 (gear)",
+      "description": "6.6.0, a tool (run with -ConfirmTools, side by side with the other TV-xx): realm 9, variant gear: the NPC cultivator wears the best ring, outfit and divine artifact of its realm (refined 40 levels a realm). Then the same measures as TV-09 (every kind of unit of the realm against the NPC cultivator, 15 s of fight, the matrix of hits). Evidence balance-*-TV-19: the Balance tab of the test viewer. What the variant changed is put back.",
+      "preconditions": "Save loaded, NPCs of realm 9",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The NPC set up for the variant, the units, a fight of 15 s, the matrix of hits",
+        "The report, the NPC put back"
+      ],
+      "expected": [
+        "Every kind measured",
+        "The evidence files written"
+      ]
+    },
+    {
+      "id": "TV-20",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 10 (gear)",
+      "description": "6.6.0, a tool (run with -ConfirmTools, side by side with the other TV-xx): realm 10, variant gear: the NPC cultivator wears the best ring, outfit and divine artifact of its realm (refined 40 levels a realm). Then the same measures as TV-10 (every kind of unit of the realm against the NPC cultivator, 15 s of fight, the matrix of hits). Evidence balance-*-TV-20: the Balance tab of the test viewer. What the variant changed is put back.",
+      "preconditions": "Save loaded, NPCs of realm 10",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The NPC set up for the variant, the units, a fight of 15 s, the matrix of hits",
+        "The report, the NPC put back"
+      ],
+      "expected": [
+        "Every kind measured",
+        "The evidence files written"
+      ]
+    },
+    {
+      "id": "TV-21",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 1 (taoist)",
+      "description": "6.6.0, a tool (run with -ConfirmTools, side by side with the other TV-xx): realm 1, variant taoist: the NPC cultivator has the Taoist paths of its realm: body refining (half a body realm a realm), Dao heart and spirit sense (a level every two realms), karma. Then the same measures as TV-01 (every kind of unit of the realm against the NPC cultivator, 15 s of fight, the matrix of hits). Evidence balance-*-TV-21: the Balance tab of the test viewer. What the variant changed is put back.",
+      "preconditions": "Save loaded, NPCs of realm 1",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The NPC set up for the variant, the units, a fight of 15 s, the matrix of hits",
+        "The report, the NPC put back"
+      ],
+      "expected": [
+        "Every kind measured",
+        "The evidence files written"
+      ]
+    },
+    {
+      "id": "TV-22",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 2 (taoist)",
+      "description": "6.6.0, a tool (run with -ConfirmTools, side by side with the other TV-xx): realm 2, variant taoist: the NPC cultivator has the Taoist paths of its realm: body refining (half a body realm a realm), Dao heart and spirit sense (a level every two realms), karma. Then the same measures as TV-02 (every kind of unit of the realm against the NPC cultivator, 15 s of fight, the matrix of hits). Evidence balance-*-TV-22: the Balance tab of the test viewer. What the variant changed is put back.",
+      "preconditions": "Save loaded, NPCs of realm 2",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The NPC set up for the variant, the units, a fight of 15 s, the matrix of hits",
+        "The report, the NPC put back"
+      ],
+      "expected": [
+        "Every kind measured",
+        "The evidence files written"
+      ]
+    },
+    {
+      "id": "TV-23",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 3 (taoist)",
+      "description": "6.6.0, a tool (run with -ConfirmTools, side by side with the other TV-xx): realm 3, variant taoist: the NPC cultivator has the Taoist paths of its realm: body refining (half a body realm a realm), Dao heart and spirit sense (a level every two realms), karma. Then the same measures as TV-03 (every kind of unit of the realm against the NPC cultivator, 15 s of fight, the matrix of hits). Evidence balance-*-TV-23: the Balance tab of the test viewer. What the variant changed is put back.",
+      "preconditions": "Save loaded, NPCs of realm 3",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The NPC set up for the variant, the units, a fight of 15 s, the matrix of hits",
+        "The report, the NPC put back"
+      ],
+      "expected": [
+        "Every kind measured",
+        "The evidence files written"
+      ]
+    },
+    {
+      "id": "TV-24",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 4 (taoist)",
+      "description": "6.6.0, a tool (run with -ConfirmTools, side by side with the other TV-xx): realm 4, variant taoist: the NPC cultivator has the Taoist paths of its realm: body refining (half a body realm a realm), Dao heart and spirit sense (a level every two realms), karma. Then the same measures as TV-04 (every kind of unit of the realm against the NPC cultivator, 15 s of fight, the matrix of hits). Evidence balance-*-TV-24: the Balance tab of the test viewer. What the variant changed is put back.",
+      "preconditions": "Save loaded, NPCs of realm 4",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The NPC set up for the variant, the units, a fight of 15 s, the matrix of hits",
+        "The report, the NPC put back"
+      ],
+      "expected": [
+        "Every kind measured",
+        "The evidence files written"
+      ]
+    },
+    {
+      "id": "TV-25",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 5 (taoist)",
+      "description": "6.6.0, a tool (run with -ConfirmTools, side by side with the other TV-xx): realm 5, variant taoist: the NPC cultivator has the Taoist paths of its realm: body refining (half a body realm a realm), Dao heart and spirit sense (a level every two realms), karma. Then the same measures as TV-05 (every kind of unit of the realm against the NPC cultivator, 15 s of fight, the matrix of hits). Evidence balance-*-TV-25: the Balance tab of the test viewer. What the variant changed is put back.",
+      "preconditions": "Save loaded, NPCs of realm 5",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The NPC set up for the variant, the units, a fight of 15 s, the matrix of hits",
+        "The report, the NPC put back"
+      ],
+      "expected": [
+        "Every kind measured",
+        "The evidence files written"
+      ]
+    },
+    {
+      "id": "TV-26",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 6 (taoist)",
+      "description": "6.6.0, a tool (run with -ConfirmTools, side by side with the other TV-xx): realm 6, variant taoist: the NPC cultivator has the Taoist paths of its realm: body refining (half a body realm a realm), Dao heart and spirit sense (a level every two realms), karma. Then the same measures as TV-06 (every kind of unit of the realm against the NPC cultivator, 15 s of fight, the matrix of hits). Evidence balance-*-TV-26: the Balance tab of the test viewer. What the variant changed is put back.",
+      "preconditions": "Save loaded, NPCs of realm 6",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The NPC set up for the variant, the units, a fight of 15 s, the matrix of hits",
+        "The report, the NPC put back"
+      ],
+      "expected": [
+        "Every kind measured",
+        "The evidence files written"
+      ]
+    },
+    {
+      "id": "TV-27",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 7 (taoist)",
+      "description": "6.6.0, a tool (run with -ConfirmTools, side by side with the other TV-xx): realm 7, variant taoist: the NPC cultivator has the Taoist paths of its realm: body refining (half a body realm a realm), Dao heart and spirit sense (a level every two realms), karma. Then the same measures as TV-07 (every kind of unit of the realm against the NPC cultivator, 15 s of fight, the matrix of hits). Evidence balance-*-TV-27: the Balance tab of the test viewer. What the variant changed is put back.",
+      "preconditions": "Save loaded, NPCs of realm 7",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The NPC set up for the variant, the units, a fight of 15 s, the matrix of hits",
+        "The report, the NPC put back"
+      ],
+      "expected": [
+        "Every kind measured",
+        "The evidence files written"
+      ]
+    },
+    {
+      "id": "TV-28",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 8 (taoist)",
+      "description": "6.6.0, a tool (run with -ConfirmTools, side by side with the other TV-xx): realm 8, variant taoist: the NPC cultivator has the Taoist paths of its realm: body refining (half a body realm a realm), Dao heart and spirit sense (a level every two realms), karma. Then the same measures as TV-08 (every kind of unit of the realm against the NPC cultivator, 15 s of fight, the matrix of hits). Evidence balance-*-TV-28: the Balance tab of the test viewer. What the variant changed is put back.",
+      "preconditions": "Save loaded, NPCs of realm 8",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The NPC set up for the variant, the units, a fight of 15 s, the matrix of hits",
+        "The report, the NPC put back"
+      ],
+      "expected": [
+        "Every kind measured",
+        "The evidence files written"
+      ]
+    },
+    {
+      "id": "TV-29",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 9 (taoist)",
+      "description": "6.6.0, a tool (run with -ConfirmTools, side by side with the other TV-xx): realm 9, variant taoist: the NPC cultivator has the Taoist paths of its realm: body refining (half a body realm a realm), Dao heart and spirit sense (a level every two realms), karma. Then the same measures as TV-09 (every kind of unit of the realm against the NPC cultivator, 15 s of fight, the matrix of hits). Evidence balance-*-TV-29: the Balance tab of the test viewer. What the variant changed is put back.",
+      "preconditions": "Save loaded, NPCs of realm 9",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The NPC set up for the variant, the units, a fight of 15 s, the matrix of hits",
+        "The report, the NPC put back"
+      ],
+      "expected": [
+        "Every kind measured",
+        "The evidence files written"
+      ]
+    },
+    {
+      "id": "TV-30",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 10 (taoist)",
+      "description": "6.6.0, a tool (run with -ConfirmTools, side by side with the other TV-xx): realm 10, variant taoist: the NPC cultivator has the Taoist paths of its realm: body refining (half a body realm a realm), Dao heart and spirit sense (a level every two realms), karma. Then the same measures as TV-10 (every kind of unit of the realm against the NPC cultivator, 15 s of fight, the matrix of hits). Evidence balance-*-TV-30: the Balance tab of the test viewer. What the variant changed is put back.",
+      "preconditions": "Save loaded, NPCs of realm 10",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The NPC set up for the variant, the units, a fight of 15 s, the matrix of hits",
+        "The report, the NPC put back"
+      ],
+      "expected": [
+        "Every kind measured",
+        "The evidence files written"
+      ]
+    },
+    {
+      "id": "TV-31",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 1 (hardest)",
+      "description": "6.6.0, a tool (run with -ConfirmTools): realm 1, variant hardest: game difficulty 5, S&M Level 10, the growth of the monsters of a long game (counter 400), the bosses with the highest rage of the game (HP +3,200 %). Checks that no stat and no hit goes past the int range. The same measures as TV-01; put back after the report.",
+      "preconditions": "Save loaded, NPCs of realm 1",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The hardest settings, the units, a fight of 15 s, the matrix of hits",
+        "The report (int range checked), the settings put back"
+      ],
+      "expected": [
+        "Every kind measured",
+        "No stat <= 0, no hit below 0 (nothing past the int range)"
+      ]
+    },
+    {
+      "id": "TV-32",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 2 (hardest)",
+      "description": "6.6.0, a tool (run with -ConfirmTools): realm 2, variant hardest: game difficulty 5, S&M Level 10, the growth of the monsters of a long game (counter 400), the bosses with the highest rage of the game (HP +3,200 %). Checks that no stat and no hit goes past the int range. The same measures as TV-02; put back after the report.",
+      "preconditions": "Save loaded, NPCs of realm 2",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The hardest settings, the units, a fight of 15 s, the matrix of hits",
+        "The report (int range checked), the settings put back"
+      ],
+      "expected": [
+        "Every kind measured",
+        "No stat <= 0, no hit below 0 (nothing past the int range)"
+      ]
+    },
+    {
+      "id": "TV-33",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 3 (hardest)",
+      "description": "6.6.0, a tool (run with -ConfirmTools): realm 3, variant hardest: game difficulty 5, S&M Level 10, the growth of the monsters of a long game (counter 400), the bosses with the highest rage of the game (HP +3,200 %). Checks that no stat and no hit goes past the int range. The same measures as TV-03; put back after the report.",
+      "preconditions": "Save loaded, NPCs of realm 3",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The hardest settings, the units, a fight of 15 s, the matrix of hits",
+        "The report (int range checked), the settings put back"
+      ],
+      "expected": [
+        "Every kind measured",
+        "No stat <= 0, no hit below 0 (nothing past the int range)"
+      ]
+    },
+    {
+      "id": "TV-34",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 4 (hardest)",
+      "description": "6.6.0, a tool (run with -ConfirmTools): realm 4, variant hardest: game difficulty 5, S&M Level 10, the growth of the monsters of a long game (counter 400), the bosses with the highest rage of the game (HP +3,200 %). Checks that no stat and no hit goes past the int range. The same measures as TV-04; put back after the report.",
+      "preconditions": "Save loaded, NPCs of realm 4",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The hardest settings, the units, a fight of 15 s, the matrix of hits",
+        "The report (int range checked), the settings put back"
+      ],
+      "expected": [
+        "Every kind measured",
+        "No stat <= 0, no hit below 0 (nothing past the int range)"
+      ]
+    },
+    {
+      "id": "TV-35",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 5 (hardest)",
+      "description": "6.6.0, a tool (run with -ConfirmTools): realm 5, variant hardest: game difficulty 5, S&M Level 10, the growth of the monsters of a long game (counter 400), the bosses with the highest rage of the game (HP +3,200 %). Checks that no stat and no hit goes past the int range. The same measures as TV-05; put back after the report.",
+      "preconditions": "Save loaded, NPCs of realm 5",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The hardest settings, the units, a fight of 15 s, the matrix of hits",
+        "The report (int range checked), the settings put back"
+      ],
+      "expected": [
+        "Every kind measured",
+        "No stat <= 0, no hit below 0 (nothing past the int range)"
+      ]
+    },
+    {
+      "id": "TV-36",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 6 (hardest)",
+      "description": "6.6.0, a tool (run with -ConfirmTools): realm 6, variant hardest: game difficulty 5, S&M Level 10, the growth of the monsters of a long game (counter 400), the bosses with the highest rage of the game (HP +3,200 %). Checks that no stat and no hit goes past the int range. The same measures as TV-06; put back after the report.",
+      "preconditions": "Save loaded, NPCs of realm 6",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The hardest settings, the units, a fight of 15 s, the matrix of hits",
+        "The report (int range checked), the settings put back"
+      ],
+      "expected": [
+        "Every kind measured",
+        "No stat <= 0, no hit below 0 (nothing past the int range)"
+      ]
+    },
+    {
+      "id": "TV-37",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 7 (hardest)",
+      "description": "6.6.0, a tool (run with -ConfirmTools): realm 7, variant hardest: game difficulty 5, S&M Level 10, the growth of the monsters of a long game (counter 400), the bosses with the highest rage of the game (HP +3,200 %). Checks that no stat and no hit goes past the int range. The same measures as TV-07; put back after the report.",
+      "preconditions": "Save loaded, NPCs of realm 7",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The hardest settings, the units, a fight of 15 s, the matrix of hits",
+        "The report (int range checked), the settings put back"
+      ],
+      "expected": [
+        "Every kind measured",
+        "No stat <= 0, no hit below 0 (nothing past the int range)"
+      ]
+    },
+    {
+      "id": "TV-38",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 8 (hardest)",
+      "description": "6.6.0, a tool (run with -ConfirmTools): realm 8, variant hardest: game difficulty 5, S&M Level 10, the growth of the monsters of a long game (counter 400), the bosses with the highest rage of the game (HP +3,200 %). Checks that no stat and no hit goes past the int range. The same measures as TV-08; put back after the report.",
+      "preconditions": "Save loaded, NPCs of realm 8",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The hardest settings, the units, a fight of 15 s, the matrix of hits",
+        "The report (int range checked), the settings put back"
+      ],
+      "expected": [
+        "Every kind measured",
+        "No stat <= 0, no hit below 0 (nothing past the int range)"
+      ]
+    },
+    {
+      "id": "TV-39",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 9 (hardest)",
+      "description": "6.6.0, a tool (run with -ConfirmTools): realm 9, variant hardest: game difficulty 5, S&M Level 10, the growth of the monsters of a long game (counter 400), the bosses with the highest rage of the game (HP +3,200 %). Checks that no stat and no hit goes past the int range. The same measures as TV-09; put back after the report.",
+      "preconditions": "Save loaded, NPCs of realm 9",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The hardest settings, the units, a fight of 15 s, the matrix of hits",
+        "The report (int range checked), the settings put back"
+      ],
+      "expected": [
+        "Every kind measured",
+        "No stat <= 0, no hit below 0 (nothing past the int range)"
+      ]
+    },
+    {
+      "id": "TV-40",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance report: realm 10 (hardest)",
+      "description": "6.6.0, a tool (run with -ConfirmTools): realm 10, variant hardest: game difficulty 5, S&M Level 10, the growth of the monsters of a long game (counter 400), the bosses with the highest rage of the game (HP +3,200 %). Checks that no stat and no hit goes past the int range. The same measures as TV-10; put back after the report.",
+      "preconditions": "Save loaded, NPCs of realm 10",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The hardest settings, the units, a fight of 15 s, the matrix of hits",
+        "The report (int range checked), the settings put back"
+      ],
+      "expected": [
+        "Every kind measured",
+        "No stat <= 0, no hit below 0 (nothing past the int range)"
+      ]
+    },
+    {
+      "id": "TW-100",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 1, S&M Level 0",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 1 and the S&M Level 0 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d1-sm00: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-101",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 1, S&M Level 1",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 1 and the S&M Level 1 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d1-sm01: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-102",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 1, S&M Level 2",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 1 and the S&M Level 2 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d1-sm02: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-103",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 1, S&M Level 3",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 1 and the S&M Level 3 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d1-sm03: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-104",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 1, S&M Level 4",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 1 and the S&M Level 4 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d1-sm04: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-105",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 1, S&M Level 5",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 1 and the S&M Level 5 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d1-sm05: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-106",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 1, S&M Level 6",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 1 and the S&M Level 6 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d1-sm06: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-107",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 1, S&M Level 7",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 1 and the S&M Level 7 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d1-sm07: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-108",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 1, S&M Level 8",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 1 and the S&M Level 8 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d1-sm08: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-109",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 1, S&M Level 9",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 1 and the S&M Level 9 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d1-sm09: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-110",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 1, S&M Level 10",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 1 and the S&M Level 10 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d1-sm10: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-200",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 2, S&M Level 0",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 2 and the S&M Level 0 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d2-sm00: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-201",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 2, S&M Level 1",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 2 and the S&M Level 1 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d2-sm01: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-202",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 2, S&M Level 2",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 2 and the S&M Level 2 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d2-sm02: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-203",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 2, S&M Level 3",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 2 and the S&M Level 3 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d2-sm03: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-204",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 2, S&M Level 4",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 2 and the S&M Level 4 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d2-sm04: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-205",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 2, S&M Level 5",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 2 and the S&M Level 5 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d2-sm05: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-206",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 2, S&M Level 6",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 2 and the S&M Level 6 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d2-sm06: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-207",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 2, S&M Level 7",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 2 and the S&M Level 7 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d2-sm07: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-208",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 2, S&M Level 8",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 2 and the S&M Level 8 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d2-sm08: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-209",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 2, S&M Level 9",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 2 and the S&M Level 9 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d2-sm09: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-210",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 2, S&M Level 10",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 2 and the S&M Level 10 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d2-sm10: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-300",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 3, S&M Level 0",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 3 and the S&M Level 0 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d3-sm00: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-301",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 3, S&M Level 1",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 3 and the S&M Level 1 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d3-sm01: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-302",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 3, S&M Level 2",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 3 and the S&M Level 2 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d3-sm02: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-303",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 3, S&M Level 3",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 3 and the S&M Level 3 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d3-sm03: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-304",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 3, S&M Level 4",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 3 and the S&M Level 4 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d3-sm04: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-305",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 3, S&M Level 5",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 3 and the S&M Level 5 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d3-sm05: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-306",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 3, S&M Level 6",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 3 and the S&M Level 6 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d3-sm06: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-307",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 3, S&M Level 7",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 3 and the S&M Level 7 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d3-sm07: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-308",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 3, S&M Level 8",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 3 and the S&M Level 8 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d3-sm08: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-309",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 3, S&M Level 9",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 3 and the S&M Level 9 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d3-sm09: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-310",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 3, S&M Level 10",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 3 and the S&M Level 10 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d3-sm10: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-400",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 4, S&M Level 0",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 4 and the S&M Level 0 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d4-sm00: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-401",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 4, S&M Level 1",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 4 and the S&M Level 1 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d4-sm01: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-402",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 4, S&M Level 2",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 4 and the S&M Level 2 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d4-sm02: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-403",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 4, S&M Level 3",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 4 and the S&M Level 3 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d4-sm03: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-404",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 4, S&M Level 4",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 4 and the S&M Level 4 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d4-sm04: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-405",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 4, S&M Level 5",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 4 and the S&M Level 5 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d4-sm05: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-406",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 4, S&M Level 6",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 4 and the S&M Level 6 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d4-sm06: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-407",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 4, S&M Level 7",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 4 and the S&M Level 7 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d4-sm07: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-408",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 4, S&M Level 8",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 4 and the S&M Level 8 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d4-sm08: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-409",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 4, S&M Level 9",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 4 and the S&M Level 9 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d4-sm09: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-410",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 4, S&M Level 10",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 4 and the S&M Level 10 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d4-sm10: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-500",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 5, S&M Level 0",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 5 and the S&M Level 0 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d5-sm00: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-501",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 5, S&M Level 1",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 5 and the S&M Level 1 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d5-sm01: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-502",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 5, S&M Level 2",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 5 and the S&M Level 2 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d5-sm02: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-503",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 5, S&M Level 3",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 5 and the S&M Level 3 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d5-sm03: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-504",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 5, S&M Level 4",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 5 and the S&M Level 4 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d5-sm04: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-505",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 5, S&M Level 5",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 5 and the S&M Level 5 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d5-sm05: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-506",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 5, S&M Level 6",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 5 and the S&M Level 6 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d5-sm06: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-507",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 5, S&M Level 7",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 5 and the S&M Level 7 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d5-sm07: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-508",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 5, S&M Level 8",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 5 and the S&M Level 8 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d5-sm08: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-509",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 5, S&M Level 9",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 5 and the S&M Level 9 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d5-sm09: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
+      ]
+    },
+    {
+      "id": "TW-510",
+      "kind": "tool",
+      "feature": "Balance",
+      "title": "Balance grid: difficulty 5, S&M Level 10",
+      "description": "6.6.0, a tool (run with -ConfirmTools; the 55 TW-xx side by side): game difficulty 5 and the S&M Level 10 preset of the monsters for the measure (the standard: difficulty 2, Level 2), all the realms 1-10 in one battle; the same measures as TV-xx. Variant d5-sm10: the grid of the Balance tab of the test viewer.",
+      "preconditions": "Save loaded, NPCs of every realm",
+      "steps": [
+        "A duel (the player kept alive)",
+        "The settings, then each realm: the units, a fight of 15 s, the matrix of hits",
+        "The report, the settings put back"
+      ],
+      "expected": [
+        "Every kind measured at every realm",
+        "No stat <= 0, no hit below 0"
       ]
     }
   ]

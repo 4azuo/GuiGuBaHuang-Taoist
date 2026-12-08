@@ -49,6 +49,16 @@ namespace UnitTests.Taoist
             Check.True(doc.Any(s => s.StartsWith(TaoistAchievements.RESIST)), "with Dao of Creation: resistances too", null);
         }
 
+        [TestMethod, Description("StatOf: adding / removing Dao of Creation in a save changes only the achievements of a resistance")]
+        public void StatOf_StableWithoutDoc()
+        {
+            var ids = Enumerable.Range(1, 500).Select(i => "game." + i).ToList();
+            var changed = ids.Count(id => !TaoistAchievements.StatOf(id, true).StartsWith(TaoistAchievements.RESIST) && TaoistAchievements.StatOf(id, true) != TaoistAchievements.StatOf(id, false));
+            Check.Eq(0, changed, "a stat of Taoist stays the same with or without Dao of Creation");
+            var resist = ids.Count(id => TaoistAchievements.StatOf(id, true).StartsWith(TaoistAchievements.RESIST));
+            Check.True(resist > 0 && resist < ids.Count / 2, $"some are resistances with Dao of Creation ({resist} / {ids.Count})", null);
+        }
+
         [TestMethod, Description("Tiers: levels 3/5/6 at harder difficulties and higher scores; met only when achieved in this save, at the difficulty and the score")]
         public void Tiers()
         {

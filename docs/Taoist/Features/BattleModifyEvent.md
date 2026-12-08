@@ -46,8 +46,8 @@ nullify charges = adjustment Nullify
 | 6 | SP | grade >= 4: `+ atk x SP / maxSP` |
 | 7 | DP | grade >= 8: `+ atk x DP / maxDP` |
 | 8 | Critical | not already critical. World unit: chance `min(8 + SCritChanceMax adj, sqrt(Thunder / 50)) + SCritChance adj` %, damage `+ dmg x (2 + Fire / 1000 + SCritDamage adj)`. Monster: 0.4 % x4, 2 % x3, 8 % x2 (one roll) |
-| 9 | Block | chance `min(18 + BlockChanceMax adj, sqrt(B_defender / 12))` % (monster: max 18): `- (Def + BlockDmg adj)` |
-| 10 | Basis defense | if above min: `- def x B_defender / 400` |
+| 9 | Block | chance `min(18 + BlockChanceMax adj, sqrt(B_defender / 12))` % (monster: max 18): `- min(90 %, 50 % + BlockDmg adj)` of the hit (`DamageRules.Blocked`, 6.6.0; until then `- (Def + BlockDmg adj)`: the whole defense took the whole hit) |
+| 10 | Basis defense | if above min: `- dmg x 0.5 x B / (B + 500)`, B = the defender's basis of the type of the hit (`DamageRules.BasisDefShare`, 6.6.0: realm 5 cultivator ~12 %, realm 5 elite ~36 %, never above 50 %). Until 6.6.0 `- def x B / 400`: it grew with the square of the realm, every hit on a monster / elite / boss of the high realms came down to the minimum damage (TV-xx balance reports: realm 8 a hit of 4,100 on an elite lost 45,000) |
 | 11 | MP block | world unit hit, MP > 20 % max, above min: `MP/maxMP x G_d` tries; each blocks `min(def x MP/maxMP x blockRatio, dmg - min)`, all the tries together at most **60 % of the hit** (`MP_BLOCK_MAX`, 6.3: at realm 9 the tries blocked about 12,000 of a 4,000 hit), and costs `ceil(blocked / (physical bases / 50))` MP, at least 1 (`BlockMpCostOf`; until 6.3 `max(G_d, dmg / ...)`: the whole damage paid, whatever was blocked); no physical basis: no MP block |
 | 12 | SP block | grade >= 4: `- def x SP/maxSP x blockRatio`, -1 SP |
 | 13 | DP block | grade >= 8: `- def x DP/maxDP x blockRatio` |

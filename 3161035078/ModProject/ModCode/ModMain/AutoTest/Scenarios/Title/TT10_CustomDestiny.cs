@@ -139,7 +139,17 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
                 {
                     var all = AchievementHelper.All();
                     c.Assert(AchievementWindow.Window != null && g.ui.HasUI(UIType.TextInfoLong), $"the window in its toggle mode: {all.Count} achievements, {AchievementWindow.Cards.Count} cards");
-                    c.AssertEqual(all.Count, AchievementWindow.Cards.Count, "a card per achievement");
+                    // a page a mod (ModLib 2.4.0), in the toggle mode too: the cards of the page shown
+                    var pages = AchievementWindow.Pages(all);
+                    c.AssertEqual(pages.Count > 1 ? pages.Count : 0, AchievementWindow.PageButtons.Count, $"a page button a mod: {string.Join(", ", pages.Select(x => AchievementWindow.PageName(x, all)))}");
+                    c.AssertEqual(all.Count(x => (x.ModId ?? string.Empty) == pages[AchievementWindow.Page]), AchievementWindow.Cards.Count, "a card per achievement of the page");
+                    if (pages.Count > 1)
+                    {
+                        AchievementWindow.ShowPage(1);
+                        c.AssertEqual(all.Count(x => (x.ModId ?? string.Empty) == pages[1]), AchievementWindow.Cards.Count, $"page {AchievementWindow.PageName(pages[1], all)}: its cards");
+                        c.Snap("achievements-page-2");
+                        AchievementWindow.ShowPage(0);
+                    }
                     var got = all.FirstOrDefault(x => AchievementHelper.IsUnlocked(x.Id));
                     if (got == null) { c.Info("no achievement achieved on this machine: the toggle is checked in TG-112"); c.Snap("achievements"); return; }
                     var p0 = TaoistAchievements.PendingPenalty();

@@ -4,6 +4,7 @@
 		"A value left out (or a broken file): the default of the mod.",
 		"JoinRange: cells around the player where NPCs may join.",
 		"...JoinRate / TeamMemberBetrayRate: chances in %, checked every second of the battle (0-100).",
+		"TeamMemberStartJoinRate: chance in % that a team member is in the battle from its start (checked once, no drama); the others may still join later (TeamMemberJoinRate).",
 		"FriendlyIntim / EnemyIntim: intimacy (250 to -250) from which an NPC helps / attacks the player.",
 		"DifferenceRighteous: difference of righteousness (NPC vs player) from which an NPC takes the other side; also the most a friend may differ to team up."
 	],
@@ -12,6 +13,7 @@
 	"SectNpcJoinRate": 1.00,
 	"TownGuardNpcJoinRate": 3.00,
 	"TeamMemberJoinRate": 5.00,
+	"TeamMemberStartJoinRate": 50.00,
 	"TeamMemberBetrayRate": 0.20,
 	"StalkerJoinRate": 1.00,
 	"FriendlyIntim": 160,

@@ -16,7 +16,7 @@ Taoist's own features), the sources cut so that base + refines + sources stay un
 
 | Member | Meaning |
 |---|---|
-| `VERSION` (1), `IsReady` | the API, a game open |
+| `VERSION` (2: births), `IsReady` | the API, a game open |
 | `StatNames` | Nullify, EvadeChance, EvadeChanceMax, BlockChanceMax, BlockDmg, SCritChance, SCritChanceMax, SCritDamage, StealHp, StealMp, StealSp, Manashield, SkillCD, ItemCD, MinDamage, SkillDamage, RHp, RMp, RSp, RDp, SummonPower (not the base stats, not InstantKill) |
 | `StatUnit(stat)` | `count` (Nullify: the first N hits taken in a battle do no damage), `percent` (points of %), `multiplier` (SCritDamage: a super crit adds the hit x this; base 2 + fire basis / 1000), `flat` (the regens RHp / RMp / RSp / RDp: per tick of 0.2 s) |
 | `StatCap(stat)` | hard cap of the total: evade / its cap 40, block cap 50, super crit chance / its cap 30, steals 30, cooldowns 50 (0: none). Only the sources are cut; a negative value is never cut |
@@ -27,6 +27,9 @@ Taoist's own features), the sources cut so that base + refines + sources stay un
 | `GetStatBase(unitId, stat)` | the AdjTypeEnum base: what a refine slot scales (a source may give "x % of the base") |
 | `GetStat(unitId, stat)` | what the battle uses: the base of the pipeline + refines + sources, capped |
 | `InvalidateStats(unitId)` | drops the cached values of a unit |
+| `RegisterBirthProvider(source, Func<fatherId, motherId, double[]>)` (2) | { chance multiplier, gestation months, twin multiplier } of a couple (0 / missing: 1x, 10 months, 1x); several sources: multipliers multiply (max 10x), the longest gestation wins (1..120); asked at the yearly roll and at the conception (FamilyEvent, PregnancyRules) |
+| `RegisterChildCallback(source, Action<childId, fatherId, motherId>)` (2) | a family child grown up into an NPC at 16 (errors caught) |
+| `PregnantUntil(motherId)` (2) | the due month, -1 when not pregnant |
 
 Values are cached per unit and stat for the game month (the player is computed again outside a battle).
 

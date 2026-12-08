@@ -235,6 +235,10 @@ namespace MOD_nE7UL2.Mod
                 ui.AddButton(mid - 120f, y, () => OpenElders(town), string.Format(GameTool.LS("elder_button"), Of(town, Player).Count, MaxElders(town, Player))).Size(200, 30);
                 ui.AddButton(mid + 120f, y, () => OpenWarCouncil(town), GameTool.LS("elder_council_button")).Size(200, 30);
             }
+            // the arts of the player's clan (as its head, a member or an elder): ClanArtsEvent
+            var clan = ClanArtsEvent.Enabled ? ClanArtsEvent.ClanOf(Player) : null;
+            if (clan != null)
+                ui.AddButton(mid - 360f, ui.Rows[ui.LastRow - 3], () => ClanArtsEvent.Open(clan), GameTool.LS("clanarts_button")).Size(200, 30);
             var hunts = Instance.Hunts.Count(x => x.TownId == town.buildData.id && Alive(Unit(x.TargetId)));
             ui.AddButton(mid - 360f, y, () => OpenHunts(town), string.Format(GameTool.LS("elder_hunts_button"), hunts)).Size(200, 30);
             var post = PlayerPost;

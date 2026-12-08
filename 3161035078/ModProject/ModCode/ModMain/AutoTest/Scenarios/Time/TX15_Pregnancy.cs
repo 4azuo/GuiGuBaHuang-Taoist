@@ -1,0 +1,93 @@
+using ModLib.AutoTest;
+using ModLib.Enum;
+using ModLib.Helper;
+using MOD_nE7UL2.Helper;
+using MOD_nE7UL2.Mod;
+using System.Linq;
+using static MOD_nE7UL2.AutoTest.AutoTestHelper;
+
+namespace MOD_nE7UL2.AutoTest.Scenarios.Time
+{
+    /// <summary>
+    /// TX-15 (FamilyEvent, 6.6.0): an NPC couple conceives: the mother has the destiny "Pregnant" (attack lower), one
+    /// pregnancy at a time, the due month 10 months on; a birth provider of another mod (TaoistApi) changes the gestation;
+    /// at the due month the child is born and the destiny goes; twins give two children; a dead mother gives none. The
+    /// couple and the records are put back.
+    /// </summary>
+    public class TX15_Pregnancy : IScenarioDefinition
+    {
+        public string Id => "TX-15";
+
+        public Scenario Create()
+        {
+            WorldUnitBase man = null, woman = null;
+            string manSpouse = null, womanSpouse = null;
+            var children0 = 0;
+            return new Scenario { Id = Id, Feature = "FamilyEvent", Title = "Pregnancy: the destiny, the due month, twins, birth providers", Overlay = false }
+                .Step("conceive", c =>
+                {
+                    var F = FamilyEvent.Instance;
+                    if (!c.Assert(F != null, "FamilyEvent loaded")) return;
+                    man = Npcs.FirstOrDefault(x => FamilyEvent.IsMan(x) && F.PregnancyOf(x.GetUnitId()) == null);
+                    woman = Npcs.FirstOrDefault(x => !FamilyEvent.IsMan(x) && F.PregnancyOf(x.GetUnitId()) == null && x.GetLuck(FamilyEvent.PREGNANT_LUCK_ID) == null);
+                    if (!c.Assert(man != null && woman != null, $"a man and a woman: {man?.GetName()}, {woman?.GetName()}")) return;
+                    manSpouse = FamilyEvent.Spouse(man); womanSpouse = FamilyEvent.Spouse(woman);
+                    children0 = F.Children.Count;
+                    var atk0 = woman.GetDynProperty(UnitDynPropertyEnum.Attack).value;
+                    var cur = GameHelper.GetGameTotalMonth();
+                    var p = F.Conceive(man, woman, cur);
+                    c.AssertEqual(cur + PregnancyRules.GESTATION_MONTHS, p.Due, "born 10 months on");
+                    c.Assert(woman.GetLuck(FamilyEvent.PREGNANT_LUCK_ID) != null, "the mother has the destiny Pregnant");
+                    var atk1 = woman.GetDynProperty(UnitDynPropertyEnum.Attack).value;
+                    c.Assert(atk1 < atk0, $"her attack lower: {atk0} -> {atk1}");
+                    c.AssertEqual(p, F.Conceive(man, woman, cur), "one pregnancy at a time");
+                    c.AssertEqual(p.Due, TaoistApi.PregnantUntil(woman.GetUnitId()), "TaoistApi.PregnantUntil");
+                })
+                .Step("birth", c =>
+                {
+                    var F = FamilyEvent.Instance;
+                    if (woman == null) return;
+                    var p = F.PregnancyOf(woman.GetUnitId());
+                    p.Twins = false;
+                    F.DeliverDue(p.Due - 1);
+                    c.Assert(F.PregnancyOf(woman.GetUnitId()) != null, "not born before the due month");
+                    F.DeliverDue(p.Due);
+                    c.AssertEqual(children0 + 1, F.Children.Count, "a child born at the due month");
+                    c.AssertEqual(p.Due, F.Children.Last().BirthMonth, "born at the due month");
+                    c.Assert(woman.GetLuck(FamilyEvent.PREGNANT_LUCK_ID) == null, "the destiny gone");
+                    c.AssertEqual(-1, TaoistApi.PregnantUntil(woman.GetUnitId()), "no longer pregnant");
+                })
+                .Step("twins and providers", c =>
+                {
+                    var F = FamilyEvent.Instance;
+                    if (woman == null) return;
+                    TaoistApi.RegisterBirthProvider("tx15", (f, m) => m == woman.GetUnitId() ? new[] { 1.0, 3 } : null);
+                    var cur = GameHelper.GetGameTotalMonth();
+                    var p = F.Conceive(man, woman, cur);
+                    c.AssertEqual(cur + 3, p.Due, "a birth provider: 3 months");
+                    p.Twins = true;
+                    var n = F.Children.Count;
+                    var born = F.Deliver(p);
+                    c.AssertEqual(2, born.Count, "twins: two children");
+                    c.AssertEqual(n + 2, F.Children.Count, "two records");
+                    c.Info("twins: " + string.Join(", ", born.Select(FamilyEvent.ChildName)));
+                    TaoistApi.RegisterBirthProvider("tx15", null);
+                    var p2 = F.Conceive(man, woman, cur);
+                    c.AssertEqual(cur + PregnancyRules.GESTATION_MONTHS, p2.Due, "provider removed: 10 months");
+                    F.Pregnancies.Remove(p2);
+                    FamilyEvent.SetPregnant(woman, false);
+                })
+                .Step("restore", c =>
+                {
+                    var F = FamilyEvent.Instance;
+                    if (F == null || woman == null) return;
+                    TaoistApi.RegisterBirthProvider("tx15", null);
+                    F.Pregnancies.RemoveAll(x => x.MotherId == woman.GetUnitId());
+                    FamilyEvent.SetPregnant(woman, false);
+                    F.Children.RemoveRange(children0, F.Children.Count - children0);
+                    F.ChildrenChanged();
+                    c.Assert(woman.GetLuck(FamilyEvent.PREGNANT_LUCK_ID) == null && FamilyEvent.Spouse(man) == manSpouse && FamilyEvent.Spouse(woman) == womanSpouse, "put back");
+                });
+        }
+    }
+}

@@ -127,8 +127,14 @@ namespace MOD_nE7UL2.Mod
         public class PlayerHitRecord
         {
             public UnitCtrlBase Attacker;
+            /// <summary>The unit hit (RecordedAllHits; the player in RecordedPlayerHits).</summary>
+            public UnitCtrlBase Target;
             public int Raw, Final;
         }
+
+        /// <summary>Every hit of the battle, on any target, is added here while it is not null (the balance measure
+        /// TW-xx: the hits of the monsters on the standard NPCs, of the NPCs on the monsters).</summary>
+        public static List<PlayerHitRecord> RecordedAllHits { get; set; }
 
         /// <summary>The hits on the player are added here while it is not null (autotest TB-24).</summary>
         public static List<PlayerHitRecord> RecordedPlayerHits { get; set; }
@@ -176,6 +182,15 @@ namespace MOD_nE7UL2.Mod
         /// <summary>Hits seen by the handler / of them, the ones raised inside another (left as they are): TI-12.</summary>
         public static int HitHandlerCalls, NestedHits;
 
+        /// <summary>A raw hit below this is a value of the game wrapped past the int range.</summary>
+        public const int OVERFLOW_BELOW = -100000000;
+
+        /// <summary>Hits of the game that came past the int range (negative), set to int.MaxValue (TB-25).</summary>
+        public static int OverflowHits;
+
+        /// <summary>Set by a measure (TV-xx): the hits only deal their damage (no steal of HP / MP / SP, no status).</summary>
+        public static bool MeasureOnly;
+
         private void RewriteHit(UnitHitDynIntHandler e)
         {
             DamageInfo.BeginHit();
@@ -189,6 +204,15 @@ namespace MOD_nE7UL2.Mod
             var atk = ModBattleEvent.AttackingUnit.data.attack.baseValue;
 
             Trace("1", e);
+            // a hit of the game past the int range comes negative (TB-25: bosses of realms 9-10, -1.5 billion): it was
+            // turned into the minimum damage; it is the biggest hit there is (a small negative value is left: not a wrap)
+            if (e.dynV.baseValue < OVERFLOW_BELOW)
+            {
+                OverflowHits++;
+                e.dynV.baseValue = int.MaxValue;
+            }
+            // a summon: at least its share of its owner's average hit (MonstStrongerEvent.Summons, SummonBalance "Damage")
+            e.dynV.baseValue = MonstStrongerEvent.OnHitRaw(ModBattleEvent.AttackingUnit, e.dynV.baseValue);
             var rawDmg = e.dynV.baseValue;
             //nullify
             if (ModBattleEvent.IsWorldUnitHit)
@@ -341,16 +365,15 @@ namespace MOD_nE7UL2.Mod
             {
                 if (ValueHelper.IsBetween(CommonTool.Random(0.00f, 100.00f), 0.00f, Math.Min(GetBlockMaxBase(ModBattleEvent.HitWorldUnit) + GetBlockMaxPlus(ModBattleEvent.HitWorldUnit), blockRate)))
                 {
-                    //var r = ModBattleEvent.HitUnit.data.hp.Parse<double>() / ModBattleEvent.HitUnit.data.maxHP.value.Parse<double>();
-                    e.dynV.baseValue = ValueHelper.SafeAddInt(e.dynV.baseValue, -((double)GetBlockDmgBase(ModBattleEvent.HitWorldUnit) + GetBlockDmgPlus(ModBattleEvent.HitWorldUnit))/* * r*/);
+                    // a share of the hit + the bonus of the refines (DamageRules: the whole defense took the whole hit)
+                    e.dynV.baseValue = ValueHelper.SafeAddInt(e.dynV.baseValue, -(double)DamageRules.Blocked(e.dynV.baseValue, GetBlockDmgPlus(ModBattleEvent.HitWorldUnit)));
                 }
             }
             else
             {
                 if (ValueHelper.IsBetween(CommonTool.Random(0.00f, 100.00f), 0.00f, Math.Min(GetBlockMaxBase(ModBattleEvent.HitUnit), blockRate)))
                 {
-                    //var r = ModBattleEvent.HitUnit.data.hp.Parse<double>() / ModBattleEvent.HitUnit.data.maxHP.value.Parse<double>();
-                    e.dynV.baseValue = ValueHelper.SafeAddInt(e.dynV.baseValue, -(double)GetBlockDmgBase(ModBattleEvent.HitUnit)/* * r*/);
+                    e.dynV.baseValue = ValueHelper.SafeAddInt(e.dynV.baseValue, -(double)DamageRules.Blocked(e.dynV.baseValue, 0));
                 }
             }
 
@@ -358,8 +381,10 @@ namespace MOD_nE7UL2.Mod
             //block dmg (basis)
             if (pEnum != null && e.dynV.baseValue > minDmg)
             {
+                // a share of the hit by the basis of the target (DamageRules: defense x basis / BASIS_ON_DEF grew with the
+                // square of the realm, every hit on a high monster came down to the minimum damage)
                 var r = ModBattleEvent.GetUnitPropertyValue(ModBattleEvent.HitUnit, pEnum);
-                e.dynV.baseValue = ValueHelper.SafeAddInt(e.dynV.baseValue, -(double)def * r / BASIS_ON_DEF);
+                e.dynV.baseValue = ValueHelper.SafeAddInt(e.dynV.baseValue, -(double)DamageRules.BasisDefBlocked(e.dynV.baseValue, r));
             }
 
             Trace("10", e);
@@ -413,6 +438,8 @@ namespace MOD_nE7UL2.Mod
             //min-dmg
             if (e.dynV.baseValue <= minDmg)
                 e.dynV.baseValue = minDmg;
+            // no cap on the hits of the monsters (6.6.0): their attack is set by the general formula (AtkFormula,
+            // docs/Taoist/10-Balance.md)
             Trace("final", e, minDmg);
             if (RecordedHits != null && ModBattleEvent.IsWorldUnitAttacking && ModBattleEvent.IsWorldUnitHit)
                 RecordedHits.Add(new HitRecord
@@ -422,8 +449,14 @@ namespace MOD_nE7UL2.Mod
                     HitHpMax = ModBattleEvent.HitUnit.data.maxHP.value, Crit = e.hitData.isCrit,
                 });
             if (RecordedPlayerHits != null && ModBattleEvent.IsWorldUnitHit && ModBattleEvent.HitWorldUnit.IsPlayer())
-                RecordedPlayerHits.Add(new PlayerHitRecord { Attacker = ModBattleEvent.AttackingUnit, Raw = rawDmg, Final = e.dynV.baseValue });
+                RecordedPlayerHits.Add(new PlayerHitRecord { Attacker = ModBattleEvent.AttackingUnit, Target = ModBattleEvent.HitUnit, Raw = rawDmg, Final = e.dynV.baseValue });
+            if (RecordedAllHits != null && !MeasureOnly)
+                RecordedAllHits.Add(new PlayerHitRecord { Attacker = ModBattleEvent.AttackingUnit, Target = ModBattleEvent.HitUnit, Raw = rawDmg, Final = e.dynV.baseValue });
             RecordStats(e.dynV.baseValue, preGuard, GuardCap(preGuard) - guardLeft, GuardCap(preGuard), minDmg);
+
+            // a hit of a measure (TV-xx probes): only its damage, no steal, no status (their effects slowed the game down
+            // and their damage over time changed the next probes)
+            if (MeasureOnly) return;
 
             //steal
             if (ModBattleEvent.IsWorldUnitAttacking)
@@ -553,11 +586,15 @@ namespace MOD_nE7UL2.Mod
             }
         }
 
+        /// <summary>The time multiplier held at this value (the balance measure: its long fight is a fresh battle); null in play.</summary>
+        public static double? FixedDamageMultiplier { get; set; }
+
         /// <summary>
         /// Damage multiplier growing with battle/room time.
         /// </summary>
         public double GetDamageMultiplier()
         {
+            if (FixedDamageMultiplier.HasValue) return FixedDamageMultiplier.Value;
             return Math.Pow(GLOBAL_DMG_MULTIPLIER, ModBattleEvent.BattleStayTime) * Math.Pow(LOCAL_DMG_MULTIPLIER, ModBattleEvent.RoomStayTime);
         }
 

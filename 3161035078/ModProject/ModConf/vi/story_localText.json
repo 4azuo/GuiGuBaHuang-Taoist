@@ -2227,7 +2227,7 @@
 	{
 		"id": -1000007445,
 		"key": "story_I0_1",
-		"en|ch|tc|kr": "Một tu sĩ chết bên đường, nắm chặt nửa tấm bản đồ. Một lão nhân bước ra từ rừng, cầm nửa kia.\n{Q}: \"À. Vậy là trời muốn hai ta. Làm đồng bạn - hay xem nửa của ai giá trị hơn?\""
+		"en|ch|tc|kr": "Một tu sĩ chết dưới gốc thông, tay nắm chặt nửa tấm bản đồ rách."
 	},
 	{
 		"id": -1000007446,
@@ -2242,7 +2242,7 @@
 	{
 		"id": -1000007448,
 		"key": "story_I1_1",
-		"en|ch|tc|kr": "{Q}: \"Ngôi mộ nuốt kẻ bất cẩn. Mang theo hai đồng đội ngươi tin - hoặc chỉ tin ta.\""
+		"en|ch|tc|kr": "{Q}: \"Ngoại điện cần bốn người. Mang theo hai kẻ ngươi tin - hoặc hai kẻ ngươi mất cũng không tiếc.\" (thuê hai người trong trấn: {0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": -1000007449,
@@ -2252,7 +2252,7 @@
 	{
 		"id": -1000007450,
 		"key": "story_I1_1_o2",
-		"en|ch|tc|kr": "Chỉ đi cùng {Q}"
+		"en|ch|tc|kr": "Chỉ đi cùng Cố lão"
 	},
 	{
 		"id": -1000007451,
@@ -2307,12 +2307,12 @@
 	{
 		"id": -1000007461,
 		"key": "story_I3_1",
-		"en|ch|tc|kr": "Cửa nội điện mở. {Q} mỉm cười lùi lại - thuộc hạ của hắn bước ra từ bóng tối.\n{Q}: \"Bản đồ cần hai nửa. Bảo vật chỉ cần một chủ.\""
+		"en|ch|tc|kr": "Trước cửa nội điện, {Q} lần đầu mỉm cười.\n{Q}: \"Phong ấn cần một vật tế. Một trong các ngươi. Ta đã nói 'mất cũng không tiếc' mà.\""
 	},
 	{
 		"id": -1000007462,
 		"key": "story_I3_team",
-		"en|ch|tc|kr": "Cửa nội điện mở. {Q} mỉm cười - nhưng đồng đội của bạn đã đặt tay lên chuôi kiếm.\n{Q}: \"...Khôn đấy. Vậy giải quyết theo kiểu cũ.\""
+		"en|ch|tc|kr": "Trước cửa nội điện, {Q} lần đầu mỉm cười - nhưng ngươi đã đề phòng, tay đồng đội đã đặt lên chuôi kiếm.\n{Q}: \"Phong ấn cần một vật tế. ...Khôn đấy. Vậy giải quyết theo lối cũ.\""
 	},
 	{
 		"id": -1000007463,
@@ -2342,7 +2342,7 @@
 	{
 		"id": -1000007468,
 		"key": "story_endI_Heir",
-		"en|ch|tc|kr": "Di sản tràn vào kinh mạch bạn như dòng sông lửa. Ở đâu đó, tông môn của {Q} nguyền rủa tên bạn."
+		"en|ch|tc|kr": "Truyền thừa tràn vào kinh mạch như một dòng sông lửa. Giọng nói nhạt dần, \"Hãy dùng nó tốt hơn ta.\" Đâu đó, tông môn của {Q} nguyền rủa tên ngươi."
 	},
 	{
 		"id": -1000007469,
@@ -2427,7 +2427,7 @@
 	{
 		"id": -1000007485,
 		"key": "story_J0_1",
-		"en|ch|tc|kr": "Pháp trường. Một thiếu niên gầy gò quỳ trong xiềng xích, ấn đen cháy trên cổ. Trưởng lão tông môn giơ kiếm. (giá chuộc: {0:#,##0} [icon:zm_lingshi])"
+		"en|ch|tc|kr": "Đám đông tụ tập giữa quảng trường. Một cậu bé mười ba tuổi quỳ trên nền đá, vết ấn đen đang bò lên cổ.\nTrưởng lão tông môn: \"Ma chủng. Diệt bây giờ còn hơn đợi nó lớn.\"\nCậu bé không nhìn ai. Rồi nhìn ngươi. (giá của cậu: {0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": -1000007486,
@@ -2447,22 +2447,22 @@
 	{
 		"id": -1000007489,
 		"key": "story_J0_2",
-		"en|ch|tc|kr": "Cậu bé xoa cổ tay, nhìn bạn rất lâu.\n{J}: \"...Tại sao?\""
+		"en|ch|tc|kr": "{J}: \"...\"\nCậu lặng lẽ đi theo ngươi."
 	},
 	{
 		"id": -1000007490,
 		"key": "story_J1_1",
-		"en|ch|tc|kr": "{J} bắt được tên trộm lấy đồ của một bà lão, đang định bẻ gãy tay hắn.\n{J}: \"Sư phụ. Con phải làm gì?\""
+		"en|ch|tc|kr": "Con chim. {J} bẻ gãy cổ một con chim bị thương.\n{J}: \"Để nó khỏi đau nữa.\""
 	},
 	{
 		"id": -1000007491,
 		"key": "story_J1_2",
-		"en|ch|tc|kr": "Một đứa lớn hơn của tông môn chế nhạo ấn trên cổ {J} trước mặt mọi người.\n{J}: \"Sư phụ. Nó cười con.\""
+		"en|ch|tc|kr": "Kẻ bắt nạt. Một thiếu niên tông môn ném đá vào {J}.\n{J}: \"Sư phụ. Hắn cười nhạo con.\""
 	},
 	{
 		"id": -1000007492,
 		"key": "story_J1_3",
-		"en|ch|tc|kr": "{J} ngồi trên vách núi trong đêm, nhìn sao.\n{J}: \"Sư phụ. Con là ma sao? Cả đời phải trốn tránh sao?\""
+		"en|ch|tc|kr": "Câu hỏi. {J} ngồi trên vách đá giữa đêm, nhìn lên các vì sao.\n{J}: \"Con có phải ma không?\""
 	},
 	{
 		"id": -1000007493,
@@ -2482,7 +2482,7 @@
 	{
 		"id": -1000007496,
 		"key": "story_J2_1",
-		"en|ch|tc|kr": "Trên phố đông, ấn trên cổ {J} bùng lên sắc đen. Người ta la hét; ánh mắt cậu không còn là của cậu."
+		"en|ch|tc|kr": "Tin từ trong trấn: \"Thằng nhóc của ngươi đang đốt chợ.\" Lửa đen. {J} đứng giữa biển lửa, mắt trắng dã."
 	},
 	{
 		"id": -1000007497,
@@ -2507,12 +2507,12 @@
 	{
 		"id": -1000007501,
 		"key": "story_J3_1",
-		"en|ch|tc|kr": "Các trưởng lão áo xám vây quanh - chính là những kẻ đã gieo ấn cho cậu.\n{J}: \"Bọn họ không đến vì công lý. Họ đến để chôn vùi điều gì đó.\""
+		"en|ch|tc|kr": "Các trưởng lão tông môn đứng trước cổng nhà ngươi.\nTrưởng lão: \"Giao nó ra. Ấn ký đã thức tỉnh; chúng ta biết.\""
 	},
 	{
 		"id": -1000007502,
 		"key": "story_J3_inn",
-		"en|ch|tc|kr": "Họ tìm thấy cậu ở quán trọ của {K}. Bà cầm muôi đứng ở cửa, chắn giữa các trưởng lão và cậu bé.\n{J}: \"Sư phụ - đừng để họ làm hại bà ấy.\""
+		"en|ch|tc|kr": "Họ tìm thấy cậu ở quán trọ của {K}. Nàng cầm muôi đứng chắn cửa, giữa các trưởng lão và cậu bé.\nTrưởng lão: \"Giao nó ra. Ấn ký đã thức tỉnh; chúng ta biết.\""
 	},
 	{
 		"id": -1000007503,
@@ -2522,27 +2522,27 @@
 	{
 		"id": -1000007504,
 		"key": "story_J3_2",
-		"en|ch|tc|kr": "Trong thư của các trưởng lão đã ngã xuống là sự thật: ấn ấy là tội lỗi của chính tông chủ, bị chuyển sang một đứa trẻ vô danh.\n{J}: \"Vậy con chưa bao giờ là ma. Chỉ là nơi họ giấu ma.\""
+		"en|ch|tc|kr": "Sự thật. Một trưởng lão hấp hối bật cười.\nTrưởng lão: \"Đồ ngốc. Ấn ký đó là tội nghiệt của chính tông chủ chúng ta - hắn khoét nó khỏi mình rồi đặt vào một đứa trẻ.\""
 	},
 	{
 		"id": -1000007505,
 		"key": "story_J4_1",
-		"en|ch|tc|kr": "{J} đột phá. Giọng ma hứa cho cậu tất cả - và cậu bật cười.\n{J}: \"Sư phụ ta dạy ta tốt hơn thế. Quay về với kẻ đã tạo ra ngươi đi.\""
+		"en|ch|tc|kr": "{J} đột phá. Ma mượn miệng cậu mà nói, \"Nhận sức mạnh của ta đi, nhóc. Sư phụ ngươi rồi sẽ chết. Ta thì không.\"\n{J}: \"Không. Sư phụ dạy con điều tốt hơn. Quay về với kẻ đã tạo ra ngươi đi.\""
 	},
 	{
 		"id": -1000007506,
 		"key": "story_J4_demon",
-		"en|ch|tc|kr": "{J} đột phá. Giọng ma hứa cho cậu tất cả - và cậu lắng nghe.\n{J}: \"Sức mạnh. Sư phụ luôn nói phải có sức mạnh. Đây này.\""
+		"en|ch|tc|kr": "{J} đột phá. Ma mượn miệng cậu mà nói, \"Nhận sức mạnh của ta đi, nhóc. Sư phụ ngươi rồi sẽ chết. Ta thì không.\"\n{J}: \"Sức mạnh. Sư phụ luôn nói về sức mạnh. Nó đây.\""
 	},
 	{
 		"id": -1000007507,
 		"key": "story_J5_1",
-		"en|ch|tc|kr": "Chính tông chủ đến, ấn đen nằm trên tay hắn.\n{J}: \"Sư phụ. Lần cuối cùng, kề vai chiến đấu?\""
+		"en|ch|tc|kr": "Tông chủ đích thân tới, trên tay còn vết sẹo nơi khoét ấn ký.\n{J}: \"Sư phụ. Kề vai sát cánh, một lần cuối nhé?\""
 	},
 	{
 		"id": -1000007508,
 		"key": "story_J5_demon",
-		"en|ch|tc|kr": "{J} giờ đứng cạnh tông chủ, ma ấn đã lan nửa khuôn mặt.\n{J}: \"Sư phụ. Hãy cho con thấy ai đúng.\""
+		"en|ch|tc|kr": "{J} giờ đứng bên cạnh tông chủ, ấn ký lan khắp nửa khuôn mặt.\n{J}: \"Sư phụ. Một trận quyết đấu cuối. Cho con thấy ai đúng.\""
 	},
 	{
 		"id": -1000007509,
@@ -2567,7 +2567,7 @@
 	{
 		"id": -1000007513,
 		"key": "story_endJ_Demon",
-		"en|ch|tc|kr": "{J} bước vào bóng tối, ma ấn rực sáng.\n{J}: \"Chúng ta sẽ gặp lại, sư phụ. Ở phía bên kia của một cuộc chiến.\""
+		"en|ch|tc|kr": "{J} bước vào bóng tối, ấn ký rực sáng.\n{J}: \"Cảm ơn sư phụ. Vì tất cả.\""
 	},
 	{
 		"id": -1000007514,
@@ -2647,7 +2647,7 @@
 	{
 		"id": -1000007529,
 		"key": "story_K2_1",
-		"en|ch|tc|kr": "Những tư tế áo xanh màu bão chặn đường, nhìn chằm chằm vào tay bạn.\nMột tư tế nói, \"Vết sẹo thuộc về tổ tiên chúng ta. Giao ra - kể cả cánh tay, nếu cần.\" (giá để họ rời đi: {0:#,##0} [icon:zm_lingshi])"
+		"en|ch|tc|kr": "Một tông môn áo trắng quỳ xuống khi thấy vết sẹo của ngươi.\nTế sư: \"Ấn ký của Tổ sư! Giao nó cho chúng ta - hoặc giao chính ngươi.\" (giá để họ rời đi: {0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": -1000007530,
@@ -2772,7 +2772,7 @@
 	{
 		"id": -1000007554,
 		"key": "story_L0_1",
-		"en|ch|tc|kr": "Bạn ngủ - và họ lần lượt đến, như lúc bạn rời xa họ: {0}.\nCuối giấc mơ, một bóng hình mang gương mặt bạn mỉm cười."
+		"en|ch|tc|kr": "Ngươi mơ thấy một quán trà đã không còn nữa. Từng người một, họ ngồi xuống bàn ngươi:\n{0}"
 	},
 	{
 		"id": -1000007555,
@@ -2852,7 +2852,7 @@
 	{
 		"id": -1000007570,
 		"key": "story_endL_ClearHeart",
-		"en|ch|tc|kr": "Hồ lại chỉ là một cái hồ. Bạn nhìn thấy tất cả họ thêm một lần, thanh thản: {0}. Lòng bạn trong như nước."
+		"en|ch|tc|kr": "Mặt hồ lặng yên. Các vì sao trở về với màn đêm. Ngươi thấy tất cả họ thêm một lần, an yên: {0}. Lòng ngươi trong như nước."
 	},
 	{
 		"id": -1000007571,
@@ -4112,7 +4112,7 @@
 	{
 		"id": "-1000007822",
 		"key": "story_J4_ask",
-		"en|ch|tc|kr": "{J} đột phá. Giọng tâm ma hứa cho cậu tất cả. Cậu quay sang ngươi, chứ không phải nó.\n{J}: \"Người dạy con rằng con được tự do. Nên con hỏi người, sư phụ. Người sẽ làm gì?\""
+		"en|ch|tc|kr": "{J} đột phá. Ma mượn miệng cậu mà nói, \"Nhận sức mạnh của ta đi, nhóc. Sư phụ ngươi rồi sẽ chết. Ta thì không.\"\nCậu quay sang ngươi, không phải sang nó.\n{J}: \"Người dạy con rằng con tự do. Nên con hỏi người, sư phụ.\""
 	},
 	{
 		"id": "-1000007823",
@@ -4207,7 +4207,7 @@
 	{
 		"id": "-1000007851",
 		"key": "story_H5_1_o2",
-		"en|ch|tc|kr": "Nâng chén kính Mai Nương"
+		"en|ch|tc|kr": "Nâng chén kính {K}"
 	},
 	{
 		"id": "-1000007852",
@@ -4247,7 +4247,7 @@
 	{
 		"id": "-1000007859",
 		"key": "story_I3_after",
-		"en|ch|tc|kr": "Ngọc giản của Cố lão ghi tên sáu 'đối tác' trước đó."
+		"en|ch|tc|kr": "Ngọc giản của {Q} ghi tên sáu 'đối tác' trước đó."
 	},
 	{
 		"id": "-1000007860",
@@ -4262,7 +4262,7 @@
 	{
 		"id": "-1000007862",
 		"key": "story_I3_robbed",
-		"en|ch|tc|kr": "Ngươi tỉnh dậy ngoài lăng, bị cướp sạch. Cố lão đang ở bên trong."
+		"en|ch|tc|kr": "Ngươi tỉnh dậy ngoài lăng, bị cướp sạch. {Q} đang ở bên trong."
 	},
 	{
 		"id": "-1000007863",
@@ -4372,12 +4372,12 @@
 	{
 		"id": "-1000007835",
 		"key": "story_item_d484410501",
-		"en|ch|tc|kr": "Một dải vải xé từ tay áo Nguyệt Hàn. \"Nếu lại nghe tên ta, đừng tin những gì họ nói.\""
+		"en|ch|tc|kr": "Một dải vải xé từ tay áo nàng. \"Nếu lại nghe tên ta, đừng tin những gì họ nói.\""
 	},
 	{
 		"id": "-1000007836",
 		"key": "story_item_n484410502",
-		"en|ch|tc|kr": "Tín vật túi tiền của Lam Thu"
+		"en|ch|tc|kr": "Tín vật túi tiền của đối thủ"
 	},
 	{
 		"id": "-1000007837",
@@ -4452,22 +4452,22 @@
 	{
 		"id": "-1000007890",
 		"key": "story_L0_dream_A",
-		"en|ch|tc|kr": "Nguyệt Hàn: \"Ngươi chưa từng nói vì sao giúp ta. Ta cũng thôi không hỏi nữa.\""
+		"en|ch|tc|kr": "{0}: \"Ngươi chưa từng nói vì sao giúp ta. Ta cũng thôi không hỏi nữa.\""
 	},
 	{
 		"id": "-1000007891",
 		"key": "story_L0_dream_B",
-		"en|ch|tc|kr": "Hoàng lão: \"Vẫn còn đếm tiền à? Đếm năm tháng đi, tu sĩ.\""
+		"en|ch|tc|kr": "{0}: \"Vẫn còn đếm tiền à? Đếm năm tháng đi, tu sĩ.\""
 	},
 	{
 		"id": "-1000007892",
 		"key": "story_L0_dream_G",
-		"en|ch|tc|kr": "Lam Thu: \"Đối thủ. Ngươi vẫn còn leo sao? Vì ai?\""
+		"en|ch|tc|kr": "{0}: \"Đối thủ. Ngươi vẫn còn leo sao? Vì ai?\""
 	},
 	{
 		"id": "-1000007893",
 		"key": "story_L0_dream_H",
-		"en|ch|tc|kr": "Mai Nương: \"Ngồi. Ăn đi. Ngay cả trong mơ trông ngươi cũng gầy.\""
+		"en|ch|tc|kr": "{0}: \"Ngồi. Ăn đi. Ngay cả trong mơ trông ngươi cũng gầy.\""
 	},
 	{
 		"id": "-1000007894",
@@ -4487,12 +4487,12 @@
 	{
 		"id": "-1000007897",
 		"key": "story_L1_A",
-		"en|ch|tc|kr": "Mặt hồ hiện ra Nguyệt Hàn, ngày nàng bị giao nộp - hay ngày ngươi phụ nàng."
+		"en|ch|tc|kr": "Mặt hồ hiện ra {0}, ngày nàng bị giao nộp - hay ngày ngươi phụ nàng."
 	},
 	{
 		"id": "-1000007898",
 		"key": "story_L1_G",
-		"en|ch|tc|kr": "Mặt hồ hiện ra Lam Thu, bàn tay ngươi đã không nắm lấy."
+		"en|ch|tc|kr": "Mặt hồ hiện ra {0}, bàn tay ngươi đã không nắm lấy."
 	},
 	{
 		"id": "-1000007899",
@@ -4507,7 +4507,7 @@
 	{
 		"id": "-1000007901",
 		"key": "story_L1_B",
-		"en|ch|tc|kr": "Mặt hồ hiện ra sổ sách của Hoàng lão, và tòa thành đã trả giá cho lựa chọn của ngươi."
+		"en|ch|tc|kr": "Mặt hồ hiện ra sổ sách của {0}, và tòa thành đã trả giá cho lựa chọn của ngươi."
 	},
 	{
 		"id": "-1000007902",
@@ -4543,5 +4543,15 @@
 		"id": "-1000007908",
 		"key": "story_L0_faces",
 		"en|ch|tc|kr": "những gương mặt ngươi gần như không nhớ"
+	},
+	{
+		"id": "-1000007909",
+		"key": "story_L_someone",
+		"en|ch|tc|kr": "một người"
+	},
+	{
+		"id": "-1000007910",
+		"key": "story_I3_wary",
+		"en|ch|tc|kr": "Trước cửa nội điện, {Q} lần đầu mỉm cười - nhưng ngươi đã đề phòng, tay đã đặt lên binh khí.\n{Q}: \"Phong ấn cần một vật tế. ...Đêm qua ngươi cũng không ngủ. Vậy giải quyết theo lối cũ.\""
 	}
 ]

@@ -117,11 +117,22 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
                     DebugHelper.WriteLine(MakeError(ERROR_MSG + " (denied)"));
                     c.Info("an error logged after 'No'");
                 })
-                .Wait("Taoist notice after the consent", c => g.ui.HasUI(UIType.TextInfoLong) && ModTitleEvent.ConsentWindow == null && ModLib.Object.UICustomQueue.Count == 0, 10000)
+                // the waiting notice leaves the queue once the consent is answered; it opens when the Workshop page gives its
+                // description (no window offline: Steam Community not reachable, as on the test machine on 2026-12-06)
+                .Wait("Taoist notice after the consent", c => ModTitleEvent.ConsentWindow == null && ModLib.Object.UICustomQueue.Count == 0
+                    && (g.ui.HasUI(UIType.TextInfoLong) || !c.Bag.ContainsKey("noticeWait") && (c.Bag["noticeWait"] = UnityEngine.Time.realtimeSinceStartup) == null
+                        || UnityEngine.Time.realtimeSinceStartup - (float)c.Bag["noticeWait"] > 5f), 15000)
                 .Step("close the Taoist notice", c =>
                 {
-                    c.Info("the Taoist notice opened once the consent was answered (screenshot)");
-                    g.ui.CloseUI(UIType.TextInfoLong);
+                    if (g.ui.HasUI(UIType.TextInfoLong))
+                    {
+                        c.Info("the Taoist notice opened once the consent was answered (screenshot)");
+                        g.ui.CloseUI(UIType.TextInfoLong);
+                        return;
+                    }
+                    var desc = UITitleScreenEvent.Title.WorkshopDescription();
+                    c.Assert(string.IsNullOrWhiteSpace(desc), "no notice: the Workshop page gave no description (offline)");
+                    c.Info("Steam Community not reachable: the notice left the queue and opened nothing");
                 }, 1500)
                 .Step("nothing sent", c =>
                 {

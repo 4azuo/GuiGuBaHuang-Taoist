@@ -83,6 +83,7 @@
         public const string REPAIR_SHINKI_EVENT = "RepairShinkiEvent";
         public const string AUTOTEST_EVENT = "AutoTestEvent";
         public const string ACHIEVEMENT_EVENT = "AchievementEvent";
+        public const string CLAN_ARTS_EVENT = "ClanArtsEvent";
 
         //Others
         public const string UTYPE_LUCK_EFX_FREE_STORAGE = "FreeStorage";

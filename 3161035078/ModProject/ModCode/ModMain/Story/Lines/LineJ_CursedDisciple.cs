@@ -140,7 +140,7 @@ namespace MOD_nE7UL2.Story
                     {
                         if (i == 0) Fight(s, Foe(s, true, 1), "J5_master");
                         else if (i == 1) Spar(s, U(s, "J"), "J5_duel");
-                        else Tell(s, Inn ? "endJ_SealedInn" : "endJ_Sealed", null, _ => End(s, "J_Sealed"));
+                        else Say(s, "J", "J5_2", null, __ => Tell(s, Inn ? "endJ_SealedInn" : "endJ_Sealed", null, _ => End(s, "J_Sealed")));
                     });
                     break;
             }

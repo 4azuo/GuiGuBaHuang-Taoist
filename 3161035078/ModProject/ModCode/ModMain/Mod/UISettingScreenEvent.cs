@@ -80,12 +80,14 @@ namespace MOD_nE7UL2.Mod
                     AddToggle(ui, col, row++, "setting012", NotifyMarketOffers, v => NotifyMarketOffers = v);
                     AddToggle(ui, col, row++, "setting014", EncounterEvent.Instance?.Enabled ?? true, v => { if (EncounterEvent.Instance != null) EncounterEvent.Instance.Enabled = v; });
                     row++;
-                    ui.AddButton(col - 3, row, () => TaoistLogEvent.Instance?.OpenLog(), GameTool.LS("setting013")).Size(220, 40);
-                    ui.AddButton(col + 3, row++, SMScoreEvent.OpenRecords, GameTool.LS("setting016")).Size(220, 40);
+                    // the buttons as high as a row at most: two rows of them ran over each other in a small window
+                    var btnH = System.Math.Min(40f, System.Math.Abs(ui.Rows[ui.FirstRow] - ui.Rows[ui.FirstRow + 1]) * 0.92f);
+                    ui.AddButton(col - 3, row, () => TaoistLogEvent.Instance?.OpenLog(), GameTool.LS("setting013")).Size(220, btnH);
+                    ui.AddButton(col + 3, row++, SMScoreEvent.OpenRecords, GameTool.LS("setting016")).Size(220, btnH);
                     // the history of the storylines (6.6.0)
-                    ui.AddButton(col - 3, row, MOD_nE7UL2.Story.StoryHistoryWindow.Open, GameTool.LS("setting_stories")).Size(220, 40);
+                    ui.AddButton(col - 3, row, MOD_nE7UL2.Story.StoryHistoryWindow.Open, GameTool.LS("setting_stories")).Size(220, btnH);
                     // the achievements of every game (ModLib, 6.6.0)
-                    ui.AddButton(col + 3, row++, () => TaoistWindows.Open1(() => ModLib.Helper.AchievementWindow.Create()), GameTool.LS("ach_title")).Size(220, 40);
+                    ui.AddButton(col + 3, row++, () => TaoistWindows.Open1(() => ModLib.Helper.AchievementWindow.Create()), GameTool.LS("ach_title")).Size(220, btnH);
                     row++;
                     // divine artifact hotkeys, then the damage calculation
                     ui.AddText(col, row++, GameTool.LS("setting005")).Format(null, 17, FontStyle.Italic);

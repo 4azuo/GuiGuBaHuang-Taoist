@@ -2227,7 +2227,7 @@
 	{
 		"id": -1000007445,
 		"key": "story_I0_1",
-		"en|ch|tc|kr": "Ein toter Kultivierender am Weg, eine halbe Karte in der Faust. Ein alter Mann tritt mit der anderen Hälfte aus den Bäumen.\n{Q}: „Ah. Dann will das Schicksal uns beide. Partner - oder sehen wir, wessen Hälfte mehr wert ist?“"
+		"en|ch|tc|kr": "Ein toter Kultivierender unter einer Kiefer, eine zerrissene halbe Karte in der Faust."
 	},
 	{
 		"id": -1000007446,
@@ -2242,7 +2242,7 @@
 	{
 		"id": -1000007448,
 		"key": "story_I1_1",
-		"en|ch|tc|kr": "{Q}: „Das Grab frisst die Unvorsichtigen. Bring zwei Gefährten, denen du traust - oder traue nur mir.“"
+		"en|ch|tc|kr": "{Q}: \"Die äußeren Hallen brauchen vier. Bring zwei, denen du traust - oder zwei, die du verlieren kannst.\" (zwei in der Stadt anheuern: {0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": -1000007449,
@@ -2252,7 +2252,7 @@
 	{
 		"id": -1000007450,
 		"key": "story_I1_1_o2",
-		"en|ch|tc|kr": "Allein mit {Q} gehen"
+		"en|ch|tc|kr": "Allein mit Gu gehen"
 	},
 	{
 		"id": -1000007451,
@@ -2307,12 +2307,12 @@
 	{
 		"id": -1000007461,
 		"key": "story_I3_1",
-		"en|ch|tc|kr": "Das innere Tor öffnet sich. {Q} lächelt und tritt zurück - seine Männer kommen aus den Schatten.\n{Q}: „Eine Karte braucht zwei Hälften. Ein Schatz nur einen Besitzer.“"
+		"en|ch|tc|kr": "Am inneren Tor lächelt {Q} zum ersten Mal.\n{Q}: \"Das Siegel verlangt ein Opfer. Einen von euch. Ich sagte doch 'verlieren kannst'.\""
 	},
 	{
 		"id": -1000007462,
 		"key": "story_I3_team",
-		"en|ch|tc|kr": "Das innere Tor öffnet sich. {Q} lächelt - doch deine Gefährten haben die Hände schon an den Griffen.\n{Q}: „...Klug. Dann regeln wir es auf die alte Art.“"
+		"en|ch|tc|kr": "Am inneren Tor lächelt {Q} zum ersten Mal - doch du hast damit gerechnet, und die Hände deiner Gefährten liegen schon an den Griffen.\n{Q}: \"Das Siegel verlangt ein Opfer. ...Klug. Dann regeln wir es auf die alte Art.\""
 	},
 	{
 		"id": -1000007463,
@@ -2342,7 +2342,7 @@
 	{
 		"id": -1000007468,
 		"key": "story_endI_Heir",
-		"en|ch|tc|kr": "Das Erbe strömt wie ein Feuerfluss in deine Meridiane. Irgendwo verflucht die Sekte von {Q} deinen Namen."
+		"en|ch|tc|kr": "Das Erbe strömt wie ein Feuerfluss in deine Meridiane. Die Stimme, verklingend, \"Nutze es besser als ich.\" Irgendwo verflucht die Sekte von {Q} deinen Namen."
 	},
 	{
 		"id": -1000007469,
@@ -2427,7 +2427,7 @@
 	{
 		"id": -1000007485,
 		"key": "story_J0_1",
-		"en|ch|tc|kr": "Ein Richtplatz. Ein magerer Junge kniet in Ketten, ein schwarzes Mal brennt an seinem Hals. Sektenälteste heben ihre Schwerter. (sein Preis: {0:#,##0} [icon:zm_lingshi])"
+		"en|ch|tc|kr": "Eine Menge auf dem Platz. Ein dreizehnjähriger Junge kniet auf den Steinen, ein schwarzes Mal kriecht seinen Hals hinauf.\nEin Sektenältester: \"Ein Dämonensamen. Besser jetzt als wenn er erwachsen ist.\"\nDer Junge sieht niemanden an. Dann dich. (sein Preis: {0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": -1000007486,
@@ -2447,22 +2447,22 @@
 	{
 		"id": -1000007489,
 		"key": "story_J0_2",
-		"en|ch|tc|kr": "Der Junge reibt sich die Handgelenke und sieht dich lange an.\n{J}: „...Warum?“"
+		"en|ch|tc|kr": "{J}: \"...\"\nEr folgt dir ohne ein Wort."
 	},
 	{
 		"id": -1000007490,
 		"key": "story_J1_1",
-		"en|ch|tc|kr": "{J} hat einen Dieb gefasst, der eine alte Frau bestahl. Er hält dessen Arm, bereit, ihn zu brechen.\n{J}: „Meister. Was soll ich tun?“"
+		"en|ch|tc|kr": "Der Vogel. {J} bricht einem verletzten Vogel das Genick.\n{J}: \"Damit es aufhört wehzutun.\""
 	},
 	{
 		"id": -1000007491,
 		"key": "story_J1_2",
-		"en|ch|tc|kr": "Ein größerer Junge einer Sekte verspottet vor allen das Mal an {J}s Hals.\n{J}: „Meister. Er lacht mich aus.“"
+		"en|ch|tc|kr": "Der Rüpel. Ein Sektenjunge wirft Steine nach {J}.\n{J}: \"Meister. Er lacht über mich.\""
 	},
 	{
 		"id": -1000007492,
 		"key": "story_J1_3",
-		"en|ch|tc|kr": "{J} sitzt nachts auf einer Klippe und starrt zu den Sternen.\n{J}: „Meister. Bin ich ein Dämon? Muss ich mich mein Leben lang verstecken?“"
+		"en|ch|tc|kr": "Die Frage. {J} sitzt nachts auf einer Klippe und starrt in die Sterne.\n{J}: \"Bin ich ein Dämon?\""
 	},
 	{
 		"id": -1000007493,
@@ -2482,7 +2482,7 @@
 	{
 		"id": -1000007496,
 		"key": "story_J2_1",
-		"en|ch|tc|kr": "In einer belebten Straße flammt das Mal an {J}s Hals schwarz auf. Leute schreien; seine Augen sind nicht mehr seine."
+		"en|ch|tc|kr": "Eine Nachricht aus der Stadt: \"Dein Junge brennt den Markt nieder.\" Schwarzes Feuer. {J} mittendrin, die Augen weiß."
 	},
 	{
 		"id": -1000007497,
@@ -2507,12 +2507,12 @@
 	{
 		"id": -1000007501,
 		"key": "story_J3_1",
-		"en|ch|tc|kr": "Älteste in grauen Roben umzingeln euch - dieselben, die ihn zeichneten.\n{J}: „Sie sind nicht für Gerechtigkeit gekommen. Sie wollen etwas begraben.“"
+		"en|ch|tc|kr": "Sektenälteste vor deinem Tor.\nEin Ältester: \"Gib ihn heraus. Das Mal ist erwacht; wir wissen es.\""
 	},
 	{
 		"id": -1000007502,
 		"key": "story_J3_inn",
-		"en|ch|tc|kr": "Sie fanden ihn im Gasthaus von {K}. Sie steht mit einer Kelle in der Tür, zwischen den Ältesten und dem Jungen.\n{J}: „Meister - lass nicht zu, dass sie ihr wehtun.“"
+		"en|ch|tc|kr": "Sie fanden ihn im Gasthaus von {K}. Sie steht mit einer Kelle in der Tür, zwischen den Ältesten und dem Jungen.\nEin Ältester: \"Gib ihn heraus. Das Mal ist erwacht; wir wissen es.\""
 	},
 	{
 		"id": -1000007503,
@@ -2522,27 +2522,27 @@
 	{
 		"id": -1000007504,
 		"key": "story_J3_2",
-		"en|ch|tc|kr": "In den Briefen der gefallenen Ältesten die Wahrheit: das Mal war die eigene Sünde ihres Sektenmeisters, auf ein namenloses Kind übertragen.\n{J}: „Ich war also nie der Dämon. Nur das Versteck für einen.“"
+		"en|ch|tc|kr": "Die Wahrheit. Ein sterbender Ältester lacht.\nDer Älteste: \"Du Narr. Das Mal ist die eigene Sünde unseres Sektenmeisters - er schnitt sie aus sich heraus und legte sie in ein Kind.\""
 	},
 	{
 		"id": -1000007505,
 		"key": "story_J4_1",
-		"en|ch|tc|kr": "{J} bricht durch. Die Stimme des Dämons bietet ihm alles an - und er lacht.\n{J}: „Mein Meister hat mich Besseres gelehrt. Geh zurück zu dem, der dich gemacht hat.“"
+		"en|ch|tc|kr": "{J}s Durchbruch. Der Dämon spricht durch seinen Mund, \"Nimm meine Macht, Junge. Dein Meister wird eines Tages sterben. Ich nicht.\"\n{J}: \"Nein. Mein Meister hat mich Besseres gelehrt. Geh zurück zu dem, der dich gemacht hat.\""
 	},
 	{
 		"id": -1000007506,
 		"key": "story_J4_demon",
-		"en|ch|tc|kr": "{J} bricht durch. Die Stimme des Dämons bietet ihm alles an - und er hört zu.\n{J}: „Stärke. Du hast immer Stärke gesagt, Meister. Hier ist sie.“"
+		"en|ch|tc|kr": "{J}s Durchbruch. Der Dämon spricht durch seinen Mund, \"Nimm meine Macht, Junge. Dein Meister wird eines Tages sterben. Ich nicht.\"\n{J}: \"Stärke. Du hast immer Stärke gesagt, Meister. Hier ist sie.\""
 	},
 	{
 		"id": -1000007507,
 		"key": "story_J5_1",
-		"en|ch|tc|kr": "Der Sektenmeister selbst kommt, das schwarze Mal an seiner eigenen Hand.\n{J}: „Meister. Ein letztes Mal Seite an Seite?“"
+		"en|ch|tc|kr": "Der Sektenmeister kommt selbst, die Narbe des herausgeschnittenen Mals an der eigenen Hand.\n{J}: \"Meister. Seite an Seite, ein letztes Mal?\""
 	},
 	{
 		"id": -1000007508,
 		"key": "story_J5_demon",
-		"en|ch|tc|kr": "{J} steht jetzt neben dem Sektenmeister, das Mal über sein halbes Gesicht.\n{J}: „Meister. Zeig mir, wer recht hatte.“"
+		"en|ch|tc|kr": "{J} steht jetzt neben dem Sektenmeister, das Mal über sein halbes Gesicht verteilt.\n{J}: \"Meister. Ein letztes Duell. Zeig mir, wer recht hatte.\""
 	},
 	{
 		"id": -1000007509,
@@ -2567,7 +2567,7 @@
 	{
 		"id": -1000007513,
 		"key": "story_endJ_Demon",
-		"en|ch|tc|kr": "{J} geht ins Dunkel, das Mal leuchtet.\n{J}: „Wir sehen uns wieder, Meister. Auf der anderen Seite eines Krieges.“"
+		"en|ch|tc|kr": "{J} geht ins Dunkel, das Mal leuchtet.\n{J}: \"Danke, Meister. Für alles.\""
 	},
 	{
 		"id": -1000007514,
@@ -2647,7 +2647,7 @@
 	{
 		"id": -1000007529,
 		"key": "story_K2_1",
-		"en|ch|tc|kr": "Priester in sturmblauen Roben versperren den Weg und starren auf deinen Arm.\nEin Priester sagt, „Die Narbe gehört unserem Ahnen. Gib sie uns - notfalls mit dem Arm.“ (ihr Preis, dich ziehen zu lassen: {0:#,##0} [icon:zm_lingshi])"
+		"en|ch|tc|kr": "Eine Sekte in weißen Gewändern kniet nieder, als sie deine Narbe sieht.\nEin Priester: \"Das Mal des Ahnen! Gib es uns - oder gib dich selbst.\" (ihr Preis, dich ziehen zu lassen: {0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": -1000007530,
@@ -2772,7 +2772,7 @@
 	{
 		"id": -1000007554,
 		"key": "story_L0_1",
-		"en|ch|tc|kr": "Du schläfst - und sie kommen, einer nach dem anderen, wie du sie verlassen hast: {0}.\nAm Ende des Traums lächelt dich eine Gestalt mit deinem Gesicht an."
+		"en|ch|tc|kr": "Du träumst von einem Teehaus, das es nicht mehr gibt. Einer nach dem anderen setzen sie sich an deinen Tisch:\n{0}"
 	},
 	{
 		"id": -1000007555,
@@ -2852,7 +2852,7 @@
 	{
 		"id": -1000007570,
 		"key": "story_endL_ClearHeart",
-		"en|ch|tc|kr": "Der See ist wieder nur ein See. Du siehst sie alle noch einmal, in Frieden: {0}. Dein Herz ist klar wie Wasser."
+		"en|ch|tc|kr": "Der See wird still. Die Sterne kehren in die Nacht zurück. Du siehst sie alle noch einmal, in Frieden: {0}. Dein Herz ist klar wie Wasser."
 	},
 	{
 		"id": -1000007571,
@@ -4112,7 +4112,7 @@
 	{
 		"id": "-1000007822",
 		"key": "story_J4_ask",
-		"en|ch|tc|kr": "{J} bricht durch. Die Stimme des Dämons bietet ihm alles. Er wendet sich dir zu, nicht ihm.\n{J}: \"Ihr habt mich gelehrt, dass ich frei bin. Also frage ich Euch, Meister. Was würdet Ihr tun?\""
+		"en|ch|tc|kr": "{J}s Durchbruch. Der Dämon spricht durch seinen Mund, \"Nimm meine Macht, Junge. Dein Meister wird eines Tages sterben. Ich nicht.\"\nEr wendet sich dir zu, nicht ihm.\n{J}: \"Du hast mich gelehrt, dass ich frei bin. Also frage ich dich, Meister.\""
 	},
 	{
 		"id": "-1000007823",
@@ -4207,7 +4207,7 @@
 	{
 		"id": "-1000007851",
 		"key": "story_H5_1_o2",
-		"en|ch|tc|kr": "Ein Trinkspruch auf Mei Niang"
+		"en|ch|tc|kr": "Ein Trinkspruch auf {K}"
 	},
 	{
 		"id": "-1000007852",
@@ -4247,7 +4247,7 @@
 	{
 		"id": "-1000007859",
 		"key": "story_I3_after",
-		"en|ch|tc|kr": "Gus Jadestreifen listet sechs frühere 'Partner'."
+		"en|ch|tc|kr": "Der Jadestreifen von {Q} listet sechs frühere 'Partner'."
 	},
 	{
 		"id": "-1000007860",
@@ -4262,7 +4262,7 @@
 	{
 		"id": "-1000007862",
 		"key": "story_I3_robbed",
-		"en|ch|tc|kr": "Du erwachst vor dem Grab, ausgeraubt. Gu ist drinnen."
+		"en|ch|tc|kr": "Du erwachst vor dem Grab, ausgeraubt. {Q} ist drinnen."
 	},
 	{
 		"id": "-1000007863",
@@ -4372,12 +4372,12 @@
 	{
 		"id": "-1000007835",
 		"key": "story_item_d484410501",
-		"en|ch|tc|kr": "Ein Streifen, abgerissen von Yue Hans Ärmel. \"Wenn du meinen Namen wieder hörst, glaube nicht, was sie sagen.\""
+		"en|ch|tc|kr": "Ein Streifen, abgerissen von ihrem Ärmel. \"Wenn du meinen Namen wieder hörst, glaube nicht, was sie sagen.\""
 	},
 	{
 		"id": "-1000007836",
 		"key": "story_item_n484410502",
-		"en|ch|tc|kr": "Lan Qius Beutelmarke"
+		"en|ch|tc|kr": "Beutelmarke des Rivalen"
 	},
 	{
 		"id": "-1000007837",
@@ -4452,22 +4452,22 @@
 	{
 		"id": "-1000007890",
 		"key": "story_L0_dream_A",
-		"en|ch|tc|kr": "Yue Han: \"Du hast mir nie gesagt, warum du mir geholfen hast. Ich habe aufgehört zu fragen.\""
+		"en|ch|tc|kr": "{0}: \"Du hast mir nie gesagt, warum du mir geholfen hast. Ich habe aufgehört zu fragen.\""
 	},
 	{
 		"id": "-1000007891",
 		"key": "story_L0_dream_B",
-		"en|ch|tc|kr": "Der alte Huang: \"Zählst immer noch Münzen, was? Zähl die Jahre, Kultivierender.\""
+		"en|ch|tc|kr": "{0}: \"Zählst immer noch Münzen, was? Zähl die Jahre, Kultivierender.\""
 	},
 	{
 		"id": "-1000007892",
 		"key": "story_L0_dream_G",
-		"en|ch|tc|kr": "Lan Qiu: \"Rivale. Kletterst du noch? Für wen?\""
+		"en|ch|tc|kr": "{0}: \"Rivale. Kletterst du noch? Für wen?\""
 	},
 	{
 		"id": "-1000007893",
 		"key": "story_L0_dream_H",
-		"en|ch|tc|kr": "Mei Niang: \"Setz dich. Iss. Du siehst dünn aus, sogar im Traum.\""
+		"en|ch|tc|kr": "{0}: \"Setz dich. Iss. Du siehst dünn aus, sogar im Traum.\""
 	},
 	{
 		"id": "-1000007894",
@@ -4487,12 +4487,12 @@
 	{
 		"id": "-1000007897",
 		"key": "story_L1_A",
-		"en|ch|tc|kr": "Der See zeigt Yue Han, an dem Tag, an dem sie ausgeliefert wurde - oder an dem du sie im Stich gelassen hast."
+		"en|ch|tc|kr": "Der See zeigt {0}, an dem Tag, an dem sie ausgeliefert wurde - oder an dem du sie im Stich gelassen hast."
 	},
 	{
 		"id": "-1000007898",
 		"key": "story_L1_G",
-		"en|ch|tc|kr": "Der See zeigt Lan Qiu, die Hand, die du nicht ergriffen hast."
+		"en|ch|tc|kr": "Der See zeigt {0}, die Hand, die du nicht ergriffen hast."
 	},
 	{
 		"id": "-1000007899",
@@ -4507,7 +4507,7 @@
 	{
 		"id": "-1000007901",
 		"key": "story_L1_B",
-		"en|ch|tc|kr": "Der See zeigt das Hauptbuch des alten Huang und die Stadt, die für deine Entscheidung bezahlte."
+		"en|ch|tc|kr": "Der See zeigt das Hauptbuch von {0} und die Stadt, die für deine Entscheidung bezahlte."
 	},
 	{
 		"id": "-1000007902",
@@ -4543,5 +4543,15 @@
 		"id": "-1000007908",
 		"key": "story_L0_faces",
 		"en|ch|tc|kr": "Gesichter, an die du dich kaum erinnerst"
+	},
+	{
+		"id": "-1000007909",
+		"key": "story_L_someone",
+		"en|ch|tc|kr": "jemand"
+	},
+	{
+		"id": "-1000007910",
+		"key": "story_I3_wary",
+		"en|ch|tc|kr": "Am inneren Tor lächelt {Q} zum ersten Mal - doch du hast damit gerechnet, und deine Hand liegt schon an der Waffe.\n{Q}: \"Das Siegel verlangt ein Opfer. ...Du hast letzte Nacht auch nicht geschlafen. Dann regeln wir es auf die alte Art.\""
 	}
 ]

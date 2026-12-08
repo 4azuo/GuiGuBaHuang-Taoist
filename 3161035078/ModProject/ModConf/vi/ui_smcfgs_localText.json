@@ -847,7 +847,7 @@
 	{
 		"id": -1000001219,
 		"key": "smcfgs219",
-		"en|ch|tc|kr": "Cộng HP tối đa cho quái theo công của bạn:\ncông của bạn x độ khó (Normal 1 - Chaos 5) x\n- {0} với quái thường\n- {1} với tinh anh\n- {2} với boss\n- {3} với quái dạng NPC\nBạn đánh càng mạnh thì quái càng nhiều HP."
+		"en|ch|tc|kr": "Cộng HP tối đa cho quái theo công của bạn:\ncông của bạn x độ khó (Normal 1 - Chaos 5) x\n- {0} với quái thường\n- {1} với tinh anh\n- {2} với boss\n- {3} với quái dạng NPC\nBạn đánh càng mạnh thì quái càng nhiều HP.\nKhông áp dụng cho triệu hồi: chúng theo chủ."
 	},
 	{
 		"id": -1000001220,
@@ -862,7 +862,7 @@
 	{
 		"id": -1000001222,
 		"key": "smcfgs222",
-		"en|ch|tc|kr": "Độ khó cũng làm tăng chỉ số NPC và quái vật (chưa bao gồm S&M Configs).\n\nQuái vật (Taoist):\n- Tư chất x{0}\n- Trưởng thành (thời gian, số giết, vùng, chuyển sinh) x{0}\n- Tỉ lệ khiên, nổ, phân thân x{0}\n- Sát thương tối thiểu x{0}"
+		"en|ch|tc|kr": "Độ khó cũng làm tăng chỉ số NPC và quái vật (chưa bao gồm S&M Configs).\n\nQuái vật (Taoist):\n- Tư chất x{0}\n- Trưởng thành (thời gian, số giết, vùng, chuyển sinh) x{0}\n- Tỉ lệ khiên, nổ, phân thân x{0}\n- Sát thương tối thiểu x{0}\n- Triệu hồi: không tự tăng trưởng, là một tỉ lệ của chủ (chủ đã được tính độ khó)"
 	},
 	{
 		"id": -1000001223,

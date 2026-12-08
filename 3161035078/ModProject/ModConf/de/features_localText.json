@@ -2368,5 +2368,50 @@
 		"id": "-1000006517",
 		"key": "ach_own_team5_c",
 		"en|ch|tc|kr": "Habe 5 Mitglieder in deinem Team."
+	},
+	{
+		"id": "-1000006518",
+		"key": "family_pregnant",
+		"en|ch|tc|kr": "Schwanger"
+	},
+	{
+		"id": "-1000006519",
+		"key": "family_pregnant_desc",
+		"en|ch|tc|kr": "Trägt ein Kind: Angriff -20 %, Verteidigung -15 %, max. LP -10 %, max. MP -10 % bis zur Geburt."
+	},
+	{
+		"id": "-1000006520",
+		"key": "family_pregnant_self",
+		"en|ch|tc|kr": "Du trägst das Kind von {0}. Es kommt in etwa {1} Monat(en) zur Welt; bis dahin bist du geschwächt."
+	},
+	{
+		"id": "-1000006521",
+		"key": "family_pregnant_news",
+		"en|ch|tc|kr": "Gute Nachricht! {0} trägt dein Kind. Es kommt in etwa {1} Monat(en) zur Welt."
+	},
+	{
+		"id": "-1000006522",
+		"key": "family_birth_twins",
+		"en|ch|tc|kr": "Gute Nachricht! {0} hat Zwillinge zur Welt gebracht, deine Kinder. In {1} Jahren können sie den Pfad der Kultivierung betreten."
+	},
+	{
+		"id": "-1000006523",
+		"key": "family_birth_self",
+		"en|ch|tc|kr": "Du hast das Kind von {0} zur Welt gebracht. In {1} Jahren kann es den Pfad der Kultivierung betreten."
+	},
+	{
+		"id": "-1000006524",
+		"key": "family_birth_self_twins",
+		"en|ch|tc|kr": "Du hast Zwillinge zur Welt gebracht, die Kinder von {0}. In {1} Jahren können sie den Pfad der Kultivierung betreten."
+	},
+	{
+		"id": "-1000006525",
+		"key": "log_family_pregnant",
+		"en|ch|tc|kr": "{0} trägt das Kind von {1}"
+	},
+	{
+		"id": "-1000006526",
+		"key": "log_family_twins",
+		"en|ch|tc|kr": "{0} und {1} bekamen Zwillinge"
 	}
 ]

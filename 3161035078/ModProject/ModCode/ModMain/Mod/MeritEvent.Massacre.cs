@@ -117,14 +117,14 @@ namespace MOD_nE7UL2.Mod
             if (lead == null)
             {
                 // nobody to defend the town: only its guards
-                g.world.battle.IntoBattle(new DataMap.MonstData { id = MapBuildBattleEvent.monstList[GuardLevel()], level = 5 * Math.Max(1, town.gridData.areaBaseID) });
+                g.world.battle.IntoBattle(new DataMap.MonstData { id = MapBuildBattleEvent.WaveMonster(GuardLevel()), level = 5 * Math.Max(1, town.gridData.areaBaseID) });
                 return;
             }
             BattleEvent.TownLawExempt = true; // the massacre has its own guards
             g.world.battle.IntoBattle(lead, BattleHelper.NPC_FIGHT_DUNGEON_ID, null, new WorldBattleData { npcUnit = lead, isRealBattle = true });
         }
 
-        private static int GuardLevel() => Math.Max(0, Math.Min(MapBuildBattleEvent.monstList.Length - 1, Player.GetUnitPosAreaId() - 1));
+        private static int GuardLevel() => Math.Max(0, Math.Min(MapBuildBattleEvent.WaveLevels - 1, Player.GetUnitPosAreaId() - 1));
 
         private static bool InMassacre => Enabled && Instance.CurrentMassacre != null && GameHelper.IsInBattlle() && ModBattleEvent.SceneBattle != null;
 
@@ -150,7 +150,7 @@ namespace MOD_nE7UL2.Mod
             for (var i = 0; i < m.Guards; i++)
             {
                 var lvl = GuardLevel();
-                var cunit = ModBattleEvent.SceneBattle.unit.CreateUnitMonst(MapBuildBattleEvent.monstList[lvl], Vector2.zero, UnitType.Monst, CommonTool.Random(1, 5) + 5 * lvl);
+                var cunit = ModBattleEvent.SceneBattle.unit.CreateUnitMonst(MapBuildBattleEvent.WaveMonster(lvl), Vector2.zero, UnitType.Monst, CommonTool.Random(1, 5) + 5 * lvl);
                 cunit.move.SetPosition(MapBuildBattleEvent.GetTeamBPosi());
             }
         }

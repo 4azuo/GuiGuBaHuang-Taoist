@@ -102,7 +102,36 @@ namespace MOD_nE7UL2.Mod
 
         public static readonly int[] enemyInTraits = new int[] { UnitTraitEnum.Evil.Parse<int>() };
         public static readonly int[] enemyOutTraits = new int[] { UnitTraitEnum.Power_hungry.Parse<int>(), UnitTraitEnum.Glory_Hound.Parse<int>() };
-        public static readonly int[] monstList = new int[] { 480112870, 480112871, 480112872, 480112873, 480112874, 480112875, 480112876, 480112877, 480112878, 480112879 };
+        /// <summary>
+        /// The monsters of the waves by level (the realm - 1; 6.6.0): the commons of the lairs of the realm's area of the
+        /// base game (their own stats, skills and look; a common at every realm), those far from the others of their realm
+        /// left out (the balance measure TV-xx: past x2 the median of the attack, defense or max HP of the realm's commons:
+        /// Bear and Arachnid at the realms 1-2, Wild Dog at 7-8, 3100107 at 10). Before: units of Taoist (480112870..879),
+        /// defense x0.03 of the commons, attack x0.02 (realm 1) to x2.6 (realm 10), an elite from the realm 3.
+        /// </summary>
+        public static readonly int[][] monstWaves = new[]
+        {
+            new[] { 101102, 101103, 101104, 101105, 101106, 101108 },
+            new[] { 102102, 102103, 102104, 102105, 102106, 102108 },
+            new[] { 103101, 103102, 103103, 103104, 103105, 103106, 103107, 103108 },
+            new[] { 104101, 104102, 104103, 104104, 104105, 104106, 104107, 104108 },
+            new[] { 105101, 105102, 105103, 105104, 105105, 105106, 105107, 105108 },
+            new[] { 106101, 106102, 106103, 106104, 106105, 106106, 106107, 106108 },
+            new[] { 107101, 107102, 107103, 107105, 107106, 107107 },
+            new[] { 108101, 108102, 108103, 108105, 108106, 108107 },
+            new[] { 109101, 109102, 109103, 109104, 109105, 109106, 109107, 109108 },
+            new[] { 3100100, 3100101, 3100102, 3100103, 3100104, 3100105, 3100106 },
+        };
+
+        /// <summary>The levels of the waves (one a realm).</summary>
+        public static int WaveLevels => monstWaves.Length;
+
+        /// <summary>A monster of the waves of a level (0..WaveLevels - 1), at random.</summary>
+        public static int WaveMonster(int lvl)
+        {
+            var l = monstWaves[Math.Max(0, Math.Min(monstWaves.Length - 1, lvl))];
+            return l[Math.Max(0, Math.Min(l.Length - 1, CommonTool.Random(0, l.Length - 1)))];
+        }
 
         public Dictionary<string, int> LastYearEventHappen { get; set; } = new Dictionary<string, int>();
 
@@ -893,8 +922,8 @@ namespace MOD_nE7UL2.Mod
                         var areaId = g.world.playerUnit.GetUnitPosAreaId();
                         for (int i = 0; i < TeamACUnits.Count * 2; i++)
                         {
-                            var monstLvl = CommonTool.Random(areaId - 1, areaId + 1).FixValue(0, monstList.Length - 1);
-                            var cunit = ModBattleEvent.SceneBattle.unit.CreateUnitMonst(monstList[monstLvl], Vector2.zero, UnitType.Monst, CommonTool.Random(1, 5) + 5 * monstLvl);
+                            var monstLvl = CommonTool.Random(areaId - 1, areaId + 1).FixValue(0, WaveLevels - 1);
+                            var cunit = ModBattleEvent.SceneBattle.unit.CreateUnitMonst(WaveMonster(monstLvl), Vector2.zero, UnitType.Monst, CommonTool.Random(1, 5) + 5 * monstLvl);
                             TeamBCUnits.Add(cunit);
                             InitUnitPosi(cunit);
                         }
@@ -975,8 +1004,8 @@ namespace MOD_nE7UL2.Mod
                     AddTeamCount(TeamSideEnum.TeamB, -1);
                     //create new monster
                     var areaId = g.world.playerUnit.GetUnitPosAreaId();
-                    var monstLvl = CommonTool.Random(areaId - 1, areaId + 1).FixValue(0, monstList.Length - 1);
-                    var cunit = ModBattleEvent.SceneBattle.unit.CreateUnitMonst(monstList[monstLvl], Vector2.zero, UnitType.Monst, CommonTool.Random(1, 5) + 5 * monstLvl);
+                    var monstLvl = CommonTool.Random(areaId - 1, areaId + 1).FixValue(0, WaveLevels - 1);
+                    var cunit = ModBattleEvent.SceneBattle.unit.CreateUnitMonst(WaveMonster(monstLvl), Vector2.zero, UnitType.Monst, CommonTool.Random(1, 5) + 5 * monstLvl);
                     TeamBCUnits.Add(cunit);
                     InitUnitPosi(cunit);
                 }

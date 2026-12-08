@@ -466,11 +466,11 @@ namespace MOD_nE7UL2.Mod
             if (e.uiType.uiName == UIType.FateFeature.uiName)
             {
                 var ui = new UICover<UIFateFeature>(e.ui);
-                ui.AddButton(ui.MidCol - 8, ui.MidRow - 10, OpenWindow, GameTool.LS("merit_button")).Size(160f, 30f);
-                ui.AddText(ui.MidCol - 8, ui.MidRow - 9, "{0}").Format(Color.black, 13).SetWork(new UIItemWork
+                MOD_nE7UL2.Helper.FateScreenLayout.Place(ui.AddButton(ui.MidCol, ui.MidRow, OpenWindow, GameTool.LS("merit_button")).Size(MOD_nE7UL2.Helper.FateScreenLayout.BUTTON_W, MOD_nE7UL2.Helper.FateScreenLayout.BUTTON_H), MOD_nE7UL2.Helper.FateScreenLayout.Slot.Merit);
+                MOD_nE7UL2.Helper.FateScreenLayout.Place(ui.AddText(ui.MidCol - 8, ui.MidRow - 9, "{0}").Format(Color.black, 13).SetWork(new UIItemWork
                 {
                     Formatter = ActionHelper.WTracedFunc<UIItemBase, object[]>(x => new object[] { LevelName(Level(Player)) }),
-                });
+                }), MOD_nE7UL2.Helper.FateScreenLayout.Slot.Merit, true);
                 ui.IsAutoUpdate = true;
                 ui.UpdateUI();
             }

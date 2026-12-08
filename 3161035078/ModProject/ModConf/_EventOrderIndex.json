@@ -8,6 +8,7 @@
 	"TaoistLogEvent": 1025,
 	"CustomDestinyEvent": 1024,
 	"AchievementEvent": 1023,
+	"ClanArtsEvent": 1024,
 	"SMScoreRecordsEvent": 1026,
 	"SMScoreEvent": 1027,
 	"DamageInfoEvent": 1028,

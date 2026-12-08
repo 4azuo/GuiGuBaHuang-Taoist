@@ -847,7 +847,7 @@
 	{
 		"id": -1000001219,
 		"key": "smcfgs219",
-		"en|ch|tc|kr": "Gibt Monstern max. HP aus deinem Angriff:\ndein Angriff x Schwierigkeit (Normal 1 - Chaos 5) x\n- {0} für normale Monster\n- {1} für Elite\n- {2} für Bosse\n- {3} für NPC-Monster\nJe stärker du bist, desto mehr HP haben sie."
+		"en|ch|tc|kr": "Gibt Monstern max. HP aus deinem Angriff:\ndein Angriff x Schwierigkeit (Normal 1 - Chaos 5) x\n- {0} für normale Monster\n- {1} für Elite\n- {2} für Bosse\n- {3} für NPC-Monster\nJe stärker du bist, desto mehr HP haben sie.\nNicht die Beschwörungen: sie folgen ihrem Besitzer."
 	},
 	{
 		"id": -1000001220,
@@ -862,7 +862,7 @@
 	{
 		"id": -1000001222,
 		"key": "smcfgs222",
-		"en|ch|tc|kr": "Die Schwierigkeit erhöht auch die Werte von NPCs und Monstern (ohne S&M Configs).\n\nMonster, Taoist:\n- Basis x{0}\n- Wachstum (Zeit, Kills, Gebiet, Wiedergeburten) x{0}\n- Schild-, Explosions-, Teilungschance x{0}\n- Mindestschaden x{0}"
+		"en|ch|tc|kr": "Die Schwierigkeit erhöht auch die Werte von NPCs und Monstern (ohne S&M Configs).\n\nMonster, Taoist:\n- Basis x{0}\n- Wachstum (Zeit, Kills, Gebiet, Wiedergeburten) x{0}\n- Schild-, Explosions-, Teilungschance x{0}\n- Mindestschaden x{0}\n- Beschwörungen: kein eigenes Wachstum, ein Anteil ihres Besitzers (der es schon hat)"
 	},
 	{
 		"id": -1000001223,

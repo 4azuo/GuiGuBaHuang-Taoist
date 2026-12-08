@@ -7,6 +7,7 @@ using ModLib.Helper;
 using MOD_nE7UL2.Enum;
 using MOD_nE7UL2.Helper;
 using System;
+using System.Linq;
 using Newtonsoft.Json;
 using ModLib.Attributes;
 
@@ -41,6 +42,37 @@ namespace MOD_nE7UL2.Mod
             }
         }
 
+        private static bool _refreshing;
+
+        /// <summary>
+        /// The units of the base stats (the balance measure, TW-xx): none of Taoist's adjustments (paths, refines,
+        /// expertise...) nor bonuses of the special stats (StatBonus.Plus); the standard of the hits is of the base game.
+        /// </summary>
+        public static readonly HashSet<string> BareUnits = new HashSet<string>();
+
+        /// <summary>The unit has its base stats only (BareUnits).</summary>
+        public static bool IsBare(WorldUnitBase wunit) => BareUnits.Count > 0 && wunit != null && BareUnits.Contains(wunit.GetUnitId());
+
+        /// <summary>
+        /// The adjustments of a unit computed again now (its equipment, paths... changed in the month; in a battle too:
+        /// they are read from the cache there): TV-xx balance variants.
+        /// </summary>
+        public static void Refresh(WorldUnitBase wunit)
+        {
+            if (wunit == null || Instance == null) return;
+            var prefix = wunit.GetUnitId() + "_";
+            foreach (var k in Instance.CachedValues.Keys.Where(x => x.StartsWith(prefix)).ToList()) Instance.CachedValues.Remove(k);
+            _refreshing = true;
+            try
+            {
+                foreach (var f in new Func<WorldUnitBase, int>[] { GetAdjustAtk, GetAdjustDef, GetAdjustMaxHp, GetAdjustMaxMp, GetAdjustMaxSp, GetAdjustMaxDp, GetAdjustSpeed,
+                    GetAdjustBlade, GetAdjustEarth, GetAdjustFinger, GetAdjustFire, GetAdjustFist, GetAdjustFroze, GetAdjustPalm, GetAdjustSpear, GetAdjustSword,
+                    GetAdjustThunder, GetAdjustWind, GetAdjustWood })
+                    f(wunit);
+            }
+            finally { _refreshing = false; }
+        }
+
         /// <summary>
         /// Clears cached values.
         /// </summary>
@@ -72,81 +104,81 @@ namespace MOD_nE7UL2.Mod
                 //
                 wunit.GetDynProperty(UnitDynPropertyEnum.Attack).AddValue((DynInt.DynObjectAddHandler)(() =>
                 {
-                    try { return GetAdjustAtk(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
+                    try { return IsBare(wunit) ? 0 : GetAdjustAtk(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
                 }));
                 wunit.GetDynProperty(UnitDynPropertyEnum.Defense).AddValue((DynInt.DynObjectAddHandler)(() =>
                 {
-                    try { return GetAdjustDef(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
+                    try { return IsBare(wunit) ? 0 : GetAdjustDef(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
                 }));
                 wunit.GetDynProperty(UnitDynPropertyEnum.HpMax).AddValue((DynInt.DynObjectAddHandler)(() =>
                 {
-                    try { return GetAdjustMaxHp(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
+                    try { return IsBare(wunit) ? 0 : GetAdjustMaxHp(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
                 }));
                 wunit.GetDynProperty(UnitDynPropertyEnum.MpMax).AddValue((DynInt.DynObjectAddHandler)(() =>
                 {
-                    try { return GetAdjustMaxMp(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
+                    try { return IsBare(wunit) ? 0 : GetAdjustMaxMp(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
                 }));
                 wunit.GetDynProperty(UnitDynPropertyEnum.DpMax).AddValue((DynInt.DynObjectAddHandler)(() =>
                 {
-                    try { return GetAdjustMaxDp(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
+                    try { return IsBare(wunit) ? 0 : GetAdjustMaxDp(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
                 }));
                 wunit.GetDynProperty(UnitDynPropertyEnum.SpMax).AddValue((DynInt.DynObjectAddHandler)(() =>
                 {
-                    try { return GetAdjustMaxSp(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
+                    try { return IsBare(wunit) ? 0 : GetAdjustMaxSp(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
                 }));
                 wunit.GetDynProperty(UnitDynPropertyEnum.MoveSpeed).AddValue((DynInt.DynObjectAddHandler)(() =>
                 {
-                    try { return GetAdjustSpeed(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
+                    try { return IsBare(wunit) ? 0 : GetAdjustSpeed(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
                 }));
 
                 //basis
                 wunit.GetDynProperty(UnitDynPropertyEnum.BasisBlade).AddValue((DynInt.DynObjectAddHandler)(() =>
                 {
-                    try { return GetAdjustBlade(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
+                    try { return IsBare(wunit) ? 0 : GetAdjustBlade(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
                 }));
                 wunit.GetDynProperty(UnitDynPropertyEnum.BasisEarth).AddValue((DynInt.DynObjectAddHandler)(() =>
                 {
-                    try { return GetAdjustEarth(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
+                    try { return IsBare(wunit) ? 0 : GetAdjustEarth(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
                 }));
                 wunit.GetDynProperty(UnitDynPropertyEnum.BasisFinger).AddValue((DynInt.DynObjectAddHandler)(() =>
                 {
-                    try { return GetAdjustFinger(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
+                    try { return IsBare(wunit) ? 0 : GetAdjustFinger(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
                 }));
                 wunit.GetDynProperty(UnitDynPropertyEnum.BasisFire).AddValue((DynInt.DynObjectAddHandler)(() =>
                 {
-                    try { return GetAdjustFire(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
+                    try { return IsBare(wunit) ? 0 : GetAdjustFire(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
                 }));
                 wunit.GetDynProperty(UnitDynPropertyEnum.BasisFist).AddValue((DynInt.DynObjectAddHandler)(() =>
                 {
-                    try { return GetAdjustFist(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
+                    try { return IsBare(wunit) ? 0 : GetAdjustFist(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
                 }));
                 wunit.GetDynProperty(UnitDynPropertyEnum.BasisFroze).AddValue((DynInt.DynObjectAddHandler)(() =>
                 {
-                    try { return GetAdjustFroze(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
+                    try { return IsBare(wunit) ? 0 : GetAdjustFroze(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
                 }));
                 wunit.GetDynProperty(UnitDynPropertyEnum.BasisPalm).AddValue((DynInt.DynObjectAddHandler)(() =>
                 {
-                    try { return GetAdjustPalm(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
+                    try { return IsBare(wunit) ? 0 : GetAdjustPalm(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
                 }));
                 wunit.GetDynProperty(UnitDynPropertyEnum.BasisSpear).AddValue((DynInt.DynObjectAddHandler)(() =>
                 {
-                    try { return GetAdjustSpear(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
+                    try { return IsBare(wunit) ? 0 : GetAdjustSpear(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
                 }));
                 wunit.GetDynProperty(UnitDynPropertyEnum.BasisSword).AddValue((DynInt.DynObjectAddHandler)(() =>
                 {
-                    try { return GetAdjustSword(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
+                    try { return IsBare(wunit) ? 0 : GetAdjustSword(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
                 }));
                 wunit.GetDynProperty(UnitDynPropertyEnum.BasisThunder).AddValue((DynInt.DynObjectAddHandler)(() =>
                 {
-                    try { return GetAdjustThunder(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
+                    try { return IsBare(wunit) ? 0 : GetAdjustThunder(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
                 }));
                 wunit.GetDynProperty(UnitDynPropertyEnum.BasisWind).AddValue((DynInt.DynObjectAddHandler)(() =>
                 {
-                    try { return GetAdjustWind(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
+                    try { return IsBare(wunit) ? 0 : GetAdjustWind(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
                 }));
                 wunit.GetDynProperty(UnitDynPropertyEnum.BasisWood).AddValue((DynInt.DynObjectAddHandler)(() =>
                 {
-                    try { return GetAdjustWood(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
+                    try { return IsBare(wunit) ? 0 : GetAdjustWood(wunit); } catch (Exception e) { DebugHelper.WriteLine(e); return 0; }
                 }));
             }
         }
@@ -199,7 +231,7 @@ namespace MOD_nE7UL2.Mod
         public static int GetAdjustAtk(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_atk";
-            if (GameHelper.IsInBattlle())
+            if (GameHelper.IsInBattlle() && !_refreshing)
                 return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
@@ -255,7 +287,7 @@ namespace MOD_nE7UL2.Mod
         public static int GetAdjustDef(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_def";
-            if (GameHelper.IsInBattlle())
+            if (GameHelper.IsInBattlle() && !_refreshing)
                 return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
@@ -328,7 +360,7 @@ namespace MOD_nE7UL2.Mod
         public static int GetAdjustMaxHp(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_mhp";
-            if (GameHelper.IsInBattlle())
+            if (GameHelper.IsInBattlle() && !_refreshing)
                 return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
@@ -386,7 +418,7 @@ namespace MOD_nE7UL2.Mod
         public static int GetAdjustMaxMp(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_mmp";
-            if (GameHelper.IsInBattlle())
+            if (GameHelper.IsInBattlle() && !_refreshing)
                 return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
@@ -432,7 +464,7 @@ namespace MOD_nE7UL2.Mod
         public static int GetAdjustMaxSp(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_msp";
-            if (GameHelper.IsInBattlle())
+            if (GameHelper.IsInBattlle() && !_refreshing)
                 return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
@@ -471,7 +503,7 @@ namespace MOD_nE7UL2.Mod
         public static int GetAdjustMaxDp(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_mdp";
-            if (GameHelper.IsInBattlle())
+            if (GameHelper.IsInBattlle() && !_refreshing)
                 return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
@@ -494,7 +526,7 @@ namespace MOD_nE7UL2.Mod
         public static int GetAdjustSpeed(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_speed";
-            if (GameHelper.IsInBattlle())
+            if (GameHelper.IsInBattlle() && !_refreshing)
                 return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
@@ -525,7 +557,7 @@ namespace MOD_nE7UL2.Mod
         public static int GetAdjustBlade(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_blade";
-            if (GameHelper.IsInBattlle())
+            if (GameHelper.IsInBattlle() && !_refreshing)
                 return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
@@ -546,7 +578,7 @@ namespace MOD_nE7UL2.Mod
         public static int GetAdjustEarth(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_earth";
-            if (GameHelper.IsInBattlle())
+            if (GameHelper.IsInBattlle() && !_refreshing)
                 return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
@@ -567,7 +599,7 @@ namespace MOD_nE7UL2.Mod
         public static int GetAdjustFinger(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_finger";
-            if (GameHelper.IsInBattlle())
+            if (GameHelper.IsInBattlle() && !_refreshing)
                 return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
@@ -590,7 +622,7 @@ namespace MOD_nE7UL2.Mod
         public static int GetAdjustFire(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_fire";
-            if (GameHelper.IsInBattlle())
+            if (GameHelper.IsInBattlle() && !_refreshing)
                 return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
@@ -611,7 +643,7 @@ namespace MOD_nE7UL2.Mod
         public static int GetAdjustFist(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_fist";
-            if (GameHelper.IsInBattlle())
+            if (GameHelper.IsInBattlle() && !_refreshing)
                 return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
@@ -634,7 +666,7 @@ namespace MOD_nE7UL2.Mod
         public static int GetAdjustFroze(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_froze";
-            if (GameHelper.IsInBattlle())
+            if (GameHelper.IsInBattlle() && !_refreshing)
                 return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
@@ -655,7 +687,7 @@ namespace MOD_nE7UL2.Mod
         public static int GetAdjustPalm(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_pallm";
-            if (GameHelper.IsInBattlle())
+            if (GameHelper.IsInBattlle() && !_refreshing)
                 return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
@@ -678,7 +710,7 @@ namespace MOD_nE7UL2.Mod
         public static int GetAdjustSpear(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_spear";
-            if (GameHelper.IsInBattlle())
+            if (GameHelper.IsInBattlle() && !_refreshing)
                 return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
@@ -699,7 +731,7 @@ namespace MOD_nE7UL2.Mod
         public static int GetAdjustSword(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_sword";
-            if (GameHelper.IsInBattlle())
+            if (GameHelper.IsInBattlle() && !_refreshing)
                 return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
@@ -720,7 +752,7 @@ namespace MOD_nE7UL2.Mod
         public static int GetAdjustThunder(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_thunder";
-            if (GameHelper.IsInBattlle())
+            if (GameHelper.IsInBattlle() && !_refreshing)
                 return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
@@ -741,7 +773,7 @@ namespace MOD_nE7UL2.Mod
         public static int GetAdjustWind(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_wind";
-            if (GameHelper.IsInBattlle())
+            if (GameHelper.IsInBattlle() && !_refreshing)
                 return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
@@ -762,7 +794,7 @@ namespace MOD_nE7UL2.Mod
         public static int GetAdjustWood(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_wood";
-            if (GameHelper.IsInBattlle())
+            if (GameHelper.IsInBattlle() && !_refreshing)
                 return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
