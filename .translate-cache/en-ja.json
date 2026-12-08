@@ -1464,5 +1464,9 @@
 "You feel watched: {0} lurks around {1}, waiting for you to leave. They will not lose your trail now.": "見張られている気がする。{0}が{1}の周りをうろつき、あなたが出て行くのを待っている。もう足取りを見失うことはないだろう。",
 "{0} found {2} in {1} but dares not strike there; they wait for {2} to leave.": "{0}は{1}で{2}を見つけたが、そこでは手を出せず、{2}が出て行くのを待っている。",
 "{0}: \"No bloodshed in the streets of {1}!\" The town master and the guards step in for {2}.": "{0}：「{1}の街で血を流すことは許さん！」町の主と守衛が{2}に加勢した。",
-"{0}: you attacked {1} in the town; the town master and the guards stepped in. The town master will remember it.": "{0}：町の中で{1}を襲った。町の主と守衛が介入した。町の主はこのことを忘れないだろう。"
+"{0}: you attacked {1} in the town; the town master and the guards stepped in. The town master will remember it.": "{0}：町の中で{1}を襲った。町の主と守衛が介入した。町の主はこのことを忘れないだろう。",
+"The difficulty also raises the stats of NPCs and monsters (S&M Configs not included).\n\nMonsters, Taoist:\n- Basis, growth with time and kills x{1:0.##}\n- Rebirths, shield / explode / multiply chances, min damage x{0}\n- Summons: no growth of their own, a share of their owner (who already has it)": "難易度はNPCとモンスターの能力値も上げます（S&M設定は含まない）。\n\nモンスター（Taoist）：\n- 資質、時間と撃破による成長 x{1:0.##}\n- 転生、シールド／爆発／分裂の確率、最低ダメージ x{0}\n- 召喚物：自身の成長なし、主人の一定割合（主人は既に反映済み）",
+"Page {0} / {1}": "{0} / {1} ページ",
+"Search: name, condition, bonus (Enter)": "検索：名前、条件、ボーナス（Enter）",
+"Found: {0}": "見つかった数：{0}"
 }

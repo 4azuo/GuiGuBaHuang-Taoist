@@ -28,7 +28,7 @@ Runtime statics: `JoinBattleFlg` (month the player joined one), `InitBattleFlg`,
 | dungeons | town war 480110990, wave on town 480110991, wave on sect 480110992 |
 | `HELP_REPUTATION` | +1,000 for helping against a wave |
 | `TOWN_DEFENDED_REPUTATION` | +200 for a successful defense after a call back |
-| monsters | the commons of the lairs of the realm's area of the base game, one at random (`monstWaves`, `WaveMonster`; 6.6.0: those far from the others of their realm left out by the balance measure; before: units of Taoist 480112870 .. 480112879, an elite from the realm 3) |
+| monsters | the commons of the lairs of the realm's area of the base game, one at random (`monstWaves`, `WaveMonster`; 6.6.0: those far from the others of their realm left out by the balance measure; before: units of Taoist 480112870 .. 480112879, an elite from the realm 3, removed with their config) |
 
 ## Triggers (`OnMonthly`)
 

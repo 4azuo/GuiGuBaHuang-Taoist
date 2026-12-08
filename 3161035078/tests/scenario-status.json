@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-08T18:23:11",
+  "updatedAt": "2026-12-08T21:46:47",
   "counts": {
-    "OK": 287,
-    "NG": 0,
-    "SKIP": 4,
+    "OK": 285,
+    "NG": 1,
+    "SKIP": 5,
     "NOT RUN": 2,
     "-": 4
   },
@@ -13,13 +13,13 @@
       "kind": "auto",
       "feature": "UITitleScreenEvent",
       "title": "Title screen shows Taoist/ModLib buttons and versions are compatible",
-      "result": "OK",
-      "lastRun": "2026-12-06T15:07:40",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261206-150549-s2",
+      "result": "NG",
+      "lastRun": "2026-12-08T21:42:28",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261208-214035",
       "tester": "autotest",
       "note": null,
       "checks": {
-        "TT-01-01": "OK",
+        "TT-01-01": "NG",
         "TT-01-02": "OK",
         "TT-01-03": "OK",
         "TT-01-04": "OK",
@@ -39,7 +39,8 @@
         "TT-01-18": "OK",
         "TT-01-19": "OK",
         "TT-01-20": "OK",
-        "TT-01-21": "OK"
+        "TT-01-21": "OK",
+        "TT-01-22": "OK"
       }
     },
     {
@@ -368,8 +369,8 @@
       "feature": "CustomDestinyEvent",
       "title": "New game: pick any destinies",
       "result": "OK",
-      "lastRun": "2026-12-06T16:25:14",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261206-162249-s2",
+      "lastRun": "2026-12-08T21:19:18",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261208-211357",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -394,9 +395,7 @@
         "TT-10-19": "OK",
         "TT-10-20": "OK",
         "TT-10-21": "OK",
-        "TT-10-22": "OK",
-        "TT-10-23": "OK",
-        "TT-10-24": "OK"
+        "TT-10-22": "OK"
       }
     },
     {
@@ -404,37 +403,12 @@
       "kind": "auto",
       "feature": "Pre-test (new character)",
       "title": "Create a new character (trainer on, CrueltyShura, 3 artifacts, intro skipped)",
-      "result": "OK",
-      "lastRun": "2026-12-08T18:23:11",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261208-175910",
+      "result": "SKIP",
+      "lastRun": "2026-12-08T21:46:47",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261208-214351",
       "tester": "autotest",
       "note": null,
-      "checks": {
-        "TP-01-01": "OK",
-        "TP-01-02": "OK",
-        "TP-01-03": "OK",
-        "TP-01-04": "OK",
-        "TP-01-05": "OK",
-        "TP-01-06": "OK",
-        "TP-01-07": "OK",
-        "TP-01-08": "OK",
-        "TP-01-09": "OK",
-        "TP-01-10": "OK",
-        "TP-01-11": "OK",
-        "TP-01-12": "OK",
-        "TP-01-13": "OK",
-        "TP-01-14": "OK",
-        "TP-01-15": "OK",
-        "TP-01-16": "OK",
-        "TP-01-17": "OK",
-        "TP-01-18": "OK",
-        "TP-01-19": "OK",
-        "TP-01-20": "OK",
-        "TP-01-21": "OK",
-        "TP-01-22": "OK",
-        "TP-01-23": "OK",
-        "TP-01-24": "OK"
-      }
+      "checks": {}
     },
     {
       "id": "TP-02",
@@ -809,8 +783,8 @@
       "feature": "MonstStrongerEvent",
       "title": "Monster growth counters exist",
       "result": "OK",
-      "lastRun": "2026-12-06T06:39:47",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261205-092912",
+      "lastRun": "2026-12-08T21:19:18",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261208-211357",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -1725,8 +1699,8 @@
       "feature": "SpiritlockEvent",
       "title": "Spiritlock circle: tortoises cannot move",
       "result": "OK",
-      "lastRun": "2026-12-06T06:39:47",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261205-092912",
+      "lastRun": "2026-12-08T21:19:18",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261208-211357",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4974,8 +4948,8 @@
       "feature": "AchievementHelper/TaoistAchievements",
       "title": "Achievements: declared, achieved, applied, chosen at the new save",
       "result": "OK",
-      "lastRun": "2026-12-06T14:02:17",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261206-064037",
+      "lastRun": "2026-12-08T21:46:47",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261208-214351",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5026,7 +5000,34 @@
         "TG-112-45": "OK",
         "TG-112-46": "OK",
         "TG-112-47": "OK",
-        "TG-112-48": "OK"
+        "TG-112-48": "OK",
+        "TG-112-49": "OK",
+        "TG-112-50": "OK",
+        "TG-112-51": "OK",
+        "TG-112-52": "OK",
+        "TG-112-53": "OK",
+        "TG-112-54": "OK",
+        "TG-112-55": "OK",
+        "TG-112-56": "OK",
+        "TG-112-57": "OK",
+        "TG-112-58": "OK",
+        "TG-112-59": "OK",
+        "TG-112-60": "OK",
+        "TG-112-61": "OK",
+        "TG-112-62": "OK",
+        "TG-112-63": "OK",
+        "TG-112-64": "OK",
+        "TG-112-65": "OK",
+        "TG-112-66": "OK",
+        "TG-112-67": "OK",
+        "TG-112-68": "OK",
+        "TG-112-69": "OK",
+        "TG-112-70": "OK",
+        "TG-112-71": "OK",
+        "TG-112-72": "OK",
+        "TG-112-73": "OK",
+        "TG-112-74": "OK",
+        "TG-112-75": "OK"
       }
     },
     {

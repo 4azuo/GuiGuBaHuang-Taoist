@@ -1,4 +1,4 @@
-using EGameTypeData;
+﻿using EGameTypeData;
 using MOD_nE7UL2.Const;
 using MOD_nE7UL2.Helper;
 using ModLib.Attributes;
@@ -94,13 +94,49 @@ namespace MOD_nE7UL2.Mod
             var box = MOD_nE7UL2.Helper.FateScreenLayout.Box();
             button = cover.AddButton(box.x * 0.2f, box.y * -0.012f, OpenPicker, ButtonText);
             button.Size(320, 40).Format(Color.black, 15).Align(TextAnchor.MiddleCenter);
-            button.SetWork(new UIItemWork { UpdateAct = ActionHelper.WTracedAction<UIItemBase>(x => x.Active(StatsTab(cover.UI))) });
+            // both centred under the destinies the game rolled, wherever the panel puts them (a fixed place covered their last
+            // row on some screens)
+            button.SetWork(new UIItemWork { UpdateAct = ActionHelper.WTracedAction<UIItemBase>(x => { x.Active(StatsTab(cover.UI)); PlaceUnderDestinies(cover.UI); }) });
             // beside it: the achievements of the earlier games to use in this save (all on by default; P a level)
             achButton = cover.AddButton(box.x * 0.2f + 340f, box.y * -0.012f, OpenAchievements, AchievementsText);
             achButton.Size(320, 40).Format(Color.black, 15).Align(TextAnchor.MiddleCenter);
             achButton.SetWork(new UIItemWork { UpdateAct = ActionHelper.WTracedAction<UIItemBase>(x => x.Active(StatsTab(cover.UI))) });
             cover.IsAutoUpdate = true;
             cover.UpdateUI();
+        }
+
+        /// <summary>Space between the two buttons, and from the bottom of the destinies to their middle (canvas units).</summary>
+        public const float BUTTON_GAP = 20f, BUTTON_BELOW = 32f;
+
+        /// <summary>
+        /// The two buttons side by side, centred under the destinies of the Stats tab (the game's goBornLuck, or its English
+        /// layout goBornLuck_En): the bounds of its shown parts in the space of the buttons.
+        /// </summary>
+        private static void PlaceUnderDestinies(UICreatePlayer ui)
+        {
+            var p = ui?.property;
+            var left = button?.Component?.transform;
+            var right = achButton?.Component?.transform;
+            if (p == null || left == null || right == null) return;
+            var root = p.goBornLuck_En != null && p.goBornLuck_En.activeInHierarchy ? p.goBornLuck_En : p.goBornLuck;
+            var parent = left.parent;
+            if (root == null || !root.activeInHierarchy || parent == null) return;
+            float minX = float.MaxValue, maxX = float.MinValue, minY = float.MaxValue;
+            foreach (var rt in root.GetComponentsInChildren<RectTransform>(false))
+            {
+                if (rt == null || rt.rect.width <= 1f || rt.rect.height <= 1f) continue;
+                foreach (var c in UIHelper.GetWorldCorners(rt))
+                {
+                    var l = parent.InverseTransformPoint(c);
+                    minX = Math.Min(minX, l.x); maxX = Math.Max(maxX, l.x); minY = Math.Min(minY, l.y);
+                }
+            }
+            if (minX > maxX) return;
+            var mid = (minX + maxX) / 2f;
+            // a cast of an Il2Cpp Transform to RectTransform fails: its component
+            var half = ((left.GetComponent<RectTransform>()?.rect.width ?? 320f) + BUTTON_GAP) / 2f;
+            left.localPosition = new Vector3(mid - half, minY - BUTTON_BELOW, left.localPosition.z);
+            right.localPosition = new Vector3(mid + half, minY - BUTTON_BELOW, right.localPosition.z);
         }
 
         private static UIItemButton achButton;

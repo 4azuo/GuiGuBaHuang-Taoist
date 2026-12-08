@@ -860,11 +860,6 @@
 		"en|ch|tc|kr": "Tỉ lệ = giá trị x cảnh giới x độ khó (Normal 1 - Chaos 5), chỉnh theo từng thanh (-100%: tắt).\n- Khiên {0}%: hấp thụ {3}% HP tối đa (thường), {4}% (tinh anh)\n- Nổ khi chết {1}%\n- Phân thân khi chết {2}%\nBoss có khiên: luôn có, {5}% HP tối đa. Quái không có khiên: tắt toàn bộ các khiên này."
 	},
 	{
-		"id": -1000001222,
-		"key": "smcfgs222",
-		"en|ch|tc|kr": "Độ khó cũng làm tăng chỉ số NPC và quái vật (chưa bao gồm S&M Configs).\n\nQuái vật (Taoist):\n- Tư chất x{0}\n- Trưởng thành (thời gian, số giết, vùng, chuyển sinh) x{0}\n- Tỉ lệ khiên, nổ, phân thân x{0}\n- Sát thương tối thiểu x{0}\n- Triệu hồi: không tự tăng trưởng, là một tỉ lệ của chủ (chủ đã được tính độ khó)"
-	},
-	{
 		"id": -1000001223,
 		"key": "smcfgs223",
 		"en|ch|tc|kr": "Điểm S&M khuyến nghị: tối đa {0:#,##0} P."
@@ -1008,5 +1003,10 @@
 		"id": "-1000001251",
 		"key": "smcfgs253",
 		"en|ch|tc|kr": "Công, thủ và HP của quái (thường, tinh anh, boss, kiểu NPC).\nTriệu hồi không nhận các hệ số này: tay sai của boss, pháp bảo và kỹ năng triệu hồi của tu sĩ, hộ vệ tông môn và thú cưng của ngươi là một tỉ lệ của chủ, mà chủ đã có các hệ số đó (SummonBalance trong monst_stronger_configs.json)."
+	},
+	{
+		"id": "-1000001222",
+		"key": "smcfgs222",
+		"en|ch|tc|kr": "Độ khó cũng tăng chỉ số của NPC và quái vật (không tính S&M Configs).\n\nQuái vật, Taoist:\n- Căn cơ, tăng trưởng theo thời gian và số lần hạ gục x{1:0.##}\n- Tái sinh, tỉ lệ khiên / nổ / phân thân, sát thương tối thiểu x{0}\n- Triệu hồi: không tự tăng trưởng, nhận một phần của chủ (chủ đã có sẵn)"
 	}
 ]

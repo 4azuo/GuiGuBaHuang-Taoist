@@ -1,4 +1,4 @@
-using ModLib.AutoTest;
+﻿using ModLib.AutoTest;
 using ModLib.Helper;
 using ModLib.Mod;
 using MOD_nE7UL2.Mod;
@@ -23,7 +23,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
             return SpiritlockEvent.VENERABLE_TORTOISES.Contains(id) || id == SpiritlockEvent.SPIRITLOCK_CIRCLE;
         }
 
-        private static bool IsTortoise(UnitCtrlBase x) => SpiritlockEvent.VENERABLE_TORTOISES.Contains(x.data.TryCast<UnitDataMonst>()?.unitAttrItem?.id ?? 0);
+        private static bool IsTortoise(UnitCtrlBase x) => SpiritlockEvent.IsTortoise(x.data.TryCast<UnitDataMonst>());
         private static UnitCtrlBase Tortoise => ModBattleEvent.BattleMonsters.FirstOrDefault(x => IsTortoise(x) && !x.isDie);
 
         private static void StartTurning(AutoTestContext c, bool locked)

@@ -860,11 +860,6 @@
 		"en|ch|tc|kr": "Chance = Wert x Reich x Schwierigkeit (Normal 1 - Chaos 5), geändert durch jede Rate (-100%: aus).\n- Schild {0}%: absorbiert {3}% der max. HP (normal), {4}% (Elite)\n- Explosion beim Tod {1}%\n- Teilung beim Tod {2}%\nBoss mit Schild: immer, {5}% der max. HP. Monster ohne Schild: schaltet alle diese Schilde aus."
 	},
 	{
-		"id": -1000001222,
-		"key": "smcfgs222",
-		"en|ch|tc|kr": "Die Schwierigkeit erhöht auch die Werte von NPCs und Monstern (ohne S&M Configs).\n\nMonster, Taoist:\n- Basis x{0}\n- Wachstum (Zeit, Kills, Gebiet, Wiedergeburten) x{0}\n- Schild-, Explosions-, Teilungschance x{0}\n- Mindestschaden x{0}\n- Beschwörungen: kein eigenes Wachstum, ein Anteil ihres Besitzers (der es schon hat)"
-	},
-	{
 		"id": -1000001223,
 		"key": "smcfgs223",
 		"en|ch|tc|kr": "Empfohlene S&M-Punkte: bis {0:#,##0} P."
@@ -1008,5 +1003,10 @@
 		"id": "-1000001251",
 		"key": "smcfgs253",
 		"en|ch|tc|kr": "Angriff, Verteidigung und LP der Monster (normal, Elite, Bosse, NPC-Typ).\nBeschwörungen erhalten diese Raten nicht: Bossdiener, Artefakte und Techniken von Kultivierenden, Sektenwächter und dein Haustier sind ein Anteil ihres Besitzers, der sie schon hat (SummonBalance in monst_stronger_configs.json)."
+	},
+	{
+		"id": "-1000001222",
+		"key": "smcfgs222",
+		"en|ch|tc|kr": "Der Schwierigkeitsgrad erhöht auch die Werte von NPCs und Monstern (ohne S&M-Einstellungen).\n\nMonster, Taoist:\n- Grundlagen, Wachstum mit der Zeit und durch Tötungen x{1:0.##}\n- Wiedergeburten, Chancen auf Schild / Explosion / Vermehrung, Mindestschaden x{0}\n- Beschwörungen: kein eigenes Wachstum, ein Anteil ihres Besitzers (der es bereits hat)"
 	}
 ]

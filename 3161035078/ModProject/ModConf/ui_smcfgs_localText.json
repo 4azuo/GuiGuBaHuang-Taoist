@@ -1378,10 +1378,10 @@
 	{
 		"id": -1000001222,
 		"key": "smcfgs222",
-		"en": "The difficulty also raises the stats of NPCs and monsters (S&M Configs not included).\n\nMonsters, Taoist:\n- Basis x{0}\n- Growth (time, kills, area, rebirths) x{0}\n- Shield, explode, multiply chances x{0}\n- Min damage x{0}\n- Summons: no growth of their own, a share of their owner (who already has it)",
-		"ch": "难度也会提升NPC与怪物的属性（不含S&M设置）。\n\n怪物（Taoist）：\n- 资质 x{0}\n- 成长（时间、击杀、区域、转生）x{0}\n- 护盾、爆炸、分裂几率 x{0}\n- 最低伤害 x{0}\n- 召唤物：不再单独成长，按其主人的比例（主人已含难度加成）",
-		"tc": "難度也會提升NPC與怪物的屬性（不含S&M設置）。\n\n怪物（Taoist）：\n- 資質 x{0}\n- 成長（時間、擊殺、區域、轉生）x{0}\n- 護盾、爆炸、分裂機率 x{0}\n- 最低傷害 x{0}\n- 召喚物：不再單獨成長，按其主人的比例（主人已含難度加成）",
-		"kr": "난이도는 NPC와 몬스터의 능력치도 올립니다 (S&M 설정 미포함).\n\n몬스터 (Taoist):\n- 자질 x{0}\n- 성장(시간, 처치, 지역, 환생) x{0}\n- 보호막, 폭발, 분열 확률 x{0}\n- 최소 피해 x{0}\n- 소환수: 자체 성장 없음, 주인의 일정 비율 (주인이 이미 난이도를 반영)"
+		"en": "The difficulty also raises the stats of NPCs and monsters (S&M Configs not included).\n\nMonsters, Taoist:\n- Basis, growth with time and kills x{1:0.##}\n- Rebirths, shield / explode / multiply chances, min damage x{0}\n- Summons: no growth of their own, a share of their owner (who already has it)",
+		"ch": "难度也会提升NPC与怪物的属性（不含S&M设置）。\n\n怪物（Taoist）：\n- 资质、随时间与击杀的成长 x{1:0.##}\n- 转生、护盾/爆炸/分裂几率、最低伤害 x{0}\n- 召唤物：不再单独成长，按其主人的比例（主人已含难度加成）",
+		"tc": "難度也會提升NPC與怪物的屬性（不含S&M設置）。\n\n怪物（Taoist）：\n- 資質、隨時間與擊殺的成長 x{1:0.##}\n- 轉生、護盾/爆炸/分裂機率、最低傷害 x{0}\n- 召喚物：不再單獨成長，按其主人的比例（主人已含難度加成）",
+		"kr": "난이도는 NPC와 몬스터의 능력치도 올립니다 (S&M 설정 미포함).\n\n몬스터 (Taoist):\n- 자질, 시간과 처치에 따른 성장 x{1:0.##}\n- 환생, 보호막/폭발/분열 확률, 최소 피해 x{0}\n- 소환수: 자체 성장 없음, 주인의 일정 비율 (주인이 이미 난이도를 반영)"
 	},
 	{
 		"id": -1000001223,

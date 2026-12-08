@@ -5,17 +5,17 @@
 		"Every growth is shared out: attack x AtkR, defense x DefR, max HP x MHpR.",
 		"GrowRate: growth a growth turn, KillGrowRate: growth per monster of the type killed, by type (Common, Elite, BOSS, NPC).",
 		"PlayerAtk2Hp (S&M MonsterPropertiesDependOnPlayerProperties): HP from the attack of the player, by type.",
-		"BalanceTargets (6.6.0): the hits the standard cultivator (three bare NPCs of the realm at p40, their average) should need to bring a common monster down at the realm 1 (Common; each realm after it 20 % to 40 % more), and the hits of the monsters on a venerable tortoise (Tortoise, the realm 3), at game difficulty 1-5 with the S&M Level 2; BalanceRatio: an elite / a boss / a sect guardian (Guardian) takes this many times the hits of a common monster; BalanceTargetsOut: the hits a monster needs to bring the standard cultivator down at the realm 1 (each realm after it 10 % to 20 % more). HpFormula / AtkFormula: the multiplier of the max HP / the attack of a monster after its growths (every monster keeps its own stats), by kind (Common, Elite, BOSS, Tortoise: its type in the game): A x Q ^ (grade - 1) x D[difficulty 1-5]; GuardianHp: the max HP of a sect guardian, the same formula (its attack, defense, basis: the strongest of the sect x SummonBalance Guardian). No cap on the hits of the monsters: their attack is AtkFormula. Written by scripts/game/calibrate-balance.py; the process: docs/Taoist/10-Balance.md.",
+		"BalanceTargets (6.6.0): the hits the standard cultivator (three bare NPCs of the realm at p40, their average) should need to bring a common monster down at the realm 1 (Common; each realm after it 20 % to 40 % more), and the hits of the monsters on a venerable tortoise (Tortoise, the realm 3), at game difficulty 1-5 with the S&M Level 2; BalanceRatio: an elite / a boss / a sect guardian (Guardian) takes this many times the hits of a common monster; BalanceTargetsOut: the hits a monster needs to bring the standard cultivator down at the realm 1 (each realm after it 10 % to 20 % more). A yardstick of the measure (the balance tab of the test viewer, scripts/game/calibrate-balance.py --check), not used in the game: the stats of the monsters are those of their growths. The process: docs/Taoist/10-Balance.md.",
 		"AreaBonus: growth by area 1-13. RebirthAffect: growth per total grade of the rebirths.",
 		"Basis of a monster: x (1 + BasisGradeRate x (grade - 1)) x (1 + BasisGameLvlRate x (game level - 1)).",
 		"Growth with time: GrowRate x counter^GrowExponent (+ KillGrowRate x kills), x (1 + GrowGradeRate x (grade - 1)) x (1 + GrowGameLvlRate x (game level - 1)).",
 		"PlayerAffectSummon: the pet of the player (devil demon) gets this share of the player's Atk, Def, MHp and basis (Bas), x the SummonPower of the player.",
-		"SummonBalance (6.6.0, a summon = its owner x a share; summons never take the growth of the monsters): Minion (a summon of the game with its own stats) and Guardian (a sect guardian, of the strongest cultivator of the sect) get these shares of their owner's Atk, Def, MHp and basis (Bas); a summon that copies its owner keeps the game's copy; Cap: no summon of the game above these shares of its owner. The owner's SummonPower raises Minion and copied summons (player and NPC alike). Damage: a hit of a summon is between this share and twice it of its owner's average hit in the battle (unchanged before its owner hit) (Inherited: a copy, Minion, Pet: the player's, Guardian, Doc: Dao of Creation; 0: off)."
+		"SummonBalance (6.6.0, a summon = its owner x a share; summons never take the growth of the monsters): Minion (a summon of the game with its own stats) gets these shares of its owner's Atk, Def, MHp and basis (Bas); a summon that copies its owner keeps the game's copy; Cap: no summon of the game above these shares of its owner. The owner's SummonPower raises Minion and copied summons (player and NPC alike). Damage: a hit of a summon is between this share and twice it of its owner's average hit in the battle (unchanged before its owner hit) (Inherited: a copy, Minion, Pet: the player's, Doc: Dao of Creation; 0: off).",
+		"SectGuardian (not a summon): the mean of the NPCs of the realm of the sect war (the guardian's grade) x these shares of Atk, Def, MHp and basis (Bas). Tortoise (the venerable tortoise of the Spiritlock Circles): the mean of the monsters of its battle x these shares, set again as each monster enters."
 	],
 	"AtkR": 1.05,
 	"DefR": 0.5,
 	"MHpR": 1.5,
-	"Additionnal": 0.02,
 	"RebirthAffect": 0.04,
 	"BasisGradeRate": 0.5,
 	"BasisGameLvlRate": 0.25,
@@ -48,18 +48,6 @@
 		"BOSS": 15,
 		"Guardian": 30
 	},
-	"HpFormula": {
-		"Common": { "A": 0.70487, "Q": 1.261, "D": [0.80053, 1, 1.18578, 1.48174, 1.36282] },
-		"Elite": { "A": 0.13607, "Q": 1.2781, "D": [1.08419, 1, 1.76088, 2.48137, 2.71218] },
-		"BOSS": { "A": 0.29484, "Q": 1.2839, "D": [0.77127, 1, 1.23607, 1.46942, 0.42669] },
-		"Tortoise": { "A": 0.28548, "Q": 1, "D": [1.9945, 1, 0.26237, 0.25993, 0.14867] }
-	},
-	"AtkFormula": {
-		"Common": { "A": 1.1769, "Q": 0.72584, "D": [1.24484, 1, 0.9827, 1.28341, 1.77871] },
-		"BOSS": { "A": 5.7415, "Q": 0.63151, "D": [0.93804, 1, 0.71266, 0.59807, 1.39276] },
-		"Elite": { "A": 3.1786, "Q": 0.73568, "D": [0.87409, 1, 0.68765, 0.56343, 0.67924] }
-	},
-	"GuardianHp": { "A": 4076.8, "Q": 2.8426, "D": [0.37001, 1, 1.66561, 2.89425, 4.81882] },
 	"PlayerAtk2Hp": {
 		"Common": 1.0,
 		"Elite": 10.0,
@@ -87,10 +75,11 @@
 		"MHp": 0.10,
 		"Bas": 0.01
 	},
+	"SectGuardian": { "Atk": 1.5, "Def": 2.0, "MHp": 30.0, "Bas": 1.2 },
+	"Tortoise": { "Atk": 0.5, "Def": 1.0, "MHp": 40.0, "Bas": 1.0 },
 	"SummonBalance": {
 		"Minion": { "Atk": 0.25, "Def": 0.5, "MHp": 0.3, "Bas": 0.5 },
-		"Guardian": { "Atk": 0.6, "Def": 0.8, "MHp": 1.5, "Bas": 0.8 },
 		"Cap": { "Atk": 1.0, "Def": 1.0, "MHp": 1.5 },
-		"Damage": { "Inherited": 0.5, "Minion": 0.3, "Pet": 0.3, "Guardian": 0.6, "Doc": 0.3 }
+		"Damage": { "Inherited": 0.5, "Minion": 0.3, "Pet": 0.3, "Doc": 0.3 }
 	}
 }

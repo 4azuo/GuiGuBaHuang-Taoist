@@ -860,11 +860,6 @@
 		"en|ch|tc|kr": "Probabilitas = valor x regnum x difficultas (Normalis 1 - Chaos 5), quaque ratione mutata (-100%: nulla).\n- Scutum {0}%: absorbet {3}% HP maximi (commune), {4}% (electum)\n- Displosio in morte {1}%\n- Divisio in morte {2}%\nDux cum scuto: semper, {5}% HP maximi. Monstra sine scuto: omnia haec scuta tollit."
 	},
 	{
-		"id": -1000001222,
-		"key": "smcfgs222",
-		"en|ch|tc|kr": "Difficultas etiam vires NPC et monstrorum auget (sine S&M Configs).\n\nMonstra, Taoist:\n- Basis x{0}\n- Incrementum (tempus, caedes, regio, renascentiae) x{0}\n- Scutum, displosio, divisio x{0}\n- Damnum minimum x{0}\n- Evocati: nullum incrementum proprium, pars domini sui (qui iam habet)"
-	},
-	{
 		"id": -1000001223,
 		"key": "smcfgs223",
 		"en|ch|tc|kr": "Puncta S&M commendata: usque ad {0:#,##0} P."
@@ -1008,5 +1003,10 @@
 		"id": "-1000001251",
 		"key": "smcfgs253",
 		"en|ch|tc|kr": "Impetus, defensio et vita monstrorum (communium, electorum, ducum, generis NPC).\nEvocati has rationes non accipiunt: satellites ducum, artefacta et artes cultorum, custodes sectarum et bestia tua pars domini sui sunt, qui eas iam habet (SummonBalance in monst_stronger_configs.json)."
+	},
+	{
+		"id": "-1000001222",
+		"key": "smcfgs222",
+		"en|ch|tc|kr": "Difficultas etiam vires NPC et monstrorum auget (praeter optiones S&M).\n\nMonstra, Taoist:\n- Fundamenta, incrementum tempore et caedibus x{1:0.##}\n- Renascentiae, casus scuti / explosionis / multiplicationis, damnum minimum x{0}\n- Evocati: nullum incrementum proprium, pars domini sui (qui iam habet)"
 	}
 ]

@@ -1,4 +1,4 @@
-using Microsoft.VisualStudio.TestTools.UnitTesting;
+﻿using Microsoft.VisualStudio.TestTools.UnitTesting;
 using MOD_nE7UL2.Helper;
 using K = MOD_nE7UL2.Helper.SummonRules.SummonKind;
 using P = MOD_nE7UL2.Helper.SummonRules.Power;
@@ -35,13 +35,6 @@ namespace UnitTests.Taoist
             Assert.AreEqual(300, r.Atk, 0.01, "+20 % SummonPower");
         }
 
-        [TestMethod, Description("Guardian: the strongest of the sect x 60 % / 80 % / 150 %, no SummonPower")]
-        public void Guardian()
-        {
-            var r = SummonRules.Scale(K.Guardian, new P(1, 1, 1), OWNER, 1, BAL, PA);
-            Assert.AreEqual(600, r.Atk, 0.01); Assert.AreEqual(400, r.Def, 0.01); Assert.AreEqual(15000, r.Hp, 0.01);
-        }
-
         [TestMethod, Description("Pet: its stats + the player's x PlayerAffectSummon (5 % / 1 % / 10 %) x SummonPower; Doc / None unchanged")]
         public void Pet_Doc_None()
         {
@@ -64,7 +57,6 @@ namespace UnitTests.Taoist
             var b = SummonRules.DefaultBalance();
             Assert.AreEqual(0.5, SummonRules.DamageShare(K.Inherited, b), 1e-9, "a copy: half");
             Assert.AreEqual(0.3, SummonRules.DamageShare(K.Minion, b), 1e-9);
-            Assert.AreEqual(0.6, SummonRules.DamageShare(K.Guardian, b), 1e-9);
             Assert.AreEqual(0, SummonRules.DamageShare(K.None, b), 1e-9);
             Assert.AreEqual(500, SummonRules.SummonHit(20, 1000, 0.5), 1e-9, "raised to half the owner's average hit");
             Assert.AreEqual(700, SummonRules.SummonHit(700, 1000, 0.5), 1e-9, "inside the range: unchanged");

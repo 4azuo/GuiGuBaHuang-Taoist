@@ -1345,5 +1345,9 @@
 "You feel watched: {0} lurks around {1}, waiting for you to leave. They will not lose your trail now.": "Ngươi cảm thấy bị theo dõi: {0} lảng vảng quanh {1}, chờ ngươi rời đi. Từ giờ hắn sẽ không mất dấu ngươi nữa.",
 "{0} found {2} in {1} but dares not strike there; they wait for {2} to leave.": "{0} đã tìm thấy {2} ở {1} nhưng không dám ra tay tại đó; hắn chờ {2} rời đi.",
 "{0}: \"No bloodshed in the streets of {1}!\" The town master and the guards step in for {2}.": "{0}: \"Cấm đổ máu trên đường phố {1}!\" Thành chủ và vệ thành ra tay giúp {2}.",
-"{0}: you attacked {1} in the town; the town master and the guards stepped in. The town master will remember it.": "{0}: ngươi tấn công {1} trong thành; thành chủ và vệ thành đã can thiệp. Thành chủ sẽ nhớ chuyện này."
+"{0}: you attacked {1} in the town; the town master and the guards stepped in. The town master will remember it.": "{0}: ngươi tấn công {1} trong thành; thành chủ và vệ thành đã can thiệp. Thành chủ sẽ nhớ chuyện này.",
+"The difficulty also raises the stats of NPCs and monsters (S&M Configs not included).\n\nMonsters, Taoist:\n- Basis, growth with time and kills x{1:0.##}\n- Rebirths, shield / explode / multiply chances, min damage x{0}\n- Summons: no growth of their own, a share of their owner (who already has it)": "Độ khó cũng tăng chỉ số của NPC và quái vật (không tính S&M Configs).\n\nQuái vật, Taoist:\n- Căn cơ, tăng trưởng theo thời gian và số lần hạ gục x{1:0.##}\n- Tái sinh, tỉ lệ khiên / nổ / phân thân, sát thương tối thiểu x{0}\n- Triệu hồi: không tự tăng trưởng, nhận một phần của chủ (chủ đã có sẵn)",
+"Page {0} / {1}": "Trang {0} / {1}",
+"Search: name, condition, bonus (Enter)": "Tìm: tên, điều kiện, chỉ số thưởng (Enter)",
+"Found: {0}": "Tìm thấy: {0}"
 }

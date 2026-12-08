@@ -2,7 +2,7 @@
 
 `3161035078/ModProject/ModCode/ModMain/Mod/MonstStrongerEvent.cs` - cache key `ModConst.MONST_STRONGER_EVENT` - group: Battle
 
-Monsters scale up: with the S&M rates, the area, time, the number of kills, the player's attack, rebirths and the game level. Summons scale with the player; sect guardians with the strongest cultivator of the area. Devil Demon pets grow every month.
+Monsters scale up: with the S&M rates, the area, time, the number of kills, the player's attack, rebirths and the game level. Summons are a share of their owner; the sect guardian and the venerable tortoise a share of who they face (the NPCs of the realm of the sect war, the monsters of the battle). Devil Demon pets grow every month.
 
 ## Saved data
 
@@ -27,11 +27,11 @@ S&M: `AddAtkRate`, `AddDefRate`, `AddHpRate`, `AddBasisRate`, `MonsterProperties
 | `PlayerAtk2Hp` | Common 1, Elite 10, BOSS 100, NPC 50 |
 | `AreaBonus` (area 1..13) | 0.001, 0.005, 0.01, 0.015, 0.02, 0.03, 0.045, 0.06, 0.08, 0.10, 0.13, 0.16, 0.20 |
 | `PlayerAffectSummon` | Atk 0.05, Def 0.01, MHp 0.10, Bas 0.01 (the player's pet only, x SummonPower) |
-| `SummonBalance` | Minion Atk 0.25 / Def 0.5 / MHp 0.3 / Bas 0.5; Guardian 0.6 / 0.8 / 1.5 / 0.8; Cap 1.0 / 1.0 / 1.5 |
-| `SummonBalance.Damage` | a hit of a summon between its share and twice it of its owner's average hit: Inherited 0.5, Minion 0.3, Pet 0.3, Guardian 0.6, Doc 0.3 |
+| `SummonBalance` | Minion Atk 0.25 / Def 0.5 / MHp 0.3 / Bas 0.5; Cap 1.0 / 1.0 / 1.5 |
+| `SectGuardian` | the sect guardian: the mean of the living NPCs of the realm of the sect war (the guardian's grade) x Atk 1.5 / Def 2 / MHp 30 / Bas 1.2 |
+| `Tortoise` | the venerable tortoise: the mean of the monsters of its battle x Atk 0.5 / Def 1 / MHp 40 / Bas 1, set again as each monster enters (its HP ratio kept; the game's stats until the first) |
+| `SummonBalance.Damage` | a hit of a summon between its share and twice it of its owner's average hit: Inherited 0.5, Minion 0.3, Pet 0.3, Doc 0.3 |
 | `BalanceTargets` / `BalanceRatio` | hits a cultivator should need at the S&M Level 2, by game difficulty 1-5: a common monster 5 / 10 / 20 / 32 / 45, an elite x4, a boss x15; the hits of the monsters on a venerable tortoise 500 / 300 / 200 / 120 / 60 (read by `scripts/game/calibrate-balance.py` and the test viewer) |
-| `HpFormula` / `AtkFormula` | the multiplier of the max HP / the attack of a monster after every growth (every monster keeps its own stats), by kind (its type in the game: Common, Elite, BOSS, Tortoise; `CalibrationKind`: not the summons, pets, sect guardians, NPC monsters): A x Q ^ (grade - 1) x D[difficulty] (`Helper/HpCalibration.Formula`); set by the balance process (`docs/Taoist/10-Balance.md`, `scripts/game/balance.ps1`) |
-| `GuardianHp` | the max HP of a sect guardian, the same formula (`GuardianHp`; 30 times the hits of a common monster); its attack, defense, basis: the strongest of the sect x `SummonBalance` Guardian |
 | `Additionnal` | 0.02 (unused) |
 
 ## Summons (6.6.0)
@@ -49,7 +49,6 @@ up to ~10 x its owner (player report, difficulty Chaos).
 | Inherited | `monstSummon` with `inheritAttr` (else: attack already ≥ 30 % of the owner's) | the game's copy x the owner's SummonPower, capped |
 | Minion | `monstSummon` without `inheritAttr` | the owner x `SummonBalance.Minion` x SummonPower, capped |
 | Doc | `DocApi.IsSummoning` (Dao of Creation 1.2.0, DocApi 4) | set by Dao of Creation (its shares of the caster); no traits / shields (SpecialMonsterEvent) |
-| Guardian | `IsSectGuardian` (9371) | the strongest cultivator of the sect x `SummonBalance.Guardian` |
 
 Cap: no Inherited / Minion above `SummonBalance.Cap` x its owner. Player and NPC owners alike (SummonPower of any
 cultivator). Texts: the difficulty cards (`smcfgs222`), the monster rates of the S&M configs (help `smcfgs253`), the
@@ -69,24 +68,25 @@ rules by realm and kind, real hits on the player); unit tests `SummonBalanceTest
 
 `gameLvl` = game level, `grade` = monster grade. All additions clamp to int.
 
-1. **S&M**: Atk, Def, max HP and the 12 bases `x (1 + Add*Rate)`.
-2. **Summons**: `ratio = 1 + SummonPower adjustment / 100` of the summoner ([CustomRefineEvent](CustomRefineEvent.md)). Adds player Atk x 0.05 x ratio, Def x 0.01 x ratio, **current HP** x 0.10 x ratio, every basis x 0.01 x ratio.
-3. **Sect guardians**: adds the base Atk / Def / max HP / bases of the strongest unit in the sect's area.
-4. `atk, def, mhp` = values after steps 1-3 (the base of the % below).
-5. **Area** (area of the player): `r = AreaBonus[area] x gameLvl`.
-6. **Growth**: `r = (Counter^GrowExponent x GrowRate[type] + KillCounter[type] x KillGrowRate[type]) x (1 + GrowGradeRate x (grade - 1)) x (1 + GrowGameLvlRate x (gameLvl - 1))` (`MonstStrongerConfig.Growth`; 0.75, 0.5, 0.25 in `monst_stronger_configs.json`). Until 6.3 `(Counter x GrowRate + kills x KillGrowRate) x grade x gameLvl`: a common monster of grade 10 in Chaos was +1,180 % after 15 years (TG-91) while the NPCs grew x1.4-2; now about +94 %.
-7. **Player attack**: if `MonsterPropertiesDependOnPlayerProperties`: max HP += player Atk x `PlayerAtk2Hp[type]` x gameLvl.
-8. **Rebirth**: `r = TotalGradeLvl x 0.04 x gameLvl`.
-9. **Bases**: every basis x `(1 + BasisGradeRate x (grade - 1)) x (1 + BasisGameLvlRate x (gameLvl - 1))` (`MonstStrongerConfig.BasisMultiplier`, 0.5 and 0.25 in `monst_stronger_configs.json`: x1 at grade 1 of Normal, x11 at grade 10 of Chaos; until 6.3 `grade x gameLvl`, x50).
-10. **Bases to stats**: Def += `avg(Fist, Palm, Finger) / 1000 x Def` + `Earth / 1000 x Def`; move speed += `Wind / 100`.
+First the units that do not grow: the sect guardian and the tortoise (`MonstStrongerEvent.Anchors.cs`, `Helper/AnchorRules`), then the summons (above). A plain monster:
 
-Steps 5, 6, 8 each add `atk x r x 1.05`, `def x r x 0.5`, `mhp x r x 1.5`.
+1. **S&M**: Atk, Def, max HP and the 12 bases `x (1 + Add*Rate)`.
+2. (TB-24 only, `LegacySummons`: the summons of 6.5, the player's stats added.)
+3. `atk, def, mhp` = values after step 1 (the base of the % below).
+4. **Area** (area of the player): `r = AreaBonus[area] x gameLvl`.
+5. **Growth**: `r = (Counter^GrowExponent x GrowRate[type] + KillCounter[type] x KillGrowRate[type]) x (1 + GrowGradeRate x (grade - 1)) x (1 + GrowGameLvlRate x (gameLvl - 1))` (`MonstStrongerConfig.Growth`; 0.75, 0.5, 0.25 in `monst_stronger_configs.json`). Until 6.3 `(Counter x GrowRate + kills x KillGrowRate) x grade x gameLvl`: a common monster of grade 10 in Chaos was +1,180 % after 15 years (TG-91) while the NPCs grew x1.4-2; now about +94 %.
+6. **Player attack**: if `MonsterPropertiesDependOnPlayerProperties`: max HP += player Atk x `PlayerAtk2Hp[type]` x gameLvl.
+7. **Rebirth**: `r = TotalGradeLvl x 0.04 x gameLvl`.
+8. **Bases**: every basis x `(1 + BasisGradeRate x (grade - 1)) x (1 + BasisGameLvlRate x (gameLvl - 1))` (`MonstStrongerConfig.BasisMultiplier`, 0.5 and 0.25 in `monst_stronger_configs.json`: x1 at grade 1 of Normal, x11 at grade 10 of Chaos; until 6.3 `grade x gameLvl`, x50).
+9. **Bases to stats**: Def += `avg(Fist, Palm, Finger) / 1000 x Def` + `Earth / 1000 x Def`; move speed += `Wind / 100`.
+
+Steps 4, 5, 7 each add `atk x r x 1.05`, `def x r x 0.5`, `mhp x r x 1.5`.
 
 Example of growth: a grade-3 common monster, game level 2, after 120 ticks (10 years at GrowUpSpeed 1) and 2,000 common kills: `r = (0.48 + 0.01) x 3 x 2 = 2.94` -> +309 % Atk, +147 % Def, +441 % HP.
 
 ## Notes
 
-- Everything is computed when the monster enters the battle; nothing changes during the battle.
+- Everything is computed when the monster enters the battle (once a unit); only the tortoise is set again as each monster enters.
 - Pet scales are strings `"type|value"` in the game data; the value is raised by 1 % per tick, compounded.
 
 ## Tests

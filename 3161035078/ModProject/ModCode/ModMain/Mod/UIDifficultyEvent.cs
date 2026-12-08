@@ -23,10 +23,15 @@ namespace MOD_nE7UL2.Mod
         /// <summary>Bottom right corner of the note from the center of the close button (canvas units).</summary>
         public const float NOTE_DX = -40f, NOTE_DY = -80f;
 
-        /// <summary>The text of smcfgs222 split at its first blank line: the note shared by every difficulty, the rest.</summary>
+        /// <summary>
+        /// The text of smcfgs222 split at its first blank line: the note shared by every difficulty, the rest. Its values from
+        /// monst_stronger_configs.json: {0} the difficulty, {1} the multiplier of the basis and of the growth with time and
+        /// kills (BasisGameLvlRate, GrowGameLvlRate).
+        /// </summary>
         private static (string note, string body) Split(int gameLvl)
         {
-            var all = string.Format(GameTool.LS("smcfgs222"), gameLvl);
+            var conf = MonstStrongerEvent.Configs;
+            var all = string.Format(GameTool.LS("smcfgs222"), gameLvl, conf?.BasisMultiplier(1, gameLvl) ?? 1);
             var i = all.IndexOf("\n\n", StringComparison.Ordinal);
             return i < 0 ? (string.Empty, all) : (all.Substring(0, i), all.Substring(i + 2));
         }

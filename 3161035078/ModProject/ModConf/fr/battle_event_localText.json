@@ -25,56 +25,6 @@
 		"en|ch|tc|kr": "Tuez tous les monstres."
 	},
 	{
-		"id": "480112880",
-		"key": "monstwave480112880name",
-		"en|ch|tc|kr": "Mage de haricots Lumos"
-	},
-	{
-		"id": "480112881",
-		"key": "monstwave480112881name",
-		"en|ch|tc|kr": "Danseur de lame verdoyante"
-	},
-	{
-		"id": "480112882",
-		"key": "monstwave480112882name",
-		"en|ch|tc|kr": "Toxique fongique"
-	},
-	{
-		"id": "480112883",
-		"key": "monstwave480112883name",
-		"en|ch|tc|kr": "Poing de pierre"
-	},
-	{
-		"id": "480112884",
-		"key": "monstwave480112884name",
-		"en|ch|tc|kr": "Spectre du vent du désert"
-	},
-	{
-		"id": "480112885",
-		"key": "monstwave480112885name",
-		"en|ch|tc|kr": "Démon floral"
-	},
-	{
-		"id": "480112886",
-		"key": "monstwave480112886name",
-		"en|ch|tc|kr": "Ours de givre"
-	},
-	{
-		"id": "480112887",
-		"key": "monstwave480112887name",
-		"en|ch|tc|kr": "Démon sauvage des montagnes"
-	},
-	{
-		"id": "480112888",
-		"key": "monstwave480112888name",
-		"en|ch|tc|kr": "Chien du vent lunaire"
-	},
-	{
-		"id": "480112889",
-		"key": "monstwave480112889name",
-		"en|ch|tc|kr": "Esprit du chaos"
-	},
-	{
 		"id": "480110100",
 		"key": "battleevent480110100",
 		"en|ch|tc|kr": "Battez-vous tant que vous voulez : quand la poussière retombera, le butin sera à moi."

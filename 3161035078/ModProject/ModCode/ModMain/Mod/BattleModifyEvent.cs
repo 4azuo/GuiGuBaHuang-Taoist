@@ -438,8 +438,7 @@ namespace MOD_nE7UL2.Mod
             //min-dmg
             if (e.dynV.baseValue <= minDmg)
                 e.dynV.baseValue = minDmg;
-            // no cap on the hits of the monsters (6.6.0): their attack is set by the general formula (AtkFormula,
-            // docs/Taoist/10-Balance.md)
+            // no cap on the hits of the monsters: their attack is that of their growths (docs/Taoist/10-Balance.md)
             Trace("final", e, minDmg);
             if (RecordedHits != null && ModBattleEvent.IsWorldUnitAttacking && ModBattleEvent.IsWorldUnitHit)
                 RecordedHits.Add(new HitRecord

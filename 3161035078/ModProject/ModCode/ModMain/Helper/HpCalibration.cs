@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 
 namespace MOD_nE7UL2.Helper
@@ -10,25 +10,12 @@ namespace MOD_nE7UL2.Helper
     /// to 40 % more; an elite, a boss, a sect guardian a ratio of it (BalanceRatio); a venerable tortoise by the hits of the
     /// monsters on it; a common monster brings the standard down in 30 / 25 / 20 / 10 / 5 hits at the realm 1, an elite in half, a boss in a
     /// fifth, 10 % to 20 % more a realm (BalanceTargetsOut).
-    /// Every monster keeps its own stats (those of the base game): its max HP and its attack are multiplied, after its
-    /// growths, by a formula of its kind: A x Q ^ (grade - 1) x D[difficulty] (A the realm 1, Q a realm, D the difficulty:
-    /// target ratio and growth). The parameters are measured (scripts/game/calibrate-balance.py), not modelled.
+    /// The targets are a yardstick of the measure (TW-xx, the balance tab of the test viewer): the stats of the monsters
+    /// are those of their growths (MonstStrongerEvent), no formula sets them to the targets.
     /// </summary>
     public static class HpCalibration
     {
         public const string COMMON = "Common", ELITE = "Elite", BOSS = "BOSS", TORTOISE = "Tortoise", GUARDIAN = "Guardian";
-        public const double MIN = 0.0001, MAX = 10000;
-
-        /// <summary>A multiplier by grade and difficulty: A x Q ^ (grade - 1) x D[difficulty - 1].</summary>
-        public class Formula
-        {
-            /// <summary>The multiplier at the realm 1, difficulty 2.</summary>
-            public double A { get; set; } = 1;
-            /// <summary>The multiplier of a realm over the one before.</summary>
-            public double Q { get; set; } = 1;
-            /// <summary>The factor of each difficulty 1-5 (1 at the difficulty 2, the base cell).</summary>
-            public double[] D { get; set; } = { 1, 1, 1, 1, 1 };
-        }
 
         /// <summary>The default targets (hits by difficulty 1-5) and ratios: the same as monst_stronger_configs.json.</summary>
         public static Dictionary<string, double[]> DefaultTargets() => new Dictionary<string, double[]>
@@ -64,25 +51,6 @@ namespace MOD_nE7UL2.Helper
             if (targets.TryGetValue(kind, out var t)) return At(t, gameLvl);
             if (ratio != null && ratio.TryGetValue(kind, out var r) && targets.TryGetValue(COMMON, out var c)) return At(c, gameLvl) * r;
             return 0;
-        }
-
-        /// <summary>The value of a formula at a difficulty (1-5) and a grade (1-10): 0 when it is missing or broken.</summary>
-        public static double Value(Formula f, int gameLvl, int grade)
-        {
-            if (f == null) return 0;
-            var d = At(f.D, gameLvl);
-            var v = f.A * Math.Pow(f.Q, Math.Max(1, Math.Min(10, grade)) - 1) * (d > 0 ? d : 1);
-            return v > 0 && !double.IsNaN(v) && !double.IsInfinity(v) ? v : 0;
-        }
-
-        /// <summary>The multiplier of a kind (formulas by kind): 1 when the kind has none, within [MIN, MAX] (a broken
-        /// formula only: no limit of the balance).</summary>
-        public static double Multiplier(Dictionary<string, Formula> formulas, string kind, int gameLvl, int grade)
-        {
-            if (formulas == null || kind == null || !formulas.TryGetValue(kind, out var f)) return 1;
-            var v = Value(f, gameLvl, grade);
-            if (v <= 0) return 1;
-            return Math.Max(MIN, Math.Min(MAX, v));
         }
 
         private static double At(double[] a, int oneBased) => a == null || a.Length == 0 ? 0 : a[Math.Max(0, Math.Min(a.Length - 1, oneBased - 1))];

@@ -1,4 +1,4 @@
-using ModLib.AutoTest;
+﻿using ModLib.AutoTest;
 using ModLib.Helper;
 using MOD_nE7UL2.Helper;
 using MOD_nE7UL2.Mod;
@@ -142,11 +142,11 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
                     // a page a mod (ModLib 2.4.0), in the toggle mode too: the cards of the page shown
                     var pages = AchievementWindow.Pages(all);
                     c.AssertEqual(pages.Count > 1 ? pages.Count : 0, AchievementWindow.PageButtons.Count, $"a page button a mod: {string.Join(", ", pages.Select(x => AchievementWindow.PageName(x, all)))}");
-                    c.AssertEqual(all.Count(x => (x.ModId ?? string.Empty) == pages[AchievementWindow.Page]), AchievementWindow.Cards.Count, "a card per achievement of the page");
+                    c.AssertEqual(System.Math.Min(AchievementWindow.PART_SIZE, all.Count(x => (x.ModId ?? string.Empty) == pages[AchievementWindow.Page])), AchievementWindow.Cards.Count, "a card per achievement of the part of the page");
                     if (pages.Count > 1)
                     {
                         AchievementWindow.ShowPage(1);
-                        c.AssertEqual(all.Count(x => (x.ModId ?? string.Empty) == pages[1]), AchievementWindow.Cards.Count, $"page {AchievementWindow.PageName(pages[1], all)}: its cards");
+                        c.AssertEqual(System.Math.Min(AchievementWindow.PART_SIZE, all.Count(x => (x.ModId ?? string.Empty) == pages[1])), AchievementWindow.Cards.Count, $"page {AchievementWindow.PageName(pages[1], all)}: its cards, a part at a time");
                         c.Snap("achievements-page-2");
                         AchievementWindow.ShowPage(0);
                     }

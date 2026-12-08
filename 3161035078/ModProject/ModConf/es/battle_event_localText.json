@@ -25,56 +25,6 @@
 		"en|ch|tc|kr": "Mata a todos los monstruos."
 	},
 	{
-		"id": "480112880",
-		"key": "monstwave480112880name",
-		"en|ch|tc|kr": "Mago de frijol Lumos"
-	},
-	{
-		"id": "480112881",
-		"key": "monstwave480112881name",
-		"en|ch|tc|kr": "Bailarina de espadas verdes"
-	},
-	{
-		"id": "480112882",
-		"key": "monstwave480112882name",
-		"en|ch|tc|kr": "Tóxico fúngico"
-	},
-	{
-		"id": "480112883",
-		"key": "monstwave480112883name",
-		"en|ch|tc|kr": "Puño de piedra"
-	},
-	{
-		"id": "480112884",
-		"key": "monstwave480112884name",
-		"en|ch|tc|kr": "Espectro del viento del desierto"
-	},
-	{
-		"id": "480112885",
-		"key": "monstwave480112885name",
-		"en|ch|tc|kr": "Demonio floral"
-	},
-	{
-		"id": "480112886",
-		"key": "monstwave480112886name",
-		"en|ch|tc|kr": "Oso de escarcha"
-	},
-	{
-		"id": "480112887",
-		"key": "monstwave480112887name",
-		"en|ch|tc|kr": "Demonio de la montaña salvaje"
-	},
-	{
-		"id": "480112888",
-		"key": "monstwave480112888name",
-		"en|ch|tc|kr": "Sabueso del viento lunar"
-	},
-	{
-		"id": "480112889",
-		"key": "monstwave480112889name",
-		"en|ch|tc|kr": "Espíritu del caos"
-	},
-	{
 		"id": "480110100",
 		"key": "battleevent480110100",
 		"en|ch|tc|kr": "Pelead cuanto queráis: cuando se asiente el polvo, el botín será mío."

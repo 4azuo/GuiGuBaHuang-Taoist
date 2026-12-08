@@ -1,4 +1,4 @@
-using ModLib.AutoTest;
+﻿using ModLib.AutoTest;
 using ModLib.Enum;
 using ModLib.Helper;
 using ModLib.Mod;
@@ -160,9 +160,6 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
                         var docOld = Old(body, mBase, false);
                         docOld = new SummonRules.Power(Math.Max(docOld.Atk, cul.Atk * DOC_ATK), Math.Max(docOld.Def, cul.Def * DOC_DEF), Math.Max(docOld.Hp, cul.Hp * DOC_HP));
                         Row("cultivator", "DaoOfCreation", cul, docOld, cul.Times(DOC_ATK, DOC_DEF, DOC_HP));
-                        // a sect guardian of a sect whose strongest is this cultivator: before its base + 100 % of the strongest, grown
-                        var gOld = Old(body, new SummonRules.Power(mBase.Atk + cul.Atk, mBase.Def + cul.Def, mBase.Hp + cul.Hp), false);
-                        Row("cultivator", "Guardian", cul, gOld, MonstStrongerEvent.Scale(SummonRules.SummonKind.Guardian, mBase, cul, 0));
                         if (r.Boss != null)
                         {
                             var boss = P(r.Boss);

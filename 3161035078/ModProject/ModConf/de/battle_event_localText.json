@@ -25,56 +25,6 @@
 		"en|ch|tc|kr": "Töte alle Monster."
 	},
 	{
-		"id": "480112880",
-		"key": "monstwave480112880name",
-		"en|ch|tc|kr": "Lumos Bohnenmagier"
-	},
-	{
-		"id": "480112881",
-		"key": "monstwave480112881name",
-		"en|ch|tc|kr": "Grüner Klingentänzer"
-	},
-	{
-		"id": "480112882",
-		"key": "monstwave480112882name",
-		"en|ch|tc|kr": "Pilzgiftig"
-	},
-	{
-		"id": "480112883",
-		"key": "monstwave480112883name",
-		"en|ch|tc|kr": "Steinfaust"
-	},
-	{
-		"id": "480112884",
-		"key": "monstwave480112884name",
-		"en|ch|tc|kr": "Wüstenwindgeist"
-	},
-	{
-		"id": "480112885",
-		"key": "monstwave480112885name",
-		"en|ch|tc|kr": "Blumen-Unhold"
-	},
-	{
-		"id": "480112886",
-		"key": "monstwave480112886name",
-		"en|ch|tc|kr": "Frostbär"
-	},
-	{
-		"id": "480112887",
-		"key": "monstwave480112887name",
-		"en|ch|tc|kr": "Wilder Bergdämon"
-	},
-	{
-		"id": "480112888",
-		"key": "monstwave480112888name",
-		"en|ch|tc|kr": "Mondwindhund"
-	},
-	{
-		"id": "480112889",
-		"key": "monstwave480112889name",
-		"en|ch|tc|kr": "Chaosgeist"
-	},
-	{
 		"id": "480110100",
 		"key": "battleevent480110100",
 		"en|ch|tc|kr": "Kämpft nur, so viel ihr wollt — wenn sich der Staub legt, gehört die Beute mir."

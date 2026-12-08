@@ -1464,5 +1464,9 @@
 "You feel watched: {0} lurks around {1}, waiting for you to leave. They will not lose your trail now.": "Du fühlst dich beobachtet: {0} lauert um {1} und wartet, dass du gehst. Deine Spur geht jetzt nicht mehr verloren.",
 "{0} found {2} in {1} but dares not strike there; they wait for {2} to leave.": "{0} hat {2} in {1} gefunden, wagt dort aber keinen Angriff und wartet, bis {2} geht.",
 "{0}: \"No bloodshed in the streets of {1}!\" The town master and the guards step in for {2}.": "{0}: \"Kein Blutvergießen in den Straßen von {1}!\" Der Stadtherr und die Wachen stellen sich auf die Seite von {2}.",
-"{0}: you attacked {1} in the town; the town master and the guards stepped in. The town master will remember it.": "{0}: Du hast {1} in der Stadt angegriffen; der Stadtherr und die Wachen griffen ein. Der Stadtherr wird es nicht vergessen."
+"{0}: you attacked {1} in the town; the town master and the guards stepped in. The town master will remember it.": "{0}: Du hast {1} in der Stadt angegriffen; der Stadtherr und die Wachen griffen ein. Der Stadtherr wird es nicht vergessen.",
+"The difficulty also raises the stats of NPCs and monsters (S&M Configs not included).\n\nMonsters, Taoist:\n- Basis, growth with time and kills x{1:0.##}\n- Rebirths, shield / explode / multiply chances, min damage x{0}\n- Summons: no growth of their own, a share of their owner (who already has it)": "Der Schwierigkeitsgrad erhöht auch die Werte von NPCs und Monstern (ohne S&M-Einstellungen).\n\nMonster, Taoist:\n- Grundlagen, Wachstum mit der Zeit und durch Tötungen x{1:0.##}\n- Wiedergeburten, Chancen auf Schild / Explosion / Vermehrung, Mindestschaden x{0}\n- Beschwörungen: kein eigenes Wachstum, ein Anteil ihres Besitzers (der es bereits hat)",
+"Page {0} / {1}": "Seite {0} / {1}",
+"Search: name, condition, bonus (Enter)": "Suche: Name, Bedingung, Bonus (Enter)",
+"Found: {0}": "Gefunden: {0}"
 }

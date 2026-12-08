@@ -860,11 +860,6 @@
 		"en|ch|tc|kr": "Chance = valeur x royaume x difficulté (Normal 1 - Chaos 5), modifiée par chaque taux (-100% : désactivé).\n- Bouclier {0}% : absorbe {3}% des PV max (commun), {4}% (élite)\n- Explosion à la mort {1}%\n- Division à la mort {2}%\nBoss avec bouclier : toujours, {5}% des PV max. Monstres sans bouclier : désactive tous ces boucliers."
 	},
 	{
-		"id": -1000001222,
-		"key": "smcfgs222",
-		"en|ch|tc|kr": "La difficulté augmente aussi les stats des PNJ et des monstres (hors S&M Configs).\n\nMonstres, Taoist :\n- Base x{0}\n- Croissance (temps, morts, zone, renaissances) x{0}\n- Bouclier, explosion, division x{0}\n- Dégâts min x{0}\n- Invocations : pas de croissance propre, une part de leur maître (qui l'a déjà)"
-	},
-	{
 		"id": -1000001223,
 		"key": "smcfgs223",
 		"en|ch|tc|kr": "Score S&M conseillé : jusqu'à {0:#,##0} P."
@@ -1008,5 +1003,10 @@
 		"id": "-1000001251",
 		"key": "smcfgs253",
 		"en|ch|tc|kr": "Attaque, défense et PV des monstres (communs, élites, boss, type PNJ).\nLes invocations ne prennent pas ces taux : les sbires de boss, les artefacts et techniques des cultivateurs, les gardiens de secte et ton familier sont une part de leur maître, qui les a déjà (SummonBalance de monst_stronger_configs.json)."
+	},
+	{
+		"id": "-1000001222",
+		"key": "smcfgs222",
+		"en|ch|tc|kr": "La difficulté augmente aussi les statistiques des PNJ et des monstres (hors réglages S&M).\n\nMonstres, Taoist :\n- Bases, croissance avec le temps et les victimes x{1:0.##}\n- Renaissances, chances de bouclier / explosion / multiplication, dégâts minimum x{0}\n- Invocations : pas de croissance propre, une part de leur maître (qui l'a déjà)"
 	}
 ]

@@ -1463,5 +1463,9 @@
 "You feel watched: {0} lurks around {1}, waiting for you to leave. They will not lose your trail now.": "เจ้ารู้สึกว่าถูกจับตา: {0} ด้อม ๆ มอง ๆ อยู่รอบ {1} รอให้เจ้าออกไป จากนี้มันจะไม่คลาดร่องรอยเจ้าอีก",
 "{0} found {2} in {1} but dares not strike there; they wait for {2} to leave.": "{0} พบ {2} ที่ {1} แต่ไม่กล้าลงมือที่นั่น จึงรอให้ {2} ออกไป",
 "{0}: \"No bloodshed in the streets of {1}!\" The town master and the guards step in for {2}.": "{0}: \"ห้ามนองเลือดบนถนนของ {1}!\" เจ้าเมืองและทหารรักษาเมืองเข้าช่วย {2}",
-"{0}: you attacked {1} in the town; the town master and the guards stepped in. The town master will remember it.": "{0}: เจ้าโจมตี {1} ในเมือง เจ้าเมืองและทหารรักษาเมืองเข้าแทรกแซง เจ้าเมืองจะจดจำเรื่องนี้"
+"{0}: you attacked {1} in the town; the town master and the guards stepped in. The town master will remember it.": "{0}: เจ้าโจมตี {1} ในเมือง เจ้าเมืองและทหารรักษาเมืองเข้าแทรกแซง เจ้าเมืองจะจดจำเรื่องนี้",
+"The difficulty also raises the stats of NPCs and monsters (S&M Configs not included).\n\nMonsters, Taoist:\n- Basis, growth with time and kills x{1:0.##}\n- Rebirths, shield / explode / multiply chances, min damage x{0}\n- Summons: no growth of their own, a share of their owner (who already has it)": "ระดับความยากยังเพิ่มค่าสถานะของ NPC และมอนสเตอร์ด้วย (ไม่รวมการตั้งค่า S&M)\n\nมอนสเตอร์, Taoist:\n- พื้นฐาน การเติบโตตามเวลาและการสังหาร x{1:0.##}\n- การเกิดใหม่ โอกาสโล่ / ระเบิด / แบ่งตัว ความเสียหายขั้นต่ำ x{0}\n- สัตว์อัญเชิญ: ไม่มีการเติบโตของตัวเอง ได้ส่วนแบ่งจากเจ้าของ (ซึ่งได้รับแล้ว)",
+"Page {0} / {1}": "หน้า {0} / {1}",
+"Search: name, condition, bonus (Enter)": "ค้นหา: ชื่อ เงื่อนไข โบนัส (Enter)",
+"Found: {0}": "พบ: {0}"
 }

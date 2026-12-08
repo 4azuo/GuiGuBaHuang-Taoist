@@ -1,4 +1,4 @@
-using MOD_nE7UL2.Enum;
+﻿using MOD_nE7UL2.Enum;
 using ModLib.Enum;
 using MOD_nE7UL2.Helper;
 using ModLib.Helper;
@@ -21,7 +21,7 @@ namespace MOD_nE7UL2.Mod
     ///   boss summons): the game's copy x the owner's SummonPower, capped by the owner.
     /// - Minion (a summon of the game with its own stats): the owner x SummonBalance["Minion"] x SummonPower, capped.
     /// - Doc (a summon of a forged art of Dao of Creation, DocApi.IsSummoning): left to Dao of Creation (its shares of the caster).
-    /// - Guardian (the guardian of a sect, 9371): the strongest cultivator of the sect x SummonBalance["Guardian"].
+    /// The sect guardian is not a summon (MonstStrongerEvent.Anchors.cs).
     /// Player and NPC owners alike. LegacySummons (TB-24 only) puts the rules of 6.5 back to compare them.
     /// </summary>
     public partial class MonstStrongerEvent
@@ -63,7 +63,6 @@ namespace MOD_nE7UL2.Mod
             if (e == null) return SummonKind.None;
             if (e.IsPotmon()) return SummonKind.Pet;
             if (DocBridge.IsSummoning) return SummonKind.Doc;
-            if (e.IsSectGuardian()) return SummonKind.Guardian;
             if (e.monstSummon != null) return Inherits(e) ? SummonKind.Inherited : SummonKind.Minion;
             return SummonKind.None;
         }
@@ -93,8 +92,7 @@ namespace MOD_nE7UL2.Mod
 
         // ------------------------------------------------------------------ the damage of the summons
 
-        /// <summary>A summon of the battle: its kind, its owner (null: not in the battle, a sect guardian's), the owner's
-        /// attack when it entered.</summary>
+        /// <summary>A summon of the battle: its kind, its owner, the owner's attack when it entered.</summary>
         private sealed class SummonOf { public SummonKind Kind; public UnitCtrlBase Owner; public double OwnerAtk; }
 
         private static readonly Dictionary<IntPtr, SummonOf> _summons = new Dictionary<IntPtr, SummonOf>();
@@ -113,6 +111,7 @@ namespace MOD_nE7UL2.Mod
             _hpGrowth.Clear();
             _hpBase.Clear();
             _atkMul.Clear();
+            ClearAnchors();
         }
 
         /// <summary>The growth of the max HP of each monster of the battle (after / before its growths): read by the measure (TV-xx).</summary>
@@ -132,7 +131,7 @@ namespace MOD_nE7UL2.Mod
         /// <summary>The growth of the max HP of a monster of the battle (NaN: not recorded).</summary>
         public static double HpGrowthOf(UnitCtrlBase e) => e != null && _hpGrowth.TryGetValue(e.Pointer, out var g) ? g : double.NaN;
 
-        /// <summary>The multiplier of the attack of each monster of the battle (AtkFormula): read by the measure.</summary>
+        /// <summary>The multiplier of the attack of each monster of the battle (1 now: no formula): read by the measure.</summary>
         private static readonly Dictionary<IntPtr, double> _atkMul = new Dictionary<IntPtr, double>();
 
         public static void RecordAtkMultiplier(UnitCtrlBase e, double mul)
@@ -156,12 +155,8 @@ namespace MOD_nE7UL2.Mod
             UnitCtrlBase o = null; double atk = 0;
             try
             {
-                if (kind == SummonKind.Guardian) atk = SectStrongest()?.GetDynProperty(UnitDynPropertyEnum.Attack).value ?? 0;
-                else
-                {
-                    o = kind == SummonKind.Pet ? ModBattleEvent.PlayerUnit : e.GetOriginSummoner();
-                    atk = o?.data?.attack.value ?? 0;
-                }
+                o = kind == SummonKind.Pet ? ModBattleEvent.PlayerUnit : e.GetOriginSummoner();
+                atk = o?.data?.attack.value ?? 0;
             }
             catch { }
             _summons[e.Pointer] = new SummonOf { Kind = kind, Owner = o, OwnerAtk = atk };
@@ -208,14 +203,6 @@ namespace MOD_nE7UL2.Mod
             return raw;
         }
 
-        /// <summary>The strongest cultivator of the sect of the battle (the owner of its guardian).</summary>
-        private static WorldUnitBase SectStrongest()
-        {
-            var school = g.world.build.GetBuild<MapBuildSchool>(g.world.battle.data.schoolID);
-            return school == null ? null : g.world.unit.GetUnitsInArea(school.gridData.areaBaseID, true).ToArray().GetStrongestWUnit();
-        }
-
-        /// <summary>Sets a summon by the rule of its kind (OnBattleUnitInto, instead of the growth of the monsters).</summary>
         /// <summary>
         /// Sets a value of a summon so that the game shows the target. The DynInts of the monsters show their base times a
         /// factor (attack and defense x100, max HP x1; the base of the cultivators is shown as it is) and the factor read
@@ -275,57 +262,27 @@ namespace MOD_nE7UL2.Mod
         /// <summary>The value a DynInt shows.</summary>
         public static double Shown(DynInt d) => d == null ? 0 : d.value;
 
-        /// <summary>
-        /// A sect guardian: its max HP is GuardianHp of the difficulty and its grade (the general formula, a sect war:
-        /// the cultivators gang up on it), whatever the strongest of its sect; its HP before kept for the measure (TW-xx).
-        /// </summary>
-        public static void GuardianHp(UnitCtrlBase e, UnitDataMonst m)
-        {
-            if (e == null || m == null) return;
-            var hp0 = Shown(m.maxHP);
-            RecordHpGrowth(e, 1, hp0);
-            var hp = Configs?.GuardianHpOf(GameHelper.GetGameLevel().Parse<int>(), m.grade.value) ?? 0;
-            if (hp > 0) Fit(m.maxHP, hp);
-            e.data.hp = e.data.maxHP.value;
-        }
-
+        /// <summary>Sets a summon by the rule of its kind (OnBattleUnitInto, instead of the growth of the monsters).</summary>
         public static void ApplySummon(UnitCtrlBase e, UnitDataMonst m, SummonKind kind)
         {
             var rec = SummonLog == null ? null : new SummonRecord { Kind = kind.ToString(), Unit = e, Name = m.unitAttrItem?.id.ToString(), Grade = m.grade.value, BeforeAtk = m.attack.value, BeforeDef = m.defense.value, BeforeHp = m.maxHP.value,
                 Diag = $"entered: atk [{DynState(m.attack)}] def [{DynState(m.defense)}] hp [{DynState(m.maxHP)}]" };
             var self = new Power(Shown(m.attack), Shown(m.defense), Shown(m.maxHP));
-            Power owner; double sp = 0; long[] ownerBasis = null;
-            if (kind == SummonKind.Guardian)
-            {
-                var w = SectStrongest();
-                if (w == null) return;
-                owner = new Power(w.GetDynProperty(UnitDynPropertyEnum.Attack).value, w.GetDynProperty(UnitDynPropertyEnum.Defense).value, w.GetDynProperty(UnitDynPropertyEnum.HpMax).value);
-                ownerBasis = BASIS_DYN.Select(x => (long)w.GetDynProperty(x).value).ToArray();
-                if (rec != null) rec.Owner = w.GetName();
-            }
-            else
-            {
-                var o = kind == SummonKind.Pet ? ModBattleEvent.PlayerUnit : e.GetOriginSummoner();
-                if (o?.data == null) return;
-                owner = new Power(o.data.attack.value, o.data.defense.value, o.data.maxHP.value);
-                ownerBasis = Basis(o.data).Select(x => (long)x.value).ToArray();
-                var ow = o.IsWorldUnit() ? o.GetWorldUnit() : null;
-                if (ow != null) sp = StatBonus.Plus(ow, AdjTypeEnum.SummonPower) / 100d;
-                if (rec != null) rec.Owner = ow?.GetName() ?? o.data?.TryCast<UnitDataMonst>()?.unitAttrItem?.id.ToString();
-            }
-            var r = Scale(kind, self, owner, sp);
-            FitPower(m, r);
-            if (kind == SummonKind.Guardian) GuardianHp(e, m);
+            var o = kind == SummonKind.Pet ? ModBattleEvent.PlayerUnit : e.GetOriginSummoner();
+            if (o?.data == null) return;
+            var owner = new Power(o.data.attack.value, o.data.defense.value, o.data.maxHP.value);
+            var ownerBasis = Basis(o.data).Select(x => (long)x.value).ToArray();
+            var ow = o.IsWorldUnit() ? o.GetWorldUnit() : null;
+            var sp = ow != null ? StatBonus.Plus(ow, AdjTypeEnum.SummonPower) / 100d : 0d;
+            if (rec != null) rec.Owner = ow?.GetName() ?? o.data?.TryCast<UnitDataMonst>()?.unitAttrItem?.id.ToString();
+            FitPower(m, Scale(kind, self, owner, sp));
             var bs = SummonRules.BasisShare(kind, Configs.SummonBalance);
-            if (ownerBasis != null)
+            var basis = Basis(m);
+            var petShare = SummonRules.Share(Configs.PlayerAffectSummon, "Bas", 0) * (1 + sp);
+            for (var i = 0; i < basis.Length; i++)
             {
-                var basis = Basis(m);
-                var petShare = SummonRules.Share(Configs.PlayerAffectSummon, "Bas", 0) * (1 + sp);
-                for (var i = 0; i < basis.Length; i++)
-                {
-                    if (bs > 0) Fit(basis[i], ownerBasis[i] * bs);
-                    else if (kind == SummonKind.Pet) Fit(basis[i], Shown(basis[i]) + ownerBasis[i] * petShare);
-                }
+                if (bs > 0) Fit(basis[i], ownerBasis[i] * bs);
+                else if (kind == SummonKind.Pet) Fit(basis[i], Shown(basis[i]) + ownerBasis[i] * petShare);
             }
             if (rec != null)
             {

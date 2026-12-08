@@ -92,7 +92,9 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Balance
         /// far apart, no hit of one duel on another), the player in the middle.</summary>
         public const float ARENA_CORNER = 0.42f;
         /// <summary>The half size of the map when it has no floor (the arenas this far from the middle).</summary>
-        public static readonly UnityEngine.Vector2 ARENA_FALLBACK = new UnityEngine.Vector2(18f, 12f);
+        // two floats, not a static Vector2: a static field of a game type loads the game's assemblies with the class (the unit
+        // tests create the scenarios outside the game)
+        public const float ARENA_FALLBACK_X = 18f, ARENA_FALLBACK_Y = 12f;
         /// <summary>The NPCs of the standard (StandardOnly): this many at p40 of the bare power of the realm, one an arena.</summary>
         public const int STANDARD_TEAM = 4;
         /// <summary>The rounds of a realm at most (real time): 20 rounds of ROUND_MS at SPEED.</summary>
@@ -160,10 +162,18 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Balance
             public string CalKind = "";
             /// <summary>Its own max HP before its growths (MonstStrongerEvent: its max HP = this x growth x the multiplier).</summary>
             public double HpBase = double.NaN;
-            /// <summary>The multiplier of its attack (AtkFormula) in the measure.</summary>
+            /// <summary>The multiplier of its attack in the measure (1: no formula since the formula was taken out).</summary>
             public double AtkMult = 1;
         }
 
+        /// <summary>The arenas of a battle (floats and an object: no game type in a field, see Create).</summary>
+        private class ArenaBox
+        {
+            public float MidX, MidY, CornerX, CornerY;
+            /// <summary>The opponent hidden for the battle (a GameObject).</summary>
+            public object Hidden;
+            public UnityEngine.Vector2 Mid => new UnityEngine.Vector2(MidX, MidY);
+        }
         private class Cell { public int Realm; public string Atk, Def; public double Raw, Dmg, ToKill; public string Steps; }
 
         /// <summary>The id of an elite monster of the battle configs (searched once a game, 0: none).</summary>
@@ -191,12 +201,12 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Balance
             List<Row> cur = null;
             // the standard: the middle of the map (the arenas), the NPC of the duel hidden (it only opens the battle), the
             // round of duels and the monsters in them
-            UnityEngine.Vector2? arena = null;
-            // the offset of the arenas from the middle (ARENA_CORNER of the half size of the map)
-            var corner = ARENA_FALLBACK;
+            // the middle of the map and the offset of the arenas from it (ARENA_CORNER of its half size), the opponent hidden
+            // for the battle; null before the battle. Floats in a class of the mod, no game type: the closure of Create()
+            // then loads without the game (unit tests create the scenarios)
+            ArenaBox arena = null;
             // the arena of the NPC i: a corner of the map (top left, top right, bottom left, bottom right)
-            UnityEngine.Vector2 ArenaAt(int i) => arena.Value + new UnityEngine.Vector2((i % 2 == 0 ? -1 : 1) * corner.x, (i / 2 % 2 == 0 ? 1 : -1) * corner.y);
-            UnityEngine.GameObject hiddenOpponent = null;
+            UnityEngine.Vector2 ArenaAt(int i) => arena.Mid + new UnityEngine.Vector2((i % 2 == 0 ? -1 : 1) * arena.CornerX, (i / 2 % 2 == 0 ? 1 : -1) * arena.CornerY);
             // when the end of the battle of a realm was asked (Close: asked again while the battle stays)
             var endAt = 0f;
             // the NPCs of the standard of each realm, picked on the world map before its battle (Pick): the realm's NPCs
@@ -304,7 +314,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Balance
                     Full(npcsR[i]); Full(f);
                     duel[i] = f;
                 }
-                ModBattleEvent.PlayerUnit?.MoveUnit(arena.Value);
+                ModBattleEvent.PlayerUnit?.MoveUnit(arena.Mid);
                 roundAt = UnityEngine.Time.time;
                 rounds++;
                 return false;
@@ -421,12 +431,17 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Balance
                         // NPCs fight on the player's side and killed it, a win in the middle), an arena in each corner of
                         // the map, the player in the middle, the game faster
                         var bounds = BattleSceneHelper.GetMapBounds();
-                        arena = bounds.HasValue ? new UnityEngine.Vector2(bounds.Value.center.x, bounds.Value.center.y) : (UnityEngine.Vector2)ModBattleEvent.PlayerUnit.transform.position;
-                        corner = bounds.HasValue ? new UnityEngine.Vector2(bounds.Value.extents.x * ARENA_CORNER, bounds.Value.extents.y * ARENA_CORNER) : ARENA_FALLBACK;
-                        hiddenOpponent = opponent?.GetBattleUnit()?.StopAndHideUnit();
-                        ModBattleEvent.PlayerUnit.MoveUnit(arena.Value);
+                        var mid = bounds.HasValue ? new UnityEngine.Vector2(bounds.Value.center.x, bounds.Value.center.y) : (UnityEngine.Vector2)ModBattleEvent.PlayerUnit.transform.position;
+                        arena = new ArenaBox
+                        {
+                            MidX = mid.x, MidY = mid.y,
+                            CornerX = bounds.HasValue ? bounds.Value.extents.x * ARENA_CORNER : ARENA_FALLBACK_X,
+                            CornerY = bounds.HasValue ? bounds.Value.extents.y * ARENA_CORNER : ARENA_FALLBACK_Y,
+                        };
+                        arena.Hidden = opponent?.GetBattleUnit()?.StopAndHideUnit();
+                        ModBattleEvent.PlayerUnit.MoveUnit(arena.Mid);
                         GameHelper.SpeedGame(SPEED);
-                        c.Info($"realm {grade}: the standard: duels in the corners of the map ({corner.x:0.#}, {corner.y:0.#} from its middle {arena.Value.x:0.#}, {arena.Value.y:0.#}; the map {(bounds.HasValue ? $"{bounds.Value.size.x:0.#} x {bounds.Value.size.y:0.#}" : "without a floor")}); the NPC of the duel hidden ({hiddenOpponent != null}); game speed x{SPEED}");
+                        c.Info($"realm {grade}: the standard: duels in the corners of the map ({arena.CornerX:0.#}, {arena.CornerY:0.#} from its middle {arena.MidX:0.#}, {arena.MidY:0.#}; the map {(bounds.HasValue ? $"{bounds.Value.size.x:0.#} x {bounds.Value.size.y:0.#}" : "without a floor")}); the NPC of the duel hidden ({arena.Hidden != null}); game speed x{SPEED}");
                     }
                     if (setupDone) return;
                     setupDone = true;
@@ -447,7 +462,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Balance
                     Remove(cur);
                     cur = null;
                     duel = null;
-                    if (hiddenOpponent != null) { BattleSceneHelper.ShowAgain(new[] { hiddenOpponent }); hiddenOpponent = null; }
+                    if (arena?.Hidden is UnityEngine.GameObject hidden) { BattleSceneHelper.ShowAgain(new[] { hidden }); arena.Hidden = null; }
                     if (InBattle) { opponent?.GetBattleUnit()?.DelState(UnitStateType.NotDie); EndBattle(true); }
                     endAt = UnityEngine.Time.realtimeSinceStartup;
                 }, 1500)
@@ -486,7 +501,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Balance
                         // the NPCs picked on the world map before the battle (Pick)
                         if (!picked.TryGetValue(grade, out var pick)) { c.Skip($"realm {grade}: no NPC"); return; }
                         var npcs = pick.Item1;
-                        var pos = StandardOnly && arena.HasValue ? arena.Value : (UnityEngine.Vector2)ModBattleEvent.PlayerUnit.transform.position;
+                        var pos = StandardOnly && arena != null ? arena.Mid : (UnityEngine.Vector2)ModBattleEvent.PlayerUnit.transform.position;
                         var level = Math.Max(1, grade * 5);
                         var rows = new List<Row>();
                         Row Add(string kind, UnitCtrlBase u)
@@ -653,10 +668,8 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Balance
                         var guard = Monst(SECT_GUARDIAN, -1.5f, -1f);
                         if (guard != null)
                         {
-                            MonstStrongerEvent.FitPower(guard.data.TryCast<UnitDataMonst>(), MonstStrongerEvent.Scale(SummonRules.SummonKind.Guardian, PowerOf(guard), owner, 0));
-                            // its HP as in a sect war (GuardianHp)
-                            MonstStrongerEvent.GuardianHp(guard, guard.data.TryCast<UnitDataMonst>());
-                            MonstStrongerEvent.RecordSummon(guard, SummonRules.SummonKind.Guardian, cul);
+                            // as in a sect war of the realm: the NPCs of the realm x SectGuardian
+                            MonstStrongerEvent.ApplySectGuardian(guard, guard.data.TryCast<UnitDataMonst>(), grade);
                             Add("SectGuardian", guard);
                         }
                         cul.move.SetPosition(pos + new UnityEngine.Vector2(0f, 2f));
@@ -675,7 +688,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Balance
                             if ((b[best]?.value ?? 0) > 0) r.Basis = $"{BASIS[best]} {b[best].value}";
                         }
                         // the reference: of the realm (its unit is of the realm 1), a common; its HP before the multiplier
-                        // the mean of the commons' (hpBase x growth: HP / that = the multiplier of HpFormula), their
+                        // the mean of the commons' (hpBase x growth), their
                         // multiplier of the attack
                         foreach (var refRow in refRows)
                         {
@@ -720,7 +733,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Balance
                         BattleModifyEvent.RecordedPlayerHits = null;
                         BattleModifyEvent.RecordedAllHits = null;
                         if (cur == null) return;
-                        if (StandardOnly && arena.HasValue)
+                        if (StandardOnly && arena != null)
                         {
                             // the monsters back in the battle for the probes of the pairs with no hit (the matrix)
                             var back = cur.Where(x => x.Unit != null && !x.Kind.StartsWith("Cultivator") && x.Kind != "Player").ToList();
@@ -728,7 +741,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Balance
                             {
                                 var ang = k * Math.PI * 2 / Math.Max(1, back.Count);
                                 back[k].Unit.gameObject.SetActive(true);
-                                back[k].Unit.MoveUnit(arena.Value + new UnityEngine.Vector2((float)(5.5 * Math.Cos(ang)), (float)(5.5 * Math.Sin(ang))));
+                                back[k].Unit.MoveUnit(arena.Mid + new UnityEngine.Vector2((float)(5.5 * Math.Cos(ang)), (float)(5.5 * Math.Sin(ang))));
                             }
                             duel = null;
                             var real = UnityEngine.Time.realtimeSinceStartup - (float)c.Bag["since"];

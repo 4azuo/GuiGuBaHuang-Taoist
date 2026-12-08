@@ -1464,5 +1464,9 @@
 "You feel watched: {0} lurks around {1}, waiting for you to leave. They will not lose your trail now.": "Observari te sentis: {0} circa {1} latet, exspectans dum abeas. Vestigia tua iam non amittet.",
 "{0} found {2} in {1} but dares not strike there; they wait for {2} to leave.": "{0} {2} in {1} invenit, sed ibi ferire non audet; exspectat dum {2} abeat.",
 "{0}: \"No bloodshed in the streets of {1}!\" The town master and the guards step in for {2}.": "{0}: \"Nulla caedes in viis {1}!\" Dominus oppidi et custodes pro {2} intercedunt.",
-"{0}: you attacked {1} in the town; the town master and the guards stepped in. The town master will remember it.": "{0}: {1} in oppido aggressus es; dominus oppidi et custodes intercesserunt. Dominus hoc meminerit."
+"{0}: you attacked {1} in the town; the town master and the guards stepped in. The town master will remember it.": "{0}: {1} in oppido aggressus es; dominus oppidi et custodes intercesserunt. Dominus hoc meminerit.",
+"The difficulty also raises the stats of NPCs and monsters (S&M Configs not included).\n\nMonsters, Taoist:\n- Basis, growth with time and kills x{1:0.##}\n- Rebirths, shield / explode / multiply chances, min damage x{0}\n- Summons: no growth of their own, a share of their owner (who already has it)": "Difficultas etiam vires NPC et monstrorum auget (praeter optiones S&M).\n\nMonstra, Taoist:\n- Fundamenta, incrementum tempore et caedibus x{1:0.##}\n- Renascentiae, casus scuti / explosionis / multiplicationis, damnum minimum x{0}\n- Evocati: nullum incrementum proprium, pars domini sui (qui iam habet)",
+"Page {0} / {1}": "Pagina {0} / {1}",
+"Search: name, condition, bonus (Enter)": "Quaere: nomen, condicio, praemium (Enter)",
+"Found: {0}": "Inventa: {0}"
 }

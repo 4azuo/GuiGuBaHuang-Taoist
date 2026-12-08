@@ -1464,5 +1464,9 @@
 "You feel watched: {0} lurks around {1}, waiting for you to leave. They will not lose your trail now.": "Tu te sens observé : {0} rôde autour de {1}, attendant que tu partes. Ta trace ne sera plus perdue.",
 "{0} found {2} in {1} but dares not strike there; they wait for {2} to leave.": "{0} a trouvé {2} à {1} mais n'ose pas frapper là ; il attend que {2} parte.",
 "{0}: \"No bloodshed in the streets of {1}!\" The town master and the guards step in for {2}.": "{0} : « Pas de sang dans les rues de {1} ! » Le seigneur de la ville et les gardes prennent le parti de {2}.",
-"{0}: you attacked {1} in the town; the town master and the guards stepped in. The town master will remember it.": "{0} : tu as attaqué {1} en ville ; le seigneur de la ville et les gardes sont intervenus. Le seigneur s'en souviendra."
+"{0}: you attacked {1} in the town; the town master and the guards stepped in. The town master will remember it.": "{0} : tu as attaqué {1} en ville ; le seigneur de la ville et les gardes sont intervenus. Le seigneur s'en souviendra.",
+"The difficulty also raises the stats of NPCs and monsters (S&M Configs not included).\n\nMonsters, Taoist:\n- Basis, growth with time and kills x{1:0.##}\n- Rebirths, shield / explode / multiply chances, min damage x{0}\n- Summons: no growth of their own, a share of their owner (who already has it)": "La difficulté augmente aussi les statistiques des PNJ et des monstres (hors réglages S&M).\n\nMonstres, Taoist :\n- Bases, croissance avec le temps et les victimes x{1:0.##}\n- Renaissances, chances de bouclier / explosion / multiplication, dégâts minimum x{0}\n- Invocations : pas de croissance propre, une part de leur maître (qui l'a déjà)",
+"Page {0} / {1}": "Page {0} / {1}",
+"Search: name, condition, bonus (Enter)": "Recherche : nom, condition, bonus (Entrée)",
+"Found: {0}": "Trouvés : {0}"
 }

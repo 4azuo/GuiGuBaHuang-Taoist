@@ -1,4 +1,4 @@
-using MOD_nE7UL2.Object;
+﻿using MOD_nE7UL2.Object;
 using System;
 using System.Collections.Generic;
 
@@ -17,7 +17,6 @@ namespace MOD_nE7UL2.Mod
         public float AtkR { get; set; } = 1.05f;
         public float DefR { get; set; } = 0.5f;
         public float MHpR { get; set; } = 1.5f;
-        public float Additionnal { get; set; } = 0.02f;
         /// <summary>Basis of a monster: x (1 + BasisGradeRate x (grade - 1)) x (1 + BasisGameLvlRate x (game level - 1)).</summary>
         public float BasisGradeRate { get; set; } = 0.5f;
         public float BasisGameLvlRate { get; set; } = 0.25f;
@@ -63,33 +62,9 @@ namespace MOD_nE7UL2.Mod
         /// <summary>
         /// The hits a monster should need to bring the standard cultivator down (the bare NPCs of its realm at p40), at
         /// the S&amp;M Level 2, by game difficulty 1-5: "Common" 30 / 25 / 20 / 10 / 5. Read by the script and the viewer,
-        /// not in the game (the attack of the monsters: AtkFormula, no cap).
+        /// not in the game.
         /// </summary>
         public Dictionary<string, double[]> BalanceTargetsOut { get; set; } = MOD_nE7UL2.Helper.HpCalibration.DefaultTargetsOut();
-        /// <summary>
-        /// The multiplier of the max HP of a monster after its growths (every monster keeps its own HP), by kind (Common,
-        /// Elite, BOSS, Tortoise: its type in the game): A x Q ^ (grade - 1) x D[difficulty] (Helper/HpCalibration.Formula).
-        /// Written by scripts/game/calibrate-balance.py (docs/Taoist/10-Balance.md); a kind missing: 1.
-        /// </summary>
-        public Dictionary<string, MOD_nE7UL2.Helper.HpCalibration.Formula> HpFormula { get; set; } = new Dictionary<string, MOD_nE7UL2.Helper.HpCalibration.Formula>();
-        /// <summary>The multiplier of the attack of a monster after its growths (every monster keeps its own attack), by kind: the same formula.</summary>
-        public Dictionary<string, MOD_nE7UL2.Helper.HpCalibration.Formula> AtkFormula { get; set; } = new Dictionary<string, MOD_nE7UL2.Helper.HpCalibration.Formula>();
-        /// <summary>
-        /// The max HP of a sect guardian: A x Q ^ (grade - 1) x D[difficulty] (30 times the hits of a common monster, a sect
-        /// war; its attack, defense and basis: the strongest cultivator of the sect x SummonBalance["Guardian"]); null: the
-        /// HP of the summon balance.
-        /// </summary>
-        public MOD_nE7UL2.Helper.HpCalibration.Formula GuardianHp { get; set; }
-
-        /// <summary>The max HP of a sect guardian (GuardianHp), 0: none.</summary>
-        public double GuardianHpOf(int gameLvl, int grade) => MOD_nE7UL2.Helper.HpCalibration.Value(GuardianHp, gameLvl, grade);
-
-        /// <summary>The multiplier of the attack of a monster (AtkFormula).</summary>
-        public double AtkMultiplier(string kind, int gameLvl, int grade) => MOD_nE7UL2.Helper.HpCalibration.Multiplier(AtkFormula, kind, gameLvl, grade);
-
-        /// <summary>The multiplier of the max HP of a monster (HpFormula).</summary>
-        public double HpMultiplier(string kind, int gameLvl, int grade) => MOD_nE7UL2.Helper.HpCalibration.Multiplier(HpFormula, kind, gameLvl, grade);
-
         /// <summary>Growth by area.</summary>
         public Dictionary<int, float> AreaBonus { get; set; } = new Dictionary<int, float>
         {
@@ -121,6 +96,11 @@ namespace MOD_nE7UL2.Mod
             ["MHp"] = 0.10,
             ["Bas"] = 0.01,
         };
+
+        /// <summary>The sect guardian: the mean of the NPCs of the realm of the sect war x these shares (Atk, Def, MHp, Bas).</summary>
+        public Dictionary<string, double> SectGuardian { get; set; } = MOD_nE7UL2.Helper.AnchorRules.DefaultSectGuardian();
+        /// <summary>The venerable tortoise: the mean of the monsters of its battle x these shares (Atk, Def, MHp, Bas).</summary>
+        public Dictionary<string, double> Tortoise { get; set; } = MOD_nE7UL2.Helper.AnchorRules.DefaultTortoise();
 
         /// <summary>Multiplier of the basis of a monster of the grade at the game level (1 at grade 1 of the normal level).</summary>
         public double BasisMultiplier(int grade, int gameLvl) => BasisMultiplier(BasisGradeRate, BasisGameLvlRate, grade, gameLvl);
@@ -155,12 +135,12 @@ namespace MOD_nE7UL2.Mod
             SummonBalance = SummonBalance ?? d.SummonBalance;
             foreach (var k in d.SummonBalance.Keys)
                 SummonBalance[k] = SummonBalance.TryGetValue(k, out var v) && v != null ? Fill(v, d.SummonBalance[k]) : d.SummonBalance[k];
+            SectGuardian = Fill(SectGuardian, d.SectGuardian);
+            Tortoise = Fill(Tortoise, d.Tortoise);
             RebirthAffect = Math.Max(0f, RebirthAffect);
             BalanceTargets = Fill(BalanceTargets, d.BalanceTargets);
             BalanceRatio = Fill(BalanceRatio, d.BalanceRatio);
             BalanceTargetsOut = Fill(BalanceTargetsOut, d.BalanceTargetsOut);
-            HpFormula = HpFormula ?? new Dictionary<string, MOD_nE7UL2.Helper.HpCalibration.Formula>();
-            AtkFormula = AtkFormula ?? new Dictionary<string, MOD_nE7UL2.Helper.HpCalibration.Formula>();
         }
     }
 }

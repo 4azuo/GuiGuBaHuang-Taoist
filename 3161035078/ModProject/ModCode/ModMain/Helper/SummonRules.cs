@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 
 namespace MOD_nE7UL2.Helper
@@ -10,7 +10,7 @@ namespace MOD_nE7UL2.Helper
     /// </summary>
     public static class SummonRules
     {
-        public enum SummonKind { None, Pet, Inherited, Minion, Doc, Guardian }
+        public enum SummonKind { None, Pet, Inherited, Minion, Doc }
 
         /// <summary>Attack, defense, max HP of a unit.</summary>
         public struct Power
@@ -21,15 +21,14 @@ namespace MOD_nE7UL2.Helper
             public override string ToString() => $"{Atk:0}/{Def:0}/{Hp:0}";
         }
 
-        /// <summary>The default SummonBalance: Minion and Guardian shares of their owner, Cap of the summons of the game.</summary>
+        /// <summary>The default SummonBalance: Minion shares of its owner, Cap of the summons of the game.</summary>
         public static Dictionary<string, Dictionary<string, double>> DefaultBalance() => new Dictionary<string, Dictionary<string, double>>
         {
             ["Minion"] = new Dictionary<string, double> { ["Atk"] = 0.25, ["Def"] = 0.5, ["MHp"] = 0.3, ["Bas"] = 0.5 },
-            ["Guardian"] = new Dictionary<string, double> { ["Atk"] = 0.6, ["Def"] = 0.8, ["MHp"] = 1.5, ["Bas"] = 0.8 },
             ["Cap"] = new Dictionary<string, double> { ["Atk"] = 1.0, ["Def"] = 1.0, ["MHp"] = 1.5 },
             // a hit of a summon: at least this share of its owner's average hit in the battle (the skills of a monster
             // body hit far below a cultivator's techniques: a copy with its owner's attack hit 1-13 % of it, TB-24)
-            ["Damage"] = new Dictionary<string, double> { ["Inherited"] = 0.5, ["Minion"] = 0.3, ["Pet"] = 0.3, ["Guardian"] = 0.6, ["Doc"] = 0.3 },
+            ["Damage"] = new Dictionary<string, double> { ["Inherited"] = 0.5, ["Minion"] = 0.3, ["Pet"] = 0.3, ["Doc"] = 0.3 },
         };
 
         /// <summary>The share of its owner's average hit a summon of this kind hits at least (0: none).</summary>
@@ -63,7 +62,6 @@ namespace MOD_nE7UL2.Helper
         /// - Pet: its stats + the player's x PlayerAffectSummon x SummonPower.
         /// - Inherited (a copy of its owner by the game): the copy x SummonPower, capped.
         /// - Minion (own stats): the owner x Minion x SummonPower, capped.
-        /// - Guardian: the owner (the strongest of the sect) x Guardian.
         /// - Doc, None: unchanged (Dao of Creation sets its summons; a plain monster is not a summon).
         /// Cap: never above Cap x the owner.
         /// </summary>
@@ -83,9 +81,6 @@ namespace MOD_nE7UL2.Helper
                     var m = Of(balance, "Minion");
                     r = owner.Times(Share(m, "Atk", 0.25) * sp, Share(m, "Def", 0.5) * sp, Share(m, "MHp", 0.3) * sp);
                     break;
-                case SummonKind.Guardian:
-                    var gd = Of(balance, "Guardian");
-                    return owner.Times(Share(gd, "Atk", 0.6), Share(gd, "Def", 0.8), Share(gd, "MHp", 1.5));
                 default:
                     return self;
             }
@@ -96,11 +91,10 @@ namespace MOD_nE7UL2.Helper
         /// <summary>v at most cap x owner (unchanged without an owner).</summary>
         public static double CapOf(double v, double owner, double cap) => owner <= 0 || cap <= 0 ? v : Math.Min(v, owner * cap);
 
-        /// <summary>The share of its owner's basis a summon gets (Minion, Guardian; 0: the others keep theirs).</summary>
+        /// <summary>The share of its owner's basis a summon gets (Minion; 0: the others keep theirs).</summary>
         public static double BasisShare(SummonKind kind, Dictionary<string, Dictionary<string, double>> balance)
         {
-            var key = kind == SummonKind.Minion ? "Minion" : kind == SummonKind.Guardian ? "Guardian" : null;
-            return key == null ? 0 : Share(Of(balance, key), "Bas", 0.5);
+            return kind == SummonKind.Minion ? Share(Of(balance, "Minion"), "Bas", 0.5) : 0;
         }
     }
 }

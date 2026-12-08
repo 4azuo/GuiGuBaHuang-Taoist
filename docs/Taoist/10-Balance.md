@@ -1,8 +1,14 @@
 # Balance of the monsters (6.6.0)
 
-How hard the monsters are: the hits a cultivator needs to bring them down. Every balance request follows the process
-below: the base cell first, the other cells by the general formula, one check, one full grid. No loop over many rounds
-(each measure makes its own world with other NPCs: rounds chase that noise).
+How hard the monsters are: the hits a cultivator needs to bring them down, and the hits a monster needs to bring the
+cultivator down. A **measure to look at** (the balance tab of the test viewer), not a formula: the stats of the monsters
+are those of their growths (`MonstStrongerEvent`, the numbers of `monst_stronger_configs.json`), so the monsters of a
+realm keep their differences. To make the monsters weaker or stronger, change those numbers by hand (below), build,
+measure again. No loop over many rounds (each measure makes its own world with other NPCs: rounds chase that noise).
+
+6.6.0 had for a while a fitted formula (the max HP and the attack of every monster x A x Q ^ (grade - 1) x D[difficulty],
+`HpFormula` / `AtkFormula`, fitted to the targets below): taken out, too complex and it flattened the monsters of a
+realm to the same hits.
 
 ## The standard
 
@@ -17,7 +23,7 @@ below: the base cell first, the other cells by the general formula, one check, o
 - **The reference monster** (`TV_Balance.RefOnly`, `REF_MONSTER`): the standard fights one monster only, Bambuki
   (101102) at every realm with the mean attack, defense, max HP and strongest basis of the commons of the realm's area
   (a common past x2 the median of any of them left out: `REF_OUTLIER`): the same unit and skills at every realm. It
-  alone is judged (the check, `--optimize`, the overview and summary of the viewer) and gives the formulas. The other
+  alone is judged (the check, the overview and summary of the viewer). The other
   units keep their own stats and are not fought: their hits come from the reference through the damage pipeline of the
   game (the NPC's raw hit on the reference; theirs: the reference's x their attack / its attack), references only (the
   commons of the base game differ by up to x6 in HP within a realm, their skills by x15 on the NPC: no formula of a
@@ -26,9 +32,9 @@ below: the base cell first, the other cells by the general formula, one check, o
   `3100100`..: the 8 commons the game has an area), plus an elite and a boss of the area, the first elite of the
   battle configs, the Taoist boss, the wave monster of the realm (a common of the area, `monstWaves`), the sect guardian, the tortoise at the realm 3. The standard is of the base game: what a player gets on top (gear, the paths of
   Taoist...) is the player's own. The player is never part of the standard (a row of its own in the reports).
-- **Where**: game difficulty 2 + S&M Level 2 is the base cell (TW-202). The other difficulties come from it by the
-  general formula; the other S&M Levels leave the standard on purpose (below Level 2 weaker monsters, above tougher).
-- **The hits** (`monst_stronger_configs.json`: `BalanceTargets`, `BalanceRatio`):
+- **Where**: the five difficulties at the S&M Level 2 are judged (TW-102..502); the other S&M Levels leave the yardstick
+  on purpose (below Level 2 weaker monsters, above tougher).
+- **The hits** (the yardstick, `monst_stronger_configs.json`: `BalanceTargets`, `BalanceRatio`; not used in the game):
 
 | | difficulty 1 | 2 | 3 | 4 | 5 |
 |---|---|---|---|---|---|
@@ -46,8 +52,7 @@ below: the base cell first, the other cells by the general formula, one check, o
   zone (20 % past either end at the realm 1, wider realm by realm up to 50 % at the realm 10: the higher realms have more
   features adding stats; `NEAR_R1`, `NEAR_R10` of the script, `balNear` of the viewer) is accepted: the trend near the
   formula is what counts (the charts of the viewer draw it, grey dots). The check prints both shares (green, green +
-  yellow); `-MinShare` of `balance.ps1` is on the green. The hits of a monster on
-  the NPC (`BalanceTargetsOut`): Common, Elite, BOSS, each with its attack formula (`AtkFormula`).
+  yellow). The hits of a monster on the NPC (`BalanceTargetsOut`): Common, Elite, BOSS.
 
   The tortoise is measured at the realm 3 only: the game has it in the Spiritlock Circles alone (`WorldBuilding10005`:
   dungeons 7007 / 7008 / 7009 from the realm Qi Condensation, entered at level 14; tortoises 12005 / 12006 / 12007).
@@ -55,62 +60,41 @@ below: the base cell first, the other cells by the general formula, one check, o
   (`MonstStrongerEvent.CalibrationKind`: Common, Elite, BOSS, Tortoise; the wave monster of a realm, since 6.6.0, a
   common of the realm's area: `MapBuildBattleEvent.monstWaves`).
 
-## The formula (in the game)
+## The stats of a monster (in the game)
 
-Every monster keeps its own stats (those of the base game: HP, attack, defense, basis, skills); only its max HP and its
-attack are multiplied, after its growths (S&M rates, time, kills, area, rebirths), by a formula of its kind (its type in
-the game: `MonstStrongerEvent.CalibrationKind`, Common, Elite, BOSS, Tortoise):
+Every monster keeps its own stats (those of the base game: HP, attack, defense, basis, skills) and gets, when it enters
+a battle (`MonstStrongerEvent.OnBattleUnitInto`, once a unit: no cost during the fight), in this order:
+- the S&M Configs `+% atk / def / hp / basis` (the S&M Level);
+- the growths (`monst_stronger_configs.json`): with time `GrowRate` and kills `KillGrowRate`, the area `AreaBonus`, the
+  rebirths `RebirthAffect`, x (1 + `GrowGradeRate` (grade - 1)) x (1 + `GrowGameLvlRate` (difficulty - 1)), shared out
+  to attack `AtkR`, defense `DefR`, max HP `MHpR`; the basis x (1 + `BasisGradeRate` (grade - 1)) x (1 +
+  `BasisGameLvlRate` (difficulty - 1));
+- `PlayerAtk2Hp` (S&M: HP from the attack of the player);
+- the summons: a share of their owner (`SummonBalance`); the sect guardian: the mean of the NPCs of the realm of the sect
+  war x `SectGuardian`; the venerable tortoise: the mean of the monsters of its battle x `Tortoise`; none of them grows.
 
-    multiplier = A x Q ^ (grade - 1) x D[difficulty]          (Helper/HpCalibration.Formula)
+The knobs to make the monsters weaker: `AtkR` / `MHpR` (every growth), `GrowRate` / `KillGrowRate` (how fast),
+`GrowGameLvlRate` / `BasisGameLvlRate` (the difficulty), the S&M Level of the player.
 
-`A` the realm 1 at difficulty 2, `Q` a realm, `D` the five difficulties (1 at difficulty 2). In
-`monst_stronger_configs.json`: `HpFormula` (max HP), `AtkFormula` (attack), `GuardianHp` (the max HP of a sect guardian,
-the same formula: `MonstStrongerEvent.GuardianHp`; its attack, defense and basis: the strongest cultivator of its sect x
-`SummonBalance["Guardian"]`). No cap and no floor besides: the hits of a monster on a cultivator or on a tortoise are
-those of its attack (the formula), the HP of a guardian is the formula. Only HP and attack are balanced: the two targets are hit counts (the standard on a
-monster: its HP; a monster on the standard: its attack); defense, basis, speed, skills stay those of the base game.
+## The check (`scripts/game/calibrate-balance.py`)
 
-## The calibration (`scripts/game/calibrate-balance.py`)
-
-- From the base cell (difficulty 2, TW-202), each measured monster gives the multiplier it should have:
-  - HP: the hits it should take (as measured within its band, else the nearest end) x the damage of the standard on it /
-    (its own HP x its growth) (the units file: `hpBase`, `hpGrowth`, `calKind`);
-  - attack: the multiplier it had (`atkMult`) x the scale of its attack that gives the hits it should need, by the damage
-    formula of the game (Tale of Immortal wiki): `P x max(A - D, 0.3 A) x 30 / (100 (30 + R)) x M` (A its attack, D the
-    defense of the NPC; P the power of the skill, R the resistance, M the bonuses, the crits: the same as the attack moves).
-    The measure fits it: the slope of log damage on log max(A - D, 0.3 A), the target fixed, 0.89 (on A alone 1.21);
-    the damage that is hits / wanted times the one now, solved for A (`atk_scale`);
-  - the sect guardian: its hits x the damage of the standard on it; the tortoise: the hits of the monsters on it.
-- `A`, `Q`: the least squares of log(multiplier) over the ten grades (one realm alone is noisy; the formula is smooth).
-- `D`: HP target(d) / target(2) / K (K: the growth / damage of the monsters at d over d 2); attack K x target(2) /
-  target(d) (K: their hits on the standard at d over d 2), K from the newest run of the five difficulties (`--ref=<run>`);
-  the tortoise and the guardian: the target ratio.
-- `--optimize` (from a run of the five difficulties, no new measure): the hits of each monster at any formula follow from
-  the multiplier it had (HP: the hits go with it; attack: the damage formula above), so A, Q, D of every formula are
-  those with the most monsters **expected** in their bands in the next run (a monster in the yellow zone a quarter of
-  one in the band): the next run is another world (other NPCs at p40, other skills), the hits of a monster move by about
-  x1.20 the way in, x1.64 out (`NOISE`, the sd of log from run to run); fitted to the points of one run alone the edges
-  of the bands sat on them and the next run fell short. Q tried over 0.5..3, A x D of each difficulty over a grid. It
-  prints the shares the run would have had and those expected of the next run. `--also=<run>[,<run>]` pools more runs of the five difficulties (other worlds: the formula less bent to the NPCs of one). A band of +- 40 % is about as wide as
-  the noise out: about 60 % in it is the most any formula can expect there.
-- `--dry` prints only, `--full` takes no damping (the first base after a change), `--check` judges a run (both ways),
-  `--difficulties` sets `D` from a run of the five difficulties (the check step).
+`python scripts/game/calibrate-balance.py [run]`: each measured monster of a run against its band (both ways: `+` in,
+`~` in the yellow zone, `^` above, `v` below, `!` no damage), the shares in the band and with the yellow zone; nothing
+written.
 
 ## The process (`scripts/game/balance.ps1`)
 
 ```
-powershell -NoProfile -ExecutionPolicy Bypass -File scripts/game/balance.ps1 -Step check   # 1. TW-102..502, judged, optimized, build
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts/game/balance.ps1 -Step check   # 1. TW-102..502, judged
 powershell -NoProfile -ExecutionPolicy Bypass -File scripts/game/balance.ps1 -Step grid    # 2. TW-100..510, the viewer
-powershell -NoProfile -ExecutionPolicy Bypass -File scripts/game/balance.ps1 -Step all     # 1, 2 (2 when 1 >= -MinShare)
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts/game/balance.ps1 -Step all     # 1, 2
 ```
 
-1. **Check**: TW-102..TW-502 once (the base cell TW-202 among them; 5 games side by side, `-Slots 5`: one wave; a scenario about 35 minutes, `-Timeout` 3600 s a run: the runner's 1800 s
+1. **Check**: TW-102..TW-502 once (5 games side by side, `-Slots 5`: one wave; a scenario about 35 minutes, `-Timeout` 3600 s a run: the runner's 1800 s
    cut it and ran it again from the start), each
    monster against its band (`calibrate-balance.py --check`: `+` in, `~` in the yellow zone, `^` above, `v` below, `!`
-   no damage; one hit is judged by the band like any count); then A, Q, D of every formula from these five
-   difficulties (`--optimize`: the formulas that put the most monsters of this run in their bands; it prints the share
-   the run has at them, the bar of `-Step all`), build. Far below the bar: read why (a kind wrong, a measure), fix, run
-   the check again. (`-Step base`: the former first step, TW-202 alone and the others by the general formula.)
+   no damage; one hit is judged by the band like any count). Nothing is written: change the numbers by hand, build,
+   check again.
 2. **Grid**: every difficulty x every S&M Level (55 scenarios) once, then every other test case touched by the change.
    The viewer (`logs/test-viewer/index.html#tab=balance`): the overview difficulty x S&M Level (the Level 2 column
    judged, the others in blue: darker = more hits; red: a measure with no damage or one hit).

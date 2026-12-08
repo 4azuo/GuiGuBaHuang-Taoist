@@ -1464,5 +1464,9 @@
 "You feel watched: {0} lurks around {1}, waiting for you to leave. They will not lose your trail now.": "Ты чувствуешь слежку: {0} кружит вокруг {1}, ожидая, когда ты уйдёшь. Теперь твой след не потеряют.",
 "{0} found {2} in {1} but dares not strike there; they wait for {2} to leave.": "{0} нашёл {2} в {1}, но не решается напасть там; ждёт, когда {2} уйдёт.",
 "{0}: \"No bloodshed in the streets of {1}!\" The town master and the guards step in for {2}.": "{0}: «Никакого кровопролития на улицах {1}!» Владыка города и стража вступаются за {2}.",
-"{0}: you attacked {1} in the town; the town master and the guards stepped in. The town master will remember it.": "{0}: ты напал на {1} в городе; владыка города и стража вмешались. Владыка это запомнит."
+"{0}: you attacked {1} in the town; the town master and the guards stepped in. The town master will remember it.": "{0}: ты напал на {1} в городе; владыка города и стража вмешались. Владыка это запомнит.",
+"The difficulty also raises the stats of NPCs and monsters (S&M Configs not included).\n\nMonsters, Taoist:\n- Basis, growth with time and kills x{1:0.##}\n- Rebirths, shield / explode / multiply chances, min damage x{0}\n- Summons: no growth of their own, a share of their owner (who already has it)": "Сложность также повышает характеристики NPC и монстров (без настроек S&M).\n\nМонстры, Taoist:\n- Основы, рост со временем и за убийства x{1:0.##}\n- Перерождения, шансы щита / взрыва / размножения, минимальный урон x{0}\n- Призванные: без собственного роста, доля от владельца (у которого он уже учтён)",
+"Page {0} / {1}": "Страница {0} / {1}",
+"Search: name, condition, bonus (Enter)": "Поиск: название, условие, бонус (Enter)",
+"Found: {0}": "Найдено: {0}"
 }

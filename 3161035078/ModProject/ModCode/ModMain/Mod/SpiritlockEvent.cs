@@ -1,58 +1,36 @@
 ﻿using MOD_nE7UL2.Const;
 using ModLib.Attributes;
-using ModLib.Helper;
 using ModLib.Mod;
 using System.Linq;
 
 namespace MOD_nE7UL2.Mod
 {
     /// <summary>
-    /// Spiritlock circle balance: venerable tortoises cannot move or turn, have half defense and twice the max HP.
+    /// Spiritlock circle: the venerable tortoises and the circle cannot move, the tortoises cannot turn. Their stats are
+    /// set in one place, MonstStrongerEvent (Tortoise of monst_stronger_configs.json).
     /// </summary>
     [Cache(ModConst.SPIRITLOCK_EVENT)]
     public class SpiritlockEvent : ModEvent
     {
         public static SpiritlockEvent Instance { get; set; }
 
-        public static int[] VENERABLE_TORTOISES = new int[]
-        {
-            12005,
-            12006,
-            12007,
-            12008,
-            12009,
-            12010,
-            12011
-        };
-
-        /// <summary>Max HP of the tortoises.</summary>
-        public const int TORTOISE_HP_RATIO = 2;
+        public static readonly int[] VENERABLE_TORTOISES = { 12005, 12006, 12007, 12008, 12009, 12010, 12011 };
 
         public const int SPIRITLOCK_CIRCLE = 12012;
 
-        /// <summary>
-        /// Applies the changes.
-        /// </summary>
+        /// <summary>A venerable tortoise of the Spiritlock Circles.</summary>
+        public static bool IsTortoise(UnitDataMonst m) => m != null && VENERABLE_TORTOISES.Contains(m.unitAttrItem?.id ?? 0);
+
         public override void OnBattleUnitInto(UnitCtrlBase e)
         {
             base.OnBattleUnitInto(e);
-            var data = e.data.TryCast<UnitDataMonst>();
-
-            if (data != null)
+            var m = e?.data?.TryCast<UnitDataMonst>();
+            if (m == null) return;
+            if (IsTortoise(m) || m.unitAttrItem?.id == SPIRITLOCK_CIRCLE)
             {
-                if (VENERABLE_TORTOISES.Contains(data.unitAttrItem.id))
-                {
-                    e.data.moveSpeed.baseValue = 0;
-                    e.data.defense.baseValue /= 2;
-                    e.data.maxHP.baseValue = ValueHelper.SafeMulInt(e.data.maxHP.baseValue, TORTOISE_HP_RATIO);
-                    e.data.hp = e.data.maxHP.value;
-                    // move speed 0 does not stop it from turning to face its targets
-                    e.move.isLockDire = true;
-                }
-                else if (data.unitAttrItem.id == SPIRITLOCK_CIRCLE)
-                {
-                    e.data.moveSpeed.baseValue = 0;
-                }
+                e.data.moveSpeed.baseValue = 0;
+                // move speed 0 does not stop it from turning to face its targets
+                e.move.isLockDire = true;
             }
         }
     }

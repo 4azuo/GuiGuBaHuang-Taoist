@@ -28,7 +28,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.BattleRule
                 {
                     var m = MonstStrongerEvent.Instance;
                     foreach (var t in new[] { MonstType.Common, MonstType.Elite, MonstType.BOSS, MonstType.NPC })
-                        c.Assert(m.KillCounter.ContainsKey(t) && m.Additional.ContainsKey(t), $"{t}: kills {(m.KillCounter.ContainsKey(t) ? m.KillCounter[t] : -1)}");
+                        c.Assert(m.KillCounter.ContainsKey(t), $"{t}: kills {(m.KillCounter.ContainsKey(t) ? m.KillCounter[t] : -1)}");
                     c.Info($"growth counter: {m.Counter}");
                 });
         }

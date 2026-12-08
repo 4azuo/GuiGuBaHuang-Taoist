@@ -860,11 +860,6 @@
 		"en|ch|tc|kr": "Probabilidad = valor x reino x dificultad (Normal 1 - Caos 5), según cada tasa (-100%: desactivado).\n- Escudo {0}%: absorbe {3}% del HP máx. (común), {4}% (élite)\n- Explosión al morir {1}%\n- División al morir {2}%\nJefe con escudo: siempre, {5}% del HP máx. Monstruos sin escudo: desactiva todos estos escudos."
 	},
 	{
-		"id": -1000001222,
-		"key": "smcfgs222",
-		"en|ch|tc|kr": "La dificultad también sube las estadísticas de NPC y monstruos (sin contar S&M Configs).\n\nMonstruos, Taoist:\n- Base x{0}\n- Crecimiento (tiempo, muertes, zona, renacimientos) x{0}\n- Escudo, explosión, división x{0}\n- Daño mínimo x{0}\n- Invocaciones: sin crecimiento propio, una parte de su dueño (que ya lo tiene)"
-	},
-	{
 		"id": -1000001223,
 		"key": "smcfgs223",
 		"en|ch|tc|kr": "Puntuación S&M recomendada: hasta {0:#,##0} P."
@@ -1008,5 +1003,10 @@
 		"id": "-1000001251",
 		"key": "smcfgs253",
 		"en|ch|tc|kr": "Ataque, defensa y PV de los monstruos (comunes, élites, jefes, tipo PNJ).\nLas invocaciones no reciben estas tasas: los esbirros de jefes, artefactos y técnicas de cultivadores, guardianes de secta y tu mascota son una parte de su dueño, que ya las tiene (SummonBalance de monst_stronger_configs.json)."
+	},
+	{
+		"id": "-1000001222",
+		"key": "smcfgs222",
+		"en|ch|tc|kr": "La dificultad también aumenta las estadísticas de los PNJ y los monstruos (sin incluir la configuración S&M).\n\nMonstruos, Taoist:\n- Bases, crecimiento con el tiempo y las muertes x{1:0.##}\n- Renacimientos, probabilidad de escudo / explosión / multiplicación, daño mínimo x{0}\n- Invocaciones: sin crecimiento propio, una parte de su dueño (que ya lo tiene)"
 	}
 ]
