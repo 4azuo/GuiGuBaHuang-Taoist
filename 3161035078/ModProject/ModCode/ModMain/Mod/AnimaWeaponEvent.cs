@@ -1,4 +1,4 @@
-using MOD_nE7UL2.Helper;
+﻿using MOD_nE7UL2.Helper;
 using EGameTypeData;
 using MOD_nE7UL2.Const;
 using ModLib.Attributes;
@@ -359,9 +359,10 @@ namespace MOD_nE7UL2.Mod
         /// <summary>
         /// Adds a binding row per artifact to a Taoist window, from row "row" down: a copy of a key binding row of the
         /// game settings (same look and use: click, then press a key). Without the game settings open: plain buttons.
-        /// Returns the next free row.
+        /// Returns the next free row. maxWidth: a row wider than this (the game's row, ~265) is scaled down to it (two
+        /// columns of rows side by side: the rows ran over each other and out of the window).
         /// </summary>
-        public int AddBindingRows(ModLib.Object.UICustomBase ui, int row, IEnumerable<GameAnimaWeapon> bindings = null, bool clear = true, int col = -1)
+        public int AddBindingRows(ModLib.Object.UICustomBase ui, int row, IEnumerable<GameAnimaWeapon> bindings = null, bool clear = true, int col = -1, float maxWidth = 0f)
         {
             if (col < 0) col = ui.MidCol;
             if (clear) rows.Clear();
@@ -376,6 +377,13 @@ namespace MOD_nE7UL2.Mod
                     var rt = go.GetComponent<RectTransform>();
                     rt.anchorMin = rt.anchorMax = new Vector2(0.5f, 0.5f);
                     rt.anchoredPosition = new Vector2(ui.Columns[col], ui.Rows[row]);
+                    // its drawn width (rect.width is 0: the game row stretches in its list)
+                    var drawn = WidthIn(rt, ui.UIBase.transform);
+                    if (maxWidth > 0f && drawn > maxWidth)
+                    {
+                        var k = maxWidth / drawn;
+                        rt.localScale = new Vector3(rt.localScale.x * k, rt.localScale.y * k, rt.localScale.z);
+                    }
                     SetupRow(go, weapon);
                     rows.Add(Tuple.Create(go, (int)weapon));
                 }
@@ -391,6 +399,22 @@ namespace MOD_nE7UL2.Mod
             }
             RefreshRows();
             return row;
+        }
+
+        /// <summary>The width a row covers (its images and its own rect), in the units of the window.</summary>
+        private static float WidthIn(RectTransform rt, Transform window)
+        {
+            var scale = window != null ? Mathf.Abs(window.lossyScale.x) : 1f;
+            if (scale <= 0f) scale = 1f;
+            float min = float.MaxValue, max = float.MinValue;
+            foreach (var r in rt.GetComponentsInChildren<RectTransform>(false))
+            {
+                if (r.rect.width <= 0f) continue;
+                var c = UIHelper.GetWorldCorners(r);
+                min = Mathf.Min(min, c[0].x);
+                max = Mathf.Max(max, c[2].x);
+            }
+            return max > min ? (max - min) / scale : rt.rect.width;
         }
 
         // a key row of the game settings (combat list) with its name and key texts
@@ -496,26 +520,42 @@ namespace MOD_nE7UL2.Mod
                 text.Set(s);
         }
 
-        /// <summary>The width the images of a button cover, in the units of its parent (0: none drawn).</summary>
-        private static float DrawnWidth(RectTransform rt)
+        /// <summary>The width of the icon of a button, in the units of its parent (0: none drawn): its Button's target
+        /// graphic, else its narrowest image of a sprite. Not every image: the glow and frame images of the map buttons
+        /// are far wider than the icon (the buttons were laid out far apart, the third one under the Vitality bar).</summary>
+        private static float IconWidth(RectTransform rt)
         {
             var parent = rt.parent;
             var scale = parent != null ? Mathf.Abs(parent.lossyScale.x) : 1f;
             if (scale <= 0f) return 0f;
-            float min = float.MaxValue, max = float.MinValue;
+            float Width(Graphic gr)
+            {
+                var corners = UIHelper.GetWorldCorners(gr.rectTransform);
+                return (corners[2].x - corners[0].x) / scale;
+            }
+            var btn = rt.GetComponentInChildren<Button>(false);
+            var target = btn?.targetGraphic;
+            if (target != null && target.enabled && target.gameObject.activeInHierarchy)
+            {
+                var w = Width(target);
+                if (w > 1f) return w;
+            }
+            var min = float.MaxValue;
             foreach (var img in rt.GetComponentsInChildren<Image>(false))
             {
                 if (img == null || !img.enabled || img.sprite == null) continue;
-                var corners = UIHelper.GetWorldCorners(img.rectTransform);
-                min = Mathf.Min(min, corners[0].x);
-                max = Mathf.Max(max, corners[2].x);
+                var w = Width(img);
+                if (w > 10f) min = Mathf.Min(min, w);
             }
-            return max > min ? (max - min) / scale : 0f;
+            return min < float.MaxValue ? min : 0f;
         }
 
         /// <summary>
         /// Active buttons from the original place to the right, one button width apart (one active button: not moved).
         /// </summary>
+        /// <summary>The step between two artifact buttons: their icon width x this.</summary>
+        public const float ICON_GAP = 1.1f;
+
         private static void Layout(params GameObject[] items)
         {
             var actives = new List<RectTransform>();
@@ -534,13 +574,14 @@ namespace MOD_nE7UL2.Mod
                 else
                     rt.anchoredPosition = basePositions[id];
             }
-            // the drawn width of a button (its images), not the width of its object: the battle buttons draw wider than
-            // their object (step too small: the buttons overlapped by half)
+            // the width of the icon of a button (the map and the battle draw it at their own size): not the width of its
+            // object (the battle buttons draw wider than it: they overlapped by half) nor of all its images (the glow of
+            // the map buttons: far apart, the third one under the Vitality bar)
             var step = 0f;
             foreach (var rt in actives)
-                step = Mathf.Max(step, Mathf.Max(rt.rect.width, DrawnWidth(rt)));
-            if (step <= 1f) step = 60f;
-            step *= 1.05f;
+                step = Mathf.Max(step, IconWidth(rt));
+            if (step <= 1f) step = Mathf.Max(60f, actives.Count > 0 ? actives[0].rect.width : 0f);
+            step *= ICON_GAP;
             for (var i = 0; i < actives.Count; i++)
             {
                 var pos = basePositions[actives[i].gameObject.GetInstanceID()] + new Vector2(step * i, 0f);

@@ -53,7 +53,7 @@ nullify charges = adjustment Nullify
 | 13 | DP block | grade >= 8: `- def x DP/maxDP x blockRatio` |
 | 11-13 | guard cap | the MP, SP and DP blocks together take at most **80 % of the hit** (the damage after the basis defense; `GUARD_MAX`, `GuardCap`, `GuardBlock`, 6.3: same-realm cultivators of realm 7+ only took the minimum damage). Not lower on purpose: every block spends MP / SP / DP and blocks less as they go down |
 | final | Minimum | `minDmg x G_d`: world unit attacker `grade (+ rebirth grades for the player) + MinDamage adj`; monster `grade x gameLevel` |
-| - | Steal | world unit attacker: HP / MP / SP `+ damage x Steal* adj` |
+| - | Steal | world unit attacker: HP / MP / SP `+ damage x Steal* / 100` (points of %: `StealShare`; until 6.6.0 read as a share, the achievements put the player back to full HP every hit); then the karma drain (`MeritEvent.Leech`) |
 
 `blockRatio` (world units only, else 0) = by grade 1..10: 0.50, 0.55, 0.60, 0.70, 0.80, 0.95, 1.10, 1.30, 1.50, 2.00, `+ magic bases sum / 10,000`.
 

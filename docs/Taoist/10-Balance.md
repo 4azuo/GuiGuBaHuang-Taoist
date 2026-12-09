@@ -20,10 +20,13 @@ realm to the same hits.
   realm down in 1 to 37 hits), **bare**: no equipment (outfit, divine artifacts taken off), no Taoist adjustment (paths, refines,
   expertise: `UnitModifyEvent.BareUnits`), no special stat bonus (`StatBonus.Plus`: the skill damage of Taoist too), no
   manashield. (The ring stays on: not in the equipment slots; its Taoist refines are off with the rest.)
-- **The reference monster** (`TV_Balance.RefOnly`, `REF_MONSTER`): the standard fights one monster only, Bambuki
-  (101102) at every realm with the mean attack, defense, max HP and strongest basis of the commons of the realm's area
-  (a common past x2 the median of any of them left out: `REF_OUTLIER`): the same unit and skills at every realm. It
-  alone is judged (the check, the overview and summary of the viewer). The other
+- **The reference monster** (`TV_Balance.RefOnly`, `RefKinds`): the standard fights the reference only: the 3
+  (`REF_KINDS`) commons of the realm's area of different names nearest to their mean (the logs of attack, defense, max
+  HP), each set to the mean attack, defense, max HP and strongest basis of the commons (a common past x2 the median of
+  any of them left out: `REF_OUTLIER`); the NPC k fights the kind (k - 1) % 3 (until 6.6.0: Bambuki 101102 at every
+  realm, `REF_MONSTER`, now the fallback: it hardly ever hit an NPC). The NPCs of the standard stand still at their
+  spot of their corner (move speed 0, put back when a skill moved them: `Pin`): the monster comes to them, no hit
+  dodged by moving away. The reference alone is judged (the check, the overview and summary of the viewer). The other
   units keep their own stats and are not fought: their hits come from the reference through the damage pipeline of the
   game (the NPC's raw hit on the reference; theirs: the reference's x their attack / its attack), references only (the
   commons of the base game differ by up to x6 in HP within a realm, their skills by x15 on the NPC: no formula of a
@@ -70,8 +73,8 @@ a battle (`MonstStrongerEvent.OnBattleUnitInto`, once a unit: no cost during the
   to attack `AtkR`, defense `DefR`, max HP `MHpR`; the basis x (1 + `BasisGradeRate` (grade - 1)) x (1 +
   `BasisGameLvlRate` (difficulty - 1));
 - `PlayerAtk2Hp` (S&M: HP from the attack of the player);
-- the summons: a share of their owner (`SummonBalance`); the sect guardian: the mean of the NPCs of the realm of the sect
-  war x `SectGuardian`; the venerable tortoise: the mean of the monsters of its battle x `Tortoise`; none of them grows.
+- the summons: a share of their owner (`SummonBalance`); the sect guardian and the venerable tortoise: the boss of their realm
+  (the area boss of the game, grown) x `SectGuardian` (twice its HP) / `Tortoise` (as tough); none of them grows.
 
 The knobs to make the monsters weaker: `AtkR` / `MHpR` (every growth), `GrowRate` / `KillGrowRate` (how fast),
 `GrowGameLvlRate` / `BasisGameLvlRate` (the difficulty), the S&M Level of the player.

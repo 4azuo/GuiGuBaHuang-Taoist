@@ -457,20 +457,24 @@ namespace MOD_nE7UL2.Mod
             // and their damage over time changed the next probes)
             if (MeasureOnly) return;
 
-            //steal
+            //steal: the steals are points of % (StatBonus.UNITS: 5 = 5 % of the damage; read as a share, the
+            // achievements' StealHp put the player back to full HP with every hit)
             if (ModBattleEvent.IsWorldUnitAttacking)
             {
                 //steal hp
                 ModBattleEvent.AttackingUnit.data.AddHP(new MartialTool.HitData(ModBattleEvent.AttackingUnit, null, 0, 0,
-                    ((double)e.dynV.baseValue * (GetStealHpBase(ModBattleEvent.AttackingWorldUnit) + GetStealHpPlus(ModBattleEvent.AttackingWorldUnit))).ToIntClamp()));
+                    ((double)e.dynV.baseValue * StealShare(GetStealHpBase(ModBattleEvent.AttackingWorldUnit) + GetStealHpPlus(ModBattleEvent.AttackingWorldUnit))).ToIntClamp()));
 
                 //steal mp
                 ModBattleEvent.AttackingUnit.data.AddMP(
-                    ((double)e.dynV.baseValue * (GetStealMpBase(ModBattleEvent.AttackingWorldUnit) + GetStealMpPlus(ModBattleEvent.AttackingWorldUnit))).ToIntClamp());
+                    ((double)e.dynV.baseValue * StealShare(GetStealMpBase(ModBattleEvent.AttackingWorldUnit) + GetStealMpPlus(ModBattleEvent.AttackingWorldUnit))).ToIntClamp());
 
                 //steal sp
                 ModBattleEvent.AttackingUnit.data.AddSP(
-                    ((double)e.dynV.baseValue * (GetStealSpBase(ModBattleEvent.AttackingWorldUnit) + GetStealSpPlus(ModBattleEvent.AttackingWorldUnit))).ToIntClamp());
+                    ((double)e.dynV.baseValue * StealShare(GetStealSpBase(ModBattleEvent.AttackingWorldUnit) + GetStealSpPlus(ModBattleEvent.AttackingWorldUnit))).ToIntClamp());
+
+                //karma: the drain of the hits (MeritEvent)
+                MeritEvent.Leech(ModBattleEvent.AttackingUnit, e.dynV.baseValue);
             }
 
             // a monster of a status trait (SpecialMonsterEvent; Dao of Creation): the status of its element
@@ -985,6 +989,9 @@ namespace MOD_nE7UL2.Mod
         }
 
         //Steal Hp
+        /// <summary>The share of the damage a steal takes: its points of % / 100.</summary>
+        public static double StealShare(double percent) => percent / 100d;
+
         /// <summary>
         /// Base steal hp of the unit, derived from its grade, basis values and properties.
         /// </summary>

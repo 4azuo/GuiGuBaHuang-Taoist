@@ -2,7 +2,7 @@
 
 `3161035078/ModProject/ModCode/ModMain/Mod/MonstStrongerEvent.cs` - cache key `ModConst.MONST_STRONGER_EVENT` - group: Battle
 
-Monsters scale up: with the S&M rates, the area, time, the number of kills, the player's attack, rebirths and the game level. Summons are a share of their owner; the sect guardian and the venerable tortoise a share of who they face (the NPCs of the realm of the sect war, the monsters of the battle). Devil Demon pets grow every month.
+Monsters scale up: with the S&M rates, the area, time, the number of kills, the player's attack, rebirths and the game level. Summons are a share of their owner; the sect guardian and the venerable tortoise a share of the boss of their realm. Devil Demon pets grow every month.
 
 ## Saved data
 
@@ -28,8 +28,10 @@ S&M: `AddAtkRate`, `AddDefRate`, `AddHpRate`, `AddBasisRate`, `MonsterProperties
 | `AreaBonus` (area 1..13) | 0.001, 0.005, 0.01, 0.015, 0.02, 0.03, 0.045, 0.06, 0.08, 0.10, 0.13, 0.16, 0.20 |
 | `PlayerAffectSummon` | Atk 0.05, Def 0.01, MHp 0.10, Bas 0.01 (the player's pet only, x SummonPower) |
 | `SummonBalance` | Minion Atk 0.25 / Def 0.5 / MHp 0.3 / Bas 0.5; Cap 1.0 / 1.0 / 1.5 |
-| `SectGuardian` | the sect guardian: the mean of the living NPCs of the realm of the sect war (the guardian's grade) x Atk 1.5 / Def 2 / MHp 30 / Bas 1.2 |
-| `Tortoise` | the venerable tortoise: the mean of the monsters of its battle x Atk 0.5 / Def 1 / MHp 40 / Bas 1, set again as each monster enters (its HP ratio kept; the game's stats until the first) |
+| `SectGuardian` | the sect guardian: the boss of the realm of the sect war (the guardian's grade) x Atk 1 / Def 1 / MHp 2 / Bas 1 (twice as tough as the boss) |
+| `Tortoise` | the venerable tortoise: the boss of its realm x Atk 1 / Def 1 / MHp 1 / Bas 1 (as tough as the boss; its battle sends the monsters a few at a time, they cannot be its measure) |
+
+The boss of a realm (`AnchorRules.REFERENCE_BOSS`): the area boss of the game of that realm (101171 .. 109172) at the level realm x 5, made in the battle for a moment (once a realm a battle, `ReferenceBoss`), grown like every boss, read and removed. Raise `MHp` rather than `Def`: a defense above the boss's brings the hits of the cultivators down to nothing.
 | `SummonBalance.Damage` | a hit of a summon between its share and twice it of its owner's average hit: Inherited 0.5, Minion 0.3, Pet 0.3, Doc 0.3 |
 | `BalanceTargets` / `BalanceRatio` | hits a cultivator should need at the S&M Level 2, by game difficulty 1-5: a common monster 5 / 10 / 20 / 32 / 45, an elite x4, a boss x15; the hits of the monsters on a venerable tortoise 500 / 300 / 200 / 120 / 60 (read by `scripts/game/calibrate-balance.py` and the test viewer) |
 | `Additionnal` | 0.02 (unused) |
@@ -86,7 +88,7 @@ Example of growth: a grade-3 common monster, game level 2, after 120 ticks (10 y
 
 ## Notes
 
-- Everything is computed when the monster enters the battle (once a unit); only the tortoise is set again as each monster enters.
+- Everything is computed when the monster enters the battle (once a unit).
 - Pet scales are strings `"type|value"` in the game data; the value is raised by 1 % per tick, compounded.
 
 ## Tests

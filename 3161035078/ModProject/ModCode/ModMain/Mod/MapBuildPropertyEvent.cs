@@ -1219,7 +1219,10 @@ namespace MOD_nE7UL2.Mod
                 return;
             // the dead included: BattleUnits leaves them out, so the last enemy killed left an empty list, taken for a battle
             // still loading: the battle never ended (TB-20)
-            var enemies = ModBattleEvent.BattleUnitsIncludeDie.ToArray().Where(x => x.IsEnemy(me)).ToList();
+            // the cultivators only (the guard, the collector, the bounty hunter and their team): the summons of a dead
+            // hunter (its minions, the monsters of a forged art) stayed in the battle and it never ended (a bounty hunter
+            // beaten: "stuck in the fight", 2026-12)
+            var enemies = ModBattleEvent.BattleUnitsIncludeDie.ToArray().Where(x => x.IsEnemy(me) && x.IsWorldUnit()).ToList();
             if (me.isDie || (enemies.Count > 0 && enemies.All(x => x.isDie)))
                 ModBattleEvent.SceneBattle.battleEnd.BattleEnd(!me.isDie);
         }

@@ -28,9 +28,12 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Economy
                 {
                     var ratio = ContributionExchangeEvent.GetExchangeRatio();
                     c.Assert(ratio > 0, $"base ratio {ratio}");
+                    // the ratio of the month is picked again on the base of now: the one of the last month was picked on
+                    // the base of then (a scenario run before in the same game changed the S&M settings or the prices:
+                    // 76 against 31..53 seen)
+                    ContributionExchangeEvent.Instance.RandomRatio();
                     var cur = ContributionExchangeEvent.Instance.CurMonthRatio;
-                    if (cur == 0) c.Skip("CurMonthRatio not set yet (first month not passed)");
-                    else c.AssertBetween(cur, Math.Floor(ratio * 0.8) - 1, Math.Ceiling(ratio * 1.3) + 1, "monthly ratio in 80%..130% of base");
+                    c.AssertBetween(cur, Math.Floor(ratio * 0.8) - 1, Math.Ceiling(ratio * 1.3) + 1, "monthly ratio in 80%..130% of base");
                 });
         }
     }

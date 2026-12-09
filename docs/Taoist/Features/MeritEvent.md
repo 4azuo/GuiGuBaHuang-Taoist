@@ -29,7 +29,7 @@ Merit (công đức): a path of cultivation by good deeds, for the player and th
 
 6.5.3 (karma rework, after a player's report): karma no longer costs Luck (`LuckOf` = 0); its attack is +4 % a level
 (was +2 %) and +3 flat a level (was +2); its hits drain HP (`LeechOf`: 2 % of the damage a level, at most 1 % of the max
-HP a level a hit; `OnBattleUnitHit`, every world unit with karma; merit window: `merit_leech`). The price: beasts give
+HP a level a hit; `MeritEvent.Leech`, called by the damage pipeline with the damage of the hit, every world unit with karma; merit window: `merit_leech`). The price: beasts give
 no merit on the karma way, lightning +15 % a level (was +10 %), and the bounties of the righteous towns (below).
 
 Attack and defense are shares of the base value (`UnitModifyEvent.GetAdjustAtk / GetAdjustDef`) **plus a flat part** for

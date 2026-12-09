@@ -263,6 +263,20 @@ namespace MOD_nE7UL2.Mod
         public static double Shown(DynInt d) => d == null ? 0 : d.value;
 
         /// <summary>Sets a summon by the rule of its kind (OnBattleUnitInto, instead of the growth of the monsters).</summary>
+        /// <summary>The basis of a summon: its share of its owner's (SummonBalance "Bas"); a pet: its own + its share of the
+        /// player's (PlayerAffectSummon "Bas").</summary>
+        public static void FitSummonBasis(UnitDataMonst m, SummonKind kind, long[] ownerBasis, double sp)
+        {
+            var bs = SummonRules.BasisShare(kind, Configs.SummonBalance);
+            var basis = Basis(m);
+            var petShare = SummonRules.Share(Configs.PlayerAffectSummon, "Bas", 0) * (1 + sp);
+            for (var i = 0; i < basis.Length && i < ownerBasis.Length; i++)
+            {
+                if (bs > 0) Fit(basis[i], ownerBasis[i] * bs);
+                else if (kind == SummonKind.Pet) Fit(basis[i], Shown(basis[i]) + ownerBasis[i] * petShare);
+            }
+        }
+
         public static void ApplySummon(UnitCtrlBase e, UnitDataMonst m, SummonKind kind)
         {
             var rec = SummonLog == null ? null : new SummonRecord { Kind = kind.ToString(), Unit = e, Name = m.unitAttrItem?.id.ToString(), Grade = m.grade.value, BeforeAtk = m.attack.value, BeforeDef = m.defense.value, BeforeHp = m.maxHP.value,
@@ -276,14 +290,7 @@ namespace MOD_nE7UL2.Mod
             var sp = ow != null ? StatBonus.Plus(ow, AdjTypeEnum.SummonPower) / 100d : 0d;
             if (rec != null) rec.Owner = ow?.GetName() ?? o.data?.TryCast<UnitDataMonst>()?.unitAttrItem?.id.ToString();
             FitPower(m, Scale(kind, self, owner, sp));
-            var bs = SummonRules.BasisShare(kind, Configs.SummonBalance);
-            var basis = Basis(m);
-            var petShare = SummonRules.Share(Configs.PlayerAffectSummon, "Bas", 0) * (1 + sp);
-            for (var i = 0; i < basis.Length; i++)
-            {
-                if (bs > 0) Fit(basis[i], ownerBasis[i] * bs);
-                else if (kind == SummonKind.Pet) Fit(basis[i], Shown(basis[i]) + ownerBasis[i] * petShare);
-            }
+            FitSummonBasis(m, kind, ownerBasis, sp);
             if (rec != null)
             {
                 rec.OwnerAtk = (long)owner.Atk; rec.OwnerDef = (long)owner.Def; rec.OwnerHp = (long)owner.Hp;

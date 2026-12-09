@@ -1,4 +1,4 @@
-using System.Linq;
+﻿using System.Linq;
 using ModLib.AutoTest;
 using ModLib.Helper;
 using ModLib.Mod;
@@ -56,7 +56,14 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
                     var ew = enemy.GetWorldUnit();
                     c.Info($"opponent {ew?.GetName()}: hp {enemy.data.hp}/{enemy.data.maxHP.value}, def {enemy.data.defense.value}, nullify {(ew == null ? 0 : StatBonus.Of(ew, "Nullify"))}, evade {(ew == null ? 0 : BattleModifyEvent.GetEvadeBase(ew) + BattleModifyEvent.GetEvadePlus(ew)):0.#} %");
                     var tries = 0;
-                    for (var i = 0; i < 8 && !enemy.isDie && enemy.data.hp > enemy.data.maxHP.value / 4; i++) { PlayerHit(enemy, dmg); tries++; }
+                    var trace = new System.Collections.Generic.List<string>();
+                    for (var i = 0; i < 8 && !enemy.isDie && enemy.data.hp > enemy.data.maxHP.value / 4; i++)
+                    {
+                        var before = me.data.hp;
+                        PlayerHit(enemy, dmg); tries++;
+                        trace.Add($"{before}->{me.data.hp} [{MeritEvent.LastLeech}]");
+                    }
+                    c.Info("the player's HP a hit: " + string.Join(" | ", trace));
                     var recs = BattleModifyEvent.RecordedHits;
                     BattleModifyEvent.RecordedHits = null;
                     c.Info($"{tries} hit(s), {recs.Count} through the pipeline (the others nullified / evaded): " + string.Join(" | ", recs.Select(x => $"raw {x.Raw} -> {x.Final} (guard {x.Guard})")));
@@ -64,7 +71,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
                     c.Info($"hit {dmg:#,##0}: opponent {ehp0:#,##0} -> {enemy.data.hp:#,##0}, player {hp0:#,##0} -> {me.data.hp:#,##0} / {me.data.maxHP.value:#,##0}");
                     c.Assert(drained > 0, $"HP drained: {drained:#,##0}");
                     c.Assert(me.data.hp > hp0, "the HP of the player rose");
-                    c.Assert(drained <= (long)System.Math.Ceiling(me.data.maxHP.value * 0.03) * 5, "at most 3 % of the max HP a hit");
+                    c.Assert(drained <= (long)System.Math.Ceiling(me.data.maxHP.value * 0.03) * System.Math.Max(1, recs.Count), $"at most 3 % of the max HP a hit ({drained:#,##0} in {recs.Count} hits)");
                     c.Bag["hp"] = me.data.hp;
                 }, 1500)
                 .Step("drain kept", c =>

@@ -15,7 +15,7 @@ namespace MOD_nE7UL2.Mod
     /// The stats of the monsters when they enter a battle (once a unit, monst_stronger_configs.json):
     /// - a plain monster: the S&amp;M rates, then its growths (area, time and kills, the player's attack, rebirths, basis);
     /// - a summon: a share of its owner (MonstStrongerEvent.Summons.cs);
-    /// - the sect guardian and the venerable tortoise: a share of who they face (MonstStrongerEvent.Anchors.cs).
+    /// - the sect guardian and the venerable tortoise: a share of the boss of their realm (MonstStrongerEvent.Anchors.cs).
     /// </summary>
     [Cache(ModConst.MONST_STRONGER_EVENT)]
     public partial class MonstStrongerEvent : ModEvent
@@ -73,7 +73,7 @@ namespace MOD_nE7UL2.Mod
         public override void OnBattleUnitInto(UnitCtrlBase e)
         {
             base.OnBattleUnitInto(e);
-            if (e == null || !e.IsMonster()) return;
+            if (e == null || _makingReference || !e.IsMonster()) return;
             var m = e.data?.TryCast<UnitDataMonst>();
             if (m == null) return;
 
@@ -97,11 +97,11 @@ namespace MOD_nE7UL2.Mod
                 return;
             }
             Grow(e, m);
-            OnMonsterGrown(e, m);
         }
 
-        /// <summary>A plain monster: the S&amp;M rates, then every growth on the stats after them; its HP full.</summary>
-        private void Grow(UnitCtrlBase e, UnitDataMonst m)
+        /// <summary>A plain monster: the S&amp;M rates, then every growth on the stats after them; its HP full (record: its
+        /// growth in the balance measure; not for the reference boss of the guardian / tortoise).</summary>
+        private void Grow(UnitCtrlBase e, UnitDataMonst m, bool record = true)
         {
             var gameLvl = GameHelper.GetGameLevel().Parse<int>();
             var sm = SMLocalConfigsEvent.Instance;
@@ -145,7 +145,7 @@ namespace MOD_nE7UL2.Mod
             m.defense.baseValue = ValueHelper.SafeAddInt(m.defense.baseValue, bodyDef * m.defense.baseValue);
             m.moveSpeed.baseValue = ValueHelper.SafeAddInt(m.moveSpeed.baseValue, m.basisWind.value / 100.0);
 
-            if (CalibrationKind(e, m) != null)
+            if (record && CalibrationKind(e, m) != null)
                 RecordHpGrowth(e, m.maxHP.baseValue / (double)hpStart, hpStart);
             ClampToIntRange(m);
             e.data.hp = e.data.maxHP.value;

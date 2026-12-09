@@ -1869,8 +1869,27 @@
       ],
       "expected": [
         "New rules: no Inherited / Minion above its owner (Cap)",
-        "A summon's hit on the player not over its owner's (+25 %)",
+        "A minion's hit on the player not over its owner's (x1.5: the averages of a short fight); a copy's only shown (its raw hit follows its owner's average on any target: up to x1.8 its owner on the player at the realms 7-10); the raw hits at least their share of the owner's (x0.6)",
         "summon-balance.csv written"
+      ]
+    },
+    {
+      "id": "TB-25",
+      "kind": "auto",
+      "feature": "WantedEvent",
+      "title": "Bounty hunter ambush: the battle ends when the hunter dies, its summons alive",
+      "description": "A bounty on the player; a hunter ambushes it and the player fights. A monster on the hunter's side (as its summons) is kept alive, the hunter is killed: the sneaky battle (MapBuildPropertyEvent, dungeon 480110993) ends as soon as the enemy cultivators are dead. It waited for every enemy and never ended while a summon of the hunter lived (reported: 'stuck in the fight' after beating a bounty hunter).",
+      "preconditions": "Save loaded, an NPC to be the hunter",
+      "steps": [
+        "A bounty on the player, the ambush, fight",
+        "A monster on the hunter's side",
+        "Kill the hunter",
+        "Wait for the end of the battle, back to the map, remove the bounty"
+      ],
+      "expected": [
+        "The ambush battle starts",
+        "The battle ends with the hunter dead, its summon alive",
+        "Back on the world map"
       ]
     },
     {

@@ -11,7 +11,7 @@
 		"Growth with time: GrowRate x counter^GrowExponent (+ KillGrowRate x kills), x (1 + GrowGradeRate x (grade - 1)) x (1 + GrowGameLvlRate x (game level - 1)).",
 		"PlayerAffectSummon: the pet of the player (devil demon) gets this share of the player's Atk, Def, MHp and basis (Bas), x the SummonPower of the player.",
 		"SummonBalance (6.6.0, a summon = its owner x a share; summons never take the growth of the monsters): Minion (a summon of the game with its own stats) gets these shares of its owner's Atk, Def, MHp and basis (Bas); a summon that copies its owner keeps the game's copy; Cap: no summon of the game above these shares of its owner. The owner's SummonPower raises Minion and copied summons (player and NPC alike). Damage: a hit of a summon is between this share and twice it of its owner's average hit in the battle (unchanged before its owner hit) (Inherited: a copy, Minion, Pet: the player's, Doc: Dao of Creation; 0: off).",
-		"SectGuardian (not a summon): the mean of the NPCs of the realm of the sect war (the guardian's grade) x these shares of Atk, Def, MHp and basis (Bas). Tortoise (the venerable tortoise of the Spiritlock Circles): the mean of the monsters of its battle x these shares, set again as each monster enters."
+		"SectGuardian (not a summon) and Tortoise (the venerable tortoise of the Spiritlock Circles): the boss of their realm (the area boss of the game at the level realm x 5, grown like every monster) x these shares of Atk, Def, MHp and basis (Bas). Raise MHp rather than Def: a defense above the boss's brings the hits down to nothing."
 	],
 	"AtkR": 1.05,
 	"DefR": 0.5,
@@ -75,8 +75,8 @@
 		"MHp": 0.10,
 		"Bas": 0.01
 	},
-	"SectGuardian": { "Atk": 1.5, "Def": 2.0, "MHp": 30.0, "Bas": 1.2 },
-	"Tortoise": { "Atk": 0.5, "Def": 1.0, "MHp": 40.0, "Bas": 1.0 },
+	"SectGuardian": { "Atk": 1.0, "Def": 1.0, "MHp": 2.0, "Bas": 1.0 },
+	"Tortoise": { "Atk": 1.0, "Def": 1.0, "MHp": 1.0, "Bas": 1.0 },
 	"SummonBalance": {
 		"Minion": { "Atk": 0.25, "Def": 0.5, "MHp": 0.3, "Bas": 0.5 },
 		"Cap": { "Atk": 1.0, "Def": 1.0, "MHp": 1.5 },

@@ -55,7 +55,7 @@ upgrade to city        = 3^area x 1,000,000
 | `OnMonthlyForEachWUnit` | repairs role lucks out of sync with `TownMasters`; in a town: council members are fully healed; other NPCs pay `tax x MonthsPassed` (healed: the inn; tax > 1 % of their money: +1 hate for the master, < 0.1 %: +1 intimacy) or, unable, leave the town (+5 hate, moved); `RecordTax`. NPCs in a sect they are not part of pay its tax to the sect |
 | `OnYearly` (x years) | per town: dead / missing master -> the most famous guardian becomes master (drama `420041113` for the player); NPC master: random TaxRate 0.5-10, and if budget > 1.5 x a salary, hires the most famous suitable unit within 4 (the player gets drama `420041114` to accept); budget + yearly income (+ auction); guardians paid (budget too low -> they leave, +100 hate for the master), NPC guardians return to the town; NPC master paid and returns. Sects: + yearly budget |
 | `OnBattleUnitDie` | real battle, world units: a killer standing in a town not part of its council -> council members +50 hate; a council member killed -> removed, the others +200 hate for the killer |
-| `OnTimeUpdate1000ms` (battle) | sneaky-catch battle: ends when the player or all enemies are dead |
+| `OnTimeUpdate1000ms` (battle) | sneaky-catch battle (tax guard, bank collector, bounty hunter ambush): ends when the player or all enemy cultivators are dead; their summons left alive do not keep it running (6.6.0: a beaten bounty hunter left the player stuck in the fight, TB-25) |
 
 ## Player taxes (`CheckIn`)
 

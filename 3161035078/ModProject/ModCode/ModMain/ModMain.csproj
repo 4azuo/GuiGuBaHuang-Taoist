@@ -238,6 +238,7 @@
     <Compile Include="AutoTest\Scenarios\Battle\TB22_DefeatPenaltyExp.cs" />
     <Compile Include="AutoTest\Scenarios\Battle\TB23_MonsterTraits.cs" />
     <Compile Include="AutoTest\Scenarios\Battle\TB24_SummonBalance.cs" />
+    <Compile Include="AutoTest\Scenarios\Battle\TB25_BountyAmbushEnd.cs" />
     <Compile Include="AutoTest\Scenarios\Town\TG113_ClanArts.cs" />
     <Compile Include="AutoTest\Scenarios\Time\TX15_Pregnancy.cs" />
     <Compile Include="AutoTest\Scenarios\Balance\TV_Balance.cs" />

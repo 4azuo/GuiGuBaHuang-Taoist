@@ -396,8 +396,10 @@ namespace MOD_nE7UL2.Mod
             // an older save loaded for the first time with the mod is not the character just created
             if (Picked.Count > 0 && GameHelper.GetGameTotalMonth() <= 1) Apply(g.world.playerUnit, Picked.ToList());
             Picked.Clear();
-            // the achievements turned on at the new save screen (6.6.0): their stats and their P
-            if (GameHelper.GetGameTotalMonth() <= 1) AchievementEvent.Instance?.ApplyNewGame();
+            // the achievements turned on at the new save screen (6.6.0): their stats and their P; not for the character of
+            // an autotest (the achievements of the machine, 117 to 136 and more with every run, gave it their stats: the
+            // tests of Taoist and Dao of Creation ran on stats of the machine; TG-112 applies its own)
+            if (GameHelper.GetGameTotalMonth() <= 1 && ModLib.AutoTest.AutoTestRunner.OutDir == null) AchievementEvent.Instance?.ApplyNewGame();
         }
 
         /// <summary>Gives the destinies to a unit as born ones, and takes their P from the score of the save.</summary>

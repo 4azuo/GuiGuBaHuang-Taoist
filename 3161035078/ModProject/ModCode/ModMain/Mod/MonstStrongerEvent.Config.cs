@@ -97,9 +97,9 @@ namespace MOD_nE7UL2.Mod
             ["Bas"] = 0.01,
         };
 
-        /// <summary>The sect guardian: the mean of the NPCs of the realm of the sect war x these shares (Atk, Def, MHp, Bas).</summary>
+        /// <summary>The sect guardian: the boss of the realm of the sect war x these shares (Atk, Def, MHp, Bas).</summary>
         public Dictionary<string, double> SectGuardian { get; set; } = MOD_nE7UL2.Helper.AnchorRules.DefaultSectGuardian();
-        /// <summary>The venerable tortoise: the mean of the monsters of its battle x these shares (Atk, Def, MHp, Bas).</summary>
+        /// <summary>The venerable tortoise: the boss of its realm x these shares (Atk, Def, MHp, Bas).</summary>
         public Dictionary<string, double> Tortoise { get; set; } = MOD_nE7UL2.Helper.AnchorRules.DefaultTortoise();
 
         /// <summary>Multiplier of the basis of a monster of the grade at the game level (1 at grade 1 of the normal level).</summary>

@@ -88,28 +88,37 @@ namespace MOD_nE7UL2.Mod
                     ui.AddButton(col - 3, row, MOD_nE7UL2.Story.StoryHistoryWindow.Open, GameTool.LS("setting_stories")).Size(220, btnH);
                     // the achievements of every game (ModLib, 6.6.0)
                     ui.AddButton(col + 3, row++, () => TaoistWindows.Open1(() => ModLib.Helper.AchievementWindow.Create()), GameTool.LS("ach_title")).Size(220, btnH);
-                    row++;
                     // divine artifact hotkeys, then the damage calculation
                     ui.AddText(col, row++, GameTool.LS("setting005")).Format(null, 17, FontStyle.Italic);
                     foreach (var line in TextWrapHelper.WrapChars(GameTool.LS("setting006"), WRAP))
                         ui.AddText(col, row++, line).Format(null, 13);
+                    // a binding row is about two rows high: a free row above and below it (they ran over the help and
+                    // the title of the other hotkeys)
+                    row++;
                     var weapon = AnimaWeaponEvent.Instance;
-                    row = weapon?.AddBindingRows(ui, row, AnimaWeaponEvent.WEAPONS, true, col) ?? row;
+                    row = weapon?.AddBindingRows(ui, row, AnimaWeaponEvent.WEAPONS, true, col, LEFT_ROW_WIDTH) ?? row;
                     ui.AddText(col, row++, GameTool.LS("setting015")).Format(null, 17, FontStyle.Italic);
-                    row = weapon?.AddBindingRows(ui, row, new[] { AnimaWeaponEvent.DamageInfoRow }, false, col) ?? row;
+                    row++;
+                    row = weapon?.AddBindingRows(ui, row, new[] { AnimaWeaponEvent.DamageInfoRow }, false, col, LEFT_ROW_WIDTH) ?? row;
                     // right column: the hotkeys of the feature windows
                     var right = ui.MidCol + COL_OFFSET;
                     row = ui.FirstRow + 1;
                     ui.AddText(right, row++, GameTool.LS("setting_feature_keys")).Format(null, 17, FontStyle.Italic);
                     foreach (var line in TextWrapHelper.WrapChars(GameTool.LS("setting_feature_keys_help"), WRAP))
                         ui.AddText(right, row++, line).Format(null, 13);
-                    row++;
+                    // two free rows: a binding row is about two rows high (one ran over the last line of the help)
+                    row += 2;
                     var features = AnimaWeaponEvent.FEATURES;
                     var half = (features.Length + 1) / 2;
                     if (weapon != null)
                     {
-                        weapon.AddBindingRows(ui, row, features.Take(half), false, ui.MidCol + FEATURE_COLS[0]);
-                        weapon.AddBindingRows(ui, row, features.Skip(half), false, ui.MidCol + FEATURE_COLS[1]);
+                        // the rows of the game are wider than the step of the two columns: scaled to it (they ran over
+                        // each other and out of the window)
+                        var c0 = ui.MidCol + FEATURE_COLS[0];
+                        var c1 = ui.MidCol + FEATURE_COLS[1];
+                        var width = System.Math.Abs(ui.Columns[c1] - ui.Columns[c0]) * 0.92f;
+                        weapon.AddBindingRows(ui, row, features.Take(half), false, c0, width);
+                        weapon.AddBindingRows(ui, row, features.Skip(half), false, c1, width);
                     }
                     ui.AddText(ui.MidCol, ui.LastRow, GameTool.LS("setting001")).Format(Color.red, 15);
                 }
@@ -122,6 +131,9 @@ namespace MOD_nE7UL2.Mod
         public const int WRAP = 62;
         /// <summary>The two columns of the feature hotkeys (from the middle; a binding row is about 6 columns wide).</summary>
         private static readonly int[] FEATURE_COLS = { 4, 11 };
+        /// <summary>The width of the binding rows of the left column (the game's row ~295: a little smaller, the column
+        /// fits above the note at the bottom).</summary>
+        private const float LEFT_ROW_WIDTH = 260f;
 
         private static void AddToggle(UICustom1 ui, int col, int row, string labelKey, bool value, System.Action<bool> set)
         {

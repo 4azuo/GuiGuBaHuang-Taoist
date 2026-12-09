@@ -1,4 +1,4 @@
-using MOD_nE7UL2.Helper;
+﻿using MOD_nE7UL2.Helper;
 using MOD_nE7UL2.Const;
 using ModLib.Attributes;
 using ModLib.Enum;
@@ -442,9 +442,9 @@ namespace MOD_nE7UL2.Mod
                 I("huixin") + string.Format(GameTool.LS("dmginfo_crit"), CritChance(me).ToString("0.0"), (1d + CritDamage(me)).ToString("0.00")),
                 I("zhijieshanghai") + string.Format(GameTool.LS("dmginfo_kill"), (BattleModifyEvent.GetInstantKillBase(me.World) + BattleModifyEvent.GetInstantKillPlus(me.World)).ToString("0.00")),
                 I("shanghaiweili") + string.Format(GameTool.LS("dmginfo_mindmg"), MinDmgPerGrade(me), foe.Grade, MinDmgPerGrade(me) * foe.Grade),
-                I("huifutili") + string.Format(GameTool.LS("dmginfo_steal"), (BattleModifyEvent.GetStealHpBase(me.World) + BattleModifyEvent.GetStealHpPlus(me.World)).ToString("0.0%"),
-                    (BattleModifyEvent.GetStealMpBase(me.World) + BattleModifyEvent.GetStealMpPlus(me.World)).ToString("0.0%"),
-                    (BattleModifyEvent.GetStealSpBase(me.World) + BattleModifyEvent.GetStealSpPlus(me.World)).ToString("0.0%")),
+                I("huifutili") + string.Format(GameTool.LS("dmginfo_steal"), BattleModifyEvent.StealShare(BattleModifyEvent.GetStealHpBase(me.World) + BattleModifyEvent.GetStealHpPlus(me.World)).ToString("0.0%"),
+                    BattleModifyEvent.StealShare(BattleModifyEvent.GetStealMpBase(me.World) + BattleModifyEvent.GetStealMpPlus(me.World)).ToString("0.0%"),
+                    BattleModifyEvent.StealShare(BattleModifyEvent.GetStealSpBase(me.World) + BattleModifyEvent.GetStealSpPlus(me.World)).ToString("0.0%")),
             };
             var d = new List<string>
             {

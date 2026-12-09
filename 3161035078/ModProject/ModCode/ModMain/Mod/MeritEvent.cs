@@ -1,4 +1,4 @@
-using MOD_nE7UL2.Helper;
+﻿using MOD_nE7UL2.Helper;
 using EBattleTypeData;
 using EGameTypeData;
 using MOD_nE7UL2.Const;
@@ -274,24 +274,30 @@ namespace MOD_nE7UL2.Mod
         /// <summary>HP drawn by the hits of the player (and of the cultivators) on the karma way (6.5.3).</summary>
         public static long LeechTotal { get; private set; }
         private static bool _leeching;
+        /// <summary>The last hit seen by the drain (its level, the damage, the HP, the heal): the evidence of TB-21.</summary>
+        public static string LastLeech { get; private set; }
 
-        /// <summary>Karma: a hit of a cultivator heals it by a share of the damage (LeechOf).</summary>
-        public override void OnBattleUnitHit(UnitHit e)
+        /// <summary>
+        /// Karma: a hit of a cultivator heals it by a share of the damage (LeechOf). Called by the damage pipeline
+        /// (BattleModifyEvent, next to the steal) with the damage of the hit: the hitValue of UnitHit was 0 for the hits of
+        /// BattleHelper.Hit, and the drain never healed.
+        /// </summary>
+        public static void Leech(UnitCtrlBase attacker, long damage)
         {
-            base.OnBattleUnitHit(e);
-            if (!Enabled || _leeching || e?.attackUnit == null || e.hitData == null || e.attackUnit.isDie) return;
-            var w = e.attackUnit.GetWorldUnit();
+            if (!Enabled || _leeching || attacker == null || attacker.isDie || damage <= 0) return;
+            var w = attacker.GetWorldUnit();
             if (w == null) return;
             var level = Level(w);
             if (level >= 0) return;
-            var data = e.attackUnit.data;
-            var heal = LeechOf(level, Math.Abs((long)e.hitData.hitValue), data.maxHP.value);
+            var data = attacker.data;
+            var heal = LeechOf(level, damage, data.maxHP.value);
+            LastLeech = $"level {level}, hit {damage}, hp {data.hp}/{data.maxHP.value}, heal {heal}";
             heal = Math.Min(heal, Math.Max(0L, (long)data.maxHP.value - data.hp));
             if (heal <= 0) return;
             _leeching = true;
             try
             {
-                data.AddHP(new MartialTool.HitData(e.attackUnit, null, 0, 0, (int)Math.Min(int.MaxValue, heal)));
+                data.AddHP(new MartialTool.HitData(attacker, null, 0, 0, (int)Math.Min(int.MaxValue, heal)));
                 LeechTotal += heal;
             }
             catch (Exception ex) { DebugHelper.WriteIgnoredError("MeritEvent.Leech", ex); }

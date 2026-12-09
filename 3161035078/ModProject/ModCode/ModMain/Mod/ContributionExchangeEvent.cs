@@ -46,7 +46,7 @@ namespace MOD_nE7UL2.Mod
         /// <summary>
         /// Ratio x random 0.8-1.3.
         /// </summary>
-        private void RandomRatio()
+        public void RandomRatio()
         {
             CurMonthRatio = (GetExchangeRatio() * CommonTool.Random(0.80f, 1.30f)).Parse<int>();
         }

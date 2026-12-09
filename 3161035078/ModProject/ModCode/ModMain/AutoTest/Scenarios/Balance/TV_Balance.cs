@@ -104,15 +104,44 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Balance
         /// <summary>Only what the standard needs is measured (the TW-xx grid): a shorter fight, a third of the pairs.</summary>
         protected virtual bool StandardOnly => false;
         /// <summary>
-        /// The standard measures one monster only (StandardOnly): REF_MONSTER at every realm with the mean stats of the
-        /// commons of the realm's area ("RefMonster"); the other monsters keep their own stats and are not fought: their
+        /// The standard measures the reference only (StandardOnly): REF_KINDS commons of the realm's area (RefKinds) with the
+        /// mean stats of the commons of the area ("RefMonster"); the other monsters keep their own stats and are not fought: their
         /// hits come from it through the damage pipeline of the game (the NPC's raw hit on the reference; theirs: the
         /// reference's x their attack / its attack). The commons of the base game differ by up to x6 in HP within a realm
         /// (Arachnid 16, Bear 97), their skills by x15 on the NPC: no formula of a kind puts them all in a band.
         /// </summary>
         protected virtual bool RefOnly => StandardOnly;
-        /// <summary>The reference monster: Bambuki of the realm 1 (a common of the lairs), the same unit and skills at every realm.</summary>
+        /// <summary>The reference monster when no common of the area is found: Bambuki of the realm 1 (until 6.6.0 the only one).</summary>
         public const int REF_MONSTER = 101102;
+        /// <summary>The kinds of the reference: the commons of the realm's area nearest to their mean, each a kind of its own.</summary>
+        public const int REF_KINDS = 3;
+        /// <summary>The spot of the NPC in its arena (it stands still there), the monster across it.</summary>
+        /// (a property: a static field of a Unity type broke the scenario list of the unit tests, no Unity there)
+        private static UnityEngine.Vector2 NPC_SPOT => new UnityEngine.Vector2(-1.5f, 0f);
+
+        /// <summary>The monster ids of the reference: REF_KINDS commons of different names nearest to the mean of the commons
+        /// (the distance of the logs of the attack, defense and max HP); a name with fewer kinds: its other ids.</summary>
+        private static List<int> RefKinds(List<Row> commons, Func<UnitCtrlBase, double>[] stats)
+        {
+            int IdOf(Row r) { var m = System.Text.RegularExpressions.Regex.Match(r.Name ?? "", @"\((\d+)\)\s*$"); return m.Success ? int.Parse(m.Groups[1].Value) : 0; }
+            string KindOf(Row r) { var n = r.Name ?? ""; var i = n.LastIndexOf(" ("); return i > 0 ? n.Substring(0, i) : n; }
+            var mean = stats.Select(f => commons.Average(x => Math.Max(1, f(x.Unit)))).ToArray();
+            double Dist(Row r) => stats.Select((f, i) => Math.Pow(Math.Log(Math.Max(1, f(r.Unit)) / mean[i]), 2)).Sum();
+            var ranked = commons.Where(x => IdOf(x) > 0).OrderBy(Dist).ToList();
+            var ids = new List<int>();
+            foreach (var r in ranked.GroupBy(KindOf).Select(gp => gp.First()).OrderBy(Dist))
+                if (ids.Count < REF_KINDS) ids.Add(IdOf(r));
+            foreach (var r in ranked)
+                if (ids.Count < REF_KINDS && !ids.Contains(IdOf(r))) ids.Add(IdOf(r));
+            return ids;
+        }
+
+        /// <summary>A unit back to its spot when it left it (a step skill, a knockback).</summary>
+        private static void Pin(UnitCtrlBase u, UnityEngine.Vector2 spot)
+        {
+            if (u == null || u.isDie) return;
+            if (((UnityEngine.Vector2)u.transform.position - spot).sqrMagnitude > 0.25f) u.MoveUnit(spot);
+        }
         /// <summary>A common out of the mean of the reference: its attack, defense or max HP past this many times the median of the realm's commons.</summary>
         public const double REF_OUTLIER = 2.0;
         public const int SAMPLES = 3;
@@ -293,7 +322,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Balance
                         || Enumerable.Range(0, duel.Length).All(i => duel[i] == null || (Count(npcsR[i], duel[i]) >= ROUND_HITS && (!IsMeasuredMonster(duel[i]) || Count(duel[i], npcsR[i]) >= MONSTER_ROUND_HITS)));
                     if (!over)
                     {
-                        for (var i = 0; i < duel.Length; i++) { Full(npcsR[i]); Full(duel[i]); }
+                        for (var i = 0; i < duel.Length; i++) { Full(npcsR[i]); Full(duel[i]); Pin(npcsR[i].Unit, ArenaAt(i) + NPC_SPOT); }
                         return false;
                     }
                     foreach (var f in duel) if (f != null) f.Unit.StopAndHideUnit();
@@ -308,7 +337,9 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Balance
                 {
                     var f = foes[(round + i) % foes.Count];
                     var at = ArenaAt(i);
-                    npcsR[i].Unit.MoveUnit(at + new UnityEngine.Vector2(-1.5f, 0f));
+                    npcsR[i].Unit.MoveUnit(at + NPC_SPOT);
+                    // the NPC stands still (it still hits): the monster comes to it, no hit dodged by moving away
+                    npcsR[i].Unit.data.moveSpeed.baseValue = 0;
                     f.Unit.gameObject.SetActive(true);
                     f.Unit.MoveUnit(at + new UnityEngine.Vector2(1.5f, 0f));
                     Full(npcsR[i]); Full(f);
@@ -635,8 +666,10 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Balance
                             }
                             c.Info($"realm {grade}: {found} common monster(s) of the area");
                         }
-                        // the reference (RefOnly): Bambuki with the mean attack, defense, max HP and strongest basis of the
-                        // commons of the area (those past REF_OUTLIER x the median of any of them left out)
+                        // the reference (RefOnly): REF_KINDS kinds of the commons of the area nearest to their mean (no
+                        // single monster decides: Bambuki of 6.6.0 hardly ever hit an NPC), each set to the mean attack,
+                        // defense, max HP and strongest basis of the commons (those past REF_OUTLIER x the median of any of
+                        // them left out); the NPC k fights a copy of the kind (k - 1) % REF_KINDS
                         var refRows = new List<Row>();
                         List<Row> refOf = null;
                         if (RefOnly)
@@ -649,10 +682,13 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Balance
                             bool Near(double v, double m) => m <= 0 || (v >= m / REF_OUTLIER && v <= m * REF_OUTLIER);
                             refOf = commons.Where(x => Enumerable.Range(0, stats.Length).All(i => Near(stats[i](x.Unit), meds[i]))).ToList();
                             if (refOf.Count == 0) refOf = commons;
+                            var refIds = RefKinds(refOf, stats);
+                            if (refIds.Count == 0) refIds.Add(REF_MONSTER);
                             for (var t = 1; t <= team.Count && refOf.Count > 0; t++)
                             {
-                                var ru = Monst(REF_MONSTER, 0f, 0f);
-                                if (ru == null) { c.Info($"realm {grade}: no reference monster"); break; }
+                                var refId = refIds[(t - 1) % refIds.Count];
+                                var ru = Monst(refId, 0f, 0f);
+                                if (ru == null) { c.Info($"realm {grade}: no reference monster {refId}"); break; }
                                 var md = ru.data.TryCast<UnitDataMonst>();
                                 MonstStrongerEvent.FitPower(md, new SummonRules.Power(refOf.Average(x => (double)x.Unit.data.attack.value), refOf.Average(x => (double)x.Unit.data.defense.value), refOf.Average(x => (double)x.Unit.data.maxHP.value)));
                                 // its strongest basis to the mean of theirs (its element stays its own)
@@ -660,7 +696,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Balance
                                 if (b != null && b.value > 0) MonstStrongerEvent.Fit(b, refOf.Average(x => BasisMax(x.Unit)));
                                 ru.data.hp = ru.data.maxHP.value;
                                 var rr = Add($"RefMonster#{t}", ru);
-                                rr.Name = $"{BattleHelper.GetMonsterName(REF_MONSTER) ?? "?"} ({REF_MONSTER}), the mean of {refOf.Count} of {commons.Count} commons";
+                                rr.Name = $"{string.Join(" / ", refIds.Select(x => $"{BattleHelper.GetMonsterName(x) ?? "?"} ({x})"))}, the mean of {refOf.Count} of {commons.Count} commons";
                                 refRows.Add(rr);
                             }
                             if (refRows.Count > 0) c.Info($"realm {grade}: the reference: {refRows[0].Name}, {refRows.Count} copies (left out: {string.Join(", ", commons.Except(refOf).Select(x => x.Name))})");

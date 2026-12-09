@@ -46,6 +46,8 @@ tests `OwnAchievementTests` (list, texts in 12 languages), TG-112 step "own achi
 - **New game** (month 1, `CustomDestinyEvent.OnLoadNewGame` -> `ApplyNewGame`): the achieved ones turned on apply
   (`Applied`) and take **100 P a level** (500 at first: the 117 achievements of the game achieved on a test machine took ~58,500 P) from the S&M score (Taoist log `log_achievements`).
 - A save older than 6.6.0, and the achievements achieved during a save, apply only from the next new game (no free bonus).
+- The character of an autotest gets none (`AutoTestRunner.OutDir` set): the achievements of the machine gave the tests
+  their stats (117 to 136, more with every run); TG-112 applies its own.
 - **Windows** (ModLib `AchievementWindow`: a page a mod, the game's achievements first; every achievement as a card
   coloured by its level, its condition, what it gives, achieved or not): the button "Mod Achievements" of the game's own
   Achievements window (ModLib, for every mod), the one of Taoist Settings, and the toggle window of the new save
