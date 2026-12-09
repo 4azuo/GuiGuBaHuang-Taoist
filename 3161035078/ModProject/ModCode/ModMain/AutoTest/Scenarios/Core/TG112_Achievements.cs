@@ -153,27 +153,29 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Core
                     var pages = AchievementWindow.Pages(all);
                     c.AssertEqual(pages.Count, AchievementWindow.PageButtons.Count, $"a page button a mod: {string.Join(", ", pages.Select(x => AchievementWindow.PageName(x, all)))}");
                     c.AssertEqual(AchievementHelper.GAME, pages[0], "the game's achievements first");
-                    // a part of a page at a time (PART_SIZE cards, the arrows under them): every part shown once
+                    // an endless list (BATCH_SIZE cards, the next ones when scrolled near the end): every card built once
                     var cards = 0;
                     var biggest = 0;
                     for (var i = 0; i < pages.Count; i++)
                     {
                         AchievementWindow.ShowPage(i);
                         var mine = all.Count(x => (x.ModId ?? string.Empty) == pages[i]);
-                        var parts = (mine + AchievementWindow.PART_SIZE - 1) / AchievementWindow.PART_SIZE;
-                        c.AssertEqual(System.Math.Max(1, parts), AchievementWindow.Parts, $"page {AchievementWindow.PageName(pages[i], all)}: {mine} cards in parts of {AchievementWindow.PART_SIZE}");
-                        for (var p = 0; p < AchievementWindow.Parts; p++)
-                        {
-                            if (p > 0) AchievementWindow.ShowPart(i, p);
-                            c.AssertEqual(System.Math.Min(AchievementWindow.PART_SIZE, mine - p * AchievementWindow.PART_SIZE), AchievementWindow.Cards.Count, $"page {AchievementWindow.PageName(pages[i], all)} part {p + 1}: its cards");
-                            cards += AchievementWindow.Cards.Count;
-                        }
+                        c.AssertEqual(mine, AchievementWindow.Total, $"page {AchievementWindow.PageName(pages[i], all)}: {mine} cards");
+                        c.AssertEqual(System.Math.Min(AchievementWindow.BATCH_SIZE, mine), AchievementWindow.Cards.Count, $"page {AchievementWindow.PageName(pages[i], all)}: the first {AchievementWindow.BATCH_SIZE} built");
+                        var batches = 1;
+                        while (AchievementWindow.LoadMore()) batches++;
+                        c.AssertEqual(mine, AchievementWindow.Cards.Count, $"page {AchievementWindow.PageName(pages[i], all)}: every card after {batches} batches");
+                        cards += AchievementWindow.Cards.Count;
                         if (mine > all.Count(x => (x.ModId ?? string.Empty) == pages[biggest])) biggest = i;
                     }
-                    c.AssertEqual(all.Count, cards, "every achievement on a part of a page");
-                    // the biggest page with its arrows
+                    c.AssertEqual(all.Count, cards, "every achievement on a page");
+                    // the biggest page, scrolled to the end: the next cards built by the scroll itself
                     AchievementWindow.ShowPage(biggest);
-                    c.Snap("achievements parts");
+                    var before = AchievementWindow.Cards.Count;
+                    var sc = AchievementWindow.Window.Items.OfType<UIItemScroll>().FirstOrDefault();
+                    if (sc != null) { sc.Scroll.verticalNormalizedPosition = 0f; sc.CheckNearEnd(); }
+                    c.Assert(AchievementWindow.Total <= before || AchievementWindow.Cards.Count > before, $"scrolled to the end: {before} -> {AchievementWindow.Cards.Count} cards of {AchievementWindow.Total}");
+                    c.Snap("achievements endless");
                     // the search: the name of one card finds it; a word of nothing finds none; cleared: the whole page
                     AchievementWindow.ShowPage(pages.IndexOf(TEST));
                     c.Assert(AchievementWindow.SearchBox != null, "the search box");
@@ -183,7 +185,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Core
                     AchievementWindow.Search("zzqqxx");
                     c.AssertEqual(0, AchievementWindow.Cards.Count, "search of nothing: no card");
                     AchievementWindow.Search(string.Empty);
-                    c.AssertEqual(all.Count(x => x.ModId == TEST), AchievementWindow.Cards.Count, "search cleared: the whole page");
+                    c.AssertEqual(all.Count(x => x.ModId == TEST), AchievementWindow.Total, "search cleared: the whole page");
                     AchievementWindow.ShowPage(pages.IndexOf(TEST));
                     c.Assert(AchievementWindow.Toggles.ContainsKey(IDS[0]) && !AchievementWindow.Toggles.ContainsKey(IDS[2]), "on / off shown on the achieved ones only");
                     var shown = AchievementWindow.Window.Items.OfType<UIItemText>().Select(x => x.Item.text).ToList();

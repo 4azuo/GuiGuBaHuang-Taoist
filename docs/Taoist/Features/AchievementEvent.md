@@ -8,7 +8,8 @@ the achieved ones and the choice of a save are ModLib's: every mod can declare i
 ## The achievements of Taoist
 
 - **The game's achievements** (level 1, group "Game"): every row of the game's achievement table
-  (`AchievementHelper.GameAchievements`), achieved when the game marks it achieved.
+  (`AchievementHelper.GameAchievements`), achieved when the game marks it achieved; checked on the title screen too (`OutOfGame`: the game keeps them for all its saves, one claimed
+  there was not achieved in the mods' window until a save was loaded).
 - **Tiers of Taoist** (group "Taoist"), 3 for each achievement of the game: achieve it in a save (not achieved before
   the save began: `GameAtStart`) on a difficulty and with an S&M score of at least:
 

@@ -73,15 +73,18 @@ namespace MOD_nE7UL2.Helper
 
         private static List<AchievementHelper.GameAchievement> _game;
         private static int _gameMonth = -1;
+        private static DateTime _gameRead;
 
-        /// <summary>The game's achievements (read once a month: the reflection is not cheap).</summary>
+        /// <summary>The game's achievements (read once a month in a game: the reflection is not cheap; out of a game, again
+        /// after a few seconds: the ones claimed on the title screen were never seen, its month never changes).</summary>
         public static List<AchievementHelper.GameAchievement> Game(bool fresh = false)
         {
             var month = SafeMonth();
-            if (_game == null || fresh || month != _gameMonth)
+            if (_game == null || fresh || month != _gameMonth || (month < 0 && (DateTime.Now - _gameRead).TotalSeconds > 5))
             {
                 _game = AchievementHelper.GameAchievements();
                 _gameMonth = month;
+                _gameRead = DateTime.Now;
             }
             return _game;
         }
@@ -122,8 +125,11 @@ namespace MOD_nE7UL2.Helper
                 var id = ga.Id;
                 var stat = StatOf(GameId(id), doc);
                 // its level: the game's "Difficulty" of the row
-                yield return Def(GameId(id), AchievementHelper.GAME, AchievementHelper.GAME, ga.Level, ga.Name, ga.Condition, stat,
+                // the game keeps its achievements for all its saves: checked on the title screen too (claimed there)
+                var gd = Def(GameId(id), AchievementHelper.GAME, AchievementHelper.GAME, ga.Level, ga.Name, ga.Condition, stat,
                     () => Game().FirstOrDefault(x => x.Id == id)?.Achieved ?? false);
+                gd.OutOfGame = true;
+                yield return gd;
                 for (var k = 0; k < TIERS.Length; k++)
                 {
                     var tier = TIERS[k];

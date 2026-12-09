@@ -90,13 +90,17 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
                     var pages = AchievementWindow.Pages(all);
                     c.Assert(g.ui.HasUI(UIType.TextInfoLong) && AchievementWindow.Window != null, "the window opened from the title screen");
                     c.Info($"pages: {string.Join(", ", pages.Select(x => AchievementWindow.PageName(x, all)))}");
+                    // the game's achievements claimed are achieved on the title screen too (they were only checked in a game:
+                    // "claimed in the game, not achieved in Mod Achievements")
+                    var claimed = AchievementHelper.GameAchievements().Where(x => x.Achieved).Select(x => TaoistAchievements.GameId(x.Id)).ToList();
+                    c.Assert(claimed.All(AchievementHelper.IsUnlocked), $"the game's achievements claimed: {claimed.Count}, achieved in the window: {claimed.Count(AchievementHelper.IsUnlocked)}");
                     c.Assert(pages.Contains(TaoistAchievements.MOD), "a page of Taoist");
                     c.AssertEqual(pages.Count > 1 ? pages.Count : 0, AchievementWindow.PageButtons.Count, "a page button a mod");
                     c.Snap("achievements-title");
                     if (pages.Count > 1)
                     {
                         AchievementWindow.ShowPage(pages.IndexOf(TaoistAchievements.MOD));
-                        c.AssertEqual(System.Math.Min(AchievementWindow.PART_SIZE, all.Count(x => x.ModId == TaoistAchievements.MOD)), AchievementWindow.Cards.Count, "the page of Taoist: its cards only, a part at a time");
+                        c.AssertEqual(System.Math.Min(AchievementWindow.BATCH_SIZE, all.Count(x => x.ModId == TaoistAchievements.MOD)), AchievementWindow.Cards.Count, "the page of Taoist: its cards only, the first batch");
                         c.Snap("achievements-taoist");
                     }
                     g.ui.CloseUI(UIType.TextInfoLong);
