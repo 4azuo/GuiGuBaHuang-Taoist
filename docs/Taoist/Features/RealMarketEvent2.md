@@ -32,6 +32,8 @@ rate = town rate
      - 10          Merchant role (BuyCost -0.10 x 100; was -0.1 % before 2026-11-19)
      - 10          town master of this town
      - 5           town guardian (not master)
+     + storyline endings (the player)
+rate = rate x m    m: the price providers of other mods (TaoistApi.RegisterPriceProvider, PriceRules: Myriad Races), 0.5..2
 ```
 
 ## Notes

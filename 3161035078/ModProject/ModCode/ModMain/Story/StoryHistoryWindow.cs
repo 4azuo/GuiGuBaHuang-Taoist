@@ -63,21 +63,25 @@ namespace MOD_nE7UL2.Story
                     ui.AddText(ui.MidCol, ui.MidRow, GameTool.LS("story_hist_empty")).Format(NARRATION, 16, FontStyle.Italic);
                     return;
                 }
-                foreach (var s in lines)
+                // several lines: a page each, the Prev / Next buttons of the window ("Page n") at the bottom corners
+                ui.IsShowNavigationButtons = lines.Count > 1;
+                for (var i = 0; i < lines.Count; i++)
                 {
-                    var st = s;
-                    ui.AddPage(u => BuildPage((UICustom1)u, st));
+                    var st = lines[i];
+                    var no = i + 1;
+                    ui.AddPage(u => BuildPage((UICustom1)u, st, no, lines.Count));
                 }
                 ui.Pages[0].Active();
             });
         }
 
-        private static void BuildPage(UICustom1 ui, StoryState s)
+        private static void BuildPage(UICustom1 ui, StoryState s, int no, int count)
         {
             var left = ui.Columns[0];
             var w = ui.Columns[ui.LastCol] - left;
             var dy = UIHelper.GetUIDeltaY();
-            ui.AddText(ui.MidCol, ui.Rows[1], $"{StoryLine.T(s, "name_" + s.Id)}  ·  {Status(s)}").Format(ENDING, 17, FontStyle.Bold);
+            var title = $"{StoryLine.T(s, "name_" + s.Id)}  ·  {Status(s)}";
+            ui.AddText(ui.MidCol, ui.Rows[1], count > 1 ? $"{title}  ({no}/{count})" : title).Format(ENDING, 17, FontStyle.Bold);
             float top = ui.Rows[2] + dy * 0.3f, bottom = ui.Rows[ui.LastRow - 1] - dy * 0.3f, h = top - bottom;
             var scroll = ui.AddScroll(ui.MidCol, (top + bottom) / 2f, w, h, PANEL);
             var inner = w - UIItemScroll.THUMB_W - 24f;

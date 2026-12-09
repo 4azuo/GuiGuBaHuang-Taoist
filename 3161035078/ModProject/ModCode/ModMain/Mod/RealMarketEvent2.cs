@@ -122,7 +122,8 @@ namespace MOD_nE7UL2.Mod
             }
             // the endings of the storylines (Master Alchemist, Merchant Prince, the Red Ledger)
             if (wunit != null && wunit.IsPlayer()) r += MOD_nE7UL2.Story.StoryEffects.BuyRateDelta(town);
-            return r;
+            // the price providers of other mods (TaoistApi.RegisterPriceProvider: Myriad Races), last: rate x m
+            return MOD_nE7UL2.Helper.PriceRules.BuyRate(r, MOD_nE7UL2.Helper.PriceRules.Of(town?.buildData?.id, wunit?.GetUnitId()));
         }
     }
 }

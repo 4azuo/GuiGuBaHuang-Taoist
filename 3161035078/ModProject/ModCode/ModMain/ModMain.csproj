@@ -59,6 +59,7 @@
     <Compile Include="Helper\SummonRules.cs" />
     <Compile Include="Helper\AnchorRules.cs" />
     <Compile Include="Helper\PregnancyRules.cs" />
+    <Compile Include="Helper\PriceRules.cs" />
     <Compile Include="Helper\FateScreenLayout.cs" />
     <Compile Include="Helper\DamageRules.cs" />
     <Compile Include="Helper\HpCalibration.cs" />

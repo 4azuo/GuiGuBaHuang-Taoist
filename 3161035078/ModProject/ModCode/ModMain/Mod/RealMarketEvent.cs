@@ -159,7 +159,8 @@ namespace MOD_nE7UL2.Mod
             r += MerchantLuckEnum.Merchant.GetCurLevel(wunit) * MerchantLuckEnum.Merchant.IncSellValueEachLvl * 100f;
             // the title of the best craft (ArtisanEvent): +2 % a rank
             r += ArtisanEvent.SellRate(wunit);
-            return r;
+            // the price providers of other mods (TaoistApi.RegisterPriceProvider), inverse: a dearer town pays less
+            return MOD_nE7UL2.Helper.PriceRules.SellRate(r, MOD_nE7UL2.Helper.PriceRules.Of(town?.buildData?.id, wunit?.GetUnitId()));
         }
     }
 }

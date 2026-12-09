@@ -46,6 +46,8 @@ The items are removed from the bag, the lists refreshed.
 rate = town rate
      + 10                           if the unit has the Merchant role (SellValue 0.10 x 100)
      + merchantRank x 0.3           (MerchantLuckEnum IncSellValueEachLvl 0.003 x 100)
+     + ArtisanEvent.SellRate        (the title of the best craft)
+rate = rate / m                     (the price providers of other mods: TaoistApi.RegisterPriceProvider, 0.5..2)
 ```
 
 The bonuses are stored as fractions and converted to percent (before 2026-11-19 they were added as is: +0.1 % and +0.003 % per rank).

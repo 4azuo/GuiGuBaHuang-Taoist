@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T12:48:59",
+  "updatedAt": "2026-12-09T15:47:10",
   "counts": {
     "OK": 287,
     "NG": 0,
@@ -407,8 +407,8 @@
       "feature": "Pre-test (new character)",
       "title": "Create a new character (trainer on, CrueltyShura, 3 artifacts, intro skipped)",
       "result": "OK",
-      "lastRun": "2026-12-09T12:48:59",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261209-123303",
+      "lastRun": "2026-12-09T15:47:10",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261209-154147-s4",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4988,8 +4988,8 @@
       "feature": "AchievementHelper/TaoistAchievements",
       "title": "Achievements: declared, achieved, applied, chosen at the new save",
       "result": "OK",
-      "lastRun": "2026-12-09T12:48:59",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261209-123303",
+      "lastRun": "2026-12-09T15:47:10",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261209-154147-s4",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5054,7 +5054,19 @@
         "TG-112-59": "OK",
         "TG-112-60": "OK",
         "TG-112-61": "OK",
-        "TG-112-62": "OK"
+        "TG-112-62": "OK",
+        "TG-112-63": "OK",
+        "TG-112-64": "OK",
+        "TG-112-65": "OK",
+        "TG-112-66": "OK",
+        "TG-112-67": "OK",
+        "TG-112-68": "OK",
+        "TG-112-69": "OK",
+        "TG-112-70": "OK",
+        "TG-112-71": "OK",
+        "TG-112-72": "OK",
+        "TG-112-73": "OK",
+        "TG-112-74": "OK"
       }
     },
     {
@@ -5473,8 +5485,8 @@
       "feature": "StoryEvent",
       "title": "Story F Red Lotus: F1-F4 (allies of the good endings join, then are dismissed)",
       "result": "OK",
-      "lastRun": "2026-12-09T08:30:07",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261209-065639",
+      "lastRun": "2026-12-09T15:32:45",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261209-152331-s4",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5497,7 +5509,13 @@
         "TS-06-17": "OK",
         "TS-06-18": "OK",
         "TS-06-19": "OK",
-        "TS-06-20": "OK"
+        "TS-06-20": "OK",
+        "TS-06-21": "OK",
+        "TS-06-22": "OK",
+        "TS-06-23": "OK",
+        "TS-06-24": "OK",
+        "TS-06-25": "OK",
+        "TS-06-26": "OK"
       }
     },
     {
@@ -5860,8 +5878,8 @@
       "feature": "StoryEvent",
       "title": "Story S The Medicine King's Testament",
       "result": "OK",
-      "lastRun": "2026-12-09T08:30:07",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261209-065639",
+      "lastRun": "2026-12-09T15:32:45",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261209-152331-s4",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5880,7 +5898,13 @@
         "TS-19-13": "OK",
         "TS-19-14": "OK",
         "TS-19-15": "OK",
-        "TS-19-16": "OK"
+        "TS-19-16": "OK",
+        "TS-19-17": "OK",
+        "TS-19-18": "OK",
+        "TS-19-19": "OK",
+        "TS-19-20": "OK",
+        "TS-19-21": "OK",
+        "TS-19-22": "OK"
       }
     },
     {

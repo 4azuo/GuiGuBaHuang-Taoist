@@ -193,6 +193,42 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Core
                     c.Snap("achievements");
                     CloseAll();
                 }, 500)
+                // the filter (a step a state: the screenshot is taken at the end of the frame)
+                .Step("filter window", c =>
+                {
+                    TaoistWindows.Open1(() => AchievementWindow.Create(false, null, null, AchievementWindow.Pages(AchievementHelper.All()).IndexOf(TEST)));
+                }, 1500)
+                .Step("filter achieved", c =>
+                {
+                    // the checkboxes "Achieved" and "Not achieved", both checked; "Not achieved" unchecked as by the player
+                    var mine = AchievementHelper.All().Where(x => x.ModId == TEST).ToList();
+                    if (!c.Assert(AchievementWindow.FilterAchieved != null && AchievementWindow.FilterNotAchieved != null, "the filter checkboxes")) return;
+                    c.Assert(IsOn(AchievementWindow.FilterAchieved) && IsOn(AchievementWindow.FilterNotAchieved), "both checked at the opening");
+                    Box(AchievementWindow.FilterNotAchieved).isOn = false;
+                    c.AssertEqual(AchievementFilter.Achieved, AchievementWindow.Filter, "\"Not achieved\" unchecked: the achieved ones");
+                    c.AssertEqual(mine.Count(x => AchievementHelper.IsUnlocked(x.Id)), AchievementWindow.Total, "filter achieved: the achieved cards only");
+                    c.Assert(AchievementWindow.Cards.ContainsKey(IDS[0]) && !AchievementWindow.Cards.ContainsKey(IDS[2]), "filter achieved: no card not achieved");
+                    c.Assert(IsOn(AchievementWindow.FilterAchieved) && !IsOn(AchievementWindow.FilterNotAchieved), "the checkboxes shown: Achieved only");
+                    c.Snap("achievements filter achieved");
+                }, 500)
+                .Step("filter not achieved", c =>
+                {
+                    // the last checked one unchecked: the other checked instead (never an empty list)
+                    var mine = AchievementHelper.All().Where(x => x.ModId == TEST).ToList();
+                    Box(AchievementWindow.FilterAchieved).isOn = false;
+                    c.AssertEqual(AchievementFilter.NotAchieved, AchievementWindow.Filter, "\"Achieved\" unchecked (the last one): the others");
+                    c.AssertEqual(mine.Count(x => !AchievementHelper.IsUnlocked(x.Id)), AchievementWindow.Total, "filter not achieved: the others only");
+                    c.Assert(!AchievementWindow.Cards.ContainsKey(IDS[0]) && AchievementWindow.Cards.ContainsKey(IDS[2]), "filter not achieved: no achieved card");
+                    c.Assert(!IsOn(AchievementWindow.FilterAchieved) && IsOn(AchievementWindow.FilterNotAchieved), "the checkboxes shown: Not achieved only");
+                    c.Snap("achievements filter not achieved");
+                }, 500)
+                .Step("filter all", c =>
+                {
+                    Box(AchievementWindow.FilterAchieved).isOn = true;
+                    c.AssertEqual(AchievementFilter.All, AchievementWindow.Filter, "both checked again: every card");
+                    c.AssertEqual(AchievementHelper.All().Count(x => x.ModId == TEST), AchievementWindow.Total, "filter all: the whole page");
+                    CloseAll();
+                }, 500)
                 .Step("toggle window", c =>
                 {
                     AchievementWindow.Create(true, null, () => $"-{TaoistAchievements.PendingPenalty()} P", AchievementWindow.Pages(AchievementHelper.All()).IndexOf(TEST));
@@ -233,5 +269,8 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Core
                     c.Assert(!AchievementHelper.All().Any(x => IDS.Contains(x.Id)), "test achievements removed");
                 });
         }
+
+        private static UnityEngine.UI.Toggle Box(UIItemComposite comp) => ((UIItemToggle)comp.MainComponent).Item;
+        private static bool IsOn(UIItemComposite comp) => Box(comp).isOn;
     }
 }

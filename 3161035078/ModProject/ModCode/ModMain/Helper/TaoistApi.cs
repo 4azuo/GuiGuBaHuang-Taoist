@@ -1,3 +1,4 @@
+using ModLib.Helper;
 using MOD_nE7UL2.Mod;
 using System;
 using System.Linq;
@@ -7,12 +8,13 @@ namespace MOD_nE7UL2.Helper
     /// <summary>
     /// What other mods ask of Taoist by reflection ("MOD_nE7UL2.Helper.TaoistApi", public static members, plain types:
     /// unit ids, stat names). Kept stable: a new member raises VERSION, none is removed or changed. Used by Myriad Races
-    /// (the battle stats of the races). The stats are the special stats of Taoist's battle pipeline (StatBonus.STATS).
+    /// (the battle stats of the races, births, the town masters and the prices of the town shops). The stats are the special stats of Taoist's battle pipeline (StatBonus.STATS).
     /// </summary>
     public static class TaoistApi
     {
-        /// <summary>1: the battle stats; 2: births (RegisterBirthProvider, RegisterChildCallback, PregnantUntil).</summary>
-        public const int VERSION = 2;
+        /// <summary>1: the battle stats; 2: births (RegisterBirthProvider, RegisterChildCallback, PregnantUntil);
+        /// 3: towns (TownMastersOf, RegisterPriceProvider).</summary>
+        public const int VERSION = 3;
 
         /// <summary>Taoist is loaded and a game is open (its events and configs ready).</summary>
         public static bool IsReady => ModMain.ModObj != null && SMLocalConfigsEvent.Instance?.Configs != null;
@@ -84,6 +86,35 @@ namespace MOD_nE7UL2.Helper
 
         /// <summary>The month the mother gives birth, -1 when she is not pregnant (VERSION 2).</summary>
         public static int PregnantUntil(string motherId) => FamilyEvent.Instance?.PregnancyOf(motherId)?.Due ?? -1;
+
+        // ------------------------------------------------------------------ towns (VERSION 3)
+
+        /// <summary>The unit ids of the masters / guardians of a town (MapBuildTown.buildData.id), the master first
+        /// (VERSION 3); an empty array when it has none or Taoist is not ready. The town masters change yearly (an
+        /// election when the master died) and when a guardian dies or is killed.</summary>
+        public static string[] TownMastersOf(string townId)
+        {
+            var masters = MapBuildPropertyEvent.Instance?.TownMasters;
+            if (string.IsNullOrEmpty(townId) || masters == null || !masters.TryGetValue(townId, out var ids) || ids == null)
+                return new string[0];
+            var town = g.world?.build?.GetBuild(townId)?.TryCast<MapBuildTown>();
+            var master = town == null ? null : MapBuildPropertyEvent.GetTownMaster(town)?.GetUnitId();
+            return ids.Where(x => !string.IsNullOrEmpty(x)).OrderBy(x => x == master ? 0 : 1).ToArray();
+        }
+
+        /// <summary>
+        /// A price provider of a source (VERSION 3): (town id, buyer unit id) -> a multiplier of what the buyer pays in the
+        /// shops of that town (1 = unchanged, 0.9 = -10 %, 1.2 = +20 %), asked each time Taoist computes the rate of a town
+        /// for a unit: the buy rate x m (RealMarketEvent2, every town shop: the quantity window), the sell rate / m
+        /// (RealMarketEvent, the sell window: a dearer town pays less). Several sources: multiplied, cut to 0.5..2;
+        /// 0 / negative: unchanged; exceptions are caught (unchanged). Must be cheap. Registering again replaces it; a
+        /// null provider removes it. The rate shown in the shop windows includes it.
+        /// </summary>
+        public static bool RegisterPriceProvider(string source, Func<string, string, double> provider) =>
+            PriceRules.Register(source, provider);
+
+        /// <summary>The multiplier of every price provider for a unit in a town (VERSION 3).</summary>
+        public static double PriceMultiplier(string townId, string buyerUnitId) => PriceRules.Of(townId, buyerUnitId);
 
         /// <summary>The base the battle pipeline starts from (not the refine base): the caps of the chances, the evade of
         /// the wind basis...; 0 for the stats that are only bonuses.</summary>

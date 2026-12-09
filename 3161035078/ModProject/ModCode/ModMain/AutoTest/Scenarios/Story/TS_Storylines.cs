@@ -245,6 +245,29 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Story
                     c.Assert(StoryHistoryWindow.SpeakerColors(s).Values.Distinct().Count() == StoryHistoryWindow.SpeakerColors(s).Count || StoryHistoryWindow.SpeakerColors(s).Count > 8, $"a color per speaker ({StoryHistoryWindow.SpeakerColors(s).Count})");
                     c.Snap("stories");
                 }, 1500)
+                // several lines (lines of the scenarios before, closed): a page each, Page buttons at the bottom corners
+                // (a step a page: the screenshot is taken at the end of the frame)
+                .Step("stories first page", c =>
+                {
+                    var w = StoryHistoryWindow.Window;
+                    var n = w?.Pages.Count ?? 0;
+                    if (!c.Assert(n == 1 || w.IsShowNavigationButtons, $"{n} line(s): {(n > 1 ? "Page buttons shown" : "one page, no Page button")}") || n < 2) return;
+                    w.Pages[0].Active();
+                    c.Assert(w.NextButton.IsActive() && !w.PrevButton.IsActive(), "first page: Next only");
+                    c.Assert(w.Items.OfType<ModLib.Object.UIItemText>().Any(x => x.IsActive() && x.Item.text.EndsWith($"(1/{n})")), $"first page: (1/{n}) in its title");
+                    c.Snap("stories first page");
+                }, 1000)
+                .Step("stories second page", c =>
+                {
+                    var w = StoryHistoryWindow.Window;
+                    var n = w?.Pages.Count ?? 0;
+                    if (n < 2) return;
+                    w.NextPage();
+                    c.AssertEqual(1, w.CurrentPageIndex, "Next: the second page");
+                    c.Assert(w.PrevButton.IsActive(), "second page: Prev shown");
+                    c.Assert(w.Items.OfType<ModLib.Object.UIItemText>().Any(x => x.IsActive() && x.Item.text.EndsWith($"(2/{n})")), $"second page: (2/{n}) in its title");
+                    c.Snap("stories second page");
+                }, 1000)
                 .Step("stories closed", c => CloseAll());
         }
     }
