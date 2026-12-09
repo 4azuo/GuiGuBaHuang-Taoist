@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T17:31:23",
+  "updatedAt": "2026-12-09T17:54:17",
   "counts": {
     "OK": 287,
     "NG": 0,
@@ -407,8 +407,8 @@
       "feature": "Pre-test (new character)",
       "title": "Create a new character (trainer on, CrueltyShura, 3 artifacts, intro skipped)",
       "result": "OK",
-      "lastRun": "2026-12-09T17:31:23",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261209-172251-s4",
+      "lastRun": "2026-12-09T17:54:17",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261209-174544-s4",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5485,8 +5485,8 @@
       "feature": "StoryEvent",
       "title": "Story F Red Lotus: F1-F4 (allies of the good endings join, then are dismissed)",
       "result": "OK",
-      "lastRun": "2026-12-09T17:31:23",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261209-172251-s4",
+      "lastRun": "2026-12-09T17:54:17",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261209-174544-s4",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5879,8 +5879,8 @@
       "feature": "StoryEvent",
       "title": "Story S The Medicine King's Testament",
       "result": "OK",
-      "lastRun": "2026-12-09T17:31:23",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261209-172251-s4",
+      "lastRun": "2026-12-09T17:54:17",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261209-174544-s4",
       "tester": "autotest",
       "note": null,
       "checks": {

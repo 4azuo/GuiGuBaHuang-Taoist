@@ -30,6 +30,8 @@ namespace MOD_nE7UL2.Story
         private static readonly Color RAIL_CHOSEN = new Color(0.62f, 0.12f, 0.10f, 0.16f);
         /// <summary>Width of the rail of the storylines.</summary>
         public const float RAIL_W = 250f;
+        /// <summary>Height of the title of the history above the chat (rows): the rail starts as low.</summary>
+        public const float TITLE_H = 0.8f;
 
         /// <summary>The lines shown: met (a history, an ending, or open), the latest first (the month of their last line,
         /// then when it was written; open ones before ended ones), else in the order of the lines.</summary>
@@ -109,9 +111,11 @@ namespace MOD_nE7UL2.Story
             var left = ui.Columns[0];
             var w = ui.Columns[ui.LastCol] - left;
             var dy = UIHelper.GetUIDeltaY();
-            float top = ui.Rows[1] + dy * 0.25f, bottom = ui.Rows[ui.LastRow - 1] - dy * 0.3f, h = top - bottom;
-            // the rail: an entry a line (its name, its state under it), the chosen one on a tinted background
-            var rail = _rail = ui.AddScroll(left + RAIL_W / 2f, (top + bottom) / 2f, RAIL_W, h, PANEL);
+            float top = ui.Rows[1] + dy * 0.25f, bottom = ui.Rows[ui.LastRow - 1] - dy * 0.3f;
+            // the rail: an entry a line (its name, its state under it), the chosen one on a tinted background; its top
+            // level with the chat on the right (under the title of the history: BuildPage, TITLE_H)
+            var railTop = top - TITLE_H * dy;
+            var rail = _rail = ui.AddScroll(left + RAIL_W / 2f, (railTop + bottom) / 2f, RAIL_W, railTop - bottom, PANEL);
             var innerW = RAIL_W - UIItemScroll.THUMB_W - 12f;
             var entryH = dy * 1.25f;
             var y = 4f;
@@ -151,7 +155,7 @@ namespace MOD_nE7UL2.Story
         {
             var dy = UIHelper.GetUIDeltaY();
             Title = ui.AddText(left + w / 2f, top - dy * 0.35f, $"{StoryLine.T(s, "name_" + s.Id)}  ·  {Status(s)}").Format(ENDING, 17, FontStyle.Bold);
-            top -= dy * 0.8f;
+            top -= dy * TITLE_H;
             var h = top - bottom;
             var scroll = ui.AddScroll(left + w / 2f, (top + bottom) / 2f, w, h, PANEL);
             var inner = w - UIItemScroll.THUMB_W - 24f;
