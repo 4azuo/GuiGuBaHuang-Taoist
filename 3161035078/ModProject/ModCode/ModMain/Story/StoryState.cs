@@ -41,6 +41,9 @@ namespace MOD_nE7UL2.Story
         /// have none): at most HISTORY_MAX entries.</summary>
         public List<StoryLogEntry> History { get; set; } = new List<StoryLogEntry>();
         public const int HISTORY_MAX = 400;
+        /// <summary>When the last line was written (real time, ticks; 6.6.1): the latest line first on the rail of the
+        /// "Stories" window when several were written in the same game month (0: older saves).</summary>
+        public long LastWritten { get; set; }
 
         public void AddHistory(StoryLogEntry e)
         {
@@ -49,6 +52,7 @@ namespace MOD_nE7UL2.Story
             if (!e.Choice && History.Skip(Math.Max(0, History.Count - 8)).Any(x => !x.Choice && x.Role == e.Role && x.Text == e.Text && x.Year == e.Year && x.Month == e.Month))
                 return;
             History.Add(e);
+            LastWritten = DateTime.UtcNow.Ticks;
             if (History.Count > HISTORY_MAX) History.RemoveRange(0, History.Count - HISTORY_MAX);
         }
 

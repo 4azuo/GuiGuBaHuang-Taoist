@@ -1,6 +1,7 @@
 using ModLib.Helper;
 using ModLib.Object;
 using MOD_nE7UL2.Helper;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
@@ -8,8 +9,8 @@ using UnityEngine;
 namespace MOD_nE7UL2.Story
 {
     /// <summary>
-    /// "Stories" window (Taoist Settings, 6.6.0): one page per storyline the player met, each a scrolled history of what was
-    /// said, as a chat: the NPCs on the left (a color per character), the player's words and choices on the right, the
+    /// "Stories" window (Taoist Settings, 6.6.0): a rail on the left with every storyline the player met (its name and its
+    /// state, the latest first, scrolled; 6.6.1), the history of the one chosen on the right, scrolled, as a chat: the NPCs on the left (a color per character), the player's words and choices on the right, the
     /// narration in the middle, the date of each line above it; the ending (or the act in progress) in the title.
     /// The history is written by StoryLine (StoryState.History); saves older than 6.6.0 have only the ending.
     /// </summary>
@@ -26,11 +27,25 @@ namespace MOD_nE7UL2.Story
         private static readonly Color ENDING = new Color(0.55f, 0.10f, 0.08f);
         private static readonly Color PANEL = new Color(1f, 0.97f, 0.88f, 0.55f);
         private static readonly Color BUBBLE_NPC = new Color(1f, 1f, 1f, 0.45f), BUBBLE_PLAYER = new Color(0.82f, 0.92f, 1f, 0.5f);
+        private static readonly Color RAIL_CHOSEN = new Color(0.62f, 0.12f, 0.10f, 0.16f);
+        /// <summary>Width of the rail of the storylines.</summary>
+        public const float RAIL_W = 250f;
 
-        /// <summary>The lines shown: met (a history, an ending, or open), in the order of the lines.</summary>
+        /// <summary>The lines shown: met (a history, an ending, or open), the latest first (the month of their last line,
+        /// then when it was written; open ones before ended ones), else in the order of the lines.</summary>
         public static List<StoryState> Lines() =>
             StoryEvent.LINES.Select(l => StoryEvent.Instance?.Lines != null && StoryEvent.Instance.Lines.TryGetValue(l.Id, out var s) ? s : null)
-                .Where(s => s != null && (s.History.Count > 0 || s.Closed || s.Open)).ToList();
+                .Where(s => s != null && (s.History.Count > 0 || s.Closed || s.Open))
+                .Select((s, i) => (s, i))
+                .OrderByDescending(x => LastMonth(x.s)).ThenByDescending(x => x.s.LastWritten).ThenByDescending(x => x.s.Open).ThenBy(x => x.i)
+                .Select(x => x.s).ToList();
+
+        /// <summary>The month of the last line of a history (0: none).</summary>
+        public static int LastMonth(StoryState s)
+        {
+            var e = s.History.LastOrDefault();
+            return e == null ? 0 : e.Year * 12 + e.Month;
+        }
 
         /// <summary>The color of each speaker of a history, in the order they first speak.</summary>
         public static Dictionary<string, Color> SpeakerColors(StoryState s)
@@ -51,39 +66,94 @@ namespace MOD_nE7UL2.Story
             : string.Format(GameTool.LS("story_hist_act"), s.Act);
 
         public static UICustom1 Window { get; private set; }
+        /// <summary>The line shown (index in Lines(); tests).</summary>
+        public static int Selected { get; private set; }
+        /// <summary>The entries of the rail (tests): line id -> its button.</summary>
+        public static readonly Dictionary<string, UIItemButton> RailButtons = new Dictionary<string, UIItemButton>();
+        /// <summary>The title of the history shown (tests).</summary>
+        public static UIItemText Title { get; private set; }
 
         public static void Open()
         {
             TaoistWindows.Open1(() =>
             {
-                var lines = Lines();
-                var ui = Window = new UICustom1(GameTool.LS("story_hist_title"));
-                if (lines.Count == 0)
-                {
-                    ui.AddText(ui.MidCol, ui.MidRow, GameTool.LS("story_hist_empty")).Format(NARRATION, 16, FontStyle.Italic);
-                    return;
-                }
-                // several lines: a page each, the Prev / Next buttons of the window ("Page n") at the bottom corners
-                ui.IsShowNavigationButtons = lines.Count > 1;
-                for (var i = 0; i < lines.Count; i++)
-                {
-                    var st = lines[i];
-                    var no = i + 1;
-                    ui.AddPage(u => BuildPage((UICustom1)u, st, no, lines.Count));
-                }
-                ui.Pages[0].Active();
+                Window = new UICustom1(GameTool.LS("story_hist_title"));
+                Build(Window, 0, 1f);
             });
         }
 
-        private static void BuildPage(UICustom1 ui, StoryState s, int no, int count)
+        /// <summary>Shows another line of the open window (as a click on its entry of the rail; tests).</summary>
+        public static void Show(int index)
         {
+            if (Window == null) return;
+            // the rail stays where it was scrolled
+            var railPos = _rail?.Scroll != null ? _rail.Scroll.verticalNormalizedPosition : 1f;
+            Window.Clear();
+            Build(Window, index, railPos);
+        }
+
+        private static UIItemScroll _rail;
+
+        private static void Build(UICustom1 ui, int index, float railPos)
+        {
+            RailButtons.Clear();
+            Title = null;
+            _rail = null;
+            var lines = Lines();
+            if (lines.Count == 0)
+            {
+                ui.AddText(ui.MidCol, ui.MidRow, GameTool.LS("story_hist_empty")).Format(NARRATION, 16, FontStyle.Italic);
+                return;
+            }
+            Selected = Math.Max(0, Math.Min(index, lines.Count - 1));
             var left = ui.Columns[0];
             var w = ui.Columns[ui.LastCol] - left;
             var dy = UIHelper.GetUIDeltaY();
-            var title = $"{StoryLine.T(s, "name_" + s.Id)}  ·  {Status(s)}";
-            ui.AddText(ui.MidCol, ui.Rows[1], count > 1 ? $"{title}  ({no}/{count})" : title).Format(ENDING, 17, FontStyle.Bold);
-            float top = ui.Rows[2] + dy * 0.3f, bottom = ui.Rows[ui.LastRow - 1] - dy * 0.3f, h = top - bottom;
-            var scroll = ui.AddScroll(ui.MidCol, (top + bottom) / 2f, w, h, PANEL);
+            float top = ui.Rows[1] + dy * 0.25f, bottom = ui.Rows[ui.LastRow - 1] - dy * 0.3f, h = top - bottom;
+            // the rail: an entry a line (its name, its state under it), the chosen one on a tinted background
+            var rail = _rail = ui.AddScroll(left + RAIL_W / 2f, (top + bottom) / 2f, RAIL_W, h, PANEL);
+            var innerW = RAIL_W - UIItemScroll.THUMB_W - 12f;
+            var entryH = dy * 1.25f;
+            var y = 4f;
+            for (var i = 0; i < lines.Count; i++)
+            {
+                var k = i;
+                var s = lines[i];
+                var chosen = i == Selected;
+                if (chosen)
+                {
+                    var bg = ui.AddRect(0f, 0f, innerW + 6f, entryH, RAIL_CHOSEN);
+                    rail.Attach(bg, -UIItemScroll.THUMB_W / 2f, y + entryH / 2f);
+                }
+                var name = TextWrapHelper.WrapPixels(StoryLine.T(s, "name_" + s.Id), innerW - 8f, 13).FirstOrDefault() ?? s.Id;
+                var btn = (UIItemButton)ui.AddButton(0f, 0f, () => Show(k), name).Size(innerW, entryH * 0.55f).Align(TextAnchor.MiddleLeft)
+                    .Format(chosen ? ENDING : PLAYER, 13, FontStyle.Bold);
+                // a plain line of text: the frame of the button hidden
+                foreach (var img in btn.Item.GetComponentsInChildren<UnityEngine.UI.Image>(true))
+                    img.color = new Color(1f, 1f, 1f, 0f);
+                rail.Attach(btn, -UIItemScroll.THUMB_W / 2f + 4f, y + entryH * 0.32f);
+                RailButtons[s.Id] = btn;
+                var state = TextWrapHelper.WrapPixels(Status(s), innerW - 8f, 11).FirstOrDefault() ?? string.Empty;
+                var st = ui.AddText(0f, 0f, state).Format(s.Open ? PLAYER : DATE, 11, FontStyle.Italic).Align(TextAnchor.MiddleLeft);
+                rail.Attach(st, -innerW / 2f + 8f + st.Item.rectTransform.rect.width / 2f - UIItemScroll.THUMB_W / 2f, y + entryH * 0.75f);
+                y += entryH + 4f;
+            }
+            rail.ContentHeight = y + 4f;
+            rail.Scroll.verticalNormalizedPosition = railPos;
+            rail.UpdateThumb();
+            // the history of the chosen line on the right
+            const float GAP = 12f;
+            BuildPage(ui, lines[Selected], left + RAIL_W + GAP, w - RAIL_W - GAP, top, bottom);
+        }
+
+        /// <summary>The history of a line in the area [left, left + w] x [top, bottom]: its title, then the chat.</summary>
+        private static void BuildPage(UICustom1 ui, StoryState s, float left, float w, float top, float bottom)
+        {
+            var dy = UIHelper.GetUIDeltaY();
+            Title = ui.AddText(left + w / 2f, top - dy * 0.35f, $"{StoryLine.T(s, "name_" + s.Id)}  ·  {Status(s)}").Format(ENDING, 17, FontStyle.Bold);
+            top -= dy * 0.8f;
+            var h = top - bottom;
+            var scroll = ui.AddScroll(left + w / 2f, (top + bottom) / 2f, w, h, PANEL);
             var inner = w - UIItemScroll.THUMB_W - 24f;
             var halfIn = inner / 2f;
             const int FONT = 13, NAME_FONT = 13, DATE_FONT = 11;
@@ -110,7 +180,10 @@ namespace MOD_nE7UL2.Story
             {
                 var date = string.Format(GameTool.LS("log_date"), e.Year, e.Month);
                 var side = e.Role == "p" ? 1 : e.Role == "" || e.Role == "!" ? 0 : -1;
-                var lines = TextWrapHelper.WrapPixels(e.Text, side == 0 ? inner * 0.8f : bubbleW, FONT);
+                // a text of several lines (a narration and what is said after it) wrapped line by line (a text item of
+                // several lines overlapped the lines above and below it)
+                var lines = e.Text.Split(new[] { '\n', '\r' }, StringSplitOptions.RemoveEmptyEntries).Where(x => !string.IsNullOrWhiteSpace(x))
+                    .SelectMany(x => TextWrapHelper.WrapPixels(x.Trim(), side == 0 ? inner * 0.8f : bubbleW, FONT)).ToList();
                 // the date once a month change (above the line it starts)
                 if (date != lastDate) { Put(date, DATE, DATE_FONT, FontStyle.Italic, side); lastDate = date; }
                 if (e.Role == "!")

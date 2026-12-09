@@ -232,41 +232,36 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Story
                 }, 1500)
                 .Step("stories window", c =>
                 {
-                    // the page of the line: a chat of its history (NPCs left, the player right, dates), the ending in its title
+                    // the rail of the lines met (the latest first: this one, chosen), its history on the right: a chat (NPCs
+                    // left, the player right, dates), the ending in its title
                     var w = StoryHistoryWindow.Window;
                     var s = StoryEvent.Instance.State(line);
-                    var idx = StoryHistoryWindow.Lines().IndexOf(s);
-                    if (!c.Assert(w != null && g.ui.HasUI(UIType.TextInfoLong) && idx >= 0, $"Stories window, page {idx + 1} of {w?.Pages.Count}")) return;
-                    w.Pages[idx].Active();
+                    var lines = StoryHistoryWindow.Lines();
+                    var idx = lines.IndexOf(s);
+                    if (!c.Assert(w != null && g.ui.HasUI(UIType.TextInfoLong) && idx >= 0, $"Stories window: line {idx + 1} of {lines.Count} on the rail")) return;
+                    c.AssertEqual(0, idx, "the line just ended first on the rail (the latest first)");
+                    c.AssertEqual(idx, StoryHistoryWindow.Selected, "the first line of the rail shown at the opening");
+                    c.AssertEqual(lines.Count, StoryHistoryWindow.RailButtons.Count, $"an entry a line on the rail: {string.Join(", ", lines.Select(x => x.Id))}");
+                    c.Assert(StoryHistoryWindow.Title != null && StoryHistoryWindow.Title.Item.text.Contains(StoryHistoryWindow.Status(s)), $"title: {StoryLine.T(s, "name_" + line)} - {StoryHistoryWindow.Status(s)}");
                     var shown = w.Items.OfType<ModLib.Object.UIItemText>().Where(x => x.IsActive()).Select(x => x.Item.text).ToList();
-                    c.Assert(shown.Any(x => x.Contains(StoryHistoryWindow.Status(s))), $"title: {StoryLine.T(s, "name_" + line)} - {StoryHistoryWindow.Status(s)}");
                     var choice = s.History.LastOrDefault(x => x.Choice);
                     c.Assert(choice == null || shown.Any(x => choice.Text.StartsWith(x.Trim()) || x.Trim().Length > 3 && choice.Text.Contains(x.Trim())), "a choice of the player shown");
                     c.Assert(StoryHistoryWindow.SpeakerColors(s).Values.Distinct().Count() == StoryHistoryWindow.SpeakerColors(s).Count || StoryHistoryWindow.SpeakerColors(s).Count > 8, $"a color per speaker ({StoryHistoryWindow.SpeakerColors(s).Count})");
                     c.Snap("stories");
                 }, 1500)
-                // several lines (lines of the scenarios before, closed): a page each, Page buttons at the bottom corners
-                // (a step a page: the screenshot is taken at the end of the frame)
-                .Step("stories first page", c =>
+                // several lines (lines of the scenarios before, closed): a click on another entry of the rail shows its
+                // history (a step of its own: the screenshot is taken at the end of the frame)
+                .Step("stories rail", c =>
                 {
-                    var w = StoryHistoryWindow.Window;
-                    var n = w?.Pages.Count ?? 0;
-                    if (!c.Assert(n == 1 || w.IsShowNavigationButtons, $"{n} line(s): {(n > 1 ? "Page buttons shown" : "one page, no Page button")}") || n < 2) return;
-                    w.Pages[0].Active();
-                    c.Assert(w.NextButton.IsActive() && !w.PrevButton.IsActive(), "first page: Next only");
-                    c.Assert(w.Items.OfType<ModLib.Object.UIItemText>().Any(x => x.IsActive() && x.Item.text.EndsWith($"(1/{n})")), $"first page: (1/{n}) in its title");
-                    c.Snap("stories first page");
-                }, 1000)
-                .Step("stories second page", c =>
-                {
-                    var w = StoryHistoryWindow.Window;
-                    var n = w?.Pages.Count ?? 0;
-                    if (n < 2) return;
-                    w.NextPage();
-                    c.AssertEqual(1, w.CurrentPageIndex, "Next: the second page");
-                    c.Assert(w.PrevButton.IsActive(), "second page: Prev shown");
-                    c.Assert(w.Items.OfType<ModLib.Object.UIItemText>().Any(x => x.IsActive() && x.Item.text.EndsWith($"(2/{n})")), $"second page: (2/{n}) in its title");
-                    c.Snap("stories second page");
+                    var lines = StoryHistoryWindow.Lines();
+                    if (lines.Count < 2) { c.Info($"{lines.Count} line on the rail: no other to show"); return; }
+                    var other = lines[1];
+                    if (!c.Assert(StoryHistoryWindow.RailButtons.TryGetValue(other.Id, out var btn), $"the entry of {other.Id} on the rail")) return;
+                    btn.Item.onClick.Invoke();
+                    c.AssertEqual(1, StoryHistoryWindow.Selected, "a click on the second entry: its line shown");
+                    c.Assert(StoryHistoryWindow.Title != null && StoryHistoryWindow.Title.Item.text.Contains(StoryLine.T(other, "name_" + other.Id)), $"title: {StoryLine.T(other, "name_" + other.Id)}");
+                    c.AssertEqual(lines.Count, StoryHistoryWindow.RailButtons.Count, "the rail kept every line");
+                    c.Snap("stories rail other line");
                 }, 1000)
                 .Step("stories closed", c => CloseAll());
         }

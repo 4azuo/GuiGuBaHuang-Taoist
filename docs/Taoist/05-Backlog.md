@@ -57,8 +57,11 @@ with the DLLs in place, compare with ModLib's export).
     has no story. To design: the script first (`Storylines/`, approved), then the code; ideas: the ascension of the
     player (what the heavens ask), the remnants of lines K / L coming back, the people of every finished line at the
     last tribulation.
-  - "Stories" window in Taoist Settings: done 2026-12-05 (`Story/StoryHistoryWindow.cs`: a page a line, its dialogue as a
-    chat, NPCs left in their colours, the player right, dated; checked by every TS-xx). Saves older than 6.6.0 have no
+  - "Stories" window in Taoist Settings: done 2026-12-05 (`Story/StoryHistoryWindow.cs`: its dialogue as a
+    chat, NPCs left in their colours, the player right, dated; checked by every TS-xx). 6.6.1: a rail on the left with
+    every line met (name and state, the latest first, scrolled; a click shows its history) instead of a page a line (the
+    Page buttons were off: only the first line could be read); a text of several lines wrapped line by line (it
+    overlapped the date above it). Saves older than 6.6.0 have no
     dialogue recorded.
 - Seclusion: the "Stop" button of the time skip and the coma instead of the exp loss are done (6.6.0); a manual
   seclusion from Taoist Settings was dropped (2026-12-04).
