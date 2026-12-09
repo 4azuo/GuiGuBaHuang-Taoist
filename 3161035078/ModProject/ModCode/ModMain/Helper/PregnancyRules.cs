@@ -45,6 +45,22 @@ namespace MOD_nE7UL2.Helper
 
         public static IEnumerable<string> Sources => Providers.Keys.ToList();
 
+        /// <summary>Takes the providers of every source out (tests: the pregnancy of Taoist alone, without the races of
+        /// Myriad Races), to put back by Attach.</summary>
+        public static Dictionary<string, Func<string, string, double[]>> Detach()
+        {
+            var rs = new Dictionary<string, Func<string, string, double[]>>(Providers);
+            Providers.Clear();
+            return rs;
+        }
+
+        /// <summary>Puts back the providers taken out by Detach (a source registered meanwhile is kept).</summary>
+        public static void Attach(Dictionary<string, Func<string, string, double[]>> providers)
+        {
+            foreach (var kv in providers ?? new Dictionary<string, Func<string, string, double[]>>())
+                if (!Providers.ContainsKey(kv.Key)) Providers[kv.Key] = kv.Value;
+        }
+
         /// <summary>The birth of a couple: every provider asked (exceptions: ignored).</summary>
         public static Birth Of(string fatherId, string motherId)
         {

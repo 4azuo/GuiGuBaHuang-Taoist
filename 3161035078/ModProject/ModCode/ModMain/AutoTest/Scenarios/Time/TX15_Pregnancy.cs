@@ -4,7 +4,7 @@ using ModLib.Helper;
 using MOD_nE7UL2.Helper;
 using MOD_nE7UL2.Mod;
 using System.Linq;
-using static MOD_nE7UL2.AutoTest.AutoTestHelper;
+using static ModLib.AutoTest.AutoTestHelper;
 
 namespace MOD_nE7UL2.AutoTest.Scenarios.Time
 {
@@ -23,11 +23,15 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Time
             WorldUnitBase man = null, woman = null;
             string manSpouse = null, womanSpouse = null;
             var children0 = 0;
+            System.Collections.Generic.Dictionary<string, System.Func<string, string, double[]>> others = null;
             return new Scenario { Id = Id, Feature = "FamilyEvent", Title = "Pregnancy: the destiny, the due month, twins, birth providers", Overlay = false }
                 .Step("conceive", c =>
                 {
                     var F = FamilyEvent.Instance;
                     if (!c.Assert(F != null, "FamilyEvent loaded")) return;
+                    // the birth providers of the other mods (Myriad Races: the gestation of the races) out for the test
+                    others = PregnancyRules.Detach();
+                    c.Info($"birth providers of other mods set aside: {(others.Count == 0 ? "none" : string.Join(", ", others.Keys))}");
                     man = Npcs.FirstOrDefault(x => FamilyEvent.IsMan(x) && F.PregnancyOf(x.GetUnitId()) == null);
                     woman = Npcs.FirstOrDefault(x => !FamilyEvent.IsMan(x) && F.PregnancyOf(x.GetUnitId()) == null && x.GetLuck(FamilyEvent.PREGNANT_LUCK_ID) == null);
                     if (!c.Assert(man != null && woman != null, $"a man and a woman: {man?.GetName()}, {woman?.GetName()}")) return;
@@ -79,6 +83,8 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Time
                 })
                 .Step("restore", c =>
                 {
+                    // the providers of the other mods back first (also when the test stopped early)
+                    PregnancyRules.Attach(others);
                     var F = FamilyEvent.Instance;
                     if (F == null || woman == null) return;
                     TaoistApi.RegisterBirthProvider("tx15", null);

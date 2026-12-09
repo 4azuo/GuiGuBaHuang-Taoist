@@ -5,7 +5,7 @@ using ModLib.Object;
 using System.Linq;
 using UnityEngine;
 using UnityEngine.UI;
-using static MOD_nE7UL2.AutoTest.AutoTestHelper;
+using static ModLib.AutoTest.AutoTestHelper;
 
 namespace MOD_nE7UL2.AutoTest.Scenarios.Title
 {

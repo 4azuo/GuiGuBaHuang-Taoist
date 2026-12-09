@@ -6,8 +6,8 @@ using System;
 using System.Linq;
 using ModLib.Object;
 using UnityEngine.EventSystems;
-using static MOD_nE7UL2.AutoTest.AutoTestHelper;
-using static MOD_nE7UL2.AutoTest.TownTestHelper;
+using static ModLib.AutoTest.AutoTestHelper;
+using static ModLib.AutoTest.TownTestHelper;
 
 namespace MOD_nE7UL2.AutoTest.Scenarios.Title
 {

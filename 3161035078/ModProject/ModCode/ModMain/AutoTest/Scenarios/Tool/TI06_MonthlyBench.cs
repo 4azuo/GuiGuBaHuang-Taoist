@@ -9,7 +9,7 @@ using System.Collections.Generic;
 using System.Diagnostics;
 using System.Linq;
 using System.Text;
-using static MOD_nE7UL2.AutoTest.TownTestHelper;
+using static ModLib.AutoTest.TownTestHelper;
 
 namespace MOD_nE7UL2.AutoTest.Scenarios.Tool
 {

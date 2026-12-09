@@ -1,6 +1,7 @@
 using Microsoft.VisualStudio.TestTools.UnitTesting;
 using MOD_nE7UL2.Helper;
 using System.Collections.Generic;
+using System.Linq;
 
 namespace UnitTests.Taoist
 {
@@ -81,6 +82,18 @@ namespace UnitTests.Taoist
             PregnancyRules.ChildGrown("c", "f", "m", (src, ex) => errors.Add(src));
             CollectionAssert.AreEqual(new[] { "c:f:m" }, calls);
             CollectionAssert.AreEqual(new[] { "t1" }, errors);
+        }
+
+        [TestMethod, Description("Detach / Attach (TX-15: the providers of other mods set aside): none asked meanwhile, then back; one registered meanwhile kept")]
+        public void DetachAttach()
+        {
+            PregnancyRules.Register("t1", (f, m) => new[] { 1.0, 6 });
+            var others = PregnancyRules.Detach();
+            Assert.AreEqual(PregnancyRules.GESTATION_MONTHS, PregnancyRules.Of("f", "m").Gestation);
+            PregnancyRules.Register("t2", (f, m) => new[] { 1.0, 3 });
+            PregnancyRules.Attach(others);
+            CollectionAssert.AreEquivalent(new[] { "t1", "t2" }, PregnancyRules.Sources.ToList());
+            Assert.AreEqual(6, PregnancyRules.Of("f", "m").Gestation);
         }
     }
 }

@@ -200,9 +200,8 @@
     <Compile Include="Mod\SpecialMonsterEvent.cs" />
     <Compile Include="Mod\UnitTypeEvent.cs" />
     <Compile Include="AutoTest\AutoTestScenarios.cs" />
-    <Compile Include="AutoTest\AutoTestHelper.cs" />
-    <Compile Include="AutoTest\TownTestHelper.cs" />
     <Compile Include="AutoTest\LossSteps.cs" />
+    <Compile Include="AutoTest\LossTestHelper.cs" />
     <Compile Include="AutoTest\Scenarios\Core\TG29_DisabledFeatures.cs" />
     <Compile Include="AutoTest\Scenarios\Town\TG30_Town.cs" />
     <Compile Include="AutoTest\Scenarios\Town\TG31_BankAccountEvent.cs" />

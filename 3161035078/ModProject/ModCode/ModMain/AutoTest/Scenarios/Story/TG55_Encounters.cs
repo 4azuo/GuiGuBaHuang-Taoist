@@ -3,8 +3,8 @@ using ModLib.Enum;
 using ModLib.Helper;
 using MOD_nE7UL2.Mod;
 using System.Linq;
-using static MOD_nE7UL2.AutoTest.AutoTestHelper;
-using static MOD_nE7UL2.AutoTest.TownTestHelper;
+using static ModLib.AutoTest.AutoTestHelper;
+using static ModLib.AutoTest.TownTestHelper;
 using E = MOD_nE7UL2.Mod.EncounterEvent.Encounter;
 
 namespace MOD_nE7UL2.AutoTest.Scenarios.Story

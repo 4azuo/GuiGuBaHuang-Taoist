@@ -3,8 +3,8 @@ using ModLib.Helper;
 using ModLib.Mod;
 using MOD_nE7UL2.Mod;
 using System.Linq;
-using static MOD_nE7UL2.AutoTest.AutoTestHelper;
-using static MOD_nE7UL2.AutoTest.TownTestHelper;
+using static ModLib.AutoTest.AutoTestHelper;
+using static ModLib.AutoTest.TownTestHelper;
 
 namespace MOD_nE7UL2.AutoTest.Scenarios.Tool
 {

@@ -1,7 +1,7 @@
 using ModLib.AutoTest;
 using MOD_nE7UL2.Const;
 using MOD_nE7UL2.Mod;
-using static MOD_nE7UL2.AutoTest.AutoTestHelper;
+using static ModLib.AutoTest.AutoTestHelper;
 
 namespace MOD_nE7UL2.AutoTest.Scenarios.Core
 {

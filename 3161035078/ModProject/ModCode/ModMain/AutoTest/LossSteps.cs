@@ -10,7 +10,7 @@ namespace MOD_nE7UL2.AutoTest
     /// </summary>
     public static class LossSteps
     {
-        /// <summary>Appends the steps. Needs TownTestHelper.SetupLoss in an earlier step.</summary>
+        /// <summary>Appends the steps. Needs LossTestHelper.SetupLoss in an earlier step.</summary>
         public static Scenario LoseDuel(this Scenario s)
         {
             return s
@@ -23,22 +23,22 @@ namespace MOD_nE7UL2.AutoTest
 
         private static void StartDuel(AutoTestContext c)
         {
-            if (TownTestHelper.LossNpc(c) != null)
-                TownTestHelper.StartRealDuel(TownTestHelper.LossNpc(c));
+            if (LossTestHelper.LossNpc(c) != null)
+                TownTestHelper.StartRealDuel(LossTestHelper.LossNpc(c));
         }
 
         private static bool BattleLoaded(AutoTestContext c)
         {
-            if (TownTestHelper.LossNpc(c) == null) return true;
+            if (LossTestHelper.LossNpc(c) == null) return true;
             TownTestHelper.StartBattle();
             return TownTestHelper.InBattle;
         }
 
-        private static bool BattleStarted(AutoTestContext c) => TownTestHelper.LossNpc(c) == null || TownTestHelper.StartBattle();
+        private static bool BattleStarted(AutoTestContext c) => LossTestHelper.LossNpc(c) == null || TownTestHelper.StartBattle();
 
         private static void PlayerDies(AutoTestContext c)
         {
-            var npc = TownTestHelper.LossNpc(c);
+            var npc = LossTestHelper.LossNpc(c);
             if (npc == null || !TownTestHelper.InBattle) return;
             var p = ModBattleEvent.PlayerUnit;
             p.DelState(UnitStateType.NotDie);
@@ -46,6 +46,6 @@ namespace MOD_nE7UL2.AutoTest
             c.Assert(p.isDie, "player unit killed by the opponent");
         }
 
-        private static bool BackToMap(AutoTestContext c) => TownTestHelper.LossNpc(c) == null || TownTestHelper.LeaveBattle();
+        private static bool BackToMap(AutoTestContext c) => LossTestHelper.LossNpc(c) == null || TownTestHelper.LeaveBattle();
     }
 }

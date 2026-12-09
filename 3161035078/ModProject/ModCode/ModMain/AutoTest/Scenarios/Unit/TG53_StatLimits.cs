@@ -3,7 +3,7 @@ using ModLib.Enum;
 using ModLib.Helper;
 using MOD_nE7UL2.Mod;
 using System;
-using static MOD_nE7UL2.AutoTest.AutoTestHelper;
+using static ModLib.AutoTest.AutoTestHelper;
 
 namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
 {
