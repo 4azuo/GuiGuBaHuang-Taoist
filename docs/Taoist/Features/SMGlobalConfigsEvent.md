@@ -148,7 +148,7 @@ power-up pill effect (-75..+100 %, -2,000). The presets set them to 0 (their sco
 harder, so it counts while **on**: +2,000 P (`NPC_CONCEAL_SCORE`); off (every NPC in full, the default and the presets:
 `NoNpcConceal` true): 0. The player turns it on.
 
-The pages of another mod (after page 5): a banner "Options of the mod <title> (not counted in the S&M score)" (`smcfgs236`, blue, `MOD_OPTIONS_COLOR`) and the note of the mod on the top rows, the options of `ModOptionsPage` on the rows under them (the grid rows of the window are narrowed while they are added: they stood over the note and over the red line of the last row). Two columns of options at the grid columns `MOD_OPTION_COLUMNS` (3 and 16; the first one was at 4: its values ran into the labels of the second one).
+The pages of another mod (after page 5): a banner "Options of the mod <title> (not counted in the S&M score)" (`smcfgs236`, blue, `MOD_OPTIONS_COLOR`) and the note of the mod on the top rows, the options of `ModOptionsPage` on the rows under them (the grid rows of the window are narrowed while they are added: they stood over the note and over the red line of the last row). Two columns of options at the grid columns `MOD_OPTION_COLUMNS` (3 and 16; the first one was at 4: its values ran into the labels of the second one). A description too long for its room (up to the labels of the right column, or the Level buttons: `LevelButtonsLeft`, passed to `ModOptionsPage.AddPages` as hintRight, `SLIDER_VALUE_W` kept for the value of a slider) is cut at a word with "…" and a "?" button shows it whole (ModLib 2.4.3; they ran under the Level buttons).
 
 ### Page 5 (NPC storylines)
 

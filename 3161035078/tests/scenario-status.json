@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-09T21:14:42",
+  "updatedAt": "2026-12-09T23:31:43",
   "counts": {
-    "OK": 287,
+    "OK": 286,
     "NG": 0,
-    "SKIP": 4,
+    "SKIP": 5,
     "NOT RUN": 3,
     "-": 4
   },
@@ -50,8 +50,8 @@
       "feature": "SMGlobalConfigsEvent",
       "title": "S&M configs window: 3 pages, presets and cancel",
       "result": "OK",
-      "lastRun": "2026-12-09T20:33:47",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261209-183148",
+      "lastRun": "2026-12-09T23:31:43",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261209-232910-s4",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -93,7 +93,9 @@
         "TT-02-36": "OK",
         "TT-02-37": "OK",
         "TT-02-38": "OK",
-        "TT-02-39": "OK"
+        "TT-02-39": "OK",
+        "TT-02-40": "OK",
+        "TT-02-41": "OK"
       }
     },
     {
@@ -405,37 +407,12 @@
       "kind": "auto",
       "feature": "Pre-test (new character)",
       "title": "Create a new character (trainer on, CrueltyShura, 3 artifacts, intro skipped)",
-      "result": "OK",
-      "lastRun": "2026-12-09T21:14:41",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261209-210935-s4",
+      "result": "SKIP",
+      "lastRun": "2026-12-09T23:31:43",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261209-232910-s4",
       "tester": "autotest",
       "note": null,
-      "checks": {
-        "TP-01-01": "OK",
-        "TP-01-02": "OK",
-        "TP-01-03": "OK",
-        "TP-01-04": "OK",
-        "TP-01-05": "OK",
-        "TP-01-06": "OK",
-        "TP-01-07": "OK",
-        "TP-01-08": "OK",
-        "TP-01-09": "OK",
-        "TP-01-10": "OK",
-        "TP-01-11": "OK",
-        "TP-01-12": "OK",
-        "TP-01-13": "OK",
-        "TP-01-14": "OK",
-        "TP-01-15": "OK",
-        "TP-01-16": "OK",
-        "TP-01-17": "OK",
-        "TP-01-18": "OK",
-        "TP-01-19": "OK",
-        "TP-01-20": "OK",
-        "TP-01-21": "OK",
-        "TP-01-22": "OK",
-        "TP-01-23": "OK",
-        "TP-01-24": "OK"
-      }
+      "checks": {}
     },
     {
       "id": "TP-02",
@@ -4986,8 +4963,8 @@
       "feature": "AchievementHelper/TaoistAchievements",
       "title": "Achievements: declared, achieved, applied, chosen at the new save",
       "result": "OK",
-      "lastRun": "2026-12-09T20:33:46",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261209-183148",
+      "lastRun": "2026-12-09T23:22:22",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261209-231458-s4",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5064,7 +5041,13 @@
         "TG-112-71": "OK",
         "TG-112-72": "OK",
         "TG-112-73": "OK",
-        "TG-112-74": "OK"
+        "TG-112-74": "OK",
+        "TG-112-75": "OK",
+        "TG-112-76": "OK",
+        "TG-112-77": "OK",
+        "TG-112-78": "OK",
+        "TG-112-79": "OK",
+        "TG-112-80": "OK"
       }
     },
     {

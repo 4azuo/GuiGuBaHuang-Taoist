@@ -242,8 +242,28 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Core
                     AchievementWindow.Click(IDS[2]);
                     c.Assert(!AchievementHelper.IsOff(IDS[2]), "not achieved: no toggle");
                     c.Snap("toggles");
-                    CloseAll();
                 }, 500)
+                .Step("all off", c =>
+                {
+                    var got = IDS.Where(AchievementHelper.IsUnlocked).ToList();
+                    c.Assert(AchievementWindow.AllOn != null && AchievementWindow.AllOff != null, "All on / All off buttons on the new save screen");
+                    AchievementWindow.AllOff.Item.onClick.Invoke();
+                    c.Assert(got.Count > 0 && got.All(AchievementHelper.IsOff), $"All off: every achieved card off ({got.Count})");
+                    c.Assert(got.All(id => AchievementWindow.Toggles.TryGetValue(id, out var t) && t.Item.text == GameTool.LS("libtxt999990087")), "the cards show Off");
+                    c.Assert(!AchievementHelper.IsOff(IDS[2]), "not achieved: untouched");
+                }, 500)
+                .Step("all off shown", c => c.Snap("all off"), 300)
+                .Step("all on", c =>
+                {
+                    AchievementWindow.AllOn.Item.onClick.Invoke();
+                    c.Assert(!IDS.Any(AchievementHelper.IsOff), "All on: every card on");
+                    c.Assert(IDS.Where(AchievementHelper.IsUnlocked).All(id => AchievementWindow.Toggles[id].Item.text == GameTool.LS("libtxt999990086")), "the cards show On");
+                }, 500)
+                .Step("all on shown", c =>
+                {
+                    c.Snap("all on");
+                    CloseAll();
+                }, 300)
                 .Step("settings button", c =>
                 {
                     // the windows before closed for good (the toggle window stayed open: the settings did not open)

@@ -1042,6 +1042,12 @@ namespace MOD_nE7UL2.Mod
         /// <summary>Columns (of the grid) of the two columns of options of a mod page: the first one a step left of 4 (its
         /// values ran into the labels of the second one).</summary>
         public static readonly int[] MOD_OPTION_COLUMNS = { 3, 16 };
+        /// <summary>Room of the value shown before the description of a slider of the options of a mod (ShowSliderValues).</summary>
+        public const float SLIDER_VALUE_W = 48f;
+        /// <summary>The left edge of the Level buttons (AddDifButtons), the right end of the descriptions of the options of a mod.</summary>
+        private static float levelButtonsLeft = float.MaxValue;
+        /// <summary>The left edge of the Level buttons (tests).</summary>
+        public static float LevelButtonsLeft => levelButtonsLeft;
 
         /// <summary>Pages after the last one: the options of the loaded mods which ship some (e.g. Dao of Creation). They do
         /// not change the score; a mod whose values file cannot be read has no page (the file is left alone).</summary>
@@ -1069,6 +1075,8 @@ namespace MOD_nE7UL2.Mod
                 UseRows(optionRows);
                 try
                 {
+                    // the descriptions of the right column end before the Level buttons; the value of a slider shown before its description
+                    levelButtonsLeft = float.MaxValue;
                     modOptionPages[mod.Key] = ModOptionsPage.AddPages(uiCustom, mod.Key, schema, values, MOD_OPTION_COLUMNS, _ =>
                     {
                         UseRows(allRows);
@@ -1082,7 +1090,7 @@ namespace MOD_nE7UL2.Mod
                                 uiCustom.AddText(1, row++, line).Format(MOD_OPTIONS_COLOR, 13, FontStyle.Italic).Align(TextAnchor.MiddleLeft);
                         }
                         finally { UseRows(optionRows); }
-                    });
+                    }, () => levelButtonsLeft == float.MaxValue ? 0f : levelButtonsLeft, SLIDER_VALUE_W);
                 }
                 finally { UseRows(allRows); schema.Title = schemaTitle; schema.Note = schemaNote; }
                 ShowSliderValues(schema, uiCustom.Pages.Skip(firstPage).SelectMany(x => x.Items).OfType<UIItemSlider>().ToList());
@@ -1249,7 +1257,9 @@ namespace MOD_nE7UL2.Mod
             for (var i = 0; i < presets.Count; i++)
             {
                 var p = presets[i];
-                uiCustom.AddButton(bx, top - step * i, () => p.act(), p.label);
+                var btn = uiCustom.AddButton(bx, top - step * i, () => p.act(), p.label);
+                var rt = btn.Item.GetComponent<RectTransform>();
+                levelButtonsLeft = Math.Min(levelButtonsLeft, rt.anchoredPosition.x - rt.rect.width * rt.pivot.x);
             }
             // the performance mode (not in the score)
             btnPerformance.Add(uiCustom.AddButton(bx, top - step * presets.Count, TogglePerformance, PerformanceText(performanceUI))

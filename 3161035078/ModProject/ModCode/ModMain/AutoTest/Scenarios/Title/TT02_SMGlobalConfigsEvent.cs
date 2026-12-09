@@ -178,6 +178,22 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
                     Window.NextPage();
                     c.AssertEqual(5, Window.CurrentPageIndex, "page 6: options of a mod");
                 }, 1500)
+                .Step("descriptions fit", c =>
+                {
+                    if (Window.CurrentPageIndex != 5) return;
+                    // every text left of the Level buttons ends before them; a description cut ("…") has its "?" button
+                    var edge = SMGlobalConfigsEvent.LevelButtonsLeft;
+                    var page = Window.CurrentPage.Items;
+                    // the rows of the options (the total score and its tier are above them, over the Level buttons)
+                    var texts = page.OfType<ModLib.Object.UIItemText>().Where(x => !string.IsNullOrEmpty(x.Item.text) && x.Item.rectTransform.anchoredPosition.y < Window.Rows[1]).ToList();
+                    var over = texts.Select(x => (x, l: ModLib.Object.ModOptionsPage.TextLeft(x.Item))).Where(p => p.l < edge && p.l + p.x.Item.preferredWidth > edge + 1f).ToList();
+                    c.Assert(edge < float.MaxValue && over.Count == 0, $"the descriptions end before the Level buttons (x {edge:0}){string.Concat(over.Select(p => $"; over: {p.x.Item.text}"))}");
+                    var cut = texts.Count(x => x.Item.text.EndsWith("…"));
+                    var help = page.OfType<ModLib.Object.UIItemButton>().Count(b => b.Item.GetComponentInChildren<UnityEngine.UI.Text>()?.text == UICustomExtHelper.LABEL);
+                    c.Assert(help >= cut, $"a \"?\" button a cut description ({cut} cut, {help} buttons)");
+                    c.Info($"{cut} descriptions cut");
+                }, 300)
+                .Step("descriptions shown", c => c.Snap("mod options"), 300)
                 .Step("back to page 5", c => { if (Window.CurrentPageIndex == 5) Window.PrevPage(); })
                 .Step("back to page 4", c => Window.PrevPage())
                 .Step("back to page 3", c => Window.PrevPage())
