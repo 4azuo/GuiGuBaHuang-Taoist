@@ -21,7 +21,7 @@ are the same as the file; `FormulaTests.Estate_Config` checks both match). Pictu
 | `Houses` (6) | picture, `Width` x `Height` plots, monthly `Tax` (base taxes x district price), cultivation `Grade` |
 | `Palace` (5) | pictures of the town master's palace |
 | `Districts` (M N R C O) | prosperity, price factor, level of the mortals' houses, ground color, pictures of the mortals' houses |
-| `Map` | town / city size (cells), palace size (town 4 x 3, city 5 x 3), `RoadReach`, `LabelBlock`, `MainRoadWidth` / `AlleyWidth` (drawn width, share of a cell), `StyleWeights` (5 styles), colors |
+| `Map` | town / city size (cells), palace size (town 4 x 3, city 5 x 3), `RoadReach`, `LabelBlock`, `MaxLabels`, `MainRoadWidth` / `AlleyWidth` (drawn width, share of a cell), `RoadWeights` (4 main road layouts: crossroads, T crossing, ring road, two streets), `RiverChance` / `LakeChance` / `WoodsChance` (landscape), `Wall` / `WallMax` / `WallDefense` / `WallDefensePerLevel` (city walls), `Trees` / `People` / `PeopleChance` (decoration), colors |
 | `Rooms` | max level, effects a level |
 
 ## Saved data

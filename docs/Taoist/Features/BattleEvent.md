@@ -54,7 +54,7 @@ Each join brings the unit's **whole team**, placed at one of 4 points 16 away fr
 
 No town guardian or sect member joins the massacre of a town ([MeritEvent](MeritEvent.md) `IsMassacreBattle`: it has its own defenders and guards; a guardian friendly to the player joined on his side and killed the town master, TG-82).
 
-Drama texts use `ModTextHelper.RandomLS` (random variants of a key).
+Drama texts use ModLib `LocalTextHelper.RandomLS` (random variants of a key).
 
 ### Relations
 

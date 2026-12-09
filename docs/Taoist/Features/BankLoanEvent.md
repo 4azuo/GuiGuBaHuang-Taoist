@@ -81,7 +81,7 @@ Result dramas use the background `dizizhenjing1`.
 
 `OnOpenUIEnd(TownStorage)` (in game, not in battle), with an account or as a guardian: button "Bank loan" (`loan_title`) just below the game's "Storage" button, same size (`PlaceBelow`).
 
-`OpenLoan(town)`: `UICustom2` window. Terms (`loan_terms`: 3 %, 12 months, 5 %) and a red warning (`loan_warning`), wrapped at 70 characters (`WrapWords`). Then:
+`OpenLoan(town)`: `UICustom2` window. Terms (`loan_terms`: 3 %, 12 months, 5 %) and a red warning (`loan_warning`), wrapped at 70 characters (`WRAP_CHARS`, ModLib `TextWrapHelper.WrapChars`). Then:
 
 - blacklisted: `loan_state_blacklist` (town);
 - loan running: `loan_state` (town, borrowed, debt, months left; red when late), a repay slider (1 .. min(debt, money)) and "Repay";

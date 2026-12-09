@@ -43,7 +43,8 @@
         "Cancel keeps the saved configs",
         "4 toggles, score unchanged",
         "Toggle 'Keep balance numbers' on page 4",
-        "Performance on: balance numbers off, processing options on, the button shows ON"
+        "Performance on: balance numbers off, processing options on, the button shows ON",
+        "Options of a mod: the descriptions end before the Level buttons, a cut one (\"…\") has its \"?\" button"
       ]
     },
     {
@@ -3625,7 +3626,9 @@
         "Achieved by their conditions only",
         "Stats and resistance applied to the player only",
         "P taken by level",
-        "Cards and toggles shown"
+        "Cards and toggles shown",
+        "Filter checkboxes Achieved / Not achieved (both: every card)",
+        "All on / All off of the new save screen (achieved cards only)"
       ]
     },
     {

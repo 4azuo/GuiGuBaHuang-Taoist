@@ -11,11 +11,21 @@ files = {
 }
 import os, re
 base = repo + r'\3161035078\ModProject\ModCode\ModMain\AutoTest\Scenarios'
-for r, _, fs in os.walk(base):
-    for f in fs:
-        m = re.match(r'(T[TPGBXZ])(\d\d)_', f)
-        if m:
-            files[f'{m.group(1)}-{m.group(2)}'] = os.path.relpath(os.path.join(r, f), base).replace('\\', '/')
+# the file of each id: its Id in the code (a file may hold several: TV_Balance.cs, TS_Storylines.cs), else its name;
+# the scenarios of ModLib (effect galleries TE-xx) by their path in the submodule
+ID_RE = re.compile(r'\bId\s*(?:=>|=)\s*"(T[A-Z]-\d+)"')
+for root, prefix in ((base, ''), (repo + r'\GuiGuBaHuang-ModLib\ModLib\AutoTest\Scenarios', 'ModLib: AutoTest/Scenarios/')):
+    for r, _, fs in os.walk(root):
+        for f in fs:
+            if not f.endswith('.cs'):
+                continue
+            path = os.path.join(r, f)
+            rel = prefix + os.path.relpath(path, root).replace('\\', '/')
+            for i in ID_RE.findall(open(path, encoding='utf-8-sig', errors='ignore').read()):
+                files.setdefault(i, rel)
+            m = re.match(r'(T[A-Z])(\d{2,3})_', f)
+            if m:
+                files.setdefault(f'{m.group(1)}-{m.group(2)}', rel)
 
 
 def cell(x):
@@ -40,17 +50,25 @@ out = ['# Taoist - Test scenarios', '',
        '| `TB-03+` | auto, battle | `AutoTestEvent` starts the battle by code, hits/kills units, ends it and goes back to the map |',
        '| `TX-nn` | auto, time-changing | `AutoTestEvent` last (skip time, currency reform, rebirth); the save is restored after the run |',
        '| `TZ-nn` | auto, very last | ends the character (one-life); the save is restored after the run |',
+       '| `TS-nn` | auto, storylines | `AutoTestEvent` plays a storyline (its dramas and battles) |',
+       '| `TP-02` | tool, performance | resources by phase (`-Scenario TP-02`) |',
+       '| `TI-nn` | tool, investigation | probes of the game (read only, or put back), run by id only |',
+       '| `TR-nn` | tool, promotion | promotion pictures (`run-autotest.ps1 -Promo`) |',
+       '| `TV-nn`, `TW-nnn` | tool, balance | balance report by realm (TV) and the balance grid difficulty x S&M Level (TW: `scripts/game/balance.ps1`, docs/Taoist/10-Balance.md) |',
+       '| `TE-nn` | tool, effects | effect galleries of ModLib (`run-effect-gallery.ps1`) |',
        '',
        'Each automatic check also gets an id `<scenario id>-<nn>` (e.g. `TG-04-02`) in `results.json`, the report and the status file, so a NG can be traced to the exact assertion.',
-       'Automatic scenario code: `3161035078/ModProject/ModCode/ModMain/AutoTest/Scenarios/<Group>/<Id>_<Feature>.cs` (one file per id).', '',
+       'Automatic scenario code: `3161035078/ModProject/ModCode/ModMain/AutoTest/Scenarios/<Group>/<Id>_<Feature>.cs` (one file per id; a family of ids in one file: `TS_Storylines.cs`, `TV_Balance.cs`).', '',
        '**Test data**: use a dedicated copy of a save (mid game, in or near a town, a few NPCs around, some items in storage). The scenarios call mod functions on it (most changes are reverted, NPC exp is not).', '']
-for kind, title in (('auto', 'Automatic scenarios'), ('watch', 'Battle watch scenarios'), ('manual', 'Manual scenarios')):
+for kind, title in (('auto', 'Automatic scenarios'), ('watch', 'Battle watch scenarios'), ('tool', 'Tool scenarios'), ('manual', 'Manual scenarios')):
     rows = [x for x in d if x['kind'] == kind]
     if not rows:
         continue  # no empty section (all former manual scenarios are automated)
     out += [f'## {title} ({len(rows)})', '']
     if kind == 'auto':
         out += ['Field `replaces`: former manual ids now covered by the scenario.', '']
+    if kind == 'tool':
+        out += ['Not in a full run (only by id, `-Scenario`, or by their own script): probes, performance, promotion pictures, balance, effect galleries.', '']
     if kind == 'manual':
         out += ['| Id | Feature | Title | Preconditions | Steps | Expected | Why manual |', '|---|---|---|---|---|---|---|']
         for x in rows:

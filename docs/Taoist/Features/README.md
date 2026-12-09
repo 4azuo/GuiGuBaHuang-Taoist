@@ -6,7 +6,7 @@ Each page follows the same order: file and cache key, summary, **Saved data**, *
 
 ## Core / configuration
 
-[PrepareEvent](PrepareEvent.md) - [SMGlobalConfigsEvent](SMGlobalConfigsEvent.md) - [SMLocalConfigsEvent](SMLocalConfigsEvent.md) - [TrainerEvent](TrainerEvent.md) - [AutoTestEvent](AutoTestEvent.md)
+[PrepareEvent](PrepareEvent.md) - [SMGlobalConfigsEvent](SMGlobalConfigsEvent.md) - [SMLocalConfigsEvent](SMLocalConfigsEvent.md) - [TrainerEvent](TrainerEvent.md) - [AutoTestEvent](AutoTestEvent.md) - [TaoistApi](TaoistApi.md) (`Helper/`: the API of Taoist for the other mods)
 
 ## World and NPCs
 

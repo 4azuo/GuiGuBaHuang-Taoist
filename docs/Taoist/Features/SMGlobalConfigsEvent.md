@@ -136,7 +136,7 @@ only), `SpiritSenseEvent.AddExp`.
 | `EstatePriceRate` (-0.5 .. 3, default 0) | `rate x 500` (estates on) | EstateEvent: land and building prices x (1 + rate) (`LandPrice`, `BuildCost`: also the upgrades and the mortal houses bought back) |
 | `EstateTaxRate` (-1 .. 3, default 0) | `rate x 500` (estates on) | EstateEvent: house tax x (1 + rate) |
 
-Page 3 shows a hint of the features under the sliders, wrapped by `WrapText` (about 80 Latin characters; a CJK
+Page 3 shows a hint of the features under the sliders, wrapped by ModLib `TextWrapHelper.WrapWidth` (`WRAP_HINT`, about 80 Latin characters; a CJK
 character counts as 2 and may be split between two CJK characters).
 
 ### Page 4 (skills and pills, 6.3)
@@ -157,7 +157,7 @@ The pages of another mod (after page 5): a banner "Options of the mod <title> (n
 | `NoStory` | +1,000 | StoryEvent (`ModMain/Story/`) |
 
 One line per storyline A-S under "No NPC storylines" (`smcfgs169-174`, `smcfgs186-191`, `smcfgs208-211`), wrapped
-by `WrapText` (about 140 Latin characters).
+by `TextWrapHelper.WrapWidth` (`WRAP_STORY`, about 140 Latin characters).
 
 ## Presets (right column)
 
