@@ -1032,7 +1032,27 @@ namespace MOD_nE7UL2.Mod
 
                 SetWork();
                 uiCustom.Pages[0].Active();
+                AddRail();
             });
+        }
+
+        /// <summary>The first section of each page of the S&amp;M configs, its name on the rail.</summary>
+        public static readonly string[] PAGE_KEYS = { "smcfgs000", "smcfgs007", "smcfgs150", "smcfgs225", "smcfgs168" };
+        /// <summary>The names of the pages of the options of the mods (AddModOptionPages), after the S&amp;M ones.</summary>
+        private readonly List<string> modPageNames = new List<string>();
+        /// <summary>The rail of the pages beside the window (tests).</summary>
+        public static UISideRail Rail { get; private set; }
+
+        /// <summary>The rail of the pages on the left of the window: a click shows a page; the page shown chosen.</summary>
+        private void AddRail()
+        {
+            try
+            {
+                var names = PAGE_KEYS.Select(k => GameTool.LS(k)).Concat(modPageNames).ToList();
+                for (var i = names.Count; i < uiCustom.Pages.Count; i++) names.Add($"{GameTool.LS("ui_rail_pages")} {i + 1}");
+                Rail = UISideRail.ForPages(uiCustom, GameTool.LS("ui_rail_pages"), names.Take(uiCustom.Pages.Count).ToList());
+            }
+            catch (Exception ex) { DebugHelper.WriteIgnoredError("SMGlobalConfigsEvent.AddRail", ex); }
         }
 
         /// <summary>Colour of the banner and the note of the pages of another mod (not the seal colour of the S&amp;M sections).</summary>
@@ -1054,6 +1074,7 @@ namespace MOD_nE7UL2.Mod
         private void AddModOptionPages()
         {
             modOptionPages.Clear();
+            modPageNames.Clear();
             foreach (var mod in ModOptionsHelper.LoadedOptions())
             {
                 var values = ModOptionsHelper.ReadValues(mod.Key);
@@ -1077,8 +1098,11 @@ namespace MOD_nE7UL2.Mod
                 {
                     // the descriptions of the right column end before the Level buttons; the value of a slider shown before its description
                     levelButtonsLeft = float.MaxValue;
+                    var modPages = 0;
                     modOptionPages[mod.Key] = ModOptionsPage.AddPages(uiCustom, mod.Key, schema, values, MOD_OPTION_COLUMNS, _ =>
                     {
+                        // its name on the rail: the title of the mod (a number from its second page)
+                        modPageNames.Add(++modPages == 1 ? title : $"{title} ({modPages})");
                         UseRows(allRows);
                         try
                         {

@@ -77,6 +77,8 @@ namespace MOD_nE7UL2.Mod
         }
 
         private UICustom1 uiTrainer;
+        /// <summary>The rail of the pages beside the trainer window (tests).</summary>
+        public static UISideRail Rail { get; private set; }
 
         /// <summary>
         /// Loaded only when EnableTrainer is on.
@@ -390,6 +392,9 @@ namespace MOD_nE7UL2.Mod
                 uiTrainer.AddPage((ui) => BuildWorldPage(uiTrainer, player));
 
                 uiTrainer.Pages[defPage].Active();
+                // the rail of the pages on the left of the window
+                try { Rail = UISideRail.ForPages(uiTrainer, GameTool.LS("ui_rail_pages"), Enumerable.Range(1, uiTrainer.Pages.Count).Select(i => GameTool.LS("trainer_rail_" + i)).ToList()); }
+                catch (Exception ex) { DebugHelper.WriteIgnoredError("TrainerEvent.Rail", ex); }
             });
         }
 

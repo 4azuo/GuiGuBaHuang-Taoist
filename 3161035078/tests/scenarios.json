@@ -44,7 +44,8 @@
         "4 toggles, score unchanged",
         "Toggle 'Keep balance numbers' on page 4",
         "Performance on: balance numbers off, processing options on, the button shows ON",
-        "Options of a mod: the descriptions end before the Level buttons, a cut one (\"…\") has its \"?\" button"
+        "Options of a mod: the descriptions end before the Level buttons, a cut one (\"…\") has its \"?\" button",
+        "A rail of the pages left of the window: a row a page, a click shows it, the row follows the Next button"
       ]
     },
     {
@@ -708,7 +709,8 @@
       "expected": [
         "Window with >= 3 pages",
         "Money increases",
-        "Each page can be shown"
+        "Each page can be shown",
+        "A rail of the pages left of the window: a row a page, a click shows it, the row follows the page"
       ]
     },
     {

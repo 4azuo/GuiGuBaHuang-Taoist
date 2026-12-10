@@ -14,7 +14,7 @@ None.
 
 ## Opening
 
-`OnMonoUpdate`: Left Ctrl + 1 / 2 / 3 -> `OnHotkey(page 0 / 1 / 2)`: opens the trainer on that page, or switches the open one to it (a window closed by X / Esc is detected and rebuilt). Only on the map screen; elsewhere message `trainer044`. `UICustom1` with navigation buttons, fast close.
+`OnMonoUpdate`: Left Ctrl + 1 / 2 / 3 -> `OnHotkey(page 0 / 1 / 2)`: opens the trainer on that page, or switches the open one to it (a window closed by X / Esc is detected and rebuilt). Only on the map screen; elsewhere message `trainer044`. `UICustom1` with navigation buttons, fast close. A rail of the pages on the left of the window (ModLib `UISideRail.ForPages`, `Rail`; names `trainer_rail_1..5`, title `ui_rail_pages`): a click shows a page, the page shown chosen.
 
 ## Page 1: player
 

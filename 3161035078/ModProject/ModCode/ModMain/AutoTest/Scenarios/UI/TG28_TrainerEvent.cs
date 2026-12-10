@@ -34,7 +34,23 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.UI
                     c.Assert(g.ui.HasUI(UIType.TextInfoLong) && Window != null, "trainer window opened");
                     c.Assert((Window?.Pages.Count ?? 0) >= 3, $"pages: {Window?.Pages.Count}");
                     c.AssertEqual(0, Window?.CurrentPageIndex ?? -1, "page 1 active");
+                    // the rail of the pages on the left of the window
+                    var rail = TrainerEvent.Rail;
+                    if (!c.Assert(rail != null && rail.IsAlive, "the rail of the pages beside the window")) return;
+                    c.AssertEqual(Window.Pages.Count, rail.Rows.Count, $"a row a page: {string.Join(", ", rail.Names)}");
+                    c.AssertEqual(0, rail.Selected, "the row of page 1 chosen");
                 })
+                .Step("rail click", c =>
+                {
+                    TrainerEvent.Rail.Rows[3].Button.onClick.Invoke();
+                    c.AssertEqual(3, Window.CurrentPageIndex, "a click on the 4th row: page 4 shown");
+                }, 500)
+                .Step("rail click shown", c =>
+                {
+                    c.Snap("rail page 4");
+                    TrainerEvent.Rail.Rows[0].Button.onClick.Invoke();
+                    c.AssertEqual(0, Window.CurrentPageIndex, "back to page 1 by the rail");
+                }, 300)
                 .Step("add money", c =>
                 {
                     var before = Player.GetUnitMoney();
@@ -71,6 +87,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.UI
                     if (Window == null || Window.Pages.Count < page) { c.Skip($"no page {page}"); return; }
                     Window.NextPage();
                     c.AssertEqual(page - 1, Window.CurrentPageIndex, $"page {page} active");
+                    c.AssertEqual(page - 1, TrainerEvent.Rail?.Selected ?? -1, $"the rail follows: row {page} chosen");
                     if (page > 2) c.Assert(trainer.TelePlaces.All(x => !x.Item3.IsActive()), "the teleport buttons are not shown on this page");
                 }, 500);
                 if (page == 2)

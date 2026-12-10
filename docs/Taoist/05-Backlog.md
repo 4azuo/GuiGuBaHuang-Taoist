@@ -25,6 +25,16 @@ Checked on 2026-12-01 (each a game run, then restored): Taoist in the former Wor
 the Dao of Creation repository: what of its export makes the game send no namespace (export again from the mod editor
 with the DLLs in place, compare with ModLib's export).
 
+## Windows of another shape than 16:9 (checked 2026-12-10 at 1440x900 and 1920x822)
+
+The buttons of Taoist on the screens of the game stay in place at 16:10 and 21:9 (77 scenarios with their screenshots);
+the cultivation screen was fixed (the Cultivate / Breakthrough buttons and their "?" by `FateScreenLayout.PlaceGrid`: on
+16:10 Cultivate ran over the realm under it). Open: the grid of the windows of ModLib (`UICustom1`) spreads its rows with
+the height of the canvas while the parchment keeps the 16:9 box: at 16:10 the title of S&M Configs runs over the first
+section of the right column and OK / Cancel over the red line under the options (ModLib shows its 16:9 notice at the
+title screen, `libtxt999990000`). A fix belongs in ModLib (the rows of `UICustom1` / `UICustom2` from the 16:9 box, as
+the columns already are: `GetTextDialogGridWidth`) and changes every window of every mod: to decide.
+
 ## Features not finished
 
 - NPC storylines: coded in `ModMain/Story/` (lines A-S, tests TS-01..TS-19; Q and R only with Dao of Creation).
@@ -58,8 +68,9 @@ with the DLLs in place, compare with ModLib's export).
     player (what the heavens ask), the remnants of lines K / L coming back, the people of every finished line at the
     last tribulation.
   - "Stories" window in Taoist Settings: done 2026-12-05 (`Story/StoryHistoryWindow.cs`: its dialogue as a
-    chat, NPCs left in their colours, the player right, dated; checked by every TS-xx). 6.6.1: a rail on the left with
-    every line met (name and state, the latest first, scrolled; a click shows its history) instead of a page a line (the
+    chat, NPCs left in their colours, the player right, dated; checked by every TS-xx). 6.6.1: a rail with every line met
+    (name and state, the latest first, scrolled; a click shows its history), beside the window on its left (ModLib
+    `UISideRail`; first inside the window, the chat now has the whole width) instead of a page a line (the
     Page buttons were off: only the first line could be read); a text of several lines wrapped line by line (it
     overlapped the date above it). Saves older than 6.6.0 have no
     dialogue recorded.

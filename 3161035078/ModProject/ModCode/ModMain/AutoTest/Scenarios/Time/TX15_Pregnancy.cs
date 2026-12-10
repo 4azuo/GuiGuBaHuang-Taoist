@@ -55,9 +55,13 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Time
                     p.Twins = false;
                     F.DeliverDue(p.Due - 1);
                     c.Assert(F.PregnancyOf(woman.GetUnitId()) != null, "not born before the due month");
+                    // her children only: DeliverDue delivers every pregnancy due by then (NPCs of the world too)
+                    var wid = woman.GetUnitId();
+                    var hers0 = F.Children.Count(x => x.MotherId == wid);
                     F.DeliverDue(p.Due);
-                    c.AssertEqual(children0 + 1, F.Children.Count, "a child born at the due month");
-                    c.AssertEqual(p.Due, F.Children.Last().BirthMonth, "born at the due month");
+                    var hers = F.Children.Where(x => x.MotherId == wid).ToList();
+                    c.AssertEqual(hers0 + 1, hers.Count, "a child born at the due month");
+                    c.AssertEqual(p.Due, hers.Last().BirthMonth, "born at the due month");
                     c.Assert(woman.GetLuck(FamilyEvent.PREGNANT_LUCK_ID) == null, "the destiny gone");
                     c.AssertEqual(-1, TaoistApi.PregnantUntil(woman.GetUnitId()), "no longer pregnant");
                 })
@@ -90,7 +94,10 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Time
                     TaoistApi.RegisterBirthProvider("tx15", null);
                     F.Pregnancies.RemoveAll(x => x.MotherId == woman.GetUnitId());
                     FamilyEvent.SetPregnant(woman, false);
-                    F.Children.RemoveRange(children0, F.Children.Count - children0);
+                    // the children of the test (hers, born during it); the births of the NPCs delivered meanwhile kept
+                    var wid = woman.GetUnitId();
+                    for (var i = F.Children.Count - 1; i >= children0; i--)
+                        if (F.Children[i].MotherId == wid) F.Children.RemoveAt(i);
                     F.ChildrenChanged();
                     c.Assert(woman.GetLuck(FamilyEvent.PREGNANT_LUCK_ID) == null && FamilyEvent.Spouse(man) == manSpouse && FamilyEvent.Spouse(woman) == womanSpouse, "put back");
                 });

@@ -1046,5 +1046,45 @@
 		"ch": "[icon:lianqi] 神器：",
 		"tc": "[icon:lianqi] 神器：",
 		"kr": "[icon:lianqi] 신기:"
+	},
+	{
+		"id": -1000002135,
+		"key": "trainer_rail_1",
+		"en": "Basics",
+		"ch": "基础",
+		"tc": "基礎",
+		"kr": "기본"
+	},
+	{
+		"id": -1000002136,
+		"key": "trainer_rail_2",
+		"en": "Teleport",
+		"ch": "传送",
+		"tc": "傳送",
+		"kr": "순간이동"
+	},
+	{
+		"id": -1000002137,
+		"key": "trainer_rail_3",
+		"en": "Breakthrough items",
+		"ch": "突破道具",
+		"tc": "突破道具",
+		"kr": "돌파 아이템"
+	},
+	{
+		"id": -1000002138,
+		"key": "trainer_rail_4",
+		"en": "Paths of cultivation",
+		"ch": "修炼之道",
+		"tc": "修煉之道",
+		"kr": "수련의 길"
+	},
+	{
+		"id": -1000002139,
+		"key": "trainer_rail_5",
+		"en": "World",
+		"ch": "世界",
+		"tc": "世界",
+		"kr": "세계"
 	}
 ]

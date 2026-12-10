@@ -41,6 +41,22 @@ namespace MOD_nE7UL2.Helper
             return new Vector2(COL * sx, (TOP - (int)slot * ROW_GAP - (text ? 1f : 0f)) * sy);
         }
 
+        /// <summary>A place given in steps of the grid of UICover from the middle of the screen (cols to the right, rows
+        /// down), in the 16:9 box: the same place on the panel at any window shape (the grid itself spreads out).</summary>
+        public static Vector2 Grid(float cols, float rows)
+        {
+            var b = Box();
+            return new Vector2(cols * b.x * STEP_RATE, -rows * b.y * STEP_RATE);
+        }
+
+        /// <summary>Moves an item to a place given in steps of the grid from the middle (Grid).</summary>
+        public static T PlaceGrid<T>(T item, float cols, float rows) where T : UIItemBase
+        {
+            var p = Grid(cols, rows);
+            item.Pos(p.x, p.y);
+            return item;
+        }
+
         /// <summary>Moves a button / its text to the place of the slot.</summary>
         public static T Place<T>(T item, Slot slot, bool text = false) where T : UIItemBase
         {

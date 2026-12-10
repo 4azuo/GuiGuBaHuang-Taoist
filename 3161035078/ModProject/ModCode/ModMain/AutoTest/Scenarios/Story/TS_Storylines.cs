@@ -241,7 +241,12 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Story
                     if (!c.Assert(w != null && g.ui.HasUI(UIType.TextInfoLong) && idx >= 0, $"Stories window: line {idx + 1} of {lines.Count} on the rail")) return;
                     c.AssertEqual(0, idx, "the line just ended first on the rail (the latest first)");
                     c.AssertEqual(idx, StoryHistoryWindow.Selected, "the first line of the rail shown at the opening");
-                    c.AssertEqual(lines.Count, StoryHistoryWindow.RailButtons.Count, $"an entry a line on the rail: {string.Join(", ", lines.Select(x => x.Id))}");
+                    var rail = StoryHistoryWindow.Rail;
+                    if (!c.Assert(rail != null && rail.IsAlive, "the rail beside the window")) return;
+                    c.AssertEqual(lines.Count, rail.Rows.Count, $"a row a line on the rail: {string.Join(", ", lines.Select(x => x.Id))}");
+                    c.AssertEqual(idx, rail.Selected, "the row of the line shown chosen");
+                    // outside the window: the rail ends left of the first column of the window
+                    c.Assert(rail.Root.anchoredPosition.x <= w.Columns[0], $"the rail left of the window ({rail.Root.anchoredPosition.x:0} <= {w.Columns[0]:0})");
                     c.Assert(StoryHistoryWindow.Title != null && StoryHistoryWindow.Title.Item.text.Contains(StoryHistoryWindow.Status(s)), $"title: {StoryLine.T(s, "name_" + line)} - {StoryHistoryWindow.Status(s)}");
                     var shown = w.Items.OfType<ModLib.Object.UIItemText>().Where(x => x.IsActive()).Select(x => x.Item.text).ToList();
                     var choice = s.History.LastOrDefault(x => x.Choice);
@@ -256,11 +261,13 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Story
                     var lines = StoryHistoryWindow.Lines();
                     if (lines.Count < 2) { c.Info($"{lines.Count} line on the rail: no other to show"); return; }
                     var other = lines[1];
-                    if (!c.Assert(StoryHistoryWindow.RailButtons.TryGetValue(other.Id, out var btn), $"the entry of {other.Id} on the rail")) return;
-                    btn.Item.onClick.Invoke();
+                    var rail = StoryHistoryWindow.Rail;
+                    if (!c.Assert(rail != null && rail.Rows.Count > 1, $"the row of {other.Id} on the rail")) return;
+                    rail.Rows[1].Button.onClick.Invoke();
                     c.AssertEqual(1, StoryHistoryWindow.Selected, "a click on the second entry: its line shown");
                     c.Assert(StoryHistoryWindow.Title != null && StoryHistoryWindow.Title.Item.text.Contains(StoryLine.T(other, "name_" + other.Id)), $"title: {StoryLine.T(other, "name_" + other.Id)}");
-                    c.AssertEqual(lines.Count, StoryHistoryWindow.RailButtons.Count, "the rail kept every line");
+                    c.AssertEqual(lines.Count, rail.Rows.Count, "the rail kept every line");
+                    c.AssertEqual(1, rail.Selected, "the row clicked chosen");
                     c.Snap("stories rail other line");
                 }, 1000)
                 .Step("stories closed", c => CloseAll());

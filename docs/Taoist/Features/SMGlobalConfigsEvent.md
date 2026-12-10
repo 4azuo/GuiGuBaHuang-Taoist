@@ -159,6 +159,13 @@ The pages of another mod (after page 5): a banner "Options of the mod <title> (n
 One line per storyline A-S under "No NPC storylines" (`smcfgs169-174`, `smcfgs186-191`, `smcfgs208-211`), wrapped
 by `TextWrapHelper.WrapWidth` (`WRAP_STORY`, about 140 Latin characters).
 
+## Rail of the pages (6.6.1)
+
+On the left of the window, ModLib `UISideRail.ForPages` (`Rail`, title `ui_rail_pages`): a row a page, named by the first
+section of the page (`PAGE_KEYS`: Monster, Economic, Additional features, Skills & pills, NPC storylines), then a row a
+page of the options of a mod (its title, a number from its second page: `modPageNames`, written by `AddModOptionPages`);
+a click shows the page, the row of the page shown chosen (also with the Prev / Next buttons).
+
 ## Presets (right column)
 
 - Total score (green >= 0, red < 0, `smcfgs043`) and the title of its tier.

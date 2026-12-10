@@ -30,8 +30,10 @@ namespace MOD_nE7UL2.Mod
                 {
                     var ui = new UICover<UIFateFeature>(e.ui);
                     {
-                        ui.AddToolTipButton(ui.MidCol - 4, ui.MidRow + 4, GameTool.LS("other500020073"));
-                        ui.AddButton(ui.MidCol, ui.MidRow + 4, () =>
+                        // in the 16:9 box of the panel (the grid spreads out on a window of another shape: it ran over the
+                        // realm under it on a 16:10 window)
+                        MOD_nE7UL2.Helper.FateScreenLayout.PlaceGrid(ui.AddToolTipButton(ui.MidCol - 4, ui.MidRow + 4, GameTool.LS("other500020073")), -4, 4);
+                        MOD_nE7UL2.Helper.FateScreenLayout.PlaceGrid(ui.AddButton(ui.MidCol, ui.MidRow + 4, () =>
                         {
                             var playerGradeLvl = player.GetGradeLvl();
                             var requiringMoney = 10000 * playerGradeLvl;
@@ -51,7 +53,7 @@ namespace MOD_nE7UL2.Mod
                             {
                                 InfoDialog.Msg(GameTool.LS("other500020022"), string.Format(GameTool.LS("other500020069"), requiringMoney));
                             }
-                        }, GameTool.LS("other500020068")).Size(200f, 40f);
+                        }, GameTool.LS("other500020068")).Size(200f, 40f), 0, 4);
                     }
                 }
             }

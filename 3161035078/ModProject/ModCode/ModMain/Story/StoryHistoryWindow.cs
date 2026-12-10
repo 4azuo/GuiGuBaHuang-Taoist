@@ -9,8 +9,9 @@ using UnityEngine;
 namespace MOD_nE7UL2.Story
 {
     /// <summary>
-    /// "Stories" window (Taoist Settings, 6.6.0): a rail on the left with every storyline the player met (its name and its
-    /// state, the latest first, scrolled; 6.6.1), the history of the one chosen on the right, scrolled, as a chat: the NPCs on the left (a color per character), the player's words and choices on the right, the
+    /// "Stories" window (Taoist Settings, 6.6.0): a rail beside the window, on its left (ModLib UISideRail), with every
+    /// storyline the player met (its name and its state, the latest first, scrolled; 6.6.1), the history of the one chosen
+    /// in the window, scrolled, as a chat: the NPCs on the left (a color per character), the player's words and choices on the right, the
     /// narration in the middle, the date of each line above it; the ending (or the act in progress) in the title.
     /// The history is written by StoryLine (StoryState.History); saves older than 6.6.0 have only the ending.
     /// </summary>
@@ -27,10 +28,11 @@ namespace MOD_nE7UL2.Story
         private static readonly Color ENDING = new Color(0.55f, 0.10f, 0.08f);
         private static readonly Color PANEL = new Color(1f, 0.97f, 0.88f, 0.55f);
         private static readonly Color BUBBLE_NPC = new Color(1f, 1f, 1f, 0.45f), BUBBLE_PLAYER = new Color(0.82f, 0.92f, 1f, 0.5f);
-        private static readonly Color RAIL_CHOSEN = new Color(0.62f, 0.12f, 0.10f, 0.16f);
+        /// <summary>The state of an open line on the rail (on its dark shade).</summary>
+        private static readonly Color RAIL_OPEN = new Color(0.65f, 0.85f, 1f);
         /// <summary>Width of the rail of the storylines.</summary>
         public const float RAIL_W = 250f;
-        /// <summary>Height of the title of the history above the chat (rows): the rail starts as low.</summary>
+        /// <summary>Height of the title of the history above the chat (rows).</summary>
         public const float TITLE_H = 0.8f;
 
         /// <summary>The lines shown: met (a history, an ending, or open), the latest first (the month of their last line,
@@ -70,8 +72,8 @@ namespace MOD_nE7UL2.Story
         public static UICustom1 Window { get; private set; }
         /// <summary>The line shown (index in Lines(); tests).</summary>
         public static int Selected { get; private set; }
-        /// <summary>The entries of the rail (tests): line id -> its button.</summary>
-        public static readonly Dictionary<string, UIItemButton> RailButtons = new Dictionary<string, UIItemButton>();
+        /// <summary>The rail of the storylines beside the window (6.6.1: outside the window, ModLib UISideRail; tests).</summary>
+        public static UISideRail Rail { get; private set; }
         /// <summary>The title of the history shown (tests).</summary>
         public static UIItemText Title { get; private set; }
 
@@ -80,74 +82,41 @@ namespace MOD_nE7UL2.Story
             TaoistWindows.Open1(() =>
             {
                 Window = new UICustom1(GameTool.LS("story_hist_title"));
-                Build(Window, 0, 1f);
+                Rail = UISideRail.Attach(Window, GameTool.LS("ui_rail_stories"), RAIL_W);
+                Build(Window, 0);
             });
         }
 
-        /// <summary>Shows another line of the open window (as a click on its entry of the rail; tests).</summary>
+        /// <summary>Shows another line of the open window (as a click on its row of the rail; tests).</summary>
         public static void Show(int index)
         {
             if (Window == null) return;
-            // the rail stays where it was scrolled
-            var railPos = _rail?.Scroll != null ? _rail.Scroll.verticalNormalizedPosition : 1f;
             Window.Clear();
-            Build(Window, index, railPos);
+            Build(Window, index);
         }
 
-        private static UIItemScroll _rail;
-
-        private static void Build(UICustom1 ui, int index, float railPos)
+        private static void Build(UICustom1 ui, int index)
         {
-            RailButtons.Clear();
             Title = null;
-            _rail = null;
             var lines = Lines();
             if (lines.Count == 0)
             {
+                Rail?.Root?.gameObject.SetActive(false);
                 ui.AddText(ui.MidCol, ui.MidRow, GameTool.LS("story_hist_empty")).Format(NARRATION, 16, FontStyle.Italic);
                 return;
             }
             Selected = Math.Max(0, Math.Min(index, lines.Count - 1));
+            // the rail on the left of the window: a row a line (its name, its state under it), the line shown chosen; the
+            // rows made once (the lines do not change while the window is open)
+            if (Rail != null && Rail.Rows.Count != lines.Count)
+                Rail.SetItems(lines.Select(x => new UISideRail.Entry(StoryLine.T(x, "name_" + x.Id), Status(x), x.Open ? RAIL_OPEN : (Color?)null)).ToList(), k => Show(k));
+            Rail?.Select(Selected);
+            // the history of the chosen line: the whole width of the window
             var left = ui.Columns[0];
             var w = ui.Columns[ui.LastCol] - left;
             var dy = UIHelper.GetUIDeltaY();
             float top = ui.Rows[1] + dy * 0.25f, bottom = ui.Rows[ui.LastRow - 1] - dy * 0.3f;
-            // the rail: an entry a line (its name, its state under it), the chosen one on a tinted background; its top
-            // level with the chat on the right (under the title of the history: BuildPage, TITLE_H)
-            var railTop = top - TITLE_H * dy;
-            var rail = _rail = ui.AddScroll(left + RAIL_W / 2f, (railTop + bottom) / 2f, RAIL_W, railTop - bottom, PANEL);
-            var innerW = RAIL_W - UIItemScroll.THUMB_W - 12f;
-            var entryH = dy * 1.25f;
-            var y = 4f;
-            for (var i = 0; i < lines.Count; i++)
-            {
-                var k = i;
-                var s = lines[i];
-                var chosen = i == Selected;
-                if (chosen)
-                {
-                    var bg = ui.AddRect(0f, 0f, innerW + 6f, entryH, RAIL_CHOSEN);
-                    rail.Attach(bg, -UIItemScroll.THUMB_W / 2f, y + entryH / 2f);
-                }
-                var name = TextWrapHelper.WrapPixels(StoryLine.T(s, "name_" + s.Id), innerW - 8f, 13).FirstOrDefault() ?? s.Id;
-                var btn = (UIItemButton)ui.AddButton(0f, 0f, () => Show(k), name).Size(innerW, entryH * 0.55f).Align(TextAnchor.MiddleLeft)
-                    .Format(chosen ? ENDING : PLAYER, 13, FontStyle.Bold);
-                // a plain line of text: the frame of the button hidden
-                foreach (var img in btn.Item.GetComponentsInChildren<UnityEngine.UI.Image>(true))
-                    img.color = new Color(1f, 1f, 1f, 0f);
-                rail.Attach(btn, -UIItemScroll.THUMB_W / 2f + 4f, y + entryH * 0.32f);
-                RailButtons[s.Id] = btn;
-                var state = TextWrapHelper.WrapPixels(Status(s), innerW - 8f, 11).FirstOrDefault() ?? string.Empty;
-                var st = ui.AddText(0f, 0f, state).Format(s.Open ? PLAYER : DATE, 11, FontStyle.Italic).Align(TextAnchor.MiddleLeft);
-                rail.Attach(st, -innerW / 2f + 8f + st.Item.rectTransform.rect.width / 2f - UIItemScroll.THUMB_W / 2f, y + entryH * 0.75f);
-                y += entryH + 4f;
-            }
-            rail.ContentHeight = y + 4f;
-            rail.Scroll.verticalNormalizedPosition = railPos;
-            rail.UpdateThumb();
-            // the history of the chosen line on the right
-            const float GAP = 12f;
-            BuildPage(ui, lines[Selected], left + RAIL_W + GAP, w - RAIL_W - GAP, top, bottom);
+            BuildPage(ui, lines[Selected], left, w, top, bottom);
         }
 
         /// <summary>The history of a line in the area [left, left + w] x [top, bottom]: its title, then the chat.</summary>

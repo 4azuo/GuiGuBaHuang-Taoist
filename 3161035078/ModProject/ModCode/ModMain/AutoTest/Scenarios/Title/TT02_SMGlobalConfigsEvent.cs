@@ -68,10 +68,35 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
                     Newtonsoft.Json.JsonConvert.PopulateObject("{\"AddSpecialMonsterRate\":0.4}", old);
                     c.Assert(old.AddMonstShieldRate == 0.4f && old.AddMonstExplodeRate == 0.4f && old.AddMonstMultiplyRate == 0.4f, "old special monster rate read into the three rates");
                 })
+                .Step("rail", c =>
+                {
+                    // the rail of the pages on the left of the window: a row a page, the page shown chosen
+                    var rail = SMGlobalConfigsEvent.Rail;
+                    if (!c.Assert(rail != null && rail.IsAlive, "the rail of the pages beside the window")) return;
+                    c.AssertEqual(Window.Pages.Count, rail.Rows.Count, $"a row a page: {string.Join(", ", rail.Names)}");
+                    c.AssertEqual(ModLib.Object.UISideRail.Plain(GameTool.LS("smcfgs000")), rail.Names[0], "the first row: the first section of page 1");
+                    c.AssertEqual(0, rail.Selected, "the row of page 1 chosen");
+                    c.Assert(rail.Root.anchoredPosition.x <= Window.Columns[0], $"the rail left of the window ({rail.Root.anchoredPosition.x:0} <= {Window.Columns[0]:0})");
+                }, 300)
+                .Step("rail shown", c => c.Snap("rail"), 300)
+                .Step("rail click", c =>
+                {
+                    var rail = SMGlobalConfigsEvent.Rail;
+                    rail.Rows[2].Button.onClick.Invoke();
+                    c.AssertEqual(2, Window.CurrentPageIndex, "a click on the third row: page 3 shown");
+                    c.AssertEqual(2, rail.Selected, "its row chosen");
+                }, 500)
+                .Step("rail click shown", c => c.Snap("rail page 3"), 300)
+                .Step("rail back", c =>
+                {
+                    SMGlobalConfigsEvent.Rail.Rows[0].Button.onClick.Invoke();
+                    c.AssertEqual(0, Window.CurrentPageIndex, "a click on the first row: page 1 shown again");
+                }, 500)
                 .Step("page 2", c =>
                 {
                     Window.NextPage();
                     c.AssertEqual(1, Window.CurrentPageIndex, "next page shows page 2 (economy, battle, misc options)");
+                    c.AssertEqual(1, SMGlobalConfigsEvent.Rail.Selected, "the rail follows the Next button");
                 })
                 .Step("page 3", c =>
                 {

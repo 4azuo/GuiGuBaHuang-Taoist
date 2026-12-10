@@ -33,7 +33,12 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
                     c.Assert(CoverCount(UIType.Login) >= 2, $"custom covers on Login: {CoverCount(UIType.Login)} (ModLib + Taoist + S&M)");
                     c.Assert(FindButtons(UIType.Login, $"Taoist {ModConst.TAOIST_VERSION}").Count == 1, $"button 'Taoist {ModConst.TAOIST_VERSION}' exists");
                     c.Assert(VersionGreaterOrEqual(ModMaster.ModObj.Version, ModConst.MODLIB_REQUIRED_VERSION), $"ModLib {ModMaster.ModObj.Version} >= required {ModConst.MODLIB_REQUIRED_VERSION} (no warning popup)");
-                    c.Assert(!TitlePopups.Contains(UIType.TextInfo.uiName), "no 'ModLib too old' warning popup");
+                    // a window not 16:9: ModLib warns that its UI is made for 16:9 (libtxt999990000, also a TextInfo)
+                    var gs = g.data.globle.gameSetting;
+                    var ratio = gs.screenWidth.Parse<float>() / gs.screenHeight.Parse<float>();
+                    var wide169 = ModLib.Helper.ValueHelper.NearlyEqual(ratio, ModLib.Const.ModLibConst.SUPPORT_SCREEN_RATIO, 0.001);
+                    c.Assert(!TitlePopups.Contains(UIType.TextInfo.uiName) || !wide169,
+                        wide169 ? "no 'ModLib too old' warning popup" : $"no 'ModLib too old' warning popup (window {gs.screenWidth} x {gs.screenHeight}: the 16:9 notice of ModLib is the TextInfo)");
                 })
                 .Step("other mods: what the player has", c =>
                 {
