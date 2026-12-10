@@ -282,6 +282,40 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
                     }, 300);
             }
 
+            // two bosses at once: two boss bars at the top, the second one from the middle of the screen; the damage
+            // multiplier and the Damage Calc button of Taoist under the row of their status icons (they ran into it)
+            var twoBosses = new List<UnitCtrlBase>();
+            s = s.Step("two bosses", c =>
+                {
+                    if (!InBattle) return;
+                    Remove(cur);
+                    cur = null;
+                    ProtectPlayer();
+                    var pos = (UnityEngine.Vector2)ModBattleEvent.PlayerUnit.transform.position;
+                    foreach (var id in BOSSES)
+                    {
+                        if (twoBosses.Count >= 2) break;
+                        var m = ModBattleEvent.SceneBattle.unit.CreateUnitMonst(id, pos + new UnityEngine.Vector2(10f, twoBosses.Count * 4f - 2f), UnitType.Monst, 5);
+                        if (m == null) continue;
+                        if (m.IsBoss()) { m.AddState(UnitStateType.NotDie, float.MaxValue); twoBosses.Add(m); continue; }
+                        try { ModBattleEvent.SceneBattle.unit.RemoveUnit(m); m.Destroy(false); } catch { }
+                    }
+                    c.Info($"{twoBosses.Count} boss(es) in the battle");
+                    c.Assert(BattleModifyEvent.TextDamageMultiplier == null || BattleModifyEvent.TextDamageMultiplier.IsActive(), "the damage multiplier shown");
+                }, 2000)
+                .Step("two bosses shown", c =>
+                {
+                    ProtectPlayer();
+                    c.Snap("two boss bars and the damage multiplier");
+                    foreach (var u in twoBosses)
+                    {
+                        try { u.DelState(UnitStateType.NotDie); } catch { }
+                        try { ModBattleEvent.SceneBattle.unit.RemoveUnit(u); } catch { }
+                        try { u.Destroy(false); } catch { }
+                    }
+                    twoBosses.Clear();
+                }, 500);
+
             // a summon of a monster, made here (no wait for a monster of the game to summon): two monsters of the realm 1,
             // the owner with the HP of a late Jagu (28,077), the summon with the config HP of a Bambuki (192), set by the rule
             // of the mod (ApplySummon with this owner): its share of the owner (x0.3 = 8,423) at most 192 x the difficulty;

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T15:01:15",
+  "updatedAt": "2026-12-10T15:11:12",
   "counts": {
     "OK": 282,
     "NG": 2,
@@ -14,8 +14,8 @@
       "feature": "UITitleScreenEvent",
       "title": "Title screen shows Taoist/ModLib buttons and versions are compatible",
       "result": "OK",
-      "lastRun": "2026-12-10T10:19:06",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261210-095930",
+      "lastRun": "2026-12-10T15:11:12",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261210-150244",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -417,8 +417,8 @@
       "feature": "Pre-test (new character)",
       "title": "Create a new character (trainer on, CrueltyShura, 3 artifacts, intro skipped)",
       "result": "OK",
-      "lastRun": "2026-12-10T15:01:15",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261210-142953",
+      "lastRun": "2026-12-10T15:11:12",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261210-150244",
       "tester": "autotest",
       "note": null,
       "checks": {
