@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T12:42:24",
+  "updatedAt": "2026-12-10T15:01:15",
   "counts": {
     "OK": 282,
     "NG": 2,
@@ -417,8 +417,8 @@
       "feature": "Pre-test (new character)",
       "title": "Create a new character (trainer on, CrueltyShura, 3 artifacts, intro skipped)",
       "result": "OK",
-      "lastRun": "2026-12-10T12:42:24",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261210-122837",
+      "lastRun": "2026-12-10T15:01:15",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261210-142953",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -2438,8 +2438,8 @@
       "feature": "MonstStrongerEvent",
       "title": "Summons of every kind and realm: old and new rules, real hits",
       "result": "OK",
-      "lastRun": "2026-12-10T12:42:24",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261210-122837",
+      "lastRun": "2026-12-10T15:01:15",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261210-142953",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -2510,19 +2510,7 @@
         "TB-24-65": "OK",
         "TB-24-66": "OK",
         "TB-24-67": "OK",
-        "TB-24-68": "OK",
-        "TB-24-69": "OK",
-        "TB-24-70": "OK",
-        "TB-24-71": "OK",
-        "TB-24-72": "OK",
-        "TB-24-73": "OK",
-        "TB-24-74": "OK",
-        "TB-24-75": "OK",
-        "TB-24-76": "OK",
-        "TB-24-77": "OK",
-        "TB-24-78": "OK",
-        "TB-24-79": "OK",
-        "TB-24-80": "OK"
+        "TB-24-68": "OK"
       }
     },
     {

@@ -60,14 +60,16 @@ namespace MOD_nE7UL2.Mod
                 var ui = new UICover<UIBattleInfo>(UIType.BattleInfo);
                 {
                     //damage calculation window (also the hotkey of Taoist Settings): under the damage multiplier, top
-                    //centre (free: the minimap is at the top right, the skill bar at the bottom)
+                    //centre (free: the minimap is at the top right, the skill bar at the bottom); both under the row of
+                    //the status icons of the boss bars (two bosses: the second bar starts at the middle, its icons ran
+                    //into the multiplier)
                     if (!UISettingScreenEvent.Instance.HideDamageCalcButton)
-                        ui.AddButton(ui.MidCol, ui.FirstRow + 7, DamageInfo.Toggle, GameTool.LS("dmginfo_button")).Size(150, 30);
+                        ui.AddButton(ui.MidCol, ui.FirstRow + 9, DamageInfo.Toggle, GameTool.LS("dmginfo_button")).Size(150, 30);
 
                     //damage multiplier
                     if (!UISettingScreenEvent.Instance.HideDamageMultiplier)
                     {
-                        TextDamageMultiplier = ui.AddText(ui.MidCol, ui.FirstRow + 5, GameTool.LS("other500020089")).Format(Color.white, 20);
+                        TextDamageMultiplier = ui.AddText(ui.MidCol, ui.FirstRow + 7, GameTool.LS("other500020089")).Format(Color.white, 20);
                         TextDamageMultiplier.SetWork(new UIItemWork
                         {
                             Formatter = ModLib.Helper.ActionHelper.WTracedFunc<UIItemBase, object[]>((x) => new object[] { GetDamageMultiplier().ToString("#,##0.00") })
