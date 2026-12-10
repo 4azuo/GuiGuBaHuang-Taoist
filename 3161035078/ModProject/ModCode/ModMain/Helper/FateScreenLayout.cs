@@ -24,13 +24,7 @@ namespace MOD_nE7UL2.Helper
 
         /// <summary>The 16:9 box of the canvas (the panels of the game are laid out for it: place an item on one by a share
         /// of this box, not of the canvas, which is wider or higher on a window of another shape).</summary>
-        public static Vector2 Box()
-        {
-            var w = UIHelper.GetUIScreenWidth();
-            var h = UIHelper.GetUIScreenHeight();
-            var bw = Mathf.Min(w, h * 16f / 9f);
-            return new Vector2(bw, bw * 9f / 16f);
-        }
+        public static Vector2 Box() => new Vector2(UIHelper.GetUIBoxWidth(), UIHelper.GetUIBoxHeight());   // ModLib 2.4.5: the grids of ModLib use it too
 
         /// <summary>The place of the button of a slot (its text: 1 step under it).</summary>
         public static Vector2 At(Slot slot, bool text = false)
@@ -39,22 +33,6 @@ namespace MOD_nE7UL2.Helper
             var sx = b.x * STEP_RATE;
             var sy = b.y * STEP_RATE;
             return new Vector2(COL * sx, (TOP - (int)slot * ROW_GAP - (text ? 1f : 0f)) * sy);
-        }
-
-        /// <summary>A place given in steps of the grid of UICover from the middle of the screen (cols to the right, rows
-        /// down), in the 16:9 box: the same place on the panel at any window shape (the grid itself spreads out).</summary>
-        public static Vector2 Grid(float cols, float rows)
-        {
-            var b = Box();
-            return new Vector2(cols * b.x * STEP_RATE, -rows * b.y * STEP_RATE);
-        }
-
-        /// <summary>Moves an item to a place given in steps of the grid from the middle (Grid).</summary>
-        public static T PlaceGrid<T>(T item, float cols, float rows) where T : UIItemBase
-        {
-            var p = Grid(cols, rows);
-            item.Pos(p.x, p.y);
-            return item;
         }
 
         /// <summary>Moves a button / its text to the place of the slot.</summary>

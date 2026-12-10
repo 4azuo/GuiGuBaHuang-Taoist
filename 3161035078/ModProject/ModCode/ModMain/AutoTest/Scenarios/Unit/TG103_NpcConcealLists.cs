@@ -96,7 +96,10 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                     var hirable = HirePeopleEvent.GetHirablePeople();
                     c.AssertEqual(hirable.Count, search.units.Count, "every hirable cultivator is listed, known or not");
                     c.Assert(moved.Count > 0 && moved.Values.All(m => hirable.Any(x => x.GetUnitId() == m.u.GetUnitId())), $"the {moved.Count} stranger(s) next to the player are hirable, known or not");
-                    c.Assert(hirable.Where(x => !HirePeopleEvent.IsTeam(Player, x)).All(x => !NpcConcealEvent.ViewOf(x).Full), "the hire list gives no full view");
+                    // a cultivator with a relation to the player (family, master, friend...) or of the team is seen whole
+                    // (IsFullView): the others are not, the list gives no full view
+                    var seen = hirable.Where(x => !NpcConcealEvent.IsFullView(x) && NpcConcealEvent.ViewOf(x).Full).ToList();
+                    c.Assert(seen.Count == 0, $"the hire list gives no full view of a cultivator without a relation{string.Concat(seen.Select(x => $"; seen whole: {x.GetName()}"))}");
                     c.Assert(CheckListItems(c, ListItems(search), "hire list") > 0, "strangers not greeted: their names hidden");
                     c.Snap("hire list");
                     CloseAll(UIType.NPCSearch);

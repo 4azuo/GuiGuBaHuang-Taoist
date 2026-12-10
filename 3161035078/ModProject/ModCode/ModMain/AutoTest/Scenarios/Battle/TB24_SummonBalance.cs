@@ -242,6 +242,42 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
                         if (!double.IsNaN(oRaw) && !double.IsNaN(aRaw)) c.Assert(aRaw >= oRaw * SummonRules.Share(dmg, "Inherited", 0) * FLOOR_SLACK, $"realm {grade}: a copy hits about its share of its owner (raw {aRaw:0} vs {oRaw:0})");
                         if (!double.IsNaN(oRaw) && !double.IsNaN(bRaw)) c.Assert(bRaw >= oRaw * SummonRules.Share(dmg, "Minion", 0) * FLOOR_SLACK, $"realm {grade}: a minion hits about its share of its owner (raw {bRaw:0} vs {oRaw:0})");
                     }, 500);
+                // the S&M HP rate and "Monster Depend On Player" on the plain monster of the realm 1: its growth from its
+                // config stats with the rate 0, 1 (x2), and with the HP from the player's attack
+                if (grade == 1)
+                    s = s.Step("S&M monster HP", c =>
+                    {
+                        if (cur?.Monster == null) { c.Skip("no monster"); return; }
+                        var cfg = SMLocalConfigsEvent.Instance.Configs;
+                        var m = cur.Monster.data.TryCast<UnitDataMonst>();
+                        float rate0 = cfg.AddHpRate; var dep0 = cfg.MonsterPropertiesDependOnPlayerProperties;
+                        int Hp(float rate, bool dep)
+                        {
+                            cfg.AddHpRate = rate; cfg.MonsterPropertiesDependOnPlayerProperties = dep;
+                            m.attack.baseValue = (int)cur.MonsterBase.Atk; m.defense.baseValue = (int)cur.MonsterBase.Def; m.maxHP.baseValue = (int)cur.MonsterBase.Hp;
+                            MonstStrongerEvent.Instance.OnBattleUnitInto(cur.Monster);
+                            return m.maxHP.baseValue;
+                        }
+                        try
+                        {
+                            int h0 = Hp(0f, false), h1 = Hp(1f, false), hHalf = Hp(-0.5f, false), hDep = Hp(0f, true), hDep1 = Hp(1f, true);
+                            var gameLvl = GameHelper.GetGameLevel().Parse<int>();
+                            var k = MonstStrongerEvent.Configs.PlayerAtk2Hp.TryGetValue(m.monstType, out var kk) ? kk : 0;
+                            var fromPlayer = Player.GetDynProperty(UnitDynPropertyEnum.Attack).value * k * gameLvl;
+                            c.Info($"{m.monstType} of the realm 1, config HP {cur.MonsterBase.Hp:0}: rate 0 -> {h0}, rate +100% -> {h1}, rate -50% -> {hHalf}; depend on player -> {hDep} " +
+                                $"(+{hDep - h0} = player attack {Player.GetDynProperty(UnitDynPropertyEnum.Attack).value} x {k} x difficulty {gameLvl}); both -> {hDep1}");
+                            c.Assert(Math.Abs(h1 - 2.0 * h0) <= 2 + h0 * 0.001, $"AddHpRate +100%: HP x2 ({h0} -> {h1})");
+                            c.Assert(Math.Abs(hHalf - 0.5 * h0) <= 2 + h0 * 0.001, $"AddHpRate -50%: HP x0.5 ({h0} -> {hHalf})");
+                            c.Assert(Math.Abs(hDep - h0 - fromPlayer) <= 2, $"depend on player: + player attack x {k} x difficulty ({hDep - h0} vs {fromPlayer:0})");
+                            c.Assert(Math.Abs(hDep1 - h1 - fromPlayer) <= 2, $"the HP from the player is not raised by AddHpRate ({hDep1 - h1} vs {fromPlayer:0})");
+                        }
+                        finally
+                        {
+                            cfg.AddHpRate = rate0; cfg.MonsterPropertiesDependOnPlayerProperties = dep0;
+                            m.attack.baseValue = (int)cur.MonsterBase.Atk; m.defense.baseValue = (int)cur.MonsterBase.Def; m.maxHP.baseValue = (int)cur.MonsterBase.Hp;
+                            MonstStrongerEvent.Instance.OnBattleUnitInto(cur.Monster);
+                        }
+                    }, 300);
             }
 
             return s

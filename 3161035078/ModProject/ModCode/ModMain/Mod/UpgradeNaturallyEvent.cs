@@ -38,13 +38,12 @@ namespace MOD_nE7UL2.Mod
                 {
                     var ui = new UICover<UIFateFeature>(e.ui);
                     {
-                        // in the 16:9 box of the panel (the grid spreads out on a window of another shape)
-                        MOD_nE7UL2.Helper.FateScreenLayout.PlaceGrid(ui.AddButton(ui.MidCol, ui.MidRow + 8, () =>
+                        ui.AddButton(ui.MidCol, ui.MidRow + 8, () =>
                         {
                             player.SetProperty<int>(UnitPropertyEnum.GradeID, nPhase.id);
                             player.ClearExp();
-                        }, GameTool.LS("other500020006")).Size(200f, 40f), 0, 8);
-                        MOD_nE7UL2.Helper.FateScreenLayout.PlaceGrid(ui.AddToolTipButton(ui.MidCol - 3, ui.MidRow + 8, GameTool.LS("other500020018")), -3, 8);
+                        }, GameTool.LS("other500020006")).Size(200f, 40f);
+                        ui.AddToolTipButton(ui.MidCol - 3, ui.MidRow + 8, GameTool.LS("other500020018"));
                     }
                 }
             }

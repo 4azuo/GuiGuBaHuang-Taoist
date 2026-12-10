@@ -27,13 +27,13 @@ with the DLLs in place, compare with ModLib's export).
 
 ## Windows of another shape than 16:9 (checked 2026-12-10 at 1440x900 and 1920x822)
 
-The buttons of Taoist on the screens of the game stay in place at 16:10 and 21:9 (77 scenarios with their screenshots);
-the cultivation screen was fixed (the Cultivate / Breakthrough buttons and their "?" by `FateScreenLayout.PlaceGrid`: on
-16:10 Cultivate ran over the realm under it). Open: the grid of the windows of ModLib (`UICustom1`) spreads its rows with
-the height of the canvas while the parchment keeps the 16:9 box: at 16:10 the title of S&M Configs runs over the first
-section of the right column and OK / Cancel over the red line under the options (ModLib shows its 16:9 notice at the
-title screen, `libtxt999990000`). A fix belongs in ModLib (the rows of `UICustom1` / `UICustom2` from the 16:9 box, as
-the columns already are: `GetTextDialogGridWidth`) and changes every window of every mod: to decide.
+The buttons of Taoist on the screens of the game checked at 16:10 and 21:9 (77 scenarios with their screenshots). Done
+in ModLib 2.4.5: the grids of `UICover` and `UICustom1` / `UICustom2` and the steps `GetUIDeltaX / Y` in the 16:9 box
+of the canvas (the panels of the game keep it): the rows of the windows no longer spread out on 16:10 (the title of S&M
+Configs ran over its first section, OK / Cancel over the red line, the rails over the title and OK), nor the columns on
+21:9 (the Skip buttons of the map drifted apart), and the Cultivate button of the cultivation screen no longer runs over
+the realm (no fix a screen). Open: an item of a `UICover` placed by the grid next to a part of the game anchored to an
+edge of the screen (the map HUD at the bottom left) stays in the box: on 21:9 / 16:10 it is a little away from that part.
 
 ## Features not finished
 

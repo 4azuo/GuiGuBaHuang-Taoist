@@ -61,7 +61,7 @@ namespace MOD_nE7UL2.Mod
             {
                 var ui = new UICover<UIFateFeature>(e.ui);
                 {
-                    MOD_nE7UL2.Helper.FateScreenLayout.PlaceGrid(ui.AddToolTipButton(ui.MidCol - 4, ui.MidRow - 9, GameTool.LS("other500020019")), -4, -9);   // in the 16:9 box of the panel
+                    ui.AddToolTipButton(ui.MidCol - 4, ui.MidRow - 9, GameTool.LS("other500020019"));
                     ui.AddText(ui.MidCol, ui.MidRow - 9, LocalTextHelper.LSF("ui_qi", Qi[g.world.playerUnit.GetUnitId()])).Format(Color.black, 16).SetParentTransform(ui.UI.gradeInfo.goBgProTop);
                     ui.AddText(ui.MidCol, ui.MidRow - 8, LocalTextHelper.LSF("ui_atk", UnitModifyHelper.GetQiAdjAtk(g.world.playerUnit))).Format(Color.black, 16).SetParentTransform(ui.UI.gradeInfo.goBgProTop);
                     ui.AddText(ui.MidCol, ui.MidRow - 7, LocalTextHelper.LSF("ui_hp", UnitModifyHelper.GetQiAdjHp(g.world.playerUnit))).Format(Color.black, 16).SetParentTransform(ui.UI.gradeInfo.goBgProTop);

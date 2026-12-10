@@ -141,7 +141,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
                     c.Assert(AchievementWindow.Window != null && g.ui.HasUI(UIType.TextInfoLong), $"the window in its toggle mode: {all.Count} achievements, {AchievementWindow.Cards.Count} cards");
                     // a page a mod (ModLib 2.4.0), in the toggle mode too: the cards of the page shown
                     var pages = AchievementWindow.Pages(all);
-                    c.AssertEqual(pages.Count > 1 ? pages.Count : 0, AchievementWindow.PageButtons.Count, $"a page button a mod: {string.Join(", ", pages.Select(x => AchievementWindow.PageName(x, all)))}");
+                    c.AssertEqual(pages.Count > 1 ? pages.Count : 0, (AchievementWindow.Rail != null && AchievementWindow.Rail.IsAlive ? AchievementWindow.Rail.Rows.Count : 0), $"a row a mod on the rail beside the window: {string.Join(", ", pages.Select(x => AchievementWindow.PageName(x, all)))}");
                     c.AssertEqual(System.Math.Min(AchievementWindow.BATCH_SIZE, all.Count(x => (x.ModId ?? string.Empty) == pages[AchievementWindow.Page])), AchievementWindow.Cards.Count, "a card per achievement of the first batch of the page");
                     if (pages.Count > 1)
                     {

@@ -1873,7 +1873,8 @@
       "expected": [
         "New rules: no Inherited / Minion above its owner (Cap)",
         "A minion's hit on the player not over its owner's (x1.5: the averages of a short fight); a copy's only shown (its raw hit follows its owner's average on any target: up to x1.8 its owner on the player at the realms 7-10); the raw hits at least their share of the owner's (x0.6)",
-        "summon-balance.csv written"
+        "summon-balance.csv written",
+        "S&M monster HP: AddHpRate +100% doubles the HP of a plain monster, -50% halves it; Monster Depend On Player adds the player's attack x PlayerAtk2Hp x difficulty, not raised by AddHpRate"
       ]
     },
     {
@@ -3630,7 +3631,8 @@
         "P taken by level",
         "Cards and toggles shown",
         "Filter checkboxes Achieved / Not achieved (both: every card)",
-        "All on / All off of the new save screen (achieved cards only)"
+        "All on / All off of the new save screen (achieved cards only)",
+        "The pages on a rail beside the window (a row a mod, achieved / all); a click shows its page"
       ]
     },
     {

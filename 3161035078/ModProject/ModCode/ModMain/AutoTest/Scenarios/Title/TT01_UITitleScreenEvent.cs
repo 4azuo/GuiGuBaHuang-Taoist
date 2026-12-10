@@ -100,7 +100,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
                     var claimed = AchievementHelper.GameAchievements().Where(x => x.Achieved).Select(x => TaoistAchievements.GameId(x.Id)).ToList();
                     c.Assert(claimed.All(AchievementHelper.IsUnlocked), $"the game's achievements claimed: {claimed.Count}, achieved in the window: {claimed.Count(AchievementHelper.IsUnlocked)}");
                     c.Assert(pages.Contains(TaoistAchievements.MOD), "a page of Taoist");
-                    c.AssertEqual(pages.Count > 1 ? pages.Count : 0, AchievementWindow.PageButtons.Count, "a page button a mod");
+                    c.AssertEqual(pages.Count > 1 ? pages.Count : 0, (AchievementWindow.Rail != null && AchievementWindow.Rail.IsAlive ? AchievementWindow.Rail.Rows.Count : 0), "a row a mod on the rail beside the window");
                     c.Snap("achievements-title");
                     if (pages.Count > 1)
                     {

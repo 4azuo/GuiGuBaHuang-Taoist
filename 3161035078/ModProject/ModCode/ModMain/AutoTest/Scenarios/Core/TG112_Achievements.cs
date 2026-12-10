@@ -151,7 +151,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Core
                     c.Assert(g.ui.HasUI(UIType.TextInfoLong) && AchievementWindow.Window != null, "the achievements window");
                     // a page a mod (ModLib 2.4.0): its button on top, its cards only; every card on one of the pages
                     var pages = AchievementWindow.Pages(all);
-                    c.AssertEqual(pages.Count, AchievementWindow.PageButtons.Count, $"a page button a mod: {string.Join(", ", pages.Select(x => AchievementWindow.PageName(x, all)))}");
+                    c.AssertEqual(pages.Count, (AchievementWindow.Rail != null && AchievementWindow.Rail.IsAlive ? AchievementWindow.Rail.Rows.Count : 0), $"a row a mod on the rail beside the window: {string.Join(", ", pages.Select(x => AchievementWindow.PageName(x, all)))}");
                     c.AssertEqual(AchievementHelper.GAME, pages[0], "the game's achievements first");
                     // an endless list (BATCH_SIZE cards, the next ones when scrolled near the end): every card built once
                     var cards = 0;
@@ -169,6 +169,13 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Core
                         if (mine > all.Count(x => (x.ModId ?? string.Empty) == pages[biggest])) biggest = i;
                     }
                     c.AssertEqual(all.Count, cards, "every achievement on a page");
+                    // a click on a row of the rail shows its page, the row chosen
+                    if (pages.Count > 1 && AchievementWindow.Rail != null)
+                    {
+                        AchievementWindow.Rail.Rows[1].Button.onClick.Invoke();
+                        c.AssertEqual(1, AchievementWindow.Page, "a click on the second row of the rail: its page shown");
+                        c.AssertEqual(1, AchievementWindow.Rail.Selected, "the row of the page shown chosen");
+                    }
                     // the biggest page, scrolled to the end: the next cards built by the scroll itself
                     AchievementWindow.ShowPage(biggest);
                     var before = AchievementWindow.Cards.Count;

@@ -77,7 +77,11 @@ First the units that do not grow: the sect guardian and the tortoise (`MonstStro
 3. `atk, def, mhp` = values after step 1 (the base of the % below).
 4. **Area** (area of the player): `r = AreaBonus[area] x gameLvl`.
 5. **Growth**: `r = (Counter^GrowExponent x GrowRate[type] + KillCounter[type] x KillGrowRate[type]) x (1 + GrowGradeRate x (grade - 1)) x (1 + GrowGameLvlRate x (gameLvl - 1))` (`MonstStrongerConfig.Growth`; 0.75, 0.5, 0.25 in `monst_stronger_configs.json`). Until 6.3 `(Counter x GrowRate + kills x KillGrowRate) x grade x gameLvl`: a common monster of grade 10 in Chaos was +1,180 % after 15 years (TG-91) while the NPCs grew x1.4-2; now about +94 %.
-6. **Player attack**: if `MonsterPropertiesDependOnPlayerProperties`: max HP += player Atk x `PlayerAtk2Hp[type]` x gameLvl.
+6. **Player attack**: if `MonsterPropertiesDependOnPlayerProperties`: max HP += player Atk x `PlayerAtk2Hp[type]` x gameLvl. Added after the S&M rates and the growths: `AddHpRate` does not raise it (TB-24 "S&M monster HP": +100 % doubles
+   the HP of a plain monster, -50 % halves it, the part from the player stays). A Minion summoned by a monster gets
+   `SummonBalance.Minion` of its owner (MHp 0.3) with that part: e.g. Jagu (grade 1, 28,077 HP of which most from the
+   player's attack x difficulty) summons a Bambuki of 8,423 HP (x0.3), Atk 6 (x0.25), Def 4 (x0.5); in 6.5.2 a summon of
+   a monster got its own growth plus a share of the player's stats (Bambuki 310 HP, Atk 172).
 7. **Rebirth**: `r = TotalGradeLvl x 0.04 x gameLvl`.
 8. **Bases**: every basis x `(1 + BasisGradeRate x (grade - 1)) x (1 + BasisGameLvlRate x (gameLvl - 1))` (`MonstStrongerConfig.BasisMultiplier`, 0.5 and 0.25 in `monst_stronger_configs.json`: x1 at grade 1 of Normal, x11 at grade 10 of Chaos; until 6.3 `grade x gameLvl`, x50).
 9. **Bases to stats**: Def += `avg(Fist, Palm, Finger) / 1000 x Def` + `Earth / 1000 x Def`; move speed += `Wind / 100`.
