@@ -280,19 +280,21 @@ namespace MOD_nE7UL2.Mod
             }
         }
 
-        public static void ApplySummon(UnitCtrlBase e, UnitDataMonst m, SummonKind kind)
+        /// <summary>Sets a summon by the rule of its kind. owner: its summoner (null: the one of the game,
+        /// GetOriginSummoner; tests give one to a unit they made).</summary>
+        public static void ApplySummon(UnitCtrlBase e, UnitDataMonst m, SummonKind kind, UnitCtrlBase owner = null)
         {
             var rec = SummonLog == null ? null : new SummonRecord { Kind = kind.ToString(), Unit = e, Name = m.unitAttrItem?.id.ToString(), Grade = m.grade.value, BeforeAtk = m.attack.value, BeforeDef = m.defense.value, BeforeHp = m.maxHP.value,
                 Diag = $"entered: atk [{DynState(m.attack)}] def [{DynState(m.defense)}] hp [{DynState(m.maxHP)}]" };
             var self = new Power(Shown(m.attack), Shown(m.defense), Shown(m.maxHP));
-            var o = kind == SummonKind.Pet ? ModBattleEvent.PlayerUnit : e.GetOriginSummoner();
+            var o = owner ?? (kind == SummonKind.Pet ? ModBattleEvent.PlayerUnit : e.GetOriginSummoner());
             if (o?.data == null) return;
-            var owner = new Power(o.data.attack.value, o.data.defense.value, o.data.maxHP.value);
+            var ownerP = new Power(o.data.attack.value, o.data.defense.value, o.data.maxHP.value);
             var ownerBasis = Basis(o.data).Select(x => (long)x.value).ToArray();
             var ow = o.IsWorldUnit() ? o.GetWorldUnit() : null;
             var sp = ow != null ? StatBonus.Plus(ow, AdjTypeEnum.SummonPower) / 100d : 0d;
             if (rec != null) { rec.Owner = ow?.GetName() ?? o.data?.TryCast<UnitDataMonst>()?.unitAttrItem?.id.ToString(); rec.MonsterOwner = ow == null; rec.BaseHp = m.maxHP.baseValue; }
-            var p = Scale(kind, self, owner, sp);
+            var p = Scale(kind, self, ownerP, sp);
             // a summon of a monster (not of a cultivator, nor a pet / Dao of Creation): at most its own config max HP x
             // the difficulty (its owner's HP holds the HP from the player's attack)
             if (ow == null && (kind == SummonKind.Minion || kind == SummonKind.Inherited))
@@ -301,7 +303,7 @@ namespace MOD_nE7UL2.Mod
             FitSummonBasis(m, kind, ownerBasis, sp);
             if (rec != null)
             {
-                rec.OwnerAtk = (long)owner.Atk; rec.OwnerDef = (long)owner.Def; rec.OwnerHp = (long)owner.Hp;
+                rec.OwnerAtk = (long)ownerP.Atk; rec.OwnerDef = (long)ownerP.Def; rec.OwnerHp = (long)ownerP.Hp;
                 rec.AfterAtk = m.attack.value; rec.AfterDef = m.defense.value; rec.AfterHp = m.maxHP.value;
                 rec.Diag += $" | set: atk [{DynState(m.attack)}] def [{DynState(m.defense)}] hp [{DynState(m.maxHP)}]";
                 SummonLog.Add(rec);

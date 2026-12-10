@@ -36,8 +36,8 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
         private static readonly int[] BOSSES = { 20052, 20053, 20054, 2000221, 2000202, 3100055 };
         /// <summary>Time the two summons fight the player (ms).</summary>
         public const int FIGHT_MS = 15000;
-        /// <summary>The monster that summons in the game (its Bambuki; the name in the language of the game).</summary>
-        public const string JAGU = "Jagu";
+        /// <summary>The case of the feedback (6.6.0): a Jagu of 28,077 HP summoned a Bambuki (config HP 192) of 8,423 HP.</summary>
+        public const int JAGU_HP = 28077, BAMBUKI_HP = 192;
         /// <summary>The shares of Dao of Creation (its defaults: SummonHpShare 1.2, SummonAttackShare 0.3, SummonDefenseShare 0.8).</summary>
         public const double DOC_ATK = 0.3, DOC_DEF = 0.8, DOC_HP = 1.2;
 
@@ -282,62 +282,56 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
                     }, 300);
             }
 
-            // a monster that summons (Jagu, its Bambuki): the max HP of a summon of a monster at most its config max HP x
-            // the difficulty (SummonRules.MonsterSummonHp; a Jagu of a late save summoned a Bambuki of 8,423 HP)
-            UnitCtrlBase jagu = null;
-            string jaguId = null;
-            var jaguSince = DateTime.MinValue;
-            s = s.Step("Jagu", c =>
+            // a summon of a monster, made here (no wait for a monster of the game to summon): two monsters of the realm 1,
+            // the owner with the HP of a late Jagu (28,077), the summon with the config HP of a Bambuki (192), set by the rule
+            // of the mod (ApplySummon with this owner): its share of the owner (x0.3 = 8,423) at most 192 x the difficulty;
+            // the same summon of the player: its share, no such cap
+            s = s.Step("summon of a monster", c =>
                 {
                     if (!InBattle) return;
                     Remove(cur);
                     cur = null;
                     ProtectPlayer();
-                    var attr = g.conf.battleUnitAttr._allConfList.ToArray().FirstOrDefault(a => !string.IsNullOrEmpty(a.name) && a.name != "0" && GameTool.LS(a.name) == JAGU);
-                    if (attr == null) { c.Skip($"no monster named {JAGU} in the game config (language?)"); return; }
                     var pos = (UnityEngine.Vector2)ModBattleEvent.PlayerUnit.transform.position;
-                    jagu = ModBattleEvent.SceneBattle.unit.CreateUnitMonst(attr.id, pos + new UnityEngine.Vector2(6f, 2f), UnitType.Monst, 5);
-                    if (!c.Assert(jagu != null, $"{JAGU} ({attr.id}) in the battle")) return;
-                    jagu.AddState(UnitStateType.NotDie, float.MaxValue);
-                    jaguId = attr.id.ToString();
-                    jaguSince = DateTime.Now;
-                    c.Info($"{JAGU} ({attr.id}): {P(jagu)} (grade {jagu.data.grade.value}); difficulty {GameHelper.GetGameLevel()}");
-                }, 1000)
-                // until it summons (90 s at most: no summon is reported, not failed); its HP brought down to half at 20 s, to a
-                // fifth at 45 s (a monster may summon only when it is hurt)
-                .Wait("Jagu summons", c =>
-                {
-                    ProtectPlayer();
-                    if (jagu == null || (MonstStrongerEvent.SummonLog ?? new List<MonstStrongerEvent.SummonRecord>()).Any(x => x.MonsterOwner && x.Owner == jaguId)) return true;
-                    var t = (DateTime.Now - jaguSince).TotalSeconds;
+                    var ownerU = ModBattleEvent.SceneBattle.unit.CreateUnitMonst(MapBuildBattleEvent.monstWaves[0][0], pos + new UnityEngine.Vector2(6f, 2f), UnitType.Monst, 5);
+                    var body = ModBattleEvent.SceneBattle.unit.CreateUnitMonst(MapBuildBattleEvent.monstWaves[0][1], pos + new UnityEngine.Vector2(6f, -2f), UnitType.Monst, 5);
                     try
                     {
-                        var share = t > 45 ? 0.2 : t > 20 ? 0.5 : 1.0;
-                        var hp = (int)(jagu.data.maxHP.value * share);
-                        if (jagu.data.hp > hp) jagu.data.hp = hp;
+                        if (!c.Assert(ownerU != null && body != null, "an owner and a summon (monsters of the realm 1)")) return;
+                        foreach (var u in new[] { ownerU, body }) u.AddState(UnitStateType.NotDie, float.MaxValue);
+                        var om = ownerU.data.TryCast<UnitDataMonst>();
+                        var bm = body.data.TryCast<UnitDataMonst>();
+                        om.maxHP.baseValue = JAGU_HP; ownerU.data.hp = om.maxHP.value;
+                        var lvl = Math.Max(1, GameHelper.GetGameLevel().Parse<int>());
+                        var share = MonstStrongerEvent.Configs.SummonBalance["Minion"]["MHp"];
+                        int Summoned(UnitCtrlBase owner)
+                        {
+                            bm.attack.baseValue = 1; bm.defense.baseValue = 0; bm.maxHP.baseValue = BAMBUKI_HP;
+                            MonstStrongerEvent.ApplySummon(body, bm, SummonRules.SummonKind.Minion, owner);
+                            return bm.maxHP.value;
+                        }
+                        var ownerHp = om.maxHP.value;
+                        var hp = Summoned(ownerU);
+                        var max = BAMBUKI_HP * lvl;
+                        c.Info($"owner monster HP {ownerHp} (its share x{share} = {ownerHp * share:0}); summon config HP {BAMBUKI_HP} x difficulty {lvl} = {max}: summon HP {hp}");
+                        c.Assert(Math.Abs(Math.Min(ownerHp * share, max) - hp) <= 1, $"a summon of a monster: its share of the owner, at most its config HP x the difficulty ({hp} vs {Math.Min(ownerHp * share, max):0})");
+                        c.Assert(ownerHp * share > max, $"the case of the feedback: the share ({ownerHp * share:0}) above the max ({max})");
+                        var player = ModBattleEvent.PlayerUnit;
+                        var hpPlayer = Summoned(player);
+                        var sp = 1 + Math.Max(0d, StatBonus.Plus(Player, AdjTypeEnum.SummonPower) / 100d);
+                        var expected = Math.Min(player.data.maxHP.value * share * sp, player.data.maxHP.value * MonstStrongerEvent.Configs.SummonBalance["Cap"]["MHp"]);
+                        c.Info($"the same summon of the player (HP {player.data.maxHP.value}): {hpPlayer} (its share {expected:0}, no cap by its config HP)");
+                        c.Assert(Math.Abs(expected - hpPlayer) <= 1, $"a summon of a cultivator: its share, not capped by its config HP ({hpPlayer} vs {expected:0})");
+                        c.Snap("summon of a monster");
                     }
-                    catch { }
-                    return t > 90;
-                }, 120000, 1000)
-                .Step("Jagu summons checked", c =>
-                {
-                    if (jagu == null) return;
-                    var mine = (MonstStrongerEvent.SummonLog ?? new List<MonstStrongerEvent.SummonRecord>()).Where(x => x.MonsterOwner && x.Owner == jaguId).ToList();
-                    if (mine.Count == 0) c.Info($"{JAGU} summoned nothing in 90 s (its HP brought down to a fifth)");
-                    var lvl = Math.Max(1, GameHelper.GetGameLevel().Parse<int>());
-                    foreach (var x in mine)
+                    finally
                     {
-                        var share = x.OwnerHp * MonstStrongerEvent.Configs.SummonBalance["Minion"]["MHp"];
-                        c.Info($"{x.Kind} {x.Name} of {JAGU}: owner HP {x.OwnerHp} (its share {share:0}), its config HP {x.BaseHp} x difficulty {lvl} = {x.BaseHp * lvl}: set {x.AfterAtk}/{x.AfterDef}/{x.AfterHp}");
-                        c.Assert(x.AfterHp <= x.BaseHp * lvl + 1, $"{x.Kind} {x.Name} of {JAGU}: HP {x.AfterHp} <= {x.BaseHp} x {lvl}");
-                        if (x.Kind == "Minion") c.Assert(x.AfterHp >= Math.Min(share, x.BaseHp * lvl) - 1, $"{x.Kind} {x.Name}: HP its share of {JAGU} up to the max ({x.AfterHp} vs {Math.Min(share, x.BaseHp * lvl):0})");
-                    }
-                    c.Snap("Jagu and its summons");
-                    foreach (var u in new[] { jagu }.Concat(mine.Select(x => x.Unit)).Where(u => u != null))
-                    {
-                        try { u.DelState(UnitStateType.NotDie); } catch { }
-                        try { ModBattleEvent.SceneBattle.unit.RemoveUnit(u); } catch { }
-                        try { u.Destroy(false); } catch { }
+                        foreach (var u in new[] { ownerU, body }.Where(u => u != null))
+                        {
+                            try { u.DelState(UnitStateType.NotDie); } catch { }
+                            try { ModBattleEvent.SceneBattle.unit.RemoveUnit(u); } catch { }
+                            try { u.Destroy(false); } catch { }
+                        }
                     }
                 }, 500);
 
