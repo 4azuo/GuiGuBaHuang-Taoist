@@ -296,6 +296,12 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
                             "", (x.AfterAtk / (double)Math.Max(1, x.OwnerAtk)).ToString("0.00"), "", (x.AfterHp / (double)Math.Max(1, x.OwnerHp)).ToString("0.00"), "", "" }));
                         if (x.Kind == "Inherited" || x.Kind == "Minion")
                             c.Assert(x.AfterAtk <= x.OwnerAtk * MonstStrongerEvent.Configs.SummonBalance["Cap"]["Atk"] + 1, $"{x.Kind} {x.Name}: not above its owner");
+                        // a summon of a monster: its max HP at most its config max HP x the difficulty
+                        if (x.MonsterOwner && (x.Kind == "Inherited" || x.Kind == "Minion") && x.BaseHp > 0)
+                        {
+                            var max = x.BaseHp * Math.Max(1, GameHelper.GetGameLevel().Parse<int>());
+                            c.Assert(x.AfterHp <= max + 1, $"{x.Kind} {x.Name} of a monster: HP {x.AfterHp} <= its config HP {x.BaseHp} x difficulty = {max} (owner HP {x.OwnerHp})");
+                        }
                     }
                 })
                 .Step("table", c =>

@@ -81,7 +81,11 @@ First the units that do not grow: the sect guardian and the tortoise (`MonstStro
    the HP of a plain monster, -50 % halves it, the part from the player stays). A Minion summoned by a monster gets
    `SummonBalance.Minion` of its owner (MHp 0.3) with that part: e.g. Jagu (grade 1, 28,077 HP of which most from the
    player's attack x difficulty) summons a Bambuki of 8,423 HP (x0.3), Atk 6 (x0.25), Def 4 (x0.5); in 6.5.2 a summon of
-   a monster got its own growth plus a share of the player's stats (Bambuki 310 HP, Atk 172).
+   a monster got its own growth plus a share of the player's stats (Bambuki 310 HP, Atk 172). Since 6.6.1 the max HP of a summon of a
+   monster (Minion / Inherited, its owner not a cultivator) is at most its own config max HP (`maxHP.baseValue` as it
+   enters) x the difficulty (`SummonRules.MonsterSummonHp`): that Bambuki (config 192 HP, difficulty 5) has 960 HP. The
+   summons of the cultivators (player, NPCs), the pets and those of Dao of Creation are not capped so; `AddHpRate` as
+   before. Checked by TB-24 (the summons of the game in its battle) and the unit test `MonsterSummon_MaxHp`.
 7. **Rebirth**: `r = TotalGradeLvl x 0.04 x gameLvl`.
 8. **Bases**: every basis x `(1 + BasisGradeRate x (grade - 1)) x (1 + BasisGameLvlRate x (gameLvl - 1))` (`MonstStrongerConfig.BasisMultiplier`, 0.5 and 0.25 in `monst_stronger_configs.json`: x1 at grade 1 of Normal, x11 at grade 10 of Chaos; until 6.3 `grade x gameLvl`, x50).
 9. **Bases to stats**: Def += `avg(Fist, Palm, Finger) / 1000 x Def` + `Earth / 1000 x Def`; move speed += `Wind / 100`.

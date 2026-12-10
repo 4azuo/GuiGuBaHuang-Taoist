@@ -88,6 +88,12 @@ namespace MOD_nE7UL2.Helper
             return new Power(CapOf(r.Atk, owner.Atk, Share(cap, "Atk", 1)), CapOf(r.Def, owner.Def, Share(cap, "Def", 1)), CapOf(r.Hp, owner.Hp, Share(cap, "MHp", 1.5)));
         }
 
+        /// <summary>The max HP of a summon of a monster (6.6.1): its share of its owner, at most its own config max HP
+        /// (baseValue when it enters the battle) x the game difficulty (the owner's HP holds the HP from the player's
+        /// attack: a Jagu of 28,077 HP summoned a Bambuki of 8,423). Unchanged without a base.</summary>
+        public static double MonsterSummonHp(double hp, double ownBaseHp, int gameLvl) =>
+            ownBaseHp <= 0 ? hp : Math.Min(hp, ownBaseHp * Math.Max(1, gameLvl));
+
         /// <summary>v at most cap x owner (unchanged without an owner).</summary>
         public static double CapOf(double v, double owner, double cap) => owner <= 0 || cap <= 0 ? v : Math.Min(v, owner * cap);
 

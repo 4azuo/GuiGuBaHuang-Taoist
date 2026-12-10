@@ -51,6 +51,16 @@ namespace UnitTests.Taoist
             Assert.AreEqual(1000, SummonRules.CapOf(5000, 1000, 1), 0.01);
         }
 
+        [TestMethod, Description("A summon of a monster: its share of its owner, at most its own config max HP x the difficulty")]
+        public void MonsterSummon_MaxHp()
+        {
+            // the Bambuki of a Jagu of 28,077 HP (x0.3 = 8,423), its config HP 192, difficulty 5: 960
+            Assert.AreEqual(960, SummonRules.MonsterSummonHp(28077 * 0.3, 192, 5), 0.01);
+            Assert.AreEqual(500, SummonRules.MonsterSummonHp(500, 192, 5), 0.01, "below the max: its share kept");
+            Assert.AreEqual(192, SummonRules.MonsterSummonHp(8423, 192, 0), 0.01, "difficulty at least 1");
+            Assert.AreEqual(8423, SummonRules.MonsterSummonHp(8423, 0, 5), 0.01, "no base: unchanged");
+        }
+
         [TestMethod, Description("Damage: a summon hits between its share and twice its share of its owner's average hit (none yet: unchanged); the default shares")]
         public void Damage_Share()
         {

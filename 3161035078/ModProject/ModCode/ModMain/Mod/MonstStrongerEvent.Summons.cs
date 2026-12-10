@@ -36,6 +36,9 @@ namespace MOD_nE7UL2.Mod
             public string Kind, Owner, Name;
             public int Grade;
             public long OwnerAtk, OwnerDef, OwnerHp, BeforeAtk, BeforeDef, BeforeHp, AfterAtk, AfterDef, AfterHp;
+            /// <summary>A summon of a monster (its max HP at most BaseHp x the difficulty) and its config max HP.</summary>
+            public bool MonsterOwner;
+            public long BaseHp;
             public UnitCtrlBase Unit;
             /// <summary>The state of the DynInts of the game (attack, defense, max HP) as entered and as set: what makes the
             /// value differ from the base (a locked value, a scale, rates, a fixed offset).</summary>
@@ -288,8 +291,13 @@ namespace MOD_nE7UL2.Mod
             var ownerBasis = Basis(o.data).Select(x => (long)x.value).ToArray();
             var ow = o.IsWorldUnit() ? o.GetWorldUnit() : null;
             var sp = ow != null ? StatBonus.Plus(ow, AdjTypeEnum.SummonPower) / 100d : 0d;
-            if (rec != null) rec.Owner = ow?.GetName() ?? o.data?.TryCast<UnitDataMonst>()?.unitAttrItem?.id.ToString();
-            FitPower(m, Scale(kind, self, owner, sp));
+            if (rec != null) { rec.Owner = ow?.GetName() ?? o.data?.TryCast<UnitDataMonst>()?.unitAttrItem?.id.ToString(); rec.MonsterOwner = ow == null; rec.BaseHp = m.maxHP.baseValue; }
+            var p = Scale(kind, self, owner, sp);
+            // a summon of a monster (not of a cultivator, nor a pet / Dao of Creation): at most its own config max HP x
+            // the difficulty (its owner's HP holds the HP from the player's attack)
+            if (ow == null && (kind == SummonKind.Minion || kind == SummonKind.Inherited))
+                p.Hp = SummonRules.MonsterSummonHp(p.Hp, m.maxHP.baseValue, GameHelper.GetGameLevel().Parse<int>());
+            FitPower(m, p);
             FitSummonBasis(m, kind, ownerBasis, sp);
             if (rec != null)
             {
