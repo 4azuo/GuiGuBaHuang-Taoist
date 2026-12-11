@@ -7,6 +7,9 @@
 # - native-call: memory of the game process for the performance probe (PerfProbe, K32GetProcessMemoryInfo), the mouse
 #   moved for the promotion pictures (TR_PromoShots, SetCursorPos); both autotest tools.
 # - MOD_nE7UL2.dll: the same, compiled. ModLib.dll: see the allowlist of GuiGuBaHuang-ModLib.
+# Reviewed 2026-12-11 (ModLib 2.4.6): ModLib.dll native-call (Windows DPAPI of the Fouru account in FouruWebsiteHelper,
+#   the file dialog) and process-start (WebsiteHelper.OpenUrl, http / https only; the links and folders opened for
+#   the player), as accepted in the allowlist of GuiGuBaHuang-ModLib.
 3161035078/ModProject/ModCode/ModMain/AutoTest/PerfProbe.cs|native-call
 3161035078/ModProject/ModCode/ModMain/AutoTest/PerfProbe.cs|process-start
 3161035078/ModProject/ModCode/ModMain/AutoTest/Scenarios/Tool/TR_PromoShots.cs|native-call
@@ -15,5 +18,7 @@
 MOD_nE7UL2.dll|native-call
 MOD_nE7UL2.dll|process-start
 ModLib.dll|dynamic-code
+ModLib.dll|native-call
 ModLib.dll|network-http
 ModLib.dll|network-socket
+ModLib.dll|process-start

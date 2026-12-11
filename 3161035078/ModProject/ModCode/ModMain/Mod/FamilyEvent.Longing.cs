@@ -1,3 +1,4 @@
+using EBattleTypeData;
 using MOD_nE7UL2.Helper;
 using MOD_nE7UL2.Story;
 using ModLib.Enum;
@@ -274,7 +275,7 @@ namespace MOD_nE7UL2.Mod
             if (spouse != null) AddLonging(spouse.GetUnitId(), -points);
         }
 
-        public override void OnBattleEndHandler(EBattleTypeData.BattleEndHandler e)
+        public override void OnBattleEndHandler(BattleEndHandler e)
         {
             base.OnBattleEndHandler(e);
             if (QuarrelBattle != null) QuarrelEnded(e.isWin);
