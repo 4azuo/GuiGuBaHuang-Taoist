@@ -27,7 +27,7 @@ namespace MOD_nE7UL2.Mod
                 Name = "Dao of Creation",
                 Text = "ui_othermods_doc",
                 Image = "othermods_doc.jpg",
-                Url = "https://discord.gg/XKaP3EYfw",
+                Url = "https://discord.gg/42Qw4jH8Ru",
                 Button = "ui_othermods_discord",
             },
             new OtherMod
@@ -36,7 +36,7 @@ namespace MOD_nE7UL2.Mod
                 Name = "Myriad Races",
                 Text = "ui_othermods_mr",
                 Image = "othermods_mr.jpg",
-                Url = "https://discord.gg/XKaP3EYfw",
+                Url = "https://discord.gg/42Qw4jH8Ru",
                 Button = "ui_othermods_discord",
             },
         };

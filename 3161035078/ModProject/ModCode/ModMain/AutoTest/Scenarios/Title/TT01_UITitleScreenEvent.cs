@@ -52,7 +52,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
                 {
                     // a config with a mod always shown (no id) and a second one: the panel, its picture, the rotation
                     TitleOtherModsConfig.Set(TitleOtherModsConfig.Parse(@"{""Mods"": [
-                        {""Name"": ""Dao of Creation"", ""Text"": ""ui_othermods_doc"", ""Image"": ""othermods_doc.jpg"", ""Url"": ""https://discord.gg/XKaP3EYfw"", ""Button"": ""ui_othermods_discord""},
+                        {""Name"": ""Dao of Creation"", ""Text"": ""ui_othermods_doc"", ""Image"": ""othermods_doc.jpg"", ""Url"": ""https://discord.gg/42Qw4jH8Ru"", ""Button"": ""ui_othermods_discord""},
                         {""Name"": ""Test mod"", ""Text"": ""A second mod"", ""Url"": """"}]}"));
                     c.Assert(UITitleScreenEvent.ShowOtherMods() && UITitleScreenEvent.OtherModsShown, "the panel is shown");
                     c.AssertEqual("Dao of Creation", UITitleScreenEvent.OtherModShown, "first mod");

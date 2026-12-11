@@ -24,7 +24,7 @@ Taoist is a hardcore rework of Tale of Immortal (鬼谷八荒): a living world, 
 💻 GitHub (source, bugs, ideas): https://github.com/4azuo/GuiGuBaHuang-Taoist
 ♥ Support the work on Ko-fi: https://ko-fi.com/fouru
 ♥ Patreon: https://www.patreon.com/cw/Fouru
-💬 Discord (news, questions, bug reports): https://discord.gg/XKaP3EYfw
+💬 Discord (news, questions, bug reports): https://discord.gg/42Qw4jH8Ru
 
 ⚙ How to install
 1. Subscribe to Fouru's ModLib and Taoist on the Steam Workshop
