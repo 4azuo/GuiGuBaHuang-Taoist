@@ -41,6 +41,11 @@ namespace MOD_nE7UL2.Story
             new LineJ_CursedDisciple(), new LineK_ThunderRemnant(), new LineL_HeartDemon(),
             new LineM_OldTieForge(), new LineN_HouseSeven(), new LineO_AshesOfTown(), new LineP_SenseVoice(),
             new LineQ_NamelessArt(), new LineR_LastHeir(), new LineS_MedicineKing(),
+            // 6.6.2: realms 9-10, merit, karma, the mending of a marriage (the order sets the quest ids: TaskId)
+            new LineT_HeavenlyLedger(), new LineU_FirstBlood(), new LineV_WeighingBell(), new LineW_DebtCollector(), new LineX_MendingBond(),
+            // 6.6.2: the bounty hunter's life (docs/Taoist/11-Bounty-Hunters-Draft.md section 6)
+            new LineHA_OldHunter(), new LineHB_WrongFace(), new LineHC_HuntedHunter(), new LineHD_CopperChild(),
+            new LineHE_CompanionBounty(), new LineHF_PriceOfAName(), new LineHG_Apprentice(), new LineHH_GhostOnTheBoard(),
         };
 
         public Dictionary<string, StoryState> Lines { get; set; } = new Dictionary<string, StoryState>();
@@ -267,6 +272,9 @@ namespace MOD_nE7UL2.Story
             Add("E", "E_Successor", "Y");
             Add("H", "H_Lineage", "K2");
             Add("J", "J_Righteous", "J");
+            // U: the young one saved from the threads of the First Ancestor
+            var stU = Instance.State("U");
+            if (stU.Ending != null && stU.Has("k_saved") && StoryLine.U(stU, "K") is WorldUnitBase k && !k.isDie) rs.Add(k);
             return rs;
         }
 

@@ -125,6 +125,15 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     if (!c.Assert(info != null, "NPC info of the target")) return;
                     var want = taker != null ? string.Format(GameTool.LS("wanted_detail_taker"), NpcConcealEvent.NameOf(taker), 0) : GameTool.LS("wanted_detail_open");
                     c.Assert(FindTexts(info, want.Substring(0, System.Math.Min(want.Length, 12))).Any(), $"details: '{want}'");
+                    // 6.6.2: the Post bounty button greyed only for a dead target; the other reasons told by the target
+                    if (weak != null)
+                    {
+                        c.Assert(W.CanClickPost(weak), "Post bounty clickable on a living target");
+                        var why = W.PostRefusal(weak);
+                        c.Assert(W.CanPost(weak) == (why == null), $"a reason exactly when a bounty cannot be posted: {why ?? "none"}");
+                        if (Player.GetMapBuild<MapBuildTown>()?.buildData.id == town?.buildData.id)
+                            c.AssertEqual(string.Format(GameTool.LS("wanted_refuse_posted"), town.name), why, "already posted in this town: the target says so");
+                    }
                 }, 1000)
                 .Step("dropped", c =>
                 {

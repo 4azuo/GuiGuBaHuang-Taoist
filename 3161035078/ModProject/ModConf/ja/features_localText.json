@@ -652,7 +652,7 @@
 	{
 		"id": "-1000006166",
 		"key": "wanted_ambush_o2",
-		"en|ch|tc|kr": "町に金を払って手配を取り消す（{0:#,##0}）"
+		"en|ch|tc|kr": "町に金を払って手配を取り消す（{0:#,##0} [icon:zm_lingshi]）"
 	},
 	{
 		"id": "-1000006167",
@@ -1372,7 +1372,7 @@
 	{
 		"id": "-1000006321",
 		"key": "wanted_owe_pay",
-		"en|ch|tc|kr": "{0:#,##0}を払う"
+		"en|ch|tc|kr": "{0:#,##0} [icon:zm_lingshi]を払う"
 	},
 	{
 		"id": "-1000006322",
@@ -1468,11 +1468,6 @@
 		"id": "-1000006339",
 		"key": "log_slicelife_done",
 		"en|ch|tc|kr": "日常の暮らし：レベル{0}達成、最後のレベルです。"
-	},
-	{
-		"id": "-1000006340",
-		"key": "wanted_err_town",
-		"en|ch|tc|kr": "町の懸賞掲示板で懸賞を出してください。懸賞は出した町でのみ有効です。"
 	},
 	{
 		"id": "-1000006341",
@@ -1602,7 +1597,7 @@
 	{
 		"id": "-1000006366",
 		"key": "wanted_intel_search",
-		"en|ch|tc|kr": "検索（霊石{0:#,##0}）"
+		"en|ch|tc|kr": "検索（{0:#,##0} [icon:zm_lingshi]）"
 	},
 	{
 		"id": "-1000006367",
@@ -1632,37 +1627,37 @@
 	{
 		"id": "-1000006372",
 		"key": "wanted_intel_buy_name",
-		"en|ch|tc|kr": "名前（{0:#,##0}）"
+		"en|ch|tc|kr": "名前（{0:#,##0} [icon:zm_lingshi]）"
 	},
 	{
 		"id": "-1000006373",
 		"key": "wanted_intel_buy_realm",
-		"en|ch|tc|kr": "境界（{0:#,##0}）"
+		"en|ch|tc|kr": "境界（{0:#,##0} [icon:zm_lingshi]）"
 	},
 	{
 		"id": "-1000006374",
 		"key": "wanted_intel_buy_side",
-		"en|ch|tc|kr": "立場・身分（{0:#,##0}）"
+		"en|ch|tc|kr": "立場・身分（{0:#,##0} [icon:zm_lingshi]）"
 	},
 	{
 		"id": "-1000006375",
 		"key": "wanted_intel_buy_hobbies",
-		"en|ch|tc|kr": "趣味（{0:#,##0}）"
+		"en|ch|tc|kr": "趣味（{0:#,##0} [icon:zm_lingshi]）"
 	},
 	{
 		"id": "-1000006376",
 		"key": "wanted_intel_buy_traits",
-		"en|ch|tc|kr": "性格（{0:#,##0}）"
+		"en|ch|tc|kr": "性格（{0:#,##0} [icon:zm_lingshi]）"
 	},
 	{
 		"id": "-1000006377",
 		"key": "wanted_intel_buy_skills",
-		"en|ch|tc|kr": "功法（{0:#,##0}）"
+		"en|ch|tc|kr": "功法（{0:#,##0} [icon:zm_lingshi]）"
 	},
 	{
 		"id": "-1000006378",
 		"key": "wanted_intel_buy_location",
-		"en|ch|tc|kr": "最後に見かけた場所（{0:#,##0}）"
+		"en|ch|tc|kr": "最後に見かけた場所（{0:#,##0} [icon:zm_lingshi]）"
 	},
 	{
 		"id": "-1000006379",
@@ -2413,5 +2408,995 @@
 		"id": "-1000006526",
 		"key": "log_family_twins",
 		"en|ch|tc|kr": "{0}と{1}に双子が生まれた"
+	},
+	{
+		"id": "-1000006534",
+		"key": "family_night_o1",
+		"en|ch|tc|kr": "続ける"
+	},
+	{
+		"id": "-1000006527",
+		"key": "family_night_btn",
+		"en|ch|tc|kr": "同衾"
+	},
+	{
+		"id": "-1000006528",
+		"key": "family_night_0",
+		"en|ch|tc|kr": "{0}と甘い一夜を過ごした。夜明けまで温もりが残る。"
+	},
+	{
+		"id": "-1000006529",
+		"key": "family_night_1",
+		"en|ch|tc|kr": "{0}と夜を共にしたが、二人とも疲れが見える。"
+	},
+	{
+		"id": "-1000006530",
+		"key": "family_night_2",
+		"en|ch|tc|kr": "{0}と床を共にしたが、二人とも疲れ切っている。悦びというより務めのような夜だ。"
+	},
+	{
+		"id": "-1000006531",
+		"key": "family_night_3",
+		"en|ch|tc|kr": "また{0}のもとへ行ったが、二人とも精が尽きている。{0}がそっと押し返す。「休んで。根基を損なう前に。」"
+	},
+	{
+		"id": "-1000006532",
+		"key": "family_night_pill",
+		"en|ch|tc|kr": "事前に{0}を一粒飲んでいた。"
+	},
+	{
+		"id": "-1000006533",
+		"key": "family_night_tired",
+		"en|ch|tc|kr": "疲労：{0}（攻撃・防御などが低下。休めば回復する）。"
+	},
+	{
+		"id": "-1000006535",
+		"key": "family_fatigue_1",
+		"en|ch|tc|kr": "倦怠"
+	},
+	{
+		"id": "-1000006536",
+		"key": "family_fatigue_2",
+		"en|ch|tc|kr": "疲労困憊"
+	},
+	{
+		"id": "-1000006537",
+		"key": "family_fatigue_3",
+		"en|ch|tc|kr": "精気枯渇"
+	},
+	{
+		"id": "-1000006538",
+		"key": "family_fatigue_desc1",
+		"en|ch|tc|kr": "連夜が続きすぎた。攻撃・防御・最大霊力-5%。休めば回復（毎月2ポイント）。"
+	},
+	{
+		"id": "-1000006539",
+		"key": "family_fatigue_desc2",
+		"en|ch|tc|kr": "情愛に疲れ果てた。攻撃・防御・最大HP・最大霊力-10%。休めば回復（毎月2ポイント）。"
+	},
+	{
+		"id": "-1000006540",
+		"key": "family_fatigue_desc3",
+		"en|ch|tc|kr": "精気が枯渇した。攻撃・防御・最大HP・最大霊力-20%、懐妊が非常に難しくなる。休めば回復（毎月2ポイント）。"
+	},
+	{
+		"id": "-1000006541",
+		"key": "family_pill_n1",
+		"en|ch|tc|kr": "春華丹"
+	},
+	{
+		"id": "-1000006542",
+		"key": "family_pill_n2",
+		"en|ch|tc|kr": "並蒂丹"
+	},
+	{
+		"id": "-1000006543",
+		"key": "family_pill_n3",
+		"en|ch|tc|kr": "百子丹"
+	},
+	{
+		"id": "-1000006544",
+		"key": "family_pill_desc1",
+		"en|ch|tc|kr": "身体を温め懐妊を助ける穏やかな丹薬。道侶と同衾する夜に自動で服用：懐妊確率+2%。伴侶でない女性に贈れば侮辱となり、男性は喜んで受け取る。"
+	},
+	{
+		"id": "-1000006545",
+		"key": "family_pill_desc2",
+		"en|ch|tc|kr": "陰陽を調和させる精錬された丹薬。道侶と同衾する夜に自動で服用：懐妊確率+4%。伴侶でない女性に贈れば侮辱となり、男性は喜んで受け取る。"
+	},
+	{
+		"id": "-1000006546",
+		"key": "family_pill_desc3",
+		"en|ch|tc|kr": "跡継ぎを望むあらゆる一族が求める希少な丹薬。道侶と同衾する夜に自動で服用：懐妊確率+6%。伴侶でない女性に贈れば侮辱となり、男性は喜んで受け取る。"
+	},
+	{
+		"id": "-1000006547",
+		"key": "family_gift_offended",
+		"en|ch|tc|kr": "{0}は怒りで顔を真っ赤にした。「私を何だと思っているの！？」（好感度{1:+0;-0}）"
+	},
+	{
+		"id": "-1000006548",
+		"key": "family_gift_man",
+		"en|ch|tc|kr": "{0}はにやりと笑って丹薬を懐にしまった。「気が利くな、友よ！」（好感度{1:+0;-0}）"
+	},
+	{
+		"id": "-1000006549",
+		"key": "family_gift_partner",
+		"en|ch|tc|kr": "{0}は頬を赤らめ、微笑んで丹薬を袖に隠した。（好感度{1:+0;-0}）"
+	},
+	{
+		"id": "-1000006550",
+		"key": "log_family_fatigue",
+		"en|ch|tc|kr": "同衾後の疲労：{0}"
+	},
+	{
+		"id": "-1000006551",
+		"key": "log_family_pill",
+		"en|ch|tc|kr": "同衾の前に{0}を服用した"
+	},
+	{
+		"id": "-1000006552",
+		"key": "family_life_intim",
+		"en|ch|tc|kr": "（{0}の好感度：{1:+0;-0}）"
+	},
+	{
+		"id": "-1000006611",
+		"key": "wanted_refuse_town",
+		"en|ch|tc|kr": "はっ！こんな荒野で俺に懸賞金だと？ここに懸賞掲示板などない。町へ行け。その町の掲示板に懸賞を出せば、その町の者だけが俺を追う。"
+	},
+	{
+		"id": "-1000006612",
+		"key": "wanted_refuse_posted",
+		"en|ch|tc|kr": "俺の首には既に{0}で懸賞金がかかっている。あそこの掲示板は一人につき懸賞一つだけだ。誰かが受け取るか期限が切れるまで待て。"
+	},
+	{
+		"id": "-1000006613",
+		"key": "wanted_refuse_budget",
+		"en|ch|tc|kr": "{0}の主として町の金庫から懸賞金を払うつもりか。だが俺の首には霊石{1:#,##0}（報酬と掲示板の手数料）が必要で、金庫には{2:#,##0}しかない。"
+	},
+	{
+		"id": "-1000006614",
+		"key": "wanted_refuse_purse",
+		"en|ch|tc|kr": "俺の首は少なくとも霊石{0:#,##0}の価値がある。懸賞を出すには今{1:#,##0}（狩人への保証金と掲示板の{3}か月分の手数料）を払う必要があるが、お前の財布には{2:#,##0}しかない。金を貯めて出直せ。"
+	},
+	{
+		"id": "-1000006615",
+		"key": "wanted_refuse_o1",
+		"en|ch|tc|kr": "なるほど。"
+	},
+	{
+		"id": "-1000006616",
+		"key": "hire_refuse_member",
+		"en|ch|tc|kr": "あなたは既に別の者の隊に従っている。まずその隊を抜けてくれ。同行の話はそれからだ。"
+	},
+	{
+		"id": "-1000006617",
+		"key": "hire_refuse_stones",
+		"en|ch|tc|kr": "俺の剣はただではない。仲間になるには霊石{0:#,##0}が要るが、あなたの財布には{1:#,##0}しかない。本当の友（好感度{2}以上）なら、ただでついて行こう。"
+	},
+	{
+		"id": "-1000006618",
+		"key": "hire_refuse_reputation",
+		"en|ch|tc|kr": "あなたの名はまだ十分に知られていない。俺は名声{0:#,##0}以上の者にしか従わないが、あなたは{1:#,##0}だ。"
+	},
+	{
+		"id": "-1000006619",
+		"key": "hire_refuse_o1",
+		"en|ch|tc|kr": "分かった。"
+	},
+	{
+		"id": "-1000006671",
+		"key": "family_life_jealous_jealous_o2",
+		"en|ch|tc|kr": "正直に説明する"
+	},
+	{
+		"id": "-1000006711",
+		"key": "family_life_dual_o2",
+		"en|ch|tc|kr": "丁重に断る"
+	},
+	{
+		"id": "-1000006721",
+		"key": "family_life_stars_o3",
+		"en|ch|tc|kr": "修行に戻る"
+	},
+	{
+		"id": "-1000006735",
+		"key": "family_life_crave_o1",
+		"en|ch|tc|kr": "夜市を探す（霊石{0}）"
+	},
+	{
+		"id": "-1000006620",
+		"key": "family_life_meal",
+		"en|ch|tc|kr": "{0}が湯気の立つ鍋を食卓に置き、袖で手を拭く。「霊草のシチューだよ！えっと……入れた時は確かに霊草だったの。その後のことは、私とかまどだけの秘密。」"
+	},
+	{
+		"id": "-1000006621",
+		"key": "family_life_meal_o1",
+		"en|ch|tc|kr": "勇気を出して味見する"
+	},
+	{
+		"id": "-1000006622",
+		"key": "family_life_meal_o2",
+		"en|ch|tc|kr": "「なんでかまどから煙が？」"
+	},
+	{
+		"id": "-1000006623",
+		"key": "family_life_meal_o3",
+		"en|ch|tc|kr": "「宿屋で食べてきた。」"
+	},
+	{
+		"id": "-1000006624",
+		"key": "family_life_meal_taste",
+		"en|ch|tc|kr": "……カリッとしている。シチューはカリッとしてはいけない。{0}がきらきらした期待の目で、噛むあなたを見つめている。"
+	},
+	{
+		"id": "-1000006625",
+		"key": "family_life_meal_taste_o1",
+		"en|ch|tc|kr": "「美味しい！家の味がする。」"
+	},
+	{
+		"id": "-1000006626",
+		"key": "family_life_meal_taste_o2",
+		"en|ch|tc|kr": "「正直に言うと？……個性的だね。」"
+	},
+	{
+		"id": "-1000006627",
+		"key": "family_life_meal_honest",
+		"en|ch|tc|kr": "{0}が目を細める。「個性的？会ったこともない毒みたいに？」"
+	},
+	{
+		"id": "-1000006628",
+		"key": "family_life_meal_honest_o1",
+		"en|ch|tc|kr": "「会ったこともない宝物みたいに！」"
+	},
+	{
+		"id": "-1000006629",
+		"key": "family_life_meal_honest_o2",
+		"en|ch|tc|kr": "「……毒みたいに、うん。」"
+	},
+	{
+		"id": "-1000006630",
+		"key": "family_life_meal_smoke",
+		"en|ch|tc|kr": "{0}がくるりと振り向く。「ご飯！」二人で救えるものを救った。鍋半分のご飯と、あなたの眉毛の大半を。"
+	},
+	{
+		"id": "-1000006631",
+		"key": "family_life_meal_smoke_o1",
+		"en|ch|tc|kr": "笑って一緒に作り直す"
+	},
+	{
+		"id": "-1000006632",
+		"key": "family_life_meal_smoke_o2",
+		"en|ch|tc|kr": "宿屋で麺を買ってくる"
+	},
+	{
+		"id": "-1000006633",
+		"key": "family_life_meal_end_inn",
+		"en|ch|tc|kr": "{0}があなたを見る。次に鍋を。そしてまたあなたを。「宿屋。」あなたは完全な沈黙の中で二度目の夕食をとった。"
+	},
+	{
+		"id": "-1000006634",
+		"key": "family_life_meal_end_home",
+		"en|ch|tc|kr": "{0}があまりに眩しく笑うので、カリカリを忘れそうになる。「じゃあ毎日作るね！」歯が心配だが、それでも笑ってしまう。"
+	},
+	{
+		"id": "-1000006635",
+		"key": "family_life_meal_end_treasure",
+		"en|ch|tc|kr": "{0}がぷっと吹き出す。「口がうまいんだから。じゃあ食べなさい、宝探しさん。」あなたは一杯を平らげた。カリカリの一片まで。"
+	},
+	{
+		"id": "-1000006636",
+		"key": "family_life_meal_end_poison",
+		"en|ch|tc|kr": "沈黙。それから{0}が自分で味見して、むせて、大笑いした。「なんてこと、本当に毒だ！」夕食はパンと笑い声になった。"
+	},
+	{
+		"id": "-1000006637",
+		"key": "family_life_meal_end_together",
+		"en|ch|tc|kr": "肘をぶつけ合い、粉だらけになりながら並んで料理する。遅くて質素な食事だったが、ここ数か月で一番美味しかった。"
+	},
+	{
+		"id": "-1000006638",
+		"key": "family_life_meal_end_noodles",
+		"en|ch|tc|kr": "戸口に座って宿屋の麺をすする。{0}が黙ってあなたの丼から卵を盗んでいく。まあ、当然だ。"
+	},
+	{
+		"id": "-1000006639",
+		"key": "family_life_quarrel",
+		"en|ch|tc|kr": "{0}が庭をとても大きな音で掃いている。とても、とても大きな音で。挨拶すると、箒が返事をした。"
+	},
+	{
+		"id": "-1000006640",
+		"key": "family_life_quarrel_o1",
+		"en|ch|tc|kr": "「……何かした？」"
+	},
+	{
+		"id": "-1000006641",
+		"key": "family_life_quarrel_o2",
+		"en|ch|tc|kr": "修行部屋にこっそり逃げ込む"
+	},
+	{
+		"id": "-1000006642",
+		"key": "family_life_quarrel_what",
+		"en|ch|tc|kr": "「何かした？何もしなかった！三か月、手紙一通もなし。あなたより鶏と話した方が多い。」"
+	},
+	{
+		"id": "-1000006643",
+		"key": "family_life_quarrel_what_o1",
+		"en|ch|tc|kr": "心から謝る"
+	},
+	{
+		"id": "-1000006644",
+		"key": "family_life_quarrel_what_o2",
+		"en|ch|tc|kr": "「でも鶏って聞き上手だよね。」"
+	},
+	{
+		"id": "-1000006645",
+		"key": "family_life_quarrel_what_o3",
+		"en|ch|tc|kr": "贈り物を取り出す（霊石{0}）"
+	},
+	{
+		"id": "-1000006646",
+		"key": "family_life_quarrel_hide",
+		"en|ch|tc|kr": "しばらくして戸がすっと開く。{0}がお茶を一杯置き、「孤独をどうぞお楽しみに」と言って戸を閉めた。お茶は冷めている。わざとだ。"
+	},
+	{
+		"id": "-1000006647",
+		"key": "family_life_quarrel_hide_o1",
+		"en|ch|tc|kr": "外に出て謝る"
+	},
+	{
+		"id": "-1000006648",
+		"key": "family_life_quarrel_hide_o2",
+		"en|ch|tc|kr": "冷めたお茶を飲んで修行を続ける"
+	},
+	{
+		"id": "-1000006650",
+		"key": "family_life_quarrel_sorry_o1",
+		"en|ch|tc|kr": "「一日も欠かさず。」"
+	},
+	{
+		"id": "-1000006651",
+		"key": "family_life_quarrel_sorry_o2",
+		"en|ch|tc|kr": "「えっと……ほとんど毎日。」"
+	},
+	{
+		"id": "-1000006652",
+		"key": "family_life_quarrel_chickens",
+		"en|ch|tc|kr": "{0}があなたをじっと見る。そして箒があなたを叩いた。優しく、しかし非常に正確に、三回。"
+	},
+	{
+		"id": "-1000006653",
+		"key": "family_life_quarrel_chickens_o1",
+		"en|ch|tc|kr": "降参して抱きしめる"
+	},
+	{
+		"id": "-1000006654",
+		"key": "family_life_quarrel_chickens_o2",
+		"en|ch|tc|kr": "逃げる"
+	},
+	{
+		"id": "-1000006655",
+		"key": "family_life_quarrel_end_gift",
+		"en|ch|tc|kr": "{0}は大きく「ふん」と言って贈り物を受け取る。二度ひっくり返して眺め、どんなに堪えても笑みがこぼれた。"
+	},
+	{
+		"id": "-1000006656",
+		"key": "family_life_quarrel_end_empty",
+		"en|ch|tc|kr": "自信満々で財布に手を入れる。空っぽだ。空の手が出てくるのを見た{0}は、さらに大きな音で掃き始めた。"
+	},
+	{
+		"id": "-1000006657",
+		"key": "family_life_quarrel_end_cold",
+		"en|ch|tc|kr": "あなたは修行する。お茶は冷たい。夕食も冷たい。今夜の布団も、冷たい。"
+	},
+	{
+		"id": "-1000006658",
+		"key": "family_life_quarrel_end_everyday",
+		"en|ch|tc|kr": "{0}があなたの胸を軽く叩き、それから寄りかかってくる。「次は手紙を書いて。一行でいい。『まだ生きてる』だけでもいいから。」"
+	},
+	{
+		"id": "-1000006659",
+		"key": "family_life_quarrel_end_most",
+		"en|ch|tc|kr": "{0}がため息と笑いを同時にもらす。「ほとんど毎日。素晴らしいね。それで許してあげる、ばか。」"
+	},
+	{
+		"id": "-1000006660",
+		"key": "family_life_quarrel_end_hug",
+		"en|ch|tc|kr": "人と箒をいっぺんに抱きしめた。しばらくすると、まだ怒っているのは箒だけになった。"
+	},
+	{
+		"id": "-1000006661",
+		"key": "family_life_quarrel_end_run",
+		"en|ch|tc|kr": "逃げる。{0}が庭を二周追いかけてくる。近所の人たちが拍手する。今夜は薪小屋で寝ることになった。"
+	},
+	{
+		"id": "-1000006663",
+		"key": "family_life_jealous_o1",
+		"en|ch|tc|kr": "「友達。ただの友達だよ。」"
+	},
+	{
+		"id": "-1000006664",
+		"key": "family_life_jealous_o2",
+		"en|ch|tc|kr": "「もしかして……妬いてる？」"
+	},
+	{
+		"id": "-1000006665",
+		"key": "family_life_jealous_o3",
+		"en|ch|tc|kr": "「お前には関係ない。」"
+	},
+	{
+		"id": "-1000006666",
+		"key": "family_life_jealous_friend",
+		"en|ch|tc|kr": "「友達。」磨く手が速くなる。「茶館で一緒に笑い合う友達ね。聞いたよ。みんな聞いてる。」"
+	},
+	{
+		"id": "-1000006667",
+		"key": "family_life_jealous_friend_o1",
+		"en|ch|tc|kr": "全部正直に説明する"
+	},
+	{
+		"id": "-1000006668",
+		"key": "family_life_jealous_friend_o2",
+		"en|ch|tc|kr": "{1}に近づかないと誓う"
+	},
+	{
+		"id": "-1000006669",
+		"key": "family_life_jealous_jealous",
+		"en|ch|tc|kr": "「妬いてる？私が？」剣がキュッと鳴る。「私は心穏やかな修士だ。」剣がまた、もっと大きくキュッと鳴った。"
+	},
+	{
+		"id": "-1000006670",
+		"key": "family_life_jealous_jealous_o1",
+		"en|ch|tc|kr": "「妬いてる顔、可愛いね。」"
+	},
+	{
+		"id": "-1000006672",
+		"key": "family_life_jealous_end_trust",
+		"en|ch|tc|kr": "{0}は最後まで聞いて剣を置き、ため息をつく。「わかった。信じる。でも次に茶館へ行くときは、私も行くから。」"
+	},
+	{
+		"id": "-1000006673",
+		"key": "family_life_jealous_end_doubt",
+		"en|ch|tc|kr": "{0}は一言も信じない。剣は一晩中磨かれ続けた。寝室まで音が聞こえる。"
+	},
+	{
+		"id": "-1000006674",
+		"key": "family_life_jealous_end_swear",
+		"en|ch|tc|kr": "{1}に近づかないと誓った。{0}は剣を置き、一晩中あなたの腕にしがみついている。{1}がこれを知れば快くは思わないだろう。"
+	},
+	{
+		"id": "-1000006675",
+		"key": "family_life_jealous_end_cute",
+		"en|ch|tc|kr": "{0}が耳まで真っ赤になって剣であなたを脅す。人生で一番可愛い脅しだ。"
+	},
+	{
+		"id": "-1000006676",
+		"key": "family_life_jealous_end_cold",
+		"en|ch|tc|kr": "{0}の目が赤くなる。「なら私のことも、あなたには関係ない。」戸が静かに閉まる。叩きつけられるより怖い。"
+	},
+	{
+		"id": "-1000006677",
+		"key": "family_life_ill",
+		"en|ch|tc|kr": "{0}がくしゃみをすると、鼻から小さな稲妻が飛び出した。真気の逆流だ。熱、悪寒、そしてどうやら火花まで。"
+	},
+	{
+		"id": "-1000006678",
+		"key": "family_life_ill_o1",
+		"en|ch|tc|kr": "寝かせて側にいる"
+	},
+	{
+		"id": "-1000006679",
+		"key": "family_life_ill_o2",
+		"en|ch|tc|kr": "一番良い薬を買う（霊石{0}）"
+	},
+	{
+		"id": "-1000006680",
+		"key": "family_life_ill_o3",
+		"en|ch|tc|kr": "「大丈夫だよ、修行しなきゃ。」"
+	},
+	{
+		"id": "-1000006681",
+		"key": "family_life_ill_bed",
+		"en|ch|tc|kr": "「平気」と三枚の布団の下から{0}が言う。「修行に行って。」それから小さな声で。「……もう少しだけ、いてくれる？」"
+	},
+	{
+		"id": "-1000006682",
+		"key": "family_life_ill_bed_o1",
+		"en|ch|tc|kr": "お粥を作ってあげる"
+	},
+	{
+		"id": "-1000006683",
+		"key": "family_life_ill_bed_o2",
+		"en|ch|tc|kr": "出会った時の話をする"
+	},
+	{
+		"id": "-1000006684",
+		"key": "family_life_ill_congee",
+		"en|ch|tc|kr": "あなたのお粥は……濃い。とても濃い。匙がひとりでに立つ。{0}が深い敬意をこめてそれを見つめる。"
+	},
+	{
+		"id": "-1000006685",
+		"key": "family_life_ill_congee_o1",
+		"en|ch|tc|kr": "「薬効のための濃さだよ。」"
+	},
+	{
+		"id": "-1000006686",
+		"key": "family_life_ill_congee_o2",
+		"en|ch|tc|kr": "一匙ずつ食べさせる"
+	},
+	{
+		"id": "-1000006687",
+		"key": "family_life_ill_end_medicine",
+		"en|ch|tc|kr": "薬はすぐに効いた。夕方には{0}は起き上がり、火花も出なくなって、高すぎる買い物だと文句を言っている。その通りだ。"
+	},
+	{
+		"id": "-1000006688",
+		"key": "family_life_ill_end_nomoney",
+		"en|ch|tc|kr": "薬屋の主人があなたの財布を見て笑った。タダの薬草一袋とお説教を持ち帰る。{0}はゆっくり回復したが、少し寂しそうだ。"
+	},
+	{
+		"id": "-1000006689",
+		"key": "family_life_ill_end_alone",
+		"en|ch|tc|kr": "{0}は一人で持ち直した。病は寿命を一年奪い、あなたを見る目から温もりを少し奪った。"
+	},
+	{
+		"id": "-1000006690",
+		"key": "family_life_ill_end_story",
+		"en|ch|tc|kr": "出会った時の話をする。下手くそに、効果音つきで。{0}はいちいち訂正し、三つ目の訂正の途中で笑いながら眠りに落ちた。"
+	},
+	{
+		"id": "-1000006691",
+		"key": "family_life_ill_end_thick",
+		"en|ch|tc|kr": "{0}は咳き込むほど笑い、一口残さず食べた。翌朝、熱が下がった。さすが薬効のための濃さだ。"
+	},
+	{
+		"id": "-1000006692",
+		"key": "family_life_ill_end_feed",
+		"en|ch|tc|kr": "一匙ずつふうふうと冷ます。{0}は文句を言うふりをしながら、毎回ちゃんと口を開ける。翌朝、熱が下がった。"
+	},
+	{
+		"id": "-1000006693",
+		"key": "family_life_anniv",
+		"en|ch|tc|kr": "帰宅すると、あたり一面に蝋燭、そして一番良い衣を着た{0}。「今日が何の日か知ってる？」その笑顔には殺気がある。"
+	},
+	{
+		"id": "-1000006694",
+		"key": "family_life_anniv_o1",
+		"en|ch|tc|kr": "「もちろん！私たちの記念日。」"
+	},
+	{
+		"id": "-1000006695",
+		"key": "family_life_anniv_o2",
+		"en|ch|tc|kr": "「……火曜日？」"
+	},
+	{
+		"id": "-1000006696",
+		"key": "family_life_anniv_yes",
+		"en|ch|tc|kr": "{0}の笑顔が本物になる。「正解。で？私へのプレゼントは？」"
+	},
+	{
+		"id": "-1000006697",
+		"key": "family_life_anniv_yes_o1",
+		"en|ch|tc|kr": "町で宴を開く（霊石{0}）"
+	},
+	{
+		"id": "-1000006698",
+		"key": "family_life_anniv_yes_o2",
+		"en|ch|tc|kr": "帰り道に摘んだ花一輪"
+	},
+	{
+		"id": "-1000006699",
+		"key": "family_life_anniv_yes_o3",
+		"en|ch|tc|kr": "「プレゼントは、私自身。」"
+	},
+	{
+		"id": "-1000006700",
+		"key": "family_life_anniv_tuesday",
+		"en|ch|tc|kr": "蝋燭が揺れる。{0}のまぶたがぴくりと動く。「火曜日。」"
+	},
+	{
+		"id": "-1000006701",
+		"key": "family_life_anniv_tuesday_o1",
+		"en|ch|tc|kr": "「……火曜日、私たちの記念日！引っかかったね！」"
+	},
+	{
+		"id": "-1000006702",
+		"key": "family_life_anniv_tuesday_o2",
+		"en|ch|tc|kr": "跪いて許しを乞う"
+	},
+	{
+		"id": "-1000006703",
+		"key": "family_life_anniv_end_feast",
+		"en|ch|tc|kr": "宴、灯籠、そして二曲しか知らない楽師。{0}は二曲とも下手くそに歌い、この夜を何年も覚えているだろう。"
+	},
+	{
+		"id": "-1000006704",
+		"key": "family_life_anniv_end_stroll",
+		"en|ch|tc|kr": "財布が宴に反対している。代わりに灯籠の灯る通りを歩き、焼き芋を一つ分け合った。{0}は宴より良いと言う。ほぼ。"
+	},
+	{
+		"id": "-1000006705",
+		"key": "family_life_anniv_end_flower",
+		"en|ch|tc|kr": "少し潰れた花だ。それでも{0}は耳にかけ、その夜は一度も外そうとしなかった。"
+	},
+	{
+		"id": "-1000006706",
+		"key": "family_life_anniv_end_me",
+		"en|ch|tc|kr": "{0}があなたを頭から足までゆっくり眺める。「……合格。ギリギリね。」そして襟をつかんで引き寄せた。"
+	},
+	{
+		"id": "-1000006707",
+		"key": "family_life_anniv_end_save",
+		"en|ch|tc|kr": "{0}はほとんど信じかけた。ほとんど。「上手な言い逃れね。でも今夜は布団の冷たい側で寝て。」"
+	},
+	{
+		"id": "-1000006708",
+		"key": "family_life_anniv_end_kneel",
+		"en|ch|tc|kr": "跪く。{0}はあなたを見据えたまま、蝋燭を一本ずつ、ゆっくり吹き消していく。来年は覚えているだろう。一生覚えているだろう。"
+	},
+	{
+		"id": "-1000006709",
+		"key": "family_life_dual",
+		"en|ch|tc|kr": "{0}が寝台であぐらをかき、向かいの場所をぽんぽんと叩く。「今夜は双修だ。気だけ！……だいたい気だけ。」"
+	},
+	{
+		"id": "-1000006710",
+		"key": "family_life_dual_o1",
+		"en|ch|tc|kr": "座る"
+	},
+	{
+		"id": "-1000006712",
+		"key": "family_life_dual_sit",
+		"en|ch|tc|kr": "掌を合わせると、互いの気が温かく静かに交わる。そして瞑想の最も深い静寂の中で、{0}のお腹がぐうと鳴った。"
+	},
+	{
+		"id": "-1000006713",
+		"key": "family_life_dual_sit_o1",
+		"en|ch|tc|kr": "集中を保つ"
+	},
+	{
+		"id": "-1000006714",
+		"key": "family_life_dual_sit_o2",
+		"en|ch|tc|kr": "吹き出す"
+	},
+	{
+		"id": "-1000006715",
+		"key": "family_life_dual_end_no",
+		"en|ch|tc|kr": "{0}が大げさにため息をついて枕に倒れ込む。「いいよ。猫と修行するから。」"
+	},
+	{
+		"id": "-1000006716",
+		"key": "family_life_dual_end_focus",
+		"en|ch|tc|kr": "笑いをこらえて夜明けまで気を導いた。修為{2}を得た。{0}も強くなった。二人ともへとへとで、二人とも笑っている。"
+	},
+	{
+		"id": "-1000006717",
+		"key": "family_life_dual_end_laugh",
+		"en|ch|tc|kr": "二人で笑い転げて気が散ってしまう。三回やり直した。夜明けまでにそれでも修為{2}を得て、おまけに二人ともしゃっくりが止まらない。"
+	},
+	{
+		"id": "-1000006718",
+		"key": "family_life_stars",
+		"en|ch|tc|kr": "{0}が毛布と酒杯を二つ抱えて、あなたを屋根の上に引っ張り上げる。「ほら、星が出てる。ロマンチックにして。」"
+	},
+	{
+		"id": "-1000006720",
+		"key": "family_life_stars_o2",
+		"en|ch|tc|kr": "屋根が雨漏りしていると指摘する"
+	},
+	{
+		"id": "-1000006722",
+		"key": "family_life_stars_name",
+		"en|ch|tc|kr": "「あの星」とあなたが指さす。「君の名前を付けるよ。」{0}が目を細める。「あれ、隣の屋根の提灯だよ。」"
+	},
+	{
+		"id": "-1000006723",
+		"key": "family_life_stars_name_o1",
+		"en|ch|tc|kr": "「とても明るい提灯だね。君みたいに。」"
+	},
+	{
+		"id": "-1000006724",
+		"key": "family_life_stars_name_o2",
+		"en|ch|tc|kr": "答える代わりに口づけする"
+	},
+	{
+		"id": "-1000006725",
+		"key": "family_life_stars_roof",
+		"en|ch|tc|kr": "{0}がしばらくあなたを見つめる。「星空の下でお酒を持ってきたのに、屋根の話をするのね。」"
+	},
+	{
+		"id": "-1000006726",
+		"key": "family_life_stars_roof_o1",
+		"en|ch|tc|kr": "「……明日直すよ。私たちのために。」"
+	},
+	{
+		"id": "-1000006727",
+		"key": "family_life_stars_roof_o2",
+		"en|ch|tc|kr": "今すぐ屋根を直す"
+	},
+	{
+		"id": "-1000006728",
+		"key": "family_life_stars_end_leave",
+		"en|ch|tc|kr": "{0}はもうしばらく一人で屋根に残り、二杯とも飲み干した。星は気にしない。{0}は気にする。"
+	},
+	{
+		"id": "-1000006730",
+		"key": "family_life_stars_end_night",
+		"en|ch|tc|kr": "酒は忘れられた。星もだ。屋根は思ったほど快適な場所ではなかったので、そこに長居はしなかった。"
+	},
+	{
+		"id": "-1000006732",
+		"key": "family_life_stars_end_tomorrow",
+		"en|ch|tc|kr": "{0}がうめき、それから笑って肩にもたれる。「あなたは天下一ロマンのない修士だね。でも、私のものだ。」"
+	},
+	{
+		"id": "-1000006733",
+		"key": "family_life_stars_end_fix",
+		"en|ch|tc|kr": "星明かりの下で屋根を直す間、{0}は二杯とも飲み、釘を打つたびに声援を送る。不思議と、素敵な夜だった。"
+	},
+	{
+		"id": "-1000006734",
+		"key": "family_life_crave",
+		"en|ch|tc|kr": "真夜中。{0}があなたを揺り起こす。「赤ちゃんが玉蜜桃を食べたいって。」「……赤ちゃんがそう言ったの？」「赤ちゃんはとてもはっきり言ったよ。」"
+	},
+	{
+		"id": "-1000006736",
+		"key": "family_life_crave_o2",
+		"en|ch|tc|kr": "「赤ちゃんは朝まで待てないかな？」"
+	},
+	{
+		"id": "-1000006737",
+		"key": "family_life_crave_wait",
+		"en|ch|tc|kr": "{0}が鼻をすする。そして、とても小さな声で。「私たちの子は、あなたが桃一つくれなかったって知りながら育つのね。」"
+	},
+	{
+		"id": "-1000006738",
+		"key": "family_life_crave_wait_o1",
+		"en|ch|tc|kr": "起きて出かける"
+	},
+	{
+		"id": "-1000006739",
+		"key": "family_life_crave_wait_o2",
+		"en|ch|tc|kr": "代わりに大根の漬物を差し出す"
+	},
+	{
+		"id": "-1000006740",
+		"key": "family_life_crave_end_peach",
+		"en|ch|tc|kr": "夜明けに息を切らして桃を持ち帰った。{0}は四口で食べ終え、少し泣いて、あなたを天下一の伴侶だと宣言した。"
+	},
+	{
+		"id": "-1000006741",
+		"key": "family_life_crave_end_berries",
+		"en|ch|tc|kr": "玉蜜桃を買うお金がなく、野いちごと傷だらけの手を持ち帰った。{0}は笑って全部食べ、傷に口づけした。"
+	},
+	{
+		"id": "-1000006742",
+		"key": "family_life_crave_end_radish",
+		"en|ch|tc|kr": "{0}が大根を見る。大根も見返す。数呼吸後、大根は消えていて、{0}はもう一本欲しいと言う。妊娠とは神秘だ。"
+	},
+	{
+		"id": "-1000006649",
+		"key": "family_life_quarrel_sorry",
+		"en|ch|tc|kr": "そっと{0}の手から箒を受け取る。「ごめん。手紙を書くべきだった。毎日会いたかった。」{0}が鼻をすする。「……毎日？」"
+	},
+	{
+		"id": "-1000006662",
+		"key": "family_life_jealous",
+		"en|ch|tc|kr": "{0}が剣を磨いている。{0}は剣を使わない。「で」と顔も上げずに言う。「{1}って誰？」"
+	},
+	{
+		"id": "-1000006719",
+		"key": "family_life_stars_o1",
+		"en|ch|tc|kr": "星に{0}の名前を付ける"
+	},
+	{
+		"id": "-1000006729",
+		"key": "family_life_stars_end_lantern",
+		"en|ch|tc|kr": "{0}が笑って毛布を二人にかける。あなたは町の提灯に一つずつ{0}の名前を付けていき、夜が明けた。"
+	},
+	{
+		"id": "-1000006731",
+		"key": "family_life_stars_end_kiss",
+		"en|ch|tc|kr": "お腹の子を気遣って、星空の下でそっと{0}に口づけする。{0}は空が白むまで、あなたの肩に頭を預けていた。"
+	},
+	{
+		"id": "-1000006743",
+		"key": "family_night_noenergy",
+		"en|ch|tc|kr": "{0}はあなたを見て首を振る。「立っているのもやっとでしょ。まず寝て。」（必要な体力{1}、残り{2}）"
+	},
+	{
+		"id": "-1000006744",
+		"key": "family_long_stage1",
+		"en|ch|tc|kr": "あなたを恋しがっている"
+	},
+	{
+		"id": "-1000006745",
+		"key": "family_long_stage2",
+		"en|ch|tc|kr": "拗ねている"
+	},
+	{
+		"id": "-1000006746",
+		"key": "family_long_stage3",
+		"en|ch|tc|kr": "大喧嘩寸前"
+	},
+	{
+		"id": "-1000006747",
+		"key": "family_long_stage4",
+		"en|ch|tc|kr": "破局寸前"
+	},
+	{
+		"id": "-1000006748",
+		"key": "log_family_longing",
+		"en|ch|tc|kr": "{0}があなたを恋しがっている：{1}"
+	},
+	{
+		"id": "-1000006749",
+		"key": "family_long_visit",
+		"en|ch|tc|kr": "{0}が旅の埃にまみれて戸口に現れ、あなたに抱きつく。\n「やっと見つけた。どれだけ経ったと思ってるの？」"
+	},
+	{
+		"id": "-1000006750",
+		"key": "family_long_visit_o1",
+		"en|ch|tc|kr": "今夜は一緒にいる"
+	},
+	{
+		"id": "-1000006751",
+		"key": "family_long_visit_o2",
+		"en|ch|tc|kr": "「今は忙しい。」"
+	},
+	{
+		"id": "-1000006752",
+		"key": "family_long_visit_busy",
+		"en|ch|tc|kr": "{0}は笑ったままだが、目は笑っていない。\n「そうだね。いつも忙しいもんね。」"
+	},
+	{
+		"id": "-1000006753",
+		"key": "family_sulk_1",
+		"en|ch|tc|kr": "替えの衣が消えた。全部。{0}は庭で本を読みながら、意地でもこちらを見ない。"
+	},
+	{
+		"id": "-1000006754",
+		"key": "family_sulk_2",
+		"en|ch|tc|kr": "夕食がひどくしょっぱい。{0}は無表情のまま、あなたが食べるのを見ている。"
+	},
+	{
+		"id": "-1000006755",
+		"key": "family_sulk_3",
+		"en|ch|tc|kr": "枕の上に{0}の字で手紙がある。「時々ここで寝ていく見知らぬ人へ……」"
+	},
+	{
+		"id": "-1000006756",
+		"key": "family_sulk_o1",
+		"en|ch|tc|kr": "ちゃんと機嫌を取る"
+	},
+	{
+		"id": "-1000006757",
+		"key": "family_sulk_o2",
+		"en|ch|tc|kr": "何もなかったふりをする"
+	},
+	{
+		"id": "-1000006758",
+		"key": "family_sulk_made_up",
+		"en|ch|tc|kr": "{0}は鼻をすすり、あなたの手を取って、その晩ずっと離さなかった。"
+	},
+	{
+		"id": "-1000006759",
+		"key": "family_sulk_ignored",
+		"en|ch|tc|kr": "{0}は何も言わない。家の沈黙が少し重くなる。"
+	},
+	{
+		"id": "-1000006760",
+		"key": "family_fight_1",
+		"en|ch|tc|kr": "{0}が戸口をふさぐ。\n「二年。二年だよ。座って。いや——立って。今日こそ、どうにかしてはっきりさせる。」"
+	},
+	{
+		"id": "-1000006761",
+		"key": "family_fight_o1",
+		"en|ch|tc|kr": "「なら決着をつけよう。手合わせだ。」"
+	},
+	{
+		"id": "-1000006762",
+		"key": "family_fight_o2",
+		"en|ch|tc|kr": "きちんと謝る"
+	},
+	{
+		"id": "-1000006763",
+		"key": "family_fight_o3",
+		"en|ch|tc|kr": "出ていく"
+	},
+	{
+		"id": "-1000006764",
+		"key": "family_fight_lost",
+		"en|ch|tc|kr": "{0}は息を切らしてあなたを見下ろし、それから泣きながら笑い出す。\n「すっきりした？私はしたよ。」"
+	},
+	{
+		"id": "-1000006765",
+		"key": "family_fight_won",
+		"en|ch|tc|kr": "{0}は床から起き上がる。こわばって、黙ったまま。勝ったのは間違いだった。"
+	},
+	{
+		"id": "-1000006766",
+		"key": "family_fight_sorry",
+		"en|ch|tc|kr": "あなたは長いこと、きちんと謝った。{0}は全部聞き、氷が少し溶けた。"
+	},
+	{
+		"id": "-1000006767",
+		"key": "family_fight_walk",
+		"en|ch|tc|kr": "あなたは出ていく。背後で、陶器の何かが壁にぶつかった。"
+	},
+	{
+		"id": "-1000006768",
+		"key": "family_affair",
+		"en|ch|tc|kr": "早めに帰宅すると、{0}は一人ではなかった。{1}もいて、誰もごまかそうとしない。"
+	},
+	{
+		"id": "-1000006769",
+		"key": "family_affair_o1",
+		"en|ch|tc|kr": "許す"
+	},
+	{
+		"id": "-1000006770",
+		"key": "family_affair_o2",
+		"en|ch|tc|kr": "{1}に挑む"
+	},
+	{
+		"id": "-1000006771",
+		"key": "family_affair_o3",
+		"en|ch|tc|kr": "「もう終わりだ。」"
+	},
+	{
+		"id": "-1000006772",
+		"key": "family_affair_forgive",
+		"en|ch|tc|kr": "あなたは許した。{0}は泣いて、{1}とはもう終わったと誓う。二人の間の何かはひびが入ったままだ。"
+	},
+	{
+		"id": "-1000006773",
+		"key": "family_affair_fought",
+		"en|ch|tc|kr": "{1}との戦いが終わる。{0}は一部始終を見ていて、もうあなたと目を合わせられない。"
+	},
+	{
+		"id": "-1000006774",
+		"key": "family_affair_parted",
+		"en|ch|tc|kr": "家は{0}に残し、剣だけを持って出る。婚姻は終わった。"
+	},
+	{
+		"id": "-1000006775",
+		"key": "family_divorce",
+		"en|ch|tc|kr": "{0}は向かいに座っている。とても落ち着いていて、それがかえって辛い。\n「終わりにしたい。三年待った。待つのに疲れたの。」"
+	},
+	{
+		"id": "-1000006776",
+		"key": "family_divorce_o1",
+		"en|ch|tc|kr": "「それが望みなら。」"
+	},
+	{
+		"id": "-1000006777",
+		"key": "family_divorce_o2",
+		"en|ch|tc|kr": "「やり直す機会をくれ。」"
+	},
+	{
+		"id": "-1000006778",
+		"key": "family_divorce_done",
+		"en|ch|tc|kr": "{0}はうなずき、小さな包みをまとめ、朝には去っていた。婚姻は終わった。"
+	},
+	{
+		"id": "-1000006779",
+		"key": "family_divorce_quest",
+		"en|ch|tc|kr": "{0}はそれでも去る。けれど戸口で。「本気なら、どこで会えるか分かるはず。」\n（クエスト：破鏡重円）"
+	},
+	{
+		"id": "-1000006780",
+		"key": "log_family_divorce",
+		"en|ch|tc|kr": "{0}との婚姻が終わった"
+	},
+	{
+		"id": "-1000006781",
+		"key": "log_family_affair",
+		"en|ch|tc|kr": "{0}が{1}と密通した"
+	},
+	{
+		"id": "-1000006782",
+		"key": "log_family_affair_fight",
+		"en|ch|tc|kr": "密通相手の{0}に挑んだ"
 	}
 ]

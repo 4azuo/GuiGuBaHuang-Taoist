@@ -1008,5 +1008,35 @@
 		"id": "-1000001222",
 		"key": "smcfgs222",
 		"en|ch|tc|kr": "La difficulté augmente aussi les statistiques des PNJ et des monstres (hors réglages S&M).\n\nMonstres, Taoist :\n- Bases, croissance avec le temps et les victimes x{1:0.##}\n- Renaissances, chances de bouclier / explosion / multiplication, dégâts minimum x{0}\n- Invocations : pas de croissance propre, une part de leur maître (qui l'a déjà)"
+	},
+	{
+		"id": "-1000001252",
+		"key": "smcfgs254",
+		"en|ch|tc|kr": "Ni divorce ni liaison"
+	},
+	{
+		"id": "-1000001253",
+		"key": "smcfgs255",
+		"en|ch|tc|kr": "Le Livre céleste (royaume 9) : un greffier céleste audite toute ta vie ; des témoins de tes histoires ; le verdict lors de ta dernière percée."
+	},
+	{
+		"id": "-1000001254",
+		"key": "smcfgs256",
+		"en|ch|tc|kr": "Le Premier Sang (royaume 10) : l'ancêtre de toutes les lignées s'éveille sous la mer ; un ancien rival, un conseil, un choix pour le monde entier."
+	},
+	{
+		"id": "-1000001255",
+		"key": "smcfgs257",
+		"en|ch|tc|kr": "La Cloche qui pèse (mérite) : la cloche d'un vieux moine ne sonne que pour les actes que personne ne voit ; une ville affamée et un vendeur de mérite."
+	},
+	{
+		"id": "-1000001256",
+		"key": "smcfgs258",
+		"en|ch|tc|kr": "Le Collecteur de dettes (karma) : les morts de ton passé envoient un collecteur ; un orphelin avec une épée ; un marché pour transférer tes péchés."
+	},
+	{
+		"id": "-1000001257",
+		"key": "smcfgs259",
+		"en|ch|tc|kr": "Recoudre le lien : quand un compagnon négligé te quitte, une quête pour le reconquérir."
 	}
 ]

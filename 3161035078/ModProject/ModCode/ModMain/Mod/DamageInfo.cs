@@ -348,6 +348,11 @@ namespace MOD_nE7UL2.Mod
 
         public static bool IsOpen => window != null && g.ui.HasUI(UIType.TextInfoLong);
 
+        /// <summary>The rail of the pages beside the window (tests).</summary>
+        public static UISideRail Rail { get; private set; }
+        /// <summary>The names of the pages on the rail: the calculation, the recent foes, the special stats.</summary>
+        public static readonly string[] RAIL_KEYS = { "dmginfo_rail_1", "dmginfo_rail_2", "dmginfo_rail_3" };
+
         /// <summary>The window (null when closed).</summary>
         public static UICustom1 Window => IsOpen ? window : null;
 
@@ -406,6 +411,9 @@ namespace MOD_nE7UL2.Mod
                 window.AddPage();
                 SourcesPage(window, player);
                 window.Pages[Math.Max(0, Math.Min(page, window.Pages.Count - 1))].Active();
+                // 6.6.2: the rail of the pages on the left of the window (a click shows a page)
+                try { Rail = UISideRail.ForPages(window, GameTool.LS("ui_rail_pages"), RAIL_KEYS.Select(k => GameTool.LS(k)).ToList()); }
+                catch (Exception ex) { DebugHelper.WriteLine($"DamageInfo rail: {ex.Message}"); }
             });
         }
 

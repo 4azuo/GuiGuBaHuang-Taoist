@@ -50,10 +50,14 @@ Every month 2 + Talent / 20 (the player every month, NPCs on their [growth turn]
 "Spirit Sense" button on the cultivation screen (under "Dao Heart") -> window: level, exp / next, essence, effects, the
 scan button, the table of the levels. NPC info: "Spirit sense: Divine Thought" (Paths block of the Stats tab, seen at D >= +6: [NpcConcealEvent](NpcConcealEvent.md)).
 
+## Suspicious ones (6.6.2)
+
+The scan (`ScanMarks`) looks at the units in range with a suspicion for the player (`WantedEvent.SuspicionOf`, `HunterRules.Suspicion` 0..40: a taker of a bounty on the player +20, intimacy <= -100 +10, a demonic one as strong +10, a tail of 3+ months +10, a friend -20). A unit the sense reads is marked with `MarkChance` = 20 + 15 x level - 10 x grades above + suspicion (5..95). A unit it cannot read hides with `HideChance` = 50 + 20 x sense gap + 15 x grades above (30..95), else it is an "Unknown presence" card (dark, no name, distance and direction), marked with half the chance. The marks (`Marked`) last until the next scan: a red "Suspicious" stamp on the card and in the NPC info (the reason from level 3); a marked hunter cannot surprise the player ([WantedEvent](WantedEvent.md#bounty-hunters-wantedeventhunterscs-662)). The ambush warning gets +5 % a rank of a famous hunter.
+
 ## Hidden NPC info
 
 [NpcConcealEvent](NpcConcealEvent.md): the level gives the perception (+0.5 a level) and the concealment of a unit; a backfire B3+ wounds the spirit sense (no scan, the window tells the months left; B4 / B5 cost 5 / 10 % of the exp); the ambush warning gets +10 % a point of the player's perception gap on the hunter (at most +50).
 
 ## Tests
 
-TG-85 (autotest), `FormulaTests.Mind_Formulas`.
+TG-85 (autotest), TG-115 (the marks), `FormulaTests.Mind_Formulas`, `HunterRulesTests.Scan_Marks`.

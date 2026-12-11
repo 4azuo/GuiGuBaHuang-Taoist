@@ -378,5 +378,10 @@
 		"id": "-1000013075",
 		"key": "merit_leech",
 		"en|ch|tc|kr": "[icon:zhandouxiaoguo] Haustus karmae: ictus tui te sanant {0} % damni (summum {1} % vitae maximae per ictum)."
+	},
+	{
+		"id": "-1000013076",
+		"key": "merit_src_story",
+		"en|ch|tc|kr": "fabula"
 	}
 ]

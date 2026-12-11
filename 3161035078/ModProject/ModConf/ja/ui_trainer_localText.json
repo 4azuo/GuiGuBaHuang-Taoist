@@ -653,5 +653,30 @@
 		"id": -1000002134,
 		"key": "trainer_lbl_anima",
 		"en|ch|tc|kr": "[icon:lianqi] 神器："
+	},
+	{
+		"id": "-1000002136",
+		"key": "trainer_rail_2",
+		"en|ch|tc|kr": "テレポート"
+	},
+	{
+		"id": "-1000002135",
+		"key": "trainer_rail_1",
+		"en|ch|tc|kr": "基本"
+	},
+	{
+		"id": "-1000002137",
+		"key": "trainer_rail_3",
+		"en|ch|tc|kr": "突破アイテム"
+	},
+	{
+		"id": "-1000002138",
+		"key": "trainer_rail_4",
+		"en|ch|tc|kr": "修行の道"
+	},
+	{
+		"id": "-1000002139",
+		"key": "trainer_rail_5",
+		"en|ch|tc|kr": "世界"
 	}
 ]

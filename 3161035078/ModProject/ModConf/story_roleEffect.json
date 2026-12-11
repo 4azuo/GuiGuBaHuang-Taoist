@@ -1,0 +1,86 @@
+[
+	{
+		"__name": "Immortal of the Register: atk +5%",
+		"id": "420310101",
+		"effectType": "1",
+		"value": "atk_0_5"
+	},
+	{
+		"__name": "Immortal of the Register: def +5%",
+		"id": "420310102",
+		"effectType": "1",
+		"value": "def_0_5"
+	},
+	{
+		"__name": "Immortal of the Register: hpMax +5%",
+		"id": "420310103",
+		"effectType": "1",
+		"value": "hpMax_0_5"
+	},
+	{
+		"__name": "Immortal of the Register: mpMax +5%",
+		"id": "420310104",
+		"effectType": "1",
+		"value": "mpMax_0_5"
+	},
+	{
+		"__name": "Ledger Torn: atk +10%",
+		"id": "420310111",
+		"effectType": "1",
+		"value": "atk_0_10"
+	},
+	{
+		"__name": "United Blood: atk +15%",
+		"id": "420310121",
+		"effectType": "1",
+		"value": "atk_0_15"
+	},
+	{
+		"__name": "United Blood: def +15%",
+		"id": "420310122",
+		"effectType": "1",
+		"value": "def_0_15"
+	},
+	{
+		"__name": "United Blood: hpMax +15%",
+		"id": "420310123",
+		"effectType": "1",
+		"value": "hpMax_0_15"
+	},
+	{
+		"__name": "United Blood: mpMax +15%",
+		"id": "420310124",
+		"effectType": "1",
+		"value": "mpMax_0_15"
+	},
+	{
+		"__name": "Primordial: atk +25%",
+		"id": "420310131",
+		"effectType": "1",
+		"value": "atk_0_25"
+	},
+	{
+		"__name": "Primordial: hpMax +25%",
+		"id": "420310132",
+		"effectType": "1",
+		"value": "hpMax_0_25"
+	},
+	{
+		"__name": "Living Saint: def +10%",
+		"id": "420310141",
+		"effectType": "1",
+		"value": "def_0_10"
+	},
+	{
+		"__name": "Demon Sovereign: atk +15%",
+		"id": "420310151",
+		"effectType": "1",
+		"value": "atk_0_15"
+	},
+	{
+		"__name": "Blood Given: hpMax -10%",
+		"id": "420310161",
+		"effectType": "1",
+		"value": "hpMax_0_-10"
+	}
+]

@@ -33,7 +33,7 @@ namespace MOD_nE7UL2.Mod
     /// Off with S&M "No family system".
     /// </summary>
     [Cache(ModConst.FAMILY_EVENT)]
-    public class FamilyEvent : ModEvent
+    public partial class FamilyEvent : ModEvent
     {
         public static FamilyEvent Instance { get; set; }
 
@@ -41,7 +41,8 @@ namespace MOD_nE7UL2.Mod
         public const int MARRY_MIN_YEARS = 18;
         public const int MARRY_MIN_LIFE_LEFT_YEARS = 20;
         public const float MARRY_RATE = 8f;          // % a year at the peak
-        public const float BIRTH_RATE = 6f;          // % a year for a young couple of grade 1
+        public const float BIRTH_RATE = 3f;          // % a year for a young couple of grade 1 (6 before 6.6.2: the nights of
+                                                     // the player's couple add rolls of their own, FamilyEvent.Intimacy)
         public const int MAX_CHILDREN = 4;
         public const int MAX_MARRIAGES_A_YEAR = 30;
         public const int MAX_BIRTHS_A_YEAR = 20;
@@ -173,6 +174,7 @@ namespace MOD_nE7UL2.Mod
             var ui = g.ui.GetUI<UINPCInfo>(UIType.NPCInfo);
             if (ui?.unit == null || ui.unit.IsPlayer()) return;
             try { FamilyTree.Draw(ui); } catch (Exception ex) { DebugHelper.WriteLine(ex); }
+            try { IntimacyButton(e.ui); } catch (Exception ex) { DebugHelper.WriteLine(ex); }
         }
 
         /// <summary>Monthly: children who reach 16 years become NPCs.</summary>
@@ -191,8 +193,14 @@ namespace MOD_nE7UL2.Mod
             {
                 try { GrowUp(c); } catch (Exception ex) { DebugHelper.WriteLine($"FamilyEvent.GrowUp: {ex}"); c.UnitId = "-"; }
             }
+            if (!GameHelper.IsInBattlle()) try { LongingMonthly(Math.Max(1, ModLib.Mod.ModMaster.MonthsPassed)); } catch (Exception ex) { DebugHelper.WriteLine($"FamilyEvent.Longing: {ex}"); }
+            try { NpcPills(cur, Math.Max(1, ModLib.Mod.ModMaster.MonthsPassed)); } catch (Exception ex) { DebugHelper.WriteLine($"FamilyEvent.NpcPills: {ex}"); }
+            try { RestMonthly(Math.Max(1, ModLib.Mod.ModMaster.MonthsPassed)); } catch (Exception ex) { DebugHelper.WriteLine($"FamilyEvent.Rest: {ex}"); }
             if (!GameHelper.IsInBattlle())
+            {
                 CheckOldAge();
+                try { MarriedLifeMonthly(cur); } catch (Exception ex) { DebugHelper.WriteLine($"FamilyEvent.MarriedLife: {ex}"); }
+            }
         }
 
         public void Marry()
@@ -763,7 +771,7 @@ namespace MOD_nE7UL2.Mod
             SetPregnant(Player, PregnancyOf(pid) != null);
 
             // 7. S&M score: with easy settings (P < 0) the descendant keeps only a share of the spirit stones
-            var share = SMScoreEvent.InheritShare(SMScoreEvent.P);
+            var share = Story.LineT_HeavenlyLedger.HeirKeepsAll() ? 1f : SMScoreEvent.InheritShare(SMScoreEvent.P);
             if (share < 1f)
             {
                 var lost = (int)(Player.GetUnitMoney() * (1f - share));
@@ -899,7 +907,7 @@ namespace MOD_nE7UL2.Mod
             if (Disabled || WantedEvent.Disabled || e?.unit == null || !e.unit.IsWorldUnit())
                 return;
             var killer = e.hitData?.attackUnit?.GetWorldUnit();
-            if (killer == null || !killer.IsPlayer())
+            if (killer == null || !killer.IsPlayer() || !DungeonHelper.KillCounts(e.unit)) // a spar kills nobody
                 return;
             var dead = e.unit.GetWorldUnit();
             if (dead == null) return;

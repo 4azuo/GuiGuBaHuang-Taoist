@@ -69,7 +69,8 @@ namespace MOD_nE7UL2.Mod
             base.OnOpenUIEnd(e);
             var uType = UnitTypeEvent.GetUnitTypeEnum(g.world.playerUnit);
 
-            if (e.uiType.uiName == UIType.TownMarketBuy.uiName)
+            // a market without a town (opened by another mod, BugSplat #44 #45 #47): the game's prices
+            if (e.uiType.uiName == UIType.TownMarketBuy.uiName && e.ui.TryCast<UITownMarketBuy>()?.town?.buildData != null)
             {
                 var uiTownMarketBuy = new UICover<UITownMarketBuy>(e.ui);
                 {
@@ -82,7 +83,7 @@ namespace MOD_nE7UL2.Mod
                 uiTownMarketBuy.IsAutoUpdate = true;
             }
 
-            if (e.uiType.uiName == UIType.PropSelectCount.uiName && g.ui.HasUI(UIType.TownMarketBuy))
+            if (e.uiType.uiName == UIType.PropSelectCount.uiName && g.ui.HasUI(UIType.TownMarketBuy) && g.ui.GetUI<UITownMarketBuy>(UIType.TownMarketBuy)?.town?.buildData != null)
             {
                 var uiTownMarketBuy = g.ui.GetUI<UITownMarketBuy>(UIType.TownMarketBuy);
                 var uiPropSelectCount = g.ui.GetUI<UIPropSelectCount>(UIType.PropSelectCount);
@@ -109,11 +110,13 @@ namespace MOD_nE7UL2.Mod
         public static float GetBuyRate(MapBuildTown town, WorldUnitBase wunit)
         {
             // a town without a pill shop (only a book/clothes shop, also built later) has no rate yet (bugsplat #11)
-            if (!Instance.MarketPriceRate.TryGetValue(town.buildData.id, out var r))
-                Instance.MarketPriceRate[town.buildData.id] = r = 100.00f;
+            var r = 100.00f;
+            var id = town?.buildData?.id;
+            if (id != null && Instance != null && !Instance.MarketPriceRate.TryGetValue(id, out r))
+                Instance.MarketPriceRate[id] = r = 100.00f;
             if (UnitTypeEvent.GetUnitTypeEnum(wunit) == UnitTypeEnum.Merchant)
                 r += UnitTypeEnum.Merchant.CustomLuck.CustomEffects[ModConst.UTYPE_LUCK_EFX_BUY_COST].Value0.Parse<float>() * 100f; // fraction (-0.10 = -10 %) on a rate in percent (was -0.1 %)
-            if (MapBuildPropertyEvent.IsTownGuardian(town, wunit))
+            if (id != null && MapBuildPropertyEvent.IsTownGuardian(town, wunit))
             {
                 if (MapBuildPropertyEvent.IsTownMaster(town, wunit))
                     r += TownMReduceBuyRate;

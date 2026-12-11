@@ -31,5 +31,5 @@ Update **Fouru's ModLib** to **v2.3.11**, keep it at the **top of the mod list**
 **Steam:** <https://steamcommunity.com/sharedfiles/filedetails/?id=3161035078> · **Nexus:** <https://www.nexusmods.com/taleofimmortal/mods/60>
 **Bugs & feedback:** <https://github.com/4azuo/GuiGuBaHuang-Taoist/issues/13>, or tell me here
 
-Free, and stays free. A 👍 on the Workshop helps a lot · [Ko-fi](<https://ko-fi.com/fouru>)
+Free, and stays free. A 👍 on the Workshop helps a lot · [Ko-fi](<https://ko-fi.com/fouru>) · [Patreon](<https://www.patreon.com/cw/Fouru>)
 **Whose head did you put a price on first?** 👇

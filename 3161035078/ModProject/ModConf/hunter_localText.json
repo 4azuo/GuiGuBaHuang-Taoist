@@ -1,0 +1,802 @@
+[
+	{
+		"id": "-1000023000",
+		"key": "hunter_rank_0",
+		"en": "Novice",
+		"ch": "新手",
+		"tc": "新手",
+		"kr": "초보"
+	},
+	{
+		"id": "-1000023001",
+		"key": "hunter_rank_1",
+		"en": "Tracker",
+		"ch": "追踪者",
+		"tc": "追蹤者",
+		"kr": "추적자"
+	},
+	{
+		"id": "-1000023002",
+		"key": "hunter_rank_2",
+		"en": "Hunter",
+		"ch": "猎手",
+		"tc": "獵手",
+		"kr": "사냥꾼"
+	},
+	{
+		"id": "-1000023003",
+		"key": "hunter_rank_3",
+		"en": "Famed Hunter",
+		"ch": "名猎",
+		"tc": "名獵",
+		"kr": "이름난 사냥꾼"
+	},
+	{
+		"id": "-1000023004",
+		"key": "hunter_rank_4",
+		"en": "Legend",
+		"ch": "传奇猎手",
+		"tc": "傳奇獵手",
+		"kr": "전설의 사냥꾼"
+	},
+	{
+		"id": "-1000023005",
+		"key": "hunter_info",
+		"en": "Bounty hunter: {0} (fame {1:#,##0})",
+		"ch": "赏金猎人：{0}（名望 {1:#,##0}）",
+		"tc": "賞金獵人：{0}（名望 {1:#,##0}）",
+		"kr": "현상금 사냥꾼: {0} (명성 {1:#,##0})"
+	},
+	{
+		"id": "-1000023006",
+		"key": "hunter_board",
+		"en": "Your hunter fame: {0} ({1:#,##0})",
+		"ch": "你的猎人名望：{0}（{1:#,##0}）",
+		"tc": "你的獵人名望：{0}（{1:#,##0}）",
+		"kr": "당신의 사냥꾼 명성: {0} ({1:#,##0})"
+	},
+	{
+		"id": "-1000023007",
+		"key": "hunter_challenge",
+		"en": "{0}, a {1}, blocks your way and draws a blade.\n\"They say you are the best hunter around. Let us see. Not to the death - just the name.\"",
+		"ch": "{1}{0}拦住你的去路，拔出兵刃。\n“都说你是这一带最好的猎手。比比看。不分生死——只争名号。”",
+		"tc": "{1}{0}攔住你的去路，拔出兵刃。\n「都說你是這一帶最好的獵手。比比看。不分生死——只爭名號。」",
+		"kr": "{1} {0}이(가) 길을 막고 칼을 뽑는다.\n\"이 근방 최고의 사냥꾼이 너라던데. 어디 보자. 목숨은 말고 - 이름만 걸고.\""
+	},
+	{
+		"id": "-1000023008",
+		"key": "hunter_challenge_o1",
+		"en": "Accept the duel",
+		"ch": "接受比试",
+		"tc": "接受比試",
+		"kr": "결투를 받아들인다"
+	},
+	{
+		"id": "-1000023009",
+		"key": "hunter_challenge_o2",
+		"en": "Decline (lose some fame)",
+		"ch": "拒绝（名望受损）",
+		"tc": "拒絕（名望受損）",
+		"kr": "거절한다 (명성이 깎인다)"
+	},
+	{
+		"id": "-1000023010",
+		"key": "log_hunter_rank",
+		"en": "Your hunter rank is now: {0}.",
+		"ch": "你的猎人位阶变为：{0}。",
+		"tc": "你的獵人位階變為：{0}。",
+		"kr": "당신의 사냥꾼 등급: {0}."
+	},
+	{
+		"id": "-1000023011",
+		"key": "log_hunter_fame_kill",
+		"en": "Hunter fame {0:+#,##0;-#,##0} for the bounty (now {1:#,##0}).",
+		"ch": "赏金到手，猎人名望 {0:+#,##0;-#,##0}（现为 {1:#,##0}）。",
+		"tc": "賞金到手，獵人名望 {0:+#,##0;-#,##0}（現為 {1:#,##0}）。",
+		"kr": "현상금으로 사냥꾼 명성 {0:+#,##0;-#,##0} (현재 {1:#,##0})."
+	},
+	{
+		"id": "-1000023012",
+		"key": "log_hunter_fame_fail",
+		"en": "A failed hunt: hunter fame {0:+#,##0;-#,##0} (now {1:#,##0}).",
+		"ch": "追杀失手：猎人名望 {0:+#,##0;-#,##0}（现为 {1:#,##0}）。",
+		"tc": "追殺失手：獵人名望 {0:+#,##0;-#,##0}（現為 {1:#,##0}）。",
+		"kr": "사냥 실패: 사냥꾼 명성 {0:+#,##0;-#,##0} (현재 {1:#,##0})."
+	},
+	{
+		"id": "-1000023013",
+		"key": "log_hunter_fame_fade",
+		"en": "No bounty claimed for two years: your hunter fame fades ({0:+#,##0;-#,##0}, now {1:#,##0}).",
+		"ch": "两年未领赏金：猎人名望渐淡（{0:+#,##0;-#,##0}，现为 {1:#,##0}）。",
+		"tc": "兩年未領賞金：獵人名望漸淡（{0:+#,##0;-#,##0}，現為 {1:#,##0}）。",
+		"kr": "2년간 현상금이 없었다: 사냥꾼 명성이 바랜다 ({0:+#,##0;-#,##0}, 현재 {1:#,##0})."
+	},
+	{
+		"id": "-1000023014",
+		"key": "log_hunter_target_fled",
+		"en": "{0} recognized the famous {1} and fled.",
+		"ch": "{0}认出了大名鼎鼎的{1}，逃走了。",
+		"tc": "{0}認出了大名鼎鼎的{1}，逃走了。",
+		"kr": "{0}이(가) 이름난 {1}을(를) 알아보고 달아났다."
+	},
+	{
+		"id": "-1000023015",
+		"key": "log_hunter_vengeance",
+		"en": "{0} has not forgotten whom you killed: a bounty on you in {1}.",
+		"ch": "{0}没有忘记你杀了谁：{1}悬赏你的人头。",
+		"tc": "{0}沒有忘記你殺了誰：{1}懸賞你的人頭。",
+		"kr": "{0}은(는) 네가 누구를 죽였는지 잊지 않았다: {1}에 너의 현상금이 걸렸다."
+	},
+	{
+		"id": "-1000023016",
+		"key": "log_hunter_declined",
+		"en": "You declined the challenge: hunter fame {0:+#,##0;-#,##0} (now {1:#,##0}).",
+		"ch": "你拒绝了挑战：猎人名望 {0:+#,##0;-#,##0}（现为 {1:#,##0}）。",
+		"tc": "你拒絕了挑戰：獵人名望 {0:+#,##0;-#,##0}（現為 {1:#,##0}）。",
+		"kr": "도전을 거절했다: 사냥꾼 명성 {0:+#,##0;-#,##0} (현재 {1:#,##0})."
+	},
+	{
+		"id": "-1000023017",
+		"key": "log_hunter_duel_won",
+		"en": "You won the hunters' duel: fame {0:+#,##0;-#,##0} (now {1:#,##0}).",
+		"ch": "你赢了猎人比试：名望 {0:+#,##0;-#,##0}（现为 {1:#,##0}）。",
+		"tc": "你贏了獵人比試：名望 {0:+#,##0;-#,##0}（現為 {1:#,##0}）。",
+		"kr": "사냥꾼 결투에서 이겼다: 명성 {0:+#,##0;-#,##0} (현재 {1:#,##0})."
+	},
+	{
+		"id": "-1000023018",
+		"key": "log_hunter_duel_lost",
+		"en": "You lost the hunters' duel: fame {0:+#,##0;-#,##0} (now {1:#,##0}).",
+		"ch": "你输了猎人比试：名望 {0:+#,##0;-#,##0}（现为 {1:#,##0}）。",
+		"tc": "你輸了獵人比試：名望 {0:+#,##0;-#,##0}（現為 {1:#,##0}）。",
+		"kr": "사냥꾼 결투에서 졌다: 명성 {0:+#,##0;-#,##0} (현재 {1:#,##0})."
+	},
+	{
+		"id": "-1000023019",
+		"key": "log_hunter_slipped",
+		"en": "You had marked {0} with your spirit sense: you slipped away before the ambush.",
+		"ch": "你早已用神识盯上{0}：伏击之前便已脱身。",
+		"tc": "你早已用神識盯上{0}：伏擊之前便已脫身。",
+		"kr": "신식으로 {0}을(를) 이미 표시해 두었다: 매복 전에 빠져나왔다."
+	},
+	{
+		"id": "-1000023020",
+		"key": "wanted_ambush_o3",
+		"en": "Slip away (you saw it coming)",
+		"ch": "脱身（你早有察觉）",
+		"tc": "脫身（你早有察覺）",
+		"kr": "빠져나간다 (미리 눈치챘다)"
+	},
+	{
+		"id": "-1000023021",
+		"key": "wanted_ambush_marked",
+		"en": "Your spirit sense had marked this one long ago. \"{0} pays {1:#,##0} [icon:zm_lingshi] for your head,\" the bounty hunter says, a little put out that you were waiting.",
+		"ch": "你的神识早就盯上了此人。“{0}出 {1:#,##0} [icon:zm_lingshi]买你的人头。”赏金猎人说道，见你早有防备，有些悻悻。",
+		"tc": "你的神識早就盯上了此人。「{0}出 {1:#,##0} [icon:zm_lingshi]買你的人頭。」賞金獵人說道，見你早有防備，有些悻悻。",
+		"kr": "신식으로 이미 오래전에 표시해 둔 자다. \"{0}이(가) 네 목에 {1:#,##0} [icon:zm_lingshi]을(를) 걸었다.\" 네가 기다리고 있었다는 걸 알고 사냥꾼은 조금 김이 샌 얼굴이다."
+	},
+	{
+		"id": "-1000023022",
+		"key": "sense_mark",
+		"en": "Suspicious",
+		"ch": "可疑",
+		"tc": "可疑",
+		"kr": "수상함"
+	},
+	{
+		"id": "-1000023023",
+		"key": "sense_mark_why",
+		"en": "Suspicious: {0}",
+		"ch": "可疑：{0}",
+		"tc": "可疑：{0}",
+		"kr": "수상함: {0}"
+	},
+	{
+		"id": "-1000023024",
+		"key": "sense_mark_taker",
+		"en": "took the bounty on you",
+		"ch": "接了你的悬赏",
+		"tc": "接了你的懸賞",
+		"kr": "너의 현상금을 받았다"
+	},
+	{
+		"id": "-1000023025",
+		"key": "sense_mark_tail",
+		"en": "follows you for months",
+		"ch": "已尾随你数月",
+		"tc": "已尾隨你數月",
+		"kr": "몇 달째 너를 따라온다"
+	},
+	{
+		"id": "-1000023026",
+		"key": "sense_mark_hate",
+		"en": "hates you",
+		"ch": "对你怀恨",
+		"tc": "對你懷恨",
+		"kr": "너를 증오한다"
+	},
+	{
+		"id": "-1000023027",
+		"key": "sense_mark_demonic",
+		"en": "a demonic cultivator as strong as you",
+		"ch": "与你相当的魔修",
+		"tc": "與你相當的魔修",
+		"kr": "너만큼 강한 마수"
+	},
+	{
+		"id": "-1000023028",
+		"key": "sense_presence",
+		"en": "Unknown presence",
+		"ch": "未知气息",
+		"tc": "未知氣息",
+		"kr": "알 수 없는 기척"
+	},
+	{
+		"id": "-1000023029",
+		"key": "sense_presence_at",
+		"en": "{0} cells to the {1}",
+		"ch": "{1}方{0}格",
+		"tc": "{1}方{0}格",
+		"kr": "{1}쪽 {0}칸"
+	},
+	{
+		"id": "-1000023030",
+		"key": "wanted_anonymous",
+		"en": "an anonymous poster",
+		"ch": "匿名悬赏人",
+		"tc": "匿名懸賞人",
+		"kr": "익명의 의뢰인"
+	},
+	{
+		"id": "-1000023031",
+		"key": "wanted_anonymous_toggle",
+		"en": "Anonymous",
+		"ch": "匿名",
+		"tc": "匿名",
+		"kr": "익명"
+	},
+	{
+		"id": "-1000023032",
+		"key": "wanted_anonymous_hint",
+		"en": "(name hidden: the whole reward now, the fee x2)",
+		"ch": "（隐去姓名：赏金一次付清，手续费翻倍）",
+		"tc": "（隱去姓名：賞金一次付清，手續費翻倍）",
+		"kr": "(이름을 숨긴다: 현상금 전액 선불, 수수료 2배)"
+	},
+	{
+		"id": "-1000023033",
+		"key": "log_hunter_party",
+		"en": "{0} takes the bounty on {2} with a party: {1} hunters.",
+		"ch": "{0}结伴接下{2}的悬赏：共{1}名猎手。",
+		"tc": "{0}結伴接下{2}的懸賞：共{1}名獵手。",
+		"kr": "{0}이(가) 무리를 지어 {2}의 현상금을 받았다: 사냥꾼 {1}명."
+	},
+	{
+		"id": "-1000023034",
+		"key": "log_hunter_party_split",
+		"en": "The reward is split: {0}.",
+		"ch": "赏金分成：{0}。",
+		"tc": "賞金分成：{0}。",
+		"kr": "현상금 분배: {0}."
+	},
+	{
+		"id": "-1000023035",
+		"key": "log_hunter_party_joins",
+		"en": "The hunter's party joins the fight: {0}.",
+		"ch": "猎手的同伙加入战斗：{0}。",
+		"tc": "獵手的同夥加入戰鬥：{0}。",
+		"kr": "사냥꾼의 일행이 싸움에 끼어든다: {0}."
+	},
+	{
+		"id": "-1000023036",
+		"key": "log_hunter_struck_first",
+		"en": "{0} learned that {1} took the bounty and struck first: {1} drops it.",
+		"ch": "{0}得知{1}接了悬赏，先下手为强：{1}放弃了悬赏。",
+		"tc": "{0}得知{1}接了懸賞，先下手為強：{1}放棄了懸賞。",
+		"kr": "{0}은(는) {1}이(가) 현상금을 받은 것을 알고 먼저 쳤다: {1}은(는) 손을 뗐다."
+	},
+	{
+		"id": "-1000023037",
+		"key": "log_hunter_struck_failed",
+		"en": "{0} struck first at {1} and failed.",
+		"ch": "{0}先发制人袭击{1}，却失手了。",
+		"tc": "{0}先發制人襲擊{1}，卻失手了。",
+		"kr": "{0}이(가) {1}을(를) 먼저 쳤지만 실패했다."
+	},
+	{
+		"id": "-1000023038",
+		"key": "wanted_strike",
+		"en": "Word reaches you: {0}, a {1}, has taken the bounty of {3:#,##0} [icon:zm_lingshi] posted on you in {2} (hunters: {4}). You know where it is - for now.",
+		"ch": "消息传来：{1}{0}接下了{2}对你的悬赏，{3:#,##0} [icon:zm_lingshi]（猎手共{4}人）。你知道此人眼下身在何处。",
+		"tc": "消息傳來：{1}{0}接下了{2}對你的懸賞，{3:#,##0} [icon:zm_lingshi]（獵手共{4}人）。你知道此人眼下身在何處。",
+		"kr": "소식이 들려온다: {1} {0}이(가) {2}에 걸린 너의 현상금 {3:#,##0} [icon:zm_lingshi]을(를) 받았다 (사냥꾼 {4}명). 지금은 그자가 어디 있는지 안다."
+	},
+	{
+		"id": "-1000023039",
+		"key": "wanted_strike_o1",
+		"en": "Strike first",
+		"ch": "先下手为强",
+		"tc": "先下手為強",
+		"kr": "먼저 친다"
+	},
+	{
+		"id": "-1000023040",
+		"key": "wanted_strike_o2",
+		"en": "Pay it to drop the bounty ({0:#,##0} [icon:zm_lingshi])",
+		"ch": "出钱让其放手（{0:#,##0} [icon:zm_lingshi]）",
+		"tc": "出錢讓其放手（{0:#,##0} [icon:zm_lingshi]）",
+		"kr": "돈을 주고 손을 떼게 한다 ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000023041",
+		"key": "wanted_strike_o3",
+		"en": "Let it come",
+		"ch": "随它来",
+		"tc": "隨它來",
+		"kr": "오게 둔다"
+	},
+	{
+		"id": "-1000023042",
+		"key": "log_hunter_paid_off",
+		"en": "You paid {0} {1:#,##0} to drop the bounty on you.",
+		"ch": "你付给{0} {1:#,##0}，让其放弃对你的悬赏。",
+		"tc": "你付給{0} {1:#,##0}，讓其放棄對你的懸賞。",
+		"kr": "{0}에게 {1:#,##0}을(를) 주고 너의 현상금에서 손을 떼게 했다."
+	},
+	{
+		"id": "-1000023043",
+		"key": "log_hunter_you_struck",
+		"en": "You struck first and beat {0}: it drops the bounty on you.",
+		"ch": "你先发制人击败了{0}：此人放弃了对你的悬赏。",
+		"tc": "你先發制人擊敗了{0}：此人放棄了對你的懸賞。",
+		"kr": "먼저 쳐서 {0}을(를) 이겼다: 너의 현상금에서 손을 뗐다."
+	},
+	{
+		"id": "-1000023044",
+		"key": "log_hunter_you_struck_lost",
+		"en": "You struck first at {0} and lost.",
+		"ch": "你先发制人袭击{0}，却败了。",
+		"tc": "你先發制人襲擊{0}，卻敗了。",
+		"kr": "{0}을(를) 먼저 쳤지만 졌다."
+	},
+	{
+		"id": "-1000023045",
+		"key": "wanted_hire_button",
+		"en": "Hire a Hunter",
+		"ch": "雇佣猎手",
+		"tc": "僱傭獵手",
+		"kr": "사냥꾼 고용"
+	},
+	{
+		"id": "-1000023046",
+		"key": "wanted_hire_none",
+		"en": "You have no open bounty: post one first.",
+		"ch": "你没有无人接手的悬赏：请先发布悬赏。",
+		"tc": "你沒有無人接手的懸賞：請先發布懸賞。",
+		"kr": "아무도 받지 않은 현상금이 없다: 먼저 현상금을 건다."
+	},
+	{
+		"id": "-1000023047",
+		"key": "wanted_hire_which",
+		"en": "Which of your bounties needs a hunter?",
+		"ch": "哪一份悬赏需要猎手？",
+		"tc": "哪一份懸賞需要獵手？",
+		"kr": "어느 현상금에 사냥꾼이 필요한가?"
+	},
+	{
+		"id": "-1000023048",
+		"key": "wanted_hire_bounty",
+		"en": "{0} ({1:#,##0} [icon:zm_lingshi])",
+		"ch": "{0}（{1:#,##0} [icon:zm_lingshi]）",
+		"tc": "{0}（{1:#,##0} [icon:zm_lingshi]）",
+		"kr": "{0} ({1:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000023049",
+		"key": "wanted_hire_nobody",
+		"en": "No hunter of renown in this area would take it.",
+		"ch": "这一带没有哪位有名的猎手愿意接。",
+		"tc": "這一帶沒有哪位有名的獵手願意接。",
+		"kr": "이 지역의 이름난 사냥꾼 중 받겠다는 자가 없다."
+	},
+	{
+		"id": "-1000023050",
+		"key": "wanted_hire_desc",
+		"en": "Hunters for hire on {0} (bounty {1:#,##0}): click a name",
+		"ch": "可雇佣去追杀{0}的猎手（悬赏 {1:#,##0}）：点击名字",
+		"tc": "可僱傭去追殺{0}的獵手（懸賞 {1:#,##0}）：點擊名字",
+		"kr": "{0}을(를) 쫓을 사냥꾼 (현상금 {1:#,##0}): 이름을 누른다"
+	},
+	{
+		"id": "-1000023051",
+		"key": "wanted_hire_btn",
+		"en": "Hire ({0:#,##0} [icon:zm_lingshi])",
+		"ch": "雇佣（{0:#,##0} [icon:zm_lingshi]）",
+		"tc": "僱傭（{0:#,##0} [icon:zm_lingshi]）",
+		"kr": "고용 ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000023052",
+		"key": "log_hunter_hired",
+		"en": "You hired {0} to hunt {1} for {2:#,##0}.",
+		"ch": "你以 {2:#,##0} 雇佣{0}追杀{1}。",
+		"tc": "你以 {2:#,##0} 僱傭{0}追殺{1}。",
+		"kr": "{2:#,##0}에 {0}을(를) 고용해 {1}을(를) 쫓게 했다."
+	},
+	{
+		"id": "-1000023053",
+		"key": "wanted_intel_kind_hunters",
+		"en": "who hunts me",
+		"ch": "谁在追杀我",
+		"tc": "誰在追殺我",
+		"kr": "누가 나를 쫓는가"
+	},
+	{
+		"id": "-1000023054",
+		"key": "wanted_intel_hunters_btn",
+		"en": "Who hunts me? ({0:#,##0} [icon:zm_lingshi])",
+		"ch": "谁在追杀我？（{0:#,##0} [icon:zm_lingshi]）",
+		"tc": "誰在追殺我？（{0:#,##0} [icon:zm_lingshi]）",
+		"kr": "누가 나를 쫓는가? ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000023055",
+		"key": "wanted_hunters_title",
+		"en": "Who Hunts Me",
+		"ch": "谁在追杀我",
+		"tc": "誰在追殺我",
+		"kr": "누가 나를 쫓는가"
+	},
+	{
+		"id": "-1000023056",
+		"key": "wanted_hunters_line",
+		"en": "{0}: {1:#,##0} [icon:zm_lingshi], {2} months left, posted by {3}; hunters: {4}",
+		"ch": "{0}：{1:#,##0} [icon:zm_lingshi]，剩余{2}个月，悬赏人{3}；猎手：{4}",
+		"tc": "{0}：{1:#,##0} [icon:zm_lingshi]，剩餘{2}個月，懸賞人{3}；獵手：{4}",
+		"kr": "{0}: {1:#,##0} [icon:zm_lingshi], {2}개월 남음, 의뢰인 {3}; 사냥꾼: {4}"
+	},
+	{
+		"id": "-1000023057",
+		"key": "wanted_hunters_open",
+		"en": "nobody yet",
+		"ch": "尚无人接",
+		"tc": "尚無人接",
+		"kr": "아직 없음"
+	},
+	{
+		"id": "-1000023058",
+		"key": "wanted_hunters_none",
+		"en": "No bounty on your head. For now.",
+		"ch": "你的人头暂时无人悬赏。",
+		"tc": "你的人頭暫時無人懸賞。",
+		"kr": "아직은 네 목에 걸린 현상금이 없다."
+	},
+	{
+		"id": "-1000023059",
+		"key": "wanted_hunters_rule",
+		"en": "For {0} months you learn who takes a bounty on you, and may strike first.",
+		"ch": "{0}个月内，有人接下你的悬赏时你会得知，并可先下手为强。",
+		"tc": "{0}個月內，有人接下你的懸賞時你會得知，並可先下手為強。",
+		"kr": "{0}개월 동안 누가 너의 현상금을 받는지 알게 되고, 먼저 칠 수 있다."
+	},
+	{
+		"id": "-1000023060",
+		"key": "wanted_seen_fresh",
+		"en": "Last seen: {0} ({1}, {2}), {3} months ago",
+		"ch": "最后出现：{0}（{1}, {2}），{3}个月前",
+		"tc": "最後出現：{0}（{1}, {2}），{3}個月前",
+		"kr": "마지막 목격: {0} ({1}, {2}), {3}개월 전"
+	},
+	{
+		"id": "-1000023061",
+		"key": "wanted_seen_stale",
+		"en": "Last seen: {0} ({1}, {2}), {3} months ago - stale",
+		"ch": "最后出现：{0}（{1}, {2}），{3}个月前——消息已旧",
+		"tc": "最後出現：{0}（{1}, {2}），{3}個月前——消息已舊",
+		"kr": "마지막 목격: {0} ({1}, {2}), {3}개월 전 - 오래된 정보"
+	},
+	{
+		"id": "-1000023062",
+		"key": "log_hunter_followed",
+		"en": "Your spirit sense felt {0} following you; marked.",
+		"ch": "你的神识察觉{0}在尾随你，已盯上。",
+		"tc": "你的神識察覺{0}在尾隨你，已盯上。",
+		"kr": "신식으로 {0}이(가) 따라오는 것을 느꼈다. 표시해 두었다."
+	},
+	{
+		"id": "-1000023063",
+		"key": "log_hunter_job",
+		"en": "You took the commission on {0} ({1:#,##0}, fee {3:#,##0} [icon:zm_lingshi]). {2}",
+		"ch": "你接下追杀{0}的委托（{1:#,##0}，酬金{3:#,##0} [icon:zm_lingshi]）。{2}",
+		"tc": "你接下追殺{0}的委託（{1:#,##0}，酬金{3:#,##0} [icon:zm_lingshi]）。{2}",
+		"kr": "{0} 사냥 의뢰를 받았다 ({1:#,##0}, 보수 {3:#,##0} [icon:zm_lingshi]). {2}"
+	},
+	{
+		"id": "-1000023064",
+		"key": "log_hunter_mate_alone",
+		"en": "You stood aside: {0} faced {1} alone, and will not forget it. It left your team.",
+		"ch": "你袖手旁观：{0}独自面对{1}，此事铭记于心，已离开你的队伍。",
+		"tc": "你袖手旁觀：{0}獨自面對{1}，此事銘記於心，已離開你的隊伍。",
+		"kr": "너는 물러섰다: {0}이(가) 홀로 {1}을(를) 상대했고, 이 일을 잊지 않을 것이다. 너의 무리를 떠났다."
+	},
+	{
+		"id": "-1000023065",
+		"key": "log_hunter_mate_ambush",
+		"en": "{0} came for your companion {1}.",
+		"ch": "{0}冲着你的同伴{1}而来。",
+		"tc": "{0}衝著你的同伴{1}而來。",
+		"kr": "{0}이(가) 너의 동료 {1}을(를) 노리고 왔다."
+	},
+	{
+		"id": "-1000023066",
+		"key": "log_hunter_mate_saved",
+		"en": "You and {0} drove off {1}.",
+		"ch": "你与{0}击退了{1}。",
+		"tc": "你與{0}擊退了{1}。",
+		"kr": "너와 {0}이(가) {1}을(를) 물리쳤다."
+	},
+	{
+		"id": "-1000023067",
+		"key": "log_hunter_mate_taken",
+		"en": "{0} fell to {1}: the bounty is claimed.",
+		"ch": "{0}倒在{1}手下：悬赏被领走了。",
+		"tc": "{0}倒在{1}手下：懸賞被領走了。",
+		"kr": "{0}이(가) {1}에게 쓰러졌다: 현상금이 지급되었다."
+	},
+	{
+		"id": "-1000023068",
+		"key": "wanted_commission",
+		"en": "\"{0}? For a bounty of {1:#,##0} [icon:zm_lingshi]...\" The {3} weighs it. \"My fee is {2:#,##0} [icon:zm_lingshi], paid now. Then the head is as good as yours.\"",
+		"ch": "“{0}？悬赏{1:#,##0} [icon:zm_lingshi]……”这位{3}掂量着，“我的酬金是{2:#,##0} [icon:zm_lingshi]，现付。人头就算是你的了。”",
+		"tc": "「{0}？懸賞{1:#,##0} [icon:zm_lingshi]……」這位{3}掂量著，「我的酬金是{2:#,##0} [icon:zm_lingshi]，現付。人頭就算是你的了。」",
+		"kr": "\"{0}? 현상금 {1:#,##0} [icon:zm_lingshi]이라...\" 이 {3}은(는) 저울질한다. \"내 보수는 {2:#,##0} [icon:zm_lingshi], 지금 낸다. 그러면 그 목은 네 것이나 다름없지.\""
+	},
+	{
+		"id": "-1000023069",
+		"key": "wanted_commission_btn",
+		"en": "Commission a hunt",
+		"ch": "委托追杀",
+		"tc": "委託追殺",
+		"kr": "사냥 의뢰"
+	},
+	{
+		"id": "-1000023070",
+		"key": "wanted_followed",
+		"en": "Your spirit sense brushes against someone who is following you: {0}, {1} cells to the {2}.",
+		"ch": "你的神识触到一个尾随你的人：{0}，在{2}方{1}格。",
+		"tc": "你的神識觸到一個尾隨你的人：{0}，在{2}方{1}格。",
+		"kr": "신식에 너를 따라오는 자가 스친다: {0}, {2}쪽 {1}칸."
+	},
+	{
+		"id": "-1000023071",
+		"key": "wanted_followed_o1",
+		"en": "Confront it now",
+		"ch": "当场揭穿",
+		"tc": "當場揭穿",
+		"kr": "지금 맞선다"
+	},
+	{
+		"id": "-1000023072",
+		"key": "wanted_job",
+		"en": "{0} sends word: a {1} is in town. \"{2}, grade {3}, {4:#,##0} [icon:zm_lingshi] on the board, and nobody has taken it. Take it on and {5:#,##0} [icon:zm_lingshi] is yours now; the bounty is held for you a year, and I know where it was seen.\"",
+		"ch": "{0}捎来口信：城里来了一位{1}。“{2}，境界{3}，悬赏{4:#,##0} [icon:zm_lingshi]，至今无人接手。你若肯接，现付{5:#,##0} [icon:zm_lingshi]；这份悬赏替你留一年，我也知道此人在哪儿出现过。”",
+		"tc": "{0}捎來口信：城裡來了一位{1}。「{2}，境界{3}，懸賞{4:#,##0} [icon:zm_lingshi]，至今無人接手。你若肯接，現付{5:#,##0} [icon:zm_lingshi]；這份懸賞替你留一年，我也知道此人在哪兒出現過。」",
+		"kr": "{0}이(가) 전갈을 보낸다: 마을에 {1}이(가) 왔다고. \"{2}, 경지 {3}, 현상금 {4:#,##0} [icon:zm_lingshi]인데 아무도 맡지 않았소. 맡아 주면 지금 {5:#,##0} [icon:zm_lingshi]을 주겠소. 1년 동안 당신 몫으로 남겨 두고, 그자가 어디서 목격됐는지도 알려 주지.\""
+	},
+	{
+		"id": "-1000023073",
+		"key": "wanted_job_o1",
+		"en": "Take the job",
+		"ch": "接下",
+		"tc": "接下",
+		"kr": "맡는다"
+	},
+	{
+		"id": "-1000023074",
+		"key": "wanted_job_o2",
+		"en": "Not this time",
+		"ch": "这次算了",
+		"tc": "這次算了",
+		"kr": "이번엔 됐다"
+	},
+	{
+		"id": "-1000023075",
+		"key": "wanted_mate_ambush",
+		"en": "{0} blocks the road. \"Your companion {1} is worth {3:#,##0} [icon:zm_lingshi] in {2}. Step aside and this is not your fight.\"",
+		"ch": "{0}拦住去路：“你的同伴{1}在{2}值{3:#,##0} [icon:zm_lingshi]。让开，这事与你无关。”",
+		"tc": "{0}攔住去路：「你的同伴{1}在{2}值{3:#,##0} [icon:zm_lingshi]。讓開，這事與你無關。」",
+		"kr": "{0}이(가) 길을 막는다. \"네 동료 {1}의 목값이 {2}에서 {3:#,##0} [icon:zm_lingshi]이다. 비켜라, 네 싸움이 아니다.\""
+	},
+	{
+		"id": "-1000023076",
+		"key": "wanted_mate_o1",
+		"en": "Fight at its side",
+		"ch": "并肩作战",
+		"tc": "並肩作戰",
+		"kr": "함께 싸운다"
+	},
+	{
+		"id": "-1000023077",
+		"key": "wanted_mate_o2",
+		"en": "Pay the town to clear its name ({0:#,##0} [icon:zm_lingshi])",
+		"ch": "替其向城镇赔付洗清罪名（{0:#,##0} [icon:zm_lingshi]）",
+		"tc": "替其向城鎮賠付洗清罪名（{0:#,##0} [icon:zm_lingshi]）",
+		"kr": "마을에 배상해 누명을 벗겨 준다 ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000023078",
+		"key": "wanted_mate_o3",
+		"en": "Stand aside",
+		"ch": "袖手旁观",
+		"tc": "袖手旁觀",
+		"kr": "물러선다"
+	},
+	{
+		"id": "-1000023080",
+		"key": "log_hunter_commissioned",
+		"en": "{0} commissioned {1} on {2} (fee {3:#,##0} [icon:zm_lingshi]).",
+		"ch": "{0}委托{1}追杀{2}（酬金{3:#,##0} [icon:zm_lingshi]）。",
+		"tc": "{0}委託{1}追殺{2}（酬金{3:#,##0} [icon:zm_lingshi]）。",
+		"kr": "{0}이(가) {1}에게 {2} 사냥을 의뢰했다 (보수 {3:#,##0} [icon:zm_lingshi])."
+	},
+	{
+		"id": "-1000023081",
+		"key": "wanted_jobs_on",
+		"en": "Commissions: ON",
+		"ch": "接受委托：开",
+		"tc": "接受委託：開",
+		"kr": "의뢰 받기: 켬"
+	},
+	{
+		"id": "-1000023082",
+		"key": "wanted_jobs_off",
+		"en": "Commissions: OFF",
+		"ch": "接受委托：关",
+		"tc": "接受委託：關",
+		"kr": "의뢰 받기: 끔"
+	},
+	{
+		"id": "-1000023085",
+		"key": "effect_name903151130",
+		"en": "Initiative",
+		"ch": "先手",
+		"tc": "先手",
+		"kr": "선수"
+	},
+	{
+		"id": "-1000023086",
+		"key": "effect_desc903151130",
+		"en": "Struck first: ATK +20%.",
+		"ch": "抢得先手：攻击+20%。",
+		"tc": "搶得先手：攻擊+20%。",
+		"kr": "먼저 쳤다: 공격력 +20%."
+	},
+	{
+		"id": "-1000023087",
+		"key": "effect_name903151131",
+		"en": "Caught Off Guard",
+		"ch": "措手不及",
+		"tc": "措手不及",
+		"kr": "허를 찔림"
+	},
+	{
+		"id": "-1000023088",
+		"key": "effect_desc903151131",
+		"en": "Struck before it could act: DEF -20%.",
+		"ch": "未及出手便遭袭击：防御-20%。",
+		"tc": "未及出手便遭襲擊：防禦-20%。",
+		"kr": "손쓰기도 전에 당했다: 방어력 -20%."
+	},
+	{
+		"id": "-1000023089",
+		"key": "effect_name903151132",
+		"en": "Ambushed",
+		"ch": "遭伏击",
+		"tc": "遭伏擊",
+		"kr": "기습당함"
+	},
+	{
+		"id": "-1000023090",
+		"key": "effect_desc903151132",
+		"en": "Taken by surprise: DEF -15%.",
+		"ch": "猝不及防：防御-15%。",
+		"tc": "猝不及防：防禦-15%。",
+		"kr": "불의의 습격: 방어력 -15%."
+	},
+	{
+		"id": "-1000023091",
+		"key": "effect_name903151133",
+		"en": "Ambush",
+		"ch": "伏击",
+		"tc": "伏擊",
+		"kr": "기습"
+	},
+	{
+		"id": "-1000023092",
+		"key": "effect_desc903151133",
+		"en": "Strikes from hiding: ATK +15%.",
+		"ch": "暗中出手：攻击+15%。",
+		"tc": "暗中出手：攻擊+15%。",
+		"kr": "숨어서 친다: 공격력 +15%."
+	},
+	{
+		"id": "-1000023093",
+		"key": "hunter_destiny1",
+		"en": "Tracker",
+		"ch": "追踪者",
+		"tc": "追蹤者",
+		"kr": "추적자"
+	},
+	{
+		"id": "-1000023094",
+		"key": "hunter_destiny1_desc",
+		"en": "A bounty hunter who has learned to follow a trail. ATK +3%, DEF +2%.",
+		"ch": "学会循迹追踪的赏金猎人。攻击+3%，防御+2%。",
+		"tc": "學會循跡追蹤的賞金獵人。攻擊+3%，防禦+2%。",
+		"kr": "흔적을 쫓는 법을 익힌 현상금 사냥꾼. 공격력 +3%, 방어력 +2%."
+	},
+	{
+		"id": "-1000023095",
+		"key": "hunter_destiny2",
+		"en": "Hunter",
+		"ch": "猎手",
+		"tc": "獵手",
+		"kr": "사냥꾼"
+	},
+	{
+		"id": "-1000023096",
+		"key": "hunter_destiny2_desc",
+		"en": "A bounty hunter of some name. ATK +6%, DEF +4%, Luck -1 (the kin of the hunted remember).",
+		"ch": "小有名气的赏金猎人。攻击+6%，防御+4%，气运-1（猎物的亲人记着仇）。",
+		"tc": "小有名氣的賞金獵人。攻擊+6%，防禦+4%，氣運-1（獵物的親人記著仇）。",
+		"kr": "제법 이름난 현상금 사냥꾼. 공격력 +6%, 방어력 +4%, 기운 -1 (사냥감의 가족이 원한을 품는다)."
+	},
+	{
+		"id": "-1000023097",
+		"key": "hunter_destiny3",
+		"en": "Famed Hunter",
+		"ch": "知名猎手",
+		"tc": "知名獵手",
+		"kr": "이름난 사냥꾼"
+	},
+	{
+		"id": "-1000023098",
+		"key": "hunter_destiny3_desc",
+		"en": "A bounty hunter known in every town: rivals and blood debts follow. ATK +10%, DEF +6%, Max HP +5%, Luck -2.",
+		"ch": "各城皆知的赏金猎人，对手与血债随之而来。攻击+10%，防御+6%，生命上限+5%，气运-2。",
+		"tc": "各城皆知的賞金獵人，對手與血債隨之而來。攻擊+10%，防禦+6%，生命上限+5%，氣運-2。",
+		"kr": "모든 마을이 아는 현상금 사냥꾼, 경쟁자와 피의 빚이 따른다. 공격력 +10%, 방어력 +6%, 최대 체력 +5%, 기운 -2."
+	},
+	{
+		"id": "-1000023099",
+		"key": "hunter_destiny4",
+		"en": "Legend",
+		"ch": "传奇猎手",
+		"tc": "傳奇獵手",
+		"kr": "전설의 사냥꾼"
+	},
+	{
+		"id": "-1000023100",
+		"key": "hunter_destiny4_desc",
+		"en": "A name the wanted whisper. ATK +15%, DEF +10%, Max HP +8%, Luck -3.",
+		"ch": "被通缉者低声念叨的名字。攻击+15%，防御+10%，生命上限+8%，气运-3。",
+		"tc": "被通緝者低聲念叨的名字。攻擊+15%，防禦+10%，生命上限+8%，氣運-3。",
+		"kr": "수배자들이 숨죽여 부르는 이름. 공격력 +15%, 방어력 +10%, 최대 체력 +8%, 기운 -3."
+	},
+	{
+		"id": "-1000023101",
+		"key": "log_hunter_job_refused",
+		"en": "You turned down a commission ({0} in a row): hunter fame -{1:#,##0}.",
+		"ch": "你推掉了委托（连续{0}次）：猎人声望-{1:#,##0}。",
+		"tc": "你推掉了委託（連續{0}次）：獵人聲望-{1:#,##0}。",
+		"kr": "의뢰를 거절했다 (연속 {0}회): 사냥꾼 명성 -{1:#,##0}."
+	},
+	{
+		"id": "-1000023102",
+		"key": "log_hunter_job_failed",
+		"en": "The year held for you on {0} is over and the job is not done: {1:#,##0} [icon:zm_lingshi] paid back to the poster, hunter fame -{2:#,##0}.",
+		"ch": "为你保留的{0}委托一年期满，却未完成：退还委托人{1:#,##0} [icon:zm_lingshi]，猎人声望-{2:#,##0}。",
+		"tc": "為你保留的{0}委託一年期滿，卻未完成：退還委託人{1:#,##0} [icon:zm_lingshi]，獵人聲望-{2:#,##0}。",
+		"kr": "{0}에 대해 1년간 맡아 둔 의뢰가 끝났지만 완수하지 못했다: 의뢰인에게 {1:#,##0} [icon:zm_lingshi] 반환, 사냥꾼 명성 -{2:#,##0}."
+	}
+]

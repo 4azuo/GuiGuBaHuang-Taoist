@@ -7286,5 +7286,4101 @@
 		"ch": "在内门前，{Q}第一次露出了笑容——但你早有防备，手已按在兵器上。\n{Q}：“封印需要一个祭品。……昨夜你也没睡啊。那就按老规矩解决吧。”",
 		"tc": "在內門前，{Q}第一次露出了笑容——但你早有防備，手已按在兵器上。\n{Q}：「封印需要一個祭品。……昨夜你也沒睡啊。那就按老規矩解決吧。」",
 		"kr": "안쪽 문 앞에서 {Q}가 처음으로 미소 짓는다 - 하지만 그대는 이미 대비했고, 손은 무기에 가 있다.\n{Q}: \"봉인에는 제물이 필요하네. ...어젯밤 자네도 자지 않았군. 그럼 옛 방식대로 결판을 내세.\""
+	},
+	{
+		"id": -1000022000,
+		"key": "story_name_T",
+		"en": "The Heavenly Ledger",
+		"ch": "天书",
+		"tc": "天書",
+		"kr": "천서"
+	},
+	{
+		"id": -1000022001,
+		"key": "story_task_T0",
+		"en": "A golden scroll fell from the sky. Hear out {V}, the clerk of the Heavenly Register.",
+		"ch": "一卷金书从天而降。听天册书吏{V}把话说完。",
+		"tc": "一卷金書從天而降。聽天冊書吏{V}把話說完。",
+		"kr": "하늘에서 금빛 두루마리가 떨어졌다. 천책의 서리 {V}의 말을 들어라."
+	},
+	{
+		"id": -1000022002,
+		"key": "story_task_T1",
+		"en": "The audit: answer for three entries of your life (within 2 years).",
+		"ch": "清算：为你一生中的三条记录作答（两年内）。",
+		"tc": "清算：爲你一生中的三條記錄作答（兩年內）。",
+		"kr": "감사: 당신 삶의 세 항목에 답하라 (2년 안)."
+	},
+	{
+		"id": -1000022003,
+		"key": "story_task_T2",
+		"en": "The witnesses come up the cloud stairs.",
+		"ch": "证人们登上云梯。",
+		"tc": "證人們登上雲梯。",
+		"kr": "증인들이 구름 계단을 오른다."
+	},
+	{
+		"id": -1000022004,
+		"key": "story_task_T3",
+		"en": "A page of your ledger was stolen: get it back (within 3 years).",
+		"ch": "你天书中的一页被偷了：把它夺回来（三年内）。",
+		"tc": "你天書中的一頁被偷了：把它奪回來（三年內）。",
+		"kr": "당신 천서의 한 장을 도둑맞았다: 되찾아라 (3년 안)."
+	},
+	{
+		"id": -1000022005,
+		"key": "story_task_T4",
+		"en": "The verdict waits for your breakthrough to the tenth realm.",
+		"ch": "裁决等待你突破至第十境界。",
+		"tc": "裁決等待你突破至第十境界。",
+		"kr": "판결은 당신이 제10경지로 돌파하기를 기다린다."
+	},
+	{
+		"id": -1000022006,
+		"key": "story_T0_1",
+		"en": "A golden scroll falls out of a clear sky and hits you on the head.",
+		"ch": "一卷金书从晴空中掉下来，正好砸在你头上。",
+		"tc": "一卷金書從晴空中掉下來，正好砸在你頭上。",
+		"kr": "맑은 하늘에서 금빛 두루마리가 떨어져 당신의 머리를 때린다."
+	},
+	{
+		"id": -1000022007,
+		"key": "story_T0_2",
+		"en": "A tired man in grey robes climbs down a cloud after it, an abacus under his arm.\n{V}: \"Cultivator {p}? Good. Your name has come up for the Register of Immortals. Congratulations. Unfortunately...\"\nHe unrolls the scroll. It keeps unrolling.\n{V}: \"...your file is thick.\"",
+		"ch": "一个穿灰袍、满脸倦容的男人夹着算盘，顺着云追下来。\n{V}：“修士{p}？很好。你的名字被提上了仙籍名册。恭喜。只可惜……”\n他展开书卷。书卷越展越长。\n{V}：“……你的卷宗很厚。”",
+		"tc": "一個穿灰袍、滿臉倦容的男人夾着算盤，順着雲追下來。\n{V}：“修士{p}？很好。你的名字被提上了仙籍名冊。恭喜。只可惜……”\n他展開書卷。書卷越展越長。\n{V}：“……你的卷宗很厚。”",
+		"kr": "회색 도포를 입은 지친 사내가 주판을 끼고 구름을 타고 내려온다.\n{V}: \"수사 {p}? 좋군. 당신 이름이 선적 명부에 올랐소. 축하하오. 다만...\"\n그가 두루마리를 편다. 끝없이 펴진다.\n{V}: \"...당신 서류가 두껍소.\""
+	},
+	{
+		"id": -1000022008,
+		"key": "story_T0_2_o1",
+		"en": "\"How thick?\"",
+		"ch": "“有多厚？”",
+		"tc": "“有多厚？”",
+		"kr": "\"얼마나 두꺼운데?\""
+	},
+	{
+		"id": -1000022009,
+		"key": "story_T0_2_o2",
+		"en": "\"I don't need Heaven's permission.\"",
+		"ch": "“我不需要天的许可。”",
+		"tc": "“我不需要天的許可。”",
+		"kr": "\"하늘의 허락 따위 필요 없다.\""
+	},
+	{
+		"id": -1000022010,
+		"key": "story_T0_3a",
+		"en": "{V}: \"Thick enough that I brought lunch.\"",
+		"ch": "{V}：“厚到我带了午饭来。”",
+		"tc": "{V}：“厚到我帶了午飯來。”",
+		"kr": "{V}: \"점심을 싸 올 만큼 두껍소.\""
+	},
+	{
+		"id": -1000022011,
+		"key": "story_T0_3b",
+		"en": "{V}: \"Nobody does. Until the lightning. Sign here, please - that was a joke. Don't sign anything yet.\"",
+		"ch": "{V}：“谁都不需要。直到雷劫落下来。请在这里签字——开玩笑的。先什么都别签。”",
+		"tc": "{V}：“誰都不需要。直到雷劫落下來。請在這裏簽字——開玩笑的。先什麼都別籤。”",
+		"kr": "{V}: \"다들 필요 없지. 벼락이 떨어지기 전까진. 여기 서명하시오 - 농담이오. 아직 아무것도 서명하지 마시오.\""
+	},
+	{
+		"id": -1000022012,
+		"key": "story_T0_race_human",
+		"en": "{V}: \"Human. Good, we have a form for that.\"",
+		"ch": "{V}：“人族。很好，这个有现成的表格。”",
+		"tc": "{V}：“人族。很好，這個有現成的表格。”",
+		"kr": "{V}: \"인족. 좋소, 그건 양식이 있소.\""
+	},
+	{
+		"id": -1000022013,
+		"key": "story_T0_race_demon",
+		"en": "{V}: \"Demon beast... form B-7, in triplicate. And please don't eat the clerk. The last one is still on leave.\"",
+		"ch": "{V}：“妖族……乙七号表，一式三份。还有，请别吃书吏。上一个到现在还在休假。”",
+		"tc": "{V}：“妖族……乙七號表，一式三份。還有，請別喫書吏。上一個到現在還在休假。”",
+		"kr": "{V}: \"요족... 을칠호 양식, 세 부. 그리고 서리를 잡아먹지 마시오. 지난번 서리는 아직 휴가 중이오.\""
+	},
+	{
+		"id": -1000022014,
+		"key": "story_T0_race_devil",
+		"en": "{V}: \"Your file is red. Not the ink - the file. We will come back to that.\"",
+		"ch": "{V}：“你的卷宗是红的。不是墨——是卷宗本身。这个回头再说。”",
+		"tc": "{V}：“你的卷宗是紅的。不是墨——是卷宗本身。這個回頭再說。”",
+		"kr": "{V}: \"당신 서류는 빨갛소. 먹이 아니라 - 서류가. 그건 나중에 다시 얘기하지.\""
+	},
+	{
+		"id": -1000022015,
+		"key": "story_T0_race_spirit",
+		"en": "{V}: \"Spirit. Filed under weather, for historical reasons. Don't ask.\"",
+		"ch": "{V}：“灵族。因为历史原因，归在天气类里。别问。”",
+		"tc": "{V}：“靈族。因爲歷史原因，歸在天氣類裏。別問。”",
+		"kr": "{V}: \"영족. 역사적 이유로 날씨 항목에 분류되오. 묻지 마시오.\""
+	},
+	{
+		"id": -1000022016,
+		"key": "story_T0_race_dragon",
+		"en": "{V}: \"Dragons have their own register. Older. Ruder. They sent you back to us.\"",
+		"ch": "{V}：“龙族有自己的名册。更古老，也更无礼。他们把你退回给我们了。”",
+		"tc": "{V}：“龍族有自己的名冊。更古老，也更無禮。他們把你退回給我們了。”",
+		"kr": "{V}: \"용족은 자기들 명부가 따로 있소. 더 오래되고, 더 무례하지. 그쪽에서 당신을 우리한테 돌려보냈소.\""
+	},
+	{
+		"id": -1000022017,
+		"key": "story_T0_race_ghost",
+		"en": "{V}: \"Technically you are already dead, which complicates the paperwork considerably.\"",
+		"ch": "{V}：“严格来说你已经死了，这让手续复杂了不少。”",
+		"tc": "{V}：“嚴格來說你已經死了，這讓手續複雜了不少。”",
+		"kr": "{V}: \"엄밀히 말해 당신은 이미 죽은 몸이라, 서류가 꽤 복잡해지오.\""
+	},
+	{
+		"id": -1000022018,
+		"key": "story_T0_4",
+		"en": "{V}: \"First, the audit. I will come back when you are ready. Heaven is patient. I am not, but Heaven is.\"",
+		"ch": "{V}：“先清算。等你准备好了我再来。天很有耐心。我没有，但天有。”",
+		"tc": "{V}：“先清算。等你準備好了我再來。天很有耐心。我沒有，但天有。”",
+		"kr": "{V}: \"우선 감사부터. 준비되면 다시 오겠소. 하늘은 인내심이 있소. 나는 없지만, 하늘은 있소.\""
+	},
+	{
+		"id": -1000022019,
+		"key": "story_T1_1",
+		"en": "{V} sits down on a cloud as if it were a chair. The abacus clicks.\n{V}: \"Three entries glow brighter than the rest. One at a time.\"",
+		"ch": "{V}把云当椅子坐下，算盘噼啪作响。\n{V}：“有三条记录比其他的更亮。一条一条来。”",
+		"tc": "{V}把雲當椅子坐下，算盤噼啪作響。\n{V}：“有三條記錄比其他的更亮。一條一條來。”",
+		"kr": "{V}이(가) 구름을 의자 삼아 앉는다. 주판알이 딸깍인다.\n{V}: \"세 항목이 유난히 빛나는군. 하나씩 합시다.\""
+	},
+	{
+		"id": -1000022020,
+		"key": "story_T1_e",
+		"en": "{V}: \"Entry: {0}. Explanation?\"",
+		"ch": "{V}：“记录：{0}。解释？”",
+		"tc": "{V}：“記錄：{0}。解釋？”",
+		"kr": "{V}: \"항목: {0}. 해명하시오.\""
+	},
+	{
+		"id": -1000022021,
+		"key": "story_T1_e_o1",
+		"en": "\"I'd do it again.\"",
+		"ch": "“再来一次我还会这么做。”",
+		"tc": "“再來一次我還會這麼做。”",
+		"kr": "\"다시 해도 그렇게 할 거다.\""
+	},
+	{
+		"id": -1000022022,
+		"key": "story_T1_e_o2",
+		"en": "\"I was wrong.\"",
+		"ch": "“是我错了。”",
+		"tc": "“是我錯了。”",
+		"kr": "\"내가 틀렸다.\""
+	},
+	{
+		"id": -1000022023,
+		"key": "story_T1_e_o3",
+		"en": "\"Here is a donation.\" ({1} spirit stones)",
+		"ch": "“这是一点捐献。”（{1}灵石）",
+		"tc": "“這是一點捐獻。”（{1}靈石）",
+		"kr": "\"여기 기부금이오.\" (영석 {1})"
+	},
+	{
+		"id": -1000022024,
+		"key": "story_T1_entry_line",
+		"en": "how \"{0}\" ended",
+		"ch": "《{0}》的结局",
+		"tc": "《{0}》的結局",
+		"kr": "「{0}」의 결말"
+	},
+	{
+		"id": -1000022025,
+		"key": "story_T1_entry_merit",
+		"en": "your deeds - {0}",
+		"ch": "你的所作所为——{0}",
+		"tc": "你的所作所爲——{0}",
+		"kr": "당신의 행적 - {0}"
+	},
+	{
+		"id": -1000022026,
+		"key": "story_T1_entry_purse",
+		"en": "a purse of {0} spirit stones",
+		"ch": "一个装着{0}灵石的钱袋",
+		"tc": "一個裝着{0}靈石的錢袋",
+		"kr": "영석 {0}이 든 주머니"
+	},
+	{
+		"id": -1000022027,
+		"key": "story_T1_entry_blood",
+		"en": "the blood of other races on your hands",
+		"ch": "你手上其他种族的血",
+		"tc": "你手上其他種族的血",
+		"kr": "당신 손에 묻은 다른 종족의 피"
+	},
+	{
+		"id": -1000022028,
+		"key": "story_T1_stand",
+		"en": "{V}: \"Noted. Firmly.\"",
+		"ch": "{V}：“记下了。很坚决。”",
+		"tc": "{V}：“記下了。很堅決。”",
+		"kr": "{V}: \"기록했소. 단호하게.\""
+	},
+	{
+		"id": -1000022029,
+		"key": "story_T1_remorse",
+		"en": "{V} writes something small in the margin.\n{V}: \"Remorse. It counts. Half.\"",
+		"ch": "{V}在页边写了一行小字。\n{V}：“悔意。算数。算一半。”",
+		"tc": "{V}在頁邊寫了一行小字。\n{V}：“悔意。算數。算一半。”",
+		"kr": "{V}이(가) 여백에 작게 뭔가를 적는다.\n{V}: \"뉘우침. 인정되오. 절반만.\""
+	},
+	{
+		"id": -1000022030,
+		"key": "story_T1_donate",
+		"en": "{V}: \"Heaven does not take bribes. Heaven takes donations. There is a difference. The difference is the receipt.\"",
+		"ch": "{V}：“天不收贿赂。天收捐献。两者有区别。区别在于收据。”",
+		"tc": "{V}：“天不收賄賂。天收捐獻。兩者有區別。區別在於收據。”",
+		"kr": "{V}: \"하늘은 뇌물을 받지 않소. 하늘은 기부를 받지. 차이가 있소. 차이는 영수증이오.\""
+	},
+	{
+		"id": -1000022031,
+		"key": "story_T1_bribe",
+		"en": "{V}: \"Twice was a donation. Three times is a bribe. Put it away.\"",
+		"ch": "{V}：“两次是捐献。三次就是贿赂了。收起来。”",
+		"tc": "{V}：“兩次是捐獻。三次就是賄賂了。收起來。”",
+		"kr": "{V}: \"두 번은 기부. 세 번이면 뇌물이오. 넣어 두시오.\""
+	},
+	{
+		"id": -1000022032,
+		"key": "story_T1_end",
+		"en": "{V} snaps the abacus shut.\n{V}: \"Balance: {0}. Not the worst I have seen. Not the best. The witnesses will decide the rest.\"",
+		"ch": "{V}啪地合上算盘。\n{V}：“结余：{0}。不是我见过最差的，也不是最好的。剩下的交给证人。”",
+		"tc": "{V}啪地合上算盤。\n{V}：“結餘：{0}。不是我見過最差的，也不是最好的。剩下的交給證人。”",
+		"kr": "{V}이(가) 주판을 탁 닫는다.\n{V}: \"잔액: {0}. 내가 본 최악은 아니오. 최선도 아니고. 나머지는 증인들이 정할 거요.\""
+	},
+	{
+		"id": -1000022033,
+		"key": "story_T1_bal_good",
+		"en": "in your favour",
+		"ch": "对你有利",
+		"tc": "對你有利",
+		"kr": "당신에게 유리함"
+	},
+	{
+		"id": -1000022034,
+		"key": "story_T1_bal_even",
+		"en": "even",
+		"ch": "持平",
+		"tc": "持平",
+		"kr": "균형"
+	},
+	{
+		"id": -1000022035,
+		"key": "story_T1_bal_bad",
+		"en": "against you",
+		"ch": "对你不利",
+		"tc": "對你不利",
+		"kr": "당신에게 불리함"
+	},
+	{
+		"id": -1000022036,
+		"key": "story_T1_late",
+		"en": "{V}: \"You missed your audit. The Register audited you anyway. In your absence. Very thoroughly.\"",
+		"ch": "{V}：“你错过了清算。名册照样清算了你。在你缺席的情况下。非常彻底。”",
+		"tc": "{V}：“你錯過了清算。名冊照樣清算了你。在你缺席的情況下。非常徹底。”",
+		"kr": "{V}: \"감사를 놓쳤군. 명부가 어쨌든 감사했소. 당신 없이. 아주 철저하게.\""
+	},
+	{
+		"id": -1000022037,
+		"key": "story_T2_1",
+		"en": "Footsteps come up the cloud stairs, one by one: the people of your life.",
+		"ch": "脚步声一个接一个登上云梯：是你这一生遇见的人。",
+		"tc": "腳步聲一個接一個登上雲梯：是你這一生遇見的人。",
+		"kr": "구름 계단을 오르는 발소리가 하나씩 들린다: 당신 삶의 사람들이다."
+	},
+	{
+		"id": -1000022038,
+		"key": "story_T2_good",
+		"en": "{0} comes up the stairs and stands beside you.\n\"For {p}. Because of \"{1}\". You know why.\"",
+		"ch": "{0}登上云梯，站到你身旁。\n“我为{p}作证。因为《{1}》。你知道为什么。”",
+		"tc": "{0}登上雲梯，站到你身旁。\n“我爲{p}作證。因爲《{1}》。你知道爲什麼。”",
+		"kr": "{0}이(가) 계단을 올라 당신 곁에 선다.\n\"{p}을(를) 위해 왔소. 「{1}」 때문에. 이유는 당신이 알 거요.\""
+	},
+	{
+		"id": -1000022039,
+		"key": "story_T2_bad",
+		"en": "{0} comes up the stairs and stands across from you.\n\"Against {p}. Because of \"{1}\". Heaven should know.\"",
+		"ch": "{0}登上云梯，站在你对面。\n“我指证{p}。因为《{1}》。天应该知道。”",
+		"tc": "{0}登上雲梯，站在你對面。\n“我指證{p}。因爲《{1}》。天應該知道。”",
+		"kr": "{0}이(가) 계단을 올라 당신 맞은편에 선다.\n\"{p}에게 불리한 증언을 하겠소. 「{1}」 때문에. 하늘은 알아야 하오.\""
+	},
+	{
+		"id": -1000022040,
+		"key": "story_T2_A_good",
+		"en": "{0} comes up the stairs, a sword at her back.\n\"I came because you would have come for me.\"",
+		"ch": "{0}背着剑登上云梯。\n“我来，是因为换作是我，你也会来。”",
+		"tc": "{0}揹着劍登上雲梯。\n“我來，是因爲換作是我，你也會來。”",
+		"kr": "{0}이(가) 검을 등에 메고 계단을 오른다.\n\"당신이라면 나를 위해 왔을 테니까, 나도 왔소.\""
+	},
+	{
+		"id": -1000022041,
+		"key": "story_T2_A_bad",
+		"en": "{0} comes up the stairs and does not look at you.\n\"You handed me over. I have not forgotten the cold of that cell.\"",
+		"ch": "{0}登上云梯，看都不看你一眼。\n“你把我交了出去。那间牢房的冷，我一直没忘。”",
+		"tc": "{0}登上雲梯，看都不看你一眼。\n“你把我交了出去。那間牢房的冷，我一直沒忘。”",
+		"kr": "{0}이(가) 계단을 오르며 당신을 쳐다보지도 않는다.\n\"당신은 나를 넘겼소. 그 감옥의 냉기를 아직 잊지 못했소.\""
+	},
+	{
+		"id": -1000022042,
+		"key": "story_T2_B_good",
+		"en": "{0} puffs up the stairs, out of breath.\n\"I'm here as a creditor. Also as a friend. Mostly creditor.\"",
+		"ch": "{0}气喘吁吁地爬上云梯。\n“我是以债主身份来的。也算朋友。主要是债主。”",
+		"tc": "{0}氣喘吁吁地爬上雲梯。\n“我是以債主身份來的。也算朋友。主要是債主。”",
+		"kr": "{0}이(가) 숨을 헐떡이며 계단을 오른다.\n\"채권자로서 왔소. 친구로서도. 주로 채권자로.\""
+	},
+	{
+		"id": -1000022043,
+		"key": "story_T2_B_bad",
+		"en": "{0} climbs the stairs with a ledger under his arm.\n\"I have it all written down, Heaven. Every coin.\"",
+		"ch": "{0}夹着账本爬上云梯。\n“天啊，我全都记着呢。每一文钱。”",
+		"tc": "{0}夾着賬本爬上雲梯。\n“天啊，我全都記着呢。每一文錢。”",
+		"kr": "{0}이(가) 장부를 끼고 계단을 오른다.\n\"하늘이여, 전부 적어 두었소. 동전 한 닢까지.\""
+	},
+	{
+		"id": -1000022044,
+		"key": "story_T2_G_good",
+		"en": "{0} takes the stairs two at a time.\n\"If anyone gets to beat {p}, it's me. Not Heaven.\"",
+		"ch": "{0}一步两级地冲上云梯。\n“要打败{p}的也只能是我。轮不到天。”",
+		"tc": "{0}一步兩級地衝上雲梯。\n“要打敗{p}的也只能是我。輪不到天。”",
+		"kr": "{0}이(가) 계단을 두 칸씩 뛰어오른다.\n\"{p}을(를) 이길 자는 나뿐이오. 하늘이 아니라.\""
+	},
+	{
+		"id": -1000022045,
+		"key": "story_T2_G_bad",
+		"en": "{0} leans on the rail of the stairs.\n\"I'll speak against you. Not because you were wrong. Because I lost.\"",
+		"ch": "{0}倚在云梯栏杆上。\n“我要指证你。不是因为你错了，是因为我输了。”",
+		"tc": "{0}倚在雲梯欄杆上。\n“我要指證你。不是因爲你錯了，是因爲我輸了。”",
+		"kr": "{0}이(가) 계단 난간에 기댄다.\n\"당신에게 불리하게 말하겠소. 당신이 틀려서가 아니라, 내가 졌으니까.\""
+	},
+	{
+		"id": -1000022046,
+		"key": "story_T2_H_good",
+		"en": "{0} comes up with a covered basket.\n\"I brought dumplings. Heaven looked hungry.\"",
+		"ch": "{0}提着盖好的篮子上来。\n“我带了饺子。天看起来饿了。”",
+		"tc": "{0}提着蓋好的籃子上來。\n“我帶了餃子。天看起來餓了。”",
+		"kr": "{0}이(가) 덮개 씌운 바구니를 들고 온다.\n\"만두를 가져왔소. 하늘이 배고파 보여서.\""
+	},
+	{
+		"id": -1000022047,
+		"key": "story_T2_H_bad",
+		"en": "{0} comes up with ash still on the sleeves.\n\"The inn burned. You were not there.\"",
+		"ch": "{0}袖子上还沾着灰走上来。\n“客栈烧了。你不在。”",
+		"tc": "{0}袖子上還沾着灰走上來。\n“客棧燒了。你不在。”",
+		"kr": "{0}이(가) 소매에 재를 묻힌 채 올라온다.\n\"객잔이 탔소. 당신은 거기 없었지.\""
+	},
+	{
+		"id": -1000022048,
+		"key": "story_T2_E_good",
+		"en": "{0} comes up with a pot of herbs.\n\"Teacher, the first lesson of the garden was patience. I brought it.\"",
+		"ch": "{0}捧着一盆草药上来。\n“师父，园子的第一课是耐心。我把它带来了。”",
+		"tc": "{0}捧着一盆草藥上來。\n“師父，園子的第一課是耐心。我把它帶來了。”",
+		"kr": "{0}이(가) 약초 화분을 들고 올라온다.\n\"스승님, 약초밭의 첫 가르침은 인내였죠. 그걸 가져왔어요.\""
+	},
+	{
+		"id": -1000022049,
+		"key": "story_T2_E_bad",
+		"en": "{0} comes up and stops halfway.\n\"You promised to visit. I waited three times.\"",
+		"ch": "{0}走到一半停了下来。\n“你答应过来看我。我等了三次。”",
+		"tc": "{0}走到一半停了下來。\n“你答應過來看我。我等了三次。”",
+		"kr": "{0}이(가) 계단 중간에서 멈춘다.\n\"보러 오겠다고 약속했잖아요. 세 번이나 기다렸어요.\""
+	},
+	{
+		"id": -1000022050,
+		"key": "story_T2_J_good",
+		"en": "{0} comes up the stairs, black fire quiet in one hand.\n\"Ask them about me. I'm alive because of {p}.\"",
+		"ch": "{0}登上云梯，掌心的黑火安静地燃着。\n“问问他们我的事。我活着，是因为{p}。”",
+		"tc": "{0}登上雲梯，掌心的黑火安靜地燃着。\n“問問他們我的事。我活着，是因爲{p}。”",
+		"kr": "{0}이(가) 손에 검은 불을 조용히 품은 채 계단을 오른다.\n\"나에 대해 물어보시오. 내가 살아 있는 건 {p} 덕분이오.\""
+	},
+	{
+		"id": -1000022051,
+		"key": "story_T2_J_bad",
+		"en": "{0} stands at the back of the stairs and says nothing. The black fire says enough.",
+		"ch": "{0}站在云梯最后面，一言不发。黑火已经说明了一切。",
+		"tc": "{0}站在雲梯最後面，一言不發。黑火已經說明了一切。",
+		"kr": "{0}은(는) 계단 맨 뒤에 서서 아무 말도 하지 않는다. 검은 불이 충분히 말해 준다."
+	},
+	{
+		"id": -1000022052,
+		"key": "story_T2_o1",
+		"en": "Thank them",
+		"ch": "道谢",
+		"tc": "道謝",
+		"kr": "고맙다고 한다"
+	},
+	{
+		"id": -1000022053,
+		"key": "story_T2_o2",
+		"en": "Say nothing",
+		"ch": "沉默",
+		"tc": "沉默",
+		"kr": "아무 말도 하지 않는다"
+	},
+	{
+		"id": -1000022054,
+		"key": "story_T2_none",
+		"en": "Nobody comes up the stairs for a long time. Then your companion, your children, your oldest enemy - whoever is left.",
+		"ch": "很久都没人登上云梯。然后是你的道侣、你的孩子、你最老的敌人——还剩下的人。",
+		"tc": "很久都沒人登上雲梯。然後是你的道侶、你的孩子、你最老的敵人——還剩下的人。",
+		"kr": "오랫동안 아무도 계단을 오르지 않는다. 그러다 당신의 도려, 자식들, 가장 오래된 적 - 남은 이들이 온다."
+	},
+	{
+		"id": -1000022055,
+		"key": "story_T2_kin",
+		"en": "{0}, an elder of the {1}, comes up the stairs.\n\"Your blood vouches for you.\"",
+		"ch": "{0}，{1}的一位长老，登上云梯。\n“你的血脉为你担保。”",
+		"tc": "{0}，{1}的一位長老，登上雲梯。\n“你的血脈爲你擔保。”",
+		"kr": "{1}의 장로 {0}이(가) 계단을 오른다.\n\"당신의 혈맥이 당신을 보증하오.\""
+	},
+	{
+		"id": -1000022056,
+		"key": "story_T2_foe_bad",
+		"en": "{0}, an elder of the {1}, comes up the stairs.\n\"My people remember you. Not fondly.\"",
+		"ch": "{0}，{1}的一位长老，登上云梯。\n“我族记得你。不是什么好记忆。”",
+		"tc": "{0}，{1}的一位長老，登上雲梯。\n“我族記得你。不是什麼好記憶。”",
+		"kr": "{1}의 장로 {0}이(가) 계단을 오른다.\n\"우리 종족은 당신을 기억하오. 좋게는 아니고.\""
+	},
+	{
+		"id": -1000022057,
+		"key": "story_T2_foe_good",
+		"en": "{0}, an elder of the {1}, comes up the stairs.\n\"My people trade with yours. We speak for you.\"",
+		"ch": "{0}，{1}的一位长老，登上云梯。\n“我族与你族通商。我们为你作证。”",
+		"tc": "{0}，{1}的一位長老，登上雲梯。\n“我族與你族通商。我們爲你作證。”",
+		"kr": "{1}의 장로 {0}이(가) 계단을 오른다.\n\"우리 종족은 당신 종족과 교역하오. 당신 편에서 말하겠소.\""
+	},
+	{
+		"id": -1000022058,
+		"key": "story_T2_end",
+		"en": "{V}: \"{0} for, {1} against. Heaven has heard.\"\nHe turns a page. He turns it back. His face goes pale.",
+		"ch": "{V}：“{0}人支持，{1}人反对。天已听到。”\n他翻过一页，又翻回来，脸色发白。",
+		"tc": "{V}：“{0}人支持，{1}人反對。天已聽到。”\n他翻過一頁，又翻回來，臉色發白。",
+		"kr": "{V}: \"찬성 {0}, 반대 {1}. 하늘이 들었소.\"\n그가 한 장을 넘긴다. 다시 되넘긴다. 얼굴이 하얗게 질린다."
+	},
+	{
+		"id": -1000022059,
+		"key": "story_T3_1",
+		"en": "{V}: \"There is a page missing. Your page. The one with the ending on it.\"",
+		"ch": "{V}：“少了一页。你的那一页。写着结局的那一页。”",
+		"tc": "{V}：“少了一頁。你的那一頁。寫着結局的那一頁。”",
+		"kr": "{V}: \"한 장이 없소. 당신 페이지. 결말이 적힌 그 장이.\""
+	},
+	{
+		"id": -1000022060,
+		"key": "story_T3_thief_L",
+		"en": "Ink drips upward from the torn edge, toward the horizon.\n{V}: \"It's your heart demon. It liked the page. It thinks it wrote it.\"",
+		"ch": "墨汁从撕破的边缘向上滴，流向天边。\n{V}：“是你的心魔。它喜欢那一页。它以为是它写的。”",
+		"tc": "墨汁從撕破的邊緣向上滴，流向天邊。\n{V}：“是你的心魔。它喜歡那一頁。它以爲是它寫的。”",
+		"kr": "찢긴 가장자리에서 먹물이 위로, 지평선을 향해 떨어진다.\n{V}: \"당신의 심마요. 그 장이 마음에 들었나 보오. 자기가 썼다고 생각하지.\""
+	},
+	{
+		"id": -1000022061,
+		"key": "story_T3_thief_K",
+		"en": "Ink drips upward from the torn edge, crackling with lightning.\n{V}: \"Your thunder remnant. Old men hold grudges.\"",
+		"ch": "墨汁从撕破的边缘向上滴，噼啪闪着雷光。\n{V}：“是你那雷劫残魂。老家伙都记仇。”",
+		"tc": "墨汁從撕破的邊緣向上滴，噼啪閃着雷光。\n{V}：“是你那雷劫殘魂。老傢伙都記仇。”",
+		"kr": "찢긴 가장자리에서 먹물이 번개를 튀기며 위로 떨어진다.\n{V}: \"당신의 뇌겁 잔혼이오. 늙은이들은 원한을 품는 법이지.\""
+	},
+	{
+		"id": -1000022062,
+		"key": "story_T3_thief_ink",
+		"en": "Ink drips upward from the torn edge and gathers into a shape.\n{V}: \"An Ink Shade. Heaven's paperwork makes them, sometimes. Our fault. Sorry.\"",
+		"ch": "墨汁从撕破的边缘向上滴，聚成一个人形。\n{V}：“墨影。天庭的公文有时会生出这东西。是我们的错。抱歉。”",
+		"tc": "墨汁從撕破的邊緣向上滴，聚成一個人形。\n{V}：“墨影。天庭的公文有時會生出這東西。是我們的錯。抱歉。”",
+		"kr": "찢긴 가장자리에서 먹물이 위로 떨어져 형체를 이룬다.\n{V}: \"묵영이오. 하늘의 서류가 가끔 이런 걸 만들지. 우리 잘못이오. 미안하오.\""
+	},
+	{
+		"id": -1000022063,
+		"key": "story_T3_o1",
+		"en": "Chase the page",
+		"ch": "追回那一页",
+		"tc": "追回那一頁",
+		"kr": "그 장을 쫓는다"
+	},
+	{
+		"id": -1000022064,
+		"key": "story_T3_won",
+		"en": "The shape tears apart. The page flutters back into the scroll, a little crumpled.\n{V}: \"I'll iron it.\"",
+		"ch": "那人形被撕碎了。那一页飘回书卷，有点皱。\n{V}：“我回头熨一熨。”",
+		"tc": "那人形被撕碎了。那一頁飄回書卷，有點皺。\n{V}：“我回頭熨一熨。”",
+		"kr": "형체가 찢겨 나간다. 그 장이 조금 구겨진 채 두루마리로 날아 돌아온다.\n{V}: \"다려 두겠소.\""
+	},
+	{
+		"id": -1000022065,
+		"key": "story_T3_lost",
+		"en": "The shape slips away into the clouds with your page. You wake on the ground, a year later.",
+		"ch": "那人形带着你的那一页溜进云里。你醒来时躺在地上，已过了一年。",
+		"tc": "那人形帶着你的那一頁溜進雲裏。你醒來時躺在地上，已過了一年。",
+		"kr": "형체가 당신의 장을 들고 구름 속으로 빠져나간다. 깨어 보니 땅 위, 일 년이 지났다."
+	},
+	{
+		"id": -1000022066,
+		"key": "story_T3_late",
+		"en": "{V}: \"We wrote you a new page. It is... shorter.\"",
+		"ch": "{V}：“我们给你重写了一页。就是……短了点。”",
+		"tc": "{V}：“我們給你重寫了一頁。就是……短了點。”",
+		"kr": "{V}: \"새로 한 장 써 드렸소. 좀... 짧소.\""
+	},
+	{
+		"id": -1000022067,
+		"key": "story_T4_1",
+		"en": "The sky at your breakthrough is not grey. It is gold, and it is reading.",
+		"ch": "你突破时的天空不是灰的。是金的，而且它在阅读。",
+		"tc": "你突破時的天空不是灰的。是金的，而且它在閱讀。",
+		"kr": "돌파하는 당신 위의 하늘은 잿빛이 아니다. 금빛이고, 읽고 있다."
+	},
+	{
+		"id": -1000022068,
+		"key": "story_T4_2",
+		"en": "{V} puts the abacus down, for once.\n{V}: \"Cultivator {p}. The Register will now take your name, or not. You have a say. Few do.\"",
+		"ch": "{V}难得地放下了算盘。\n{V}：“修士{p}。名册现在要收下你的名字，或者不收。你有发言权。很少有人有。”",
+		"tc": "{V}難得地放下了算盤。\n{V}：“修士{p}。名冊現在要收下你的名字，或者不收。你有發言權。很少有人有。”",
+		"kr": "{V}이(가) 웬일로 주판을 내려놓는다.\n{V}: \"수사 {p}. 이제 명부가 당신 이름을 올리거나, 올리지 않을 거요. 당신에게 발언권이 있소. 드문 일이지.\""
+	},
+	{
+		"id": -1000022069,
+		"key": "story_T4_o1",
+		"en": "\"Write my name.\"",
+		"ch": "“写上我的名字。”",
+		"tc": "“寫上我的名字。”",
+		"kr": "\"내 이름을 적어라.\""
+	},
+	{
+		"id": -1000022070,
+		"key": "story_T4_o2",
+		"en": "\"Tear the page out.\"",
+		"ch": "“把那一页撕了。”",
+		"tc": "“把那一頁撕了。”",
+		"kr": "\"그 장을 찢어라.\""
+	},
+	{
+		"id": -1000022071,
+		"key": "story_T4_o3",
+		"en": "\"Not yet. I'm not done here.\"",
+		"ch": "“还不是时候。我在这里还没完。”",
+		"tc": "“還不是時候。我在這裏還沒完。”",
+		"kr": "\"아직이다. 여기서 할 일이 남았다.\""
+	},
+	{
+		"id": -1000022072,
+		"key": "story_T4_storm",
+		"en": "The gold turns to lightning. {0} of the witnesses step into it beside you; {1} add their strikes to it.",
+		"ch": "金光化作雷霆。{0}位证人站进雷中与你并肩；{1}位证人为它添了雷击。",
+		"tc": "金光化作雷霆。{0}位證人站進雷中與你並肩；{1}位證人爲它添了雷擊。",
+		"kr": "금빛이 번개로 변한다. 증인 {0}명이 당신 곁으로 들어서고, {1}명이 벼락을 더한다."
+	},
+	{
+		"id": -1000022073,
+		"key": "story_T4_after",
+		"en": "{V}: \"Well. That was my lunch gone. Goodbye, {p}. Or good morning. One of those.\"",
+		"ch": "{V}：“好了。我的午饭也没了。再见，{p}。或者早上好。随便哪个。”",
+		"tc": "{V}：“好了。我的午飯也沒了。再見，{p}。或者早上好。隨便哪個。”",
+		"kr": "{V}: \"자. 내 점심도 날아갔군. 잘 가시오, {p}. 아니면 좋은 아침. 둘 중 하나.\""
+	},
+	{
+		"id": -1000022074,
+		"key": "story_T4_lost",
+		"en": "The lightning throws you down. When you wake, the sky is grey again, and the verdict is postponed.",
+		"ch": "雷霆把你击倒。醒来时，天空又是灰的，裁决被推迟了。",
+		"tc": "雷霆把你擊倒。醒來時，天空又是灰的，裁決被推遲了。",
+		"kr": "번개가 당신을 쓰러뜨린다. 깨어나니 하늘은 다시 잿빛이고, 판결은 미뤄졌다."
+	},
+	{
+		"id": -1000022075,
+		"key": "story_endT_Registered",
+		"en": "Your name is written in gold. Somewhere above the clouds a bell rings once, for you.\n{V}: \"Immortal of the Register. Try not to make me regret the paperwork.\"",
+		"ch": "你的名字以金字写下。云端之上某处，一口钟为你响了一声。\n{V}：“仙籍中人。尽量别让我后悔办了这份手续。”",
+		"tc": "你的名字以金字寫下。雲端之上某處，一口鐘爲你響了一聲。\n{V}：“仙籍中人。儘量別讓我後悔辦了這份手續。”",
+		"kr": "당신의 이름이 금빛으로 적힌다. 구름 위 어딘가에서 종이 한 번, 당신을 위해 울린다.\n{V}: \"선적의 선인. 이 서류 처리한 걸 후회하게 만들지 마시오.\""
+	},
+	{
+		"id": -1000022076,
+		"key": "story_endT_Torn",
+		"en": "You tear the page out. The gold sky shudders and lets you through anyway, furious.\n{V}: \"Nobody has ever... I will need a new form for this.\"",
+		"ch": "你撕下了那一页。金色的天空震颤着，却还是放你过去了，怒不可遏。\n{V}：“从来没有人……我得为这个新做一张表。”",
+		"tc": "你撕下了那一頁。金色的天空震顫着，卻還是放你過去了，怒不可遏。\n{V}：“從來沒有人……我得爲這個新做一張表。”",
+		"kr": "당신이 그 장을 찢어 낸다. 금빛 하늘이 떨더니, 분노하면서도 당신을 통과시킨다.\n{V}: \"아무도 이런 적이... 새 양식이 필요하겠군.\""
+	},
+	{
+		"id": -1000022077,
+		"key": "story_endT_Mortal",
+		"en": "{V} rolls the scroll up, slowly.\n{V}: \"Not yet, then. I will keep your file on my desk. It is a big desk.\"",
+		"ch": "{V}慢慢卷起书卷。\n{V}：“那就还不是时候。我把你的卷宗放在我桌上。我的桌子很大。”",
+		"tc": "{V}慢慢捲起書卷。\n{V}：“那就還不是時候。我把你的卷宗放在我桌上。我的桌子很大。”",
+		"kr": "{V}이(가) 두루마리를 천천히 만다.\n{V}: \"아직이군. 당신 서류는 내 책상에 두겠소. 책상이 크오.\""
+	},
+	{
+		"id": -1000022078,
+		"key": "story_end_T_Registered",
+		"en": "Immortal of the Register",
+		"ch": "仙籍中人",
+		"tc": "仙籍中人",
+		"kr": "선적의 선인"
+	},
+	{
+		"id": -1000022079,
+		"key": "story_end_T_Torn",
+		"en": "Ledger Torn",
+		"ch": "撕毁天书",
+		"tc": "撕毀天書",
+		"kr": "찢긴 천서"
+	},
+	{
+		"id": -1000022080,
+		"key": "story_end_T_Mortal",
+		"en": "Mortal by Choice",
+		"ch": "甘为凡尘",
+		"tc": "甘爲凡塵",
+		"kr": "스스로 남은 자"
+	},
+	{
+		"id": -1000022081,
+		"key": "story_T_enforcer",
+		"en": "An Enforcer of Heaven has come down for the one who tore the Ledger.",
+		"ch": "一位天庭执法者为撕毁天书之人降临了。",
+		"tc": "一位天庭執法者爲撕毀天書之人降臨了。",
+		"kr": "천서를 찢은 자를 위해 천계의 집행자가 내려왔다."
+	},
+	{
+		"id": -1000022082,
+		"key": "story_T_gift",
+		"en": "{V} drops by with tea and a parcel from above: {0}.",
+		"ch": "{V}带着茶和天上来的包裹顺路来访：{0}。",
+		"tc": "{V}帶着茶和天上來的包裹順路來訪：{0}。",
+		"kr": "{V}이(가) 차와 하늘에서 온 꾸러미를 들고 들른다: {0}."
+	},
+	{
+		"id": -1000022083,
+		"key": "story_name_U",
+		"en": "The First Blood",
+		"ch": "血祖",
+		"tc": "血祖",
+		"kr": "혈조"
+	},
+	{
+		"id": -1000022084,
+		"key": "story_task_U0",
+		"en": "The moon is red. Something under the world says your name.",
+		"ch": "月亮是红的。世界之下有什么在呼唤你的名字。",
+		"tc": "月亮是紅的。世界之下有什麼在呼喚你的名字。",
+		"kr": "달이 붉다. 세계 아래 무언가가 당신의 이름을 부른다."
+	},
+	{
+		"id": -1000022085,
+		"key": "story_task_U1",
+		"en": "The great powers gather on a new mountain (within 1 year).",
+		"ch": "各方强者聚集在一座新出现的山上（一年内）。",
+		"tc": "各方強者聚集在一座新出現的山上（一年內）。",
+		"kr": "강자들이 새로 솟은 산에 모인다 (1년 안)."
+	},
+	{
+		"id": -1000022086,
+		"key": "story_task_U2",
+		"en": "Answer the black arrow of {E} (within 2 years).",
+		"ch": "回应{E}的黑箭（两年内）。",
+		"tc": "回應{E}的黑箭（兩年內）。",
+		"kr": "{E}의 검은 화살에 답하라 (2년 안)."
+	},
+	{
+		"id": -1000022087,
+		"key": "story_task_U3",
+		"en": "Go down through the seal at the bottom of the sea (within 3 years).",
+		"ch": "穿过海底的封印下去（三年内）。",
+		"tc": "穿過海底的封印下去（三年內）。",
+		"kr": "바다 밑 봉인을 지나 내려가라 (3년 안)."
+	},
+	{
+		"id": -1000022088,
+		"key": "story_task_U4",
+		"en": "Face the First Ancestor.",
+		"ch": "面对血祖。",
+		"tc": "面對血祖。",
+		"kr": "혈조와 마주하라."
+	},
+	{
+		"id": -1000022089,
+		"key": "story_U0_1",
+		"en": "The moon rises red. In every town, every cultivator dreams the same dream at once.",
+		"ch": "月亮升起，是红色的。每座城里，每个修士在同一时刻做了同一个梦。",
+		"tc": "月亮升起，是紅色的。每座城裏，每個修士在同一時刻做了同一個夢。",
+		"kr": "달이 붉게 떠오른다. 모든 마을에서 모든 수사가 동시에 같은 꿈을 꾼다."
+	},
+	{
+		"id": -1000022090,
+		"key": "story_U0_2",
+		"en": "In the dream your blood burns, and something beneath the world speaks - not your name, an older one.\nThe voice says, \"Child. You have grown so tall. Come home.\"",
+		"ch": "梦里你的血在燃烧，世界之下有什么在说话——不是你的名字，而是一个更古老的名字。\n那声音说：“孩子。你长这么高了。回家吧。”",
+		"tc": "夢裏你的血在燃燒，世界之下有什麼在說話——不是你的名字，而是一個更古老的名字。\n那聲音說：“孩子。你長這麼高了。回家吧。”",
+		"kr": "꿈속에서 피가 타오르고, 세계 아래 무언가가 말한다 - 당신의 이름이 아닌, 더 오래된 이름으로.\n그 목소리가 말한다. \"아이야. 많이도 자랐구나. 집으로 오너라.\""
+	},
+	{
+		"id": -1000022091,
+		"key": "story_U0_race_human",
+		"en": "The dream shows you a library where every book lies open.",
+		"ch": "梦中出现一座藏书阁，每一本书都摊开着。",
+		"tc": "夢中出現一座藏書閣，每一本書都攤開着。",
+		"kr": "꿈은 모든 책이 펼쳐진 서고를 보여 준다."
+	},
+	{
+		"id": -1000022092,
+		"key": "story_U0_race_demon",
+		"en": "The dream shows you a forest that breathes.",
+		"ch": "梦中出现一片会呼吸的森林。",
+		"tc": "夢中出現一片會呼吸的森林。",
+		"kr": "꿈은 숨 쉬는 숲을 보여 준다."
+	},
+	{
+		"id": -1000022093,
+		"key": "story_U0_race_devil",
+		"en": "The dream shows you a lake of blood, perfectly still.",
+		"ch": "梦中出现一湖血，静得没有一丝波纹。",
+		"tc": "夢中出現一湖血，靜得沒有一絲波紋。",
+		"kr": "꿈은 미동도 없는 피의 호수를 보여 준다."
+	},
+	{
+		"id": -1000022094,
+		"key": "story_U0_race_spirit",
+		"en": "The dream shows you the wind, writing your name over and over.",
+		"ch": "梦中出现一阵风，一遍遍写着你的名字。",
+		"tc": "夢中出現一陣風，一遍遍寫着你的名字。",
+		"kr": "꿈은 당신의 이름을 거듭 적는 바람을 보여 준다."
+	},
+	{
+		"id": -1000022095,
+		"key": "story_U0_race_dragon",
+		"en": "The dream shows you a sky too small for you.",
+		"ch": "梦中出现一片容不下你的天空。",
+		"tc": "夢中出現一片容不下你的天空。",
+		"kr": "꿈은 당신에게 너무 작은 하늘을 보여 준다."
+	},
+	{
+		"id": -1000022096,
+		"key": "story_U0_race_ghost",
+		"en": "The dream shows you your own grave, empty, waiting.",
+		"ch": "梦中出现你自己的坟墓，空的，等着。",
+		"tc": "夢中出現你自己的墳墓，空的，等着。",
+		"kr": "꿈은 비어 있는 채 기다리는 당신의 무덤을 보여 준다."
+	},
+	{
+		"id": -1000022097,
+		"key": "story_U0_3",
+		"en": "You wake. Far away, the beasts near the sea howl all night, and they sound stronger than yesterday.",
+		"ch": "你醒了。远处海边的妖兽嚎了一整夜，听起来比昨天更强了。",
+		"tc": "你醒了。遠處海邊的妖獸嚎了一整夜，聽起來比昨天更強了。",
+		"kr": "깨어난다. 멀리 바닷가의 요수들이 밤새 울부짖는데, 어제보다 강해진 소리다."
+	},
+	{
+		"id": -1000022098,
+		"key": "story_U1_1",
+		"en": "The great powers meet on a mountain that was not there yesterday. Sect masters, town masters, old monsters who have not left their caves in a century.",
+		"ch": "各方强者聚在一座昨天还不存在的山上。宗主、城主，还有百年未出洞府的老怪物。",
+		"tc": "各方強者聚在一座昨天還不存在的山上。宗主、城主，還有百年未出洞府的老怪物。",
+		"kr": "강자들이 어제는 없던 산에 모인다. 종주, 성주, 백 년 동안 동부를 떠나지 않던 노괴들까지."
+	},
+	{
+		"id": -1000022099,
+		"key": "story_U1_2",
+		"en": "{E} arrives last and does not bow.\n{E}: \"So {p} came too. Good. Someone has to be blamed when this goes wrong.\"",
+		"ch": "{E}最后一个到，也不行礼。\n{E}：“{p}也来了。很好。事情搞砸的时候总得有人背锅。”",
+		"tc": "{E}最後一個到，也不行禮。\n{E}：“{p}也來了。很好。事情搞砸的時候總得有人背鍋。”",
+		"kr": "{E}이(가) 마지막으로 도착해 인사도 하지 않는다.\n{E}: \"{p}도 왔군. 좋아. 일이 틀어지면 누군가는 책임을 져야 하니까.\""
+	},
+	{
+		"id": -1000022100,
+		"key": "story_U1_2_mr",
+		"en": "{E} arrives last, with the {0}, and does not bow.\n{E}: \"The {0} sit where they always sit - apart. Ask your {1} friends why.\"",
+		"ch": "{E}带着{0}最后到场，也不行礼。\n{E}：“{0}一向坐在老地方——远离众人。去问问你那些{1}朋友为什么。”",
+		"tc": "{E}帶着{0}最後到場，也不行禮。\n{E}：“{0}一向坐在老地方——遠離衆人。去問問你那些{1}朋友爲什麼。”",
+		"kr": "{E}이(가) {0}와(과) 함께 마지막으로 도착해 인사도 하지 않는다.\n{E}: \"{0}은(는) 늘 앉던 곳에 앉지 - 따로. 이유는 당신의 {1} 친구들에게 물어보시오.\""
+	},
+	{
+		"id": -1000022101,
+		"key": "story_U1_o1",
+		"en": "\"I'll lead.\"",
+		"ch": "“我来领头。”",
+		"tc": "“我來領頭。”",
+		"kr": "\"내가 이끌겠다.\""
+	},
+	{
+		"id": -1000022102,
+		"key": "story_U1_o2",
+		"en": "\"I'll follow.\"",
+		"ch": "“我跟着。”",
+		"tc": "“我跟着。”",
+		"kr": "\"따르겠다.\""
+	},
+	{
+		"id": -1000022103,
+		"key": "story_U1_o3",
+		"en": "\"I'll go alone.\"",
+		"ch": "“我自己去。”",
+		"tc": "“我自己去。”",
+		"kr": "\"혼자 가겠다.\""
+	},
+	{
+		"id": -1000022104,
+		"key": "story_U1_laugh",
+		"en": "Laughter goes round the mountain.\n{E}: \"Lead? Then prove it. Here, now, in front of everyone.\"",
+		"ch": "笑声在山间传开。\n{E}：“领头？那就证明给我看。就在这里，现在，当着所有人的面。”",
+		"tc": "笑聲在山間傳開。\n{E}：“領頭？那就證明給我看。就在這裏，現在，當着所有人的面。”",
+		"kr": "산에 웃음소리가 돈다.\n{E}: \"이끈다고? 그럼 증명하시오. 여기서, 지금, 모두 앞에서.\""
+	},
+	{
+		"id": -1000022105,
+		"key": "story_U1_lead",
+		"en": "The council falls silent, then follows your plan. {E} watches you with narrowed eyes.",
+		"ch": "众人安静下来，然后照你的计划行事。{E}眯着眼看着你。",
+		"tc": "衆人安靜下來，然後照你的計劃行事。{E}眯着眼看着你。",
+		"kr": "회의가 조용해지더니 당신의 계획을 따른다. {E}이(가) 눈을 가늘게 뜨고 당신을 본다."
+	},
+	{
+		"id": -1000022106,
+		"key": "story_U1_follow",
+		"en": "You stand with the others. The council argues until dawn and decides nothing, which is the usual.",
+		"ch": "你和其他人站在一起。会议吵到天亮，什么也没决定，一如往常。",
+		"tc": "你和其他人站在一起。會議吵到天亮，什麼也沒決定，一如往常。",
+		"kr": "당신은 다른 이들과 함께 선다. 회의는 새벽까지 다투다 아무것도 정하지 못한다. 늘 그렇듯."
+	},
+	{
+		"id": -1000022107,
+		"key": "story_U1_alone",
+		"en": "You leave the mountain before the council ends. Behind you, {E} laughs.",
+		"ch": "会议还没散你就下了山。身后传来{E}的笑声。",
+		"tc": "會議還沒散你就下了山。身後傳來{E}的笑聲。",
+		"kr": "회의가 끝나기 전에 산을 떠난다. 뒤에서 {E}이(가) 웃는다."
+	},
+	{
+		"id": -1000022108,
+		"key": "story_U1_late",
+		"en": "The council goes down into the sea without you. Half of them do not come back up.",
+		"ch": "会议没等你就下海去了。一半的人没再上来。",
+		"tc": "會議沒等你就下海去了。一半的人沒再上來。",
+		"kr": "회의는 당신 없이 바다로 내려갔다. 절반이 돌아오지 못했다."
+	},
+	{
+		"id": -1000022109,
+		"key": "story_U2_1",
+		"en": "A black arrow sinks into the wall beside you. A message is tied to it: \"Come alone. Bring your blood.\"",
+		"ch": "一支黑箭钉进你身旁的墙里，箭上绑着一张字条：“一个人来。带上你的血。”",
+		"tc": "一支黑箭釘進你身旁的牆裏，箭上綁着一張字條：“一個人來。帶上你的血。”",
+		"kr": "검은 화살이 당신 옆 벽에 박힌다. 쪽지가 묶여 있다: \"혼자 오시오. 피를 가지고.\""
+	},
+	{
+		"id": -1000022110,
+		"key": "story_U2_2",
+		"en": "{E}: \"The Ancestor wants one blood to swallow the others. I mean to make sure it is mine. Which means yours goes first. Nothing personal. Well - a little personal.\"",
+		"ch": "{E}：“血祖要一种血吞掉其他所有的血。我要确保那是我的。也就是说，你的得先走。不针对你。好吧——有一点针对。”",
+		"tc": "{E}：“血祖要一種血吞掉其他所有的血。我要確保那是我的。也就是說，你的得先走。不針對你。好吧——有一點針對。”",
+		"kr": "{E}: \"혈조는 하나의 피가 나머지를 삼키길 원하오. 그게 내 피가 되게 할 거요. 즉 당신 피가 먼저 가야 한다는 뜻이지. 개인적인 감정은 없소. 뭐 - 조금은 있고.\""
+	},
+	{
+		"id": -1000022111,
+		"key": "story_U2_2_mr",
+		"en": "{E}: \"My {0} were here before your {1}. We will be here after.\"",
+		"ch": "{E}：“我们{0}比你们{1}先到这里。也会比你们留得更久。”",
+		"tc": "{E}：“我們{0}比你們{1}先到這裏。也會比你們留得更久。”",
+		"kr": "{E}: \"우리 {0}은(는) 당신네 {1}보다 먼저 여기 있었소. 이후에도 있을 거요.\""
+	},
+	{
+		"id": -1000022112,
+		"key": "story_U2_o1",
+		"en": "\"Then fight me.\"",
+		"ch": "“那就跟我打。”",
+		"tc": "“那就跟我打。”",
+		"kr": "\"그럼 나와 싸워라.\""
+	},
+	{
+		"id": -1000022113,
+		"key": "story_U2_o2",
+		"en": "\"Or we go down together.\"",
+		"ch": "“或者我们一起下去。”",
+		"tc": "“或者我們一起下去。”",
+		"kr": "\"아니면 함께 내려가자.\""
+	},
+	{
+		"id": -1000022114,
+		"key": "story_U2_o3",
+		"en": "\"Your blood can go first.\"",
+		"ch": "“你的血可以先走。”",
+		"tc": "“你的血可以先走。”",
+		"kr": "\"네 피가 먼저 가면 되겠군.\""
+	},
+	{
+		"id": -1000022115,
+		"key": "story_U2_won",
+		"en": "{E} kneels in the dust, breathing hard.\n{E}: \"Well? Finish it, or don't. I won't beg.\"",
+		"ch": "{E}跪在尘土里，大口喘气。\n{E}：“怎样？动手，或者别动手。我不会求饶。”",
+		"tc": "{E}跪在塵土裏，大口喘氣。\n{E}：“怎樣？動手，或者別動手。我不會求饒。”",
+		"kr": "{E}이(가) 먼지 속에 무릎 꿇고 거칠게 숨을 쉰다.\n{E}: \"그래서? 끝내든지, 말든지. 빌지는 않겠소.\""
+	},
+	{
+		"id": -1000022116,
+		"key": "story_U2_won_o1",
+		"en": "Spare them",
+		"ch": "饶了对方",
+		"tc": "饒了對方",
+		"kr": "살려 준다"
+	},
+	{
+		"id": -1000022117,
+		"key": "story_U2_won_o2",
+		"en": "Finish it",
+		"ch": "了结",
+		"tc": "了結",
+		"kr": "끝낸다"
+	},
+	{
+		"id": -1000022118,
+		"key": "story_U2_spared",
+		"en": "{E} gets up and spits out blood.\n{E}: \"Fine. I owe you one. I hate that.\"",
+		"ch": "{E}站起来，吐出一口血。\n{E}：“好吧。我欠你一次。我讨厌这样。”",
+		"tc": "{E}站起來，吐出一口血。\n{E}：“好吧。我欠你一次。我討厭這樣。”",
+		"kr": "{E}이(가) 일어나 피를 뱉는다.\n{E}: \"좋소. 하나 빚졌군. 그게 싫소.\""
+	},
+	{
+		"id": -1000022119,
+		"key": "story_U2_ended",
+		"en": "{E} falls and does not rise. The black arrow in your wall rots away by morning.",
+		"ch": "{E}倒下，再也没起来。墙上的黑箭到早上就朽烂了。",
+		"tc": "{E}倒下，再也沒起來。牆上的黑箭到早上就朽爛了。",
+		"kr": "{E}이(가) 쓰러져 다시 일어나지 않는다. 벽의 검은 화살은 아침이 되자 썩어 없어진다."
+	},
+	{
+		"id": -1000022120,
+		"key": "story_U2_lost",
+		"en": "You wake alone. {E} has gone down to the seal without you.",
+		"ch": "你独自醒来。{E}已经撇下你去了封印。",
+		"tc": "你獨自醒來。{E}已經撇下你去了封印。",
+		"kr": "홀로 깨어난다. {E}은(는) 당신을 두고 봉인으로 내려갔다."
+	},
+	{
+		"id": -1000022121,
+		"key": "story_U2_oath",
+		"en": "{E} cuts a palm and holds it out.\n{E}: \"A blood oath, then. If you betray me, I'll know - it's my blood too, apparently.\"",
+		"ch": "{E}划破手掌伸了过来。\n{E}：“那就歃血为盟。你要是背叛我，我会知道的——看来这也是我的血。”",
+		"tc": "{E}劃破手掌伸了過來。\n{E}：“那就歃血爲盟。你要是背叛我，我會知道的——看來這也是我的血。”",
+		"kr": "{E}이(가) 손바닥을 베어 내민다.\n{E}: \"그럼 혈맹이오. 배신하면 알게 될 거요 - 이것도 내 피인 모양이니.\""
+	},
+	{
+		"id": -1000022122,
+		"key": "story_U2_betray",
+		"en": "You hand {E} to the servants of the Ancestor, red threads and all. The sound they make going down will stay with you.",
+		"ch": "你把{E}交给了血祖的仆从，连同那些红线一起。他们被拖下去时发出的声音，会一直留在你心里。",
+		"tc": "你把{E}交給了血祖的僕從，連同那些紅線一起。他們被拖下去時發出的聲音，會一直留在你心裏。",
+		"kr": "당신은 {E}을(를) 붉은 실째로 혈조의 하수인들에게 넘긴다. 끌려 내려가며 내는 소리가 오래 남을 것이다."
+	},
+	{
+		"id": -1000022123,
+		"key": "story_U3_1",
+		"en": "The seal is a door at the bottom of the sea, and it is open. Things made of blood come up the steps to meet you.",
+		"ch": "封印是海底的一扇门，而它开着。血做成的东西沿着台阶上来迎接你。",
+		"tc": "封印是海底的一扇門，而它開着。血做成的東西沿着臺階上來迎接你。",
+		"kr": "봉인은 바다 밑의 문이었고, 열려 있다. 피로 빚은 것들이 계단을 올라와 당신을 맞는다."
+	},
+	{
+		"id": -1000022124,
+		"key": "story_U3_1_o1",
+		"en": "Fight your way down",
+		"ch": "一路杀下去",
+		"tc": "一路殺下去",
+		"kr": "싸우며 내려간다"
+	},
+	{
+		"id": -1000022125,
+		"key": "story_U3_2",
+		"en": "Deeper, you find {K}, half drained, tied with red threads that pulse like veins.\n{K}: \"I came to help. That went... less well than planned.\"",
+		"ch": "再往深处，你找到了{K}，血被抽去一半，身上缠着像血管一样跳动的红线。\n{K}：“我是来帮忙的。结果……没按计划来。”",
+		"tc": "再往深處，你找到了{K}，血被抽去一半，身上纏着像血管一樣跳動的紅線。\n{K}：“我是來幫忙的。結果……沒按計劃來。”",
+		"kr": "더 깊은 곳에서 혈관처럼 뛰는 붉은 실에 묶인 채 피를 반쯤 빼앗긴 {K}을(를) 찾는다.\n{K}: \"도우러 왔는데요. 계획보다... 좀 안 풀렸어요.\""
+	},
+	{
+		"id": -1000022126,
+		"key": "story_U3_o1",
+		"en": "\"Hold on.\" (your own blood for them)",
+		"ch": "“撑住。”（用你的血换对方的）",
+		"tc": "“撐住。”（用你的血換對方的）",
+		"kr": "\"버텨.\" (당신의 피를 대신 준다)"
+	},
+	{
+		"id": -1000022127,
+		"key": "story_U3_o2",
+		"en": "\"{E}, carry them up.\"",
+		"ch": "“{E}，把人带上去。”",
+		"tc": "“{E}，把人帶上去。”",
+		"kr": "\"{E}, 데리고 올라가.\""
+	},
+	{
+		"id": -1000022128,
+		"key": "story_U3_o3",
+		"en": "\"Later.\"",
+		"ch": "“等会儿再说。”",
+		"tc": "“等會兒再說。”",
+		"kr": "\"나중에.\""
+	},
+	{
+		"id": -1000022129,
+		"key": "story_U3_hold",
+		"en": "You cut the threads and give {K} your blood until the colour comes back. You will feel it for years.",
+		"ch": "你割断红线，把自己的血渡给{K}，直到对方脸上恢复血色。这会让你虚弱好几年。",
+		"tc": "你割斷紅線，把自己的血渡給{K}，直到對方臉上恢復血色。這會讓你虛弱好幾年。",
+		"kr": "실을 끊고 {K}의 얼굴에 핏기가 돌 때까지 당신의 피를 준다. 몇 년은 그 여파를 느낄 것이다."
+	},
+	{
+		"id": -1000022130,
+		"key": "story_U3_carry",
+		"en": "{E} throws {K} over a shoulder without a word and climbs back up. You go on alone.",
+		"ch": "{E}二话不说把{K}扛上肩，往回爬。你独自继续往下。",
+		"tc": "{E}二話不說把{K}扛上肩，往回爬。你獨自繼續往下。",
+		"kr": "{E}이(가) 말없이 {K}을(를) 어깨에 들쳐 메고 다시 올라간다. 당신은 혼자 계속 간다."
+	},
+	{
+		"id": -1000022131,
+		"key": "story_U3_later",
+		"en": "You go on. When you come back, {K} is alive, but the threads took half of the years they had left.",
+		"ch": "你继续往下。等你回来时，{K}还活着，但红线带走了对方剩下寿元的一半。",
+		"tc": "你繼續往下。等你回來時，{K}還活着，但紅線帶走了對方剩下壽元的一半。",
+		"kr": "계속 내려간다. 돌아왔을 때 {K}은(는) 살아 있지만, 실이 남은 수명의 절반을 가져갔다."
+	},
+	{
+		"id": -1000022132,
+		"key": "story_U3_lost",
+		"en": "The blood things drag you back to the surface. The door is still open. You will have to go down again.",
+		"ch": "血做成的东西把你拖回了海面。那扇门还开着。你得再下去一次。",
+		"tc": "血做成的東西把你拖回了海面。那扇門還開着。你得再下去一次。",
+		"kr": "피로 빚은 것들이 당신을 수면으로 끌어 올린다. 문은 아직 열려 있다. 다시 내려가야 한다."
+	},
+	{
+		"id": -1000022133,
+		"key": "story_U4_1",
+		"en": "At the bottom there is no monster. There is a heart, as big as a town, still beating.",
+		"ch": "最底下没有怪物。只有一颗心脏，大得像一座城，仍在跳动。",
+		"tc": "最底下沒有怪物。只有一顆心臟，大得像一座城，仍在跳動。",
+		"kr": "맨 밑에는 괴물이 없다. 마을만 한 심장 하나가, 아직 뛰고 있다."
+	},
+	{
+		"id": -1000022134,
+		"key": "story_U4_2",
+		"en": "The voice says, \"Child. Every war you ever fought was between my fingers. Give your blood back, and there will be no more fingers. Only a hand.\"",
+		"ch": "那声音说：“孩子。你打过的每一场仗，都发生在我的指缝之间。把你的血还给我，就再也没有手指之分，只有一只手。”",
+		"tc": "那聲音說：“孩子。你打過的每一場仗，都發生在我的指縫之間。把你的血還給我，就再也沒有手指之分，只有一隻手。”",
+		"kr": "그 목소리가 말한다. \"아이야. 네가 치른 모든 전쟁은 내 손가락 사이에서 벌어졌다. 피를 돌려주면 더는 손가락이 없을 것이다. 하나의 손만.\""
+	},
+	{
+		"id": -1000022135,
+		"key": "story_U4_o1",
+		"en": "\"Become one.\"",
+		"ch": "“合而为一。”",
+		"tc": "“合而爲一。”",
+		"kr": "\"하나가 되자.\""
+	},
+	{
+		"id": -1000022136,
+		"key": "story_U4_o2",
+		"en": "\"Sleep again.\"",
+		"ch": "“再睡吧。”",
+		"tc": "“再睡吧。”",
+		"kr": "\"다시 잠들어라.\""
+	},
+	{
+		"id": -1000022137,
+		"key": "story_U4_o3",
+		"en": "\"No. I'll take yours.\"",
+		"ch": "“不。我要拿走你的。”",
+		"tc": "“不。我要拿走你的。”",
+		"kr": "\"아니. 네 것을 가져가겠다.\""
+	},
+	{
+		"id": -1000022138,
+		"key": "story_U4_price",
+		"en": "The seal will hold only if someone pays for it with their years.",
+		"ch": "只有有人用寿元来偿付，封印才会稳固。",
+		"tc": "只有有人用壽元來償付，封印纔會穩固。",
+		"kr": "누군가 수명으로 값을 치러야만 봉인이 버틴다."
+	},
+	{
+		"id": -1000022139,
+		"key": "story_U4_price_o1",
+		"en": "Pay 300 years yourself",
+		"ch": "自己付三百年寿元",
+		"tc": "自己付三百年壽元",
+		"kr": "직접 300년을 치른다"
+	},
+	{
+		"id": -1000022140,
+		"key": "story_U4_price_o2",
+		"en": "Let {E} pay",
+		"ch": "让{E}来付",
+		"tc": "讓{E}來付",
+		"kr": "{E}에게 치르게 한다"
+	},
+	{
+		"id": -1000022141,
+		"key": "story_U4_sacrifice",
+		"en": "{E}: \"Don't look at me like that. I'd have hated a world without races. Who would I despise?\"",
+		"ch": "{E}：“别那样看着我。没有种族之分的世界，我会恨死的。那我还能鄙视谁？”",
+		"tc": "{E}：“別那樣看着我。沒有種族之分的世界，我會恨死的。那我還能鄙視誰？”",
+		"kr": "{E}: \"그런 눈으로 보지 마시오. 종족이 없는 세상은 질색이었을 거요. 그럼 누굴 경멸하겠소?\""
+	},
+	{
+		"id": -1000022142,
+		"key": "story_U4_lost",
+		"en": "The heart beats once, and the sea throws you out. It is still waiting.",
+		"ch": "心脏跳了一下，大海把你抛了出去。它还在等。",
+		"tc": "心臟跳了一下，大海把你拋了出去。它還在等。",
+		"kr": "심장이 한 번 뛰고, 바다가 당신을 내던진다. 그것은 아직 기다리고 있다."
+	},
+	{
+		"id": -1000022143,
+		"key": "story_endU_United",
+		"en": "The heart stops, and every bloodline in the world feels a little less alone.",
+		"ch": "心脏停止了跳动，世上每一条血脉都觉得不再那么孤单。",
+		"tc": "心臟停止了跳動，世上每一條血脈都覺得不再那麼孤單。",
+		"kr": "심장이 멈추고, 세상의 모든 혈맥이 조금 덜 외로워진다."
+	},
+	{
+		"id": -1000022144,
+		"key": "story_endU_Sealed",
+		"en": "The door closes. A thousand years, at least. Shrines go up in every town to the one who paid.",
+		"ch": "门关上了。至少一千年。每座城里都为付出代价的人建起了祠堂。",
+		"tc": "門關上了。至少一千年。每座城裏都爲付出代價的人建起了祠堂。",
+		"kr": "문이 닫힌다. 적어도 천 년. 모든 마을에 값을 치른 이를 기리는 사당이 선다."
+	},
+	{
+		"id": -1000022145,
+		"key": "story_endU_Primordial",
+		"en": "The heart breaks, and its blood runs into you. The world grows quiet around you, the way a forest does when a tiger passes.",
+		"ch": "心脏碎了，它的血涌入你体内。世界在你周围安静下来，就像老虎经过时的森林。",
+		"tc": "心臟碎了，它的血湧入你體內。世界在你周圍安靜下來，就像老虎經過時的森林。",
+		"kr": "심장이 부서지고 그 피가 당신에게 흘러든다. 호랑이가 지날 때의 숲처럼, 세상이 당신 주위에서 조용해진다."
+	},
+	{
+		"id": -1000022146,
+		"key": "story_end_U_United",
+		"en": "United Blood",
+		"ch": "万血归一",
+		"tc": "萬血歸一",
+		"kr": "하나 된 피"
+	},
+	{
+		"id": -1000022147,
+		"key": "story_end_U_Sealed",
+		"en": "Sealed Again",
+		"ch": "重封血祖",
+		"tc": "重封血祖",
+		"kr": "다시 봉인"
+	},
+	{
+		"id": -1000022148,
+		"key": "story_end_U_Primordial",
+		"en": "Primordial",
+		"ch": "始祖之血",
+		"tc": "始祖之血",
+		"kr": "시원의 피"
+	},
+	{
+		"id": -1000022149,
+		"key": "story_name_V",
+		"en": "The Weighing Bell",
+		"ch": "称德钟",
+		"tc": "稱德鍾",
+		"kr": "칭덕종"
+	},
+	{
+		"id": -1000022150,
+		"key": "story_task_V0",
+		"en": "An old monk's bell rang for you. Hear what {M} asks.",
+		"ch": "一位老僧的钟为你而鸣。听听{M}的请求。",
+		"tc": "一位老僧的鐘爲你而鳴。聽聽{M}的請求。",
+		"kr": "늙은 승려의 종이 당신을 위해 울렸다. {M}의 부탁을 들어라."
+	},
+	{
+		"id": -1000022151,
+		"key": "story_task_V1",
+		"en": "Carry the bell to the starving town (within 2 years).",
+		"ch": "把钟带去那座闹饥荒的城（两年内）。",
+		"tc": "把鍾帶去那座鬧饑荒的城（兩年內）。",
+		"kr": "굶주리는 마을에 종을 가져가라 (2년 안)."
+	},
+	{
+		"id": -1000022152,
+		"key": "story_task_V2",
+		"en": "Someone sells merit by the ounce: deal with {X} (within 2 years).",
+		"ch": "有人按两卖功德：解决{X}的事（两年内）。",
+		"tc": "有人按兩賣功德：解決{X}的事（兩年內）。",
+		"kr": "누군가 공덕을 근 단위로 판다: {X}을(를) 처리하라 (2년 안)."
+	},
+	{
+		"id": -1000022153,
+		"key": "story_task_V3",
+		"en": "The bell has gone silent. {M} is dying.",
+		"ch": "钟不响了。{M}快不行了。",
+		"tc": "鐘不響了。{M}快不行了。",
+		"kr": "종이 침묵했다. {M}이(가) 죽어 간다."
+	},
+	{
+		"id": -1000022154,
+		"key": "story_task_V4",
+		"en": "The last ring.",
+		"ch": "最后一响。",
+		"tc": "最後一響。",
+		"kr": "마지막 울림."
+	},
+	{
+		"id": -1000022155,
+		"key": "story_V0_1",
+		"en": "An old monk with a cracked bowl stops you on the road. The bronze bell on his back rings by itself.\n{M}: \"It does not do that for everyone. It weighs what a person has done, and it rang. Will you carry it a while? My back is old.\"",
+		"ch": "一个端着裂碗的老和尚在路上拦住你。他背上的铜钟自己响了。\n{M}：“它不是对谁都响的。它称一个人做过的事，而它响了。能替我背一阵子吗？我的背老了。”",
+		"tc": "一個端着裂碗的老和尚在路上攔住你。他背上的銅鐘自己響了。\n{M}：“它不是對誰都響的。它稱一個人做過的事，而它響了。能替我背一陣子嗎？我的背老了。”",
+		"kr": "금 간 바리때를 든 늙은 승려가 길에서 당신을 멈춰 세운다. 그의 등에 멘 청동 종이 저절로 울린다.\n{M}: \"이 종은 아무에게나 울리지 않소. 사람이 한 일을 다는데, 울렸소. 잠시 들어 주겠소? 내 등이 늙었소.\""
+	},
+	{
+		"id": -1000022156,
+		"key": "story_V0_1_o1",
+		"en": "Carry the bell",
+		"ch": "背起钟",
+		"tc": "背起鍾",
+		"kr": "종을 멘다"
+	},
+	{
+		"id": -1000022157,
+		"key": "story_V0_1_o2",
+		"en": "\"Find someone else.\"",
+		"ch": "“去找别人吧。”",
+		"tc": "“去找別人吧。”",
+		"kr": "\"다른 사람을 찾으시오.\""
+	},
+	{
+		"id": -1000022158,
+		"key": "story_V1_1",
+		"en": "The bell leads you to a town where the granaries are full and the streets are starving. The rich have locked their doors.",
+		"ch": "钟把你引到一座城：粮仓是满的，街上的人却在挨饿。富户们都锁上了门。",
+		"tc": "鍾把你引到一座城：糧倉是滿的，街上的人卻在捱餓。富戶們都鎖上了門。",
+		"kr": "종이 당신을 곡창은 가득한데 거리는 굶주리는 마을로 이끈다. 부자들은 문을 걸어 잠갔다."
+	},
+	{
+		"id": -1000022159,
+		"key": "story_V1_1_o1",
+		"en": "Buy grain for the town ({0} spirit stones)",
+		"ch": "替全城买粮（{0}灵石）",
+		"tc": "替全城買糧（{0}靈石）",
+		"kr": "마을을 위해 곡식을 산다 (영석 {0})"
+	},
+	{
+		"id": -1000022160,
+		"key": "story_V1_1_o2",
+		"en": "Hand out your own herbs (5)",
+		"ch": "分发你自己的草药（5株）",
+		"tc": "分發你自己的草藥（5株）",
+		"kr": "당신의 약초를 나눠 준다 (5개)"
+	},
+	{
+		"id": -1000022161,
+		"key": "story_V1_1_o3",
+		"en": "Shame the hoarders into opening their doors",
+		"ch": "逼那些囤粮的人开门",
+		"tc": "逼那些囤糧的人開門",
+		"kr": "사재기꾼들을 망신 줘 문을 열게 한다"
+	},
+	{
+		"id": -1000022162,
+		"key": "story_V1_noherbs",
+		"en": "Not enough herbs in your bag.",
+		"ch": "你的储物袋里草药不够。",
+		"tc": "你的儲物袋裏草藥不夠。",
+		"kr": "주머니에 약초가 부족하다."
+	},
+	{
+		"id": -1000022163,
+		"key": "story_V1_paid",
+		"en": "Carts of grain roll in. The bell rings, softly, the whole way.",
+		"ch": "一车车粮食运进城。一路上，钟都在轻轻地响。",
+		"tc": "一車車糧食運進城。一路上，鍾都在輕輕地響。",
+		"kr": "곡식 수레가 들어온다. 내내 종이 은은하게 울린다."
+	},
+	{
+		"id": -1000022164,
+		"key": "story_V1_herbs",
+		"en": "Your herbs go into a hundred pots of thin soup. It is not much. The bell rings anyway.",
+		"ch": "你的草药被熬进了一百锅稀汤里。不算多。钟还是响了。",
+		"tc": "你的草藥被熬進了一百鍋稀湯裏。不算多。鍾還是響了。",
+		"kr": "당신의 약초가 백 개의 묽은 국 냄비에 들어간다. 많지는 않다. 그래도 종이 울린다."
+	},
+	{
+		"id": -1000022165,
+		"key": "story_V1_shamed",
+		"en": "The chief hoarder loses a spar in front of the whole street and opens his granary with a very red face.",
+		"ch": "最大的囤粮户当着整条街的面输了一场切磋，满脸通红地打开了粮仓。",
+		"tc": "最大的囤糧戶當着整條街的面輸了一場切磋，滿臉通紅地打開了糧倉。",
+		"kr": "최대 사재기꾼이 온 거리 앞에서 대련에 지고, 얼굴이 시뻘개져서 곡창을 연다."
+	},
+	{
+		"id": -1000022166,
+		"key": "story_V1_late",
+		"en": "By the time you come, the town has buried its dead. The bell does not ring.",
+		"ch": "等你赶到，城里已经埋完了死人。钟没有响。",
+		"tc": "等你趕到，城裏已經埋完了死人。鐘沒有響。",
+		"kr": "당신이 왔을 때 마을은 이미 죽은 이들을 묻었다. 종은 울리지 않는다."
+	},
+	{
+		"id": -1000022167,
+		"key": "story_V2_1",
+		"en": "In the next town a crowd queues in front of a stall. A banner reads: \"MERIT - by the ounce. Sins washed while you wait.\"",
+		"ch": "下一座城里，人们在一个摊位前排着长队。幡上写着：“功德——按两出售。现场洗清罪孽。”",
+		"tc": "下一座城裏，人們在一個攤位前排着長隊。幡上寫着：“功德——按兩出售。現場洗清罪孽。”",
+		"kr": "다음 마을에서 사람들이 노점 앞에 줄을 서 있다. 깃발에 적혀 있다: \"공덕 - 근 단위 판매. 기다리는 동안 죄를 씻어 드립니다.\""
+	},
+	{
+		"id": -1000022168,
+		"key": "story_V2_2",
+		"en": "{X}: \"Ah, a fellow believer! For you, a discount. Or - better - a partnership. Your face, my tokens. We'd make a fortune.\"",
+		"ch": "{X}：“啊，同道中人！给你打个折。或者——更好的——合伙。你的面子，我的功德牌。我们能发大财。”",
+		"tc": "{X}：“啊，同道中人！給你打個折。或者——更好的——合夥。你的面子，我的功德牌。我們能發大財。”",
+		"kr": "{X}: \"아, 동지시군! 당신에겐 할인해 드리지. 아니 - 더 좋게 - 동업합시다. 당신 얼굴, 내 공덕패. 한밑천 잡을 거요.\""
+	},
+	{
+		"id": -1000022169,
+		"key": "story_V2_o1",
+		"en": "Expose the fraud",
+		"ch": "揭穿骗局",
+		"tc": "揭穿騙局",
+		"kr": "사기를 폭로한다"
+	},
+	{
+		"id": -1000022170,
+		"key": "story_V2_o2",
+		"en": "\"Partners, then.\"",
+		"ch": "“那就合伙。”",
+		"tc": "“那就合夥。”",
+		"kr": "\"그럼 동업하지.\""
+	},
+	{
+		"id": -1000022171,
+		"key": "story_V2_o3",
+		"en": "Let it be",
+		"ch": "随他去",
+		"tc": "隨他去",
+		"kr": "내버려 둔다"
+	},
+	{
+		"id": -1000022172,
+		"key": "story_V2_exposed",
+		"en": "{X} loses in front of the queue, and the queue takes its money back. {X} looks at you the way people look at a debt.",
+		"ch": "{X}当着排队的人输了，排队的人把钱拿了回去。{X}看你的眼神，像在看一笔债。",
+		"tc": "{X}當着排隊的人輸了，排隊的人把錢拿了回去。{X}看你的眼神，像在看一筆債。",
+		"kr": "{X}이(가) 줄 선 사람들 앞에서 지고, 사람들은 돈을 되찾는다. {X}은(는) 빚을 보듯 당신을 본다."
+	},
+	{
+		"id": -1000022173,
+		"key": "story_V2_partner",
+		"en": "The tokens sell twice as fast with your face on the banner. The bell on your back is very quiet.",
+		"ch": "幡上有了你的脸，功德牌卖得快了一倍。你背上的钟一声不响。",
+		"tc": "幡上有了你的臉，功德牌賣得快了一倍。你背上的鐘一聲不響。",
+		"kr": "깃발에 당신 얼굴이 붙자 공덕패가 두 배로 팔린다. 등의 종은 아주 조용하다."
+	},
+	{
+		"id": -1000022174,
+		"key": "story_V2_letbe",
+		"en": "You walk past. The queue does not get shorter.",
+		"ch": "你走了过去。队伍没有变短。",
+		"tc": "你走了過去。隊伍沒有變短。",
+		"kr": "당신은 지나간다. 줄은 줄어들지 않는다."
+	},
+	{
+		"id": -1000022175,
+		"key": "story_V3_1",
+		"en": "{M} lies on a mat by the road, very light now.\n{M}: \"It stopped ringing, didn't it? It rings for what no one sees. Everything you did, someone saw.\"",
+		"ch": "{M}躺在路边的草席上，已经轻得像一片叶子。\n{M}：“它不响了，是不是？它只为没人看见的事而响。你做的每件事，都有人看见了。”",
+		"tc": "{M}躺在路邊的草蓆上，已經輕得像一片葉子。\n{M}：“它不響了，是不是？它只爲沒人看見的事而響。你做的每件事，都有人看見了。”",
+		"kr": "{M}이(가) 길가 멍석 위에 누워 있다. 이제는 아주 가볍다.\n{M}: \"울리지 않지요? 이 종은 아무도 보지 않는 일에만 울리오. 당신이 한 일은 모두 누군가 보았소.\""
+	},
+	{
+		"id": -1000022176,
+		"key": "story_V3_o1",
+		"en": "Give five years of your life to a dying stranger, and tell no one",
+		"ch": "把五年寿元给一个垂死的陌生人，不告诉任何人",
+		"tc": "把五年壽元給一個垂死的陌生人，不告訴任何人",
+		"kr": "죽어 가는 낯선 이에게 수명 5년을 주고 아무에게도 말하지 않는다"
+	},
+	{
+		"id": -1000022177,
+		"key": "story_V3_o2",
+		"en": "Do a great deed in the town square, loudly",
+		"ch": "在城中广场上大张旗鼓地行一件善事",
+		"tc": "在城中廣場上大張旗鼓地行一件善事",
+		"kr": "마을 광장에서 요란하게 큰 선행을 한다"
+	},
+	{
+		"id": -1000022178,
+		"key": "story_V3_o3",
+		"en": "\"I'm done carrying your bell.\"",
+		"ch": "“我不想再背你的钟了。”",
+		"tc": "“我不想再揹你的鐘了。”",
+		"kr": "\"당신 종은 그만 메겠소.\""
+	},
+	{
+		"id": -1000022179,
+		"key": "story_V3_unseen",
+		"en": "Nobody sees it. In the night the bell rings once, so softly only you hear it.",
+		"ch": "没有人看见。夜里，钟响了一声，轻得只有你听得见。",
+		"tc": "沒有人看見。夜裏，鐘響了一聲，輕得只有你聽得見。",
+		"kr": "아무도 보지 못했다. 밤에 종이 한 번, 당신만 들을 만큼 작게 울린다."
+	},
+	{
+		"id": -1000022180,
+		"key": "story_V3_seen",
+		"en": "The square cheers. The bell stays silent. {M} smiles a little sadly.",
+		"ch": "广场上一片欢呼。钟依然沉默。{M}有些伤感地笑了笑。",
+		"tc": "廣場上一片歡呼。鍾依然沉默。{M}有些傷感地笑了笑。",
+		"kr": "광장이 환호한다. 종은 침묵한다. {M}이(가) 조금 쓸쓸하게 웃는다."
+	},
+	{
+		"id": -1000022181,
+		"key": "story_V3_refused",
+		"en": "You set the bell down by the mat. {M} nods, as if expecting it.",
+		"ch": "你把钟放在草席旁。{M}点点头，像是早就料到了。",
+		"tc": "你把鍾放在草蓆旁。{M}點點頭，像是早就料到了。",
+		"kr": "당신은 종을 멍석 옆에 내려놓는다. {M}은(는) 예상했다는 듯 고개를 끄덕인다."
+	},
+	{
+		"id": -1000022182,
+		"key": "story_V4_1",
+		"en": "The bell rings one last time for {M}, and {M} is gone with it.",
+		"ch": "钟为{M}响了最后一声，{M}随之而去。",
+		"tc": "鍾爲{M}響了最後一聲，{M}隨之而去。",
+		"kr": "종이 {M}을(를) 위해 마지막으로 울리고, {M}은(는) 그 소리와 함께 떠난다."
+	},
+	{
+		"id": -1000022183,
+		"key": "story_endV_Saint",
+		"en": "People you never met light lamps for you without knowing why. The bell is yours now, and it rings when no one is looking.",
+		"ch": "那些你从未见过的人，不知为何为你点起了灯。钟如今是你的了，它在没人看着的时候响。",
+		"tc": "那些你從未見過的人，不知爲何爲你點起了燈。鍾如今是你的了，它在沒人看着的時候響。",
+		"kr": "만난 적 없는 사람들이 이유도 모른 채 당신을 위해 등을 밝힌다. 이제 종은 당신 것이고, 아무도 보지 않을 때 울린다."
+	},
+	{
+		"id": -1000022184,
+		"key": "story_endV_Keeper",
+		"en": "You keep the bell. It rings rarely, and every time it does, you have earned it.",
+		"ch": "你留下了那口钟。它很少响，但每响一次，都是你挣来的。",
+		"tc": "你留下了那口鐘。它很少響，但每響一次，都是你掙來的。",
+		"kr": "당신은 종을 간직한다. 드물게 울리지만, 울릴 때마다 당신이 얻어 낸 것이다."
+	},
+	{
+		"id": -1000022185,
+		"key": "story_endV_Hollow",
+		"en": "The bell cracks down the middle. The merit you showed the world was the merit you had - and a little less.",
+		"ch": "钟从中间裂开了。你向世人展示的功德，就是你全部的功德——还要少一点。",
+		"tc": "鍾從中間裂開了。你向世人展示的功德，就是你全部的功德——還要少一點。",
+		"kr": "종이 한가운데로 금이 간다. 세상에 보인 공덕이 당신이 가진 공덕의 전부였다 - 그보다 조금 적게."
+	},
+	{
+		"id": -1000022186,
+		"key": "story_end_V_Saint",
+		"en": "Living Saint",
+		"ch": "在世圣人",
+		"tc": "在世聖人",
+		"kr": "살아 있는 성인"
+	},
+	{
+		"id": -1000022187,
+		"key": "story_end_V_Keeper",
+		"en": "Keeper of the Bell",
+		"ch": "守钟人",
+		"tc": "守鍾人",
+		"kr": "종지기"
+	},
+	{
+		"id": -1000022188,
+		"key": "story_end_V_Hollow",
+		"en": "Hollow Virtue",
+		"ch": "空德",
+		"tc": "空德",
+		"kr": "빈 덕"
+	},
+	{
+		"id": -1000022189,
+		"key": "story_V_keeper_ring",
+		"en": "The bell rang in the night: a deed no one saw was weighed.",
+		"ch": "夜里钟响了：一件无人看见的事被称了重。",
+		"tc": "夜裏鐘響了：一件無人看見的事被稱了重。",
+		"kr": "밤에 종이 울렸다: 아무도 보지 못한 일이 저울에 올랐다."
+	},
+	{
+		"id": -1000022190,
+		"key": "story_name_W",
+		"en": "The Debt Collector",
+		"ch": "讨债人",
+		"tc": "討債人",
+		"kr": "빚 받는 자"
+	},
+	{
+		"id": -1000022191,
+		"key": "story_task_W0",
+		"en": "The dead walk in your dreams. A collector has come.",
+		"ch": "死者在你梦里行走。讨债人来了。",
+		"tc": "死者在你夢裏行走。討債人來了。",
+		"kr": "죽은 이들이 꿈속을 걷는다. 빚 받는 자가 왔다."
+	},
+	{
+		"id": -1000022192,
+		"key": "story_task_W1",
+		"en": "Pay the first instalment to {C} (within 2 years).",
+		"ch": "向{C}付第一笔债（两年内）。",
+		"tc": "向{C}付第一筆債（兩年內）。",
+		"kr": "{C}에게 첫 할부를 치러라 (2년 안)."
+	},
+	{
+		"id": -1000022193,
+		"key": "story_task_W2",
+		"en": "Someone you orphaned has come for you: {A} (within 3 years).",
+		"ch": "一个被你害成孤儿的人来找你了：{A}（三年内）。",
+		"tc": "一個被你害成孤兒的人來找你了：{A}（三年內）。",
+		"kr": "당신이 고아로 만든 이가 찾아왔다: {A} (3년 안)."
+	},
+	{
+		"id": -1000022194,
+		"key": "story_task_W3",
+		"en": "{C} offers a bargain.",
+		"ch": "{C}提出一笔交易。",
+		"tc": "{C}提出一筆交易。",
+		"kr": "{C}이(가) 거래를 제안한다."
+	},
+	{
+		"id": -1000022195,
+		"key": "story_task_W4",
+		"en": "The account is settled.",
+		"ch": "账目了结。",
+		"tc": "賬目了結。",
+		"kr": "셈이 끝난다."
+	},
+	{
+		"id": -1000022196,
+		"key": "story_W0_1",
+		"en": "Every night the same faces come back to you: the ones you killed, standing in a row, waiting politely.",
+		"ch": "每晚同样的面孔都会回到你梦里：被你杀死的人，站成一排，客客气气地等着。",
+		"tc": "每晚同樣的面孔都會回到你夢裏：被你殺死的人，站成一排，客客氣氣地等着。",
+		"kr": "매일 밤 같은 얼굴들이 돌아온다: 당신이 죽인 이들이 한 줄로 서서, 공손히 기다린다."
+	},
+	{
+		"id": -1000022197,
+		"key": "story_W0_2",
+		"en": "On the seventh night a thin man in a black hat is at the end of the row, writing.\n{C}: \"Good evening. I collect. Your debts are due - with interest, I'm afraid. It's been a while.\"",
+		"ch": "第七夜，队伍末尾多了一个戴黑帽的瘦子，正在写字。\n{C}：“晚上好。我是收账的。你的债到期了——恐怕还有利息。拖了好一阵子了。”",
+		"tc": "第七夜，隊伍末尾多了一個戴黑帽的瘦子，正在寫字。\n{C}：“晚上好。我是收賬的。你的債到期了——恐怕還有利息。拖了好一陣子了。”",
+		"kr": "일곱째 밤, 줄 끝에 검은 갓을 쓴 마른 사내가 무언가를 적고 있다.\n{C}: \"좋은 저녁이오. 나는 수금하는 자요. 당신의 빚이 만기요 - 이자도 붙었소. 꽤 오래됐으니.\""
+	},
+	{
+		"id": -1000022198,
+		"key": "story_W0_2_o1",
+		"en": "\"Who are you to collect?\"",
+		"ch": "“你凭什么来收？”",
+		"tc": "“你憑什麼來收？”",
+		"kr": "\"네가 뭔데 받으러 와?\""
+	},
+	{
+		"id": -1000022199,
+		"key": "story_W0_2_o2",
+		"en": "\"How much?\"",
+		"ch": "“多少？”",
+		"tc": "“多少？”",
+		"kr": "\"얼마냐?\""
+	},
+	{
+		"id": -1000022200,
+		"key": "story_W0_3",
+		"en": "{C}: \"Nobody, and everybody they left behind. Let's start small. I'll come by for the first instalment.\"",
+		"ch": "{C}：“谁也不是，又是他们身后留下的所有人。先从小数目开始吧。我会来收第一笔。”",
+		"tc": "{C}：“誰也不是，又是他們身後留下的所有人。先從小數目開始吧。我會來收第一筆。”",
+		"kr": "{C}: \"아무도 아니면서, 그들이 남긴 모두이기도 하오. 작게 시작합시다. 첫 할부를 받으러 오겠소.\""
+	},
+	{
+		"id": -1000022201,
+		"key": "story_W1_1",
+		"en": "{C} is waiting at your door, ledger open.\n{C}: \"First instalment. I accept stones, years, or - if you insist - an argument.\"",
+		"ch": "{C}在你门口等着，账本摊开。\n{C}：“第一笔。我收灵石、寿元，或者——如果你坚持的话——吵一架。”",
+		"tc": "{C}在你門口等着，賬本攤開。\n{C}：“第一筆。我收靈石、壽元，或者——如果你堅持的話——吵一架。”",
+		"kr": "{C}이(가) 장부를 펼친 채 당신 문 앞에서 기다린다.\n{C}: \"첫 할부요. 영석이나 수명을 받소. 아니면 - 굳이 원한다면 - 한판 붙든지.\""
+	},
+	{
+		"id": -1000022202,
+		"key": "story_W1_o1",
+		"en": "Pay in stones ({0})",
+		"ch": "用灵石付（{0}）",
+		"tc": "用靈石付（{0}）",
+		"kr": "영석으로 치른다 ({0})"
+	},
+	{
+		"id": -1000022203,
+		"key": "story_W1_o2",
+		"en": "Pay with five years of life",
+		"ch": "用五年寿元付",
+		"tc": "用五年壽元付",
+		"kr": "수명 5년으로 치른다"
+	},
+	{
+		"id": -1000022204,
+		"key": "story_W1_o3",
+		"en": "\"Make me.\"",
+		"ch": "“有本事来拿。”",
+		"tc": "“有本事來拿。”",
+		"kr": "\"가져가 보시지.\""
+	},
+	{
+		"id": -1000022205,
+		"key": "story_W1_paid",
+		"en": "{C} writes a small line in the ledger.\n{C}: \"Received with thanks. The interest, however, keeps running.\"",
+		"ch": "{C}在账本上写了一小行。\n{C}：“已收，多谢。不过利息还在继续算。”",
+		"tc": "{C}在賬本上寫了一小行。\n{C}：“已收，多謝。不過利息還在繼續算。”",
+		"kr": "{C}이(가) 장부에 작은 줄 하나를 적는다.\n{C}: \"감사히 받았소. 하지만 이자는 계속 붙소.\""
+	},
+	{
+		"id": -1000022206,
+		"key": "story_W1_fight",
+		"en": "The faces of your dreams step out of the ledger to collect in person.",
+		"ch": "你梦里的那些面孔从账本里走出来，要亲自讨债。",
+		"tc": "你夢裏的那些面孔從賬本里走出來，要親自討債。",
+		"kr": "꿈속의 얼굴들이 장부에서 걸어 나와 직접 받으러 온다."
+	},
+	{
+		"id": -1000022207,
+		"key": "story_W1_late",
+		"en": "{C}: \"Late. I added it to the interest. Everything goes into the interest.\"",
+		"ch": "{C}：“迟了。我把它算进利息了。什么都会算进利息。”",
+		"tc": "{C}：“遲了。我把它算進利息了。什麼都會算進利息。”",
+		"kr": "{C}: \"늦었소. 이자에 얹었소. 모든 건 이자로 들어가지.\""
+	},
+	{
+		"id": -1000022208,
+		"key": "story_W2_1",
+		"en": "Someone young waits for you in the road, a cheap sword shaking in both hands.",
+		"ch": "路上有个年轻人等着你，双手握着一把便宜的剑，剑在发抖。",
+		"tc": "路上有個年輕人等着你，雙手握着一把便宜的劍，劍在發抖。",
+		"kr": "길에서 젊은이가 싸구려 검을 두 손으로 떨며 쥐고 당신을 기다린다."
+	},
+	{
+		"id": -1000022209,
+		"key": "story_W2_2",
+		"en": "{A}: \"You killed my parent. I've trained every day since. I know I'll lose. I came anyway.\"",
+		"ch": "{A}：“你杀了我的爹娘。从那以后我每天都在练。我知道我会输。我还是来了。”",
+		"tc": "{A}：“你殺了我的爹孃。從那以後我每天都在練。我知道我會輸。我還是來了。”",
+		"kr": "{A}: \"당신이 내 부모를 죽였어. 그날부터 매일 수련했어. 질 거란 거 알아. 그래도 왔어.\""
+	},
+	{
+		"id": -1000022210,
+		"key": "story_W2_o1",
+		"en": "Lower your guard and let them strike",
+		"ch": "放下防备，让对方砍",
+		"tc": "放下防備，讓對方砍",
+		"kr": "경계를 풀고 베게 둔다"
+	},
+	{
+		"id": -1000022211,
+		"key": "story_W2_o2",
+		"en": "\"Then learn properly. From me.\"",
+		"ch": "“那就好好学。跟我学。”",
+		"tc": "“那就好好學。跟我學。”",
+		"kr": "\"그럼 제대로 배워라. 나한테서.\""
+	},
+	{
+		"id": -1000022212,
+		"key": "story_W2_o3",
+		"en": "Kill them",
+		"ch": "杀了对方",
+		"tc": "殺了對方",
+		"kr": "죽인다"
+	},
+	{
+		"id": -1000022213,
+		"key": "story_W2_struck",
+		"en": "The blade goes in, not very deep. {A} stares at the blood, then at you, and drops the sword.\n{A}: \"Why didn't you move?\"",
+		"ch": "剑刺了进去，不算深。{A}盯着血，又盯着你，剑掉在地上。\n{A}：“你为什么不躲？”",
+		"tc": "劍刺了進去，不算深。{A}盯着血，又盯着你，劍掉在地上。\n{A}：“你爲什麼不躲？”",
+		"kr": "검이 들어간다, 그리 깊지는 않게. {A}이(가) 피를 보고, 당신을 보고, 검을 떨어뜨린다.\n{A}: \"왜 피하지 않았어?\""
+	},
+	{
+		"id": -1000022214,
+		"key": "story_W2_taught",
+		"en": "{A}: \"You're insane.\" A long silence. \"...When do we start?\"",
+		"ch": "{A}：“你疯了。”长久的沉默。“……什么时候开始？”",
+		"tc": "{A}：“你瘋了。”長久的沉默。“……什麼時候開始？”",
+		"kr": "{A}: \"미쳤어.\" 긴 침묵. \"...언제 시작해?\""
+	},
+	{
+		"id": -1000022215,
+		"key": "story_W2_killed",
+		"en": "It is over very quickly. That night there is one more face in the row of your dreams, and it is very young.",
+		"ch": "一切结束得很快。那晚，你梦里的队伍里多了一张脸，很年轻。",
+		"tc": "一切結束得很快。那晚，你夢裏的隊伍裏多了一張臉，很年輕。",
+		"kr": "아주 빨리 끝난다. 그날 밤 꿈속의 줄에 얼굴 하나가 더 늘었다. 아주 어린 얼굴이."
+	},
+	{
+		"id": -1000022216,
+		"key": "story_W3_1",
+		"en": "{C}: \"A bargain, between professionals. Debts can be... transferred. Some poor soul with clean hands takes yours. You walk free. Nobody would know.\"",
+		"ch": "{C}：“行家之间做笔交易。债是可以……转让的。随便找个手干净的可怜人替你背。你就自由了。没人会知道。”",
+		"tc": "{C}：“行家之間做筆交易。債是可以……轉讓的。隨便找個手乾淨的可憐人替你背。你就自由了。沒人會知道。”",
+		"kr": "{C}: \"전문가끼리의 거래요. 빚은... 양도할 수 있소. 손이 깨끗한 불쌍한 누군가가 당신 걸 떠안지. 당신은 자유요. 아무도 모를 거요.\""
+	},
+	{
+		"id": -1000022217,
+		"key": "story_W3_o1",
+		"en": "\"Do it.\"",
+		"ch": "“办吧。”",
+		"tc": "“辦吧。”",
+		"kr": "\"그렇게 해.\""
+	},
+	{
+		"id": -1000022218,
+		"key": "story_W3_o2",
+		"en": "\"No. It's mine.\"",
+		"ch": "“不。这是我的债。”",
+		"tc": "“不。這是我的債。”",
+		"kr": "\"아니. 이건 내 빚이다.\""
+	},
+	{
+		"id": -1000022219,
+		"key": "story_W3_yes",
+		"en": "{C} smiles for the first time. Somewhere, a stranger wakes with a weight they cannot name.",
+		"ch": "{C}第一次笑了。某个地方，一个陌生人醒来，心口压着一块说不出名字的重石。",
+		"tc": "{C}第一次笑了。某個地方，一個陌生人醒來，心口壓着一塊說不出名字的重石。",
+		"kr": "{C}이(가) 처음으로 웃는다. 어딘가에서 낯선 이가 이름 모를 무게를 안고 깨어난다."
+	},
+	{
+		"id": -1000022220,
+		"key": "story_W3_no",
+		"en": "{C} closes the ledger, almost respectfully.\n{C}: \"Then we settle it the old way.\"",
+		"ch": "{C}合上账本，几乎带着敬意。\n{C}：“那就按老规矩了结。”",
+		"tc": "{C}合上賬本，幾乎帶着敬意。\n{C}：“那就按老規矩了結。”",
+		"kr": "{C}이(가) 거의 존경하는 듯 장부를 덮는다.\n{C}: \"그럼 옛 방식대로 정산합시다.\""
+	},
+	{
+		"id": -1000022221,
+		"key": "story_W4_1",
+		"en": "The row of faces in your dreams turns to look at you, one last time.",
+		"ch": "你梦里那排面孔最后一次转过来看着你。",
+		"tc": "你夢裏那排面孔最後一次轉過來看着你。",
+		"kr": "꿈속의 얼굴들이 마지막으로 당신을 돌아본다."
+	},
+	{
+		"id": -1000022222,
+		"key": "story_endW_Atoned",
+		"en": "One by one the faces nod and walk away. The last to go is {C}, who tips his black hat.",
+		"ch": "那些面孔一个接一个点头离去。最后离开的是{C}，他抬了抬黑帽。",
+		"tc": "那些面孔一個接一個點頭離去。最後離開的是{C}，他抬了抬黑帽。",
+		"kr": "얼굴들이 하나씩 고개를 끄덕이고 떠난다. 마지막으로 {C}이(가) 검은 갓을 살짝 들어 보인다."
+	},
+	{
+		"id": -1000022223,
+		"key": "story_endW_Sovereign",
+		"en": "The faces do not leave. They kneel. You find that you do not mind.",
+		"ch": "那些面孔没有离开。它们跪下了。你发现自己并不在意。",
+		"tc": "那些面孔沒有離開。它們跪下了。你發現自己並不在意。",
+		"kr": "얼굴들은 떠나지 않는다. 무릎을 꿇는다. 당신은 그게 싫지 않다는 걸 깨닫는다."
+	},
+	{
+		"id": -1000022224,
+		"key": "story_endW_Shifted",
+		"en": "You sleep well now. Somewhere, someone else does not.",
+		"ch": "你现在睡得很好。某个地方，有人再也睡不好了。",
+		"tc": "你現在睡得很好。某個地方，有人再也睡不好了。",
+		"kr": "이제 당신은 잘 잔다. 어딘가의 누군가는 그렇지 못하다."
+	},
+	{
+		"id": -1000022225,
+		"key": "story_end_W_Atoned",
+		"en": "Atoned",
+		"ch": "赎清",
+		"tc": "贖清",
+		"kr": "속죄"
+	},
+	{
+		"id": -1000022226,
+		"key": "story_end_W_Sovereign",
+		"en": "Demon Sovereign",
+		"ch": "魔君",
+		"tc": "魔君",
+		"kr": "마군"
+	},
+	{
+		"id": -1000022227,
+		"key": "story_end_W_Shifted",
+		"en": "The Debt Shifted",
+		"ch": "转嫁之债",
+		"tc": "轉嫁之債",
+		"kr": "떠넘긴 빚"
+	},
+	{
+		"id": -1000022228,
+		"key": "story_W_interest",
+		"en": "The collector came back for the interest of the shifted debt.",
+		"ch": "讨债人回来收转嫁之债的利息了。",
+		"tc": "討債人回來收轉嫁之債的利息了。",
+		"kr": "빚 받는 자가 떠넘긴 빚의 이자를 받으러 돌아왔다."
+	},
+	{
+		"id": -1000022229,
+		"key": "story_name_X",
+		"en": "Mending the Bond",
+		"ch": "破镜重圆",
+		"tc": "破鏡重圓",
+		"kr": "깨진 인연 잇기"
+	},
+	{
+		"id": -1000022230,
+		"key": "story_task_X0",
+		"en": "{P} has left. Read what they left behind.",
+		"ch": "{P}走了。看看对方留下了什么。",
+		"tc": "{P}走了。看看對方留下了什麼。",
+		"kr": "{P}이(가) 떠났다. 남긴 것을 읽어라."
+	},
+	{
+		"id": -1000022231,
+		"key": "story_task_X1",
+		"en": "Find {P} in {T} and stand before them (within 1 year).",
+		"ch": "去{T}找到{P}，站到对方面前（一年内）。",
+		"tc": "去{T}找到{P}，站到對方面前（一年內）。",
+		"kr": "{T}에서 {P}을(를) 찾아 그 앞에 서라 (1년 안)."
+	},
+	{
+		"id": -1000022232,
+		"key": "story_task_X2",
+		"en": "Show {P} you have changed: three things (within 2 years).",
+		"ch": "让{P}看到你变了：三件事（两年内）。",
+		"tc": "讓{P}看到你變了：三件事（兩年內）。",
+		"kr": "{P}에게 변했음을 보여라: 세 가지 (2년 안)."
+	},
+	{
+		"id": -1000022233,
+		"key": "story_task_X3",
+		"en": "Wait for {P}'s answer.",
+		"ch": "等待{P}的答复。",
+		"tc": "等待{P}的答覆。",
+		"kr": "{P}의 대답을 기다려라."
+	},
+	{
+		"id": -1000022234,
+		"key": "story_X0_1",
+		"en": "The house is cold. On the table, under a cup, a letter in a hand you know.\n\"I waited longer than I should have. I've gone to {T}. Don't come unless you mean it.\"",
+		"ch": "家里冷冰冰的。桌上，杯子底下压着一封信，是你认得的字迹。\n“我等得比该等的久了。我去{T}了。不是真心的话，就别来。”",
+		"tc": "家裏冷冰冰的。桌上，杯子底下壓着一封信，是你認得的字跡。\n“我等得比該等的久了。我去{T}了。不是真心的話，就別來。”",
+		"kr": "집이 차갑다. 탁자 위, 찻잔 아래에 아는 필체의 편지가 있다.\n\"기다려야 할 것보다 오래 기다렸어. {T}에 가 있을게. 진심이 아니면 오지 마.\""
+	},
+	{
+		"id": -1000022235,
+		"key": "story_X0_1_o1",
+		"en": "Go after them",
+		"ch": "去追",
+		"tc": "去追",
+		"kr": "뒤따라간다"
+	},
+	{
+		"id": -1000022236,
+		"key": "story_X0_1_o2",
+		"en": "Let them go",
+		"ch": "放手",
+		"tc": "放手",
+		"kr": "보내 준다"
+	},
+	{
+		"id": -1000022237,
+		"key": "story_X1_wait",
+		"en": "You have not found {P} yet. {P} is in {T}.",
+		"ch": "你还没找到{P}。{P}在{T}。",
+		"tc": "你還沒找到{P}。{P}在{T}。",
+		"kr": "아직 {P}을(를) 찾지 못했다. {P}은(는) {T}에 있다."
+	},
+	{
+		"id": -1000022238,
+		"key": "story_X1_1",
+		"en": "You find {P} at the well, carrying water as if nothing were wrong.\n{P}: \"Oh. You actually came.\"",
+		"ch": "你在井边找到了{P}，对方正提着水，像什么事都没发生。\n{P}：“哦。你居然真来了。”",
+		"tc": "你在井邊找到了{P}，對方正提着水，像什麼事都沒發生。\n{P}：“哦。你居然真來了。”",
+		"kr": "우물가에서 아무 일 없다는 듯 물을 긷는 {P}을(를) 찾는다.\n{P}: \"어. 진짜로 왔네.\""
+	},
+	{
+		"id": -1000022239,
+		"key": "story_X1_o1",
+		"en": "\"I'm sorry. Truly.\"",
+		"ch": "“对不起。真心的。”",
+		"tc": "“對不起。真心的。”",
+		"kr": "\"미안해. 진심으로.\""
+	},
+	{
+		"id": -1000022240,
+		"key": "story_X1_o2",
+		"en": "Hold out a gift ({0} spirit stones)",
+		"ch": "递上一份礼物（{0}灵石）",
+		"tc": "遞上一份禮物（{0}靈石）",
+		"kr": "선물을 내민다 (영석 {0})"
+	},
+	{
+		"id": -1000022241,
+		"key": "story_X1_o3",
+		"en": "\"Come home. Now.\"",
+		"ch": "“回家。现在。”",
+		"tc": "“回家。現在。”",
+		"kr": "\"집에 가자. 지금.\""
+	},
+	{
+		"id": -1000022242,
+		"key": "story_X1_soft",
+		"en": "{P} sets the bucket down, slowly.\n{P}: \"Words are cheap. Show me.\"",
+		"ch": "{P}慢慢放下水桶。\n{P}：“话说得轻巧。做给我看。”",
+		"tc": "{P}慢慢放下水桶。\n{P}：“話說得輕巧。做給我看。”",
+		"kr": "{P}이(가) 물동이를 천천히 내려놓는다.\n{P}: \"말은 쉽지. 보여 줘.\""
+	},
+	{
+		"id": -1000022243,
+		"key": "story_X1_hard",
+		"en": "{P} laughs without any warmth.\n{P}: \"Now? You haven't changed at all. If you want me back, show me.\"",
+		"ch": "{P}笑了，一点温度都没有。\n{P}：“现在？你一点都没变。想让我回去，就做给我看。”",
+		"tc": "{P}笑了，一點溫度都沒有。\n{P}：“現在？你一點都沒變。想讓我回去，就做給我看。”",
+		"kr": "{P}이(가) 온기 없이 웃는다.\n{P}: \"지금? 하나도 안 변했네. 날 다시 원하면, 보여 줘.\""
+	},
+	{
+		"id": -1000022244,
+		"key": "story_X2_meal",
+		"en": "The first thing: a meal, cooked with your own hands, the way you never did.",
+		"ch": "第一件事：亲手做一顿饭，你从来没做过的那种。",
+		"tc": "第一件事：親手做一頓飯，你從來沒做過的那種。",
+		"kr": "첫째: 당신 손으로 지은 밥 한 끼. 한 번도 해 본 적 없는 방식으로."
+	},
+	{
+		"id": -1000022245,
+		"key": "story_X2_meal_o1",
+		"en": "Cook it (3 herbs)",
+		"ch": "下厨（3株草药）",
+		"tc": "下廚（3株草藥）",
+		"kr": "요리한다 (약초 3개)"
+	},
+	{
+		"id": -1000022246,
+		"key": "story_X2_meal_done",
+		"en": "It is not good. {P} eats all of it, and pretends not to smile.",
+		"ch": "做得不好吃。{P}全吃完了，还假装没在笑。",
+		"tc": "做得不好喫。{P}全喫完了，還假裝沒在笑。",
+		"kr": "맛은 없다. {P}은(는) 다 먹고, 웃지 않는 척한다."
+	},
+	{
+		"id": -1000022247,
+		"key": "story_X2_stay",
+		"en": "The second thing: a season at their side. No seclusion, no battles, no excuses.",
+		"ch": "第二件事：陪在对方身边一季。不闭关，不打仗，不找借口。",
+		"tc": "第二件事：陪在對方身邊一季。不閉關，不打仗，不找藉口。",
+		"kr": "둘째: 한 계절 동안 곁에 머무는 것. 폐관도, 싸움도, 핑계도 없이."
+	},
+	{
+		"id": -1000022248,
+		"key": "story_X2_stay_o1",
+		"en": "Stay",
+		"ch": "留下",
+		"tc": "留下",
+		"kr": "머문다"
+	},
+	{
+		"id": -1000022249,
+		"key": "story_X2_stay_done",
+		"en": "Three months pass slowly, the good kind of slow. {P} starts leaving the door open in the evening.",
+		"ch": "三个月过得很慢，是那种好的慢。{P}晚上开始不关门了。",
+		"tc": "三個月過得很慢，是那種好的慢。{P}晚上開始不關門了。",
+		"kr": "석 달이 천천히, 좋은 의미로 천천히 흐른다. {P}이(가) 저녁마다 문을 열어 두기 시작한다."
+	},
+	{
+		"id": -1000022250,
+		"key": "story_X2_place",
+		"en": "The third thing: the place you first met. {P} wants to see if you remember it.",
+		"ch": "第三件事：你们初次相遇的地方。{P}想看看你还记不记得。",
+		"tc": "第三件事：你們初次相遇的地方。{P}想看看你還記不記得。",
+		"kr": "셋째: 처음 만난 곳. {P}은(는) 당신이 기억하는지 보고 싶어 한다."
+	},
+	{
+		"id": -1000022251,
+		"key": "story_X2_place_o1",
+		"en": "\"Of course I remember.\"",
+		"ch": "“我当然记得。”",
+		"tc": "“我當然記得。”",
+		"kr": "\"당연히 기억하지.\""
+	},
+	{
+		"id": -1000022252,
+		"key": "story_X2_place_o2",
+		"en": "Admit you don't",
+		"ch": "承认不记得",
+		"tc": "承認不記得",
+		"kr": "기억 못 한다고 인정한다"
+	},
+	{
+		"id": -1000022253,
+		"key": "story_X2_place_yes",
+		"en": "You lead the way. You are wrong about the street, right about the tree. {P} laughs out loud for the first time in years.",
+		"ch": "你领着路。街记错了，树记对了。{P}这些年来第一次放声大笑。",
+		"tc": "你領着路。街記錯了，樹記對了。{P}這些年來第一次放聲大笑。",
+		"kr": "당신이 앞장선다. 거리는 틀렸고, 나무는 맞았다. {P}이(가) 몇 년 만에 처음으로 소리 내어 웃는다."
+	},
+	{
+		"id": -1000022254,
+		"key": "story_X2_place_no",
+		"en": "{P} sighs, then takes your hand and leads you there instead.\n{P}: \"Honest, at least.\"",
+		"ch": "{P}叹了口气，然后牵起你的手，带你过去。\n{P}：“至少还算老实。”",
+		"tc": "{P}嘆了口氣，然後牽起你的手，帶你過去。\n{P}：“至少還算老實。”",
+		"kr": "{P}이(가) 한숨 쉬고는 당신 손을 잡고 대신 데려간다.\n{P}: \"적어도 솔직하네.\""
+	},
+	{
+		"id": -1000022255,
+		"key": "story_X3_1",
+		"en": "{P} stands in the doorway with a small bag, looking at you for a long time.",
+		"ch": "{P}拎着一个小包袱站在门口，看了你很久。",
+		"tc": "{P}拎着一個小包袱站在門口，看了你很久。",
+		"kr": "{P}이(가) 작은 보따리를 들고 문간에 서서 한참 당신을 본다."
+	},
+	{
+		"id": -1000022256,
+		"key": "story_endX_Mended",
+		"en": "{P}: \"Fine. But if you disappear for three years again, I'm keeping the house.\"",
+		"ch": "{P}：“好吧。但你要是再消失三年，房子归我。”",
+		"tc": "{P}：“好吧。但你要是再消失三年，房子歸我。”",
+		"kr": "{P}: \"좋아. 하지만 또 삼 년 사라지면, 집은 내 거야.\""
+	},
+	{
+		"id": -1000022257,
+		"key": "story_endX_Parted",
+		"en": "{P}: \"I believe you've changed. I just don't love you anymore. I'm sorry.\"",
+		"ch": "{P}：“我相信你变了。只是我已经不爱你了。对不起。”",
+		"tc": "{P}：“我相信你變了。只是我已經不愛你了。對不起。”",
+		"kr": "{P}: \"변한 건 믿어. 그냥 이제 사랑하지 않을 뿐이야. 미안해.\""
+	},
+	{
+		"id": -1000022258,
+		"key": "story_endX_LetGo",
+		"en": "You fold the letter and put it away. Some doors are kinder left closed.",
+		"ch": "你把信折好收起来。有些门，关着才是慈悲。",
+		"tc": "你把信摺好收起來。有些門，關着纔是慈悲。",
+		"kr": "편지를 접어 넣는다. 어떤 문은 닫아 두는 편이 다정하다."
+	},
+	{
+		"id": -1000022259,
+		"key": "story_end_X_Mended",
+		"en": "Mended",
+		"ch": "重归于好",
+		"tc": "重歸於好",
+		"kr": "다시 이어짐"
+	},
+	{
+		"id": -1000022260,
+		"key": "story_end_X_Parted",
+		"en": "Parted",
+		"ch": "各自天涯",
+		"tc": "各自天涯",
+		"kr": "각자의 길"
+	},
+	{
+		"id": -1000022261,
+		"key": "story_end_X_LetGo",
+		"en": "Let Go",
+		"ch": "放手",
+		"tc": "放手",
+		"kr": "놓아줌"
+	},
+	{
+		"id": -1000022262,
+		"key": "story_race_human",
+		"en": "Humans",
+		"ch": "人族",
+		"tc": "人族",
+		"kr": "인족"
+	},
+	{
+		"id": -1000022263,
+		"key": "story_race_demon",
+		"en": "Demon Beasts",
+		"ch": "妖族",
+		"tc": "妖族",
+		"kr": "요족"
+	},
+	{
+		"id": -1000022264,
+		"key": "story_race_devil",
+		"en": "Devils",
+		"ch": "魔族",
+		"tc": "魔族",
+		"kr": "마족"
+	},
+	{
+		"id": -1000022265,
+		"key": "story_race_spirit",
+		"en": "Spirits",
+		"ch": "灵族",
+		"tc": "靈族",
+		"kr": "영족"
+	},
+	{
+		"id": -1000022266,
+		"key": "story_race_dragon",
+		"en": "Dragons",
+		"ch": "龙族",
+		"tc": "龍族",
+		"kr": "용족"
+	},
+	{
+		"id": -1000022267,
+		"key": "story_race_ghost",
+		"en": "Ghosts",
+		"ch": "鬼族",
+		"tc": "鬼族",
+		"kr": "귀족"
+	},
+	{
+		"id": -1000022268,
+		"key": "story_task_desc_T",
+		"en": "{0}",
+		"ch": "{0}",
+		"tc": "{0}",
+		"kr": "{0}"
+	},
+	{
+		"id": -1000022269,
+		"key": "story_task_desc_U",
+		"en": "{0}",
+		"ch": "{0}",
+		"tc": "{0}",
+		"kr": "{0}"
+	},
+	{
+		"id": -1000022270,
+		"key": "story_task_desc_V",
+		"en": "{0}",
+		"ch": "{0}",
+		"tc": "{0}",
+		"kr": "{0}"
+	},
+	{
+		"id": -1000022271,
+		"key": "story_task_desc_W",
+		"en": "{0}",
+		"ch": "{0}",
+		"tc": "{0}",
+		"kr": "{0}"
+	},
+	{
+		"id": -1000022272,
+		"key": "story_task_desc_X",
+		"en": "{0}",
+		"ch": "{0}",
+		"tc": "{0}",
+		"kr": "{0}"
+	},
+	{
+		"id": -1000022273,
+		"key": "story_luck_registered",
+		"en": "Immortal of the Register",
+		"ch": "仙籍中人",
+		"tc": "仙籍中人",
+		"kr": "선적의 선인"
+	},
+	{
+		"id": -1000022274,
+		"key": "story_luck_registered_desc",
+		"en": "Your name is written in the Heavenly Register. Attack, defense, max HP and max MP +5%.",
+		"ch": "你的名字载入天册仙籍。攻击、防御、生命上限、灵力上限+5%。",
+		"tc": "你的名字載入天冊仙籍。攻擊、防禦、生命上限、靈力上限+5%。",
+		"kr": "당신의 이름이 천책 선적에 올랐다. 공격, 방어, 최대 체력, 최대 영력 +5%."
+	},
+	{
+		"id": -1000022275,
+		"key": "story_luck_torn",
+		"en": "Ledger Torn",
+		"ch": "撕毁天书",
+		"tc": "撕毀天書",
+		"kr": "찢긴 천서"
+	},
+	{
+		"id": -1000022276,
+		"key": "story_luck_torn_desc",
+		"en": "You tore your page out of the Heavenly Register. Attack +10%; Heaven's lightning hits harder.",
+		"ch": "你从天书中撕下了自己的那一页。攻击+10%；天雷对你更狠。",
+		"tc": "你從天書中撕下了自己的那一頁。攻擊+10%；天雷對你更狠。",
+		"kr": "당신은 천서에서 자기 장을 찢어 냈다. 공격 +10%, 하늘의 번개가 더 세게 친다."
+	},
+	{
+		"id": -1000022277,
+		"key": "story_luck_united",
+		"en": "United Blood",
+		"ch": "万血归一",
+		"tc": "萬血歸一",
+		"kr": "하나 된 피"
+	},
+	{
+		"id": -1000022278,
+		"key": "story_luck_united_desc",
+		"en": "Every bloodline mingles in you. Attack, defense, max HP and max MP +15%.",
+		"ch": "万族之血在你体内交融。攻击、防御、生命上限、灵力上限+15%。",
+		"tc": "萬族之血在你體內交融。攻擊、防禦、生命上限、靈力上限+15%。",
+		"kr": "모든 혈맥이 당신 안에서 섞인다. 공격, 방어, 최대 체력, 최대 영력 +15%."
+	},
+	{
+		"id": -1000022279,
+		"key": "story_luck_primordial",
+		"en": "Primordial",
+		"ch": "始祖之血",
+		"tc": "始祖之血",
+		"kr": "시원의 피"
+	},
+	{
+		"id": -1000022280,
+		"key": "story_luck_primordial_desc",
+		"en": "You carry the blood of the First Ancestor. Attack and max HP +25%.",
+		"ch": "你身负血祖之血。攻击、生命上限+25%。",
+		"tc": "你身負血祖之血。攻擊、生命上限+25%。",
+		"kr": "당신은 혈조의 피를 품었다. 공격, 최대 체력 +25%."
+	},
+	{
+		"id": -1000022281,
+		"key": "story_luck_saint",
+		"en": "Living Saint",
+		"ch": "在世圣人",
+		"tc": "在世聖人",
+		"kr": "살아 있는 성인"
+	},
+	{
+		"id": -1000022282,
+		"key": "story_luck_saint_desc",
+		"en": "The Weighing Bell rings for you when no one is looking. Defense +10%.",
+		"ch": "称德钟在无人注视时为你而鸣。防御+10%。",
+		"tc": "稱德鍾在無人注視時爲你而鳴。防禦+10%。",
+		"kr": "칭덕종은 아무도 보지 않을 때 당신을 위해 울린다. 방어 +10%."
+	},
+	{
+		"id": -1000022283,
+		"key": "story_luck_sovereign",
+		"en": "Demon Sovereign",
+		"ch": "魔君",
+		"tc": "魔君",
+		"kr": "마군"
+	},
+	{
+		"id": -1000022284,
+		"key": "story_luck_sovereign_desc",
+		"en": "The dead kneel to you. Attack +15%.",
+		"ch": "亡者向你跪拜。攻击+15%。",
+		"tc": "亡者向你跪拜。攻擊+15%。",
+		"kr": "죽은 이들이 당신에게 무릎 꿇는다. 공격 +15%."
+	},
+	{
+		"id": -1000022285,
+		"key": "story_luck_blood",
+		"en": "Blood Given",
+		"ch": "舍血",
+		"tc": "舍血",
+		"kr": "내어 준 피"
+	},
+	{
+		"id": -1000022286,
+		"key": "story_luck_blood_desc",
+		"en": "You gave your blood to save a young life. Max HP -10% for 10 years.",
+		"ch": "你舍出自己的血救下一条年轻的性命。生命上限-10%，持续10年。",
+		"tc": "你捨出自己的血救下一條年輕的性命。生命上限-10%，持續10年。",
+		"kr": "어린 목숨을 구하려 피를 내주었다. 최대 체력 -10%, 10년간."
+	},
+	{
+		"id": -1000022287,
+		"key": "story_X2_meal_o2",
+		"en": "Cook it with whatever is in the kitchen",
+		"ch": "用厨房里剩下的东西凑合做",
+		"tc": "用廚房裏剩下的東西湊合做",
+		"kr": "부엌에 있는 걸로 대충 만든다"
+	},
+	{
+		"id": -1000024000,
+		"key": "story_name_HA",
+		"en": "The Old Hunter's Last Contract",
+		"ch": "老猎人的最后一单",
+		"tc": "老獵人的最後一單",
+		"kr": "늙은 사냥꾼의 마지막 계약"
+	},
+	{
+		"id": -1000024001,
+		"key": "story_task_HA0",
+		"en": "A half-blind old hunter at the bounty board needs a partner.",
+		"ch": "悬赏榜前一位半瞎的老猎人在找搭档。",
+		"tc": "懸賞榜前一位半瞎的老獵人在找搭檔。",
+		"kr": "현상금 게시판 앞의 반쯤 눈먼 늙은 사냥꾼이 동료를 찾는다."
+	},
+	{
+		"id": -1000024002,
+		"key": "story_task_HA1",
+		"en": "Learn the trade from {O}.",
+		"ch": "跟{O}学这门手艺。",
+		"tc": "跟{O}學這門手藝。",
+		"kr": "{O}에게서 사냥꾼의 기술을 배워라."
+	},
+	{
+		"id": -1000024003,
+		"key": "story_task_HA2",
+		"en": "Follow the trail of the demon lord's men.",
+		"ch": "追踪魔头手下的踪迹。",
+		"tc": "追蹤魔頭手下的蹤跡。",
+		"kr": "마두 수하들의 흔적을 쫓아라."
+	},
+	{
+		"id": -1000024004,
+		"key": "story_task_HA3",
+		"en": "The last contract: decide how it ends.",
+		"ch": "最后一单：决定它如何收场。",
+		"tc": "最後一單：決定它如何收場。",
+		"kr": "마지막 계약: 어떻게 끝낼지 정하라."
+	},
+	{
+		"id": -1000024005,
+		"key": "story_HA0_1",
+		"en": "An old man stands at the bounty board with his face an inch from the paper. One eye is milk-white; the other squints.",
+		"ch": "一个老人站在悬赏榜前，脸几乎贴在纸上。一只眼睛白得像奶，另一只眯着。",
+		"tc": "一個老人站在懸賞榜前，臉幾乎貼在紙上。一隻眼睛白得像奶，另一隻眯着。",
+		"kr": "한 노인이 현상금 게시판 앞에서 종이에 얼굴을 바싹 대고 서 있다. 한쪽 눈은 우윳빛으로 하얗고, 다른 쪽은 가늘게 뜨고 있다."
+	},
+	{
+		"id": -1000024006,
+		"key": "story_HA0_2",
+		"en": "{O}: \"Read me this one, would you? The demon lord of the eastern ridge. Big number. My last contract, if I can find a pair of young eyes to go with mine.\"",
+		"ch": "{O}：“帮我念念这张？东岭的魔头。赏金不小。我这辈子最后一单，要是能找到一双年轻的眼睛陪我这双老眼。”",
+		"tc": "{O}：“幫我念念這張？東嶺的魔頭。賞金不小。我這輩子最後一單，要是能找到一雙年輕的眼睛陪我這雙老眼。”",
+		"kr": "{O}: \"이것 좀 읽어 주겠나? 동쪽 능선의 마두. 큰 액수지. 내 마지막 계약이야, 내 눈과 함께 갈 젊은 눈 한 쌍만 찾는다면.\""
+	},
+	{
+		"id": -1000024007,
+		"key": "story_HA0_2_o1",
+		"en": "\"My eyes are yours.\"",
+		"ch": "“我的眼睛借你。”",
+		"tc": "“我的眼睛借你。”",
+		"kr": "\"내 눈을 빌려주지.\""
+	},
+	{
+		"id": -1000024008,
+		"key": "story_HA0_2_o2",
+		"en": "\"Find someone else, old man.\"",
+		"ch": "“找别人吧，老人家。”",
+		"tc": "“找別人吧，老人家。”",
+		"kr": "\"다른 사람을 찾으시오, 노인장.\""
+	},
+	{
+		"id": -1000024009,
+		"key": "story_HA0_3",
+		"en": "{O}: \"Good. First you learn to look. Most hunters only see.\"",
+		"ch": "{O}：“好。先学会看。大多数猎人只会瞧。”",
+		"tc": "{O}：“好。先學會看。大多數獵人只會瞧。”",
+		"kr": "{O}: \"좋아. 먼저 살피는 법을 배우게. 대부분의 사냥꾼은 보기만 하지.\""
+	},
+	{
+		"id": -1000024010,
+		"key": "story_HA1_1",
+		"en": "{O} kneels by a muddy road and sniffs a broken twig.\n{O}: \"Three ways to catch anything that walks. Pick the one you'll practise.\"",
+		"ch": "{O}跪在泥路边，嗅了嗅一根折断的树枝。\n{O}：“抓住任何会走路的东西有三种法子。挑一种去练。”",
+		"tc": "{O}跪在泥路邊，嗅了嗅一根折斷的樹枝。\n{O}：“抓住任何會走路的東西有三種法子。挑一種去練。”",
+		"kr": "{O}이(가) 진흙길 옆에 무릎을 꿇고 부러진 나뭇가지 냄새를 맡는다.\n{O}: \"걸어 다니는 건 뭐든 잡는 방법이 세 가지 있지. 연습할 걸 골라.\""
+	},
+	{
+		"id": -1000024011,
+		"key": "story_HA1_o1",
+		"en": "The trail: read what it left",
+		"ch": "循迹：读它留下的东西",
+		"tc": "循跡：讀它留下的東西",
+		"kr": "흔적: 남긴 것을 읽는다"
+	},
+	{
+		"id": -1000024012,
+		"key": "story_HA1_o2",
+		"en": "The bait: make it come to you",
+		"ch": "诱饵：让它自己来",
+		"tc": "誘餌：讓它自己來",
+		"kr": "미끼: 스스로 오게 만든다"
+	},
+	{
+		"id": -1000024013,
+		"key": "story_HA1_o3",
+		"en": "Patience: wait where it must pass",
+		"ch": "耐心：守在它必经之处",
+		"tc": "耐心：守在它必經之處",
+		"kr": "인내: 반드시 지나갈 곳에서 기다린다"
+	},
+	{
+		"id": -1000024014,
+		"key": "story_HA1_2",
+		"en": "{O}: \"Now hunt me. I'm old and half blind. You should win. Should.\"",
+		"ch": "{O}：“现在来猎我。我又老又半瞎。你应该赢。应该。”",
+		"tc": "{O}：“現在來獵我。我又老又半瞎。你應該贏。應該。”",
+		"kr": "{O}: \"이제 나를 사냥해 봐. 나는 늙고 반쯤 눈이 멀었어. 자네가 이겨야지. 이겨야 하고말고.\""
+	},
+	{
+		"id": -1000024015,
+		"key": "story_HA1_3",
+		"en": "{O} dusts himself off, grinning.\n{O}: \"You'll do. The demon lord keeps his men in the reed marsh. We start there.\"",
+		"ch": "{O}掸掸身上的土，咧嘴一笑。\n{O}：“你行。魔头的手下藏在芦苇荡里。就从那儿开始。”",
+		"tc": "{O}撣撣身上的土，咧嘴一笑。\n{O}：“你行。魔頭的手下藏在蘆葦蕩裏。就從那兒開始。”",
+		"kr": "{O}이(가) 흙을 털며 씩 웃는다.\n{O}: \"쓸 만하군. 마두는 수하들을 갈대 늪에 두고 있지. 거기서 시작하자.\""
+	},
+	{
+		"id": -1000024016,
+		"key": "story_HA2_1",
+		"en": "Tracks in the reeds, fresh and careless. Something big waits at the end of them.",
+		"ch": "芦苇里有新鲜而杂乱的足迹。足迹尽头有个大家伙在等着。",
+		"tc": "蘆葦裏有新鮮而雜亂的足跡。足跡盡頭有個大傢伙在等着。",
+		"kr": "갈대밭에 새롭고 허술한 발자국이 있다. 그 끝에서 커다란 무언가가 기다린다."
+	},
+	{
+		"id": -1000024017,
+		"key": "story_HA2_lost",
+		"en": "The beast drives you both out of the marsh. {O} binds your wound and says nothing; you try again in half a year.",
+		"ch": "那妖兽把你们俩赶出了芦苇荡。{O}给你包扎伤口，一言不发；半年后你们再试。",
+		"tc": "那妖獸把你們倆趕出了蘆葦蕩。{O}給你包紮傷口，一言不發；半年後你們再試。",
+		"kr": "요수가 둘을 늪 밖으로 몰아낸다. {O}은(는) 말없이 상처를 싸매 준다. 반년 뒤 다시 시도한다."
+	},
+	{
+		"id": -1000024018,
+		"key": "story_HA2_2",
+		"en": "On the beast's collar hangs a copy of the contract. At the bottom, in a neat hand: the name of the poster - {S}.\n{O} cannot read it. You can.",
+		"ch": "妖兽的项圈上挂着一份悬赏的抄本。底下有一行工整的字：发布者——{S}。\n{O}看不清。你看得清。",
+		"tc": "妖獸的項圈上掛着一份懸賞的抄本。底下有一行工整的字：發佈者——{S}。\n{O}看不清。你看得清。",
+		"kr": "요수의 목걸이에 계약서 사본이 걸려 있다. 맨 아래, 단정한 글씨로: 게시자 - {S}.\n{O}은(는) 읽을 수 없다. 당신은 읽을 수 있다."
+	},
+	{
+		"id": -1000024019,
+		"key": "story_HA2_3",
+		"en": "That night {S} finds you alone.\n{S}: \"He's my father. The demon lord's den is a trap, and the trap is the point. He wants to die hunting - let him. Here, for your trouble.\"",
+		"ch": "那天夜里{S}单独找到你。\n{S}：“他是我父亲。魔头的巢穴是个陷阱，陷阱就是目的。他想死在猎场上——成全他吧。这是给你的辛苦钱。”",
+		"tc": "那天夜裏{S}單獨找到你。\n{S}：“他是我父親。魔頭的巢穴是個陷阱，陷阱就是目的。他想死在獵場上——成全他吧。這是給你的辛苦錢。”",
+		"kr": "그날 밤 {S}이(가) 홀로 있는 당신을 찾아온다.\n{S}: \"그는 내 아버지요. 마두의 소굴은 함정이고, 함정이 목적이지. 그는 사냥하다 죽고 싶어 하오 - 그렇게 두시오. 여기, 수고비요.\""
+	},
+	{
+		"id": -1000024020,
+		"key": "story_HA2_o1",
+		"en": "Tell {O} everything",
+		"ch": "把一切告诉{O}",
+		"tc": "把一切告訴{O}",
+		"kr": "{O}에게 모두 말한다"
+	},
+	{
+		"id": -1000024021,
+		"key": "story_HA2_o2",
+		"en": "Take the money ({0} spirit stones)",
+		"ch": "收下钱（{0}灵石）",
+		"tc": "收下錢（{0}靈石）",
+		"kr": "돈을 받는다 (영석 {0})"
+	},
+	{
+		"id": -1000024022,
+		"key": "story_HA2_o3",
+		"en": "Say nothing and keep hunting",
+		"ch": "什么都不说，继续追猎",
+		"tc": "什麼都不說，繼續追獵",
+		"kr": "아무 말 없이 사냥을 계속한다"
+	},
+	{
+		"id": -1000024023,
+		"key": "story_HA3_betray",
+		"en": "You let {O} go into the den alone. He never comes out. {S} inherits a house and a bow he never uses.",
+		"ch": "你让{O}独自进了巢穴。他再没出来。{S}继承了一座宅子和一张他从不用的弓。",
+		"tc": "你讓{O}獨自進了巢穴。他再沒出來。{S}繼承了一座宅子和一張他從不用的弓。",
+		"kr": "당신은 {O}을(를) 홀로 소굴에 들여보낸다. 그는 다시 나오지 않는다. {S}은(는) 집 한 채와 쓰지도 않을 활 하나를 물려받는다."
+	},
+	{
+		"id": -1000024024,
+		"key": "story_HA3_told",
+		"en": "{O} is quiet for a long time.\n{O}: \"My boy wrote that. Huh. He always had nice handwriting.\"\nHe strings his bow.\n{O}: \"So. Do we finish the contract, or do I go home and die in bed like a coward?\"",
+		"ch": "{O}沉默了很久。\n{O}：“是我儿子写的。嘿。他的字一直写得好看。”\n他给弓上了弦。\n{O}：“那么。是把这单做完，还是我回家像个懦夫一样死在床上？”",
+		"tc": "{O}沉默了很久。\n{O}：“是我兒子寫的。嘿。他的字一直寫得好看。”\n他給弓上了弦。\n{O}：“那麼。是把這單做完，還是我回家像個懦夫一樣死在牀上？”",
+		"kr": "{O}은(는) 오랫동안 말이 없다.\n{O}: \"내 아들이 썼군. 허. 그 애는 늘 글씨가 고왔지.\"\n그가 활시위를 건다.\n{O}: \"그래서. 계약을 끝낼까, 아니면 집에 가서 겁쟁이처럼 침대에서 죽을까?\""
+	},
+	{
+		"id": -1000024025,
+		"key": "story_HA3_silent",
+		"en": "At the mouth of the den {O} stops and sniffs the air.\n{O}: \"Smells like a trap. Smells like my son's cologne, too. You knew.\"\nHe strings his bow anyway.\n{O}: \"Well? In or out?\"",
+		"ch": "到了巢穴口，{O}停下来嗅了嗅。\n{O}：“一股陷阱的味道。还有我儿子的熏香味。你知道的。”\n他还是给弓上了弦。\n{O}：“怎么说？进还是不进？”",
+		"tc": "到了巢穴口，{O}停下來嗅了嗅。\n{O}：“一股陷阱的味道。還有我兒子的薰香味。你知道的。”\n他還是給弓上了弦。\n{O}：“怎麼說？進還是不進？”",
+		"kr": "소굴 입구에서 {O}이(가) 멈춰 공기 냄새를 맡는다.\n{O}: \"함정 냄새가 나는군. 내 아들 향수 냄새도. 자네 알고 있었지.\"\n그래도 그는 활시위를 건다.\n{O}: \"그래서? 들어갈 건가, 말 건가?\""
+	},
+	{
+		"id": -1000024026,
+		"key": "story_HA3_o1",
+		"en": "\"We finish it. Together.\"",
+		"ch": "“做完它。一起。”",
+		"tc": "“做完它。一起。”",
+		"kr": "\"끝내자. 함께.\""
+	},
+	{
+		"id": -1000024027,
+		"key": "story_HA3_o2",
+		"en": "\"Go home, old man. Live.\"",
+		"ch": "“回家吧，老人家。活下去。”",
+		"tc": "“回家吧，老人家。活下去。”",
+		"kr": "\"집에 가시오, 노인장. 살아요.\""
+	},
+	{
+		"id": -1000024028,
+		"key": "story_HA3_2",
+		"en": "The demon lord is waiting, as promised. So is the trap. Neither expected two of you.",
+		"ch": "魔头果然在等，陷阱也在。谁都没料到来的是两个人。",
+		"tc": "魔頭果然在等，陷阱也在。誰都沒料到來的是兩個人。",
+		"kr": "약속대로 마두가 기다리고 있다. 함정도. 둘 다 두 사람이 올 줄은 몰랐다."
+	},
+	{
+		"id": -1000024029,
+		"key": "story_HA3_lost",
+		"en": "The demon lord escapes into the hills. {O} laughs until he coughs.\n{O}: \"Next spring, then. I'm not dying before I see that one hang.\"",
+		"ch": "魔头逃进了山里。{O}笑到咳嗽。\n{O}：“那就明年春天。不亲眼看着他伏诛，我可不死。”",
+		"tc": "魔頭逃進了山裏。{O}笑到咳嗽。\n{O}：“那就明年春天。不親眼看着他伏誅，我可不死。”",
+		"kr": "마두가 산으로 달아난다. {O}은(는) 기침이 나도록 웃는다.\n{O}: \"그럼 내년 봄이군. 저놈 목 매다는 걸 보기 전엔 안 죽네.\""
+	},
+	{
+		"id": -1000024030,
+		"key": "story_endHA_Partner",
+		"en": "The demon lord falls. {O} sits down on his body and lights a pipe.\n{O}: \"Last contract, done. Here - the old ways. Look where the grass is bent, not where it's broken. You'll find anyone.\"",
+		"ch": "魔头倒下了。{O}一屁股坐在尸体上，点起烟斗。\n{O}：“最后一单，了结。给你——老法子。看草弯的地方，别看草断的地方。谁你都找得到。”",
+		"tc": "魔頭倒下了。{O}一屁股坐在屍體上，點起菸斗。\n{O}：“最後一單，了結。給你——老法子。看草彎的地方，別看草斷的地方。誰你都找得到。”",
+		"kr": "마두가 쓰러진다. {O}은(는) 그 몸 위에 걸터앉아 곰방대에 불을 붙인다.\n{O}: \"마지막 계약, 끝. 자 - 옛 방식이야. 풀이 꺾인 곳 말고 휜 곳을 보게. 누구든 찾을 수 있을 걸세.\""
+	},
+	{
+		"id": -1000024031,
+		"key": "story_endHA_Retirement",
+		"en": "{O} unstrings the bow and hands it to you.\n{O}: \"Fine. I'll go home. I'll even talk to my boy. Don't tell anyone a youngster talked me out of a fight.\"",
+		"ch": "{O}卸下弓弦，把弓递给你。\n{O}：“行吧。我回家。我甚至会跟我儿子谈谈。别告诉别人我是被个年轻人劝下的。”",
+		"tc": "{O}卸下弓弦，把弓遞給你。\n{O}：“行吧。我回家。我甚至會跟我兒子談談。別告訴別人我是被個年輕人勸下的。”",
+		"kr": "{O}이(가) 활시위를 풀어 활을 당신에게 건넨다.\n{O}: \"좋아. 집에 가지. 아들 녀석과 얘기도 해 보고. 젊은 놈한테 싸움을 말려졌다고 아무한테도 말하지 말게.\""
+	},
+	{
+		"id": -1000024032,
+		"key": "story_endHA_Betrayal",
+		"en": "{S} pays as promised. The money is heavy. Some nights, so is the silence.",
+		"ch": "{S}如约付了钱。钱很沉。有些夜里，沉默也一样沉。",
+		"tc": "{S}如約付了錢。錢很沉。有些夜裏，沉默也一樣沉。",
+		"kr": "{S}은(는) 약속대로 돈을 치른다. 돈은 무겁다. 어떤 밤에는 침묵도 그렇다."
+	},
+	{
+		"id": -1000024033,
+		"key": "story_end_HA_Partner",
+		"en": "Partner",
+		"ch": "搭档",
+		"tc": "搭檔",
+		"kr": "동료"
+	},
+	{
+		"id": -1000024034,
+		"key": "story_end_HA_Retirement",
+		"en": "Retirement",
+		"ch": "归隐",
+		"tc": "歸隱",
+		"kr": "은퇴"
+	},
+	{
+		"id": -1000024035,
+		"key": "story_end_HA_Betrayal",
+		"en": "Betrayal",
+		"ch": "背弃",
+		"tc": "背棄",
+		"kr": "배신"
+	},
+	{
+		"id": -1000024036,
+		"key": "story_name_HB",
+		"en": "The Wrong Face",
+		"ch": "认错的脸",
+		"tc": "認錯的臉",
+		"kr": "잘못된 얼굴"
+	},
+	{
+		"id": -1000024037,
+		"key": "story_task_HB0",
+		"en": "A widow says the man you killed for a bounty was innocent.",
+		"ch": "一位寡妇说，你为赏金杀的人是无辜的。",
+		"tc": "一位寡婦說，你爲賞金殺的人是無辜的。",
+		"kr": "한 과부가 당신이 현상금 때문에 죽인 자가 무고했다고 말한다."
+	},
+	{
+		"id": -1000024038,
+		"key": "story_task_HB1",
+		"en": "Find out who lied, and why.",
+		"ch": "查清是谁撒了谎，为什么。",
+		"tc": "查清是誰撒了謊，爲什麼。",
+		"kr": "누가, 왜 거짓말을 했는지 알아내라."
+	},
+	{
+		"id": -1000024039,
+		"key": "story_task_HB2",
+		"en": "Face {P}, the poster.",
+		"ch": "去见发布悬赏的{P}。",
+		"tc": "去見發佈懸賞的{P}。",
+		"kr": "현상금 게시자 {P}와(과) 맞서라."
+	},
+	{
+		"id": -1000024041,
+		"key": "story_HB0_1",
+		"en": "A woman in white mourning blocks the road, a paper in her hand: the bounty you claimed, its corner stained.",
+		"ch": "一个披麻戴孝的女人拦住去路，手里拿着一张纸：是你领过赏的那张悬赏，角上沾着污迹。",
+		"tc": "一個披麻戴孝的女人攔住去路，手裏拿着一張紙：是你領過賞的那張懸賞，角上沾着污跡。",
+		"kr": "흰 상복을 입은 여인이 길을 막는다. 손에 든 종이는 당신이 받아 간 현상금, 귀퉁이가 얼룩져 있다."
+	},
+	{
+		"id": -1000024042,
+		"key": "story_HB0_2",
+		"en": "{W}: \"My husband never stole a thing in his life. Someone paid the board to have him killed, and you were the knife.\"",
+		"ch": "{W}：“我丈夫这辈子没偷过一样东西。有人花钱让悬赏榜杀了他，而你是那把刀。”",
+		"tc": "{W}：“我丈夫這輩子沒偷過一樣東西。有人花錢讓懸賞榜殺了他，而你是那把刀。”",
+		"kr": "{W}: \"내 남편은 평생 아무것도 훔친 적 없어요. 누군가 게시판에 돈을 내고 그를 죽이게 했고, 당신이 그 칼이었죠.\""
+	},
+	{
+		"id": -1000024043,
+		"key": "story_HB0_2_o1",
+		"en": "\"Show me.\"",
+		"ch": "“拿出证据。”",
+		"tc": "“拿出證據。”",
+		"kr": "\"보여 주시오.\""
+	},
+	{
+		"id": -1000024044,
+		"key": "story_HB0_2_o2",
+		"en": "\"A bounty is a bounty.\"",
+		"ch": "“悬赏就是悬赏。”",
+		"tc": "“懸賞就是懸賞。”",
+		"kr": "\"현상금은 현상금이오.\""
+	},
+	{
+		"id": -1000024045,
+		"key": "story_HB0_cold",
+		"en": "{W} lets the paper fall in the mud and walks away without another word.",
+		"ch": "{W}让那张纸掉进泥里，一句话没说就走了。",
+		"tc": "{W}讓那張紙掉進泥裏，一句話沒說就走了。",
+		"kr": "{W}은(는) 종이를 진흙에 떨어뜨리고 한마디 없이 떠난다."
+	},
+	{
+		"id": -1000024046,
+		"key": "story_HB1_1",
+		"en": "The board keeps no names of posters, only of rewards. You will have to dig.",
+		"ch": "悬赏榜只记赏金，不记发布者的名字。你得自己去挖。",
+		"tc": "懸賞榜只記賞金，不記發佈者的名字。你得自己去挖。",
+		"kr": "게시판은 게시자의 이름이 아니라 현상금만 기록한다. 직접 파헤쳐야 한다."
+	},
+	{
+		"id": -1000024047,
+		"key": "story_HB1_o1",
+		"en": "Buy the poster's past from the informants ({0} spirit stones)",
+		"ch": "向线人买发布者的底细（{0}灵石）",
+		"tc": "向線人買發佈者的底細（{0}靈石）",
+		"kr": "정보원에게서 게시자의 과거를 산다 (영석 {0})"
+	},
+	{
+		"id": -1000024048,
+		"key": "story_HB1_o2",
+		"en": "Read the clerk with your spirit sense",
+		"ch": "用神识探查书吏",
+		"tc": "用神識探查書吏",
+		"kr": "신식으로 서기를 읽는다"
+	},
+	{
+		"id": -1000024049,
+		"key": "story_HB1_o3",
+		"en": "Ask around the market, slowly",
+		"ch": "在集市上慢慢打听",
+		"tc": "在集市上慢慢打聽",
+		"kr": "시장에서 천천히 수소문한다"
+	},
+	{
+		"id": -1000024050,
+		"key": "story_HB1_need_sense",
+		"en": "Your spirit sense is too weak to read anyone yet (level 2 needed).",
+		"ch": "你的神识还太弱，读不了人（需要2级）。",
+		"tc": "你的神識還太弱，讀不了人（需要2級）。",
+		"kr": "아직 신식이 약해 누구도 읽을 수 없다 (2레벨 필요)."
+	},
+	{
+		"id": -1000024051,
+		"key": "story_HB1_2",
+		"en": "The answer is a name you have heard: {P}. The dead man owned a spirit field beside {P}'s. Since his death, {P} owns both.",
+		"ch": "答案是一个你听过的名字：{P}。死者的灵田就在{P}的旁边。他一死，两块田都归了{P}。",
+		"tc": "答案是一個你聽過的名字：{P}。死者的靈田就在{P}的旁邊。他一死，兩塊田都歸了{P}。",
+		"kr": "답은 들어 본 이름이다: {P}. 죽은 자는 {P}의 땅 옆에 영전을 갖고 있었다. 그가 죽은 뒤로 {P}이(가) 두 땅을 다 가졌다."
+	},
+	{
+		"id": -1000024052,
+		"key": "story_HB2_1",
+		"en": "{P} receives you in a garden of rare herbs, smiling.\n{P}: \"Everyone posts a little lie now and then. You were paid. Here, be paid again, and let the widow cry somewhere else.\"",
+		"ch": "{P}在满是珍稀灵草的园子里笑着接待你。\n{P}：“谁都偶尔发个小谎嘛。你拿了钱。来，再拿一次，让那寡妇换个地方哭去。”",
+		"tc": "{P}在滿是珍稀靈草的園子裏笑着接待你。\n{P}：“誰都偶爾發個小謊嘛。你拿了錢。來，再拿一次，讓那寡婦換個地方哭去。”",
+		"kr": "{P}이(가) 희귀한 약초 정원에서 웃으며 당신을 맞는다.\n{P}: \"누구나 가끔 작은 거짓말쯤 올리지. 당신은 돈을 받았잖소. 자, 한 번 더 받고, 그 과부는 다른 데 가서 울게 하시오.\""
+	},
+	{
+		"id": -1000024053,
+		"key": "story_HB2_o1",
+		"en": "\"You'll answer for it.\"",
+		"ch": "“你得为此付出代价。”",
+		"tc": "“你得爲此付出代價。”",
+		"kr": "\"대가를 치러야 할 거요.\""
+	},
+	{
+		"id": -1000024054,
+		"key": "story_HB2_o2",
+		"en": "Take the money ({0} spirit stones)",
+		"ch": "收下钱（{0}灵石）",
+		"tc": "收下錢（{0}靈石）",
+		"kr": "돈을 받는다 (영석 {0})"
+	},
+	{
+		"id": -1000024055,
+		"key": "story_HB2_o3",
+		"en": "Tell the widow everything, then walk away",
+		"ch": "把一切告诉寡妇，然后离开",
+		"tc": "把一切告訴寡婦，然後離開",
+		"kr": "과부에게 모두 말하고 떠난다"
+	},
+	{
+		"id": -1000024056,
+		"key": "story_HB2_lost",
+		"en": "{P}'s guards throw you out of the garden. The herbs smell of money. You will come back.",
+		"ch": "{P}的护卫把你扔出了园子。那些灵草散发着钱的味道。你还会回来的。",
+		"tc": "{P}的護衛把你扔出了園子。那些靈草散發着錢的味道。你還會回來的。",
+		"kr": "{P}의 호위들이 당신을 정원 밖으로 내던진다. 약초에서 돈 냄새가 난다. 당신은 다시 올 것이다."
+	},
+	{
+		"id": -1000024057,
+		"key": "story_endHB_Justice",
+		"en": "{W} posts the truth on the same board, with her own savings: a bounty on {P}.\n{W}: \"Let the knife turn.\"",
+		"ch": "{W}用自己的积蓄，在同一块悬赏榜上贴出了真相：悬赏{P}。\n{W}：“让刀转个方向。”",
+		"tc": "{W}用自己的積蓄，在同一塊懸賞榜上貼出了真相：懸賞{P}。\n{W}：“讓刀轉個方向。”",
+		"kr": "{W}은(는) 자기 저축으로 같은 게시판에 진실을 올린다: {P}에 대한 현상금.\n{W}: \"칼이 방향을 돌리게 하세요.\""
+	},
+	{
+		"id": -1000024058,
+		"key": "story_endHB_Silence",
+		"en": "The stones are good. The widow's face, at the edge of the market, is not. You stop going to that market.",
+		"ch": "灵石是好灵石。集市边上寡妇的那张脸，就不好了。你再也不去那个集市。",
+		"tc": "靈石是好靈石。集市邊上寡婦的那張臉，就不好了。你再也不去那個集市。",
+		"kr": "영석은 좋다. 시장 가장자리에 선 과부의 얼굴은 그렇지 않다. 당신은 그 시장에 더는 가지 않는다."
+	},
+	{
+		"id": -1000024059,
+		"key": "story_endHB_Guilt",
+		"en": "{W} listens to the end.\n{W}: \"Then it was both of you. Go. I won't curse you. You'll do it yourself.\"",
+		"ch": "{W}听你说完。\n{W}：“那就是你们两个。走吧。我不咒你。你自己会咒自己的。”",
+		"tc": "{W}聽你說完。\n{W}：“那就是你們兩個。走吧。我不咒你。你自己會咒自己的。”",
+		"kr": "{W}은(는) 끝까지 듣는다.\n{W}: \"그럼 둘 다였군요. 가세요. 저주하지 않을게요. 스스로 하게 될 테니.\""
+	},
+	{
+		"id": -1000024060,
+		"key": "story_end_HB_Justice",
+		"en": "Justice",
+		"ch": "公道",
+		"tc": "公道",
+		"kr": "정의"
+	},
+	{
+		"id": -1000024061,
+		"key": "story_end_HB_Silence",
+		"en": "Silence",
+		"ch": "缄默",
+		"tc": "緘默",
+		"kr": "침묵"
+	},
+	{
+		"id": -1000024062,
+		"key": "story_end_HB_Guilt",
+		"en": "Guilt",
+		"ch": "愧疚",
+		"tc": "愧疚",
+		"kr": "죄책감"
+	},
+	{
+		"id": -1000024063,
+		"key": "story_name_HC",
+		"en": "Hunted Hunter",
+		"ch": "猎人被猎",
+		"tc": "獵人被獵",
+		"kr": "사냥당하는 사냥꾼"
+	},
+	{
+		"id": -1000024064,
+		"key": "story_task_HC0",
+		"en": "The Crow Guild wants a famous hunter out of its way.",
+		"ch": "鸦羽会想除掉一个碍事的名猎人。",
+		"tc": "鴉羽會想除掉一個礙事的名獵人。",
+		"kr": "까마귀 길드가 거슬리는 유명 사냥꾼을 치우려 한다."
+	},
+	{
+		"id": -1000024065,
+		"key": "story_task_HC1",
+		"en": "The first of the guild's three: the poisoner.",
+		"ch": "鸦羽会三人之一：毒师。",
+		"tc": "鴉羽會三人之一：毒師。",
+		"kr": "길드의 셋 중 첫째: 독술사."
+	},
+	{
+		"id": -1000024066,
+		"key": "story_task_HC2",
+		"en": "The second: the archer who never comes near.",
+		"ch": "第二个：从不靠近的弓手。",
+		"tc": "第二個：從不靠近的弓手。",
+		"kr": "둘째: 결코 다가오지 않는 궁수."
+	},
+	{
+		"id": -1000024067,
+		"key": "story_task_HC3",
+		"en": "The third: a face you trust.",
+		"ch": "第三个：一张你信任的脸。",
+		"tc": "第三個：一張你信任的臉。",
+		"kr": "셋째: 당신이 믿는 얼굴."
+	},
+	{
+		"id": -1000024068,
+		"key": "story_task_HC4",
+		"en": "The guild master comes himself.",
+		"ch": "会首亲自来了。",
+		"tc": "會首親自來了。",
+		"kr": "길드장이 직접 온다."
+	},
+	{
+		"id": -1000024069,
+		"key": "story_HC0_1",
+		"en": "A black feather is nailed to the bounty board, through the notice that names you. Underneath: a bounty on you, posted by the Crow Guild.",
+		"ch": "一根黑羽毛钉在悬赏榜上，正好穿过写着你名字的告示。下面是一张悬赏：鸦羽会悬赏你。",
+		"tc": "一根黑羽毛釘在懸賞榜上，正好穿過寫着你名字的告示。下面是一張懸賞：鴉羽會懸賞你。",
+		"kr": "검은 깃털 하나가 당신의 이름이 적힌 고시를 꿰뚫고 게시판에 박혀 있다. 그 아래: 까마귀 길드가 올린 당신의 현상금."
+	},
+	{
+		"id": -1000024070,
+		"key": "story_HC0_2",
+		"en": "A note in the feather's quill:\n\"Famous hunters are bad for business. Join the Crow Guild, or be removed. Three of ours are already on your trail. - {G}\"",
+		"ch": "羽管里塞着一张纸条：\n“名猎人坏了生意。加入鸦羽会，或者被除掉。我们的三个人已经跟上你了。——{G}”",
+		"tc": "羽管裏塞着一張紙條：\n“名獵人壞了生意。加入鴉羽會，或者被除掉。我們的三個人已經跟上你了。——{G}”",
+		"kr": "깃대 속에 쪽지가 있다:\n\"유명한 사냥꾼은 장사에 해롭지. 까마귀 길드에 들어오든가, 치워지든가. 우리 셋이 이미 네 뒤를 밟고 있다. - {G}\""
+	},
+	{
+		"id": -1000024071,
+		"key": "story_HC0_o1",
+		"en": "Burn the note",
+		"ch": "烧掉纸条",
+		"tc": "燒掉紙條",
+		"kr": "쪽지를 태운다"
+	},
+	{
+		"id": -1000024072,
+		"key": "story_HC0_o2",
+		"en": "Keep it as a souvenir",
+		"ch": "留作纪念",
+		"tc": "留作紀念",
+		"kr": "기념으로 간직한다"
+	},
+	{
+		"id": -1000024073,
+		"key": "story_HC1_1",
+		"en": "The tea in the inn tastes of almonds. You know that taste. The waiter at the door is not a waiter.",
+		"ch": "客栈里的茶有杏仁味。你认得这味道。门口那个伙计不是伙计。",
+		"tc": "客棧裏的茶有杏仁味。你認得這味道。門口那個夥計不是夥計。",
+		"kr": "객잔의 차에서 아몬드 맛이 난다. 아는 맛이다. 문가의 점원은 점원이 아니다."
+	},
+	{
+		"id": -1000024074,
+		"key": "story_HC1_won",
+		"en": "{X} falls, a dozen little bottles rolling out of the sleeves. One feather fewer.",
+		"ch": "{X}倒下了，袖子里滚出十几个小瓶子。少了一根羽毛。",
+		"tc": "{X}倒下了，袖子裏滾出十幾個小瓶子。少了一根羽毛。",
+		"kr": "{X}이(가) 쓰러지고 소매에서 작은 병 십여 개가 굴러 나온다. 깃털 하나가 줄었다."
+	},
+	{
+		"id": -1000024075,
+		"key": "story_HC1_lost",
+		"en": "{X} slips away. The poison stays: you spend half a year sweating it out.",
+		"ch": "{X}溜走了。毒却留下了：你花了半年才把它逼出来。",
+		"tc": "{X}溜走了。毒卻留下了：你花了半年才把它逼出來。",
+		"kr": "{X}은(는) 빠져나갔다. 독은 남았다: 반년이나 땀으로 빼내야 했다."
+	},
+	{
+		"id": -1000024076,
+		"key": "story_HC2_1",
+		"en": "An arrow takes your hat off from three hills away. A second one is already in the air.",
+		"ch": "一支箭从三座山外射掉了你的帽子。第二支已经在空中了。",
+		"tc": "一支箭從三座山外射掉了你的帽子。第二支已經在空中了。",
+		"kr": "세 언덕 너머에서 날아온 화살이 모자를 날린다. 두 번째 화살이 이미 날아오고 있다."
+	},
+	{
+		"id": -1000024077,
+		"key": "story_HC2_won",
+		"en": "You run the arrows down to their source. {Y} drops the bow at last. Two feathers fewer.",
+		"ch": "你顶着箭雨一路冲到放箭的地方。{Y}终于丢下了弓。少了两根羽毛。",
+		"tc": "你頂着箭雨一路衝到放箭的地方。{Y}終於丟下了弓。少了兩根羽毛。",
+		"kr": "화살을 거슬러 쏜 자에게까지 달려간다. {Y}이(가) 마침내 활을 떨군다. 깃털 둘이 줄었다."
+	},
+	{
+		"id": -1000024078,
+		"key": "story_HC2_lost",
+		"en": "The arrows stop as suddenly as they started. {Y} will try again.",
+		"ch": "箭雨突然停了，就像它突然开始一样。{Y}还会再来。",
+		"tc": "箭雨突然停了，就像它突然開始一樣。{Y}還會再來。",
+		"kr": "화살이 시작될 때처럼 갑자기 멈춘다. {Y}은(는) 다시 올 것이다."
+	},
+	{
+		"id": -1000024079,
+		"key": "story_HC3_1",
+		"en": "An old friend waves at you across the street - but the friend you know walks with a limp, and this one does not.",
+		"ch": "一个老朋友在街对面朝你招手——可你认识的那位走路是瘸的，这位不是。",
+		"tc": "一個老朋友在街對面朝你招手——可你認識的那位走路是瘸的，這位不是。",
+		"kr": "옛 친구가 길 건너에서 손을 흔든다 - 그런데 당신이 아는 친구는 다리를 저는데, 이자는 그렇지 않다."
+	},
+	{
+		"id": -1000024080,
+		"key": "story_HC3_o1",
+		"en": "Strike first",
+		"ch": "先下手",
+		"tc": "先下手",
+		"kr": "먼저 친다"
+	},
+	{
+		"id": -1000024081,
+		"key": "story_HC3_o2",
+		"en": "Play along and wait",
+		"ch": "将计就计，等它出手",
+		"tc": "將計就計，等它出手",
+		"kr": "장단을 맞추며 기다린다"
+	},
+	{
+		"id": -1000024082,
+		"key": "story_HC3_stabbed",
+		"en": "The knife comes out of the embrace, as you knew it would. You knew, and it still cuts.",
+		"ch": "刀从拥抱里刺出来，正如你所料。你料到了，可还是被划伤了。",
+		"tc": "刀從擁抱裏刺出來，正如你所料。你料到了，可還是被劃傷了。",
+		"kr": "예상대로 포옹 속에서 칼이 나온다. 알고 있었는데도, 베인다."
+	},
+	{
+		"id": -1000024083,
+		"key": "story_HC3_won",
+		"en": "The face peels away from {Z} like wet paper. Three feathers fewer.",
+		"ch": "那张脸像湿纸一样从{Z}脸上剥落。少了三根羽毛。",
+		"tc": "那張臉像溼紙一樣從{Z}臉上剝落。少了三根羽毛。",
+		"kr": "얼굴이 젖은 종이처럼 {Z}에게서 벗겨진다. 깃털 셋이 줄었다."
+	},
+	{
+		"id": -1000024084,
+		"key": "story_HC4_1",
+		"en": "{G} walks into the town square alone, in a cloak of black feathers.\n{G}: \"Three of my best. You are bad for business, {p}. So: buy in, pay off, or fight me for the guild.\"",
+		"ch": "{G}披着黑羽大氅，独自走进城中广场。\n{G}：“我最好的三个人。你真是坏了生意，{p}。那么：入伙、花钱了事，还是跟我打一场，赢了鸦羽会归你。”",
+		"tc": "{G}披着黑羽大氅，獨自走進城中廣場。\n{G}：“我最好的三個人。你真是壞了生意，{p}。那麼：入夥、花錢了事，還是跟我打一場，贏了鴉羽會歸你。”",
+		"kr": "{G}이(가) 검은 깃털 망토를 걸치고 홀로 광장에 들어선다.\n{G}: \"내 최고의 셋을. 넌 장사에 해롭구나, {p}. 그러니: 들어오든가, 돈으로 끝내든가, 길드를 걸고 나와 싸우든가.\""
+	},
+	{
+		"id": -1000024085,
+		"key": "story_HC4_o1",
+		"en": "\"I'll fight you for the guild.\"",
+		"ch": "“为鸦羽会，跟你打。”",
+		"tc": "“爲鴉羽會，跟你打。”",
+		"kr": "\"길드를 걸고 싸우겠다.\""
+	},
+	{
+		"id": -1000024086,
+		"key": "story_HC4_o2",
+		"en": "\"A truce. Name your price.\" ({0} spirit stones)",
+		"ch": "“休战。开个价吧。”（{0}灵石）",
+		"tc": "“休戰。開個價吧。”（{0}靈石）",
+		"kr": "\"휴전이다. 값을 불러라.\" (영석 {0})"
+	},
+	{
+		"id": -1000024087,
+		"key": "story_HC4_o3",
+		"en": "\"I hunt alone.\" Walk away",
+		"ch": "“我独来独往。”转身离开",
+		"tc": "“我獨來獨往。”轉身離開",
+		"kr": "\"난 혼자 사냥한다.\" 걸어 나간다"
+	},
+	{
+		"id": -1000024088,
+		"key": "story_HC4_lost",
+		"en": "{G} stands over you and plucks one feather from the cloak to drop on your chest.\n{G}: \"Not today. Come back when you are worth the trouble.\"",
+		"ch": "{G}站在你面前，从大氅上拔下一根羽毛丢在你胸口。\n{G}：“今天不行。等你值得我费事了再来。”",
+		"tc": "{G}站在你面前，從大氅上拔下一根羽毛丟在你胸口。\n{G}：“今天不行。等你值得我費事了再來。”",
+		"kr": "{G}이(가) 당신을 내려다보며 망토에서 깃털 하나를 뽑아 가슴 위에 떨군다.\n{G}: \"오늘은 아니다. 수고할 가치가 생기면 다시 와라.\""
+	},
+	{
+		"id": -1000024089,
+		"key": "story_endHC_GuildMaster",
+		"en": "The black cloak is yours now, and so are its debts and its hunters. The guild's boards across the land carry your mark.",
+		"ch": "那件黑羽大氅如今归你了，连同它的债和它的猎人。各地鸦羽会的悬赏榜上都刻着你的标记。",
+		"tc": "那件黑羽大氅如今歸你了，連同它的債和它的獵人。各地鴉羽會的懸賞榜上都刻着你的標記。",
+		"kr": "검은 망토는 이제 당신의 것이다. 그 빚과 사냥꾼들까지. 온 땅의 길드 게시판에 당신의 표식이 새겨진다."
+	},
+	{
+		"id": -1000024090,
+		"key": "story_endHC_Truce",
+		"en": "{G} counts the stones twice.\n{G}: \"Peace, then. The Crow Guild forgets your name. Try to make it easy for us.\"",
+		"ch": "{G}把灵石数了两遍。\n{G}：“那就讲和。鸦羽会会忘了你的名字。尽量别让我们难做。”",
+		"tc": "{G}把靈石數了兩遍。\n{G}：“那就講和。鴉羽會會忘了你的名字。儘量別讓我們難做。”",
+		"kr": "{G}이(가) 영석을 두 번 센다.\n{G}: \"그럼 평화다. 까마귀 길드는 네 이름을 잊는다. 우리를 귀찮게 하지 마라.\""
+	},
+	{
+		"id": -1000024091,
+		"key": "story_endHC_LoneWolf",
+		"en": "You walk away. Behind you, {G} laughs - but no feather follows you out of town. A hunter who answers to nobody is a story told in every inn.",
+		"ch": "你转身离开。身后{G}笑了起来——但没有一根羽毛跟你出城。一个谁也不听命的猎人，成了每家客栈里的故事。",
+		"tc": "你轉身離開。身後{G}笑了起來——但沒有一根羽毛跟你出城。一個誰也不聽命的獵人，成了每家客棧裏的故事。",
+		"kr": "당신은 걸어 나간다. 뒤에서 {G}이(가) 웃지만, 깃털 하나도 마을 밖까지 따라오지 않는다. 누구에게도 고개 숙이지 않는 사냥꾼은 모든 객잔의 이야깃거리가 된다."
+	},
+	{
+		"id": -1000024092,
+		"key": "story_end_HC_GuildMaster",
+		"en": "Guild Master",
+		"ch": "会首",
+		"tc": "會首",
+		"kr": "길드장"
+	},
+	{
+		"id": -1000024093,
+		"key": "story_end_HC_Truce",
+		"en": "Truce",
+		"ch": "休战",
+		"tc": "休戰",
+		"kr": "휴전"
+	},
+	{
+		"id": -1000024094,
+		"key": "story_end_HC_LoneWolf",
+		"en": "Lone Wolf",
+		"ch": "独狼",
+		"tc": "獨狼",
+		"kr": "외로운 늑대"
+	},
+	{
+		"id": -1000024095,
+		"key": "story_name_HD",
+		"en": "The Child Who Pays in Copper",
+		"ch": "以铜钱为酬的孩子",
+		"tc": "以銅錢爲酬的孩子",
+		"kr": "동전으로 값을 치르는 아이"
+	},
+	{
+		"id": -1000024096,
+		"key": "story_task_HD0",
+		"en": "A child at the bounty board offers a handful of copper.",
+		"ch": "悬赏榜前，一个孩子捧着一把铜钱。",
+		"tc": "懸賞榜前，一個孩子捧着一把銅錢。",
+		"kr": "현상금 게시판 앞에서 한 아이가 동전 한 줌을 내민다."
+	},
+	{
+		"id": -1000024097,
+		"key": "story_task_HD1",
+		"en": "Find the bandit who burned the village.",
+		"ch": "找到烧了村子的山贼。",
+		"tc": "找到燒了村子的山賊。",
+		"kr": "마을을 불태운 산적을 찾아라."
+	},
+	{
+		"id": -1000024098,
+		"key": "story_task_HD2",
+		"en": "What becomes of the bandit.",
+		"ch": "山贼的下场。",
+		"tc": "山賊的下場。",
+		"kr": "산적의 최후."
+	},
+	{
+		"id": -1000024099,
+		"key": "story_task_HD3",
+		"en": "The elder of {B}'s sect comes for his son's killer.",
+		"ch": "{B}所在宗门的长老来找杀子仇人了。",
+		"tc": "{B}所在宗門的長老來找殺子仇人了。",
+		"kr": "{B}의 종문 장로가 아들의 원수를 찾아온다."
+	},
+	{
+		"id": -1000024100,
+		"key": "story_HD0_1",
+		"en": "The clerk of the bounty board is shooing a child away. The child holds out both hands: eleven copper coins, green with age.",
+		"ch": "悬赏榜的书吏正在赶一个孩子走。孩子伸出双手：十一枚铜钱，锈得发绿。",
+		"tc": "懸賞榜的書吏正在趕一個孩子走。孩子伸出雙手：十一枚銅錢，鏽得發綠。",
+		"kr": "현상금 게시판의 서기가 아이를 쫓아내고 있다. 아이가 두 손을 내민다: 오래되어 녹이 슨 동전 열한 닢."
+	},
+	{
+		"id": -1000024101,
+		"key": "story_HD0_2",
+		"en": "{C}: \"The bandit with the burned ear set fire to our village. Mother is gone. This is all of it. Is it enough for a head?\"",
+		"ch": "{C}：“耳朵烧伤的那个山贼放火烧了我们村。娘没了。这是全部的钱。够买一颗人头吗？”",
+		"tc": "{C}：“耳朵燒傷的那個山賊放火燒了我們村。娘沒了。這是全部的錢。夠買一顆人頭嗎？”",
+		"kr": "{C}: \"귀가 탄 산적이 우리 마을에 불을 질렀어요. 엄마가 없어졌어요. 이게 전부예요. 머리 하나 값으로 충분해요?\""
+	},
+	{
+		"id": -1000024102,
+		"key": "story_HD0_o1",
+		"en": "\"Keep your coins. I'll go.\"",
+		"ch": "“钱留着。我去。”",
+		"tc": "“錢留着。我去。”",
+		"kr": "\"동전은 넣어 둬. 내가 가마.\""
+	},
+	{
+		"id": -1000024103,
+		"key": "story_HD0_o2",
+		"en": "\"It's enough.\" Take the copper",
+		"ch": "“够了。”收下铜钱",
+		"tc": "“夠了。”收下銅錢",
+		"kr": "\"충분하다.\" 동전을 받는다"
+	},
+	{
+		"id": -1000024104,
+		"key": "story_HD0_o3",
+		"en": "\"Go home, child.\"",
+		"ch": "“回家去吧，孩子。”",
+		"tc": "“回家去吧，孩子。”",
+		"kr": "\"집에 가거라, 얘야.\""
+	},
+	{
+		"id": -1000024105,
+		"key": "story_HD0_no",
+		"en": "{C} closes the hands around the coins and goes to ask the next cultivator.",
+		"ch": "{C}攥紧铜钱，去问下一个修士了。",
+		"tc": "{C}攥緊銅錢，去問下一個修士了。",
+		"kr": "{C}은(는) 동전을 꼭 쥐고 다음 수사에게 물으러 간다."
+	},
+	{
+		"id": -1000024106,
+		"key": "story_HD1_1",
+		"en": "The village is ash and chimney stones. In the ash, boot prints - good boots, sect boots.",
+		"ch": "村子只剩灰烬和烟囱石。灰里有靴印——好靴子，宗门的靴子。",
+		"tc": "村子只剩灰燼和煙囪石。灰裏有靴印——好靴子，宗門的靴子。",
+		"kr": "마을은 재와 굴뚝 돌뿐이다. 재 속에 장화 자국 - 좋은 장화, 종문의 장화다."
+	},
+	{
+		"id": -1000024107,
+		"key": "story_HD1_2",
+		"en": "{B} is drinking under a tree, the burned ear plain to see.\n{B}: \"A hunter? For that village? My father is an elder of the {0}. Walk away rich, or don't walk away.\"",
+		"ch": "{B}在树下喝酒，烧伤的耳朵一目了然。\n{B}：“猎人？为了那个村子？我爹是{0}的长老。要么发财走人，要么别想走。”",
+		"tc": "{B}在樹下喝酒，燒傷的耳朵一目瞭然。\n{B}：“獵人？爲了那個村子？我爹是{0}的長老。要麼發財走人，要麼別想走。”",
+		"kr": "{B}이(가) 나무 아래서 술을 마시고 있다. 탄 귀가 훤히 보인다.\n{B}: \"사냥꾼? 그 마을 때문에? 내 아버지는 {0}의 장로다. 부자가 되어 걸어 나가든가, 아예 못 걸어 나가든가.\""
+	},
+	{
+		"id": -1000024108,
+		"key": "story_HD1_o1",
+		"en": "Fight him",
+		"ch": "跟他打",
+		"tc": "跟他打",
+		"kr": "싸운다"
+	},
+	{
+		"id": -1000024109,
+		"key": "story_HD1_o2",
+		"en": "Drag him to his sect for judgment",
+		"ch": "把他押回宗门受审",
+		"tc": "把他押回宗門受審",
+		"kr": "종문으로 끌고 가 심판받게 한다"
+	},
+	{
+		"id": -1000024110,
+		"key": "story_HD1_o3",
+		"en": "Take the bribe ({1} spirit stones)",
+		"ch": "收下贿赂（{1}灵石）",
+		"tc": "收下賄賂（{1}靈石）",
+		"kr": "뇌물을 받는다 (영석 {1})"
+	},
+	{
+		"id": -1000024111,
+		"key": "story_HD1_lost",
+		"en": "{B} laughs and walks off with your blood on his boots. The child is still waiting.",
+		"ch": "{B}大笑着走了，靴子上沾着你的血。那孩子还在等。",
+		"tc": "{B}大笑着走了，靴子上沾着你的血。那孩子還在等。",
+		"kr": "{B}은(는) 장화에 당신의 피를 묻힌 채 웃으며 가 버린다. 아이는 아직 기다리고 있다."
+	},
+	{
+		"id": -1000024112,
+		"key": "story_HD1_judged",
+		"en": "The sect hall is cold. The elders look at their colleague's son, at you, at the ash on your boots. They take him away in chains.",
+		"ch": "宗门大殿很冷。长老们看看同门的儿子，看看你，看看你靴上的灰。他们给他戴上锁链带走了。",
+		"tc": "宗門大殿很冷。長老們看看同門的兒子，看看你，看看你靴上的灰。他們給他戴上鎖鏈帶走了。",
+		"kr": "종문의 전각은 차갑다. 장로들이 동료의 아들을, 당신을, 당신 장화의 재를 본다. 그들은 그를 쇠사슬로 묶어 데려간다."
+	},
+	{
+		"id": -1000024113,
+		"key": "story_HD1_bribed",
+		"en": "The stones are heavy. On the way back you take another road, so as not to pass the bounty board.",
+		"ch": "灵石沉甸甸的。回去的路上你绕了道，免得经过悬赏榜。",
+		"tc": "靈石沉甸甸的。回去的路上你繞了道，免得經過懸賞榜。",
+		"kr": "영석이 묵직하다. 돌아오는 길에 게시판을 지나지 않으려고 다른 길로 간다."
+	},
+	{
+		"id": -1000024114,
+		"key": "story_HD2_1",
+		"en": "{C} runs to meet you at the bounty board.\n{C}: \"Is it done?\"",
+		"ch": "{C}在悬赏榜前跑过来迎你。\n{C}：“办完了吗？”",
+		"tc": "{C}在懸賞榜前跑過來迎你。\n{C}：“辦完了嗎？”",
+		"kr": "{C}이(가) 게시판 앞으로 뛰어와 당신을 맞는다.\n{C}: \"끝났어요?\""
+	},
+	{
+		"id": -1000024115,
+		"key": "story_HD3_1",
+		"en": "An old man in the robes of the {0} stands in the road, very still.\nElder: \"My son had an ear burned as a child. I always said it would bring him bad luck. It brought him you.\"",
+		"ch": "一个身穿{0}服饰的老人一动不动地站在路中间。\n长老：“我儿子小时候烧伤了一只耳朵。我总说那会给他带来厄运。它给他带来了你。”",
+		"tc": "一個身穿{0}服飾的老人一動不動地站在路中間。\n長老：“我兒子小時候燒傷了一隻耳朵。我總說那會給他帶來厄運。它給他帶來了你。”",
+		"kr": "{0}의 옷을 입은 노인이 길 한가운데 꼼짝 않고 서 있다.\n장로: \"내 아들은 어릴 때 귀를 데었지. 그게 불운을 부를 거라고 늘 말했는데. 그게 너를 불렀구나.\""
+	},
+	{
+		"id": -1000024116,
+		"key": "story_HD3_after",
+		"en": "Whatever happened on that road, the {0} will not forget your name.",
+		"ch": "不管那条路上发生了什么，{0}都不会忘记你的名字。",
+		"tc": "不管那條路上發生了什麼，{0}都不會忘記你的名字。",
+		"kr": "그 길에서 무슨 일이 있었든, {0}은(는) 당신의 이름을 잊지 않을 것이다."
+	},
+	{
+		"id": -1000024117,
+		"key": "story_endHD_Hero",
+		"en": "{C} tells the whole town. By evening the town knows; by spring, so do the next three. Nobody asks how much you were paid.",
+		"ch": "{C}把事情告诉了全城。到傍晚全城都知道了；到春天，邻近三座城也知道了。没人问你拿了多少钱。",
+		"tc": "{C}把事情告訴了全城。到傍晚全城都知道了；到春天，鄰近三座城也知道了。沒人問你拿了多少錢。",
+		"kr": "{C}이(가) 온 마을에 이야기한다. 저녁이면 온 마을이, 봄이면 이웃 세 마을이 안다. 아무도 얼마 받았냐고 묻지 않는다."
+	},
+	{
+		"id": -1000024118,
+		"key": "story_endHD_Copper",
+		"en": "{C} watches you put the eleven coins in your sleeve, one by one, as if they were spirit stones.\nYou keep them. You never spend them.",
+		"ch": "{C}看着你把十一枚铜钱一枚一枚收进袖子，像收灵石一样郑重。\n你一直留着它们，从来没花过。",
+		"tc": "{C}看着你把十一枚銅錢一枚一枚收進袖子，像收靈石一樣鄭重。\n你一直留着它們，從來沒花過。",
+		"kr": "{C}은(는) 당신이 동전 열한 닢을 영석처럼 하나하나 소매에 넣는 것을 지켜본다.\n당신은 그것을 간직한다. 결코 쓰지 않는다."
+	},
+	{
+		"id": -1000024119,
+		"key": "story_endHD_Wrath",
+		"en": "The {0} posts a price on your head. In the village that burned, someone plants a tree with your name on a board beside it.",
+		"ch": "{0}悬赏了你的人头。在那座被烧的村子里，有人种了一棵树，旁边的木牌上写着你的名字。",
+		"tc": "{0}懸賞了你的人頭。在那座被燒的村子裏，有人種了一棵樹，旁邊的木牌上寫着你的名字。",
+		"kr": "{0}이(가) 당신의 목에 값을 건다. 불탄 마을에서 누군가 나무 한 그루를 심고, 그 옆 팻말에 당신의 이름을 적는다."
+	},
+	{
+		"id": -1000024120,
+		"key": "story_end_HD_Hero",
+		"en": "Hero of the Village",
+		"ch": "乡里英雄",
+		"tc": "鄉里英雄",
+		"kr": "마을의 영웅"
+	},
+	{
+		"id": -1000024121,
+		"key": "story_end_HD_Copper",
+		"en": "Paid in Copper",
+		"ch": "铜钱之酬",
+		"tc": "銅錢之酬",
+		"kr": "동전의 대가"
+	},
+	{
+		"id": -1000024122,
+		"key": "story_end_HD_Wrath",
+		"en": "The Elder's Wrath",
+		"ch": "长老之怒",
+		"tc": "長老之怒",
+		"kr": "장로의 분노"
+	},
+	{
+		"id": -1000024123,
+		"key": "story_name_HE",
+		"en": "The Bounty on My Companion",
+		"ch": "道侣的悬赏",
+		"tc": "道侶的懸賞",
+		"kr": "도려의 현상금"
+	},
+	{
+		"id": -1000024124,
+		"key": "story_task_HE0",
+		"en": "Your dao companion's face is on the bounty board.",
+		"ch": "你道侣的脸出现在悬赏榜上。",
+		"tc": "你道侶的臉出現在懸賞榜上。",
+		"kr": "당신 도려의 얼굴이 현상금 게시판에 있다."
+	},
+	{
+		"id": -1000024125,
+		"key": "story_task_HE1",
+		"en": "Hear {P}'s past.",
+		"ch": "听{P}讲过去的事。",
+		"tc": "聽{P}講過去的事。",
+		"kr": "{P}의 과거를 들어라."
+	},
+	{
+		"id": -1000024126,
+		"key": "story_task_HE2",
+		"en": "Meet {Q}, who posted the bounty.",
+		"ch": "去见发布悬赏的{Q}。",
+		"tc": "去見發佈懸賞的{Q}。",
+		"kr": "현상금을 올린 {Q}을(를) 만나라."
+	},
+	{
+		"id": -1000024127,
+		"key": "story_HE0_1",
+		"en": "The new notice on the board has a face you know better than your own: {P}.",
+		"ch": "悬赏榜上的新告示上，是一张你比自己的脸还熟的脸：{P}。",
+		"tc": "懸賞榜上的新告示上，是一張你比自己的臉還熟的臉：{P}。",
+		"kr": "게시판의 새 고시에 당신 자신의 얼굴보다 잘 아는 얼굴이 있다: {P}."
+	},
+	{
+		"id": -1000024128,
+		"key": "story_HE0_2",
+		"en": "{P} reads it over your shoulder and goes pale.\n{P}: \"Don't look at me like that. I'll explain. Not here.\"",
+		"ch": "{P}从你肩后看了一眼，脸色发白。\n{P}：“别那样看着我。我会解释的。别在这儿。”",
+		"tc": "{P}從你肩後看了一眼，臉色發白。\n{P}：“別那樣看着我。我會解釋的。別在這兒。”",
+		"kr": "{P}이(가) 당신 어깨 너머로 읽고 창백해진다.\n{P}: \"그렇게 보지 마. 설명할게. 여기선 말고.\""
+	},
+	{
+		"id": -1000024129,
+		"key": "story_HE0_o1",
+		"en": "\"Then explain at home.\"",
+		"ch": "“那就回家说。”",
+		"tc": "“那就回家說。”",
+		"kr": "\"그럼 집에서 설명해.\""
+	},
+	{
+		"id": -1000024130,
+		"key": "story_HE0_o2",
+		"en": "Tear the notice down",
+		"ch": "撕下告示",
+		"tc": "撕下告示",
+		"kr": "고시를 찢어 버린다"
+	},
+	{
+		"id": -1000024131,
+		"key": "story_HE1_1",
+		"en": "{P}: \"Before you, I was a hunter. One job, a long time ago - I took the wrong head. The family never forgot. Now they have the money to remember.\"",
+		"ch": "{P}：“在遇见你之前，我是个猎人。很久以前有一单——我取错了人头。那家人从没忘记。如今他们有钱记起来了。”",
+		"tc": "{P}：“在遇見你之前，我是個獵人。很久以前有一單——我取錯了人頭。那家人從沒忘記。如今他們有錢記起來了。”",
+		"kr": "{P}: \"당신을 만나기 전에 난 사냥꾼이었어. 오래전 한 건 - 엉뚱한 목을 베었지. 그 가족은 잊지 않았어. 이제 기억할 돈이 생긴 거야.\""
+	},
+	{
+		"id": -1000024132,
+		"key": "story_HE1_o1",
+		"en": "\"Then we face it together.\"",
+		"ch": "“那我们一起面对。”",
+		"tc": "“那我們一起面對。”",
+		"kr": "\"그럼 함께 맞서자.\""
+	},
+	{
+		"id": -1000024133,
+		"key": "story_HE1_o2",
+		"en": "\"We bury it: I'll pay the town to clear your name.\" ({0} spirit stones)",
+		"ch": "“把它埋了：我向城里赔钱，洗清你的名字。”（{0}灵石）",
+		"tc": "“把它埋了：我向城裏賠錢，洗清你的名字。”（{0}靈石）",
+		"kr": "\"묻어 버리자: 내가 마을에 돈을 내고 네 이름을 씻겠어.\" (영석 {0})"
+	},
+	{
+		"id": -1000024134,
+		"key": "story_HE1_o3",
+		"en": "\"You lied to me all these years.\"",
+		"ch": "“这些年你一直在骗我。”",
+		"tc": "“這些年你一直在騙我。”",
+		"kr": "\"그 오랜 세월 날 속였군.\""
+	},
+	{
+		"id": -1000024135,
+		"key": "story_HE1_buried",
+		"en": "The clerk strikes the notice off the board. {P} holds your hand all the way home and does not say a word about the past again. Neither do you.",
+		"ch": "书吏把告示从榜上划掉了。{P}一路牵着你的手回家，再也没提过从前的事。你也没有。",
+		"tc": "書吏把告示從榜上劃掉了。{P}一路牽着你的手回家，再也沒提過從前的事。你也沒有。",
+		"kr": "서기가 게시판에서 고시를 지운다. {P}은(는) 집에 오는 내내 당신의 손을 잡고, 다시는 과거를 말하지 않는다. 당신도."
+	},
+	{
+		"id": -1000024136,
+		"key": "story_HE1_cold",
+		"en": "{P} looks at you for a long moment, then packs a bag.\n{P}: \"I'll handle my own past. I always have.\"",
+		"ch": "{P}看了你很久，然后收拾了包袱。\n{P}：“我自己的过去，我自己来扛。一直都是。”",
+		"tc": "{P}看了你很久，然後收拾了包袱。\n{P}：“我自己的過去，我自己來扛。一直都是。”",
+		"kr": "{P}은(는) 한참 당신을 바라보다가 짐을 싼다.\n{P}: \"내 과거는 내가 감당할게. 늘 그래 왔어.\""
+	},
+	{
+		"id": -1000024137,
+		"key": "story_HE2_1",
+		"en": "{Q} is waiting at the old grave, older than you expected, and tired.\n{Q}: \"You're the one who married the hunter. Step aside. This is between my brother's ghost and that one.\"",
+		"ch": "{Q}在那座旧坟前等着，比你想的老，也比你想的疲惫。\n{Q}：“你就是嫁给那个猎人的人。让开。这是我哥哥的鬼魂和那人之间的事。”",
+		"tc": "{Q}在那座舊墳前等着，比你想的老，也比你想的疲憊。\n{Q}：“你就是嫁給那個獵人的人。讓開。這是我哥哥的鬼魂和那人之間的事。”",
+		"kr": "{Q}이(가) 오래된 무덤 앞에서 기다리고 있다. 생각보다 늙고, 지쳐 있다.\n{Q}: \"당신이 그 사냥꾼과 짝을 맺은 사람이군. 비키시오. 이건 내 형의 혼과 그자 사이의 일이오.\""
+	},
+	{
+		"id": -1000024138,
+		"key": "story_HE2_o1",
+		"en": "Stand with {P} and fight",
+		"ch": "与{P}并肩而战",
+		"tc": "與{P}並肩而戰",
+		"kr": "{P}와(과) 나란히 싸운다"
+	},
+	{
+		"id": -1000024139,
+		"key": "story_HE2_o2",
+		"en": "Let {P} speak to the grave",
+		"ch": "让{P}在坟前开口",
+		"tc": "讓{P}在墳前開口",
+		"kr": "{P}이(가) 무덤 앞에서 말하게 한다"
+	},
+	{
+		"id": -1000024140,
+		"key": "story_HE2_spoke",
+		"en": "{P} kneels at the grave and says the brother's name, and what happened, all of it. {Q} weeps, and tears the bounty in two.",
+		"ch": "{P}跪在坟前，念出那位兄长的名字，讲出发生的一切，一字不落。{Q}哭了，把悬赏撕成了两半。",
+		"tc": "{P}跪在墳前，念出那位兄長的名字，講出發生的一切，一字不落。{Q}哭了，把懸賞撕成了兩半。",
+		"kr": "{P}이(가) 무덤 앞에 무릎 꿇고 그 형의 이름과, 있었던 일을 남김없이 말한다. {Q}은(는) 울며 현상금을 둘로 찢는다."
+	},
+	{
+		"id": -1000024141,
+		"key": "story_HE2_lost",
+		"en": "{Q}'s hired blades are too many. When you wake, {P} is gone - and so is the price on {P}'s head, claimed.",
+		"ch": "{Q}雇来的刀手太多了。你醒来时，{P}已经不在了——那颗人头的赏金，也被人领走了。",
+		"tc": "{Q}僱來的刀手太多了。你醒來時，{P}已經不在了——那顆人頭的賞金，也被人領走了。",
+		"kr": "{Q}이(가) 고용한 칼잡이가 너무 많았다. 깨어 보니 {P}은(는) 없다 - {P}의 목값도, 누군가 받아 갔다."
+	},
+	{
+		"id": -1000024142,
+		"key": "story_endHE_Together",
+		"en": "{P} cleans the old hunting knife that night, for the first time in years.\n{P}: \"If anyone else comes, we hunt them back. Together.\"",
+		"ch": "那天夜里，{P}擦拭了那把多年未碰的旧猎刀。\n{P}：“要是还有人来，我们就反过来猎他们。一起。”",
+		"tc": "那天夜裏，{P}擦拭了那把多年未碰的舊獵刀。\n{P}：“要是還有人來，我們就反過來獵他們。一起。”",
+		"kr": "그날 밤 {P}은(는) 몇 년 만에 처음으로 옛 사냥칼을 닦는다.\n{P}: \"누가 또 오면, 우리가 거꾸로 사냥하자. 함께.\""
+	},
+	{
+		"id": -1000024143,
+		"key": "story_endHE_Buried",
+		"en": "The past stays buried. Some nights {P} wakes and listens at the window. You pretend to be asleep.",
+		"ch": "过去一直埋着。有些夜里{P}会醒来，站在窗边听动静。你装作睡着了。",
+		"tc": "過去一直埋着。有些夜裏{P}會醒來，站在窗邊聽動靜。你裝作睡着了。",
+		"kr": "과거는 묻힌 채로 남는다. 어떤 밤엔 {P}이(가) 깨어 창가에서 귀를 기울인다. 당신은 자는 척한다."
+	},
+	{
+		"id": -1000024144,
+		"key": "story_endHE_Lost",
+		"en": "The house is quiet. The notice is gone from the board. Some debts are paid by the wrong person.",
+		"ch": "屋里静悄悄的。榜上的告示也没了。有些债，是由不该还的人还的。",
+		"tc": "屋裏靜悄悄的。榜上的告示也沒了。有些債，是由不該還的人還的。",
+		"kr": "집이 조용하다. 게시판의 고시도 사라졌다. 어떤 빚은 엉뚱한 사람이 갚는다."
+	},
+	{
+		"id": -1000024145,
+		"key": "story_end_HE_Together",
+		"en": "Together",
+		"ch": "同进退",
+		"tc": "同進退",
+		"kr": "함께"
+	},
+	{
+		"id": -1000024146,
+		"key": "story_end_HE_Buried",
+		"en": "Past Buried",
+		"ch": "旧事已埋",
+		"tc": "舊事已埋",
+		"kr": "묻힌 과거"
+	},
+	{
+		"id": -1000024147,
+		"key": "story_end_HE_Lost",
+		"en": "Lost",
+		"ch": "失去",
+		"tc": "失去",
+		"kr": "잃음"
+	},
+	{
+		"id": -1000024148,
+		"key": "story_name_HF",
+		"en": "The Price of a Name",
+		"ch": "名字的价钱",
+		"tc": "名字的價錢",
+		"kr": "이름의 값"
+	},
+	{
+		"id": -1000024149,
+		"key": "story_task_HF0",
+		"en": "Someone knows who posted your anonymous bounties.",
+		"ch": "有人知道你那些匿名悬赏是谁发的。",
+		"tc": "有人知道你那些匿名懸賞是誰發的。",
+		"kr": "누군가 당신의 익명 현상금 게시자를 안다."
+	},
+	{
+		"id": -1000024150,
+		"key": "story_task_HF1",
+		"en": "Find who sold your secret.",
+		"ch": "找出是谁卖了你的秘密。",
+		"tc": "找出是誰賣了你的祕密。",
+		"kr": "당신의 비밀을 판 자를 찾아라."
+	},
+	{
+		"id": -1000024151,
+		"key": "story_task_HF2",
+		"en": "{B} wants more.",
+		"ch": "{B}还想要更多。",
+		"tc": "{B}還想要更多。",
+		"kr": "{B}이(가) 더 원한다."
+	},
+	{
+		"id": -1000024152,
+		"key": "story_HF0_1",
+		"en": "A letter is slipped under your door, unsigned. Inside, the names of three people you put a price on - with your name beside each.",
+		"ch": "门缝底下塞进来一封没有署名的信。里面是你悬赏过的三个人的名字——每个名字旁边都写着你的名字。",
+		"tc": "門縫底下塞進來一封沒有署名的信。裏面是你懸賞過的三個人的名字——每個名字旁邊都寫着你的名字。",
+		"kr": "문 밑으로 서명 없는 편지가 들어온다. 안에는 당신이 값을 매긴 세 사람의 이름이 있고 - 각각 옆에 당신의 이름이 적혀 있다."
+	},
+	{
+		"id": -1000024153,
+		"key": "story_HF0_2",
+		"en": "{B} is waiting in the tea house across the street, as the letter said.\n{B}: \"Anonymous, the board promised you. The board's informants have mouths, and mouths have prices. Mine is reasonable.\"",
+		"ch": "{B}按信上说的，在街对面的茶馆里等着。\n{B}：“悬赏榜答应过你匿名。可榜上的线人有嘴，嘴有价。我的价很公道。”",
+		"tc": "{B}按信上說的，在街對面的茶館裏等着。\n{B}：“懸賞榜答應過你匿名。可榜上的線人有嘴，嘴有價。我的價很公道。”",
+		"kr": "{B}이(가) 편지에 적힌 대로 길 건너 찻집에서 기다리고 있다.\n{B}: \"게시판이 익명을 약속했지. 게시판의 정보원들에겐 입이 있고, 입에는 값이 있소. 내 값은 합리적이오.\""
+	},
+	{
+		"id": -1000024154,
+		"key": "story_HF0_o1",
+		"en": "\"How much?\" ({0} spirit stones)",
+		"ch": "“多少？”（{0}灵石）",
+		"tc": "“多少？”（{0}靈石）",
+		"kr": "\"얼마요?\" (영석 {0})"
+	},
+	{
+		"id": -1000024155,
+		"key": "story_HF0_o2",
+		"en": "\"Who sold me?\"",
+		"ch": "“谁出卖了我？”",
+		"tc": "“誰出賣了我？”",
+		"kr": "\"누가 날 팔았소?\""
+	},
+	{
+		"id": -1000024156,
+		"key": "story_HF0_paid",
+		"en": "{B} weighs the purse and smiles.\n{B}: \"Pleasure doing business. We'll talk again.\"",
+		"ch": "{B}掂了掂钱袋，笑了。\n{B}：“合作愉快。我们还会再谈的。”",
+		"tc": "{B}掂了掂錢袋，笑了。\n{B}：“合作愉快。我們還會再談的。”",
+		"kr": "{B}이(가) 돈주머니를 가늠하며 웃는다.\n{B}: \"거래 즐거웠소. 또 얘기합시다.\""
+	},
+	{
+		"id": -1000024157,
+		"key": "story_HF1_1",
+		"en": "The board's informants drink in a cellar under the clerk's office. One of them, {I}, drops a cup when you come in.",
+		"ch": "悬赏榜的线人们在书吏衙门底下的地窖里喝酒。你一进去，其中一个叫{I}的就把杯子掉了。",
+		"tc": "懸賞榜的線人們在書吏衙門底下的地窖裏喝酒。你一進去，其中一個叫{I}的就把杯子掉了。",
+		"kr": "게시판의 정보원들은 서기 관아 밑 지하실에서 술을 마신다. 당신이 들어서자 그중 {I}이(가) 잔을 떨어뜨린다."
+	},
+	{
+		"id": -1000024158,
+		"key": "story_HF1_2",
+		"en": "{I}: \"They'd have killed me! {B} knows where my mother lives. I only sold the names, I swear, nothing else!\"",
+		"ch": "{I}：“他们会杀了我的！{B}知道我娘住在哪儿。我只卖了名字，我发誓，别的什么都没有！”",
+		"tc": "{I}：“他們會殺了我的！{B}知道我娘住在哪兒。我只賣了名字，我發誓，別的什麼都沒有！”",
+		"kr": "{I}: \"안 그랬으면 날 죽였을 거예요! {B}은(는) 우리 어머니 사는 곳을 알아요. 이름만 팔았어요, 맹세해요, 다른 건 없어요!\""
+	},
+	{
+		"id": -1000024159,
+		"key": "story_HF1_o1",
+		"en": "Silence the informant for good",
+		"ch": "让这个线人永远闭嘴",
+		"tc": "讓這個線人永遠閉嘴",
+		"kr": "정보원의 입을 영원히 막는다"
+	},
+	{
+		"id": -1000024160,
+		"key": "story_HF1_o2",
+		"en": "Spare {I}",
+		"ch": "饶了{I}",
+		"tc": "饒了{I}",
+		"kr": "{I}을(를) 살려 준다"
+	},
+	{
+		"id": -1000024161,
+		"key": "story_HF1_spared",
+		"en": "{I} weeps with relief.\n{I}: \"{B} keeps the only copy. I can't help you more than that. I'm sorry.\"",
+		"ch": "{I}如释重负地哭了。\n{I}：“只有{B}手里有那份唯一的抄本。我只能帮到这儿。对不起。”",
+		"tc": "{I}如釋重負地哭了。\n{I}：“只有{B}手裏有那份唯一的抄本。我只能幫到這兒。對不起。”",
+		"kr": "{I}이(가) 안도하며 운다.\n{I}: \"유일한 사본은 {B}이(가) 갖고 있어요. 그 이상은 도울 수 없어요. 미안해요.\""
+	},
+	{
+		"id": -1000024162,
+		"key": "story_HF2_1",
+		"en": "Another letter, another tea house.\n{B}: \"Prices go up. Everything goes up. Twice what you paid, or the board learns who you are.\"",
+		"ch": "又一封信，又一间茶馆。\n{B}：“物价涨了。什么都涨。比上次多一倍，不然悬赏榜就知道你是谁了。”",
+		"tc": "又一封信，又一間茶館。\n{B}：“物價漲了。什麼都漲。比上次多一倍，不然懸賞榜就知道你是誰了。”",
+		"kr": "또 편지, 또 찻집.\n{B}: \"값은 오르는 법이오. 모든 게 오르지. 지난번의 두 배, 아니면 게시판이 당신이 누군지 알게 되오.\""
+	},
+	{
+		"id": -1000024163,
+		"key": "story_HF2_o1",
+		"en": "Pay ({0} spirit stones)",
+		"ch": "付钱（{0}灵石）",
+		"tc": "付錢（{0}靈石）",
+		"kr": "낸다 (영석 {0})"
+	},
+	{
+		"id": -1000024164,
+		"key": "story_HF2_o2",
+		"en": "\"Post it, then.\"",
+		"ch": "“那你就贴出去吧。”",
+		"tc": "“那你就貼出去吧。”",
+		"kr": "\"그럼 올려 보시오.\""
+	},
+	{
+		"id": -1000024165,
+		"key": "story_endHF_Silenced",
+		"en": "The cellar is quiet. The names stop with {I}. Nobody at the board ever learns why that informant stopped coming to work.",
+		"ch": "地窖里静悄悄的。名字到{I}为止了。悬赏榜上谁也不知道那个线人为什么再没来上工。",
+		"tc": "地窖裏靜悄悄的。名字到{I}爲止了。懸賞榜上誰也不知道那個線人爲什麼再沒來上工。",
+		"kr": "지하실이 조용하다. 이름은 {I}에게서 멈췄다. 게시판의 누구도 그 정보원이 왜 더는 일하러 오지 않는지 알지 못한다."
+	},
+	{
+		"id": -1000024166,
+		"key": "story_endHF_Bought",
+		"en": "{B} burns the copy in front of you, page by page, and pockets the stones.\n{B}: \"Silence is the only thing I sell that stays sold.\"",
+		"ch": "{B}当着你的面一页页烧掉抄本，把灵石揣进怀里。\n{B}：“我卖的东西里，只有沉默是卖出去就不退的。”",
+		"tc": "{B}當着你的面一頁頁燒掉抄本，把靈石揣進懷裏。\n{B}：“我賣的東西里，只有沉默是賣出去就不退的。”",
+		"kr": "{B}이(가) 당신 앞에서 사본을 한 장씩 태우고 영석을 챙긴다.\n{B}: \"내가 파는 것 중에 팔고 나서 그대로인 건 침묵뿐이오.\""
+	},
+	{
+		"id": -1000024167,
+		"key": "story_endHF_Exposed",
+		"en": "The next morning your name is on the board beside the three you posted on. Their families read it. So does everyone else.",
+		"ch": "第二天早上，你的名字被贴在悬赏榜上，就在你悬赏过的那三个人旁边。他们的家人读到了。所有人都读到了。",
+		"tc": "第二天早上，你的名字被貼在懸賞榜上，就在你懸賞過的那三個人旁邊。他們的家人讀到了。所有人都讀到了。",
+		"kr": "다음 날 아침, 당신이 현상금을 건 세 사람 옆에 당신의 이름이 게시판에 붙는다. 그들의 가족이 읽는다. 모두가 읽는다."
+	},
+	{
+		"id": -1000024168,
+		"key": "story_end_HF_Silenced",
+		"en": "Silenced Informant",
+		"ch": "灭口",
+		"tc": "滅口",
+		"kr": "입막음"
+	},
+	{
+		"id": -1000024169,
+		"key": "story_end_HF_Bought",
+		"en": "Bought Silence",
+		"ch": "买来的沉默",
+		"tc": "買來的沉默",
+		"kr": "산 침묵"
+	},
+	{
+		"id": -1000024170,
+		"key": "story_end_HF_Exposed",
+		"en": "Exposed",
+		"ch": "身份败露",
+		"tc": "身份敗露",
+		"kr": "폭로"
+	},
+	{
+		"id": -1000024171,
+		"key": "story_name_HG",
+		"en": "The Hunter's Apprentice",
+		"ch": "猎人的徒弟",
+		"tc": "獵人的徒弟",
+		"kr": "사냥꾼의 제자"
+	},
+	{
+		"id": -1000024172,
+		"key": "story_task_HG0",
+		"en": "A young cultivator begs to learn the hunter's trade.",
+		"ch": "一个年轻修士求你教他猎人的手艺。",
+		"tc": "一個年輕修士求你教他獵人的手藝。",
+		"kr": "젊은 수사가 사냥꾼의 기술을 배우게 해 달라고 조른다."
+	},
+	{
+		"id": -1000024173,
+		"key": "story_task_HG1",
+		"en": "Take {A} on a hunt.",
+		"ch": "带{A}去狩猎。",
+		"tc": "帶{A}去狩獵。",
+		"kr": "{A}을(를) 사냥에 데려가라."
+	},
+	{
+		"id": -1000024174,
+		"key": "story_task_HG2",
+		"en": "{A} goes too far.",
+		"ch": "{A}做得太过了。",
+		"tc": "{A}做得太過了。",
+		"kr": "{A}이(가) 선을 넘는다."
+	},
+	{
+		"id": -1000024175,
+		"key": "story_task_HG3",
+		"en": "What {A} becomes.",
+		"ch": "{A}会成为什么样的人。",
+		"tc": "{A}會成爲什麼樣的人。",
+		"kr": "{A}이(가) 어떤 사람이 되는가."
+	},
+	{
+		"id": -1000024176,
+		"key": "story_HG0_1",
+		"en": "{A} has been following you for three towns, badly. At the fourth, {A} gives up hiding.\n{A}: \"Teach me. I'll carry your bags. I'll carry you, if you're hurt. Please.\"",
+		"ch": "{A}已经跟了你三座城了，跟得很差劲。到了第四座，{A}干脆不躲了。\n{A}：“教我吧。我给你背行李。你受伤了我背你。求你了。”",
+		"tc": "{A}已經跟了你三座城了，跟得很差勁。到了第四座，{A}乾脆不躲了。\n{A}：“教我吧。我給你背行李。你受傷了我揹你。求你了。”",
+		"kr": "{A}은(는) 세 마을째 당신을 서툴게 따라오고 있었다. 네 번째 마을에서 {A}은(는) 숨기를 포기한다.\n{A}: \"가르쳐 주세요. 짐을 들게요. 다치시면 업어 드릴게요. 제발요.\""
+	},
+	{
+		"id": -1000024177,
+		"key": "story_HG0_o1",
+		"en": "\"Carry the bags, then.\"",
+		"ch": "“那就背行李吧。”",
+		"tc": "“那就背行李吧。”",
+		"kr": "\"그럼 짐이나 들어라.\""
+	},
+	{
+		"id": -1000024178,
+		"key": "story_HG0_o2",
+		"en": "\"Go home.\"",
+		"ch": "“回家去。”",
+		"tc": "“回家去。”",
+		"kr": "\"집에 가라.\""
+	},
+	{
+		"id": -1000024179,
+		"key": "story_HG0_no",
+		"en": "{A} stands in the road until you are out of sight.",
+		"ch": "{A}站在路上，一直看到你走远。",
+		"tc": "{A}站在路上，一直看到你走遠。",
+		"kr": "{A}은(는) 당신이 보이지 않을 때까지 길에 서 있다."
+	},
+	{
+		"id": -1000024180,
+		"key": "story_HG1_1",
+		"en": "The first hunt: a beast with a small price on it. {A} checks the wind three times and steps on every twig.",
+		"ch": "第一次狩猎：一头赏金不高的妖兽。{A}试了三次风向，还踩断了每一根树枝。",
+		"tc": "第一次狩獵：一頭賞金不高的妖獸。{A}試了三次風向，還踩斷了每一根樹枝。",
+		"kr": "첫 사냥: 현상금이 적은 요수. {A}은(는) 바람을 세 번이나 확인하고, 모든 나뭇가지를 밟는다."
+	},
+	{
+		"id": -1000024181,
+		"key": "story_HG1_won",
+		"en": "{A} gets the last blow, and shakes for an hour after.\n{A}: \"I did it. We did it. Did you see? Can we do another?\"",
+		"ch": "最后一击是{A}打的，之后抖了一个时辰。\n{A}：“我做到了。我们做到了。你看到了吗？还能再来一单吗？”",
+		"tc": "最後一擊是{A}打的，之後抖了一個時辰。\n{A}：“我做到了。我們做到了。你看到了嗎？還能再來一單嗎？”",
+		"kr": "마지막 일격은 {A}의 몫이었고, 그 뒤 한 시진 동안 떨었다.\n{A}: \"해냈어요. 우리가 해냈어요. 보셨어요? 한 건 더 해도 돼요?\""
+	},
+	{
+		"id": -1000024182,
+		"key": "story_HG1_lost",
+		"en": "The beast escapes. {A} sulks for a month and then asks to try again.",
+		"ch": "妖兽跑了。{A}闷闷不乐了一个月，然后又求着再试一次。",
+		"tc": "妖獸跑了。{A}悶悶不樂了一個月，然後又求着再試一次。",
+		"kr": "요수가 달아난다. {A}은(는) 한 달 동안 시무룩하다가 다시 해 보자고 조른다."
+	},
+	{
+		"id": -1000024183,
+		"key": "story_HG2_1",
+		"en": "News comes before {A} does: a farmer killed on a bounty that turned out to be a mistake. The hunter was young, and fast, and did not stop to ask.",
+		"ch": "消息比{A}先到：一个农夫因一张弄错了的悬赏被杀。那猎人年轻，出手快，没停下来问一句。",
+		"tc": "消息比{A}先到：一個農夫因一張弄錯了的懸賞被殺。那獵人年輕，出手快，沒停下來問一句。",
+		"kr": "{A}보다 소식이 먼저 온다: 잘못된 것으로 밝혀진 현상금으로 농부 한 명이 죽었다. 사냥꾼은 젊고 빨랐으며, 멈춰서 묻지 않았다."
+	},
+	{
+		"id": -1000024184,
+		"key": "story_HG2_2",
+		"en": "{A}: \"The bounty said he was a thief! It's not my fault the board was wrong. You'd have done the same.\"",
+		"ch": "{A}：“悬赏上说他是贼！悬赏榜错了不怪我。换你也会这么做。”",
+		"tc": "{A}：“懸賞上說他是賊！懸賞榜錯了不怪我。換你也會這麼做。”",
+		"kr": "{A}: \"현상금엔 도둑이라고 적혀 있었어요! 게시판이 틀린 건 제 잘못이 아니에요. 스승님도 그렇게 하셨을 거예요.\""
+	},
+	{
+		"id": -1000024185,
+		"key": "story_HG2_o1",
+		"en": "\"No. I'd have looked.\" Teach the lesson the hard way",
+		"ch": "“不。我会先看清楚。”用狠办法教这一课",
+		"tc": "“不。我會先看清楚。”用狠辦法教這一課",
+		"kr": "\"아니. 나라면 살폈을 거다.\" 혹독하게 가르친다"
+	},
+	{
+		"id": -1000024186,
+		"key": "story_HG2_o2",
+		"en": "Cover for {A}",
+		"ch": "替{A}遮掩",
+		"tc": "替{A}遮掩",
+		"kr": "{A}을(를) 감싸 준다"
+	},
+	{
+		"id": -1000024187,
+		"key": "story_HG2_o3",
+		"en": "Hand {A} over to the town",
+		"ch": "把{A}交给城里",
+		"tc": "把{A}交給城裏",
+		"kr": "{A}을(를) 마을에 넘긴다"
+	},
+	{
+		"id": -1000024188,
+		"key": "story_HG2_hard",
+		"en": "You do not hold back. When it is over, {A} sits in the dust for a long time, and then goes to the farmer's family alone.",
+		"ch": "你没有手下留情。结束后，{A}在尘土里坐了很久，然后独自去了农夫家。",
+		"tc": "你沒有手下留情。結束後，{A}在塵土裏坐了很久，然後獨自去了農夫家。",
+		"kr": "당신은 봐주지 않는다. 끝난 뒤 {A}은(는) 오랫동안 먼지 속에 앉아 있다가, 홀로 농부의 가족을 찾아간다."
+	},
+	{
+		"id": -1000024189,
+		"key": "story_HG2_covered",
+		"en": "You pay the family and the clerk. {A} thanks you, and does not seem sorry at all.",
+		"ch": "你打点了农夫家和书吏。{A}向你道谢，看上去一点也不后悔。",
+		"tc": "你打點了農夫家和書吏。{A}向你道謝，看上去一點也不後悔。",
+		"kr": "당신은 가족과 서기에게 돈을 쥐여 준다. {A}은(는) 고마워할 뿐, 전혀 미안해 보이지 않는다."
+	},
+	{
+		"id": -1000024190,
+		"key": "story_endHG_Proud",
+		"en": "Years later a hunter with a careful eye and a quiet step brings you a jar of wine.\n{A}: \"I always look first now. Every time. I tell my own students why.\"",
+		"ch": "多年后，一个眼神谨慎、脚步轻悄的猎人给你送来一坛酒。\n{A}：“我现在总是先看清楚。每一次。我也跟我的徒弟讲为什么。”",
+		"tc": "多年後，一個眼神謹慎、腳步輕悄的獵人給你送來一罈酒。\n{A}：“我現在總是先看清楚。每一次。我也跟我的徒弟講爲什麼。”",
+		"kr": "몇 해 뒤, 신중한 눈과 조용한 발걸음을 가진 사냥꾼이 술 한 동이를 들고 온다.\n{A}: \"이제 저는 언제나 먼저 살펴요. 매번요. 제 제자들에게도 왜 그런지 말해 줘요.\""
+	},
+	{
+		"id": -1000024191,
+		"key": "story_endHG_Fallen",
+		"en": "{A} leaves without a word one night, with your best knife. The next bounty that bears your name is in a hand you taught to write.",
+		"ch": "某天夜里{A}不辞而别，带走了你最好的刀。下一张写着你名字的悬赏，笔迹是你教出来的。",
+		"tc": "某天夜裏{A}不辭而別，帶走了你最好的刀。下一張寫着你名字的懸賞，筆跡是你教出來的。",
+		"kr": "어느 밤 {A}은(는) 말없이 당신의 가장 좋은 칼을 가지고 떠난다. 다음에 당신의 이름이 적힌 현상금은, 당신이 글씨를 가르친 손으로 쓰여 있다."
+	},
+	{
+		"id": -1000024192,
+		"key": "story_endHG_Buried",
+		"en": "The town is not merciful. You bury {A} yourself, at the edge of the woods where the first hunt was.",
+		"ch": "城里没有手下留情。你亲手把{A}埋在了第一次狩猎的林子边上。",
+		"tc": "城裏沒有手下留情。你親手把{A}埋在了第一次狩獵的林子邊上。",
+		"kr": "마을은 자비롭지 않았다. 당신은 첫 사냥을 했던 숲 가장자리에 {A}을(를) 직접 묻는다."
+	},
+	{
+		"id": -1000024193,
+		"key": "story_end_HG_Proud",
+		"en": "Proud Master",
+		"ch": "严师之傲",
+		"tc": "嚴師之傲",
+		"kr": "자랑스러운 스승"
+	},
+	{
+		"id": -1000024194,
+		"key": "story_end_HG_Fallen",
+		"en": "Fallen Apprentice",
+		"ch": "堕落的徒弟",
+		"tc": "墮落的徒弟",
+		"kr": "타락한 제자"
+	},
+	{
+		"id": -1000024195,
+		"key": "story_end_HG_Buried",
+		"en": "Apprentice Buried",
+		"ch": "葬徒",
+		"tc": "葬徒",
+		"kr": "묻힌 제자"
+	},
+	{
+		"id": -1000024196,
+		"key": "story_name_HH",
+		"en": "Ghost on the Board",
+		"ch": "榜上幽影",
+		"tc": "榜上幽影",
+		"kr": "게시판의 유령"
+	},
+	{
+		"id": -1000024197,
+		"key": "story_task_HH0",
+		"en": "Your spirit sense keeps brushing against the same unknown hunter.",
+		"ch": "你的神识一次次触到同一个不明猎人。",
+		"tc": "你的神識一次次觸到同一個不明獵人。",
+		"kr": "당신의 신식이 같은 정체불명의 사냥꾼에 계속 닿는다."
+	},
+	{
+		"id": -1000024198,
+		"key": "story_task_HH1",
+		"en": "Catch the ghost.",
+		"ch": "抓住那个幽影。",
+		"tc": "抓住那個幽影。",
+		"kr": "유령을 잡아라."
+	},
+	{
+		"id": -1000024199,
+		"key": "story_task_HH2",
+		"en": "Hear why it never strikes.",
+		"ch": "听它说为什么从不出手。",
+		"tc": "聽它說爲什麼從不出手。",
+		"kr": "왜 결코 치지 않는지 들어라."
+	},
+	{
+		"id": -1000024200,
+		"key": "story_HH0_1",
+		"en": "Your spirit sense brushes against someone at the edge of its reach - and slides off, like a hand on wet glass. An unknown presence.",
+		"ch": "你的神识在边缘触到了一个人——又滑开了，像手按在湿玻璃上。一个不明的存在。",
+		"tc": "你的神識在邊緣觸到了一個人——又滑開了，像手按在溼玻璃上。一個不明的存在。",
+		"kr": "신식이 닿는 끝자락에서 누군가를 스친다 - 그리고 젖은 유리 위의 손처럼 미끄러진다. 정체불명의 존재."
+	},
+	{
+		"id": -1000024201,
+		"key": "story_HH0_2",
+		"en": "Again. The same presence, the same distance. It is not closing in. It is keeping pace.",
+		"ch": "又来了。同一个存在，同样的距离。它没有逼近。它在跟着你的步子。",
+		"tc": "又來了。同一個存在，同樣的距離。它沒有逼近。它在跟着你的步子。",
+		"kr": "또다. 같은 존재, 같은 거리. 다가오지 않는다. 보조를 맞추고 있다."
+	},
+	{
+		"id": -1000024202,
+		"key": "story_HH0_3",
+		"en": "A third time. At the bounty board the clerk tells you: every bounty on your head was taken, months ago, by the same hunter. Not one has ever been claimed.",
+		"ch": "第三次了。悬赏榜的书吏告诉你：你头上的每一张悬赏，几个月前都被同一个猎人接了。没有一张被领过赏。",
+		"tc": "第三次了。懸賞榜的書吏告訴你：你頭上的每一張懸賞，幾個月前都被同一個獵人接了。沒有一張被領過賞。",
+		"kr": "세 번째다. 게시판의 서기가 말한다: 당신에게 걸린 모든 현상금을 몇 달 전 같은 사냥꾼이 맡았다고. 단 한 건도 청구된 적이 없다고."
+	},
+	{
+		"id": -1000024203,
+		"key": "story_HH1_1",
+		"en": "You lay a trap: a false trail, a camp left burning, yourself in the dark with your breath held.",
+		"ch": "你设了个圈套：一条假踪迹，一堆留着火的营地，你自己屏住呼吸躲在暗处。",
+		"tc": "你設了個圈套：一條假蹤跡，一堆留着火的營地，你自己屏住呼吸躲在暗處。",
+		"kr": "당신은 덫을 놓는다: 가짜 흔적, 불을 피워 둔 야영지, 숨을 죽이고 어둠 속에 숨은 자신."
+	},
+	{
+		"id": -1000024204,
+		"key": "story_HH1_o1",
+		"en": "Spring it",
+		"ch": "收网",
+		"tc": "收網",
+		"kr": "덫을 당긴다"
+	},
+	{
+		"id": -1000024205,
+		"key": "story_HH1_2",
+		"en": "The ghost steps into the firelight and lowers its hood: {G}, a face you have never seen.\n{G}: \"Good trap. Better than the last ones. I took every bounty on you so nobody else could.\"",
+		"ch": "那幽影走进火光，摘下兜帽：{G}，一张你从没见过的脸。\n{G}：“好圈套。比之前那些强。我接下你身上的每一张悬赏，就是为了让别人接不了。”",
+		"tc": "那幽影走進火光，摘下兜帽：{G}，一張你從沒見過的臉。\n{G}：“好圈套。比之前那些強。我接下你身上的每一張懸賞，就是爲了讓別人接不了。”",
+		"kr": "유령이 불빛 속으로 들어와 두건을 벗는다: {G}, 처음 보는 얼굴이다.\n{G}: \"좋은 덫이군. 지난번 것들보다 낫다. 네게 걸린 현상금을 내가 다 맡았지. 다른 누구도 못 맡게.\""
+	},
+	{
+		"id": -1000024206,
+		"key": "story_HH2_1",
+		"en": "{G}: \"Someone who died owed you a life, and asked me to pay it for them. I promised. So I walk behind you, and I take the jobs, and I let them expire.\"",
+		"ch": "{G}：“一个死去的人欠你一条命，托我替他还。我答应了。所以我跟在你身后，接下那些悬赏，然后让它们过期。”",
+		"tc": "{G}：“一個死去的人欠你一條命，託我替他還。我答應了。所以我跟在你身後，接下那些懸賞，然後讓它們過期。”",
+		"kr": "{G}: \"죽은 누군가가 네게 목숨 하나를 빚졌고, 내게 대신 갚아 달라고 부탁했지. 약속했다. 그래서 네 뒤를 걷고, 일을 맡고, 그냥 기한이 지나게 둔다.\""
+	},
+	{
+		"id": -1000024207,
+		"key": "story_HH2_o1",
+		"en": "\"Then walk beside me instead.\"",
+		"ch": "“那就改走在我身边吧。”",
+		"tc": "“那就改走在我身邊吧。”",
+		"kr": "\"그럼 뒤 말고 곁에서 걸어라.\""
+	},
+	{
+		"id": -1000024208,
+		"key": "story_HH2_o2",
+		"en": "\"The debt is paid. Go and live.\"",
+		"ch": "“这笔债清了。去过你自己的日子吧。”",
+		"tc": "“這筆債清了。去過你自己的日子吧。”",
+		"kr": "\"빚은 갚았다. 가서 살아라.\""
+	},
+	{
+		"id": -1000024209,
+		"key": "story_HH2_o3",
+		"en": "\"I don't need a guardian.\" Draw",
+		"ch": "“我不需要守护者。”拔剑",
+		"tc": "“我不需要守護者。”拔劍",
+		"kr": "\"수호자는 필요 없다.\" 검을 뽑는다"
+	},
+	{
+		"id": -1000024210,
+		"key": "story_HH2_lost",
+		"en": "{G} disarms you without effort and walks back into the dark.\n{G}: \"I'll still be behind you. A promise is a promise.\"",
+		"ch": "{G}毫不费力地缴了你的兵器，走回黑暗中。\n{G}：“我还是会跟在你身后。答应了就是答应了。”",
+		"tc": "{G}毫不費力地繳了你的兵器，走回黑暗中。\n{G}：“我還是會跟在你身後。答應了就是答應了。”",
+		"kr": "{G}은(는) 힘들이지 않고 당신의 무기를 빼앗고 어둠 속으로 돌아간다.\n{G}: \"그래도 네 뒤에 있을 거다. 약속은 약속이니까.\""
+	},
+	{
+		"id": -1000024211,
+		"key": "story_endHH_Guardian",
+		"en": "From then on, when a hunter comes for you, a second shadow steps out of the trees beside yours.",
+		"ch": "从那以后，每当有猎人来找你，林子里总会有第二道影子站到你身旁。",
+		"tc": "從那以後，每當有獵人來找你，林子裏總會有第二道影子站到你身旁。",
+		"kr": "그 뒤로, 사냥꾼이 당신을 찾아올 때면 숲에서 두 번째 그림자가 걸어 나와 당신 곁에 선다."
+	},
+	{
+		"id": -1000024212,
+		"key": "story_endHH_DebtPaid",
+		"en": "{G} hands the bounties back to the clerk, every one, and leaves town by the east road. Your spirit sense never brushes against that presence again.",
+		"ch": "{G}把悬赏一张不落地还给书吏，从东边的路出了城。你的神识再也没有触到过那个存在。",
+		"tc": "{G}把懸賞一張不落地還給書吏，從東邊的路出了城。你的神識再也沒有觸到過那個存在。",
+		"kr": "{G}은(는) 현상금을 한 장도 빠짐없이 서기에게 돌려주고 동쪽 길로 마을을 떠난다. 당신의 신식은 다시는 그 존재에 닿지 않는다."
+	},
+	{
+		"id": -1000024213,
+		"key": "story_endHH_LastHunt",
+		"en": "{G} falls without a sound, the way ghosts do. The bounties on you are open again, and the board is full of hunters who never made promises.",
+		"ch": "{G}无声地倒下，就像幽影那样。你身上的悬赏又空出来了，悬赏榜前挤满了从不许诺的猎人。",
+		"tc": "{G}無聲地倒下，就像幽影那樣。你身上的懸賞又空出來了，懸賞榜前擠滿了從不許諾的獵人。",
+		"kr": "{G}은(는) 유령답게 소리 없이 쓰러진다. 당신의 현상금은 다시 열렸고, 게시판 앞엔 약속 같은 건 해 본 적 없는 사냥꾼들로 가득하다."
+	},
+	{
+		"id": -1000024214,
+		"key": "story_end_HH_Guardian",
+		"en": "Guardian Shadow",
+		"ch": "守护之影",
+		"tc": "守護之影",
+		"kr": "수호의 그림자"
+	},
+	{
+		"id": -1000024215,
+		"key": "story_end_HH_DebtPaid",
+		"en": "Debt Paid",
+		"ch": "了债",
+		"tc": "了債",
+		"kr": "갚은 빚"
+	},
+	{
+		"id": -1000024216,
+		"key": "story_end_HH_LastHunt",
+		"en": "The Last Hunt",
+		"ch": "最后的猎杀",
+		"tc": "最後的獵殺",
+		"kr": "마지막 사냥"
+	},
+	{
+		"id": -1000024217,
+		"key": "story_task_desc_HA",
+		"en": "{0}",
+		"ch": "{0}",
+		"tc": "{0}",
+		"kr": "{0}"
+	},
+	{
+		"id": -1000024218,
+		"key": "story_task_desc_HB",
+		"en": "{0}",
+		"ch": "{0}",
+		"tc": "{0}",
+		"kr": "{0}"
+	},
+	{
+		"id": -1000024219,
+		"key": "story_task_desc_HC",
+		"en": "{0}",
+		"ch": "{0}",
+		"tc": "{0}",
+		"kr": "{0}"
+	},
+	{
+		"id": -1000024220,
+		"key": "story_task_desc_HD",
+		"en": "{0}",
+		"ch": "{0}",
+		"tc": "{0}",
+		"kr": "{0}"
+	},
+	{
+		"id": -1000024221,
+		"key": "story_task_desc_HE",
+		"en": "{0}",
+		"ch": "{0}",
+		"tc": "{0}",
+		"kr": "{0}"
+	},
+	{
+		"id": -1000024222,
+		"key": "story_task_desc_HF",
+		"en": "{0}",
+		"ch": "{0}",
+		"tc": "{0}",
+		"kr": "{0}"
+	},
+	{
+		"id": -1000024223,
+		"key": "story_task_desc_HG",
+		"en": "{0}",
+		"ch": "{0}",
+		"tc": "{0}",
+		"kr": "{0}"
+	},
+	{
+		"id": -1000024224,
+		"key": "story_task_desc_HH",
+		"en": "{0}",
+		"ch": "{0}",
+		"tc": "{0}",
+		"kr": "{0}"
 	}
 ]

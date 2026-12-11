@@ -16,7 +16,7 @@ Taoist's own features), the sources cut so that base + refines + sources stay un
 
 | Member | Meaning |
 |---|---|
-| `VERSION` (2: births, 3: towns), `IsReady` | the API, a game open |
+| `VERSION` (2: births, 3: towns, 4: races), `IsReady` | the API, a game open |
 | `StatNames` | Nullify, EvadeChance, EvadeChanceMax, BlockChanceMax, BlockDmg, SCritChance, SCritChanceMax, SCritDamage, StealHp, StealMp, StealSp, Manashield, SkillCD, ItemCD, MinDamage, SkillDamage, RHp, RMp, RSp, RDp, SummonPower (not the base stats, not InstantKill) |
 | `StatUnit(stat)` | `count` (Nullify: the first N hits taken in a battle do no damage), `percent` (points of %), `multiplier` (SCritDamage: a super crit adds the hit x this; base 2 + fire basis / 1000), `flat` (the regens RHp / RMp / RSp / RDp: per tick of 0.2 s) |
 | `StatCap(stat)` | hard cap of the total: evade / its cap 40, block cap 50, super crit chance / its cap 30, steals 30, cooldowns 50 (0: none). Only the sources are cut; a negative value is never cut |
@@ -32,6 +32,7 @@ Taoist's own features), the sources cut so that base + refines + sources stay un
 | `PregnantUntil(motherId)` (2) | the due month, -1 when not pregnant |
 | `TownMastersOf(townId)` (3) | the unit ids of the masters / guardians of a town (`MapBuildTown.buildData.id`, [MapBuildPropertyEvent](MapBuildPropertyEvent.md) `TownMasters`), the master first; empty when none or not ready |
 | `RegisterPriceProvider(source, Func<townId, buyerUnitId, double>)` (3) | a multiplier of what the buyer pays in the shops of a town (1 unchanged, 1.2 = +20 %): the buy rate x m ([RealMarketEvent2](RealMarketEvent2.md) `GetBuyRate`, every town shop), the sell rate / m ([RealMarketEvent](RealMarketEvent.md) `GetSellRate`); several sources multiply, cut to 0.5..2; 0 / negative / an exception: unchanged; registering again replaces, null removes (`Helper/PriceRules.cs`, pure) |
+| `RegisterRaceRelationProvider(source, Func<raceA, raceB, int>, Action<raceA, raceB, delta>)`, `RaceRelation(a, b)` (4) | the counted relation of two races (-100..100) for the storylines T and U ([RaceBridge](../../../3161035078/ModProject/ModCode/ModMain/Helper/RaceBridge.cs): the witnesses, the elders, the rival), and a change of it; race keys human, demon, devil, spirit, dragon, ghost; without a provider the priors of Myriad Races; an exception: the prior; registering again replaces, null removes |
 | `PriceMultiplier(townId, buyerUnitId)` (3) | the multiplier of every price provider |
 
 Values are cached per unit and stat for the game month (the player is computed again outside a battle).

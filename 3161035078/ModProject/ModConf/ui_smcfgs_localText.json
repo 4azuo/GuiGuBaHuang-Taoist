@@ -1614,5 +1614,53 @@
 		"ch": "怪物（普通、精英、首领、NPC型）的攻击、防御与生命。\n召唤物不受这些倍率影响：首领的随从、修士的法宝与技能召唤、宗门守护与你的宠物，按其主人的比例（主人已含这些倍率；见 monst_stronger_configs.json 的 SummonBalance）。",
 		"tc": "怪物（普通、精英、首領、NPC型）的攻擊、防禦與生命。\n召喚物不受這些倍率影響：首領的隨從、修士的法寶與技能召喚、宗門守護與你的寵物，按其主人的比例（主人已含這些倍率；見 monst_stronger_configs.json 的 SummonBalance）。",
 		"kr": "몬스터(일반, 정예, 보스, NPC형)의 공격, 방어, 체력.\n소환수는 이 배율을 받지 않는다: 보스의 졸개, 수사의 법보와 기술 소환, 종문 수호자, 그대의 펫은 주인의 일정 비율이다 (주인이 이미 배율을 가짐; monst_stronger_configs.json 의 SummonBalance)."
+	},
+	{
+		"id": -1000001252,
+		"key": "smcfgs254",
+		"en": "No divorce or affairs",
+		"ch": "无离婚与私情",
+		"tc": "無離婚與私情",
+		"kr": "이혼과 외도 없음"
+	},
+	{
+		"id": -1000001253,
+		"key": "smcfgs255",
+		"en": "The Heavenly Ledger (realm 9): a celestial clerk audits your whole life; witnesses from your stories; the verdict at your last breakthrough.",
+		"ch": "天书（第九境界）：一位天庭书吏清算你的一生；你故事里的人来作证；裁决在你最后一次突破时降临。",
+		"tc": "天書（第九境界）：一位天庭書吏清算你的一生；你故事裏的人來作證；裁決在你最後一次突破時降臨。",
+		"kr": "천서 (제9경지): 천계의 서리가 당신의 일생을 감사한다. 이야기 속 사람들이 증언하고, 마지막 돌파 때 판결이 내려진다."
+	},
+	{
+		"id": -1000001254,
+		"key": "smcfgs256",
+		"en": "The First Blood (realm 10): the ancestor of every bloodline wakes under the sea; a rival elder, a council, a choice for the whole world.",
+		"ch": "血祖（第十境界）：万血之祖在海底苏醒；一位对立的长老、一场会盟、一个关乎整个世界的抉择。",
+		"tc": "血祖（第十境界）：萬血之祖在海底甦醒；一位對立的長老、一場會盟、一個關乎整個世界的抉擇。",
+		"kr": "혈조 (제10경지): 모든 혈맥의 시조가 바다 밑에서 깨어난다. 맞서는 장로, 회맹, 온 세상을 건 선택."
+	},
+	{
+		"id": -1000001255,
+		"key": "smcfgs257",
+		"en": "The Weighing Bell (merit): an old monk's bell rings only for deeds nobody sees; a starving town and a seller of merit.",
+		"ch": "称德钟（功德）：老僧的钟只为无人看见的善行而鸣；一座饥荒之城与一个贩卖功德的人。",
+		"tc": "稱德鍾（功德）：老僧的鐘只爲無人看見的善行而鳴；一座饑荒之城與一個販賣功德的人。",
+		"kr": "칭덕종 (공덕): 늙은 승려의 종은 아무도 보지 않는 선행에만 울린다. 굶주린 마을과 공덕을 파는 자."
+	},
+	{
+		"id": -1000001256,
+		"key": "smcfgs258",
+		"en": "The Debt Collector (karma): the dead of your past send a collector; an orphan with a sword; a bargain to shift your sins.",
+		"ch": "讨债人（业力）：你过去的亡魂派来了讨债人；一个持剑的孤儿；一笔转嫁罪孽的交易。",
+		"tc": "討債人（業力）：你過去的亡魂派來了討債人；一個持劍的孤兒；一筆轉嫁罪孽的交易。",
+		"kr": "빚 받는 자 (업): 과거의 죽은 이들이 수금인을 보낸다. 검을 든 고아, 죄를 떠넘기는 거래."
+	},
+	{
+		"id": -1000001257,
+		"key": "smcfgs259",
+		"en": "Mending the Bond: when a neglected companion leaves you, a quest to win them back.",
+		"ch": "破镜重圆：被冷落的道侣离你而去时，一段挽回对方的任务。",
+		"tc": "破鏡重圓：被冷落的道侶離你而去時，一段挽回對方的任務。",
+		"kr": "깨진 인연 잇기: 소홀히 한 도려가 떠나면, 그를 되찾는 퀘스트."
 	}
 ]

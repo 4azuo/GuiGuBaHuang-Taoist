@@ -652,7 +652,7 @@
 	{
 		"id": "-1000006166",
 		"key": "wanted_ambush_o2",
-		"en|ch|tc|kr": "Oppido solvere ut nomen meum purgetur ({0:#,##0})"
+		"en|ch|tc|kr": "Oppido solvere ut nomen meum purgetur ({0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": "-1000006167",
@@ -1377,7 +1377,7 @@
 	{
 		"id": "-1000006321",
 		"key": "wanted_owe_pay",
-		"en|ch|tc|kr": "Solvere {0:#,##0}"
+		"en|ch|tc|kr": "Solvere {0:#,##0} [icon:zm_lingshi]"
 	},
 	{
 		"id": "-1000006322",
@@ -1468,11 +1468,6 @@
 		"id": "-1000006339",
 		"key": "log_slicelife_done",
 		"en|ch|tc|kr": "Vita cotidiana: gradus {0} perfectus, ultimus."
-	},
-	{
-		"id": "-1000006340",
-		"key": "wanted_err_town",
-		"en|ch|tc|kr": "Praemium in tabula praemiorum oppidi propone: valet tantum in oppido ubi propositum est."
 	},
 	{
 		"id": "-1000006341",
@@ -1602,7 +1597,7 @@
 	{
 		"id": "-1000006366",
 		"key": "wanted_intel_search",
-		"en|ch|tc|kr": "Quaere ({0:#,##0} lapides spiritales)"
+		"en|ch|tc|kr": "Quaere ({0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": "-1000006367",
@@ -1632,37 +1627,37 @@
 	{
 		"id": "-1000006372",
 		"key": "wanted_intel_buy_name",
-		"en|ch|tc|kr": "Nomen ({0:#,##0})"
+		"en|ch|tc|kr": "Nomen ({0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": "-1000006373",
 		"key": "wanted_intel_buy_realm",
-		"en|ch|tc|kr": "Regnum ({0:#,##0})"
+		"en|ch|tc|kr": "Regnum ({0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": "-1000006374",
 		"key": "wanted_intel_buy_side",
-		"en|ch|tc|kr": "Pars, locus ({0:#,##0})"
+		"en|ch|tc|kr": "Pars, locus ({0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": "-1000006375",
 		"key": "wanted_intel_buy_hobbies",
-		"en|ch|tc|kr": "Studia ({0:#,##0})"
+		"en|ch|tc|kr": "Studia ({0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": "-1000006376",
 		"key": "wanted_intel_buy_traits",
-		"en|ch|tc|kr": "Indoles ({0:#,##0})"
+		"en|ch|tc|kr": "Indoles ({0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": "-1000006377",
 		"key": "wanted_intel_buy_skills",
-		"en|ch|tc|kr": "Artes ({0:#,##0})"
+		"en|ch|tc|kr": "Artes ({0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": "-1000006378",
 		"key": "wanted_intel_buy_location",
-		"en|ch|tc|kr": "Ubi ultimo visus ({0:#,##0})"
+		"en|ch|tc|kr": "Ubi ultimo visus ({0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": "-1000006379",
@@ -2413,5 +2408,995 @@
 		"id": "-1000006526",
 		"key": "log_family_twins",
 		"en|ch|tc|kr": "{0} et {1} geminos habuerunt"
+	},
+	{
+		"id": "-1000006534",
+		"key": "family_night_o1",
+		"en|ch|tc|kr": "Pergere"
+	},
+	{
+		"id": "-1000006527",
+		"key": "family_night_btn",
+		"en|ch|tc|kr": "Intimitas"
+	},
+	{
+		"id": "-1000006528",
+		"key": "family_night_0",
+		"en|ch|tc|kr": "Noctem teneram cum {0} agis. Calor inter vos manet usque ad auroram."
+	},
+	{
+		"id": "-1000006529",
+		"key": "family_night_1",
+		"en|ch|tc|kr": "Noctem cum {0} agis, quamquam lassitudo ambos urget."
+	},
+	{
+		"id": "-1000006530",
+		"key": "family_night_2",
+		"en|ch|tc|kr": "Cum {0} cubas, sed ambo defessi estis; nox magis officium quam voluptas est."
+	},
+	{
+		"id": "-1000006531",
+		"key": "family_night_3",
+		"en|ch|tc|kr": "Iterum ad {0} is, sed corpora vestra exhausta sunt. {0} te leniter repellit: \"Quiesce, priusquam fundamentum tuum perdas.\""
+	},
+	{
+		"id": "-1000006532",
+		"key": "family_night_pill",
+		"en|ch|tc|kr": "Antea {0} devoravisti."
+	},
+	{
+		"id": "-1000006533",
+		"key": "family_night_tired",
+		"en|ch|tc|kr": "Lassitudo: {0} (impetus, defensio et alia minuuntur; quiete evanescit)."
+	},
+	{
+		"id": "-1000006535",
+		"key": "family_fatigue_1",
+		"en|ch|tc|kr": "Fessus"
+	},
+	{
+		"id": "-1000006536",
+		"key": "family_fatigue_2",
+		"en|ch|tc|kr": "Defessus"
+	},
+	{
+		"id": "-1000006537",
+		"key": "family_fatigue_3",
+		"en|ch|tc|kr": "Exhaustus"
+	},
+	{
+		"id": "-1000006538",
+		"key": "family_fatigue_desc1",
+		"en|ch|tc|kr": "Nimiae noctes continuae. Impetus, defensio et MP max. -5%. Quiete evanescit (2 puncta in mense)."
+	},
+	{
+		"id": "-1000006539",
+		"key": "family_fatigue_desc2",
+		"en|ch|tc|kr": "Amore defessus. Impetus, defensio, HP max. et MP max. -10%. Quiete evanescit (2 puncta in mense)."
+	},
+	{
+		"id": "-1000006540",
+		"key": "family_fatigue_desc3",
+		"en|ch|tc|kr": "Essentia vitalis exhausta. Impetus, defensio, HP max. et MP max. -20%; conceptio multo difficilior. Quiete evanescit (2 puncta in mense)."
+	},
+	{
+		"id": "-1000006541",
+		"key": "family_pill_n1",
+		"en|ch|tc|kr": "Pilula Floris Vernae"
+	},
+	{
+		"id": "-1000006542",
+		"key": "family_pill_n2",
+		"en|ch|tc|kr": "Pilula Loti Gemini"
+	},
+	{
+		"id": "-1000006543",
+		"key": "family_pill_n3",
+		"en|ch|tc|kr": "Pilula Centum Liberorum"
+	},
+	{
+		"id": "-1000006544",
+		"key": "family_pill_desc1",
+		"en|ch|tc|kr": "Pilula mitis quae corpus ad conceptionem calefacit. Sponte sumitur nocte cum socio dao: conceptionis casus +2%. Feminae quae socia tua non est data, iniuria est; viri libenter accipiunt."
+	},
+	{
+		"id": "-1000006545",
+		"key": "family_pill_desc2",
+		"en|ch|tc|kr": "Pilula exquisita quae yin et yang concordat. Sponte sumitur nocte cum socio dao: conceptionis casus +4%. Feminae quae socia tua non est data, iniuria est; viri libenter accipiunt."
+	},
+	{
+		"id": "-1000006546",
+		"key": "family_pill_desc3",
+		"en|ch|tc|kr": "Pilula rara quam omnis gens heredes cupiens quaerit. Sponte sumitur nocte cum socio dao: conceptionis casus +6%. Feminae quae socia tua non est data, iniuria est; viri libenter accipiunt."
+	},
+	{
+		"id": "-1000006547",
+		"key": "family_gift_offended",
+		"en|ch|tc|kr": "{0} ira erubescit: \"Pro quo me habes?!\" (favor {1:+0;-0})"
+	},
+	{
+		"id": "-1000006548",
+		"key": "family_gift_man",
+		"en|ch|tc|kr": "{0} subridet et pilulam condit: \"Donum benignum, amice!\" (favor {1:+0;-0})"
+	},
+	{
+		"id": "-1000006549",
+		"key": "family_gift_partner",
+		"en|ch|tc|kr": "{0} erubescit, deinde subridet et pilulam in manica abdit. (favor {1:+0;-0})"
+	},
+	{
+		"id": "-1000006550",
+		"key": "log_family_fatigue",
+		"en|ch|tc|kr": "Lassitudo post noctem: {0}"
+	},
+	{
+		"id": "-1000006551",
+		"key": "log_family_pill",
+		"en|ch|tc|kr": "{0} ante noctem sumpta"
+	},
+	{
+		"id": "-1000006552",
+		"key": "family_life_intim",
+		"en|ch|tc|kr": "(Favor {0}: {1:+0;-0})"
+	},
+	{
+		"id": "-1000006611",
+		"key": "wanted_refuse_town",
+		"en|ch|tc|kr": "Ha! Praemium in caput meum, hic foris? In solitudine nulla tabula praemiorum est. I in oppidum: tabula eius praemium accipit, et solum id oppidum me venabitur."
+	},
+	{
+		"id": "-1000006612",
+		"key": "wanted_refuse_posted",
+		"en|ch|tc|kr": "Iam pretium in caput meum in {0} positum est. Tabula eorum unum praemium in unumquemque accipit: exspecta dum petatur aut exspiret."
+	},
+	{
+		"id": "-1000006613",
+		"key": "wanted_refuse_budget",
+		"en|ch|tc|kr": "Ut dominus {0} praemium meum ex aerario oppidi solveres, sed caput meum {1:#,##0} lapides spiritales requirit (praemium et vectigal tabulae), et aerarium tantum {2:#,##0} habet."
+	},
+	{
+		"id": "-1000006614",
+		"key": "wanted_refuse_purse",
+		"en|ch|tc|kr": "Caput meum saltem {0:#,##0} lapidibus spiritalibus valet. Ut praemium ponas, nunc {1:#,##0} solvis (pignus venatoris et vectigal tabulae {3} mensium), et marsupium tuum tantum {2:#,##0} habet. Ditior redi."
+	},
+	{
+		"id": "-1000006615",
+		"key": "wanted_refuse_o1",
+		"en|ch|tc|kr": "Intellego."
+	},
+	{
+		"id": "-1000006616",
+		"key": "hire_refuse_member",
+		"en|ch|tc|kr": "Iam sub vexillo alterius ducis iter facis. Primum illam turmam relinque; deinde de itinere communi loquemur."
+	},
+	{
+		"id": "-1000006617",
+		"key": "hire_refuse_stones",
+		"en|ch|tc|kr": "Gladius meus gratuitus non est: {0:#,##0} lapides spiritales peto ut tibi me adiungam, et marsupium tuum tantum {1:#,##0} habet. Verum amicum (favor {2}+) gratis sequerer."
+	},
+	{
+		"id": "-1000006618",
+		"key": "hire_refuse_reputation",
+		"en|ch|tc|kr": "Nomen tuum nondum satis notum est: solum eum sequor qui {0:#,##0} famae aut plus habet, et tu {1:#,##0} habes."
+	},
+	{
+		"id": "-1000006619",
+		"key": "hire_refuse_o1",
+		"en|ch|tc|kr": "Intellectum."
+	},
+	{
+		"id": "-1000006671",
+		"key": "family_life_jealous_jealous_o2",
+		"en|ch|tc|kr": "Honeste explicare"
+	},
+	{
+		"id": "-1000006711",
+		"key": "family_life_dual_o2",
+		"en|ch|tc|kr": "Comiter recusare"
+	},
+	{
+		"id": "-1000006721",
+		"key": "family_life_stars_o3",
+		"en|ch|tc|kr": "Ad culturam redire"
+	},
+	{
+		"id": "-1000006735",
+		"key": "family_life_crave_o1",
+		"en|ch|tc|kr": "Forum nocturnum perscrutari ({0} lapides spiritales)"
+	},
+	{
+		"id": "-1000006620",
+		"key": "family_life_meal",
+		"en|ch|tc|kr": "{0} ollam fumantem in mensa ponit et manus manica tergit. \"Iusculum herbarum spiritalium! Immo... herbae spiritales erant. Quod postea accidit, inter me et focum manet.\""
+	},
+	{
+		"id": "-1000006621",
+		"key": "family_life_meal_o1",
+		"en|ch|tc|kr": "Fortiter gustare"
+	},
+	{
+		"id": "-1000006622",
+		"key": "family_life_meal_o2",
+		"en|ch|tc|kr": "\"Cur focus fumat?\""
+	},
+	{
+		"id": "-1000006623",
+		"key": "family_life_meal_o3",
+		"en|ch|tc|kr": "\"Iam in caupona cenavi.\""
+	},
+	{
+		"id": "-1000006624",
+		"key": "family_life_meal_taste",
+		"en|ch|tc|kr": "Est... crepitans. Iusculum crepitare non debet. {0} te mandentem oculis nitidis et plenis spei spectat."
+	},
+	{
+		"id": "-1000006625",
+		"key": "family_life_meal_taste_o1",
+		"en|ch|tc|kr": "\"Suavissimum! Domum sapit.\""
+	},
+	{
+		"id": "-1000006626",
+		"key": "family_life_meal_taste_o2",
+		"en|ch|tc|kr": "\"Vere? Est... insolitum.\""
+	},
+	{
+		"id": "-1000006627",
+		"key": "family_life_meal_honest",
+		"en|ch|tc|kr": "{0} oculos contrahit. \"Insolitum? Ut venenum quod numquam conveneras?\""
+	},
+	{
+		"id": "-1000006628",
+		"key": "family_life_meal_honest_o1",
+		"en|ch|tc|kr": "\"Ut thesaurus quem numquam conveneram!\""
+	},
+	{
+		"id": "-1000006629",
+		"key": "family_life_meal_honest_o2",
+		"en|ch|tc|kr": "\"...Ut venenum, ita.\""
+	},
+	{
+		"id": "-1000006630",
+		"key": "family_life_meal_smoke",
+		"en|ch|tc|kr": "{0} se convertit. \"Oryza!\" Una servatis quod servari potest: dimidiam ollam oryzae et plerumque superciliorum tuorum."
+	},
+	{
+		"id": "-1000006631",
+		"key": "family_life_meal_smoke_o1",
+		"en|ch|tc|kr": "Ridere et una coquere"
+	},
+	{
+		"id": "-1000006632",
+		"key": "family_life_meal_smoke_o2",
+		"en|ch|tc|kr": "Lagana e caupona emere"
+	},
+	{
+		"id": "-1000006633",
+		"key": "family_life_meal_end_inn",
+		"en|ch|tc|kr": "{0} te intuetur. Deinde ollam. Deinde iterum te. \"Caupona.\" Alteram cenam in summo silentio edis."
+	},
+	{
+		"id": "-1000006634",
+		"key": "family_life_meal_end_home",
+		"en|ch|tc|kr": "{0} tam clare renidet ut crepitum paene obliviscaris. \"Ergo cotidie coquam!\" De dentibus times, et tamen subrides."
+	},
+	{
+		"id": "-1000006635",
+		"key": "family_life_meal_end_treasure",
+		"en|ch|tc|kr": "{0} risum emittit. \"Blandiloque. Ede ergo, thesaurorum venator.\" Patinam exhauris. Usque ad ultimum frustum crepitans."
+	},
+	{
+		"id": "-1000006636",
+		"key": "family_life_meal_end_poison",
+		"en|ch|tc|kr": "Silentium. Deinde {0} gustat, suffocatur, et in risum erumpit. \"Di boni, VENENUM est!\" Cena est panis et risus."
+	},
+	{
+		"id": "-1000006637",
+		"key": "family_life_meal_end_together",
+		"en|ch|tc|kr": "Latere ad latus coquitis, cubitis concurrentibus, farina ubique. Cena sera est, simplex, et optima multorum mensium."
+	},
+	{
+		"id": "-1000006638",
+		"key": "family_life_meal_end_noodles",
+		"en|ch|tc|kr": "Lagana cauponae in limine editis. {0} ovum e patina tua tacite surripit. Aequum est."
+	},
+	{
+		"id": "-1000006639",
+		"key": "family_life_quarrel",
+		"en|ch|tc|kr": "{0} aream verrit valde clamose. Valde, valde clamose. Cum salutas, scopae respondent."
+	},
+	{
+		"id": "-1000006640",
+		"key": "family_life_quarrel_o1",
+		"en|ch|tc|kr": "\"Num... aliquid feci?\""
+	},
+	{
+		"id": "-1000006641",
+		"key": "family_life_quarrel_o2",
+		"en|ch|tc|kr": "In cubiculum culturae elabi"
+	},
+	{
+		"id": "-1000006642",
+		"key": "family_life_quarrel_what",
+		"en|ch|tc|kr": "\"Aliquid? NIHIL fecisti. Tres menses. Ne una quidem epistula. Plus cum gallinis loquebar quam tecum.\""
+	},
+	{
+		"id": "-1000006643",
+		"key": "family_life_quarrel_what_o1",
+		"en|ch|tc|kr": "Ex animo veniam petere"
+	},
+	{
+		"id": "-1000006644",
+		"key": "family_life_quarrel_what_o2",
+		"en|ch|tc|kr": "\"Gallinae tamen bene audiunt.\""
+	},
+	{
+		"id": "-1000006645",
+		"key": "family_life_quarrel_what_o3",
+		"en|ch|tc|kr": "Donum promere ({0} lapides spiritales)"
+	},
+	{
+		"id": "-1000006646",
+		"key": "family_life_quarrel_hide",
+		"en|ch|tc|kr": "Paulo post ianua aperitur. {0} poculum theae deponit, dicit \"Fruere SOLITUDINE tua\", et claudit. Thea frigida est. Consulto."
+	},
+	{
+		"id": "-1000006647",
+		"key": "family_life_quarrel_hide_o1",
+		"en|ch|tc|kr": "Exire et veniam petere"
+	},
+	{
+		"id": "-1000006648",
+		"key": "family_life_quarrel_hide_o2",
+		"en|ch|tc|kr": "Theam frigidam bibere et colere pergere"
+	},
+	{
+		"id": "-1000006650",
+		"key": "family_life_quarrel_sorry_o1",
+		"en|ch|tc|kr": "\"Singulis diebus.\""
+	},
+	{
+		"id": "-1000006651",
+		"key": "family_life_quarrel_sorry_o2",
+		"en|ch|tc|kr": "\"Immo... plerisque diebus.\""
+	},
+	{
+		"id": "-1000006652",
+		"key": "family_life_quarrel_chickens",
+		"en|ch|tc|kr": "{0} te intuetur. Deinde scopae te feriunt, leniter sed accuratissime, ter."
+	},
+	{
+		"id": "-1000006653",
+		"key": "family_life_quarrel_chickens_o1",
+		"en|ch|tc|kr": "Cedere et amplecti"
+	},
+	{
+		"id": "-1000006654",
+		"key": "family_life_quarrel_chickens_o2",
+		"en|ch|tc|kr": "Fugere"
+	},
+	{
+		"id": "-1000006655",
+		"key": "family_life_quarrel_end_gift",
+		"en|ch|tc|kr": "{0} donum cum magno \"hem\" accipit. Bis vertit, et quamvis nitatur, risus elabitur."
+	},
+	{
+		"id": "-1000006656",
+		"key": "family_life_quarrel_end_empty",
+		"en|ch|tc|kr": "Manum in marsupium magna fiducia inseris. Vacuum est. {0} manum vacuam exeuntem videt, et clamosius verrit."
+	},
+	{
+		"id": "-1000006657",
+		"key": "family_life_quarrel_end_cold",
+		"en|ch|tc|kr": "Colis. Thea frigida est. Cena frigida est. Lectus hac nocte quoque frigidus."
+	},
+	{
+		"id": "-1000006658",
+		"key": "family_life_quarrel_end_everyday",
+		"en|ch|tc|kr": "{0} pectus tuum ferit, non valde, deinde innititur. \"Proxime, scribe. Vel unum versum. Vel 'adhuc vivo'.\""
+	},
+	{
+		"id": "-1000006659",
+		"key": "family_life_quarrel_end_most",
+		"en|ch|tc|kr": "{0} gemit et ridet simul. \"Plerisque diebus. Optime. Accipio, stulte.\""
+	},
+	{
+		"id": "-1000006660",
+		"key": "family_life_quarrel_end_hug",
+		"en|ch|tc|kr": "Hominem et scopas simul amplecteris. Post paulum solae scopae adhuc irascuntur."
+	},
+	{
+		"id": "-1000006661",
+		"key": "family_life_quarrel_end_run",
+		"en|ch|tc|kr": "Fugis. {0} te bis circa aream persequitur. Vicini plaudunt. In cella lignaria dormis."
+	},
+	{
+		"id": "-1000006663",
+		"key": "family_life_jealous_o1",
+		"en|ch|tc|kr": "\"Amicus. Tantum amicus.\""
+	},
+	{
+		"id": "-1000006664",
+		"key": "family_life_jealous_o2",
+		"en|ch|tc|kr": "\"Num... zelotypia te tenet?\""
+	},
+	{
+		"id": "-1000006665",
+		"key": "family_life_jealous_o3",
+		"en|ch|tc|kr": "\"Nihil ad te attinet.\""
+	},
+	{
+		"id": "-1000006666",
+		"key": "family_life_jealous_friend",
+		"en|ch|tc|kr": "\"Amicus.\" Politura celerior fit. \"Amicus quocum in thermopolio rides. Audivi. Omnes audiverunt.\""
+	},
+	{
+		"id": "-1000006667",
+		"key": "family_life_jealous_friend_o1",
+		"en|ch|tc|kr": "Omnia honeste explicare"
+	},
+	{
+		"id": "-1000006668",
+		"key": "family_life_jealous_friend_o2",
+		"en|ch|tc|kr": "Iurare te a {1} abstenturum"
+	},
+	{
+		"id": "-1000006669",
+		"key": "family_life_jealous_jealous",
+		"en|ch|tc|kr": "\"Zelotypia? Mihi?\" Gladius stridet. \"Cor tranquillum colo.\" Gladius iterum stridet, clarius."
+	},
+	{
+		"id": "-1000006670",
+		"key": "family_life_jealous_jealous_o1",
+		"en|ch|tc|kr": "\"Bellissima est zelotypia tua.\""
+	},
+	{
+		"id": "-1000006672",
+		"key": "family_life_jealous_end_trust",
+		"en|ch|tc|kr": "{0} ad finem audit, gladium deponit, suspirat. \"Bene. Credo tibi. Sed cum proxime in thermopolium is, ego quoque venio.\""
+	},
+	{
+		"id": "-1000006673",
+		"key": "family_life_jealous_end_doubt",
+		"en|ch|tc|kr": "{0} ne verbum quidem credit. Gladius tota nocte politur. E cubiculo auditur."
+	},
+	{
+		"id": "-1000006674",
+		"key": "family_life_jealous_end_swear",
+		"en|ch|tc|kr": "Iuras te a {1} abstenturum. {0} gladium deponit et bracchio tuo tota vespera adhaeret. {1} id audiet, nec gaudebit."
+	},
+	{
+		"id": "-1000006675",
+		"key": "family_life_jealous_end_cute",
+		"en|ch|tc|kr": "{0} usque ad aures erubescit et gladio tibi minatur. Est minatio bellissima vitae tuae."
+	},
+	{
+		"id": "-1000006676",
+		"key": "family_life_jealous_end_cold",
+		"en|ch|tc|kr": "Oculi {0} rubescunt. \"Ergo neque res meae ad te attinent.\" Ianua leniter clauditur. Peius est quam fragor."
+	},
+	{
+		"id": "-1000006677",
+		"key": "family_life_ill",
+		"en|ch|tc|kr": "{0} sternuit, et fulmen parvulum e naso prosilit. Repulsus qi: febris, horror et, ut videtur, scintillae."
+	},
+	{
+		"id": "-1000006678",
+		"key": "family_life_ill_o1",
+		"en|ch|tc|kr": "In lectum ducere et manere"
+	},
+	{
+		"id": "-1000006679",
+		"key": "family_life_ill_o2",
+		"en|ch|tc|kr": "Optimam medicinam emere ({0} lapides spiritales)"
+	},
+	{
+		"id": "-1000006680",
+		"key": "family_life_ill_o3",
+		"en|ch|tc|kr": "\"Convalesces, colere debeo.\""
+	},
+	{
+		"id": "-1000006681",
+		"key": "family_life_ill_bed",
+		"en|ch|tc|kr": "\"Bene valeo,\" dicit {0} sub tribus stragulis. \"I et cole.\" Deinde submissius: \"...Manesne paulisper?\""
+	},
+	{
+		"id": "-1000006682",
+		"key": "family_life_ill_bed_o1",
+		"en|ch|tc|kr": "Pultem coquere"
+	},
+	{
+		"id": "-1000006683",
+		"key": "family_life_ill_bed_o2",
+		"en|ch|tc|kr": "Narrare quomodo convenistis"
+	},
+	{
+		"id": "-1000006684",
+		"key": "family_life_ill_congee",
+		"en|ch|tc|kr": "Puls tua est... densa. Densissima. Cochlear per se stat. {0} eam magna reverentia spectat."
+	},
+	{
+		"id": "-1000006685",
+		"key": "family_life_ill_congee_o1",
+		"en|ch|tc|kr": "\"Densitas medicinalis est.\""
+	},
+	{
+		"id": "-1000006686",
+		"key": "family_life_ill_congee_o2",
+		"en|ch|tc|kr": "Cochleatim cibare"
+	},
+	{
+		"id": "-1000006687",
+		"key": "family_life_ill_end_medicine",
+		"en|ch|tc|kr": "Medicina celeriter prodest. Vesperi {0} iam sedet, sine scintillis, et queritur te nimium solvisse. Solvisti."
+	},
+	{
+		"id": "-1000006688",
+		"key": "family_life_ill_end_nomoney",
+		"en|ch|tc|kr": "Pharmacopola de marsupio tuo ridet. Cum sacco herbarum gratuitarum et obiurgatione redis. {0} lente convalescit, cum paululo doloris."
+	},
+	{
+		"id": "-1000006689",
+		"key": "family_life_ill_end_alone",
+		"en|ch|tc|kr": "{0} sine te convalescit. Morbus annum vitae abstulit, et aliquid caloris ex oculis in te versis."
+	},
+	{
+		"id": "-1000006690",
+		"key": "family_life_ill_end_story",
+		"en|ch|tc|kr": "Narras quomodo convenistis: male, cum sonis. {0} omnia corrigit et in media tertia correctione subridens obdormit."
+	},
+	{
+		"id": "-1000006691",
+		"key": "family_life_ill_end_thick",
+		"en|ch|tc|kr": "{0} ridet donec tussit, omnia edit, et postero mane febris cedit. Densitas medicinalis, sane."
+	},
+	{
+		"id": "-1000006692",
+		"key": "family_life_ill_end_feed",
+		"en|ch|tc|kr": "In singula cochlearia sufflas. {0} queri simulat et os semper aperit. Postero mane febris cedit."
+	},
+	{
+		"id": "-1000006693",
+		"key": "family_life_anniv",
+		"en|ch|tc|kr": "Domum redis: candelae ubique, et {0} optima veste. \"Scisne quis dies sit hodie?\" In illo risu periculum latet."
+	},
+	{
+		"id": "-1000006694",
+		"key": "family_life_anniv_o1",
+		"en|ch|tc|kr": "\"Certe! Anniversarium nostrum.\""
+	},
+	{
+		"id": "-1000006695",
+		"key": "family_life_anniv_o2",
+		"en|ch|tc|kr": "\"...Dies Martis?\""
+	},
+	{
+		"id": "-1000006696",
+		"key": "family_life_anniv_yes",
+		"en|ch|tc|kr": "Risus {0} verus fit. \"Recte. Et? Ubi est donum meum?\""
+	},
+	{
+		"id": "-1000006697",
+		"key": "family_life_anniv_yes_o1",
+		"en|ch|tc|kr": "Epulae in oppido ({0} lapides spiritales)"
+	},
+	{
+		"id": "-1000006698",
+		"key": "family_life_anniv_yes_o2",
+		"en|ch|tc|kr": "Flos in itinere carptus"
+	},
+	{
+		"id": "-1000006699",
+		"key": "family_life_anniv_yes_o3",
+		"en|ch|tc|kr": "\"Ego sum donum.\""
+	},
+	{
+		"id": "-1000006700",
+		"key": "family_life_anniv_tuesday",
+		"en|ch|tc|kr": "Candelae micant. Palpebra {0} tremit. \"Dies Martis.\""
+	},
+	{
+		"id": "-1000006701",
+		"key": "family_life_anniv_tuesday_o1",
+		"en|ch|tc|kr": "\"...Dies Martis, anniversarium nostrum! Decepi te!\""
+	},
+	{
+		"id": "-1000006702",
+		"key": "family_life_anniv_tuesday_o2",
+		"en|ch|tc|kr": "Genua flectere et veniam implorare"
+	},
+	{
+		"id": "-1000006703",
+		"key": "family_life_anniv_end_feast",
+		"en|ch|tc|kr": "Epulae, laternae, musicus qui duo tantum carmina novit. {0} ambo canit, male, et hanc noctem per annos meminerit."
+	},
+	{
+		"id": "-1000006704",
+		"key": "family_life_anniv_end_stroll",
+		"en|ch|tc|kr": "Marsupium tuum epulis repugnat. Per vias laternis illustratas ambulatis, batatam assam dividentes. {0} dicit id epulis melius esse. Paene."
+	},
+	{
+		"id": "-1000006705",
+		"key": "family_life_anniv_end_flower",
+		"en|ch|tc|kr": "Flos paulum contritus est. {0} tamen post aurem ponit nec tota nocte detrahere vult."
+	},
+	{
+		"id": "-1000006706",
+		"key": "family_life_anniv_end_me",
+		"en|ch|tc|kr": "{0} te a capite ad calcem lentissime perlustrat. \"...Probabilis. Vix.\" Deinde te collo vestis ad se trahit."
+	},
+	{
+		"id": "-1000006707",
+		"key": "family_life_anniv_end_save",
+		"en|ch|tc|kr": "{0} paene credit. Paene. \"Bene servatum. Tamen in frigida lecti parte dormis.\""
+	},
+	{
+		"id": "-1000006708",
+		"key": "family_life_anniv_end_kneel",
+		"en|ch|tc|kr": "Genua flectis. {0} candelas singulas lente exstinguit, te intuens. Proximo anno memineris. In aeternum memineris."
+	},
+	{
+		"id": "-1000006709",
+		"key": "family_life_dual",
+		"en|ch|tc|kr": "{0} in lecto cruribus decussatis sedet et locum adversum pulsat. \"Hac nocte cultura duplex. Tantum qi! ...Plerumque qi.\""
+	},
+	{
+		"id": "-1000006710",
+		"key": "family_life_dual_o1",
+		"en|ch|tc|kr": "Considere"
+	},
+	{
+		"id": "-1000006713",
+		"key": "family_life_dual_sit_o1",
+		"en|ch|tc|kr": "Attentionem servare"
+	},
+	{
+		"id": "-1000006714",
+		"key": "family_life_dual_sit_o2",
+		"en|ch|tc|kr": "In risum erumpere"
+	},
+	{
+		"id": "-1000006715",
+		"key": "family_life_dual_end_no",
+		"en|ch|tc|kr": "{0} graviter suspirat et in pulvinos recidit. \"Bene. Cum fele colam.\""
+	},
+	{
+		"id": "-1000006716",
+		"key": "family_life_dual_end_focus",
+		"en|ch|tc|kr": "Risum contines et qi usque ad auroram ducis. {2} exp accipis; {0} quoque fortior fit. Ambo defessi estis, et ambo subridetis."
+	},
+	{
+		"id": "-1000006717",
+		"key": "family_life_dual_end_laugh",
+		"en|ch|tc|kr": "Qi dissipatur dum ambo ridendo collabimini. Ter de integro incipitis. Prima luce tamen {2} exp accepisti, et singulos singultus."
+	},
+	{
+		"id": "-1000006718",
+		"key": "family_life_stars",
+		"en|ch|tc|kr": "{0} te cum stragulo et duobus poculis vini in tectum trahit. \"Ecce, stellae ortae sunt. Amorem ostende.\""
+	},
+	{
+		"id": "-1000006720",
+		"key": "family_life_stars_o2",
+		"en|ch|tc|kr": "Monere tectum stillare"
+	},
+	{
+		"id": "-1000006722",
+		"key": "family_life_stars_name",
+		"en|ch|tc|kr": "\"Illa,\" dicis digito monstrans. \"Eam nomine tuo appello.\" {0} oculos contrahit. \"Lanterna est in tecto proximo.\""
+	},
+	{
+		"id": "-1000006723",
+		"key": "family_life_stars_name_o1",
+		"en|ch|tc|kr": "\"Lanterna clarissima. Ut tu.\""
+	},
+	{
+		"id": "-1000006724",
+		"key": "family_life_stars_name_o2",
+		"en|ch|tc|kr": "Osculari pro responso"
+	},
+	{
+		"id": "-1000006725",
+		"key": "family_life_stars_roof",
+		"en|ch|tc|kr": "{0} te diu spectat. \"Vinum tibi sub stellis affero, et tu de tecto loqueris.\""
+	},
+	{
+		"id": "-1000006726",
+		"key": "family_life_stars_roof_o1",
+		"en|ch|tc|kr": "\"...Cras reficiam. Pro nobis.\""
+	},
+	{
+		"id": "-1000006727",
+		"key": "family_life_stars_roof_o2",
+		"en|ch|tc|kr": "Tectum statim reficere"
+	},
+	{
+		"id": "-1000006728",
+		"key": "family_life_stars_end_leave",
+		"en|ch|tc|kr": "{0} paulo diutius in tecto manet, ambo pocula bibens. Stellae non curant. {0} curat."
+	},
+	{
+		"id": "-1000006730",
+		"key": "family_life_stars_end_night",
+		"en|ch|tc|kr": "Vinum oblitum est. Stellae quoque. Tectum, ut apparet, non est locus commodissimus, itaque ibi diu non manetis."
+	},
+	{
+		"id": "-1000006732",
+		"key": "family_life_stars_end_tomorrow",
+		"en|ch|tc|kr": "{0} gemit, deinde ridet et umero tuo innititur. \"Minime amatoria persona es sub caelo. Mea tamen.\""
+	},
+	{
+		"id": "-1000006733",
+		"key": "family_life_stars_end_fix",
+		"en|ch|tc|kr": "Tectum sub luce stellarum reficis dum {0} ambo pocula bibit et singulis clavis plaudit. Mirum, nox pulcherrima est."
+	},
+	{
+		"id": "-1000006734",
+		"key": "family_life_crave",
+		"en|ch|tc|kr": "Media nocte. {0} te excitat. \"Infans Persicum Mellis Iaspidei vult.\" \"...Infans hoc dixit?\" \"Infans clarissime dixit.\""
+	},
+	{
+		"id": "-1000006736",
+		"key": "family_life_crave_o2",
+		"en|ch|tc|kr": "\"Potestne infans usque ad mane exspectare?\""
+	},
+	{
+		"id": "-1000006737",
+		"key": "family_life_crave_wait",
+		"en|ch|tc|kr": "{0} naribus spirat. Deinde submissime: \"Proles nostra crescet sciens te ei persicum dare noluisse.\""
+	},
+	{
+		"id": "-1000006738",
+		"key": "family_life_crave_wait_o1",
+		"en|ch|tc|kr": "Surgere et ire"
+	},
+	{
+		"id": "-1000006739",
+		"key": "family_life_crave_wait_o2",
+		"en|ch|tc|kr": "Raphanum conditum offerre"
+	},
+	{
+		"id": "-1000006740",
+		"key": "family_life_crave_end_peach",
+		"en|ch|tc|kr": "Prima luce cum persico anhelans redis. {0} id quattuor morsibus edit, paulum lacrimat, et te optimum socium sub caelo pronuntiat."
+	},
+	{
+		"id": "-1000006741",
+		"key": "family_life_crave_end_berries",
+		"en|ch|tc|kr": "Pecunia ad Persicum Mellis Iaspidei deest; cum bacis silvestribus et manibus laceratis redis. {0} ridet, omnes edit, et vulnera osculatur."
+	},
+	{
+		"id": "-1000006742",
+		"key": "family_life_crave_end_radish",
+		"en|ch|tc|kr": "{0} raphanum spectat. Raphanus respicit. Paucis spiritibus post evanuit, et {0} alterum petit. Graviditas mysterium est."
+	},
+	{
+		"id": "-1000006649",
+		"key": "family_life_quarrel_sorry",
+		"en|ch|tc|kr": "Scopas leniter e manibus {0} sumis. \"Ignosce. Scribere debui. Cotidie te desideravi.\" {0} naribus spirat. \"...Cotidie?\""
+	},
+	{
+		"id": "-1000006662",
+		"key": "family_life_jealous",
+		"en|ch|tc|kr": "{0} gladium polit. {0} gladio non utitur. \"Ergo,\" sine oculis sublatis rogat, \"quis est {1}?\""
+	},
+	{
+		"id": "-1000006712",
+		"key": "family_life_dual_sit",
+		"en|ch|tc|kr": "Palma ad palmam, qi tuum cum qi {0} convenit, calidum et stabile. Deinde, in altissimo meditationis silentio, venter {0} murmurat."
+	},
+	{
+		"id": "-1000006719",
+		"key": "family_life_stars_o1",
+		"en|ch|tc|kr": "Stellam nomine {0} appellare"
+	},
+	{
+		"id": "-1000006729",
+		"key": "family_life_stars_end_lantern",
+		"en|ch|tc|kr": "{0} ridet et stragulum super vos ambos trahit. Singulas oppidi lanternas nomine {0} appellas usque ad auroram."
+	},
+	{
+		"id": "-1000006731",
+		"key": "family_life_stars_end_kiss",
+		"en|ch|tc|kr": "Osculum {0} sub stellis leniter das, parvuli memor. {0} caput in umero tuo reclinat donec caelum pallescit."
+	},
+	{
+		"id": "-1000006743",
+		"key": "family_night_noenergy",
+		"en|ch|tc|kr": "{0} te aspicit et caput quatit. \"Vix stare potes. Prius dormi.\" (vires {1} requiruntur, {2} supersunt)"
+	},
+	{
+		"id": "-1000006744",
+		"key": "family_long_stage1",
+		"en|ch|tc|kr": "te desiderat"
+	},
+	{
+		"id": "-1000006745",
+		"key": "family_long_stage2",
+		"en|ch|tc|kr": "indignatur"
+	},
+	{
+		"id": "-1000006746",
+		"key": "family_long_stage3",
+		"en|ch|tc|kr": "ad magnam rixam paratus"
+	},
+	{
+		"id": "-1000006747",
+		"key": "family_long_stage4",
+		"en|ch|tc|kr": "in limine discidii"
+	},
+	{
+		"id": "-1000006748",
+		"key": "log_family_longing",
+		"en|ch|tc|kr": "{0} te desiderat: {1}"
+	},
+	{
+		"id": "-1000006749",
+		"key": "family_long_visit",
+		"en|ch|tc|kr": "{0} in limine apparet, pulvere viae obsitus, et te amplectitur.\n\"Tandem te inveni. Scisne quam diu fuerit?\""
+	},
+	{
+		"id": "-1000006750",
+		"key": "family_long_visit_o1",
+		"en|ch|tc|kr": "Hac nocte manere"
+	},
+	{
+		"id": "-1000006751",
+		"key": "family_long_visit_o2",
+		"en|ch|tc|kr": "\"Nunc occupatus sum.\""
+	},
+	{
+		"id": "-1000006752",
+		"key": "family_long_visit_busy",
+		"en|ch|tc|kr": "{0} adhuc ridet, sed oculi non iam.\n\"Certe. Semper es.\""
+	},
+	{
+		"id": "-1000006753",
+		"key": "family_sulk_1",
+		"en|ch|tc|kr": "Vestes tuae subsicivae evanuerunt. Omnes. {0} in horto legit et te diligentissime non aspicit."
+	},
+	{
+		"id": "-1000006754",
+		"key": "family_sulk_2",
+		"en|ch|tc|kr": "Cena salsissima est. {0} te edentem vultu prorsus immoto spectat."
+	},
+	{
+		"id": "-1000006755",
+		"key": "family_sulk_3",
+		"en|ch|tc|kr": "Epistula in pulvino tuo te exspectat, manu {0} scripta: \"Care hospes qui hic interdum dormis...\""
+	},
+	{
+		"id": "-1000006756",
+		"key": "family_sulk_o1",
+		"en|ch|tc|kr": "Rem reconciliare"
+	},
+	{
+		"id": "-1000006757",
+		"key": "family_sulk_o2",
+		"en|ch|tc|kr": "Simulare nihil accidisse"
+	},
+	{
+		"id": "-1000006758",
+		"key": "family_sulk_made_up",
+		"en|ch|tc|kr": "{0} naribus spirat, manum tuam prehendit, nec tota vespera dimittit."
+	},
+	{
+		"id": "-1000006759",
+		"key": "family_sulk_ignored",
+		"en|ch|tc|kr": "{0} nihil dicit. Silentium domus paulo gravius fit."
+	},
+	{
+		"id": "-1000006760",
+		"key": "family_fight_1",
+		"en|ch|tc|kr": "{0} ianuam obstruit.\n\"Duo anni. DUO ANNI. Sede. Immo - surge. Hoc nunc expediemus, quoquo modo.\""
+	},
+	{
+		"id": "-1000006761",
+		"key": "family_fight_o1",
+		"en|ch|tc|kr": "\"Ergo rem decernamus. Certamine exercitationis.\""
+	},
+	{
+		"id": "-1000006762",
+		"key": "family_fight_o2",
+		"en|ch|tc|kr": "Rite veniam petere"
+	},
+	{
+		"id": "-1000006763",
+		"key": "family_fight_o3",
+		"en|ch|tc|kr": "Exire"
+	},
+	{
+		"id": "-1000006764",
+		"key": "family_fight_lost",
+		"en|ch|tc|kr": "{0} super te stat anhelans, deinde simul ridere et flere incipit.\n\"Melius habes? Ego enim habeo.\""
+	},
+	{
+		"id": "-1000006765",
+		"key": "family_fight_won",
+		"en|ch|tc|kr": "{0} e solo surgit, rigidus et tacitus. Vincere erravit."
+	},
+	{
+		"id": "-1000006766",
+		"key": "family_fight_sorry",
+		"en|ch|tc|kr": "Veniam petis, rite, diu. {0} omnia audit, et pars glaciei liquescit."
+	},
+	{
+		"id": "-1000006767",
+		"key": "family_fight_walk",
+		"en|ch|tc|kr": "Exis. Post te aliquid fictile parietem ferit."
+	},
+	{
+		"id": "-1000006768",
+		"key": "family_affair",
+		"en|ch|tc|kr": "Mature domum redis. {0} non solus est: {1} quoque adest, nec quisquam aliud simulat."
+	},
+	{
+		"id": "-1000006769",
+		"key": "family_affair_o1",
+		"en|ch|tc|kr": "Ignoscere"
+	},
+	{
+		"id": "-1000006770",
+		"key": "family_affair_o2",
+		"en|ch|tc|kr": "{1} provocare"
+	},
+	{
+		"id": "-1000006771",
+		"key": "family_affair_o3",
+		"en|ch|tc|kr": "\"Finis est.\""
+	},
+	{
+		"id": "-1000006772",
+		"key": "family_affair_forgive",
+		"en|ch|tc|kr": "Ignoscis. {0} lacrimat et iurat rem cum {1} finitam esse. Aliquid inter vos fissum manet."
+	},
+	{
+		"id": "-1000006773",
+		"key": "family_affair_fought",
+		"en|ch|tc|kr": "Pugna cum {1} finitur. {0} omnia vidit nec iam oculos tuos sustinet."
+	},
+	{
+		"id": "-1000006774",
+		"key": "family_affair_parted",
+		"en|ch|tc|kr": "Domum {0} relinquis nihilque nisi gladium tuum capis. Matrimonium finitum est."
+	},
+	{
+		"id": "-1000006775",
+		"key": "family_divorce",
+		"en|ch|tc|kr": "{0} contra te sedet, tranquillissime, quod peius est.\n\"Hoc finire volo. Tres annos te exspectavi. Exspectare taedet.\""
+	},
+	{
+		"id": "-1000006776",
+		"key": "family_divorce_o1",
+		"en|ch|tc|kr": "\"Si id vis.\""
+	},
+	{
+		"id": "-1000006777",
+		"key": "family_divorce_o2",
+		"en|ch|tc|kr": "\"Da mihi occasionem rem corrigendi.\""
+	},
+	{
+		"id": "-1000006778",
+		"key": "family_divorce_done",
+		"en|ch|tc|kr": "{0} annuit, sarcinulam parvam colligit, et mane abiit. Matrimonium finitum est."
+	},
+	{
+		"id": "-1000006779",
+		"key": "family_divorce_quest",
+		"en|ch|tc|kr": "{0} tamen abit. Sed in limine: \"Si vere dicis, scis ubi me invenias.\"\n(Munus: Vinculum resarcire)"
+	},
+	{
+		"id": "-1000006780",
+		"key": "log_family_divorce",
+		"en|ch|tc|kr": "Matrimonium tuum cum {0} finitum est"
+	},
+	{
+		"id": "-1000006781",
+		"key": "log_family_affair",
+		"en|ch|tc|kr": "{0} adulterium cum {1} commisit"
+	},
+	{
+		"id": "-1000006782",
+		"key": "log_family_affair_fight",
+		"en|ch|tc|kr": "{0}, amatorem, provocavisti"
 	}
 ]

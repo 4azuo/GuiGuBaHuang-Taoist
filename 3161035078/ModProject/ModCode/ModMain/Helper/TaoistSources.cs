@@ -204,6 +204,9 @@ namespace MOD_nE7UL2.Helper
             ("D_BrotherLost", null, "BlockDmg", 0.2, true),        // Ox Fist
             ("K_Guided", null, "SCritChance", 1, false),           // the thunder remnant's guidance
             ("A_SectMaster", null, "SkillDamage", 3, false),       // the sect's art
+            ("T_Torn", null, "SCritChance", 1, false),             // the Ledger torn (6.6.2)
+            ("U_Primordial", null, "SCritChance", 2, false),       // the first blood devoured
+            ("W_Sovereign", null, "StealHp", 3, false),            // the demon sovereign
         };
 
         // ------------------------------------------------------------------ resistances of Dao of Creation

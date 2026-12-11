@@ -1,0 +1,502 @@
+[
+	{
+		"id": "-1000023000",
+		"key": "hunter_rank_0",
+		"en|ch|tc|kr": "Novice"
+	},
+	{
+		"id": "-1000023001",
+		"key": "hunter_rank_1",
+		"en|ch|tc|kr": "Pisteur"
+	},
+	{
+		"id": "-1000023002",
+		"key": "hunter_rank_2",
+		"en|ch|tc|kr": "Chasseur"
+	},
+	{
+		"id": "-1000023003",
+		"key": "hunter_rank_3",
+		"en|ch|tc|kr": "Chasseur réputé"
+	},
+	{
+		"id": "-1000023004",
+		"key": "hunter_rank_4",
+		"en|ch|tc|kr": "Légende"
+	},
+	{
+		"id": "-1000023005",
+		"key": "hunter_info",
+		"en|ch|tc|kr": "Chasseur de primes : {0} (renommée {1:#,##0})"
+	},
+	{
+		"id": "-1000023006",
+		"key": "hunter_board",
+		"en|ch|tc|kr": "Votre renommée de chasseur : {0} ({1:#,##0})"
+	},
+	{
+		"id": "-1000023007",
+		"key": "hunter_challenge",
+		"en|ch|tc|kr": "{0}, un {1}, vous barre la route et dégaine.\n« On dit que tu es le meilleur chasseur du coin. Voyons voir. Pas à mort - juste pour le nom. »"
+	},
+	{
+		"id": "-1000023008",
+		"key": "hunter_challenge_o1",
+		"en|ch|tc|kr": "Accepter le duel"
+	},
+	{
+		"id": "-1000023009",
+		"key": "hunter_challenge_o2",
+		"en|ch|tc|kr": "Refuser (perdre un peu de renommée)"
+	},
+	{
+		"id": "-1000023010",
+		"key": "log_hunter_rank",
+		"en|ch|tc|kr": "Votre rang de chasseur est maintenant : {0}."
+	},
+	{
+		"id": "-1000023011",
+		"key": "log_hunter_fame_kill",
+		"en|ch|tc|kr": "Renommée de chasseur {0:+#,##0;-#,##0} pour la prime (maintenant {1:#,##0})."
+	},
+	{
+		"id": "-1000023012",
+		"key": "log_hunter_fame_fail",
+		"en|ch|tc|kr": "Une chasse ratée : renommée de chasseur {0:+#,##0;-#,##0} (maintenant {1:#,##0})."
+	},
+	{
+		"id": "-1000023013",
+		"key": "log_hunter_fame_fade",
+		"en|ch|tc|kr": "Deux ans sans prime : votre renommée de chasseur s'estompe ({0:+#,##0;-#,##0}, maintenant {1:#,##0})."
+	},
+	{
+		"id": "-1000023014",
+		"key": "log_hunter_target_fled",
+		"en|ch|tc|kr": "{0} a reconnu le célèbre {1} et s'est enfui."
+	},
+	{
+		"id": "-1000023015",
+		"key": "log_hunter_vengeance",
+		"en|ch|tc|kr": "{0} n'a pas oublié qui vous avez tué : une prime sur vous à {1}."
+	},
+	{
+		"id": "-1000023016",
+		"key": "log_hunter_declined",
+		"en|ch|tc|kr": "Vous avez refusé le défi : renommée de chasseur {0:+#,##0;-#,##0} (maintenant {1:#,##0})."
+	},
+	{
+		"id": "-1000023017",
+		"key": "log_hunter_duel_won",
+		"en|ch|tc|kr": "Vous avez gagné le duel de chasseurs : renommée {0:+#,##0;-#,##0} (maintenant {1:#,##0})."
+	},
+	{
+		"id": "-1000023018",
+		"key": "log_hunter_duel_lost",
+		"en|ch|tc|kr": "Vous avez perdu le duel de chasseurs : renommée {0:+#,##0;-#,##0} (maintenant {1:#,##0})."
+	},
+	{
+		"id": "-1000023019",
+		"key": "log_hunter_slipped",
+		"en|ch|tc|kr": "Votre sens spirituel avait marqué {0} : vous vous êtes éclipsé avant l'embuscade."
+	},
+	{
+		"id": "-1000023020",
+		"key": "wanted_ambush_o3",
+		"en|ch|tc|kr": "S'éclipser (vous l'aviez vu venir)"
+	},
+	{
+		"id": "-1000023021",
+		"key": "wanted_ambush_marked",
+		"en|ch|tc|kr": "Votre sens spirituel avait marqué celui-ci depuis longtemps. « {0} paie {1:#,##0} [icon:zm_lingshi] pour ta tête », dit le chasseur de primes, un peu vexé que vous l'attendiez."
+	},
+	{
+		"id": "-1000023022",
+		"key": "sense_mark",
+		"en|ch|tc|kr": "Suspect"
+	},
+	{
+		"id": "-1000023023",
+		"key": "sense_mark_why",
+		"en|ch|tc|kr": "Suspect : {0}"
+	},
+	{
+		"id": "-1000023024",
+		"key": "sense_mark_taker",
+		"en|ch|tc|kr": "a pris la prime sur vous"
+	},
+	{
+		"id": "-1000023025",
+		"key": "sense_mark_tail",
+		"en|ch|tc|kr": "vous suit depuis des mois"
+	},
+	{
+		"id": "-1000023026",
+		"key": "sense_mark_hate",
+		"en|ch|tc|kr": "vous hait"
+	},
+	{
+		"id": "-1000023027",
+		"key": "sense_mark_demonic",
+		"en|ch|tc|kr": "un cultivateur démoniaque aussi fort que vous"
+	},
+	{
+		"id": "-1000023028",
+		"key": "sense_presence",
+		"en|ch|tc|kr": "Présence inconnue"
+	},
+	{
+		"id": "-1000023029",
+		"key": "sense_presence_at",
+		"en|ch|tc|kr": "{0} cases au {1}"
+	},
+	{
+		"id": "-1000023030",
+		"key": "wanted_anonymous",
+		"en|ch|tc|kr": "un commanditaire anonyme"
+	},
+	{
+		"id": "-1000023031",
+		"key": "wanted_anonymous_toggle",
+		"en|ch|tc|kr": "Anonyme"
+	},
+	{
+		"id": "-1000023032",
+		"key": "wanted_anonymous_hint",
+		"en|ch|tc|kr": "(nom caché : toute la prime maintenant, frais x2)"
+	},
+	{
+		"id": "-1000023033",
+		"key": "log_hunter_party",
+		"en|ch|tc|kr": "{0} prend la prime sur {2} en groupe : {1} chasseurs."
+	},
+	{
+		"id": "-1000023034",
+		"key": "log_hunter_party_split",
+		"en|ch|tc|kr": "La prime est partagée : {0}."
+	},
+	{
+		"id": "-1000023035",
+		"key": "log_hunter_party_joins",
+		"en|ch|tc|kr": "Le groupe du chasseur entre dans le combat : {0}."
+	},
+	{
+		"id": "-1000023036",
+		"key": "log_hunter_struck_first",
+		"en|ch|tc|kr": "{0} a appris que {1} avait pris la prime et a frappé le premier : {1} l'abandonne."
+	},
+	{
+		"id": "-1000023037",
+		"key": "log_hunter_struck_failed",
+		"en|ch|tc|kr": "{0} a frappé le premier {1} et a échoué."
+	},
+	{
+		"id": "-1000023038",
+		"key": "wanted_strike",
+		"en|ch|tc|kr": "La nouvelle vous parvient : {0}, un {1}, a pris la prime de {3:#,##0} [icon:zm_lingshi] mise sur vous à {2} (chasseurs : {4}). Vous savez où il est - pour l'instant."
+	},
+	{
+		"id": "-1000023039",
+		"key": "wanted_strike_o1",
+		"en|ch|tc|kr": "Frapper le premier"
+	},
+	{
+		"id": "-1000023040",
+		"key": "wanted_strike_o2",
+		"en|ch|tc|kr": "Le payer pour qu'il renonce ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000023041",
+		"key": "wanted_strike_o3",
+		"en|ch|tc|kr": "Qu'il vienne"
+	},
+	{
+		"id": "-1000023042",
+		"key": "log_hunter_paid_off",
+		"en|ch|tc|kr": "Vous avez payé {0} {1:#,##0} pour qu'il renonce à la prime sur vous."
+	},
+	{
+		"id": "-1000023043",
+		"key": "log_hunter_you_struck",
+		"en|ch|tc|kr": "Vous avez frappé le premier et battu {0} : il renonce à la prime sur vous."
+	},
+	{
+		"id": "-1000023044",
+		"key": "log_hunter_you_struck_lost",
+		"en|ch|tc|kr": "Vous avez frappé le premier {0} et perdu."
+	},
+	{
+		"id": "-1000023045",
+		"key": "wanted_hire_button",
+		"en|ch|tc|kr": "Engager un chasseur"
+	},
+	{
+		"id": "-1000023046",
+		"key": "wanted_hire_none",
+		"en|ch|tc|kr": "Vous n'avez aucune prime ouverte : publiez-en une d'abord."
+	},
+	{
+		"id": "-1000023047",
+		"key": "wanted_hire_which",
+		"en|ch|tc|kr": "Quelle prime a besoin d'un chasseur ?"
+	},
+	{
+		"id": "-1000023048",
+		"key": "wanted_hire_bounty",
+		"en|ch|tc|kr": "{0} ({1:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000023049",
+		"key": "wanted_hire_nobody",
+		"en|ch|tc|kr": "Aucun chasseur réputé de la région ne la prendrait."
+	},
+	{
+		"id": "-1000023050",
+		"key": "wanted_hire_desc",
+		"en|ch|tc|kr": "Chasseurs à engager pour {0} (prime {1:#,##0}) : cliquez sur un nom"
+	},
+	{
+		"id": "-1000023051",
+		"key": "wanted_hire_btn",
+		"en|ch|tc|kr": "Engager ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000023052",
+		"key": "log_hunter_hired",
+		"en|ch|tc|kr": "Vous avez engagé {0} pour chasser {1} pour {2:#,##0}."
+	},
+	{
+		"id": "-1000023053",
+		"key": "wanted_intel_kind_hunters",
+		"en|ch|tc|kr": "qui me chasse"
+	},
+	{
+		"id": "-1000023054",
+		"key": "wanted_intel_hunters_btn",
+		"en|ch|tc|kr": "Qui me chasse ? ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000023055",
+		"key": "wanted_hunters_title",
+		"en|ch|tc|kr": "Qui Me Chasse"
+	},
+	{
+		"id": "-1000023056",
+		"key": "wanted_hunters_line",
+		"en|ch|tc|kr": "{0} : {1:#,##0} [icon:zm_lingshi], {2} mois restants, publiée par {3} ; chasseurs : {4}"
+	},
+	{
+		"id": "-1000023057",
+		"key": "wanted_hunters_open",
+		"en|ch|tc|kr": "personne encore"
+	},
+	{
+		"id": "-1000023058",
+		"key": "wanted_hunters_none",
+		"en|ch|tc|kr": "Aucune prime sur votre tête. Pour l'instant."
+	},
+	{
+		"id": "-1000023059",
+		"key": "wanted_hunters_rule",
+		"en|ch|tc|kr": "Pendant {0} mois, vous saurez qui prend une prime sur vous et pourrez frapper le premier."
+	},
+	{
+		"id": "-1000023060",
+		"key": "wanted_seen_fresh",
+		"en|ch|tc|kr": "Vu pour la dernière fois : {0} ({1}, {2}), il y a {3} mois"
+	},
+	{
+		"id": "-1000023061",
+		"key": "wanted_seen_stale",
+		"en|ch|tc|kr": "Vu pour la dernière fois : {0} ({1}, {2}), il y a {3} mois - périmé"
+	},
+	{
+		"id": "-1000023062",
+		"key": "log_hunter_followed",
+		"en|ch|tc|kr": "Votre sens spirituel a senti {0} vous suivre ; marqué."
+	},
+	{
+		"id": "-1000023063",
+		"key": "log_hunter_job",
+		"en|ch|tc|kr": "Vous avez accepté la mission sur {0} ({1:#,##0}, honoraires {3:#,##0} [icon:zm_lingshi]). {2}"
+	},
+	{
+		"id": "-1000023064",
+		"key": "log_hunter_mate_alone",
+		"en|ch|tc|kr": "Vous vous êtes écarté : {0} a affronté {1} seul et ne l'oubliera pas. Il a quitté votre groupe."
+	},
+	{
+		"id": "-1000023065",
+		"key": "log_hunter_mate_ambush",
+		"en|ch|tc|kr": "{0} est venu pour votre compagnon {1}."
+	},
+	{
+		"id": "-1000023066",
+		"key": "log_hunter_mate_saved",
+		"en|ch|tc|kr": "Vous et {0} avez repoussé {1}."
+	},
+	{
+		"id": "-1000023067",
+		"key": "log_hunter_mate_taken",
+		"en|ch|tc|kr": "{0} est tombé sous les coups de {1} : la prime est réclamée."
+	},
+	{
+		"id": "-1000023068",
+		"key": "wanted_commission",
+		"en|ch|tc|kr": "« {0} ? Pour une prime de {1:#,##0} [icon:zm_lingshi]... » Le {3} réfléchit. « Mes honoraires sont de {2:#,##0} [icon:zm_lingshi], payés maintenant. Ensuite, la tête est à vous. »"
+	},
+	{
+		"id": "-1000023069",
+		"key": "wanted_commission_btn",
+		"en|ch|tc|kr": "Commander une chasse"
+	},
+	{
+		"id": "-1000023070",
+		"key": "wanted_followed",
+		"en|ch|tc|kr": "Votre sens spirituel effleure quelqu'un qui vous suit : {0}, à {1} cases au {2}."
+	},
+	{
+		"id": "-1000023071",
+		"key": "wanted_followed_o1",
+		"en|ch|tc|kr": "L'affronter maintenant"
+	},
+	{
+		"id": "-1000023072",
+		"key": "wanted_job",
+		"en|ch|tc|kr": "{0} fait savoir qu'un {1} est en ville. « {2}, rang {3}, {4:#,##0} [icon:zm_lingshi] au tableau, et personne ne l'a prise. Acceptez et {5:#,##0} [icon:zm_lingshi] sont à vous tout de suite ; la prime vous est réservée un an, et je sais où il a été vu. »"
+	},
+	{
+		"id": "-1000023073",
+		"key": "wanted_job_o1",
+		"en|ch|tc|kr": "Accepter la mission"
+	},
+	{
+		"id": "-1000023074",
+		"key": "wanted_job_o2",
+		"en|ch|tc|kr": "Pas cette fois"
+	},
+	{
+		"id": "-1000023075",
+		"key": "wanted_mate_ambush",
+		"en|ch|tc|kr": "{0} vous barre la route. « Votre compagnon {1} vaut {3:#,##0} [icon:zm_lingshi] à {2}. Écartez-vous, ce n'est pas votre combat. »"
+	},
+	{
+		"id": "-1000023076",
+		"key": "wanted_mate_o1",
+		"en|ch|tc|kr": "Combattre à ses côtés"
+	},
+	{
+		"id": "-1000023077",
+		"key": "wanted_mate_o2",
+		"en|ch|tc|kr": "Payer la ville pour laver son nom ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000023078",
+		"key": "wanted_mate_o3",
+		"en|ch|tc|kr": "S'écarter"
+	},
+	{
+		"id": "-1000023080",
+		"key": "log_hunter_commissioned",
+		"en|ch|tc|kr": "{0} a chargé {1} de traquer {2} (honoraires {3:#,##0} [icon:zm_lingshi])."
+	},
+	{
+		"id": "-1000023081",
+		"key": "wanted_jobs_on",
+		"en|ch|tc|kr": "Missions : OUI"
+	},
+	{
+		"id": "-1000023082",
+		"key": "wanted_jobs_off",
+		"en|ch|tc|kr": "Missions : NON"
+	},
+	{
+		"id": "-1000023085",
+		"key": "effect_name903151130",
+		"en|ch|tc|kr": "Initiative"
+	},
+	{
+		"id": "-1000023086",
+		"key": "effect_desc903151130",
+		"en|ch|tc|kr": "A frappé le premier : ATQ +20 %."
+	},
+	{
+		"id": "-1000023087",
+		"key": "effect_name903151131",
+		"en|ch|tc|kr": "Pris au dépourvu"
+	},
+	{
+		"id": "-1000023088",
+		"key": "effect_desc903151131",
+		"en|ch|tc|kr": "Frappé avant d'agir : DÉF -20 %."
+	},
+	{
+		"id": "-1000023089",
+		"key": "effect_name903151132",
+		"en|ch|tc|kr": "Pris en embuscade"
+	},
+	{
+		"id": "-1000023090",
+		"key": "effect_desc903151132",
+		"en|ch|tc|kr": "Surpris : DÉF -15 %."
+	},
+	{
+		"id": "-1000023091",
+		"key": "effect_name903151133",
+		"en|ch|tc|kr": "Embuscade"
+	},
+	{
+		"id": "-1000023092",
+		"key": "effect_desc903151133",
+		"en|ch|tc|kr": "Frappe depuis l'ombre : ATQ +15 %."
+	},
+	{
+		"id": "-1000023093",
+		"key": "hunter_destiny1",
+		"en|ch|tc|kr": "Pisteur"
+	},
+	{
+		"id": "-1000023094",
+		"key": "hunter_destiny1_desc",
+		"en|ch|tc|kr": "Un chasseur de primes qui a appris à suivre une piste. ATQ +3 %, DÉF +2 %."
+	},
+	{
+		"id": "-1000023095",
+		"key": "hunter_destiny2",
+		"en|ch|tc|kr": "Chasseur"
+	},
+	{
+		"id": "-1000023096",
+		"key": "hunter_destiny2_desc",
+		"en|ch|tc|kr": "Un chasseur de primes qui commence à se faire un nom. ATQ +6 %, DÉF +4 %, Chance -1 (les proches des proies se souviennent)."
+	},
+	{
+		"id": "-1000023097",
+		"key": "hunter_destiny3",
+		"en|ch|tc|kr": "Chasseur Renommé"
+	},
+	{
+		"id": "-1000023098",
+		"key": "hunter_destiny3_desc",
+		"en|ch|tc|kr": "Un chasseur de primes connu dans chaque ville : rivaux et dettes de sang le suivent. ATQ +10 %, DÉF +6 %, PV max +5 %, Chance -2."
+	},
+	{
+		"id": "-1000023099",
+		"key": "hunter_destiny4",
+		"en|ch|tc|kr": "Légende"
+	},
+	{
+		"id": "-1000023100",
+		"key": "hunter_destiny4_desc",
+		"en|ch|tc|kr": "Un nom que les recherchés murmurent. ATQ +15 %, DÉF +10 %, PV max +8 %, Chance -3."
+	},
+	{
+		"id": "-1000023101",
+		"key": "log_hunter_job_refused",
+		"en|ch|tc|kr": "Vous avez refusé une mission ({0} d'affilée) : renommée de chasseur -{1:#,##0}."
+	},
+	{
+		"id": "-1000023102",
+		"key": "log_hunter_job_failed",
+		"en|ch|tc|kr": "L'année réservée pour vous sur {0} est écoulée et la mission n'est pas remplie : {1:#,##0} [icon:zm_lingshi] rendus au commanditaire, renommée de chasseur -{2:#,##0}."
+	}
+]

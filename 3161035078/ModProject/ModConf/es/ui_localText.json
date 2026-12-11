@@ -528,5 +528,15 @@
 		"id": "-1000008107",
 		"key": "ui_othermods_mr",
 		"en|ch|tc|kr": "Juega como una de seis razas: humano, bestia demoníaca, diablo, espíritu, dragón o fantasma, cada una con sus fuerzas, debilidades y longevidad; las razas del mundo conviven, se hacen amigas y se odian."
+	},
+	{
+		"id": "-1000008108",
+		"key": "ui_rail_pages",
+		"en|ch|tc|kr": "Páginas"
+	},
+	{
+		"id": "-1000008109",
+		"key": "ui_rail_stories",
+		"en|ch|tc|kr": "Historias"
 	}
 ]

@@ -291,6 +291,8 @@ namespace MOD_nE7UL2.Mod
                     OpenIntelResults(found);
                 }, "{0}").Size(360, 46);
                 ui.AddText(ui.MidCol, row + 1, string.Format(GameTool.LS("wanted_intel_fee_rule"), REMOTE_FEE_FACTOR, SEARCH_MAX)).Format(Color.gray, 13);
+                // who hunts me (6.6.2): the bounties on the player and their takers
+                ui.AddButton(ui.MidCol, row + 3, () => BuyHuntersIntel(), string.Format(GameTool.LS("wanted_intel_hunters_btn"), HuntersIntelPrice())).Size(360, 40);
                 // the fee follows the place asked (another town or sect: x REMOTE_FEE_FACTOR)
                 searchBtn.SetWork(new UIItemWork
                 {
@@ -392,6 +394,13 @@ namespace MOD_nE7UL2.Mod
                     ui.AddText(ui.MidCol, row, GameTool.LS("wanted_intel_location_need_name")).Format(Color.gray, 15);
                     return;
                 }
+                // the last location bought: exact for 3 months, then stale (grey)
+                var seen = SeenLine(npc);
+                if (seen != null)
+                {
+                    ui.AddText(ui.MidCol, row, seen.Value.text).Format(seen.Value.fresh ? new Color(0.1f, 0.35f, 0.3f) : Color.gray, 14);
+                    row += 2;
+                }
                 var where = IntelPrice(npc, IntelFlag.None);
                 var lb = ui.AddButton(ui.MidCol, row, () => BuyLocation(npc, where), string.Format(GameTool.LS("wanted_intel_buy_location"), where)).Size(320, 36);
                 if (Player.GetUnitMoney() < where) lb.SetEnable(false);
@@ -437,6 +446,7 @@ namespace MOD_nE7UL2.Mod
             var at = npc.GetUnitPos();
             var near = npc.GetMapBuild<MapBuildBase>()?.name ?? TownOf(npc)?.name ?? "?";
             var dist = at.CalRange(Player.GetUnitPos());
+            NoteSeen(npc, near);
             InfoDialog.Msg(GameTool.LS("wanted_intel_title"), string.Format(GameTool.LS("wanted_intel_location"), NpcConcealEvent.NameOf(npc), near, at.x, at.y, dist));
             TaoistLogEvent.Log("log_wanted_intel", NpcConcealEvent.NameOf(npc), GameTool.LS("wanted_intel_kind_location"), price);
             return true;

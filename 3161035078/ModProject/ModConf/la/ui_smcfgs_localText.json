@@ -1008,5 +1008,35 @@
 		"id": "-1000001222",
 		"key": "smcfgs222",
 		"en|ch|tc|kr": "Difficultas etiam vires NPC et monstrorum auget (praeter optiones S&M).\n\nMonstra, Taoist:\n- Fundamenta, incrementum tempore et caedibus x{1:0.##}\n- Renascentiae, casus scuti / explosionis / multiplicationis, damnum minimum x{0}\n- Evocati: nullum incrementum proprium, pars domini sui (qui iam habet)"
+	},
+	{
+		"id": "-1000001252",
+		"key": "smcfgs254",
+		"en|ch|tc|kr": "Nec divortia nec adulteria"
+	},
+	{
+		"id": "-1000001253",
+		"key": "smcfgs255",
+		"en|ch|tc|kr": "Liber Caelestis (regnum 9): scriba caelestis totam vitam tuam recenset; testes e fabulis tuis; iudicium in ultimo progressu tuo."
+	},
+	{
+		"id": "-1000001254",
+		"key": "smcfgs256",
+		"en|ch|tc|kr": "Primus Sanguis (regnum 10): atavus omnium stirpium sub mari expergiscitur; senior aemulus, concilium, electio pro toto mundo."
+	},
+	{
+		"id": "-1000001255",
+		"key": "smcfgs257",
+		"en|ch|tc|kr": "Campana Ponderans (meritum): campana senis monachi tantum pro factis quae nemo videt sonat; oppidum esuriens et venditor meriti."
+	},
+	{
+		"id": "-1000001256",
+		"key": "smcfgs258",
+		"en|ch|tc|kr": "Exactor Debitorum (karma): mortui praeteriti tui exactorem mittunt; orbus cum gladio; pactio ut peccata tua transferas."
+	},
+	{
+		"id": "-1000001257",
+		"key": "smcfgs259",
+		"en|ch|tc|kr": "Vinculum Resarcire: cum socius neglectus te relinquit, munus ad eum recuperandum."
 	}
 ]

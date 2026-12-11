@@ -124,7 +124,7 @@ namespace MOD_nE7UL2.Mod
             base.OnBattleUnitDie(e);
             var dead = e?.unit;
             var killer = e?.hitData?.attackUnit?.GetWorldUnit();
-            if (dead == null || killer == null || !killer.IsPlayer() || !dead.IsWorldUnit() || DungeonHelper.IsSpar() || DungeonHelper.IsArena())
+            if (dead == null || killer == null || !killer.IsPlayer() || !dead.IsWorldUnit() || !DungeonHelper.KillCounts(dead))
                 return;
             var w = dead.GetWorldUnit();
             if (w == null || w.IsPlayer()) return;

@@ -528,5 +528,15 @@
 		"id": "-1000008107",
 		"key": "ui_othermods_mr",
 		"en|ch|tc|kr": "Incarne l'une des six races : humain, bête démoniaque, diable, esprit, dragon ou fantôme, chacune avec ses forces, ses faiblesses et sa longévité ; les races du monde vivent, s'allient et se haïssent."
+	},
+	{
+		"id": "-1000008108",
+		"key": "ui_rail_pages",
+		"en|ch|tc|kr": "Pages"
+	},
+	{
+		"id": "-1000008109",
+		"key": "ui_rail_stories",
+		"en|ch|tc|kr": "Histoires"
 	}
 ]

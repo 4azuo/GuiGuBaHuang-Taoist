@@ -72,14 +72,16 @@ namespace MOD_nE7UL2.Helper
         /// A month of a tracker: with TRACK_CHANCE (always when spotted) it moves toward the last place of the target
         /// (spotted: where it is now). Returns true when it moved.
         /// </summary>
-        public static bool Track(WorldUnitBase tracker, WorldUnitBase target, Vector2Int lastSeen, bool spotted, Func<double> roll)
+        public static bool Track(WorldUnitBase tracker, WorldUnitBase target, Vector2Int lastSeen, bool spotted, Func<double> roll, int step = -1, double chance = -1)
         {
             if (tracker == null || tracker.isDie || target == null || tracker.IsPlayer()) return false;
-            if (!spotted && roll() >= TRACK_CHANCE) return false;
+            if (step < 0) step = TRACK_STEP;
+            if (chance < 0) chance = TRACK_CHANCE;
+            if (!spotted && roll() >= chance) return false;
             var to = spotted ? target.GetUnitPos() : lastSeen;
             var from = tracker.GetUnitPos();
             if (from == to) return false;
-            var (x, y) = StepToward(from.x, from.y, to.x, to.y, TRACK_STEP);
+            var (x, y) = StepToward(from.x, from.y, to.x, to.y, step);
             tracker.data.unitData.SetPoint(new Vector2Int(x, y));
             return true;
         }

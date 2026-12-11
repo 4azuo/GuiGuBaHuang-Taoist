@@ -298,7 +298,7 @@ public static class UnitModifyHelper
     {
         if (wunit == null)
             return 0;
-        return wunit.GetBasisPhysicSum() * wunit.GetGradeLvl();
+        return (int)Math.Min(int.MaxValue, (long)wunit.GetBasisPhysicSum() * wunit.GetGradeLvl());
     }
 
     /// <summary>

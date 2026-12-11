@@ -528,5 +528,15 @@
 		"id": "-1000008107",
 		"key": "ui_othermods_mr",
 		"en|ch|tc|kr": "Lude ut una ex sex gentibus: homo, bestia daemonica, diabolus, spiritus, draco aut umbra, quaeque cum viribus, vitiis et aevo suo; gentes mundi vivunt, amicitiam ineunt, odio inter se flagrant."
+	},
+	{
+		"id": "-1000008108",
+		"key": "ui_rail_pages",
+		"en|ch|tc|kr": "Paginae"
+	},
+	{
+		"id": "-1000008109",
+		"key": "ui_rail_stories",
+		"en|ch|tc|kr": "Fabulae"
 	}
 ]

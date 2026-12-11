@@ -378,5 +378,10 @@
 		"id": "-1000013075",
 		"key": "merit_leech",
 		"en|ch|tc|kr": "[icon:zhandouxiaoguo] Drain karmique : vos coups vous soignent de {0} % des dégâts (au plus {1} % de vos PV max par coup)."
+	},
+	{
+		"id": "-1000013076",
+		"key": "merit_src_story",
+		"en|ch|tc|kr": "une histoire"
 	}
 ]

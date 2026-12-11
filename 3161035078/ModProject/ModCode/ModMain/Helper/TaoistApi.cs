@@ -14,7 +14,7 @@ namespace MOD_nE7UL2.Helper
     {
         /// <summary>1: the battle stats; 2: births (RegisterBirthProvider, RegisterChildCallback, PregnantUntil);
         /// 3: towns (TownMastersOf, RegisterPriceProvider).</summary>
-        public const int VERSION = 3;
+        public const int VERSION = 4;
 
         /// <summary>Taoist is loaded and a game is open (its events and configs ready).</summary>
         public static bool IsReady => ModMain.ModObj != null && SMLocalConfigsEvent.Instance?.Configs != null;
@@ -115,6 +115,21 @@ namespace MOD_nE7UL2.Helper
 
         /// <summary>The multiplier of every price provider for a unit in a town (VERSION 3).</summary>
         public static double PriceMultiplier(string townId, string buyerUnitId) => PriceRules.Of(townId, buyerUnitId);
+
+        // ------------------------------------------------------------------ races (VERSION 4)
+
+        /// <summary>
+        /// The relations of the races (VERSION 4), for the storylines of Taoist (lines T and U: the witnesses, the elders,
+        /// the rival): relation (race a, race b) -> -100..100, the counted relation of the two races now; change (race a,
+        /// race b, delta) adds to it (a storyline ending that brings two races closer or apart). Race keys: human, demon,
+        /// devil, spirit, dragon, ghost. Registering again replaces it; null removes it; without one Taoist uses the priors
+        /// of Myriad Races (RaceBridge.PRIOR). Exceptions are caught (the prior).
+        /// </summary>
+        public static bool RegisterRaceRelationProvider(string source, Func<string, string, int> relation, Action<string, string, int> change) =>
+            RaceBridge.Register(source, relation, change);
+
+        /// <summary>The relation of two races as Taoist reads it (VERSION 4): the provider, else the prior.</summary>
+        public static int RaceRelation(string a, string b) => RaceBridge.Relation(a, b);
 
         /// <summary>The base the battle pipeline starts from (not the refine base): the caps of the chances, the evade of
         /// the wind basis...; 0 for the stats that are only bonuses.</summary>

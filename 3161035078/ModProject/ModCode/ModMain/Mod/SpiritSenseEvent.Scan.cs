@@ -28,9 +28,14 @@ namespace MOD_nE7UL2.Mod
 
         /// <summary>The cultivators and places a scan lists (filled by Scan).</summary>
         public static List<WorldUnitBase> ScanUnits(WorldUnitBase p, int range) =>
-            p.GetUnitsAround(range, false, false).ToArray().Where(x => x != null && !x.isDie && !x.IsPlayer() && CanSense(p, x))
+            Around(p, range).Where(x => CanSense(p, x))
                 .OrderByDescending(x => x.data.unitData.relationData.GetIntim(p) <= -100)
                 .ThenByDescending(x => x.GetGradeLvl()).ToList();
+
+        /// <summary>The living units around a unit, once each (the game's list can hold a unit twice).</summary>
+        public static List<WorldUnitBase> Around(WorldUnitBase p, int range) =>
+            p.GetUnitsAround(range, false, false).ToArray().Where(x => x != null && !x.isDie && !x.IsPlayer())
+                .GroupBy(x => x.GetUnitId()).Select(x => x.First()).ToList();
 
         /// <summary>
         /// The spirit sense of the player reaches a cultivator below him, sense and realm (hidden NPC info on: NpcConcealEvent);
@@ -44,6 +49,75 @@ namespace MOD_nE7UL2.Mod
 
         /// <summary>The rule of <see cref="CanSense"/>: a spirit sense level and a realm (NpcConceal.Realm) both below the player's.</summary>
         public static bool CanSenseOf(int playerSense, int playerRealm, int sense, int realm) => sense < playerSense && realm < playerRealm;
+
+        // ------------------------------------------------------------------ the suspicious ones (6.6.2, bounty hunters 2d)
+
+        /// <summary>A unit the scan looked at for the player's safety: read and marked, or an unknown presence (a stronger one that did not hide).</summary>
+        public class ScanMark
+        {
+            public WorldUnitBase Unit;
+            /// <summary>A localText key of the reason (sense_mark_taker / _tail / _hate / _demonic).</summary>
+            public string Reason;
+            /// <summary>Not read (a sense or a realm not below the player's), not hidden: shown as an unknown presence.</summary>
+            public bool Presence;
+            public bool Marked;
+            public int Distance, Direction;
+        }
+
+        /// <summary>The units marked suspicious by the last scan (unit id -> reason key); a marked hunter cannot surprise the player.</summary>
+        public static Dictionary<string, string> Marked { get; } = new Dictionary<string, string>();
+
+        public static bool IsMarked(WorldUnitBase u) => u != null && Marked.ContainsKey(u.GetUnitId());
+
+        /// <summary>The "Suspicious" stamp: a small band slanted "/" across the top-left corner of a card (cx: the card's center, top: its top).</summary>
+        public const float STAMP_W = 76f, STAMP_H = 16f, STAMP_IN = 28f, STAMP_ANGLE = 45f;
+        private static void MarkStamp(UICustom1 ui, float cx, float top, string text)
+        {
+            var x = cx - CARD_W / 2f + STAMP_IN;
+            var y = top - STAMP_IN;
+            var band = ui.AddImage(x, y, null);
+            band.Item.color = new Color(0.6f, 0.03f, 0.03f, 0.9f);
+            band.Size(STAMP_W, STAMP_H);
+            band.Item.transform.localEulerAngles = new Vector3(0f, 0f, STAMP_ANGLE);
+            var t = ui.AddText(x, y, text).Format(Color.white, 10);
+            t.Item.transform.localEulerAngles = new Vector3(0f, 0f, STAMP_ANGLE);
+        }
+
+        /// <summary>The stamp of a marked unit: "Suspicious", with the reason from spirit sense level 3.</summary>
+        public static string MarkText(string reason) =>
+            Level(Player) >= 3 && !string.IsNullOrEmpty(reason) ? string.Format(GameTool.LS("sense_mark_why"), GameTool.LS(reason)) : GameTool.LS("sense_mark");
+
+        /// <summary>
+        /// The suspicious ones around the player (HunterRules): a unit the sense reads (CanSense) is marked with MarkChance; a
+        /// stronger one hides with HideChance, else it is an unknown presence, marked with half the chance. roll: 0..100
+        /// (null: random; one roll a check).
+        /// </summary>
+        public static List<ScanMark> ScanMarks(WorldUnitBase p, int range, Func<float> roll = null)
+        {
+            roll = roll ?? (() => TestRoll ?? CommonTool.Random(0f, 100f));
+            var rs = new List<ScanMark>();
+            if (p == null || WantedEvent.Instance == null) return rs;
+            var p0 = p.GetUnitPos();
+            var sense = Level(p);
+            foreach (var u in Around(p, range))
+            {
+                var (sus, reason) = WantedEvent.SuspicionOf(u);
+                if (sus <= 0) continue;
+                var above = Math.Max(0, u.GetGradeLvl() - p.GetGradeLvl());
+                var chance = HunterRules.MarkChance(sense, above, sus);
+                var m = new ScanMark { Unit = u, Reason = reason, Distance = Math.Max(Math.Abs(u.GetUnitPos().x - p0.x), Math.Abs(u.GetUnitPos().y - p0.y)),
+                    Direction = ArtisanEvent.Direction(p0, u.GetUnitPos()) };
+                if (!CanSense(p, u))
+                {
+                    if (roll() < HunterRules.HideChance(Level(u) - sense, above)) continue; // hidden: nothing at all
+                    m.Presence = true;
+                    chance /= 2;
+                }
+                m.Marked = roll() < chance;
+                rs.Add(m);
+            }
+            return rs;
+        }
 
         public static List<ScanPlace> ScanPlaces(WorldUnitBase p, int range)
         {
@@ -84,12 +158,15 @@ namespace MOD_nE7UL2.Mod
                 // the cultivators: a card each (portrait, name to click, grade and attitude)
                 var y = top - dy * 1.6f;
                 ui.AddText(x0 + 80f, y, GameTool.LS("sense_scan_people")).Format(new Color(0.1f, 0.35f, 0.3f), 16);
-                var units = r.UnitList ?? new List<WorldUnitBase>();
+                // the marked first; room kept for the unknown presences (at most half of the cards)
+                var units = (r.UnitList ?? new List<WorldUnitBase>()).OrderByDescending(IsMarked).ToList();
+                var presences = (r.Marks ?? new List<ScanMark>()).Where(x => x.Presence).Take(SCAN_MAX_UNITS / 2).ToList();
+                var shownUnits = Math.Min(units.Count, SCAN_MAX_UNITS - presences.Count);
                 var cardW = width / SCAN_MAX_UNITS;
                 var cardTop = y - dy * 0.8f;
-                if (units.Count == 0)
+                if (units.Count == 0 && presences.Count == 0)
                     ui.AddText(ui.Columns[ui.MidCol], cardTop - dy, GameTool.LS("sense_scan_nobody")).Format(Color.gray, 14);
-                for (var i = 0; i < Math.Min(SCAN_MAX_UNITS, units.Count); i++)
+                for (var i = 0; i < shownUnits; i++)
                 {
                     var npc = units[i];
                     var cx = x0 + cardW * (i + 0.5f);
@@ -107,9 +184,26 @@ namespace MOD_nE7UL2.Mod
                         .Format(hostile ? new Color(0.7f, 0.1f, 0.1f) : Color.black, 13).Size(cardW - 8f, 28f);
                     ui.AddText(cx, cardTop - CARD_H - dy * 1.1f, string.Format(GameTool.LS("sense_scan_unit"), npc.GetGradeLvl(),
                         GameTool.LS(hostile ? "sense_scan_hostile" : "sense_scan_neutral"))).Format(hostile ? new Color(0.7f, 0.1f, 0.1f) : new Color(0.3f, 0.3f, 0.3f), 12);
+                    if (IsMarked(npc))
+                        MarkStamp(ui, cx, cardTop, GameTool.LS("sense_mark")); // the reason: NPC info
                 }
-                if (units.Count > SCAN_MAX_UNITS)
-                    ui.AddText(ui.Columns[ui.MidCol], cardTop - CARD_H - dy * 1.8f, string.Format(GameTool.LS("sense_scan_more"), units.Count - SCAN_MAX_UNITS)).Format(Color.gray, 12);
+                // the unknown presences (stronger ones that did not hide): a dark card, no name
+                for (var k = 0; k < presences.Count; k++)
+                {
+                    var pm = presences[k];
+                    var cx = x0 + cardW * (shownUnits + k + 0.5f);
+                    var box = ui.AddImage(cx, cardTop - CARD_H / 2f, null);
+                    box.Item.color = new Color(0f, 0f, 0f, 0.75f);
+                    box.Size(CARD_W, CARD_H);
+                    ui.AddText(cx, cardTop - CARD_H / 2f + 20f, "?").Format(Color.white, 40);
+                    if (pm.Marked)
+                        MarkStamp(ui, cx, cardTop, GameTool.LS("sense_mark"));
+                    ui.AddText(cx, cardTop - CARD_H - dy * 0.3f, GameTool.LS("sense_presence")).Format(new Color(0.3f, 0.1f, 0.4f), 13);
+                    ui.AddText(cx, cardTop - CARD_H - dy * 1.1f, string.Format(GameTool.LS("sense_presence_at"), pm.Distance, GameTool.LS($"sense_dir_{pm.Direction}")))
+                        .Format(new Color(0.3f, 0.3f, 0.3f), 12);
+                }
+                if (units.Count > shownUnits)
+                    ui.AddText(ui.Columns[ui.MidCol], cardTop - CARD_H - dy * 1.8f, string.Format(GameTool.LS("sense_scan_more"), units.Count - shownUnits)).Format(Color.gray, 12);
 
                 // the places: a picture each, name, area, distance and direction
                 y = cardTop - CARD_H - dy * 2.6f;

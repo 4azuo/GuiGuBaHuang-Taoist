@@ -75,6 +75,17 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.UI
                 {
                     if (!c.Assert(DamageInfo.IsOpen, "the button opens the window")) return;
                     c.AssertEqual(3, DamageInfo.Window.Pages.Count, "3 pages: stats, recent foes, special stats and their sources (6.6.0)");
+                    // 6.6.2: the rail of the pages beside the window, a row a page, the page shown chosen
+                    var rail = DamageInfo.Rail;
+                    c.Assert(rail != null && rail.IsAlive && rail.Rows.Count == 3, $"the rail of the pages: {rail?.Rows.Count} rows");
+                    if (rail != null && rail.IsAlive && rail.Rows.Count == 3)
+                    {
+                        c.AssertEqual(0, rail.Selected, "the first page chosen on the rail");
+                        rail.Rows[2].Button.onClick.Invoke();
+                        c.AssertEqual(2, DamageInfo.Window.CurrentPageIndex, "a click on the third row: the special stats");
+                        rail.Rows[0].Button.onClick.Invoke();
+                        c.AssertEqual(0, DamageInfo.Window.CurrentPageIndex, "back to the calculation");
+                    }
                     var shown = DamageInfo.Window.Items.OfType<ModLib.Object.UIItemText>().Where(x => x.IsActive()).Select(x => TextIconHelper.GetShownText(x.Item)).ToList();
                     c.Assert(shown.Any(x => x.Contains(GameTool.LS("dmginfo_attack"))) && shown.Any(x => x.Contains(GameTool.LS("dmginfo_defense"))), "attack and defense columns");
                     c.Assert(shown.Count(x => x.Contains("<sprite")) >= 15, $"lines with icons ({shown.Count(x => x.Contains("<sprite"))})");

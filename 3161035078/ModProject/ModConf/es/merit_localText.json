@@ -378,5 +378,10 @@
 		"id": "-1000013075",
 		"key": "merit_leech",
 		"en|ch|tc|kr": "[icon:zhandouxiaoguo] Drenaje kármico: tus golpes te curan un {0} % del daño (como máximo un {1} % de tus PV máx. por golpe)."
+	},
+	{
+		"id": "-1000013076",
+		"key": "merit_src_story",
+		"en|ch|tc|kr": "una historia"
 	}
 ]

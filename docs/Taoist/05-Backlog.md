@@ -63,10 +63,10 @@ edge of the screen (the map HUD at the bottom left) stays in the box: on 21:9 / 
     the 3 regrets read from the endings reached, the ghosts named, the copy with the player's looks, stats and arts
     (`WorldUnitData.SetModelData` on clones, the techniques studied and equipped), Scarred: the copy again every 20
     years. Unit tests `StoryScriptTests`; TS-01..TS-12 to run again.
-  - **A line for realms 9-10** (asked 2026-12-05 by the user, to write later): L opens at 8 and the end of the game
-    has no story. To design: the script first (`Storylines/`, approved), then the code; ideas: the ascension of the
-    player (what the heavens ask), the remnants of lines K / L coming back, the people of every finished line at the
-    last tribulation.
+  - **Lines for realms 9-10**: scripts written 2026-12-10, **to approve** before coding: T "The Heavenly Ledger"
+    (grade 9) and U "The First Blood" (grade 10), with branches for Myriad Races (`06-Storylines-Draft.md` section 8,
+    `Storylines/T-Heavenly-Ledger.md`, `Storylines/U-First-Blood.md`). Needs from Myriad Races: an API to read / change
+    the relation of two races.
   - "Stories" window in Taoist Settings: done 2026-12-05 (`Story/StoryHistoryWindow.cs`: its dialogue as a
     chat, NPCs left in their colours, the player right, dated; checked by every TS-xx). 6.6.1: a rail with every line met
     (name and state, the latest first, scrolled; a click shows its history), beside the window on its left (ModLib
@@ -83,6 +83,16 @@ edge of the screen (the map HUD at the bottom left) stays in the box: on 21:9 / 
   - ModLib keys the mod data of a save by the player unit id (`saves/<id>`, `<id>_configs.json`, save index): copy them to the new id before the reload;
   - an NPC lacks the data only the player has (tasks, player log, map fog, sect contributions, school tasks...): to be checked one by one; the old player unit stays as a dead unit;
   - then apply the legacy on the heir (items, spirit stones, debts, techniques option, intimacies of the old player halved / enmities in full) instead of copying the heir's base properties.
+
+## Married life (6.6.2, FamilyEvent.Intimacy / MarriedLife): left
+
+- The gift of a fertility pill through the game's gift window (Harmony postfix `UnitActionRoleGive.PlayerToNPCAction`,
+  `FamilyPatches.GiftPatch`) is not driven by TX-16 (it calls `FamilyEvent.OnGift`): check once by hand that the game
+  lets the pills (type 6, `sale` -1) be given and that `giveProps` / `refuseProps` hold what was given / refused.
+- The fertility pills in the town markets (`family_townMarketItem.json`, group 99 as the ward pills): to see in a game.
+- Nights only for the player's couple: NPC couples have the yearly roll and their pills (no fatigue of their own).
+- A same-sex couple (S&M `AllowSameSexCouple`) has nights and scenes but no conception (adoption: an idea of B3,
+  "a child with spiritual roots").
 
 ## Ideas for later (to discuss before coding)
 
@@ -104,10 +114,6 @@ edge of the screen (the map HUD at the bottom left) stays in the box: on 21:9 / 
 - Karma: righteous sects refuse entry and their services (school shops, tasks); merchants of righteous towns charge
   more; a higher heart-demon chance at breakthroughs; righteous stalkers joining the player's battles; no town council
   seat while in karma; the evil sects welcome the player (cheaper services, tasks).
-- Bounties: a hunter party (several takers for a big reward); a hunter's reputation (kills, failures) and the player
-  hiring a famous one; anonymous bounties (higher fee, the poster unknown to the target); the target learning who took
-  the bounty (spirit sense / informants) and striking first; the information commission selling the bounties posted
-  on the player; information that ages (a location bought is stale after a few months).
 
 ## Cultivation paths (decided 2026-11-20: body refining first, the rest later)
 
@@ -151,18 +157,6 @@ Body refining, merit, Artisan Dao, Dao heart and spirit sense are done (`BodyCul
 - **Land outside towns**: a big tract in the wilds (map point), cleared by battles, roads / wells / walls / formation
   raise its price, cut into plots sold to NPCs; risks: beast tides, confiscation for unpaid taxes, mortgage at the bank
   (`BankLoanEvent`).
-
-## Autotest: effect galleries (TE-xx)
-
-- **TE-01 recordings: camera jumps and choppy frames** (seen 2026-11-18). Many skill effects still shake / jump the
-  camera in the webp although the camera is held every frame (`BattleSceneHelper.HoldCamera`, `StopCameraShake`,
-  `BattleEffectHelper.RemoveCameraControls`): to find which component still moves it (other camera scripts of the
-  effect prefab, the battle's camera follow of the player, shakes started by the effect's sub-objects) and hold it.
-  The recording step is ~110 ms instead of 100 ms (`Invoke-Recording` of `run-autotest.ps1`: the window capture +
-  JPEG save take longer than the 100 ms period, so the loop never waits): bring it down to a steady 100 ms
-  (capture and save in separate threads, a smaller capture of the game area only, or a lower JPEG quality) so the
-  effects look smoother and clearer; then `effect_strips.py` ("the fixed step, ~110 ms") and the frame count of the
-  webp follow.
 
 ## Promotion pictures (SteamImg, run-promo.ps1)
 

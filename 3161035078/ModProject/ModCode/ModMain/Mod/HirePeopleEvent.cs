@@ -50,7 +50,7 @@ namespace MOD_nE7UL2.Mod
                 var uiCover = new UICover<UITownBounty>(e.ui);
                 {
                     // the lowest of the column of buttons on the clerk's counter (WantedEvent places the others over it)
-                    uiCover.AddButton(0, 0, OpenUIHirePeople, GameTool.LS("team420041131")).Size(WantedEvent.COUNTER_W, WantedEvent.COUNTER_H).Pos(uiCover.UI.btnTaskPut.transform, WantedEvent.COUNTER_X, 0);
+                    uiCover.AddButton(0, 0, OpenUIHirePeople, GameTool.LS("team420041131")).Size(WantedEvent.COUNTER_W, WantedEvent.COUNTER_H).Pos(uiCover.UI.btnTaskPut.transform, WantedEvent.COUNTER_X, WantedEvent.COUNTER_Y0);
                 }
                 uiCover.UpdateUI();
             }
@@ -103,25 +103,15 @@ namespace MOD_nE7UL2.Mod
                                     rep = LocalTextHelper.LSF("ui_reputations_n", GetRequiredReputations(player, uiCover.UI.unit));
                                 }
 
-                                if (IsHired(player) && !IsTeamMaster(player))
+                                // not possible now (a member of another team, the stones, the reputation): the NPC tells why
+                                var why = HireRefusal(player, uiCover.UI.unit);
+                                if (why != null)
                                 {
-                                    InfoDialog.Msg(GameTool.LS("team420041121"), GameTool.LS("team420041129"));
+                                    DramaHelper.OpenDrama1(why, new List<string> { GameTool.LS("hire_refuse_o1") }, null, uiCover.UI.unit, player);
                                     return;
                                 }
 
                                 var requiredSpiritStones = GetRequiredSpiritStones(player, uiCover.UI.unit);
-                                if (!isFriend && player.GetUnitMoney() < requiredSpiritStones)
-                                {
-                                    InfoDialog.Msg(GameTool.LS("team420041121"), LocalTextHelper.LSF("ui_require_stones", requiredSpiritStones));
-                                    return;
-                                }
-
-                                var requiredReputations = GetRequiredReputations(player, uiCover.UI.unit);
-                                if (player.GetDynProperty(UnitDynPropertyEnum.Reputation).value < requiredReputations)
-                                {
-                                    InfoDialog.Msg(GameTool.LS("team420041121"), LocalTextHelper.LSF("ui_require_reputations", requiredReputations));
-                                    return;
-                                }
 
                                 InfoDialog.Msg(GameTool.LS("team420041121"), ConfirmText(GameTool.LS("team420041128"), cost, rep), MsgBoxButtonEnum.YesNo, () =>
                                 {
@@ -180,11 +170,26 @@ namespace MOD_nE7UL2.Mod
         /// Confirmation text: the question, then the info lines (cost, reputation, team, payment), empty ones left out.
         /// </summary>
         /// <summary>The master can hire the unit now: not a member of another team, the money (not for a friend) and the reputation.</summary>
-        public static bool CanHire(WorldUnitBase master, WorldUnitBase unit)
+        /// <summary>The Team up button can be clicked: the NPC alive (the other conditions are told by the NPC: HireRefusal).</summary>
+        public static bool CanHire(WorldUnitBase master, WorldUnitBase unit) => master != null && unit != null && !unit.isDie;
+
+        /// <summary>
+        /// Why the NPC does not join now (null: it can): the master a member of another team, not a friend without the
+        /// spirit stones asked, not the reputation asked (friends too). The text the NPC says in a drama.
+        /// </summary>
+        public static string HireRefusal(WorldUnitBase master, WorldUnitBase unit)
         {
-            if (master == null || unit == null || unit.isDie || IsHired(master) && !IsTeamMaster(master)) return false;
-            if (!IsFriend(master, unit) && master.GetUnitMoney() < GetRequiredSpiritStones(master, unit)) return false;
-            return master.GetDynProperty(UnitDynPropertyEnum.Reputation).value >= GetRequiredReputations(master, unit);
+            if (master == null || unit == null) return null;
+            if (IsHired(master) && !IsTeamMaster(master))
+                return GameTool.LS("hire_refuse_member");
+            var stones = GetRequiredSpiritStones(master, unit);
+            if (!IsFriend(master, unit) && master.GetUnitMoney() < stones)
+                return string.Format(GameTool.LS("hire_refuse_stones"), stones, master.GetUnitMoney(), FRIEND_INTIM);
+            var rep = GetRequiredReputations(master, unit);
+            var have = master.GetDynProperty(UnitDynPropertyEnum.Reputation).value;
+            if (have < rep)
+                return string.Format(GameTool.LS("hire_refuse_reputation"), rep, have);
+            return null;
         }
 
         public static string ConfirmText(string question, params string[] info)

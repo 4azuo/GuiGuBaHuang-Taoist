@@ -189,6 +189,50 @@ namespace MOD_nE7UL2.Story
             ["P3_1"] = "dengxianleijie",
             ["endP_Alone"] = "dengxianleijie",
             ["endP_Devourer"] = "ayuluoshui1",
+            // 6.6.2: T-X
+            ["T0_1"] = "tianjianfadong",
+            ["T1_1"] = "baojuanziji",
+            ["T2_1"] = "mingshan",
+            ["T2_none"] = "mingshan",
+            ["T3_thief_L"] = "mengjingguodu",
+            ["T3_thief_K"] = "tianjianfadong",
+            ["T3_thief_ink"] = "baojuanziji",
+            ["T3_lost"] = "faqigongji",
+            ["T4_1"] = "dengxianleijie",
+            ["T4_storm"] = "dengxianleijie",
+            ["T4_lost"] = "dengxianleijie",
+            ["endT_Registered"] = "lingqixuanwo",
+            ["endT_Torn"] = "dengxianleijie",
+            ["U0_1"] = "xueguangchongxiao",
+            ["U0_2"] = "mengjingguodu",
+            ["U0_3"] = "ayuluoshui1",
+            ["U1_1"] = "gaoshanshnag",
+            ["U1_late"] = "ayuluoshui1",
+            ["U2_1"] = "heipaoansha1",
+            ["U2_betray"] = "xueguangchongxiao",
+            ["U3_1"] = "ayuluoshui1",
+            ["U3_lost"] = "ayuluoshui1",
+            ["U4_1"] = "xueguangchongxiao",
+            ["U4_2"] = "xueguangchongxiao",
+            ["U4_price"] = "shenmizhenfa",
+            ["endU_United"] = "lingqixuanwo",
+            ["endU_Sealed"] = "shenmizhenfa",
+            ["endU_Primordial"] = "xueguangchongxiao",
+            ["V1_1"] = "laoren",
+            ["V1_late"] = "shibei2",
+            ["V2_1"] = "dalaoguangdian",
+            ["V4_1"] = "shibei2",
+            ["endV_Saint"] = "linjiantingtai",
+            ["endV_Hollow"] = "shibei2",
+            ["W0_1"] = "mengjingguodu",
+            ["W1_fight"] = "faqigongji",
+            ["W2_1"] = "linzhongxiaodao",
+            ["W2_killed"] = "shibei2",
+            ["W4_1"] = "mengjingguodu",
+            ["endW_Sovereign"] = "mingzhongkuangnu",
+            ["endW_Shifted"] = "mengjingguodu",
+            ["X0_1"] = "shimengzhai_denglong",
+            ["endX_LetGo"] = "shimengzhai_denglong",
         };
 
         // ------------------------------------------------------------------ Dao of Creation (optional)
@@ -760,6 +804,24 @@ namespace MOD_nE7UL2.Story
             var p = Player.GetUnequippedProps().FirstOrDefault(x => x.propsItem != null && kind(x.propsItem) && x.propsItem.Grade() >= minGrade);
             if (p == null) return false;
             Player.RemoveUnitProp(p.soleID, 1);
+            return true;
+        }
+
+        /// <summary>
+        /// Takes count unequipped items of the kind (grade ≥ minGrade), over several stacks; false and nothing taken
+        /// when the bag holds fewer.
+        /// </summary>
+        protected static bool TakeItems(Func<ConfItemPropsItem, bool> kind, int minGrade, int count)
+        {
+            var stacks = Player.GetUnequippedProps().Where(x => x.propsItem != null && kind(x.propsItem) && x.propsItem.Grade() >= minGrade).ToList();
+            if (stacks.Sum(x => x.propsCount) < count) return false;
+            foreach (var p in stacks)
+            {
+                if (count <= 0) break;
+                var n = Math.Min(count, p.propsCount);
+                Player.RemoveUnitProp(p.soleID, n);
+                count -= n;
+            }
             return true;
         }
     }

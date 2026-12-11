@@ -1,0 +1,502 @@
+[
+	{
+		"id": "-1000023000",
+		"key": "hunter_rank_0",
+		"en|ch|tc|kr": "Neuling"
+	},
+	{
+		"id": "-1000023001",
+		"key": "hunter_rank_1",
+		"en|ch|tc|kr": "Fährtenleser"
+	},
+	{
+		"id": "-1000023002",
+		"key": "hunter_rank_2",
+		"en|ch|tc|kr": "Jäger"
+	},
+	{
+		"id": "-1000023003",
+		"key": "hunter_rank_3",
+		"en|ch|tc|kr": "Berühmter Jäger"
+	},
+	{
+		"id": "-1000023004",
+		"key": "hunter_rank_4",
+		"en|ch|tc|kr": "Legende"
+	},
+	{
+		"id": "-1000023005",
+		"key": "hunter_info",
+		"en|ch|tc|kr": "Kopfgeldjäger: {0} (Ruhm {1:#,##0})"
+	},
+	{
+		"id": "-1000023006",
+		"key": "hunter_board",
+		"en|ch|tc|kr": "Dein Jägerruhm: {0} ({1:#,##0})"
+	},
+	{
+		"id": "-1000023007",
+		"key": "hunter_challenge",
+		"en|ch|tc|kr": "{0}, ein {1}, versperrt dir den Weg und zieht eine Klinge.\n\"Man sagt, du seist der beste Jäger der Gegend. Mal sehen. Nicht auf Leben und Tod - nur um den Namen.\""
+	},
+	{
+		"id": "-1000023008",
+		"key": "hunter_challenge_o1",
+		"en|ch|tc|kr": "Das Duell annehmen"
+	},
+	{
+		"id": "-1000023009",
+		"key": "hunter_challenge_o2",
+		"en|ch|tc|kr": "Ablehnen (etwas Ruhm verlieren)"
+	},
+	{
+		"id": "-1000023010",
+		"key": "log_hunter_rank",
+		"en|ch|tc|kr": "Dein Jägerrang ist jetzt: {0}."
+	},
+	{
+		"id": "-1000023011",
+		"key": "log_hunter_fame_kill",
+		"en|ch|tc|kr": "Jägerruhm {0:+#,##0;-#,##0} für das Kopfgeld (jetzt {1:#,##0})."
+	},
+	{
+		"id": "-1000023012",
+		"key": "log_hunter_fame_fail",
+		"en|ch|tc|kr": "Eine gescheiterte Jagd: Jägerruhm {0:+#,##0;-#,##0} (jetzt {1:#,##0})."
+	},
+	{
+		"id": "-1000023013",
+		"key": "log_hunter_fame_fade",
+		"en|ch|tc|kr": "Zwei Jahre kein Kopfgeld: dein Jägerruhm verblasst ({0:+#,##0;-#,##0}, jetzt {1:#,##0})."
+	},
+	{
+		"id": "-1000023014",
+		"key": "log_hunter_target_fled",
+		"en|ch|tc|kr": "{0} erkannte den berühmten {1} und floh."
+	},
+	{
+		"id": "-1000023015",
+		"key": "log_hunter_vengeance",
+		"en|ch|tc|kr": "{0} hat nicht vergessen, wen du getötet hast: ein Kopfgeld auf dich in {1}."
+	},
+	{
+		"id": "-1000023016",
+		"key": "log_hunter_declined",
+		"en|ch|tc|kr": "Du hast die Herausforderung abgelehnt: Jägerruhm {0:+#,##0;-#,##0} (jetzt {1:#,##0})."
+	},
+	{
+		"id": "-1000023017",
+		"key": "log_hunter_duel_won",
+		"en|ch|tc|kr": "Du hast das Jägerduell gewonnen: Ruhm {0:+#,##0;-#,##0} (jetzt {1:#,##0})."
+	},
+	{
+		"id": "-1000023018",
+		"key": "log_hunter_duel_lost",
+		"en|ch|tc|kr": "Du hast das Jägerduell verloren: Ruhm {0:+#,##0;-#,##0} (jetzt {1:#,##0})."
+	},
+	{
+		"id": "-1000023019",
+		"key": "log_hunter_slipped",
+		"en|ch|tc|kr": "Dein spiritueller Sinn hatte {0} markiert: du bist vor dem Hinterhalt entwischt."
+	},
+	{
+		"id": "-1000023020",
+		"key": "wanted_ambush_o3",
+		"en|ch|tc|kr": "Entwischen (du hast es kommen sehen)"
+	},
+	{
+		"id": "-1000023021",
+		"key": "wanted_ambush_marked",
+		"en|ch|tc|kr": "Dein spiritueller Sinn hatte diesen längst markiert. \"{0} zahlt {1:#,##0} [icon:zm_lingshi] für deinen Kopf\", sagt der Kopfgeldjäger, etwas verstimmt, dass du schon gewartet hast."
+	},
+	{
+		"id": "-1000023022",
+		"key": "sense_mark",
+		"en|ch|tc|kr": "Verdächtig"
+	},
+	{
+		"id": "-1000023023",
+		"key": "sense_mark_why",
+		"en|ch|tc|kr": "Verdächtig: {0}"
+	},
+	{
+		"id": "-1000023024",
+		"key": "sense_mark_taker",
+		"en|ch|tc|kr": "hat das Kopfgeld auf dich angenommen"
+	},
+	{
+		"id": "-1000023025",
+		"key": "sense_mark_tail",
+		"en|ch|tc|kr": "folgt dir seit Monaten"
+	},
+	{
+		"id": "-1000023026",
+		"key": "sense_mark_hate",
+		"en|ch|tc|kr": "hasst dich"
+	},
+	{
+		"id": "-1000023027",
+		"key": "sense_mark_demonic",
+		"en|ch|tc|kr": "ein dämonischer Kultivierender, so stark wie du"
+	},
+	{
+		"id": "-1000023028",
+		"key": "sense_presence",
+		"en|ch|tc|kr": "Unbekannte Präsenz"
+	},
+	{
+		"id": "-1000023029",
+		"key": "sense_presence_at",
+		"en|ch|tc|kr": "{0} Felder nach {1}"
+	},
+	{
+		"id": "-1000023030",
+		"key": "wanted_anonymous",
+		"en|ch|tc|kr": "ein anonymer Auftraggeber"
+	},
+	{
+		"id": "-1000023031",
+		"key": "wanted_anonymous_toggle",
+		"en|ch|tc|kr": "Anonym"
+	},
+	{
+		"id": "-1000023032",
+		"key": "wanted_anonymous_hint",
+		"en|ch|tc|kr": "(Name verborgen: die ganze Belohnung sofort, Gebühr x2)"
+	},
+	{
+		"id": "-1000023033",
+		"key": "log_hunter_party",
+		"en|ch|tc|kr": "{0} übernimmt das Kopfgeld auf {2} mit einer Gruppe: {1} Jäger."
+	},
+	{
+		"id": "-1000023034",
+		"key": "log_hunter_party_split",
+		"en|ch|tc|kr": "Die Belohnung wird geteilt: {0}."
+	},
+	{
+		"id": "-1000023035",
+		"key": "log_hunter_party_joins",
+		"en|ch|tc|kr": "Die Gruppe des Jägers greift in den Kampf ein: {0}."
+	},
+	{
+		"id": "-1000023036",
+		"key": "log_hunter_struck_first",
+		"en|ch|tc|kr": "{0} erfuhr, dass {1} das Kopfgeld annahm, und schlug zuerst zu: {1} gibt es auf."
+	},
+	{
+		"id": "-1000023037",
+		"key": "log_hunter_struck_failed",
+		"en|ch|tc|kr": "{0} schlug zuerst gegen {1} zu und scheiterte."
+	},
+	{
+		"id": "-1000023038",
+		"key": "wanted_strike",
+		"en|ch|tc|kr": "Kunde erreicht dich: {0}, ein {1}, hat das Kopfgeld von {3:#,##0} [icon:zm_lingshi] auf dich in {2} angenommen (Jäger: {4}). Du weißt, wo er ist - noch."
+	},
+	{
+		"id": "-1000023039",
+		"key": "wanted_strike_o1",
+		"en|ch|tc|kr": "Zuerst zuschlagen"
+	},
+	{
+		"id": "-1000023040",
+		"key": "wanted_strike_o2",
+		"en|ch|tc|kr": "Ihn bezahlen, damit er aufgibt ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000023041",
+		"key": "wanted_strike_o3",
+		"en|ch|tc|kr": "Soll er kommen"
+	},
+	{
+		"id": "-1000023042",
+		"key": "log_hunter_paid_off",
+		"en|ch|tc|kr": "Du hast {0} {1:#,##0} gezahlt, damit er das Kopfgeld auf dich aufgibt."
+	},
+	{
+		"id": "-1000023043",
+		"key": "log_hunter_you_struck",
+		"en|ch|tc|kr": "Du hast zuerst zugeschlagen und {0} besiegt: er gibt das Kopfgeld auf dich auf."
+	},
+	{
+		"id": "-1000023044",
+		"key": "log_hunter_you_struck_lost",
+		"en|ch|tc|kr": "Du hast zuerst gegen {0} zugeschlagen und verloren."
+	},
+	{
+		"id": "-1000023045",
+		"key": "wanted_hire_button",
+		"en|ch|tc|kr": "Jäger anheuern"
+	},
+	{
+		"id": "-1000023046",
+		"key": "wanted_hire_none",
+		"en|ch|tc|kr": "Du hast kein offenes Kopfgeld: setze zuerst eines aus."
+	},
+	{
+		"id": "-1000023047",
+		"key": "wanted_hire_which",
+		"en|ch|tc|kr": "Für welches deiner Kopfgelder brauchst du einen Jäger?"
+	},
+	{
+		"id": "-1000023048",
+		"key": "wanted_hire_bounty",
+		"en|ch|tc|kr": "{0} ({1:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000023049",
+		"key": "wanted_hire_nobody",
+		"en|ch|tc|kr": "Kein namhafter Jäger dieser Gegend würde es annehmen."
+	},
+	{
+		"id": "-1000023050",
+		"key": "wanted_hire_desc",
+		"en|ch|tc|kr": "Jäger zum Anheuern auf {0} (Kopfgeld {1:#,##0}): klicke einen Namen"
+	},
+	{
+		"id": "-1000023051",
+		"key": "wanted_hire_btn",
+		"en|ch|tc|kr": "Anheuern ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000023052",
+		"key": "log_hunter_hired",
+		"en|ch|tc|kr": "Du hast {0} für {2:#,##0} angeheuert, um {1} zu jagen."
+	},
+	{
+		"id": "-1000023053",
+		"key": "wanted_intel_kind_hunters",
+		"en|ch|tc|kr": "wer mich jagt"
+	},
+	{
+		"id": "-1000023054",
+		"key": "wanted_intel_hunters_btn",
+		"en|ch|tc|kr": "Wer jagt mich? ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000023055",
+		"key": "wanted_hunters_title",
+		"en|ch|tc|kr": "Wer Jagt Mich"
+	},
+	{
+		"id": "-1000023056",
+		"key": "wanted_hunters_line",
+		"en|ch|tc|kr": "{0}: {1:#,##0} [icon:zm_lingshi], noch {2} Monate, ausgesetzt von {3}; Jäger: {4}"
+	},
+	{
+		"id": "-1000023057",
+		"key": "wanted_hunters_open",
+		"en|ch|tc|kr": "noch niemand"
+	},
+	{
+		"id": "-1000023058",
+		"key": "wanted_hunters_none",
+		"en|ch|tc|kr": "Kein Kopfgeld auf dich. Vorerst."
+	},
+	{
+		"id": "-1000023059",
+		"key": "wanted_hunters_rule",
+		"en|ch|tc|kr": "{0} Monate lang erfährst du, wer ein Kopfgeld auf dich annimmt, und kannst zuerst zuschlagen."
+	},
+	{
+		"id": "-1000023060",
+		"key": "wanted_seen_fresh",
+		"en|ch|tc|kr": "Zuletzt gesehen: {0} ({1}, {2}), vor {3} Monaten"
+	},
+	{
+		"id": "-1000023061",
+		"key": "wanted_seen_stale",
+		"en|ch|tc|kr": "Zuletzt gesehen: {0} ({1}, {2}), vor {3} Monaten - veraltet"
+	},
+	{
+		"id": "-1000023062",
+		"key": "log_hunter_followed",
+		"en|ch|tc|kr": "Dein spiritueller Sinn spürte, dass {0} dir folgt; markiert."
+	},
+	{
+		"id": "-1000023063",
+		"key": "log_hunter_job",
+		"en|ch|tc|kr": "Du hast den Auftrag auf {0} angenommen ({1:#,##0}, Honorar {3:#,##0} [icon:zm_lingshi]). {2}"
+	},
+	{
+		"id": "-1000023064",
+		"key": "log_hunter_mate_alone",
+		"en|ch|tc|kr": "Du hast dich herausgehalten: {0} stellte sich {1} allein und wird es nicht vergessen. Es hat deine Gruppe verlassen."
+	},
+	{
+		"id": "-1000023065",
+		"key": "log_hunter_mate_ambush",
+		"en|ch|tc|kr": "{0} kam für deinen Gefährten {1}."
+	},
+	{
+		"id": "-1000023066",
+		"key": "log_hunter_mate_saved",
+		"en|ch|tc|kr": "Du und {0} habt {1} vertrieben."
+	},
+	{
+		"id": "-1000023067",
+		"key": "log_hunter_mate_taken",
+		"en|ch|tc|kr": "{0} fiel durch {1}: das Kopfgeld ist eingelöst."
+	},
+	{
+		"id": "-1000023068",
+		"key": "wanted_commission",
+		"en|ch|tc|kr": "\"{0}? Für ein Kopfgeld von {1:#,##0} [icon:zm_lingshi]...\" Der {3} wägt ab. \"Mein Honorar ist {2:#,##0} [icon:zm_lingshi], sofort. Dann ist der Kopf so gut wie deiner.\""
+	},
+	{
+		"id": "-1000023069",
+		"key": "wanted_commission_btn",
+		"en|ch|tc|kr": "Eine Jagd beauftragen"
+	},
+	{
+		"id": "-1000023070",
+		"key": "wanted_followed",
+		"en|ch|tc|kr": "Dein spiritueller Sinn streift jemanden, der dir folgt: {0}, {1} Felder nach {2}."
+	},
+	{
+		"id": "-1000023071",
+		"key": "wanted_followed_o1",
+		"en|ch|tc|kr": "Ihn jetzt stellen"
+	},
+	{
+		"id": "-1000023072",
+		"key": "wanted_job",
+		"en|ch|tc|kr": "{0} lässt ausrichten: ein {1} ist in der Stadt. \"{2}, Stufe {3}, {4:#,##0} [icon:zm_lingshi] am Brett, und niemand hat es genommen. Übernimm es, und {5:#,##0} [icon:zm_lingshi] gehören sofort dir; das Kopfgeld bleibt ein Jahr für dich reserviert, und ich weiß, wo er gesehen wurde.\""
+	},
+	{
+		"id": "-1000023073",
+		"key": "wanted_job_o1",
+		"en|ch|tc|kr": "Den Auftrag annehmen"
+	},
+	{
+		"id": "-1000023074",
+		"key": "wanted_job_o2",
+		"en|ch|tc|kr": "Diesmal nicht"
+	},
+	{
+		"id": "-1000023075",
+		"key": "wanted_mate_ambush",
+		"en|ch|tc|kr": "{0} versperrt den Weg. \"Dein Gefährte {1} ist in {2} {3:#,##0} [icon:zm_lingshi] wert. Tritt beiseite, das ist nicht dein Kampf.\""
+	},
+	{
+		"id": "-1000023076",
+		"key": "wanted_mate_o1",
+		"en|ch|tc|kr": "An seiner Seite kämpfen"
+	},
+	{
+		"id": "-1000023077",
+		"key": "wanted_mate_o2",
+		"en|ch|tc|kr": "Die Stadt bezahlen, um seinen Namen reinzuwaschen ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000023078",
+		"key": "wanted_mate_o3",
+		"en|ch|tc|kr": "Beiseitetreten"
+	},
+	{
+		"id": "-1000023080",
+		"key": "log_hunter_commissioned",
+		"en|ch|tc|kr": "{0} beauftragte {1} mit {2} (Honorar {3:#,##0} [icon:zm_lingshi])."
+	},
+	{
+		"id": "-1000023081",
+		"key": "wanted_jobs_on",
+		"en|ch|tc|kr": "Aufträge: AN"
+	},
+	{
+		"id": "-1000023082",
+		"key": "wanted_jobs_off",
+		"en|ch|tc|kr": "Aufträge: AUS"
+	},
+	{
+		"id": "-1000023085",
+		"key": "effect_name903151130",
+		"en|ch|tc|kr": "Initiative"
+	},
+	{
+		"id": "-1000023086",
+		"key": "effect_desc903151130",
+		"en|ch|tc|kr": "Zuerst zugeschlagen: ANG +20 %."
+	},
+	{
+		"id": "-1000023087",
+		"key": "effect_name903151131",
+		"en|ch|tc|kr": "Überrumpelt"
+	},
+	{
+		"id": "-1000023088",
+		"key": "effect_desc903151131",
+		"en|ch|tc|kr": "Getroffen, bevor er handeln konnte: VER -20 %."
+	},
+	{
+		"id": "-1000023089",
+		"key": "effect_name903151132",
+		"en|ch|tc|kr": "Überfallen"
+	},
+	{
+		"id": "-1000023090",
+		"key": "effect_desc903151132",
+		"en|ch|tc|kr": "Überrascht: VER -15 %."
+	},
+	{
+		"id": "-1000023091",
+		"key": "effect_name903151133",
+		"en|ch|tc|kr": "Hinterhalt"
+	},
+	{
+		"id": "-1000023092",
+		"key": "effect_desc903151133",
+		"en|ch|tc|kr": "Schlägt aus dem Versteck: ANG +15 %."
+	},
+	{
+		"id": "-1000023093",
+		"key": "hunter_destiny1",
+		"en|ch|tc|kr": "Fährtenleser"
+	},
+	{
+		"id": "-1000023094",
+		"key": "hunter_destiny1_desc",
+		"en|ch|tc|kr": "Ein Kopfgeldjäger, der gelernt hat, einer Fährte zu folgen. ANG +3 %, VER +2 %."
+	},
+	{
+		"id": "-1000023095",
+		"key": "hunter_destiny2",
+		"en|ch|tc|kr": "Jäger"
+	},
+	{
+		"id": "-1000023096",
+		"key": "hunter_destiny2_desc",
+		"en|ch|tc|kr": "Ein Kopfgeldjäger mit einem gewissen Namen. ANG +6 %, VER +4 %, Glück -1 (die Angehörigen der Gejagten vergessen nicht)."
+	},
+	{
+		"id": "-1000023097",
+		"key": "hunter_destiny3",
+		"en|ch|tc|kr": "Berühmter Jäger"
+	},
+	{
+		"id": "-1000023098",
+		"key": "hunter_destiny3_desc",
+		"en|ch|tc|kr": "Ein Kopfgeldjäger, den jede Stadt kennt: Rivalen und Blutschulden folgen. ANG +10 %, VER +6 %, Max. LP +5 %, Glück -2."
+	},
+	{
+		"id": "-1000023099",
+		"key": "hunter_destiny4",
+		"en|ch|tc|kr": "Legende"
+	},
+	{
+		"id": "-1000023100",
+		"key": "hunter_destiny4_desc",
+		"en|ch|tc|kr": "Ein Name, den die Gesuchten flüstern. ANG +15 %, VER +10 %, Max. LP +8 %, Glück -3."
+	},
+	{
+		"id": "-1000023101",
+		"key": "log_hunter_job_refused",
+		"en|ch|tc|kr": "Du hast einen Auftrag abgelehnt ({0} in Folge): Jägerruhm -{1:#,##0}."
+	},
+	{
+		"id": "-1000023102",
+		"key": "log_hunter_job_failed",
+		"en|ch|tc|kr": "Das Jahr, in dem {0} für dich reserviert war, ist um, und der Auftrag ist nicht erledigt: {1:#,##0} [icon:zm_lingshi] an den Auftraggeber zurück, Jägerruhm -{2:#,##0}."
+	}
+]

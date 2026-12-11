@@ -1,3 +1,4 @@
+using EGameTypeData;
 using MOD_nE7UL2.Const;
 using ModLib.Attributes;
 using ModLib.AutoTest;
@@ -25,6 +26,7 @@ namespace MOD_nE7UL2.Mod
         /// <summary>The storylines do not open their dramas by themselves during a run (the scenarios open them).</summary>
         protected override void OnRequestLoaded(AutoTestRequest request)
         {
+            _testRun = true;
             Story.StoryEvent.NoAutoOpen = true;
             // the tests of the other features read the NPC info: full view (TG-95 turns it off for its own steps)
             NpcConcealEvent.TestFullView = true;
@@ -34,6 +36,19 @@ namespace MOD_nE7UL2.Mod
             // scenarios): TG-77 sets the rolls itself and puts these back
             NpcConcealEvent.TestBackfireRoll = NpcConcealEvent.NO_BACKFIRE_ROLL;
             NpcConcealEvent.TestReactionRoll = NpcConcealEvent.NO_BACKFIRE_ROLL;
+        }
+
+        private static bool _testRun;
+
+        /// <summary>
+        /// The Eye of Providence window (GodEye) the game opens by itself after the map drama of a sect war the run dismissed:
+        /// closed at once (it covered the screenshots of the first scenario of every run until the leftover UI was closed).
+        /// </summary>
+        public override void OnOpenUIEnd(OpenUIEnd e)
+        {
+            base.OnOpenUIEnd(e);
+            if (!_testRun || e?.uiType?.uiName != "GodEye") return;
+            try { g.ui.CloseUI(e.ui); DebugHelper.WriteLine("[AUTOTEST] GodEye opened by the game: closed"); } catch { }
         }
 
         /// <summary>The tests never fight a hired NPC (HirePeopleEvent).</summary>

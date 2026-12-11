@@ -528,5 +528,15 @@
 		"id": "-1000008107",
 		"key": "ui_othermods_mr",
 		"en|ch|tc|kr": "Spiele eines von sechs Völkern: Mensch, Dämonenbestie, Teufel, Geist, Drache oder Gespenst, jedes mit Stärken, Schwächen und Lebensspanne; die Völker der Welt leben, befreunden und hassen einander."
+	},
+	{
+		"id": "-1000008108",
+		"key": "ui_rail_pages",
+		"en|ch|tc|kr": "Seiten"
+	},
+	{
+		"id": "-1000008109",
+		"key": "ui_rail_stories",
+		"en|ch|tc|kr": "Handlungsstränge"
 	}
 ]

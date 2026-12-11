@@ -652,7 +652,7 @@
 	{
 		"id": "-1000006166",
 		"key": "wanted_ambush_o2",
-		"en|ch|tc|kr": "Pagar a la ciudad para limpiar mi nombre ({0:#,##0})"
+		"en|ch|tc|kr": "Pagar a la ciudad para limpiar mi nombre ({0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": "-1000006167",
@@ -1377,7 +1377,7 @@
 	{
 		"id": "-1000006321",
 		"key": "wanted_owe_pay",
-		"en|ch|tc|kr": "Pagar {0:#,##0}"
+		"en|ch|tc|kr": "Pagar {0:#,##0} [icon:zm_lingshi]"
 	},
 	{
 		"id": "-1000006322",
@@ -1468,11 +1468,6 @@
 		"id": "-1000006339",
 		"key": "log_slicelife_done",
 		"en|ch|tc|kr": "Vida cotidiana: nivel {0} completado, el último."
-	},
-	{
-		"id": "-1000006340",
-		"key": "wanted_err_town",
-		"en|ch|tc|kr": "Publica una recompensa en el tablón de recompensas de una ciudad: solo es válida en la ciudad donde se publica."
 	},
 	{
 		"id": "-1000006341",
@@ -1602,7 +1597,7 @@
 	{
 		"id": "-1000006366",
 		"key": "wanted_intel_search",
-		"en|ch|tc|kr": "Buscar ({0:#,##0} piedras espirituales)"
+		"en|ch|tc|kr": "Buscar ({0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": "-1000006367",
@@ -1632,37 +1627,37 @@
 	{
 		"id": "-1000006372",
 		"key": "wanted_intel_buy_name",
-		"en|ch|tc|kr": "Nombre ({0:#,##0})"
+		"en|ch|tc|kr": "Nombre ({0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": "-1000006373",
 		"key": "wanted_intel_buy_realm",
-		"en|ch|tc|kr": "Reino ({0:#,##0})"
+		"en|ch|tc|kr": "Reino ({0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": "-1000006374",
 		"key": "wanted_intel_buy_side",
-		"en|ch|tc|kr": "Bando, posición ({0:#,##0})"
+		"en|ch|tc|kr": "Bando, posición ({0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": "-1000006375",
 		"key": "wanted_intel_buy_hobbies",
-		"en|ch|tc|kr": "Aficiones ({0:#,##0})"
+		"en|ch|tc|kr": "Aficiones ({0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": "-1000006376",
 		"key": "wanted_intel_buy_traits",
-		"en|ch|tc|kr": "Rasgos ({0:#,##0})"
+		"en|ch|tc|kr": "Rasgos ({0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": "-1000006377",
 		"key": "wanted_intel_buy_skills",
-		"en|ch|tc|kr": "Técnicas ({0:#,##0})"
+		"en|ch|tc|kr": "Técnicas ({0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": "-1000006378",
 		"key": "wanted_intel_buy_location",
-		"en|ch|tc|kr": "Última vez visto ({0:#,##0})"
+		"en|ch|tc|kr": "Última vez visto ({0:#,##0} [icon:zm_lingshi])"
 	},
 	{
 		"id": "-1000006379",
@@ -2413,5 +2408,995 @@
 		"id": "-1000006526",
 		"key": "log_family_twins",
 		"en|ch|tc|kr": "{0} y {1} tuvieron gemelos"
+	},
+	{
+		"id": "-1000006534",
+		"key": "family_night_o1",
+		"en|ch|tc|kr": "Continuar"
+	},
+	{
+		"id": "-1000006527",
+		"key": "family_night_btn",
+		"en|ch|tc|kr": "Intimidad"
+	},
+	{
+		"id": "-1000006528",
+		"key": "family_night_0",
+		"en|ch|tc|kr": "Pasas una noche tierna con {0}. La calidez perdura entre ambos hasta el amanecer."
+	},
+	{
+		"id": "-1000006529",
+		"key": "family_night_1",
+		"en|ch|tc|kr": "Pasas la noche con {0}, aunque el cansancio os pesa a los dos."
+	},
+	{
+		"id": "-1000006530",
+		"key": "family_night_2",
+		"en|ch|tc|kr": "Te acuestas con {0}, pero ambos estáis agotados; la noche es más deber que placer."
+	},
+	{
+		"id": "-1000006531",
+		"key": "family_night_3",
+		"en|ch|tc|kr": "Vuelves a buscar a {0}, pero vuestros cuerpos están exhaustos. {0} te aparta con suavidad: \"Descansa, antes de arruinar tus cimientos.\""
+	},
+	{
+		"id": "-1000006532",
+		"key": "family_night_pill",
+		"en|ch|tc|kr": "Te tragaste una {0} de antemano."
+	},
+	{
+		"id": "-1000006533",
+		"key": "family_night_tired",
+		"en|ch|tc|kr": "Fatiga: {0} (ataque, defensa y más reducidos; desaparece con el descanso)."
+	},
+	{
+		"id": "-1000006535",
+		"key": "family_fatigue_1",
+		"en|ch|tc|kr": "Cansado"
+	},
+	{
+		"id": "-1000006536",
+		"key": "family_fatigue_2",
+		"en|ch|tc|kr": "Agotado"
+	},
+	{
+		"id": "-1000006537",
+		"key": "family_fatigue_3",
+		"en|ch|tc|kr": "Consumido"
+	},
+	{
+		"id": "-1000006538",
+		"key": "family_fatigue_desc1",
+		"en|ch|tc|kr": "Demasiadas noches seguidas. Ataque, defensa y PM máx. -5 %. Desaparece con el descanso (2 puntos al mes)."
+	},
+	{
+		"id": "-1000006539",
+		"key": "family_fatigue_desc2",
+		"en|ch|tc|kr": "Agotado por la pasión. Ataque, defensa, PV máx. y PM máx. -10 %. Desaparece con el descanso (2 puntos al mes)."
+	},
+	{
+		"id": "-1000006540",
+		"key": "family_fatigue_desc3",
+		"en|ch|tc|kr": "Esencia vital consumida. Ataque, defensa, PV máx. y PM máx. -20 %; concebir es mucho más difícil. Desaparece con el descanso (2 puntos al mes)."
+	},
+	{
+		"id": "-1000006541",
+		"key": "family_pill_n1",
+		"en|ch|tc|kr": "Píldora Flor de Primavera"
+	},
+	{
+		"id": "-1000006542",
+		"key": "family_pill_n2",
+		"en|ch|tc|kr": "Píldora Loto Gemelo"
+	},
+	{
+		"id": "-1000006543",
+		"key": "family_pill_n3",
+		"en|ch|tc|kr": "Píldora de los Cien Hijos"
+	},
+	{
+		"id": "-1000006544",
+		"key": "family_pill_desc1",
+		"en|ch|tc|kr": "Una píldora suave que calienta el cuerpo para concebir. Se toma sola en una noche con tu compañero del dao: probabilidad de concebir +2 %. Regalada a una mujer que no es tu pareja, es un insulto; los hombres la aceptan con gusto."
+	},
+	{
+		"id": "-1000006545",
+		"key": "family_pill_desc2",
+		"en|ch|tc|kr": "Una píldora refinada que armoniza el yin y el yang. Se toma sola en una noche con tu compañero del dao: probabilidad de concebir +4 %. Regalada a una mujer que no es tu pareja, es un insulto; los hombres la aceptan con gusto."
+	},
+	{
+		"id": "-1000006546",
+		"key": "family_pill_desc3",
+		"en|ch|tc|kr": "Una píldora rara que buscan todos los clanes ansiosos de herederos. Se toma sola en una noche con tu compañero del dao: probabilidad de concebir +6 %. Regalada a una mujer que no es tu pareja, es un insulto; los hombres la aceptan con gusto."
+	},
+	{
+		"id": "-1000006547",
+		"key": "family_gift_offended",
+		"en|ch|tc|kr": "{0} se enciende de ira: \"¡¿Por quién me tomas?!\" (afinidad {1:+0;-0})"
+	},
+	{
+		"id": "-1000006548",
+		"key": "family_gift_man",
+		"en|ch|tc|kr": "{0} sonríe y se guarda la píldora: \"¡Un regalo considerado, amigo!\" (afinidad {1:+0;-0})"
+	},
+	{
+		"id": "-1000006549",
+		"key": "family_gift_partner",
+		"en|ch|tc|kr": "{0} se sonroja, luego sonríe y esconde la píldora en la manga. (afinidad {1:+0;-0})"
+	},
+	{
+		"id": "-1000006550",
+		"key": "log_family_fatigue",
+		"en|ch|tc|kr": "Fatiga tras una noche: {0}"
+	},
+	{
+		"id": "-1000006551",
+		"key": "log_family_pill",
+		"en|ch|tc|kr": "Tomaste una {0} antes de la noche"
+	},
+	{
+		"id": "-1000006552",
+		"key": "family_life_intim",
+		"en|ch|tc|kr": "(Afinidad de {0}: {1:+0;-0})"
+	},
+	{
+		"id": "-1000006611",
+		"key": "wanted_refuse_town",
+		"en|ch|tc|kr": "¡Ja! ¿Una recompensa por mí, aquí fuera? En las tierras salvajes no hay tablón de recompensas. Ve a una ciudad: su tablón acepta la recompensa, y solo esa ciudad me cazará."
+	},
+	{
+		"id": "-1000006612",
+		"key": "wanted_refuse_posted",
+		"en|ch|tc|kr": "Ya hay precio por mi cabeza en {0}. Su tablón acepta una recompensa por persona: espera a que alguien la cobre o caduque."
+	},
+	{
+		"id": "-1000006613",
+		"key": "wanted_refuse_budget",
+		"en|ch|tc|kr": "Como señor de {0} pagarías mi recompensa con las arcas de la ciudad, pero mi cabeza requiere {1:#,##0} piedras espirituales (la recompensa y la tarifa del tablón) y las arcas solo tienen {2:#,##0}."
+	},
+	{
+		"id": "-1000006614",
+		"key": "wanted_refuse_purse",
+		"en|ch|tc|kr": "Mi cabeza vale al menos {0:#,##0} piedras espirituales. Para publicarla pagas ahora {1:#,##0} (el depósito del cazador y la tarifa del tablón por {3} meses), y tu bolsa solo tiene {2:#,##0}. Vuelve cuando seas más rico."
+	},
+	{
+		"id": "-1000006615",
+		"key": "wanted_refuse_o1",
+		"en|ch|tc|kr": "Entiendo."
+	},
+	{
+		"id": "-1000006616",
+		"key": "hire_refuse_member",
+		"en|ch|tc|kr": "Ya viajas bajo el estandarte de otro líder. Deja primero ese equipo; luego hablaremos de ir juntos."
+	},
+	{
+		"id": "-1000006617",
+		"key": "hire_refuse_stones",
+		"en|ch|tc|kr": "Mi espada no es gratis: pido {0:#,##0} piedras espirituales para unirme a ti, y tu bolsa solo tiene {1:#,##0}. A un verdadero amigo (afinidad {2}+) lo seguiría sin cobrar nada."
+	},
+	{
+		"id": "-1000006618",
+		"key": "hire_refuse_reputation",
+		"en|ch|tc|kr": "Tu nombre aún no es lo bastante conocido: solo sigo a quien tenga {0:#,##0} de reputación o más, y tú tienes {1:#,##0}."
+	},
+	{
+		"id": "-1000006619",
+		"key": "hire_refuse_o1",
+		"en|ch|tc|kr": "Entendido."
+	},
+	{
+		"id": "-1000006671",
+		"key": "family_life_jealous_jealous_o2",
+		"en|ch|tc|kr": "Explicarlo con sinceridad"
+	},
+	{
+		"id": "-1000006711",
+		"key": "family_life_dual_o2",
+		"en|ch|tc|kr": "Rechazar con cortesía"
+	},
+	{
+		"id": "-1000006721",
+		"key": "family_life_stars_o3",
+		"en|ch|tc|kr": "Volver a cultivar"
+	},
+	{
+		"id": "-1000006735",
+		"key": "family_life_crave_o1",
+		"en|ch|tc|kr": "Buscar en el mercado nocturno ({0} piedras espirituales)"
+	},
+	{
+		"id": "-1000006620",
+		"key": "family_life_meal",
+		"en|ch|tc|kr": "{0} deja una olla humeante en la mesa y se limpia las manos en la manga. \"¡Estofado de hierbas espirituales! Bueno... las hierbas eran espirituales. Lo que pasó después queda entre el fogón y yo.\""
+	},
+	{
+		"id": "-1000006621",
+		"key": "family_life_meal_o1",
+		"en|ch|tc|kr": "Probarlo con valentía"
+	},
+	{
+		"id": "-1000006622",
+		"key": "family_life_meal_o2",
+		"en|ch|tc|kr": "\"¿Por qué echa humo el fogón?\""
+	},
+	{
+		"id": "-1000006623",
+		"key": "family_life_meal_o3",
+		"en|ch|tc|kr": "\"Ya comí en la posada.\""
+	},
+	{
+		"id": "-1000006624",
+		"key": "family_life_meal_taste",
+		"en|ch|tc|kr": "Está... crujiente. Un estofado no debería crujir. {0} te mira masticar con ojos brillantes y llenos de esperanza."
+	},
+	{
+		"id": "-1000006625",
+		"key": "family_life_meal_taste_o1",
+		"en|ch|tc|kr": "\"¡Delicioso! Sabe a hogar.\""
+	},
+	{
+		"id": "-1000006626",
+		"key": "family_life_meal_taste_o2",
+		"en|ch|tc|kr": "\"¿Sinceramente? Es... interesante.\""
+	},
+	{
+		"id": "-1000006627",
+		"key": "family_life_meal_honest",
+		"en|ch|tc|kr": "{0} entrecierra los ojos. \"Interesante. ¿Como un veneno que nunca habías conocido?\""
+	},
+	{
+		"id": "-1000006628",
+		"key": "family_life_meal_honest_o1",
+		"en|ch|tc|kr": "\"¡Como un tesoro que nunca había conocido!\""
+	},
+	{
+		"id": "-1000006629",
+		"key": "family_life_meal_honest_o2",
+		"en|ch|tc|kr": "\"...Como un veneno, sí.\""
+	},
+	{
+		"id": "-1000006630",
+		"key": "family_life_meal_smoke",
+		"en|ch|tc|kr": "{0} se da la vuelta de golpe. \"¡El arroz!\" Juntos salváis lo que se puede: media olla de arroz y casi todas tus cejas."
+	},
+	{
+		"id": "-1000006631",
+		"key": "family_life_meal_smoke_o1",
+		"en|ch|tc|kr": "Reír y cocinar juntos"
+	},
+	{
+		"id": "-1000006632",
+		"key": "family_life_meal_smoke_o2",
+		"en|ch|tc|kr": "Comprar fideos en la posada"
+	},
+	{
+		"id": "-1000006633",
+		"key": "family_life_meal_end_inn",
+		"en|ch|tc|kr": "{0} te mira. Luego a la olla. Luego a ti otra vez. \"La posada.\" Cenas por segunda vez, en completo silencio."
+	},
+	{
+		"id": "-1000006634",
+		"key": "family_life_meal_end_home",
+		"en|ch|tc|kr": "{0} sonríe con tanto brillo que casi olvidas el crujido. \"¡Entonces lo haré todos los días!\" Temes por tus dientes y sonríes igualmente."
+	},
+	{
+		"id": "-1000006635",
+		"key": "family_life_meal_end_treasure",
+		"en|ch|tc|kr": "{0} suelta una carcajada. \"Pico de oro. Pues come, cazatesoros.\" Te terminas el cuenco. Hasta el último trozo crujiente."
+	},
+	{
+		"id": "-1000006636",
+		"key": "family_life_meal_end_poison",
+		"en|ch|tc|kr": "Silencio. Luego {0} lo prueba, se atraganta y estalla en carcajadas. \"¡Cielos, SÍ es veneno!\" La cena es pan y risas."
+	},
+	{
+		"id": "-1000006637",
+		"key": "family_life_meal_end_together",
+		"en|ch|tc|kr": "Cocináis codo con codo, chocando los brazos, con harina por todas partes. La comida llega tarde, sencilla, y es la mejor en meses."
+	},
+	{
+		"id": "-1000006638",
+		"key": "family_life_meal_end_noodles",
+		"en|ch|tc|kr": "Coméis fideos de la posada en el umbral. {0} te roba el huevo del cuenco sin decir nada. Es justo."
+	},
+	{
+		"id": "-1000006639",
+		"key": "family_life_quarrel",
+		"en|ch|tc|kr": "{0} está barriendo el patio muy fuerte. Muy, muy fuerte. Cuando saludas, responde la escoba."
+	},
+	{
+		"id": "-1000006640",
+		"key": "family_life_quarrel_o1",
+		"en|ch|tc|kr": "\"¿He... hecho algo?\""
+	},
+	{
+		"id": "-1000006641",
+		"key": "family_life_quarrel_o2",
+		"en|ch|tc|kr": "Escabullirte a la sala de cultivo"
+	},
+	{
+		"id": "-1000006642",
+		"key": "family_life_quarrel_what",
+		"en|ch|tc|kr": "\"¿Hecho algo? No has hecho NADA. Tres meses. Ni una carta. He hablado más con las gallinas que contigo.\""
+	},
+	{
+		"id": "-1000006643",
+		"key": "family_life_quarrel_what_o1",
+		"en|ch|tc|kr": "Disculparte con sinceridad"
+	},
+	{
+		"id": "-1000006644",
+		"key": "family_life_quarrel_what_o2",
+		"en|ch|tc|kr": "\"Bueno, las gallinas escuchan muy bien.\""
+	},
+	{
+		"id": "-1000006645",
+		"key": "family_life_quarrel_what_o3",
+		"en|ch|tc|kr": "Sacar un regalo ({0} piedras espirituales)"
+	},
+	{
+		"id": "-1000006646",
+		"key": "family_life_quarrel_hide",
+		"en|ch|tc|kr": "Poco después la puerta se abre. {0} deja una taza de té, dice \"Disfruta de tu SOLEDAD\" y la vuelve a cerrar. El té está frío. A propósito."
+	},
+	{
+		"id": "-1000006647",
+		"key": "family_life_quarrel_hide_o1",
+		"en|ch|tc|kr": "Salir a disculparte"
+	},
+	{
+		"id": "-1000006648",
+		"key": "family_life_quarrel_hide_o2",
+		"en|ch|tc|kr": "Beber el té frío y seguir cultivando"
+	},
+	{
+		"id": "-1000006649",
+		"key": "family_life_quarrel_sorry",
+		"en|ch|tc|kr": "Tomas con suavidad la escoba de sus manos. \"Lo siento. Debí escribir. Te eché de menos cada día.\" {0} sorbe por la nariz. \"...¿Cada día?\""
+	},
+	{
+		"id": "-1000006650",
+		"key": "family_life_quarrel_sorry_o1",
+		"en|ch|tc|kr": "\"Todos y cada uno.\""
+	},
+	{
+		"id": "-1000006651",
+		"key": "family_life_quarrel_sorry_o2",
+		"en|ch|tc|kr": "\"Bueno... casi todos.\""
+	},
+	{
+		"id": "-1000006652",
+		"key": "family_life_quarrel_chickens",
+		"en|ch|tc|kr": "{0} te mira fijamente. Luego la escoba te golpea, suave pero muy precisa, tres veces."
+	},
+	{
+		"id": "-1000006653",
+		"key": "family_life_quarrel_chickens_o1",
+		"en|ch|tc|kr": "Rendirte y abrazarle"
+	},
+	{
+		"id": "-1000006654",
+		"key": "family_life_quarrel_chickens_o2",
+		"en|ch|tc|kr": "Huir"
+	},
+	{
+		"id": "-1000006655",
+		"key": "family_life_quarrel_end_gift",
+		"en|ch|tc|kr": "{0} acepta el regalo con un sonoro \"hmph\". Le da dos vueltas, y pese a todos sus esfuerzos se le escapa una sonrisa."
+	},
+	{
+		"id": "-1000006656",
+		"key": "family_life_quarrel_end_empty",
+		"en|ch|tc|kr": "Metes la mano en la bolsa con toda confianza. Está vacía. {0} ve tu mano salir sin nada y barre aún más fuerte."
+	},
+	{
+		"id": "-1000006657",
+		"key": "family_life_quarrel_end_cold",
+		"en|ch|tc|kr": "Cultivas. El té está frío. La cena está fría. La cama, esta noche, también está fría."
+	},
+	{
+		"id": "-1000006658",
+		"key": "family_life_quarrel_end_everyday",
+		"en|ch|tc|kr": "{0} te da un golpe en el pecho, no muy fuerte, y luego se apoya en él. \"La próxima vez, escribe. Aunque sea una línea. Aunque sea 'sigo con vida'.\""
+	},
+	{
+		"id": "-1000006659",
+		"key": "family_life_quarrel_end_most",
+		"en|ch|tc|kr": "{0} gruñe y ríe a la vez. \"Casi todos. Maravilloso. Me conformo, idiota.\""
+	},
+	{
+		"id": "-1000006660",
+		"key": "family_life_quarrel_end_hug",
+		"en|ch|tc|kr": "Abrazas a una persona y una escoba a la vez. Al rato, solo la escoba sigue enfadada."
+	},
+	{
+		"id": "-1000006661",
+		"key": "family_life_quarrel_end_run",
+		"en|ch|tc|kr": "Huyes. {0} te persigue dos veces alrededor del patio. Los vecinos aplauden. Duermes en la leñera."
+	},
+	{
+		"id": "-1000006663",
+		"key": "family_life_jealous_o1",
+		"en|ch|tc|kr": "\"Un amigo. Solo un amigo.\""
+	},
+	{
+		"id": "-1000006664",
+		"key": "family_life_jealous_o2",
+		"en|ch|tc|kr": "\"¿Tienes... celos?\""
+	},
+	{
+		"id": "-1000006665",
+		"key": "family_life_jealous_o3",
+		"en|ch|tc|kr": "\"No es asunto tuyo.\""
+	},
+	{
+		"id": "-1000006666",
+		"key": "family_life_jealous_friend",
+		"en|ch|tc|kr": "\"Un amigo.\" El pulido se acelera. \"Un amigo con quien te ríes en la casa de té. Lo he oído. Todos lo han oído.\""
+	},
+	{
+		"id": "-1000006667",
+		"key": "family_life_jealous_friend_o1",
+		"en|ch|tc|kr": "Explicarlo todo con sinceridad"
+	},
+	{
+		"id": "-1000006668",
+		"key": "family_life_jealous_friend_o2",
+		"en|ch|tc|kr": "Jurar alejarte de {1}"
+	},
+	{
+		"id": "-1000006669",
+		"key": "family_life_jealous_jealous",
+		"en|ch|tc|kr": "\"¿Celos? ¿Yo?\" La espada chirría. \"Cultivo un corazón sereno.\" La espada vuelve a chirriar, más fuerte."
+	},
+	{
+		"id": "-1000006670",
+		"key": "family_life_jealous_jealous_o1",
+		"en|ch|tc|kr": "\"Eres adorable cuando tienes celos.\""
+	},
+	{
+		"id": "-1000006672",
+		"key": "family_life_jealous_end_trust",
+		"en|ch|tc|kr": "{0} escucha hasta el final, deja la espada y suspira. \"Está bien. Te creo. Pero la próxima vez que vayas a la casa de té, voy contigo.\""
+	},
+	{
+		"id": "-1000006673",
+		"key": "family_life_jealous_end_doubt",
+		"en|ch|tc|kr": "{0} no se cree ni una palabra. La espada se pule toda la noche. Se oye desde el dormitorio."
+	},
+	{
+		"id": "-1000006674",
+		"key": "family_life_jealous_end_swear",
+		"en|ch|tc|kr": "Juras alejarte de {1}. {0} deja la espada y no te suelta el brazo en toda la noche. {1} se enterará y no le hará gracia."
+	},
+	{
+		"id": "-1000006675",
+		"key": "family_life_jealous_end_cute",
+		"en|ch|tc|kr": "{0} se sonroja hasta las orejas y te amenaza con la espada. Es la amenaza más adorable de tu vida."
+	},
+	{
+		"id": "-1000006676",
+		"key": "family_life_jealous_end_cold",
+		"en|ch|tc|kr": "A {0} se le enrojecen los ojos. \"Entonces lo mío tampoco es asunto tuyo.\" La puerta se cierra con suavidad. Eso es peor que un portazo."
+	},
+	{
+		"id": "-1000006677",
+		"key": "family_life_ill",
+		"en|ch|tc|kr": "{0} estornuda y un rayito sale disparado de su nariz. Un retroceso de qi: fiebre, escalofríos y, al parecer, chispas."
+	},
+	{
+		"id": "-1000006678",
+		"key": "family_life_ill_o1",
+		"en|ch|tc|kr": "Acostarle y quedarte"
+	},
+	{
+		"id": "-1000006679",
+		"key": "family_life_ill_o2",
+		"en|ch|tc|kr": "Comprar la mejor medicina ({0} piedras espirituales)"
+	},
+	{
+		"id": "-1000006680",
+		"key": "family_life_ill_o3",
+		"en|ch|tc|kr": "\"Te pondrás bien, tengo que cultivar.\""
+	},
+	{
+		"id": "-1000006681",
+		"key": "family_life_ill_bed",
+		"en|ch|tc|kr": "\"Estoy bien\", dice {0} bajo tres mantas. \"Ve a cultivar.\" Luego, más bajito: \"...¿Te quedas un poco?\""
+	},
+	{
+		"id": "-1000006682",
+		"key": "family_life_ill_bed_o1",
+		"en|ch|tc|kr": "Prepararle gachas"
+	},
+	{
+		"id": "-1000006683",
+		"key": "family_life_ill_bed_o2",
+		"en|ch|tc|kr": "Contar cómo os conocisteis"
+	},
+	{
+		"id": "-1000006684",
+		"key": "family_life_ill_congee",
+		"en|ch|tc|kr": "Tus gachas son... espesas. Muy espesas. La cuchara se queda de pie sola. {0} las mira con profundo respeto."
+	},
+	{
+		"id": "-1000006685",
+		"key": "family_life_ill_congee_o1",
+		"en|ch|tc|kr": "\"Es espesor medicinal.\""
+	},
+	{
+		"id": "-1000006686",
+		"key": "family_life_ill_congee_o2",
+		"en|ch|tc|kr": "Darle de comer cucharada a cucharada"
+	},
+	{
+		"id": "-1000006687",
+		"key": "family_life_ill_end_medicine",
+		"en|ch|tc|kr": "La medicina actúa rápido. Por la tarde {0} ya se incorpora, sin chispas, quejándose de que pagaste de más. Así fue."
+	},
+	{
+		"id": "-1000006688",
+		"key": "family_life_ill_end_nomoney",
+		"en|ch|tc|kr": "El boticario se ríe de tu bolsa. Vuelves con un saco de hierbas gratis y un sermón. {0} se recupera despacio, con algo de pena."
+	},
+	{
+		"id": "-1000006689",
+		"key": "family_life_ill_end_alone",
+		"en|ch|tc|kr": "{0} se recupera a solas. La enfermedad se llevó un año de vida, y algo de calidez en su mirada cuando te mira."
+	},
+	{
+		"id": "-1000006690",
+		"key": "family_life_ill_end_story",
+		"en|ch|tc|kr": "Cuentas cómo os conocisteis: fatal, con efectos de sonido. {0} corrige cada detalle y se duerme sonriendo en mitad de la tercera corrección."
+	},
+	{
+		"id": "-1000006691",
+		"key": "family_life_ill_end_thick",
+		"en|ch|tc|kr": "{0} ríe hasta toser, se come cada bocado y a la mañana siguiente baja la fiebre. Espesor medicinal, sin duda."
+	},
+	{
+		"id": "-1000006692",
+		"key": "family_life_ill_end_feed",
+		"en|ch|tc|kr": "Soplas cada cucharada. {0} finge quejarse y abre la boca todas las veces. A la mañana siguiente baja la fiebre."
+	},
+	{
+		"id": "-1000006693",
+		"key": "family_life_anniv",
+		"en|ch|tc|kr": "Llegas a casa: velas por todas partes y {0} con su mejor túnica. \"¿Sabes qué día es hoy?\" Hay peligro en esa sonrisa."
+	},
+	{
+		"id": "-1000006694",
+		"key": "family_life_anniv_o1",
+		"en|ch|tc|kr": "\"¡Claro! Nuestro aniversario.\""
+	},
+	{
+		"id": "-1000006695",
+		"key": "family_life_anniv_o2",
+		"en|ch|tc|kr": "\"...¿Martes?\""
+	},
+	{
+		"id": "-1000006696",
+		"key": "family_life_anniv_yes",
+		"en|ch|tc|kr": "La sonrisa de {0} se vuelve sincera. \"Respuesta correcta. ¿Y? ¿Dónde está mi regalo?\""
+	},
+	{
+		"id": "-1000006697",
+		"key": "family_life_anniv_yes_o1",
+		"en|ch|tc|kr": "Un banquete en la ciudad ({0} piedras espirituales)"
+	},
+	{
+		"id": "-1000006698",
+		"key": "family_life_anniv_yes_o2",
+		"en|ch|tc|kr": "Una flor recogida de camino a casa"
+	},
+	{
+		"id": "-1000006699",
+		"key": "family_life_anniv_yes_o3",
+		"en|ch|tc|kr": "\"Yo soy el regalo.\""
+	},
+	{
+		"id": "-1000006700",
+		"key": "family_life_anniv_tuesday",
+		"en|ch|tc|kr": "Las velas parpadean. A {0} le tiembla un párpado. \"Martes.\""
+	},
+	{
+		"id": "-1000006701",
+		"key": "family_life_anniv_tuesday_o1",
+		"en|ch|tc|kr": "\"...¡Martes, nuestro aniversario! ¡Te pillé!\""
+	},
+	{
+		"id": "-1000006702",
+		"key": "family_life_anniv_tuesday_o2",
+		"en|ch|tc|kr": "Arrodillarte y suplicar perdón"
+	},
+	{
+		"id": "-1000006703",
+		"key": "family_life_anniv_end_feast",
+		"en|ch|tc|kr": "Un banquete, farolillos y un músico que solo sabe dos canciones. {0} canta las dos, fatal, y recordará esta noche durante años."
+	},
+	{
+		"id": "-1000006704",
+		"key": "family_life_anniv_end_stroll",
+		"en|ch|tc|kr": "Tu bolsa no está de acuerdo con el banquete. Paseáis por las calles iluminadas compartiendo un boniato asado. {0} dice que es mejor que un banquete. Casi."
+	},
+	{
+		"id": "-1000006705",
+		"key": "family_life_anniv_end_flower",
+		"en|ch|tc|kr": "Es una flor algo aplastada. {0} se la pone detrás de la oreja igualmente y se niega a quitársela en toda la noche."
+	},
+	{
+		"id": "-1000006706",
+		"key": "family_life_anniv_end_me",
+		"en|ch|tc|kr": "{0} te mira de arriba abajo, muy despacio. \"...Aceptable. Por poco.\" Luego te agarra del cuello de la túnica y te atrae."
+	},
+	{
+		"id": "-1000006707",
+		"key": "family_life_anniv_end_save",
+		"en|ch|tc|kr": "{0} casi te cree. Casi. \"Buen rescate. Igualmente duermes en el lado frío de la cama.\""
+	},
+	{
+		"id": "-1000006708",
+		"key": "family_life_anniv_end_kneel",
+		"en|ch|tc|kr": "Te arrodillas. {0} apaga las velas una a una, despacio, sin dejar de mirarte. El año que viene lo recordarás. Lo recordarás siempre."
+	},
+	{
+		"id": "-1000006709",
+		"key": "family_life_dual",
+		"en|ch|tc|kr": "{0} se sienta con las piernas cruzadas en la cama y da palmaditas al sitio de enfrente. \"Esta noche, cultivo dual. ¡Solo qi! ...Casi solo qi.\""
+	},
+	{
+		"id": "-1000006710",
+		"key": "family_life_dual_o1",
+		"en|ch|tc|kr": "Sentarte"
+	},
+	{
+		"id": "-1000006713",
+		"key": "family_life_dual_sit_o1",
+		"en|ch|tc|kr": "Mantener la concentración"
+	},
+	{
+		"id": "-1000006714",
+		"key": "family_life_dual_sit_o2",
+		"en|ch|tc|kr": "Echarte a reír"
+	},
+	{
+		"id": "-1000006715",
+		"key": "family_life_dual_end_no",
+		"en|ch|tc|kr": "{0} suspira de forma teatral y se deja caer en las almohadas. \"Vale. Cultivaré con el gato.\""
+	},
+	{
+		"id": "-1000006716",
+		"key": "family_life_dual_end_focus",
+		"en|ch|tc|kr": "Aguantas la risa y guías el qi hasta el amanecer. Ganas {2} de exp; {0} también se fortalece. Los dos acabáis agotados, y los dos sonreís."
+	},
+	{
+		"id": "-1000006717",
+		"key": "family_life_dual_end_laugh",
+		"en|ch|tc|kr": "El qi se dispersa cuando os derrumbáis de risa. Empezáis tres veces. Al amanecer has ganado {2} de exp igualmente, y un hipo cada uno."
+	},
+	{
+		"id": "-1000006718",
+		"key": "family_life_stars",
+		"en|ch|tc|kr": "{0} te arrastra al tejado con una manta y dos copas de vino. \"Mira, han salido las estrellas. Dame un poco de romanticismo.\""
+	},
+	{
+		"id": "-1000006720",
+		"key": "family_life_stars_o2",
+		"en|ch|tc|kr": "Señalar que el tejado tiene goteras"
+	},
+	{
+		"id": "-1000006722",
+		"key": "family_life_stars_name",
+		"en|ch|tc|kr": "\"Esa\", dices señalando. \"Le pongo tu nombre.\" {0} entorna los ojos. \"Eso es un farol en el tejado de al lado.\""
+	},
+	{
+		"id": "-1000006723",
+		"key": "family_life_stars_name_o1",
+		"en|ch|tc|kr": "\"Un farol muy brillante. Como tú.\""
+	},
+	{
+		"id": "-1000006724",
+		"key": "family_life_stars_name_o2",
+		"en|ch|tc|kr": "Besarle en vez de responder"
+	},
+	{
+		"id": "-1000006725",
+		"key": "family_life_stars_roof",
+		"en|ch|tc|kr": "{0} te mira largo rato. \"Te traigo vino bajo las estrellas y tú hablas del tejado.\""
+	},
+	{
+		"id": "-1000006726",
+		"key": "family_life_stars_roof_o1",
+		"en|ch|tc|kr": "\"...Lo arreglo mañana. Por nosotros.\""
+	},
+	{
+		"id": "-1000006727",
+		"key": "family_life_stars_roof_o2",
+		"en|ch|tc|kr": "Arreglar el tejado ahora mismo"
+	},
+	{
+		"id": "-1000006728",
+		"key": "family_life_stars_end_leave",
+		"en|ch|tc|kr": "{0} se queda a solas en el tejado un rato más, bebiéndose las dos copas. A las estrellas no les importa. A {0} sí."
+	},
+	{
+		"id": "-1000006730",
+		"key": "family_life_stars_end_night",
+		"en|ch|tc|kr": "El vino queda olvidado. Las estrellas también. Resulta que el tejado no es el sitio más cómodo, así que no os quedáis mucho allí."
+	},
+	{
+		"id": "-1000006732",
+		"key": "family_life_stars_end_tomorrow",
+		"en|ch|tc|kr": "{0} gime, luego ríe y se apoya en tu hombro. \"Eres la persona menos romántica bajo el cielo. Pero eres mi persona.\""
+	},
+	{
+		"id": "-1000006733",
+		"key": "family_life_stars_end_fix",
+		"en|ch|tc|kr": "Arreglas el tejado a la luz de las estrellas mientras {0} se bebe las dos copas y aplaude cada clavo. Curiosamente, es una noche preciosa."
+	},
+	{
+		"id": "-1000006734",
+		"key": "family_life_crave",
+		"en|ch|tc|kr": "Medianoche. {0} te despierta zarandeándote. \"El bebé quiere un Melocotón de Miel de Jade.\" \"...¿El bebé dijo eso?\" \"El bebé fue muy claro.\""
+	},
+	{
+		"id": "-1000006736",
+		"key": "family_life_crave_o2",
+		"en|ch|tc|kr": "\"¿Puede el bebé esperar a mañana?\""
+	},
+	{
+		"id": "-1000006737",
+		"key": "family_life_crave_wait",
+		"en|ch|tc|kr": "{0} sorbe por la nariz. Luego, muy bajito: \"Nuestro hijo crecerá sabiendo que no quisiste darle un melocotón.\""
+	},
+	{
+		"id": "-1000006738",
+		"key": "family_life_crave_wait_o1",
+		"en|ch|tc|kr": "Levantarte e ir"
+	},
+	{
+		"id": "-1000006739",
+		"key": "family_life_crave_wait_o2",
+		"en|ch|tc|kr": "Ofrecer un rábano encurtido en su lugar"
+	},
+	{
+		"id": "-1000006740",
+		"key": "family_life_crave_end_peach",
+		"en|ch|tc|kr": "Vuelves al amanecer con el melocotón, sin aliento. {0} se lo come en cuatro bocados, llora un poco y te declara la mejor pareja bajo el cielo."
+	},
+	{
+		"id": "-1000006741",
+		"key": "family_life_crave_end_berries",
+		"en|ch|tc|kr": "No hay dinero para un Melocotón de Miel de Jade; vuelves con bayas silvestres y las manos arañadas. {0} ríe, se las come todas y besa los arañazos."
+	},
+	{
+		"id": "-1000006742",
+		"key": "family_life_crave_end_radish",
+		"en|ch|tc|kr": "{0} mira el rábano. El rábano le devuelve la mirada. Unos instantes después ha desaparecido, y {0} pide otro. El embarazo es un misterio."
+	},
+	{
+		"id": "-1000006662",
+		"key": "family_life_jealous",
+		"en|ch|tc|kr": "{0} está puliendo una espada. {0} no usa espada. \"Bueno\", dice sin levantar la vista, \"¿quién es {1}?\""
+	},
+	{
+		"id": "-1000006712",
+		"key": "family_life_dual_sit",
+		"en|ch|tc|kr": "Palma con palma, tu qi se encuentra con el de {0}, cálido y sereno. Entonces, en el silencio más profundo de la meditación, a {0} le ruge el estómago."
+	},
+	{
+		"id": "-1000006719",
+		"key": "family_life_stars_o1",
+		"en|ch|tc|kr": "Ponerle a una estrella el nombre de {0}"
+	},
+	{
+		"id": "-1000006729",
+		"key": "family_life_stars_end_lantern",
+		"en|ch|tc|kr": "{0} ríe y os tapa a ambos con la manta. Bautizas cada farol de la ciudad con el nombre de {0}, uno por uno, hasta el amanecer."
+	},
+	{
+		"id": "-1000006731",
+		"key": "family_life_stars_end_kiss",
+		"en|ch|tc|kr": "Besas a {0} bajo las estrellas, con suavidad, pensando en el pequeño. {0} apoya la cabeza en tu hombro hasta que el cielo palidece."
+	},
+	{
+		"id": "-1000006743",
+		"key": "family_night_noenergy",
+		"en|ch|tc|kr": "{0} te mira y niega con la cabeza. \"Apenas te tienes en pie. Duerme primero.\" (se necesita {1} de aguante, quedan {2})"
+	},
+	{
+		"id": "-1000006744",
+		"key": "family_long_stage1",
+		"en|ch|tc|kr": "te echa de menos"
+	},
+	{
+		"id": "-1000006745",
+		"key": "family_long_stage2",
+		"en|ch|tc|kr": "está enfurruñado"
+	},
+	{
+		"id": "-1000006746",
+		"key": "family_long_stage3",
+		"en|ch|tc|kr": "a punto de una gran pelea"
+	},
+	{
+		"id": "-1000006747",
+		"key": "family_long_stage4",
+		"en|ch|tc|kr": "al borde de la ruptura"
+	},
+	{
+		"id": "-1000006748",
+		"key": "log_family_longing",
+		"en|ch|tc|kr": "{0} te añora: {1}"
+	},
+	{
+		"id": "-1000006749",
+		"key": "family_long_visit",
+		"en|ch|tc|kr": "{0} aparece en la puerta, cubierto del polvo del camino, y se lanza a tus brazos.\n\"Por fin te encuentro. ¿Sabes cuánto tiempo ha pasado?\""
+	},
+	{
+		"id": "-1000006750",
+		"key": "family_long_visit_o1",
+		"en|ch|tc|kr": "Quedarse esta noche"
+	},
+	{
+		"id": "-1000006751",
+		"key": "family_long_visit_o2",
+		"en|ch|tc|kr": "\"Ahora estoy ocupado.\""
+	},
+	{
+		"id": "-1000006752",
+		"key": "family_long_visit_busy",
+		"en|ch|tc|kr": "{0} sigue sonriendo, pero los ojos ya no.\n\"Claro. Siempre lo estás.\""
+	},
+	{
+		"id": "-1000006753",
+		"key": "family_sulk_1",
+		"en|ch|tc|kr": "Tus túnicas de repuesto han desaparecido. Todas. {0} lee en el jardín y se esfuerza mucho en no mirarte."
+	},
+	{
+		"id": "-1000006754",
+		"key": "family_sulk_2",
+		"en|ch|tc|kr": "La cena está saladísima. {0} te mira comer con la cara completamente inexpresiva."
+	},
+	{
+		"id": "-1000006755",
+		"key": "family_sulk_3",
+		"en|ch|tc|kr": "Hay una carta en tu almohada con la letra de {0}: \"Querido desconocido que a veces duerme aquí...\""
+	},
+	{
+		"id": "-1000006756",
+		"key": "family_sulk_o1",
+		"en|ch|tc|kr": "Hacer las paces de verdad"
+	},
+	{
+		"id": "-1000006757",
+		"key": "family_sulk_o2",
+		"en|ch|tc|kr": "Fingir que no pasa nada"
+	},
+	{
+		"id": "-1000006758",
+		"key": "family_sulk_made_up",
+		"en|ch|tc|kr": "{0} sorbe por la nariz, te toma de la mano y no la suelta en toda la noche."
+	},
+	{
+		"id": "-1000006759",
+		"key": "family_sulk_ignored",
+		"en|ch|tc|kr": "{0} no dice nada. El silencio de la casa se vuelve un poco más pesado."
+	},
+	{
+		"id": "-1000006760",
+		"key": "family_fight_1",
+		"en|ch|tc|kr": "{0} bloquea la puerta.\n\"Dos años. DOS AÑOS. Siéntate. No - levántate. Esto lo arreglamos ahora, de una forma u otra.\""
+	},
+	{
+		"id": "-1000006761",
+		"key": "family_fight_o1",
+		"en|ch|tc|kr": "\"Entonces arreglémoslo. Un combate de práctica.\""
+	},
+	{
+		"id": "-1000006762",
+		"key": "family_fight_o2",
+		"en|ch|tc|kr": "Disculparse como es debido"
+	},
+	{
+		"id": "-1000006763",
+		"key": "family_fight_o3",
+		"en|ch|tc|kr": "Marcharse"
+	},
+	{
+		"id": "-1000006764",
+		"key": "family_fight_lost",
+		"en|ch|tc|kr": "{0} se queda de pie sobre ti, jadeando, y luego empieza a reír y a llorar a la vez.\n\"¿Te sientes mejor? Porque yo sí.\""
+	},
+	{
+		"id": "-1000006765",
+		"key": "family_fight_won",
+		"en|ch|tc|kr": "{0} se levanta del suelo, rígido y en silencio. Ganar fue un error."
+	},
+	{
+		"id": "-1000006766",
+		"key": "family_fight_sorry",
+		"en|ch|tc|kr": "Te disculpas, como es debido, durante mucho rato. {0} lo escucha todo, y parte del hielo se derrite."
+	},
+	{
+		"id": "-1000006767",
+		"key": "family_fight_walk",
+		"en|ch|tc|kr": "Te marchas. Detrás de ti, algo de porcelana choca contra la pared."
+	},
+	{
+		"id": "-1000006768",
+		"key": "family_affair",
+		"en|ch|tc|kr": "Llegas a casa temprano. {0} no está solo: {1} también está, y nadie finge lo contrario."
+	},
+	{
+		"id": "-1000006769",
+		"key": "family_affair_o1",
+		"en|ch|tc|kr": "Perdonar"
+	},
+	{
+		"id": "-1000006770",
+		"key": "family_affair_o2",
+		"en|ch|tc|kr": "Desafiar a {1}"
+	},
+	{
+		"id": "-1000006771",
+		"key": "family_affair_o3",
+		"en|ch|tc|kr": "\"Se acabó.\""
+	},
+	{
+		"id": "-1000006772",
+		"key": "family_affair_forgive",
+		"en|ch|tc|kr": "Perdonas. {0} llora y jura que lo de {1} ha terminado. Algo entre vosotros sigue roto."
+	},
+	{
+		"id": "-1000006773",
+		"key": "family_affair_fought",
+		"en|ch|tc|kr": "La pelea con {1} termina. {0} lo vio todo y ahora no se atreve a mirarte a los ojos."
+	},
+	{
+		"id": "-1000006774",
+		"key": "family_affair_parted",
+		"en|ch|tc|kr": "Le dejas la casa a {0} y no te llevas más que tu espada. El matrimonio ha terminado."
+	},
+	{
+		"id": "-1000006775",
+		"key": "family_divorce",
+		"en|ch|tc|kr": "{0} se sienta frente a ti, muy tranquilo, lo cual es peor.\n\"Quiero terminar con esto. Te esperé tres años. Estoy cansado de esperar.\""
+	},
+	{
+		"id": "-1000006776",
+		"key": "family_divorce_o1",
+		"en|ch|tc|kr": "\"Si es lo que quieres.\""
+	},
+	{
+		"id": "-1000006777",
+		"key": "family_divorce_o2",
+		"en|ch|tc|kr": "\"Dame una oportunidad de arreglarlo.\""
+	},
+	{
+		"id": "-1000006778",
+		"key": "family_divorce_done",
+		"en|ch|tc|kr": "{0} asiente, prepara un hatillo y se ha ido antes del amanecer. El matrimonio ha terminado."
+	},
+	{
+		"id": "-1000006779",
+		"key": "family_divorce_quest",
+		"en|ch|tc|kr": "{0} se va de todos modos. Pero en la puerta: \"Si lo dices en serio, ya sabes dónde encontrarme.\"\n(Misión: Reparar el vínculo)"
+	},
+	{
+		"id": "-1000006780",
+		"key": "log_family_divorce",
+		"en|ch|tc|kr": "Tu matrimonio con {0} ha terminado"
+	},
+	{
+		"id": "-1000006781",
+		"key": "log_family_affair",
+		"en|ch|tc|kr": "{0} tuvo una aventura con {1}"
+	},
+	{
+		"id": "-1000006782",
+		"key": "log_family_affair_fight",
+		"en|ch|tc|kr": "Desafiaste a {0}, el amante"
 	}
 ]

@@ -583,4 +583,133 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Story
                 PillBodyEvent.Instance.KingFocus = (bool)c.Bag["ts19_focus"];
             });
     }
+
+    public class TS20_HeavenlyLedger : IScenarioDefinition
+    {
+        public string Id => "TS-20";
+        // first options: "How thick?", every entry stood by, every witness thanked, the page chased, "Write my name"
+        public Scenario Create() => StoryDriver.Build(Id, "T", "Story T The Heavenly Ledger: the summons, the audit, the witnesses, the missing page, the verdict", null, null,
+            new[] { "T_Registered", "T_Torn", "T_Mortal" }, null, (c, s) =>
+            {
+                c.Assert(s.Ending != "T_Registered" || Player.GetLuck(LineT_HeavenlyLedger.LUCK_REGISTERED) != null, $"ending {s.Ending}: the destiny of the Register");
+                Player.DelLuck(LineT_HeavenlyLedger.LUCK_REGISTERED);
+            });
+    }
+
+    public class TS21_FirstBlood : IScenarioDefinition
+    {
+        public string Id => "TS-21";
+        // first options: lead, fight {E} (won) and spare, the young one held on, "Become one"
+        public Scenario Create() => StoryDriver.Build(Id, "U", "Story U The First Blood: the blood moon, the council, the rival, the descent, the Ancestor", null, null,
+            new[] { "U_United", "U_Sealed", "U_Primordial" }, null, (c, s) =>
+            {
+                c.Assert(s.Ending != "U_United" || Player.GetLuck(LineU_FirstBlood.LUCK_UNITED) != null, $"ending {s.Ending}: the destiny of the mingled blood");
+                c.Assert(!s.Has("k_saved") || StoryEvent.PreferredHeirs().Any(x => x.GetUnitId() == s.Roles["K"]), "the young one saved: a preferred heir");
+                Player.DelLuck(LineU_FirstBlood.LUCK_UNITED);
+                Player.DelLuck(LineU_FirstBlood.LUCK_BLOOD_GIVEN);
+            });
+    }
+
+    public class TS22_WeighingBell : IScenarioDefinition
+    {
+        public string Id => "TS-22";
+        // first options: carry the bell, grain bought, the seller exposed (spar won), the unseen deed: Saint
+        public Scenario Create() => StoryDriver.Build(Id, "V", "Story V The Weighing Bell: the bell, the starving town, the merit seller, the silent bell", null, null,
+            new[] { "V_Saint", "V_Keeper", "V_Hollow" }, null, (c, s) =>
+            {
+                c.Assert(s.Ending != "V_Saint" || Player.GetLuck(LineV_WeighingBell.LUCK_SAINT) != null, $"ending {s.Ending}: the destiny of the saint");
+                Player.DelLuck(LineV_WeighingBell.LUCK_SAINT);
+            });
+    }
+
+    public class TS23_DebtCollector : IScenarioDefinition
+    {
+        public string Id => "TS-23";
+        // first options: the collector, stones paid, the avenger lets strike, the debt shifted: Shifted (karma 0)
+        public Scenario Create() => StoryDriver.Build(Id, "W", "Story W The Debt Collector: the dead, the instalment, the avenger, the bargain", null, null,
+            new[] { "W_Atoned", "W_Sovereign", "W_Shifted" }, null, (c, s) =>
+            {
+                c.Assert(s.Ending == "W_Sovereign" || MeritEvent.MeritOf(Player) >= 0, $"ending {s.Ending}: no karma left (merit {MeritEvent.MeritOf(Player)})");
+            });
+    }
+
+    public class TS24_MendingBond : IScenarioDefinition
+    {
+        public string Id => "TS-24";
+        // the letter followed, {P} found in {T} (the player moved there), sorry, the three things: Mended
+        public Scenario Create() => StoryDriver.Build(Id, "X", "Story X Mending the Bond: the letter, the town, three things, the answer", null,
+            s => { if (s.Act == 1 && s.Roles.TryGetValue("T", out var t)) StoryDriver.GoToTown(t); },
+            new[] { "X_Mended", "X_Parted", "X_LetGo" }, null, (c, s) => c.Info($"points {s.Flag("points")}, intimacy {StoryLine.Intim(s, "P")}"));
+    }
+
+    // ---- the bounty hunter's life HA-HH (6.6.2, docs/Taoist/11-Bounty-Hunters-Draft.md section 6): first options
+
+    public class TS25_OldHunter : IScenarioDefinition
+    {
+        public string Id => "TS-25";
+        // the partner, the trail lesson, the son's contract told, the demon lord killed together: Partner (the old hunter's eye)
+        public Scenario Create() => StoryDriver.Build(Id, "HA", "Story HA The Old Hunter's Last Contract: the lesson, the son's contract, the demon lord", c => StoryDriver.GoToTown(), null,
+            new[] { "HA_Partner", "HA_Retirement", "HA_Betrayal" }, null, (c, s) =>
+                c.Assert(s.Ending != "HA_Partner" || LineHA_OldHunter.OldHunterEye, "Partner: a bought location stays fresh twice as long"));
+    }
+
+    public class TS26_WrongFace : IScenarioDefinition
+    {
+        public string Id => "TS-26";
+        // the widow heard, the poster's past bought, the poster beaten: Justice (the widow's bounty on it)
+        public Scenario Create() => StoryDriver.Build(Id, "HB", "Story HB The Wrong Face: the widow, the truth, the poster", null, null,
+            new[] { "HB_Justice", "HB_Silence", "HB_Guilt" });
+    }
+
+    public class TS27_HuntedHunter : IScenarioDefinition
+    {
+        public string Id => "TS-27";
+        // the guild's bounty, the poisoner, the archer, the disguise, the master beaten: Guild Master (its bounty cancelled)
+        public Scenario Create() => StoryDriver.Build(Id, "HC", "Story HC Hunted Hunter: the Crow Guild's three, its master", null, null,
+            new[] { "HC_GuildMaster", "HC_Truce", "HC_LoneWolf" }, null, (c, s) =>
+                c.Assert(s.Ending == "HC_LoneWolf" || !WantedEvent.On(Player).Any(x => s.Roles.TryGetValue("G", out var gid) && x.PosterId == gid), "the guild's bounty on the player cancelled"));
+    }
+
+    public class TS28_CopperChild : IScenarioDefinition
+    {
+        public string Id => "TS-28";
+        // the coins refused, the bandit fought and killed, the elder of his sect: The Elder's Wrath
+        public Scenario Create() => StoryDriver.Build(Id, "HD", "Story HD The Child Who Pays in Copper: the bandit, his sect's elder", c => StoryDriver.GoToTown(), null,
+            new[] { "HD_Hero", "HD_Copper", "HD_Wrath" });
+    }
+
+    public class TS29_CompanionBounty : IScenarioDefinition
+    {
+        public string Id => "TS-29";
+        // the notice, the past faced together, the poster fought: Together (the bounties on the companion cancelled)
+        public Scenario Create() => StoryDriver.Build(Id, "HE", "Story HE The Bounty on My Companion: the past, the poster", null, null,
+            new[] { "HE_Together", "HE_Buried", "HE_Lost" }, null, (c, s) =>
+                c.Assert(s.Ending == "HE_Lost" || !WantedEvent.On(StoryLine.U(s, "P")).Any(), "no bounty left on the companion"));
+    }
+
+    public class TS30_PriceOfAName : IScenarioDefinition
+    {
+        public string Id => "TS-30";
+        // the blackmailer paid twice: Bought Silence
+        public Scenario Create() => StoryDriver.Build(Id, "HF", "Story HF The Price of a Name: the letter, the informant, the second price", null, null,
+            new[] { "HF_Silenced", "HF_Bought", "HF_Exposed" });
+    }
+
+    public class TS31_Apprentice : IScenarioDefinition
+    {
+        public string Id => "TS-31";
+        // taken on, the first hunt, the lesson the hard way: Proud Master (the apprentice's fame)
+        public Scenario Create() => StoryDriver.Build(Id, "HG", "Story HG The Hunter's Apprentice: the first hunt, the wrong bounty", null, null,
+            new[] { "HG_Proud", "HG_Fallen", "HG_Buried" }, null, (c, s) =>
+                c.Assert(s.Ending != "HG_Proud" || WantedEvent.FameOf(StoryLine.U(s, "A")) > 0, $"the apprentice's hunter fame: {WantedEvent.FameOf(StoryLine.U(s, "A"))}"));
+    }
+
+    public class TS32_GhostOnTheBoard : IScenarioDefinition
+    {
+        public string Id => "TS-32";
+        // the presence three times, the trap, walk beside me: Guardian Shadow (it joins the player's ambushes)
+        public Scenario Create() => StoryDriver.Build(Id, "HH", "Story HH Ghost on the Board: the presence, the trap, the promise", null, null,
+            new[] { "HH_Guardian", "HH_DebtPaid", "HH_LastHunt" }, null, (c, s) =>
+                c.Assert(s.Ending != "HH_Guardian" || LineHH_GhostOnTheBoard.GuardianId == s.Roles["G"], "the guardian joins the ambushes"));
+    }
 }

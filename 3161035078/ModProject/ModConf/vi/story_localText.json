@@ -4553,5 +4553,2565 @@
 		"id": "-1000007910",
 		"key": "story_I3_wary",
 		"en|ch|tc|kr": "Trước cửa nội điện, {Q} lần đầu mỉm cười - nhưng ngươi đã đề phòng, tay đã đặt lên binh khí.\n{Q}: \"Phong ấn cần một vật tế. ...Đêm qua ngươi cũng không ngủ. Vậy giải quyết theo lối cũ.\""
+	},
+	{
+		"id": "-1000022268",
+		"key": "story_task_desc_T",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000022269",
+		"key": "story_task_desc_U",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000022270",
+		"key": "story_task_desc_V",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000022271",
+		"key": "story_task_desc_W",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000022272",
+		"key": "story_task_desc_X",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000022000",
+		"key": "story_name_T",
+		"en|ch|tc|kr": "Thiên Thư"
+	},
+	{
+		"id": "-1000022001",
+		"key": "story_task_T0",
+		"en|ch|tc|kr": "Một cuộn kim thư rơi từ trời xuống. Hãy nghe {V}, thư lại của Thiên Sách, nói hết."
+	},
+	{
+		"id": "-1000022002",
+		"key": "story_task_T1",
+		"en|ch|tc|kr": "Thanh toán: trả lời cho ba mục trong đời ngươi (trong 2 năm)."
+	},
+	{
+		"id": "-1000022003",
+		"key": "story_task_T2",
+		"en|ch|tc|kr": "Các nhân chứng bước lên bậc mây."
+	},
+	{
+		"id": "-1000022004",
+		"key": "story_task_T3",
+		"en|ch|tc|kr": "Một trang trong thiên thư của ngươi bị đánh cắp: đoạt lại (trong 3 năm)."
+	},
+	{
+		"id": "-1000022005",
+		"key": "story_task_T4",
+		"en|ch|tc|kr": "Phán quyết chờ ngươi đột phá lên cảnh giới thứ mười."
+	},
+	{
+		"id": "-1000022006",
+		"key": "story_T0_1",
+		"en|ch|tc|kr": "Một cuộn kim thư rơi từ trời quang xuống, trúng ngay đầu ngươi."
+	},
+	{
+		"id": "-1000022007",
+		"key": "story_T0_2",
+		"en|ch|tc|kr": "Một người đàn ông mặc áo xám, mặt mũi mệt mỏi, kẹp bàn tính dưới nách, theo mây đuổi xuống.\n{V}: \"Tu sĩ {p}? Tốt. Tên ngươi được đưa vào Tiên Tịch. Chúc mừng. Có điều...\"\nHắn mở cuộn thư. Cuộn thư cứ dài mãi.\n{V}: \"...hồ sơ của ngươi dày quá.\""
+	},
+	{
+		"id": "-1000022008",
+		"key": "story_T0_2_o1",
+		"en|ch|tc|kr": "\"Dày cỡ nào?\""
+	},
+	{
+		"id": "-1000022009",
+		"key": "story_T0_2_o2",
+		"en|ch|tc|kr": "\"Ta không cần trời cho phép.\""
+	},
+	{
+		"id": "-1000022010",
+		"key": "story_T0_3a",
+		"en|ch|tc|kr": "{V}: \"Dày đến mức ta phải mang theo cơm trưa.\""
+	},
+	{
+		"id": "-1000022011",
+		"key": "story_T0_3b",
+		"en|ch|tc|kr": "{V}: \"Chẳng ai cần cả. Cho tới khi sét đánh. Ký vào đây - đùa thôi. Đừng ký gì vội.\""
+	},
+	{
+		"id": "-1000022012",
+		"key": "story_T0_race_human",
+		"en|ch|tc|kr": "{V}: \"Nhân tộc. Tốt, cái này có mẫu sẵn.\""
+	},
+	{
+		"id": "-1000022013",
+		"key": "story_T0_race_demon",
+		"en|ch|tc|kr": "{V}: \"Yêu tộc... mẫu Ất Thất, ba bản. Và làm ơn đừng ăn thư lại. Người trước vẫn đang nghỉ phép.\""
+	},
+	{
+		"id": "-1000022014",
+		"key": "story_T0_race_devil",
+		"en|ch|tc|kr": "{V}: \"Hồ sơ của ngươi màu đỏ. Không phải mực - là chính hồ sơ. Chuyện này để sau.\""
+	},
+	{
+		"id": "-1000022015",
+		"key": "story_T0_race_spirit",
+		"en|ch|tc|kr": "{V}: \"Linh tộc. Vì lý do lịch sử, xếp vào mục thời tiết. Đừng hỏi.\""
+	},
+	{
+		"id": "-1000022016",
+		"key": "story_T0_race_dragon",
+		"en|ch|tc|kr": "{V}: \"Long tộc có sổ riêng. Cổ hơn. Vô lễ hơn. Bên đó trả ngươi về cho bọn ta.\""
+	},
+	{
+		"id": "-1000022017",
+		"key": "story_T0_race_ghost",
+		"en|ch|tc|kr": "{V}: \"Nói cho đúng thì ngươi đã chết rồi, khiến thủ tục rắc rối hơn hẳn.\""
+	},
+	{
+		"id": "-1000022018",
+		"key": "story_T0_4",
+		"en|ch|tc|kr": "{V}: \"Trước hết là thanh toán. Khi ngươi sẵn sàng ta sẽ quay lại. Trời rất kiên nhẫn. Ta thì không, nhưng trời thì có.\""
+	},
+	{
+		"id": "-1000022019",
+		"key": "story_T1_1",
+		"en|ch|tc|kr": "{V} ngồi lên mây như ngồi ghế. Bàn tính lách cách.\n{V}: \"Có ba mục sáng hơn hẳn. Từng mục một.\""
+	},
+	{
+		"id": "-1000022020",
+		"key": "story_T1_e",
+		"en|ch|tc|kr": "{V}: \"Mục: {0}. Giải thích?\""
+	},
+	{
+		"id": "-1000022021",
+		"key": "story_T1_e_o1",
+		"en|ch|tc|kr": "\"Làm lại ta vẫn làm vậy.\""
+	},
+	{
+		"id": "-1000022022",
+		"key": "story_T1_e_o2",
+		"en|ch|tc|kr": "\"Ta đã sai.\""
+	},
+	{
+		"id": "-1000022023",
+		"key": "story_T1_e_o3",
+		"en|ch|tc|kr": "\"Đây là chút quyên góp.\" ({1} linh thạch)"
+	},
+	{
+		"id": "-1000022024",
+		"key": "story_T1_entry_line",
+		"en|ch|tc|kr": "kết cục của \"{0}\""
+	},
+	{
+		"id": "-1000022025",
+		"key": "story_T1_entry_merit",
+		"en|ch|tc|kr": "việc ngươi làm - {0}"
+	},
+	{
+		"id": "-1000022026",
+		"key": "story_T1_entry_purse",
+		"en|ch|tc|kr": "một túi {0} linh thạch"
+	},
+	{
+		"id": "-1000022027",
+		"key": "story_T1_entry_blood",
+		"en|ch|tc|kr": "máu của các tộc khác trên tay ngươi"
+	},
+	{
+		"id": "-1000022028",
+		"key": "story_T1_stand",
+		"en|ch|tc|kr": "{V}: \"Ghi nhận. Rất dứt khoát.\""
+	},
+	{
+		"id": "-1000022029",
+		"key": "story_T1_remorse",
+		"en|ch|tc|kr": "{V} viết một dòng nhỏ bên lề.\n{V}: \"Hối hận. Có tính. Một nửa.\""
+	},
+	{
+		"id": "-1000022030",
+		"key": "story_T1_donate",
+		"en|ch|tc|kr": "{V}: \"Trời không nhận hối lộ. Trời nhận quyên góp. Hai cái khác nhau. Khác ở cái biên lai.\""
+	},
+	{
+		"id": "-1000022031",
+		"key": "story_T1_bribe",
+		"en|ch|tc|kr": "{V}: \"Hai lần là quyên góp. Ba lần là hối lộ. Cất đi.\""
+	},
+	{
+		"id": "-1000022032",
+		"key": "story_T1_end",
+		"en|ch|tc|kr": "{V} gập bàn tính đánh tách.\n{V}: \"Kết dư: {0}. Không phải tệ nhất ta từng thấy. Cũng không phải tốt nhất. Phần còn lại để nhân chứng quyết.\""
+	},
+	{
+		"id": "-1000022033",
+		"key": "story_T1_bal_good",
+		"en|ch|tc|kr": "có lợi cho ngươi"
+	},
+	{
+		"id": "-1000022034",
+		"key": "story_T1_bal_even",
+		"en|ch|tc|kr": "ngang bằng"
+	},
+	{
+		"id": "-1000022035",
+		"key": "story_T1_bal_bad",
+		"en|ch|tc|kr": "bất lợi cho ngươi"
+	},
+	{
+		"id": "-1000022036",
+		"key": "story_T1_late",
+		"en|ch|tc|kr": "{V}: \"Ngươi lỡ buổi thanh toán. Tiên Tịch vẫn thanh toán ngươi. Vắng mặt. Rất kỹ lưỡng.\""
+	},
+	{
+		"id": "-1000022037",
+		"key": "story_T2_1",
+		"en|ch|tc|kr": "Tiếng bước chân lần lượt lên bậc mây: những người trong đời ngươi."
+	},
+	{
+		"id": "-1000022038",
+		"key": "story_T2_good",
+		"en|ch|tc|kr": "{0} bước lên bậc mây, đứng cạnh ngươi.\n\"Ta làm chứng cho {p}. Vì \"{1}\". Ngươi biết vì sao.\""
+	},
+	{
+		"id": "-1000022039",
+		"key": "story_T2_bad",
+		"en|ch|tc|kr": "{0} bước lên bậc mây, đứng đối diện ngươi.\n\"Ta làm chứng chống lại {p}. Vì \"{1}\". Trời nên biết.\""
+	},
+	{
+		"id": "-1000022040",
+		"key": "story_T2_A_good",
+		"en|ch|tc|kr": "{0} bước lên bậc mây, kiếm đeo sau lưng.\n\"Ta đến, vì nếu là ta, ngươi cũng sẽ đến.\""
+	},
+	{
+		"id": "-1000022041",
+		"key": "story_T2_A_bad",
+		"en|ch|tc|kr": "{0} bước lên bậc mây, không thèm nhìn ngươi.\n\"Ngươi đã giao ta đi. Cái lạnh của phòng giam ấy ta chưa quên.\""
+	},
+	{
+		"id": "-1000022042",
+		"key": "story_T2_B_good",
+		"en|ch|tc|kr": "{0} thở hồng hộc leo lên bậc mây.\n\"Ta đến với tư cách chủ nợ. Cũng là bạn. Chủ yếu là chủ nợ.\""
+	},
+	{
+		"id": "-1000022043",
+		"key": "story_T2_B_bad",
+		"en|ch|tc|kr": "{0} kẹp sổ sách dưới nách leo lên.\n\"Trời ơi, ta ghi hết rồi. Từng đồng một.\""
+	},
+	{
+		"id": "-1000022044",
+		"key": "story_T2_G_good",
+		"en|ch|tc|kr": "{0} nhảy hai bậc một.\n\"Nếu có ai được đánh bại {p}, thì phải là ta. Không phải trời.\""
+	},
+	{
+		"id": "-1000022045",
+		"key": "story_T2_G_bad",
+		"en|ch|tc|kr": "{0} tựa vào lan can bậc mây.\n\"Ta sẽ làm chứng chống lại ngươi. Không phải vì ngươi sai. Vì ta thua.\""
+	},
+	{
+		"id": "-1000022046",
+		"key": "story_T2_H_good",
+		"en|ch|tc|kr": "{0} xách một giỏ có nắp lên.\n\"Ta mang sủi cảo. Trông trời có vẻ đói.\""
+	},
+	{
+		"id": "-1000022047",
+		"key": "story_T2_H_bad",
+		"en|ch|tc|kr": "{0} bước lên, tay áo còn dính tro.\n\"Quán trọ cháy rồi. Ngươi không có ở đó.\""
+	},
+	{
+		"id": "-1000022048",
+		"key": "story_T2_E_good",
+		"en|ch|tc|kr": "{0} bưng một chậu thảo dược lên.\n\"Sư phụ, bài học đầu tiên của vườn thuốc là kiên nhẫn. Con mang nó đến đây.\""
+	},
+	{
+		"id": "-1000022049",
+		"key": "story_T2_E_bad",
+		"en|ch|tc|kr": "{0} bước lên rồi dừng giữa chừng.\n\"Người hứa sẽ đến thăm. Con đã đợi ba lần.\""
+	},
+	{
+		"id": "-1000022050",
+		"key": "story_T2_J_good",
+		"en|ch|tc|kr": "{0} bước lên bậc mây, hắc hỏa lặng lẽ trong một bàn tay.\n\"Cứ hỏi họ về ta. Ta còn sống là nhờ {p}.\""
+	},
+	{
+		"id": "-1000022051",
+		"key": "story_T2_J_bad",
+		"en|ch|tc|kr": "{0} đứng tận cuối bậc mây, không nói gì. Hắc hỏa đã nói đủ."
+	},
+	{
+		"id": "-1000022052",
+		"key": "story_T2_o1",
+		"en|ch|tc|kr": "Cảm ơn"
+	},
+	{
+		"id": "-1000022053",
+		"key": "story_T2_o2",
+		"en|ch|tc|kr": "Im lặng"
+	},
+	{
+		"id": "-1000022054",
+		"key": "story_T2_none",
+		"en|ch|tc|kr": "Rất lâu không ai bước lên. Rồi đạo lữ của ngươi, con cái ngươi, kẻ thù lâu năm nhất của ngươi - những ai còn lại."
+	},
+	{
+		"id": "-1000022055",
+		"key": "story_T2_kin",
+		"en|ch|tc|kr": "{0}, một trưởng lão của {1}, bước lên bậc mây.\n\"Huyết mạch của ngươi bảo lãnh cho ngươi.\""
+	},
+	{
+		"id": "-1000022056",
+		"key": "story_T2_foe_bad",
+		"en|ch|tc|kr": "{0}, một trưởng lão của {1}, bước lên bậc mây.\n\"Tộc ta còn nhớ ngươi. Chẳng phải ký ức đẹp.\""
+	},
+	{
+		"id": "-1000022057",
+		"key": "story_T2_foe_good",
+		"en|ch|tc|kr": "{0}, một trưởng lão của {1}, bước lên bậc mây.\n\"Tộc ta buôn bán với tộc ngươi. Bọn ta làm chứng cho ngươi.\""
+	},
+	{
+		"id": "-1000022058",
+		"key": "story_T2_end",
+		"en|ch|tc|kr": "{V}: \"{0} người ủng hộ, {1} người phản đối. Trời đã nghe.\"\nHắn lật một trang. Lật lại. Mặt tái mét."
+	},
+	{
+		"id": "-1000022059",
+		"key": "story_T3_1",
+		"en|ch|tc|kr": "{V}: \"Thiếu một trang. Trang của ngươi. Trang có ghi kết cục.\""
+	},
+	{
+		"id": "-1000022060",
+		"key": "story_T3_thief_L",
+		"en|ch|tc|kr": "Mực nhỏ giọt ngược lên từ mép rách, về phía chân trời.\n{V}: \"Là tâm ma của ngươi. Nó thích trang đó. Nó tưởng chính nó viết.\""
+	},
+	{
+		"id": "-1000022061",
+		"key": "story_T3_thief_K",
+		"en|ch|tc|kr": "Mực nhỏ giọt ngược lên từ mép rách, lách tách sét đánh.\n{V}: \"Tàn hồn lôi kiếp của ngươi. Già cả hay thù dai.\""
+	},
+	{
+		"id": "-1000022062",
+		"key": "story_T3_thief_ink",
+		"en|ch|tc|kr": "Mực nhỏ giọt ngược lên từ mép rách rồi tụ thành hình người.\n{V}: \"Mặc Ảnh. Giấy tờ của thiên đình đôi khi đẻ ra thứ này. Lỗi bọn ta. Xin lỗi.\""
+	},
+	{
+		"id": "-1000022063",
+		"key": "story_T3_o1",
+		"en|ch|tc|kr": "Đuổi theo trang thư"
+	},
+	{
+		"id": "-1000022064",
+		"key": "story_T3_won",
+		"en|ch|tc|kr": "Cái bóng tan nát. Trang thư bay về cuộn, hơi nhàu.\n{V}: \"Để ta là lại.\""
+	},
+	{
+		"id": "-1000022065",
+		"key": "story_T3_lost",
+		"en|ch|tc|kr": "Cái bóng mang trang thư lẩn vào mây. Ngươi tỉnh dậy trên mặt đất, một năm sau."
+	},
+	{
+		"id": "-1000022066",
+		"key": "story_T3_late",
+		"en|ch|tc|kr": "{V}: \"Bọn ta viết cho ngươi một trang mới. Nó... ngắn hơn.\""
+	},
+	{
+		"id": "-1000022067",
+		"key": "story_T4_1",
+		"en|ch|tc|kr": "Bầu trời lúc ngươi đột phá không xám. Nó màu vàng, và nó đang đọc."
+	},
+	{
+		"id": "-1000022068",
+		"key": "story_T4_2",
+		"en|ch|tc|kr": "{V} hiếm hoi đặt bàn tính xuống.\n{V}: \"Tu sĩ {p}. Giờ Tiên Tịch sẽ ghi tên ngươi, hoặc không. Ngươi có quyền lên tiếng. Ít ai có.\""
+	},
+	{
+		"id": "-1000022069",
+		"key": "story_T4_o1",
+		"en|ch|tc|kr": "\"Ghi tên ta vào.\""
+	},
+	{
+		"id": "-1000022070",
+		"key": "story_T4_o2",
+		"en|ch|tc|kr": "\"Xé trang đó đi.\""
+	},
+	{
+		"id": "-1000022071",
+		"key": "story_T4_o3",
+		"en|ch|tc|kr": "\"Chưa phải lúc. Ở đây ta chưa xong việc.\""
+	},
+	{
+		"id": "-1000022072",
+		"key": "story_T4_storm",
+		"en|ch|tc|kr": "Ánh vàng hóa thành sấm sét. {0} nhân chứng bước vào cùng ngươi; {1} người góp thêm tia sét."
+	},
+	{
+		"id": "-1000022073",
+		"key": "story_T4_after",
+		"en|ch|tc|kr": "{V}: \"Thôi. Cơm trưa của ta cũng mất rồi. Tạm biệt, {p}. Hoặc chào buổi sáng. Cái nào cũng được.\""
+	},
+	{
+		"id": "-1000022074",
+		"key": "story_T4_lost",
+		"en|ch|tc|kr": "Sét đánh ngươi gục xuống. Tỉnh lại, trời đã xám trở lại, phán quyết bị hoãn."
+	},
+	{
+		"id": "-1000022075",
+		"key": "story_endT_Registered",
+		"en|ch|tc|kr": "Tên ngươi được viết bằng vàng. Đâu đó trên mây, một tiếng chuông ngân lên, vì ngươi.\n{V}: \"Tiên nhân trong Tiên Tịch. Cố đừng khiến ta hối hận vì đã làm thủ tục.\""
+	},
+	{
+		"id": "-1000022076",
+		"key": "story_endT_Torn",
+		"en|ch|tc|kr": "Ngươi xé trang đó. Bầu trời vàng rung chuyển, giận dữ, nhưng vẫn để ngươi qua.\n{V}: \"Chưa từng có ai... Ta sẽ phải làm một mẫu đơn mới cho chuyện này.\""
+	},
+	{
+		"id": "-1000022077",
+		"key": "story_endT_Mortal",
+		"en|ch|tc|kr": "{V} chậm rãi cuộn thư lại.\n{V}: \"Vậy thì chưa. Ta sẽ để hồ sơ của ngươi trên bàn ta. Bàn ta to lắm.\""
+	},
+	{
+		"id": "-1000022078",
+		"key": "story_end_T_Registered",
+		"en|ch|tc|kr": "Tiên nhân trong Tiên Tịch"
+	},
+	{
+		"id": "-1000022273",
+		"key": "story_luck_registered",
+		"en|ch|tc|kr": "Tiên nhân trong Tiên Tịch"
+	},
+	{
+		"id": "-1000022079",
+		"key": "story_end_T_Torn",
+		"en|ch|tc|kr": "Xé Thiên Thư"
+	},
+	{
+		"id": "-1000022275",
+		"key": "story_luck_torn",
+		"en|ch|tc|kr": "Xé Thiên Thư"
+	},
+	{
+		"id": "-1000022080",
+		"key": "story_end_T_Mortal",
+		"en|ch|tc|kr": "Tự nguyện làm phàm nhân"
+	},
+	{
+		"id": "-1000022081",
+		"key": "story_T_enforcer",
+		"en|ch|tc|kr": "Một Chấp Pháp Thiên Đình đã giáng xuống vì kẻ xé Thiên Thư."
+	},
+	{
+		"id": "-1000022082",
+		"key": "story_T_gift",
+		"en|ch|tc|kr": "{V} ghé qua với ấm trà và một gói quà từ trên trời: {0}."
+	},
+	{
+		"id": "-1000022083",
+		"key": "story_name_U",
+		"en|ch|tc|kr": "Huyết Tổ"
+	},
+	{
+		"id": "-1000022084",
+		"key": "story_task_U0",
+		"en|ch|tc|kr": "Trăng đỏ. Có thứ gì dưới thế giới gọi tên ngươi."
+	},
+	{
+		"id": "-1000022085",
+		"key": "story_task_U1",
+		"en|ch|tc|kr": "Các thế lực lớn tụ họp trên một ngọn núi mới (trong 1 năm)."
+	},
+	{
+		"id": "-1000022086",
+		"key": "story_task_U2",
+		"en|ch|tc|kr": "Đáp lại mũi tên đen của {E} (trong 2 năm)."
+	},
+	{
+		"id": "-1000022087",
+		"key": "story_task_U3",
+		"en|ch|tc|kr": "Đi xuống qua phong ấn dưới đáy biển (trong 3 năm)."
+	},
+	{
+		"id": "-1000022088",
+		"key": "story_task_U4",
+		"en|ch|tc|kr": "Đối mặt Huyết Tổ."
+	},
+	{
+		"id": "-1000022089",
+		"key": "story_U0_1",
+		"en|ch|tc|kr": "Trăng mọc đỏ. Ở mọi thành, mọi tu sĩ cùng lúc mơ cùng một giấc mơ."
+	},
+	{
+		"id": "-1000022090",
+		"key": "story_U0_2",
+		"en|ch|tc|kr": "Trong mơ, máu ngươi bốc cháy, và có thứ gì dưới thế giới cất tiếng - không phải tên ngươi, mà một cái tên cổ hơn.\nGiọng nói ấy bảo: \"Con à. Con đã lớn thế này rồi. Về nhà đi.\""
+	},
+	{
+		"id": "-1000022091",
+		"key": "story_U0_race_human",
+		"en|ch|tc|kr": "Giấc mơ cho ngươi thấy một tàng thư các, mọi cuốn sách đều mở."
+	},
+	{
+		"id": "-1000022092",
+		"key": "story_U0_race_demon",
+		"en|ch|tc|kr": "Giấc mơ cho ngươi thấy một khu rừng biết thở."
+	},
+	{
+		"id": "-1000022093",
+		"key": "story_U0_race_devil",
+		"en|ch|tc|kr": "Giấc mơ cho ngươi thấy một hồ máu, lặng như gương."
+	},
+	{
+		"id": "-1000022094",
+		"key": "story_U0_race_spirit",
+		"en|ch|tc|kr": "Giấc mơ cho ngươi thấy cơn gió, viết đi viết lại tên ngươi."
+	},
+	{
+		"id": "-1000022095",
+		"key": "story_U0_race_dragon",
+		"en|ch|tc|kr": "Giấc mơ cho ngươi thấy một bầu trời quá nhỏ cho ngươi."
+	},
+	{
+		"id": "-1000022096",
+		"key": "story_U0_race_ghost",
+		"en|ch|tc|kr": "Giấc mơ cho ngươi thấy nấm mồ của chính ngươi, trống rỗng, đang đợi."
+	},
+	{
+		"id": "-1000022097",
+		"key": "story_U0_3",
+		"en|ch|tc|kr": "Ngươi tỉnh giấc. Xa xa, yêu thú ven biển tru cả đêm, nghe mạnh hơn hôm qua."
+	},
+	{
+		"id": "-1000022098",
+		"key": "story_U1_1",
+		"en|ch|tc|kr": "Các thế lực lớn gặp nhau trên một ngọn núi hôm qua chưa có. Tông chủ, thành chủ, cả những lão quái trăm năm chưa rời động phủ."
+	},
+	{
+		"id": "-1000022099",
+		"key": "story_U1_2",
+		"en|ch|tc|kr": "{E} đến sau cùng, không hành lễ.\n{E}: \"Vậy là {p} cũng tới. Tốt. Khi hỏng việc thì phải có người gánh tội.\""
+	},
+	{
+		"id": "-1000022100",
+		"key": "story_U1_2_mr",
+		"en|ch|tc|kr": "{E} đến sau cùng cùng {0}, không hành lễ.\n{E}: \"{0} xưa nay vẫn ngồi chỗ cũ - tách riêng. Đi hỏi đám bạn {1} của ngươi vì sao.\""
+	},
+	{
+		"id": "-1000022101",
+		"key": "story_U1_o1",
+		"en|ch|tc|kr": "\"Ta sẽ dẫn đầu.\""
+	},
+	{
+		"id": "-1000022102",
+		"key": "story_U1_o2",
+		"en|ch|tc|kr": "\"Ta sẽ đi theo.\""
+	},
+	{
+		"id": "-1000022103",
+		"key": "story_U1_o3",
+		"en|ch|tc|kr": "\"Ta đi một mình.\""
+	},
+	{
+		"id": "-1000022104",
+		"key": "story_U1_laugh",
+		"en|ch|tc|kr": "Tiếng cười vang khắp núi.\n{E}: \"Dẫn đầu? Vậy chứng minh đi. Ở đây, ngay bây giờ, trước mặt mọi người.\""
+	},
+	{
+		"id": "-1000022105",
+		"key": "story_U1_lead",
+		"en|ch|tc|kr": "Hội nghị im bặt, rồi làm theo kế hoạch của ngươi. {E} nheo mắt nhìn ngươi."
+	},
+	{
+		"id": "-1000022106",
+		"key": "story_U1_follow",
+		"en|ch|tc|kr": "Ngươi đứng cùng những người khác. Hội nghị cãi nhau tới sáng và chẳng quyết được gì, như mọi khi."
+	},
+	{
+		"id": "-1000022107",
+		"key": "story_U1_alone",
+		"en|ch|tc|kr": "Ngươi rời núi trước khi hội nghị tan. Sau lưng, {E} bật cười."
+	},
+	{
+		"id": "-1000022108",
+		"key": "story_U1_late",
+		"en|ch|tc|kr": "Hội nghị xuống biển mà không có ngươi. Một nửa không trở lên nữa."
+	},
+	{
+		"id": "-1000022109",
+		"key": "story_U2_1",
+		"en|ch|tc|kr": "Một mũi tên đen cắm phập vào tường bên cạnh ngươi. Buộc theo một mẩu giấy: \"Đến một mình. Mang theo máu của ngươi.\""
+	},
+	{
+		"id": "-1000022110",
+		"key": "story_U2_2",
+		"en|ch|tc|kr": "{E}: \"Huyết Tổ muốn một dòng máu nuốt hết các dòng khác. Ta muốn chắc đó là máu của ta. Nghĩa là máu ngươi phải đi trước. Không có ý gì đâu. À - có chút chút.\""
+	},
+	{
+		"id": "-1000022111",
+		"key": "story_U2_2_mr",
+		"en|ch|tc|kr": "{E}: \"{0} của ta có mặt ở đây trước {1} của ngươi. Và sẽ còn ở đây sau.\""
+	},
+	{
+		"id": "-1000022112",
+		"key": "story_U2_o1",
+		"en|ch|tc|kr": "\"Vậy thì đấu với ta.\""
+	},
+	{
+		"id": "-1000022113",
+		"key": "story_U2_o2",
+		"en|ch|tc|kr": "\"Hoặc chúng ta cùng xuống.\""
+	},
+	{
+		"id": "-1000022114",
+		"key": "story_U2_o3",
+		"en|ch|tc|kr": "\"Máu ngươi có thể đi trước.\""
+	},
+	{
+		"id": "-1000022115",
+		"key": "story_U2_won",
+		"en|ch|tc|kr": "{E} quỳ trong bụi đất, thở dốc.\n{E}: \"Sao? Kết liễu đi, hoặc thôi. Ta không van xin đâu.\""
+	},
+	{
+		"id": "-1000022116",
+		"key": "story_U2_won_o1",
+		"en|ch|tc|kr": "Tha cho đối phương"
+	},
+	{
+		"id": "-1000022117",
+		"key": "story_U2_won_o2",
+		"en|ch|tc|kr": "Kết liễu"
+	},
+	{
+		"id": "-1000022118",
+		"key": "story_U2_spared",
+		"en|ch|tc|kr": "{E} đứng dậy, nhổ ra một búng máu.\n{E}: \"Được. Ta nợ ngươi một lần. Ta ghét chuyện đó.\""
+	},
+	{
+		"id": "-1000022119",
+		"key": "story_U2_ended",
+		"en|ch|tc|kr": "{E} ngã xuống và không dậy nữa. Mũi tên đen trên tường mục nát trước khi trời sáng."
+	},
+	{
+		"id": "-1000022120",
+		"key": "story_U2_lost",
+		"en|ch|tc|kr": "Ngươi tỉnh dậy một mình. {E} đã xuống phong ấn mà không có ngươi."
+	},
+	{
+		"id": "-1000022121",
+		"key": "story_U2_oath",
+		"en|ch|tc|kr": "{E} cứa lòng bàn tay rồi chìa ra.\n{E}: \"Vậy thì huyết thệ. Nếu ngươi phản bội ta, ta sẽ biết - hình như đây cũng là máu của ta.\""
+	},
+	{
+		"id": "-1000022122",
+		"key": "story_U2_betray",
+		"en|ch|tc|kr": "Ngươi giao {E} cho bọn tay sai của Huyết Tổ, cả những sợi chỉ đỏ. Âm thanh khi họ bị kéo xuống sẽ còn ám ngươi mãi."
+	},
+	{
+		"id": "-1000022123",
+		"key": "story_U3_1",
+		"en|ch|tc|kr": "Phong ấn là một cánh cửa dưới đáy biển, và nó đang mở. Những thứ làm bằng máu bước lên bậc thang đón ngươi."
+	},
+	{
+		"id": "-1000022124",
+		"key": "story_U3_1_o1",
+		"en|ch|tc|kr": "Đánh mở đường xuống"
+	},
+	{
+		"id": "-1000022125",
+		"key": "story_U3_2",
+		"en|ch|tc|kr": "Sâu hơn nữa, ngươi tìm thấy {K}, bị rút mất nửa máu, trói bằng những sợi chỉ đỏ đập như mạch máu.\n{K}: \"Con đến giúp. Kết quả... không như kế hoạch.\""
+	},
+	{
+		"id": "-1000022128",
+		"key": "story_U3_o3",
+		"en|ch|tc|kr": "\"Để sau.\""
+	},
+	{
+		"id": "-1000022129",
+		"key": "story_U3_hold",
+		"en|ch|tc|kr": "Ngươi cắt đứt chỉ và truyền máu cho {K} đến khi sắc mặt hồng trở lại. Ngươi sẽ còn thấy hậu quả nhiều năm."
+	},
+	{
+		"id": "-1000022130",
+		"key": "story_U3_carry",
+		"en|ch|tc|kr": "{E} vác {K} lên vai không nói một lời rồi leo ngược lên. Ngươi tiếp tục đi một mình."
+	},
+	{
+		"id": "-1000022131",
+		"key": "story_U3_later",
+		"en|ch|tc|kr": "Ngươi đi tiếp. Khi quay lại, {K} vẫn sống, nhưng những sợi chỉ đã lấy mất một nửa số năm còn lại."
+	},
+	{
+		"id": "-1000022132",
+		"key": "story_U3_lost",
+		"en|ch|tc|kr": "Những thứ làm bằng máu kéo ngươi trở lại mặt biển. Cánh cửa vẫn mở. Ngươi sẽ phải xuống lần nữa."
+	},
+	{
+		"id": "-1000022133",
+		"key": "story_U4_1",
+		"en|ch|tc|kr": "Dưới đáy không có quái vật. Chỉ có một trái tim, to như một tòa thành, vẫn đang đập."
+	},
+	{
+		"id": "-1000022134",
+		"key": "story_U4_2",
+		"en|ch|tc|kr": "Giọng nói ấy bảo: \"Con à. Mọi cuộc chiến con từng đánh đều diễn ra giữa các ngón tay ta. Trả máu cho ta, rồi sẽ chẳng còn ngón tay nào nữa. Chỉ còn một bàn tay.\""
+	},
+	{
+		"id": "-1000022135",
+		"key": "story_U4_o1",
+		"en|ch|tc|kr": "\"Hợp làm một.\""
+	},
+	{
+		"id": "-1000022136",
+		"key": "story_U4_o2",
+		"en|ch|tc|kr": "\"Ngủ tiếp đi.\""
+	},
+	{
+		"id": "-1000022137",
+		"key": "story_U4_o3",
+		"en|ch|tc|kr": "\"Không. Ta sẽ lấy máu của ngươi.\""
+	},
+	{
+		"id": "-1000022138",
+		"key": "story_U4_price",
+		"en|ch|tc|kr": "Phong ấn chỉ vững khi có người trả giá bằng năm tháng của mình."
+	},
+	{
+		"id": "-1000022139",
+		"key": "story_U4_price_o1",
+		"en|ch|tc|kr": "Tự trả 300 năm thọ nguyên"
+	},
+	{
+		"id": "-1000022140",
+		"key": "story_U4_price_o2",
+		"en|ch|tc|kr": "Để {E} trả"
+	},
+	{
+		"id": "-1000022141",
+		"key": "story_U4_sacrifice",
+		"en|ch|tc|kr": "{E}: \"Đừng nhìn ta như thế. Một thế giới không có các tộc thì ta ghét lắm. Lúc đó ta còn biết khinh ai?\""
+	},
+	{
+		"id": "-1000022142",
+		"key": "story_U4_lost",
+		"en|ch|tc|kr": "Trái tim đập một nhịp, biển hất ngươi ra ngoài. Nó vẫn đang đợi."
+	},
+	{
+		"id": "-1000022143",
+		"key": "story_endU_United",
+		"en|ch|tc|kr": "Trái tim ngừng đập, và mọi huyết mạch trên đời bỗng thấy bớt cô đơn một chút."
+	},
+	{
+		"id": "-1000022144",
+		"key": "story_endU_Sealed",
+		"en|ch|tc|kr": "Cánh cửa khép lại. Ít nhất một nghìn năm. Ở mọi thành, người ta lập đền thờ người đã trả giá."
+	},
+	{
+		"id": "-1000022145",
+		"key": "story_endU_Primordial",
+		"en|ch|tc|kr": "Trái tim vỡ, máu của nó chảy vào ngươi. Thế gian quanh ngươi lặng đi, như khu rừng khi hổ đi qua."
+	},
+	{
+		"id": "-1000022146",
+		"key": "story_end_U_United",
+		"en|ch|tc|kr": "Vạn huyết quy nhất"
+	},
+	{
+		"id": "-1000022277",
+		"key": "story_luck_united",
+		"en|ch|tc|kr": "Vạn huyết quy nhất"
+	},
+	{
+		"id": "-1000022147",
+		"key": "story_end_U_Sealed",
+		"en|ch|tc|kr": "Phong ấn lần nữa"
+	},
+	{
+		"id": "-1000022148",
+		"key": "story_end_U_Primordial",
+		"en|ch|tc|kr": "Thủy tổ chi huyết"
+	},
+	{
+		"id": "-1000022279",
+		"key": "story_luck_primordial",
+		"en|ch|tc|kr": "Thủy tổ chi huyết"
+	},
+	{
+		"id": "-1000022149",
+		"key": "story_name_V",
+		"en|ch|tc|kr": "Xứng Đức Chung"
+	},
+	{
+		"id": "-1000022150",
+		"key": "story_task_V0",
+		"en|ch|tc|kr": "Chiếc chuông của một lão tăng đã ngân vì ngươi. Hãy nghe {M} nhờ gì."
+	},
+	{
+		"id": "-1000022151",
+		"key": "story_task_V1",
+		"en|ch|tc|kr": "Mang chuông đến thành đang đói (trong 2 năm)."
+	},
+	{
+		"id": "-1000022152",
+		"key": "story_task_V2",
+		"en|ch|tc|kr": "Có kẻ bán công đức theo lạng: xử lý {X} (trong 2 năm)."
+	},
+	{
+		"id": "-1000022153",
+		"key": "story_task_V3",
+		"en|ch|tc|kr": "Chuông đã im. {M} sắp ra đi."
+	},
+	{
+		"id": "-1000022154",
+		"key": "story_task_V4",
+		"en|ch|tc|kr": "Tiếng chuông cuối cùng."
+	},
+	{
+		"id": "-1000022155",
+		"key": "story_V0_1",
+		"en|ch|tc|kr": "Một lão tăng cầm cái bát sứt chặn ngươi trên đường. Chiếc chuông đồng trên lưng ông tự ngân lên.\n{M}: \"Nó không ngân vì ai cũng được. Nó cân những gì một người đã làm, và nó đã ngân. Thí chủ mang giúp nó một đoạn được không? Lưng lão già rồi.\""
+	},
+	{
+		"id": "-1000022156",
+		"key": "story_V0_1_o1",
+		"en|ch|tc|kr": "Mang chuông"
+	},
+	{
+		"id": "-1000022157",
+		"key": "story_V0_1_o2",
+		"en|ch|tc|kr": "\"Tìm người khác đi.\""
+	},
+	{
+		"id": "-1000022158",
+		"key": "story_V1_1",
+		"en|ch|tc|kr": "Chuông dẫn ngươi đến một thành kho lúa đầy ắp mà đường phố đói lả. Nhà giàu đều khóa cửa."
+	},
+	{
+		"id": "-1000022159",
+		"key": "story_V1_1_o1",
+		"en|ch|tc|kr": "Mua lương thực cho cả thành ({0} linh thạch)"
+	},
+	{
+		"id": "-1000022160",
+		"key": "story_V1_1_o2",
+		"en|ch|tc|kr": "Phát thảo dược của chính mình (5 cây)"
+	},
+	{
+		"id": "-1000022161",
+		"key": "story_V1_1_o3",
+		"en|ch|tc|kr": "Bêu xấu bọn tích trữ cho chúng phải mở cửa"
+	},
+	{
+		"id": "-1000022162",
+		"key": "story_V1_noherbs",
+		"en|ch|tc|kr": "Trong túi ngươi không đủ thảo dược."
+	},
+	{
+		"id": "-1000022163",
+		"key": "story_V1_paid",
+		"en|ch|tc|kr": "Từng xe lương thực lăn vào thành. Suốt dọc đường, chiếc chuông ngân khe khẽ."
+	},
+	{
+		"id": "-1000022164",
+		"key": "story_V1_herbs",
+		"en|ch|tc|kr": "Thảo dược của ngươi vào cả trăm nồi canh loãng. Chẳng được bao nhiêu. Chuông vẫn ngân."
+	},
+	{
+		"id": "-1000022165",
+		"key": "story_V1_shamed",
+		"en|ch|tc|kr": "Tên tích trữ lớn nhất thua một trận tỉ thí trước cả con phố, mặt đỏ gay mở kho lúa."
+	},
+	{
+		"id": "-1000022166",
+		"key": "story_V1_late",
+		"en|ch|tc|kr": "Khi ngươi tới, thành đã chôn xong người chết. Chuông không ngân."
+	},
+	{
+		"id": "-1000022167",
+		"key": "story_V2_1",
+		"en|ch|tc|kr": "Ở thành kế tiếp, đám đông xếp hàng trước một sạp. Lá cờ ghi: \"CÔNG ĐỨC - bán theo lạng. Rửa tội tại chỗ.\""
+	},
+	{
+		"id": "-1000022168",
+		"key": "story_V2_2",
+		"en|ch|tc|kr": "{X}: \"A, đồng đạo! Với ngươi, ta giảm giá. Hoặc - hay hơn - hợp tác. Mặt ngươi, thẻ công đức của ta. Phát tài to.\""
+	},
+	{
+		"id": "-1000022169",
+		"key": "story_V2_o1",
+		"en|ch|tc|kr": "Vạch trần trò lừa"
+	},
+	{
+		"id": "-1000022170",
+		"key": "story_V2_o2",
+		"en|ch|tc|kr": "\"Vậy thì hợp tác.\""
+	},
+	{
+		"id": "-1000022171",
+		"key": "story_V2_o3",
+		"en|ch|tc|kr": "Mặc kệ"
+	},
+	{
+		"id": "-1000022172",
+		"key": "story_V2_exposed",
+		"en|ch|tc|kr": "{X} thua trước cả hàng người, và họ đòi lại tiền. {X} nhìn ngươi như người ta nhìn một món nợ."
+	},
+	{
+		"id": "-1000022173",
+		"key": "story_V2_partner",
+		"en|ch|tc|kr": "Có mặt ngươi trên cờ, thẻ công đức bán nhanh gấp đôi. Chiếc chuông trên lưng ngươi im phăng phắc."
+	},
+	{
+		"id": "-1000022174",
+		"key": "story_V2_letbe",
+		"en|ch|tc|kr": "Ngươi đi ngang qua. Hàng người không ngắn đi."
+	},
+	{
+		"id": "-1000022175",
+		"key": "story_V3_1",
+		"en|ch|tc|kr": "{M} nằm trên chiếc chiếu bên đường, giờ đã nhẹ như chiếc lá.\n{M}: \"Nó không ngân nữa, phải không? Nó chỉ ngân vì những việc không ai thấy. Mọi việc thí chủ làm, đều có người thấy.\""
+	},
+	{
+		"id": "-1000022176",
+		"key": "story_V3_o1",
+		"en|ch|tc|kr": "Cho một người lạ sắp chết năm năm thọ nguyên, không nói với ai"
+	},
+	{
+		"id": "-1000022177",
+		"key": "story_V3_o2",
+		"en|ch|tc|kr": "Làm một việc thiện lớn giữa quảng trường, thật rùm beng"
+	},
+	{
+		"id": "-1000022178",
+		"key": "story_V3_o3",
+		"en|ch|tc|kr": "\"Ta không mang chuông của ông nữa.\""
+	},
+	{
+		"id": "-1000022179",
+		"key": "story_V3_unseen",
+		"en|ch|tc|kr": "Không ai thấy. Đêm đó chuông ngân một tiếng, khẽ đến mức chỉ mình ngươi nghe."
+	},
+	{
+		"id": "-1000022180",
+		"key": "story_V3_seen",
+		"en|ch|tc|kr": "Quảng trường reo hò. Chuông vẫn im. {M} mỉm cười, hơi buồn."
+	},
+	{
+		"id": "-1000022181",
+		"key": "story_V3_refused",
+		"en|ch|tc|kr": "Ngươi đặt chuông xuống cạnh chiếu. {M} gật đầu, như đã đoán trước."
+	},
+	{
+		"id": "-1000022182",
+		"key": "story_V4_1",
+		"en|ch|tc|kr": "Chuông ngân lần cuối vì {M}, và {M} theo tiếng chuông mà đi."
+	},
+	{
+		"id": "-1000022183",
+		"key": "story_endV_Saint",
+		"en|ch|tc|kr": "Những người ngươi chưa từng gặp thắp đèn cho ngươi mà chẳng hiểu vì sao. Giờ chuông là của ngươi, và nó ngân khi không ai nhìn."
+	},
+	{
+		"id": "-1000022184",
+		"key": "story_endV_Keeper",
+		"en|ch|tc|kr": "Ngươi giữ chiếc chuông. Nó hiếm khi ngân, nhưng mỗi lần ngân, đều là do ngươi xứng đáng."
+	},
+	{
+		"id": "-1000022185",
+		"key": "story_endV_Hollow",
+		"en|ch|tc|kr": "Chiếc chuông nứt dọc giữa. Công đức ngươi phô cho thiên hạ xem chính là toàn bộ công đức ngươi có - còn ít hơn chút."
+	},
+	{
+		"id": "-1000022186",
+		"key": "story_end_V_Saint",
+		"en|ch|tc|kr": "Thánh nhân tại thế"
+	},
+	{
+		"id": "-1000022281",
+		"key": "story_luck_saint",
+		"en|ch|tc|kr": "Thánh nhân tại thế"
+	},
+	{
+		"id": "-1000022187",
+		"key": "story_end_V_Keeper",
+		"en|ch|tc|kr": "Người giữ chuông"
+	},
+	{
+		"id": "-1000022188",
+		"key": "story_end_V_Hollow",
+		"en|ch|tc|kr": "Đức rỗng"
+	},
+	{
+		"id": "-1000022189",
+		"key": "story_V_keeper_ring",
+		"en|ch|tc|kr": "Chuông ngân trong đêm: một việc không ai thấy đã được cân."
+	},
+	{
+		"id": "-1000022190",
+		"key": "story_name_W",
+		"en|ch|tc|kr": "Kẻ Đòi Nợ"
+	},
+	{
+		"id": "-1000022191",
+		"key": "story_task_W0",
+		"en|ch|tc|kr": "Người chết bước đi trong giấc mơ của ngươi. Kẻ đòi nợ đã đến."
+	},
+	{
+		"id": "-1000022192",
+		"key": "story_task_W1",
+		"en|ch|tc|kr": "Trả đợt nợ đầu tiên cho {C} (trong 2 năm)."
+	},
+	{
+		"id": "-1000022193",
+		"key": "story_task_W2",
+		"en|ch|tc|kr": "Một người bị ngươi biến thành mồ côi đã tìm đến: {A} (trong 3 năm)."
+	},
+	{
+		"id": "-1000022194",
+		"key": "story_task_W3",
+		"en|ch|tc|kr": "{C} đề nghị một cuộc mặc cả."
+	},
+	{
+		"id": "-1000022195",
+		"key": "story_task_W4",
+		"en|ch|tc|kr": "Món nợ đã được thanh toán."
+	},
+	{
+		"id": "-1000022196",
+		"key": "story_W0_1",
+		"en|ch|tc|kr": "Đêm nào những gương mặt ấy cũng quay lại: những người ngươi đã giết, đứng thành hàng, lịch sự chờ đợi."
+	},
+	{
+		"id": "-1000022197",
+		"key": "story_W0_2",
+		"en|ch|tc|kr": "Đêm thứ bảy, cuối hàng có thêm một gã gầy đội mũ đen, đang ghi chép.\n{C}: \"Chào buổi tối. Ta đi thu nợ. Nợ của ngươi đến hạn rồi - e là có cả lãi. Cũng lâu rồi còn gì.\""
+	},
+	{
+		"id": "-1000022198",
+		"key": "story_W0_2_o1",
+		"en|ch|tc|kr": "\"Ngươi là ai mà đòi?\""
+	},
+	{
+		"id": "-1000022199",
+		"key": "story_W0_2_o2",
+		"en|ch|tc|kr": "\"Bao nhiêu?\""
+	},
+	{
+		"id": "-1000022200",
+		"key": "story_W0_3",
+		"en|ch|tc|kr": "{C}: \"Chẳng là ai cả, mà cũng là tất cả những người họ để lại. Bắt đầu từ ít thôi. Ta sẽ ghé thu đợt đầu.\""
+	},
+	{
+		"id": "-1000022201",
+		"key": "story_W1_1",
+		"en|ch|tc|kr": "{C} đã đợi trước cửa nhà ngươi, sổ mở sẵn.\n{C}: \"Đợt đầu. Ta nhận linh thạch, thọ nguyên, hoặc - nếu ngươi khăng khăng - một trận cãi vã.\""
+	},
+	{
+		"id": "-1000022202",
+		"key": "story_W1_o1",
+		"en|ch|tc|kr": "Trả bằng linh thạch ({0})"
+	},
+	{
+		"id": "-1000022203",
+		"key": "story_W1_o2",
+		"en|ch|tc|kr": "Trả bằng năm năm thọ nguyên"
+	},
+	{
+		"id": "-1000022204",
+		"key": "story_W1_o3",
+		"en|ch|tc|kr": "\"Có giỏi thì lấy.\""
+	},
+	{
+		"id": "-1000022205",
+		"key": "story_W1_paid",
+		"en|ch|tc|kr": "{C} ghi một dòng nhỏ vào sổ.\n{C}: \"Đã nhận, đa tạ. Có điều tiền lãi vẫn chạy.\""
+	},
+	{
+		"id": "-1000022206",
+		"key": "story_W1_fight",
+		"en|ch|tc|kr": "Những gương mặt trong mơ bước ra từ cuốn sổ để tự tay đòi nợ."
+	},
+	{
+		"id": "-1000022207",
+		"key": "story_W1_late",
+		"en|ch|tc|kr": "{C}: \"Trễ hạn. Ta cộng vào lãi rồi. Cái gì cũng cộng vào lãi.\""
+	},
+	{
+		"id": "-1000022208",
+		"key": "story_W2_1",
+		"en|ch|tc|kr": "Một người trẻ đợi ngươi giữa đường, hai tay run run cầm thanh kiếm rẻ tiền."
+	},
+	{
+		"id": "-1000022209",
+		"key": "story_W2_2",
+		"en|ch|tc|kr": "{A}: \"Ngươi đã giết cha mẹ ta. Từ hôm đó ngày nào ta cũng luyện. Ta biết ta sẽ thua. Ta vẫn đến.\""
+	},
+	{
+		"id": "-1000022210",
+		"key": "story_W2_o1",
+		"en|ch|tc|kr": "Hạ phòng bị, để đối phương chém"
+	},
+	{
+		"id": "-1000022211",
+		"key": "story_W2_o2",
+		"en|ch|tc|kr": "\"Vậy thì học cho đàng hoàng. Học từ ta.\""
+	},
+	{
+		"id": "-1000022212",
+		"key": "story_W2_o3",
+		"en|ch|tc|kr": "Giết đối phương"
+	},
+	{
+		"id": "-1000022213",
+		"key": "story_W2_struck",
+		"en|ch|tc|kr": "Lưỡi kiếm đâm vào, không sâu lắm. {A} nhìn máu, rồi nhìn ngươi, buông rơi thanh kiếm.\n{A}: \"Sao ngươi không tránh?\""
+	},
+	{
+		"id": "-1000022214",
+		"key": "story_W2_taught",
+		"en|ch|tc|kr": "{A}: \"Ngươi điên rồi.\" Một lúc lâu im lặng. \"...Khi nào bắt đầu?\""
+	},
+	{
+		"id": "-1000022215",
+		"key": "story_W2_killed",
+		"en|ch|tc|kr": "Mọi chuyện kết thúc rất nhanh. Đêm đó trong hàng người trong mơ có thêm một gương mặt, còn rất trẻ."
+	},
+	{
+		"id": "-1000022216",
+		"key": "story_W3_1",
+		"en|ch|tc|kr": "{C}: \"Một cuộc mặc cả giữa dân trong nghề. Nợ có thể... chuyển nhượng. Một kẻ đáng thương tay sạch sẽ gánh hộ ngươi. Ngươi được tự do. Chẳng ai hay.\""
+	},
+	{
+		"id": "-1000022217",
+		"key": "story_W3_o1",
+		"en|ch|tc|kr": "\"Làm đi.\""
+	},
+	{
+		"id": "-1000022218",
+		"key": "story_W3_o2",
+		"en|ch|tc|kr": "\"Không. Nợ này là của ta.\""
+	},
+	{
+		"id": "-1000022219",
+		"key": "story_W3_yes",
+		"en|ch|tc|kr": "{C} lần đầu mỉm cười. Đâu đó, một người lạ thức dậy với một gánh nặng không gọi được tên."
+	},
+	{
+		"id": "-1000022220",
+		"key": "story_W3_no",
+		"en|ch|tc|kr": "{C} gấp sổ lại, gần như kính trọng.\n{C}: \"Vậy thì thanh toán theo lối cũ.\""
+	},
+	{
+		"id": "-1000022221",
+		"key": "story_W4_1",
+		"en|ch|tc|kr": "Hàng gương mặt trong mơ quay lại nhìn ngươi, lần cuối."
+	},
+	{
+		"id": "-1000022222",
+		"key": "story_endW_Atoned",
+		"en|ch|tc|kr": "Từng gương mặt gật đầu rồi rời đi. Người đi sau cùng là {C}, khẽ nhấc chiếc mũ đen."
+	},
+	{
+		"id": "-1000022223",
+		"key": "story_endW_Sovereign",
+		"en|ch|tc|kr": "Những gương mặt không rời đi. Họ quỳ xuống. Ngươi nhận ra mình chẳng bận tâm."
+	},
+	{
+		"id": "-1000022224",
+		"key": "story_endW_Shifted",
+		"en|ch|tc|kr": "Giờ ngươi ngủ ngon. Ở đâu đó, có người khác thì không."
+	},
+	{
+		"id": "-1000022225",
+		"key": "story_end_W_Atoned",
+		"en|ch|tc|kr": "Đã chuộc tội"
+	},
+	{
+		"id": "-1000022226",
+		"key": "story_end_W_Sovereign",
+		"en|ch|tc|kr": "Ma Quân"
+	},
+	{
+		"id": "-1000022283",
+		"key": "story_luck_sovereign",
+		"en|ch|tc|kr": "Ma Quân"
+	},
+	{
+		"id": "-1000022227",
+		"key": "story_end_W_Shifted",
+		"en|ch|tc|kr": "Món nợ đã chuyển"
+	},
+	{
+		"id": "-1000022228",
+		"key": "story_W_interest",
+		"en|ch|tc|kr": "Kẻ đòi nợ đã quay lại thu lãi món nợ đã chuyển."
+	},
+	{
+		"id": "-1000022229",
+		"key": "story_name_X",
+		"en|ch|tc|kr": "Gương Vỡ Lại Lành"
+	},
+	{
+		"id": "-1000022230",
+		"key": "story_task_X0",
+		"en|ch|tc|kr": "{P} đã đi. Đọc thứ được để lại."
+	},
+	{
+		"id": "-1000022231",
+		"key": "story_task_X1",
+		"en|ch|tc|kr": "Tìm {P} ở {T} và đứng trước mặt người ấy (trong 1 năm)."
+	},
+	{
+		"id": "-1000022232",
+		"key": "story_task_X2",
+		"en|ch|tc|kr": "Cho {P} thấy ngươi đã thay đổi: ba việc (trong 2 năm)."
+	},
+	{
+		"id": "-1000022233",
+		"key": "story_task_X3",
+		"en|ch|tc|kr": "Chờ câu trả lời của {P}."
+	},
+	{
+		"id": "-1000022234",
+		"key": "story_X0_1",
+		"en|ch|tc|kr": "Căn nhà lạnh lẽo. Trên bàn, dưới chiếc chén, là một lá thư với nét chữ quen thuộc.\n\"Ta đã đợi lâu hơn mức nên đợi. Ta đến {T}. Nếu không thật lòng thì đừng đến.\""
+	},
+	{
+		"id": "-1000022235",
+		"key": "story_X0_1_o1",
+		"en|ch|tc|kr": "Đuổi theo"
+	},
+	{
+		"id": "-1000022236",
+		"key": "story_X0_1_o2",
+		"en|ch|tc|kr": "Buông tay"
+	},
+	{
+		"id": "-1000022237",
+		"key": "story_X1_wait",
+		"en|ch|tc|kr": "Ngươi chưa tìm được {P}. {P} đang ở {T}."
+	},
+	{
+		"id": "-1000022238",
+		"key": "story_X1_1",
+		"en|ch|tc|kr": "Ngươi tìm thấy {P} bên giếng, đang gánh nước như chưa có chuyện gì.\n{P}: \"Ồ. Ngươi thật sự đến à.\""
+	},
+	{
+		"id": "-1000022239",
+		"key": "story_X1_o1",
+		"en|ch|tc|kr": "\"Ta xin lỗi. Thật lòng.\""
+	},
+	{
+		"id": "-1000022240",
+		"key": "story_X1_o2",
+		"en|ch|tc|kr": "Đưa một món quà ({0} linh thạch)"
+	},
+	{
+		"id": "-1000022241",
+		"key": "story_X1_o3",
+		"en|ch|tc|kr": "\"Về nhà. Ngay.\""
+	},
+	{
+		"id": "-1000022242",
+		"key": "story_X1_soft",
+		"en|ch|tc|kr": "{P} chậm rãi đặt thùng nước xuống.\n{P}: \"Lời nói thì rẻ. Cho ta thấy đi.\""
+	},
+	{
+		"id": "-1000022243",
+		"key": "story_X1_hard",
+		"en|ch|tc|kr": "{P} cười, chẳng chút ấm áp.\n{P}: \"Ngay bây giờ? Ngươi chẳng thay đổi gì cả. Muốn ta về thì cho ta thấy đi.\""
+	},
+	{
+		"id": "-1000022244",
+		"key": "story_X2_meal",
+		"en|ch|tc|kr": "Việc thứ nhất: một bữa cơm tự tay nấu, kiểu ngươi chưa bao giờ làm."
+	},
+	{
+		"id": "-1000022245",
+		"key": "story_X2_meal_o1",
+		"en|ch|tc|kr": "Vào bếp (3 cây thảo dược)"
+	},
+	{
+		"id": "-1000022287",
+		"key": "story_X2_meal_o2",
+		"en|ch|tc|kr": "Nấu bằng những gì còn trong bếp"
+	},
+	{
+		"id": "-1000022246",
+		"key": "story_X2_meal_done",
+		"en|ch|tc|kr": "Không ngon. {P} ăn hết sạch, và giả vờ không cười."
+	},
+	{
+		"id": "-1000022247",
+		"key": "story_X2_stay",
+		"en|ch|tc|kr": "Việc thứ hai: một mùa ở bên cạnh. Không bế quan, không chiến đấu, không viện cớ."
+	},
+	{
+		"id": "-1000022248",
+		"key": "story_X2_stay_o1",
+		"en|ch|tc|kr": "Ở lại"
+	},
+	{
+		"id": "-1000022249",
+		"key": "story_X2_stay_done",
+		"en|ch|tc|kr": "Ba tháng trôi chậm, cái chậm dễ chịu. {P} bắt đầu để ngỏ cửa mỗi tối."
+	},
+	{
+		"id": "-1000022250",
+		"key": "story_X2_place",
+		"en|ch|tc|kr": "Việc thứ ba: nơi hai người gặp nhau lần đầu. {P} muốn xem ngươi còn nhớ không."
+	},
+	{
+		"id": "-1000022251",
+		"key": "story_X2_place_o1",
+		"en|ch|tc|kr": "\"Đương nhiên ta nhớ.\""
+	},
+	{
+		"id": "-1000022252",
+		"key": "story_X2_place_o2",
+		"en|ch|tc|kr": "Thừa nhận không nhớ"
+	},
+	{
+		"id": "-1000022253",
+		"key": "story_X2_place_yes",
+		"en|ch|tc|kr": "Ngươi dẫn đường. Sai con phố, đúng cái cây. {P} bật cười thành tiếng, lần đầu sau bao năm."
+	},
+	{
+		"id": "-1000022254",
+		"key": "story_X2_place_no",
+		"en|ch|tc|kr": "{P} thở dài, rồi nắm tay ngươi dẫn đi.\n{P}: \"Ít ra cũng thật thà.\""
+	},
+	{
+		"id": "-1000022255",
+		"key": "story_X3_1",
+		"en|ch|tc|kr": "{P} đứng ở cửa với một tay nải nhỏ, nhìn ngươi rất lâu."
+	},
+	{
+		"id": "-1000022256",
+		"key": "story_endX_Mended",
+		"en|ch|tc|kr": "{P}: \"Được. Nhưng nếu ngươi lại biến mất ba năm, căn nhà là của ta.\""
+	},
+	{
+		"id": "-1000022257",
+		"key": "story_endX_Parted",
+		"en|ch|tc|kr": "{P}: \"Ta tin ngươi đã thay đổi. Chỉ là ta không còn yêu ngươi nữa. Xin lỗi.\""
+	},
+	{
+		"id": "-1000022258",
+		"key": "story_endX_LetGo",
+		"en|ch|tc|kr": "Ngươi gấp lá thư cất đi. Có những cánh cửa, để đóng mới là tử tế."
+	},
+	{
+		"id": "-1000022259",
+		"key": "story_end_X_Mended",
+		"en|ch|tc|kr": "Đã hàn gắn"
+	},
+	{
+		"id": "-1000022260",
+		"key": "story_end_X_Parted",
+		"en|ch|tc|kr": "Chia tay"
+	},
+	{
+		"id": "-1000022261",
+		"key": "story_end_X_LetGo",
+		"en|ch|tc|kr": "Buông tay"
+	},
+	{
+		"id": "-1000022262",
+		"key": "story_race_human",
+		"en|ch|tc|kr": "Nhân tộc"
+	},
+	{
+		"id": "-1000022263",
+		"key": "story_race_demon",
+		"en|ch|tc|kr": "Yêu tộc"
+	},
+	{
+		"id": "-1000022264",
+		"key": "story_race_devil",
+		"en|ch|tc|kr": "Ma tộc"
+	},
+	{
+		"id": "-1000022265",
+		"key": "story_race_spirit",
+		"en|ch|tc|kr": "Linh tộc"
+	},
+	{
+		"id": "-1000022266",
+		"key": "story_race_dragon",
+		"en|ch|tc|kr": "Long tộc"
+	},
+	{
+		"id": "-1000022267",
+		"key": "story_race_ghost",
+		"en|ch|tc|kr": "Quỷ tộc"
+	},
+	{
+		"id": "-1000022274",
+		"key": "story_luck_registered_desc",
+		"en|ch|tc|kr": "Tên ngươi được ghi vào Tiên Tịch. Công, thủ, sinh lực tối đa, linh lực tối đa +5%."
+	},
+	{
+		"id": "-1000022276",
+		"key": "story_luck_torn_desc",
+		"en|ch|tc|kr": "Ngươi đã xé trang của mình khỏi Thiên Thư. Công +10%; thiên lôi đánh ngươi mạnh hơn."
+	},
+	{
+		"id": "-1000022278",
+		"key": "story_luck_united_desc",
+		"en|ch|tc|kr": "Mọi huyết mạch hòa trong ngươi. Công, thủ, sinh lực tối đa, linh lực tối đa +15%."
+	},
+	{
+		"id": "-1000022280",
+		"key": "story_luck_primordial_desc",
+		"en|ch|tc|kr": "Ngươi mang dòng máu của Huyết Tổ. Công và sinh lực tối đa +25%."
+	},
+	{
+		"id": "-1000022282",
+		"key": "story_luck_saint_desc",
+		"en|ch|tc|kr": "Xứng Đức Chung ngân vì ngươi khi không ai nhìn. Thủ +10%."
+	},
+	{
+		"id": "-1000022284",
+		"key": "story_luck_sovereign_desc",
+		"en|ch|tc|kr": "Người chết quỳ trước ngươi. Công +15%."
+	},
+	{
+		"id": "-1000022285",
+		"key": "story_luck_blood",
+		"en|ch|tc|kr": "Xả huyết"
+	},
+	{
+		"id": "-1000022286",
+		"key": "story_luck_blood_desc",
+		"en|ch|tc|kr": "Ngươi đã truyền máu cứu một sinh mạng trẻ. Sinh lực tối đa -10% trong 10 năm."
+	},
+	{
+		"id": "-1000022126",
+		"key": "story_U3_o1",
+		"en|ch|tc|kr": "\"Cố lên.\" (máu của ngươi đổi cho người ấy)"
+	},
+	{
+		"id": "-1000022127",
+		"key": "story_U3_o2",
+		"en|ch|tc|kr": "\"{E}, mang người ấy lên.\""
+	},
+	{
+		"id": "-1000024217",
+		"key": "story_task_desc_HA",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000024218",
+		"key": "story_task_desc_HB",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000024219",
+		"key": "story_task_desc_HC",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000024220",
+		"key": "story_task_desc_HD",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000024221",
+		"key": "story_task_desc_HE",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000024222",
+		"key": "story_task_desc_HF",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000024223",
+		"key": "story_task_desc_HG",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000024224",
+		"key": "story_task_desc_HH",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000024000",
+		"key": "story_name_HA",
+		"en|ch|tc|kr": "Hợp đồng cuối của lão thợ săn"
+	},
+	{
+		"id": "-1000024001",
+		"key": "story_task_HA0",
+		"en|ch|tc|kr": "Một lão thợ săn nửa mù trước bảng truy nã cần một người đồng hành."
+	},
+	{
+		"id": "-1000024002",
+		"key": "story_task_HA1",
+		"en|ch|tc|kr": "Học nghề từ {O}."
+	},
+	{
+		"id": "-1000024003",
+		"key": "story_task_HA2",
+		"en|ch|tc|kr": "Lần theo dấu vết thuộc hạ của ma đầu."
+	},
+	{
+		"id": "-1000024004",
+		"key": "story_task_HA3",
+		"en|ch|tc|kr": "Hợp đồng cuối: quyết định cái kết."
+	},
+	{
+		"id": "-1000024005",
+		"key": "story_HA0_1",
+		"en|ch|tc|kr": "Một ông lão đứng trước bảng truy nã, mặt gần dí sát tờ giấy. Một mắt trắng đục như sữa; mắt kia nheo lại."
+	},
+	{
+		"id": "-1000024006",
+		"key": "story_HA0_2",
+		"en|ch|tc|kr": "{O}: \"Đọc giùm lão tờ này được không? Ma đầu ở sườn núi phía đông. Tiền thưởng lớn. Hợp đồng cuối của lão, nếu tìm được một đôi mắt trẻ đi cùng.\""
+	},
+	{
+		"id": "-1000024007",
+		"key": "story_HA0_2_o1",
+		"en|ch|tc|kr": "\"Mắt ta là của lão.\""
+	},
+	{
+		"id": "-1000024008",
+		"key": "story_HA0_2_o2",
+		"en|ch|tc|kr": "\"Tìm người khác đi, lão già.\""
+	},
+	{
+		"id": "-1000024009",
+		"key": "story_HA0_3",
+		"en|ch|tc|kr": "{O}: \"Tốt. Trước hết ngươi học cách quan sát. Phần lớn thợ săn chỉ biết nhìn.\""
+	},
+	{
+		"id": "-1000024010",
+		"key": "story_HA1_1",
+		"en|ch|tc|kr": "{O} quỳ bên con đường lầy lội, ngửi một cành cây gãy.\n{O}: \"Ba cách bắt mọi thứ biết đi. Chọn một cách mà ngươi sẽ luyện.\""
+	},
+	{
+		"id": "-1000024011",
+		"key": "story_HA1_o1",
+		"en|ch|tc|kr": "Dấu vết: đọc những gì nó để lại"
+	},
+	{
+		"id": "-1000024012",
+		"key": "story_HA1_o2",
+		"en|ch|tc|kr": "Mồi nhử: khiến nó tự tìm đến"
+	},
+	{
+		"id": "-1000024013",
+		"key": "story_HA1_o3",
+		"en|ch|tc|kr": "Kiên nhẫn: chờ ở nơi nó buộc phải qua"
+	},
+	{
+		"id": "-1000024014",
+		"key": "story_HA1_2",
+		"en|ch|tc|kr": "{O}: \"Giờ săn lão đi. Lão già và nửa mù. Ngươi phải thắng. Phải thế.\""
+	},
+	{
+		"id": "-1000024015",
+		"key": "story_HA1_3",
+		"en|ch|tc|kr": "{O} phủi bụi, cười toe.\n{O}: \"Được đấy. Ma đầu giữ người của hắn ở đầm lau sậy. Ta bắt đầu từ đó.\""
+	},
+	{
+		"id": "-1000024016",
+		"key": "story_HA2_1",
+		"en|ch|tc|kr": "Dấu chân trong đám lau, còn mới và cẩu thả. Có thứ gì đó to lớn đang đợi ở cuối dấu vết."
+	},
+	{
+		"id": "-1000024017",
+		"key": "story_HA2_lost",
+		"en|ch|tc|kr": "Con thú đuổi cả hai ra khỏi đầm. {O} băng vết thương cho ngươi mà không nói gì; nửa năm sau ngươi thử lại."
+	},
+	{
+		"id": "-1000024018",
+		"key": "story_HA2_2",
+		"en|ch|tc|kr": "Trên vòng cổ con thú treo một bản sao hợp đồng. Ở cuối, nét chữ ngay ngắn: tên người treo thưởng - {S}.\n{O} không đọc được. Ngươi thì đọc được."
+	},
+	{
+		"id": "-1000024019",
+		"key": "story_HA2_3",
+		"en|ch|tc|kr": "Đêm đó {S} tìm gặp riêng ngươi.\n{S}: \"Ông ấy là cha ta. Hang ma đầu là một cái bẫy, và cái bẫy chính là mục đích. Ông ấy muốn chết khi đang săn - cứ để ông ấy. Đây, chút tiền công cho ngươi.\""
+	},
+	{
+		"id": "-1000024020",
+		"key": "story_HA2_o1",
+		"en|ch|tc|kr": "Kể hết cho {O}"
+	},
+	{
+		"id": "-1000024021",
+		"key": "story_HA2_o2",
+		"en|ch|tc|kr": "Nhận tiền ({0} linh thạch)"
+	},
+	{
+		"id": "-1000024054",
+		"key": "story_HB2_o2",
+		"en|ch|tc|kr": "Nhận tiền ({0} linh thạch)"
+	},
+	{
+		"id": "-1000024022",
+		"key": "story_HA2_o3",
+		"en|ch|tc|kr": "Im lặng và tiếp tục săn"
+	},
+	{
+		"id": "-1000024023",
+		"key": "story_HA3_betray",
+		"en|ch|tc|kr": "Ngươi để {O} vào hang một mình. Lão không bao giờ trở ra. {S} thừa kế một căn nhà và cây cung mà hắn chẳng bao giờ dùng."
+	},
+	{
+		"id": "-1000024024",
+		"key": "story_HA3_told",
+		"en|ch|tc|kr": "{O} im lặng rất lâu.\n{O}: \"Thằng con lão viết cái đó. Hừ. Nó lúc nào cũng viết chữ đẹp.\"\nLão lên dây cung.\n{O}: \"Vậy. Ta hoàn thành hợp đồng, hay lão về nhà chết trên giường như một kẻ hèn?\""
+	},
+	{
+		"id": "-1000024025",
+		"key": "story_HA3_silent",
+		"en|ch|tc|kr": "Trước cửa hang {O} dừng lại, hít ngửi không khí.\n{O}: \"Mùi bẫy. Cũng có mùi nước hoa của con trai lão. Ngươi biết rồi.\"\nDù vậy lão vẫn lên dây cung.\n{O}: \"Sao? Vào hay không?\""
+	},
+	{
+		"id": "-1000024026",
+		"key": "story_HA3_o1",
+		"en|ch|tc|kr": "\"Ta hoàn thành nó. Cùng nhau.\""
+	},
+	{
+		"id": "-1000024027",
+		"key": "story_HA3_o2",
+		"en|ch|tc|kr": "\"Về nhà đi, lão già. Sống tiếp.\""
+	},
+	{
+		"id": "-1000024028",
+		"key": "story_HA3_2",
+		"en|ch|tc|kr": "Ma đầu đang chờ, đúng như đã hẹn. Cái bẫy cũng vậy. Không ai ngờ lại có hai người."
+	},
+	{
+		"id": "-1000024029",
+		"key": "story_HA3_lost",
+		"en|ch|tc|kr": "Ma đầu trốn vào núi. {O} cười đến ho sặc sụa.\n{O}: \"Vậy thì xuân tới. Lão chưa chết chừng nào chưa thấy hắn bị treo cổ.\""
+	},
+	{
+		"id": "-1000024030",
+		"key": "story_endHA_Partner",
+		"en|ch|tc|kr": "Ma đầu gục ngã. {O} ngồi lên xác hắn và châm tẩu thuốc.\n{O}: \"Hợp đồng cuối, xong. Đây - cách của người xưa. Nhìn chỗ cỏ bị đè cong, đừng nhìn chỗ cỏ gãy. Ngươi sẽ tìm ra bất kỳ ai.\""
+	},
+	{
+		"id": "-1000024031",
+		"key": "story_endHA_Retirement",
+		"en|ch|tc|kr": "{O} tháo dây cung và trao nó cho ngươi.\n{O}: \"Được thôi. Lão về nhà. Lão còn nói chuyện với thằng con nữa. Đừng kể ai là một đứa trẻ đã khuyên lão bỏ trận đánh.\""
+	},
+	{
+		"id": "-1000024032",
+		"key": "story_endHA_Betrayal",
+		"en|ch|tc|kr": "{S} trả tiền như đã hứa. Tiền thì nặng. Có những đêm, sự im lặng cũng nặng như thế."
+	},
+	{
+		"id": "-1000024033",
+		"key": "story_end_HA_Partner",
+		"en|ch|tc|kr": "Đồng hành"
+	},
+	{
+		"id": "-1000024034",
+		"key": "story_end_HA_Retirement",
+		"en|ch|tc|kr": "Về hưu"
+	},
+	{
+		"id": "-1000024035",
+		"key": "story_end_HA_Betrayal",
+		"en|ch|tc|kr": "Phản bội"
+	},
+	{
+		"id": "-1000024036",
+		"key": "story_name_HB",
+		"en|ch|tc|kr": "Gương mặt sai"
+	},
+	{
+		"id": "-1000024037",
+		"key": "story_task_HB0",
+		"en|ch|tc|kr": "Một góa phụ nói người ngươi đã giết vì tiền thưởng là vô tội."
+	},
+	{
+		"id": "-1000024038",
+		"key": "story_task_HB1",
+		"en|ch|tc|kr": "Tìm ra ai đã nói dối, và vì sao."
+	},
+	{
+		"id": "-1000024039",
+		"key": "story_task_HB2",
+		"en|ch|tc|kr": "Đối mặt với {P}, kẻ treo thưởng."
+	},
+	{
+		"id": "-1000024041",
+		"key": "story_HB0_1",
+		"en|ch|tc|kr": "Một người phụ nữ mặc tang trắng chắn đường, trên tay là tờ giấy: lệnh truy nã ngươi đã lĩnh thưởng, góc giấy còn vết bẩn."
+	},
+	{
+		"id": "-1000024042",
+		"key": "story_HB0_2",
+		"en|ch|tc|kr": "{W}: \"Chồng tôi cả đời chưa từng ăn cắp thứ gì. Có kẻ đã trả tiền cho bảng truy nã để giết ông ấy, và ngươi là con dao.\""
+	},
+	{
+		"id": "-1000024043",
+		"key": "story_HB0_2_o1",
+		"en|ch|tc|kr": "\"Cho ta xem.\""
+	},
+	{
+		"id": "-1000024044",
+		"key": "story_HB0_2_o2",
+		"en|ch|tc|kr": "\"Lệnh truy nã là lệnh truy nã.\""
+	},
+	{
+		"id": "-1000024045",
+		"key": "story_HB0_cold",
+		"en|ch|tc|kr": "{W} để tờ giấy rơi xuống bùn và bỏ đi không nói thêm lời nào."
+	},
+	{
+		"id": "-1000024046",
+		"key": "story_HB1_1",
+		"en|ch|tc|kr": "Bảng truy nã không ghi tên người treo thưởng, chỉ ghi tiền thưởng. Ngươi sẽ phải tự đào bới."
+	},
+	{
+		"id": "-1000024047",
+		"key": "story_HB1_o1",
+		"en|ch|tc|kr": "Mua quá khứ của kẻ treo thưởng từ đám tin tặc ({0} linh thạch)"
+	},
+	{
+		"id": "-1000024048",
+		"key": "story_HB1_o2",
+		"en|ch|tc|kr": "Đọc tâm tên thư lại bằng thần thức"
+	},
+	{
+		"id": "-1000024049",
+		"key": "story_HB1_o3",
+		"en|ch|tc|kr": "Hỏi dò ở chợ, từ từ"
+	},
+	{
+		"id": "-1000024050",
+		"key": "story_HB1_need_sense",
+		"en|ch|tc|kr": "Thần thức của ngươi còn quá yếu để đọc ai (cần cấp 2)."
+	},
+	{
+		"id": "-1000024051",
+		"key": "story_HB1_2",
+		"en|ch|tc|kr": "Câu trả lời là một cái tên ngươi từng nghe: {P}. Người chết sở hữu một mảnh linh điền cạnh linh điền của {P}. Từ khi ông ta chết, {P} sở hữu cả hai."
+	},
+	{
+		"id": "-1000024052",
+		"key": "story_HB2_1",
+		"en|ch|tc|kr": "{P} tiếp ngươi trong khu vườn đầy linh thảo quý, mỉm cười.\n{P}: \"Ai mà chẳng treo một lời nói dối nho nhỏ lúc này lúc khác. Ngươi được trả tiền rồi. Đây, nhận thêm lần nữa, và để bà góa đi khóc chỗ khác.\""
+	},
+	{
+		"id": "-1000024053",
+		"key": "story_HB2_o1",
+		"en|ch|tc|kr": "\"Ngươi sẽ phải trả giá.\""
+	},
+	{
+		"id": "-1000024055",
+		"key": "story_HB2_o3",
+		"en|ch|tc|kr": "Kể hết cho góa phụ, rồi bỏ đi"
+	},
+	{
+		"id": "-1000024056",
+		"key": "story_HB2_lost",
+		"en|ch|tc|kr": "Lính canh của {P} ném ngươi ra khỏi vườn. Mùi linh thảo là mùi tiền. Ngươi sẽ quay lại."
+	},
+	{
+		"id": "-1000024057",
+		"key": "story_endHB_Justice",
+		"en|ch|tc|kr": "{W} dán sự thật lên chính bảng truy nã ấy, bằng tiền dành dụm của mình: lệnh truy nã {P}.\n{W}: \"Để con dao quay đầu.\""
+	},
+	{
+		"id": "-1000024058",
+		"key": "story_endHB_Silence",
+		"en|ch|tc|kr": "Linh thạch thì tốt. Gương mặt bà góa ở rìa chợ thì không. Ngươi thôi đến khu chợ đó."
+	},
+	{
+		"id": "-1000024059",
+		"key": "story_endHB_Guilt",
+		"en|ch|tc|kr": "{W} nghe đến hết.\n{W}: \"Vậy là cả hai người các ngươi. Đi đi. Tôi sẽ không nguyền rủa ngươi. Ngươi sẽ tự làm điều đó.\""
+	},
+	{
+		"id": "-1000024060",
+		"key": "story_end_HB_Justice",
+		"en|ch|tc|kr": "Công lý"
+	},
+	{
+		"id": "-1000024061",
+		"key": "story_end_HB_Silence",
+		"en|ch|tc|kr": "Im lặng"
+	},
+	{
+		"id": "-1000024062",
+		"key": "story_end_HB_Guilt",
+		"en|ch|tc|kr": "Day dứt"
+	},
+	{
+		"id": "-1000024063",
+		"key": "story_name_HC",
+		"en|ch|tc|kr": "Thợ săn bị săn"
+	},
+	{
+		"id": "-1000024064",
+		"key": "story_task_HC0",
+		"en|ch|tc|kr": "Quạ Hội muốn dẹp một thợ săn nổi danh ra khỏi đường làm ăn của chúng."
+	},
+	{
+		"id": "-1000024065",
+		"key": "story_task_HC1",
+		"en|ch|tc|kr": "Kẻ thứ nhất trong ba người của hội: tên dùng độc."
+	},
+	{
+		"id": "-1000024066",
+		"key": "story_task_HC2",
+		"en|ch|tc|kr": "Kẻ thứ hai: cung thủ không bao giờ đến gần."
+	},
+	{
+		"id": "-1000024067",
+		"key": "story_task_HC3",
+		"en|ch|tc|kr": "Kẻ thứ ba: một gương mặt ngươi tin tưởng."
+	},
+	{
+		"id": "-1000024068",
+		"key": "story_task_HC4",
+		"en|ch|tc|kr": "Hội chủ đích thân tới."
+	},
+	{
+		"id": "-1000024069",
+		"key": "story_HC0_1",
+		"en|ch|tc|kr": "Một chiếc lông vũ đen bị đóng lên bảng truy nã, xuyên qua tờ cáo thị có tên ngươi. Bên dưới: một lệnh truy nã ngươi, do Quạ Hội treo."
+	},
+	{
+		"id": "-1000024070",
+		"key": "story_HC0_2",
+		"en|ch|tc|kr": "Một mẩu giấy nhét trong cuống lông:\n\"Thợ săn nổi danh làm hỏng việc làm ăn. Gia nhập Quạ Hội, hoặc bị loại bỏ. Ba người của chúng ta đã lần theo dấu ngươi. - {G}\""
+	},
+	{
+		"id": "-1000024071",
+		"key": "story_HC0_o1",
+		"en|ch|tc|kr": "Đốt mẩu giấy"
+	},
+	{
+		"id": "-1000024072",
+		"key": "story_HC0_o2",
+		"en|ch|tc|kr": "Giữ làm kỷ niệm"
+	},
+	{
+		"id": "-1000024073",
+		"key": "story_HC1_1",
+		"en|ch|tc|kr": "Trà trong quán có vị hạnh nhân. Ngươi biết vị này. Tên tiểu nhị ở cửa không phải tiểu nhị."
+	},
+	{
+		"id": "-1000024074",
+		"key": "story_HC1_won",
+		"en|ch|tc|kr": "{X} gục xuống, hàng chục lọ nhỏ lăn ra từ tay áo. Bớt một chiếc lông."
+	},
+	{
+		"id": "-1000024075",
+		"key": "story_HC1_lost",
+		"en|ch|tc|kr": "{X} lẩn mất. Chất độc thì ở lại: ngươi mất nửa năm để đổ mồ hôi đẩy nó ra."
+	},
+	{
+		"id": "-1000024076",
+		"key": "story_HC2_1",
+		"en|ch|tc|kr": "Một mũi tên hất bay mũ của ngươi từ ba ngọn đồi xa. Mũi thứ hai đã ở trên không."
+	},
+	{
+		"id": "-1000024077",
+		"key": "story_HC2_won",
+		"en|ch|tc|kr": "Ngươi lần theo những mũi tên tới tận nguồn. Cuối cùng {Y} cũng buông cung. Bớt hai chiếc lông."
+	},
+	{
+		"id": "-1000024078",
+		"key": "story_HC2_lost",
+		"en|ch|tc|kr": "Những mũi tên ngừng lại đột ngột như lúc bắt đầu. {Y} sẽ thử lại."
+	},
+	{
+		"id": "-1000024079",
+		"key": "story_HC3_1",
+		"en|ch|tc|kr": "Một người bạn cũ vẫy tay với ngươi bên kia đường - nhưng người bạn ngươi biết đi khập khiễng, còn người này thì không."
+	},
+	{
+		"id": "-1000024080",
+		"key": "story_HC3_o1",
+		"en|ch|tc|kr": "Ra tay trước"
+	},
+	{
+		"id": "-1000024081",
+		"key": "story_HC3_o2",
+		"en|ch|tc|kr": "Giả vờ và chờ đợi"
+	},
+	{
+		"id": "-1000024082",
+		"key": "story_HC3_stabbed",
+		"en|ch|tc|kr": "Con dao rút ra từ cái ôm, đúng như ngươi đã biết. Ngươi biết, mà nó vẫn cứa vào ngươi."
+	},
+	{
+		"id": "-1000024083",
+		"key": "story_HC3_won",
+		"en|ch|tc|kr": "Lớp mặt nạ bong khỏi {Z} như giấy ướt. Bớt ba chiếc lông."
+	},
+	{
+		"id": "-1000024084",
+		"key": "story_HC4_1",
+		"en|ch|tc|kr": "{G} một mình bước vào quảng trường, khoác áo choàng lông vũ đen.\n{G}: \"Ba người giỏi nhất của ta. Ngươi làm hỏng việc làm ăn, {p}. Vậy: gia nhập, trả tiền, hoặc đấu với ta để giành hội.\""
+	},
+	{
+		"id": "-1000024085",
+		"key": "story_HC4_o1",
+		"en|ch|tc|kr": "\"Ta sẽ đấu với ngươi để giành hội.\""
+	},
+	{
+		"id": "-1000024086",
+		"key": "story_HC4_o2",
+		"en|ch|tc|kr": "\"Đình chiến. Ra giá đi.\" ({0} linh thạch)"
+	},
+	{
+		"id": "-1000024087",
+		"key": "story_HC4_o3",
+		"en|ch|tc|kr": "\"Ta săn một mình.\" Bỏ đi"
+	},
+	{
+		"id": "-1000024088",
+		"key": "story_HC4_lost",
+		"en|ch|tc|kr": "{G} đứng trên người ngươi, rứt một chiếc lông từ áo choàng thả xuống ngực ngươi.\n{G}: \"Không phải hôm nay. Quay lại khi ngươi đáng để bận tâm.\""
+	},
+	{
+		"id": "-1000024089",
+		"key": "story_endHC_GuildMaster",
+		"en|ch|tc|kr": "Áo choàng đen giờ là của ngươi, cùng với nợ nần và đám thợ săn của nó. Bảng của hội khắp nơi đều mang dấu của ngươi."
+	},
+	{
+		"id": "-1000024090",
+		"key": "story_endHC_Truce",
+		"en|ch|tc|kr": "{G} đếm linh thạch hai lần.\n{G}: \"Vậy thì hòa bình. Quạ Hội quên tên ngươi. Cố đừng làm khó bọn ta.\""
+	},
+	{
+		"id": "-1000024091",
+		"key": "story_endHC_LoneWolf",
+		"en|ch|tc|kr": "Ngươi bỏ đi. Sau lưng, {G} cười - nhưng không chiếc lông nào theo ngươi ra khỏi thành. Một thợ săn không phục tùng ai là câu chuyện được kể ở mọi quán trọ."
+	},
+	{
+		"id": "-1000024092",
+		"key": "story_end_HC_GuildMaster",
+		"en|ch|tc|kr": "Hội chủ"
+	},
+	{
+		"id": "-1000024093",
+		"key": "story_end_HC_Truce",
+		"en|ch|tc|kr": "Đình chiến"
+	},
+	{
+		"id": "-1000024094",
+		"key": "story_end_HC_LoneWolf",
+		"en|ch|tc|kr": "Sói đơn độc"
+	},
+	{
+		"id": "-1000024095",
+		"key": "story_name_HD",
+		"en|ch|tc|kr": "Đứa trẻ trả bằng đồng xu"
+	},
+	{
+		"id": "-1000024096",
+		"key": "story_task_HD0",
+		"en|ch|tc|kr": "Một đứa trẻ trước bảng truy nã chìa ra một nắm đồng xu."
+	},
+	{
+		"id": "-1000024097",
+		"key": "story_task_HD1",
+		"en|ch|tc|kr": "Tìm tên cướp đã đốt làng."
+	},
+	{
+		"id": "-1000024098",
+		"key": "story_task_HD2",
+		"en|ch|tc|kr": "Số phận của tên cướp."
+	},
+	{
+		"id": "-1000024099",
+		"key": "story_task_HD3",
+		"en|ch|tc|kr": "Trưởng lão tông môn của {B} đến tìm kẻ giết con mình."
+	},
+	{
+		"id": "-1000024100",
+		"key": "story_HD0_1",
+		"en|ch|tc|kr": "Thư lại của bảng truy nã đang xua một đứa trẻ đi. Đứa trẻ chìa cả hai tay: mười một đồng xu, xanh rỉ vì cũ."
+	},
+	{
+		"id": "-1000024101",
+		"key": "story_HD0_2",
+		"en|ch|tc|kr": "{C}: \"Tên cướp có cái tai bị bỏng đã đốt làng cháu. Mẹ cháu mất rồi. Đây là tất cả. Có đủ cho một cái đầu không?\""
+	},
+	{
+		"id": "-1000024102",
+		"key": "story_HD0_o1",
+		"en|ch|tc|kr": "\"Giữ lấy tiền. Ta sẽ đi.\""
+	},
+	{
+		"id": "-1000024103",
+		"key": "story_HD0_o2",
+		"en|ch|tc|kr": "\"Đủ rồi.\" Nhận đồng xu"
+	},
+	{
+		"id": "-1000024104",
+		"key": "story_HD0_o3",
+		"en|ch|tc|kr": "\"Về nhà đi, nhóc.\""
+	},
+	{
+		"id": "-1000024105",
+		"key": "story_HD0_no",
+		"en|ch|tc|kr": "{C} nắm chặt mấy đồng xu và đi hỏi tu sĩ kế tiếp."
+	},
+	{
+		"id": "-1000024106",
+		"key": "story_HD1_1",
+		"en|ch|tc|kr": "Ngôi làng chỉ còn tro và đá ống khói. Trong tro, dấu giày - giày tốt, giày của tông môn."
+	},
+	{
+		"id": "-1000024107",
+		"key": "story_HD1_2",
+		"en|ch|tc|kr": "{B} đang uống rượu dưới gốc cây, cái tai bỏng lộ rõ.\n{B}: \"Thợ săn à? Vì cái làng đó? Cha ta là trưởng lão của {0}. Bỏ đi mà giàu, hoặc đừng hòng đi.\""
+	},
+	{
+		"id": "-1000024108",
+		"key": "story_HD1_o1",
+		"en|ch|tc|kr": "Đánh hắn"
+	},
+	{
+		"id": "-1000024109",
+		"key": "story_HD1_o2",
+		"en|ch|tc|kr": "Lôi hắn về tông môn chịu xét xử"
+	},
+	{
+		"id": "-1000024110",
+		"key": "story_HD1_o3",
+		"en|ch|tc|kr": "Nhận hối lộ ({1} linh thạch)"
+	},
+	{
+		"id": "-1000024111",
+		"key": "story_HD1_lost",
+		"en|ch|tc|kr": "{B} cười và bỏ đi với máu của ngươi trên giày. Đứa trẻ vẫn đang chờ."
+	},
+	{
+		"id": "-1000024112",
+		"key": "story_HD1_judged",
+		"en|ch|tc|kr": "Đại điện tông môn lạnh lẽo. Các trưởng lão nhìn con trai của đồng môn, nhìn ngươi, nhìn tro trên giày ngươi. Họ xích hắn lại và dẫn đi."
+	},
+	{
+		"id": "-1000024113",
+		"key": "story_HD1_bribed",
+		"en|ch|tc|kr": "Linh thạch nặng trĩu. Trên đường về ngươi đi đường khác, để khỏi phải qua bảng truy nã."
+	},
+	{
+		"id": "-1000024114",
+		"key": "story_HD2_1",
+		"en|ch|tc|kr": "{C} chạy ra đón ngươi ở bảng truy nã.\n{C}: \"Xong chưa ạ?\""
+	},
+	{
+		"id": "-1000024115",
+		"key": "story_HD3_1",
+		"en|ch|tc|kr": "Một ông lão mặc đạo bào của {0} đứng giữa đường, bất động.\nTrưởng lão: \"Hồi nhỏ con ta bị bỏng một bên tai. Ta luôn nói nó sẽ mang lại vận rủi. Nó mang ngươi tới.\""
+	},
+	{
+		"id": "-1000024116",
+		"key": "story_HD3_after",
+		"en|ch|tc|kr": "Dù chuyện gì đã xảy ra trên con đường đó, {0} sẽ không quên tên ngươi."
+	},
+	{
+		"id": "-1000024117",
+		"key": "story_endHD_Hero",
+		"en|ch|tc|kr": "{C} kể cho cả thành. Đến tối cả thành đều biết; đến xuân, ba thành bên cạnh cũng biết. Không ai hỏi ngươi được trả bao nhiêu."
+	},
+	{
+		"id": "-1000024118",
+		"key": "story_endHD_Copper",
+		"en|ch|tc|kr": "{C} nhìn ngươi bỏ mười một đồng xu vào tay áo, từng đồng một, như thể đó là linh thạch.\nNgươi giữ chúng. Ngươi chẳng bao giờ tiêu đến."
+	},
+	{
+		"id": "-1000024119",
+		"key": "story_endHD_Wrath",
+		"en|ch|tc|kr": "{0} treo giá cho cái đầu của ngươi. Ở ngôi làng từng bị đốt, có người trồng một cái cây, bên cạnh là tấm bảng khắc tên ngươi."
+	},
+	{
+		"id": "-1000024120",
+		"key": "story_end_HD_Hero",
+		"en|ch|tc|kr": "Anh hùng của làng"
+	},
+	{
+		"id": "-1000024121",
+		"key": "story_end_HD_Copper",
+		"en|ch|tc|kr": "Trả bằng đồng xu"
+	},
+	{
+		"id": "-1000024122",
+		"key": "story_end_HD_Wrath",
+		"en|ch|tc|kr": "Cơn thịnh nộ của trưởng lão"
+	},
+	{
+		"id": "-1000024123",
+		"key": "story_name_HE",
+		"en|ch|tc|kr": "Lệnh truy nã đạo lữ"
+	},
+	{
+		"id": "-1000024124",
+		"key": "story_task_HE0",
+		"en|ch|tc|kr": "Gương mặt đạo lữ của ngươi xuất hiện trên bảng truy nã."
+	},
+	{
+		"id": "-1000024125",
+		"key": "story_task_HE1",
+		"en|ch|tc|kr": "Nghe quá khứ của {P}."
+	},
+	{
+		"id": "-1000024126",
+		"key": "story_task_HE2",
+		"en|ch|tc|kr": "Gặp {Q}, người đã treo thưởng."
+	},
+	{
+		"id": "-1000024127",
+		"key": "story_HE0_1",
+		"en|ch|tc|kr": "Tờ cáo thị mới trên bảng có một gương mặt ngươi biết rõ hơn cả mặt mình: {P}."
+	},
+	{
+		"id": "-1000024128",
+		"key": "story_HE0_2",
+		"en|ch|tc|kr": "{P} đọc qua vai ngươi và tái mặt.\n{P}: \"Đừng nhìn ta như thế. Ta sẽ giải thích. Không phải ở đây.\""
+	},
+	{
+		"id": "-1000024129",
+		"key": "story_HE0_o1",
+		"en|ch|tc|kr": "\"Vậy về nhà giải thích.\""
+	},
+	{
+		"id": "-1000024130",
+		"key": "story_HE0_o2",
+		"en|ch|tc|kr": "Xé tờ cáo thị"
+	},
+	{
+		"id": "-1000024131",
+		"key": "story_HE1_1",
+		"en|ch|tc|kr": "{P}: \"Trước khi gặp ngươi, ta là thợ săn. Một phi vụ, lâu lắm rồi - ta đã lấy nhầm đầu. Gia đình ấy chưa bao giờ quên. Giờ họ có tiền để nhớ.\""
+	},
+	{
+		"id": "-1000024132",
+		"key": "story_HE1_o1",
+		"en|ch|tc|kr": "\"Vậy ta cùng nhau đối mặt.\""
+	},
+	{
+		"id": "-1000024133",
+		"key": "story_HE1_o2",
+		"en|ch|tc|kr": "\"Chôn nó đi: ta sẽ trả tiền cho thành để xóa tên ngươi.\" ({0} linh thạch)"
+	},
+	{
+		"id": "-1000024134",
+		"key": "story_HE1_o3",
+		"en|ch|tc|kr": "\"Ngươi đã lừa dối ta bao năm nay.\""
+	},
+	{
+		"id": "-1000024135",
+		"key": "story_HE1_buried",
+		"en|ch|tc|kr": "Thư lại gạch tờ cáo thị khỏi bảng. {P} nắm tay ngươi suốt đường về và không bao giờ nhắc lại quá khứ nữa. Ngươi cũng vậy."
+	},
+	{
+		"id": "-1000024136",
+		"key": "story_HE1_cold",
+		"en|ch|tc|kr": "{P} nhìn ngươi rất lâu, rồi thu dọn hành lý.\n{P}: \"Ta sẽ tự giải quyết quá khứ của mình. Ta vẫn luôn như vậy.\""
+	},
+	{
+		"id": "-1000024137",
+		"key": "story_HE2_1",
+		"en|ch|tc|kr": "{Q} đang chờ ở ngôi mộ cũ, già hơn ngươi nghĩ, và mệt mỏi.\n{Q}: \"Ngươi là kẻ đã cưới tên thợ săn. Tránh ra. Chuyện này là giữa hồn ma của anh trai ta và kẻ đó.\""
+	},
+	{
+		"id": "-1000024138",
+		"key": "story_HE2_o1",
+		"en|ch|tc|kr": "Đứng cạnh {P} và chiến đấu"
+	},
+	{
+		"id": "-1000024139",
+		"key": "story_HE2_o2",
+		"en|ch|tc|kr": "Để {P} nói chuyện với ngôi mộ"
+	},
+	{
+		"id": "-1000024140",
+		"key": "story_HE2_spoke",
+		"en|ch|tc|kr": "{P} quỳ trước mộ, gọi tên người anh, và kể lại chuyện đã xảy ra, tất cả. {Q} bật khóc, rồi xé đôi lệnh truy nã."
+	},
+	{
+		"id": "-1000024141",
+		"key": "story_HE2_lost",
+		"en|ch|tc|kr": "Đám sát thủ thuê của {Q} quá đông. Khi ngươi tỉnh lại, {P} đã không còn - và cả giá treo trên đầu {P} cũng vậy, đã có người lĩnh."
+	},
+	{
+		"id": "-1000024142",
+		"key": "story_endHE_Together",
+		"en|ch|tc|kr": "Đêm đó {P} lau con dao săn cũ, lần đầu tiên sau nhiều năm.\n{P}: \"Nếu còn kẻ nào đến, ta săn ngược lại chúng. Cùng nhau.\""
+	},
+	{
+		"id": "-1000024143",
+		"key": "story_endHE_Buried",
+		"en|ch|tc|kr": "Quá khứ được chôn vùi. Có những đêm {P} thức dậy, lắng nghe bên cửa sổ. Ngươi giả vờ ngủ."
+	},
+	{
+		"id": "-1000024144",
+		"key": "story_endHE_Lost",
+		"en|ch|tc|kr": "Căn nhà im lặng. Tờ cáo thị đã biến mất khỏi bảng. Có những món nợ bị trả bởi sai người."
+	},
+	{
+		"id": "-1000024145",
+		"key": "story_end_HE_Together",
+		"en|ch|tc|kr": "Bên nhau"
+	},
+	{
+		"id": "-1000024146",
+		"key": "story_end_HE_Buried",
+		"en|ch|tc|kr": "Chôn vùi quá khứ"
+	},
+	{
+		"id": "-1000024147",
+		"key": "story_end_HE_Lost",
+		"en|ch|tc|kr": "Mất mát"
+	},
+	{
+		"id": "-1000024148",
+		"key": "story_name_HF",
+		"en|ch|tc|kr": "Cái giá của một cái tên"
+	},
+	{
+		"id": "-1000024149",
+		"key": "story_task_HF0",
+		"en|ch|tc|kr": "Có kẻ biết ai đã treo những lệnh truy nã ẩn danh của ngươi."
+	},
+	{
+		"id": "-1000024150",
+		"key": "story_task_HF1",
+		"en|ch|tc|kr": "Tìm kẻ đã bán bí mật của ngươi."
+	},
+	{
+		"id": "-1000024151",
+		"key": "story_task_HF2",
+		"en|ch|tc|kr": "{B} muốn thêm."
+	},
+	{
+		"id": "-1000024152",
+		"key": "story_HF0_1",
+		"en|ch|tc|kr": "Một lá thư không ký tên bị nhét dưới cửa. Bên trong là tên ba người ngươi đã treo giá - kèm tên ngươi bên cạnh mỗi người."
+	},
+	{
+		"id": "-1000024153",
+		"key": "story_HF0_2",
+		"en|ch|tc|kr": "{B} đang chờ ở quán trà bên kia đường, như lá thư đã nói.\n{B}: \"Ẩn danh, bảng truy nã đã hứa với ngươi thế. Tin tặc của bảng có miệng, và miệng thì có giá. Giá của ta phải chăng thôi.\""
+	},
+	{
+		"id": "-1000024154",
+		"key": "story_HF0_o1",
+		"en|ch|tc|kr": "\"Bao nhiêu?\" ({0} linh thạch)"
+	},
+	{
+		"id": "-1000024155",
+		"key": "story_HF0_o2",
+		"en|ch|tc|kr": "\"Ai đã bán ta?\""
+	},
+	{
+		"id": "-1000024156",
+		"key": "story_HF0_paid",
+		"en|ch|tc|kr": "{B} cân túi tiền và mỉm cười.\n{B}: \"Làm ăn vui vẻ. Ta sẽ còn gặp lại.\""
+	},
+	{
+		"id": "-1000024157",
+		"key": "story_HF1_1",
+		"en|ch|tc|kr": "Tin tặc của bảng truy nã uống rượu trong một hầm dưới văn phòng thư lại. Một kẻ trong số đó, {I}, đánh rơi chén khi ngươi bước vào."
+	},
+	{
+		"id": "-1000024158",
+		"key": "story_HF1_2",
+		"en|ch|tc|kr": "{I}: \"Chúng sẽ giết tôi mất! {B} biết mẹ tôi sống ở đâu. Tôi chỉ bán mấy cái tên thôi, tôi thề, ngoài ra không gì cả!\""
+	},
+	{
+		"id": "-1000024159",
+		"key": "story_HF1_o1",
+		"en|ch|tc|kr": "Bịt miệng tên tin tặc vĩnh viễn"
+	},
+	{
+		"id": "-1000024160",
+		"key": "story_HF1_o2",
+		"en|ch|tc|kr": "Tha cho {I}"
+	},
+	{
+		"id": "-1000024161",
+		"key": "story_HF1_spared",
+		"en|ch|tc|kr": "{I} khóc vì nhẹ nhõm.\n{I}: \"{B} giữ bản duy nhất. Tôi không giúp ngươi được hơn thế. Tôi xin lỗi.\""
+	},
+	{
+		"id": "-1000024162",
+		"key": "story_HF2_1",
+		"en|ch|tc|kr": "Một lá thư khác, một quán trà khác.\n{B}: \"Giá cả tăng. Thứ gì cũng tăng. Gấp đôi số ngươi đã trả, hoặc bảng truy nã sẽ biết ngươi là ai.\""
+	},
+	{
+		"id": "-1000024163",
+		"key": "story_HF2_o1",
+		"en|ch|tc|kr": "Trả ({0} linh thạch)"
+	},
+	{
+		"id": "-1000024164",
+		"key": "story_HF2_o2",
+		"en|ch|tc|kr": "\"Vậy thì dán lên đi.\""
+	},
+	{
+		"id": "-1000024165",
+		"key": "story_endHF_Silenced",
+		"en|ch|tc|kr": "Căn hầm im ắng. Những cái tên dừng lại ở {I}. Không ai ở bảng truy nã biết vì sao tên tin tặc ấy thôi đến làm."
+	},
+	{
+		"id": "-1000024166",
+		"key": "story_endHF_Bought",
+		"en|ch|tc|kr": "{B} đốt bản sao trước mặt ngươi, từng trang một, rồi bỏ linh thạch vào túi.\n{B}: \"Im lặng là thứ duy nhất ta bán mà không phải bán lại.\""
+	},
+	{
+		"id": "-1000024167",
+		"key": "story_endHF_Exposed",
+		"en|ch|tc|kr": "Sáng hôm sau tên ngươi xuất hiện trên bảng bên cạnh ba người ngươi đã treo thưởng. Gia đình họ đọc được. Mọi người khác cũng vậy."
+	},
+	{
+		"id": "-1000024168",
+		"key": "story_end_HF_Silenced",
+		"en|ch|tc|kr": "Bịt miệng tin tặc"
+	},
+	{
+		"id": "-1000024169",
+		"key": "story_end_HF_Bought",
+		"en|ch|tc|kr": "Mua sự im lặng"
+	},
+	{
+		"id": "-1000024170",
+		"key": "story_end_HF_Exposed",
+		"en|ch|tc|kr": "Bại lộ"
+	},
+	{
+		"id": "-1000024171",
+		"key": "story_name_HG",
+		"en|ch|tc|kr": "Đồ đệ thợ săn"
+	},
+	{
+		"id": "-1000024172",
+		"key": "story_task_HG0",
+		"en|ch|tc|kr": "Một tu sĩ trẻ cầu xin được học nghề thợ săn."
+	},
+	{
+		"id": "-1000024173",
+		"key": "story_task_HG1",
+		"en|ch|tc|kr": "Dẫn {A} đi săn."
+	},
+	{
+		"id": "-1000024174",
+		"key": "story_task_HG2",
+		"en|ch|tc|kr": "{A} đi quá xa."
+	},
+	{
+		"id": "-1000024175",
+		"key": "story_task_HG3",
+		"en|ch|tc|kr": "{A} trở thành người thế nào."
+	},
+	{
+		"id": "-1000024176",
+		"key": "story_HG0_1",
+		"en|ch|tc|kr": "{A} đã bám theo ngươi qua ba thành, vụng về. Đến thành thứ tư, {A} thôi trốn.\n{A}: \"Dạy tôi đi. Tôi sẽ mang hành lý. Tôi sẽ cõng ngươi nếu ngươi bị thương. Xin ngươi.\""
+	},
+	{
+		"id": "-1000024177",
+		"key": "story_HG0_o1",
+		"en|ch|tc|kr": "\"Vậy thì mang hành lý.\""
+	},
+	{
+		"id": "-1000024178",
+		"key": "story_HG0_o2",
+		"en|ch|tc|kr": "\"Về nhà đi.\""
+	},
+	{
+		"id": "-1000024179",
+		"key": "story_HG0_no",
+		"en|ch|tc|kr": "{A} đứng giữa đường cho đến khi ngươi khuất bóng."
+	},
+	{
+		"id": "-1000024180",
+		"key": "story_HG1_1",
+		"en|ch|tc|kr": "Chuyến săn đầu tiên: một con thú bị treo giá nhỏ. {A} kiểm tra hướng gió ba lần và giẫm lên mọi cành khô."
+	},
+	{
+		"id": "-1000024181",
+		"key": "story_HG1_won",
+		"en|ch|tc|kr": "{A} tung đòn cuối, rồi run rẩy cả tiếng đồng hồ sau đó.\n{A}: \"Tôi làm được rồi. Chúng ta làm được. Ngươi thấy không? Ta săn con nữa được không?\""
+	},
+	{
+		"id": "-1000024182",
+		"key": "story_HG1_lost",
+		"en|ch|tc|kr": "Con thú chạy thoát. {A} hờn dỗi cả tháng rồi xin thử lại."
+	},
+	{
+		"id": "-1000024183",
+		"key": "story_HG2_1",
+		"en|ch|tc|kr": "Tin tức đến trước cả {A}: một nông dân bị giết vì một lệnh truy nã hóa ra là nhầm lẫn. Kẻ săn còn trẻ, nhanh nhẹn, và không dừng lại để hỏi."
+	},
+	{
+		"id": "-1000024184",
+		"key": "story_HG2_2",
+		"en|ch|tc|kr": "{A}: \"Lệnh truy nã nói ông ta là trộm! Bảng sai thì đâu phải lỗi của tôi. Ngươi cũng sẽ làm vậy thôi.\""
+	},
+	{
+		"id": "-1000024185",
+		"key": "story_HG2_o1",
+		"en|ch|tc|kr": "\"Không. Ta sẽ xem xét trước.\" Dạy bài học theo cách khắc nghiệt"
+	},
+	{
+		"id": "-1000024186",
+		"key": "story_HG2_o2",
+		"en|ch|tc|kr": "Che giấu cho {A}"
+	},
+	{
+		"id": "-1000024187",
+		"key": "story_HG2_o3",
+		"en|ch|tc|kr": "Giao {A} cho thành"
+	},
+	{
+		"id": "-1000024188",
+		"key": "story_HG2_hard",
+		"en|ch|tc|kr": "Ngươi không nương tay. Khi mọi chuyện kết thúc, {A} ngồi trong bụi đất rất lâu, rồi một mình đến gặp gia đình người nông dân."
+	},
+	{
+		"id": "-1000024189",
+		"key": "story_HG2_covered",
+		"en|ch|tc|kr": "Ngươi trả tiền cho gia đình và tên thư lại. {A} cảm ơn ngươi, và chẳng có vẻ gì hối hận."
+	},
+	{
+		"id": "-1000024190",
+		"key": "story_endHG_Proud",
+		"en|ch|tc|kr": "Nhiều năm sau, một thợ săn có ánh mắt cẩn trọng và bước chân lặng lẽ mang đến cho ngươi một vò rượu.\n{A}: \"Giờ tôi luôn xem xét trước. Lần nào cũng vậy. Tôi dạy học trò của mình vì sao.\""
+	},
+	{
+		"id": "-1000024191",
+		"key": "story_endHG_Fallen",
+		"en|ch|tc|kr": "Một đêm {A} bỏ đi không một lời, mang theo con dao tốt nhất của ngươi. Lệnh truy nã kế tiếp mang tên ngươi được viết bằng nét chữ mà chính ngươi đã dạy."
+	},
+	{
+		"id": "-1000024192",
+		"key": "story_endHG_Buried",
+		"en|ch|tc|kr": "Thành không khoan dung. Ngươi tự tay chôn {A}, ở bìa rừng nơi chuyến săn đầu tiên diễn ra."
+	},
+	{
+		"id": "-1000024193",
+		"key": "story_end_HG_Proud",
+		"en|ch|tc|kr": "Sư phụ tự hào"
+	},
+	{
+		"id": "-1000024194",
+		"key": "story_end_HG_Fallen",
+		"en|ch|tc|kr": "Đồ đệ sa ngã"
+	},
+	{
+		"id": "-1000024195",
+		"key": "story_end_HG_Buried",
+		"en|ch|tc|kr": "Chôn cất đồ đệ"
+	},
+	{
+		"id": "-1000024196",
+		"key": "story_name_HH",
+		"en|ch|tc|kr": "Bóng ma trên bảng"
+	},
+	{
+		"id": "-1000024197",
+		"key": "story_task_HH0",
+		"en|ch|tc|kr": "Thần thức của ngươi cứ chạm phải cùng một thợ săn lạ mặt."
+	},
+	{
+		"id": "-1000024198",
+		"key": "story_task_HH1",
+		"en|ch|tc|kr": "Bắt bóng ma."
+	},
+	{
+		"id": "-1000024199",
+		"key": "story_task_HH2",
+		"en|ch|tc|kr": "Nghe vì sao nó không bao giờ ra tay."
+	},
+	{
+		"id": "-1000024200",
+		"key": "story_HH0_1",
+		"en|ch|tc|kr": "Thần thức của ngươi chạm phải ai đó ở rìa phạm vi - rồi trượt đi, như bàn tay trên kính ướt. Một sự hiện diện không rõ."
+	},
+	{
+		"id": "-1000024201",
+		"key": "story_HH0_2",
+		"en|ch|tc|kr": "Lại nữa. Cùng một sự hiện diện, cùng một khoảng cách. Nó không áp sát. Nó giữ nhịp theo ngươi."
+	},
+	{
+		"id": "-1000024202",
+		"key": "story_HH0_3",
+		"en|ch|tc|kr": "Lần thứ ba. Ở bảng truy nã, thư lại cho ngươi biết: mọi lệnh truy nã ngươi đều đã được nhận, từ nhiều tháng trước, bởi cùng một thợ săn. Chưa lệnh nào được lĩnh thưởng."
+	},
+	{
+		"id": "-1000024203",
+		"key": "story_HH1_1",
+		"en|ch|tc|kr": "Ngươi giăng bẫy: một dấu vết giả, một trại để lửa cháy, còn bản thân nín thở trong bóng tối."
+	},
+	{
+		"id": "-1000024204",
+		"key": "story_HH1_o1",
+		"en|ch|tc|kr": "Sập bẫy"
+	},
+	{
+		"id": "-1000024205",
+		"key": "story_HH1_2",
+		"en|ch|tc|kr": "Bóng ma bước vào ánh lửa và hạ mũ trùm: {G}, một gương mặt ngươi chưa từng thấy.\n{G}: \"Bẫy hay. Hay hơn mấy lần trước. Ta nhận mọi lệnh truy nã ngươi để không ai khác nhận được.\""
+	},
+	{
+		"id": "-1000024206",
+		"key": "story_HH2_1",
+		"en|ch|tc|kr": "{G}: \"Một người đã khuất nợ ngươi một mạng, và nhờ ta trả thay. Ta đã hứa. Nên ta đi sau lưng ngươi, ta nhận các phi vụ, và ta để chúng hết hạn.\""
+	},
+	{
+		"id": "-1000024207",
+		"key": "story_HH2_o1",
+		"en|ch|tc|kr": "\"Vậy thì hãy đi bên cạnh ta.\""
+	},
+	{
+		"id": "-1000024208",
+		"key": "story_HH2_o2",
+		"en|ch|tc|kr": "\"Món nợ đã trả xong. Đi mà sống đi.\""
+	},
+	{
+		"id": "-1000024209",
+		"key": "story_HH2_o3",
+		"en|ch|tc|kr": "\"Ta không cần người bảo hộ.\" Rút kiếm"
+	},
+	{
+		"id": "-1000024210",
+		"key": "story_HH2_lost",
+		"en|ch|tc|kr": "{G} tước vũ khí của ngươi chẳng tốn sức và quay lại bóng tối.\n{G}: \"Ta vẫn sẽ ở sau lưng ngươi. Hứa là hứa.\""
+	},
+	{
+		"id": "-1000024211",
+		"key": "story_endHH_Guardian",
+		"en|ch|tc|kr": "Từ đó, mỗi khi có thợ săn đến tìm ngươi, một cái bóng thứ hai bước ra từ hàng cây bên cạnh bóng của ngươi."
+	},
+	{
+		"id": "-1000024212",
+		"key": "story_endHH_DebtPaid",
+		"en|ch|tc|kr": "{G} trả lại mọi lệnh truy nã cho thư lại, không sót lệnh nào, rồi rời thành theo đường phía đông. Thần thức của ngươi không bao giờ chạm phải sự hiện diện ấy nữa."
+	},
+	{
+		"id": "-1000024213",
+		"key": "story_endHH_LastHunt",
+		"en|ch|tc|kr": "{G} gục xuống không một tiếng động, như cách bóng ma vẫn thế. Các lệnh truy nã ngươi lại được mở, và bảng đầy những thợ săn chưa từng hứa điều gì."
+	},
+	{
+		"id": "-1000024214",
+		"key": "story_end_HH_Guardian",
+		"en|ch|tc|kr": "Bóng hộ vệ"
+	},
+	{
+		"id": "-1000024215",
+		"key": "story_end_HH_DebtPaid",
+		"en|ch|tc|kr": "Nợ đã trả"
+	},
+	{
+		"id": "-1000024216",
+		"key": "story_end_HH_LastHunt",
+		"en|ch|tc|kr": "Cuộc săn cuối cùng"
 	}
 ]

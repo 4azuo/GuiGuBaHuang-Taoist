@@ -190,14 +190,15 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                     // enough money and reputation: the click opens the confirmation, not a refusal
                     money = Player.GetUnitMoney();
                     reputation = Player.GetProperty<int>(UnitPropertyEnum.Reputation);
-                    // not enough: the button is greyed like the game's buttons that cannot be used, and not clickable
+                    // not enough (6.6.2): the button stays usable, the NPC tells why in a drama (HireRefusal)
                     var cg = hire.Item.Component.GetComponent<CanvasGroup>();
                     if (!HirePeopleEvent.IsFriend(Player, npc))
                     {
                         Player.SetUnitMoney(0);
                         NpcInfoBar.Layout();
-                        cg = hire.Item.Component.GetComponent<CanvasGroup>();
-                        c.Assert(!NpcInfoBar.IsUsable(hire.Item) && cg != null && cg.alpha < 1f, $"no money: Hire greyed (alpha {cg?.alpha}) and not clickable");
+                        c.Assert(NpcInfoBar.IsUsable(hire.Item), "no money: Hire still usable");
+                        var why = HirePeopleEvent.HireRefusal(Player, npc);
+                        c.Assert(why != null && why.Contains(HirePeopleEvent.GetRequiredSpiritStones(Player, npc).ToString(ModConst.FORMAT_NUMBER)), $"no money: the NPC tells the stones asked: {why}");
                     }
                     Player.SetUnitMoney(Math.Max(money, HirePeopleEvent.GetRequiredSpiritStones(Player, npc) + 1));
                     Player.SetProperty<int>(UnitPropertyEnum.Reputation, Math.Max(reputation, HirePeopleEvent.GetRequiredReputations(Player, npc) + 1));

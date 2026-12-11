@@ -44,6 +44,14 @@ property moved by `Sync` when the level changes (`LuckGiven`).
 | Deed | Points |
 |---|---|
 | a beast killed by the player (not in a spar, the arena, a trial; not on the karma way) | +2 x its grade |
+
+A death counts as a kill only by `DungeonHelper.KillCounts` (ModLib 2.4.6): not in a spar (the game's spar dungeons,
+typeDesc `dungeon_typeDesc2`; before 2.4.6 `IsSpar` checked a dungeon id 2 the game has none of, and a spar counted as a
+kill - Steam report 2026-12-10), the arena or the Trail of Lightning, and a cultivator only in a real battle (a story spar
+kills nobody). The same check for the dao heart (betrayal), the bounty claims and the clan revenge.
+
+| Deed | Points |
+|---|---|
 | an evil cultivator killed (StandDown above StandUp) | +5 x its grade |
 | a cultivator of no side killed | -10 x its grade |
 | a righteous cultivator killed | -20 x its grade |

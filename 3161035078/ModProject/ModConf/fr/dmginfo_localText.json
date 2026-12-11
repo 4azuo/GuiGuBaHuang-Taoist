@@ -363,5 +363,20 @@
 		"id": -1000009072,
 		"key": "dmginfo_foes_hint",
 		"en|ch|tc|kr": "Page suivante : les derniers monstres et cultivateurs affrontés, avec les dégâts dans les deux sens."
+	},
+	{
+		"id": "-1000009073",
+		"key": "dmginfo_rail_1",
+		"en|ch|tc|kr": "Calcul des dégâts"
+	},
+	{
+		"id": "-1000009074",
+		"key": "dmginfo_rail_2",
+		"en|ch|tc|kr": "Adversaires récents"
+	},
+	{
+		"id": "-1000009075",
+		"key": "dmginfo_rail_3",
+		"en|ch|tc|kr": "Stats spéciales"
 	}
 ]

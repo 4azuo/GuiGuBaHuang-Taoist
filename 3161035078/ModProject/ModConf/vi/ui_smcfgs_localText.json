@@ -1008,5 +1008,35 @@
 		"id": "-1000001222",
 		"key": "smcfgs222",
 		"en|ch|tc|kr": "Độ khó cũng tăng chỉ số của NPC và quái vật (không tính S&M Configs).\n\nQuái vật, Taoist:\n- Căn cơ, tăng trưởng theo thời gian và số lần hạ gục x{1:0.##}\n- Tái sinh, tỉ lệ khiên / nổ / phân thân, sát thương tối thiểu x{0}\n- Triệu hồi: không tự tăng trưởng, nhận một phần của chủ (chủ đã có sẵn)"
+	},
+	{
+		"id": "-1000001252",
+		"key": "smcfgs254",
+		"en|ch|tc|kr": "Không ly hôn hay ngoại tình"
+	},
+	{
+		"id": "-1000001253",
+		"key": "smcfgs255",
+		"en|ch|tc|kr": "Thiên Thư (cảnh giới 9): một thư lại thiên đình thanh toán cả đời ngươi; nhân chứng từ các câu chuyện của ngươi; phán quyết ở lần đột phá cuối."
+	},
+	{
+		"id": "-1000001254",
+		"key": "smcfgs256",
+		"en|ch|tc|kr": "Huyết Tổ (cảnh giới 10): thủy tổ của mọi huyết mạch thức tỉnh dưới đáy biển; một trưởng lão đối địch, một hội nghị, một lựa chọn cho cả thế giới."
+	},
+	{
+		"id": "-1000001255",
+		"key": "smcfgs257",
+		"en|ch|tc|kr": "Xứng Đức Chung (công đức): chiếc chuông của lão tăng chỉ ngân vì việc thiện không ai thấy; một thành đói và kẻ buôn công đức."
+	},
+	{
+		"id": "-1000001256",
+		"key": "smcfgs258",
+		"en|ch|tc|kr": "Kẻ Đòi Nợ (nghiệp lực): người chết trong quá khứ sai kẻ đòi nợ đến; một đứa trẻ mồ côi cầm kiếm; cuộc mặc cả chuyển tội."
+	},
+	{
+		"id": "-1000001257",
+		"key": "smcfgs259",
+		"en|ch|tc|kr": "Gương Vỡ Lại Lành: khi đạo lữ bị bỏ bê rời đi, một nhiệm vụ để giành lại người ấy."
 	}
 ]

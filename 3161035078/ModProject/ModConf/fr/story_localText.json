@@ -4553,5 +4553,2565 @@
 		"id": "-1000007910",
 		"key": "story_I3_wary",
 		"en|ch|tc|kr": "À la porte intérieure, {Q} sourit pour la première fois - mais tu t'y attendais, et ta main est déjà sur ton arme.\n{Q} : \"Le sceau exige un sacrifice. ...Tu n'as pas dormi non plus cette nuit. Réglons cela à l'ancienne, alors.\""
+	},
+	{
+		"id": "-1000022268",
+		"key": "story_task_desc_T",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000022269",
+		"key": "story_task_desc_U",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000022270",
+		"key": "story_task_desc_V",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000022271",
+		"key": "story_task_desc_W",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000022272",
+		"key": "story_task_desc_X",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000022000",
+		"key": "story_name_T",
+		"en|ch|tc|kr": "Le Livre céleste"
+	},
+	{
+		"id": "-1000022001",
+		"key": "story_task_T0",
+		"en|ch|tc|kr": "Un rouleau d'or est tombé du ciel. Écoute ce que {V}, greffier du Registre céleste, a à dire."
+	},
+	{
+		"id": "-1000022002",
+		"key": "story_task_T1",
+		"en|ch|tc|kr": "L'audit : réponds de trois entrées de ta vie (en 2 ans)."
+	},
+	{
+		"id": "-1000022003",
+		"key": "story_task_T2",
+		"en|ch|tc|kr": "Les témoins montent l'escalier de nuages."
+	},
+	{
+		"id": "-1000022004",
+		"key": "story_task_T3",
+		"en|ch|tc|kr": "Une page de ton livre a été volée : récupère-la (en 3 ans)."
+	},
+	{
+		"id": "-1000022005",
+		"key": "story_task_T4",
+		"en|ch|tc|kr": "Le verdict attend ta percée vers le dixième royaume."
+	},
+	{
+		"id": "-1000022006",
+		"key": "story_T0_1",
+		"en|ch|tc|kr": "Un rouleau d'or tombe d'un ciel clair et te frappe sur la tête."
+	},
+	{
+		"id": "-1000022007",
+		"key": "story_T0_2",
+		"en|ch|tc|kr": "Un homme fatigué en robe grise, un boulier sous le bras, descend d'un nuage à sa suite.\n{V} : « Cultivateur {p} ? Bien. Ton nom est proposé au Registre des Immortels. Félicitations. Malheureusement... »\nIl déroule le rouleau. Qui ne cesse de se dérouler.\n{V} : « ...ton dossier est épais. »"
+	},
+	{
+		"id": "-1000022008",
+		"key": "story_T0_2_o1",
+		"en|ch|tc|kr": "« Épais comment ? »"
+	},
+	{
+		"id": "-1000022009",
+		"key": "story_T0_2_o2",
+		"en|ch|tc|kr": "« Je n'ai pas besoin de la permission du Ciel. »"
+	},
+	{
+		"id": "-1000022010",
+		"key": "story_T0_3a",
+		"en|ch|tc|kr": "{V} : « Assez épais pour que j'aie apporté mon déjeuner. »"
+	},
+	{
+		"id": "-1000022011",
+		"key": "story_T0_3b",
+		"en|ch|tc|kr": "{V} : « Personne n'en a besoin. Jusqu'à la foudre. Signe ici, s'il te plaît - c'était une blague. Ne signe rien pour l'instant. »"
+	},
+	{
+		"id": "-1000022012",
+		"key": "story_T0_race_human",
+		"en|ch|tc|kr": "{V} : « Humain. Bien, nous avons un formulaire pour ça. »"
+	},
+	{
+		"id": "-1000022013",
+		"key": "story_T0_race_demon",
+		"en|ch|tc|kr": "{V} : « Bête démoniaque... formulaire B-7, en trois exemplaires. Et ne mange pas le greffier, s'il te plaît. Le précédent est encore en congé. »"
+	},
+	{
+		"id": "-1000022014",
+		"key": "story_T0_race_devil",
+		"en|ch|tc|kr": "{V} : « Ton dossier est rouge. Pas l'encre - le dossier. Nous y reviendrons. »"
+	},
+	{
+		"id": "-1000022015",
+		"key": "story_T0_race_spirit",
+		"en|ch|tc|kr": "{V} : « Esprit. Classé à la météo, pour des raisons historiques. Ne demande pas. »"
+	},
+	{
+		"id": "-1000022016",
+		"key": "story_T0_race_dragon",
+		"en|ch|tc|kr": "{V} : « Les dragons ont leur propre registre. Plus ancien. Plus grossier. Ils t'ont renvoyé chez nous. »"
+	},
+	{
+		"id": "-1000022017",
+		"key": "story_T0_race_ghost",
+		"en|ch|tc|kr": "{V} : « Techniquement, tu es déjà mort, ce qui complique considérablement la paperasse. »"
+	},
+	{
+		"id": "-1000022018",
+		"key": "story_T0_4",
+		"en|ch|tc|kr": "{V} : « D'abord, l'audit. Je reviendrai quand tu seras prêt. Le Ciel est patient. Moi non, mais le Ciel, si. »"
+	},
+	{
+		"id": "-1000022019",
+		"key": "story_T1_1",
+		"en|ch|tc|kr": "{V} s'assoit sur un nuage comme sur une chaise. Le boulier cliquette.\n{V} : « Trois entrées brillent plus que les autres. Une à la fois. »"
+	},
+	{
+		"id": "-1000022020",
+		"key": "story_T1_e",
+		"en|ch|tc|kr": "{V} : « Entrée : {0}. Explication ? »"
+	},
+	{
+		"id": "-1000022021",
+		"key": "story_T1_e_o1",
+		"en|ch|tc|kr": "« Je le referais. »"
+	},
+	{
+		"id": "-1000022022",
+		"key": "story_T1_e_o2",
+		"en|ch|tc|kr": "« J'avais tort. »"
+	},
+	{
+		"id": "-1000022023",
+		"key": "story_T1_e_o3",
+		"en|ch|tc|kr": "« Voici un don. » ({1} pierres spirituelles)"
+	},
+	{
+		"id": "-1000022024",
+		"key": "story_T1_entry_line",
+		"en|ch|tc|kr": "comment « {0} » s'est terminé"
+	},
+	{
+		"id": "-1000022025",
+		"key": "story_T1_entry_merit",
+		"en|ch|tc|kr": "tes actes - {0}"
+	},
+	{
+		"id": "-1000022026",
+		"key": "story_T1_entry_purse",
+		"en|ch|tc|kr": "une bourse de {0} pierres spirituelles"
+	},
+	{
+		"id": "-1000022027",
+		"key": "story_T1_entry_blood",
+		"en|ch|tc|kr": "le sang des autres races sur tes mains"
+	},
+	{
+		"id": "-1000022028",
+		"key": "story_T1_stand",
+		"en|ch|tc|kr": "{V} : « Noté. Fermement. »"
+	},
+	{
+		"id": "-1000022029",
+		"key": "story_T1_remorse",
+		"en|ch|tc|kr": "{V} écrit quelque chose de petit dans la marge.\n{V} : « Remords. Ça compte. À moitié. »"
+	},
+	{
+		"id": "-1000022030",
+		"key": "story_T1_donate",
+		"en|ch|tc|kr": "{V} : « Le Ciel n'accepte pas les pots-de-vin. Le Ciel accepte les dons. Il y a une différence. La différence, c'est le reçu. »"
+	},
+	{
+		"id": "-1000022031",
+		"key": "story_T1_bribe",
+		"en|ch|tc|kr": "{V} : « Deux fois, c'était un don. Trois fois, c'est un pot-de-vin. Range ça. »"
+	},
+	{
+		"id": "-1000022032",
+		"key": "story_T1_end",
+		"en|ch|tc|kr": "{V} referme le boulier d'un coup sec.\n{V} : « Solde : {0}. Pas le pire que j'aie vu. Pas le meilleur. Les témoins décideront du reste. »"
+	},
+	{
+		"id": "-1000022033",
+		"key": "story_T1_bal_good",
+		"en|ch|tc|kr": "en ta faveur"
+	},
+	{
+		"id": "-1000022034",
+		"key": "story_T1_bal_even",
+		"en|ch|tc|kr": "équilibré"
+	},
+	{
+		"id": "-1000022035",
+		"key": "story_T1_bal_bad",
+		"en|ch|tc|kr": "contre toi"
+	},
+	{
+		"id": "-1000022036",
+		"key": "story_T1_late",
+		"en|ch|tc|kr": "{V} : « Tu as manqué ton audit. Le Registre t'a audité quand même. En ton absence. Très minutieusement. »"
+	},
+	{
+		"id": "-1000022037",
+		"key": "story_T2_1",
+		"en|ch|tc|kr": "Des pas montent l'escalier de nuages, un par un : les gens de ta vie."
+	},
+	{
+		"id": "-1000022038",
+		"key": "story_T2_good",
+		"en|ch|tc|kr": "{0} monte l'escalier et se place à côté de toi.\n« Pour {p}. À cause de « {1} ». Tu sais pourquoi. »"
+	},
+	{
+		"id": "-1000022039",
+		"key": "story_T2_bad",
+		"en|ch|tc|kr": "{0} monte l'escalier et se place face à toi.\n« Contre {p}. À cause de « {1} ». Le Ciel doit savoir. »"
+	},
+	{
+		"id": "-1000022040",
+		"key": "story_T2_A_good",
+		"en|ch|tc|kr": "{0} monte l'escalier, une épée dans le dos.\n« Je suis venue parce que tu serais venu pour moi. »"
+	},
+	{
+		"id": "-1000022041",
+		"key": "story_T2_A_bad",
+		"en|ch|tc|kr": "{0} monte l'escalier sans te regarder.\n« Tu m'as livrée. Je n'ai pas oublié le froid de cette cellule. »"
+	},
+	{
+		"id": "-1000022042",
+		"key": "story_T2_B_good",
+		"en|ch|tc|kr": "{0} monte l'escalier en soufflant, à bout d'haleine.\n« Je suis là en tant que créancier. Aussi en ami. Surtout en créancier. »"
+	},
+	{
+		"id": "-1000022043",
+		"key": "story_T2_B_bad",
+		"en|ch|tc|kr": "{0} monte l'escalier, un registre sous le bras.\n« J'ai tout noté, Ciel. Chaque pièce. »"
+	},
+	{
+		"id": "-1000022044",
+		"key": "story_T2_G_good",
+		"en|ch|tc|kr": "{0} monte les marches deux par deux.\n« Si quelqu'un a le droit de battre {p}, c'est moi. Pas le Ciel. »"
+	},
+	{
+		"id": "-1000022045",
+		"key": "story_T2_G_bad",
+		"en|ch|tc|kr": "{0} s'appuie à la rampe de l'escalier.\n« Je parlerai contre toi. Pas parce que tu avais tort. Parce que j'ai perdu. »"
+	},
+	{
+		"id": "-1000022046",
+		"key": "story_T2_H_good",
+		"en|ch|tc|kr": "{0} monte avec un panier couvert.\n« J'ai apporté des raviolis. Le Ciel avait l'air d'avoir faim. »"
+	},
+	{
+		"id": "-1000022047",
+		"key": "story_T2_H_bad",
+		"en|ch|tc|kr": "{0} monte, de la cendre encore sur les manches.\n« L'auberge a brûlé. Tu n'étais pas là. »"
+	},
+	{
+		"id": "-1000022048",
+		"key": "story_T2_E_good",
+		"en|ch|tc|kr": "{0} monte avec un pot d'herbes.\n« Maître, la première leçon du jardin était la patience. Je l'ai apportée. »"
+	},
+	{
+		"id": "-1000022049",
+		"key": "story_T2_E_bad",
+		"en|ch|tc|kr": "{0} monte et s'arrête à mi-chemin.\n« Tu avais promis de venir me voir. J'ai attendu trois fois. »"
+	},
+	{
+		"id": "-1000022050",
+		"key": "story_T2_J_good",
+		"en|ch|tc|kr": "{0} monte l'escalier, le feu noir paisible dans une main.\n« Interrogez-les sur moi. Je suis vivant grâce à {p}. »"
+	},
+	{
+		"id": "-1000022051",
+		"key": "story_T2_J_bad",
+		"en|ch|tc|kr": "{0} reste au fond de l'escalier et ne dit rien. Le feu noir en dit assez."
+	},
+	{
+		"id": "-1000022052",
+		"key": "story_T2_o1",
+		"en|ch|tc|kr": "Remercier"
+	},
+	{
+		"id": "-1000022053",
+		"key": "story_T2_o2",
+		"en|ch|tc|kr": "Se taire"
+	},
+	{
+		"id": "-1000022054",
+		"key": "story_T2_none",
+		"en|ch|tc|kr": "Longtemps, personne ne monte. Puis ton compagnon, tes enfants, ton plus vieil ennemi - ceux qui restent."
+	},
+	{
+		"id": "-1000022055",
+		"key": "story_T2_kin",
+		"en|ch|tc|kr": "{0}, un ancien des {1}, monte l'escalier.\n« Ton sang répond de toi. »"
+	},
+	{
+		"id": "-1000022056",
+		"key": "story_T2_foe_bad",
+		"en|ch|tc|kr": "{0}, un ancien des {1}, monte l'escalier.\n« Mon peuple se souvient de toi. Pas avec tendresse. »"
+	},
+	{
+		"id": "-1000022057",
+		"key": "story_T2_foe_good",
+		"en|ch|tc|kr": "{0}, un ancien des {1}, monte l'escalier.\n« Mon peuple commerce avec le tien. Nous parlons pour toi. »"
+	},
+	{
+		"id": "-1000022058",
+		"key": "story_T2_end",
+		"en|ch|tc|kr": "{V} : « {0} pour, {1} contre. Le Ciel a entendu. »\nIl tourne une page. La retourne. Il pâlit."
+	},
+	{
+		"id": "-1000022059",
+		"key": "story_T3_1",
+		"en|ch|tc|kr": "{V} : « Il manque une page. Ta page. Celle avec la fin. »"
+	},
+	{
+		"id": "-1000022060",
+		"key": "story_T3_thief_L",
+		"en|ch|tc|kr": "L'encre goutte vers le haut depuis le bord déchiré, vers l'horizon.\n{V} : « C'est ton démon intérieur. Il aimait cette page. Il croit l'avoir écrite. »"
+	},
+	{
+		"id": "-1000022061",
+		"key": "story_T3_thief_K",
+		"en|ch|tc|kr": "L'encre goutte vers le haut depuis le bord déchiré, crépitant d'éclairs.\n{V} : « Ton vestige du tonnerre. Les vieux sont rancuniers. »"
+	},
+	{
+		"id": "-1000022062",
+		"key": "story_T3_thief_ink",
+		"en|ch|tc|kr": "L'encre goutte vers le haut depuis le bord déchiré et prend forme.\n{V} : « Une Ombre d'Encre. La paperasse du Ciel en produit parfois. Notre faute. Désolé. »"
+	},
+	{
+		"id": "-1000022063",
+		"key": "story_T3_o1",
+		"en|ch|tc|kr": "Poursuivre la page"
+	},
+	{
+		"id": "-1000022064",
+		"key": "story_T3_won",
+		"en|ch|tc|kr": "La forme se déchire. La page revient voleter dans le rouleau, un peu froissée.\n{V} : « Je la repasserai. »"
+	},
+	{
+		"id": "-1000022065",
+		"key": "story_T3_lost",
+		"en|ch|tc|kr": "La forme s'échappe dans les nuages avec ta page. Tu te réveilles au sol, un an plus tard."
+	},
+	{
+		"id": "-1000022066",
+		"key": "story_T3_late",
+		"en|ch|tc|kr": "{V} : « Nous t'avons écrit une nouvelle page. Elle est... plus courte. »"
+	},
+	{
+		"id": "-1000022067",
+		"key": "story_T4_1",
+		"en|ch|tc|kr": "Le ciel de ta percée n'est pas gris. Il est doré, et il lit."
+	},
+	{
+		"id": "-1000022068",
+		"key": "story_T4_2",
+		"en|ch|tc|kr": "{V} pose son boulier, pour une fois.\n{V} : « Cultivateur {p}. Le Registre va maintenant inscrire ton nom, ou non. Tu as voix au chapitre. Peu l'ont. »"
+	},
+	{
+		"id": "-1000022069",
+		"key": "story_T4_o1",
+		"en|ch|tc|kr": "« Écris mon nom. »"
+	},
+	{
+		"id": "-1000022070",
+		"key": "story_T4_o2",
+		"en|ch|tc|kr": "« Arrache la page. »"
+	},
+	{
+		"id": "-1000022071",
+		"key": "story_T4_o3",
+		"en|ch|tc|kr": "« Pas encore. Je n'en ai pas fini ici. »"
+	},
+	{
+		"id": "-1000022072",
+		"key": "story_T4_storm",
+		"en|ch|tc|kr": "L'or devient foudre. {0} témoins y entrent à tes côtés ; {1} y ajoutent leurs coups."
+	},
+	{
+		"id": "-1000022073",
+		"key": "story_T4_after",
+		"en|ch|tc|kr": "{V} : « Bon. Mon déjeuner aussi est perdu. Adieu, {p}. Ou bonjour. L'un des deux. »"
+	},
+	{
+		"id": "-1000022074",
+		"key": "story_T4_lost",
+		"en|ch|tc|kr": "La foudre te terrasse. À ton réveil, le ciel est de nouveau gris et le verdict ajourné."
+	},
+	{
+		"id": "-1000022075",
+		"key": "story_endT_Registered",
+		"en|ch|tc|kr": "Ton nom s'écrit en or. Quelque part au-dessus des nuages, une cloche sonne une fois, pour toi.\n{V} : « Immortel du Registre. Essaie de ne pas me faire regretter la paperasse. »"
+	},
+	{
+		"id": "-1000022076",
+		"key": "story_endT_Torn",
+		"en|ch|tc|kr": "Tu arraches la page. Le ciel d'or frémit et te laisse passer malgré tout, furieux.\n{V} : « Personne n'a jamais... Il me faudra un nouveau formulaire pour ça. »"
+	},
+	{
+		"id": "-1000022077",
+		"key": "story_endT_Mortal",
+		"en|ch|tc|kr": "{V} enroule lentement le rouleau.\n{V} : « Pas encore, alors. Je garde ton dossier sur mon bureau. C'est un grand bureau. »"
+	},
+	{
+		"id": "-1000022078",
+		"key": "story_end_T_Registered",
+		"en|ch|tc|kr": "Immortel du Registre"
+	},
+	{
+		"id": "-1000022273",
+		"key": "story_luck_registered",
+		"en|ch|tc|kr": "Immortel du Registre"
+	},
+	{
+		"id": "-1000022079",
+		"key": "story_end_T_Torn",
+		"en|ch|tc|kr": "Livre déchiré"
+	},
+	{
+		"id": "-1000022275",
+		"key": "story_luck_torn",
+		"en|ch|tc|kr": "Livre déchiré"
+	},
+	{
+		"id": "-1000022080",
+		"key": "story_end_T_Mortal",
+		"en|ch|tc|kr": "Mortel par choix"
+	},
+	{
+		"id": "-1000022081",
+		"key": "story_T_enforcer",
+		"en|ch|tc|kr": "Un Exécuteur du Ciel est descendu pour celui qui a déchiré le Livre."
+	},
+	{
+		"id": "-1000022082",
+		"key": "story_T_gift",
+		"en|ch|tc|kr": "{V} passe avec du thé et un colis d'en haut : {0}."
+	},
+	{
+		"id": "-1000022083",
+		"key": "story_name_U",
+		"en|ch|tc|kr": "Le Premier Sang"
+	},
+	{
+		"id": "-1000022084",
+		"key": "story_task_U0",
+		"en|ch|tc|kr": "La lune est rouge. Quelque chose sous le monde prononce ton nom."
+	},
+	{
+		"id": "-1000022085",
+		"key": "story_task_U1",
+		"en|ch|tc|kr": "Les grandes puissances se réunissent sur une nouvelle montagne (en 1 an)."
+	},
+	{
+		"id": "-1000022086",
+		"key": "story_task_U2",
+		"en|ch|tc|kr": "Réponds à la flèche noire de {E} (en 2 ans)."
+	},
+	{
+		"id": "-1000022087",
+		"key": "story_task_U3",
+		"en|ch|tc|kr": "Descends par le sceau au fond de la mer (en 3 ans)."
+	},
+	{
+		"id": "-1000022088",
+		"key": "story_task_U4",
+		"en|ch|tc|kr": "Affronte le Premier Ancêtre."
+	},
+	{
+		"id": "-1000022089",
+		"key": "story_U0_1",
+		"en|ch|tc|kr": "La lune se lève rouge. Dans chaque ville, chaque cultivateur fait le même rêve au même instant."
+	},
+	{
+		"id": "-1000022090",
+		"key": "story_U0_2",
+		"en|ch|tc|kr": "Dans le rêve ton sang brûle, et quelque chose sous le monde parle - pas ton nom, un plus ancien.\nLa voix dit : « Enfant. Comme tu as grandi. Rentre à la maison. »"
+	},
+	{
+		"id": "-1000022091",
+		"key": "story_U0_race_human",
+		"en|ch|tc|kr": "Le rêve te montre une bibliothèque où chaque livre est ouvert."
+	},
+	{
+		"id": "-1000022092",
+		"key": "story_U0_race_demon",
+		"en|ch|tc|kr": "Le rêve te montre une forêt qui respire."
+	},
+	{
+		"id": "-1000022093",
+		"key": "story_U0_race_devil",
+		"en|ch|tc|kr": "Le rêve te montre un lac de sang, parfaitement immobile."
+	},
+	{
+		"id": "-1000022094",
+		"key": "story_U0_race_spirit",
+		"en|ch|tc|kr": "Le rêve te montre le vent, écrivant ton nom encore et encore."
+	},
+	{
+		"id": "-1000022095",
+		"key": "story_U0_race_dragon",
+		"en|ch|tc|kr": "Le rêve te montre un ciel trop petit pour toi."
+	},
+	{
+		"id": "-1000022096",
+		"key": "story_U0_race_ghost",
+		"en|ch|tc|kr": "Le rêve te montre ta propre tombe, vide, qui attend."
+	},
+	{
+		"id": "-1000022097",
+		"key": "story_U0_3",
+		"en|ch|tc|kr": "Tu te réveilles. Au loin, les bêtes près de la mer hurlent toute la nuit, et elles semblent plus fortes qu'hier."
+	},
+	{
+		"id": "-1000022098",
+		"key": "story_U1_1",
+		"en|ch|tc|kr": "Les grandes puissances se réunissent sur une montagne qui n'existait pas hier. Maîtres de secte, seigneurs de ville, vieux monstres qui n'ont pas quitté leurs grottes depuis un siècle."
+	},
+	{
+		"id": "-1000022099",
+		"key": "story_U1_2",
+		"en|ch|tc|kr": "{E} arrive le dernier et ne s'incline pas.\n{E} : « Alors {p} est venu aussi. Bien. Il faut bien quelqu'un à blâmer quand ça tournera mal. »"
+	},
+	{
+		"id": "-1000022100",
+		"key": "story_U1_2_mr",
+		"en|ch|tc|kr": "{E} arrive le dernier, avec les {0}, et ne s'incline pas.\n{E} : « Les {0} s'assoient où ils s'assoient toujours - à l'écart. Demande pourquoi à tes amis {1}. »"
+	},
+	{
+		"id": "-1000022101",
+		"key": "story_U1_o1",
+		"en|ch|tc|kr": "« Je mène. »"
+	},
+	{
+		"id": "-1000022102",
+		"key": "story_U1_o2",
+		"en|ch|tc|kr": "« Je suis. »"
+	},
+	{
+		"id": "-1000022103",
+		"key": "story_U1_o3",
+		"en|ch|tc|kr": "« J'y vais seul. »"
+	},
+	{
+		"id": "-1000022104",
+		"key": "story_U1_laugh",
+		"en|ch|tc|kr": "Des rires parcourent la montagne.\n{E} : « Mener ? Alors prouve-le. Ici, maintenant, devant tout le monde. »"
+	},
+	{
+		"id": "-1000022105",
+		"key": "story_U1_lead",
+		"en|ch|tc|kr": "Le conseil se tait, puis suit ton plan. {E} t'observe en plissant les yeux."
+	},
+	{
+		"id": "-1000022106",
+		"key": "story_U1_follow",
+		"en|ch|tc|kr": "Tu restes avec les autres. Le conseil se dispute jusqu'à l'aube et ne décide rien, comme d'habitude."
+	},
+	{
+		"id": "-1000022107",
+		"key": "story_U1_alone",
+		"en|ch|tc|kr": "Tu quittes la montagne avant la fin du conseil. Derrière toi, {E} rit."
+	},
+	{
+		"id": "-1000022108",
+		"key": "story_U1_late",
+		"en|ch|tc|kr": "Le conseil descend dans la mer sans toi. La moitié ne remonte pas."
+	},
+	{
+		"id": "-1000022109",
+		"key": "story_U2_1",
+		"en|ch|tc|kr": "Une flèche noire se plante dans le mur à côté de toi. Un message y est attaché : « Viens seul. Apporte ton sang. »"
+	},
+	{
+		"id": "-1000022110",
+		"key": "story_U2_2",
+		"en|ch|tc|kr": "{E} : « L'Ancêtre veut qu'un sang avale tous les autres. Je compte bien que ce soit le mien. Donc le tien passe en premier. Rien de personnel. Enfin - un peu personnel. »"
+	},
+	{
+		"id": "-1000022111",
+		"key": "story_U2_2_mr",
+		"en|ch|tc|kr": "{E} : « Mes {0} étaient là avant tes {1}. Nous serons là après. »"
+	},
+	{
+		"id": "-1000022112",
+		"key": "story_U2_o1",
+		"en|ch|tc|kr": "« Alors bats-toi contre moi. »"
+	},
+	{
+		"id": "-1000022113",
+		"key": "story_U2_o2",
+		"en|ch|tc|kr": "« Ou nous descendons ensemble. »"
+	},
+	{
+		"id": "-1000022114",
+		"key": "story_U2_o3",
+		"en|ch|tc|kr": "« Ton sang peut passer en premier. »"
+	},
+	{
+		"id": "-1000022115",
+		"key": "story_U2_won",
+		"en|ch|tc|kr": "{E} s'agenouille dans la poussière, à bout de souffle.\n{E} : « Alors ? Achève-moi, ou non. Je ne supplierai pas. »"
+	},
+	{
+		"id": "-1000022116",
+		"key": "story_U2_won_o1",
+		"en|ch|tc|kr": "Épargner"
+	},
+	{
+		"id": "-1000022117",
+		"key": "story_U2_won_o2",
+		"en|ch|tc|kr": "Achever"
+	},
+	{
+		"id": "-1000022118",
+		"key": "story_U2_spared",
+		"en|ch|tc|kr": "{E} se relève et crache du sang.\n{E} : « Bien. Je te dois une faveur. Je déteste ça. »"
+	},
+	{
+		"id": "-1000022119",
+		"key": "story_U2_ended",
+		"en|ch|tc|kr": "{E} tombe et ne se relève pas. La flèche noire de ton mur pourrit avant le matin."
+	},
+	{
+		"id": "-1000022120",
+		"key": "story_U2_lost",
+		"en|ch|tc|kr": "Tu te réveilles seul. {E} est descendu au sceau sans toi."
+	},
+	{
+		"id": "-1000022121",
+		"key": "story_U2_oath",
+		"en|ch|tc|kr": "{E} s'entaille la paume et la tend.\n{E} : « Un serment de sang, alors. Si tu me trahis, je le saurai - c'est aussi mon sang, apparemment. »"
+	},
+	{
+		"id": "-1000022122",
+		"key": "story_U2_betray",
+		"en|ch|tc|kr": "Tu livres {E} aux serviteurs de l'Ancêtre, fils rouges compris. Le bruit qu'ils font en descendant ne te quittera plus."
+	},
+	{
+		"id": "-1000022123",
+		"key": "story_U3_1",
+		"en|ch|tc|kr": "Le sceau est une porte au fond de la mer, et elle est ouverte. Des choses faites de sang montent les marches à ta rencontre."
+	},
+	{
+		"id": "-1000022124",
+		"key": "story_U3_1_o1",
+		"en|ch|tc|kr": "Se frayer un chemin vers le bas"
+	},
+	{
+		"id": "-1000022125",
+		"key": "story_U3_2",
+		"en|ch|tc|kr": "Plus bas, tu trouves {K}, à moitié vidé, attaché par des fils rouges qui battent comme des veines.\n{K} : « Je suis venu aider. Ça s'est passé... moins bien que prévu. »"
+	},
+	{
+		"id": "-1000022126",
+		"key": "story_U3_o1",
+		"en|ch|tc|kr": "« Tiens bon. » (ton propre sang en échange)"
+	},
+	{
+		"id": "-1000022127",
+		"key": "story_U3_o2",
+		"en|ch|tc|kr": "« {E}, remonte-le. »"
+	},
+	{
+		"id": "-1000022128",
+		"key": "story_U3_o3",
+		"en|ch|tc|kr": "« Plus tard. »"
+	},
+	{
+		"id": "-1000022129",
+		"key": "story_U3_hold",
+		"en|ch|tc|kr": "Tu tranches les fils et donnes ton sang à {K} jusqu'à ce que les couleurs reviennent. Tu le sentiras pendant des années."
+	},
+	{
+		"id": "-1000022130",
+		"key": "story_U3_carry",
+		"en|ch|tc|kr": "{E} jette {K} sur son épaule sans un mot et remonte. Tu continues seul."
+	},
+	{
+		"id": "-1000022131",
+		"key": "story_U3_later",
+		"en|ch|tc|kr": "Tu continues. À ton retour, {K} est vivant, mais les fils ont pris la moitié des années qui lui restaient."
+	},
+	{
+		"id": "-1000022132",
+		"key": "story_U3_lost",
+		"en|ch|tc|kr": "Les choses de sang te ramènent à la surface. La porte est toujours ouverte. Il faudra redescendre."
+	},
+	{
+		"id": "-1000022133",
+		"key": "story_U4_1",
+		"en|ch|tc|kr": "Au fond, il n'y a pas de monstre. Il y a un cœur, grand comme une ville, qui bat encore."
+	},
+	{
+		"id": "-1000022134",
+		"key": "story_U4_2",
+		"en|ch|tc|kr": "La voix dit : « Enfant. Chaque guerre que tu as menée se tenait entre mes doigts. Rends-moi ton sang, et il n'y aura plus de doigts. Seulement une main. »"
+	},
+	{
+		"id": "-1000022135",
+		"key": "story_U4_o1",
+		"en|ch|tc|kr": "« Ne faisons qu'un. »"
+	},
+	{
+		"id": "-1000022136",
+		"key": "story_U4_o2",
+		"en|ch|tc|kr": "« Rendors-toi. »"
+	},
+	{
+		"id": "-1000022137",
+		"key": "story_U4_o3",
+		"en|ch|tc|kr": "« Non. Je prendrai le tien. »"
+	},
+	{
+		"id": "-1000022138",
+		"key": "story_U4_price",
+		"en|ch|tc|kr": "Le sceau ne tiendra que si quelqu'un le paie de ses années."
+	},
+	{
+		"id": "-1000022139",
+		"key": "story_U4_price_o1",
+		"en|ch|tc|kr": "Payer toi-même 300 ans"
+	},
+	{
+		"id": "-1000022140",
+		"key": "story_U4_price_o2",
+		"en|ch|tc|kr": "Laisser {E} payer"
+	},
+	{
+		"id": "-1000022141",
+		"key": "story_U4_sacrifice",
+		"en|ch|tc|kr": "{E} : « Ne me regarde pas comme ça. J'aurais détesté un monde sans races. Qui aurais-je méprisé ? »"
+	},
+	{
+		"id": "-1000022142",
+		"key": "story_U4_lost",
+		"en|ch|tc|kr": "Le cœur bat une fois et la mer te rejette. Il attend toujours."
+	},
+	{
+		"id": "-1000022143",
+		"key": "story_endU_United",
+		"en|ch|tc|kr": "Le cœur s'arrête, et chaque lignée du monde se sent un peu moins seule."
+	},
+	{
+		"id": "-1000022144",
+		"key": "story_endU_Sealed",
+		"en|ch|tc|kr": "La porte se referme. Mille ans, au moins. Dans chaque ville s'élèvent des sanctuaires à celui qui a payé."
+	},
+	{
+		"id": "-1000022145",
+		"key": "story_endU_Primordial",
+		"en|ch|tc|kr": "Le cœur se brise et son sang coule en toi. Le monde se tait autour de toi, comme une forêt au passage d'un tigre."
+	},
+	{
+		"id": "-1000022146",
+		"key": "story_end_U_United",
+		"en|ch|tc|kr": "Sang uni"
+	},
+	{
+		"id": "-1000022277",
+		"key": "story_luck_united",
+		"en|ch|tc|kr": "Sang uni"
+	},
+	{
+		"id": "-1000022147",
+		"key": "story_end_U_Sealed",
+		"en|ch|tc|kr": "Scellé de nouveau"
+	},
+	{
+		"id": "-1000022148",
+		"key": "story_end_U_Primordial",
+		"en|ch|tc|kr": "Primordial"
+	},
+	{
+		"id": "-1000022279",
+		"key": "story_luck_primordial",
+		"en|ch|tc|kr": "Primordial"
+	},
+	{
+		"id": "-1000022149",
+		"key": "story_name_V",
+		"en|ch|tc|kr": "La Cloche qui pèse"
+	},
+	{
+		"id": "-1000022150",
+		"key": "story_task_V0",
+		"en|ch|tc|kr": "La cloche d'un vieux moine a sonné pour toi. Écoute ce que demande {M}."
+	},
+	{
+		"id": "-1000022151",
+		"key": "story_task_V1",
+		"en|ch|tc|kr": "Porte la cloche à la ville affamée (en 2 ans)."
+	},
+	{
+		"id": "-1000022152",
+		"key": "story_task_V2",
+		"en|ch|tc|kr": "Quelqu'un vend du mérite au poids : occupe-toi de {X} (en 2 ans)."
+	},
+	{
+		"id": "-1000022153",
+		"key": "story_task_V3",
+		"en|ch|tc|kr": "La cloche s'est tue. {M} se meurt."
+	},
+	{
+		"id": "-1000022154",
+		"key": "story_task_V4",
+		"en|ch|tc|kr": "La dernière sonnerie."
+	},
+	{
+		"id": "-1000022155",
+		"key": "story_V0_1",
+		"en|ch|tc|kr": "Un vieux moine au bol fêlé t'arrête sur la route. La cloche de bronze sur son dos sonne toute seule.\n{M} : « Elle ne fait pas ça pour tout le monde. Elle pèse ce qu'une personne a fait, et elle a sonné. Tu la porterais un moment ? Mon dos est vieux. »"
+	},
+	{
+		"id": "-1000022156",
+		"key": "story_V0_1_o1",
+		"en|ch|tc|kr": "Porter la cloche"
+	},
+	{
+		"id": "-1000022157",
+		"key": "story_V0_1_o2",
+		"en|ch|tc|kr": "« Trouve quelqu'un d'autre. »"
+	},
+	{
+		"id": "-1000022158",
+		"key": "story_V1_1",
+		"en|ch|tc|kr": "La cloche te mène dans une ville aux greniers pleins et aux rues affamées. Les riches ont verrouillé leurs portes."
+	},
+	{
+		"id": "-1000022159",
+		"key": "story_V1_1_o1",
+		"en|ch|tc|kr": "Acheter du grain pour la ville ({0} pierres spirituelles)"
+	},
+	{
+		"id": "-1000022160",
+		"key": "story_V1_1_o2",
+		"en|ch|tc|kr": "Distribuer tes propres herbes (5)"
+	},
+	{
+		"id": "-1000022161",
+		"key": "story_V1_1_o3",
+		"en|ch|tc|kr": "Faire honte aux accapareurs pour qu'ils ouvrent"
+	},
+	{
+		"id": "-1000022162",
+		"key": "story_V1_noherbs",
+		"en|ch|tc|kr": "Pas assez d'herbes dans ton sac."
+	},
+	{
+		"id": "-1000022163",
+		"key": "story_V1_paid",
+		"en|ch|tc|kr": "Des charrettes de grain arrivent. La cloche sonne doucement tout du long."
+	},
+	{
+		"id": "-1000022164",
+		"key": "story_V1_herbs",
+		"en|ch|tc|kr": "Tes herbes finissent dans cent marmites de soupe claire. Ce n'est pas grand-chose. La cloche sonne quand même."
+	},
+	{
+		"id": "-1000022165",
+		"key": "story_V1_shamed",
+		"en|ch|tc|kr": "Le plus gros accapareur perd un combat d'entraînement devant toute la rue et ouvre son grenier, le visage écarlate."
+	},
+	{
+		"id": "-1000022166",
+		"key": "story_V1_late",
+		"en|ch|tc|kr": "Quand tu arrives, la ville a enterré ses morts. La cloche ne sonne pas."
+	},
+	{
+		"id": "-1000022167",
+		"key": "story_V2_1",
+		"en|ch|tc|kr": "Dans la ville suivante, une foule fait la queue devant un étal. Une banderole proclame : « MÉRITE - au poids. Péchés lavés pendant l'attente. »"
+	},
+	{
+		"id": "-1000022168",
+		"key": "story_V2_2",
+		"en|ch|tc|kr": "{X} : « Ah, un coreligionnaire ! Pour toi, une remise. Ou - mieux - un partenariat. Ton visage, mes jetons. On ferait fortune. »"
+	},
+	{
+		"id": "-1000022169",
+		"key": "story_V2_o1",
+		"en|ch|tc|kr": "Démasquer l'escroquerie"
+	},
+	{
+		"id": "-1000022170",
+		"key": "story_V2_o2",
+		"en|ch|tc|kr": "« Associés, alors. »"
+	},
+	{
+		"id": "-1000022171",
+		"key": "story_V2_o3",
+		"en|ch|tc|kr": "Laisser faire"
+	},
+	{
+		"id": "-1000022172",
+		"key": "story_V2_exposed",
+		"en|ch|tc|kr": "{X} perd devant la file, et la file reprend son argent. {X} te regarde comme on regarde une dette."
+	},
+	{
+		"id": "-1000022173",
+		"key": "story_V2_partner",
+		"en|ch|tc|kr": "Avec ton visage sur la banderole, les jetons se vendent deux fois plus vite. La cloche sur ton dos est très silencieuse."
+	},
+	{
+		"id": "-1000022174",
+		"key": "story_V2_letbe",
+		"en|ch|tc|kr": "Tu passes ton chemin. La file ne raccourcit pas."
+	},
+	{
+		"id": "-1000022175",
+		"key": "story_V3_1",
+		"en|ch|tc|kr": "{M} est allongé sur une natte au bord de la route, désormais très léger.\n{M} : « Elle ne sonne plus, n'est-ce pas ? Elle sonne pour ce que personne ne voit. Tout ce que tu as fait, quelqu'un l'a vu. »"
+	},
+	{
+		"id": "-1000022176",
+		"key": "story_V3_o1",
+		"en|ch|tc|kr": "Donner cinq ans de ta vie à un inconnu mourant, et ne le dire à personne"
+	},
+	{
+		"id": "-1000022177",
+		"key": "story_V3_o2",
+		"en|ch|tc|kr": "Accomplir une grande action sur la place, bruyamment"
+	},
+	{
+		"id": "-1000022178",
+		"key": "story_V3_o3",
+		"en|ch|tc|kr": "« J'arrête de porter ta cloche. »"
+	},
+	{
+		"id": "-1000022179",
+		"key": "story_V3_unseen",
+		"en|ch|tc|kr": "Personne ne le voit. Dans la nuit, la cloche sonne une fois, si doucement que toi seul l'entends."
+	},
+	{
+		"id": "-1000022180",
+		"key": "story_V3_seen",
+		"en|ch|tc|kr": "La place acclame. La cloche reste muette. {M} sourit un peu tristement."
+	},
+	{
+		"id": "-1000022181",
+		"key": "story_V3_refused",
+		"en|ch|tc|kr": "Tu poses la cloche près de la natte. {M} acquiesce, comme s'il s'y attendait."
+	},
+	{
+		"id": "-1000022182",
+		"key": "story_V4_1",
+		"en|ch|tc|kr": "La cloche sonne une dernière fois pour {M}, et {M} s'en va avec elle."
+	},
+	{
+		"id": "-1000022183",
+		"key": "story_endV_Saint",
+		"en|ch|tc|kr": "Des gens que tu n'as jamais rencontrés allument des lampes pour toi sans savoir pourquoi. La cloche est à toi désormais, et elle sonne quand personne ne regarde."
+	},
+	{
+		"id": "-1000022184",
+		"key": "story_endV_Keeper",
+		"en|ch|tc|kr": "Tu gardes la cloche. Elle sonne rarement, et chaque fois, tu l'as mérité."
+	},
+	{
+		"id": "-1000022185",
+		"key": "story_endV_Hollow",
+		"en|ch|tc|kr": "La cloche se fend en deux. Le mérite que tu as montré au monde était tout ton mérite - et un peu moins."
+	},
+	{
+		"id": "-1000022186",
+		"key": "story_end_V_Saint",
+		"en|ch|tc|kr": "Saint vivant"
+	},
+	{
+		"id": "-1000022281",
+		"key": "story_luck_saint",
+		"en|ch|tc|kr": "Saint vivant"
+	},
+	{
+		"id": "-1000022187",
+		"key": "story_end_V_Keeper",
+		"en|ch|tc|kr": "Gardien de la cloche"
+	},
+	{
+		"id": "-1000022188",
+		"key": "story_end_V_Hollow",
+		"en|ch|tc|kr": "Vertu creuse"
+	},
+	{
+		"id": "-1000022189",
+		"key": "story_V_keeper_ring",
+		"en|ch|tc|kr": "La cloche a sonné dans la nuit : une action que personne n'a vue a été pesée."
+	},
+	{
+		"id": "-1000022190",
+		"key": "story_name_W",
+		"en|ch|tc|kr": "Le Collecteur de dettes"
+	},
+	{
+		"id": "-1000022191",
+		"key": "story_task_W0",
+		"en|ch|tc|kr": "Les morts marchent dans tes rêves. Un collecteur est venu."
+	},
+	{
+		"id": "-1000022192",
+		"key": "story_task_W1",
+		"en|ch|tc|kr": "Paie le premier versement à {C} (en 2 ans)."
+	},
+	{
+		"id": "-1000022193",
+		"key": "story_task_W2",
+		"en|ch|tc|kr": "Quelqu'un que tu as rendu orphelin est venu : {A} (en 3 ans)."
+	},
+	{
+		"id": "-1000022194",
+		"key": "story_task_W3",
+		"en|ch|tc|kr": "{C} propose un marché."
+	},
+	{
+		"id": "-1000022195",
+		"key": "story_task_W4",
+		"en|ch|tc|kr": "Le compte est soldé."
+	},
+	{
+		"id": "-1000022196",
+		"key": "story_W0_1",
+		"en|ch|tc|kr": "Chaque nuit, les mêmes visages reviennent : ceux que tu as tués, en rang, attendant poliment."
+	},
+	{
+		"id": "-1000022197",
+		"key": "story_W0_2",
+		"en|ch|tc|kr": "La septième nuit, un homme maigre au chapeau noir se tient au bout du rang et écrit.\n{C} : « Bonsoir. Je collecte. Tes dettes sont échues - avec intérêts, j'en ai peur. Ça fait un moment. »"
+	},
+	{
+		"id": "-1000022198",
+		"key": "story_W0_2_o1",
+		"en|ch|tc|kr": "« Qui es-tu pour collecter ? »"
+	},
+	{
+		"id": "-1000022199",
+		"key": "story_W0_2_o2",
+		"en|ch|tc|kr": "« Combien ? »"
+	},
+	{
+		"id": "-1000022200",
+		"key": "story_W0_3",
+		"en|ch|tc|kr": "{C} : « Personne, et tous ceux qu'ils ont laissés derrière eux. Commençons petit. Je passerai pour le premier versement. »"
+	},
+	{
+		"id": "-1000022201",
+		"key": "story_W1_1",
+		"en|ch|tc|kr": "{C} t'attend à ta porte, le registre ouvert.\n{C} : « Premier versement. J'accepte les pierres, les années, ou - si tu insistes - une dispute. »"
+	},
+	{
+		"id": "-1000022202",
+		"key": "story_W1_o1",
+		"en|ch|tc|kr": "Payer en pierres ({0})"
+	},
+	{
+		"id": "-1000022203",
+		"key": "story_W1_o2",
+		"en|ch|tc|kr": "Payer avec cinq ans de vie"
+	},
+	{
+		"id": "-1000022204",
+		"key": "story_W1_o3",
+		"en|ch|tc|kr": "« Oblige-moi. »"
+	},
+	{
+		"id": "-1000022205",
+		"key": "story_W1_paid",
+		"en|ch|tc|kr": "{C} écrit une petite ligne dans le registre.\n{C} : « Reçu avec mes remerciements. Les intérêts, cependant, continuent de courir. »"
+	},
+	{
+		"id": "-1000022206",
+		"key": "story_W1_fight",
+		"en|ch|tc|kr": "Les visages de tes rêves sortent du registre pour collecter en personne."
+	},
+	{
+		"id": "-1000022207",
+		"key": "story_W1_late",
+		"en|ch|tc|kr": "{C} : « En retard. Je l'ai ajouté aux intérêts. Tout va aux intérêts. »"
+	},
+	{
+		"id": "-1000022208",
+		"key": "story_W2_1",
+		"en|ch|tc|kr": "Quelqu'un de jeune t'attend sur la route, une épée bon marché tremblant dans ses deux mains."
+	},
+	{
+		"id": "-1000022209",
+		"key": "story_W2_2",
+		"en|ch|tc|kr": "{A} : « Tu as tué mes parents. Je m'entraîne chaque jour depuis. Je sais que je vais perdre. Je suis venu quand même. »"
+	},
+	{
+		"id": "-1000022210",
+		"key": "story_W2_o1",
+		"en|ch|tc|kr": "Baisser ta garde et le laisser frapper"
+	},
+	{
+		"id": "-1000022211",
+		"key": "story_W2_o2",
+		"en|ch|tc|kr": "« Alors apprends correctement. Avec moi. »"
+	},
+	{
+		"id": "-1000022212",
+		"key": "story_W2_o3",
+		"en|ch|tc|kr": "Le tuer"
+	},
+	{
+		"id": "-1000022213",
+		"key": "story_W2_struck",
+		"en|ch|tc|kr": "La lame entre, pas très profond. {A} fixe le sang, puis toi, et lâche l'épée.\n{A} : « Pourquoi tu n'as pas bougé ? »"
+	},
+	{
+		"id": "-1000022214",
+		"key": "story_W2_taught",
+		"en|ch|tc|kr": "{A} : « Tu es fou. » Un long silence. « ...On commence quand ? »"
+	},
+	{
+		"id": "-1000022215",
+		"key": "story_W2_killed",
+		"en|ch|tc|kr": "C'est fini très vite. Cette nuit-là, il y a un visage de plus dans le rang de tes rêves, et il est très jeune."
+	},
+	{
+		"id": "-1000022216",
+		"key": "story_W3_1",
+		"en|ch|tc|kr": "{C} : « Un marché, entre professionnels. Les dettes peuvent être... transférées. Une pauvre âme aux mains propres prend la tienne. Tu repars libre. Personne ne le saurait. »"
+	},
+	{
+		"id": "-1000022217",
+		"key": "story_W3_o1",
+		"en|ch|tc|kr": "« Fais-le. »"
+	},
+	{
+		"id": "-1000022218",
+		"key": "story_W3_o2",
+		"en|ch|tc|kr": "« Non. C'est la mienne. »"
+	},
+	{
+		"id": "-1000022219",
+		"key": "story_W3_yes",
+		"en|ch|tc|kr": "{C} sourit pour la première fois. Quelque part, un inconnu s'éveille avec un poids qu'il ne sait pas nommer."
+	},
+	{
+		"id": "-1000022220",
+		"key": "story_W3_no",
+		"en|ch|tc|kr": "{C} referme le registre, presque avec respect.\n{C} : « Alors réglons ça à l'ancienne. »"
+	},
+	{
+		"id": "-1000022221",
+		"key": "story_W4_1",
+		"en|ch|tc|kr": "Le rang des visages de tes rêves se tourne vers toi, une dernière fois."
+	},
+	{
+		"id": "-1000022222",
+		"key": "story_endW_Atoned",
+		"en|ch|tc|kr": "Un à un, les visages hochent la tête et s'en vont. Le dernier à partir est {C}, qui touche son chapeau noir."
+	},
+	{
+		"id": "-1000022223",
+		"key": "story_endW_Sovereign",
+		"en|ch|tc|kr": "Les visages ne partent pas. Ils s'agenouillent. Tu découvres que cela ne te dérange pas."
+	},
+	{
+		"id": "-1000022224",
+		"key": "story_endW_Shifted",
+		"en|ch|tc|kr": "Tu dors bien maintenant. Quelque part, quelqu'un d'autre ne dort plus."
+	},
+	{
+		"id": "-1000022225",
+		"key": "story_end_W_Atoned",
+		"en|ch|tc|kr": "Expié"
+	},
+	{
+		"id": "-1000022226",
+		"key": "story_end_W_Sovereign",
+		"en|ch|tc|kr": "Souverain démon"
+	},
+	{
+		"id": "-1000022283",
+		"key": "story_luck_sovereign",
+		"en|ch|tc|kr": "Souverain démon"
+	},
+	{
+		"id": "-1000022227",
+		"key": "story_end_W_Shifted",
+		"en|ch|tc|kr": "La dette transférée"
+	},
+	{
+		"id": "-1000022228",
+		"key": "story_W_interest",
+		"en|ch|tc|kr": "Le collecteur est revenu pour les intérêts de la dette transférée."
+	},
+	{
+		"id": "-1000022229",
+		"key": "story_name_X",
+		"en|ch|tc|kr": "Recoudre le lien"
+	},
+	{
+		"id": "-1000022230",
+		"key": "story_task_X0",
+		"en|ch|tc|kr": "{P} est parti. Lis ce qui a été laissé."
+	},
+	{
+		"id": "-1000022231",
+		"key": "story_task_X1",
+		"en|ch|tc|kr": "Trouve {P} à {T} et présente-toi (en 1 an)."
+	},
+	{
+		"id": "-1000022232",
+		"key": "story_task_X2",
+		"en|ch|tc|kr": "Montre à {P} que tu as changé : trois choses (en 2 ans)."
+	},
+	{
+		"id": "-1000022233",
+		"key": "story_task_X3",
+		"en|ch|tc|kr": "Attends la réponse de {P}."
+	},
+	{
+		"id": "-1000022234",
+		"key": "story_X0_1",
+		"en|ch|tc|kr": "La maison est froide. Sur la table, sous une tasse, une lettre d'une écriture que tu connais.\n« J'ai attendu plus longtemps que je n'aurais dû. Je suis parti à {T}. Ne viens que si tu es sincère. »"
+	},
+	{
+		"id": "-1000022235",
+		"key": "story_X0_1_o1",
+		"en|ch|tc|kr": "Le suivre"
+	},
+	{
+		"id": "-1000022236",
+		"key": "story_X0_1_o2",
+		"en|ch|tc|kr": "Laisser partir"
+	},
+	{
+		"id": "-1000022237",
+		"key": "story_X1_wait",
+		"en|ch|tc|kr": "Tu n'as pas encore trouvé {P}. {P} est à {T}."
+	},
+	{
+		"id": "-1000022238",
+		"key": "story_X1_1",
+		"en|ch|tc|kr": "Tu trouves {P} au puits, portant de l'eau comme si de rien n'était.\n{P} : « Oh. Tu es vraiment venu. »"
+	},
+	{
+		"id": "-1000022239",
+		"key": "story_X1_o1",
+		"en|ch|tc|kr": "« Je suis désolé. Sincèrement. »"
+	},
+	{
+		"id": "-1000022240",
+		"key": "story_X1_o2",
+		"en|ch|tc|kr": "Tendre un cadeau ({0} pierres spirituelles)"
+	},
+	{
+		"id": "-1000022241",
+		"key": "story_X1_o3",
+		"en|ch|tc|kr": "« Rentre à la maison. Maintenant. »"
+	},
+	{
+		"id": "-1000022242",
+		"key": "story_X1_soft",
+		"en|ch|tc|kr": "{P} pose lentement le seau.\n{P} : « Les mots ne coûtent rien. Montre-moi. »"
+	},
+	{
+		"id": "-1000022243",
+		"key": "story_X1_hard",
+		"en|ch|tc|kr": "{P} rit sans aucune chaleur.\n{P} : « Maintenant ? Tu n'as pas changé du tout. Si tu veux que je revienne, montre-moi. »"
+	},
+	{
+		"id": "-1000022244",
+		"key": "story_X2_meal",
+		"en|ch|tc|kr": "La première chose : un repas, cuisiné de tes propres mains, comme tu ne l'as jamais fait."
+	},
+	{
+		"id": "-1000022245",
+		"key": "story_X2_meal_o1",
+		"en|ch|tc|kr": "Le cuisiner (3 herbes)"
+	},
+	{
+		"id": "-1000022287",
+		"key": "story_X2_meal_o2",
+		"en|ch|tc|kr": "Cuisiner avec ce qu'il y a dans la cuisine"
+	},
+	{
+		"id": "-1000022246",
+		"key": "story_X2_meal_done",
+		"en|ch|tc|kr": "Ce n'est pas bon. {P} mange tout, et fait semblant de ne pas sourire."
+	},
+	{
+		"id": "-1000022247",
+		"key": "story_X2_stay",
+		"en|ch|tc|kr": "La deuxième chose : une saison à ses côtés. Pas de retraite, pas de combats, pas d'excuses."
+	},
+	{
+		"id": "-1000022248",
+		"key": "story_X2_stay_o1",
+		"en|ch|tc|kr": "Rester"
+	},
+	{
+		"id": "-1000022249",
+		"key": "story_X2_stay_done",
+		"en|ch|tc|kr": "Trois mois passent lentement, de la bonne manière. {P} recommence à laisser la porte ouverte le soir."
+	},
+	{
+		"id": "-1000022250",
+		"key": "story_X2_place",
+		"en|ch|tc|kr": "La troisième chose : l'endroit de votre première rencontre. {P} veut voir si tu t'en souviens."
+	},
+	{
+		"id": "-1000022251",
+		"key": "story_X2_place_o1",
+		"en|ch|tc|kr": "« Bien sûr que je m'en souviens. »"
+	},
+	{
+		"id": "-1000022252",
+		"key": "story_X2_place_o2",
+		"en|ch|tc|kr": "Avouer que non"
+	},
+	{
+		"id": "-1000022253",
+		"key": "story_X2_place_yes",
+		"en|ch|tc|kr": "Tu ouvres la marche. Tu te trompes de rue, pas d'arbre. {P} éclate de rire pour la première fois depuis des années."
+	},
+	{
+		"id": "-1000022254",
+		"key": "story_X2_place_no",
+		"en|ch|tc|kr": "{P} soupire, puis te prend la main et t'y emmène.\n{P} : « Honnête, au moins. »"
+	},
+	{
+		"id": "-1000022255",
+		"key": "story_X3_1",
+		"en|ch|tc|kr": "{P} se tient sur le seuil avec un petit baluchon et te regarde longuement."
+	},
+	{
+		"id": "-1000022256",
+		"key": "story_endX_Mended",
+		"en|ch|tc|kr": "{P} : « D'accord. Mais si tu disparais encore trois ans, je garde la maison. »"
+	},
+	{
+		"id": "-1000022257",
+		"key": "story_endX_Parted",
+		"en|ch|tc|kr": "{P} : « Je crois que tu as changé. Je ne t'aime simplement plus. Je suis désolé. »"
+	},
+	{
+		"id": "-1000022258",
+		"key": "story_endX_LetGo",
+		"en|ch|tc|kr": "Tu plies la lettre et la ranges. Certaines portes sont plus douces fermées."
+	},
+	{
+		"id": "-1000022259",
+		"key": "story_end_X_Mended",
+		"en|ch|tc|kr": "Recousu"
+	},
+	{
+		"id": "-1000022260",
+		"key": "story_end_X_Parted",
+		"en|ch|tc|kr": "Séparés"
+	},
+	{
+		"id": "-1000022261",
+		"key": "story_end_X_LetGo",
+		"en|ch|tc|kr": "Laisser partir"
+	},
+	{
+		"id": "-1000022262",
+		"key": "story_race_human",
+		"en|ch|tc|kr": "Humains"
+	},
+	{
+		"id": "-1000022263",
+		"key": "story_race_demon",
+		"en|ch|tc|kr": "Bêtes démoniaques"
+	},
+	{
+		"id": "-1000022264",
+		"key": "story_race_devil",
+		"en|ch|tc|kr": "Démons"
+	},
+	{
+		"id": "-1000022265",
+		"key": "story_race_spirit",
+		"en|ch|tc|kr": "Esprits"
+	},
+	{
+		"id": "-1000022266",
+		"key": "story_race_dragon",
+		"en|ch|tc|kr": "Dragons"
+	},
+	{
+		"id": "-1000022267",
+		"key": "story_race_ghost",
+		"en|ch|tc|kr": "Fantômes"
+	},
+	{
+		"id": "-1000022274",
+		"key": "story_luck_registered_desc",
+		"en|ch|tc|kr": "Ton nom est inscrit au Registre céleste. Attaque, défense, PV max et PM max +5 %."
+	},
+	{
+		"id": "-1000022276",
+		"key": "story_luck_torn_desc",
+		"en|ch|tc|kr": "Tu as arraché ta page du Registre céleste. Attaque +10 % ; la foudre du Ciel frappe plus fort."
+	},
+	{
+		"id": "-1000022278",
+		"key": "story_luck_united_desc",
+		"en|ch|tc|kr": "Toutes les lignées se mêlent en toi. Attaque, défense, PV max et PM max +15 %."
+	},
+	{
+		"id": "-1000022280",
+		"key": "story_luck_primordial_desc",
+		"en|ch|tc|kr": "Tu portes le sang du Premier Ancêtre. Attaque et PV max +25 %."
+	},
+	{
+		"id": "-1000022282",
+		"key": "story_luck_saint_desc",
+		"en|ch|tc|kr": "La Cloche qui pèse sonne pour toi quand personne ne regarde. Défense +10 %."
+	},
+	{
+		"id": "-1000022284",
+		"key": "story_luck_sovereign_desc",
+		"en|ch|tc|kr": "Les morts s'agenouillent devant toi. Attaque +15 %."
+	},
+	{
+		"id": "-1000022285",
+		"key": "story_luck_blood",
+		"en|ch|tc|kr": "Sang donné"
+	},
+	{
+		"id": "-1000022286",
+		"key": "story_luck_blood_desc",
+		"en|ch|tc|kr": "Tu as donné ton sang pour sauver une jeune vie. PV max -10 % pendant 10 ans."
+	},
+	{
+		"id": "-1000024217",
+		"key": "story_task_desc_HA",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000024218",
+		"key": "story_task_desc_HB",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000024219",
+		"key": "story_task_desc_HC",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000024220",
+		"key": "story_task_desc_HD",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000024221",
+		"key": "story_task_desc_HE",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000024222",
+		"key": "story_task_desc_HF",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000024223",
+		"key": "story_task_desc_HG",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000024224",
+		"key": "story_task_desc_HH",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000024000",
+		"key": "story_name_HA",
+		"en|ch|tc|kr": "Le dernier contrat du vieux chasseur"
+	},
+	{
+		"id": "-1000024001",
+		"key": "story_task_HA0",
+		"en|ch|tc|kr": "Un vieux chasseur à demi aveugle, devant le tableau des primes, cherche un partenaire."
+	},
+	{
+		"id": "-1000024002",
+		"key": "story_task_HA1",
+		"en|ch|tc|kr": "Apprends le métier auprès de {O}."
+	},
+	{
+		"id": "-1000024003",
+		"key": "story_task_HA2",
+		"en|ch|tc|kr": "Suis la piste des hommes du seigneur démon."
+	},
+	{
+		"id": "-1000024004",
+		"key": "story_task_HA3",
+		"en|ch|tc|kr": "Le dernier contrat : décide de sa fin."
+	},
+	{
+		"id": "-1000024005",
+		"key": "story_HA0_1",
+		"en|ch|tc|kr": "Un vieil homme se tient devant le tableau des primes, le visage à un pouce du papier. Un œil est blanc comme du lait ; l'autre plisse."
+	},
+	{
+		"id": "-1000024006",
+		"key": "story_HA0_2",
+		"en|ch|tc|kr": "{O} : « Tu veux bien me lire celle-ci ? Le seigneur démon de la crête de l'est. Une grosse somme. Mon dernier contrat, si je trouve une paire de jeunes yeux pour accompagner les miens. »"
+	},
+	{
+		"id": "-1000024007",
+		"key": "story_HA0_2_o1",
+		"en|ch|tc|kr": "« Mes yeux sont à toi. »"
+	},
+	{
+		"id": "-1000024008",
+		"key": "story_HA0_2_o2",
+		"en|ch|tc|kr": "« Trouve quelqu'un d'autre, vieillard. »"
+	},
+	{
+		"id": "-1000024009",
+		"key": "story_HA0_3",
+		"en|ch|tc|kr": "{O} : « Bien. D'abord, tu apprends à regarder. La plupart des chasseurs se contentent de voir. »"
+	},
+	{
+		"id": "-1000024010",
+		"key": "story_HA1_1",
+		"en|ch|tc|kr": "{O} s'agenouille au bord d'un chemin boueux et renifle une brindille cassée.\n{O} : « Trois façons d'attraper tout ce qui marche. Choisis celle que tu vas pratiquer. »"
+	},
+	{
+		"id": "-1000024011",
+		"key": "story_HA1_o1",
+		"en|ch|tc|kr": "La piste : lire ce qu'il a laissé"
+	},
+	{
+		"id": "-1000024012",
+		"key": "story_HA1_o2",
+		"en|ch|tc|kr": "L'appât : le faire venir à toi"
+	},
+	{
+		"id": "-1000024013",
+		"key": "story_HA1_o3",
+		"en|ch|tc|kr": "La patience : attendre là où il doit passer"
+	},
+	{
+		"id": "-1000024014",
+		"key": "story_HA1_2",
+		"en|ch|tc|kr": "{O} : « Maintenant, chasse-moi. Je suis vieux et à moitié aveugle. Tu devrais gagner. Devrais. »"
+	},
+	{
+		"id": "-1000024015",
+		"key": "story_HA1_3",
+		"en|ch|tc|kr": "{O} s'époussette en souriant.\n{O} : « Tu feras l'affaire. Le seigneur démon garde ses hommes dans le marais aux roseaux. On commence par là. »"
+	},
+	{
+		"id": "-1000024016",
+		"key": "story_HA2_1",
+		"en|ch|tc|kr": "Des traces dans les roseaux, fraîches et négligentes. Quelque chose de gros attend au bout."
+	},
+	{
+		"id": "-1000024017",
+		"key": "story_HA2_lost",
+		"en|ch|tc|kr": "La bête vous chasse tous deux du marais. {O} panse ta blessure sans un mot ; tu réessaies six mois plus tard."
+	},
+	{
+		"id": "-1000024018",
+		"key": "story_HA2_2",
+		"en|ch|tc|kr": "Au collier de la bête pend une copie du contrat. En bas, d'une écriture soignée : le nom de celui qui l'a publié - {S}.\n{O} ne peut pas le lire. Toi, si."
+	},
+	{
+		"id": "-1000024019",
+		"key": "story_HA2_3",
+		"en|ch|tc|kr": "Cette nuit-là, {S} te trouve seul.\n{S} : « C'est mon père. Le repaire du seigneur démon est un piège, et le piège, c'est le but. Il veut mourir en chassant : laisse-le faire. Tiens, pour ta peine. »"
+	},
+	{
+		"id": "-1000024020",
+		"key": "story_HA2_o1",
+		"en|ch|tc|kr": "Tout dire à {O}"
+	},
+	{
+		"id": "-1000024021",
+		"key": "story_HA2_o2",
+		"en|ch|tc|kr": "Prendre l'argent ({0} pierres spirituelles)"
+	},
+	{
+		"id": "-1000024054",
+		"key": "story_HB2_o2",
+		"en|ch|tc|kr": "Prendre l'argent ({0} pierres spirituelles)"
+	},
+	{
+		"id": "-1000024022",
+		"key": "story_HA2_o3",
+		"en|ch|tc|kr": "Ne rien dire et continuer la chasse"
+	},
+	{
+		"id": "-1000024023",
+		"key": "story_HA3_betray",
+		"en|ch|tc|kr": "Tu laisses {O} entrer seul dans le repaire. Il n'en ressort jamais. {S} hérite d'une maison et d'un arc dont il ne se sert jamais."
+	},
+	{
+		"id": "-1000024024",
+		"key": "story_HA3_told",
+		"en|ch|tc|kr": "{O} reste longtemps silencieux.\n{O} : « C'est mon garçon qui a écrit ça. Tiens. Il a toujours eu une belle écriture. »\nIl bande son arc.\n{O} : « Alors. On termine le contrat, ou je rentre mourir dans mon lit comme un lâche ? »"
+	},
+	{
+		"id": "-1000024025",
+		"key": "story_HA3_silent",
+		"en|ch|tc|kr": "À l'entrée du repaire, {O} s'arrête et renifle l'air.\n{O} : « Ça sent le piège. Ça sent aussi l'eau de Cologne de mon fils. Tu savais. »\nIl bande son arc malgré tout.\n{O} : « Alors ? Tu entres ou pas ? »"
+	},
+	{
+		"id": "-1000024026",
+		"key": "story_HA3_o1",
+		"en|ch|tc|kr": "« On le termine. Ensemble. »"
+	},
+	{
+		"id": "-1000024027",
+		"key": "story_HA3_o2",
+		"en|ch|tc|kr": "« Rentre chez toi, vieillard. Vis. »"
+	},
+	{
+		"id": "-1000024028",
+		"key": "story_HA3_2",
+		"en|ch|tc|kr": "Le seigneur démon attend, comme promis. Le piège aussi. Aucun des deux n'attendait deux personnes."
+	},
+	{
+		"id": "-1000024029",
+		"key": "story_HA3_lost",
+		"en|ch|tc|kr": "Le seigneur démon s'enfuit dans les collines. {O} rit jusqu'à tousser.\n{O} : « Au printemps prochain, alors. Je ne meurs pas avant de l'avoir vu pendu. »"
+	},
+	{
+		"id": "-1000024030",
+		"key": "story_endHA_Partner",
+		"en|ch|tc|kr": "Le seigneur démon tombe. {O} s'assoit sur son corps et allume une pipe.\n{O} : « Dernier contrat, rempli. Tiens : les vieilles méthodes. Regarde où l'herbe est couchée, pas où elle est cassée. Tu trouveras n'importe qui. »"
+	},
+	{
+		"id": "-1000024031",
+		"key": "story_endHA_Retirement",
+		"en|ch|tc|kr": "{O} débande l'arc et te le tend.\n{O} : « Soit. Je rentre. Je parlerai même à mon garçon. Ne dis à personne qu'un gamin m'a dissuadé de me battre. »"
+	},
+	{
+		"id": "-1000024032",
+		"key": "story_endHA_Betrayal",
+		"en|ch|tc|kr": "{S} paie comme promis. L'argent est lourd. Certaines nuits, le silence aussi."
+	},
+	{
+		"id": "-1000024033",
+		"key": "story_end_HA_Partner",
+		"en|ch|tc|kr": "Partenaire"
+	},
+	{
+		"id": "-1000024034",
+		"key": "story_end_HA_Retirement",
+		"en|ch|tc|kr": "Retraite"
+	},
+	{
+		"id": "-1000024035",
+		"key": "story_end_HA_Betrayal",
+		"en|ch|tc|kr": "Trahison"
+	},
+	{
+		"id": "-1000024036",
+		"key": "story_name_HB",
+		"en|ch|tc|kr": "Le mauvais visage"
+	},
+	{
+		"id": "-1000024037",
+		"key": "story_task_HB0",
+		"en|ch|tc|kr": "Une veuve affirme que l'homme que tu as tué pour une prime était innocent."
+	},
+	{
+		"id": "-1000024038",
+		"key": "story_task_HB1",
+		"en|ch|tc|kr": "Découvre qui a menti, et pourquoi."
+	},
+	{
+		"id": "-1000024039",
+		"key": "story_task_HB2",
+		"en|ch|tc|kr": "Affronte {P}, celui qui a publié la prime."
+	},
+	{
+		"id": "-1000024041",
+		"key": "story_HB0_1",
+		"en|ch|tc|kr": "Une femme en deuil blanc barre la route, un papier à la main : la prime que tu as touchée, un coin taché."
+	},
+	{
+		"id": "-1000024042",
+		"key": "story_HB0_2",
+		"en|ch|tc|kr": "{W} : « Mon mari n'a jamais rien volé de sa vie. Quelqu'un a payé le tableau pour le faire tuer, et tu étais le couteau. »"
+	},
+	{
+		"id": "-1000024043",
+		"key": "story_HB0_2_o1",
+		"en|ch|tc|kr": "« Montre-moi. »"
+	},
+	{
+		"id": "-1000024044",
+		"key": "story_HB0_2_o2",
+		"en|ch|tc|kr": "« Une prime est une prime. »"
+	},
+	{
+		"id": "-1000024045",
+		"key": "story_HB0_cold",
+		"en|ch|tc|kr": "{W} laisse tomber le papier dans la boue et s'en va sans un mot de plus."
+	},
+	{
+		"id": "-1000024046",
+		"key": "story_HB1_1",
+		"en|ch|tc|kr": "Le tableau ne garde pas les noms des commanditaires, seulement les primes. Il faudra creuser."
+	},
+	{
+		"id": "-1000024047",
+		"key": "story_HB1_o1",
+		"en|ch|tc|kr": "Acheter le passé du commanditaire aux informateurs ({0} pierres spirituelles)"
+	},
+	{
+		"id": "-1000024048",
+		"key": "story_HB1_o2",
+		"en|ch|tc|kr": "Lire le greffier avec ton sens spirituel"
+	},
+	{
+		"id": "-1000024049",
+		"key": "story_HB1_o3",
+		"en|ch|tc|kr": "Se renseigner au marché, lentement"
+	},
+	{
+		"id": "-1000024050",
+		"key": "story_HB1_need_sense",
+		"en|ch|tc|kr": "Ton sens spirituel est encore trop faible pour lire qui que ce soit (niveau 2 requis)."
+	},
+	{
+		"id": "-1000024051",
+		"key": "story_HB1_2",
+		"en|ch|tc|kr": "La réponse est un nom que tu as déjà entendu : {P}. Le mort possédait un champ spirituel voisin de celui de {P}. Depuis sa mort, {P} possède les deux."
+	},
+	{
+		"id": "-1000024052",
+		"key": "story_HB2_1",
+		"en|ch|tc|kr": "{P} te reçoit dans un jardin d'herbes rares, souriant.\n{P} : « Tout le monde publie un petit mensonge de temps en temps. Tu as été payé. Tiens, sois payé encore, et laisse la veuve pleurer ailleurs. »"
+	},
+	{
+		"id": "-1000024053",
+		"key": "story_HB2_o1",
+		"en|ch|tc|kr": "« Tu en répondras. »"
+	},
+	{
+		"id": "-1000024055",
+		"key": "story_HB2_o3",
+		"en|ch|tc|kr": "Tout dire à la veuve, puis s'en aller"
+	},
+	{
+		"id": "-1000024056",
+		"key": "story_HB2_lost",
+		"en|ch|tc|kr": "Les gardes de {P} te jettent hors du jardin. Les herbes sentent l'argent. Tu reviendras."
+	},
+	{
+		"id": "-1000024057",
+		"key": "story_endHB_Justice",
+		"en|ch|tc|kr": "{W} affiche la vérité sur le même tableau, avec ses propres économies : une prime sur {P}.\n{W} : « Que le couteau se retourne. »"
+	},
+	{
+		"id": "-1000024058",
+		"key": "story_endHB_Silence",
+		"en|ch|tc|kr": "Les pierres sont bonnes. Le visage de la veuve, au bord du marché, ne l'est pas. Tu cesses d'aller à ce marché."
+	},
+	{
+		"id": "-1000024059",
+		"key": "story_endHB_Guilt",
+		"en|ch|tc|kr": "{W} écoute jusqu'au bout.\n{W} : « Alors c'était vous deux. Va-t'en. Je ne te maudirai pas. Tu le feras toi-même. »"
+	},
+	{
+		"id": "-1000024060",
+		"key": "story_end_HB_Justice",
+		"en|ch|tc|kr": "Justice"
+	},
+	{
+		"id": "-1000024061",
+		"key": "story_end_HB_Silence",
+		"en|ch|tc|kr": "Silence"
+	},
+	{
+		"id": "-1000024062",
+		"key": "story_end_HB_Guilt",
+		"en|ch|tc|kr": "Remords"
+	},
+	{
+		"id": "-1000024063",
+		"key": "story_name_HC",
+		"en|ch|tc|kr": "Le chasseur chassé"
+	},
+	{
+		"id": "-1000024064",
+		"key": "story_task_HC0",
+		"en|ch|tc|kr": "La Guilde du Corbeau veut écarter un chasseur célèbre de son chemin."
+	},
+	{
+		"id": "-1000024065",
+		"key": "story_task_HC1",
+		"en|ch|tc|kr": "Le premier des trois de la guilde : l'empoisonneur."
+	},
+	{
+		"id": "-1000024066",
+		"key": "story_task_HC2",
+		"en|ch|tc|kr": "Le deuxième : l'archer qui ne s'approche jamais."
+	},
+	{
+		"id": "-1000024067",
+		"key": "story_task_HC3",
+		"en|ch|tc|kr": "Le troisième : un visage en qui tu as confiance."
+	},
+	{
+		"id": "-1000024068",
+		"key": "story_task_HC4",
+		"en|ch|tc|kr": "Le maître de la guilde vient en personne."
+	},
+	{
+		"id": "-1000024069",
+		"key": "story_HC0_1",
+		"en|ch|tc|kr": "Une plume noire est clouée au tableau des primes, à travers l'avis qui te nomme. En dessous : une prime sur ta tête, publiée par la Guilde du Corbeau."
+	},
+	{
+		"id": "-1000024070",
+		"key": "story_HC0_2",
+		"en|ch|tc|kr": "Un mot glissé dans le tuyau de la plume :\n« Les chasseurs célèbres sont mauvais pour les affaires. Rejoins la Guilde du Corbeau, ou sois éliminé. Trois des nôtres sont déjà sur ta piste. - {G} »"
+	},
+	{
+		"id": "-1000024071",
+		"key": "story_HC0_o1",
+		"en|ch|tc|kr": "Brûler le mot"
+	},
+	{
+		"id": "-1000024072",
+		"key": "story_HC0_o2",
+		"en|ch|tc|kr": "Le garder en souvenir"
+	},
+	{
+		"id": "-1000024073",
+		"key": "story_HC1_1",
+		"en|ch|tc|kr": "Le thé de l'auberge a un goût d'amande. Tu connais ce goût. Le serveur à la porte n'est pas un serveur."
+	},
+	{
+		"id": "-1000024074",
+		"key": "story_HC1_won",
+		"en|ch|tc|kr": "{X} s'effondre, une douzaine de petites fioles roulant de ses manches. Une plume de moins."
+	},
+	{
+		"id": "-1000024075",
+		"key": "story_HC1_lost",
+		"en|ch|tc|kr": "{X} s'échappe. Le poison reste : tu passes six mois à le suer."
+	},
+	{
+		"id": "-1000024076",
+		"key": "story_HC2_1",
+		"en|ch|tc|kr": "Une flèche t'arrache ton chapeau depuis trois collines plus loin. Une deuxième est déjà en l'air."
+	},
+	{
+		"id": "-1000024077",
+		"key": "story_HC2_won",
+		"en|ch|tc|kr": "Tu remontes les flèches jusqu'à leur source. {Y} lâche enfin l'arc. Deux plumes de moins."
+	},
+	{
+		"id": "-1000024078",
+		"key": "story_HC2_lost",
+		"en|ch|tc|kr": "Les flèches cessent aussi soudainement qu'elles ont commencé. {Y} réessaiera."
+	},
+	{
+		"id": "-1000024079",
+		"key": "story_HC3_1",
+		"en|ch|tc|kr": "Un vieil ami te salue de l'autre côté de la rue, mais l'ami que tu connais boite, et celui-ci non."
+	},
+	{
+		"id": "-1000024080",
+		"key": "story_HC3_o1",
+		"en|ch|tc|kr": "Frapper le premier"
+	},
+	{
+		"id": "-1000024081",
+		"key": "story_HC3_o2",
+		"en|ch|tc|kr": "Jouer le jeu et attendre"
+	},
+	{
+		"id": "-1000024082",
+		"key": "story_HC3_stabbed",
+		"en|ch|tc|kr": "Le couteau sort de l'étreinte, comme tu le savais. Tu le savais, et il coupe quand même."
+	},
+	{
+		"id": "-1000024083",
+		"key": "story_HC3_won",
+		"en|ch|tc|kr": "Le visage se décolle de {Z} comme du papier mouillé. Trois plumes de moins."
+	},
+	{
+		"id": "-1000024084",
+		"key": "story_HC4_1",
+		"en|ch|tc|kr": "{G} entre seul sur la place de la ville, dans un manteau de plumes noires.\n{G} : « Trois de mes meilleurs. Tu es mauvais pour les affaires, {p}. Alors : rejoins-nous, paie, ou affronte-moi pour la guilde. »"
+	},
+	{
+		"id": "-1000024085",
+		"key": "story_HC4_o1",
+		"en|ch|tc|kr": "« Je t'affronte pour la guilde. »"
+	},
+	{
+		"id": "-1000024086",
+		"key": "story_HC4_o2",
+		"en|ch|tc|kr": "« Une trêve. Fixe ton prix. » ({0} pierres spirituelles)"
+	},
+	{
+		"id": "-1000024087",
+		"key": "story_HC4_o3",
+		"en|ch|tc|kr": "« Je chasse seul. » Partir"
+	},
+	{
+		"id": "-1000024088",
+		"key": "story_HC4_lost",
+		"en|ch|tc|kr": "{G} se tient au-dessus de toi et arrache une plume de son manteau pour la laisser tomber sur ta poitrine.\n{G} : « Pas aujourd'hui. Reviens quand tu en vaudras la peine. »"
+	},
+	{
+		"id": "-1000024089",
+		"key": "story_endHC_GuildMaster",
+		"en|ch|tc|kr": "Le manteau noir est à toi maintenant, avec ses dettes et ses chasseurs. Les tableaux de la guilde à travers le pays portent ta marque."
+	},
+	{
+		"id": "-1000024090",
+		"key": "story_endHC_Truce",
+		"en|ch|tc|kr": "{G} compte les pierres deux fois.\n{G} : « La paix, donc. La Guilde du Corbeau oublie ton nom. Essaie de nous faciliter la tâche. »"
+	},
+	{
+		"id": "-1000024091",
+		"key": "story_endHC_LoneWolf",
+		"en|ch|tc|kr": "Tu t'en vas. Derrière toi, {G} rit, mais aucune plume ne te suit hors de la ville. Un chasseur qui ne répond à personne est une histoire qu'on raconte dans chaque auberge."
+	},
+	{
+		"id": "-1000024092",
+		"key": "story_end_HC_GuildMaster",
+		"en|ch|tc|kr": "Maître de la guilde"
+	},
+	{
+		"id": "-1000024093",
+		"key": "story_end_HC_Truce",
+		"en|ch|tc|kr": "Trêve"
+	},
+	{
+		"id": "-1000024094",
+		"key": "story_end_HC_LoneWolf",
+		"en|ch|tc|kr": "Loup solitaire"
+	},
+	{
+		"id": "-1000024095",
+		"key": "story_name_HD",
+		"en|ch|tc|kr": "L'enfant qui paie en cuivre"
+	},
+	{
+		"id": "-1000024096",
+		"key": "story_task_HD0",
+		"en|ch|tc|kr": "Un enfant devant le tableau des primes offre une poignée de pièces de cuivre."
+	},
+	{
+		"id": "-1000024097",
+		"key": "story_task_HD1",
+		"en|ch|tc|kr": "Trouve le bandit qui a brûlé le village."
+	},
+	{
+		"id": "-1000024098",
+		"key": "story_task_HD2",
+		"en|ch|tc|kr": "Ce qu'il advient du bandit."
+	},
+	{
+		"id": "-1000024099",
+		"key": "story_task_HD3",
+		"en|ch|tc|kr": "L'ancien de la secte de {B} vient chercher le meurtrier de son fils."
+	},
+	{
+		"id": "-1000024100",
+		"key": "story_HD0_1",
+		"en|ch|tc|kr": "Le greffier du tableau des primes chasse un enfant. L'enfant tend les deux mains : onze pièces de cuivre, vertes d'âge."
+	},
+	{
+		"id": "-1000024101",
+		"key": "story_HD0_2",
+		"en|ch|tc|kr": "{C} : « Le bandit à l'oreille brûlée a mis le feu à notre village. Maman n'est plus là. C'est tout ce que j'ai. Est-ce assez pour une tête ? »"
+	},
+	{
+		"id": "-1000024102",
+		"key": "story_HD0_o1",
+		"en|ch|tc|kr": "« Garde tes pièces. J'y vais. »"
+	},
+	{
+		"id": "-1000024103",
+		"key": "story_HD0_o2",
+		"en|ch|tc|kr": "« C'est assez. » Prendre le cuivre"
+	},
+	{
+		"id": "-1000024104",
+		"key": "story_HD0_o3",
+		"en|ch|tc|kr": "« Rentre chez toi, petit. »"
+	},
+	{
+		"id": "-1000024105",
+		"key": "story_HD0_no",
+		"en|ch|tc|kr": "{C} referme les mains sur les pièces et va demander au cultivateur suivant."
+	},
+	{
+		"id": "-1000024106",
+		"key": "story_HD1_1",
+		"en|ch|tc|kr": "Le village n'est que cendres et pierres de cheminée. Dans les cendres, des empreintes de bottes : de bonnes bottes, des bottes de secte."
+	},
+	{
+		"id": "-1000024107",
+		"key": "story_HD1_2",
+		"en|ch|tc|kr": "{B} boit sous un arbre, l'oreille brûlée bien visible.\n{B} : « Un chasseur ? Pour ce village ? Mon père est un ancien de la {0}. Repars riche, ou ne repars pas. »"
+	},
+	{
+		"id": "-1000024108",
+		"key": "story_HD1_o1",
+		"en|ch|tc|kr": "L'affronter"
+	},
+	{
+		"id": "-1000024109",
+		"key": "story_HD1_o2",
+		"en|ch|tc|kr": "Le traîner devant sa secte pour être jugé"
+	},
+	{
+		"id": "-1000024110",
+		"key": "story_HD1_o3",
+		"en|ch|tc|kr": "Prendre le pot-de-vin ({1} pierres spirituelles)"
+	},
+	{
+		"id": "-1000024111",
+		"key": "story_HD1_lost",
+		"en|ch|tc|kr": "{B} rit et s'éloigne avec ton sang sur ses bottes. L'enfant attend toujours."
+	},
+	{
+		"id": "-1000024112",
+		"key": "story_HD1_judged",
+		"en|ch|tc|kr": "La salle de la secte est froide. Les anciens regardent le fils de leur collègue, toi, la cendre sur tes bottes. Ils l'emmènent enchaîné."
+	},
+	{
+		"id": "-1000024113",
+		"key": "story_HD1_bribed",
+		"en|ch|tc|kr": "Les pierres sont lourdes. Au retour, tu prends une autre route, pour ne pas passer devant le tableau des primes."
+	},
+	{
+		"id": "-1000024114",
+		"key": "story_HD2_1",
+		"en|ch|tc|kr": "{C} court à ta rencontre au tableau des primes.\n{C} : « C'est fait ? »"
+	},
+	{
+		"id": "-1000024115",
+		"key": "story_HD3_1",
+		"en|ch|tc|kr": "Un vieil homme en robe de la {0} se tient sur la route, immobile.\nAncien : « Enfant, mon fils s'est brûlé une oreille. J'ai toujours dit que ça lui porterait malheur. Ça lui a porté toi. »"
+	},
+	{
+		"id": "-1000024116",
+		"key": "story_HD3_after",
+		"en|ch|tc|kr": "Quoi qu'il se soit passé sur cette route, la {0} n'oubliera pas ton nom."
+	},
+	{
+		"id": "-1000024117",
+		"key": "story_endHD_Hero",
+		"en|ch|tc|kr": "{C} le raconte à toute la ville. Le soir, la ville le sait ; au printemps, les trois suivantes aussi. Personne ne demande combien tu as été payé."
+	},
+	{
+		"id": "-1000024118",
+		"key": "story_endHD_Copper",
+		"en|ch|tc|kr": "{C} te regarde ranger les onze pièces dans ta manche, une à une, comme si c'étaient des pierres spirituelles.\nTu les gardes. Tu ne les dépenses jamais."
+	},
+	{
+		"id": "-1000024119",
+		"key": "story_endHD_Wrath",
+		"en|ch|tc|kr": "La {0} met ta tête à prix. Dans le village qui a brûlé, quelqu'un plante un arbre avec ton nom sur une planchette à côté."
+	},
+	{
+		"id": "-1000024120",
+		"key": "story_end_HD_Hero",
+		"en|ch|tc|kr": "Héros du village"
+	},
+	{
+		"id": "-1000024121",
+		"key": "story_end_HD_Copper",
+		"en|ch|tc|kr": "Payé en cuivre"
+	},
+	{
+		"id": "-1000024122",
+		"key": "story_end_HD_Wrath",
+		"en|ch|tc|kr": "La colère de l'ancien"
+	},
+	{
+		"id": "-1000024123",
+		"key": "story_name_HE",
+		"en|ch|tc|kr": "La prime sur mon compagnon"
+	},
+	{
+		"id": "-1000024124",
+		"key": "story_task_HE0",
+		"en|ch|tc|kr": "Le visage de ton compagnon du dao est sur le tableau des primes."
+	},
+	{
+		"id": "-1000024125",
+		"key": "story_task_HE1",
+		"en|ch|tc|kr": "Écoute le passé de {P}."
+	},
+	{
+		"id": "-1000024126",
+		"key": "story_task_HE2",
+		"en|ch|tc|kr": "Rencontre {Q}, qui a publié la prime."
+	},
+	{
+		"id": "-1000024127",
+		"key": "story_HE0_1",
+		"en|ch|tc|kr": "Le nouvel avis du tableau montre un visage que tu connais mieux que le tien : {P}."
+	},
+	{
+		"id": "-1000024128",
+		"key": "story_HE0_2",
+		"en|ch|tc|kr": "{P} le lit par-dessus ton épaule et pâlit.\n{P} : « Ne me regarde pas comme ça. Je vais t'expliquer. Pas ici. »"
+	},
+	{
+		"id": "-1000024129",
+		"key": "story_HE0_o1",
+		"en|ch|tc|kr": "« Alors explique-moi à la maison. »"
+	},
+	{
+		"id": "-1000024130",
+		"key": "story_HE0_o2",
+		"en|ch|tc|kr": "Arracher l'avis"
+	},
+	{
+		"id": "-1000024131",
+		"key": "story_HE1_1",
+		"en|ch|tc|kr": "{P} : « Avant toi, j'étais chasseur. Un contrat, il y a longtemps : j'ai pris la mauvaise tête. La famille n'a jamais oublié. Maintenant, elle a l'argent pour s'en souvenir. »"
+	},
+	{
+		"id": "-1000024132",
+		"key": "story_HE1_o1",
+		"en|ch|tc|kr": "« Alors on l'affronte ensemble. »"
+	},
+	{
+		"id": "-1000024133",
+		"key": "story_HE1_o2",
+		"en|ch|tc|kr": "« On l'enterre : je paierai la ville pour laver ton nom. » ({0} pierres spirituelles)"
+	},
+	{
+		"id": "-1000024134",
+		"key": "story_HE1_o3",
+		"en|ch|tc|kr": "« Tu m'as menti toutes ces années. »"
+	},
+	{
+		"id": "-1000024135",
+		"key": "story_HE1_buried",
+		"en|ch|tc|kr": "Le greffier raye l'avis du tableau. {P} te tient la main tout le chemin du retour et ne dit plus jamais un mot du passé. Toi non plus."
+	},
+	{
+		"id": "-1000024136",
+		"key": "story_HE1_cold",
+		"en|ch|tc|kr": "{P} te regarde longuement, puis fait un sac.\n{P} : « Je m'occuperai de mon passé moi-même. Je l'ai toujours fait. »"
+	},
+	{
+		"id": "-1000024137",
+		"key": "story_HE2_1",
+		"en|ch|tc|kr": "{Q} attend près de la vieille tombe, plus âgé que tu ne l'imaginais, et fatigué.\n{Q} : « C'est toi qui as épousé le chasseur. Écarte-toi. C'est entre le fantôme de mon frère et celui-là. »"
+	},
+	{
+		"id": "-1000024138",
+		"key": "story_HE2_o1",
+		"en|ch|tc|kr": "Rester aux côtés de {P} et se battre"
+	},
+	{
+		"id": "-1000024139",
+		"key": "story_HE2_o2",
+		"en|ch|tc|kr": "Laisser {P} parler à la tombe"
+	},
+	{
+		"id": "-1000024140",
+		"key": "story_HE2_spoke",
+		"en|ch|tc|kr": "{P} s'agenouille devant la tombe et dit le nom du frère, et ce qui s'est passé, tout. {Q} pleure et déchire la prime en deux."
+	},
+	{
+		"id": "-1000024142",
+		"key": "story_endHE_Together",
+		"en|ch|tc|kr": "Cette nuit-là, {P} nettoie le vieux couteau de chasse, pour la première fois depuis des années.\n{P} : « Si quelqu'un d'autre vient, on le chasse à son tour. Ensemble. »"
+	},
+	{
+		"id": "-1000024143",
+		"key": "story_endHE_Buried",
+		"en|ch|tc|kr": "Le passé reste enterré. Certaines nuits, {P} se réveille et écoute à la fenêtre. Tu fais semblant de dormir."
+	},
+	{
+		"id": "-1000024144",
+		"key": "story_endHE_Lost",
+		"en|ch|tc|kr": "La maison est silencieuse. L'avis a disparu du tableau. Certaines dettes sont payées par la mauvaise personne."
+	},
+	{
+		"id": "-1000024145",
+		"key": "story_end_HE_Together",
+		"en|ch|tc|kr": "Ensemble"
+	},
+	{
+		"id": "-1000024146",
+		"key": "story_end_HE_Buried",
+		"en|ch|tc|kr": "Passé enterré"
+	},
+	{
+		"id": "-1000024147",
+		"key": "story_end_HE_Lost",
+		"en|ch|tc|kr": "Perdu"
+	},
+	{
+		"id": "-1000024148",
+		"key": "story_name_HF",
+		"en|ch|tc|kr": "Le prix d'un nom"
+	},
+	{
+		"id": "-1000024149",
+		"key": "story_task_HF0",
+		"en|ch|tc|kr": "Quelqu'un sait qui a publié tes primes anonymes."
+	},
+	{
+		"id": "-1000024150",
+		"key": "story_task_HF1",
+		"en|ch|tc|kr": "Trouve qui a vendu ton secret."
+	},
+	{
+		"id": "-1000024151",
+		"key": "story_task_HF2",
+		"en|ch|tc|kr": "{B} en veut davantage."
+	},
+	{
+		"id": "-1000024152",
+		"key": "story_HF0_1",
+		"en|ch|tc|kr": "Une lettre non signée est glissée sous ta porte. Dedans, les noms de trois personnes que tu as mises à prix, avec ton nom à côté de chacun."
+	},
+	{
+		"id": "-1000024153",
+		"key": "story_HF0_2",
+		"en|ch|tc|kr": "{B} attend dans la maison de thé d'en face, comme le disait la lettre.\n{B} : « Anonyme, t'a promis le tableau. Les informateurs du tableau ont une bouche, et les bouches ont un prix. Le mien est raisonnable. »"
+	},
+	{
+		"id": "-1000024154",
+		"key": "story_HF0_o1",
+		"en|ch|tc|kr": "« Combien ? » ({0} pierres spirituelles)"
+	},
+	{
+		"id": "-1000024155",
+		"key": "story_HF0_o2",
+		"en|ch|tc|kr": "« Qui m'a vendu ? »"
+	},
+	{
+		"id": "-1000024156",
+		"key": "story_HF0_paid",
+		"en|ch|tc|kr": "{B} soupèse la bourse et sourit.\n{B} : « Un plaisir de faire affaire. Nous en reparlerons. »"
+	},
+	{
+		"id": "-1000024157",
+		"key": "story_HF1_1",
+		"en|ch|tc|kr": "Les informateurs du tableau boivent dans une cave sous le bureau du greffier. L'un d'eux, {I}, lâche une tasse quand tu entres."
+	},
+	{
+		"id": "-1000024158",
+		"key": "story_HF1_2",
+		"en|ch|tc|kr": "{I} : « Ils m'auraient tué ! {B} sait où vit ma mère. Je n'ai vendu que les noms, je le jure, rien d'autre ! »"
+	},
+	{
+		"id": "-1000024159",
+		"key": "story_HF1_o1",
+		"en|ch|tc|kr": "Faire taire l'informateur pour de bon"
+	},
+	{
+		"id": "-1000024160",
+		"key": "story_HF1_o2",
+		"en|ch|tc|kr": "Épargner {I}"
+	},
+	{
+		"id": "-1000024161",
+		"key": "story_HF1_spared",
+		"en|ch|tc|kr": "{I} pleure de soulagement.\n{I} : « {B} garde le seul exemplaire. Je ne peux pas t'aider davantage. Je suis désolé. »"
+	},
+	{
+		"id": "-1000024162",
+		"key": "story_HF2_1",
+		"en|ch|tc|kr": "Une autre lettre, une autre maison de thé.\n{B} : « Les prix montent. Tout monte. Le double de ce que tu as payé, ou le tableau apprendra qui tu es. »"
+	},
+	{
+		"id": "-1000024163",
+		"key": "story_HF2_o1",
+		"en|ch|tc|kr": "Payer ({0} pierres spirituelles)"
+	},
+	{
+		"id": "-1000024164",
+		"key": "story_HF2_o2",
+		"en|ch|tc|kr": "« Affiche-le, alors. »"
+	},
+	{
+		"id": "-1000024165",
+		"key": "story_endHF_Silenced",
+		"en|ch|tc|kr": "La cave est silencieuse. Les noms s'arrêtent avec {I}. Personne au tableau ne saura jamais pourquoi cet informateur a cessé de venir travailler."
+	},
+	{
+		"id": "-1000024166",
+		"key": "story_endHF_Bought",
+		"en|ch|tc|kr": "{B} brûle la copie devant toi, page par page, et empoche les pierres.\n{B} : « Le silence est la seule chose que je vends qui reste vendue. »"
+	},
+	{
+		"id": "-1000024167",
+		"key": "story_endHF_Exposed",
+		"en|ch|tc|kr": "Le lendemain matin, ton nom est sur le tableau à côté des trois que tu as mis à prix. Leurs familles le lisent. Tout le monde aussi."
+	},
+	{
+		"id": "-1000024168",
+		"key": "story_end_HF_Silenced",
+		"en|ch|tc|kr": "Informateur réduit au silence"
+	},
+	{
+		"id": "-1000024169",
+		"key": "story_end_HF_Bought",
+		"en|ch|tc|kr": "Silence acheté"
+	},
+	{
+		"id": "-1000024170",
+		"key": "story_end_HF_Exposed",
+		"en|ch|tc|kr": "Démasqué"
+	},
+	{
+		"id": "-1000024171",
+		"key": "story_name_HG",
+		"en|ch|tc|kr": "L'apprenti du chasseur"
+	},
+	{
+		"id": "-1000024172",
+		"key": "story_task_HG0",
+		"en|ch|tc|kr": "Un jeune cultivateur supplie d'apprendre le métier de chasseur."
+	},
+	{
+		"id": "-1000024173",
+		"key": "story_task_HG1",
+		"en|ch|tc|kr": "Emmène {A} à la chasse."
+	},
+	{
+		"id": "-1000024174",
+		"key": "story_task_HG2",
+		"en|ch|tc|kr": "{A} va trop loin."
+	},
+	{
+		"id": "-1000024175",
+		"key": "story_task_HG3",
+		"en|ch|tc|kr": "Ce que devient {A}."
+	},
+	{
+		"id": "-1000024176",
+		"key": "story_HG0_1",
+		"en|ch|tc|kr": "{A} te suit depuis trois villes, maladroitement. À la quatrième, {A} renonce à se cacher.\n{A} : « Apprends-moi. Je porterai tes sacs. Je te porterai toi, si tu es blessé. S'il te plaît. »"
+	},
+	{
+		"id": "-1000024177",
+		"key": "story_HG0_o1",
+		"en|ch|tc|kr": "« Porte les sacs, alors. »"
+	},
+	{
+		"id": "-1000024178",
+		"key": "story_HG0_o2",
+		"en|ch|tc|kr": "« Rentre chez toi. »"
+	},
+	{
+		"id": "-1000024179",
+		"key": "story_HG0_no",
+		"en|ch|tc|kr": "{A} reste planté sur la route jusqu'à ce que tu disparaisses."
+	},
+	{
+		"id": "-1000024180",
+		"key": "story_HG1_1",
+		"en|ch|tc|kr": "La première chasse : une bête à petite prime. {A} vérifie le vent trois fois et marche sur chaque brindille."
+	},
+	{
+		"id": "-1000024181",
+		"key": "story_HG1_won",
+		"en|ch|tc|kr": "{A} porte le dernier coup, et tremble pendant une heure après.\n{A} : « Je l'ai fait. On l'a fait. Tu as vu ? On peut en faire une autre ? »"
+	},
+	{
+		"id": "-1000024182",
+		"key": "story_HG1_lost",
+		"en|ch|tc|kr": "La bête s'échappe. {A} boude un mois, puis demande à réessayer."
+	},
+	{
+		"id": "-1000024183",
+		"key": "story_HG2_1",
+		"en|ch|tc|kr": "La nouvelle arrive avant {A} : un fermier tué pour une prime qui s'est révélée être une erreur. Le chasseur était jeune, et rapide, et ne s'est pas arrêté pour demander."
+	},
+	{
+		"id": "-1000024184",
+		"key": "story_HG2_2",
+		"en|ch|tc|kr": "{A} : « La prime disait que c'était un voleur ! Ce n'est pas ma faute si le tableau s'est trompé. Tu aurais fait pareil. »"
+	},
+	{
+		"id": "-1000024185",
+		"key": "story_HG2_o1",
+		"en|ch|tc|kr": "« Non. J'aurais regardé. » Donner la leçon à la dure"
+	},
+	{
+		"id": "-1000024186",
+		"key": "story_HG2_o2",
+		"en|ch|tc|kr": "Couvrir {A}"
+	},
+	{
+		"id": "-1000024187",
+		"key": "story_HG2_o3",
+		"en|ch|tc|kr": "Livrer {A} à la ville"
+	},
+	{
+		"id": "-1000024188",
+		"key": "story_HG2_hard",
+		"en|ch|tc|kr": "Tu ne te retiens pas. Quand c'est fini, {A} reste longtemps assis dans la poussière, puis va seul voir la famille du fermier."
+	},
+	{
+		"id": "-1000024189",
+		"key": "story_HG2_covered",
+		"en|ch|tc|kr": "Tu paies la famille et le greffier. {A} te remercie, et ne semble pas désolé du tout."
+	},
+	{
+		"id": "-1000024190",
+		"key": "story_endHG_Proud",
+		"en|ch|tc|kr": "Des années plus tard, un chasseur à l'œil attentif et au pas silencieux t'apporte une jarre de vin.\n{A} : « Maintenant, je regarde toujours d'abord. À chaque fois. J'explique pourquoi à mes propres élèves. »"
+	},
+	{
+		"id": "-1000024191",
+		"key": "story_endHG_Fallen",
+		"en|ch|tc|kr": "Une nuit, {A} part sans un mot, avec ton meilleur couteau. La prochaine prime portant ton nom est écrite d'une main à qui tu as appris à écrire."
+	},
+	{
+		"id": "-1000024192",
+		"key": "story_endHG_Buried",
+		"en|ch|tc|kr": "La ville n'a pas de pitié. Tu enterres {A} toi-même, à l'orée du bois où a eu lieu la première chasse."
+	},
+	{
+		"id": "-1000024193",
+		"key": "story_end_HG_Proud",
+		"en|ch|tc|kr": "Maître fier"
+	},
+	{
+		"id": "-1000024194",
+		"key": "story_end_HG_Fallen",
+		"en|ch|tc|kr": "Apprenti déchu"
+	},
+	{
+		"id": "-1000024195",
+		"key": "story_end_HG_Buried",
+		"en|ch|tc|kr": "Apprenti enterré"
+	},
+	{
+		"id": "-1000024196",
+		"key": "story_name_HH",
+		"en|ch|tc|kr": "Fantôme sur le tableau"
+	},
+	{
+		"id": "-1000024197",
+		"key": "story_task_HH0",
+		"en|ch|tc|kr": "Ton sens spirituel effleure sans cesse le même chasseur inconnu."
+	},
+	{
+		"id": "-1000024198",
+		"key": "story_task_HH1",
+		"en|ch|tc|kr": "Attrape le fantôme."
+	},
+	{
+		"id": "-1000024199",
+		"key": "story_task_HH2",
+		"en|ch|tc|kr": "Apprends pourquoi il ne frappe jamais."
+	},
+	{
+		"id": "-1000024200",
+		"key": "story_HH0_1",
+		"en|ch|tc|kr": "Ton sens spirituel effleure quelqu'un à la limite de sa portée, et glisse, comme une main sur une vitre mouillée. Une présence inconnue."
+	},
+	{
+		"id": "-1000024201",
+		"key": "story_HH0_2",
+		"en|ch|tc|kr": "Encore. La même présence, la même distance. Elle ne se rapproche pas. Elle garde le rythme."
+	},
+	{
+		"id": "-1000024202",
+		"key": "story_HH0_3",
+		"en|ch|tc|kr": "Une troisième fois. Au tableau des primes, le greffier te le dit : toutes les primes sur ta tête ont été prises, il y a des mois, par le même chasseur. Aucune n'a jamais été réclamée."
+	},
+	{
+		"id": "-1000024203",
+		"key": "story_HH1_1",
+		"en|ch|tc|kr": "Tu tends un piège : une fausse piste, un camp au feu allumé, et toi dans le noir, le souffle retenu."
+	},
+	{
+		"id": "-1000024204",
+		"key": "story_HH1_o1",
+		"en|ch|tc|kr": "Le déclencher"
+	},
+	{
+		"id": "-1000024205",
+		"key": "story_HH1_2",
+		"en|ch|tc|kr": "Le fantôme entre dans la lumière du feu et baisse sa capuche : {G}, un visage que tu n'as jamais vu.\n{G} : « Bon piège. Meilleur que les précédents. J'ai pris toutes les primes sur toi pour que personne d'autre ne le puisse. »"
+	},
+	{
+		"id": "-1000024206",
+		"key": "story_HH2_1",
+		"en|ch|tc|kr": "{G} : « Quelqu'un qui est mort te devait une vie, et m'a demandé de la payer à sa place. J'ai promis. Alors je marche derrière toi, je prends les contrats, et je les laisse expirer. »"
+	},
+	{
+		"id": "-1000024207",
+		"key": "story_HH2_o1",
+		"en|ch|tc|kr": "« Alors marche plutôt à mes côtés. »"
+	},
+	{
+		"id": "-1000024208",
+		"key": "story_HH2_o2",
+		"en|ch|tc|kr": "« La dette est payée. Va vivre. »"
+	},
+	{
+		"id": "-1000024209",
+		"key": "story_HH2_o3",
+		"en|ch|tc|kr": "« Je n'ai pas besoin d'un gardien. » Dégainer"
+	},
+	{
+		"id": "-1000024210",
+		"key": "story_HH2_lost",
+		"en|ch|tc|kr": "{G} te désarme sans effort et retourne dans l'obscurité.\n{G} : « Je serai toujours derrière toi. Une promesse est une promesse. »"
+	},
+	{
+		"id": "-1000024211",
+		"key": "story_endHH_Guardian",
+		"en|ch|tc|kr": "Dès lors, quand un chasseur vient pour toi, une seconde ombre sort des arbres à côté de la tienne."
+	},
+	{
+		"id": "-1000024212",
+		"key": "story_endHH_DebtPaid",
+		"en|ch|tc|kr": "{G} rend les primes au greffier, toutes, et quitte la ville par la route de l'est. Ton sens spirituel n'effleure plus jamais cette présence."
+	},
+	{
+		"id": "-1000024213",
+		"key": "story_endHH_LastHunt",
+		"en|ch|tc|kr": "{G} tombe sans un bruit, comme tombent les fantômes. Les primes sur toi sont de nouveau ouvertes, et le tableau est plein de chasseurs qui n'ont jamais fait de promesses."
+	},
+	{
+		"id": "-1000024214",
+		"key": "story_end_HH_Guardian",
+		"en|ch|tc|kr": "Ombre gardienne"
+	},
+	{
+		"id": "-1000024215",
+		"key": "story_end_HH_DebtPaid",
+		"en|ch|tc|kr": "Dette réglée"
+	},
+	{
+		"id": "-1000024216",
+		"key": "story_end_HH_LastHunt",
+		"en|ch|tc|kr": "La dernière chasse"
+	},
+	{
+		"id": "-1000024141",
+		"key": "story_HE2_lost",
+		"en|ch|tc|kr": "Les lames à gages de {Q} sont trop nombreuses. Quand tu te réveilles, {P} n'est plus là, et le prix sur la tête de {P} non plus : réclamé."
 	}
 ]

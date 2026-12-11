@@ -108,7 +108,7 @@ namespace MOD_nE7UL2.Mod
         {
             if (!Enabled || hunter == null) return false;
             if (roll < 0) roll = TestRoll ?? CommonTool.Random(0f, 100f);
-            if (roll >= AmbushChanceOf(Level(Player)) + NpcConcealEvent.AmbushBonus(hunter)) return false;
+            if (roll >= AmbushChanceOf(Level(Player)) + NpcConcealEvent.AmbushBonus(hunter) + WantedEvent.Conspicuous(hunter)) return false;
             Get(Player, true).Avoided++;
             TaoistLogEvent.Log("log_sense_ambush", hunter.GetName());
             DramaHelper.OpenDrama2(string.Format(GameTool.LS("sense_ambush"), hunter.GetName()), new List<string> { GameTool.LS("enc_leave") }, null, "hundengshangren");
@@ -127,6 +127,8 @@ namespace MOD_nE7UL2.Mod
             /// <summary>The cultivators around (hostile first, then the strongest) and the places in reach (SpiritSenseEvent.Scan.cs).</summary>
             public List<WorldUnitBase> UnitList;
             public List<ScanPlace> Places;
+            /// <summary>The suspicious ones read or sensed (6.6.2): marked or not, the unknown presences.</summary>
+            public List<ScanMark> Marks;
         }
 
         /// <summary>A scan of the surroundings: the cultivators around (hostile: hating the player or a hunter of his bounty), the herbs and ores of the cells.</summary>
@@ -134,7 +136,7 @@ namespace MOD_nE7UL2.Mod
         {
             var range = ScanRange(Level(p));
             // the cultivators below the player, sense and realm (CanSense: the stronger ones slip past the spirit sense)
-            var units = p.GetUnitsAround(range, false, false).ToArray().Where(x => x != null && !x.isDie && !x.IsPlayer() && CanSense(p, x)).ToList();
+            var units = Around(p, range).Where(x => CanSense(p, x)).ToList();
             var rs = new ScanResult { Units = units.Count };
             rs.Hostile = units.Count(x => x.data.unitData.relationData.GetIntim(p) <= -100);
             var strong = units.OrderByDescending(x => x.GetGradeLvl()).FirstOrDefault();
@@ -152,6 +154,12 @@ namespace MOD_nE7UL2.Mod
                 }
             rs.UnitList = ScanUnits(p, range);
             rs.Places = ScanPlaces(p, range);
+            rs.Marks = ScanMarks(p, range);
+            if (p.IsPlayer())
+            {
+                Marked.Clear();
+                foreach (var m in rs.Marks.Where(x => x.Marked)) Marked[m.Unit.GetUnitId()] = m.Reason;
+            }
             var spot = ArtisanEvent.NearestSpot(p0);
             if (spot != null)
             {

@@ -54,7 +54,7 @@ a new `<name>_wallpaper.json` (no code); keep the total of the `startupRate` of 
 Edited on the title screen (`SMGlobalConfigsEvent`, saved in `mod\nE7UL2\globals\SMGlobalEvent.json`), copied into each **new** save (`SMLocalConfigsEvent`, `saves\<playerId>\SMLocalEvent.json`). Changing the global configs does not affect existing saves.
 
 * Rates (`Add...Rate`, applied with `Calculate(base, rate)` = base x (1 + rate)): monster Atk/Def/HP/basis, special monsters, tax, inflation, building cost, bank account cost/fee, refine cost, sect exchange, NPC growth, level-up exp, item value, market NPC join/attack.
-* Switches: HideSaveButton, HideReloadButton, HideBattleMap, NoRebirth, Onelife, OnlyPortalAtCityAndSect, NoExpFromBattles, SectNoExchange, NoMonsterShield, BossHasShield, NoGrowupFromBattles, AllowUpgradeNaturally, EnableTrainer, AllowTownBuildupOverTime(+_IncludeFirstTown), LostItemWhenDie, MonsterPropertiesDependOnPlayerProperties, AutoSaveAfterLostInBattle, NoMarketItem, NoStalker, NoTaxing, NoQiCultivation, NoBodyCultivation, NoMerit, NoArtisan, NoDaoHeart, NoSpiritSense, LostLifespanWhenDie, LostMoneyWhenDie, OnlyActiveOnCurOrNearArea, DestroyBuildingAfterTownWar, AllowRepairGodWeapon, AllFunctionsApplyToNearestUnits.
+* Switches: HideSaveButton, HideReloadButton, HideBattleMap, NoRebirth, Onelife, OnlyPortalAtCityAndSect, NoExpFromBattles, SectNoExchange, NoMonsterShield, BossHasShield, NoGrowupFromBattles, AllowUpgradeNaturally, EnableTrainer, AllowTownBuildupOverTime(+_IncludeFirstTown), LostItemWhenDie, MonsterPropertiesDependOnPlayerProperties, AutoSaveAfterLostInBattle, NoMarketItem, NoStalker, NoTaxing, NoQiCultivation, NoBodyCultivation, NoMerit, NoArtisan, NoDaoHeart, NoSpiritSense, LostLifespanWhenDie, LostMoneyWhenDie, OnlyActiveOnCurOrNearArea, DestroyBuildingAfterTownWar, AllowRepairGodWeapon, AllFunctionsApplyToNearestUnits, NoDivorce (6.6.2: no divorce or affair at the rift of longing, FamilyEvent).
 * Values: PriorityDestinyLevel, NPCAmount, GrowUpSpeed (months between growth ticks), StartupPlayerRole, MaxSellersEachTown, MaxItemsOnSeller, MaxBuyersOnSellingItem.
 
 ## _EventOrderIndex.json
@@ -76,8 +76,9 @@ One `<feature>_localText.json` per feature, key prefix = feature, one block of i
 | Taoist | `ui_trainer_localText.json` | `trainer…` (window labels `trainer_lbl_…`) | `-1000002000`… |
 | Taoist | `ui_setting_localText.json` | `setting…` | `-1000003000`… |
 | Taoist | `newgame_localText.json` | `newgame…` | `-1000005000`… |
-| Taoist | `features_localText.json` | `log_`, `secl_`, `enc_`, `loan_`, `wanted_`, `family_`… (features of `Mod/`) | `-1000006000`… |
-| Taoist | `story_localText.json` | `story_` (storylines) | `-1000007000`… |
+| Taoist | `features_localText.json` | `log_`, `secl_`, `enc_`, `loan_`, `wanted_`, `family_`… (features of `Mod/`; fertility pills `family_itemProps.json` 484410601..484410603, destinies `family_roleCreateFeature.json` 420308001..420308004) | `-1000006000`… |
+| Taoist | `story_localText.json` | `story_` (storylines A-S; the block is full: it runs into -1000008xxx of `ui_localText.json`, no new id here) | `-1000007000`… |
+| Taoist | `story_localText.json` | `story_` of the lines T-X and the story destinies (6.6.2, `scripts/content/storylines-late.py`) | `-1000022000`… |
 | Taoist | `ui_localText.json` | `ui_` (labels of the UIs: market, storage, team, town, stats…) | `-1000008000`… |
 | Taoist | `dmginfo_localText.json` | `dmginfo_` (damage calculation window) | `-1000009000`… |
 | Taoist | `body_localText.json` | `body_`, `log_body_` (body refining) | `-1000010000`… |
@@ -91,7 +92,9 @@ One `<feature>_localText.json` per feature, key prefix = feature, one block of i
 | Taoist | `constluck_localText.json` | `constluck<luck id>`, `…desc` (destinies of the constitutions, a unique name a tier) | `-1000018000`… |
 | Taoist | `conceal_localText.json` | `conceal_`, `log_conceal_` (hidden NPC info, talismans; items `conceal_itemProps.json` 484410311..484410341) | `-1000019000`… |
 | Taoist | `qicul_localText.json` | `qi_`, `log_qi_` (Qi transfer outcomes, 6.5.0; the older rows keep their positive ids) | `-1000020000`… |
+| Taoist | `hunter_localText.json` | `hunter_`, `log_hunter_`, `sense_mark…` / `sense_presence…` (bounty hunters: fame, troubles, the scan marks), `wanted_ambush_o3` / `_marked`; the hunter destinies `hunter_destiny1..4` (`hunter_roleCreateFeature.json` 420311001..420311004, `hunter_roleEffect.json` 420311011..420311044); the battle effects `effect_name/desc903151130..133` (`hunt_battleEffect.json`) | `-1000023000`… |
+| Taoist | `story_localText.json` | `story_` of the lines HA-HH (the bounty hunter's life, `scripts/content/storylines-hunters.py`) | `-1000024000`… |
 | Taoist | older files (`other_`, `team_`, `townmaster_`…) | their prefix | positive ids of the game's style |
 
-A new feature with many texts gets a new file and the next free block (`-1000021000`…); the ids of a block go down
+A new feature with many texts gets a new file and the next free block (`-1000025000`…); the ids of a block go down
 (-1000008000, -1000008001…).

@@ -378,5 +378,10 @@
 		"id": "-1000013075",
 		"key": "merit_leech",
 		"en|ch|tc|kr": "[icon:zhandouxiaoguo] Nghiệp lực hấp thu: đòn đánh hồi khí huyết bằng {0} % sát thương (tối đa {1} % khí huyết tối đa mỗi đòn)."
+	},
+	{
+		"id": "-1000013076",
+		"key": "merit_src_story",
+		"en|ch|tc|kr": "một cốt truyện"
 	}
 ]

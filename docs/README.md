@@ -25,6 +25,7 @@ docs/
     ├── 08-Build-Release.md       what is specific to Taoist in build / deploy / release (projects, ModLib.dll, tags, Nexus)
     ├── 09-NpcInfo-Concealment-Draft.md   design of the hidden NPC info (perception / intimacy tiers, backfire)
     ├── 10-Balance.md             balance of the monsters: the standard, the formula, the process (scripts/game/balance.ps1)
+    ├── 11-Bounty-Hunters-Draft.md design of the bounty hunters (fame, parties, the scan marks, hunter storylines; to approve)
     ├── Features/                 one page per class of ModMain/Mod (saved data, switches, flow, formulas, UI)
     │   └── README.md             index by group + points found while documenting
     └── Storylines/               dialogue of every line

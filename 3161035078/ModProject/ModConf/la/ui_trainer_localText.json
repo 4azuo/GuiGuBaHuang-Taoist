@@ -653,5 +653,30 @@
 		"id": -1000002134,
 		"key": "trainer_lbl_anima",
 		"en|ch|tc|kr": "[icon:lianqi] Artefacta divina:"
+	},
+	{
+		"id": "-1000002136",
+		"key": "trainer_rail_2",
+		"en|ch|tc|kr": "Ianuae"
+	},
+	{
+		"id": "-1000002135",
+		"key": "trainer_rail_1",
+		"en|ch|tc|kr": "Elementa"
+	},
+	{
+		"id": "-1000002137",
+		"key": "trainer_rail_3",
+		"en|ch|tc|kr": "Res ad progressum"
+	},
+	{
+		"id": "-1000002138",
+		"key": "trainer_rail_4",
+		"en|ch|tc|kr": "Viae culturae"
+	},
+	{
+		"id": "-1000002139",
+		"key": "trainer_rail_5",
+		"en|ch|tc|kr": "Mundus"
 	}
 ]

@@ -128,6 +128,8 @@ namespace MOD_nE7UL2.Mod
         public int ChildSurname { get; set; } = 0;
         /// <summary>When the player dies, play on as a grown-up child or grandchild (FamilyEvent).</summary>
         public bool ContinueAsDescendant { get; set; } = false;
+        /// <summary>No divorce or affair of the player's companion at the rift of longing (FamilyEvent.Longing).</summary>
+        public bool NoDivorce { get; set; } = false;
         /// <summary>No NPC storylines (StoryEvent).</summary>
         public bool NoStory { get; set; } = false;
         /// <summary>Default chance (%) of a random encounter of the player each month (NPC fortunes have their own rates).</summary>
@@ -305,11 +307,13 @@ namespace MOD_nE7UL2.Mod
         private UIItemComposite tglAllowSameSexCouple;
         private UIItemComposite selChildSurname;
         private UIItemComposite tglContinueAsDescendant;
+        private UIItemComposite tglNoDivorce;
         private UIItemComposite tglNoStory;
         /// <summary>One line per NPC storyline under the "No NPC storylines" toggle (lines A-L).</summary>
         private static readonly string[] STORY_DESCRIPTIONS = { "smcfgs169", "smcfgs170", "smcfgs171", "smcfgs172", "smcfgs173", "smcfgs174",
             "smcfgs186", "smcfgs187", "smcfgs188", "smcfgs189", "smcfgs190", "smcfgs191",
-            "smcfgs208", "smcfgs209", "smcfgs210", "smcfgs211", "smcfgs212", "smcfgs213", "smcfgs235" };
+            "smcfgs208", "smcfgs209", "smcfgs210", "smcfgs211", "smcfgs212", "smcfgs213", "smcfgs235",
+            "smcfgs255", "smcfgs256", "smcfgs257", "smcfgs258", "smcfgs259" };
 
         /// <summary>The pages of the options of the other mods (ModLib ModOptions): mod id -> the values edited.</summary>
         private readonly Dictionary<string, Func<Dictionary<string, object>>> modOptionPages = new Dictionary<string, Func<Dictionary<string, object>>>();
@@ -572,6 +576,7 @@ namespace MOD_nE7UL2.Mod
             Register(() => selChildSurname, funcCal: s => 0, funcCond: s => false);                              // no effect on difficulty
             Register(() => tglContinueAsDescendant, funcCal: s => -10000,                                        // a second life (as No rebirth +10000)
                 funcCond: s => s.Get().Parse<bool>() && !tglNoFamily.Get().Parse<bool>());
+            Register(() => tglNoDivorce, funcCal: s => 0, funcCond: s => s.Get().Parse<bool>());             // no effect on difficulty
             Register(() => tglNoStory, funcCal: s => 1000, funcCond: s => s.Get().Parse<bool>());              // no storyline allies and rewards
             // rates in % a month, shown as they are ("3 %") with their points
             Func<UIItemBase, object[]> rateFormatter = s =>
@@ -949,6 +954,8 @@ namespace MOD_nE7UL2.Mod
                     tglNoFamily = uiCustom.AddCompositeToggle(col, row++, GameTool.LS("smcfgs158"), NoFamily, GameTool.LS("smcfgs102"));
                     tglAllowSameSexCouple = uiCustom.AddCompositeToggle(col, row++, GameTool.LS("smcfgs159"), AllowSameSexCouple, GameTool.LS("smcfgs102"));
                     selChildSurname = uiCustom.AddCompositeSelect(col, row++, GameTool.LS("smcfgs160"), new[] { GameTool.LS("smcfgs161"), GameTool.LS("smcfgs162"), GameTool.LS("smcfgs163") }, ChildSurname);
+                    // the marriage: no divorce / affair, on the right of the heir (the page is full on the left)
+                    tglNoDivorce = uiCustom.AddCompositeToggle(16, row, GameTool.LS("smcfgs254"), NoDivorce, GameTool.LS("smcfgs102"));
                     tglContinueAsDescendant = uiCustom.AddCompositeToggle(col, row++, GameTool.LS("smcfgs164"), ContinueAsDescendant, GameTool.LS("smcfgs102"));
                     // rates of the random events (second column)
                     slEncounterRate = uiCustom.AddCompositeSlider(16, 1, GameTool.LS("smcfgs165"), 0f, 10f, EncounterRate, GameTool.LS("smcfgs103"));
@@ -1371,6 +1378,7 @@ namespace MOD_nE7UL2.Mod
             tglAllowSameSexCouple.Set(false);
             selChildSurname.Set(0);
             tglContinueAsDescendant.Set(false);
+            tglNoDivorce.Set(false);
             tglNoStory.Set(false);
             slEncounterRate.Set(DEFAULT_ENCOUNTER_RATE);
             slSeclusionRate.Set(0.5f);
@@ -1482,6 +1490,7 @@ namespace MOD_nE7UL2.Mod
             tglAllowSameSexCouple.Set(false);
             selChildSurname.Set(0);
             tglContinueAsDescendant.Set(false);
+            tglNoDivorce.Set(false);
             tglNoStory.Set(false);
             slEncounterRate.Set(DEFAULT_ENCOUNTER_RATE);
             slSeclusionRate.Set(0.5f);
@@ -1581,6 +1590,7 @@ namespace MOD_nE7UL2.Mod
             AllowSameSexCouple = tglAllowSameSexCouple.Get().Parse<bool>();
             ChildSurname = selChildSurname.Get().Parse<int>();
             ContinueAsDescendant = tglContinueAsDescendant.Get().Parse<bool>();
+            NoDivorce = tglNoDivorce.Get().Parse<bool>();
             NoStory = tglNoStory.Get().Parse<bool>();
             EncounterRate = slEncounterRate.Get().Parse<float>();
             SeclusionRate = slSeclusionRate.Get().Parse<float>();

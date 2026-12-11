@@ -46,6 +46,7 @@ namespace MOD_nE7UL2.Mod
         {
             base.OnLoadGame();
             ConfBalance.Apply(Configs);
+            // the Breakthrough destiny in step with the new level-up exp: ModLib ModUnitEvent (OnLoadGameAfter, WUnitHelper.SyncBottleneck)
         }
 
         /// <summary>

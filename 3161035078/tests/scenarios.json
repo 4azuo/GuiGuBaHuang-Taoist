@@ -3813,6 +3813,127 @@
       ]
     },
     {
+      "id": "TX-16",
+      "kind": "auto",
+      "feature": "FamilyEvent",
+      "title": "Married life: nights, fatigue, fertility pills, scenes",
+      "description": "6.6.2: the player married to an NPC of the other sex for the test: the Intimacy button on its NPC info; a night rolls a conception once a month with the strongest fertility pill of the bag swallowed (tier 3 before tier 1), a second night of the month rolls nothing; nights add fatigue to both (Weary / Exhausted / Drained destinies, attack lower) and the months of rest take it away; a pill given to a woman stranger lowers her intimacy, to a man raises it; an NPC couple swallows the husband's pill; the scenes of married life are branching dialogues (2+ choices in a row, a text a node) played with given choices (meal praised, anniversary forgotten, quarrel gift paid or an empty purse, illness neglected: a year of life). The Intimacy button and a night are refused while one of the two is pregnant. Everything is put back.",
+      "preconditions": "Save loaded (changes the save, restored)",
+      "steps": [
+        "Marry an NPC, open its NPC info",
+        "Nights with pills",
+        "Fatigue and rest",
+        "Gifts, an NPC couple's pill, scenes"
+      ],
+      "expected": [
+        "The Intimacy button; tier 3 pill swallowed, one roll a month",
+        "10 nights: Drained on both, attack lower; rest: Weary, then none",
+        "Woman offended, man pleased; the NPC's pill swallowed",
+        "Scenes: 2+ choices in a row each; meal up, anniversary forgotten down, the gift paid (empty purse: its other end), a year of life lost"
+      ]
+    },
+    {
+      "id": "TX-17",
+      "kind": "auto",
+      "feature": "FamilyEvent",
+      "title": "A fertility pill given through the game's gift window",
+      "description": "6.6.2: the NPC info of a woman stranger and of a man opened, then the game's gift action (UnitActionRoleGive, what the gift window runs when the player confirms) with a fertility pill of the player's bag: the patch FamilyPatches.GiftPatch reads the gift not refused, the woman's intimacy lowered (MarriageRules.GiftIntim, an insult), the man's raised; a pill the NPC refuses changes nothing (moving the item between the bags is the window's part: only told). The pill has its description. Intimacy and bags put back.",
+      "preconditions": "Save loaded (changes the save, restored)",
+      "steps": [
+        "Pick a woman stranger and a man",
+        "Open the woman's NPC info, give her a pill",
+        "Open the man's NPC info, give him a pill",
+        "Restore"
+      ],
+      "expected": "The woman offended (negative intimacy of the mod), the man pleased (positive), the pills moved to their bags"
+    },
+    {
+      "id": "TG-114",
+      "kind": "auto",
+      "feature": "Core",
+      "title": "Taoist without its optional mods (Dao of Creation, Myriad Races)",
+      "description": "The game started with the required mods only (ModLib + Taoist: the runner's switch for the required mods): Dao of Creation and Myriad Races not loaded (no MOD_rLvJjS / MOD_tzPClH assembly), DocBridge not ready, RaceBridge not loaded, TaoistApi.RaceRelation the priors, the player without a race; Taoist's events cached, TaoistApi ready, the window of the spirit sense opens; a month runs to its end, the player alive. With an optional mod loaded (a normal run): skipped.",
+      "preconditions": "Save loaded; the game started with the required mods only",
+      "steps": [
+        "Check that no optional mod is loaded and the bridges fall back",
+        "Taoist's events, a window",
+        "A month passes"
+      ],
+      "expected": "Taoist plays without its optional mods; skipped on a normal run"
+    },
+    {
+      "id": "TG-115",
+      "kind": "auto",
+      "feature": "WantedEvent",
+      "title": "Bounty hunters: fame, ranks, troubles, the scan marks",
+      "description": "6.6.2 (docs/Taoist/11-Bounty-Hunters-Draft.md): a claim gives the hunter fame (KillFame) and leaves blood debts with the target's kin; a failed hunt loses FailFame. Rank 3 tracks faster (step 8 + 2 a rank, chance 40 % + 5 % a rank), weighs (1 + rank) to take a bounty and leaves the bounties below ChoosyMin; a target flees a famous hunter; the fame fades after 2 years without a claim; a blood debt becomes a bounty on the hunter; NPC hunters duel for 10 % of the fame; the player declining a challenge loses 5 %. The spirit sense scan marks a unit tailing the player; a stronger unit hides or shows as an unknown presence; a marked hunter's ambush has a slip-away option.",
+      "preconditions": "Save loaded, bounties on, NPCs with family",
+      "steps": [
+        "Pick a target with kin, a hunter, a rival",
+        "Claim and failed hunt",
+        "Fame 800 (rank 3)",
+        "Target flees",
+        "Fame fades",
+        "Vengeance",
+        "NPC duel",
+        "Player fame, declined challenge",
+        "Scan marks",
+        "Scan window",
+        "Marked hunter: slip away",
+        "Restore"
+      ],
+      "expected": [
+        "Found",
+        "Fame +KillFame, claim month, blood debt, kin hates the hunter; -FailFame",
+        "Step +6, chance, weight x4, minimum bounty left, ChoosyMin taken, +15 % conspicuous",
+        "Roll 99 stays, roll 0 moves away and the trail is lost; the player never",
+        "Faded(800, 36)",
+        "A personal bounty of the kin on the hunter, the debt settled",
+        "Winner +10 % of the loser's fame",
+        "Rank 1 logged; -5 % on decline",
+        "The tail read and marked; the stronger one hidden (roll 0) or an unknown presence (roll 99)",
+        "Window open, screenshot",
+        "Logged, no battle",
+        "Fames, debts, tails, marks, bounties, positions, money restored"
+      ]
+    },
+    {
+      "id": "TG-116",
+      "kind": "auto",
+      "feature": "WantedEvent",
+      "title": "Hunting parties, striking first, the hire, anonymous bounties, who hunts me",
+      "description": "6.6.2 (docs/Taoist/11-Bounty-Hunters-Draft.md sections 3-4): an anonymous bounty pays the fee twice and hides the poster's name (the player sees its own). A bounty of 10 x the least reward is taken by a party (PartySize, as many as are willing), the reward split by fame (HunterRules.Shares), each member gains fame. An NPC target with a spirit sense of level 3 strikes first (StrikeChance; won: the hunter drops it for good). The player who bought 'Who hunts me' is told when a hunter takes a bounty on it (a drama) and pays it off (1.2 x the reward: dropped, never a candidate again). The page 'Who hunts me' lists the bounties on the player. The hire of a Famed Hunter on the player's own bounty (the window, the fee HirePrice, taken at once). A bought location is fresh for 3 months, then stale. An ambush queues the party members near the player to join the battle.",
+      "preconditions": "Save loaded, bounties on, a town with a bounty board and 6 cultivators",
+      "steps": [
+        "Travel to the town",
+        "Anonymous bounty",
+        "A party bounty and its split",
+        "An NPC strikes first",
+        "The player strikes first (pay)",
+        "Strike drama",
+        "Who hunts me",
+        "Page shown",
+        "Hire",
+        "Hire window",
+        "Stale location, the party join",
+        "Restore"
+      ],
+      "expected": [
+        "Found",
+        "Fee x2, the name hidden in the board and the log; the player sees its own",
+        "Party of min(PartySize, willing), shares by fame, fame for all",
+        "Level 1: never; level 3 roll 99: not; roll 0: struck (won: dropped for good, lost: spotted)",
+        "Knows the takers",
+        "Drama shown; 1.2 x paid to the hunter, dropped, not a candidate",
+        "The bounty listed",
+        "Window open",
+        "The Famed Hunter listed",
+        "Fee of rank 3, the button, hired and taken at once, not twice",
+        "Fresh at 2 months, stale at 5; the mate queued",
+        "All restored"
+      ]
+    },
+    {
       "id": "TS-01",
       "kind": "auto",
       "feature": "StoryEvent",
@@ -4233,6 +4354,240 @@
         "Role cast, quest shown",
         "Dramas of S0..S3",
         "An ending, its perk kept by PillBodyEvent"
+      ]
+    },
+    {
+      "id": "TS-20",
+      "kind": "auto",
+      "feature": "StoryEvent",
+      "title": "Story T The Heavenly Ledger: the summons, the audit, the witnesses, the missing page, the verdict",
+      "description": "6.6.2: realm 9 (not checked by the test): a clerk {V} audits the life of the player - three entries (stand / remorse / donation), the witnesses of the finished lines (for / against; [MR] the elders of the races), the page stolen (a battle), the verdict with a trial of lightning. First options: Registered. The quest of the line, the history in the Stories window.",
+      "preconditions": "Save loaded (changes the save, restored)",
+      "steps": [
+        "Open the line",
+        "Drive it to an ending",
+        "Check the ending"
+      ],
+      "expected": [
+        "Opened, roles cast, its quest",
+        "An ending is reached",
+        "T_Registered (destiny of the Register); Taoist log entry"
+      ]
+    },
+    {
+      "id": "TS-21",
+      "kind": "auto",
+      "feature": "StoryEvent",
+      "title": "Story U The First Blood: the blood moon, the council, the rival, the descent, the Ancestor",
+      "description": "6.6.2: realm 10 (not checked): {E} the rival elder ([MR] of the most hostile race), {K} the young one; the council, the duel or oath, the blood puppets, the young one saved, the choice of the Ancestor. First options: United. The quest of the line, the history in the Stories window.",
+      "preconditions": "Save loaded (changes the save, restored)",
+      "steps": [
+        "Open the line",
+        "Drive it to an ending",
+        "Check the ending"
+      ],
+      "expected": [
+        "Opened, roles cast, its quest",
+        "An ending is reached",
+        "U_United (destiny), the young one a preferred heir; Taoist log entry"
+      ]
+    },
+    {
+      "id": "TS-22",
+      "kind": "auto",
+      "feature": "StoryEvent",
+      "title": "Story V The Weighing Bell: the bell, the starving town, the merit seller, the silent bell",
+      "description": "6.6.2: merit line: {M} the monk, {X} the merit seller; the town fed, the seller exposed (spar, bounty), the unseen deed. First options: Saint. The quest of the line, the history in the Stories window.",
+      "preconditions": "Save loaded (changes the save, restored)",
+      "steps": [
+        "Open the line",
+        "Drive it to an ending",
+        "Check the ending"
+      ],
+      "expected": [
+        "Opened, roles cast, its quest",
+        "An ending is reached",
+        "V_Saint (destiny, merit); Taoist log entry"
+      ]
+    },
+    {
+      "id": "TS-23",
+      "kind": "auto",
+      "feature": "StoryEvent",
+      "title": "Story W The Debt Collector: the dead, the instalment, the avenger, the bargain",
+      "description": "6.6.2: karma line: {C} the collector, {A} the avenger; stones paid, the avenger lets strike, the debt shifted. First options: Shifted. The quest of the line, the history in the Stories window.",
+      "preconditions": "Save loaded (changes the save, restored)",
+      "steps": [
+        "Open the line",
+        "Drive it to an ending",
+        "Check the ending"
+      ],
+      "expected": [
+        "Opened, roles cast, its quest",
+        "An ending is reached",
+        "W_Shifted (karma back to 0); Taoist log entry"
+      ]
+    },
+    {
+      "id": "TS-24",
+      "kind": "auto",
+      "feature": "StoryEvent",
+      "title": "Story X Mending the Bond: the letter, the town, three things, the answer",
+      "description": "6.6.2: the quest after a divorce of longing: {P} in {T} (the player moved there), sorry, the meal (herbs), a season, the first place. First options: Mended. The quest of the line, the history in the Stories window.",
+      "preconditions": "Save loaded (changes the save, restored)",
+      "steps": [
+        "Open the line",
+        "Drive it to an ending",
+        "Check the ending"
+      ],
+      "expected": [
+        "Opened, roles cast, its quest",
+        "An ending is reached",
+        "X_Mended; Taoist log entry"
+      ]
+    },
+    {
+      "id": "TS-25",
+      "kind": "auto",
+      "feature": "StoryEvent",
+      "title": "Story HA The Old Hunter's Last Contract: the lesson, the son's contract, the demon lord",
+      "description": "6.6.2, the bounty hunter's life (docs/Taoist/11-Bounty-Hunters-Draft.md section 6): line HA. First options: the partner, the trail lesson, the son's contract told, the demon lord killed together. The quest of the line, the history in the Stories window.",
+      "preconditions": "Save loaded (changes the save, restored)",
+      "steps": [
+        "Open the line",
+        "Drive it to an ending",
+        "Check the ending"
+      ],
+      "expected": [
+        "Opened, roles cast, its quest",
+        "An ending is reached",
+        "HA_Partner (a bought location stays fresh twice as long); Taoist log entry"
+      ]
+    },
+    {
+      "id": "TS-26",
+      "kind": "auto",
+      "feature": "StoryEvent",
+      "title": "Story HB The Wrong Face: the widow, the truth, the poster",
+      "description": "6.6.2, the bounty hunter's life (docs/Taoist/11-Bounty-Hunters-Draft.md section 6): line HB. First options: the widow heard, the poster's past bought, the poster beaten. The quest of the line, the history in the Stories window.",
+      "preconditions": "Save loaded (changes the save, restored)",
+      "steps": [
+        "Open the line",
+        "Drive it to an ending",
+        "Check the ending"
+      ],
+      "expected": [
+        "Opened, roles cast, its quest",
+        "An ending is reached",
+        "HB_Justice (the widow's bounty on the poster); Taoist log entry"
+      ]
+    },
+    {
+      "id": "TS-27",
+      "kind": "auto",
+      "feature": "StoryEvent",
+      "title": "Story HC Hunted Hunter: the Crow Guild's three, its master",
+      "description": "6.6.2, the bounty hunter's life (docs/Taoist/11-Bounty-Hunters-Draft.md section 6): line HC. First options: the guild's bounty, the poisoner, the archer, the disguise, the master beaten. The quest of the line, the history in the Stories window.",
+      "preconditions": "Save loaded (changes the save, restored)",
+      "steps": [
+        "Open the line",
+        "Drive it to an ending",
+        "Check the ending"
+      ],
+      "expected": [
+        "Opened, roles cast, its quest",
+        "An ending is reached",
+        "HC_GuildMaster (the guild's bounty on the player cancelled); Taoist log entry"
+      ]
+    },
+    {
+      "id": "TS-28",
+      "kind": "auto",
+      "feature": "StoryEvent",
+      "title": "Story HD The Child Who Pays in Copper: the bandit, his sect's elder",
+      "description": "6.6.2, the bounty hunter's life (docs/Taoist/11-Bounty-Hunters-Draft.md section 6): line HD. First options: the coins refused, the bandit killed, the elder of his sect fought. The quest of the line, the history in the Stories window.",
+      "preconditions": "Save loaded (changes the save, restored)",
+      "steps": [
+        "Open the line",
+        "Drive it to an ending",
+        "Check the ending"
+      ],
+      "expected": [
+        "Opened, roles cast, its quest",
+        "An ending is reached",
+        "HD_Wrath (the elder's bounty); Taoist log entry"
+      ]
+    },
+    {
+      "id": "TS-29",
+      "kind": "auto",
+      "feature": "StoryEvent",
+      "title": "Story HE The Bounty on My Companion: the past, the poster",
+      "description": "6.6.2, the bounty hunter's life (docs/Taoist/11-Bounty-Hunters-Draft.md section 6): line HE. First options: the past faced together, the poster fought. The quest of the line, the history in the Stories window.",
+      "preconditions": "Save loaded (changes the save, restored)",
+      "steps": [
+        "Open the line",
+        "Drive it to an ending",
+        "Check the ending"
+      ],
+      "expected": [
+        "Opened, roles cast, its quest",
+        "An ending is reached",
+        "HE_Together (no bounty left on the companion); Taoist log entry"
+      ]
+    },
+    {
+      "id": "TS-30",
+      "kind": "auto",
+      "feature": "StoryEvent",
+      "title": "Story HF The Price of a Name: the letter, the informant, the second price",
+      "description": "6.6.2, the bounty hunter's life (docs/Taoist/11-Bounty-Hunters-Draft.md section 6): line HF. First options: the blackmailer paid twice. The quest of the line, the history in the Stories window.",
+      "preconditions": "Save loaded (changes the save, restored)",
+      "steps": [
+        "Open the line",
+        "Drive it to an ending",
+        "Check the ending"
+      ],
+      "expected": [
+        "Opened, roles cast, its quest",
+        "An ending is reached",
+        "HF_Bought; Taoist log entry"
+      ]
+    },
+    {
+      "id": "TS-31",
+      "kind": "auto",
+      "feature": "StoryEvent",
+      "title": "Story HG The Hunter's Apprentice: the first hunt, the wrong bounty",
+      "description": "6.6.2, the bounty hunter's life (docs/Taoist/11-Bounty-Hunters-Draft.md section 6): line HG. First options: taken on, the first hunt, the lesson the hard way. The quest of the line, the history in the Stories window.",
+      "preconditions": "Save loaded (changes the save, restored)",
+      "steps": [
+        "Open the line",
+        "Drive it to an ending",
+        "Check the ending"
+      ],
+      "expected": [
+        "Opened, roles cast, its quest",
+        "An ending is reached",
+        "HG_Proud (the apprentice's hunter fame); Taoist log entry"
+      ]
+    },
+    {
+      "id": "TS-32",
+      "kind": "auto",
+      "feature": "StoryEvent",
+      "title": "Story HH Ghost on the Board: the presence, the trap, the promise",
+      "description": "6.6.2, the bounty hunter's life (docs/Taoist/11-Bounty-Hunters-Draft.md section 6): line HH. First options: the presence three times, the trap, walk beside me. The quest of the line, the history in the Stories window.",
+      "preconditions": "Save loaded (changes the save, restored)",
+      "steps": [
+        "Open the line",
+        "Drive it to an ending",
+        "Check the ending"
+      ],
+      "expected": [
+        "Opened, roles cast, its quest",
+        "An ending is reached",
+        "HH_Guardian (it joins the player's ambushes); Taoist log entry"
       ]
     },
     {

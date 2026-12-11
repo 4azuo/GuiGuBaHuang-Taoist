@@ -3,6 +3,7 @@
 [![Steam Workshop](https://img.shields.io/badge/Steam%20Workshop-Taoist-1b2838?logo=steam)](https://steamcommunity.com/sharedfiles/filedetails/?id=3161035078)
 [![Nexus Mods](https://img.shields.io/badge/Nexus%20Mods-Taoist-d98f40)](https://www.nexusmods.com/taleofimmortal/mods/60)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-support-ff5e5b?logo=ko-fi)](https://ko-fi.com/fouru)
+[![Patreon](https://img.shields.io/badge/Patreon-support-f96854?logo=patreon)](https://www.patreon.com/cw/Fouru)
 
 A living world, a harsh economy, towns you can rule, families, lifelong storylines, tougher battles, new paths of
 cultivation, houses of your own and cultivator clans with their elders.
@@ -11,7 +12,7 @@ Most features can be tuned or turned off in **S&M Configs** (title screen). The 
 S&M score and the better your rewards. If it gets too hard, combine it with other mods.
 
 ※ Give it a like to let me know it is useful, thanks! The mod is free and stays free; if you enjoy it, you can buy me a
-coffee on [Ko-fi](https://ko-fi.com/fouru).
+coffee on [Ko-fi](https://ko-fi.com/fouru) or support me on [Patreon](https://www.patreon.com/cw/Fouru).
 
 ## Install
 

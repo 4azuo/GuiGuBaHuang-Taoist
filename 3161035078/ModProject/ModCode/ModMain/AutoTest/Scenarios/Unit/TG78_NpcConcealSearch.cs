@@ -100,7 +100,11 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                     if (units == null) { c.Skip("no stranger"); return; }
                     var items = Items();
                     c.Assert(items.Count > 0 && items.All(x => x.textName.text != GameTool.LS("conceal_unknown") && !string.IsNullOrEmpty(x.textName.text)), "greeted: the names (" + string.Join(", ", items.Select(x => x.textName.text)) + ")");
-                    c.Assert(items.All(x => x.rimgUnit.color == Color.white), "dR 0: clear portraits");
+                    // clear: white, or tinted by the aura of an outward constitution the player sees (NpcConcealEvent.PortraitTint);
+                    // never the dark grey / black of a hidden face
+                    var tinted = items.Where(x => x.rimgUnit.color != Color.white).Select(x => x.textName.text).ToList();
+                    c.Assert(items.All(x => x.rimgUnit.color == NpcConcealEvent.PortraitColor(x.unit, NpcConcealEvent.ViewOf(x.unit))
+                        && x.rimgUnit.color.r > 0.5f), "dR 0: clear portraits" + (tinted.Count > 0 ? $" (tinted by an aura: {string.Join(", ", tinted)})" : string.Empty));
                     c.Info($"greeted, D 0: {items.Count(x => x.imgGrade != null && x.imgGrade.gameObject.activeSelf)} grade icon(s) shown (not hidden by the mod)");
                     c.Snap("search list: greeted, familiar");
                 }, 300)

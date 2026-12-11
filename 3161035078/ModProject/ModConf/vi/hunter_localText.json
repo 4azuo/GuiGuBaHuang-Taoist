@@ -1,0 +1,502 @@
+[
+	{
+		"id": "-1000023000",
+		"key": "hunter_rank_0",
+		"en|ch|tc|kr": "Tân thủ"
+	},
+	{
+		"id": "-1000023001",
+		"key": "hunter_rank_1",
+		"en|ch|tc|kr": "Kẻ truy vết"
+	},
+	{
+		"id": "-1000023002",
+		"key": "hunter_rank_2",
+		"en|ch|tc|kr": "Thợ săn"
+	},
+	{
+		"id": "-1000023003",
+		"key": "hunter_rank_3",
+		"en|ch|tc|kr": "Thợ săn danh tiếng"
+	},
+	{
+		"id": "-1000023004",
+		"key": "hunter_rank_4",
+		"en|ch|tc|kr": "Huyền thoại"
+	},
+	{
+		"id": "-1000023005",
+		"key": "hunter_info",
+		"en|ch|tc|kr": "Thợ săn tiền thưởng: {0} (danh tiếng {1:#,##0})"
+	},
+	{
+		"id": "-1000023006",
+		"key": "hunter_board",
+		"en|ch|tc|kr": "Danh tiếng thợ săn của bạn: {0} ({1:#,##0})"
+	},
+	{
+		"id": "-1000023007",
+		"key": "hunter_challenge",
+		"en|ch|tc|kr": "{0}, một {1}, chặn đường bạn và rút binh khí.\n\"Nghe nói ngươi là thợ săn giỏi nhất vùng này. Thử xem. Không phân sống chết - chỉ tranh danh hiệu.\""
+	},
+	{
+		"id": "-1000023008",
+		"key": "hunter_challenge_o1",
+		"en|ch|tc|kr": "Nhận lời quyết đấu"
+	},
+	{
+		"id": "-1000023009",
+		"key": "hunter_challenge_o2",
+		"en|ch|tc|kr": "Từ chối (mất chút danh tiếng)"
+	},
+	{
+		"id": "-1000023010",
+		"key": "log_hunter_rank",
+		"en|ch|tc|kr": "Bậc thợ săn của bạn giờ là: {0}."
+	},
+	{
+		"id": "-1000023011",
+		"key": "log_hunter_fame_kill",
+		"en|ch|tc|kr": "Danh tiếng thợ săn {0:+#,##0;-#,##0} nhờ tiền thưởng (nay {1:#,##0})."
+	},
+	{
+		"id": "-1000023012",
+		"key": "log_hunter_fame_fail",
+		"en|ch|tc|kr": "Truy sát thất bại: danh tiếng thợ săn {0:+#,##0;-#,##0} (nay {1:#,##0})."
+	},
+	{
+		"id": "-1000023013",
+		"key": "log_hunter_fame_fade",
+		"en|ch|tc|kr": "Hai năm không nhận thưởng: danh tiếng thợ săn phai dần ({0:+#,##0;-#,##0}, nay {1:#,##0})."
+	},
+	{
+		"id": "-1000023014",
+		"key": "log_hunter_target_fled",
+		"en|ch|tc|kr": "{0} nhận ra {1} lừng danh và bỏ trốn."
+	},
+	{
+		"id": "-1000023015",
+		"key": "log_hunter_vengeance",
+		"en|ch|tc|kr": "{0} chưa quên bạn đã giết ai: một lệnh truy nã bạn ở {1}."
+	},
+	{
+		"id": "-1000023016",
+		"key": "log_hunter_declined",
+		"en|ch|tc|kr": "Bạn từ chối lời thách đấu: danh tiếng thợ săn {0:+#,##0;-#,##0} (nay {1:#,##0})."
+	},
+	{
+		"id": "-1000023017",
+		"key": "log_hunter_duel_won",
+		"en|ch|tc|kr": "Bạn thắng trận quyết đấu thợ săn: danh tiếng {0:+#,##0;-#,##0} (nay {1:#,##0})."
+	},
+	{
+		"id": "-1000023018",
+		"key": "log_hunter_duel_lost",
+		"en|ch|tc|kr": "Bạn thua trận quyết đấu thợ săn: danh tiếng {0:+#,##0;-#,##0} (nay {1:#,##0})."
+	},
+	{
+		"id": "-1000023019",
+		"key": "log_hunter_slipped",
+		"en|ch|tc|kr": "Thần thức của bạn đã đánh dấu {0} từ trước: bạn thoát đi trước khi bị phục kích."
+	},
+	{
+		"id": "-1000023020",
+		"key": "wanted_ambush_o3",
+		"en|ch|tc|kr": "Lẻn đi (bạn đã biết trước)"
+	},
+	{
+		"id": "-1000023021",
+		"key": "wanted_ambush_marked",
+		"en|ch|tc|kr": "Thần thức của bạn đã đánh dấu kẻ này từ lâu. \"{0} trả {1:#,##0} [icon:zm_lingshi] cho cái đầu của ngươi,\" thợ săn nói, hơi cụt hứng vì bạn đã chờ sẵn."
+	},
+	{
+		"id": "-1000023022",
+		"key": "sense_mark",
+		"en|ch|tc|kr": "Khả nghi"
+	},
+	{
+		"id": "-1000023023",
+		"key": "sense_mark_why",
+		"en|ch|tc|kr": "Khả nghi: {0}"
+	},
+	{
+		"id": "-1000023024",
+		"key": "sense_mark_taker",
+		"en|ch|tc|kr": "đã nhận lệnh truy nã bạn"
+	},
+	{
+		"id": "-1000023025",
+		"key": "sense_mark_tail",
+		"en|ch|tc|kr": "bám theo bạn nhiều tháng"
+	},
+	{
+		"id": "-1000023026",
+		"key": "sense_mark_hate",
+		"en|ch|tc|kr": "căm ghét bạn"
+	},
+	{
+		"id": "-1000023027",
+		"key": "sense_mark_demonic",
+		"en|ch|tc|kr": "ma tu mạnh ngang bạn"
+	},
+	{
+		"id": "-1000023028",
+		"key": "sense_presence",
+		"en|ch|tc|kr": "Khí tức lạ"
+	},
+	{
+		"id": "-1000023029",
+		"key": "sense_presence_at",
+		"en|ch|tc|kr": "{0} ô về phía {1}"
+	},
+	{
+		"id": "-1000023030",
+		"key": "wanted_anonymous",
+		"en|ch|tc|kr": "một người treo thưởng ẩn danh"
+	},
+	{
+		"id": "-1000023031",
+		"key": "wanted_anonymous_toggle",
+		"en|ch|tc|kr": "Ẩn danh"
+	},
+	{
+		"id": "-1000023032",
+		"key": "wanted_anonymous_hint",
+		"en|ch|tc|kr": "(giấu tên: trả đủ tiền thưởng ngay, phí x2)"
+	},
+	{
+		"id": "-1000023033",
+		"key": "log_hunter_party",
+		"en|ch|tc|kr": "{0} lập nhóm nhận truy nã {2}: {1} thợ săn."
+	},
+	{
+		"id": "-1000023034",
+		"key": "log_hunter_party_split",
+		"en|ch|tc|kr": "Chia tiền thưởng: {0}."
+	},
+	{
+		"id": "-1000023035",
+		"key": "log_hunter_party_joins",
+		"en|ch|tc|kr": "Đồng bọn của thợ săn nhập trận: {0}."
+	},
+	{
+		"id": "-1000023036",
+		"key": "log_hunter_struck_first",
+		"en|ch|tc|kr": "{0} biết {1} đã nhận truy nã nên ra tay trước: {1} bỏ cuộc."
+	},
+	{
+		"id": "-1000023037",
+		"key": "log_hunter_struck_failed",
+		"en|ch|tc|kr": "{0} ra tay trước với {1} nhưng thất bại."
+	},
+	{
+		"id": "-1000023038",
+		"key": "wanted_strike",
+		"en|ch|tc|kr": "Tin truyền tới: {0}, một {1}, đã nhận lệnh truy nã {3:#,##0} [icon:zm_lingshi] treo trên đầu bạn ở {2} (thợ săn: {4}). Bạn biết kẻ đó đang ở đâu - lúc này."
+	},
+	{
+		"id": "-1000023039",
+		"key": "wanted_strike_o1",
+		"en|ch|tc|kr": "Ra tay trước"
+	},
+	{
+		"id": "-1000023040",
+		"key": "wanted_strike_o2",
+		"en|ch|tc|kr": "Trả tiền để nó bỏ cuộc ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000023041",
+		"key": "wanted_strike_o3",
+		"en|ch|tc|kr": "Cứ để nó tới"
+	},
+	{
+		"id": "-1000023042",
+		"key": "log_hunter_paid_off",
+		"en|ch|tc|kr": "Bạn trả {0} {1:#,##0} để bỏ lệnh truy nã bạn."
+	},
+	{
+		"id": "-1000023043",
+		"key": "log_hunter_you_struck",
+		"en|ch|tc|kr": "Bạn ra tay trước và đánh bại {0}: nó bỏ lệnh truy nã bạn."
+	},
+	{
+		"id": "-1000023044",
+		"key": "log_hunter_you_struck_lost",
+		"en|ch|tc|kr": "Bạn ra tay trước với {0} và thua."
+	},
+	{
+		"id": "-1000023045",
+		"key": "wanted_hire_button",
+		"en|ch|tc|kr": "Thuê thợ săn"
+	},
+	{
+		"id": "-1000023046",
+		"key": "wanted_hire_none",
+		"en|ch|tc|kr": "Bạn không có lệnh truy nã nào chưa ai nhận: hãy treo thưởng trước."
+	},
+	{
+		"id": "-1000023047",
+		"key": "wanted_hire_which",
+		"en|ch|tc|kr": "Lệnh truy nã nào cần thợ săn?"
+	},
+	{
+		"id": "-1000023048",
+		"key": "wanted_hire_bounty",
+		"en|ch|tc|kr": "{0} ({1:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000023049",
+		"key": "wanted_hire_nobody",
+		"en|ch|tc|kr": "Không thợ săn có tiếng nào trong vùng chịu nhận."
+	},
+	{
+		"id": "-1000023050",
+		"key": "wanted_hire_desc",
+		"en|ch|tc|kr": "Thợ săn có thể thuê để truy {0} (thưởng {1:#,##0}): bấm vào tên"
+	},
+	{
+		"id": "-1000023051",
+		"key": "wanted_hire_btn",
+		"en|ch|tc|kr": "Thuê ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000023052",
+		"key": "log_hunter_hired",
+		"en|ch|tc|kr": "Bạn thuê {0} truy sát {1} với giá {2:#,##0}."
+	},
+	{
+		"id": "-1000023053",
+		"key": "wanted_intel_kind_hunters",
+		"en|ch|tc|kr": "ai đang săn tôi"
+	},
+	{
+		"id": "-1000023054",
+		"key": "wanted_intel_hunters_btn",
+		"en|ch|tc|kr": "Ai đang săn tôi? ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000023055",
+		"key": "wanted_hunters_title",
+		"en|ch|tc|kr": "Ai Đang Săn Tôi"
+	},
+	{
+		"id": "-1000023056",
+		"key": "wanted_hunters_line",
+		"en|ch|tc|kr": "{0}: {1:#,##0} [icon:zm_lingshi], còn {2} tháng, người treo {3}; thợ săn: {4}"
+	},
+	{
+		"id": "-1000023057",
+		"key": "wanted_hunters_open",
+		"en|ch|tc|kr": "chưa ai nhận"
+	},
+	{
+		"id": "-1000023058",
+		"key": "wanted_hunters_none",
+		"en|ch|tc|kr": "Hiện chưa ai treo thưởng cái đầu của bạn."
+	},
+	{
+		"id": "-1000023059",
+		"key": "wanted_hunters_rule",
+		"en|ch|tc|kr": "Trong {0} tháng, bạn sẽ biết ai nhận lệnh truy nã mình và có thể ra tay trước."
+	},
+	{
+		"id": "-1000023060",
+		"key": "wanted_seen_fresh",
+		"en|ch|tc|kr": "Thấy lần cuối: {0} ({1}, {2}), {3} tháng trước"
+	},
+	{
+		"id": "-1000023061",
+		"key": "wanted_seen_stale",
+		"en|ch|tc|kr": "Thấy lần cuối: {0} ({1}, {2}), {3} tháng trước - tin cũ"
+	},
+	{
+		"id": "-1000023062",
+		"key": "log_hunter_followed",
+		"en|ch|tc|kr": "Thần thức của bạn cảm nhận {0} đang bám theo; đã đánh dấu."
+	},
+	{
+		"id": "-1000023063",
+		"key": "log_hunter_job",
+		"en|ch|tc|kr": "Bạn nhận ủy thác truy sát {0} ({1:#,##0}, phí {3:#,##0} [icon:zm_lingshi]). {2}"
+	},
+	{
+		"id": "-1000023064",
+		"key": "log_hunter_mate_alone",
+		"en|ch|tc|kr": "Bạn đứng ngoài: {0} một mình đối mặt {1} và sẽ không quên chuyện này. Đã rời đội của bạn."
+	},
+	{
+		"id": "-1000023065",
+		"key": "log_hunter_mate_ambush",
+		"en|ch|tc|kr": "{0} tìm tới đồng đội {1} của bạn."
+	},
+	{
+		"id": "-1000023066",
+		"key": "log_hunter_mate_saved",
+		"en|ch|tc|kr": "Bạn và {0} đã đẩy lui {1}."
+	},
+	{
+		"id": "-1000023067",
+		"key": "log_hunter_mate_taken",
+		"en|ch|tc|kr": "{0} gục dưới tay {1}: tiền thưởng đã được nhận."
+	},
+	{
+		"id": "-1000023068",
+		"key": "wanted_commission",
+		"en|ch|tc|kr": "\"{0}? Thưởng {1:#,##0} [icon:zm_lingshi]...\" Vị {3} cân nhắc. \"Phí của ta là {2:#,##0} [icon:zm_lingshi], trả ngay. Rồi cái đầu đó coi như của ngươi.\""
+	},
+	{
+		"id": "-1000023069",
+		"key": "wanted_commission_btn",
+		"en|ch|tc|kr": "Ủy thác truy sát"
+	},
+	{
+		"id": "-1000023070",
+		"key": "wanted_followed",
+		"en|ch|tc|kr": "Thần thức của bạn chạm phải kẻ đang bám theo: {0}, cách {1} ô về phía {2}."
+	},
+	{
+		"id": "-1000023071",
+		"key": "wanted_followed_o1",
+		"en|ch|tc|kr": "Vạch mặt ngay"
+	},
+	{
+		"id": "-1000023072",
+		"key": "wanted_job",
+		"en|ch|tc|kr": "{0} nhắn tới: trong thành có một {1}. \"{2}, cảnh giới {3}, thưởng {4:#,##0} [icon:zm_lingshi] mà chưa ai nhận. Nhận lời thì {5:#,##0} [icon:zm_lingshi] là của ngươi ngay; lệnh giữ riêng cho ngươi một năm, và ta biết kẻ đó được thấy ở đâu.\""
+	},
+	{
+		"id": "-1000023073",
+		"key": "wanted_job_o1",
+		"en|ch|tc|kr": "Nhận việc"
+	},
+	{
+		"id": "-1000023074",
+		"key": "wanted_job_o2",
+		"en|ch|tc|kr": "Lần này thôi"
+	},
+	{
+		"id": "-1000023075",
+		"key": "wanted_mate_ambush",
+		"en|ch|tc|kr": "{0} chặn đường. \"Đồng đội {1} của ngươi đáng {3:#,##0} [icon:zm_lingshi] ở {2}. Tránh ra, chuyện này không phải của ngươi.\""
+	},
+	{
+		"id": "-1000023076",
+		"key": "wanted_mate_o1",
+		"en|ch|tc|kr": "Sát cánh chiến đấu"
+	},
+	{
+		"id": "-1000023077",
+		"key": "wanted_mate_o2",
+		"en|ch|tc|kr": "Trả tiền cho thị trấn để rửa tội cho nó ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000023078",
+		"key": "wanted_mate_o3",
+		"en|ch|tc|kr": "Đứng ngoài"
+	},
+	{
+		"id": "-1000023080",
+		"key": "log_hunter_commissioned",
+		"en|ch|tc|kr": "{0} đã ủy thác {1} truy sát {2} (phí {3:#,##0} [icon:zm_lingshi])."
+	},
+	{
+		"id": "-1000023081",
+		"key": "wanted_jobs_on",
+		"en|ch|tc|kr": "Nhận ủy thác: BẬT"
+	},
+	{
+		"id": "-1000023082",
+		"key": "wanted_jobs_off",
+		"en|ch|tc|kr": "Nhận ủy thác: TẮT"
+	},
+	{
+		"id": "-1000023085",
+		"key": "effect_name903151130",
+		"en|ch|tc|kr": "Tiên thủ"
+	},
+	{
+		"id": "-1000023086",
+		"key": "effect_desc903151130",
+		"en|ch|tc|kr": "Ra tay trước: công +20%."
+	},
+	{
+		"id": "-1000023087",
+		"key": "effect_name903151131",
+		"en|ch|tc|kr": "Trở tay không kịp"
+	},
+	{
+		"id": "-1000023088",
+		"key": "effect_desc903151131",
+		"en|ch|tc|kr": "Bị đánh trước khi kịp ra tay: thủ -20%."
+	},
+	{
+		"id": "-1000023089",
+		"key": "effect_name903151132",
+		"en|ch|tc|kr": "Bị phục kích"
+	},
+	{
+		"id": "-1000023090",
+		"key": "effect_desc903151132",
+		"en|ch|tc|kr": "Bị bất ngờ: thủ -15%."
+	},
+	{
+		"id": "-1000023091",
+		"key": "effect_name903151133",
+		"en|ch|tc|kr": "Phục kích"
+	},
+	{
+		"id": "-1000023092",
+		"key": "effect_desc903151133",
+		"en|ch|tc|kr": "Ra tay từ chỗ ẩn: công +15%."
+	},
+	{
+		"id": "-1000023093",
+		"key": "hunter_destiny1",
+		"en|ch|tc|kr": "Kẻ Truy Dấu"
+	},
+	{
+		"id": "-1000023094",
+		"key": "hunter_destiny1_desc",
+		"en|ch|tc|kr": "Thợ săn tiền thưởng đã biết lần theo dấu vết. Công +3%, Thủ +2%."
+	},
+	{
+		"id": "-1000023095",
+		"key": "hunter_destiny2",
+		"en|ch|tc|kr": "Thợ Săn"
+	},
+	{
+		"id": "-1000023096",
+		"key": "hunter_destiny2_desc",
+		"en|ch|tc|kr": "Thợ săn tiền thưởng có chút danh tiếng. Công +6%, Thủ +4%, Khí vận -1 (người thân của con mồi ghi hận)."
+	},
+	{
+		"id": "-1000023097",
+		"key": "hunter_destiny3",
+		"en|ch|tc|kr": "Thợ Săn Lừng Danh"
+	},
+	{
+		"id": "-1000023098",
+		"key": "hunter_destiny3_desc",
+		"en|ch|tc|kr": "Thợ săn tiền thưởng thành trấn nào cũng biết, kéo theo đối thủ và nợ máu. Công +10%, Thủ +6%, Sinh lực tối đa +5%, Khí vận -2."
+	},
+	{
+		"id": "-1000023099",
+		"key": "hunter_destiny4",
+		"en|ch|tc|kr": "Huyền Thoại"
+	},
+	{
+		"id": "-1000023100",
+		"key": "hunter_destiny4_desc",
+		"en|ch|tc|kr": "Cái tên kẻ bị truy nã chỉ dám thì thầm. Công +15%, Thủ +10%, Sinh lực tối đa +8%, Khí vận -3."
+	},
+	{
+		"id": "-1000023101",
+		"key": "log_hunter_job_refused",
+		"en|ch|tc|kr": "Bạn đã từ chối ủy thác ({0} lần liên tiếp): danh vọng thợ săn -{1:#,##0}."
+	},
+	{
+		"id": "-1000023102",
+		"key": "log_hunter_job_failed",
+		"en|ch|tc|kr": "Một năm giữ riêng lệnh truy nã {0} cho bạn đã hết mà việc chưa xong: trả lại người ủy thác {1:#,##0} [icon:zm_lingshi], danh vọng thợ săn -{2:#,##0}."
+	}
+]

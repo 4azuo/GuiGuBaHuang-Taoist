@@ -1,0 +1,80 @@
+[
+	{
+		"__name": "Hunter Tracker: atk +3%",
+		"id": "420311011",
+		"effectType": "1",
+		"value": "atk_0_3"
+	},
+	{
+		"__name": "Hunter Tracker: def +2%",
+		"id": "420311012",
+		"effectType": "1",
+		"value": "def_0_2"
+	},
+	{
+		"__name": "Hunter Hunter: atk +6%",
+		"id": "420311021",
+		"effectType": "1",
+		"value": "atk_0_6"
+	},
+	{
+		"__name": "Hunter Hunter: def +4%",
+		"id": "420311022",
+		"effectType": "1",
+		"value": "def_0_4"
+	},
+	{
+		"__name": "Hunter Hunter: luck -1",
+		"id": "420311023",
+		"effectType": "1",
+		"value": "luck_1_-1"
+	},
+	{
+		"__name": "Hunter Famed Hunter: atk +10%",
+		"id": "420311031",
+		"effectType": "1",
+		"value": "atk_0_10"
+	},
+	{
+		"__name": "Hunter Famed Hunter: def +6%",
+		"id": "420311032",
+		"effectType": "1",
+		"value": "def_0_6"
+	},
+	{
+		"__name": "Hunter Famed Hunter: hpMax +5%",
+		"id": "420311033",
+		"effectType": "1",
+		"value": "hpMax_0_5"
+	},
+	{
+		"__name": "Hunter Famed Hunter: luck -2",
+		"id": "420311034",
+		"effectType": "1",
+		"value": "luck_1_-2"
+	},
+	{
+		"__name": "Hunter Legend: atk +15%",
+		"id": "420311041",
+		"effectType": "1",
+		"value": "atk_0_15"
+	},
+	{
+		"__name": "Hunter Legend: def +10%",
+		"id": "420311042",
+		"effectType": "1",
+		"value": "def_0_10"
+	},
+	{
+		"__name": "Hunter Legend: hpMax +8%",
+		"id": "420311043",
+		"effectType": "1",
+		"value": "hpMax_0_8"
+	},
+	{
+		"__name": "Hunter Legend: luck -3",
+		"id": "420311044",
+		"effectType": "1",
+		"value": "luck_1_-3"
+	}
+]

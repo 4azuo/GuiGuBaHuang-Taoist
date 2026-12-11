@@ -1058,10 +1058,10 @@
   {
     "id": -1000006166,
     "key": "wanted_ambush_o2",
-    "en": "Pay the town to clear my name ({0:#,##0})",
-    "ch": "向城镇赔付以洗清罪名（{0:#,##0}）",
-    "tc": "向城鎮賠付以洗清罪名（{0:#,##0}）",
-    "kr": "마을에 배상하고 누명을 벗는다 ({0:#,##0})"
+    "en": "Pay the town to clear my name ({0:#,##0} [icon:zm_lingshi])",
+    "ch": "向城镇赔付以洗清罪名（{0:#,##0} [icon:zm_lingshi]）",
+    "tc": "向城鎮賠付以洗清罪名（{0:#,##0} [icon:zm_lingshi]）",
+    "kr": "마을에 배상하고 누명을 벗는다 ({0:#,##0} [icon:zm_lingshi])"
   },
   {
     "id": -1000006167,
@@ -2218,10 +2218,10 @@
   {
     "id": -1000006321,
     "key": "wanted_owe_pay",
-    "en": "Pay {0:#,##0}",
-    "ch": "支付 {0:#,##0}",
-    "tc": "支付 {0:#,##0}",
-    "kr": "{0:#,##0} 지불"
+    "en": "Pay {0:#,##0} [icon:zm_lingshi]",
+    "ch": "支付 {0:#,##0} [icon:zm_lingshi]",
+    "tc": "支付 {0:#,##0} [icon:zm_lingshi]",
+    "kr": "{0:#,##0} [icon:zm_lingshi] 지불"
   },
   {
     "id": -1000006322,
@@ -2366,14 +2366,6 @@
     "ch": "生活片段：完成第{0}级，已是最高级。",
     "tc": "生活片段：完成第{0}級，已是最高級。",
     "kr": "생명의 조각: 마지막 단계인 {0}단계 완료."
-  },
-  {
-    "id": -1000006340,
-    "key": "wanted_err_town",
-    "en": "Post a bounty at the bounty board of a town: it holds only in the town it is posted in.",
-    "ch": "请在城镇的悬赏榜发布悬赏：悬赏只在发布的城镇有效。",
-    "tc": "請在城鎮的懸賞榜發布懸賞：懸賞只在發布的城鎮有效。",
-    "kr": "마을의 현상금 게시판에서 현상금을 걸어라: 현상금은 건 마을에서만 유효하다."
   },
   {
     "id": -1000006341,
@@ -2578,10 +2570,10 @@
   {
     "id": -1000006366,
     "key": "wanted_intel_search",
-    "en": "Search ({0:#,##0} spirit stones)",
-    "ch": "打探（{0:#,##0}灵石）",
-    "tc": "打探（{0:#,##0}靈石）",
-    "kr": "탐색 (영석 {0:#,##0})"
+    "en": "Search ({0:#,##0} [icon:zm_lingshi])",
+    "ch": "打探（{0:#,##0} [icon:zm_lingshi]）",
+    "tc": "打探（{0:#,##0} [icon:zm_lingshi]）",
+    "kr": "탐색 ({0:#,##0} [icon:zm_lingshi])"
   },
   {
     "id": -1000006367,
@@ -2626,58 +2618,58 @@
   {
     "id": -1000006372,
     "key": "wanted_intel_buy_name",
-    "en": "Name ({0:#,##0})",
-    "ch": "姓名（{0:#,##0}）",
-    "tc": "姓名（{0:#,##0}）",
-    "kr": "이름 ({0:#,##0})"
+    "en": "Name ({0:#,##0} [icon:zm_lingshi])",
+    "ch": "姓名（{0:#,##0} [icon:zm_lingshi]）",
+    "tc": "姓名（{0:#,##0} [icon:zm_lingshi]）",
+    "kr": "이름 ({0:#,##0} [icon:zm_lingshi])"
   },
   {
     "id": -1000006373,
     "key": "wanted_intel_buy_realm",
-    "en": "Realm ({0:#,##0})",
-    "ch": "境界（{0:#,##0}）",
-    "tc": "境界（{0:#,##0}）",
-    "kr": "경지 ({0:#,##0})"
+    "en": "Realm ({0:#,##0} [icon:zm_lingshi])",
+    "ch": "境界（{0:#,##0} [icon:zm_lingshi]）",
+    "tc": "境界（{0:#,##0} [icon:zm_lingshi]）",
+    "kr": "경지 ({0:#,##0} [icon:zm_lingshi])"
   },
   {
     "id": -1000006374,
     "key": "wanted_intel_buy_side",
-    "en": "Standing, position ({0:#,##0})",
-    "ch": "立场、身份（{0:#,##0}）",
-    "tc": "立場、身份（{0:#,##0}）",
-    "kr": "입장, 신분 ({0:#,##0})"
+    "en": "Standing, position ({0:#,##0} [icon:zm_lingshi])",
+    "ch": "立场、身份（{0:#,##0} [icon:zm_lingshi]）",
+    "tc": "立場、身份（{0:#,##0} [icon:zm_lingshi]）",
+    "kr": "입장, 신분 ({0:#,##0} [icon:zm_lingshi])"
   },
   {
     "id": -1000006375,
     "key": "wanted_intel_buy_hobbies",
-    "en": "Interests ({0:#,##0})",
-    "ch": "爱好（{0:#,##0}）",
-    "tc": "愛好（{0:#,##0}）",
-    "kr": "취미 ({0:#,##0})"
+    "en": "Interests ({0:#,##0} [icon:zm_lingshi])",
+    "ch": "爱好（{0:#,##0} [icon:zm_lingshi]）",
+    "tc": "愛好（{0:#,##0} [icon:zm_lingshi]）",
+    "kr": "취미 ({0:#,##0} [icon:zm_lingshi])"
   },
   {
     "id": -1000006376,
     "key": "wanted_intel_buy_traits",
-    "en": "Traits ({0:#,##0})",
-    "ch": "性格（{0:#,##0}）",
-    "tc": "性格（{0:#,##0}）",
-    "kr": "성격 ({0:#,##0})"
+    "en": "Traits ({0:#,##0} [icon:zm_lingshi])",
+    "ch": "性格（{0:#,##0} [icon:zm_lingshi]）",
+    "tc": "性格（{0:#,##0} [icon:zm_lingshi]）",
+    "kr": "성격 ({0:#,##0} [icon:zm_lingshi])"
   },
   {
     "id": -1000006377,
     "key": "wanted_intel_buy_skills",
-    "en": "Skills ({0:#,##0})",
-    "ch": "功法（{0:#,##0}）",
-    "tc": "功法（{0:#,##0}）",
-    "kr": "공법 ({0:#,##0})"
+    "en": "Skills ({0:#,##0} [icon:zm_lingshi])",
+    "ch": "功法（{0:#,##0} [icon:zm_lingshi]）",
+    "tc": "功法（{0:#,##0} [icon:zm_lingshi]）",
+    "kr": "공법 ({0:#,##0} [icon:zm_lingshi])"
   },
   {
     "id": -1000006378,
     "key": "wanted_intel_buy_location",
-    "en": "Where seen last ({0:#,##0})",
-    "ch": "最后出没地点（{0:#,##0}）",
-    "tc": "最後出沒地點（{0:#,##0}）",
-    "kr": "마지막 목격 장소 ({0:#,##0})"
+    "en": "Where seen last ({0:#,##0} [icon:zm_lingshi])",
+    "ch": "最后出没地点（{0:#,##0} [icon:zm_lingshi]）",
+    "tc": "最後出沒地點（{0:#,##0} [icon:zm_lingshi]）",
+    "kr": "마지막 목격 장소 ({0:#,##0} [icon:zm_lingshi])"
   },
   {
     "id": -1000006379,
@@ -3862,5 +3854,1589 @@
     "ch": "{0}与{1}喜得双生子",
     "tc": "{0}與{1}喜得雙生子",
     "kr": "{0}와(과) {1}에게 쌍둥이가 태어났다"
+  },
+  {
+    "id": -1000006527,
+    "key": "family_night_btn",
+    "en": "Intimacy",
+    "ch": "同房",
+    "tc": "同房",
+    "kr": "동침"
+  },
+  {
+    "id": -1000006528,
+    "key": "family_night_0",
+    "en": "You spend a tender night with {0}. Warmth lingers between you until dawn.",
+    "ch": "你与{0}共度了一个温柔的夜晚，缱绻温存直至天明。",
+    "tc": "你與{0}共度了一個溫柔的夜晚，繾綣溫存直至天明。",
+    "kr": "{0}와(과) 다정한 밤을 보냈다. 새벽까지 온기가 남았다."
+  },
+  {
+    "id": -1000006529,
+    "key": "family_night_1",
+    "en": "You spend the night with {0}, though weariness tugs at you both.",
+    "ch": "你与{0}共度一夜，只是两人都已有些倦意。",
+    "tc": "你與{0}共度一夜，只是兩人都已有些倦意。",
+    "kr": "{0}와(과) 밤을 보냈지만, 둘 다 피로가 느껴진다."
+  },
+  {
+    "id": -1000006530,
+    "key": "family_night_2",
+    "en": "You lie with {0}, but both of you are worn out; the night is more duty than delight.",
+    "ch": "你与{0}同寝，可两人都已精疲力竭，这一夜与其说是欢愉，不如说是例行公事。",
+    "tc": "你與{0}同寢，可兩人都已精疲力竭，這一夜與其說是歡愉，不如說是例行公事。",
+    "kr": "{0}와(과) 함께 누웠지만 둘 다 지쳐 있다. 즐거움보다는 의무 같은 밤이다."
+  },
+  {
+    "id": -1000006531,
+    "key": "family_night_3",
+    "en": "You go to {0} again, but your bodies are drained. {0} pushes you away gently: \"Rest, before you ruin your foundation.\"",
+    "ch": "你又去找{0}，可两人元气早已亏空。{0}轻轻推开你：“歇歇吧，再这样下去要伤了根基。”",
+    "tc": "你又去找{0}，可兩人元氣早已虧空。{0}輕輕推開你：「歇歇吧，再這樣下去要傷了根基。」",
+    "kr": "또다시 {0}을(를) 찾았지만 몸이 바닥났다. {0}이(가) 살며시 밀어낸다. \"좀 쉬어요. 이러다 근기를 상해요.\""
+  },
+  {
+    "id": -1000006532,
+    "key": "family_night_pill",
+    "en": "You swallowed a {0} beforehand.",
+    "ch": "你事先服下了一枚{0}。",
+    "tc": "你事先服下了一枚{0}。",
+    "kr": "미리 {0}을(를) 삼켰다."
+  },
+  {
+    "id": -1000006533,
+    "key": "family_night_tired",
+    "en": "Fatigue: {0} (attack, defense and more lowered; it fades with rest).",
+    "ch": "疲劳：{0}（攻击、防御等下降；休养后逐渐消退）。",
+    "tc": "疲勞：{0}（攻擊、防禦等下降；休養後逐漸消退）。",
+    "kr": "피로: {0} (공격, 방어 등 감소, 휴식하면 사라진다)."
+  },
+  {
+    "id": -1000006534,
+    "key": "family_night_o1",
+    "en": "Continue",
+    "ch": "继续",
+    "tc": "繼續",
+    "kr": "계속"
+  },
+  {
+    "id": -1000006535,
+    "key": "family_fatigue_1",
+    "en": "Weary",
+    "ch": "疲倦",
+    "tc": "疲倦",
+    "kr": "피로"
+  },
+  {
+    "id": -1000006536,
+    "key": "family_fatigue_2",
+    "en": "Exhausted",
+    "ch": "精疲力竭",
+    "tc": "精疲力竭",
+    "kr": "탈진"
+  },
+  {
+    "id": -1000006537,
+    "key": "family_fatigue_3",
+    "en": "Drained",
+    "ch": "元气亏空",
+    "tc": "元氣虧空",
+    "kr": "정기 고갈"
+  },
+  {
+    "id": -1000006538,
+    "key": "family_fatigue_desc1",
+    "en": "Too many nights in a row. Attack, defense and max MP -5%. Fades with rest (2 points a month).",
+    "ch": "夜夜笙歌，体力不支。攻击、防御、灵力上限-5%。休养后消退（每月2点）。",
+    "tc": "夜夜笙歌，體力不支。攻擊、防禦、靈力上限-5%。休養後消退（每月2點）。",
+    "kr": "연일 밤을 보내 기력이 달린다. 공격, 방어, 최대 영력 -5%. 휴식하면 사라진다(매월 2점)."
+  },
+  {
+    "id": -1000006539,
+    "key": "family_fatigue_desc2",
+    "en": "Worn out by passion. Attack, defense, max HP and max MP -10%. Fades with rest (2 points a month).",
+    "ch": "纵情过度，精疲力竭。攻击、防御、生命上限、灵力上限-10%。休养后消退（每月2点）。",
+    "tc": "縱情過度，精疲力竭。攻擊、防禦、生命上限、靈力上限-10%。休養後消退（每月2點）。",
+    "kr": "정열에 지쳤다. 공격, 방어, 최대 체력, 최대 영력 -10%. 휴식하면 사라진다(매월 2점)."
+  },
+  {
+    "id": -1000006540,
+    "key": "family_fatigue_desc3",
+    "en": "Vital essence drained. Attack, defense, max HP and max MP -20%; conception is much harder. Fades with rest (2 points a month).",
+    "ch": "元气亏空，根基动摇。攻击、防御、生命上限、灵力上限-20%，且极难受孕。休养后消退（每月2点）。",
+    "tc": "元氣虧空，根基動搖。攻擊、防禦、生命上限、靈力上限-20%，且極難受孕。休養後消退（每月2點）。",
+    "kr": "정기가 고갈되어 근기가 흔들린다. 공격, 방어, 최대 체력, 최대 영력 -20%, 임신이 매우 어려워진다. 휴식하면 사라진다(매월 2점)."
+  },
+  {
+    "id": -1000006541,
+    "key": "family_pill_n1",
+    "en": "Spring Blossom Pill",
+    "ch": "春华丹",
+    "tc": "春華丹",
+    "kr": "춘화단"
+  },
+  {
+    "id": -1000006542,
+    "key": "family_pill_n2",
+    "en": "Twin Lotus Pill",
+    "ch": "并蒂丹",
+    "tc": "並蒂丹",
+    "kr": "병체단"
+  },
+  {
+    "id": -1000006543,
+    "key": "family_pill_n3",
+    "en": "Hundred Children Pill",
+    "ch": "百子丹",
+    "tc": "百子丹",
+    "kr": "백자단"
+  },
+  {
+    "id": -1000006544,
+    "key": "family_pill_desc1",
+    "en": "A mild pill that warms the body for conceiving. Swallowed by itself on a night with your dao companion: conception chance +2%. Given to a woman who is not your partner, it is an insult; men take it gladly.",
+    "ch": "温和的丹药，可暖身助孕。与道侣同房时自动服用：受孕几率+2%。赠予非伴侣的女子乃是冒犯；男子则乐于收下。",
+    "tc": "溫和的丹藥，可暖身助孕。與道侶同房時自動服用：受孕機率+2%。贈予非伴侶的女子乃是冒犯；男子則樂於收下。",
+    "kr": "몸을 따뜻하게 하여 잉태를 돕는 순한 단약. 도려와 동침할 때 자동 복용: 잉태 확률 +2%. 반려가 아닌 여인에게 주면 모욕이 되고, 남자는 기꺼이 받는다."
+  },
+  {
+    "id": -1000006545,
+    "key": "family_pill_desc2",
+    "en": "A refined pill that harmonizes yin and yang. Swallowed by itself on a night with your dao companion: conception chance +4%. Given to a woman who is not your partner, it is an insult; men take it gladly.",
+    "ch": "调和阴阳的精炼丹药。与道侣同房时自动服用：受孕几率+4%。赠予非伴侣的女子乃是冒犯；男子则乐于收下。",
+    "tc": "調和陰陽的精煉丹藥。與道侶同房時自動服用：受孕機率+4%。贈予非伴侶的女子乃是冒犯；男子則樂於收下。",
+    "kr": "음양을 조화시키는 정련된 단약. 도려와 동침할 때 자동 복용: 잉태 확률 +4%. 반려가 아닌 여인에게 주면 모욕이 되고, 남자는 기꺼이 받는다."
+  },
+  {
+    "id": -1000006546,
+    "key": "family_pill_desc3",
+    "en": "A rare pill sought by every clan longing for heirs. Swallowed by itself on a night with your dao companion: conception chance +6%. Given to a woman who is not your partner, it is an insult; men take it gladly.",
+    "ch": "各大家族求之不得的珍稀丹药。与道侣同房时自动服用：受孕几率+6%。赠予非伴侣的女子乃是冒犯；男子则乐于收下。",
+    "tc": "各大家族求之不得的珍稀丹藥。與道侶同房時自動服用：受孕機率+6%。贈予非伴侶的女子乃是冒犯；男子則樂於收下。",
+    "kr": "후사를 바라는 가문마다 탐내는 희귀 단약. 도려와 동침할 때 자동 복용: 잉태 확률 +6%. 반려가 아닌 여인에게 주면 모욕이 되고, 남자는 기꺼이 받는다."
+  },
+  {
+    "id": -1000006547,
+    "key": "family_gift_offended",
+    "en": "{0} flushes with anger: \"What do you take me for?!\" (intimacy {1:+0;-0})",
+    "ch": "{0}气得满脸通红：“你把我当成什么人了？！”（好感{1:+0;-0}）",
+    "tc": "{0}氣得滿臉通紅：「你把我當成什麼人了？！」（好感{1:+0;-0}）",
+    "kr": "{0}이(가) 분노로 얼굴을 붉힌다. \"날 뭘로 보는 거야?!\" (호감 {1:+0;-0})"
+  },
+  {
+    "id": -1000006548,
+    "key": "family_gift_man",
+    "en": "{0} grins and pockets the pill: \"A thoughtful gift, friend!\" (intimacy {1:+0;-0})",
+    "ch": "{0}咧嘴一笑，把丹药收入怀中：“兄台真是体贴！”（好感{1:+0;-0}）",
+    "tc": "{0}咧嘴一笑，把丹藥收入懷中：「兄台真是體貼！」（好感{1:+0;-0}）",
+    "kr": "{0}이(가) 씩 웃으며 단약을 챙긴다. \"세심한 선물이군, 친구!\" (호감 {1:+0;-0})"
+  },
+  {
+    "id": -1000006549,
+    "key": "family_gift_partner",
+    "en": "{0} blushes, then smiles and hides the pill in a sleeve. (intimacy {1:+0;-0})",
+    "ch": "{0}脸颊一红，随即抿嘴一笑，将丹药藏进袖中。（好感{1:+0;-0}）",
+    "tc": "{0}臉頰一紅，隨即抿嘴一笑，將丹藥藏進袖中。（好感{1:+0;-0}）",
+    "kr": "{0}이(가) 얼굴을 붉히더니 미소 지으며 단약을 소매에 숨긴다. (호감 {1:+0;-0})"
+  },
+  {
+    "id": -1000006550,
+    "key": "log_family_fatigue",
+    "en": "Fatigue after a night: {0}",
+    "ch": "同房后疲劳：{0}",
+    "tc": "同房後疲勞：{0}",
+    "kr": "동침 후 피로: {0}"
+  },
+  {
+    "id": -1000006551,
+    "key": "log_family_pill",
+    "en": "Swallowed a {0} before the night",
+    "ch": "同房前服下了{0}",
+    "tc": "同房前服下了{0}",
+    "kr": "동침 전에 {0}을(를) 복용했다"
+  },
+  {
+    "id": -1000006552,
+    "key": "family_life_intim",
+    "en": "(Intimacy of {0}: {1:+0;-0})",
+    "ch": "（{0}的好感：{1:+0;-0}）",
+    "tc": "（{0}的好感：{1:+0;-0}）",
+    "kr": "({0}의 호감: {1:+0;-0})"
+  },
+  {
+    "id": -1000006611,
+    "key": "wanted_refuse_town",
+    "en": "Ha! A bounty on me, out here? There is no bounty board in the wilds. Go to a town: its board takes the bounty, and only that town will hunt me.",
+    "ch": "哈！在这荒郊野外悬赏我？这里可没有悬赏榜。去城里吧：悬赏挂在哪座城的榜上，就只有那座城的人会来追杀我。",
+    "tc": "哈！在這荒郊野外懸賞我？這裡可沒有懸賞榜。去城裡吧：懸賞掛在哪座城的榜上，就只有那座城的人會來追殺我。",
+    "kr": "하! 이런 황야에서 나한테 현상금을? 여긴 현상금 게시판이 없어. 마을로 가라. 그 마을 게시판에 건 현상금은 그 마을 사람들만 날 쫓는다."
+  },
+  {
+    "id": -1000006612,
+    "key": "wanted_refuse_posted",
+    "en": "There is already a price on my head in {0}. Their board takes one bounty on a person: wait until it is claimed or runs out.",
+    "ch": "{0}已经悬赏了我的人头。一座城的悬赏榜对同一人只收一份悬赏：等它被领走或到期再说吧。",
+    "tc": "{0}已經懸賞了我的人頭。一座城的懸賞榜對同一人只收一份懸賞：等它被領走或到期再說吧。",
+    "kr": "{0}에는 이미 내 목에 현상금이 걸려 있다. 그 게시판은 한 사람에게 현상금 하나만 받지. 누가 받아 가거나 기한이 끝날 때까지 기다려라."
+  },
+  {
+    "id": -1000006613,
+    "key": "wanted_refuse_budget",
+    "en": "You would pay my bounty from the coffers of {0} as its master, but my head needs {1:#,##0} spirit stones (the reward and the board's fee) and the coffers hold only {2:#,##0}.",
+    "ch": "你身为{0}之主，要从城库支付悬赏，可我的人头需要{1:#,##0}灵石（赏金加悬赏榜的手续费），城库只有{2:#,##0}。",
+    "tc": "你身為{0}之主，要從城庫支付懸賞，可我的人頭需要{1:#,##0}靈石（賞金加懸賞榜的手續費），城庫只有{2:#,##0}。",
+    "kr": "{0}의 성주로서 성의 금고에서 현상금을 내겠다고? 내 목에는 영석 {1:#,##0}(현상금과 게시판 수수료)이 필요한데, 금고엔 {2:#,##0}밖에 없군."
+  },
+  {
+    "id": -1000006614,
+    "key": "wanted_refuse_purse",
+    "en": "My head is worth at least {0:#,##0} spirit stones. To post it you pay {1:#,##0} now (the hunter's deposit and the board's fee for {3} months), and your purse holds only {2:#,##0}. Come back richer.",
+    "ch": "我的人头至少值{0:#,##0}灵石。要发布悬赏，你现在就得付{1:#,##0}（给猎人的押金和悬赏榜{3}个月的手续费），可你身上只有{2:#,##0}。等你有钱了再来吧。",
+    "tc": "我的人頭至少值{0:#,##0}靈石。要發布懸賞，你現在就得付{1:#,##0}（給獵人的押金和懸賞榜{3}個月的手續費），可你身上只有{2:#,##0}。等你有錢了再來吧。",
+    "kr": "내 목은 적어도 영석 {0:#,##0}의 값어치가 있다. 현상금을 걸려면 지금 {1:#,##0}(사냥꾼 보증금과 게시판 {3}개월 수수료)을 내야 하는데, 네 주머니엔 {2:#,##0}뿐이군. 돈을 모아서 다시 와라."
+  },
+  {
+    "id": -1000006615,
+    "key": "wanted_refuse_o1",
+    "en": "I see.",
+    "ch": "原来如此。",
+    "tc": "原來如此。",
+    "kr": "그렇군."
+  },
+  {
+    "id": -1000006616,
+    "key": "hire_refuse_member",
+    "en": "You already travel under another leader's banner. Leave that team first; then we can talk about going together.",
+    "ch": "你已经跟随别人的队伍了。先离开那支队伍，我们再谈同行的事。",
+    "tc": "你已經跟隨別人的隊伍了。先離開那支隊伍，我們再談同行的事。",
+    "kr": "당신은 이미 다른 사람의 무리를 따르고 있소. 먼저 그 무리를 떠나시오. 그 뒤에 동행을 이야기합시다."
+  },
+  {
+    "id": -1000006617,
+    "key": "hire_refuse_stones",
+    "en": "My sword is not free: I ask {0:#,##0} spirit stones to join you, and your purse holds only {1:#,##0}. A true friend (intimacy {2}+) I would follow for nothing.",
+    "ch": "我的剑可不白出：要我入队得{0:#,##0}灵石，你身上只有{1:#,##0}。若是真正的朋友（好感{2}以上），我分文不取。",
+    "tc": "我的劍可不白出：要我入隊得{0:#,##0}靈石，你身上只有{1:#,##0}。若是真正的朋友（好感{2}以上），我分文不取。",
+    "kr": "내 검은 공짜가 아니오. 함께하려면 영석 {0:#,##0}이 필요한데 당신 주머니엔 {1:#,##0}뿐이오. 진정한 친구(호감 {2} 이상)라면 대가 없이 따르겠소."
+  },
+  {
+    "id": -1000006618,
+    "key": "hire_refuse_reputation",
+    "en": "Your name is not known enough yet: I follow only someone of {0:#,##0} reputation or more, and you have {1:#,##0}.",
+    "ch": "你的名声还不够响亮：我只追随声望{0:#,##0}以上的人，而你只有{1:#,##0}。",
+    "tc": "你的名聲還不夠響亮：我只追隨聲望{0:#,##0}以上的人，而你只有{1:#,##0}。",
+    "kr": "당신의 이름은 아직 널리 알려지지 않았소. 나는 명성 {0:#,##0} 이상인 사람만 따르는데, 당신은 {1:#,##0}이오."
+  },
+  {
+    "id": -1000006619,
+    "key": "hire_refuse_o1",
+    "en": "Understood.",
+    "ch": "明白了。",
+    "tc": "明白了。",
+    "kr": "알겠소."
+  },
+  {
+    "id": -1000006620,
+    "key": "family_life_meal",
+    "en": "{0} sets a steaming pot on the table and wipes their hands on a sleeve. \"Spirit-herb stew! Well... the herbs were spirit herbs. What happened after is between me and the stove.\"",
+    "ch": "{0}把一锅热气腾腾的东西端上桌，在袖子上擦了擦手。“灵草炖汤！嗯……下锅前确实是灵草。之后发生了什么，那是我和灶台之间的事。”",
+    "tc": "{0}把一鍋熱氣騰騰的東西端上桌，在袖子上擦了擦手。“靈草燉湯！嗯……下鍋前確實是靈草。之後發生了什麼，那是我和竈臺之間的事。”",
+    "kr": "{0}이(가) 김이 펄펄 나는 냄비를 식탁에 올리고 소매에 손을 닦는다. \"영초 탕이야! 음... 넣을 땐 분명 영초였어. 그 뒤 일은 나랑 아궁이 사이의 비밀이고.\""
+  },
+  {
+    "id": -1000006621,
+    "key": "family_life_meal_o1",
+    "en": "Taste it bravely",
+    "ch": "勇敢地尝一口",
+    "tc": "勇敢地嘗一口",
+    "kr": "용감하게 맛본다"
+  },
+  {
+    "id": -1000006622,
+    "key": "family_life_meal_o2",
+    "en": "\"Why is the stove smoking?\"",
+    "ch": "“灶台怎么在冒烟？”",
+    "tc": "“竈臺怎麼在冒煙？”",
+    "kr": "\"아궁이에서 왜 연기가 나?\""
+  },
+  {
+    "id": -1000006623,
+    "key": "family_life_meal_o3",
+    "en": "\"I already ate at the inn.\"",
+    "ch": "“我在客栈吃过了。”",
+    "tc": "“我在客棧喫過了。”",
+    "kr": "\"객잔에서 먹고 왔는데.\""
+  },
+  {
+    "id": -1000006624,
+    "key": "family_life_meal_taste",
+    "en": "It is... crunchy. Stew should not be crunchy. {0} watches you chew with shining, hopeful eyes.",
+    "ch": "嗯……嘎嘣脆。炖汤不该是脆的。{0}眼睛亮晶晶地盯着你嚼。",
+    "tc": "嗯……嘎嘣脆。燉湯不該是脆的。{0}眼睛亮晶晶地盯着你嚼。",
+    "kr": "음... 바삭하다. 탕이 바삭하면 안 되는데. {0}이(가) 반짝이는 눈으로 당신이 씹는 걸 지켜본다."
+  },
+  {
+    "id": -1000006625,
+    "key": "family_life_meal_taste_o1",
+    "en": "\"Delicious! Tastes like home.\"",
+    "ch": "“好吃！有家的味道。”",
+    "tc": "“好喫！有家的味道。”",
+    "kr": "\"맛있어! 집 맛이 나.\""
+  },
+  {
+    "id": -1000006626,
+    "key": "family_life_meal_taste_o2",
+    "en": "\"Honestly? It's... interesting.\"",
+    "ch": "“说实话？挺……特别的。”",
+    "tc": "“說實話？挺……特別的。”",
+    "kr": "\"솔직히? 음... 독특해.\""
+  },
+  {
+    "id": -1000006627,
+    "key": "family_life_meal_honest",
+    "en": "{0} narrows their eyes. \"Interesting. Like a poison you have never met before?\"",
+    "ch": "{0}眯起眼睛：“特别？像一种你从没见过的毒药那种特别？”",
+    "tc": "{0}眯起眼睛：“特別？像一種你從沒見過的毒藥那種特別？”",
+    "kr": "{0}이(가) 눈을 가늘게 뜬다. \"독특해? 처음 보는 독약 같은 독특함?\""
+  },
+  {
+    "id": -1000006628,
+    "key": "family_life_meal_honest_o1",
+    "en": "\"Like a treasure I've never met before!\"",
+    "ch": "“像一件从没见过的宝贝！”",
+    "tc": "“像一件從沒見過的寶貝！”",
+    "kr": "\"처음 보는 보물 같은 독특함!\""
+  },
+  {
+    "id": -1000006629,
+    "key": "family_life_meal_honest_o2",
+    "en": "\"...Like a poison, yes.\"",
+    "ch": "“……像毒药，没错。”",
+    "tc": "“……像毒藥，沒錯。”",
+    "kr": "\"...독약 같은 거, 맞아.\""
+  },
+  {
+    "id": -1000006630,
+    "key": "family_life_meal_smoke",
+    "en": "{0} spins around. \"The rice!\" Together you rescue what can be rescued: half a pot of rice and most of your eyebrows.",
+    "ch": "{0}猛地转身：“饭！”你们一起抢救能抢救的：半锅米饭，和你大半条眉毛。",
+    "tc": "{0}猛地轉身：“飯！”你們一起搶救能搶救的：半鍋米飯，和你大半條眉毛。",
+    "kr": "{0}이(가) 휙 돌아선다. \"밥!\" 둘이서 건질 수 있는 걸 건졌다. 밥 반 솥, 그리고 당신 눈썹 대부분."
+  },
+  {
+    "id": -1000006631,
+    "key": "family_life_meal_smoke_o1",
+    "en": "Laugh and cook together",
+    "ch": "笑着一起重新做",
+    "tc": "笑着一起重新做",
+    "kr": "웃으며 함께 다시 만든다"
+  },
+  {
+    "id": -1000006632,
+    "key": "family_life_meal_smoke_o2",
+    "en": "Buy noodles from the inn",
+    "ch": "去客栈买面",
+    "tc": "去客棧買面",
+    "kr": "객잔에서 국수를 사 온다"
+  },
+  {
+    "id": -1000006633,
+    "key": "family_life_meal_end_inn",
+    "en": "{0} stares at you. Then at the pot. Then at you. \"The inn.\" You eat a second dinner, in complete silence.",
+    "ch": "{0}盯着你，又盯着锅，再盯着你。“客栈。”你默默地吃了第二顿晚饭，一句话都没敢说。",
+    "tc": "{0}盯着你，又盯着鍋，再盯着你。“客棧。”你默默地喫了第二頓晚飯，一句話都沒敢說。",
+    "kr": "{0}이(가) 당신을 보고, 냄비를 보고, 다시 당신을 본다. \"객잔.\" 당신은 완벽한 침묵 속에서 두 번째 저녁을 먹었다."
+  },
+  {
+    "id": -1000006634,
+    "key": "family_life_meal_end_home",
+    "en": "{0} beams so brightly you almost forget the crunch. \"Then I'll make it every day!\" You fear for your teeth, and smile anyway.",
+    "ch": "{0}笑得灿烂极了，你差点忘了那股脆劲。“那我天天给你做！”你替自己的牙担心了一下，还是笑了。",
+    "tc": "{0}笑得燦爛極了，你差點忘了那股脆勁。“那我天天給你做！”你替自己的牙擔心了一下，還是笑了。",
+    "kr": "{0}이(가) 너무 환하게 웃어서 바삭함도 잊을 뻔했다. \"그럼 매일 해 줄게!\" 이가 걱정되지만, 그래도 웃는다."
+  },
+  {
+    "id": -1000006635,
+    "key": "family_life_meal_end_treasure",
+    "en": "{0} snorts with laughter. \"Smooth talker. Eat, then, treasure hunter.\" You finish the bowl. Every crunchy bit.",
+    "ch": "{0}噗嗤笑出声：“油嘴滑舌。那就吃吧，寻宝人。”你把一碗吃得干干净净，每一口脆的都没放过。",
+    "tc": "{0}噗嗤笑出聲：“油嘴滑舌。那就喫吧，尋寶人。”你把一碗喫得乾乾淨淨，每一口脆的都沒放過。",
+    "kr": "{0}이(가) 푸흡 웃는다. \"말은 잘해. 그럼 먹어, 보물 사냥꾼.\" 당신은 한 그릇을 비웠다. 바삭한 것까지 전부."
+  },
+  {
+    "id": -1000006636,
+    "key": "family_life_meal_end_poison",
+    "en": "Silence. Then {0} tastes it, chokes, and bursts out laughing. \"Heavens, it IS poison!\" Dinner is bread and laughter.",
+    "ch": "一阵沉默。{0}自己尝了一口，呛住了，然后大笑起来：“天哪，还真是毒药！”晚饭就是馒头和笑声。",
+    "tc": "一陣沉默。{0}自己嚐了一口，嗆住了，然後大笑起來：“天哪，還真是毒藥！”晚飯就是饅頭和笑聲。",
+    "kr": "침묵. {0}이(가) 직접 맛보더니 사레들리고, 웃음을 터뜨린다. \"세상에, 진짜 독약이네!\" 저녁은 빵과 웃음이었다."
+  },
+  {
+    "id": -1000006637,
+    "key": "family_life_meal_end_together",
+    "en": "You cook side by side, elbows bumping, flour everywhere. The meal is late, simple, and the best you have had in months.",
+    "ch": "你们并肩做饭，胳膊肘撞来撞去，面粉撒得到处都是。饭菜晚了、简单了，却是你几个月来吃过最好的一顿。",
+    "tc": "你們並肩做飯，胳膊肘撞來撞去，麪粉撒得到處都是。飯菜晚了、簡單了，卻是你幾個月來喫過最好的一頓。",
+    "kr": "팔꿈치를 부딪치며 나란히 요리하니 밀가루가 사방에 날린다. 늦고 소박했지만, 몇 달 만에 가장 맛있는 식사였다."
+  },
+  {
+    "id": -1000006638,
+    "key": "family_life_meal_end_noodles",
+    "en": "You eat inn noodles on the doorstep. {0} steals the egg from your bowl without a word. Fair enough.",
+    "ch": "你们坐在门槛上吃客栈的面。{0}一声不吭地夹走了你碗里的蛋。算了，应该的。",
+    "tc": "你們坐在門檻上喫客棧的面。{0}一聲不吭地夾走了你碗裏的蛋。算了，應該的。",
+    "kr": "문턱에 앉아 객잔 국수를 먹는다. {0}이(가) 말없이 당신 그릇의 계란을 가져간다. 그럴 만하지."
+  },
+  {
+    "id": -1000006639,
+    "key": "family_life_quarrel",
+    "en": "{0} is sweeping the yard very loudly. Very, very loudly. When you say hello, the broom answers for them.",
+    "ch": "{0}在院子里扫地，扫得很响。非常、非常响。你打招呼，回答你的是扫帚。",
+    "tc": "{0}在院子裏掃地，掃得很響。非常、非常響。你打招呼，回答你的是掃帚。",
+    "kr": "{0}이(가) 마당을 아주 시끄럽게 쓸고 있다. 아주, 아주 시끄럽게. 인사를 건네자 빗자루가 대신 대답한다."
+  },
+  {
+    "id": -1000006640,
+    "key": "family_life_quarrel_o1",
+    "en": "\"Did I... do something?\"",
+    "ch": "“我……做错什么了吗？”",
+    "tc": "“我……做錯什麼了嗎？”",
+    "kr": "\"내가... 뭐 잘못했어?\""
+  },
+  {
+    "id": -1000006641,
+    "key": "family_life_quarrel_o2",
+    "en": "Slip into the cultivation room",
+    "ch": "溜进修炼室",
+    "tc": "溜進修煉室",
+    "kr": "수련실로 슬쩍 숨는다"
+  },
+  {
+    "id": -1000006642,
+    "key": "family_life_quarrel_what",
+    "en": "\"Do something? You did NOTHING. Three months. Not one letter. I talked to the chickens more than to you.\"",
+    "ch": "“做错？你什么都没做！三个月，一封信都没有。我跟鸡说的话都比跟你多。”",
+    "tc": "“做錯？你什麼都沒做！三個月，一封信都沒有。我跟雞說的話都比跟你多。”",
+    "kr": "\"잘못? 아무것도 안 했지! 석 달 동안 편지 한 장 없었어. 닭이랑 한 얘기가 너랑 한 얘기보다 많아.\""
+  },
+  {
+    "id": -1000006643,
+    "key": "family_life_quarrel_what_o1",
+    "en": "Apologize sincerely",
+    "ch": "真诚地道歉",
+    "tc": "真誠地道歉",
+    "kr": "진심으로 사과한다"
+  },
+  {
+    "id": -1000006644,
+    "key": "family_life_quarrel_what_o2",
+    "en": "\"The chickens are good listeners, though.\"",
+    "ch": "“不过鸡确实很会听人说话。”",
+    "tc": "“不過雞確實很會聽人說話。”",
+    "kr": "\"그래도 닭들은 잘 들어 주잖아.\""
+  },
+  {
+    "id": -1000006645,
+    "key": "family_life_quarrel_what_o3",
+    "en": "Pull out a gift ({0} spirit stones)",
+    "ch": "掏出一份礼物（{0}灵石）",
+    "tc": "掏出一份禮物（{0}靈石）",
+    "kr": "선물을 꺼낸다 (영석 {0})"
+  },
+  {
+    "id": -1000006646,
+    "key": "family_life_quarrel_hide",
+    "en": "A moment later the door slides open. {0} sets down a cup of tea, says \"Enjoy your SOLITUDE\", and slides it shut. The tea is cold. On purpose.",
+    "ch": "没过多久，门被拉开。{0}放下一杯茶，说了句“好好享受你的清修”，又把门拉上。茶是凉的。故意的。",
+    "tc": "沒過多久，門被拉開。{0}放下一杯茶，說了句“好好享受你的清修”，又把門拉上。茶是涼的。故意的。",
+    "kr": "잠시 후 문이 열린다. {0}이(가) 차 한 잔을 내려놓고 \"고독을 즐기시길\" 하더니 문을 닫는다. 차는 식어 있다. 일부러."
+  },
+  {
+    "id": -1000006647,
+    "key": "family_life_quarrel_hide_o1",
+    "en": "Go out and apologize",
+    "ch": "出去道歉",
+    "tc": "出去道歉",
+    "kr": "나가서 사과한다"
+  },
+  {
+    "id": -1000006648,
+    "key": "family_life_quarrel_hide_o2",
+    "en": "Drink the cold tea and keep cultivating",
+    "ch": "喝了凉茶继续修炼",
+    "tc": "喝了涼茶繼續修煉",
+    "kr": "식은 차를 마시고 계속 수련한다"
+  },
+  {
+    "id": -1000006649,
+    "key": "family_life_quarrel_sorry",
+    "en": "You gently take the broom from {0}'s hands. \"I'm sorry. I should have written. I missed you every day.\" {0} sniffs. \"...Every day?\"",
+    "ch": "你轻轻接过扫帚：“对不起，我该写信的。我每天都想你。”{0}吸了吸鼻子：“……每天？”",
+    "tc": "你輕輕接過掃帚：“對不起，我該寫信的。我每天都想你。”{0}吸了吸鼻子：“……每天？”",
+    "kr": "빗자루를 살며시 받아 든다. \"미안해. 편지했어야 했는데. 매일 보고 싶었어.\" {0}이(가) 코를 훌쩍인다. \"...매일?\""
+  },
+  {
+    "id": -1000006650,
+    "key": "family_life_quarrel_sorry_o1",
+    "en": "\"Every single day.\"",
+    "ch": "“每一天。”",
+    "tc": "“每一天。”",
+    "kr": "\"하루도 빠짐없이.\""
+  },
+  {
+    "id": -1000006651,
+    "key": "family_life_quarrel_sorry_o2",
+    "en": "\"Well... most days.\"",
+    "ch": "“嗯……大部分日子。”",
+    "tc": "“嗯……大部分日子。”",
+    "kr": "\"음... 거의 매일.\""
+  },
+  {
+    "id": -1000006652,
+    "key": "family_life_quarrel_chickens",
+    "en": "{0} stares at you. Then the broom hits you, gently but very precisely, three times.",
+    "ch": "{0}盯着你看了半晌。然后扫帚落在你身上，轻轻的，但非常精准，一共三下。",
+    "tc": "{0}盯着你看了半晌。然後掃帚落在你身上，輕輕的，但非常精準，一共三下。",
+    "kr": "{0}이(가) 당신을 빤히 본다. 그리고 빗자루가 당신을 때린다. 살살, 하지만 아주 정확하게, 세 번."
+  },
+  {
+    "id": -1000006653,
+    "key": "family_life_quarrel_chickens_o1",
+    "en": "Surrender and hug {0}",
+    "ch": "投降，抱住对方",
+    "tc": "投降，抱住對方",
+    "kr": "항복하고 끌어안는다"
+  },
+  {
+    "id": -1000006654,
+    "key": "family_life_quarrel_chickens_o2",
+    "en": "Run",
+    "ch": "跑",
+    "tc": "跑",
+    "kr": "도망친다"
+  },
+  {
+    "id": -1000006655,
+    "key": "family_life_quarrel_end_gift",
+    "en": "{0} takes the gift with a loud \"hmph\". Then turns it over twice, and a smile slips out despite every effort.",
+    "ch": "{0}重重地“哼”了一声接过礼物，翻来覆去看了两遍，嘴角还是没忍住翘了起来。",
+    "tc": "{0}重重地“哼”了一聲接過禮物，翻來覆去看了兩遍，嘴角還是沒忍住翹了起來。",
+    "kr": "{0}이(가) 크게 \"흥\" 하며 선물을 받는다. 두어 번 뒤집어 보더니, 아무리 참아도 미소가 새어 나온다."
+  },
+  {
+    "id": -1000006656,
+    "key": "family_life_quarrel_end_empty",
+    "en": "You reach into your pouch with great confidence. It is empty. {0} watches your hand come out with nothing, and sweeps even louder.",
+    "ch": "你信心满满地把手伸进钱袋。空的。{0}看着你空手而出，扫得更响了。",
+    "tc": "你信心滿滿地把手伸進錢袋。空的。{0}看着你空手而出，掃得更響了。",
+    "kr": "자신 있게 주머니에 손을 넣었다. 텅 비었다. 빈손이 나오는 걸 본 {0}이(가) 더 시끄럽게 쓸기 시작한다."
+  },
+  {
+    "id": -1000006657,
+    "key": "family_life_quarrel_end_cold",
+    "en": "You cultivate. The tea is cold. Dinner is cold. The bed, tonight, is also cold.",
+    "ch": "你继续修炼。茶是凉的，晚饭是凉的，今晚的被窝，也是凉的。",
+    "tc": "你繼續修煉。茶是涼的，晚飯是涼的，今晚的被窩，也是涼的。",
+    "kr": "당신은 수련을 계속했다. 차도 식었고, 저녁도 식었고, 오늘 밤 이불도 차갑다."
+  },
+  {
+    "id": -1000006658,
+    "key": "family_life_quarrel_end_everyday",
+    "en": "{0} hits your chest, not very hard, then leans into it. \"Next time, write. Even one line. Even 'still alive'.\"",
+    "ch": "{0}捶了你胸口一下，不太用力，然后靠了上来：“下次记得写信。哪怕一行字，哪怕只写‘还活着’。”",
+    "tc": "{0}捶了你胸口一下，不太用力，然後靠了上來：“下次記得寫信。哪怕一行字，哪怕只寫‘還活着’。”",
+    "kr": "{0}이(가) 당신 가슴을 콩 치더니 기대 온다. \"다음엔 편지해. 한 줄이라도. '아직 살아 있음'이라도.\""
+  },
+  {
+    "id": -1000006659,
+    "key": "family_life_quarrel_end_most",
+    "en": "{0} groans and laughs at the same time. \"Most days. Wonderful. I'll take it, you idiot.\"",
+    "ch": "{0}又是叹气又是笑：“大部分日子。真好。行吧，我认了，傻瓜。”",
+    "tc": "{0}又是嘆氣又是笑：“大部分日子。真好。行吧，我認了，傻瓜。”",
+    "kr": "{0}이(가) 한숨과 웃음을 동시에 터뜨린다. \"거의 매일. 훌륭하네. 그걸로 봐줄게, 바보야.\""
+  },
+  {
+    "id": -1000006660,
+    "key": "family_life_quarrel_end_hug",
+    "en": "You hug a person and a broom at the same time. After a while, only the broom is still angry.",
+    "ch": "你连人带扫帚一起抱住。过了一会儿，还在生气的就只剩扫帚了。",
+    "tc": "你連人帶掃帚一起抱住。過了一會兒，還在生氣的就只剩掃帚了。",
+    "kr": "사람과 빗자루를 한꺼번에 끌어안았다. 잠시 후, 아직 화난 건 빗자루뿐이다."
+  },
+  {
+    "id": -1000006661,
+    "key": "family_life_quarrel_end_run",
+    "en": "You run. {0} chases you twice around the yard. The neighbours applaud. You sleep in the woodshed.",
+    "ch": "你跑了。{0}追着你绕院子跑了两圈，邻居们拍手叫好。你今晚睡柴房。",
+    "tc": "你跑了。{0}追着你繞院子跑了兩圈，鄰居們拍手叫好。你今晚睡柴房。",
+    "kr": "도망쳤다. {0}이(가) 마당을 두 바퀴 쫓아온다. 이웃들이 박수를 친다. 오늘 밤은 장작 창고에서 잔다."
+  },
+  {
+    "id": -1000006662,
+    "key": "family_life_jealous",
+    "en": "{0} is polishing a sword. {0} does not use a sword. \"So,\" comes the question, without a glance up, \"who is {1}?\"",
+    "ch": "{0}在擦一把剑。{0}根本不用剑。“所以，”头也不抬地问，“{1}是谁？”",
+    "tc": "{0}在擦一把劍。{0}根本不用劍。“所以，”頭也不抬地問，“{1}是誰？”",
+    "kr": "{0}이(가) 검을 닦고 있다. {0}은(는) 검을 쓰지 않는다. \"그래서,\" 고개도 들지 않고 묻는다. \"{1}은(는) 누구야?\""
+  },
+  {
+    "id": -1000006663,
+    "key": "family_life_jealous_o1",
+    "en": "\"A friend. Just a friend.\"",
+    "ch": "“朋友，只是朋友。”",
+    "tc": "“朋友，只是朋友。”",
+    "kr": "\"친구야. 그냥 친구.\""
+  },
+  {
+    "id": -1000006664,
+    "key": "family_life_jealous_o2",
+    "en": "\"Are you... jealous?\"",
+    "ch": "“你……吃醋了？”",
+    "tc": "“你……喫醋了？”",
+    "kr": "\"너... 질투해?\""
+  },
+  {
+    "id": -1000006665,
+    "key": "family_life_jealous_o3",
+    "en": "\"None of your business.\"",
+    "ch": "“不关你的事。”",
+    "tc": "“不關你的事。”",
+    "kr": "\"네가 상관할 일 아니야.\""
+  },
+  {
+    "id": -1000006666,
+    "key": "family_life_jealous_friend",
+    "en": "\"A friend.\" The polishing gets faster. \"A friend you laugh with at the teahouse. I heard. Everyone heard.\"",
+    "ch": "“朋友。”擦剑的速度更快了。“一个陪你在茶楼说说笑笑的朋友。我听说了。大家都听说了。”",
+    "tc": "“朋友。”擦劍的速度更快了。“一個陪你在茶樓說說笑笑的朋友。我聽說了。大家都聽說了。”",
+    "kr": "\"친구.\" 검 닦는 손이 빨라진다. \"찻집에서 같이 깔깔대는 친구. 들었어. 다들 들었지.\""
+  },
+  {
+    "id": -1000006667,
+    "key": "family_life_jealous_friend_o1",
+    "en": "Explain everything honestly",
+    "ch": "一五一十地解释",
+    "tc": "一五一十地解釋",
+    "kr": "전부 솔직하게 설명한다"
+  },
+  {
+    "id": -1000006668,
+    "key": "family_life_jealous_friend_o2",
+    "en": "Swear to keep away from {1}",
+    "ch": "发誓远离对方",
+    "tc": "發誓遠離對方",
+    "kr": "그 사람을 멀리하겠다고 맹세한다"
+  },
+  {
+    "id": -1000006669,
+    "key": "family_life_jealous_jealous",
+    "en": "\"Jealous? Me?\" The sword squeaks. \"I am a cultivator of a calm heart.\" The sword squeaks again, louder.",
+    "ch": "“吃醋？我？”剑被擦得吱吱作响。“我可是道心平和的修士。”剑又吱了一声，更响了。",
+    "tc": "“喫醋？我？”劍被擦得吱吱作響。“我可是道心平和的修士。”劍又吱了一聲，更響了。",
+    "kr": "\"질투? 내가?\" 검이 끽 소리를 낸다. \"나는 마음이 고요한 수사야.\" 검이 더 크게 끽 소리를 낸다."
+  },
+  {
+    "id": -1000006670,
+    "key": "family_life_jealous_jealous_o1",
+    "en": "\"You're cute when you're jealous.\"",
+    "ch": "“你吃醋的样子真可爱。”",
+    "tc": "“你喫醋的樣子真可愛。”",
+    "kr": "\"질투하는 모습 귀엽네.\""
+  },
+  {
+    "id": -1000006671,
+    "key": "family_life_jealous_jealous_o2",
+    "en": "Explain honestly",
+    "ch": "老实解释",
+    "tc": "老實解釋",
+    "kr": "솔직하게 설명한다"
+  },
+  {
+    "id": -1000006672,
+    "key": "family_life_jealous_end_trust",
+    "en": "{0} listens to the end, puts the sword down, and sighs. \"Fine. I believe you. But next time you go to the teahouse, I'm coming too.\"",
+    "ch": "{0}听你说完，放下剑，叹了口气：“好吧，我信你。不过下次去茶楼，我也要去。”",
+    "tc": "{0}聽你說完，放下劍，嘆了口氣：“好吧，我信你。不過下次去茶樓，我也要去。”",
+    "kr": "{0}이(가) 끝까지 듣고 검을 내려놓으며 한숨 쉰다. \"알았어, 믿을게. 근데 다음에 찻집 갈 땐 나도 갈 거야.\""
+  },
+  {
+    "id": -1000006673,
+    "key": "family_life_jealous_end_doubt",
+    "en": "{0} doesn't believe a word. The sword gets polished all night. You can hear it from the bedroom.",
+    "ch": "{0}一个字也不信。那把剑被擦了一整夜，你在卧房里都听得见。",
+    "tc": "{0}一個字也不信。那把劍被擦了一整夜，你在臥房裏都聽得見。",
+    "kr": "{0}은(는) 한마디도 믿지 않는다. 검은 밤새 닦였다. 침실에서도 그 소리가 들린다."
+  },
+  {
+    "id": -1000006674,
+    "key": "family_life_jealous_end_swear",
+    "en": "You swear to keep away from {1}. {0} puts the sword down and clings to your arm all evening. {1} will hear of it, and will not be pleased.",
+    "ch": "你发誓远离{1}。{0}放下剑，整晚都挽着你的胳膊。{1}听说后，自然心中不快。",
+    "tc": "你發誓遠離{1}。{0}放下劍，整晚都挽着你的胳膊。{1}聽說後，自然心中不快。",
+    "kr": "{1}을(를) 멀리하겠다고 맹세했다. {0}이(가) 검을 내려놓고 저녁 내내 당신 팔에 매달린다. {1}은(는) 이 소식에 언짢아할 것이다."
+  },
+  {
+    "id": -1000006675,
+    "key": "family_life_jealous_end_cute",
+    "en": "{0} turns red to the ears and threatens you with the sword. It is the cutest threat you have ever received.",
+    "ch": "{0}从脸红到耳根，拿剑指着你威胁。这是你这辈子收到过最可爱的威胁。",
+    "tc": "{0}從臉紅到耳根，拿劍指着你威脅。這是你這輩子收到過最可愛的威脅。",
+    "kr": "{0}이(가) 귀까지 빨개져서 검으로 당신을 위협한다. 살면서 받아 본 가장 귀여운 협박이다."
+  },
+  {
+    "id": -1000006676,
+    "key": "family_life_jealous_end_cold",
+    "en": "{0}'s eyes redden. \"Then I am none of yours either.\" The door closes softly. That is worse than a slam.",
+    "ch": "{0}红了眼眶：“那我的事，也不用你管。”门被轻轻关上。这比摔门更可怕。",
+    "tc": "{0}紅了眼眶：“那我的事，也不用你管。”門被輕輕關上。這比摔門更可怕。",
+    "kr": "{0}의 눈시울이 붉어진다. \"그럼 내 일도 상관하지 마.\" 문이 조용히 닫힌다. 쾅 닫는 것보다 더 무섭다."
+  },
+  {
+    "id": -1000006677,
+    "key": "family_life_ill",
+    "en": "{0} sneezes, and a tiny bolt of lightning shoots out of their nose. A qi backlash: fever, chills and, apparently, sparks.",
+    "ch": "{0}打了个喷嚏，鼻子里蹦出一道小闪电。真气反噬：发烧、发冷，看样子还会冒火花。",
+    "tc": "{0}打了個噴嚏，鼻子裏蹦出一道小閃電。真氣反噬：發燒、發冷，看樣子還會冒火花。",
+    "kr": "{0}이(가) 재채기를 하자 코에서 작은 번개가 튀어나온다. 진기 역류다. 열, 오한, 그리고 보아하니 불꽃까지."
+  },
+  {
+    "id": -1000006678,
+    "key": "family_life_ill_o1",
+    "en": "Put {0} to bed and stay",
+    "ch": "扶上床，守在身边",
+    "tc": "扶上牀，守在身邊",
+    "kr": "눕히고 곁을 지킨다"
+  },
+  {
+    "id": -1000006679,
+    "key": "family_life_ill_o2",
+    "en": "Buy the best medicine ({0} spirit stones)",
+    "ch": "买最好的药（{0}灵石）",
+    "tc": "買最好的藥（{0}靈石）",
+    "kr": "가장 좋은 약을 산다 (영석 {0})"
+  },
+  {
+    "id": -1000006680,
+    "key": "family_life_ill_o3",
+    "en": "\"You'll be fine, I have to cultivate.\"",
+    "ch": "“你会好的，我得去修炼。”",
+    "tc": "“你會好的，我得去修煉。”",
+    "kr": "\"괜찮을 거야, 난 수련해야 해.\""
+  },
+  {
+    "id": -1000006681,
+    "key": "family_life_ill_bed",
+    "en": "\"I'm fine,\" says {0}, from under three blankets. \"Go cultivate.\" Then, quieter: \"...Stay a little?\"",
+    "ch": "“我没事，”{0}从三层被子底下说，“去修炼吧。”然后小声补了一句：“……再陪我一会儿？”",
+    "tc": "“我沒事，”{0}從三層被子底下說，“去修煉吧。”然後小聲補了一句：“……再陪我一會兒？”",
+    "kr": "\"나 괜찮아.\" 이불 세 겹 아래에서 {0}이(가) 말한다. \"가서 수련해.\" 그리고 작게. \"...조금만 더 있어 줄래?\""
+  },
+  {
+    "id": -1000006682,
+    "key": "family_life_ill_bed_o1",
+    "en": "Make congee for {0}",
+    "ch": "给对方熬粥",
+    "tc": "給對方熬粥",
+    "kr": "죽을 쑤어 준다"
+  },
+  {
+    "id": -1000006683,
+    "key": "family_life_ill_bed_o2",
+    "en": "Tell the story of how you met",
+    "ch": "讲你们相遇的故事",
+    "tc": "講你們相遇的故事",
+    "kr": "처음 만난 이야기를 들려준다"
+  },
+  {
+    "id": -1000006684,
+    "key": "family_life_ill_congee",
+    "en": "Your congee is... thick. Very thick. The spoon stands up on its own. {0} looks at it with deep respect.",
+    "ch": "你熬的粥……很稠。非常稠。勺子自己就能立起来。{0}怀着深深的敬意看着它。",
+    "tc": "你熬的粥……很稠。非常稠。勺子自己就能立起來。{0}懷着深深的敬意看着它。",
+    "kr": "당신이 쑨 죽은... 되다. 아주 되다. 숟가락이 혼자 선다. {0}이(가) 경외심 어린 눈으로 바라본다."
+  },
+  {
+    "id": -1000006685,
+    "key": "family_life_ill_congee_o1",
+    "en": "\"It's medicinal thickness.\"",
+    "ch": "“这叫药用浓稠度。”",
+    "tc": "“這叫藥用濃稠度。”",
+    "kr": "\"이건 약효를 위한 농도야.\""
+  },
+  {
+    "id": -1000006686,
+    "key": "family_life_ill_congee_o2",
+    "en": "Feed them spoon by spoon",
+    "ch": "一勺一勺地喂",
+    "tc": "一勺一勺地喂",
+    "kr": "한 숟가락씩 떠먹여 준다"
+  },
+  {
+    "id": -1000006687,
+    "key": "family_life_ill_end_medicine",
+    "en": "The medicine works fast. By evening {0} is sitting up, sparkless, and complaining that you overpaid. You did.",
+    "ch": "药效很快。到了傍晚，{0}已经能坐起来，不冒火花了，还抱怨你买贵了。确实买贵了。",
+    "tc": "藥效很快。到了傍晚，{0}已經能坐起來，不冒火花了，還抱怨你買貴了。確實買貴了。",
+    "kr": "약효가 빠르다. 저녁이 되자 {0}은(는) 일어나 앉았고, 불꽃도 멎었고, 너무 비싸게 샀다고 투덜댄다. 맞는 말이다."
+  },
+  {
+    "id": -1000006688,
+    "key": "family_life_ill_end_nomoney",
+    "en": "The apothecary laughs at your purse. You come back with a bag of free herbs and a lecture. {0} recovers slowly, a little hurt.",
+    "ch": "药铺掌柜看着你的钱袋笑了。你带回一包白送的草药和一顿说教。{0}慢慢好了，心里有点委屈。",
+    "tc": "藥鋪掌櫃看着你的錢袋笑了。你帶回一包白送的草藥和一頓說教。{0}慢慢好了，心裏有點委屈。",
+    "kr": "약방 주인이 당신 주머니를 보고 웃는다. 공짜 약초 한 봉지와 잔소리를 들고 돌아왔다. {0}은(는) 천천히 나았지만, 조금 서운하다."
+  },
+  {
+    "id": -1000006689,
+    "key": "family_life_ill_end_alone",
+    "en": "{0} recovers alone. The illness took a year of life, and some warmth from the way {0} looks at you.",
+    "ch": "{0}独自熬了过来。这场病折了一年寿元，也让{0}看你时，眼里少了几分温度。",
+    "tc": "{0}獨自熬了過來。這場病折了一年壽元，也讓{0}看你時，眼裏少了幾分溫度。",
+    "kr": "{0}은(는) 홀로 이겨냈다. 병은 수명 1년을 앗아 갔고, 당신을 보는 눈빛에서 온기도 조금 앗아 갔다."
+  },
+  {
+    "id": -1000006690,
+    "key": "family_life_ill_end_story",
+    "en": "You tell how you met: badly, with sound effects. {0} corrects every detail and falls asleep smiling in the middle of the third correction.",
+    "ch": "你讲你们怎么相遇的：讲得乱七八糟，还配了音效。{0}每个细节都要纠正，纠正到第三处时，带着笑睡着了。",
+    "tc": "你講你們怎麼相遇的：講得亂七八糟，還配了音效。{0}每個細節都要糾正，糾正到第三處時，帶着笑睡着了。",
+    "kr": "처음 만난 이야기를 해 준다. 엉망진창으로, 효과음까지 넣어서. {0}은(는) 사사건건 바로잡다가, 세 번째 정정 도중 웃으며 잠든다."
+  },
+  {
+    "id": -1000006691,
+    "key": "family_life_ill_end_thick",
+    "en": "{0} laughs until they cough, eats every bite, and the fever breaks the next morning. Medicinal thickness, indeed.",
+    "ch": "{0}笑到咳嗽，却一口不剩地吃完了。第二天早上烧就退了。药用浓稠度，果然有用。",
+    "tc": "{0}笑到咳嗽，卻一口不剩地喫完了。第二天早上燒就退了。藥用濃稠度，果然有用。",
+    "kr": "{0}은(는) 기침이 날 때까지 웃고는 한 숟갈도 남기지 않았다. 다음 날 아침 열이 내렸다. 약효 농도, 과연."
+  },
+  {
+    "id": -1000006692,
+    "key": "family_life_ill_end_feed",
+    "en": "You blow on every spoonful. {0} pretends to complain and opens their mouth every single time. The fever breaks the next morning.",
+    "ch": "你每一勺都吹凉了才喂。{0}嘴上嫌弃，却每一次都乖乖张嘴。第二天早上烧就退了。",
+    "tc": "你每一勺都吹涼了才喂。{0}嘴上嫌棄，卻每一次都乖乖張嘴。第二天早上燒就退了。",
+    "kr": "숟가락마다 후후 불어 준다. {0}은(는) 투덜대는 척하면서도 매번 입을 벌린다. 다음 날 아침 열이 내렸다."
+  },
+  {
+    "id": -1000006693,
+    "key": "family_life_anniv",
+    "en": "You come home to candles everywhere and {0} in their best robes. \"Do you know what day it is?\" There is danger in that smile.",
+    "ch": "你一回家，满屋都是蜡烛，{0}穿着最好看的衣裳。“知道今天是什么日子吗？”那个笑容里藏着杀气。",
+    "tc": "你一回家，滿屋都是蠟燭，{0}穿着最好看的衣裳。“知道今天是什麼日子嗎？”那個笑容裏藏着殺氣。",
+    "kr": "집에 오니 사방에 촛불이고, {0}이(가) 가장 좋은 옷을 입고 있다. \"오늘이 무슨 날인지 알아?\" 그 미소에 살기가 서려 있다."
+  },
+  {
+    "id": -1000006694,
+    "key": "family_life_anniv_o1",
+    "en": "\"Of course! Our anniversary.\"",
+    "ch": "“当然！我们的纪念日。”",
+    "tc": "“當然！我們的紀念日。”",
+    "kr": "\"당연하지! 우리 기념일.\""
+  },
+  {
+    "id": -1000006695,
+    "key": "family_life_anniv_o2",
+    "en": "\"...Tuesday?\"",
+    "ch": "“……星期二？”",
+    "tc": "“……星期二？”",
+    "kr": "\"...화요일?\""
+  },
+  {
+    "id": -1000006696,
+    "key": "family_life_anniv_yes",
+    "en": "{0}'s smile becomes a real one. \"Right answer. And? Where is my present?\"",
+    "ch": "{0}的笑容变得真心起来：“答对了。然后呢？我的礼物呢？”",
+    "tc": "{0}的笑容變得真心起來：“答對了。然後呢？我的禮物呢？”",
+    "kr": "{0}의 미소가 진짜 미소로 바뀐다. \"정답. 그래서? 내 선물은?\""
+  },
+  {
+    "id": -1000006697,
+    "key": "family_life_anniv_yes_o1",
+    "en": "A feast in town ({0} spirit stones)",
+    "ch": "去城里摆一桌（{0}灵石）",
+    "tc": "去城裏擺一桌（{0}靈石）",
+    "kr": "마을에서 잔치 (영석 {0})"
+  },
+  {
+    "id": -1000006698,
+    "key": "family_life_anniv_yes_o2",
+    "en": "A flower picked on the way home",
+    "ch": "回家路上摘的一朵花",
+    "tc": "回家路上摘的一朵花",
+    "kr": "오는 길에 꺾은 꽃 한 송이"
+  },
+  {
+    "id": -1000006699,
+    "key": "family_life_anniv_yes_o3",
+    "en": "\"I am the present.\"",
+    "ch": "“我就是礼物。”",
+    "tc": "“我就是禮物。”",
+    "kr": "\"내가 선물이야.\""
+  },
+  {
+    "id": -1000006700,
+    "key": "family_life_anniv_tuesday",
+    "en": "The candles flicker. {0}'s eye twitches. \"Tuesday.\"",
+    "ch": "烛火摇曳。{0}的眼角抽了一下：“星期二。”",
+    "tc": "燭火搖曳。{0}的眼角抽了一下：“星期二。”",
+    "kr": "촛불이 흔들린다. {0}의 눈가가 꿈틀한다. \"화요일.\""
+  },
+  {
+    "id": -1000006701,
+    "key": "family_life_anniv_tuesday_o1",
+    "en": "\"...Tuesday, our anniversary! Got you!\"",
+    "ch": "“……星期二，我们的纪念日！骗到你了吧！”",
+    "tc": "“……星期二，我們的紀念日！騙到你了吧！”",
+    "kr": "\"...화요일, 우리 기념일! 속았지!\""
+  },
+  {
+    "id": -1000006702,
+    "key": "family_life_anniv_tuesday_o2",
+    "en": "Kneel and beg forgiveness",
+    "ch": "跪下求饶",
+    "tc": "跪下求饒",
+    "kr": "무릎 꿇고 용서를 빈다"
+  },
+  {
+    "id": -1000006703,
+    "key": "family_life_anniv_end_feast",
+    "en": "A feast, lanterns, a musician who only knows two songs. {0} sings along to both, badly, and will remember this night for years.",
+    "ch": "酒席、花灯，还有一个只会两首曲子的乐师。{0}跟着两首都唱了，唱得很难听，但这一夜会记很多年。",
+    "tc": "酒席、花燈，還有一個只會兩首曲子的樂師。{0}跟着兩首都唱了，唱得很難聽，但這一夜會記很多年。",
+    "kr": "잔치, 등불, 그리고 노래를 두 곡밖에 모르는 악사. {0}은(는) 두 곡 다 엉망으로 따라 불렀고, 이 밤을 오래도록 기억할 것이다."
+  },
+  {
+    "id": -1000006704,
+    "key": "family_life_anniv_end_stroll",
+    "en": "Your purse disagrees with the feast. You stroll the lantern-lit streets instead, sharing one roasted sweet potato. {0} says it is better than a feast. Almost.",
+    "ch": "钱袋不同意摆酒席。你们改成在花灯下散步，分吃一个烤红薯。{0}说这比酒席还好。差不多吧。",
+    "tc": "錢袋不同意擺酒席。你們改成在花燈下散步，分喫一個烤紅薯。{0}說這比酒席還好。差不多吧。",
+    "kr": "주머니가 잔치에 반대한다. 대신 등불 거리를 걸으며 군고구마 하나를 나눠 먹었다. {0}은(는) 잔치보다 낫다고 한다. 거의."
+  },
+  {
+    "id": -1000006705,
+    "key": "family_life_anniv_end_flower",
+    "en": "It is a slightly squashed flower. {0} tucks it behind their ear anyway and refuses to take it off for the rest of the night.",
+    "ch": "那朵花有点被压扁了。{0}还是把它别在耳后，一整晚都不肯摘下来。",
+    "tc": "那朵花有點被壓扁了。{0}還是把它別在耳後，一整晚都不肯摘下來。",
+    "kr": "조금 찌그러진 꽃이다. 그래도 {0}은(는) 귀 뒤에 꽂고 밤새 빼지 않는다."
+  },
+  {
+    "id": -1000006706,
+    "key": "family_life_anniv_end_me",
+    "en": "{0} looks you up and down, very slowly. \"...Acceptable. Barely.\" Then {0} pulls you in by the collar.",
+    "ch": "{0}慢慢地把你从头打量到脚：“……勉强可以接受。”然后揪着你的衣领把你拉了过去。",
+    "tc": "{0}慢慢地把你從頭打量到腳：“……勉強可以接受。”然後揪着你的衣領把你拉了過去。",
+    "kr": "{0}이(가) 당신을 아주 천천히 위아래로 훑어본다. \"...봐줄 만하네. 겨우.\" 그리고 멱살을 잡아 끌어당긴다."
+  },
+  {
+    "id": -1000006707,
+    "key": "family_life_anniv_end_save",
+    "en": "{0} almost believes you. Almost. \"Nice save. You're still sleeping on the cold side of the bed.\"",
+    "ch": "{0}差点就信了。差一点。“救得不错。不过你今晚还是睡床的冷边。”",
+    "tc": "{0}差點就信了。差一點。“救得不錯。不過你今晚還是睡牀的冷邊。”",
+    "kr": "{0}은(는) 거의 믿을 뻔했다. 거의. \"잘 수습했네. 그래도 오늘은 침대 차가운 쪽에서 자.\""
+  },
+  {
+    "id": -1000006708,
+    "key": "family_life_anniv_end_kneel",
+    "en": "You kneel. {0} blows out the candles one by one, slowly, staring at you. Next year you will remember. You will remember forever.",
+    "ch": "你跪下了。{0}盯着你，一根一根地、慢慢地吹灭蜡烛。明年你一定会记得。你会记一辈子。",
+    "tc": "你跪下了。{0}盯着你，一根一根地、慢慢地吹滅蠟燭。明年你一定會記得。你會記一輩子。",
+    "kr": "무릎을 꿇었다. {0}이(가) 당신을 노려보며 촛불을 하나씩, 천천히 끈다. 내년엔 기억할 것이다. 평생 기억할 것이다."
+  },
+  {
+    "id": -1000006709,
+    "key": "family_life_dual",
+    "en": "{0} sits cross-legged on the bed and pats the spot in front of them. \"Dual cultivation tonight. Qi only! ...Mostly qi.\"",
+    "ch": "{0}盘腿坐在床上，拍了拍面前的位置：“今晚双修。只修真气！……大部分是真气。”",
+    "tc": "{0}盤腿坐在牀上，拍了拍面前的位置：“今晚雙修。只修真氣！……大部分是真氣。”",
+    "kr": "{0}이(가) 침대에 가부좌를 틀고 앞자리를 톡톡 두드린다. \"오늘 밤은 쌍수야. 기만! ...대부분은 기만.\""
+  },
+  {
+    "id": -1000006710,
+    "key": "family_life_dual_o1",
+    "en": "Sit down",
+    "ch": "坐过去",
+    "tc": "坐過去",
+    "kr": "마주 앉는다"
+  },
+  {
+    "id": -1000006711,
+    "key": "family_life_dual_o2",
+    "en": "Decline politely",
+    "ch": "婉言谢绝",
+    "tc": "婉言謝絕",
+    "kr": "정중히 거절한다"
+  },
+  {
+    "id": -1000006712,
+    "key": "family_life_dual_sit",
+    "en": "Palm to palm, your qi meets that of {0}, warm and steady. Then, in the deepest silence of the meditation, {0}'s stomach growls.",
+    "ch": "掌心相对，你的真气与对方相融，温暖而平稳。然后，在入定最深的寂静里，{0}的肚子咕噜叫了一声。",
+    "tc": "掌心相對，你的真氣與對方相融，溫暖而平穩。然後，在入定最深的寂靜裏，{0}的肚子咕嚕叫了一聲。",
+    "kr": "손바닥을 맞대자 기와 기가 만난다. 따뜻하고 고요하다. 그런데 명상의 가장 깊은 정적 속에서, {0}의 배가 꼬르륵 운다."
+  },
+  {
+    "id": -1000006713,
+    "key": "family_life_dual_sit_o1",
+    "en": "Stay focused",
+    "ch": "保持专注",
+    "tc": "保持專注",
+    "kr": "집중을 유지한다"
+  },
+  {
+    "id": -1000006714,
+    "key": "family_life_dual_sit_o2",
+    "en": "Burst out laughing",
+    "ch": "笑出声来",
+    "tc": "笑出聲來",
+    "kr": "웃음을 터뜨린다"
+  },
+  {
+    "id": -1000006715,
+    "key": "family_life_dual_end_no",
+    "en": "{0} sighs dramatically and falls back onto the pillows. \"Fine. I'll cultivate with the cat.\"",
+    "ch": "{0}夸张地叹了口气，往枕头上一倒：“行吧。我跟猫双修去。”",
+    "tc": "{0}誇張地嘆了口氣，往枕頭上一倒：“行吧。我跟貓雙修去。”",
+    "kr": "{0}이(가) 과장되게 한숨을 쉬며 베개에 벌러덩 눕는다. \"알았어. 고양이랑 수련할래.\""
+  },
+  {
+    "id": -1000006716,
+    "key": "family_life_dual_end_focus",
+    "en": "You hold back the laughter and guide the qi until dawn. You gain {2} exp; {0} grows stronger too. Both of you are exhausted, and both of you are smiling.",
+    "ch": "你憋住笑，引导真气直到天明。你获得{2}修为，{0}也有所精进。两个人都累坏了，也都在笑。",
+    "tc": "你憋住笑，引導真氣直到天明。你獲得{2}修爲，{0}也有所精進。兩個人都累壞了，也都在笑。",
+    "kr": "웃음을 참고 새벽까지 기를 이끌었다. 수위 {2}을(를) 얻었고 {0}도 강해졌다. 둘 다 녹초가 됐고, 둘 다 웃고 있다."
+  },
+  {
+    "id": -1000006717,
+    "key": "family_life_dual_end_laugh",
+    "en": "The qi scatters as you both collapse laughing. You start over three times. By dawn you have gained {2} exp anyway, and a case of hiccups each.",
+    "ch": "真气一下子散了，你们笑倒在床上。重来了三次。到天亮，你还是获得了{2}修为，外加两人各一场打嗝。",
+    "tc": "真氣一下子散了，你們笑倒在牀上。重來了三次。到天亮，你還是獲得了{2}修爲，外加兩人各一場打嗝。",
+    "kr": "기가 흩어지고 둘이 웃다 쓰러진다. 세 번을 다시 시작했다. 새벽까지 그래도 수위 {2}을(를) 얻었고, 딸꾹질도 하나씩 얻었다."
+  },
+  {
+    "id": -1000006718,
+    "key": "family_life_stars",
+    "en": "{0} drags you up onto the roof with a blanket and two cups of wine. \"Look, the stars are out. Be romantic.\"",
+    "ch": "{0}抱着毯子、端着两杯酒，硬把你拉上屋顶：“看，星星出来了。浪漫一点。”",
+    "tc": "{0}抱着毯子、端着兩杯酒，硬把你拉上屋頂：“看，星星出來了。浪漫一點。”",
+    "kr": "{0}이(가) 담요와 술 두 잔을 들고 당신을 지붕 위로 끌고 간다. \"봐, 별이 떴어. 로맨틱하게 굴어 봐.\""
+  },
+  {
+    "id": -1000006719,
+    "key": "family_life_stars_o1",
+    "en": "Name a star after {0}",
+    "ch": "用对方的名字给星星命名",
+    "tc": "用對方的名字給星星命名",
+    "kr": "별에 그 이름을 붙여 준다"
+  },
+  {
+    "id": -1000006720,
+    "key": "family_life_stars_o2",
+    "en": "Point out that the roof is leaking",
+    "ch": "指出屋顶在漏水",
+    "tc": "指出屋頂在漏水",
+    "kr": "지붕이 샌다고 말한다"
+  },
+  {
+    "id": -1000006721,
+    "key": "family_life_stars_o3",
+    "en": "Go back to cultivate",
+    "ch": "回去修炼",
+    "tc": "回去修煉",
+    "kr": "수련하러 돌아간다"
+  },
+  {
+    "id": -1000006722,
+    "key": "family_life_stars_name",
+    "en": "\"That one,\" you say, pointing. \"I name it after you.\" {0} squints. \"That's a lantern on the next roof.\"",
+    "ch": "“那一颗，”你指着说，“我用你的名字给它命名。”{0}眯眼一看：“那是隔壁屋顶上的灯笼。”",
+    "tc": "“那一顆，”你指着說，“我用你的名字給它命名。”{0}眯眼一看：“那是隔壁屋頂上的燈籠。”",
+    "kr": "\"저 별,\" 당신이 가리킨다. \"네 이름을 붙여 줄게.\" {0}이(가) 눈을 가늘게 뜬다. \"저건 옆집 지붕의 등불인데.\""
+  },
+  {
+    "id": -1000006723,
+    "key": "family_life_stars_name_o1",
+    "en": "\"A very bright lantern. Like you.\"",
+    "ch": "“一盏很亮的灯笼。就像你。”",
+    "tc": "“一盞很亮的燈籠。就像你。”",
+    "kr": "\"아주 밝은 등불이지. 너처럼.\""
+  },
+  {
+    "id": -1000006724,
+    "key": "family_life_stars_name_o2",
+    "en": "Kiss {0} instead of answering",
+    "ch": "不回答，直接亲上去",
+    "tc": "不回答，直接親上去",
+    "kr": "대답 대신 입을 맞춘다"
+  },
+  {
+    "id": -1000006725,
+    "key": "family_life_stars_roof",
+    "en": "{0} looks at you for a long time. \"I bring you wine under the stars, and you talk about the roof.\"",
+    "ch": "{0}看了你很久：“我在星空下给你端酒，你跟我聊屋顶。”",
+    "tc": "{0}看了你很久：“我在星空下給你端酒，你跟我聊屋頂。”",
+    "kr": "{0}이(가) 한참 당신을 바라본다. \"별빛 아래서 술을 가져왔더니, 지붕 얘기를 하네.\""
+  },
+  {
+    "id": -1000006726,
+    "key": "family_life_stars_roof_o1",
+    "en": "\"...I'll fix it tomorrow. For us.\"",
+    "ch": "“……我明天就修。为了我们。”",
+    "tc": "“……我明天就修。爲了我們。”",
+    "kr": "\"...내일 고칠게. 우리를 위해서.\""
+  },
+  {
+    "id": -1000006727,
+    "key": "family_life_stars_roof_o2",
+    "en": "Fix the roof right now",
+    "ch": "现在就修",
+    "tc": "現在就修",
+    "kr": "지금 당장 고친다"
+  },
+  {
+    "id": -1000006728,
+    "key": "family_life_stars_end_leave",
+    "en": "{0} stays on the roof alone a while longer, drinking both cups of wine. The stars don't mind. {0} does.",
+    "ch": "{0}一个人在屋顶上又坐了好一会儿，把两杯酒都喝了。星星不在意。{0}在意。",
+    "tc": "{0}一個人在屋頂上又坐了好一會兒，把兩杯酒都喝了。星星不在意。{0}在意。",
+    "kr": "{0}은(는) 혼자 지붕에 한참 더 앉아 술 두 잔을 다 마셨다. 별들은 신경 쓰지 않는다. {0}은(는) 신경 쓴다."
+  },
+  {
+    "id": -1000006729,
+    "key": "family_life_stars_end_lantern",
+    "en": "{0} laughs and pulls the blanket over both of you. You name every lantern in town after {0}, one by one, until dawn.",
+    "ch": "{0}笑着把毯子盖在你们俩身上。你把城里每一盏灯笼都用对方的名字命名了一遍，一直到天亮。",
+    "tc": "{0}笑着把毯子蓋在你們倆身上。你把城裏每一盞燈籠都用對方的名字命名了一遍，一直到天亮。",
+    "kr": "{0}이(가) 웃으며 담요를 둘에게 덮는다. 당신은 마을의 등불마다 그 이름을 하나씩 붙여 주다 보니 새벽이 됐다."
+  },
+  {
+    "id": -1000006730,
+    "key": "family_life_stars_end_night",
+    "en": "The wine is forgotten. So are the stars. The roof, as it turns out, is not the most comfortable place, so you do not stay there long.",
+    "ch": "酒忘了，星星也忘了。事实证明屋顶并不是最舒服的地方，所以你们没在上面待太久。",
+    "tc": "酒忘了，星星也忘了。事實證明屋頂並不是最舒服的地方，所以你們沒在上面待太久。",
+    "kr": "술도 잊고, 별도 잊었다. 알고 보니 지붕은 그리 편한 곳이 아니어서, 거기 오래 머물지는 않았다."
+  },
+  {
+    "id": -1000006731,
+    "key": "family_life_stars_end_kiss",
+    "en": "You kiss {0} under the stars, gently, mindful of the little one. {0} leans on your shoulder until the sky turns pale.",
+    "ch": "你在星空下轻轻吻了对方，小心翼翼地顾着腹中的小家伙。{0}把头靠在你肩上，直到天色发白。",
+    "tc": "你在星空下輕輕吻了對方，小心翼翼地顧着腹中的小傢伙。{0}把頭靠在你肩上，直到天色發白。",
+    "kr": "뱃속의 아이를 생각해 별빛 아래 조심스럽게 입을 맞춘다. {0}은(는) 하늘이 밝아 올 때까지 당신 어깨에 머리를 기댄다."
+  },
+  {
+    "id": -1000006732,
+    "key": "family_life_stars_end_tomorrow",
+    "en": "{0} groans, then laughs and leans on your shoulder. \"You are the least romantic cultivator under heaven. Mine, though.\"",
+    "ch": "{0}哀叹一声，又笑着靠在你肩上：“你是天底下最不懂浪漫的修士。不过，是我的。”",
+    "tc": "{0}哀嘆一聲，又笑着靠在你肩上：“你是天底下最不懂浪漫的修士。不過，是我的。”",
+    "kr": "{0}이(가) 신음하더니 웃으며 어깨에 기댄다. \"넌 천하에서 제일 낭만 없는 수사야. 그래도, 내 거지.\""
+  },
+  {
+    "id": -1000006733,
+    "key": "family_life_stars_end_fix",
+    "en": "You fix the roof by starlight while {0} drinks both cups of wine and cheers every nail. Strangely, it is a lovely night.",
+    "ch": "你借着星光修屋顶，{0}喝着两杯酒，你每钉一颗钉子就喝彩一声。说来奇怪，这一夜很美好。",
+    "tc": "你藉着星光修屋頂，{0}喝着兩杯酒，你每釘一顆釘子就喝彩一聲。說來奇怪，這一夜很美好。",
+    "kr": "별빛 아래 지붕을 고치는 동안 {0}은(는) 술 두 잔을 마시며 못 하나 박을 때마다 환호한다. 이상하게도, 멋진 밤이다."
+  },
+  {
+    "id": -1000006734,
+    "key": "family_life_crave",
+    "en": "Midnight. {0} shakes you awake. \"The baby wants a Jade Honey Peach.\" \"...The baby said that?\" \"The baby was very clear.\"",
+    "ch": "半夜。{0}把你摇醒：“宝宝想吃玉蜜桃。”“……宝宝说的？”“宝宝说得很清楚。”",
+    "tc": "半夜。{0}把你搖醒：“寶寶想喫玉蜜桃。”“……寶寶說的？”“寶寶說得很清楚。”",
+    "kr": "한밤중. {0}이(가) 당신을 흔들어 깨운다. \"아기가 옥꿀복숭아가 먹고 싶대.\" \"...아기가 그랬어?\" \"아기가 아주 분명하게 말했어.\""
+  },
+  {
+    "id": -1000006735,
+    "key": "family_life_crave_o1",
+    "en": "Search the night market ({0} spirit stones)",
+    "ch": "去夜市找（{0}灵石）",
+    "tc": "去夜市找（{0}靈石）",
+    "kr": "야시장을 뒤진다 (영석 {0})"
+  },
+  {
+    "id": -1000006736,
+    "key": "family_life_crave_o2",
+    "en": "\"Can the baby wait until morning?\"",
+    "ch": "“宝宝能等到天亮吗？”",
+    "tc": "“寶寶能等到天亮嗎？”",
+    "kr": "\"아기가 아침까지 기다려 줄 수 있을까?\""
+  },
+  {
+    "id": -1000006737,
+    "key": "family_life_crave_wait",
+    "en": "{0} sniffs. Then, very softly: \"Our child will grow up knowing you didn't want them to have a peach.\"",
+    "ch": "{0}吸了吸鼻子，然后轻轻地说：“我们的孩子长大后会知道，你连个桃子都不肯给他吃。”",
+    "tc": "{0}吸了吸鼻子，然後輕輕地說：“我們的孩子長大後會知道，你連個桃子都不肯給他喫。”",
+    "kr": "{0}이(가) 코를 훌쩍이더니, 아주 작게 말한다. \"우리 아이는 커서 알게 되겠지. 네가 복숭아 하나도 안 사 줬다는 걸.\""
+  },
+  {
+    "id": -1000006738,
+    "key": "family_life_crave_wait_o1",
+    "en": "Get up and go",
+    "ch": "爬起来就去",
+    "tc": "爬起來就去",
+    "kr": "벌떡 일어나 나간다"
+  },
+  {
+    "id": -1000006739,
+    "key": "family_life_crave_wait_o2",
+    "en": "Offer a pickled radish instead",
+    "ch": "递上一根腌萝卜",
+    "tc": "遞上一根醃蘿蔔",
+    "kr": "대신 무장아찌를 건넨다"
+  },
+  {
+    "id": -1000006740,
+    "key": "family_life_crave_end_peach",
+    "en": "You come back at dawn with the peach, out of breath. {0} eats it in four bites, cries a little, and declares you the best spouse under heaven.",
+    "ch": "你天亮时气喘吁吁地带着桃子回来。{0}四口吃完，哭了一小会儿，宣布你是天底下最好的道侣。",
+    "tc": "你天亮時氣喘吁吁地帶着桃子回來。{0}四口吃完，哭了一小會兒，宣佈你是天底下最好的道侶。",
+    "kr": "새벽에 숨을 헐떡이며 복숭아를 들고 왔다. {0}은(는) 네 입에 다 먹고 조금 울더니, 당신을 천하 최고의 반려로 선포한다."
+  },
+  {
+    "id": -1000006741,
+    "key": "family_life_crave_end_berries",
+    "en": "No money for a Jade Honey Peach; you come back with wild berries and scratched hands. {0} laughs, eats them all, and kisses the scratches.",
+    "ch": "买不起玉蜜桃，你带回一把野果和一双被划破的手。{0}笑着全吃了，还亲了亲你手上的伤口。",
+    "tc": "買不起玉蜜桃，你帶回一把野果和一雙被劃破的手。{0}笑着全喫了，還親了親你手上的傷口。",
+    "kr": "옥꿀복숭아를 살 돈이 없어 산딸기와 긁힌 손을 들고 왔다. {0}은(는) 웃으며 다 먹고, 긁힌 자리에 입을 맞춘다."
+  },
+  {
+    "id": -1000006742,
+    "key": "family_life_crave_end_radish",
+    "en": "{0} looks at the radish. The radish looks back. A few breaths later it is gone, and {0} asks for another. Pregnancy is a mystery.",
+    "ch": "{0}看着萝卜，萝卜也看着{0}。几息之后萝卜没了，{0}又要了一根。怀孕真是个谜。",
+    "tc": "{0}看着蘿蔔，蘿蔔也看着{0}。幾息之後蘿蔔沒了，{0}又要了一根。懷孕真是個謎。",
+    "kr": "{0}이(가) 무를 본다. 무도 {0}을(를) 본다. 몇 호흡 뒤 무는 사라졌고, {0}은(는) 하나 더 달라고 한다. 임신은 신비다."
+  },
+  {
+    "id": -1000006743,
+    "key": "family_night_noenergy",
+    "en": "{0} looks at you and shakes their head. \"You can barely stand. Sleep first.\" (stamina {1} needed, {2} left)",
+    "ch": "{0}看了你一眼，摇摇头：“你站都快站不稳了，先睡一觉吧。”（需要体力{1}，剩余{2}）",
+    "tc": "{0}看了你一眼，搖搖頭：「你站都快站不穩了，先睡一覺吧。」（需要體力{1}，剩餘{2}）",
+    "kr": "{0}이(가) 당신을 보더니 고개를 젓는다. \"서 있기도 힘들어 보여. 먼저 자.\" (필요한 체력 {1}, 남은 체력 {2})"
+  },
+  {
+    "id": -1000006744,
+    "key": "family_long_stage1",
+    "en": "missing you",
+    "ch": "想念你",
+    "tc": "想念你",
+    "kr": "그리워함"
+  },
+  {
+    "id": -1000006745,
+    "key": "family_long_stage2",
+    "en": "sulking",
+    "ch": "在赌气",
+    "tc": "在賭氣",
+    "kr": "토라짐"
+  },
+  {
+    "id": -1000006746,
+    "key": "family_long_stage3",
+    "en": "ready for a big quarrel",
+    "ch": "准备大吵一架",
+    "tc": "準備大吵一架",
+    "kr": "크게 다툴 기세"
+  },
+  {
+    "id": -1000006747,
+    "key": "family_long_stage4",
+    "en": "at breaking point",
+    "ch": "到了决裂的边缘",
+    "tc": "到了決裂的邊緣",
+    "kr": "갈라서기 직전"
+  },
+  {
+    "id": -1000006748,
+    "key": "log_family_longing",
+    "en": "{0} longs for you: {1}",
+    "ch": "{0}思念着你：{1}",
+    "tc": "{0}思念着你：{1}",
+    "kr": "{0}이(가) 당신을 그리워한다: {1}"
+  },
+  {
+    "id": -1000006749,
+    "key": "family_long_visit",
+    "en": "{0} appears in the doorway, dusty from the road, and throws their arms around you.\n\"Found you at last. Do you know how long it's been?\"",
+    "ch": "{0}风尘仆仆地出现在门口，一把抱住了你。\n“终于找到你了。你知道过了多久吗？”",
+    "tc": "{0}風塵僕僕地出現在門口，一把抱住了你。\n“終於找到你了。你知道過了多久嗎？”",
+    "kr": "{0}이(가) 길 먼지를 뒤집어쓴 채 문간에 나타나 당신을 끌어안는다.\n\"드디어 찾았다. 얼마나 오래됐는지 알아?\""
+  },
+  {
+    "id": -1000006750,
+    "key": "family_long_visit_o1",
+    "en": "Stay with them tonight",
+    "ch": "今晚陪着对方",
+    "tc": "今晚陪着對方",
+    "kr": "오늘 밤은 곁에 있는다"
+  },
+  {
+    "id": -1000006751,
+    "key": "family_long_visit_o2",
+    "en": "\"I'm busy right now.\"",
+    "ch": "“我现在很忙。”",
+    "tc": "“我現在很忙。”",
+    "kr": "\"지금 바빠.\""
+  },
+  {
+    "id": -1000006752,
+    "key": "family_long_visit_busy",
+    "en": "{0} keeps smiling, but the eyes stop.\n\"Of course. You always are.\"",
+    "ch": "{0}还在笑，眼里却没了笑意。\n“当然。你一直都很忙。”",
+    "tc": "{0}還在笑，眼裏卻沒了笑意。\n“當然。你一直都很忙。”",
+    "kr": "{0}은(는) 계속 웃지만, 눈은 웃지 않는다.\n\"그렇겠지. 넌 늘 바쁘니까.\""
+  },
+  {
+    "id": -1000006753,
+    "key": "family_sulk_1",
+    "en": "Your spare robes have vanished. All of them. {0} is reading in the garden and very much not looking at you.",
+    "ch": "你的换洗衣裳全不见了。一件不剩。{0}在院子里看书，非常刻意地不看你。",
+    "tc": "你的換洗衣裳全不見了。一件不剩。{0}在院子裏看書，非常刻意地不看你。",
+    "kr": "갈아입을 도포가 사라졌다. 전부. {0}은(는) 마당에서 책을 읽으며 당신을 아주 열심히 안 본다."
+  },
+  {
+    "id": -1000006754,
+    "key": "family_sulk_2",
+    "en": "Dinner is extremely salty. {0} watches you eat it with a perfectly blank face.",
+    "ch": "晚饭咸得要命。{0}面无表情地看着你吃下去。",
+    "tc": "晚飯鹹得要命。{0}面無表情地看着你喫下去。",
+    "kr": "저녁이 엄청나게 짜다. {0}은(는) 무표정한 얼굴로 당신이 먹는 걸 지켜본다."
+  },
+  {
+    "id": -1000006755,
+    "key": "family_sulk_3",
+    "en": "A letter waits on your pillow, in {0}'s hand: \"Dear stranger who sometimes sleeps here...\"",
+    "ch": "枕头上放着一封{0}的亲笔信：“致偶尔在这里过夜的陌生人……”",
+    "tc": "枕頭上放着一封{0}的親筆信：“致偶爾在這裏過夜的陌生人……”",
+    "kr": "베개 위에 {0}의 필체로 쓴 편지가 있다: \"가끔 여기서 자고 가는 낯선 이에게...\""
+  },
+  {
+    "id": -1000006756,
+    "key": "family_sulk_o1",
+    "en": "Make it up to them",
+    "ch": "好好哄一哄",
+    "tc": "好好哄一鬨",
+    "kr": "제대로 달래 준다"
+  },
+  {
+    "id": -1000006757,
+    "key": "family_sulk_o2",
+    "en": "Pretend nothing happened",
+    "ch": "装作什么都没发生",
+    "tc": "裝作什麼都沒發生",
+    "kr": "아무 일 없던 척한다"
+  },
+  {
+    "id": -1000006758,
+    "key": "family_sulk_made_up",
+    "en": "{0} sniffs, takes your hand, and does not let go for the rest of the evening.",
+    "ch": "{0}吸了吸鼻子，握住你的手，整个晚上都没松开。",
+    "tc": "{0}吸了吸鼻子，握住你的手，整個晚上都沒鬆開。",
+    "kr": "{0}이(가) 코를 훌쩍이며 당신 손을 잡고, 저녁 내내 놓지 않는다."
+  },
+  {
+    "id": -1000006759,
+    "key": "family_sulk_ignored",
+    "en": "{0} says nothing. The silence in the house gets a little heavier.",
+    "ch": "{0}什么都没说。屋里的沉默又重了一些。",
+    "tc": "{0}什麼都沒說。屋裏的沉默又重了一些。",
+    "kr": "{0}은(는) 아무 말도 하지 않는다. 집 안의 침묵이 조금 더 무거워진다."
+  },
+  {
+    "id": -1000006760,
+    "key": "family_fight_1",
+    "en": "{0} blocks the door.\n\"Two years. TWO YEARS. Sit down. No - stand up. We are having this out, one way or another.\"",
+    "ch": "{0}堵在门口。\n“两年。整整两年！坐下。不——站起来。今天不管用什么法子，都要把话说清楚。”",
+    "tc": "{0}堵在門口。\n“兩年。整整兩年！坐下。不——站起來。今天不管用什麼法子，都要把話說清楚。”",
+    "kr": "{0}이(가) 문을 막아선다.\n\"2년. 2년이라고! 앉아. 아니 - 일어서. 어떻게든 오늘 결판을 낼 거야.\""
+  },
+  {
+    "id": -1000006761,
+    "key": "family_fight_o1",
+    "en": "\"Then let's settle it. A spar.\"",
+    "ch": "“那就打一架解决。切磋。”",
+    "tc": "“那就打一架解決。切磋。”",
+    "kr": "\"그럼 결판을 내자. 대련으로.\""
+  },
+  {
+    "id": -1000006762,
+    "key": "family_fight_o2",
+    "en": "Apologize, properly",
+    "ch": "好好道歉",
+    "tc": "好好道歉",
+    "kr": "제대로 사과한다"
+  },
+  {
+    "id": -1000006763,
+    "key": "family_fight_o3",
+    "en": "Walk out",
+    "ch": "摔门而去",
+    "tc": "摔門而去",
+    "kr": "나가 버린다"
+  },
+  {
+    "id": -1000006764,
+    "key": "family_fight_lost",
+    "en": "{0} stands over you, breathing hard, then starts laughing and crying at once.\n\"Feel better? Because I do.\"",
+    "ch": "{0}站在你面前喘着粗气，然后又哭又笑。\n“舒服点了吗？我反正舒服多了。”",
+    "tc": "{0}站在你面前喘着粗氣，然後又哭又笑。\n“舒服點了嗎？我反正舒服多了。”",
+    "kr": "{0}이(가) 숨을 몰아쉬며 당신 위에 서 있다가, 울면서 웃기 시작한다.\n\"좀 낫냐? 난 훨씬 낫다.\""
+  },
+  {
+    "id": -1000006765,
+    "key": "family_fight_won",
+    "en": "{0} gets up off the floor, stiff and silent. Winning was the wrong thing to do.",
+    "ch": "{0}从地上爬起来，僵硬地一言不发。赢了，反而是错的。",
+    "tc": "{0}從地上爬起來，僵硬地一言不發。贏了，反而是錯的。",
+    "kr": "{0}이(가) 바닥에서 일어난다. 뻣뻣하게, 말없이. 이긴 게 잘못이었다."
+  },
+  {
+    "id": -1000006766,
+    "key": "family_fight_sorry",
+    "en": "You apologize, properly, for a long time. {0} listens to all of it, and some of the ice melts.",
+    "ch": "你认认真真地道了很久的歉。{0}全听完了，冰融化了一些。",
+    "tc": "你認認真真地道了很久的歉。{0}全聽完了，冰融化了一些。",
+    "kr": "당신은 오래도록 제대로 사과한다. {0}은(는) 끝까지 듣고, 얼음이 조금 녹는다."
+  },
+  {
+    "id": -1000006767,
+    "key": "family_fight_walk",
+    "en": "You walk out. Behind you, something made of porcelain meets the wall.",
+    "ch": "你摔门而去。身后，一件瓷器撞上了墙。",
+    "tc": "你摔門而去。身後，一件瓷器撞上了牆。",
+    "kr": "당신은 나가 버린다. 뒤에서 도자기 무언가가 벽에 부딪친다."
+  },
+  {
+    "id": -1000006768,
+    "key": "family_affair",
+    "en": "You come home early. {0} is not alone: {1} is there too, and nobody pretends otherwise.",
+    "ch": "你提早回了家。{0}不是一个人：{1}也在，谁都没打算掩饰。",
+    "tc": "你提早回了家。{0}不是一個人：{1}也在，誰都沒打算掩飾。",
+    "kr": "일찍 집에 왔다. {0}은(는) 혼자가 아니다: {1}도 있고, 아무도 아닌 척하지 않는다."
+  },
+  {
+    "id": -1000006769,
+    "key": "family_affair_o1",
+    "en": "Forgive",
+    "ch": "原谅",
+    "tc": "原諒",
+    "kr": "용서한다"
+  },
+  {
+    "id": -1000006770,
+    "key": "family_affair_o2",
+    "en": "Challenge {1}",
+    "ch": "向{1}挑战",
+    "tc": "向{1}挑戰",
+    "kr": "{1}에게 결투를 신청한다"
+  },
+  {
+    "id": -1000006771,
+    "key": "family_affair_o3",
+    "en": "\"It's over.\"",
+    "ch": "“结束了。”",
+    "tc": "“結束了。”",
+    "kr": "\"끝이야.\""
+  },
+  {
+    "id": -1000006772,
+    "key": "family_affair_forgive",
+    "en": "You forgive. {0} cries, and swears it is over with {1}. Something between you stays cracked.",
+    "ch": "你原谅了。{0}哭着发誓和{1}断了。你们之间有些东西，从此裂了一道缝。",
+    "tc": "你原諒了。{0}哭着發誓和{1}斷了。你們之間有些東西，從此裂了一道縫。",
+    "kr": "당신은 용서한다. {0}은(는) 울며 {1}와(과) 끝났다고 맹세한다. 둘 사이의 무언가는 금이 간 채 남는다."
+  },
+  {
+    "id": -1000006773,
+    "key": "family_affair_fought",
+    "en": "The fight with {1} ends. {0} watched all of it and now will not meet your eyes.",
+    "ch": "和{1}的打斗结束了。{0}从头看到尾，现在不敢看你的眼睛。",
+    "tc": "和{1}的打鬥結束了。{0}從頭看到尾，現在不敢看你的眼睛。",
+    "kr": "{1}와(과)의 싸움이 끝났다. {0}은(는) 전부 지켜보았고, 이제 당신 눈을 마주치지 못한다."
+  },
+  {
+    "id": -1000006774,
+    "key": "family_affair_parted",
+    "en": "You leave {0} the house and take nothing but your sword. The marriage is over.",
+    "ch": "你把房子留给了{0}，只带走了你的剑。这段姻缘结束了。",
+    "tc": "你把房子留給了{0}，只帶走了你的劍。這段姻緣結束了。",
+    "kr": "당신은 집을 {0}에게 남기고 검 하나만 챙긴다. 혼인은 끝났다."
+  },
+  {
+    "id": -1000006775,
+    "key": "family_divorce",
+    "en": "{0} sits across from you, very calm, which is worse.\n\"I want to end this. I waited for you for three years. I'm tired of waiting.\"",
+    "ch": "{0}坐在你对面，非常平静——这更糟。\n“我想结束了。我等了你三年。我等累了。”",
+    "tc": "{0}坐在你對面，非常平靜——這更糟。\n“我想結束了。我等了你三年。我等累了。”",
+    "kr": "{0}이(가) 맞은편에 아주 차분하게 앉아 있다. 그게 더 나쁘다.\n\"끝내고 싶어. 3년을 기다렸어. 기다리는 데 지쳤어.\""
+  },
+  {
+    "id": -1000006776,
+    "key": "family_divorce_o1",
+    "en": "\"If that's what you want.\"",
+    "ch": "“如果你想这样的话。”",
+    "tc": "“如果你想這樣的話。”",
+    "kr": "\"그게 네가 원하는 거라면.\""
+  },
+  {
+    "id": -1000006777,
+    "key": "family_divorce_o2",
+    "en": "\"Give me a chance to fix it.\"",
+    "ch": "“给我一个弥补的机会。”",
+    "tc": "“給我一個彌補的機會。”",
+    "kr": "\"바로잡을 기회를 줘.\""
+  },
+  {
+    "id": -1000006778,
+    "key": "family_divorce_done",
+    "en": "{0} nods, packs one small bag, and is gone by morning. The marriage is over.",
+    "ch": "{0}点点头，收拾了一个小包袱，第二天一早就走了。这段姻缘结束了。",
+    "tc": "{0}點點頭，收拾了一個小包袱，第二天一早就走了。這段姻緣結束了。",
+    "kr": "{0}이(가) 고개를 끄덕이고 작은 보따리 하나를 싸서 아침이 오기 전에 떠난다. 혼인은 끝났다."
+  },
+  {
+    "id": -1000006779,
+    "key": "family_divorce_quest",
+    "en": "{0} leaves anyway. But at the door: \"If you mean it, you know where to find me.\"\n(Quest: Mending the Bond)",
+    "ch": "{0}还是走了。但在门口说：“如果你是认真的，你知道去哪里找我。”\n（任务：破镜重圆）",
+    "tc": "{0}還是走了。但在門口說：“如果你是認真的，你知道去哪裏找我。”\n（任務：破鏡重圓）",
+    "kr": "{0}은(는) 그래도 떠난다. 하지만 문간에서: \"진심이라면 날 어디서 찾을지 알 거야.\"\n(퀘스트: 깨진 인연 잇기)"
+  },
+  {
+    "id": -1000006780,
+    "key": "log_family_divorce",
+    "en": "Your marriage with {0} has ended",
+    "ch": "你与{0}的姻缘结束了",
+    "tc": "你與{0}的姻緣結束了",
+    "kr": "{0}와(과)의 혼인이 끝났다"
+  },
+  {
+    "id": -1000006781,
+    "key": "log_family_affair",
+    "en": "{0} had an affair with {1}",
+    "ch": "{0}与{1}有了私情",
+    "tc": "{0}與{1}有了私情",
+    "kr": "{0}이(가) {1}와(과) 바람을 피웠다"
+  },
+  {
+    "id": -1000006782,
+    "key": "log_family_affair_fight",
+    "en": "You challenged {0}, the lover",
+    "ch": "你向情夫/情妇{0}发起了挑战",
+    "tc": "你向情夫/情婦{0}發起了挑戰",
+    "kr": "당신은 정부 {0}에게 결투를 신청했다"
   }
 ]

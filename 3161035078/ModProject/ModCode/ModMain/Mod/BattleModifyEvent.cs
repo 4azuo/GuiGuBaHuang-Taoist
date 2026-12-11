@@ -497,6 +497,13 @@ namespace MOD_nE7UL2.Mod
         /// <summary>Balance numbers (Helper/TaoistStats) of a hit where the player is the attacker or the target.</summary>
         private static void RecordStats(int final, int preGuard, int guard, int cap, int minDmg)
         {
+            // only statistics: never break a hit (BugSplat #40, an InvalidCastException in 6.3.3)
+            try { RecordStatsCore(final, preGuard, guard, cap, minDmg); }
+            catch (Exception ex) { DebugHelper.WriteLine($"BattleModifyEvent.RecordStats: {ex.Message}"); }
+        }
+
+        private static void RecordStatsCore(int final, int preGuard, int guard, int cap, int minDmg)
+        {
             var byPlayer = ModBattleEvent.IsWorldUnitAttacking && ModBattleEvent.AttackingWorldUnit.IsPlayer();
             var onPlayer = ModBattleEvent.IsWorldUnitHit && ModBattleEvent.HitWorldUnit.IsPlayer();
             if (byPlayer == onPlayer) return; // neither (NPCs between them) or both

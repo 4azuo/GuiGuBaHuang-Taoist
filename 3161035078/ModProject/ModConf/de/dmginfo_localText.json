@@ -363,5 +363,20 @@
 		"id": -1000009072,
 		"key": "dmginfo_foes_hint",
 		"en|ch|tc|kr": "Nächste Seite: die letzten Monster und Kultivierenden mit dem Schaden in beide Richtungen."
+	},
+	{
+		"id": "-1000009073",
+		"key": "dmginfo_rail_1",
+		"en|ch|tc|kr": "Schadensberechnung"
+	},
+	{
+		"id": "-1000009074",
+		"key": "dmginfo_rail_2",
+		"en|ch|tc|kr": "Letzte Gegner"
+	},
+	{
+		"id": "-1000009075",
+		"key": "dmginfo_rail_3",
+		"en|ch|tc|kr": "Sonderwerte"
 	}
 ]

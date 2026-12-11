@@ -34,3 +34,8 @@ New defaults of 6.3 in `mod_configs.json`: `SkillMpCostRatio` 1.3 / 1.5 / 1.8 / 
 36 / 45 / 55 (was 10..100).
 
 Tests: unit tests `ConfBalanceTests` (`KeptRows`: a new table after the title screen), `BalanceTests.ConfBalance_ScaleAndKinds`, `ModConfigs_Ratios`, `SkillSliders_Score`; autotests TG-92, TG-91, TT-02.
+
+A level-up exp changed after a unit reached its full (this rate, `LevelExpRatio`, an older save) left it with the
+Breakthrough destiny (the bottleneck luck of the phase) below the new full - no exp gained - or with a full exp and no
+destiny - no breakthrough button (Steam report 2026-12-10): ModLib 2.4.6 keeps them in step (`WUnitHelper.SyncBottleneck`,
+called by `AddExp` and by the built-in `ModUnitEvent`: every unit after a save loads, the player monthly).

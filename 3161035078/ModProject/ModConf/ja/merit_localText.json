@@ -378,5 +378,10 @@
 		"id": "-1000013075",
 		"key": "merit_leech",
 		"en|ch|tc|kr": "[icon:zhandouxiaoguo] 業力吸収：攻撃でダメージの{0}%の気血を回復（1撃につき最大気血の最大{1}%）。"
+	},
+	{
+		"id": "-1000013076",
+		"key": "merit_src_story",
+		"en|ch|tc|kr": "物語"
 	}
 ]

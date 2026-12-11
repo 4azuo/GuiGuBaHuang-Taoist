@@ -1008,5 +1008,35 @@
 		"id": "-1000001222",
 		"key": "smcfgs222",
 		"en|ch|tc|kr": "Der Schwierigkeitsgrad erhöht auch die Werte von NPCs und Monstern (ohne S&M-Einstellungen).\n\nMonster, Taoist:\n- Grundlagen, Wachstum mit der Zeit und durch Tötungen x{1:0.##}\n- Wiedergeburten, Chancen auf Schild / Explosion / Vermehrung, Mindestschaden x{0}\n- Beschwörungen: kein eigenes Wachstum, ein Anteil ihres Besitzers (der es bereits hat)"
+	},
+	{
+		"id": "-1000001252",
+		"key": "smcfgs254",
+		"en|ch|tc|kr": "Keine Scheidung und keine Affären"
+	},
+	{
+		"id": "-1000001253",
+		"key": "smcfgs255",
+		"en|ch|tc|kr": "Das Himmelsbuch (Reich 9): ein himmlischer Schreiber prüft dein ganzes Leben; Zeugen aus deinen Geschichten; das Urteil bei deinem letzten Durchbruch."
+	},
+	{
+		"id": "-1000001254",
+		"key": "smcfgs256",
+		"en|ch|tc|kr": "Das Erste Blut (Reich 10): der Ahn jeder Blutlinie erwacht unter dem Meer; ein rivalisierender Ältester, ein Rat, eine Wahl für die ganze Welt."
+	},
+	{
+		"id": "-1000001255",
+		"key": "smcfgs257",
+		"en|ch|tc|kr": "Die Waagglocke (Verdienst): die Glocke eines alten Mönchs läutet nur für Taten, die niemand sieht; eine hungernde Stadt und ein Händler mit Verdienst."
+	},
+	{
+		"id": "-1000001256",
+		"key": "smcfgs258",
+		"en|ch|tc|kr": "Der Schuldeneintreiber (Karma): die Toten deiner Vergangenheit schicken einen Eintreiber; eine Waise mit Schwert; ein Handel, um deine Sünden zu verschieben."
+	},
+	{
+		"id": "-1000001257",
+		"key": "smcfgs259",
+		"en|ch|tc|kr": "Das Band flicken: wenn dich ein vernachlässigter Gefährte verlässt, eine Quest, um ihn zurückzugewinnen."
 	}
 ]

@@ -246,7 +246,7 @@ namespace MOD_nE7UL2.Mod
             var killer = e?.hitData?.attackUnit?.GetWorldUnit();
             if (dead == null || killer == null || !killer.IsPlayer() || dead.IsPlayer())
                 return;
-            if (DungeonHelper.IsSpar() || DungeonHelper.IsArena() || DungeonHelper.IsTrailOfLightning())
+            if (!DungeonHelper.KillCounts(dead))
                 return;
             if (MapBuildBattleEvent.IsBattleTownWar())
             {

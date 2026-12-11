@@ -10,8 +10,13 @@ Bounties (wanted notices). A town master posts from the town budget; anyone else
 |---|---|
 | `Bounties` | `List<Bounty>`: Id, TownId, TargetId, PosterId, Reward, PostedMonth, Attempts, Personal (from the poster's purse), Paid (the deposit; a town's bounty: the reward), Months (6.5.3), TrackerId + TakenMonth (the taker) |
 | `Intel` | `Dictionary<unitId, IntelFlag>`: the information bought from the informants (6.5.3) |
+| `HunterFame`, `LastClaim` | unit id -> hunter fame; the month of its last claim (6.6.2, `WantedEvent.Hunters.cs`) |
+| `BloodDebts` | KinId, HunterId, Month: the kin of a target killed by a hunter (6.6.2) |
+| `Tails` | unit id -> months in a row near the player (range 12): a tail for the spirit sense marks (6.6.2) |
+| `HuntersIntelMonth`, `Seen` | the month "Who hunts me" was bought; unit id -> the location bought (month, cell, place) (6.6.2, `WantedEvent.Party.cs`) |
+| `Bounty.Party`, `.Anonymous`, `.Refused`, `.ReservedFor/Until` | the other hunters of a party; the poster's name hidden; the hunters who dropped it for good; held for the player by "The board has a job for you" (6.6.2) |
 
-Runtime: `HuntBattleBountyId` (the ambush battle running), `DebtBattle` (the player collecting a debt by force), `IsOpenWantedList`.
+Runtime: `HuntBattleBountyId` (the ambush battle running), `DebtBattle` (the player collecting a debt by force), `IsOpenWantedList`, `ChallengeRivalId` (the hunters' duel of the player), `TestRoll` (tests).
 
 ## Switch
 
@@ -44,7 +49,7 @@ Settings of `pursuit_configs.json`, section `Wanted` (6.5.0; the names below are
 
 Refused (LocalText key): `wanted_err_off`, `wanted_err_target` (no / dead target, or the poster itself), `wanted_err_already` (same town, same target), `wanted_err_min`, `wanted_err_budget` (from the budget), `wanted_err_money` (personal: deposit + fee). From the budget: the reward leaves it at once (`log_wanted_post`). Personal: the deposit is held in the bounty, the fee goes to the town (`log_wanted_post_personal`). A bounty on the player opens the drama `wanted_on_player`.
 
-- **The player**: NPC info -> "Post a bounty" (`wanted_post`, any NPC; greyed while `CanPost` fails). 6.5.3: only in the town the player stands in (`PostTown`; else `wanted_err_town`), the window chooses the reward and the months (`wanted_months`), and shows the cost now (`wanted_cost_town` / `wanted_cost_purse`) and the local rule (`wanted_post_rule_local`); its master posts from the budget, anyone else from its purse (window: `wanted_post_budget` or `wanted_post_purse`, the rule `wanted_post_rule` / `wanted_post_rule_personal`). The bounty board has "Post a bounty" (`wanted_post_list`): the NPC search with the cultivators the player knows (its relations of the game, the ones it has an intimacy with, the ones it greeted) - face and name ([NpcConcealEvent](NpcConcealEvent.md) `KnowsFaceAndName`): one never met cannot be named on a poster -, the most hated first (`PostCandidates`); a portrait opens the NPC info with the button.
+- **The player**: NPC info -> "Post a bounty" (`wanted_post`, any NPC; greyed only when bounties are off or the target is dead: `CanClickPost`). 6.6.2: the other reasons are told by the target in a drama when the button is clicked (`PostRefusal`, option `wanted_refuse_o1`): not in a town (`wanted_refuse_town`), a bounty of this town on it already (`wanted_refuse_posted`), the minimum reward for `MIN_MONTHS` not affordable - from the budget of the player's own town (`wanted_refuse_budget`) or from its purse, the deposit and the fee (`wanted_refuse_purse`); `CanPost` = clickable and no reason. 6.5.3: only in the town the player stands in (`PostTown`), the window chooses the reward and the months (`wanted_months`), and shows the cost now (`wanted_cost_town` / `wanted_cost_purse`) and the local rule (`wanted_post_rule_local`); its master posts from the budget, anyone else from its purse (window: `wanted_post_budget` or `wanted_post_purse`, the rule `wanted_post_rule` / `wanted_post_rule_personal`). The bounty board has "Post a bounty" (`wanted_post_list`): the NPC search with the cultivators the player knows (its relations of the game, the ones it has an intimacy with, the ones it greeted) - face and name ([NpcConcealEvent](NpcConcealEvent.md) `KnowsFaceAndName`): one never met cannot be named on a poster -, the most hated first (`PostCandidates`); a portrait opens the NPC info with the button.
 - **NPC masters** (`OnYearly`): 20 % a year each, on the unit they hate most (intimacy <= -200, the player included), reward `max(min, budget / 10)`.
 - **Other NPCs** (`OnYearly`, `PostPersonal`): 1 % a year each, on the unit they hate most, in their town, a third of what their purse covers (at least the minimum).
 
@@ -97,6 +102,41 @@ open again) that sells each piece not known: name (greets the NPC), realm, stand
 grade², weight, realm steps above the player)`: weights name 1, standing 2, interests 2, realm 3, location 3, traits 4,
 skills 6, x (1 + a third a realm step above the player). Log `log_wanted_intel`.
 
+## Bounty hunters (`WantedEvent.Hunters.cs`, 6.6.2)
+
+Design: [11-Bounty-Hunters-Draft.md](../11-Bounty-Hunters-Draft.md); the rules are pure in `Helper/HunterRules.cs` (unit tests `HunterRulesTests`). Texts `hunter_localText.json`.
+
+| | |
+|---|---|
+| Fame | A claim: `KillFame(grade, fame)` = 10 x grade / (1 + fame / 2000) (`OnClaimed`, also the player); a failed hunt (an NPC losing, a hunter beaten by the player in the ambush): -5 x grade. Ranks 0..4 at 0 / 100 / 300 / 800 / 2000 (`hunter_rank_N`); the player's rank changes are logged. The dead lose their fame (yearly) |
+| Trail | `Pursuit.Track` with the tracker's step 8 + 2 a rank and chance 40 % + 5 % a rank (max 65 %) |
+| Takers | Weight `AcceptWeight` x (1 + rank); a hunter of rank 2+ takes only rewards >= `ChoosyMin` (minimum x (1 + 0.5 x (rank - 1))) |
+| Conspicuous | `SpiritSenseEvent.SenseAmbush` + 5 % a rank of the hunter |
+| Flee | Rank 3+: an NPC target in the hunter's range flees with 10 % x (rank - 2): 8 cells away, the trail lost |
+| Blood debts | A claim: the parents, children and spouse of the target hate the hunter (-200) and owe it a debt; yearly 5 % x (rank + 1): the kin posts a personal bounty on the hunter (it pays); a debt ends after 10 years |
+| Challengers | Yearly, a hunter of rank 3+ (20 %): the most famous NPC hunter below it. NPCs duel by power (`ClanEvent.WinChance`), the winner takes 10 % of the loser's fame; the player gets a drama: accept (a real battle, not to the death) or decline (-5 %) |
+| Fading | Rank 2+, no claim for 24 months: -10 % a year |
+| UI | Bounty board: the player's rank and fame over the clerk's column; NPC info: "Bounty hunter: rank (fame)", the "Suspicious" stamp of the scan |
+
+### Parties, striking first, the hire, anonymous, intelligence (`WantedEvent.Party.cs`, 6.6.2)
+
+| | |
+|---|---|
+| Parties | `HunterRules.PartySize`: 2 hunters from 5 x the least reward, 3 from 10 x, 4 from 20 x (`FillParty` after `TryAccept`, the same pool and weights). Every member tracks (`TrackMonth`); the members near the target add their power to the hunt; the reward is split by fame (`Shares`: fame + 100 each), every member gains the fame of the kill; an ambush of the player brings the members near it into the battle (`QueuePartyJoin`, joined as enemies once the battle started) |
+| The target strikes first | When a bounty is taken (`OnTaken`): the player with a spirit sense of level 3+ or "Who hunts me" bought in the last 12 months gets a drama: strike first (a real battle, not to the death; won: the hunter loses fame and drops it), pay it 1.2 x the reward to drop it, or let it come. An NPC target with a sense of level 3+ strikes with `StrikeChance` (its MarkChance on the hunter, half when it cannot read it), by power. A dropped hunter is in `Refused`: never a candidate again |
+| Hire a hunter | Bounty board "Hire a Hunter": one of the player's open bounties, then the 10 most famous hunters of the town's area willing to hunt the target; the fee `HirePrice` = a quarter of the reward x (rank + 1), paid to the hunter, the bounty taken at once. Also from the NPC info of any hunter with fame ("Commission a hunt", `Commission`). A hunter taking a bounty from the board gets only the reward (no fee) |
+| Teams | A hunter of a companion of the player (`WithPlayer`: the player's team, or the team it is in): a drama - fight at its side (a real battle, the companion joins as an ally; won: the hunter fails; lost: the companion is taken), pay the town to clear its name, or stand aside (the companion fights alone, -300 favour, `STAND_ASIDE_INTIM`, and leaves the team). A wanted player: its team joins the ambush battle as usual (`BattleEvent` team members). An NPC target: the members of its team near it add their power (`TeamNear`) |
+| Someone is following you | Sense Domain (sense 4+), monthly: a hunter or party member of a bounty on the player that just came into the scan range is felt with the scan's chances (`SenseFollowers`): marked, a drama (confront it now = strike first, or let it be) |
+| Commissions in a town | Monthly: a bounty the board found no taker for in a month (`SeeksHunter`) is commissioned by its poster (the town master for a town's bounty) to a hunter of rank 3+ standing in that town, when the poster (or the town's budget) can pay its fee by rank (`PosterPays`). The player: a drama (`OfferBoardJob`, once per bounty, only with the toggle "Commissions: ON" of the bounty board counter, `AcceptJobs`); accepted, the fee is paid now, the bounty held 12 months (`ReservedFor/Until`), where the target was seen given. The NPCs: `NpcCommissions` (the hunter takes it at once) |
+| Commissions turned down or not done | Turned down (`RefuseBoardJob`): two in a row are free, each one after them costs 2 % of the player's hunter fame (`HunterRules.RefusalFameLoss`); the row shortens by one every 6 months without a refusal and ends with a commission taken (`JobRefusals`, `JobRefusalMonth`); the toggle OFF costs nothing (nobody asks). Taken and not done - the year held is over, or the bounty runs out, the target alive (`FailBoardJob`, monthly): the fee (`Bounty.JobFee`) paid back to the poster (or the town's budget; what the player has), -10 % hunter fame (`JobFailFameLoss`), logged |
+| Hunter destiny | The rank is a destiny of the game (`hunter_roleCreateFeature.json` 420311001..004, `SyncDestiny` on every change of fame and monthly): Tracker ATK +3 % DEF +2 %; Hunter ATK +6 % DEF +4 % luck -1; Famed Hunter ATK +10 % DEF +6 % max HP +5 % luck -2; Legend ATK +15 % DEF +10 % max HP +8 % luck -3. Shown and concealed with the other destinies (NpcConcealEvent) |
+| Initiative and surprise | Game battle effects with their icons (`hunt_battleEffect.json`, 15 s): the player strikes first (strike drama, "Someone is following you"): Initiative ATK +20 % on the player, Caught Off Guard DEF -20 % on the hunter; an ambush by a hunter the spirit sense did not mark: Ambushed DEF -15 % on the player, Ambush ATK +15 % on the hunter (`QueueEdge` / `ApplyEdges`). NPC against NPC: the one striking first fights 1.2 x (`INITIATIVE`); a hunter surprising a target of spirit sense below 3, 1.15 x (`SURPRISE`) |
+| Anonymous | Post window toggle, the fee x2; `PosterName` hides the poster on the board, in the logs and on the page "Who hunts me" (the player sees its own). A personal anonymous bounty is paid in full when posted (`AnonymousCost` = reward + 2 x fee): nothing is owed after the kill, so no settlement names the poster. A bad-natured NPC posts anonymously when it can pay |
+| Who hunts me | Information commission button (2 x the search fee): the page of the bounties on the player (town, reward, months left, poster, takers) |
+| Stale information | A bought location is kept (`Seen`) and shown in the informants' window: exact for 3 months, then "N months ago - stale" in grey |
+
+Spirit sense marks: [SpiritSenseEvent](SpiritSenseEvent.md#suspicious-ones-662). An ambush by a marked hunter: drama `wanted_ambush_marked` with a third option "Slip away" (`log_hunter_slipped`, no battle).
+
 ## Related
 
 - [FamilyEvent](FamilyEvent.md): relatives who are town masters post a bounty on the player who kills a family member.
@@ -108,4 +148,4 @@ skills 6, x (1 + a third a realm step above the player). Log `log_wanted_intel`.
 
 ## Tests
 
-TG-59; TG-104 (local bounties), TG-105 (information commission); `FormulaTests.Wanted_Formulas`, `FormulaTests.Wanted_TakersAndIntel`.
+TG-59; TG-104 (local bounties), TG-105 (information commission), TG-115 (bounty hunters), TG-116 (parties, striking first, the hire, anonymous, who hunts me); `HunterRulesTests`; `FormulaTests.Wanted_Formulas`, `FormulaTests.Wanted_TakersAndIntel`.

@@ -60,6 +60,8 @@ namespace MOD_nE7UL2.Mod
                     }
                 }
             });
+            // the game may give no effect (a unit not ready yet, BugSplat #46 in 6.6.1): AddShield threw on it
+            if (efx == null) return null;
             Effect3017.AddShield(efx, cunit, MANASHIELD_EFFECT_EFX_ID, shield, maxShield, int.MaxValue);
             return efx;
         }

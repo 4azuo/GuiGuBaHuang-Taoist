@@ -378,5 +378,10 @@
 		"id": "-1000013075",
 		"key": "merit_leech",
 		"en|ch|tc|kr": "[icon:zhandouxiaoguo] Karma-Entzug: Deine Treffer heilen dich um {0} % des Schadens (höchstens {1} % deiner max. LP pro Treffer)."
+	},
+	{
+		"id": "-1000013076",
+		"key": "merit_src_story",
+		"en|ch|tc|kr": "eine Geschichte"
 	}
 ]

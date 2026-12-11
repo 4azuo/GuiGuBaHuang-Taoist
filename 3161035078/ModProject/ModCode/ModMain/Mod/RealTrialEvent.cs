@@ -39,7 +39,7 @@ namespace MOD_nE7UL2.Mod
                     - (int)((long)def * basisThunder / 100);
                 // merit weakens the lightning, karma strengthens it (MeritEvent)
                 // and the guidance of the thunder remnant (story K, Guided: once)
-                data.attack.baseValue = (int)Math.Round(baseDmg * (double)MeritEvent.LightningRate(g.world.playerUnit) * Story.LineK_ThunderRemnant.LightningRate());
+                data.attack.baseValue = (int)Math.Round(baseDmg * (double)MeritEvent.LightningRate(g.world.playerUnit) * Story.LineK_ThunderRemnant.LightningRate() * Story.LineT_HeavenlyLedger.LightningRate());
             }
         }
 

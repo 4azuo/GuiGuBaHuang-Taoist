@@ -10,6 +10,8 @@ The damage calculation window: shows how the [BattleModifyEvent](BattleModifyEve
 - the hotkey "Damage calculation" (Taoist Settings > Other hotkeys, default F9 = `DEFAULT_KEY` 290; [AnimaWeaponEvent](AnimaWeaponEvent.md)), battle only;
 - a button of the player info, stats tab, under the combat numbers ([UIEvent](UIEvent.md)), to work it out before a battle.
 
+6.6.2: a rail of the 3 pages on the left of the window (`Rail`, ModLib `UISideRail.ForPages`, `dmginfo_rail_1..3`): a click shows a page, the page shown chosen.
+
 `Toggle()` opens / closes. In a battle, opening **pauses** the game (`PauseGame`) when it was running; `Close()` or `Watch()` (window closed by Esc / X, checked every frame) resumes it.
 
 ## Saved data (`DamageInfoEvent`)

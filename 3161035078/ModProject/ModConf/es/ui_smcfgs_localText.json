@@ -1008,5 +1008,35 @@
 		"id": "-1000001222",
 		"key": "smcfgs222",
 		"en|ch|tc|kr": "La dificultad también aumenta las estadísticas de los PNJ y los monstruos (sin incluir la configuración S&M).\n\nMonstruos, Taoist:\n- Bases, crecimiento con el tiempo y las muertes x{1:0.##}\n- Renacimientos, probabilidad de escudo / explosión / multiplicación, daño mínimo x{0}\n- Invocaciones: sin crecimiento propio, una parte de su dueño (que ya lo tiene)"
+	},
+	{
+		"id": "-1000001252",
+		"key": "smcfgs254",
+		"en|ch|tc|kr": "Sin divorcios ni aventuras"
+	},
+	{
+		"id": "-1000001253",
+		"key": "smcfgs255",
+		"en|ch|tc|kr": "El Libro Celestial (reino 9): un escribano celestial audita toda tu vida; testigos de tus historias; el veredicto en tu último avance."
+	},
+	{
+		"id": "-1000001254",
+		"key": "smcfgs256",
+		"en|ch|tc|kr": "La Primera Sangre (reino 10): el ancestro de todos los linajes despierta bajo el mar; un anciano rival, un consejo, una elección para el mundo entero."
+	},
+	{
+		"id": "-1000001255",
+		"key": "smcfgs257",
+		"en|ch|tc|kr": "La Campana de la Balanza (mérito): la campana de un viejo monje solo suena por obras que nadie ve; una ciudad hambrienta y un vendedor de mérito."
+	},
+	{
+		"id": "-1000001256",
+		"key": "smcfgs258",
+		"en|ch|tc|kr": "El Cobrador (karma): los muertos de tu pasado envían a un cobrador; un huérfano con una espada; un trato para transferir tus pecados."
+	},
+	{
+		"id": "-1000001257",
+		"key": "smcfgs259",
+		"en|ch|tc|kr": "Reparar el vínculo: cuando un compañero descuidado te deja, una misión para recuperarlo."
 	}
 ]
