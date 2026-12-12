@@ -1,35 +1,30 @@
 @everyone
-# Taoist v6.5.0 is out!
+# Taoist v6.6.2 is out!
 
-The towns have a law now, and you can put a price on anyone's head.
+Your team has a heart now: loyalty, greed and the way each one walks.
 
-## ★ The law of the towns
-- Attack someone in a town or a sect: its **guards and town master step in**, unless your side is far stronger
-- The master **holds it against you**, and hunters wait outside the walls
+## ★ Teams with a heart
+- Who teams up with you and who turns on you follows each one's **stand** (righteous minus evil), eased by **how close you are**
+- **Evil cultivators** (far more evil than righteous) team up with each other **without reputation**, but are **never loyal**
+- A **friend never betrays you in a battle**; the others turn less the closer they are
+- **The spoils**: a treasure of **level 5 or more** may tempt a member who is not loyal to **rob it and leave** (10 % for level 5, 20 % for level 6+, less the closer it is; an evil one is held back only half as much)
+- A **drama** tells you who turned, why, and what it took
 
-## ★ Bounties & hunts
-- **Post your own bounties** on anyone you know: from the town budget as its master, else from your purse
-- NPCs post bounties on the ones they hate
-- **Clan traitors are hunted** on their trail: fight the hunters or pay the compensation
-
-## ★ Qi transfer has outcomes
-- **Empowered, strained, injured, backfire**; a scheming master may **siphon or taint** you, and your spirit sense may notice
-
-## ★ Hidden NPC info, everywhere
-- Same rules in **every list** (NPC search, map cell, hire lists, clan elders), the bounty board and the spirit sense scan
-- **Market**: the open market shows who you trade with (a precious sale may draw stalkers); the **merchant guild** hides everybody, for a fee
+## ★ Merit & Karma you can see
+- Each merit / karma level is now a **destiny** on your character
+- **+10 righteous stand** per merit level, **+10 evil stand** per karma level; lost with the level
+- The Merit window shows it
 
 ## ★ Also
-- Mine veins and herb valleys move every year
-- Fixes for town wars and monster waves
-
-Hidden NPC info is now **off by default**: **S&M Configs → untick No hidden NPC info** (+2,000 S&M score).
+- Only **your own attack** calls the town guards (no more guards for a fight you did not start)
+- Storylines and NPC marriages leave the **special NPCs** of the game alone (the Five Blooms, named NPCs)
+- Same-sex dao companions removed
 
 ## ⚠️ Before you play
-Update **Fouru's ModLib** to **v2.3.11**, keep it at the **top of the mod list**, then restart the game.
+Update **Fouru's ModLib** to **v2.4.7**, keep it at the **top of the mod list**, then restart the game.
 
 **Steam:** <https://steamcommunity.com/sharedfiles/filedetails/?id=3161035078> · **Nexus:** <https://www.nexusmods.com/taleofimmortal/mods/60>
 **Bugs & feedback:** <https://github.com/4azuo/GuiGuBaHuang-Taoist/issues/13>, or tell me here
 
 Free, and stays free. A 👍 on the Workshop helps a lot · [Ko-fi](<https://ko-fi.com/fouru>) · [Patreon](<https://www.patreon.com/cw/Fouru>)
-**Whose head did you put a price on first?** 👇
+**Who robbed you first?** 👇
