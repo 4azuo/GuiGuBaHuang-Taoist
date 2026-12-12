@@ -27,8 +27,8 @@ The S&M ("sadism & masochism") difficulty configs, edited in the "S&M Configs" w
 | `HideReloadButton` | off | +5,000 (enables Onelife) | UIEvent |
 | `LostItemWhenDie` | off | +10,000 | [BattleRewardEventV2](BattleRewardEventV2.md) |
 | `LostMoneyWhenDie` | **on** | +1,000 | BattleRewardEventV2 |
-| `ComaWhenDie` (6.6.0) | **on** | off: -1,000 (not counted with Onelife) | BattleRewardEventV2: a coma of 2 + grade months when killed, the exp kept |
-| `LostExpWhenDie` (6.6.0) | off | +2,000 (not counted with Onelife) | BattleRewardEventV2: the exp of the phase lost when killed (the rule before 6.6.0); both off: no penalty |
+| `ComaWhenDie` (6.6.0) | **on** (every Level) | on: +1,000 (not counted with Onelife) | BattleRewardEventV2: a coma of 2 + grade months when killed, the exp kept |
+| `LostExpWhenDie` (6.6.0) | off (on from Level 6) | on: +2,000 (not counted with Onelife) | BattleRewardEventV2: the exp of the phase lost when killed (the rule before 6.6.0); both off: no penalty |
 | `LostLifespanWhenDie` | off | +2,000 | BattleRewardEventV2 |
 | `Onelife` | off | +20,000 with AutoSaveAfterLostInBattle (which it forces on), else 0 | BattleRewardEventV2 |
 | `AutoSaveAfterLostInBattle` | off | +20,000 without Onelife (with it: counted by Onelife; 6.1.01) | BattleRewardEventV2 |

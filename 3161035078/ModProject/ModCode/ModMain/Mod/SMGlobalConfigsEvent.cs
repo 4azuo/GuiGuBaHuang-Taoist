@@ -593,10 +593,10 @@ namespace MOD_nE7UL2.Mod
             Register(() => tglLostMoneyWhenDie,
                 funcCal: s => 1000,
                 funcCond: s => s.Get().Parse<bool>());
-            // killed in battle (One life: the character dies, not counted): the coma (default) 0 P, off -1000; the exp lost +2000
+            // killed in battle (One life: the character dies, not counted): the coma +1000, the exp lost +2000 (off: 0)
             Register(() => tglComaWhenDie,
-                funcCal: s => -1000,
-                funcCond: s => !s.Get().Parse<bool>() && !tglSysOnelife.Get().Parse<bool>());
+                funcCal: s => 1000,
+                funcCond: s => s.Get().Parse<bool>() && !tglSysOnelife.Get().Parse<bool>());
             Register(() => tglLostExpWhenDie,
                 funcCal: s => 2000,
                 funcCond: s => s.Get().Parse<bool>() && !tglSysOnelife.Get().Parse<bool>());
@@ -1023,10 +1023,7 @@ namespace MOD_nE7UL2.Mod
                     uiCustom.AddToolTipButton(GameTool.LS("other500020039")).Pos(uiCustom.Columns[0], uiCustom.Rows[0] + UIHelper.GetUIDeltaY());
                     uiCustom.AddText(col, row++, SectionTitle("smcfgs168")).Format(SECTION_COLOR, 18, FontStyle.Bold).Align(TextAnchor.MiddleRight);
                     tglNoStory = uiCustom.AddCompositeToggle(col, row++, GameTool.LS("smcfgs167"), NoStory, GameTool.LS("smcfgs102"));
-                    row++;
-                    foreach (var key in STORY_DESCRIPTIONS)
-                        foreach (var line in TextWrapHelper.WrapWidth("- " + GameTool.LS(key), WRAP_STORY))
-                            uiCustom.AddText(col - 1, row++, line).Format(null, 13).Align(TextAnchor.MiddleLeft);
+                    AddStoryList(row + 1);
 
                     AddDifButtons();
                 }
@@ -1071,6 +1068,67 @@ namespace MOD_nE7UL2.Mod
         private static float levelButtonsLeft = float.MaxValue;
         /// <summary>The left edge of the Level buttons (tests).</summary>
         public static float LevelButtonsLeft => levelButtonsLeft;
+
+        /// <summary>
+        /// The NPC storylines of page 5 in two columns, from <paramref name="firstRow"/> to the row above the page buttons:
+        /// the name of a story in bold (the color of the section titles), its text wrapped to the width of a column, a small
+        /// gap between two stories. The font (13, else 12, else 11) and the line spacing shrink until every line fits (one
+        /// column of 24 stories ran over the page buttons and the red line of the window).
+        /// </summary>
+        private void AddStoryList(int firstRow)
+        {
+            var dx = UIHelper.GetUIDeltaX();
+            var dy = UIHelper.GetUIDeltaY();
+            var left = uiCustom.Columns[Math.Min(1, uiCustom.LastCol)];
+            var right = uiCustom.Columns[Math.Min(30, uiCustom.LastCol)] - dx * 1.5f;   // before the Level buttons
+            var colW = (right - left - dx) / 2f;                                          // a column step between the two
+            var top = uiCustom.Rows[Math.Min(firstRow, uiCustom.LastRow)];
+            var bottom = uiCustom.Rows[Math.Max(Math.Min(firstRow, uiCustom.LastRow), uiCustom.LastRow - 1)];
+            const float STORY_GAP = 0.4f;   // lines between two stories
+
+            List<List<string>> stories = null;
+            int split = 0, fsize = 13;
+            var spacing = dy;
+            foreach (var size in new[] { 13, 12, 11 })
+            {
+                fsize = size;
+                stories = STORY_DESCRIPTIONS.Select(k => TextWrapHelper.WrapPixels(GameTool.LS(k), colW, size)).ToList();
+                // the left column takes the stories until about half of the lines (the reading order: down, then right)
+                var total = stories.Sum(x => x.Count + STORY_GAP);
+                float acc = 0f;
+                for (split = 0; split < stories.Count - 1 && acc + (stories[split].Count + STORY_GAP) / 2f < total / 2f; split++)
+                    acc += stories[split].Count + STORY_GAP;
+                float Height(IEnumerable<List<string>> col) => col.Sum(x => x.Count + STORY_GAP) - STORY_GAP - 1f;
+                var lines = Math.Max(Height(stories.Take(split)), Height(stories.Skip(split)));
+                spacing = lines <= 0f ? dy : Math.Min(dy, (top - bottom) / lines);
+                if (spacing >= size * 1.3f) break;   // the lines do not touch
+            }
+
+            for (var c = 0; c < 2; c++)
+            {
+                var x = left + c * (colW + dx);
+                var y = top;
+                foreach (var story in c == 0 ? stories.Take(split) : stories.Skip(split))
+                {
+                    for (var i = 0; i < story.Count; i++)
+                    {
+                        var line = i == 0 ? StoryName(story[i]) : story[i];
+                        var txt = uiCustom.AddText(x, y, line).Format(null, fsize).Align(TextAnchor.MiddleLeft);
+                        txt.Item.supportRichText = true;
+                        y -= spacing;
+                    }
+                    y -= spacing * STORY_GAP;
+                }
+            }
+        }
+
+        /// <summary>The first line of a storyline with its name (before the first colon) in bold, in the color of the section titles.</summary>
+        private static string StoryName(string line)
+        {
+            var i = line.IndexOfAny(new[] { ':', '：' });
+            if (i <= 0) return line;
+            return $"<b><color=#731F14>{line.Substring(0, i)}</color></b>{line.Substring(i)}";
+        }
 
         /// <summary>Pages after the last one: the options of the loaded mods which ship some (e.g. Dao of Creation). They do
         /// not change the score; a mod whose values file cannot be read has no page (the file is left alone).</summary>
@@ -1497,8 +1555,8 @@ namespace MOD_nE7UL2.Mod
             tglAllowRepairGodWeapon.Set(false);
             tglAllFunctionsApplyToNearestUnits.Set(false);
             tglLostMoneyWhenDie.Set(level > 0);
-            tglComaWhenDie.Set(true);       // the presets keep the coma (the exp lost: the player's choice)
-            tglLostExpWhenDie.Set(false);
+            tglComaWhenDie.Set(true);       // the presets keep the coma
+            tglLostExpWhenDie.Set(level > 5);   // the exp lost from Level 6
             foreach (var s in slSkills) s.Set(0f);   // as in mod_configs.json: the presets keep their scores
             tglNoConstitution.Set(false);
             tglNoNpcConceal.Set(true);   // the hidden NPC info is off by default (the player turns it on)
