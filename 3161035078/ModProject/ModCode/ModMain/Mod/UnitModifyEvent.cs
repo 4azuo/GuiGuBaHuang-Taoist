@@ -226,13 +226,13 @@ namespace MOD_nE7UL2.Mod
         #region WUnit
         /// <summary>
         /// Extra atk the mod adds to the world unit (artifacts, expertise, refine adjustments, Qi...).
-        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle); hooked into the DynInt by AddWUnitModifier.
+        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle; in a battle read from the cache, computed once when missing: the cache is emptied every month); hooked into the DynInt by AddWUnitModifier.
         /// </summary>
         public static int GetAdjustAtk(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_atk";
-            if (GameHelper.IsInBattlle() && !_refreshing)
-                return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
+            if (GameHelper.IsInBattlle() && !_refreshing && Instance.CachedValues.ContainsKey(k))
+                return Instance.CachedValues[k];
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
                 var rs = 0;
@@ -282,13 +282,13 @@ namespace MOD_nE7UL2.Mod
 
         /// <summary>
         /// Extra def the mod adds to the world unit (artifacts, expertise, refine adjustments, Qi...).
-        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle); hooked into the DynInt by AddWUnitModifier.
+        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle; in a battle read from the cache, computed once when missing: the cache is emptied every month); hooked into the DynInt by AddWUnitModifier.
         /// </summary>
         public static int GetAdjustDef(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_def";
-            if (GameHelper.IsInBattlle() && !_refreshing)
-                return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
+            if (GameHelper.IsInBattlle() && !_refreshing && Instance.CachedValues.ContainsKey(k))
+                return Instance.CachedValues[k];
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
                 var rs = 0;
@@ -355,13 +355,13 @@ namespace MOD_nE7UL2.Mod
 
         /// <summary>
         /// Extra max hp the mod adds to the world unit (artifacts, expertise, refine adjustments, Qi...).
-        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle); hooked into the DynInt by AddWUnitModifier.
+        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle; in a battle read from the cache, computed once when missing: the cache is emptied every month); hooked into the DynInt by AddWUnitModifier.
         /// </summary>
         public static int GetAdjustMaxHp(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_mhp";
-            if (GameHelper.IsInBattlle() && !_refreshing)
-                return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
+            if (GameHelper.IsInBattlle() && !_refreshing && Instance.CachedValues.ContainsKey(k))
+                return Instance.CachedValues[k];
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
                 var rs = 0;
@@ -413,13 +413,13 @@ namespace MOD_nE7UL2.Mod
 
         /// <summary>
         /// Extra max mp the mod adds to the world unit (artifacts, expertise, refine adjustments, Qi...).
-        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle); hooked into the DynInt by AddWUnitModifier.
+        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle; in a battle read from the cache, computed once when missing: the cache is emptied every month); hooked into the DynInt by AddWUnitModifier.
         /// </summary>
         public static int GetAdjustMaxMp(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_mmp";
-            if (GameHelper.IsInBattlle() && !_refreshing)
-                return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
+            if (GameHelper.IsInBattlle() && !_refreshing && Instance.CachedValues.ContainsKey(k))
+                return Instance.CachedValues[k];
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
                 var rs = 0;
@@ -459,13 +459,13 @@ namespace MOD_nE7UL2.Mod
 
         /// <summary>
         /// Extra max sp the mod adds to the world unit (artifacts, expertise, refine adjustments, Qi...).
-        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle); hooked into the DynInt by AddWUnitModifier.
+        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle; in a battle read from the cache, computed once when missing: the cache is emptied every month); hooked into the DynInt by AddWUnitModifier.
         /// </summary>
         public static int GetAdjustMaxSp(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_msp";
-            if (GameHelper.IsInBattlle() && !_refreshing)
-                return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
+            if (GameHelper.IsInBattlle() && !_refreshing && Instance.CachedValues.ContainsKey(k))
+                return Instance.CachedValues[k];
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
                 var rs = 0;
@@ -498,13 +498,13 @@ namespace MOD_nE7UL2.Mod
 
         /// <summary>
         /// Extra max dp the mod adds to the world unit (artifacts, expertise, refine adjustments, Qi...).
-        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle); hooked into the DynInt by AddWUnitModifier.
+        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle; in a battle read from the cache, computed once when missing: the cache is emptied every month); hooked into the DynInt by AddWUnitModifier.
         /// </summary>
         public static int GetAdjustMaxDp(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_mdp";
-            if (GameHelper.IsInBattlle() && !_refreshing)
-                return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
+            if (GameHelper.IsInBattlle() && !_refreshing && Instance.CachedValues.ContainsKey(k))
+                return Instance.CachedValues[k];
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
                 var rs = 0;
@@ -521,13 +521,13 @@ namespace MOD_nE7UL2.Mod
 
         /// <summary>
         /// Extra speed the mod adds to the world unit (artifacts, expertise, refine adjustments, Qi...).
-        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle); hooked into the DynInt by AddWUnitModifier.
+        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle; in a battle read from the cache, computed once when missing: the cache is emptied every month); hooked into the DynInt by AddWUnitModifier.
         /// </summary>
         public static int GetAdjustSpeed(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_speed";
-            if (GameHelper.IsInBattlle() && !_refreshing)
-                return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
+            if (GameHelper.IsInBattlle() && !_refreshing && Instance.CachedValues.ContainsKey(k))
+                return Instance.CachedValues[k];
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
                 var rs = 0;
@@ -552,13 +552,13 @@ namespace MOD_nE7UL2.Mod
 
         /// <summary>
         /// Extra blade the mod adds to the world unit (artifacts, expertise, refine adjustments, Qi...).
-        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle); hooked into the DynInt by AddWUnitModifier.
+        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle; in a battle read from the cache, computed once when missing: the cache is emptied every month); hooked into the DynInt by AddWUnitModifier.
         /// </summary>
         public static int GetAdjustBlade(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_blade";
-            if (GameHelper.IsInBattlle() && !_refreshing)
-                return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
+            if (GameHelper.IsInBattlle() && !_refreshing && Instance.CachedValues.ContainsKey(k))
+                return Instance.CachedValues[k];
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
                 var rs = 0;
@@ -573,13 +573,13 @@ namespace MOD_nE7UL2.Mod
 
         /// <summary>
         /// Extra earth the mod adds to the world unit (artifacts, expertise, refine adjustments, Qi...).
-        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle); hooked into the DynInt by AddWUnitModifier.
+        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle; in a battle read from the cache, computed once when missing: the cache is emptied every month); hooked into the DynInt by AddWUnitModifier.
         /// </summary>
         public static int GetAdjustEarth(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_earth";
-            if (GameHelper.IsInBattlle() && !_refreshing)
-                return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
+            if (GameHelper.IsInBattlle() && !_refreshing && Instance.CachedValues.ContainsKey(k))
+                return Instance.CachedValues[k];
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
                 var rs = 0;
@@ -594,13 +594,13 @@ namespace MOD_nE7UL2.Mod
 
         /// <summary>
         /// Extra finger the mod adds to the world unit (artifacts, expertise, refine adjustments, Qi...).
-        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle); hooked into the DynInt by AddWUnitModifier.
+        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle; in a battle read from the cache, computed once when missing: the cache is emptied every month); hooked into the DynInt by AddWUnitModifier.
         /// </summary>
         public static int GetAdjustFinger(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_finger";
-            if (GameHelper.IsInBattlle() && !_refreshing)
-                return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
+            if (GameHelper.IsInBattlle() && !_refreshing && Instance.CachedValues.ContainsKey(k))
+                return Instance.CachedValues[k];
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
                 var rs = 0;
@@ -617,13 +617,13 @@ namespace MOD_nE7UL2.Mod
 
         /// <summary>
         /// Extra fire the mod adds to the world unit (artifacts, expertise, refine adjustments, Qi...).
-        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle); hooked into the DynInt by AddWUnitModifier.
+        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle; in a battle read from the cache, computed once when missing: the cache is emptied every month); hooked into the DynInt by AddWUnitModifier.
         /// </summary>
         public static int GetAdjustFire(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_fire";
-            if (GameHelper.IsInBattlle() && !_refreshing)
-                return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
+            if (GameHelper.IsInBattlle() && !_refreshing && Instance.CachedValues.ContainsKey(k))
+                return Instance.CachedValues[k];
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
                 var rs = 0;
@@ -638,13 +638,13 @@ namespace MOD_nE7UL2.Mod
 
         /// <summary>
         /// Extra fist the mod adds to the world unit (artifacts, expertise, refine adjustments, Qi...).
-        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle); hooked into the DynInt by AddWUnitModifier.
+        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle; in a battle read from the cache, computed once when missing: the cache is emptied every month); hooked into the DynInt by AddWUnitModifier.
         /// </summary>
         public static int GetAdjustFist(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_fist";
-            if (GameHelper.IsInBattlle() && !_refreshing)
-                return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
+            if (GameHelper.IsInBattlle() && !_refreshing && Instance.CachedValues.ContainsKey(k))
+                return Instance.CachedValues[k];
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
                 var rs = 0;
@@ -661,13 +661,13 @@ namespace MOD_nE7UL2.Mod
 
         /// <summary>
         /// Extra froze the mod adds to the world unit (artifacts, expertise, refine adjustments, Qi...).
-        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle); hooked into the DynInt by AddWUnitModifier.
+        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle; in a battle read from the cache, computed once when missing: the cache is emptied every month); hooked into the DynInt by AddWUnitModifier.
         /// </summary>
         public static int GetAdjustFroze(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_froze";
-            if (GameHelper.IsInBattlle() && !_refreshing)
-                return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
+            if (GameHelper.IsInBattlle() && !_refreshing && Instance.CachedValues.ContainsKey(k))
+                return Instance.CachedValues[k];
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
                 var rs = 0;
@@ -682,13 +682,13 @@ namespace MOD_nE7UL2.Mod
 
         /// <summary>
         /// Extra palm the mod adds to the world unit (artifacts, expertise, refine adjustments, Qi...).
-        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle); hooked into the DynInt by AddWUnitModifier.
+        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle; in a battle read from the cache, computed once when missing: the cache is emptied every month); hooked into the DynInt by AddWUnitModifier.
         /// </summary>
         public static int GetAdjustPalm(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_pallm";
-            if (GameHelper.IsInBattlle() && !_refreshing)
-                return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
+            if (GameHelper.IsInBattlle() && !_refreshing && Instance.CachedValues.ContainsKey(k))
+                return Instance.CachedValues[k];
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
                 var rs = 0;
@@ -705,13 +705,13 @@ namespace MOD_nE7UL2.Mod
 
         /// <summary>
         /// Extra spear the mod adds to the world unit (artifacts, expertise, refine adjustments, Qi...).
-        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle); hooked into the DynInt by AddWUnitModifier.
+        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle; in a battle read from the cache, computed once when missing: the cache is emptied every month); hooked into the DynInt by AddWUnitModifier.
         /// </summary>
         public static int GetAdjustSpear(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_spear";
-            if (GameHelper.IsInBattlle() && !_refreshing)
-                return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
+            if (GameHelper.IsInBattlle() && !_refreshing && Instance.CachedValues.ContainsKey(k))
+                return Instance.CachedValues[k];
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
                 var rs = 0;
@@ -726,13 +726,13 @@ namespace MOD_nE7UL2.Mod
 
         /// <summary>
         /// Extra sword the mod adds to the world unit (artifacts, expertise, refine adjustments, Qi...).
-        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle); hooked into the DynInt by AddWUnitModifier.
+        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle; in a battle read from the cache, computed once when missing: the cache is emptied every month); hooked into the DynInt by AddWUnitModifier.
         /// </summary>
         public static int GetAdjustSword(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_sword";
-            if (GameHelper.IsInBattlle() && !_refreshing)
-                return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
+            if (GameHelper.IsInBattlle() && !_refreshing && Instance.CachedValues.ContainsKey(k))
+                return Instance.CachedValues[k];
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
                 var rs = 0;
@@ -747,13 +747,13 @@ namespace MOD_nE7UL2.Mod
 
         /// <summary>
         /// Extra thunder the mod adds to the world unit (artifacts, expertise, refine adjustments, Qi...).
-        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle); hooked into the DynInt by AddWUnitModifier.
+        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle; in a battle read from the cache, computed once when missing: the cache is emptied every month); hooked into the DynInt by AddWUnitModifier.
         /// </summary>
         public static int GetAdjustThunder(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_thunder";
-            if (GameHelper.IsInBattlle() && !_refreshing)
-                return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
+            if (GameHelper.IsInBattlle() && !_refreshing && Instance.CachedValues.ContainsKey(k))
+                return Instance.CachedValues[k];
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
                 var rs = 0;
@@ -768,13 +768,13 @@ namespace MOD_nE7UL2.Mod
 
         /// <summary>
         /// Extra wind the mod adds to the world unit (artifacts, expertise, refine adjustments, Qi...).
-        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle); hooked into the DynInt by AddWUnitModifier.
+        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle; in a battle read from the cache, computed once when missing: the cache is emptied every month); hooked into the DynInt by AddWUnitModifier.
         /// </summary>
         public static int GetAdjustWind(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_wind";
-            if (GameHelper.IsInBattlle() && !_refreshing)
-                return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
+            if (GameHelper.IsInBattlle() && !_refreshing && Instance.CachedValues.ContainsKey(k))
+                return Instance.CachedValues[k];
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
                 var rs = 0;
@@ -789,13 +789,13 @@ namespace MOD_nE7UL2.Mod
 
         /// <summary>
         /// Extra wood the mod adds to the world unit (artifacts, expertise, refine adjustments, Qi...).
-        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle); hooked into the DynInt by AddWUnitModifier.
+        /// Cached per unit per month in CachedValues (always recalculated for the player outside battle; in a battle read from the cache, computed once when missing: the cache is emptied every month); hooked into the DynInt by AddWUnitModifier.
         /// </summary>
         public static int GetAdjustWood(WorldUnitBase wunit)
         {
             var k = $"{wunit.GetUnitId()}_wood";
-            if (GameHelper.IsInBattlle() && !_refreshing)
-                return Instance.CachedValues.ContainsKey(k) ? Instance.CachedValues[k] : 0;
+            if (GameHelper.IsInBattlle() && !_refreshing && Instance.CachedValues.ContainsKey(k))
+                return Instance.CachedValues[k];
             if (!Instance.CachedValues.ContainsKey(k) || wunit.IsPlayer())
             {
                 var rs = 0;
