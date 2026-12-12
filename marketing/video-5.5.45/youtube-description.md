@@ -21,10 +21,10 @@ Taoist is a hardcore rework of Tale of Immortal (鬼谷八荒): a living world, 
 ▶ Taoist (Steam Workshop): https://steamcommunity.com/sharedfiles/filedetails/?id=3161035078
 ▶ Taoist (Nexus Mods, manual download): https://www.nexusmods.com/taleofimmortal/mods/60
 ▶ Fouru's ModLib (required, Steam Workshop): https://steamcommunity.com/sharedfiles/filedetails/?id=3385996759
-💻 GitHub (source, bugs, ideas): https://github.com/4azuo/GuiGuBaHuang-Taoist
+💻 GitHub (source code): https://github.com/4azuo/GuiGuBaHuang-Taoist
 ♥ Support the work on Ko-fi: https://ko-fi.com/fouru
 ♥ Patreon: https://www.patreon.com/cw/Fouru
-💬 Discord (news, questions, bug reports): https://discord.gg/42Qw4jH8Ru
+💬 Discord (news, questions, bugs and feedback): https://discord.gg/42Qw4jH8Ru
 
 ⚙ How to install
 1. Subscribe to Fouru's ModLib and Taoist on the Steam Workshop
@@ -51,7 +51,7 @@ Taoist is a hardcore rework of Tale of Immortal (鬼谷八荒): a living world, 
 • More NPC storylines with drawn scenes, real battles and several endings
 • …and more features with every update
 
-🐞 Found a bug or have an idea? Open an issue on GitHub or leave a comment below.
+🐞 Found a bug or have an idea? Tell me on the Discord server: https://discord.gg/42Qw4jH8Ru
 
 Music: "Samurai" by eBunny (Pixabay)
 

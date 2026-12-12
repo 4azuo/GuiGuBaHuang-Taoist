@@ -352,5 +352,5 @@ Optional. System Protection may be disabled, or a restore point was created with
 ## Support
 
 - **Repository:** https://github.com/4azuo/GuiGuBaHuang-Taoist
-- **Issues:** https://github.com/4azuo/GuiGuBaHuang-Taoist/issues
+- **Bugs and feedback:** the Discord server, https://discord.gg/42Qw4jH8Ru
 - **Author:** 4azuo
