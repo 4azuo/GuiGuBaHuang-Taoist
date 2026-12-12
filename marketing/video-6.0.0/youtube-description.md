@@ -25,10 +25,10 @@ Taoist 6.0 brings the cultivator clans to Tale of Immortal (鬼谷八荒): build
 ▶ Taoist (Steam Workshop): https://steamcommunity.com/sharedfiles/filedetails/?id=3161035078
 ▶ Taoist (Nexus Mods, manual download): https://www.nexusmods.com/taleofimmortal/mods/60
 ▶ Fouru's ModLib (required, Steam Workshop): https://steamcommunity.com/sharedfiles/filedetails/?id=3385996759
-💻 GitHub (source, bugs, ideas): https://github.com/4azuo/GuiGuBaHuang-Taoist
+💻 GitHub (source code): https://github.com/4azuo/GuiGuBaHuang-Taoist
 ♥ Support the work on Ko-fi: https://ko-fi.com/fouru
 ♥ Patreon: https://www.patreon.com/cw/Fouru
-💬 Discord (news, questions, bug reports): https://discord.gg/42Qw4jH8Ru
+💬 Discord (news, questions, bugs and feedback): https://discord.gg/42Qw4jH8Ru
 📺 The previous video (every feature up to 5.5.45): https://www.youtube.com/watch?v=_aV8PC5sAQ4
 
 ⚙ How to install
@@ -61,7 +61,7 @@ Taoist 6.0 brings the cultivator clans to Tale of Immortal (鬼谷八荒): build
 • 6.1: elders fight in the clan wars – and a disloyal one may turn on its clan mid-battle
 • …and more features with every update
 
-🐞 Found a bug or have an idea? Open an issue on GitHub or leave a comment below.
+🐞 Found a bug or have an idea? Tell me on the Discord server: https://discord.gg/42Qw4jH8Ru
 
 Music: "Chinese Oriental Asian Love Music Loop" by Dvir Silverstone (Pixabay)
 

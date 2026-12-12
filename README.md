@@ -106,8 +106,7 @@ or your Steam account.
 
 ## Feedback
 
-[Feedback page](https://github.com/4azuo/GuiGuBaHuang-Taoist/issues/13). If your feedback is not about Taoist, please
-open a new issue.
+Bugs and feedback: on the [Discord server](https://discord.gg/42Qw4jH8Ru).
 
 ## Make your own mod
 
