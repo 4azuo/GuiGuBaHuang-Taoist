@@ -211,6 +211,7 @@
     <Compile Include="Mod\ContributionExchangeEvent.cs" />
     <Compile Include="Mod\RealTrialEvent.cs" />
     <Compile Include="Mod\BattleEvent.cs" />
+    <Compile Include="Mod\BattleEvent.Spoils.cs" />
     <Compile Include="Mod\BattleEvent.TownLaw.cs" />
     <Compile Include="Mod\BattleManashieldEvent.cs" />
     <Compile Include="Mod\NpcAutoEvent.cs" />

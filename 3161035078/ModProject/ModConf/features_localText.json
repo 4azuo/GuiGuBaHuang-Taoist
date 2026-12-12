@@ -5438,5 +5438,109 @@
     "ch": "你向情夫/情妇{0}发起了挑战",
     "tc": "你向情夫/情婦{0}發起了挑戰",
     "kr": "당신은 정부 {0}에게 결투를 신청했다"
+  },
+  {
+    "id": -1000006783,
+    "key": "log_team_spoils",
+    "en": "{0} robbed {1} from the spoils and left your team",
+    "ch": "{0}从战利品中夺走了{1}，离开了你的队伍",
+    "tc": "{0}從戰利品中奪走了{1}，離開了你的隊伍",
+    "kr": "{0}이(가) 전리품에서 {1}을(를) 빼앗아 너의 무리를 떠났다"
+  },
+  {
+    "id": -1000006784,
+    "key": "team_spoils_say0",
+    "en": "You thought I had forgotten? I followed you only to wait for this moment. This treasure is the first payment of what you owe me.",
+    "ch": "你以为我忘了吗？我跟着你，不过是在等这一刻。这件宝物，就当是你欠我的第一笔债。",
+    "tc": "你以為我忘了嗎？我跟著你，不過是在等這一刻。這件寶物，就當是你欠我的第一筆債。",
+    "kr": "내가 잊은 줄 알았나? 너를 따른 건 이 순간을 기다렸기 때문이다. 이 보물은 네가 진 빚의 첫 갚음이다."
+  },
+  {
+    "id": -1000006785,
+    "key": "team_spoils_say1",
+    "en": "A treasure like this would be wasted on you. Forgive me, leader... no, I do not ask it. Power waits for no one, and neither do I.",
+    "ch": "这样的宝物放在你手里太可惜了。对不住了，队长……不，我也不求你原谅。机缘不等人，我也不等。",
+    "tc": "這樣的寶物放在你手裡太可惜了。對不住了，隊長……不，我也不求你原諒。機緣不等人，我也不等。",
+    "kr": "이런 보물은 네 손에선 썩을 뿐이다. 미안하다, 대장... 아니, 용서는 구하지 않겠다. 기연은 아무도 기다리지 않고, 나도 마찬가지다."
+  },
+  {
+    "id": -1000006786,
+    "key": "team_spoils_say2",
+    "en": "On every road we walked I swallowed my doubts. No more. Your way is not mine; this treasure will serve my way better than yours.",
+    "ch": "一路同行，我把疑虑都咽了下去。到此为止吧。你的道不是我的道，这件宝物在我手里更能成全我的道。",
+    "tc": "一路同行，我把疑慮都嚥了下去。到此為止吧。你的道不是我的道，這件寶物在我手裡更能成全我的道。",
+    "kr": "함께 걸은 길마다 의심을 삼켜 왔다. 이제 그만이다. 네 도는 내 도가 아니다. 이 보물은 내 도에 더 쓸모가 있다."
+  },
+  {
+    "id": -1000006787,
+    "key": "team_spoils_say3",
+    "en": "Loyalty? I walk the crooked road, remember. I stayed while it paid, and today it paid well. Keep your life, leader. I'll keep this.",
+    "ch": "忠诚？别忘了我走的是邪道。有利可图我便留下，今日这笔利够大了。命留给你，宝物归我。",
+    "tc": "忠誠？別忘了我走的是邪道。有利可圖我便留下，今日這筆利夠大了。命留給你，寶物歸我。",
+    "kr": "충성? 내가 걷는 길이 사도라는 걸 잊었나. 이득이 있는 동안만 머물렀고, 오늘 그 이득이 충분했다. 목숨은 남겨 주지, 대장. 이건 내가 가져간다."
+  },
+  {
+    "id": -1000006788,
+    "key": "team_spoils_why0",
+    "en": "a grudge against you (intimacy -160 or lower): a hater only waits for the chance",
+    "ch": "对你怀恨在心（好感-160或更低）：心怀怨恨者只是在等待时机",
+    "tc": "對你懷恨在心（好感-160或更低）：心懷怨恨者只是在等待時機",
+    "kr": "너에게 원한을 품음 (호감도 -160 이하): 원한을 품은 자는 기회만 기다린다"
+  },
+  {
+    "id": -1000006789,
+    "key": "team_spoils_why1",
+    "en": "a greedy heart (trait Selfish, Evil or Power-hungry): a great treasure weighs more than a bond",
+    "ch": "贪婪之心（性格自私、邪恶或贪权）：重宝当前，情谊便轻了",
+    "tc": "貪婪之心（性格自私、邪惡或貪權）：重寶當前，情誼便輕了",
+    "kr": "탐욕스러운 마음 (성격 이기적, 사악 또는 권력욕): 큰 보물 앞에서 정은 가볍다"
+  },
+  {
+    "id": -1000006790,
+    "key": "team_spoils_why2",
+    "en": "the other way: your stands (righteous - demonic) differ more than your bond can bridge",
+    "ch": "道不同：你们的立场（正-邪）相差太远，情谊已无法弥合",
+    "tc": "道不同：你們的立場（正-邪）相差太遠，情誼已無法彌合",
+    "kr": "다른 길: 두 사람의 입장(정-사) 차이가 정으로 메울 수 없을 만큼 크다"
+  },
+  {
+    "id": -1000006791,
+    "key": "team_spoils_why3",
+    "en": "an evil cultivator (demonic stand far above the righteous one): the evil keep faith only while it pays, however close they are",
+    "ch": "邪修（邪道值远高于正道值）：邪修只在有利可图时守信，无论交情多深",
+    "tc": "邪修（邪道值遠高於正道值）：邪修只在有利可圖時守信，無論交情多深",
+    "kr": "사도 수사 (사도 수치가 정도 수치보다 훨씬 높음): 사도는 아무리 가까워도 이득이 있을 때만 신의를 지킨다"
+  },
+  {
+    "id": -1000006792,
+    "key": "team_spoils_note",
+    "en": "[{0} took {1} (level {2}) from the spoils of the battle and left your team.\nWhy: {3}.\nA treasure of level 5 or more tempts every member who is not loyal, the less the closer they are (an evil one is held back by the bond only half as much); a friend never turns on you in a battle, but the spoils may still tempt it. You and {0} now hate each other (+{4}).]",
+    "ch": "[{0}从战利品中拿走了{1}（{2}阶），离开了你的队伍。\n原因：{3}。\n5阶及以上的宝物会诱惑每一个不忠的队员，交情越深越不易动心（邪修受交情的牵制只有一半）；挚友在战斗中绝不会倒戈，但战利品仍可能让其动摇。你与{0}从此互相仇恨（+{4}）。]",
+    "tc": "[{0}從戰利品中拿走了{1}（{2}階），離開了你的隊伍。\n原因：{3}。\n5階及以上的寶物會誘惑每一個不忠的隊員，交情越深越不易動心（邪修受交情的牽制只有一半）；摯友在戰鬥中絕不會倒戈，但戰利品仍可能讓其動搖。你與{0}從此互相仇恨（+{4}）。]",
+    "kr": "[{0}이(가) 전리품에서 {1}({2}단계)을(를) 가져가 너의 무리를 떠났다.\n이유: {3}.\n5단계 이상의 보물은 충성스럽지 않은 모든 동료를 유혹하며, 가까울수록 덜 흔들린다 (사도는 정에 절반만 붙잡힌다). 친구는 전투 중에 배신하지 않지만 전리품에는 흔들릴 수 있다. 이제 너와 {0}은(는) 서로를 증오한다 (+{4}).]"
+  },
+  {
+    "id": -1000006793,
+    "key": "team_spoils_o1",
+    "en": "So that is who you were...",
+    "ch": "原来你是这样的人……",
+    "tc": "原來你是這樣的人……",
+    "kr": "네가 이런 자였구나..."
+  },
+  {
+    "id": -1000006794,
+    "key": "team_betray_note",
+    "en": "[{0} turned on you in the battle and left your team.\nWhy: {1}.\nIn a battle a member who is not loyal (a grudge, a greedy heart, the other way, evil) may turn on you, the less the closer it is; a friend (intimacy 180 or more) never does. You and {0} now hate each other (+{2}).]",
+    "ch": "[{0}在战斗中倒戈，离开了你的队伍。\n原因：{1}。\n战斗中，不忠的队员（心怀怨恨、贪婪、道不同、邪修）可能倒戈，交情越深越不会；挚友（好感180以上）绝不会。你与{0}从此互相仇恨（+{2}）。]",
+    "tc": "[{0}在戰鬥中倒戈，離開了你的隊伍。\n原因：{1}。\n戰鬥中，不忠的隊員（心懷怨恨、貪婪、道不同、邪修）可能倒戈，交情越深越不會；摯友（好感180以上）絕不會。你與{0}從此互相仇恨（+{2}）。]",
+    "kr": "[{0}이(가) 전투 중에 너를 배신하고 무리를 떠났다.\n이유: {1}.\n전투 중 충성스럽지 않은 동료(원한, 탐욕, 다른 길, 사도)는 배신할 수 있으며, 가까울수록 덜하다. 친구(호감도 180 이상)는 절대 배신하지 않는다. 이제 너와 {0}은(는) 서로를 증오한다 (+{2}).]"
+  },
+  {
+    "id": -1000006795,
+    "key": "log_team_betray",
+    "en": "{0} turned on you in a battle and left your team",
+    "ch": "{0}在战斗中倒戈，离开了你的队伍",
+    "tc": "{0}在戰鬥中倒戈，離開了你的隊伍",
+    "kr": "{0}이(가) 전투 중에 배신하고 너의 무리를 떠났다"
   }
 ]

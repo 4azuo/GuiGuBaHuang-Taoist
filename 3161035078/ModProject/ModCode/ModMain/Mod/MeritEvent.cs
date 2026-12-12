@@ -209,7 +209,7 @@ namespace MOD_nE7UL2.Mod
             return after - before;
         }
 
-        /// <summary>Keeps the Luck given by the merit in step with the level.</summary>
+        /// <summary>Keeps the Luck given by the merit and the destiny of the level in step with the level.</summary>
         public static void Sync(WorldUnitBase wunit)
         {
             var d = Get(wunit);
@@ -221,6 +221,39 @@ namespace MOD_nE7UL2.Mod
                 wunit.AddProperty<int>(UnitPropertyEnum.Luck, luck - d.LuckGiven);
                 d.LuckGiven = luck;
             }
+            SyncDestiny(wunit);
+        }
+
+        // ------------------------------------------------------------------ destinies of the levels (6.6.2)
+
+        /// <summary>
+        /// Every level of merit is a destiny the player sees (merit_roleCreateFeature.json, group 420312000): merit
+        /// pushes the stand to the righteous way (StandUp + STAND_PER_LEVEL a level, 10), karma to the demonic one (StandDown);
+        /// a level lost takes its destiny away (and its stand with it).
+        /// </summary>
+        public const int STAND_PER_LEVEL = 10;
+        public const int DESTINY_BASE = 420312000;
+        /// <summary>The destiny of a level: 420312001..006 merit, 420312011..013 karma, 0 at level 0.</summary>
+        public static int DestinyOf(int level) =>
+            level > 0 ? DESTINY_BASE + Math.Min(level, MAX_LEVEL) : level < 0 ? DESTINY_BASE + 10 + Math.Min(-level, -MIN_LEVEL) : 0;
+        /// <summary>Stand given by the destiny of a level: StandUp for merit, StandDown for karma.</summary>
+        public static int StandOf(int level) => STAND_PER_LEVEL * Math.Abs(level);
+
+        /// <summary>The unit's destiny of merit follows its level. Not in a battle (a luck cannot be added there): monthly, back on the map.</summary>
+        public static void SyncDestiny(WorldUnitBase u)
+        {
+            if (u == null || u.isDie || GameHelper.IsInBattlle()) return;
+            try
+            {
+                var want = Get(u) == null ? 0 : DestinyOf(Level(u));
+                for (var l = MIN_LEVEL; l <= MAX_LEVEL; l++)
+                {
+                    var id = DestinyOf(l);
+                    if (id != 0 && id != want && u.GetLuck(id) != null) u.DelLuck(id);
+                }
+                if (want > 0 && u.GetLuck(want) == null) u.AddLuck(want);
+            }
+            catch (Exception ex) { DebugHelper.WriteLine($"MeritDestiny {u.GetUnitId()}: {ex.Message}"); }
         }
 
         // ------------------------------------------------------------------ bonuses (UnitModifyEvent, RealTrialEvent, BodyCulEvent)
@@ -311,6 +344,9 @@ namespace MOD_nE7UL2.Mod
             if (wunit == null || wunit.isDie)
                 return;
             var months = Math.Max(1, ModMaster.MonthsPassed);
+            // the destiny of the level (a level changed in a battle, a save of an older version)
+            if (Get(wunit) != null)
+                SyncDestiny(wunit);
             if (wunit.IsPlayer())
             {
                 var level = Level(wunit);
@@ -469,7 +505,13 @@ namespace MOD_nE7UL2.Mod
         public override void OnOpenUIEnd(OpenUIEnd e)
         {
             base.OnOpenUIEnd(e);
-            if (e.uiType.uiName == UIType.FateFeature.uiName)
+            if (e.uiType.uiName == UIType.MapMain.uiName)
+            {
+                // back on the map: the destiny of a level changed in the battle
+                if (Get(Player) != null)
+                    SyncDestiny(Player);
+            }
+            else if (e.uiType.uiName == UIType.FateFeature.uiName)
             {
                 var ui = new UICover<UIFateFeature>(e.ui);
                 MOD_nE7UL2.Helper.FateScreenLayout.Place(ui.AddButton(ui.MidCol, ui.MidRow, OpenWindow, GameTool.LS("merit_button")).Size(MOD_nE7UL2.Helper.FateScreenLayout.BUTTON_W, MOD_nE7UL2.Helper.FateScreenLayout.BUTTON_H), MOD_nE7UL2.Helper.FateScreenLayout.Slot.Merit);
@@ -514,6 +556,8 @@ namespace MOD_nE7UL2.Mod
                 ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("merit_bonus"),
                     Math.Round(AtkRate(level, steps) * 100, 1), Math.Round(DefRate(level, steps) * 100, 1), LuckOf(level, steps))).Format(null, 15);
                 ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("merit_flat"), FlatAtk(level), FlatDef(level))).Format(null, 14);
+                if (level != 0)
+                    ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS(level > 0 ? "merit_stand_up" : "merit_stand_down"), StandOf(level))).Format(null, 14);
                 TaoistSources.AddLines(ui, ref row, TaoistSources.MeritText(Player), TaoistSources.EffectsText(Player, TaoistSources.MERIT_STATS, TaoistSources.MERIT_RESISTS, 6), 6);
                 if (level < 0)
                     ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("merit_leech"), Math.Round(KARMA_LEECH * -level * 100, 1), Math.Round(KARMA_LEECH_CAP * -level * 100, 1))).Format(new Color(0.6f, 0.1f, 0.1f), 14);

@@ -200,7 +200,7 @@ namespace MOD_nE7UL2.Story
         {
             var n = U(s, "N");
             var c = U(s, "C");
-            var femaleOrSameSex = !FamilyEvent.IsMan(Player) || FamilyEvent.SameSex;
+            var female = !FamilyEvent.IsMan(Player);
             if (s.Has("rivals"))
                 Say(s, "C", "endD_Rivals", null, _ => End(s, "D_Rivals"));
             else if (n == null || n.isDie)
@@ -210,7 +210,7 @@ namespace MOD_nE7UL2.Story
                     TaoistLogEvent.Log("log_story_oxfist", OxFist());
                     End(s, "D_BrotherLost");
                 });
-            else if (femaleOrSameSex && Intim(s, "C") >= 500 && string.IsNullOrEmpty(FamilyEvent.Spouse(Player)) && c != null && string.IsNullOrEmpty(FamilyEvent.Spouse(c)))
+            else if (female && Intim(s, "C") >= 500 && string.IsNullOrEmpty(FamilyEvent.Spouse(Player)) && c != null && string.IsNullOrEmpty(FamilyEvent.Spouse(c)))
                 Say(s, "C", "endD_MurongCompanion", null, _ =>
                 {
                     FamilyEvent.SetMarried(Player, c);

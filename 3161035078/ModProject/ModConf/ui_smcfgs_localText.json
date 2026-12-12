@@ -872,14 +872,6 @@
 		"kr": "가족 시스템 없음 (출생)"
 	},
 	{
-		"id": -1000001159,
-		"key": "smcfgs159",
-		"en": "Same-sex dao companions",
-		"ch": "允许同性道侣",
-		"tc": "允許同性道侶",
-		"kr": "동성 도려 허용"
-	},
-	{
 		"id": -1000001160,
 		"key": "smcfgs160",
 		"en": "Child surname",

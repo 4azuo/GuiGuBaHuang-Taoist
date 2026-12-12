@@ -532,6 +532,8 @@ namespace UnitTests.Taoist
             const int mid = (int)UnitTraitEnum.Middle_Way, kind = (int)UnitTraitEnum.Kind, carefree = (int)UnitTraitEnum.Carefree, glory = (int)UnitTraitEnum.Glory_Hound;
             Check.Eq(true, WantedEvent.WouldAccept(mid, 0, 0, 0, 0, 10, 10, 0, 1000), "an even realm, middle way: takes it");
             Check.Eq(false, WantedEvent.WouldAccept(mid, 0, 0, 0, 0, 9, 10, 0, 1000), "a target of a higher realm: refused");
+            Check.Eq(true, WantedEvent.WouldAccept(mid, 0, 0, 0, 0, 10 + WantedEvent.MAX_REALM_GAP, 10, 0, 1000), "MaxRealmGap steps above the target: takes it");
+            Check.Eq(false, WantedEvent.WouldAccept(mid, 0, 0, 0, 0, 25, 5, 0, 1000), "a ninth realm master on a Foundation cultivator: beneath it");
             Check.Eq(false, WantedEvent.WouldAccept(kind, 0, 0, 0, 0, 10, 5, 0, 1000), "a kind heart: not on a target that is not evil");
             Check.Eq(true, WantedEvent.WouldAccept(kind, 0, 0, 0, -1, 10, 5, 0, 1000), "a kind heart: on an evil one");
             Check.Eq(false, WantedEvent.WouldAccept(mid, 0, 0, 1, 1, 10, 5, 0, 1000), "righteous never on righteous");
@@ -546,6 +548,41 @@ namespace UnitTests.Taoist
             Check.Eq(true, WantedEvent.TextMatches("", new[] { "x" }), "an empty query matches");
             Check.Eq(true, WantedEvent.TextMatches("li", new[] { "Wang", "Li Mei" }), "a part, case ignored");
             Check.Eq(false, WantedEvent.TextMatches("zhao", new[] { "Wang", null }), "no match");
+        }
+
+        [TestMethod, Description("Teams (6.6.2): the stand of each one, the evil, the tolerance of the intimacy, the betrayal in a battle and over the spoils")]
+        public void Team_StandAndBetrayal()
+        {
+            Check.Eq(-70, BattleEvent.StandScore(30, 100), "StandUp - StandDown");
+            Check.Eq(true, BattleEvent.IsEvilStand(30, 100, 2f, 30), "demonic 100 over righteous 30: evil");
+            Check.Eq(false, BattleEvent.IsEvilStand(60, 100, 2f, 30), "100 over 60: not twice");
+            Check.Eq(false, BattleEvent.IsEvilStand(0, 20, 2f, 30), "20 over 0: under the gap");
+            Check.Eq(80f, BattleEvent.StandTolerance(80, 0), "strangers: the base");
+            Check.Eq(160f, BattleEvent.StandTolerance(80, 250), "the closest: x2");
+            Check.Eq(40f, BattleEvent.StandTolerance(80, -250), "haters: x0.5");
+            Check.Eq(1f, BattleEvent.BattleBetrayFactor(0, 180), "a stranger: the rate");
+            Check.Eq(0.5f, BattleEvent.BattleBetrayFactor(90, 180), "half a friend: half the rate");
+            Check.Eq(0f, BattleEvent.BattleBetrayFactor(180, 180), "a friend never betrays in a battle");
+            Check.Eq(2f, BattleEvent.BattleBetrayFactor(-250, 180), "a hater: at most twice");
+            Check.Eq(0f, BattleEvent.LootBetrayChance(4, true, 0, 10, 20), "no item of level 5: no temptation");
+            Check.Eq(10f, BattleEvent.LootBetrayChance(5, false, 0, 10, 20), "level 5, a stranger: the rate");
+            Check.Eq(20f, BattleEvent.LootBetrayChance(6, true, 0, 10, 20), "level 6, evil, a stranger: the full rate");
+            Check.Eq(10f, BattleEvent.LootBetrayChance(6, true, 250, 10, 20), "level 6, evil, the closest: a half");
+            Check.Eq(15f, BattleEvent.LootBetrayChance(6, true, 125, 10, 20), "level 6, evil, intimacy 125: three quarters");
+            Check.Eq(5f, BattleEvent.LootBetrayChance(6, false, 250, 10, 20), "level 6, the closest: a quarter");
+            Check.Eq(10f, BattleEvent.LootBetrayChance(5, false, -100, 10, 20), "a hater: the rate");
+        }
+
+        [TestMethod, Description("Merit (6.6.2): the destinies of the levels and their stand")]
+        public void Merit_Destinies()
+        {
+            Check.Eq(0, MeritEvent.DestinyOf(0), "no merit: no destiny");
+            Check.Eq(420312001, MeritEvent.DestinyOf(1), "merit 1");
+            Check.Eq(420312006, MeritEvent.DestinyOf(6), "merit 6");
+            Check.Eq(420312011, MeritEvent.DestinyOf(-1), "karma -1");
+            Check.Eq(420312013, MeritEvent.DestinyOf(-3), "karma -3");
+            Check.Eq(60, MeritEvent.StandOf(6), "merit 6: StandUp +60");
+            Check.Eq(30, MeritEvent.StandOf(-3), "karma -3: StandDown +30");
         }
 
         [TestMethod, Description("QiCulEvent transfers (6.5.0): strain by the reserve, scheme / empowerment / backfire / detection chances, the outcome picked before and after the transfer")]

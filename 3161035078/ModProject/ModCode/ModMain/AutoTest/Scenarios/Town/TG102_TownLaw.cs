@@ -14,7 +14,8 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
     /// TG-102 (BattleEvent.TownLaw, 6.5.0): the player attacks a cultivator in a town -> the town master and the guards
     /// around step in for it a few seconds after the start (they stay out only when the player's side is far stronger);
     /// afterwards the town master holds it against the player (intimacy down, Taoist log). NPC hunters never attack where
-    /// the guards would step in (Pursuit.DaresInTown).
+    /// the guards would step in (Pursuit.DaresInTown). Only the player's own attack counts (the game's fight action marks
+    /// its target: BattleEvent.MarkPlayerAttack); a battle of an event or a story in a town does not.
     /// </summary>
     public class TG102_TownLaw : IScenarioDefinition
     {
@@ -50,6 +51,9 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     c.Assert(BattleEvent.Intervenes(299, 100), "under 3 x their power: it steps in");
                     c.Assert(!BattleEvent.Intervenes(300, 100), "3 x their power: it stays out");
                     c.Assert(!BattleEvent.Intervenes(100, 0), "nobody to step in");
+                    c.Assert(BattleEvent.IsPlayerAttack("a", 5, "a", 5), "the player chose to attack the victim this month: the law applies");
+                    c.Assert(!BattleEvent.IsPlayerAttack(null, -1, "a", 5), "a battle the player did not start (an event, a story): no law");
+                    c.Assert(!BattleEvent.IsPlayerAttack("b", 5, "a", 5) && !BattleEvent.IsPlayerAttack("a", 4, "a", 5), "another target / an old mark: no law");
                     // the guards stand by the player and the victim; NPC hunters weaker than them do not attack the victim there
                     var pos = Player.GetUnitPos();
                     foreach (var g0 in guards) g0.SetUnitPos(pos);
@@ -62,6 +66,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     // the drama of the town stepping in, answered as the player does
                     c.Bag["answered"] = AutoTestRunner.AnsweredDramas.Count;
                     AutoTestRunner.AnswerDramas(GameTool.LS("elder_betray_fight"));
+                    BattleEvent.MarkPlayerAttack(victim); // the player's own attack (the game's fight action marks it)
                     BattleHelper.StartRealDuel(victim);
                 })
                 .Wait("duel loaded", c => { StartBattle(); ProtectPlayer(); return InBattle; }, 90000, 1000)
@@ -117,6 +122,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     c.Assert(defenders.Count > 0 && defenders.All(x => MapBuildPropertyEvent.IsSchoolMember(sect, x)), $"the members around defend the sect: {defenders.Count}");
                     BattleEvent.TownLawInTests = true;
                     AutoTestRunner.AnswerDramas(GameTool.LS("elder_betray_fight"));
+                    BattleEvent.MarkPlayerAttack(sectVictim);
                     BattleHelper.StartRealDuel(sectVictim);
                 })
                 .Wait("sect duel loaded", c => { if (sect == null) return true; StartBattle(); ProtectPlayer(); return InBattle; }, 90000, 1000)

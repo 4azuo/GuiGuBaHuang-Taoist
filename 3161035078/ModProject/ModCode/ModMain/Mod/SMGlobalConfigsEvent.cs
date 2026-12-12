@@ -123,7 +123,6 @@ namespace MOD_nE7UL2.Mod
         public bool NoSeclusion { get; set; } = false;
         public bool NoForcedSeclusion { get; set; } = false;
         public bool NoFamily { get; set; } = false;
-        public bool AllowSameSexCouple { get; set; } = false;
         /// <summary>Surname of a child: 0 father, 1 mother, 2 random (FamilyEvent.Surname).</summary>
         public int ChildSurname { get; set; } = 0;
         /// <summary>When the player dies, play on as a grown-up child or grandchild (FamilyEvent).</summary>
@@ -304,7 +303,6 @@ namespace MOD_nE7UL2.Mod
         private UIItemComposite tglNoSeclusion;
         private UIItemComposite tglNoForcedSeclusion;
         private UIItemComposite tglNoFamily;
-        private UIItemComposite tglAllowSameSexCouple;
         private UIItemComposite selChildSurname;
         private UIItemComposite tglContinueAsDescendant;
         private UIItemComposite tglNoDivorce;
@@ -572,7 +570,6 @@ namespace MOD_nE7UL2.Mod
             Register(() => tglNoForcedSeclusion, funcCal: s => -2000,                                            // no heart demon / lost years
                 funcCond: s => s.Get().Parse<bool>() && !tglNoSeclusion.Get().Parse<bool>());
             Register(() => tglNoFamily, funcCal: s => 2000, funcCond: s => s.Get().Parse<bool>());             // no children, no heir
-            Register(() => tglAllowSameSexCouple, funcCal: s => 0, funcCond: s => s.Get().Parse<bool>());      // no effect on difficulty
             Register(() => selChildSurname, funcCal: s => 0, funcCond: s => false);                              // no effect on difficulty
             Register(() => tglContinueAsDescendant, funcCal: s => -10000,                                        // a second life (as No rebirth +10000)
                 funcCond: s => s.Get().Parse<bool>() && !tglNoFamily.Get().Parse<bool>());
@@ -952,7 +949,6 @@ namespace MOD_nE7UL2.Mod
                     tglNoSeclusion = uiCustom.AddCompositeToggle(col, row++, GameTool.LS("smcfgs156"), NoSeclusion, GameTool.LS("smcfgs102"));
                     tglNoForcedSeclusion = uiCustom.AddCompositeToggle(col, row++, GameTool.LS("smcfgs157"), NoForcedSeclusion, GameTool.LS("smcfgs102"));
                     tglNoFamily = uiCustom.AddCompositeToggle(col, row++, GameTool.LS("smcfgs158"), NoFamily, GameTool.LS("smcfgs102"));
-                    tglAllowSameSexCouple = uiCustom.AddCompositeToggle(col, row++, GameTool.LS("smcfgs159"), AllowSameSexCouple, GameTool.LS("smcfgs102"));
                     selChildSurname = uiCustom.AddCompositeSelect(col, row++, GameTool.LS("smcfgs160"), new[] { GameTool.LS("smcfgs161"), GameTool.LS("smcfgs162"), GameTool.LS("smcfgs163") }, ChildSurname);
                     // the marriage: no divorce / affair, on the right of the heir (the page is full on the left)
                     tglNoDivorce = uiCustom.AddCompositeToggle(16, row, GameTool.LS("smcfgs254"), NoDivorce, GameTool.LS("smcfgs102"));
@@ -1375,7 +1371,6 @@ namespace MOD_nE7UL2.Mod
             tglNoSeclusion.Set(false);
             tglNoForcedSeclusion.Set(false);
             tglNoFamily.Set(false);
-            tglAllowSameSexCouple.Set(false);
             selChildSurname.Set(0);
             tglContinueAsDescendant.Set(false);
             tglNoDivorce.Set(false);
@@ -1487,7 +1482,6 @@ namespace MOD_nE7UL2.Mod
             tglNoSeclusion.Set(false);
             tglNoForcedSeclusion.Set(false);
             tglNoFamily.Set(false);
-            tglAllowSameSexCouple.Set(false);
             selChildSurname.Set(0);
             tglContinueAsDescendant.Set(false);
             tglNoDivorce.Set(false);
@@ -1587,7 +1581,6 @@ namespace MOD_nE7UL2.Mod
             NoSeclusion = tglNoSeclusion.Get().Parse<bool>();
             NoForcedSeclusion = tglNoForcedSeclusion.Get().Parse<bool>();
             NoFamily = tglNoFamily.Get().Parse<bool>();
-            AllowSameSexCouple = tglAllowSameSexCouple.Get().Parse<bool>();
             ChildSurname = selChildSurname.Get().Parse<int>();
             ContinueAsDescendant = tglContinueAsDescendant.Get().Parse<bool>();
             NoDivorce = tglNoDivorce.Get().Parse<bool>();

@@ -20,7 +20,7 @@ namespace MOD_nE7UL2.Mod
     /// - Dao companions (yearly): single NPCs of 18+ years with 20+ years of lifespan left marry with a chance that
     ///   grows from 18 to 30 years and falls with the share of the lifespan already lived. The partner: same area,
     ///   single, not of the same blood (3 generations), grades at most 2 apart, the highest intimacy / same alignment
-    ///   first; opposite sex unless S&M "Same-sex dao companions" is on.
+    ///   first; the opposite sex (the S&amp;M option "Same-sex dao companions" removed in 6.6.2).
     /// - Children (yearly): a couple of opposite sexes (the player and the companion included) has a child with a chance
     ///   that falls with age and with grade (high cultivators rarely have children); at most MAX_CHILDREN each.
     ///   A success: the mother is pregnant (destiny "Pregnant": lower stats) for 10 months, then one child is born, or
@@ -94,7 +94,6 @@ namespace MOD_nE7UL2.Mod
         private static WorldUnitBase Player => g.world.playerUnit;
         private static SMGlobalConfigsEvent Cfg => SMLocalConfigsEvent.Instance?.Configs;
         public static bool Disabled => Cfg?.NoFamily ?? false;
-        public static bool SameSex => Cfg?.AllowSameSexCouple ?? false;
         public static Surname SurnameRule => (Surname)(Cfg?.ChildSurname ?? 0);
 
         // ------------------------------------------------------------------ formulas (pure, unit tests)
@@ -207,7 +206,8 @@ namespace MOD_nE7UL2.Mod
         {
             // the singles read once (id, area, sex, age, life, grade; the blood when asked): a partner is looked for among
             // all of them for every try, the game was asked again for each candidate before (O(n²) calls)
-            var singles = Npcs().Where(x => string.IsNullOrEmpty(Spouse(x))).Select(x => new Single(x)).ToList();
+            // never a special NPC of the game (SpecialNpcHelper: the heroines of Five Blooms, their own story still to come)
+            var singles = Npcs().Where(x => string.IsNullOrEmpty(Spouse(x)) && !x.IsSpecialNpc()).Select(x => new Single(x)).ToList();
             var taken = new HashSet<string>();
             var count = 0;
             foreach (var u in singles.OrderBy(x => CommonTool.Random(0, 10000)))
@@ -244,10 +244,10 @@ namespace MOD_nE7UL2.Mod
         }
 
         public static WorldUnitBase FindPartner(WorldUnitBase u, IEnumerable<WorldUnitBase> candidates) =>
-            FindPartner(new Single(u), candidates.Where(x => string.IsNullOrEmpty(Spouse(x))).Select(x => new Single(x)))?.Unit;
+            FindPartner(new Single(u), candidates.Where(x => string.IsNullOrEmpty(Spouse(x)) && !x.IsSpecialNpc()).Select(x => new Single(x)))?.Unit;
 
         /// <summary>
-        /// The partner of u among the candidates (single ones): same area, the other sex (S&amp;M SameSex: any), grown up with
+        /// The partner of u among the candidates (single ones): same area, the other sex, grown up with
         /// years to live, a grade within 2, no common blood; the most intimate first (+50 for the same stand, + 0-29 at random).
         /// </summary>
         private static Single FindPartner(Single u, IEnumerable<Single> candidates)
@@ -256,7 +256,7 @@ namespace MOD_nE7UL2.Mod
             var rel = Rel(u.Unit);
             return candidates
                 .Where(x => x.Id != u.Id && x.Area == u.Area)
-                .Where(x => SameSex || x.Man != u.Man)
+                .Where(x => x.Man != u.Man)
                 .Where(x => x.Age >= MARRY_MIN_YEARS && x.Life - x.Age >= MARRY_MIN_LIFE_LEFT_YEARS)
                 .Where(x => Math.Abs(x.Grade - u.Grade) <= 2 && !x.Blood.Overlaps(u.Blood))
                 .OrderByDescending(x => rel.GetIntim(x.Unit) + ((x.Unit.GetProperty<int>(UnitPropertyEnum.StandUp) >= x.Unit.GetProperty<int>(UnitPropertyEnum.StandDown)) == righteous ? 50 : 0) + CommonTool.Random(0, 30))

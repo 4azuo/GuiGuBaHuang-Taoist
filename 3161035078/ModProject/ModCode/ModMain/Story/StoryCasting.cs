@@ -44,6 +44,12 @@ namespace MOD_nE7UL2.Story
             UnitPropertyEnum.BasisFist, UnitPropertyEnum.BasisPalm, UnitPropertyEnum.BasisFinger,
         };
 
+        /// <summary>
+        /// A unit a storyline may cast (6.6.x): never a hero of the game nor a special NPC of a story of the game or a DLC
+        /// (SpecialNpcHelper: the heroines of Five Blooms, their own story still to come).
+        /// </summary>
+        public static bool Eligible(WorldUnitBase u) => u != null && !u.isDie && !u.IsPlayer() && !u.IsHero() && !u.IsSpecialNpc();
+
         /// <summary>Hard rules (a unit failing one cannot get the role).</summary>
         public bool Fits(WorldUnitBase u, WorldUnitBase player)
         {
@@ -59,7 +65,8 @@ namespace MOD_nE7UL2.Story
             var sect = !string.IsNullOrEmpty(u.data.unitData.schoolID);
             if (InSect && !sect) return false;
             if (NoSect && sect) return false;
-            return Filter == null || Filter(u);
+            // the hero / special NPC checks last (they read the destinies and the name)
+            return Eligible(u) && (Filter == null || Filter(u));
         }
 
         /// <summary>Soft rules: wanted traits and best basis.</summary>

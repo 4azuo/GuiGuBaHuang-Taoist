@@ -545,11 +545,6 @@
 		"en|ch|tc|kr": "Không có hệ thống gia tộc (sinh con)"
 	},
 	{
-		"id": "-1000001159",
-		"key": "smcfgs159",
-		"en|ch|tc|kr": "Đạo lữ cùng giới"
-	},
-	{
 		"id": "-1000001160",
 		"key": "smcfgs160",
 		"en|ch|tc|kr": "Họ của con"

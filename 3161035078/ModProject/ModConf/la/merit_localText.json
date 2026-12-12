@@ -383,5 +383,60 @@
 		"id": "-1000013076",
 		"key": "merit_src_story",
 		"en|ch|tc|kr": "fabula"
+	},
+	{
+		"id": "-1000013077",
+		"key": "merit_destiny_desc1",
+		"en|ch|tc|kr": "Meritum bonis factis collectum te ad viam iustam ducit: sententia iusta +10. Meritum etiam dat impetum +1 %, defensionem +1,5 %, Fortunam +0, fulmen -5 % (vide fenestram Meriti)."
+	},
+	{
+		"id": "-1000013078",
+		"key": "merit_destiny_desc2",
+		"en|ch|tc|kr": "Meritum bonis factis collectum te ad viam iustam ducit: sententia iusta +20. Meritum etiam dat impetum +2 %, defensionem +3 %, Fortunam +1, fulmen -10 % (vide fenestram Meriti)."
+	},
+	{
+		"id": "-1000013079",
+		"key": "merit_destiny_desc3",
+		"en|ch|tc|kr": "Meritum bonis factis collectum te ad viam iustam ducit: sententia iusta +30. Meritum etiam dat impetum +3 %, defensionem +4,5 %, Fortunam +1, fulmen -15 % (vide fenestram Meriti)."
+	},
+	{
+		"id": "-1000013080",
+		"key": "merit_destiny_desc4",
+		"en|ch|tc|kr": "Meritum bonis factis collectum te ad viam iustam ducit: sententia iusta +40. Meritum etiam dat impetum +4 %, defensionem +6 %, Fortunam +2, fulmen -20 % (vide fenestram Meriti)."
+	},
+	{
+		"id": "-1000013081",
+		"key": "merit_destiny_desc5",
+		"en|ch|tc|kr": "Meritum bonis factis collectum te ad viam iustam ducit: sententia iusta +50. Meritum etiam dat impetum +5 %, defensionem +7,5 %, Fortunam +2, fulmen -25 % (vide fenestram Meriti)."
+	},
+	{
+		"id": "-1000013082",
+		"key": "merit_destiny_desc6",
+		"en|ch|tc|kr": "Meritum bonis factis collectum te ad viam iustam ducit: sententia iusta +60. Meritum etiam dat impetum +6 %, defensionem +9 %, Fortunam +3, fulmen -30 % (vide fenestram Meriti)."
+	},
+	{
+		"id": "-1000013083",
+		"key": "merit_destiny_descm1",
+		"en|ch|tc|kr": "Karma malis factis collectum te ad viam daemonicam trahit: sententia daemonica +10. Karma etiam dat impetum +4 %, defensionem -2 %, ictus tui 2 % damni hauriunt, fulmen +15 % (vide fenestram Meriti)."
+	},
+	{
+		"id": "-1000013084",
+		"key": "merit_destiny_descm2",
+		"en|ch|tc|kr": "Karma malis factis collectum te ad viam daemonicam trahit: sententia daemonica +20. Karma etiam dat impetum +8 %, defensionem -4 %, ictus tui 4 % damni hauriunt, fulmen +30 % (vide fenestram Meriti)."
+	},
+	{
+		"id": "-1000013085",
+		"key": "merit_destiny_descm3",
+		"en|ch|tc|kr": "Karma malis factis collectum te ad viam daemonicam trahit: sententia daemonica +30. Karma etiam dat impetum +12 %, defensionem -6 %, ictus tui 6 % damni hauriunt, fulmen +45 % (vide fenestram Meriti)."
+	},
+	{
+		"id": "-1000013086",
+		"key": "merit_stand_up",
+		"en|ch|tc|kr": "[icon:xingyun] Fatum meriti: sententia iusta +{0}"
+	},
+	{
+		"id": "-1000013087",
+		"key": "merit_stand_down",
+		"en|ch|tc|kr": "[icon:xingyun] Fatum karmae: sententia daemonica +{0}"
 	}
 ]

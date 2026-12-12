@@ -36,6 +36,13 @@ Attack and defense are shares of the base value (`UnitModifyEvent.GetAdjustAtk /
 the low grades (`FlatAtk / FlatDef`: attack +1 and defense +1 a level; karma attack +3, defense -1 a level); Luck is a
 property moved by `Sync` when the level changes (`LuckGiven`).
 
+**Destinies of the levels** (6.6.2, after a player's wish: merit should make the stand righteous, karma demonic): every
+level is a destiny the player sees (`merit_roleCreateFeature.json`, group 420312000; names `merit_lvl_*`, texts
+`merit_destiny_desc*` with the bonuses of the level): merit level L = 420312000 + L, **StandUp +10 x L**; karma level -L =
+420312010 + L, **StandDown +10 x L** (`STAND_PER_LEVEL`, `merit_roleEffect.json`). A level lost takes its destiny and its
+stand away. `SyncDestiny` (by `Sync`, monthly for every unit with merit, back on the map for the player; never in a
+battle: a luck cannot be added there). The merit window shows the line `merit_stand_up` / `merit_stand_down`.
+
 **Essence**: at the top the points above 40,000 become essence, without a limit: each 10,000 is a step of +0.5 % attack,
 +0.5 % defense, and every 5 steps +1 Luck (as the essence of the body, [BodyCulEvent](BodyCulEvent.md)).
 
@@ -107,4 +114,4 @@ essence, bonuses, lightning, NPC attitude, karma bounty warning, the table of th
 
 ## Tests
 
-TG-80 (autotest), TG-82 (massacre), TB-21 (karma drain in a battle), `FormulaTests.Merit_Formulas` (unit test).
+TG-80 (autotest), TG-82 (massacre), TB-21 (karma drain in a battle), `FormulaTests.Merit_Formulas`, `FormulaTests.Merit_Destinies` (unit tests).

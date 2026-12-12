@@ -274,9 +274,9 @@ namespace MOD_nE7UL2.Mod
                                     relationWUnit.data.school?.schoolNameID == wunit.data.school?.schoolNameID
                                 ) ||
                             /*3*/(
+                                    // 6.6.2: the stands of both (StandUp - StandDown) on the same side, within the tolerance of the intimacy
                                     BattleEvent.IsFriendlyUnit(wunit, relationWUnit) >= 0 &&
-                                    relationWUnit.IsRighteous() == wunit.IsRighteous() &&
-                                    Math.Abs(relationWUnit.GetStandValue() - wunit.GetStandValue()) < BattleConfigs.DifferenceRighteous
+                                    BattleEvent.IsSameWay(relationWUnit, wunit)
                                 )
                             )
                         {
@@ -565,8 +565,11 @@ namespace MOD_nE7UL2.Mod
         /// <summary>
         /// Reputation required to hire.
         /// </summary>
+        /// <summary>The reputation asked to hire: none between two evil cultivators (6.6.2: they go by profit, not by name).</summary>
         public static int GetRequiredReputations(WorldUnitBase master, WorldUnitBase wunit)
         {
+            if (BattleEvent.IsEvil(master) && BattleEvent.IsEvil(wunit))
+                return 0;
             var k = (Instance.TeamData.TryGetValue(master.GetUnitId(), out var team) ? team.Count : 1) + 1;
             return (Math.Pow(2, k) * 100 + Math.Pow(2, wunit.GetGradeLvl()) * 10).Parse<int>();
         }

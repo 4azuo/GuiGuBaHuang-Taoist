@@ -91,8 +91,6 @@ edge of the screen (the map HUD at the bottom left) stays in the box: on 21:9 / 
   lets the pills (type 6, `sale` -1) be given and that `giveProps` / `refuseProps` hold what was given / refused.
 - The fertility pills in the town markets (`family_townMarketItem.json`, group 99 as the ward pills): to see in a game.
 - Nights only for the player's couple: NPC couples have the yearly roll and their pills (no fatigue of their own).
-- A same-sex couple (S&M `AllowSameSexCouple`) has nights and scenes but no conception (adoption: an idea of B3,
-  "a child with spiritual roots").
 
 ## Ideas for later (to discuss before coding)
 

@@ -678,6 +678,9 @@ namespace MOD_nE7UL2.Mod
                 //S&M score: the loot x the reward multiplier of P
                 SMScoreEvent.ScaleLoot(ModBattleEvent.SceneBattle.battleData.allDropRewardItem.ToArray());
 
+                //6.6.2: a member who is not loyal may rob the best item (level 5+) and leave
+                try { BattleEvent.SpoilsBetrayal(); } catch (Exception ex) { DebugHelper.WriteLine(ex); }
+
                 //teammate get items
                 var teamData = HirePeopleEvent.GetTeamDetailData(g.world.playerUnit);
                 var rewardItems = ModBattleEvent.SceneBattle.battleData.allDropRewardItem.ToArray();

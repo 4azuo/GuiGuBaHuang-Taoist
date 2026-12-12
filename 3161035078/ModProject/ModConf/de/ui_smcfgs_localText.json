@@ -545,11 +545,6 @@
 		"en|ch|tc|kr": "Kein Familiensystem (Geburten)"
 	},
 	{
-		"id": "-1000001159",
-		"key": "smcfgs159",
-		"en|ch|tc|kr": "Gleichgeschlechtliche Dao-Gefährten"
-	},
-	{
 		"id": "-1000001160",
 		"key": "smcfgs160",
 		"en|ch|tc|kr": "Nachname des Kindes"

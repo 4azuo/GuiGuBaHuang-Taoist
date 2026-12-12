@@ -21,7 +21,7 @@ The money side of the household is [FamilyFundEvent](FamilyFundEvent.md).
 
 ## Switches (S&M)
 
-`NoFamily` (all off), `AllowSameSexCouple`, `ChildSurname` (0 father, 1 mother, 2 random), `ContinueAsDescendant`.
+`NoFamily` (all off), `ChildSurname` (0 father, 1 mother, 2 random), `ContinueAsDescendant`.
 
 ## Constants
 
@@ -55,7 +55,7 @@ BirthChance(lived, avgGrade, born) = 0 if born >= 4 or lived >= 0.8
 | `OnMonthly` | children 16 years old -> `GrowUp`; not in battle: `CheckOldAge()` |
 | `OnBattleUnitDie` | clan revenge (below) |
 
-**Marry**: single NPCs in random order, each with `MarryChance`; `FindPartner`: same area, single, of age with 20+ years left, grade within 2, not of the same blood (the unit and its ancestors, 3 generations), opposite sex unless same-sex allowed; best by `intimacy + 50 if same alignment + Random(0, 30)`. `SetMarried`: the game's Married relation both ways; log `log_family_married` when the player or the player's family is involved.
+**Marry**: single NPCs (never a special NPC of the game: `SpecialNpcHelper.IsSpecialNpc` of ModLib, the heroines of Five Blooms and the named characters of NpcSpecial) in random order, each with `MarryChance`; `FindPartner`: same area, single, of age with 20+ years left, grade within 2, not of the same blood (the unit and its ancestors, 3 generations), the opposite sex (the S&M option of same-sex companions removed in 6.6.2: a couple of one sex made before stays); best by `intimacy + 50 if same alignment + Random(0, 30)`. `SetMarried`: the game's Married relation both ways; log `log_family_married` when the player or the player's family is involved.
 
 **Pregnancy** (6.6.0, `PregnancyRules`, pure: unit tests `PregnancyTests`, autotest TX-15): a successful roll of `Births` makes the mother pregnant (`Conceive`: a `Pregnancy` record in `Pregnancies`: father / mother ids and names, `Conceived`, `Due`, `Twins` rolled now) - one at a time; destiny `PREGNANT_LUCK_ID` 420308001 "Pregnant" (`family_roleCreateFeature.json` / `family_roleEffect.json`: attack -20 %, defense -15 %, max HP -10 %, max MP -10 %); log `log_family_pregnant`, the player's: drama `family_pregnant_self` / `family_pregnant_news`. `DeliverDue(month)` (monthly, and before each yearly round of a time skip: the month that round stands for) -> `Deliver`: the destiny taken away, one child (or two: `log_family_twins`, drama `family_birth[_self]_twins`) born at `Due`; a dead mother: nothing born. Gestation 10 months, twins 3 %; other mods change the chance, the gestation and the twins of a couple (`TaoistApi.RegisterBirthProvider`, Myriad Races by race) and hear of a grown child (`RegisterChildCallback`). Continue as a descendant: the old player's pregnancy ends, the heir's follows the player (destiny set again).
 

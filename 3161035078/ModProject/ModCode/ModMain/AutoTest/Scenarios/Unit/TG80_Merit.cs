@@ -34,8 +34,12 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                     // start from no merit (Luck given by the old merit taken back)
                     if (old != null) { old.Merit = 0; old.Essence = 0; MeritEvent.Sync(Player); }
                     var luck0 = Player.GetProperty<int>(UnitPropertyEnum.Luck);
+                    var up0 = Player.GetDynProperty(UnitDynPropertyEnum.StandUp).value;
                     MeritEvent.Add(Player, 2000, "merit_src_donate");
                     c.AssertEqual(3, MeritEvent.Level(Player), "2,000 merit: Blessed Virtue (level 3)");
+                    // 6.6.2: the destiny of the level, righteous stand +10 a level
+                    c.Assert(Player.GetLuck(MeritEvent.DestinyOf(3)) != null, "the destiny of merit level 3");
+                    c.AssertEqual(up0 + MeritEvent.StandOf(3), Player.GetDynProperty(UnitDynPropertyEnum.StandUp).value, "StandUp +30 (level 3)");
                     c.AssertEqual(luck0 + 1, Player.GetProperty<int>(UnitPropertyEnum.Luck), "Luck +1 (level 3)");
                     UnitModifyEvent.Instance.CachedValues.Clear();
                     var atkBase = Player.GetDynProperty(UnitDynPropertyEnum.Attack).baseValue;
@@ -50,6 +54,8 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                     c.AssertEqual(6, MeritEvent.Level(Player), "Boundless Merit (top)");
                     c.AssertEqual(2000L, d.Essence, "the points above the top became essence");
                     c.AssertEqual(luck0 + 3, Player.GetProperty<int>(UnitPropertyEnum.Luck), "Luck +3 at the top");
+                    c.Assert(Player.GetLuck(MeritEvent.DestinyOf(6)) != null && Player.GetLuck(MeritEvent.DestinyOf(3)) == null, "the destiny of level 6 replaced the one of level 3");
+                    c.AssertEqual(up0 + MeritEvent.StandOf(6), Player.GetDynProperty(UnitDynPropertyEnum.StandUp).value, "StandUp +60 (level 6)");
                     c.AssertEqual(0.7f, MeritEvent.LightningRate(Player), "lightning -30 %");
                 })
                 .Step("cultivation screen", c =>
@@ -90,8 +96,11 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                 {
                     var d = MeritEvent.Get(Player);
                     var luck0 = Player.GetProperty<int>(UnitPropertyEnum.Luck) - d.LuckGiven;
+                    var down0 = Player.GetDynProperty(UnitDynPropertyEnum.StandDown).value;
                     MeritEvent.Add(Player, -600 - d.Merit, "merit_src_kill_good");
                     c.AssertEqual(-2, MeritEvent.Level(Player), "-600: Wicked (karma -2)");
+                    c.Assert(Player.GetLuck(MeritEvent.DestinyOf(-2)) != null, "the destiny of karma -2");
+                    c.AssertEqual(down0 + MeritEvent.StandOf(-2), Player.GetDynProperty(UnitDynPropertyEnum.StandDown).value, "StandDown +20 (karma -2)");
                     c.AssertEqual(luck0, Player.GetProperty<int>(UnitPropertyEnum.Luck), "no Luck lost on the karma way (6.5.3)");
                     c.AssertEqual(1.3f, MeritEvent.LightningRate(Player), "lightning +30 % (15 % a level)");
                     c.AssertEqual(0.08, System.Math.Round(MeritEvent.AtkRate(-2, 0), 4), "attack +8 % (4 % a level)");
@@ -124,6 +133,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                     var d = MeritEvent.Get(Player);
                     if (d != null) { d.Merit = 0; d.Essence = 0; MeritEvent.Sync(Player); }
                     MeritEvent.Instance.Merits.Remove(id);
+                    MeritEvent.SyncDestiny(Player);     // no merit data: no destiny
                     if (c.Bag["merit"] != null)
                     {
                         var old = Newtonsoft.Json.JsonConvert.DeserializeObject<MeritEvent.MeritData>((string)c.Bag["merit"]);

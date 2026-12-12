@@ -22,6 +22,7 @@ the game texts (`GuiGuBaHuang-ModLib/Translate/ai_bridge.py`). Code: `3161035078
 
 ## 1. Casting
 
+- Never cast (a role or an extra, `StoryRole.Eligible` / `StoryEvent.Castable`): a hero of the game (`IsHero`) nor a special NPC (`SpecialNpcHelper.IsSpecialNpc` of ModLib: the heroines of Five Blooms, their story still to come).
 - A role has **casting rules**:
   - sex;
   - age as a share of the lifespan (cultivators live long: "young" / "old" is relative);
@@ -117,7 +118,7 @@ Endings: **Master Alchemist** (her pills -30 %), **Companion** (intimacy ≥ 300
 | D4 Two battle lines | A town war with Ox on the other side: talk, fight, or switch sides | When such a town war comes |
 
 Endings: **Three Sworn** (both help in battles; they put a bounty on the player's killer), **Murong as Companion**
-(female player or same-sex option; Romantic → Faithful), **A Brother Lost** (Ox dies: "Ox Fist" technique),
+(female player; Romantic → Faithful), **A Brother Lost** (Ox dies: "Ox Fist" technique),
 **Rivals** (the player won `{L}`: Ge fights on the enemy side of town wars).
 
 ### Line E — "Granny's Herb Garden" (Granny Shi, A Li; earnest and warm)

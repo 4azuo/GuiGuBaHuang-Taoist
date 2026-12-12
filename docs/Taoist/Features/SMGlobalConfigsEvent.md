@@ -110,7 +110,7 @@ Turning off a feature that helps the player costs points; turning off one that h
 | `SeclusionRate` (0 .. 3 %, default 0.5) | `(0.5 - rate) x 2,000` (seclusion on) | SeclusionEvent |
 | `NoForcedSeclusion` | -2,000 (seclusion on) | SeclusionEvent |
 | `NoFamily` | +2,000 | [FamilyEvent](FamilyEvent.md), [FamilyFundEvent](FamilyFundEvent.md) |
-| `AllowSameSexCouple`, `ChildSurname` (father / mother / random) | 0 | FamilyEvent |
+| `ChildSurname` (father / mother / random) | 0 | FamilyEvent |
 | `ContinueAsDescendant` | -10,000 (family on) | FamilyEvent |
 
 **Cultivation paths** (section `smcfgs197`, 6.0): on / off on the left, how fast each path grows on the right. A gain

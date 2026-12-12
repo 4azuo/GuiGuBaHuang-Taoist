@@ -30,7 +30,7 @@ namespace MOD_nE7UL2.Mod
     ///   ambushed: fight the hunter, or pay 1.5 x the reward to the town to clear the name.
     /// - The player can hunt too: the bounty board lists the wanted units; killing a target in a battle pays its reward.
     /// - 6.5.3: a bounty holds only in its town: it is taken by a cultivator standing there (AcceptRate % a month; its
-    ///   realm at least the target's, its nature willing: WouldAccept), who goes on the trail; nobody else hunts. To be
+    ///   realm at least the target's and at most MaxRealmGap steps above it, its nature willing: WouldAccept), who goes on the trail; nobody else hunts. To be
     ///   hunted everywhere a target needs bounties in many towns. The poster chooses how long it stays (the fee grows
     ///   with it); the player posts only in the town it stands in.
     /// - The information commission of the bounty board (WantedEvent.Intel.cs).
@@ -73,6 +73,8 @@ namespace MOD_nE7UL2.Mod
         public static double ACCEPT_RATE => C.AcceptRate;
         /// <summary>A cultivator with more money than this x the reward does not take a bounty for it (only for the glory).</summary>
         public static double RICH_FACTOR => C.RichFactor;
+        /// <summary>A cultivator more than this many realm steps above the target does not take its bounty (below 0: no limit).</summary>
+        public static int MAX_REALM_GAP => C.MaxRealmGap;
         public static int MIN_MONTHS => C.MinMonths;
         /// <summary>The fee grows by this share of the reward a month the bounty stays.</summary>
         public static double FEE_MONTH_RATE => C.FeeMonthRate;
@@ -170,7 +172,8 @@ namespace MOD_nE7UL2.Mod
         public static long TownCost(int reward, int months) => (long)reward + (months > 0 ? Fee(reward, months) : 0);
 
         /// <summary>
-        /// A cultivator takes a bounty (6.5.3), by its nature: never on a target of a higher realm; a kind heart (Selfless,
+        /// A cultivator takes a bounty (6.5.3), by its nature: never on a target of a higher realm, nor on one more than
+        /// MAX_REALM_GAP realm steps below (6.6.x: beneath it); a kind heart (Selfless,
         /// Upstanding, Kind) only on an evil one, a righteous cultivator never on a righteous one; Carefree never bothers; a
         /// rich one (money over RICH_FACTOR x the reward) only for the glory (Glory Hound, Power-hungry, Vengeful).
         /// side: -1 evil, 0 none, 1 righteous (MeritEvent.Side); realm: NpcConceal.Realm.
@@ -178,6 +181,7 @@ namespace MOD_nE7UL2.Mod
         public static bool WouldAccept(int inTrait, int out1, int out2, int takerSide, int targetSide, int takerRealm, int targetRealm, long takerMoney, int reward)
         {
             if (targetRealm > takerRealm) return false;
+            if (MAX_REALM_GAP >= 0 && takerRealm - targetRealm > MAX_REALM_GAP) return false;
             if (out1 == (int)UnitTraitEnum.Carefree || out2 == (int)UnitTraitEnum.Carefree) return false;
             var kind = inTrait == (int)UnitTraitEnum.Selfless || inTrait == (int)UnitTraitEnum.Upstanding || inTrait == (int)UnitTraitEnum.Kind;
             if (kind && targetSide >= 0) return false;

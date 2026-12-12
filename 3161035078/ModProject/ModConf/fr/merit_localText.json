@@ -383,5 +383,60 @@
 		"id": "-1000013076",
 		"key": "merit_src_story",
 		"en|ch|tc|kr": "une histoire"
+	},
+	{
+		"id": "-1000013077",
+		"key": "merit_destiny_desc1",
+		"en|ch|tc|kr": "Le mérite amassé par les bonnes actions te mène vers la voie juste : position juste +10. Le mérite donne aussi attaque +1 %, défense +1,5 %, Chance +0, foudre -5 % (voir la fenêtre Mérite)."
+	},
+	{
+		"id": "-1000013078",
+		"key": "merit_destiny_desc2",
+		"en|ch|tc|kr": "Le mérite amassé par les bonnes actions te mène vers la voie juste : position juste +20. Le mérite donne aussi attaque +2 %, défense +3 %, Chance +1, foudre -10 % (voir la fenêtre Mérite)."
+	},
+	{
+		"id": "-1000013079",
+		"key": "merit_destiny_desc3",
+		"en|ch|tc|kr": "Le mérite amassé par les bonnes actions te mène vers la voie juste : position juste +30. Le mérite donne aussi attaque +3 %, défense +4,5 %, Chance +1, foudre -15 % (voir la fenêtre Mérite)."
+	},
+	{
+		"id": "-1000013080",
+		"key": "merit_destiny_desc4",
+		"en|ch|tc|kr": "Le mérite amassé par les bonnes actions te mène vers la voie juste : position juste +40. Le mérite donne aussi attaque +4 %, défense +6 %, Chance +2, foudre -20 % (voir la fenêtre Mérite)."
+	},
+	{
+		"id": "-1000013081",
+		"key": "merit_destiny_desc5",
+		"en|ch|tc|kr": "Le mérite amassé par les bonnes actions te mène vers la voie juste : position juste +50. Le mérite donne aussi attaque +5 %, défense +7,5 %, Chance +2, foudre -25 % (voir la fenêtre Mérite)."
+	},
+	{
+		"id": "-1000013082",
+		"key": "merit_destiny_desc6",
+		"en|ch|tc|kr": "Le mérite amassé par les bonnes actions te mène vers la voie juste : position juste +60. Le mérite donne aussi attaque +6 %, défense +9 %, Chance +3, foudre -30 % (voir la fenêtre Mérite)."
+	},
+	{
+		"id": "-1000013083",
+		"key": "merit_destiny_descm1",
+		"en|ch|tc|kr": "Le karma amassé par les mauvaises actions t'entraîne vers la voie démoniaque : position démoniaque +10. Le karma donne aussi attaque +4 %, défense -2 %, tes coups drainent 2 % des dégâts, foudre +15 % (voir la fenêtre Mérite)."
+	},
+	{
+		"id": "-1000013084",
+		"key": "merit_destiny_descm2",
+		"en|ch|tc|kr": "Le karma amassé par les mauvaises actions t'entraîne vers la voie démoniaque : position démoniaque +20. Le karma donne aussi attaque +8 %, défense -4 %, tes coups drainent 4 % des dégâts, foudre +30 % (voir la fenêtre Mérite)."
+	},
+	{
+		"id": "-1000013085",
+		"key": "merit_destiny_descm3",
+		"en|ch|tc|kr": "Le karma amassé par les mauvaises actions t'entraîne vers la voie démoniaque : position démoniaque +30. Le karma donne aussi attaque +12 %, défense -6 %, tes coups drainent 6 % des dégâts, foudre +45 % (voir la fenêtre Mérite)."
+	},
+	{
+		"id": "-1000013086",
+		"key": "merit_stand_up",
+		"en|ch|tc|kr": "[icon:xingyun] Destinée du mérite : position juste +{0}"
+	},
+	{
+		"id": "-1000013087",
+		"key": "merit_stand_down",
+		"en|ch|tc|kr": "[icon:xingyun] Destinée du karma : position démoniaque +{0}"
 	}
 ]

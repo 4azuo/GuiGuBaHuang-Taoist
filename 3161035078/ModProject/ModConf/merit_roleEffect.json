@@ -1,0 +1,56 @@
+[
+	{
+		"__name": "Merit 1: standUp +10",
+		"id": "420312101",
+		"effectType": "1",
+		"value": "standUp_1_10"
+	},
+	{
+		"__name": "Merit 2: standUp +20",
+		"id": "420312102",
+		"effectType": "1",
+		"value": "standUp_1_20"
+	},
+	{
+		"__name": "Merit 3: standUp +30",
+		"id": "420312103",
+		"effectType": "1",
+		"value": "standUp_1_30"
+	},
+	{
+		"__name": "Merit 4: standUp +40",
+		"id": "420312104",
+		"effectType": "1",
+		"value": "standUp_1_40"
+	},
+	{
+		"__name": "Merit 5: standUp +50",
+		"id": "420312105",
+		"effectType": "1",
+		"value": "standUp_1_50"
+	},
+	{
+		"__name": "Merit 6: standUp +60",
+		"id": "420312106",
+		"effectType": "1",
+		"value": "standUp_1_60"
+	},
+	{
+		"__name": "Karma -1: standDown +10",
+		"id": "420312111",
+		"effectType": "1",
+		"value": "standDown_1_10"
+	},
+	{
+		"__name": "Karma -2: standDown +20",
+		"id": "420312112",
+		"effectType": "1",
+		"value": "standDown_1_20"
+	},
+	{
+		"__name": "Karma -3: standDown +30",
+		"id": "420312113",
+		"effectType": "1",
+		"value": "standDown_1_30"
+	}
+]

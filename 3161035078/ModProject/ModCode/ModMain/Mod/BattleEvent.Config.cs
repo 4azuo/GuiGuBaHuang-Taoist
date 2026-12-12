@@ -29,6 +29,19 @@ namespace MOD_nE7UL2.Mod
         public int EnemyIntim { get; set; } = -160;
         /// <summary>Difference of righteousness (NPC vs player) from which an NPC takes the other side.</summary>
         public int DifferenceRighteous { get; set; } = 80;
+        /// <summary>
+        /// 6.6.2: an evil cultivator (BattleEvent.IsEvil): StandDown at least EvilStandRatio x StandUp and EvilStandGap above
+        /// it. Evil ones hire each other without the reputation; an evil team member may rob the spoils (LootBetrayRate...).
+        /// </summary>
+        public float EvilStandRatio { get; set; } = 2.0f;
+        public int EvilStandGap { get; set; } = 30;
+        /// <summary>
+        /// 6.6.2: chance in % that a team member who is not loyal (BattleEvent.IsBetrayUnit) robs the best item of the spoils
+        /// of a won battle and leaves: an item of level 5 / of level 6 or more, less the closer the member: an evil one x (1 -
+        /// intimacy / 500), the others x (1 - intimacy / 250), at least a quarter.
+        /// </summary>
+        public float LootBetrayRate5 { get; set; } = 10.00f;
+        public float LootBetrayRate6 { get; set; } = 20.00f;
 
         protected override void Fix(BattleConfig d)
         {
@@ -41,6 +54,10 @@ namespace MOD_nE7UL2.Mod
             TeamMemberBetrayRate = Rate(TeamMemberBetrayRate);
             StalkerJoinRate = Rate(StalkerJoinRate);
             DifferenceRighteous = Math.Max(0, DifferenceRighteous);
+            EvilStandRatio = Math.Max(1f, EvilStandRatio);
+            EvilStandGap = Math.Max(0, EvilStandGap);
+            LootBetrayRate5 = Rate(LootBetrayRate5);
+            LootBetrayRate6 = Rate(LootBetrayRate6);
         }
     }
 }

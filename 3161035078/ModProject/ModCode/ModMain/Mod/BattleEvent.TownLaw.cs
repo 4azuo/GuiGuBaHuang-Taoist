@@ -1,3 +1,4 @@
+using HarmonyLib;
 using MOD_nE7UL2.Helper;
 using ModLib.AutoTest;
 using ModLib.Enum;
@@ -16,11 +17,29 @@ namespace MOD_nE7UL2.Mod
     /// unless the attacker's side is so much stronger that they dare not (OverwhelmPower x their power): after the fight
     /// the town master holds it against the player. NPC hunters never attack in a town where the guards would step in
     /// (Pursuit.DaresInTown), so the law only ever catches the player.
-    /// The battles a mod starts against the player (ambushes, story fights, clan wars...) set <see cref="TownLawExempt"/>
-    /// before IntoBattle: the player is not the attacker there.
+    /// Only the player's own attack counts (6.6.x): the game's action of the player fighting an NPC
+    /// (UnitActionRoleBattle.PlayerToNPCAction, <see cref="TownLawAttackPatch"/>) marks its target
+    /// (<see cref="MarkPlayerAttack"/>); a battle against another unit, or one the game, a DLC or a mod starts (a friend's
+    /// adventure, the story of Lan You, ambushes...) is not the player's attack. The battles a mod starts against the
+    /// player also set <see cref="TownLawExempt"/> before IntoBattle.
     /// </summary>
     public partial class BattleEvent
     {
+        /// <summary>The unit the player chose to attack (its id) and the month of the choice; read and cleared at the start of a battle.</summary>
+        public static string LawAttackTargetId { get; private set; }
+        private static int lawAttackMonth = -1;
+
+        /// <summary>The player attacks this unit of its own choice (the game's fight action; tests).</summary>
+        public static void MarkPlayerAttack(WorldUnitBase target)
+        {
+            LawAttackTargetId = target?.GetUnitId();
+            lawAttackMonth = target == null ? -1 : GameHelper.GetGameTotalMonth();
+        }
+
+        /// <summary>The battle is the player's own attack on the victim: marked by the player's fight action, the same month (pure, unit tests).</summary>
+        public static bool IsPlayerAttack(string markedId, int markedMonth, string victimId, int month) =>
+            !string.IsNullOrEmpty(markedId) && markedId == victimId && markedMonth == month;
+
         private static PursuitConfig._TownLaw Law => PursuitConfig.Conf.TownLaw;
         public static bool Law_Enabled => Law.Enabled;
 
@@ -81,6 +100,9 @@ namespace MOD_nE7UL2.Mod
         {
             var exempt = TownLawExempt;
             TownLawExempt = false;
+            var markedId = LawAttackTargetId;
+            var markedMonth = lawAttackMonth;
+            LawAttackTargetId = null; lawAttackMonth = -1;
             LawVictimId = null; LawPlace = null; LawTownId = null; LawIntervened = false; LawTip = null; lawSeconds = 0;
             LawDefenderIds = new List<string>();
             if (!Law.Enabled || exempt || (AutoTestRunner.Instance != null && !TownLawInTests) || !DungeonHelper.IsRealBattle() || !IsJoinableBattle())
@@ -89,6 +111,9 @@ namespace MOD_nE7UL2.Mod
             var player = g.world.playerUnit;
             var place = PlaceOf(player);
             if (victim == null || victim.isDie || victim.IsPlayer() || place == null)
+                return;
+            // not the player's own attack (an event, a story, a friend's adventure...): the town has nothing to hold against it
+            if (!IsPlayerAttack(markedId, markedMonth, victim.GetUnitId(), GameHelper.GetGameTotalMonth()))
                 return;
             var team = HirePeopleEvent.GetTeamDetailData(player).Item2.Where(x => x != null && !x.isDie).ToList();
             var exclude = new HashSet<string>(team.Select(x => x.GetUnitId())) { victim.GetUnitId(), player.GetUnitId() };
@@ -141,6 +166,20 @@ namespace MOD_nE7UL2.Mod
             }
             LawVictimId = null; LawIntervened = false; lawSeconds = 0;
             LawDefenderIds = new List<string>();
+        }
+    }
+
+    /// <summary>
+    /// The player fights an NPC of its own choice (the game's fight action, UnitActionRoleBattle.PlayerToNPCAction): its
+    /// target is marked for the law of the town (<see cref="BattleEvent.MarkPlayerAttack"/>).
+    /// </summary>
+    [HarmonyPatch(typeof(UnitActionRoleBattle), nameof(UnitActionRoleBattle.PlayerToNPCAction))]
+    public static class TownLawAttackPatch
+    {
+        public static void Prefix(UnitActionRoleBattle __instance)
+        {
+            try { BattleEvent.MarkPlayerAttack(__instance?.toUnit); }
+            catch (Exception ex) { DebugHelper.WriteLine(ex); }
         }
     }
 }

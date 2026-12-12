@@ -262,9 +262,13 @@ namespace MOD_nE7UL2.Mod
                     {
                         foreach (var cmember in JointTeamMembers.ToArray())
                         {
-                            if (!cmember.isDie && CommonTool.Random(0.00f, 100.00f).IsBetween(0.00f, Configs.TeamMemberBetrayRate))
+                            // 6.6.2: the closer the member, the less it betrays; a friend never in a battle (the spoils may
+                            // still tempt it: SpoilsBetrayal)
+                            var wcheck = cmember.isDie ? null : g.world.unit.GetUnit(cmember);
+                            var factor = wcheck == null ? 0f : BattleBetrayFactor(wcheck.data.unitData.relationData.GetIntim(g.world.playerUnit), HirePeopleEvent.FRIEND_INTIM);
+                            if (factor > 0f && CommonTool.Random(0.00f, 100.00f).IsBetween(0.00f, Configs.TeamMemberBetrayRate * factor))
                             {
-                                var wmember = g.world.unit.GetUnit(cmember);
+                                var wmember = wcheck;
                                 DebugHelper.WriteLine($"Team-member ({HirePeopleEvent.GetTeamInfoStr(g.world.playerUnit)}) betray: {wmember.GetName()} ({wmember.GetUnitId()})");
                                 var t = IsBetrayUnit(g.world.playerUnit, wmember);
                                 if (t >= 0)
@@ -283,6 +287,8 @@ namespace MOD_nE7UL2.Mod
                                             LocalTextHelper.OpenDrama(TEAM_MEMBER_BETRAY_DRAMA, "battleevent" + TEAM_MEMBER_BETRAY_DRAMA, wmember, g.world.playerUnit);
                                             break;
                                     }
+                                    // 6.6.2: why it turned, told back on the map (a short drama in the battle)
+                                    BattleBetrayalNote(wmember, IsEvil(wmember) ? 3 : t);
                                 }
                             }
                         }
@@ -445,8 +451,55 @@ namespace MOD_nE7UL2.Mod
             return -1;
         }
 
+        // ------------------------------------------------------------------ the stand of a team (6.6.2, pure: unit tests)
+
+        /// <summary>Intimacy of the game: from -250 to 250.</summary>
+        public const float MAX_INTIM = 250f;
+        /// <summary>The stand of one cultivator: StandUp - StandDown (above 0 righteous, below 0 evil).</summary>
+        public static int StandScore(int up, int down) => up - down;
+        /// <summary>Evil: StandDown at least <paramref name="ratio"/> x StandUp and <paramref name="gap"/> above it.</summary>
+        public static bool IsEvilStand(int up, int down, float ratio, int gap) => down - up >= gap && down >= ratio * up;
+        /// <summary>The most two stands may differ in a team: the base x (1 + intimacy / 250), from x0.5 to x2.</summary>
+        public static float StandTolerance(int baseDiff, float intim) => baseDiff * Math.Max(0.5f, Math.Min(2f, 1f + intim / MAX_INTIM));
+        /// <summary>Factor of the chance of a betrayal in a battle: (friend - intimacy) / friend, 0 for a friend, at most 2.</summary>
+        public static float BattleBetrayFactor(float intim, float friendIntim) =>
+            intim >= friendIntim ? 0f : Math.Min(2f, (friendIntim - intim) / friendIntim);
         /// <summary>
-        /// 0 = hater, 1 = bad trait, 2 = opposite alignment, -1 = loyal.
+        /// Chance (%) that a member who is not loyal robs the spoils of a won battle: none under level 5; the rate of the
+        /// level, less the closer the member: an evil one x (1 - intimacy / 500) (half at 250: the bond holds it back less),
+        /// the others x (1 - intimacy / 250), at least a quarter.
+        /// </summary>
+        public static float LootBetrayChance(int bestLevel, bool evil, float intim, float rate5, float rate6)
+        {
+            if (bestLevel < 5) return 0f;
+            var rate = bestLevel >= 6 ? rate6 : rate5;
+            var close = Math.Max(0f, Math.Min(MAX_INTIM, intim));
+            return evil ? rate * (1f - close / (2f * MAX_INTIM)) : rate * Math.Max(0.25f, 1f - close / MAX_INTIM);
+        }
+
+        public static int StandScore(WorldUnitBase u) =>
+            StandScore(u.GetDynProperty(UnitDynPropertyEnum.StandUp).value, u.GetDynProperty(UnitDynPropertyEnum.StandDown).value);
+        /// <summary>An evil cultivator: StandDown far above StandUp (EvilStandRatio, EvilStandGap).</summary>
+        public static bool IsEvil(WorldUnitBase u) =>
+            u != null && IsEvilStand(u.GetDynProperty(UnitDynPropertyEnum.StandUp).value, u.GetDynProperty(UnitDynPropertyEnum.StandDown).value, Configs.EvilStandRatio, Configs.EvilStandGap);
+        /// <summary>The two walk opposite ways and their stands differ more than the intimacy of <paramref name="b"/> toward <paramref name="a"/> allows.</summary>
+        public static bool IsOtherWay(WorldUnitBase a, WorldUnitBase b)
+        {
+            var sa = StandScore(a);
+            var sb = StandScore(b);
+            return Math.Sign(sa) != Math.Sign(sb) && Math.Abs(sa - sb) > StandTolerance(Configs.DifferenceRighteous, b.data.unitData.relationData.GetIntim(a));
+        }
+        /// <summary>The two may walk together: not opposite ways, the stands within the tolerance of the intimacy.</summary>
+        public static bool IsSameWay(WorldUnitBase a, WorldUnitBase b)
+        {
+            var sa = StandScore(a);
+            var sb = StandScore(b);
+            return Math.Sign(sa) * Math.Sign(sb) >= 0 && Math.Abs(sa - sb) < StandTolerance(Configs.DifferenceRighteous, b.data.unitData.relationData.GetIntim(a));
+        }
+
+        /// <summary>
+        /// 0 = hater, 1 = bad trait or evil (6.6.2), 2 = the other way (6.6.2: the stands of both, the limit by the
+        /// intimacy), -1 = loyal.
         /// </summary>
         public static int IsBetrayUnit(WorldUnitBase originWUnit, WorldUnitBase targetWUnit)
         {
@@ -460,13 +513,13 @@ namespace MOD_nE7UL2.Mod
             //from bad guys
             if (betrayInTraits.Contains(targetWUnit.data.unitData.propertyData.inTrait) ||
                 betrayOutTraits.Contains(targetWUnit.data.unitData.propertyData.outTrait1) ||
-                betrayOutTraits.Contains(targetWUnit.data.unitData.propertyData.outTrait2))
+                betrayOutTraits.Contains(targetWUnit.data.unitData.propertyData.outTrait2) ||
+                IsEvil(targetWUnit))
             {
                 return 1;
             }
             //from good vs evil
-            if (targetWUnit.IsRighteous() != originWUnit.IsRighteous() &&
-                Math.Abs(targetWUnit.GetStandValue() - originWUnit.GetStandValue()) > Configs.DifferenceRighteous)
+            if (IsOtherWay(originWUnit, targetWUnit))
             {
                 return 2;
             }

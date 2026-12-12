@@ -357,7 +357,7 @@ namespace MOD_nE7UL2.Story
         {
             var a = U(s, "A");
             var sect = s.Roles.TryGetValue("S", out var sid) ? sid : null;
-            var disciples = StoryEvent.Units().Where(u => !u.isDie && !u.IsPlayer() && u != a && !HirePeopleEvent.IsHired(u)
+            var disciples = StoryEvent.Castable().Where(u => !u.isDie && !u.IsPlayer() && u != a && !HirePeopleEvent.IsHired(u)
                     && (sect == null || u.data.unitData.schoolID == sect) && u.GetGradeLvl() <= Player.GetGradeLvl())
                 .OrderByDescending(u => u.GetGradeLvl()).Take(2).ToList();
             foreach (var d in disciples)

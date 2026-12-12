@@ -545,11 +545,6 @@
 		"en|ch|tc|kr": "Pas de système familial (naissances)"
 	},
 	{
-		"id": "-1000001159",
-		"key": "smcfgs159",
-		"en|ch|tc|kr": "Compagnons du Dao de même sexe"
-	},
-	{
 		"id": "-1000001160",
 		"key": "smcfgs160",
 		"en|ch|tc|kr": "Nom de famille de l'enfant"

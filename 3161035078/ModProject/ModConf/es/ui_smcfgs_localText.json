@@ -545,11 +545,6 @@
 		"en|ch|tc|kr": "Sin sistema familiar (nacimientos)"
 	},
 	{
-		"id": "-1000001159",
-		"key": "smcfgs159",
-		"en|ch|tc|kr": "Compañeros del Dao del mismo sexo"
-	},
-	{
 		"id": "-1000001160",
 		"key": "smcfgs160",
 		"en|ch|tc|kr": "Apellido de los hijos"

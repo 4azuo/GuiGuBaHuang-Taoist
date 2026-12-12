@@ -60,6 +60,9 @@ namespace MOD_nE7UL2.Mod
             /// RichFactor x the reward - only for the glory: Glory Hound, Power-hungry, Vengeful).</summary>
             public double AcceptRate { get; set; } = 10;
             public double RichFactor { get; set; } = 20;
+            /// <summary>6.6.x: nor one more than MaxRealmGap realm steps (NpcConceal.Realm: 3 a grade) above the target
+            /// (a master of the ninth realm does not track a Foundation cultivator for its small reward); below 0: no limit.</summary>
+            public int MaxRealmGap { get; set; } = 6;
             /// <summary>6.5.3: the poster chooses how long the bounty stays (MinMonths..ExpireMonths); the fee grows with it:
             /// FeeRate + FeeMonthRate a month of the reward (a town's bounty: the fee leaves the budget).</summary>
             public int MinMonths { get; set; } = 3;

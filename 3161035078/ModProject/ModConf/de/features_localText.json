@@ -3398,5 +3398,70 @@
 		"id": "-1000006782",
 		"key": "log_family_affair_fight",
 		"en|ch|tc|kr": "Du hast {0}, den Liebhaber, herausgefordert"
+	},
+	{
+		"id": "-1000006783",
+		"key": "log_team_spoils",
+		"en|ch|tc|kr": "{0} hat {1} aus der Beute geraubt und dein Team verlassen"
+	},
+	{
+		"id": "-1000006784",
+		"key": "team_spoils_say0",
+		"en|ch|tc|kr": "Dachtest du, ich hätte es vergessen? Ich bin dir nur gefolgt, um auf diesen Moment zu warten. Dieser Schatz ist die erste Rate dessen, was du mir schuldest."
+	},
+	{
+		"id": "-1000006785",
+		"key": "team_spoils_say1",
+		"en|ch|tc|kr": "Ein Schatz wie dieser wäre an dich verschwendet. Vergib mir, Anführer... nein, darum bitte ich nicht. Macht wartet auf niemanden, und ich auch nicht."
+	},
+	{
+		"id": "-1000006786",
+		"key": "team_spoils_say2",
+		"en|ch|tc|kr": "Auf jedem Weg, den wir gingen, habe ich meine Zweifel hinuntergeschluckt. Nicht mehr. Dein Weg ist nicht meiner; dieser Schatz dient meinem Weg besser als deinem."
+	},
+	{
+		"id": "-1000006787",
+		"key": "team_spoils_say3",
+		"en|ch|tc|kr": "Treue? Ich gehe den krummen Pfad, schon vergessen? Ich blieb, solange es sich lohnte, und heute hat es sich gut gelohnt. Behalte dein Leben, Anführer. Das hier behalte ich."
+	},
+	{
+		"id": "-1000006788",
+		"key": "team_spoils_why0",
+		"en|ch|tc|kr": "ein Groll gegen dich (Vertrautheit -160 oder weniger): wer hasst, wartet nur auf die Gelegenheit"
+	},
+	{
+		"id": "-1000006789",
+		"key": "team_spoils_why1",
+		"en|ch|tc|kr": "ein gieriges Herz (Wesenszug Selbstsüchtig, Böse oder Machthungrig): ein großer Schatz wiegt mehr als ein Band"
+	},
+	{
+		"id": "-1000006790",
+		"key": "team_spoils_why2",
+		"en|ch|tc|kr": "der andere Weg: eure Gesinnungen (rechtschaffen - dämonisch) liegen weiter auseinander, als euer Band überbrücken kann"
+	},
+	{
+		"id": "-1000006791",
+		"key": "team_spoils_why3",
+		"en|ch|tc|kr": "ein böser Kultivator (dämonische Gesinnung weit über der rechtschaffenen): Böse halten nur Wort, solange es sich lohnt, wie nah sie dir auch stehen"
+	},
+	{
+		"id": "-1000006792",
+		"key": "team_spoils_note",
+		"en|ch|tc|kr": "[{0} hat {1} (Stufe {2}) aus der Beute des Kampfes genommen und dein Team verlassen.\nGrund: {3}.\nEin Schatz der Stufe 5 oder höher verführt jedes Mitglied, das nicht treu ist, umso weniger, je näher es dir steht (einen Bösen hält das Band nur halb so stark zurück); ein Freund wendet sich im Kampf nie gegen dich, doch die Beute kann ihn dennoch verführen. Du und {0} hasst euch nun gegenseitig (+{4}).]"
+	},
+	{
+		"id": "-1000006793",
+		"key": "team_spoils_o1",
+		"en|ch|tc|kr": "Das also warst du..."
+	},
+	{
+		"id": "-1000006794",
+		"key": "team_betray_note",
+		"en|ch|tc|kr": "[{0} hat sich im Kampf gegen dich gewandt und dein Team verlassen.\nGrund: {1}.\nIm Kampf kann sich ein Mitglied, das nicht treu ist (ein Groll, ein gieriges Herz, der andere Weg, böse), gegen dich wenden, umso seltener, je näher es dir steht; ein Freund (Vertrautheit 180 oder mehr) nie. Du und {0} hasst euch nun gegenseitig (+{2}).]"
+	},
+	{
+		"id": "-1000006795",
+		"key": "log_team_betray",
+		"en|ch|tc|kr": "{0} hat sich im Kampf gegen dich gewandt und dein Team verlassen"
 	}
 ]

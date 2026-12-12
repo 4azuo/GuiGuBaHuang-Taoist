@@ -437,7 +437,7 @@ namespace MOD_nE7UL2.Story
                 if (u0 != null && !u0.isDie) return u0;
             }
             var roles = new HashSet<string>(s.Roles.Values);
-            var pool = StoryEvent.Units().Where(u => !roles.Contains(u.GetUnitId())).ToList();
+            var pool = StoryEvent.Castable().Where(u => !roles.Contains(u.GetUnitId())).ToList();
             var pick = new List<WorldUnitBase>();
             if (s.Roles.TryGetValue("S", out var sect)) pick = pool.Where(u => u.data.unitData.schoolID == sect).ToList();
             var town = PlayerTown();

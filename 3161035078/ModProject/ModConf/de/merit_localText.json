@@ -383,5 +383,60 @@
 		"id": "-1000013076",
 		"key": "merit_src_story",
 		"en|ch|tc|kr": "eine Geschichte"
+	},
+	{
+		"id": "-1000013077",
+		"key": "merit_destiny_desc1",
+		"en|ch|tc|kr": "Verdienst aus guten Taten führt dich auf den rechtschaffenen Weg: rechtschaffene Gesinnung +10. Der Verdienst gibt außerdem Angriff +1 %, Verteidigung +1,5 %, Glück +0, Blitz -5 % (siehe Fenster Verdienst)."
+	},
+	{
+		"id": "-1000013078",
+		"key": "merit_destiny_desc2",
+		"en|ch|tc|kr": "Verdienst aus guten Taten führt dich auf den rechtschaffenen Weg: rechtschaffene Gesinnung +20. Der Verdienst gibt außerdem Angriff +2 %, Verteidigung +3 %, Glück +1, Blitz -10 % (siehe Fenster Verdienst)."
+	},
+	{
+		"id": "-1000013079",
+		"key": "merit_destiny_desc3",
+		"en|ch|tc|kr": "Verdienst aus guten Taten führt dich auf den rechtschaffenen Weg: rechtschaffene Gesinnung +30. Der Verdienst gibt außerdem Angriff +3 %, Verteidigung +4,5 %, Glück +1, Blitz -15 % (siehe Fenster Verdienst)."
+	},
+	{
+		"id": "-1000013080",
+		"key": "merit_destiny_desc4",
+		"en|ch|tc|kr": "Verdienst aus guten Taten führt dich auf den rechtschaffenen Weg: rechtschaffene Gesinnung +40. Der Verdienst gibt außerdem Angriff +4 %, Verteidigung +6 %, Glück +2, Blitz -20 % (siehe Fenster Verdienst)."
+	},
+	{
+		"id": "-1000013081",
+		"key": "merit_destiny_desc5",
+		"en|ch|tc|kr": "Verdienst aus guten Taten führt dich auf den rechtschaffenen Weg: rechtschaffene Gesinnung +50. Der Verdienst gibt außerdem Angriff +5 %, Verteidigung +7,5 %, Glück +2, Blitz -25 % (siehe Fenster Verdienst)."
+	},
+	{
+		"id": "-1000013082",
+		"key": "merit_destiny_desc6",
+		"en|ch|tc|kr": "Verdienst aus guten Taten führt dich auf den rechtschaffenen Weg: rechtschaffene Gesinnung +60. Der Verdienst gibt außerdem Angriff +6 %, Verteidigung +9 %, Glück +3, Blitz -30 % (siehe Fenster Verdienst)."
+	},
+	{
+		"id": "-1000013083",
+		"key": "merit_destiny_descm1",
+		"en|ch|tc|kr": "Karma aus bösen Taten zieht dich auf den dämonischen Weg: dämonische Gesinnung +10. Das Karma gibt außerdem Angriff +4 %, Verteidigung -2 %, deine Treffer entziehen 2 % des Schadens, Blitz +15 % (siehe Fenster Verdienst)."
+	},
+	{
+		"id": "-1000013084",
+		"key": "merit_destiny_descm2",
+		"en|ch|tc|kr": "Karma aus bösen Taten zieht dich auf den dämonischen Weg: dämonische Gesinnung +20. Das Karma gibt außerdem Angriff +8 %, Verteidigung -4 %, deine Treffer entziehen 4 % des Schadens, Blitz +30 % (siehe Fenster Verdienst)."
+	},
+	{
+		"id": "-1000013085",
+		"key": "merit_destiny_descm3",
+		"en|ch|tc|kr": "Karma aus bösen Taten zieht dich auf den dämonischen Weg: dämonische Gesinnung +30. Das Karma gibt außerdem Angriff +12 %, Verteidigung -6 %, deine Treffer entziehen 6 % des Schadens, Blitz +45 % (siehe Fenster Verdienst)."
+	},
+	{
+		"id": "-1000013086",
+		"key": "merit_stand_up",
+		"en|ch|tc|kr": "[icon:xingyun] Schicksal des Verdienstes: rechtschaffene Gesinnung +{0}"
+	},
+	{
+		"id": "-1000013087",
+		"key": "merit_stand_down",
+		"en|ch|tc|kr": "[icon:xingyun] Schicksal des Karmas: dämonische Gesinnung +{0}"
 	}
 ]

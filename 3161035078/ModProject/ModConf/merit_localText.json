@@ -614,5 +614,93 @@
 		"ch": "一段故事",
 		"tc": "一段故事",
 		"kr": "한 이야기"
+	},
+	{
+		"id": "-1000013077",
+		"key": "merit_destiny_desc1",
+		"en": "Merit gathered by good deeds pushes you to the righteous way: righteous stand +10. The merit also gives attack +1 %, defense +1.5 %, Luck +0, lightning -5 % (see the Merit window).",
+		"ch": "行善积累的功德引你走向正道：正道值+10。功德另有攻击+1%，防御+1.5%，气运+0，雷劫伤害-5%（详见功德窗口）。",
+		"tc": "行善積累的功德引你走向正道：正道值+10。功德另有攻擊+1%，防禦+1.5%，氣運+0，雷劫傷害-5%（詳見功德視窗）。",
+		"kr": "선행으로 쌓은 공덕이 너를 정도로 이끈다: 정도 수치 +10. 공덕은 또한 공격력 +1%, 방어력 +1.5%, 기운 +0, 뇌겁 피해 -5%를 준다 (공덕 창 참고)."
+	},
+	{
+		"id": "-1000013078",
+		"key": "merit_destiny_desc2",
+		"en": "Merit gathered by good deeds pushes you to the righteous way: righteous stand +20. The merit also gives attack +2 %, defense +3 %, Luck +1, lightning -10 % (see the Merit window).",
+		"ch": "行善积累的功德引你走向正道：正道值+20。功德另有攻击+2%，防御+3%，气运+1，雷劫伤害-10%（详见功德窗口）。",
+		"tc": "行善積累的功德引你走向正道：正道值+20。功德另有攻擊+2%，防禦+3%，氣運+1，雷劫傷害-10%（詳見功德視窗）。",
+		"kr": "선행으로 쌓은 공덕이 너를 정도로 이끈다: 정도 수치 +20. 공덕은 또한 공격력 +2%, 방어력 +3%, 기운 +1, 뇌겁 피해 -10%를 준다 (공덕 창 참고)."
+	},
+	{
+		"id": "-1000013079",
+		"key": "merit_destiny_desc3",
+		"en": "Merit gathered by good deeds pushes you to the righteous way: righteous stand +30. The merit also gives attack +3 %, defense +4.5 %, Luck +1, lightning -15 % (see the Merit window).",
+		"ch": "行善积累的功德引你走向正道：正道值+30。功德另有攻击+3%，防御+4.5%，气运+1，雷劫伤害-15%（详见功德窗口）。",
+		"tc": "行善積累的功德引你走向正道：正道值+30。功德另有攻擊+3%，防禦+4.5%，氣運+1，雷劫傷害-15%（詳見功德視窗）。",
+		"kr": "선행으로 쌓은 공덕이 너를 정도로 이끈다: 정도 수치 +30. 공덕은 또한 공격력 +3%, 방어력 +4.5%, 기운 +1, 뇌겁 피해 -15%를 준다 (공덕 창 참고)."
+	},
+	{
+		"id": "-1000013080",
+		"key": "merit_destiny_desc4",
+		"en": "Merit gathered by good deeds pushes you to the righteous way: righteous stand +40. The merit also gives attack +4 %, defense +6 %, Luck +2, lightning -20 % (see the Merit window).",
+		"ch": "行善积累的功德引你走向正道：正道值+40。功德另有攻击+4%，防御+6%，气运+2，雷劫伤害-20%（详见功德窗口）。",
+		"tc": "行善積累的功德引你走向正道：正道值+40。功德另有攻擊+4%，防禦+6%，氣運+2，雷劫傷害-20%（詳見功德視窗）。",
+		"kr": "선행으로 쌓은 공덕이 너를 정도로 이끈다: 정도 수치 +40. 공덕은 또한 공격력 +4%, 방어력 +6%, 기운 +2, 뇌겁 피해 -20%를 준다 (공덕 창 참고)."
+	},
+	{
+		"id": "-1000013081",
+		"key": "merit_destiny_desc5",
+		"en": "Merit gathered by good deeds pushes you to the righteous way: righteous stand +50. The merit also gives attack +5 %, defense +7.5 %, Luck +2, lightning -25 % (see the Merit window).",
+		"ch": "行善积累的功德引你走向正道：正道值+50。功德另有攻击+5%，防御+7.5%，气运+2，雷劫伤害-25%（详见功德窗口）。",
+		"tc": "行善積累的功德引你走向正道：正道值+50。功德另有攻擊+5%，防禦+7.5%，氣運+2，雷劫傷害-25%（詳見功德視窗）。",
+		"kr": "선행으로 쌓은 공덕이 너를 정도로 이끈다: 정도 수치 +50. 공덕은 또한 공격력 +5%, 방어력 +7.5%, 기운 +2, 뇌겁 피해 -25%를 준다 (공덕 창 참고)."
+	},
+	{
+		"id": "-1000013082",
+		"key": "merit_destiny_desc6",
+		"en": "Merit gathered by good deeds pushes you to the righteous way: righteous stand +60. The merit also gives attack +6 %, defense +9 %, Luck +3, lightning -30 % (see the Merit window).",
+		"ch": "行善积累的功德引你走向正道：正道值+60。功德另有攻击+6%，防御+9%，气运+3，雷劫伤害-30%（详见功德窗口）。",
+		"tc": "行善積累的功德引你走向正道：正道值+60。功德另有攻擊+6%，防禦+9%，氣運+3，雷劫傷害-30%（詳見功德視窗）。",
+		"kr": "선행으로 쌓은 공덕이 너를 정도로 이끈다: 정도 수치 +60. 공덕은 또한 공격력 +6%, 방어력 +9%, 기운 +3, 뇌겁 피해 -30%를 준다 (공덕 창 참고)."
+	},
+	{
+		"id": "-1000013083",
+		"key": "merit_destiny_descm1",
+		"en": "Karma gathered by evil deeds drags you to the demonic way: demonic stand +10. The karma also gives attack +4 %, defense -2 %, your hits drain 2 % of the damage, lightning +15 % (see the Merit window).",
+		"ch": "作恶积下的业障将你拖向邪道：邪道值+10。业障另有攻击+4%，防御-2%，攻击吸取伤害的2%，雷劫伤害+15%（详见功德窗口）。",
+		"tc": "作惡積下的業障將你拖向邪道：邪道值+10。業障另有攻擊+4%，防禦-2%，攻擊吸取傷害的2%，雷劫傷害+15%（詳見功德視窗）。",
+		"kr": "악행으로 쌓은 업보가 너를 사도로 끌어당긴다: 사도 수치 +10. 업보는 또한 공격력 +4%, 방어력 -2%, 피해의 2% 흡수, 뇌겁 피해 +15%를 준다 (공덕 창 참고)."
+	},
+	{
+		"id": "-1000013084",
+		"key": "merit_destiny_descm2",
+		"en": "Karma gathered by evil deeds drags you to the demonic way: demonic stand +20. The karma also gives attack +8 %, defense -4 %, your hits drain 4 % of the damage, lightning +30 % (see the Merit window).",
+		"ch": "作恶积下的业障将你拖向邪道：邪道值+20。业障另有攻击+8%，防御-4%，攻击吸取伤害的4%，雷劫伤害+30%（详见功德窗口）。",
+		"tc": "作惡積下的業障將你拖向邪道：邪道值+20。業障另有攻擊+8%，防禦-4%，攻擊吸取傷害的4%，雷劫傷害+30%（詳見功德視窗）。",
+		"kr": "악행으로 쌓은 업보가 너를 사도로 끌어당긴다: 사도 수치 +20. 업보는 또한 공격력 +8%, 방어력 -4%, 피해의 4% 흡수, 뇌겁 피해 +30%를 준다 (공덕 창 참고)."
+	},
+	{
+		"id": "-1000013085",
+		"key": "merit_destiny_descm3",
+		"en": "Karma gathered by evil deeds drags you to the demonic way: demonic stand +30. The karma also gives attack +12 %, defense -6 %, your hits drain 6 % of the damage, lightning +45 % (see the Merit window).",
+		"ch": "作恶积下的业障将你拖向邪道：邪道值+30。业障另有攻击+12%，防御-6%，攻击吸取伤害的6%，雷劫伤害+45%（详见功德窗口）。",
+		"tc": "作惡積下的業障將你拖向邪道：邪道值+30。業障另有攻擊+12%，防禦-6%，攻擊吸取傷害的6%，雷劫傷害+45%（詳見功德視窗）。",
+		"kr": "악행으로 쌓은 업보가 너를 사도로 끌어당긴다: 사도 수치 +30. 업보는 또한 공격력 +12%, 방어력 -6%, 피해의 6% 흡수, 뇌겁 피해 +45%를 준다 (공덕 창 참고)."
+	},
+	{
+		"id": "-1000013086",
+		"key": "merit_stand_up",
+		"en": "[icon:xingyun] Destiny of merit: righteous stand +{0}",
+		"ch": "[icon:xingyun] 功德气运：正道值+{0}",
+		"tc": "[icon:xingyun] 功德氣運：正道值+{0}",
+		"kr": "[icon:xingyun] 공덕의 기연: 정도 수치 +{0}"
+	},
+	{
+		"id": "-1000013087",
+		"key": "merit_stand_down",
+		"en": "[icon:xingyun] Destiny of karma: demonic stand +{0}",
+		"ch": "[icon:xingyun] 业障气运：邪道值+{0}",
+		"tc": "[icon:xingyun] 業障氣運：邪道值+{0}",
+		"kr": "[icon:xingyun] 업보의 기연: 사도 수치 +{0}"
 	}
 ]

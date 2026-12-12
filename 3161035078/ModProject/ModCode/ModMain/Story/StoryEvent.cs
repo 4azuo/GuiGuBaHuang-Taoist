@@ -82,6 +82,9 @@ namespace MOD_nE7UL2.Story
         public static IEnumerable<WorldUnitBase> Units() =>
             (ModMain.Store?.WUnits ?? new WorldUnitBase[0]).Where(x => x != null && !x.isDie && !x.IsPlayer());
 
+        /// <summary>The units a line may give a part to (a role, an extra): not the heroes nor the special NPCs (StoryRole.Eligible).</summary>
+        public static IEnumerable<WorldUnitBase> Castable() => Units().Where(StoryRole.Eligible);
+
         /// <summary>Units holding a role in any line.</summary>
         public HashSet<string> TakenUnits() => new HashSet<string>(Lines.Values.SelectMany(x => x.Roles.Values));
 

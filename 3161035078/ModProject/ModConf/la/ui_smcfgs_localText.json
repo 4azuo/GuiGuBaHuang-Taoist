@@ -545,11 +545,6 @@
 		"en|ch|tc|kr": "Nulla ratio familiae (nativitates)"
 	},
 	{
-		"id": "-1000001159",
-		"key": "smcfgs159",
-		"en|ch|tc|kr": "Socii Tao eiusdem sexus"
-	},
-	{
 		"id": "-1000001160",
 		"key": "smcfgs160",
 		"en|ch|tc|kr": "Cognomen liberorum"

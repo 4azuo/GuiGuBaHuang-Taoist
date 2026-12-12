@@ -122,7 +122,7 @@ namespace MOD_nE7UL2.Story
 
         /// <summary>The strongest living NPC of a race (Myriad Races).</summary>
         public static WorldUnitBase Elder(string race) =>
-            race == null ? null : StoryEvent.Units().Where(u => RaceBridge.RaceOf(u) == race).OrderByDescending(u => u.GetGradeLvl()).ThenByDescending(u => u.GetProperty<int>(UnitPropertyEnum.Exp)).FirstOrDefault();
+            race == null ? null : StoryEvent.Castable().Where(u => RaceBridge.RaceOf(u) == race).OrderByDescending(u => u.GetGradeLvl()).ThenByDescending(u => u.GetProperty<int>(UnitPropertyEnum.Exp)).FirstOrDefault();
 
         // ------------------------------------------------------------------ steps
 
