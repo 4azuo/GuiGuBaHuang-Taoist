@@ -21,7 +21,7 @@ Your team has a heart now: loyalty, greed and the way each one walks.
 - Same-sex dao companions removed
 
 ## ⚠️ Before you play
-Update **Fouru's ModLib** to **v2.4.7**, keep it at the **top of the mod list**, then restart the game.
+Update **Fouru's ModLib** to **v2.4.9**, keep it at the **top of the mod list**, then restart the game.
 
 **Steam:** <https://steamcommunity.com/sharedfiles/filedetails/?id=3161035078> · **Nexus:** <https://www.nexusmods.com/taleofimmortal/mods/60>
 **Bugs & feedback:** right here on this server
