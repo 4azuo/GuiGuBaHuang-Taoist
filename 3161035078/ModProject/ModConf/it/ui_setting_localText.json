@@ -1,0 +1,102 @@
+[
+	{
+		"id": "-1000003007",
+		"key": "setting007",
+		"en|ch|tc|kr": "Nessuno"
+	},
+	{
+		"id": "-1000003020",
+		"key": "setting_stories",
+		"en|ch|tc|kr": "Storie"
+	},
+	{
+		"id": "-1000003000",
+		"key": "setting000",
+		"en|ch|tc|kr": "Impostazioni di Taoist"
+	},
+	{
+		"id": "-1000003001",
+		"key": "setting001",
+		"en|ch|tc|kr": "Si applica al prossimo evento."
+	},
+	{
+		"id": "-1000003002",
+		"key": "setting002",
+		"en|ch|tc|kr": "Nascondi moltiplicatore di danno"
+	},
+	{
+		"id": "-1000003003",
+		"key": "setting003",
+		"en|ch|tc|kr": "Nascondi eccezioni"
+	},
+	{
+		"id": "-1000003004",
+		"key": "setting004",
+		"en|ch|tc|kr": "(Attivalo se vuoi segnalare bug)"
+	},
+	{
+		"id": "-1000003005",
+		"key": "setting005",
+		"en|ch|tc|kr": "Tasti rapidi degli artefatti divini"
+	},
+	{
+		"id": "-1000003006",
+		"key": "setting006",
+		"en|ch|tc|kr": "Clicca una riga, poi premi un tasto (Esc annulla, Backspace cancella). Mappa: apre la finestra dell'artefatto; battaglia: ne usa l'abilità. Il tasto artefatto del gioco funziona ancora."
+	},
+	{
+		"id": "-1000003008",
+		"key": "setting008",
+		"en|ch|tc|kr": "{0} è già usato dai comandi del gioco. Scegli un altro tasto."
+	},
+	{
+		"id": "-1000003010",
+		"key": "setting010",
+		"en|ch|tc|kr": "Visualizzazione"
+	},
+	{
+		"id": "-1000003011",
+		"key": "setting011",
+		"en|ch|tc|kr": "Notifiche e registro"
+	},
+	{
+		"id": "-1000003012",
+		"key": "setting012",
+		"en|ch|tc|kr": "Notifica offerte del mercato e ordini d'acquisto evasi"
+	},
+	{
+		"id": "-1000003013",
+		"key": "setting013",
+		"en|ch|tc|kr": "Apri il registro di Taoist"
+	},
+	{
+		"id": "-1000003014",
+		"key": "setting014",
+		"en|ch|tc|kr": "Incontri casuali"
+	},
+	{
+		"id": "-1000003015",
+		"key": "setting015",
+		"en|ch|tc|kr": "Altri tasti rapidi"
+	},
+	{
+		"id": "-1000003016",
+		"key": "setting016",
+		"en|ch|tc|kr": "Record dei punteggi"
+	},
+	{
+		"id": "-1000003017",
+		"key": "setting017",
+		"en|ch|tc|kr": "Nascondi pulsante calcolo danni"
+	},
+	{
+		"id": "-1000003018",
+		"key": "setting_feature_keys",
+		"en|ch|tc|kr": "Tasti rapidi delle funzioni"
+	},
+	{
+		"id": "-1000003019",
+		"key": "setting_feature_keys_help",
+		"en|ch|tc|kr": "Un tasto apre la finestra di una funzione sulla mappa del mondo (le stesse funzioni del pannello Taoist della mappa). Clicca una riga, poi premi un tasto (Esc annulla, Backspace cancella). I tasti usati dal gioco vengono rifiutati."
+	}
+]

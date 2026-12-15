@@ -1,0 +1,702 @@
+[
+	{
+		"id": "-1000018042",
+		"key": "constluck420303002",
+		"en|ch|tc|kr": "Demir Kemik"
+	},
+	{
+		"id": "-1000018000",
+		"key": "constluck420301001",
+		"en|ch|tc|kr": "Ot Eti"
+	},
+	{
+		"id": "-1000018001",
+		"key": "constluck420301001desc",
+		"en|ch|tc|kr": "Bünye, kademe 1: +10% iksir iyileşmesi (savaşta) · Eşya Bekleme(%) +1.5% · Dao of Creation: Zehir direnci 2%"
+	},
+	{
+		"id": "-1000018002",
+		"key": "constluck420301002",
+		"en|ch|tc|kr": "İksir Derisi"
+	},
+	{
+		"id": "-1000018003",
+		"key": "constluck420301002desc",
+		"en|ch|tc|kr": "Bünye, kademe 2: +20% iksir iyileşmesi (savaşta) · Eşya Bekleme(%) +3% · Dao of Creation: Zehir direnci 4%"
+	},
+	{
+		"id": "-1000018004",
+		"key": "constluck420301003",
+		"en|ch|tc|kr": "Yüz Ot"
+	},
+	{
+		"id": "-1000018005",
+		"key": "constluck420301003desc",
+		"en|ch|tc|kr": "Bünye, kademe 3: +30% iksir iyileşmesi (savaşta) · Eşya Bekleme(%) +4.5% · Dao of Creation: Zehir direnci 6%"
+	},
+	{
+		"id": "-1000018006",
+		"key": "constluck420301004",
+		"en|ch|tc|kr": "Hap İliği"
+	},
+	{
+		"id": "-1000018007",
+		"key": "constluck420301004desc",
+		"en|ch|tc|kr": "Bünye, kademe 4: +40% iksir iyileşmesi (savaşta) · Eşya Bekleme(%) +6% · Dao of Creation: Zehir direnci 8%"
+	},
+	{
+		"id": "-1000018008",
+		"key": "constluck420301005",
+		"en|ch|tc|kr": "Ot Ruhu"
+	},
+	{
+		"id": "-1000018009",
+		"key": "constluck420301005desc",
+		"en|ch|tc|kr": "Bünye, kademe 5: +50% iksir iyileşmesi (savaşta) · Eşya Bekleme(%) +7.5% · Dao of Creation: Zehir direnci 10%"
+	},
+	{
+		"id": "-1000018010",
+		"key": "constluck420301006",
+		"en|ch|tc|kr": "Altın İksir"
+	},
+	{
+		"id": "-1000018011",
+		"key": "constluck420301006desc",
+		"en|ch|tc|kr": "Bünye, kademe 6: +60% iksir iyileşmesi (savaşta) · Eşya Bekleme(%) +9% · Dao of Creation: Zehir direnci 12%"
+	},
+	{
+		"id": "-1000018012",
+		"key": "constluck420301007",
+		"en|ch|tc|kr": "Sayısız Hap"
+	},
+	{
+		"id": "-1000018013",
+		"key": "constluck420301007desc",
+		"en|ch|tc|kr": "Bünye, kademe 7: +70% iksir iyileşmesi (savaşta) · Eşya Bekleme(%) +10.5% · Dao of Creation: Zehir direnci 14%"
+	},
+	{
+		"id": "-1000018014",
+		"key": "constluck420301008",
+		"en|ch|tc|kr": "Ölümsüz Ot"
+	},
+	{
+		"id": "-1000018015",
+		"key": "constluck420301008desc",
+		"en|ch|tc|kr": "Bünye, kademe 8: +80% iksir iyileşmesi (savaşta) · Eşya Bekleme(%) +12% · Dao of Creation: Zehir direnci 16%"
+	},
+	{
+		"id": "-1000018016",
+		"key": "constluck420301009",
+		"en|ch|tc|kr": "Hap Bilgesi"
+	},
+	{
+		"id": "-1000018017",
+		"key": "constluck420301009desc",
+		"en|ch|tc|kr": "Bünye, kademe 9: +90% iksir iyileşmesi (savaşta) · Eşya Bekleme(%) +13.5% · Dao of Creation: Zehir direnci 18%"
+	},
+	{
+		"id": "-1000018018",
+		"key": "constluck420301010",
+		"en|ch|tc|kr": "İlaç Kralı"
+	},
+	{
+		"id": "-1000018019",
+		"key": "constluck420301010desc",
+		"en|ch|tc|kr": "Bünye, kademe 10: +100% iksir iyileşmesi (savaşta) · Eşya Bekleme(%) +15% · Dao of Creation: Zehir direnci 20%"
+	},
+	{
+		"id": "-1000018020",
+		"key": "constluck420302001",
+		"en|ch|tc|kr": "Kılıç Embriyosu"
+	},
+	{
+		"id": "-1000018021",
+		"key": "constluck420302001desc",
+		"en|ch|tc|kr": "Bünye, kademe 1: +1% saldırı, +5% kılıç (savaşta) · SKrit(%) +0.3% · SKrit(%Hasar) +0.03x"
+	},
+	{
+		"id": "-1000018022",
+		"key": "constluck420302002",
+		"en|ch|tc|kr": "Demir Kılıç"
+	},
+	{
+		"id": "-1000018023",
+		"key": "constluck420302002desc",
+		"en|ch|tc|kr": "Bünye, kademe 2: +2% saldırı, +10% kılıç (savaşta) · SKrit(%) +0.6% · SKrit(%Hasar) +0.06x"
+	},
+	{
+		"id": "-1000018024",
+		"key": "constluck420302003",
+		"en|ch|tc|kr": "Kılıç Niyeti"
+	},
+	{
+		"id": "-1000018025",
+		"key": "constluck420302003desc",
+		"en|ch|tc|kr": "Bünye, kademe 3: +3% saldırı, +15% kılıç (savaşta) · SKrit(%) +0.9% · SKrit(%Hasar) +0.09x"
+	},
+	{
+		"id": "-1000018026",
+		"key": "constluck420302004",
+		"en|ch|tc|kr": "Ruh Kılıcı"
+	},
+	{
+		"id": "-1000018027",
+		"key": "constluck420302004desc",
+		"en|ch|tc|kr": "Bünye, kademe 4: +4% saldırı, +20% kılıç (savaşta) · SKrit(%) +1.2% · SKrit(%Hasar) +0.12x"
+	},
+	{
+		"id": "-1000018028",
+		"key": "constluck420302005",
+		"en|ch|tc|kr": "Kılıç Kalbi"
+	},
+	{
+		"id": "-1000018029",
+		"key": "constluck420302005desc",
+		"en|ch|tc|kr": "Bünye, kademe 5: +5% saldırı, +25% kılıç (savaşta) · SKrit(%) +1.5% · SKrit(%Hasar) +0.15x"
+	},
+	{
+		"id": "-1000018030",
+		"key": "constluck420302006",
+		"en|ch|tc|kr": "Kılıç Ruhu"
+	},
+	{
+		"id": "-1000018031",
+		"key": "constluck420302006desc",
+		"en|ch|tc|kr": "Bünye, kademe 6: +6% saldırı, +30% kılıç (savaşta) · SKrit(%) +1.8% · SKrit(%Hasar) +0.18x"
+	},
+	{
+		"id": "-1000018032",
+		"key": "constluck420302007",
+		"en|ch|tc|kr": "Gök Yaran"
+	},
+	{
+		"id": "-1000018033",
+		"key": "constluck420302007desc",
+		"en|ch|tc|kr": "Bünye, kademe 7: +7% saldırı, +35% kılıç (savaşta) · SKrit(%) +2.1% · SKrit(%Hasar) +0.21x"
+	},
+	{
+		"id": "-1000018034",
+		"key": "constluck420302008",
+		"en|ch|tc|kr": "Kılıç Hükümdarı"
+	},
+	{
+		"id": "-1000018035",
+		"key": "constluck420302008desc",
+		"en|ch|tc|kr": "Bünye, kademe 8: +8% saldırı, +40% kılıç (savaşta) · SKrit(%) +2.4% · SKrit(%Hasar) +0.24x"
+	},
+	{
+		"id": "-1000018036",
+		"key": "constluck420302009",
+		"en|ch|tc|kr": "Yüce Kılıç"
+	},
+	{
+		"id": "-1000018037",
+		"key": "constluck420302009desc",
+		"en|ch|tc|kr": "Bünye, kademe 9: +9% saldırı, +45% kılıç (savaşta) · SKrit(%) +2.7% · SKrit(%Hasar) +0.27x"
+	},
+	{
+		"id": "-1000018038",
+		"key": "constluck420302010",
+		"en|ch|tc|kr": "İlkel Kılıç"
+	},
+	{
+		"id": "-1000018039",
+		"key": "constluck420302010desc",
+		"en|ch|tc|kr": "Bünye, kademe 10: +10% saldırı, +50% kılıç (savaşta) · SKrit(%) +3% · SKrit(%Hasar) +0.30x"
+	},
+	{
+		"id": "-1000018040",
+		"key": "constluck420303001",
+		"en|ch|tc|kr": "Bronz Deri"
+	},
+	{
+		"id": "-1000018041",
+		"key": "constluck420303001desc",
+		"en|ch|tc|kr": "Bünye, kademe 1: +3% savunma, +2% maks HP (savaşta) · Blok(%Maks) +1% · Blok(Hasar) +3% temelinin · Dao of Creation: Geri itme direnci 3%, Zırh kırma direnci 3%, Sersemletme direnci 3%"
+	},
+	{
+		"id": "-1000018043",
+		"key": "constluck420303002desc",
+		"en|ch|tc|kr": "Bünye, kademe 2: +6% savunma, +4% maks HP (savaşta) · Blok(%Maks) +2% · Blok(Hasar) +6% temelinin · Dao of Creation: Geri itme direnci 6%, Zırh kırma direnci 6%, Sersemletme direnci 6%"
+	},
+	{
+		"id": "-1000018044",
+		"key": "constluck420303003",
+		"en|ch|tc|kr": "Kaya Kıran"
+	},
+	{
+		"id": "-1000018045",
+		"key": "constluck420303003desc",
+		"en|ch|tc|kr": "Bünye, kademe 3: +9% savunma, +6% maks HP (savaşta) · Blok(%Maks) +3% · Blok(Hasar) +9% temelinin · Dao of Creation: Geri itme direnci 9%, Zırh kırma direnci 9%, Sersemletme direnci 9%"
+	},
+	{
+		"id": "-1000018046",
+		"key": "constluck420303004",
+		"en|ch|tc|kr": "Altın Çan"
+	},
+	{
+		"id": "-1000018047",
+		"key": "constluck420303004desc",
+		"en|ch|tc|kr": "Bünye, kademe 4: +12% savunma, +8% maks HP (savaşta) · Blok(%Maks) +4% · Blok(Hasar) +12% temelinin · Etkisizleştir +1 · Dao of Creation: Geri itme direnci 12%, Zırh kırma direnci 12%, Sersemletme direnci 12%"
+	},
+	{
+		"id": "-1000018048",
+		"key": "constluck420303005",
+		"en|ch|tc|kr": "Vajra"
+	},
+	{
+		"id": "-1000018049",
+		"key": "constluck420303005desc",
+		"en|ch|tc|kr": "Bünye, kademe 5: +15% savunma, +10% maks HP (savaşta) · Blok(%Maks) +5% · Blok(Hasar) +15% temelinin · Etkisizleştir +1 · Dao of Creation: Geri itme direnci 15%, Zırh kırma direnci 15%, Sersemletme direnci 15%"
+	},
+	{
+		"id": "-1000018050",
+		"key": "constluck420303006",
+		"en|ch|tc|kr": "Kırılmaz"
+	},
+	{
+		"id": "-1000018051",
+		"key": "constluck420303006desc",
+		"en|ch|tc|kr": "Bünye, kademe 6: +18% savunma, +12% maks HP (savaşta) · Blok(%Maks) +6% · Blok(Hasar) +18% temelinin · Etkisizleştir +1 · Dao of Creation: Geri itme direnci 18%, Zırh kırma direnci 18%, Sersemletme direnci 18%"
+	},
+	{
+		"id": "-1000018052",
+		"key": "constluck420303007",
+		"en|ch|tc|kr": "Arhat Altını"
+	},
+	{
+		"id": "-1000018053",
+		"key": "constluck420303007desc",
+		"en|ch|tc|kr": "Bünye, kademe 7: +21% savunma, +14% maks HP (savaşta) · Blok(%Maks) +7% · Blok(Hasar) +21% temelinin · Etkisizleştir +1 · Dao of Creation: Geri itme direnci 21%, Zırh kırma direnci 21%, Sersemletme direnci 21%"
+	},
+	{
+		"id": "-1000018054",
+		"key": "constluck420303008",
+		"en|ch|tc|kr": "Bodhi Vajra"
+	},
+	{
+		"id": "-1000018055",
+		"key": "constluck420303008desc",
+		"en|ch|tc|kr": "Bünye, kademe 8: +24% savunma, +16% maks HP (savaşta) · Blok(%Maks) +8% · Blok(Hasar) +24% temelinin · Etkisizleştir +2 · Dao of Creation: Geri itme direnci 24%, Zırh kırma direnci 24%, Sersemletme direnci 24%"
+	},
+	{
+		"id": "-1000018056",
+		"key": "constluck420303009",
+		"en|ch|tc|kr": "Buda Işığı"
+	},
+	{
+		"id": "-1000018057",
+		"key": "constluck420303009desc",
+		"en|ch|tc|kr": "Bünye, kademe 9: +27% savunma, +18% maks HP (savaşta) · Blok(%Maks) +9% · Blok(Hasar) +27% temelinin · Etkisizleştir +2 · Dao of Creation: Geri itme direnci 27%, Zırh kırma direnci 27%, Sersemletme direnci 27%"
+	},
+	{
+		"id": "-1000018058",
+		"key": "constluck420303010",
+		"en|ch|tc|kr": "Ölümsüz"
+	},
+	{
+		"id": "-1000018059",
+		"key": "constluck420303010desc",
+		"en|ch|tc|kr": "Bünye, kademe 10: +30% savunma, +20% maks HP (savaşta) · Blok(%Maks) +10% · Blok(Hasar) +30% temelinin · Etkisizleştir +2 · Dao of Creation: Geri itme direnci 30%, Zırh kırma direnci 30%, Sersemletme direnci 30%"
+	},
+	{
+		"id": "-1000018060",
+		"key": "constluck420304001",
+		"en|ch|tc|kr": "Ruh Dokunuşu"
+	},
+	{
+		"id": "-1000018061",
+		"key": "constluck420304001desc",
+		"en|ch|tc|kr": "Bünye, kademe 1: +4% maks MP, +1% saldırı (savaşta) · Kalkan +3% temelinin · MP İyileştir +10% temelinin · Dao of Creation: Mühür direnci 3%"
+	},
+	{
+		"id": "-1000018062",
+		"key": "constluck420304002",
+		"en|ch|tc|kr": "Berrak Ruh"
+	},
+	{
+		"id": "-1000018063",
+		"key": "constluck420304002desc",
+		"en|ch|tc|kr": "Bünye, kademe 2: +8% maks MP, +2% saldırı (savaşta) · Kalkan +6% temelinin · MP İyileştir +20% temelinin · Dao of Creation: Mühür direnci 6%"
+	},
+	{
+		"id": "-1000018064",
+		"key": "constluck420304003",
+		"en|ch|tc|kr": "Ruh Pınarı"
+	},
+	{
+		"id": "-1000018065",
+		"key": "constluck420304003desc",
+		"en|ch|tc|kr": "Bünye, kademe 3: +12% maks MP, +3% saldırı (savaşta) · Kalkan +9% temelinin · MP İyileştir +30% temelinin · Dao of Creation: Mühür direnci 9%"
+	},
+	{
+		"id": "-1000018066",
+		"key": "constluck420304004",
+		"en|ch|tc|kr": "Ruh Damarı"
+	},
+	{
+		"id": "-1000018067",
+		"key": "constluck420304004desc",
+		"en|ch|tc|kr": "Bünye, kademe 4: +16% maks MP, +4% saldırı (savaşta) · Kalkan +12% temelinin · MP İyileştir +40% temelinin · Dao of Creation: Mühür direnci 12%"
+	},
+	{
+		"id": "-1000018068",
+		"key": "constluck420304005",
+		"en|ch|tc|kr": "Doğuştan Ruh"
+	},
+	{
+		"id": "-1000018069",
+		"key": "constluck420304005desc",
+		"en|ch|tc|kr": "Bünye, kademe 5: +20% maks MP, +5% saldırı (savaşta) · Kalkan +15% temelinin · MP İyileştir +50% temelinin · Dao of Creation: Mühür direnci 15%"
+	},
+	{
+		"id": "-1000018070",
+		"key": "constluck420304006",
+		"en|ch|tc|kr": "Mor Qi"
+	},
+	{
+		"id": "-1000018071",
+		"key": "constluck420304006desc",
+		"en|ch|tc|kr": "Bünye, kademe 6: +24% maks MP, +6% saldırı (savaşta) · Kalkan +18% temelinin · MP İyileştir +60% temelinin · Dao of Creation: Mühür direnci 18%"
+	},
+	{
+		"id": "-1000018072",
+		"key": "constluck420304007",
+		"en|ch|tc|kr": "Gökten Doğan"
+	},
+	{
+		"id": "-1000018073",
+		"key": "constluck420304007desc",
+		"en|ch|tc|kr": "Bünye, kademe 7: +28% maks MP, +7% saldırı (savaşta) · Kalkan +21% temelinin · MP İyileştir +70% temelinin · Dao of Creation: Mühür direnci 21%"
+	},
+	{
+		"id": "-1000018074",
+		"key": "constluck420304008",
+		"en|ch|tc|kr": "Yıldız Ruhu"
+	},
+	{
+		"id": "-1000018075",
+		"key": "constluck420304008desc",
+		"en|ch|tc|kr": "Bünye, kademe 8: +32% maks MP, +8% saldırı (savaşta) · Kalkan +24% temelinin · MP İyileştir +80% temelinin · Dao of Creation: Mühür direnci 24%"
+	},
+	{
+		"id": "-1000018076",
+		"key": "constluck420304009",
+		"en|ch|tc|kr": "Kaos Ruhu"
+	},
+	{
+		"id": "-1000018077",
+		"key": "constluck420304009desc",
+		"en|ch|tc|kr": "Bünye, kademe 9: +36% maks MP, +9% saldırı (savaşta) · Kalkan +27% temelinin · MP İyileştir +90% temelinin · Dao of Creation: Mühür direnci 27%"
+	},
+	{
+		"id": "-1000018078",
+		"key": "constluck420304010",
+		"en|ch|tc|kr": "Dao Bedeni"
+	},
+	{
+		"id": "-1000018079",
+		"key": "constluck420304010desc",
+		"en|ch|tc|kr": "Bünye, kademe 10: +40% maks MP, +10% saldırı (savaşta) · Kalkan +30% temelinin · MP İyileştir +100% temelinin · Dao of Creation: Mühür direnci 30%"
+	},
+	{
+		"id": "-1000018080",
+		"key": "constluck420305001",
+		"en|ch|tc|kr": "Pul Kanı"
+	},
+	{
+		"id": "-1000018081",
+		"key": "constluck420305001desc",
+		"en|ch|tc|kr": "Bünye, kademe 1: +4% maks HP, +1% saldırı (savaşta) · HP İyileştir +10% temelinin · Çalma(HP) +0.2% · Dao of Creation: Kanama direnci 3%, Zayıflatma direnci 3%"
+	},
+	{
+		"id": "-1000018082",
+		"key": "constluck420305002",
+		"en|ch|tc|kr": "Yılan Kanı"
+	},
+	{
+		"id": "-1000018083",
+		"key": "constluck420305002desc",
+		"en|ch|tc|kr": "Bünye, kademe 2: +8% maks HP, +2% saldırı (savaşta) · HP İyileştir +20% temelinin · Çalma(HP) +0.4% · Dao of Creation: Kanama direnci 6%, Zayıflatma direnci 6%"
+	},
+	{
+		"id": "-1000018084",
+		"key": "constluck420305003",
+		"en|ch|tc|kr": "Jiao Kanı"
+	},
+	{
+		"id": "-1000018085",
+		"key": "constluck420305003desc",
+		"en|ch|tc|kr": "Bünye, kademe 3: +12% maks HP, +3% saldırı (savaşta) · HP İyileştir +30% temelinin · Çalma(HP) +0.6% · Dao of Creation: Kanama direnci 9%, Zayıflatma direnci 9%"
+	},
+	{
+		"id": "-1000018086",
+		"key": "constluck420305004",
+		"en|ch|tc|kr": "Qiu Kanı"
+	},
+	{
+		"id": "-1000018087",
+		"key": "constluck420305004desc",
+		"en|ch|tc|kr": "Bünye, kademe 4: +16% maks HP, +4% saldırı (savaşta) · HP İyileştir +40% temelinin · Çalma(HP) +0.8% · Dao of Creation: Kanama direnci 12%, Zayıflatma direnci 12%"
+	},
+	{
+		"id": "-1000018088",
+		"key": "constluck420305005",
+		"en|ch|tc|kr": "Ejder Kanı"
+	},
+	{
+		"id": "-1000018089",
+		"key": "constluck420305005desc",
+		"en|ch|tc|kr": "Bünye, kademe 5: +20% maks HP, +5% saldırı (savaşta) · HP İyileştir +50% temelinin · Çalma(HP) +1% · Dao of Creation: Kanama direnci 15%, Zayıflatma direnci 15%"
+	},
+	{
+		"id": "-1000018090",
+		"key": "constluck420305006",
+		"en|ch|tc|kr": "Gerçek Ejder"
+	},
+	{
+		"id": "-1000018091",
+		"key": "constluck420305006desc",
+		"en|ch|tc|kr": "Bünye, kademe 6: +24% maks HP, +6% saldırı (savaşta) · HP İyileştir +60% temelinin · Çalma(HP) +1.2% · Dao of Creation: Kanama direnci 18%, Zayıflatma direnci 18%"
+	},
+	{
+		"id": "-1000018092",
+		"key": "constluck420305007",
+		"en|ch|tc|kr": "Gök Mavisi Ejder"
+	},
+	{
+		"id": "-1000018093",
+		"key": "constluck420305007desc",
+		"en|ch|tc|kr": "Bünye, kademe 7: +28% maks HP, +7% saldırı (savaşta) · HP İyileştir +70% temelinin · Çalma(HP) +1.4% · Dao of Creation: Kanama direnci 21%, Zayıflatma direnci 21%"
+	},
+	{
+		"id": "-1000018094",
+		"key": "constluck420305008",
+		"en|ch|tc|kr": "Ejder Atası"
+	},
+	{
+		"id": "-1000018095",
+		"key": "constluck420305008desc",
+		"en|ch|tc|kr": "Bünye, kademe 8: +32% maks HP, +8% saldırı (savaşta) · HP İyileştir +80% temelinin · Çalma(HP) +1.6% · Dao of Creation: Kanama direnci 24%, Zayıflatma direnci 24%"
+	},
+	{
+		"id": "-1000018096",
+		"key": "constluck420305009",
+		"en|ch|tc|kr": "Ejder İmparatoru"
+	},
+	{
+		"id": "-1000018097",
+		"key": "constluck420305009desc",
+		"en|ch|tc|kr": "Bünye, kademe 9: +36% maks HP, +9% saldırı (savaşta) · HP İyileştir +90% temelinin · Çalma(HP) +1.8% · Dao of Creation: Kanama direnci 27%, Zayıflatma direnci 27%"
+	},
+	{
+		"id": "-1000018098",
+		"key": "constluck420305010",
+		"en|ch|tc|kr": "Ejder Tanrı"
+	},
+	{
+		"id": "-1000018099",
+		"key": "constluck420305010desc",
+		"en|ch|tc|kr": "Bünye, kademe 10: +40% maks HP, +10% saldırı (savaşta) · HP İyileştir +100% temelinin · Çalma(HP) +2% · Dao of Creation: Kanama direnci 30%, Zayıflatma direnci 30%"
+	},
+	{
+		"id": "-1000018100",
+		"key": "constluck420306001",
+		"en|ch|tc|kr": "Yıldırım Çarpmış"
+	},
+	{
+		"id": "-1000018101",
+		"key": "constluck420306001desc",
+		"en|ch|tc|kr": "Bünye, kademe 1: +1% saldırı, +5% gök gürültüsü (savaşta) · SKrit(%) +0.2% · Dao of Creation: Felç direnci 5%"
+	},
+	{
+		"id": "-1000018102",
+		"key": "constluck420306002",
+		"en|ch|tc|kr": "Yıldırımla Dövülmüş"
+	},
+	{
+		"id": "-1000018103",
+		"key": "constluck420306002desc",
+		"en|ch|tc|kr": "Bünye, kademe 2: +2% saldırı, +10% gök gürültüsü (savaşta) · SKrit(%) +0.4% · Dao of Creation: Felç direnci 10%"
+	},
+	{
+		"id": "-1000018104",
+		"key": "constluck420306003",
+		"en|ch|tc|kr": "Yıldırım Damarı"
+	},
+	{
+		"id": "-1000018105",
+		"key": "constluck420306003desc",
+		"en|ch|tc|kr": "Bünye, kademe 3: +3% saldırı, +15% gök gürültüsü (savaşta) · SKrit(%) +0.6% · Dao of Creation: Felç direnci 15%"
+	},
+	{
+		"id": "-1000018106",
+		"key": "constluck420306004",
+		"en|ch|tc|kr": "Mor Yıldırım"
+	},
+	{
+		"id": "-1000018107",
+		"key": "constluck420306004desc",
+		"en|ch|tc|kr": "Bünye, kademe 4: +4% saldırı, +20% gök gürültüsü (savaşta) · SKrit(%) +0.8% · Dao of Creation: Felç direnci 20%"
+	},
+	{
+		"id": "-1000018108",
+		"key": "constluck420306005",
+		"en|ch|tc|kr": "Yıldırım Ruhu"
+	},
+	{
+		"id": "-1000018109",
+		"key": "constluck420306005desc",
+		"en|ch|tc|kr": "Bünye, kademe 5: +5% saldırı, +25% gök gürültüsü (savaşta) · SKrit(%) +1% · Dao of Creation: Felç direnci 25%"
+	},
+	{
+		"id": "-1000018110",
+		"key": "constluck420306006",
+		"en|ch|tc|kr": "Beş Yıldırım"
+	},
+	{
+		"id": "-1000018111",
+		"key": "constluck420306006desc",
+		"en|ch|tc|kr": "Bünye, kademe 6: +6% saldırı, +30% gök gürültüsü (savaşta) · SKrit(%) +1.2% · Dao of Creation: Felç direnci 30%"
+	},
+	{
+		"id": "-1000018112",
+		"key": "constluck420306007",
+		"en|ch|tc|kr": "Gök Yıldırımı"
+	},
+	{
+		"id": "-1000018113",
+		"key": "constluck420306007desc",
+		"en|ch|tc|kr": "Bünye, kademe 7: +7% saldırı, +35% gök gürültüsü (savaşta) · SKrit(%) +1.4% · Dao of Creation: Felç direnci 35%"
+	},
+	{
+		"id": "-1000018114",
+		"key": "constluck420306008",
+		"en|ch|tc|kr": "Sınav"
+	},
+	{
+		"id": "-1000018115",
+		"key": "constluck420306008desc",
+		"en|ch|tc|kr": "Bünye, kademe 8: +8% saldırı, +40% gök gürültüsü (savaşta) · SKrit(%) +1.6% · Dao of Creation: Felç direnci 40%"
+	},
+	{
+		"id": "-1000018116",
+		"key": "constluck420306009",
+		"en|ch|tc|kr": "Yıldırım İmparatoru"
+	},
+	{
+		"id": "-1000018117",
+		"key": "constluck420306009desc",
+		"en|ch|tc|kr": "Bünye, kademe 9: +9% saldırı, +45% gök gürültüsü (savaşta) · SKrit(%) +1.8% · Dao of Creation: Felç direnci 45%"
+	},
+	{
+		"id": "-1000018118",
+		"key": "constluck420306010",
+		"en|ch|tc|kr": "İlahi Yıldırım"
+	},
+	{
+		"id": "-1000018119",
+		"key": "constluck420306010desc",
+		"en|ch|tc|kr": "Bünye, kademe 10: +10% saldırı, +50% gök gürültüsü (savaşta) · SKrit(%) +2% · Dao of Creation: Felç direnci 50%"
+	},
+	{
+		"id": "-1000018120",
+		"key": "constluck420307001",
+		"en|ch|tc|kr": "Zehir Tadıcı"
+	},
+	{
+		"id": "-1000018121",
+		"key": "constluck420307001desc",
+		"en|ch|tc|kr": "Bünye, kademe 1: +2% savunma, +5% ağaç (savaşta) · Dao of Creation: Zehir direnci 6%"
+	},
+	{
+		"id": "-1000018122",
+		"key": "constluck420307002",
+		"en|ch|tc|kr": "Zehre Dayanıklı"
+	},
+	{
+		"id": "-1000018123",
+		"key": "constluck420307002desc",
+		"en|ch|tc|kr": "Bünye, kademe 2: +4% savunma, +10% ağaç (savaşta) · Dao of Creation: Zehir direnci 12%"
+	},
+	{
+		"id": "-1000018124",
+		"key": "constluck420307003",
+		"en|ch|tc|kr": "Yüz Zehir"
+	},
+	{
+		"id": "-1000018125",
+		"key": "constluck420307003desc",
+		"en|ch|tc|kr": "Bünye, kademe 3: +6% savunma, +15% ağaç (savaşta) · Dao of Creation: Zehir direnci 18%"
+	},
+	{
+		"id": "-1000018126",
+		"key": "constluck420307004",
+		"en|ch|tc|kr": "Zehir Damarı"
+	},
+	{
+		"id": "-1000018127",
+		"key": "constluck420307004desc",
+		"en|ch|tc|kr": "Bünye, kademe 4: +8% savunma, +20% ağaç (savaşta) · Dao of Creation: Zehir direnci 24%"
+	},
+	{
+		"id": "-1000018128",
+		"key": "constluck420307005",
+		"en|ch|tc|kr": "Zehir Ruhu"
+	},
+	{
+		"id": "-1000018129",
+		"key": "constluck420307005desc",
+		"en|ch|tc|kr": "Bünye, kademe 5: +10% savunma, +25% ağaç (savaşta) · Etkisizleştir (Dao of Creation olmadan) +1 · Dao of Creation: Zehir direnci 30%"
+	},
+	{
+		"id": "-1000018130",
+		"key": "constluck420307006",
+		"en|ch|tc|kr": "Zehir Yiyen"
+	},
+	{
+		"id": "-1000018131",
+		"key": "constluck420307006desc",
+		"en|ch|tc|kr": "Bünye, kademe 6: +12% savunma, +30% ağaç (savaşta) · Etkisizleştir (Dao of Creation olmadan) +1 · Dao of Creation: Zehir direnci 36%"
+	},
+	{
+		"id": "-1000018132",
+		"key": "constluck420307007",
+		"en|ch|tc|kr": "Sayısız Zehir"
+	},
+	{
+		"id": "-1000018133",
+		"key": "constluck420307007desc",
+		"en|ch|tc|kr": "Bünye, kademe 7: +14% savunma, +35% ağaç (savaşta) · Etkisizleştir (Dao of Creation olmadan) +1 · Dao of Creation: Zehir direnci 42%"
+	},
+	{
+		"id": "-1000018134",
+		"key": "constluck420307008",
+		"en|ch|tc|kr": "Zehir Kralı"
+	},
+	{
+		"id": "-1000018135",
+		"key": "constluck420307008desc",
+		"en|ch|tc|kr": "Bünye, kademe 8: +16% savunma, +40% ağaç (savaşta) · Etkisizleştir (Dao of Creation olmadan) +1 · Dao of Creation: Zehir direnci 48%"
+	},
+	{
+		"id": "-1000018136",
+		"key": "constluck420307009",
+		"en|ch|tc|kr": "Zehir Ermişi"
+	},
+	{
+		"id": "-1000018137",
+		"key": "constluck420307009desc",
+		"en|ch|tc|kr": "Bünye, kademe 9: +18% savunma, +45% ağaç (savaşta) · Etkisizleştir (Dao of Creation olmadan) +1 · Dao of Creation: Zehir direnci 54%"
+	},
+	{
+		"id": "-1000018138",
+		"key": "constluck420307010",
+		"en|ch|tc|kr": "Zehir Atası"
+	},
+	{
+		"id": "-1000018139",
+		"key": "constluck420307010desc",
+		"en|ch|tc|kr": "Bünye, kademe 10: +20% savunma, +50% ağaç (savaşta) · Etkisizleştir (Dao of Creation olmadan) +2 · Dao of Creation: Zehir direnci 60%"
+	}
+]

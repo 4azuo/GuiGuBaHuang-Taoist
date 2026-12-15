@@ -1,0 +1,1407 @@
+[
+	{
+		"id": "-1000021027",
+		"key": "elder_dismiss",
+		"en|ch|tc|kr": "Odpraw"
+	},
+	{
+		"id": "-1000011040",
+		"key": "estate_house_title",
+		"en|ch|tc|kr": "{0} - {1}"
+	},
+	{
+		"id": "-1000011000",
+		"key": "estate_button",
+		"en|ch|tc|kr": "Działki"
+	},
+	{
+		"id": "-1000011001",
+		"key": "estate_title",
+		"en|ch|tc|kr": "{0} - działki"
+	},
+	{
+		"id": "-1000011002",
+		"key": "estate_population",
+		"en|ch|tc|kr": "Śmiertelnicy: {0:#,##0} (zmierza do {1:#,##0}) · podatek śmiertelników {2:#,##0}/mies. · zabudowane działki {3}/{4}"
+	},
+	{
+		"id": "-1000011003",
+		"key": "estate_hint",
+		"en|ch|tc|kr": "Kliknij wolną działkę, by ją kupić i zbudować dom (jeden dom na miasto)."
+	},
+	{
+		"id": "-1000011004",
+		"key": "estate_mine",
+		"en|ch|tc|kr": "Twój dom: {0} – {1} · podatek {2:#,##0}/mies. · kliknij, aby wejść"
+	},
+	{
+		"id": "-1000011005",
+		"key": "estate_legend",
+		"en|ch|tc|kr": "Cena ziemi i podatek od domu według dzielnicy: {0}. Złoty: twój dom; niebieski: dom kultywatora."
+	},
+	{
+		"id": "-1000011006",
+		"key": "estate_one_house",
+		"en|ch|tc|kr": "Masz już dom w tym mieście (jeden dom na miasto)."
+	},
+	{
+		"id": "-1000011010",
+		"key": "estate_done",
+		"en|ch|tc|kr": "Zbudowano: {0}!"
+	},
+	{
+		"id": "-1000011011",
+		"key": "estate_grade",
+		"en|ch|tc|kr": "{0} wymaga stopnia kultywacji {1}."
+	},
+	{
+		"id": "-1000011012",
+		"key": "estate_not_free",
+		"en|ch|tc|kr": "Ta działka nie jest wolna."
+	},
+	{
+		"id": "-1000011013",
+		"key": "estate_manage_line",
+		"en|ch|tc|kr": "Śmiertelnicy: {0:#,##0} -> {1:#,##0}, podatek śmiertelników {2:#,##0}/mies."
+	},
+	{
+		"id": "-1000011014",
+		"key": "estate_house_1",
+		"en|ch|tc|kr": "Chata kryta strzechą"
+	},
+	{
+		"id": "-1000011015",
+		"key": "estate_house_2",
+		"en|ch|tc|kr": "Dom kryty dachówką"
+	},
+	{
+		"id": "-1000011016",
+		"key": "estate_house_3",
+		"en|ch|tc|kr": "Dom z dziedzińcem"
+	},
+	{
+		"id": "-1000011017",
+		"key": "estate_house_4",
+		"en|ch|tc|kr": "Rezydencja"
+	},
+	{
+		"id": "-1000011018",
+		"key": "estate_house_5",
+		"en|ch|tc|kr": "Dwór"
+	},
+	{
+		"id": "-1000011019",
+		"key": "estate_house_6",
+		"en|ch|tc|kr": "Nieśmiertelny Pałac"
+	},
+	{
+		"id": "-1000011020",
+		"key": "log_estate_buy",
+		"en|ch|tc|kr": "Kupiono działkę w {0} i zbudowano chatę krytą strzechą ({1:#,##0} duchowych kamieni)."
+	},
+	{
+		"id": "-1000011021",
+		"key": "log_estate_upgrade",
+		"en|ch|tc|kr": "{0}: dom stał się: {1} ({2:#,##0} duchowych kamieni)."
+	},
+	{
+		"id": "-1000011022",
+		"key": "log_estate_seized",
+		"en|ch|tc|kr": "{0}: {1} odebrano za niezapłacone podatki."
+	},
+	{
+		"id": "-1000011023",
+		"key": "log_estate_unpaid",
+		"en|ch|tc|kr": "{0}: niezapłacony podatek od domu {1:#,##0} ({2} mies. do odebrania domu)."
+	},
+	{
+		"id": "-1000011024",
+		"key": "estate_district_M",
+		"en|ch|tc|kr": "Targ"
+	},
+	{
+		"id": "-1000011025",
+		"key": "estate_district_N",
+		"en|ch|tc|kr": "Dzielnica szlachecka"
+	},
+	{
+		"id": "-1000011026",
+		"key": "estate_district_R",
+		"en|ch|tc|kr": "Dzielnica mieszkalna"
+	},
+	{
+		"id": "-1000011027",
+		"key": "estate_district_C",
+		"en|ch|tc|kr": "Dzielnica rzemieślników"
+	},
+	{
+		"id": "-1000011028",
+		"key": "estate_district_O",
+		"en|ch|tc|kr": "Przedmieścia"
+	},
+	{
+		"id": "-1000011029",
+		"key": "estate_palace_1",
+		"en|ch|tc|kr": "Ratusz"
+	},
+	{
+		"id": "-1000011030",
+		"key": "estate_palace_2",
+		"en|ch|tc|kr": "Wielki Ratusz"
+	},
+	{
+		"id": "-1000011031",
+		"key": "estate_palace_3",
+		"en|ch|tc|kr": "Pałac Władcy"
+	},
+	{
+		"id": "-1000011032",
+		"key": "estate_palace_4",
+		"en|ch|tc|kr": "Jadeitowy Pałac"
+	},
+	{
+		"id": "-1000011033",
+		"key": "estate_palace_5",
+		"en|ch|tc|kr": "Niebiański Pawilon"
+	},
+	{
+		"id": "-1000011034",
+		"key": "estate_palace_label",
+		"en|ch|tc|kr": "Władca miasta (poziom {0})"
+	},
+	{
+		"id": "-1000011035",
+		"key": "estate_palace_confirm",
+		"en|ch|tc|kr": "Pałac poziom {0}: +{1}% śmiertelników, roczny budżet +{6}%.\nRozbudować go do: {2} za {3:#,##0} [icon:zm_lingshi] z budżetu miasta ({4:#,##0})? Wtedy +{5}% śmiertelników, roczny budżet +{7}%."
+	},
+	{
+		"id": "-1000011036",
+		"key": "estate_palace_budget",
+		"en|ch|tc|kr": "Budżet miasta nie pokryje {0:#,##0} [icon:zm_lingshi]."
+	},
+	{
+		"id": "-1000011037",
+		"key": "estate_palace_info",
+		"en|ch|tc|kr": "Władca miasta: {0}. Pałac poziom {1}: +{2}% śmiertelników, roczny budżet +{3}%."
+	},
+	{
+		"id": "-1000011038",
+		"key": "log_estate_palace",
+		"en|ch|tc|kr": "{0}: pałac rozbudowano do: {1} ({2:#,##0} z budżetu miasta)."
+	},
+	{
+		"id": "-1000011039",
+		"key": "estate_tax_free",
+		"en|ch|tc|kr": "Podatek: brak (twój dom)\nZobacz strażników miasta"
+	},
+	{
+		"id": "-1000011041",
+		"key": "estate_house_facts",
+		"en|ch|tc|kr": "{0} · dobrobyt {1} · poziom domu {2} · podatek {3:#,##0}/mies."
+	},
+	{
+		"id": "-1000011042",
+		"key": "estate_house_rooms",
+		"en|ch|tc|kr": "Pokoje: {0}/{1} (jeden na poziom domu)"
+	},
+	{
+		"id": "-1000011043",
+		"key": "estate_upgrade_btn",
+		"en|ch|tc|kr": "Ulepsz do: {0} (stopień {2}): {1:#,##0}"
+	},
+	{
+		"id": "-1000011044",
+		"key": "estate_herbs_btn",
+		"en|ch|tc|kr": "Zbierz zioła ({0})"
+	},
+	{
+		"id": "-1000011045",
+		"key": "estate_herbs_done",
+		"en|ch|tc|kr": "Włożono do torby: {0} ziół."
+	},
+	{
+		"id": "-1000011046",
+		"key": "estate_back_map",
+		"en|ch|tc|kr": "Mapa miasta"
+	},
+	{
+		"id": "-1000011047",
+		"key": "estate_back_house",
+		"en|ch|tc|kr": "Wróć do domu"
+	},
+	{
+		"id": "-1000011048",
+		"key": "estate_rooms_title",
+		"en|ch|tc|kr": "Pokoje"
+	},
+	{
+		"id": "-1000011049",
+		"key": "estate_room_1",
+		"en|ch|tc|kr": "Cicha komnata"
+	},
+	{
+		"id": "-1000011050",
+		"key": "estate_room_2",
+		"en|ch|tc|kr": "Plac treningowy"
+	},
+	{
+		"id": "-1000011051",
+		"key": "estate_room_3",
+		"en|ch|tc|kr": "Ogród ziół"
+	},
+	{
+		"id": "-1000011052",
+		"key": "estate_room_4",
+		"en|ch|tc|kr": "Formacja zbierania ducha"
+	},
+	{
+		"id": "-1000011053",
+		"key": "estate_room_5",
+		"en|ch|tc|kr": "Sala przodków"
+	},
+	{
+		"id": "-1000011054",
+		"key": "estate_room_eff_1",
+		"en|ch|tc|kr": "miesiąc spędzony w mieście: dośw. kultywacji +{0}% fazy"
+	},
+	{
+		"id": "-1000011055",
+		"key": "estate_room_eff_2",
+		"en|ch|tc|kr": "miesiąc spędzony w mieście: rafinacja ciała +{0}"
+	},
+	{
+		"id": "-1000011056",
+		"key": "estate_room_eff_3",
+		"en|ch|tc|kr": "{0} ziół na miesiąc (do {1})"
+	},
+	{
+		"id": "-1000011057",
+		"key": "estate_room_eff_4",
+		"en|ch|tc|kr": "Qi zbierane w mieście +{0}%"
+	},
+	{
+		"id": "-1000011058",
+		"key": "estate_room_eff_5",
+		"en|ch|tc|kr": "utrzymanie domu -{0}%"
+	},
+	{
+		"id": "-1000011059",
+		"key": "estate_room_up",
+		"en|ch|tc|kr": "Ulepsz: {0:#,##0}"
+	},
+	{
+		"id": "-1000011060",
+		"key": "estate_room_empty",
+		"en|ch|tc|kr": "Pusty pokój"
+	},
+	{
+		"id": "-1000011061",
+		"key": "estate_room_build",
+		"en|ch|tc|kr": "Zbuduj pokój"
+	},
+	{
+		"id": "-1000011062",
+		"key": "estate_room_more",
+		"en|ch|tc|kr": "Większy dom ma więcej pokoi."
+	},
+	{
+		"id": "-1000011063",
+		"key": "estate_room_new",
+		"en|ch|tc|kr": "Zbuduj: {0:#,##0}"
+	},
+	{
+		"id": "-1000011064",
+		"key": "estate_room_hint",
+		"en|ch|tc|kr": "Każdy pokój ma 3 poziomy; cicha komnata, plac treningowy i formacja działają, gdy spędzasz miesiąc w mieście."
+	},
+	{
+		"id": "-1000011065",
+		"key": "estate_room_noslot",
+		"en|ch|tc|kr": "Brak pustego pokoju: najpierw ulepsz dom."
+	},
+	{
+		"id": "-1000011066",
+		"key": "estate_room_max",
+		"en|ch|tc|kr": "Ten pokój ma najwyższy poziom."
+	},
+	{
+		"id": "-1000011067",
+		"key": "log_estate_room",
+		"en|ch|tc|kr": "{0}: zbudowano – {1}, poziom {2} ({3:#,##0} duchowych kamieni)."
+	},
+	{
+		"id": "-1000011068",
+		"key": "estate_buy_room",
+		"en|ch|tc|kr": "Na tej działce zmieści się najwyżej: {0} (większy dom zajmuje działki wokół)."
+	},
+	{
+		"id": "-1000011069",
+		"key": "estate_noroom",
+		"en|ch|tc|kr": "Brak miejsca na: {0}. Potrzebny blok {1} x {2} działek wokół domu, wolnych lub śmiertelników (bez drogi, wody i innego właściciela)."
+	},
+	{
+		"id": "-1000011070",
+		"key": "estate_upgrade_land",
+		"en|ch|tc|kr": "Zajmuje {0} dodatkowych działek wokół domu (wykup ziemi i śmiertelników: {1:#,##0} banknotów, w koszcie)"
+	},
+	{
+		"id": "-1000011071",
+		"key": "estate_terrain_0",
+		"en|ch|tc|kr": "Równina"
+	},
+	{
+		"id": "-1000011072",
+		"key": "estate_terrain_1",
+		"en|ch|tc|kr": "Rzeka"
+	},
+	{
+		"id": "-1000011073",
+		"key": "estate_terrain_2",
+		"en|ch|tc|kr": "Jezioro"
+	},
+	{
+		"id": "-1000011074",
+		"key": "estate_terrain_3",
+		"en|ch|tc|kr": "Las"
+	},
+	{
+		"id": "-1000011075",
+		"key": "estate_wall_line",
+		"en|ch|tc|kr": "Mury poziom {0}: obrona +{1}%"
+	},
+	{
+		"id": "-1000011076",
+		"key": "estate_wall_btn",
+		"en|ch|tc|kr": "Mury poziom {0} (+{1}%): wzmocnij"
+	},
+	{
+		"id": "-1000011077",
+		"key": "estate_wall_confirm",
+		"en|ch|tc|kr": "Wzmocnić mury miasta do poziomu {0} za {1:#,##0} [icon:zm_lingshi] z budżetu miasta ({2:#,##0})?\nMiasto broni się przed atakami +{3}%."
+	},
+	{
+		"id": "-1000011078",
+		"key": "log_estate_wall",
+		"en|ch|tc|kr": "{0}: mury miasta wzmocniono do poziomu {1} ({2:#,##0} z budżetu miasta)."
+	},
+	{
+		"id": "-1000011079",
+		"key": "estate_roads_0",
+		"en|ch|tc|kr": "skrzyżowanie"
+	},
+	{
+		"id": "-1000011080",
+		"key": "estate_roads_1",
+		"en|ch|tc|kr": "rozwidlenie w kształcie T"
+	},
+	{
+		"id": "-1000011081",
+		"key": "estate_roads_2",
+		"en|ch|tc|kr": "obwodnica"
+	},
+	{
+		"id": "-1000011082",
+		"key": "estate_roads_3",
+		"en|ch|tc|kr": "dwie ulice"
+	},
+	{
+		"id": "-1000011083",
+		"key": "estate_no_notes",
+		"en|ch|tc|kr": "Domy, ziemię i pokoje opłaca się duchowymi banknotami: potrzeba {0:#,##0}, w torbie {1:#,##0}. Wymień duchowe kamienie w banku miasta."
+	},
+	{
+		"id": "-1000011084",
+		"key": "estate_building_built",
+		"en|ch|tc|kr": "Zbudowano"
+	},
+	{
+		"id": "-1000011085",
+		"key": "estate_building_none",
+		"en|ch|tc|kr": "Nie w tym mieście"
+	},
+	{
+		"id": "-1000011086",
+		"key": "estate_city_btn",
+		"en|ch|tc|kr": "Podnieś do rangi Grodu: {0:#,##0}"
+	},
+	{
+		"id": "-1000011088",
+		"key": "estate_info_grown",
+		"en|ch|tc|kr": "Tutejsi śmiertelnicy się wzbogacili: ich dom stał się: {0}."
+	},
+	{
+		"id": "-1000011089",
+		"key": "clan_name",
+		"en|ch|tc|kr": "klan {0}"
+	},
+	{
+		"id": "-1000011090",
+		"key": "clan_button",
+		"en|ch|tc|kr": "Klany ({0})"
+	},
+	{
+		"id": "-1000011091",
+		"key": "clan_title",
+		"en|ch|tc|kr": "{0} - klany kultywatorów"
+	},
+	{
+		"id": "-1000011092",
+		"key": "clan_none",
+		"en|ch|tc|kr": "Żaden klan kultywatorów jeszcze się tu nie osiedlił: kultywator z domem w mieście i rodziną."
+	},
+	{
+		"id": "-1000011094",
+		"key": "clan_relation",
+		"en|ch|tc|kr": "{0} - {1}: {2} ({3})"
+	},
+	{
+		"id": "-1000011095",
+		"key": "clan_rel_feud",
+		"en|ch|tc|kr": "krwawa waśń"
+	},
+	{
+		"id": "-1000011096",
+		"key": "clan_rel_hostile",
+		"en|ch|tc|kr": "wrogi"
+	},
+	{
+		"id": "-1000011097",
+		"key": "clan_rel_neutral",
+		"en|ch|tc|kr": "neutralny"
+	},
+	{
+		"id": "-1000011098",
+		"key": "clan_rel_allied",
+		"en|ch|tc|kr": "sprzymierzony"
+	},
+	{
+		"id": "-1000011099",
+		"key": "clan_hint",
+		"en|ch|tc|kr": "Relacje zależą od przyjaźni członków, małżeństw i walk. Wrogie klany mogą się bić; krwawa waśń może skończyć się wojną."
+	},
+	{
+		"id": "-1000011100",
+		"key": "clan_brawl_ask",
+		"en|ch|tc|kr": "{0}: {2} z {1} zaczepia {4} z {3}. Wtrącisz się?"
+	},
+	{
+		"id": "-1000011101",
+		"key": "clan_war_ask",
+		"en|ch|tc|kr": "{0}: {1} rusza na {3}! Prowadzi ich {2}; {4} broni twojej strony. Wtrącisz się?"
+	},
+	{
+		"id": "-1000011102",
+		"key": "clan_step_in",
+		"en|ch|tc|kr": "Wtrąć się"
+	},
+	{
+		"id": "-1000011103",
+		"key": "clan_stay_out",
+		"en|ch|tc|kr": "Trzymaj się z dala"
+	},
+	{
+		"id": "-1000011104",
+		"key": "clan_won",
+		"en|ch|tc|kr": "Zwycięstwo: {0} bierze górę nad {1}."
+	},
+	{
+		"id": "-1000011105",
+		"key": "clan_lost",
+		"en|ch|tc|kr": "Porażka: {0} bierze górę nad {1}."
+	},
+	{
+		"id": "-1000011106",
+		"key": "log_clan_brawl",
+		"en|ch|tc|kr": "{0}: {1} ({2}) pokonał(a) {3} ({4}) w bójce."
+	},
+	{
+		"id": "-1000011107",
+		"key": "log_clan_brawl_death",
+		"en|ch|tc|kr": "{0}: {1} ({2}) zabił(a) {3} ({4}) w bójce."
+	},
+	{
+		"id": "-1000011108",
+		"key": "log_clan_war",
+		"en|ch|tc|kr": "{0}: {1} pokonał {2} w wojnie klanów; {3} poległ(a), przegrani stracili dom."
+	},
+	{
+		"id": "-1000011109",
+		"key": "log_clan_extinct",
+		"en|ch|tc|kr": "{0}: {1} został wybity."
+	},
+	{
+		"id": "-1000011110",
+		"key": "estate_plot_where",
+		"en|ch|tc|kr": "Działka nr {0} (kolumna {1}, rząd {2} na mapie miasta)"
+	},
+	{
+		"id": "-1000011112",
+		"key": "estate_mortal_buy",
+		"en|ch|tc|kr": "Kup ten dom ({0:#,##0} banknotów)"
+	},
+	{
+		"id": "-1000011113",
+		"key": "log_estate_buy_mortal",
+		"en|ch|tc|kr": "Kupiono dom śmiertelników w {0}: {1} ({2:#,##0} duchowych kamieni)."
+	},
+	{
+		"id": "-1000011114",
+		"key": "dlg_yes",
+		"en|ch|tc|kr": "Tak"
+	},
+	{
+		"id": "-1000011115",
+		"key": "dlg_no",
+		"en|ch|tc|kr": "Nie"
+	},
+	{
+		"id": "-1000011116",
+		"key": "dlg_ok",
+		"en|ch|tc|kr": "OK"
+	},
+	{
+		"id": "-1000011117",
+		"key": "dlg_close",
+		"en|ch|tc|kr": "Zamknij"
+	},
+	{
+		"id": "-1000021000",
+		"key": "elder_err_dead",
+		"en|ch|tc|kr": "{0} nie może służyć: nie ma klanu do strzeżenia."
+	},
+	{
+		"id": "-1000021001",
+		"key": "elder_err_kin",
+		"en|ch|tc|kr": "{0} jest krewnym klanu: starszy to ktoś obcy, bez więzów krwi."
+	},
+	{
+		"id": "-1000021002",
+		"key": "elder_err_grade",
+		"en|ch|tc|kr": "{0} nie jest dość silny: starszy w tym obszarze potrzebuje wyższego królestwa."
+	},
+	{
+		"id": "-1000021003",
+		"key": "elder_err_busy",
+		"en|ch|tc|kr": "{0} już strzeże klanu."
+	},
+	{
+		"id": "-1000021004",
+		"key": "elder_err_head",
+		"en|ch|tc|kr": "{0} przewodzi klanowi w tym mieście."
+	},
+	{
+		"id": "-1000021005",
+		"key": "elder_err_hunted",
+		"en|ch|tc|kr": "{0} zdezerterował z klanu: jest ścigany, nie zapraszany."
+	},
+	{
+		"id": "-1000021006",
+		"key": "elder_err_full",
+		"en|ch|tc|kr": "{1} ma tylu starszych, ilu zmieści jego dom: większy dom zmieści więcej."
+	},
+	{
+		"id": "-1000021007",
+		"key": "elder_err_asked",
+		"en|ch|tc|kr": "{0} udzielił już odpowiedzi w tym roku."
+	},
+	{
+		"id": "-1000021008",
+		"key": "elder_refused",
+		"en|ch|tc|kr": "{0} odmawia strzeżenia {1}. Zapytaj ponownie za rok: pomoże większa zażyłość, sława lub większy dom."
+	},
+	{
+		"id": "-1000021009",
+		"key": "elder_accepted",
+		"en|ch|tc|kr": "{0} przyjmuje: od teraz jako starszy strzeże {1}."
+	},
+	{
+		"id": "-1000021010",
+		"key": "elder_council_ask",
+		"en|ch|tc|kr": "{0}: {1} zwołuje radę wojenną przeciwko {2}. Jako jeden ze starszych masz głos (przywódca ma {3}). Wojna?"
+	},
+	{
+		"id": "-1000021011",
+		"key": "elder_vote_yes",
+		"en|ch|tc|kr": "Za wojną"
+	},
+	{
+		"id": "-1000021012",
+		"key": "elder_vote_no",
+		"en|ch|tc|kr": "Przeciw wojnie"
+	},
+	{
+		"id": "-1000021013",
+		"key": "elder_deserted",
+		"en|ch|tc|kr": "Nie stanąłeś do wojny {0}, klanu, którego przysiągłeś strzec. Jesteś teraz dezerterem: jego łowcy przyjdą po ciebie."
+	},
+	{
+		"id": "-1000021014",
+		"key": "elder_invited",
+		"en|ch|tc|kr": "{0} z {1} ufa ci: prosi, byś został starszym strażnikiem klanu. Pensja {2:#,##0} duchowych kamieni na miesiąc i jeszcze {3} mies. jako roczna ofiara. Nie będziesz mieć głosu w ich sprawach, ale zagłosujesz w sprawie ich wojen (przywódca ma {4}); ucieczka z wojny klanu czyni cię ściganym dezerterem."
+	},
+	{
+		"id": "-1000021015",
+		"key": "elder_accept",
+		"en|ch|tc|kr": "Przyjmij"
+	},
+	{
+		"id": "-1000021016",
+		"key": "elder_decline",
+		"en|ch|tc|kr": "Odmów"
+	},
+	{
+		"id": "-1000021017",
+		"key": "elder_joined",
+		"en|ch|tc|kr": "Jesteś teraz starszym strażnikiem {0} (pensja {1:#,##0} na miesiąc)."
+	},
+	{
+		"id": "-1000021018",
+		"key": "elder_hunt_ask",
+		"en|ch|tc|kr": "{0} z {1} zastępują ci drogę: „Zdrajco! Klan nie wybacza.” (odparte ataki: {2}, polegli łowcy: {3})"
+	},
+	{
+		"id": "-1000021019",
+		"key": "elder_hunt_fight",
+		"en|ch|tc|kr": "Walcz"
+	},
+	{
+		"id": "-1000021020",
+		"key": "elder_hunt_pay",
+		"en|ch|tc|kr": "Zapłać {0:#,##0} duchowych kamieni na zgodę"
+	},
+	{
+		"id": "-1000021021",
+		"key": "elder_hunt_won",
+		"en|ch|tc|kr": "Odparłeś łowców {0} ({1} odpartych ataków, {2} poległych łowców). Wrócą, liczniejsi."
+	},
+	{
+		"id": "-1000021022",
+		"key": "elder_hunt_lost",
+		"en|ch|tc|kr": "Łowca {0} cię pokonał: polowanie trwa."
+	},
+	{
+		"id": "-1000021023",
+		"key": "elder_title",
+		"en|ch|tc|kr": "{0} z {1} - starsi"
+	},
+	{
+		"id": "-1000021024",
+		"key": "elder_rules",
+		"en|ch|tc|kr": "Starsi strzegą klanu: obcy bez pokrewieństwa, tutaj królestwo {0} lub wyższe. Nie mają głosu w jego sprawach; głosują w sprawie jego wojen (ty masz {1} głosów) i w nich walczą. Opłacani co miesiąc, ofiara raz w roku; nieopłacani tracą lojalność, a nielojalny starszy może uciec z wojny."
+	},
+	{
+		"id": "-1000021025",
+		"key": "elder_current",
+		"en|ch|tc|kr": "Starsi: {0} / {1}"
+	},
+	{
+		"id": "-1000021026",
+		"key": "elder_none",
+		"en|ch|tc|kr": "Żaden starszy jeszcze nie strzeże klanu."
+	},
+	{
+		"id": "-1000021028",
+		"key": "elder_candidates",
+		"en|ch|tc|kr": "Kultywatorzy z okolicy, którzy mogliby służyć (królestwo {0} lub wyższe)"
+	},
+	{
+		"id": "-1000021029",
+		"key": "elder_no_candidate",
+		"en|ch|tc|kr": "Żaden kultywator z okolicy nie może teraz służyć."
+	},
+	{
+		"id": "-1000021030",
+		"key": "elder_invite",
+		"en|ch|tc|kr": "Zaproś"
+	},
+	{
+		"id": "-1000021031",
+		"key": "elder_hint",
+		"en|ch|tc|kr": "Zaproszony kultywator odmawia na rok. Zażyłość, sława i większy dom skłaniają go do przyjęcia."
+	},
+	{
+		"id": "-1000021032",
+		"key": "elder_council_title",
+		"en|ch|tc|kr": "{1} - rada wojenna {0}"
+	},
+	{
+		"id": "-1000021033",
+		"key": "elder_council_rules",
+		"en|ch|tc|kr": "Wojnę wypowiada rada: masz {0} głosów, każdy z twoich {1} starszych jeden; potrzeba ponad połowy z {2} głosów. Starsi o niskiej lojalności mogą uciec z wojny."
+	},
+	{
+		"id": "-1000021034",
+		"key": "elder_council_none",
+		"en|ch|tc|kr": "Żaden klan w mieście nie jest wrogi twojemu."
+	},
+	{
+		"id": "-1000021035",
+		"key": "elder_council_line",
+		"en|ch|tc|kr": "{0}: relacja {1}, członkowie: {2}, starsi: {3}, wygrana {4}%"
+	},
+	{
+		"id": "-1000021036",
+		"key": "elder_declare",
+		"en|ch|tc|kr": "Wypowiedz wojnę"
+	},
+	{
+		"id": "-1000021037",
+		"key": "elder_ballot_head",
+		"en|ch|tc|kr": "Wojna {0} przeciwko {1}: rada głosuje."
+	},
+	{
+		"id": "-1000021038",
+		"key": "elder_ballot_line_head",
+		"en|ch|tc|kr": "Przywódca {0} ({1} głosów): {2}"
+	},
+	{
+		"id": "-1000021039",
+		"key": "elder_ballot_line",
+		"en|ch|tc|kr": "Starszy {0} ({1} głos): {2}"
+	},
+	{
+		"id": "-1000021040",
+		"key": "elder_ballot_for",
+		"en|ch|tc|kr": "za"
+	},
+	{
+		"id": "-1000021041",
+		"key": "elder_ballot_against",
+		"en|ch|tc|kr": "przeciw"
+	},
+	{
+		"id": "-1000021042",
+		"key": "elder_ballot_passed",
+		"en|ch|tc|kr": "{0} z {1} głosów za: wojna wypowiedziana."
+	},
+	{
+		"id": "-1000021043",
+		"key": "elder_ballot_failed",
+		"en|ch|tc|kr": "{0} z {1} głosów za: wojna odrzucona."
+	},
+	{
+		"id": "-1000021044",
+		"key": "elder_to_war",
+		"en|ch|tc|kr": "Na wojnę"
+	},
+	{
+		"id": "-1000021045",
+		"key": "elder_button",
+		"en|ch|tc|kr": "Starsi ({0}/{1})"
+	},
+	{
+		"id": "-1000021046",
+		"key": "elder_council_button",
+		"en|ch|tc|kr": "Rada wojenna"
+	},
+	{
+		"id": "-1000021047",
+		"key": "elder_post",
+		"en|ch|tc|kr": "Strzeżesz {0} jako starszy: {1:#,##0} duchowych kamieni na miesiąc."
+	},
+	{
+		"id": "-1000021048",
+		"key": "elder_resign",
+		"en|ch|tc|kr": "Zrezygnuj"
+	},
+	{
+		"id": "-1000021049",
+		"key": "elder_resign_confirm",
+		"en|ch|tc|kr": "Odejść w pokoju ze stanowiska starszego {0}?"
+	},
+	{
+		"id": "-1000021050",
+		"key": "log_clan_elder_join",
+		"en|ch|tc|kr": "{0}: {1} został(a) starszym {2}."
+	},
+	{
+		"id": "-1000021051",
+		"key": "log_clan_elder_fled",
+		"en|ch|tc|kr": "{0}: starszy {1} uciekł z wojny {2}; klan ściga dezertera."
+	},
+	{
+		"id": "-1000021052",
+		"key": "log_clan_elder_voted_down",
+		"en|ch|tc|kr": "{0}: starsi {1} odrzucili wojnę przeciwko {2}."
+	},
+	{
+		"id": "-1000021053",
+		"key": "log_clan_elder_clan_gone",
+		"en|ch|tc|kr": "{0}: {1} nie jest już starszym: {2} przestał istnieć."
+	},
+	{
+		"id": "-1000021054",
+		"key": "log_clan_elder_left_unpaid",
+		"en|ch|tc|kr": "{0}: starszy {1} opuścił {2}, nieopłacony."
+	},
+	{
+		"id": "-1000021055",
+		"key": "log_clan_elder_dismissed",
+		"en|ch|tc|kr": "{0}: starszy {1} został odprawiony przez {2}."
+	},
+	{
+		"id": "-1000021056",
+		"key": "log_clan_elder_resigned",
+		"en|ch|tc|kr": "{0}: {1} zrezygnował(a) ze stanowiska starszego {2}."
+	},
+	{
+		"id": "-1000021057",
+		"key": "log_clan_elder_offering",
+		"en|ch|tc|kr": "{0}: {1} otrzymał(a) roczną ofiarę od {2}: {3:#,##0} duchowych kamieni."
+	},
+	{
+		"id": "-1000021058",
+		"key": "log_clan_elder_hunted_down",
+		"en|ch|tc|kr": "{0}: dezerter {1} został dopadnięty przez {3} z {2}."
+	},
+	{
+		"id": "-1000021059",
+		"key": "log_clan_elder_hunt_over",
+		"en|ch|tc|kr": "{0}: {2} przestał ścigać {1}."
+	},
+	{
+		"id": "-1000021060",
+		"key": "log_clan_elder_hunt_paid",
+		"en|ch|tc|kr": "{0}: zapłaciłeś {1} {2:#,##0} duchowych kamieni; polowanie skończone."
+	},
+	{
+		"id": "-1000021061",
+		"key": "log_clan_succession",
+		"en|ch|tc|kr": "{0}: {1} został(a) głową rodu: {2} trwa dalej."
+	},
+	{
+		"id": "-1000021062",
+		"key": "clan_succession_player",
+		"en|ch|tc|kr": "Głowa twojej rodziny zmarła: {0} jest teraz twój, a ty przewodzisz {1}. Jego relacje z innymi klanami, starsi i waśnie też są teraz twoje."
+	},
+	{
+		"id": "-1000021063",
+		"key": "clan_inherit_head",
+		"en|ch|tc|kr": "{0}: jako następna głowa rodu {1} nadal przewodzi klanowi; rodzina zostaje przy nim."
+	},
+	{
+		"id": "-1000021064",
+		"key": "clan_inherit_member",
+		"en|ch|tc|kr": "{0}: {1} jest następną głową rodu i przejmuje: {3}; ty pozostajesz członkiem {2}."
+	},
+	{
+		"id": "-1000021065",
+		"key": "estate_ruin_label",
+		"en|ch|tc|kr": "Ruiny"
+	},
+	{
+		"id": "-1000021066",
+		"key": "clan_ruin_info",
+		"en|ch|tc|kr": "Ruiny: {0} rodu {1}. Klan upadł {2} lat temu i nie ma nikogo, kto by go kontynuował. W salach rosną chwasty; za {3} mies. ziemia zostanie podzielona na działki dla śmiertelników, chyba że jakiś klan uczyni ją swoją siedzibą."
+	},
+	{
+		"id": "-1000021067",
+		"key": "clan_ruin_buy_info",
+		"en|ch|tc|kr": "Odbuduj jako własną siedzibę za {0} banknotów (masz {1})."
+	},
+	{
+		"id": "-1000021068",
+		"key": "clan_ruin_buy",
+		"en|ch|tc|kr": "Odbuduj ({0} banknotów)"
+	},
+	{
+		"id": "-1000021069",
+		"key": "clan_ruin_bought",
+		"en|ch|tc|kr": "{0} jest twój: odbudowany, siedziba twojej rodziny."
+	},
+	{
+		"id": "-1000021070",
+		"key": "log_clan_ruin_split",
+		"en|ch|tc|kr": "{0}: ruiny {1} podzielono na działki dla śmiertelników."
+	},
+	{
+		"id": "-1000021071",
+		"key": "log_clan_ruin_taken",
+		"en|ch|tc|kr": "{0}: {1} uczynił ruiny {2} swoją siedzibą ({3})."
+	},
+	{
+		"id": "-1000021072",
+		"key": "elder_betray_ours",
+		"en|ch|tc|kr": "W środku walki {0}, starszy {1}, obraca się przeciwko tobie i walczy za {2}!"
+	},
+	{
+		"id": "-1000021073",
+		"key": "elder_betray_theirs",
+		"en|ch|tc|kr": "W środku walki {0}, starszy {1}, obraca się przeciwko własnemu klanowi i walczy za {2}!"
+	},
+	{
+		"id": "-1000021074",
+		"key": "elder_betray_fight",
+		"en|ch|tc|kr": "Walcz dalej"
+	},
+	{
+		"id": "-1000021075",
+		"key": "log_clan_elder_betrayed",
+		"en|ch|tc|kr": "{0}: starszy {1} zdradził {2} w środku wojny z {3}; klan ściga zdrajcę."
+	},
+	{
+		"id": "-1000021076",
+		"key": "log_clan_elder_turncoat",
+		"en|ch|tc|kr": "{0}: renegat {1} zostaje starszym {2}."
+	},
+	{
+		"id": "-1000021077",
+		"key": "elder_turncoat_joined",
+		"en|ch|tc|kr": "{0}, który przeszedł dla ciebie na drugą stronę w walce, strzeże teraz twojego klanu jako starszy."
+	},
+	{
+		"id": "-1000021078",
+		"key": "estate_row_who",
+		"en|ch|tc|kr": "Kto tu mieszka"
+	},
+	{
+		"id": "-1000021079",
+		"key": "estate_row_district",
+		"en|ch|tc|kr": "Dzielnica"
+	},
+	{
+		"id": "-1000021115",
+		"key": "estate_row_district_fx",
+		"en|ch|tc|kr": "Dzielnica"
+	},
+	{
+		"id": "-1000021080",
+		"key": "estate_row_land",
+		"en|ch|tc|kr": "Wartość ziemi"
+	},
+	{
+		"id": "-1000021081",
+		"key": "estate_row_house",
+		"en|ch|tc|kr": "Dom"
+	},
+	{
+		"id": "-1000021082",
+		"key": "estate_row_price",
+		"en|ch|tc|kr": "Cena"
+	},
+	{
+		"id": "-1000021083",
+		"key": "estate_row_have",
+		"en|ch|tc|kr": "Posiadasz"
+	},
+	{
+		"id": "-1000021084",
+		"key": "estate_row_tax",
+		"en|ch|tc|kr": "Podatek od domu"
+	},
+	{
+		"id": "-1000021085",
+		"key": "estate_val_mortals",
+		"en|ch|tc|kr": "Śmiertelnicy"
+	},
+	{
+		"id": "-1000021086",
+		"key": "estate_val_shop",
+		"en|ch|tc|kr": "Sklep śmiertelników (ruchliwa ulica przyciąga handel)"
+	},
+	{
+		"id": "-1000021087",
+		"key": "estate_val_free",
+		"en|ch|tc|kr": "Wolna ziemia"
+	},
+	{
+		"id": "-1000021088",
+		"key": "estate_val_owner",
+		"en|ch|tc|kr": "Kultywator {0}"
+	},
+	{
+		"id": "-1000021089",
+		"key": "estate_val_district",
+		"en|ch|tc|kr": "{0} · dobrobyt {1}"
+	},
+	{
+		"id": "-1000021090",
+		"key": "estate_val_grade",
+		"en|ch|tc|kr": "{0} (wymaga stopnia {1})"
+	},
+	{
+		"id": "-1000021091",
+		"key": "estate_val_price",
+		"en|ch|tc|kr": "{0:#,##0} duchowych banknotów (= {1:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000021092",
+		"key": "estate_val_notes",
+		"en|ch|tc|kr": "{0:#,##0} duchowych banknotów"
+	},
+	{
+		"id": "-1000021093",
+		"key": "estate_val_tax",
+		"en|ch|tc|kr": "{0:#,##0}/mies. zamiast opłaty wjazdowej"
+	},
+	{
+		"id": "-1000021094",
+		"key": "estate_val_tax_town",
+		"en|ch|tc|kr": "{0:#,##0}/mies. dla miasta"
+	},
+	{
+		"id": "-1000021095",
+		"key": "estate_val_hut",
+		"en|ch|tc|kr": "Chata kryta strzechą (zbudowana razem z ziemią)"
+	},
+	{
+		"id": "-1000021096",
+		"key": "estate_note_grow",
+		"en|ch|tc|kr": "Większy dom zajmie później działki wokół: kupuje się je przy ulepszeniu (wolna ziemia lub domy śmiertelników po cenie ziemi i połowie domu)."
+	},
+	{
+		"id": "-1000021097",
+		"key": "estate_buy_plot",
+		"en|ch|tc|kr": "Kup tę działkę ({0:#,##0} banknotów)"
+	},
+	{
+		"id": "-1000021098",
+		"key": "clan_card_members",
+		"en|ch|tc|kr": "Członkowie: {0} · {1}"
+	},
+	{
+		"id": "-1000021099",
+		"key": "clan_card_elders",
+		"en|ch|tc|kr": "Starsi: {0}"
+	},
+	{
+		"id": "-1000021100",
+		"key": "clan_relations",
+		"en|ch|tc|kr": "Relacje między klanami"
+	},
+	{
+		"id": "-1000021101",
+		"key": "elder_card_line",
+		"en|ch|tc|kr": "Królestwo {0} · {1:#,##0}/mies."
+	},
+	{
+		"id": "-1000021102",
+		"key": "elder_card_loyalty",
+		"en|ch|tc|kr": "Lojalność {0}"
+	},
+	{
+		"id": "-1000021103",
+		"key": "elder_card_cand",
+		"en|ch|tc|kr": "Królestwo {0} · zażyłość {1}"
+	},
+	{
+		"id": "-1000021104",
+		"key": "elder_card_accept",
+		"en|ch|tc|kr": "{0:#,##0}/mies. · przyjmie: {1}%"
+	},
+	{
+		"id": "-1000021105",
+		"key": "log_clan_elder_hunter_fell",
+		"en|ch|tc|kr": "{0}: {1} z {2} poległ(a), ścigając zdrajcę {3}; nienawiść klanu rośnie."
+	},
+	{
+		"id": "-1000021106",
+		"key": "log_clan_elder_pardoned",
+		"en|ch|tc|kr": "{0}: {1} ułaskawia {2}; polowanie skończone."
+	},
+	{
+		"id": "-1000021107",
+		"key": "elder_hunts_button",
+		"en|ch|tc|kr": "Ścigani zdrajcy ({0})"
+	},
+	{
+		"id": "-1000021108",
+		"key": "elder_hunts_title",
+		"en|ch|tc|kr": "Zdrajcy ścigani przez klany {0}"
+	},
+	{
+		"id": "-1000021109",
+		"key": "elder_hunts_rules",
+		"en|ch|tc|kr": "Klan ściga zdrajcę (dezertera, renegata), dopóki nie minie {0} mies. bez zabitego łowcy. Atak wymaga łowców w pobliżu zdrajcy, którzy chcą jego śmierci (nie krewnych, nie przyjaciół). Każdy odparty atak sprowadza więcej łowców; każdy zabity łowca wzmaga nienawiść klanu i zaczyna polowanie od nowa. Polowanie jest trudniejsze z każdym miesiącem, w którym zdrajca się ukrywa."
+	},
+	{
+		"id": "-1000021110",
+		"key": "elder_hunts_none",
+		"en|ch|tc|kr": "Żaden klan w tym mieście nikogo nie ściga."
+	},
+	{
+		"id": "-1000021111",
+		"key": "elder_hunts_by",
+		"en|ch|tc|kr": "Ścigany przez {0}"
+	},
+	{
+		"id": "-1000021112",
+		"key": "elder_hunts_line",
+		"en|ch|tc|kr": "{0} mies., odparte {1}, polegli {2}, {3:0.0}%/mies., {4} łowców w pobliżu"
+	},
+	{
+		"id": "-1000021113",
+		"key": "elder_hunt_pardon",
+		"en|ch|tc|kr": "Ułaskaw"
+	},
+	{
+		"id": "-1000021114",
+		"key": "elder_hunt_no_money",
+		"en|ch|tc|kr": "Nie masz dość duchowych kamieni."
+	},
+	{
+		"id": "-1000021116",
+		"key": "estate_fx_M",
+		"en|ch|tc|kr": "+ czynsz za sklep {0:0}% podatku · - złodzieje {1:0.#}% na miesiąc (−{2:0.#}% kamieni)"
+	},
+	{
+		"id": "-1000021117",
+		"key": "estate_fx_N",
+		"en|ch|tc|kr": "+ reputacja {0} na miesiąc na poziom domu, prezenty {1:0.#}% na miesiąc · - miesiąc bez zapłaty: −{2} reputacji na poziom"
+	},
+	{
+		"id": "-1000021118",
+		"key": "estate_fx_R",
+		"en|ch|tc|kr": "+ utrzymanie domu −{0:0}%, sąsiedzi {1:0.#}% na miesiąc (nastrój, zioło) · zwykły podatek"
+	},
+	{
+		"id": "-1000021119",
+		"key": "estate_fx_C",
+		"en|ch|tc|kr": "+ dośw. rzemiosła {0:0.#}% rangi na miesiąc na poziom · - pożary {1:0.#}% na miesiąc (pokój −1 poziom)"
+	},
+	{
+		"id": "-1000021120",
+		"key": "estate_fx_O",
+		"en|ch|tc|kr": "+ najtańsza, cicha komnata +{0:0}% dośw. · - napady {1:0.#}% na miesiąc (zioła z ogrodu, −{2:0.#}% kamieni)"
+	},
+	{
+		"id": "-1000021121",
+		"key": "log_estate_rent",
+		"en|ch|tc|kr": "{0}: sklep w twoim domu zapłacił {1:#,##0} duchowych kamieni czynszu."
+	},
+	{
+		"id": "-1000021122",
+		"key": "log_estate_theft",
+		"en|ch|tc|kr": "{0}: złodziej z targu zabrał ci {1:#,##0} duchowych kamieni."
+	},
+	{
+		"id": "-1000021123",
+		"key": "log_estate_noble_gift",
+		"en|ch|tc|kr": "{0}: szlachecka rodzina z dzielnicy przysłała ci prezent: {1}."
+	},
+	{
+		"id": "-1000021124",
+		"key": "log_estate_noble_shame",
+		"en|ch|tc|kr": "{0}: dzielnica szlachecka plotkuje o twoim niezapłaconym podatku (reputacja −{1})."
+	},
+	{
+		"id": "-1000021125",
+		"key": "log_estate_neighbours",
+		"en|ch|tc|kr": "{0}: sąsiedzi przynieśli posiłek i {1}."
+	},
+	{
+		"id": "-1000021126",
+		"key": "log_estate_fire",
+		"en|ch|tc|kr": "{0}: pożar w sąsiednich warsztatach uszkodził: {1} (−1 poziom)."
+	},
+	{
+		"id": "-1000021127",
+		"key": "log_estate_raid",
+		"en|ch|tc|kr": "{0}: rabusie napadli na przedmieścia: zniknęło {1:#,##0} duchowych kamieni i {2} ziół z twojego ogrodu."
+	},
+	{
+		"id": "-1000021128",
+		"key": "estate_building",
+		"en|ch|tc|kr": "Budowa: {0}, zostało {1} mies."
+	},
+	{
+		"id": "-1000021129",
+		"key": "estate_building_label",
+		"en|ch|tc|kr": "Budowa · {0} mies."
+	},
+	{
+		"id": "-1000021130",
+		"key": "estate_row_building",
+		"en|ch|tc|kr": "Budowa"
+	},
+	{
+		"id": "-1000021131",
+		"key": "log_estate_building",
+		"en|ch|tc|kr": "{0}: budowa – {1} ({2:#,##0} duchowych kamieni, {3} mies.)."
+	},
+	{
+		"id": "-1000021132",
+		"key": "log_estate_built",
+		"en|ch|tc|kr": "{0}: zbudowano – {1}."
+	},
+	{
+		"id": "-1000021133",
+		"key": "clanarts_button",
+		"en|ch|tc|kr": "Sztuki klanu"
+	},
+	{
+		"id": "-1000021134",
+		"key": "clanarts_title",
+		"en|ch|tc|kr": "Sztuki: {0}"
+	},
+	{
+		"id": "-1000021135",
+		"key": "clanarts_empty",
+		"en|ch|tc|kr": "Puste"
+	},
+	{
+		"id": "-1000021136",
+		"key": "clanarts_grade",
+		"en|ch|tc|kr": "Stopień {0}"
+	},
+	{
+		"id": "-1000021137",
+		"key": "clanarts_tier1",
+		"en|ch|tc|kr": "Tylko przywódca"
+	},
+	{
+		"id": "-1000021138",
+		"key": "clanarts_tier2",
+		"en|ch|tc|kr": "Starsi i wyżej"
+	},
+	{
+		"id": "-1000021139",
+		"key": "clanarts_tier3",
+		"en|ch|tc|kr": "Każdy członek"
+	},
+	{
+		"id": "-1000021140",
+		"key": "clanarts_hint_head",
+		"en|ch|tc|kr": "Kliknij miejsce, by umieścić tam jedną ze swoich technik. Członkowie uczą się sztuk ze swoich rzędów; dorosłe dziecko klanu używa ich jak własnych."
+	},
+	{
+		"id": "-1000021141",
+		"key": "clanarts_hint_member",
+		"en|ch|tc|kr": "Kliknij sztukę ze swoich rzędów, by się jej nauczyć."
+	},
+	{
+		"id": "-1000021142",
+		"key": "clanarts_not_allowed_1",
+		"en|ch|tc|kr": "Tylko przywódca klanu może nauczyć się tej sztuki."
+	},
+	{
+		"id": "-1000021143",
+		"key": "clanarts_not_allowed_2",
+		"en|ch|tc|kr": "Tylko starsi i przywódca klanu mogą nauczyć się tej sztuki."
+	},
+	{
+		"id": "-1000021144",
+		"key": "clanarts_not_allowed_3",
+		"en|ch|tc|kr": "Tylko członkowie klanu mogą nauczyć się tej sztuki."
+	},
+	{
+		"id": "-1000021145",
+		"key": "clanarts_known",
+		"en|ch|tc|kr": "Już znasz: {0}."
+	},
+	{
+		"id": "-1000021146",
+		"key": "clanarts_learn_confirm",
+		"en|ch|tc|kr": "Nauczyć się {0} ze sztuk klanu?"
+	},
+	{
+		"id": "-1000021147",
+		"key": "clanarts_pick_title",
+		"en|ch|tc|kr": "Miejsce {0} ({1}): wybierz sztukę"
+	},
+	{
+		"id": "-1000021148",
+		"key": "clanarts_clear",
+		"en|ch|tc|kr": "Opróżnij miejsce"
+	},
+	{
+		"id": "-1000021149",
+		"key": "log_clanarts_learnt",
+		"en|ch|tc|kr": "{0} nauczył(a) się {1} ze sztuk {2}."
+	},
+	{
+		"id": "-1000021150",
+		"key": "log_clanarts_set",
+		"en|ch|tc|kr": "Sztuki klanu: ustawiono {0} ({1})."
+	},
+	{
+		"id": "-1000021151",
+		"key": "estate_town_cap",
+		"en|ch|tc|kr": "Najwyższy poziom, na jaki miasto teraz pozwala ({0}): najpierw podnieś je do: {1}."
+	},
+	{
+		"id": "-1000021152",
+		"key": "estate_palace_noroom",
+		"en|ch|tc|kr": "Brak miejsca na: {0}. Jego teren to {1} x {2} działek, a działki wokół pałacu to drogi, woda lub domy kultywatorów."
+	},
+	{
+		"id": "-1000021153",
+		"key": "estate_palace_land",
+		"en|ch|tc|kr": "Jego teren: {0} x {1} działek ({2} dodatkowo zajętych wokół pałacu, w tym {3} wykupionych domów śmiertelników)."
+	},
+	{
+		"id": "-1000021154",
+		"key": "estate_move_house",
+		"en|ch|tc|kr": "Przenieś dom"
+	},
+	{
+		"id": "-1000021155",
+		"key": "estate_move_palace",
+		"en|ch|tc|kr": "Przenieś pałac"
+	},
+	{
+		"id": "-1000021156",
+		"key": "estate_move_hint",
+		"en|ch|tc|kr": "Przenoszenie: {0} ({1} x {2} działek): kliknij działkę wolnej ziemi lub dom śmiertelników, gdzie ma stanąć."
+	},
+	{
+		"id": "-1000021157",
+		"key": "estate_move_cancel",
+		"en|ch|tc|kr": "Anuluj przenoszenie"
+	},
+	{
+		"id": "-1000021158",
+		"key": "estate_move_noroom",
+		"en|ch|tc|kr": "Brak tu miejsca na: {0}. Potrzeba {1} x {2} działek wolnej ziemi lub domów śmiertelników wokół tej działki."
+	},
+	{
+		"id": "-1000021159",
+		"key": "estate_move_confirm",
+		"en|ch|tc|kr": "Przenieść {0} do: {1} ({2} x {3} działek)?\nNowy teren: {4:#,##0} ({5} działek, {6} wykupionych domów śmiertelników)\nStary teren sprzedany, znów wolny: -{7:#,##0}\nPrzeprowadzka i ponowna budowa: {8:#,##0}"
+	},
+	{
+		"id": "-1000021160",
+		"key": "estate_move_budget",
+		"en|ch|tc|kr": "Opłacono z budżetu miasta: {0:#,##0} (budżet {1:#,##0})."
+	},
+	{
+		"id": "-1000021161",
+		"key": "estate_move_notes",
+		"en|ch|tc|kr": "Cena: {0:#,##0} duchowych kamieni, {1} duchowych banknotów."
+	},
+	{
+		"id": "-1000021162",
+		"key": "estate_move_done",
+		"en|ch|tc|kr": "{0} stoi na nowym terenie; stary teren jest znów wolny."
+	},
+	{
+		"id": "-1000021163",
+		"key": "estate_move_advice",
+		"en|ch|tc|kr": "Przenieś pałac na teren z większą przestrzenią, by go rozbudować."
+	},
+	{
+		"id": "-1000021164",
+		"key": "estate_palace_expand",
+		"en|ch|tc|kr": "Rozbuduj do: {0} ({1:#,##0})"
+	},
+	{
+		"id": "-1000021165",
+		"key": "estate_row_palace_land",
+		"en|ch|tc|kr": "Jego teren"
+	},
+	{
+		"id": "-1000021166",
+		"key": "estate_val_palace_land",
+		"en|ch|tc|kr": "{0} x {1} działek"
+	},
+	{
+		"id": "-1000021167",
+		"key": "estate_row_budget",
+		"en|ch|tc|kr": "Budżet miasta"
+	},
+	{
+		"id": "-1000021168",
+		"key": "log_estate_move",
+		"en|ch|tc|kr": "{0}: {1} przeniesiono na nowy teren ({2:#,##0} duchowych kamieni)."
+	}
+]

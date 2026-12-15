@@ -1,0 +1,427 @@
+[
+	{
+		"id": "-1000010000",
+		"key": "body_button",
+		"en|ch|tc|kr": "Rafinacja Ciała"
+	},
+	{
+		"id": "-1000010001",
+		"key": "body_title",
+		"en|ch|tc|kr": "Rafinacja Ciała"
+	},
+	{
+		"id": "-1000010002",
+		"key": "body_none",
+		"en|ch|tc|kr": "Nie rafinuje ciała"
+	},
+	{
+		"id": "-1000010003",
+		"key": "body_realm_layer",
+		"en|ch|tc|kr": "{0} - {1}"
+	},
+	{
+		"id": "-1000010004",
+		"key": "body_realm_1",
+		"en|ch|tc|kr": "Miedziana Skóra"
+	},
+	{
+		"id": "-1000010005",
+		"key": "body_realm_2",
+		"en|ch|tc|kr": "Żelazne Kości"
+	},
+	{
+		"id": "-1000010006",
+		"key": "body_realm_3",
+		"en|ch|tc|kr": "Jadeitowy Szpik"
+	},
+	{
+		"id": "-1000010007",
+		"key": "body_realm_4",
+		"en|ch|tc|kr": "Złote Ciało"
+	},
+	{
+		"id": "-1000010008",
+		"key": "body_realm_5",
+		"en|ch|tc|kr": "Nieśmiertelne Ciało"
+	},
+	{
+		"id": "-1000010009",
+		"key": "body_layer_1",
+		"en|ch|tc|kr": "Wczesny"
+	},
+	{
+		"id": "-1000010010",
+		"key": "body_layer_2",
+		"en|ch|tc|kr": "Środkowy"
+	},
+	{
+		"id": "-1000010011",
+		"key": "body_layer_3",
+		"en|ch|tc|kr": "Późny"
+	},
+	{
+		"id": "-1000010012",
+		"key": "body_npc",
+		"en|ch|tc|kr": "Ciało: {0}"
+	},
+	{
+		"id": "-1000010013",
+		"key": "body_intro",
+		"en|ch|tc|kr": "Hartuj ciało, jak inni hartują Qi: ciosy przyjęte w walce, codzienny trening i lecznicze kąpiele utwardzają skórę, kości i szpik.\nPięć królestw: Miedziana Skóra, Żelazne Kości, Jadeitowy Szpik, Złote Ciało, Nieśmiertelne Ciało (po 3 warstwy).\nPremie: maks. HP, obrona, podstawa pięści / dłoni / palca oraz więcej HP / obrony / ataku przy każdym przełomie kultywacji."
+	},
+	{
+		"id": "-1000010014",
+		"key": "body_start",
+		"en|ch|tc|kr": "Podejmij rafinację ciała"
+	},
+	{
+		"id": "-1000010015",
+		"key": "body_start_confirm",
+		"en|ch|tc|kr": "Silne ciało pije duchową energię: zależnie od królestwa rafinujący ciało potrzebuje x1,1 do x1,5 dośw. kultywacji i zbiera od 10 % do 30 % mniej Qi, ale zyskuje więcej przy każdym przełomie. Podjąć rafinację ciała?"
+	},
+	{
+		"id": "-1000010016",
+		"key": "body_top",
+		"en|ch|tc|kr": "[icon:daodian] Ciało jest u szczytu: to, co teraz zyska, staje się jego esencją"
+	},
+	{
+		"id": "-1000010017",
+		"key": "body_bottleneck",
+		"en|ch|tc|kr": "Wąskie gardło: przebij się do następnego królestwa"
+	},
+	{
+		"id": "-1000010018",
+		"key": "body_exp",
+		"en|ch|tc|kr": "[icon:jingli] Hartowanie: {0:#,##0} / {1:#,##0}"
+	},
+	{
+		"id": "-1000010019",
+		"key": "body_injured",
+		"en|ch|tc|kr": "Ranne ciało: {0} mies. (premie o połowę, bez treningu)"
+	},
+	{
+		"id": "-1000010020",
+		"key": "body_bonus_hp",
+		"en|ch|tc|kr": "[icon:jiankang] Maks. HP +{0:#,##0}"
+	},
+	{
+		"id": "-1000010021",
+		"key": "body_bonus_def",
+		"en|ch|tc|kr": "[icon:fangyu] Obrona +{0:#,##0}"
+	},
+	{
+		"id": "-1000010022",
+		"key": "body_bonus_basis",
+		"en|ch|tc|kr": "[icon:quanfa] Pięść / [icon:zhangfa] Dłoń / [icon:zhifa] Palec +{0}"
+	},
+	{
+		"id": "-1000010023",
+		"key": "body_bonus_qi",
+		"en|ch|tc|kr": "[icon:jianyidu] Zebrane Qi -{0}%"
+	},
+	{
+		"id": "-1000010024",
+		"key": "body_bath",
+		"en|ch|tc|kr": "Kąpiel lecznicza (+{0:#,##0} hartowania)"
+	},
+	{
+		"id": "-1000010025",
+		"key": "body_bath_done",
+		"en|ch|tc|kr": "Jedna kąpiel lecznicza na miesiąc: ciało potrzebuje czasu, by ją wchłonąć."
+	},
+	{
+		"id": "-1000010026",
+		"key": "body_bath_bottleneck",
+		"en|ch|tc|kr": "Ciało jest w wąskim gardle: kąpiel nic nie da, dopóki się nie przebije."
+	},
+	{
+		"id": "-1000010027",
+		"key": "body_break",
+		"en|ch|tc|kr": "Przełom ({0:0}%)"
+	},
+	{
+		"id": "-1000010028",
+		"key": "body_break_grade",
+		"en|ch|tc|kr": "{0} wymaga stopnia kultywacji co najmniej {1}."
+	},
+	{
+		"id": "-1000010029",
+		"key": "body_break_ok",
+		"en|ch|tc|kr": "Ciało dokonuje przełomu: {0}!"
+	},
+	{
+		"id": "-1000010030",
+		"key": "body_break_fail",
+		"en|ch|tc|kr": "Przełom się nie udaje: połowa hartowania przepada, a ciało jest ranne przez {0} mies."
+	},
+	{
+		"id": "-1000010031",
+		"key": "body_help",
+		"en|ch|tc|kr": "Dośw.: obrażenia otrzymane w walce, trening co miesiąc, jedna kąpiel lecznicza na miesiąc. Ostatnia warstwa królestwa wymaga przełomu."
+	},
+	{
+		"id": "-1000010032",
+		"key": "log_body_start",
+		"en|ch|tc|kr": "Podjęto rafinację ciała."
+	},
+	{
+		"id": "-1000010033",
+		"key": "log_body_layer",
+		"en|ch|tc|kr": "Rafinacja ciała: {0}."
+	},
+	{
+		"id": "-1000010034",
+		"key": "log_body_realm",
+		"en|ch|tc|kr": "Ciało dokonało przełomu: {0}."
+	},
+	{
+		"id": "-1000010035",
+		"key": "log_body_fail",
+		"en|ch|tc|kr": "Przełom ciała się nie udał: ranne przez {0} mies."
+	},
+	{
+		"id": "-1000010036",
+		"key": "body_bonus_break",
+		"en|ch|tc|kr": "Z przełomów: [icon:jiankang] HP +{0:#,##0}, [icon:fangyu] obrona +{1:#,##0}, [icon:gongji] atak +{2:#,##0}"
+	},
+	{
+		"id": "-1000010037",
+		"key": "body_break_rates",
+		"en|ch|tc|kr": "Każdy przełom kultywacji: [icon:jiankang] +{0}% HP, [icon:fangyu] +{1}% obrony, [icon:gongji] +{2}% ataku z tego, co daje"
+	},
+	{
+		"id": "-1000010038",
+		"key": "body_exp_rate",
+		"en|ch|tc|kr": "[icon:wuxing] Wymagane dośw. kultywacji x{0:0.00} (wchłonięte przez ciało: {1:#,##0})"
+	},
+	{
+		"id": "-1000010039",
+		"key": "log_body_breakbonus",
+		"en|ch|tc|kr": "Ciało zaczerpnęło siły z przełomu: łącznie HP +{0:#,##0}, obrona +{1:#,##0}, atak +{2:#,##0}."
+	},
+	{
+		"id": "-1000010040",
+		"key": "body_bath_need",
+		"en|ch|tc|kr": "Kąpiel lecznicza wymaga naturalnych skarbów i ziół pokazanych pod przyciskiem, w torbie."
+	},
+	{
+		"id": "-1000010041",
+		"key": "body_bath_have",
+		"en|ch|tc|kr": "Naturalne skarby jak {0} lub rzadsze: {1} / {2}"
+	},
+	{
+		"id": "-1000010042",
+		"key": "body_herbs_have",
+		"en|ch|tc|kr": "Zioła lub pigułki (eliksir liczy się za 10, rosa za 5): {0} / {1}"
+	},
+	{
+		"id": "-1000010043",
+		"key": "body_break_need",
+		"en|ch|tc|kr": "Przełom ciała wymaga naturalnych skarbów i ziół pokazanych pod przyciskiem, w torbie; zużywają się nawet przy porażce."
+	},
+	{
+		"id": "-1000010044",
+		"key": "body_essence",
+		"en|ch|tc|kr": "[icon:daodian] Esencja ciała: {0:#,##0} ([icon:jiankang] maks. HP +{1}%, [icon:fangyu] obrona +{2}%, [icon:quanfa] pięść / dłoń / palec +{3})"
+	},
+	{
+		"id": "-1000010045",
+		"key": "body_bath_dose",
+		"en|ch|tc|kr": "Kąpiel x{0}: +{1:#,##0}"
+	},
+	{
+		"id": "-1000010046",
+		"key": "body_break_dose",
+		"en|ch|tc|kr": "Przełom x{0}: {1:0}% (+{2}% premii)"
+	},
+	{
+		"id": "-1000010047",
+		"key": "body_dose_hint",
+		"en|ch|tc|kr": "Uwaga: x2 / x3 dają +20% / +50%, ale niosą większe ryzyko. Odrzut lub nieudany przełom kosztuje życie: gdy go zabraknie, kultywator umiera. Wytrzymałe ciało (maks. HP, obrona, pięść / dłoń / palec) nieco zmniejsza ryzyko."
+	},
+	{
+		"id": "-1000010048",
+		"key": "body_backlash",
+		"en|ch|tc|kr": "Odrzut: brak hartowania, ciało ranne przez miesiąc, utracono {0} mies. życia."
+	},
+	{
+		"id": "-1000010049",
+		"key": "body_life_lost",
+		"en|ch|tc|kr": "Silna dawka kosztowała {0} mies. życia."
+	},
+	{
+		"id": "-1000010050",
+		"key": "body_temper",
+		"en|ch|tc|kr": "[icon:hudun] Zahartowane ciało: [icon:jiankang] maks. HP +{0}%, [icon:fangyu] obrona +{1}%"
+	},
+	{
+		"id": "-1000010051",
+		"key": "body_risk",
+		"en|ch|tc|kr": "[icon:shouming] Odrzut {0:0.#}% (ok. {1} mies. życia)"
+	},
+	{
+		"id": "-1000010052",
+		"key": "body_break_risk",
+		"en|ch|tc|kr": "[icon:shouming] Porażka: ok. {0} mies. życia"
+	},
+	{
+		"id": "-1000010053",
+		"key": "body_need_treasure",
+		"en|ch|tc|kr": "{0}+: {1} / {2}"
+	},
+	{
+		"id": "-1000010054",
+		"key": "body_need_herbs",
+		"en|ch|tc|kr": "Zioła {0}%: {1} wysokich, {2} średnich lub {3} niskich"
+	},
+	{
+		"id": "-1000010055",
+		"key": "body_materials_hint",
+		"en|ch|tc|kr": "Naturalne skarby: 天材地宝, boskie kamienie, nieśmiertelne rosy, kule (lub rzadsze). Zioła i duchowe materiały o poziomie przedmiotu {0}+ dla twojego stopnia (niższe są bezużyteczne): niskie = twoje minimum, średnie = +1, wysokie = +2 lub więcej; eliksir liczy się podwójnie."
+	},
+	{
+		"id": "-1000010056",
+		"key": "body_deadly",
+		"en|ch|tc|kr": "[icon:shouming] Nie zostało życia: kultywator umrze."
+	},
+	{
+		"id": "-1000010057",
+		"key": "log_body_deadly",
+		"en|ch|tc|kr": "Rafinacja ciała kosztowała {0} mies. życia: nic nie zostało."
+	},
+	{
+		"id": "-1000010058",
+		"key": "body_life_left",
+		"en|ch|tc|kr": "[icon:shouming] Pozostałe życie: {0} l. {1} mies."
+	},
+	{
+		"id": "-1000010059",
+		"key": "body_place_1",
+		"en|ch|tc|kr": "Wodospad"
+	},
+	{
+		"id": "-1000010076",
+		"key": "secl_name_Waterfall",
+		"en|ch|tc|kr": "Wodospad"
+	},
+	{
+		"id": "-1000010060",
+		"key": "body_place_2",
+		"en|ch|tc|kr": "Jezioro lawy"
+	},
+	{
+		"id": "-1000010077",
+		"key": "secl_name_Lava",
+		"en|ch|tc|kr": "Jezioro lawy"
+	},
+	{
+		"id": "-1000010061",
+		"key": "body_place_3",
+		"en|ch|tc|kr": "Jezioro gromu"
+	},
+	{
+		"id": "-1000010078",
+		"key": "secl_name_Thunder",
+		"en|ch|tc|kr": "Jezioro gromu"
+	},
+	{
+		"id": "-1000010064",
+		"key": "body_place_o",
+		"en|ch|tc|kr": "Zostań {0} r. (ok. {1} dośw. ciała)"
+	},
+	{
+		"id": "-1000010065",
+		"key": "body_place_no",
+		"en|ch|tc|kr": "Odejdź"
+	},
+	{
+		"id": "-1000010066",
+		"key": "body_place_text_1",
+		"en|ch|tc|kr": "Po drodze słyszysz ryk: z urwiska spada wodospad, a jego woda bije o skały jak dziesięć tysięcy pięści. Rafinujący ciało mógłby stać pod nim latami, aż skóra przestanie go czuć. (Pozostałe życie: {0} lat)"
+	},
+	{
+		"id": "-1000010067",
+		"key": "body_place_text_2",
+		"en|ch|tc|kr": "Ziemia robi się gorąca: w zagłębieniu góry wrze czerwone jezioro lawy. Tylko ciało o żelaznych kościach mogłoby w nim usiąść i pozwolić ogniowi wypalić nieczystości ze szpiku. (Pozostałe życie: {0} lat)"
+	},
+	{
+		"id": "-1000010068",
+		"key": "body_place_text_3",
+		"en|ch|tc|kr": "Nad ciemnym jeziorem zbierają się chmury, a błyskawice spadają w nie bez końca: jezioro gromu. Złote ciało mogłoby się w nim kąpać, rażone tysiąc razy dziennie. (Pozostałe życie: {0} lat)"
+	},
+	{
+		"id": "-1000010069",
+		"key": "body_trib_button",
+		"en|ch|tc|kr": "Próba ciała (walka)"
+	},
+	{
+		"id": "-1000010070",
+		"key": "body_trib_hint",
+		"en|ch|tc|kr": "Przetrwaj błyskawice, mając najwyżej {0} % MP: pewny sukces, hartowanie +{1} %; upadek: jak porażka"
+	},
+	{
+		"id": "-1000010071",
+		"key": "body_trib_ok",
+		"en|ch|tc|kr": "Ciało wytrzymało pod błyskawicami. Przełom do: {0}."
+	},
+	{
+		"id": "-1000010072",
+		"key": "body_trib_fail",
+		"en|ch|tc|kr": "Ciało padło pod błyskawicami: ranne przez {0} mies., połowa dośw. utracona."
+	},
+	{
+		"id": "-1000010073",
+		"key": "log_body_trib_start",
+		"en|ch|tc|kr": "Ciało stawiło czoła próbie błyskawic, by wejść do: {0}."
+	},
+	{
+		"id": "-1000010074",
+		"key": "body_sect",
+		"en|ch|tc|kr": "Twoja sekta {0} naucza rafinacji ciała: trening x{1}."
+	},
+	{
+		"id": "-1000010075",
+		"key": "body_sect_ui",
+		"en|ch|tc|kr": "Ta sekta walczy gołymi rękami i naucza rafinacji ciała (członkowie trenują x{0})."
+	},
+	{
+		"id": "-1000010079",
+		"key": "secl_res_Waterfall",
+		"en|ch|tc|kr": "Woda już nie boli. Ciało: {0} (+{1} warstw)."
+	},
+	{
+		"id": "-1000010080",
+		"key": "secl_res_Lava",
+		"en|ch|tc|kr": "Ogień przeszedł przez szpik i zostawił go czystym. Ciało: {0} (+{1} warstw)."
+	},
+	{
+		"id": "-1000010081",
+		"key": "secl_res_Thunder",
+		"en|ch|tc|kr": "Tysiąc uderzeń dziennie, przez lata: ciało dźwięczy jak dzwon. Ciało: {0} (+{1} warstw)."
+	},
+	{
+		"id": "-1000010082",
+		"key": "log_body_place_left",
+		"en|ch|tc|kr": "Znaleziono: {0}, i ruszono dalej."
+	},
+	{
+		"id": "-1000010083",
+		"key": "log_npc_body_place",
+		"en|ch|tc|kr": "{0} udał(a) się hartować ciało – {1} – na {2} lat."
+	},
+	{
+		"id": "-1000010084",
+		"key": "log_npc_body_place_end",
+		"en|ch|tc|kr": "{0} wrócił(a) – {1}: {2}."
+	},
+	{
+		"id": "-1000010085",
+		"key": "log_npc_body_trib_ok",
+		"en|ch|tc|kr": "{0} przetrwał(a) próbę ciała: {1}."
+	},
+	{
+		"id": "-1000010086",
+		"key": "log_npc_body_trib_fail",
+		"en|ch|tc|kr": "{0} poległ(a) w próbie ciała ({1})."
+	}
+]

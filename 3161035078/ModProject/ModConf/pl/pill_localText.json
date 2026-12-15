@@ -1,0 +1,87 @@
+[
+	{
+		"id": "-1000016000",
+		"key": "pill_title",
+		"en|ch|tc|kr": "Ciało Pigułek"
+	},
+	{
+		"id": "-1000016001",
+		"key": "pill_summary",
+		"en|ch|tc|kr": "Ciało Pigułek poziom {0} (limit królestwa {1}), {2} pkt. pigułek (następny poziom: {3}).\nKażda mikstura wypita w walce dodaje swój stopień.\n- Poziomy: +{4}% odnowy z mikstur\n- Alchemia: +{5}% z rodzajem mikstury, który wytworzyłeś\n- Złota Pigułka Dziewięciu Obrotów: {6} (+10% maks. HP / MP na miksturę)\n- Testament Króla Medycyny: {7}"
+	},
+	{
+		"id": "-1000016002",
+		"key": "pill_yes",
+		"en|ch|tc|kr": "tak"
+	},
+	{
+		"id": "-1000016003",
+		"key": "pill_no",
+		"en|ch|tc|kr": "nie"
+	},
+	{
+		"id": "-1000016004",
+		"key": "pill_king_heal",
+		"en|ch|tc|kr": "+30% odnowy"
+	},
+	{
+		"id": "-1000016005",
+		"key": "pill_king_focus",
+		"en|ch|tc|kr": "zwrot połowy skupienia mikstury"
+	},
+	{
+		"id": "-1000016006",
+		"key": "log_pill_tier",
+		"en|ch|tc|kr": "Ciało Pigułek: poziom {0} (+{1}% odnowy z mikstur)."
+	},
+	{
+		"id": "-1000016007",
+		"key": "log_pill_capped",
+		"en|ch|tc|kr": "Ciało Pigułek: poziom {0} to limit twojego królestwa; dokonaj przełomu, by pójść dalej."
+	},
+	{
+		"id": "-1000016008",
+		"key": "log_pill_nineturn",
+		"en|ch|tc|kr": "Wyrafinowałeś Złotą Pigułkę Dziewięciu Obrotów: każda mikstura daje teraz o 10% maks. HP / MP więcej."
+	},
+	{
+		"id": "-1000016009",
+		"key": "log_pill_king_heal",
+		"en|ch|tc|kr": "Testament Króla Medycyny: twoje mikstury leczą o 30% więcej."
+	},
+	{
+		"id": "-1000016010",
+		"key": "log_pill_king_focus",
+		"en|ch|tc|kr": "Testament Króla Medycyny: połowa skupienia mikstury wraca."
+	},
+	{
+		"id": "-1000016011",
+		"key": "pill_nineturn",
+		"en|ch|tc|kr": "Z ruin pieca unosi się dym w dziewięciu kolorach. W środku pigułka obraca się sama - Złota Pigułka Dziewięciu Obrotów, nieukończona od tysiąca lat.\nPotrzebuje {1} ziół i {0:#,##0} [icon:zm_lingshi] duchowych kamieni na ogień."
+	},
+	{
+		"id": "-1000016012",
+		"key": "pill_nineturn_o1",
+		"en|ch|tc|kr": "Ukończ pigułkę"
+	},
+	{
+		"id": "-1000016013",
+		"key": "pill_nineturn_o2",
+		"en|ch|tc|kr": "Zostaw ją"
+	},
+	{
+		"id": "-1000016014",
+		"key": "pill_nineturn_leave",
+		"en|ch|tc|kr": "Odchodzisz. Za tobą dym w dziewięciu kolorach blednie, a piec stygnie."
+	},
+	{
+		"id": "-1000016015",
+		"key": "pill_nineturn_noherb",
+		"en|ch|tc|kr": "Potrzebujesz {1} ziół, by zasilić piec. Dym rozwiewa się, zanim zdążysz je znaleźć."
+	},
+	{
+		"id": "-1000016016",
+		"key": "pill_nineturn_done",
+		"en|ch|tc|kr": "Dziewięć dni i dziewięć nocy. Ostatniego ranka pigułka przestaje się obracać i zapada się w twoją dłoń, ciepła jak bicie serca.\nOd teraz każda wypita mikstura daje o 10% maks. HP / MP więcej."
+	}
+]

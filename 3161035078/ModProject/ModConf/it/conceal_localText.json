@@ -1,0 +1,392 @@
+[
+	{
+		"id": "-1000019000",
+		"key": "conceal_hidden",
+		"en|ch|tc|kr": "???"
+	},
+	{
+		"id": "-1000019001",
+		"key": "conceal_unknown",
+		"en|ch|tc|kr": "Coltivatore sconosciuto"
+	},
+	{
+		"id": "-1000019002",
+		"key": "conceal_unfathomable",
+		"en|ch|tc|kr": "Insondabile"
+	},
+	{
+		"id": "-1000019003",
+		"key": "conceal_body_special",
+		"en|ch|tc|kr": "Un corpo speciale (???)"
+	},
+	{
+		"id": "-1000019004",
+		"key": "conceal_body_band",
+		"en|ch|tc|kr": "{0} ({1})"
+	},
+	{
+		"id": "-1000019005",
+		"key": "conceal_band_0",
+		"en|ch|tc|kr": "basso"
+	},
+	{
+		"id": "-1000019006",
+		"key": "conceal_band_1",
+		"en|ch|tc|kr": "medio"
+	},
+	{
+		"id": "-1000019007",
+		"key": "conceal_band_2",
+		"en|ch|tc|kr": "alto"
+	},
+	{
+		"id": "-1000019008",
+		"key": "conceal_band_3",
+		"en|ch|tc|kr": "apice"
+	},
+	{
+		"id": "-1000019009",
+		"key": "conceal_backfire_name1",
+		"en|ch|tc|kr": "Notato"
+	},
+	{
+		"id": "-1000019010",
+		"key": "conceal_backfire_name2",
+		"en|ch|tc|kr": "Scossa al senso"
+	},
+	{
+		"id": "-1000019011",
+		"key": "conceal_backfire_name3",
+		"en|ch|tc|kr": "Ferita al senso"
+	},
+	{
+		"id": "-1000019012",
+		"key": "conceal_backfire_name4",
+		"en|ch|tc|kr": "Contraccolpo"
+	},
+	{
+		"id": "-1000019013",
+		"key": "conceal_backfire_name5",
+		"en|ch|tc|kr": "Shock dell'anima"
+	},
+	{
+		"id": "-1000019014",
+		"key": "conceal_backfire_b1",
+		"en|ch|tc|kr": "Sondi {0} con il tuo senso spirituale. Uno sguardo freddo si volta verso di te: il coltivatore se n'è accorto."
+	},
+	{
+		"id": "-1000019015",
+		"key": "conceal_backfire_b2",
+		"en|ch|tc|kr": "Il tuo senso spirituale tocca {0} e viene respinto: la testa ti ronza, la concentrazione si disperde."
+	},
+	{
+		"id": "-1000019016",
+		"key": "conceal_backfire_b3",
+		"en|ch|tc|kr": "L'aura di {0} taglia il tuo senso spirituale come una lama: il sangue ti sale in gola."
+	},
+	{
+		"id": "-1000019017",
+		"key": "conceal_backfire_b4",
+		"en|ch|tc|kr": "{0} ritorce la tua sonda contro di te: il contraccolpo ti squarcia i meridiani."
+	},
+	{
+		"id": "-1000019018",
+		"key": "conceal_backfire_b5",
+		"en|ch|tc|kr": "Guardare {0} è come fissare il cielo stesso: l'anima trema e cala l'oscurità."
+	},
+	{
+		"id": "-1000019019",
+		"key": "conceal_backfire_wound",
+		"en|ch|tc|kr": "Il tuo senso spirituale è ferito per {0} mesi (niente scansione, percezione -1)."
+	},
+	{
+		"id": "-1000019020",
+		"key": "conceal_react_0",
+		"en|ch|tc|kr": "\"Attento a dove guardi, giovane.\""
+	},
+	{
+		"id": "-1000019021",
+		"key": "conceal_react_1",
+		"en|ch|tc|kr": "Il coltivatore aggrotta la fronte e si ricorda il tuo volto."
+	},
+	{
+		"id": "-1000019022",
+		"key": "conceal_react_2",
+		"en|ch|tc|kr": "\"Osi ficcare il naso nei miei affari?\" Nasce un rancore."
+	},
+	{
+		"id": "-1000019023",
+		"key": "conceal_react_3",
+		"en|ch|tc|kr": "Un intento omicida balena negli occhi del coltivatore."
+	},
+	{
+		"id": "-1000019024",
+		"key": "conceal_react_2_attack",
+		"en|ch|tc|kr": "\"Regoleremo i conti.\" Il coltivatore ti segue."
+	},
+	{
+		"id": "-1000019025",
+		"key": "conceal_react_3_attack",
+		"en|ch|tc|kr": "\"Allora muori.\" Il coltivatore ti dà la caccia."
+	},
+	{
+		"id": "-1000019026",
+		"key": "conceal_react_3_bounty",
+		"en|ch|tc|kr": "Il coltivatore mette una taglia sulla tua testa."
+	},
+	{
+		"id": "-1000019027",
+		"key": "conceal_stalker_peek",
+		"en|ch|tc|kr": "\"Hai guardato dove non dovevi.\""
+	},
+	{
+		"id": "-1000019028",
+		"key": "conceal_stalker_body",
+		"en|ch|tc|kr": "\"Un corpo così è sprecato con te. Consegnalo.\""
+	},
+	{
+		"id": "-1000019029",
+		"key": "conceal_sense_wounded",
+		"en|ch|tc|kr": "Senso spirituale ferito: {0} mesi rimasti (niente scansione)."
+	},
+	{
+		"id": "-1000019030",
+		"key": "log_conceal_backfire",
+		"en|ch|tc|kr": "Sondando {0}: {1}."
+	},
+	{
+		"id": "-1000019031",
+		"key": "log_conceal_talisman",
+		"en|ch|tc|kr": "Usato: {0}."
+	},
+	{
+		"id": "-1000019032",
+		"key": "log_conceal_talisman_broken",
+		"en|ch|tc|kr": "{0}: spezzato da una battaglia."
+	},
+	{
+		"id": "-1000019033",
+		"key": "log_conceal_talisman_end",
+		"en|ch|tc|kr": "{0}: il suo potere si è esaurito."
+	},
+	{
+		"id": "-1000019034",
+		"key": "log_conceal_hunter_lost",
+		"en|ch|tc|kr": "Il cacciatore di taglie {0} ha perso le tue tracce."
+	},
+	{
+		"id": "-1000019035",
+		"key": "log_conceal_stalker_lost",
+		"en|ch|tc|kr": "{0} ti ha perso di vista."
+	},
+	{
+		"id": "-1000019036",
+		"key": "log_conceal_greedy",
+		"en|ch|tc|kr": "Occhi avidi si posano su: {0}. Qualcuno ti segue."
+	},
+	{
+		"id": "-1000019037",
+		"key": "conceal_tal_kind1",
+		"en|ch|tc|kr": "Talismano Cela-Respiro"
+	},
+	{
+		"id": "-1000019038",
+		"key": "conceal_tal_kind2",
+		"en|ch|tc|kr": "Talismano Cancella-Tracce"
+	},
+	{
+		"id": "-1000019039",
+		"key": "conceal_tal_kind3",
+		"en|ch|tc|kr": "Talismano Vela-Cielo"
+	},
+	{
+		"id": "-1000019040",
+		"key": "conceal_tal_kind4",
+		"en|ch|tc|kr": "Talismano Maschera-Regno"
+	},
+	{
+		"id": "-1000019041",
+		"key": "conceal_tal_item",
+		"en|ch|tc|kr": "{0} ({1} mesi)"
+	},
+	{
+		"id": "-1000019042",
+		"key": "conceal_tal_none",
+		"en|ch|tc|kr": "nessun talismano"
+	},
+	{
+		"id": "-1000019043",
+		"key": "conceal_tal_active",
+		"en|ch|tc|kr": "{0}: {1} mesi rimasti"
+	},
+	{
+		"id": "-1000019044",
+		"key": "conceal_err_town",
+		"en|ch|tc|kr": "I talismani si vendono nelle città."
+	},
+	{
+		"id": "-1000019045",
+		"key": "conceal_err_money",
+		"en|ch|tc|kr": "Pietre spirituali insufficienti."
+	},
+	{
+		"id": "-1000019046",
+		"key": "conceal_err_rank",
+		"en|ch|tc|kr": "La tua arte dei talismani è troppo bassa per tracciarlo."
+	},
+	{
+		"id": "-1000019047",
+		"key": "conceal_button",
+		"en|ch|tc|kr": "Occultamento"
+	},
+	{
+		"id": "-1000019048",
+		"key": "conceal_title",
+		"en|ch|tc|kr": "Occultamento"
+	},
+	{
+		"id": "-1000019049",
+		"key": "conceal_state",
+		"en|ch|tc|kr": "Senso spirituale: {0}   Cuore del Dao: {1}   Talismano: {2}"
+	},
+	{
+		"id": "-1000019050",
+		"key": "conceal_tal_line",
+		"en|ch|tc|kr": "{0}   x{1}   ({2} pietre)"
+	},
+	{
+		"id": "-1000019051",
+		"key": "conceal_tal_use",
+		"en|ch|tc|kr": "Usa"
+	},
+	{
+		"id": "-1000019052",
+		"key": "conceal_tal_use_low",
+		"en|ch|tc|kr": "Guarda più in basso"
+	},
+	{
+		"id": "-1000019053",
+		"key": "conceal_tal_use_high",
+		"en|ch|tc|kr": "Guarda più in alto"
+	},
+	{
+		"id": "-1000019055",
+		"key": "conceal_tal_draw",
+		"en|ch|tc|kr": "Traccia (grado {0})"
+	},
+	{
+		"id": "-1000019056",
+		"key": "conceal_help",
+		"en|ch|tc|kr": "I coltivatori ostili ti trovano con la loro percezione contro il tuo occultamento (regno, senso spirituale, cuore del Dao, talismano): inseguitori, cacciatori di taglie, cacciatori dei clan, nemici che si uniscono alle tue battaglie. I talismani si vendono al mercato di una città (città più grandi, talismani più forti), oppure li traccia un artigiano di talismani in una città o in una setta (il suo grado in un mese, 30 % del prezzo). Un talismano dura i suoi mesi; una battaglia lo spezza (Cela-Respiro: solo una battaglia iniziata da te)."
+	},
+	{
+		"id": "-1000019057",
+		"key": "conceal_item_desc1",
+		"en|ch|tc|kr": "Cela il respiro di chi lo usa: occultamento +3, gli inseguitori perdono le tracce (30 % al mese), cacciatori di taglie x0,5. Usalo dalla finestra Occultamento (finestra del destino)."
+	},
+	{
+		"id": "-1000019058",
+		"key": "conceal_item_desc2",
+		"en|ch|tc|kr": "Cancella le tracce di chi lo usa: occultamento +6, gli inseguitori perdono le tracce (70 % al mese) e non possono avvicinarsi, cacciatori di taglie x0,2. Qualsiasi battaglia lo spezza."
+	},
+	{
+		"id": "-1000019059",
+		"key": "conceal_item_desc3",
+		"en|ch|tc|kr": "Cela chi lo usa al cielo: occultamento +9, nessuno lo trova, il \"Nascosto\" del gioco (nessuna interazione con gli NPC, amici compresi). Qualsiasi battaglia o un contraccolpo lo spezza."
+	},
+	{
+		"id": "-1000019060",
+		"key": "conceal_item_desc4",
+		"en|ch|tc|kr": "Maschera il regno di chi lo usa: i coltivatori ostili ti vedono un grande regno più in basso (esca) o più in alto (deterrente), a tua scelta. Una battaglia lo spezza."
+	},
+	{
+		"id": "-1000019061",
+		"key": "conceal_item_n11",
+		"en|ch|tc|kr": "Talismano Cela-Respiro (1 mese)"
+	},
+	{
+		"id": "-1000019062",
+		"key": "conceal_item_n12",
+		"en|ch|tc|kr": "Talismano Cela-Respiro (3 mesi)"
+	},
+	{
+		"id": "-1000019063",
+		"key": "conceal_item_n13",
+		"en|ch|tc|kr": "Talismano Cela-Respiro (6 mesi)"
+	},
+	{
+		"id": "-1000019064",
+		"key": "conceal_item_n21",
+		"en|ch|tc|kr": "Talismano Cancella-Tracce (3 mesi)"
+	},
+	{
+		"id": "-1000019065",
+		"key": "conceal_item_n22",
+		"en|ch|tc|kr": "Talismano Cancella-Tracce (6 mesi)"
+	},
+	{
+		"id": "-1000019066",
+		"key": "conceal_item_n23",
+		"en|ch|tc|kr": "Talismano Cancella-Tracce (12 mesi)"
+	},
+	{
+		"id": "-1000019067",
+		"key": "conceal_item_n31",
+		"en|ch|tc|kr": "Talismano Vela-Cielo (6 mesi)"
+	},
+	{
+		"id": "-1000019068",
+		"key": "conceal_item_n32",
+		"en|ch|tc|kr": "Talismano Vela-Cielo (12 mesi)"
+	},
+	{
+		"id": "-1000019069",
+		"key": "conceal_item_n41",
+		"en|ch|tc|kr": "Talismano Maschera-Regno (6 mesi)"
+	},
+	{
+		"id": "-1000019070",
+		"key": "conceal_err_bag",
+		"en|ch|tc|kr": "La tua borsa è piena: non è stato pagato nulla."
+	},
+	{
+		"id": "-1000019071",
+		"key": "conceal_err_shop",
+		"en|ch|tc|kr": "Questa città non vende talismani di questo grado: una città più grande sì."
+	},
+	{
+		"id": "-1000019078",
+		"key": "conceal_err_stock",
+		"en|ch|tc|kr": "Esaurito questo mese."
+	},
+	{
+		"id": "-1000019079",
+		"key": "conceal_err_desk",
+		"en|ch|tc|kr": "Traccia talismani in una città o in una setta."
+	},
+	{
+		"id": "-1000019080",
+		"key": "conceal_err_drawn",
+		"en|ch|tc|kr": "Hai già tracciato i tuoi {0} talismani del mese."
+	},
+	{
+		"id": "-1000019081",
+		"key": "conceal_draw_state",
+		"en|ch|tc|kr": "Tracciati questo mese: {0} / {1}"
+	},
+	{
+		"id": "-1000019082",
+		"key": "conceal_stalker_market_seller",
+		"en|ch|tc|kr": "\"Un tesoro del genere ha fruttato un bel prezzo al mercato. Quelle pietre spirituali ora sono mie.\""
+	},
+	{
+		"id": "-1000019083",
+		"key": "conceal_stalker_market_seller_1",
+		"en|ch|tc|kr": "\"Vendere tesori a viso scoperto... Credevi che nessuno stesse guardando?\""
+	},
+	{
+		"id": "-1000019084",
+		"key": "conceal_market_desc",
+		"en|ch|tc|kr": "Mercato aperto: vedi i coltivatori con cui commerci (un'offerta o un accordo li rende noti), ma anche loro vedono te: vendere un oggetto prezioso può attirarti dietro coltivatori avidi.\nGilda dei mercanti (mercato VIP, annunci anonimi): la gilda sta tra compratore e venditore, nessuno vede nessuno. Costa una tassa, ma nessuno sa chi porta le pietre spirituali: più sicuro."
+	}
+]

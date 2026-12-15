@@ -1,0 +1,442 @@
+[
+	{
+		"id": "-1000013043",
+		"key": "enc_flood_o2",
+		"en|ch|tc|kr": "Yoluna devam et"
+	},
+	{
+		"id": "-1000013047",
+		"key": "enc_plague_o2",
+		"en|ch|tc|kr": "Yoluna devam et"
+	},
+	{
+		"id": "-1000013066",
+		"key": "merit_massacre_o2",
+		"en|ch|tc|kr": "Ayrıl"
+	},
+	{
+		"id": "-1000013000",
+		"key": "merit_button",
+		"en|ch|tc|kr": "Erdem"
+	},
+	{
+		"id": "-1000013001",
+		"key": "merit_title",
+		"en|ch|tc|kr": "Erdem"
+	},
+	{
+		"id": "-1000013009",
+		"key": "merit_lvl_6",
+		"en|ch|tc|kr": "Sınırsız Erdem"
+	},
+	{
+		"id": "-1000013002",
+		"key": "merit_npc",
+		"en|ch|tc|kr": "Erdem: {0}"
+	},
+	{
+		"id": "-1000013003",
+		"key": "merit_lvl_0",
+		"en|ch|tc|kr": "Erdem yok"
+	},
+	{
+		"id": "-1000013004",
+		"key": "merit_lvl_1",
+		"en|ch|tc|kr": "İyi Karma"
+	},
+	{
+		"id": "-1000013005",
+		"key": "merit_lvl_2",
+		"en|ch|tc|kr": "Birikmiş Fazilet"
+	},
+	{
+		"id": "-1000013006",
+		"key": "merit_lvl_3",
+		"en|ch|tc|kr": "Kutsanmış Fazilet"
+	},
+	{
+		"id": "-1000013007",
+		"key": "merit_lvl_4",
+		"en|ch|tc|kr": "Altın Işık"
+	},
+	{
+		"id": "-1000013008",
+		"key": "merit_lvl_5",
+		"en|ch|tc|kr": "Erdem Ermişi"
+	},
+	{
+		"id": "-1000013010",
+		"key": "merit_lvl_m1",
+		"en|ch|tc|kr": "Günahkâr"
+	},
+	{
+		"id": "-1000013011",
+		"key": "merit_lvl_m2",
+		"en|ch|tc|kr": "Habis"
+	},
+	{
+		"id": "-1000013012",
+		"key": "merit_lvl_m3",
+		"en|ch|tc|kr": "Lanetli"
+	},
+	{
+		"id": "-1000013013",
+		"key": "merit_points",
+		"en|ch|tc|kr": "[icon:zm_mingyu] Erdem {0:#,##0} / {1:#,##0}"
+	},
+	{
+		"id": "-1000013014",
+		"key": "merit_points_top",
+		"en|ch|tc|kr": "[icon:zm_mingyu] Erdem {0:#,##0} (en üst seviye: fazla erdem öze dönüşür)"
+	},
+	{
+		"id": "-1000013015",
+		"key": "merit_essence",
+		"en|ch|tc|kr": "[icon:daodian] Erdemin özü {0:#,##0} ({1} adım): [icon:gongji] saldırı +{2} %, [icon:fangyu] savunma +{3} %"
+	},
+	{
+		"id": "-1000013016",
+		"key": "merit_bonus",
+		"en|ch|tc|kr": "[icon:gongji] Saldırı {0:+0.#;-0.#;0} %, [icon:fangyu] savunma {1:+0.#;-0.#;0} %, [icon:xingyun] Şans {2:+0;-0;0}"
+	},
+	{
+		"id": "-1000013017",
+		"key": "merit_lightning",
+		"en|ch|tc|kr": "[icon:leilinggen] Sınavların ve beden sınavlarının yıldırımları: {0:+0;-0;0} % hasar"
+	},
+	{
+		"id": "-1000013018",
+		"key": "merit_intim",
+		"en|ch|tc|kr": "[icon:shengwang] Her ay yakınındaki gelişimciler: doğru yol {0:+0;-0;0}, kötü {1:+0;-0;0} (dostluk; sıfırın altı: nefret)"
+	},
+	{
+		"id": "-1000013019",
+		"key": "merit_bounty_warn",
+		"en|ch|tc|kr": "[icon:zhandouxiaoguo] Karman ağır: her yıl çevrendeki şehirlerin doğru yoldaki efendileri başına ödül koyar (Habis'te 2 şehir, Lanetli'de 4)."
+	},
+	{
+		"id": "-1000013020",
+		"key": "merit_level_line",
+		"en|ch|tc|kr": "{0}: {1:#,##0} - [icon:gongji] saldırı {2:+0.#;-0.#;0} %, [icon:fangyu] savunma {3:+0.#;-0.#;0} %, [icon:xingyun] Şans {4:+0;-0;0}"
+	},
+	{
+		"id": "-1000013021",
+		"key": "merit_donate",
+		"en|ch|tc|kr": "{0} halkına {1:#,##0} [icon:zm_lingshi] bağışla (+{2} erdem, ayda bir)"
+	},
+	{
+		"id": "-1000013022",
+		"key": "merit_donate_done",
+		"en|ch|tc|kr": "Bu ay zaten bağış yaptın."
+	},
+	{
+		"id": "-1000013023",
+		"key": "merit_help",
+		"en|ch|tc|kr": "Erdem: canavarları ve kötü gelişimcileri öldür, insanlara yardım et (karşılaşmalar, bağışlar). Karma: doğru yoldakileri öldür, soy, sırtını dön; karma yolunda canavarlar artık sayılmaz, darbelerin HP emer, ama yıldırımlar daha sert çarpar ve şehirler ödül koyar."
+	},
+	{
+		"id": "-1000013024",
+		"key": "log_merit_gain",
+		"en|ch|tc|kr": "Erdem +{0}: {1}."
+	},
+	{
+		"id": "-1000013025",
+		"key": "log_merit_loss",
+		"en|ch|tc|kr": "Karma +{0}: {1}."
+	},
+	{
+		"id": "-1000013026",
+		"key": "log_merit_level",
+		"en|ch|tc|kr": "Erdem: {0}."
+	},
+	{
+		"id": "-1000013027",
+		"key": "log_merit_bounty",
+		"en|ch|tc|kr": "{0}, karman yüzünden {1} içinde başına {2:#,##0} ödül koydu."
+	},
+	{
+		"id": "-1000013028",
+		"key": "merit_src_beast",
+		"en|ch|tc|kr": "bir canavar öldürüldü"
+	},
+	{
+		"id": "-1000013029",
+		"key": "merit_src_kill_good",
+		"en|ch|tc|kr": "doğru yoldan bir gelişimci öldürüldü"
+	},
+	{
+		"id": "-1000013030",
+		"key": "merit_src_kill_evil",
+		"en|ch|tc|kr": "kötü bir gelişimci yok edildi"
+	},
+	{
+		"id": "-1000013031",
+		"key": "merit_src_kill",
+		"en|ch|tc|kr": "bir gelişimci öldürüldü"
+	},
+	{
+		"id": "-1000013032",
+		"key": "merit_src_donate",
+		"en|ch|tc|kr": "halka bir bağış"
+	},
+	{
+		"id": "-1000013033",
+		"key": "merit_src_wounded",
+		"en|ch|tc|kr": "yaralı bir gelişimci iyileştirildi"
+	},
+	{
+		"id": "-1000013034",
+		"key": "merit_src_rob",
+		"en|ch|tc|kr": "yaralı bir gelişimci soyuldu"
+	},
+	{
+		"id": "-1000013035",
+		"key": "merit_src_cub",
+		"en|ch|tc|kr": "bir canavar yavrusu beslendi"
+	},
+	{
+		"id": "-1000013036",
+		"key": "merit_src_festival",
+		"en|ch|tc|kr": "bir şehir şenliği"
+	},
+	{
+		"id": "-1000013037",
+		"key": "merit_src_flood",
+		"en|ch|tc|kr": "sel yardımı"
+	},
+	{
+		"id": "-1000013038",
+		"key": "merit_src_plague",
+		"en|ch|tc|kr": "bir salgının hastaları iyileştirildi"
+	},
+	{
+		"id": "-1000013039",
+		"key": "merit_src_raid",
+		"en|ch|tc|kr": "bir köy canavarlardan kurtarıldı"
+	},
+	{
+		"id": "-1000013040",
+		"key": "merit_src_flee",
+		"en|ch|tc|kr": "bir köy canavarlara terk edildi"
+	},
+	{
+		"id": "-1000013041",
+		"key": "enc_flood",
+		"en|ch|tc|kr": "Nehir {0} yakınında taştı: evler gitti, aileler çatılarda uyuyor. Şehir, yeniden inşa için gelişimcilerden {1:#,##0} [icon:zm_lingshi] istiyor."
+	},
+	{
+		"id": "-1000013042",
+		"key": "enc_flood_o1",
+		"en|ch|tc|kr": "Bağışla"
+	},
+	{
+		"id": "-1000013044",
+		"key": "enc_flood_r",
+		"en|ch|tc|kr": "Şehrin halkı adını hatırlayacak. Erdem +{0}."
+	},
+	{
+		"id": "-1000013045",
+		"key": "enc_plague",
+		"en|ch|tc|kr": "{0} içinde bir salgın yayılıyor; şifacıların otları tükendi. Çantandaki {1} ot birçok kişiyi kurtarabilir."
+	},
+	{
+		"id": "-1000013046",
+		"key": "enc_plague_o1",
+		"en|ch|tc|kr": "Otları ver"
+	},
+	{
+		"id": "-1000013048",
+		"key": "enc_plague_r",
+		"en|ch|tc|kr": "Ateşler birer birer düşüyor. Erdem +{0}."
+	},
+	{
+		"id": "-1000013049",
+		"key": "enc_plague_noherb",
+		"en|ch|tc|kr": "Yeterli otun yok."
+	},
+	{
+		"id": "-1000013050",
+		"key": "enc_raid",
+		"en|ch|tc|kr": "Canavarlar dağdan bir köye iniyor; ölümlüler kaçışıyor. Aralarına girebilirsin (onları kovma şansı %{0:0})."
+	},
+	{
+		"id": "-1000013051",
+		"key": "enc_raid_o1",
+		"en|ch|tc|kr": "Onları kov"
+	},
+	{
+		"id": "-1000013052",
+		"key": "enc_raid_o2",
+		"en|ch|tc|kr": "Uzaklaş"
+	},
+	{
+		"id": "-1000013053",
+		"key": "enc_raid_win",
+		"en|ch|tc|kr": "Canavarlar dağa kaçıyor. Erdem +{0}, {1:#,##0} HP kaybedildi."
+	},
+	{
+		"id": "-1000013054",
+		"key": "enc_raid_lose",
+		"en|ch|tc|kr": "Canavarlar çok fazlaydı ama sen savaşırken köylüler kaçtı. Erdem +{0}, {1:#,##0} HP kaybedildi."
+	},
+	{
+		"id": "-1000013055",
+		"key": "enc_raid_flee",
+		"en|ch|tc|kr": "Arkanda köy yanıyor."
+	},
+	{
+		"id": "-1000013056",
+		"key": "merit_flat",
+		"en|ch|tc|kr": "Sabit: [icon:gongji] saldırı {0:+0;-0;0}, [icon:fangyu] savunma {1:+0;-0;0}"
+	},
+	{
+		"id": "-1000013057",
+		"key": "merit_src_defend",
+		"en|ch|tc|kr": "bir şehri savunurken öldürülen bir düşman"
+	},
+	{
+		"id": "-1000013058",
+		"key": "merit_src_attack",
+		"en|ch|tc|kr": "bir şehre saldırırken öldürülen bir savunucu"
+	},
+	{
+		"id": "-1000013059",
+		"key": "merit_gift",
+		"en|ch|tc|kr": "Bir zamanlar yardım ettiğin insanlar seni yolda bulup ellerine bir hediye tutuşturdu: {0}."
+	},
+	{
+		"id": "-1000013060",
+		"key": "merit_revenge",
+		"en|ch|tc|kr": "Kurbanlarından birinin akrabası gölgelerde bekliyordu. Onu görmeden bıçak seni buldu: {0:#,##0} HP kaybedildi ve laneti seninle kalıyor."
+	},
+	{
+		"id": "-1000013061",
+		"key": "log_merit_gift",
+		"en|ch|tc|kr": "Minnettar insanlar bir hediye getirdi: {0}."
+	},
+	{
+		"id": "-1000013062",
+		"key": "log_merit_revenge",
+		"en|ch|tc|kr": "Bir kurbanın akrabaları intikam aldı: {0:#,##0} HP kaybedildi."
+	},
+	{
+		"id": "-1000013063",
+		"key": "merit_massacre_button",
+		"en|ch|tc|kr": "{0} katliamı (kötülük yolu)"
+	},
+	{
+		"id": "-1000013064",
+		"key": "merit_massacre_text",
+		"en|ch|tc|kr": "{0} şehrine tepeden bakıyorsun. Efendisi {1}, şehrin {2} gelişimcisi ve {3} muhafız sana karşı durur; diğer {4} kişi kaçar. Kazanırsan şehir efendisi düşenlerle birlikte ölür, {5:#,##0} ölümlüsünün de neredeyse hepsi. Karma +{6:#,##0}; peşinden bir ödül gelecek. Bu gerçek bir savaş: ölebilirsin."
+	},
+	{
+		"id": "-1000013065",
+		"key": "merit_massacre_o1",
+		"en|ch|tc|kr": "Şehri katlet"
+	},
+	{
+		"id": "-1000013067",
+		"key": "merit_massacre_ok",
+		"en|ch|tc|kr": "{0} düştü. {1} gelişimci efendisiyle birlikte öldü, {2:#,##0} ölümlü can verdi, {3:#,##0} ruh taşı yağmalandı."
+	},
+	{
+		"id": "-1000013068",
+		"key": "merit_massacre_fail",
+		"en|ch|tc|kr": "{0} dayandı. Canını ve daha ağır bir karmayı alıp kaçtın."
+	},
+	{
+		"id": "-1000013069",
+		"key": "merit_ruin",
+		"en|ch|tc|kr": "{0} bir harabe: artık orada pek az ölümlü yaşıyor."
+	},
+	{
+		"id": "-1000013070",
+		"key": "merit_src_massacre",
+		"en|ch|tc|kr": "bir şehrin katliamı"
+	},
+	{
+		"id": "-1000013071",
+		"key": "merit_src_massacre_fail",
+		"en|ch|tc|kr": "başarısız bir katliam"
+	},
+	{
+		"id": "-1000013072",
+		"key": "log_merit_massacre_start",
+		"en|ch|tc|kr": "{0} şehrine sırtını döndün: {1} savunucu, {2} kaçtı."
+	},
+	{
+		"id": "-1000013073",
+		"key": "log_merit_massacre",
+		"en|ch|tc|kr": "{0} katliamı: {1} gelişimci ve {2:#,##0} ölümlü öldü, {3:#,##0} ruh taşı yağmalandı."
+	},
+	{
+		"id": "-1000013074",
+		"key": "merit_story",
+		"en|ch|tc|kr": "bir hikâye"
+	},
+	{
+		"id": "-1000013076",
+		"key": "merit_src_story",
+		"en|ch|tc|kr": "bir hikâye"
+	},
+	{
+		"id": "-1000013075",
+		"key": "merit_leech",
+		"en|ch|tc|kr": "[icon:zhandouxiaoguo] Karma emişi: darbelerin seni hasarın %{0}'ı kadar iyileştirir (darbe başına en fazla maks HP'nin %{1}'i)."
+	},
+	{
+		"id": "-1000013077",
+		"key": "merit_destiny_desc1",
+		"en|ch|tc|kr": "İyi işlerle biriken erdem seni doğru yola itiyor: doğru yol yönelimi +10. Erdem ayrıca saldırı +%1, savunma +%1,5, Şans +0, yıldırım -%5 verir (Erdem penceresine bak)."
+	},
+	{
+		"id": "-1000013078",
+		"key": "merit_destiny_desc2",
+		"en|ch|tc|kr": "İyi işlerle biriken erdem seni doğru yola itiyor: doğru yol yönelimi +20. Erdem ayrıca saldırı +%2, savunma +%3, Şans +1, yıldırım -%10 verir (Erdem penceresine bak)."
+	},
+	{
+		"id": "-1000013079",
+		"key": "merit_destiny_desc3",
+		"en|ch|tc|kr": "İyi işlerle biriken erdem seni doğru yola itiyor: doğru yol yönelimi +30. Erdem ayrıca saldırı +%3, savunma +%4,5, Şans +1, yıldırım -%15 verir (Erdem penceresine bak)."
+	},
+	{
+		"id": "-1000013080",
+		"key": "merit_destiny_desc4",
+		"en|ch|tc|kr": "İyi işlerle biriken erdem seni doğru yola itiyor: doğru yol yönelimi +40. Erdem ayrıca saldırı +%4, savunma +%6, Şans +2, yıldırım -%20 verir (Erdem penceresine bak)."
+	},
+	{
+		"id": "-1000013081",
+		"key": "merit_destiny_desc5",
+		"en|ch|tc|kr": "İyi işlerle biriken erdem seni doğru yola itiyor: doğru yol yönelimi +50. Erdem ayrıca saldırı +%5, savunma +%7,5, Şans +2, yıldırım -%25 verir (Erdem penceresine bak)."
+	},
+	{
+		"id": "-1000013082",
+		"key": "merit_destiny_desc6",
+		"en|ch|tc|kr": "İyi işlerle biriken erdem seni doğru yola itiyor: doğru yol yönelimi +60. Erdem ayrıca saldırı +%6, savunma +%9, Şans +3, yıldırım -%30 verir (Erdem penceresine bak)."
+	},
+	{
+		"id": "-1000013083",
+		"key": "merit_destiny_descm1",
+		"en|ch|tc|kr": "Kötü işlerle biriken karma seni şeytani yola sürüklüyor: şeytani yönelim +10. Karma ayrıca saldırı +%4, savunma -%2 verir, darbelerin hasarın %2'sini emer, yıldırım +%15 (Erdem penceresine bak)."
+	},
+	{
+		"id": "-1000013084",
+		"key": "merit_destiny_descm2",
+		"en|ch|tc|kr": "Kötü işlerle biriken karma seni şeytani yola sürüklüyor: şeytani yönelim +20. Karma ayrıca saldırı +%8, savunma -%4 verir, darbelerin hasarın %4'ünü emer, yıldırım +%30 (Erdem penceresine bak)."
+	},
+	{
+		"id": "-1000013085",
+		"key": "merit_destiny_descm3",
+		"en|ch|tc|kr": "Kötü işlerle biriken karma seni şeytani yola sürüklüyor: şeytani yönelim +30. Karma ayrıca saldırı +%12, savunma -%6 verir, darbelerin hasarın %6'sını emer, yıldırım +%45 (Erdem penceresine bak)."
+	},
+	{
+		"id": "-1000013086",
+		"key": "merit_stand_up",
+		"en|ch|tc|kr": "[icon:xingyun] Erdem kaderi: doğru yol yönelimi +{0}"
+	},
+	{
+		"id": "-1000013087",
+		"key": "merit_stand_down",
+		"en|ch|tc|kr": "[icon:xingyun] Karma kaderi: şeytani yönelim +{0}"
+	}
+]

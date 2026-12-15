@@ -1,0 +1,1407 @@
+[
+	{
+		"id": "-1000021027",
+		"key": "elder_dismiss",
+		"en|ch|tc|kr": "Dispensar"
+	},
+	{
+		"id": "-1000011040",
+		"key": "estate_house_title",
+		"en|ch|tc|kr": "{0} - {1}"
+	},
+	{
+		"id": "-1000011000",
+		"key": "estate_button",
+		"en|ch|tc|kr": "Terrenos"
+	},
+	{
+		"id": "-1000011001",
+		"key": "estate_title",
+		"en|ch|tc|kr": "{0} - terrenos"
+	},
+	{
+		"id": "-1000011002",
+		"key": "estate_population",
+		"en|ch|tc|kr": "Mortais: {0:#,##0} (rumo a {1:#,##0}) · imposto mortal {2:#,##0}/mês · terrenos construídos {3}/{4}"
+	},
+	{
+		"id": "-1000011003",
+		"key": "estate_hint",
+		"en|ch|tc|kr": "Clique num terreno livre para comprá-lo e construir sua casa (uma casa por cidade)."
+	},
+	{
+		"id": "-1000011004",
+		"key": "estate_mine",
+		"en|ch|tc|kr": "Sua casa: {0} no(a) {1} · imposto {2:#,##0}/mês · clique nela para entrar"
+	},
+	{
+		"id": "-1000011005",
+		"key": "estate_legend",
+		"en|ch|tc|kr": "Preço do terreno e imposto da casa por bairro: {0}. Dourado: sua casa; azul: a casa de um cultivador."
+	},
+	{
+		"id": "-1000011006",
+		"key": "estate_one_house",
+		"en|ch|tc|kr": "Você já tem uma casa nesta cidade (uma casa por cidade)."
+	},
+	{
+		"id": "-1000011010",
+		"key": "estate_done",
+		"en|ch|tc|kr": "Construído: {0}!"
+	},
+	{
+		"id": "-1000011011",
+		"key": "estate_grade",
+		"en|ch|tc|kr": "Um(a) {0} exige grau de cultivo {1}."
+	},
+	{
+		"id": "-1000011012",
+		"key": "estate_not_free",
+		"en|ch|tc|kr": "Este terreno não está livre."
+	},
+	{
+		"id": "-1000011013",
+		"key": "estate_manage_line",
+		"en|ch|tc|kr": "Mortais: {0:#,##0} -> {1:#,##0}, imposto mortal {2:#,##0}/mês"
+	},
+	{
+		"id": "-1000011014",
+		"key": "estate_house_1",
+		"en|ch|tc|kr": "Cabana de Palha"
+	},
+	{
+		"id": "-1000011015",
+		"key": "estate_house_2",
+		"en|ch|tc|kr": "Casa de Telhas"
+	},
+	{
+		"id": "-1000011016",
+		"key": "estate_house_3",
+		"en|ch|tc|kr": "Casa com Pátio"
+	},
+	{
+		"id": "-1000011017",
+		"key": "estate_house_4",
+		"en|ch|tc|kr": "Mansão"
+	},
+	{
+		"id": "-1000011018",
+		"key": "estate_house_5",
+		"en|ch|tc|kr": "Solar"
+	},
+	{
+		"id": "-1000011019",
+		"key": "estate_house_6",
+		"en|ch|tc|kr": "Palácio Imortal"
+	},
+	{
+		"id": "-1000011020",
+		"key": "log_estate_buy",
+		"en|ch|tc|kr": "Comprou um terreno em {0} e construiu uma cabana de palha ({1:#,##0} pedras espirituais)."
+	},
+	{
+		"id": "-1000011021",
+		"key": "log_estate_upgrade",
+		"en|ch|tc|kr": "{0}: a casa se tornou um(a) {1} ({2:#,##0} pedras espirituais)."
+	},
+	{
+		"id": "-1000011022",
+		"key": "log_estate_seized",
+		"en|ch|tc|kr": "{0}: o(a) {1} foi tomado(a) por impostos não pagos."
+	},
+	{
+		"id": "-1000011023",
+		"key": "log_estate_unpaid",
+		"en|ch|tc|kr": "{0}: imposto da casa de {1:#,##0} não pago ({2} mês(es) até a casa ser tomada)."
+	},
+	{
+		"id": "-1000011024",
+		"key": "estate_district_M",
+		"en|ch|tc|kr": "Mercado"
+	},
+	{
+		"id": "-1000011025",
+		"key": "estate_district_N",
+		"en|ch|tc|kr": "Bairro Nobre"
+	},
+	{
+		"id": "-1000011026",
+		"key": "estate_district_R",
+		"en|ch|tc|kr": "Bairro Residencial"
+	},
+	{
+		"id": "-1000011027",
+		"key": "estate_district_C",
+		"en|ch|tc|kr": "Bairro dos Artesãos"
+	},
+	{
+		"id": "-1000011028",
+		"key": "estate_district_O",
+		"en|ch|tc|kr": "Arredores"
+	},
+	{
+		"id": "-1000011029",
+		"key": "estate_palace_1",
+		"en|ch|tc|kr": "Prefeitura"
+	},
+	{
+		"id": "-1000011030",
+		"key": "estate_palace_2",
+		"en|ch|tc|kr": "Grande Prefeitura"
+	},
+	{
+		"id": "-1000011031",
+		"key": "estate_palace_3",
+		"en|ch|tc|kr": "Palácio do Senhor"
+	},
+	{
+		"id": "-1000011032",
+		"key": "estate_palace_4",
+		"en|ch|tc|kr": "Palácio de Jade"
+	},
+	{
+		"id": "-1000011033",
+		"key": "estate_palace_5",
+		"en|ch|tc|kr": "Pavilhão Celestial"
+	},
+	{
+		"id": "-1000011034",
+		"key": "estate_palace_label",
+		"en|ch|tc|kr": "Senhor da cidade (nível {0})"
+	},
+	{
+		"id": "-1000011035",
+		"key": "estate_palace_confirm",
+		"en|ch|tc|kr": "Palácio nível {0}: +{1}% de mortais, orçamento anual +{6}%.\nAmpliá-lo para um(a) {2} por {3:#,##0} [icon:zm_lingshi] do orçamento da cidade ({4:#,##0})? Então +{5}% de mortais, orçamento anual +{7}%."
+	},
+	{
+		"id": "-1000011036",
+		"key": "estate_palace_budget",
+		"en|ch|tc|kr": "O orçamento da cidade não pode pagar {0:#,##0} [icon:zm_lingshi]."
+	},
+	{
+		"id": "-1000011037",
+		"key": "estate_palace_info",
+		"en|ch|tc|kr": "Senhor da cidade: {0}. Palácio nível {1}: +{2}% de mortais, orçamento anual +{3}%."
+	},
+	{
+		"id": "-1000011038",
+		"key": "log_estate_palace",
+		"en|ch|tc|kr": "{0}: o palácio foi ampliado para um(a) {1} ({2:#,##0} do orçamento da cidade)."
+	},
+	{
+		"id": "-1000011039",
+		"key": "estate_tax_free",
+		"en|ch|tc|kr": "Imposto: isento (sua casa)\nVer os guardiões da cidade"
+	},
+	{
+		"id": "-1000011041",
+		"key": "estate_house_facts",
+		"en|ch|tc|kr": "{0} · prosperidade {1} · nível da casa {2} · imposto {3:#,##0}/mês"
+	},
+	{
+		"id": "-1000011042",
+		"key": "estate_house_rooms",
+		"en|ch|tc|kr": "Cômodos: {0}/{1} (um por nível da casa)"
+	},
+	{
+		"id": "-1000011043",
+		"key": "estate_upgrade_btn",
+		"en|ch|tc|kr": "Melhorar para {0} (grau {2}): {1:#,##0}"
+	},
+	{
+		"id": "-1000011044",
+		"key": "estate_herbs_btn",
+		"en|ch|tc|kr": "Colher as ervas ({0})"
+	},
+	{
+		"id": "-1000011045",
+		"key": "estate_herbs_done",
+		"en|ch|tc|kr": "{0} erva(s) colocada(s) na bolsa."
+	},
+	{
+		"id": "-1000011046",
+		"key": "estate_back_map",
+		"en|ch|tc|kr": "Mapa da cidade"
+	},
+	{
+		"id": "-1000011047",
+		"key": "estate_back_house",
+		"en|ch|tc|kr": "Voltar para a casa"
+	},
+	{
+		"id": "-1000011048",
+		"key": "estate_rooms_title",
+		"en|ch|tc|kr": "Cômodos"
+	},
+	{
+		"id": "-1000011049",
+		"key": "estate_room_1",
+		"en|ch|tc|kr": "Sala Silenciosa"
+	},
+	{
+		"id": "-1000011050",
+		"key": "estate_room_2",
+		"en|ch|tc|kr": "Campo de Treino"
+	},
+	{
+		"id": "-1000011051",
+		"key": "estate_room_3",
+		"en|ch|tc|kr": "Jardim de Ervas"
+	},
+	{
+		"id": "-1000011052",
+		"key": "estate_room_4",
+		"en|ch|tc|kr": "Formação de Reunião Espiritual"
+	},
+	{
+		"id": "-1000011053",
+		"key": "estate_room_5",
+		"en|ch|tc|kr": "Salão Ancestral"
+	},
+	{
+		"id": "-1000011054",
+		"key": "estate_room_eff_1",
+		"en|ch|tc|kr": "um mês passado na cidade: exp. de cultivo +{0}% da fase"
+	},
+	{
+		"id": "-1000011055",
+		"key": "estate_room_eff_2",
+		"en|ch|tc|kr": "um mês passado na cidade: refinamento corporal +{0}"
+	},
+	{
+		"id": "-1000011056",
+		"key": "estate_room_eff_3",
+		"en|ch|tc|kr": "{0} erva(s) por mês (até {1})"
+	},
+	{
+		"id": "-1000011057",
+		"key": "estate_room_eff_4",
+		"en|ch|tc|kr": "Qi reunido na cidade +{0}%"
+	},
+	{
+		"id": "-1000011058",
+		"key": "estate_room_eff_5",
+		"en|ch|tc|kr": "manutenção da casa -{0}%"
+	},
+	{
+		"id": "-1000011059",
+		"key": "estate_room_up",
+		"en|ch|tc|kr": "Melhorar: {0:#,##0}"
+	},
+	{
+		"id": "-1000011060",
+		"key": "estate_room_empty",
+		"en|ch|tc|kr": "Cômodo vazio"
+	},
+	{
+		"id": "-1000011061",
+		"key": "estate_room_build",
+		"en|ch|tc|kr": "Construir um cômodo"
+	},
+	{
+		"id": "-1000011062",
+		"key": "estate_room_more",
+		"en|ch|tc|kr": "Uma casa maior tem mais cômodos."
+	},
+	{
+		"id": "-1000011063",
+		"key": "estate_room_new",
+		"en|ch|tc|kr": "Construir: {0:#,##0}"
+	},
+	{
+		"id": "-1000011064",
+		"key": "estate_room_hint",
+		"en|ch|tc|kr": "Cada cômodo tem 3 níveis; a sala silenciosa, o campo de treino e a formação funcionam quando você passa o mês na cidade."
+	},
+	{
+		"id": "-1000011065",
+		"key": "estate_room_noslot",
+		"en|ch|tc|kr": "Nenhum cômodo vazio: melhore a casa primeiro."
+	},
+	{
+		"id": "-1000011066",
+		"key": "estate_room_max",
+		"en|ch|tc|kr": "Este cômodo está no nível máximo."
+	},
+	{
+		"id": "-1000011067",
+		"key": "log_estate_room",
+		"en|ch|tc|kr": "{0}: {1} nível {2} construído ({3:#,##0} pedras espirituais)."
+	},
+	{
+		"id": "-1000011068",
+		"key": "estate_buy_room",
+		"en|ch|tc|kr": "Espaço neste terreno para até um(a) {0} (uma casa maior ocupa os terrenos ao redor)."
+	},
+	{
+		"id": "-1000011069",
+		"key": "estate_noroom",
+		"en|ch|tc|kr": "Sem espaço para um(a) {0} aqui: é preciso um bloco de {1} x {2} terrenos ao redor da casa, livres ou de mortais (sem estrada, água ou outro dono)."
+	},
+	{
+		"id": "-1000011070",
+		"key": "estate_upgrade_land",
+		"en|ch|tc|kr": "Ocupa mais {0} terreno(s) ao redor da casa (terra e mortais comprados: {1:#,##0} cédulas, incluídas no custo)"
+	},
+	{
+		"id": "-1000011071",
+		"key": "estate_terrain_0",
+		"en|ch|tc|kr": "Planície"
+	},
+	{
+		"id": "-1000011072",
+		"key": "estate_terrain_1",
+		"en|ch|tc|kr": "Rio"
+	},
+	{
+		"id": "-1000011073",
+		"key": "estate_terrain_2",
+		"en|ch|tc|kr": "Lago"
+	},
+	{
+		"id": "-1000011074",
+		"key": "estate_terrain_3",
+		"en|ch|tc|kr": "Bosque"
+	},
+	{
+		"id": "-1000011075",
+		"key": "estate_wall_line",
+		"en|ch|tc|kr": "Muralha nível {0}: defesa +{1}%"
+	},
+	{
+		"id": "-1000011076",
+		"key": "estate_wall_btn",
+		"en|ch|tc|kr": "Muralha nível {0} (+{1}%): reforçar"
+	},
+	{
+		"id": "-1000011077",
+		"key": "estate_wall_confirm",
+		"en|ch|tc|kr": "Reforçar a muralha da cidade para o nível {0} por {1:#,##0} [icon:zm_lingshi] do orçamento da cidade ({2:#,##0})?\nA cidade se defende de ataques +{3}%."
+	},
+	{
+		"id": "-1000011078",
+		"key": "log_estate_wall",
+		"en|ch|tc|kr": "{0}: a muralha da cidade foi reforçada para o nível {1} ({2:#,##0} do orçamento da cidade)."
+	},
+	{
+		"id": "-1000011079",
+		"key": "estate_roads_0",
+		"en|ch|tc|kr": "cruzamento"
+	},
+	{
+		"id": "-1000011080",
+		"key": "estate_roads_1",
+		"en|ch|tc|kr": "entroncamento em T"
+	},
+	{
+		"id": "-1000011081",
+		"key": "estate_roads_2",
+		"en|ch|tc|kr": "anel viário"
+	},
+	{
+		"id": "-1000011082",
+		"key": "estate_roads_3",
+		"en|ch|tc|kr": "duas ruas"
+	},
+	{
+		"id": "-1000011083",
+		"key": "estate_no_notes",
+		"en|ch|tc|kr": "Casas, terrenos e cômodos são pagos em cédulas espirituais: {0:#,##0} necessárias, {1:#,##0} na bolsa. Troque pedras espirituais no banco de uma cidade."
+	},
+	{
+		"id": "-1000011084",
+		"key": "estate_building_built",
+		"en|ch|tc|kr": "Construído"
+	},
+	{
+		"id": "-1000011085",
+		"key": "estate_building_none",
+		"en|ch|tc|kr": "Não nesta cidade"
+	},
+	{
+		"id": "-1000011086",
+		"key": "estate_city_btn",
+		"en|ch|tc|kr": "Elevar a Cidade Grande: {0:#,##0}"
+	},
+	{
+		"id": "-1000011088",
+		"key": "estate_info_grown",
+		"en|ch|tc|kr": "Os mortais daqui prosperaram: a casa deles virou um(a) {0}."
+	},
+	{
+		"id": "-1000011089",
+		"key": "clan_name",
+		"en|ch|tc|kr": "o clã {0}"
+	},
+	{
+		"id": "-1000011090",
+		"key": "clan_button",
+		"en|ch|tc|kr": "Clãs ({0})"
+	},
+	{
+		"id": "-1000011091",
+		"key": "clan_title",
+		"en|ch|tc|kr": "{0} - clãs de cultivadores"
+	},
+	{
+		"id": "-1000011092",
+		"key": "clan_none",
+		"en|ch|tc|kr": "Nenhum clã de cultivadores se estabeleceu aqui ainda: um cultivador com uma casa na cidade e uma família."
+	},
+	{
+		"id": "-1000011094",
+		"key": "clan_relation",
+		"en|ch|tc|kr": "{0} - {1}: {2} ({3})"
+	},
+	{
+		"id": "-1000011095",
+		"key": "clan_rel_feud",
+		"en|ch|tc|kr": "rixa de sangue"
+	},
+	{
+		"id": "-1000011096",
+		"key": "clan_rel_hostile",
+		"en|ch|tc|kr": "hostil"
+	},
+	{
+		"id": "-1000011097",
+		"key": "clan_rel_neutral",
+		"en|ch|tc|kr": "neutro"
+	},
+	{
+		"id": "-1000011098",
+		"key": "clan_rel_allied",
+		"en|ch|tc|kr": "aliado"
+	},
+	{
+		"id": "-1000011099",
+		"key": "clan_hint",
+		"en|ch|tc|kr": "As relações seguem a amizade de seus membros, casamentos e brigas. Clãs hostis podem brigar; uma rixa de sangue pode terminar em guerra."
+	},
+	{
+		"id": "-1000011100",
+		"key": "clan_brawl_ask",
+		"en|ch|tc|kr": "{0}: {2} de {1} provoca {4} de {3}. Você vai intervir?"
+	},
+	{
+		"id": "-1000011101",
+		"key": "clan_war_ask",
+		"en|ch|tc|kr": "{0}: {1} marcha contra {3}! {2} os lidera; {4} defende o seu lado. Você vai intervir?"
+	},
+	{
+		"id": "-1000011102",
+		"key": "clan_step_in",
+		"en|ch|tc|kr": "Intervir"
+	},
+	{
+		"id": "-1000011103",
+		"key": "clan_stay_out",
+		"en|ch|tc|kr": "Ficar de fora"
+	},
+	{
+		"id": "-1000011104",
+		"key": "clan_won",
+		"en|ch|tc|kr": "Vitória: {0} prevalece sobre {1}."
+	},
+	{
+		"id": "-1000011105",
+		"key": "clan_lost",
+		"en|ch|tc|kr": "Derrota: {0} prevalece sobre {1}."
+	},
+	{
+		"id": "-1000011106",
+		"key": "log_clan_brawl",
+		"en|ch|tc|kr": "{0}: {1} ({2}) venceu {3} ({4}) numa briga."
+	},
+	{
+		"id": "-1000011107",
+		"key": "log_clan_brawl_death",
+		"en|ch|tc|kr": "{0}: {1} ({2}) matou {3} ({4}) numa briga."
+	},
+	{
+		"id": "-1000011108",
+		"key": "log_clan_war",
+		"en|ch|tc|kr": "{0}: {1} derrotou {2} numa guerra de clãs; {3} caiu, os perdedores perderam sua casa."
+	},
+	{
+		"id": "-1000011109",
+		"key": "log_clan_extinct",
+		"en|ch|tc|kr": "{0}: {1} foi aniquilado."
+	},
+	{
+		"id": "-1000011110",
+		"key": "estate_plot_where",
+		"en|ch|tc|kr": "Terreno nº {0} (coluna {1}, linha {2} do mapa da cidade)"
+	},
+	{
+		"id": "-1000011112",
+		"key": "estate_mortal_buy",
+		"en|ch|tc|kr": "Comprar esta casa ({0:#,##0} cédulas)"
+	},
+	{
+		"id": "-1000011113",
+		"key": "log_estate_buy_mortal",
+		"en|ch|tc|kr": "Comprou uma casa de mortais em {0}: um(a) {1} ({2:#,##0} pedras espirituais)."
+	},
+	{
+		"id": "-1000011114",
+		"key": "dlg_yes",
+		"en|ch|tc|kr": "Sim"
+	},
+	{
+		"id": "-1000011115",
+		"key": "dlg_no",
+		"en|ch|tc|kr": "Não"
+	},
+	{
+		"id": "-1000011116",
+		"key": "dlg_ok",
+		"en|ch|tc|kr": "OK"
+	},
+	{
+		"id": "-1000011117",
+		"key": "dlg_close",
+		"en|ch|tc|kr": "Fechar"
+	},
+	{
+		"id": "-1000021000",
+		"key": "elder_err_dead",
+		"en|ch|tc|kr": "{0} não pode servir: não há clã para guardar."
+	},
+	{
+		"id": "-1000021001",
+		"key": "elder_err_kin",
+		"en|ch|tc|kr": "{0} é parente do clã: um ancião é alguém de fora, sem laço de sangue."
+	},
+	{
+		"id": "-1000021002",
+		"key": "elder_err_grade",
+		"en|ch|tc|kr": "{0} não é forte o bastante: um ancião desta área precisa de um reino mais alto."
+	},
+	{
+		"id": "-1000021003",
+		"key": "elder_err_busy",
+		"en|ch|tc|kr": "{0} já guarda um clã."
+	},
+	{
+		"id": "-1000021004",
+		"key": "elder_err_head",
+		"en|ch|tc|kr": "{0} lidera um clã desta cidade."
+	},
+	{
+		"id": "-1000021005",
+		"key": "elder_err_hunted",
+		"en|ch|tc|kr": "{0} desertou o clã: é caçado, não convidado."
+	},
+	{
+		"id": "-1000021006",
+		"key": "elder_err_full",
+		"en|ch|tc|kr": "{1} tem tantos anciãos quanto sua casa comporta: uma casa maior comporta mais."
+	},
+	{
+		"id": "-1000021007",
+		"key": "elder_err_asked",
+		"en|ch|tc|kr": "{0} já deu uma resposta este ano."
+	},
+	{
+		"id": "-1000021008",
+		"key": "elder_refused",
+		"en|ch|tc|kr": "{0} recusa guardar {1}. Pergunte de novo no ano que vem: mais intimidade, mais renome ou uma casa maior vão ajudar."
+	},
+	{
+		"id": "-1000021009",
+		"key": "elder_accepted",
+		"en|ch|tc|kr": "{0} aceita: de agora em diante, um ancião que guarda {1}."
+	},
+	{
+		"id": "-1000021010",
+		"key": "elder_council_ask",
+		"en|ch|tc|kr": "{0}: {1} realiza um conselho de guerra contra {2}. Como um de seus anciãos, você tem um voto (o líder tem {3}). Guerra?"
+	},
+	{
+		"id": "-1000021011",
+		"key": "elder_vote_yes",
+		"en|ch|tc|kr": "A favor da guerra"
+	},
+	{
+		"id": "-1000021012",
+		"key": "elder_vote_no",
+		"en|ch|tc|kr": "Contra a guerra"
+	},
+	{
+		"id": "-1000021013",
+		"key": "elder_deserted",
+		"en|ch|tc|kr": "Você ficou fora da guerra de {0}, o clã que jurou guardar. Agora você é um desertor: os caçadores dele virão atrás de você."
+	},
+	{
+		"id": "-1000021014",
+		"key": "elder_invited",
+		"en|ch|tc|kr": "{0} de {1} confia em você: pedem que você se torne um ancião guardião do clã. Salário de {2:#,##0} pedras espirituais por mês e mais {3} meses como oferenda anual. Você não terá voz nos assuntos deles, mas terá voto nas guerras (o líder tem {4}); fugir de uma guerra do clã faz de você um desertor, caçado."
+	},
+	{
+		"id": "-1000021015",
+		"key": "elder_accept",
+		"en|ch|tc|kr": "Aceitar"
+	},
+	{
+		"id": "-1000021016",
+		"key": "elder_decline",
+		"en|ch|tc|kr": "Recusar"
+	},
+	{
+		"id": "-1000021017",
+		"key": "elder_joined",
+		"en|ch|tc|kr": "Agora você é um ancião guardião de {0} (salário de {1:#,##0} por mês)."
+	},
+	{
+		"id": "-1000021018",
+		"key": "elder_hunt_ask",
+		"en|ch|tc|kr": "{0} de {1} bloqueiam seu caminho: \"Traidor! O clã não perdoa.\" (ataques repelidos: {2}, caçadores caídos: {3})"
+	},
+	{
+		"id": "-1000021019",
+		"key": "elder_hunt_fight",
+		"en|ch|tc|kr": "Lutar"
+	},
+	{
+		"id": "-1000021020",
+		"key": "elder_hunt_pay",
+		"en|ch|tc|kr": "Pagar {0:#,##0} pedras espirituais para acertar as contas"
+	},
+	{
+		"id": "-1000021021",
+		"key": "elder_hunt_won",
+		"en|ch|tc|kr": "Você repeliu os caçadores de {0} ({1} ataques repelidos, {2} caçadores caídos). Eles vão voltar, em maior número."
+	},
+	{
+		"id": "-1000021022",
+		"key": "elder_hunt_lost",
+		"en|ch|tc|kr": "O caçador de {0} venceu você: a caçada continua."
+	},
+	{
+		"id": "-1000021023",
+		"key": "elder_title",
+		"en|ch|tc|kr": "{0} de {1} - anciãos"
+	},
+	{
+		"id": "-1000021024",
+		"key": "elder_rules",
+		"en|ch|tc|kr": "Os anciãos guardam o clã: gente de fora, sem parentesco, reino {0} ou mais aqui. Não têm voz nos assuntos do clã; votam nas guerras (você tem {1} votos) e lutam nelas. Pagos todo mês, uma oferenda por ano; sem pagamento perdem lealdade, e um ancião desleal pode fugir de uma guerra."
+	},
+	{
+		"id": "-1000021025",
+		"key": "elder_current",
+		"en|ch|tc|kr": "Anciãos: {0} / {1}"
+	},
+	{
+		"id": "-1000021026",
+		"key": "elder_none",
+		"en|ch|tc|kr": "Nenhum ancião guarda o clã ainda."
+	},
+	{
+		"id": "-1000021028",
+		"key": "elder_candidates",
+		"en|ch|tc|kr": "Cultivadores da área que poderiam servir (reino {0} ou mais)"
+	},
+	{
+		"id": "-1000021029",
+		"key": "elder_no_candidate",
+		"en|ch|tc|kr": "Nenhum cultivador da área poderia servir agora."
+	},
+	{
+		"id": "-1000021030",
+		"key": "elder_invite",
+		"en|ch|tc|kr": "Convidar"
+	},
+	{
+		"id": "-1000021031",
+		"key": "elder_hint",
+		"en|ch|tc|kr": "Um cultivador convidado recusa por um ano. Intimidade, renome e uma casa maior o fazem aceitar."
+	},
+	{
+		"id": "-1000021032",
+		"key": "elder_council_title",
+		"en|ch|tc|kr": "{1} - conselho de guerra de {0}"
+	},
+	{
+		"id": "-1000021033",
+		"key": "elder_council_rules",
+		"en|ch|tc|kr": "Uma guerra é declarada pelo conselho: você tem {0} votos, cada um dos seus {1} anciãos tem um; é preciso mais da metade dos {2} votos. Anciãos de baixa lealdade podem fugir da guerra."
+	},
+	{
+		"id": "-1000021034",
+		"key": "elder_council_none",
+		"en|ch|tc|kr": "Nenhum clã da cidade é hostil ao seu."
+	},
+	{
+		"id": "-1000021035",
+		"key": "elder_council_line",
+		"en|ch|tc|kr": "{0}: relação {1}, {2} membro(s), {3} ancião(ões), vitória {4}%"
+	},
+	{
+		"id": "-1000021036",
+		"key": "elder_declare",
+		"en|ch|tc|kr": "Declarar guerra"
+	},
+	{
+		"id": "-1000021037",
+		"key": "elder_ballot_head",
+		"en|ch|tc|kr": "Guerra de {0} contra {1}: o conselho vota."
+	},
+	{
+		"id": "-1000021038",
+		"key": "elder_ballot_line_head",
+		"en|ch|tc|kr": "Líder {0} ({1} votos): {2}"
+	},
+	{
+		"id": "-1000021039",
+		"key": "elder_ballot_line",
+		"en|ch|tc|kr": "Ancião {0} ({1} voto): {2}"
+	},
+	{
+		"id": "-1000021040",
+		"key": "elder_ballot_for",
+		"en|ch|tc|kr": "a favor"
+	},
+	{
+		"id": "-1000021041",
+		"key": "elder_ballot_against",
+		"en|ch|tc|kr": "contra"
+	},
+	{
+		"id": "-1000021042",
+		"key": "elder_ballot_passed",
+		"en|ch|tc|kr": "{0} de {1} votos a favor: a guerra é declarada."
+	},
+	{
+		"id": "-1000021043",
+		"key": "elder_ballot_failed",
+		"en|ch|tc|kr": "{0} de {1} votos a favor: a guerra é rejeitada."
+	},
+	{
+		"id": "-1000021044",
+		"key": "elder_to_war",
+		"en|ch|tc|kr": "À guerra"
+	},
+	{
+		"id": "-1000021045",
+		"key": "elder_button",
+		"en|ch|tc|kr": "Anciãos ({0}/{1})"
+	},
+	{
+		"id": "-1000021046",
+		"key": "elder_council_button",
+		"en|ch|tc|kr": "Conselho de guerra"
+	},
+	{
+		"id": "-1000021047",
+		"key": "elder_post",
+		"en|ch|tc|kr": "Você guarda {0} como ancião: {1:#,##0} pedras espirituais por mês."
+	},
+	{
+		"id": "-1000021048",
+		"key": "elder_resign",
+		"en|ch|tc|kr": "Renunciar"
+	},
+	{
+		"id": "-1000021049",
+		"key": "elder_resign_confirm",
+		"en|ch|tc|kr": "Deixar em paz seu posto de ancião de {0}?"
+	},
+	{
+		"id": "-1000021050",
+		"key": "log_clan_elder_join",
+		"en|ch|tc|kr": "{0}: {1} tornou-se ancião de {2}."
+	},
+	{
+		"id": "-1000021051",
+		"key": "log_clan_elder_fled",
+		"en|ch|tc|kr": "{0}: o ancião {1} fugiu da guerra de {2}; o clã caça o desertor."
+	},
+	{
+		"id": "-1000021052",
+		"key": "log_clan_elder_voted_down",
+		"en|ch|tc|kr": "{0}: os anciãos de {1} rejeitaram uma guerra contra {2}."
+	},
+	{
+		"id": "-1000021053",
+		"key": "log_clan_elder_clan_gone",
+		"en|ch|tc|kr": "{0}: {1} não é mais ancião: {2} não existe mais."
+	},
+	{
+		"id": "-1000021054",
+		"key": "log_clan_elder_left_unpaid",
+		"en|ch|tc|kr": "{0}: o ancião {1} deixou {2}, sem pagamento."
+	},
+	{
+		"id": "-1000021055",
+		"key": "log_clan_elder_dismissed",
+		"en|ch|tc|kr": "{0}: o ancião {1} foi dispensado por {2}."
+	},
+	{
+		"id": "-1000021056",
+		"key": "log_clan_elder_resigned",
+		"en|ch|tc|kr": "{0}: {1} renunciou como ancião de {2}."
+	},
+	{
+		"id": "-1000021057",
+		"key": "log_clan_elder_offering",
+		"en|ch|tc|kr": "{0}: {1} recebeu a oferenda anual de {2}: {3:#,##0} pedras espirituais."
+	},
+	{
+		"id": "-1000021058",
+		"key": "log_clan_elder_hunted_down",
+		"en|ch|tc|kr": "{0}: o desertor {1} foi caçado e morto por {3} de {2}."
+	},
+	{
+		"id": "-1000021059",
+		"key": "log_clan_elder_hunt_over",
+		"en|ch|tc|kr": "{0}: {2} desistiu de caçar {1}."
+	},
+	{
+		"id": "-1000021060",
+		"key": "log_clan_elder_hunt_paid",
+		"en|ch|tc|kr": "{0}: você pagou a {1} {2:#,##0} pedras espirituais; a caçada acabou."
+	},
+	{
+		"id": "-1000021061",
+		"key": "log_clan_succession",
+		"en|ch|tc|kr": "{0}: {1} tornou-se o chefe da família: {2} continua."
+	},
+	{
+		"id": "-1000021062",
+		"key": "clan_succession_player",
+		"en|ch|tc|kr": "O chefe da sua família morreu: o(a) {0} agora é seu, e você lidera {1}. As relações com os outros clãs, os anciãos e as rixas também são suas."
+	},
+	{
+		"id": "-1000021063",
+		"key": "clan_inherit_head",
+		"en|ch|tc|kr": "{0}: como próximo chefe da família, {1} continua liderando o clã; a família permanece com ele."
+	},
+	{
+		"id": "-1000021064",
+		"key": "clan_inherit_member",
+		"en|ch|tc|kr": "{0}: {1} é o próximo chefe da família e fica com o(a) {3}; você continua como membro de {2}."
+	},
+	{
+		"id": "-1000021065",
+		"key": "estate_ruin_label",
+		"en|ch|tc|kr": "Ruínas"
+	},
+	{
+		"id": "-1000021066",
+		"key": "clan_ruin_info",
+		"en|ch|tc|kr": "As ruínas do(a) {0} de {1}: o clã caiu há {2} ano(s), sem ninguém para continuá-lo. Mato cresce nos salões; em {3} mês(es) o terreno será dividido em lotes para os mortais, a menos que um clã o tome como sede."
+	},
+	{
+		"id": "-1000021067",
+		"key": "clan_ruin_buy_info",
+		"en|ch|tc|kr": "Restaurá-lo como sua própria sede por {0} cédula(s) (você tem {1})."
+	},
+	{
+		"id": "-1000021068",
+		"key": "clan_ruin_buy",
+		"en|ch|tc|kr": "Restaurar ({0} cédulas)"
+	},
+	{
+		"id": "-1000021069",
+		"key": "clan_ruin_bought",
+		"en|ch|tc|kr": "O(a) {0} é seu: restaurado, a sede da sua família."
+	},
+	{
+		"id": "-1000021070",
+		"key": "log_clan_ruin_split",
+		"en|ch|tc|kr": "{0}: as ruínas de {1} foram divididas em lotes para os mortais."
+	},
+	{
+		"id": "-1000021071",
+		"key": "log_clan_ruin_taken",
+		"en|ch|tc|kr": "{0}: {1} tomou as ruínas de {2} como sede ({3})."
+	},
+	{
+		"id": "-1000021072",
+		"key": "elder_betray_ours",
+		"en|ch|tc|kr": "No meio da batalha, {0}, um ancião de {1}, se volta contra você e luta por {2}!"
+	},
+	{
+		"id": "-1000021073",
+		"key": "elder_betray_theirs",
+		"en|ch|tc|kr": "No meio da batalha, {0}, um ancião de {1}, se volta contra o próprio clã e luta por {2}!"
+	},
+	{
+		"id": "-1000021074",
+		"key": "elder_betray_fight",
+		"en|ch|tc|kr": "Continuar lutando"
+	},
+	{
+		"id": "-1000021075",
+		"key": "log_clan_elder_betrayed",
+		"en|ch|tc|kr": "{0}: o ancião {1} traiu {2} no meio da guerra contra {3}; o clã caça o traidor."
+	},
+	{
+		"id": "-1000021076",
+		"key": "log_clan_elder_turncoat",
+		"en|ch|tc|kr": "{0}: o vira-casaca {1} torna-se ancião de {2}."
+	},
+	{
+		"id": "-1000021077",
+		"key": "elder_turncoat_joined",
+		"en|ch|tc|kr": "{0}, que mudou de lado por você na batalha, agora guarda seu clã como ancião."
+	},
+	{
+		"id": "-1000021078",
+		"key": "estate_row_who",
+		"en|ch|tc|kr": "Quem mora aqui"
+	},
+	{
+		"id": "-1000021079",
+		"key": "estate_row_district",
+		"en|ch|tc|kr": "Bairro"
+	},
+	{
+		"id": "-1000021115",
+		"key": "estate_row_district_fx",
+		"en|ch|tc|kr": "Bairro"
+	},
+	{
+		"id": "-1000021080",
+		"key": "estate_row_land",
+		"en|ch|tc|kr": "Valor do terreno"
+	},
+	{
+		"id": "-1000021081",
+		"key": "estate_row_house",
+		"en|ch|tc|kr": "Casa"
+	},
+	{
+		"id": "-1000021082",
+		"key": "estate_row_price",
+		"en|ch|tc|kr": "Preço"
+	},
+	{
+		"id": "-1000021083",
+		"key": "estate_row_have",
+		"en|ch|tc|kr": "Você tem"
+	},
+	{
+		"id": "-1000021084",
+		"key": "estate_row_tax",
+		"en|ch|tc|kr": "Imposto da casa"
+	},
+	{
+		"id": "-1000021085",
+		"key": "estate_val_mortals",
+		"en|ch|tc|kr": "Mortais"
+	},
+	{
+		"id": "-1000021086",
+		"key": "estate_val_shop",
+		"en|ch|tc|kr": "Uma loja de mortais (a rua movimentada traz comércio)"
+	},
+	{
+		"id": "-1000021087",
+		"key": "estate_val_free",
+		"en|ch|tc|kr": "Terreno livre"
+	},
+	{
+		"id": "-1000021088",
+		"key": "estate_val_owner",
+		"en|ch|tc|kr": "O cultivador {0}"
+	},
+	{
+		"id": "-1000021089",
+		"key": "estate_val_district",
+		"en|ch|tc|kr": "{0} · prosperidade {1}"
+	},
+	{
+		"id": "-1000021090",
+		"key": "estate_val_grade",
+		"en|ch|tc|kr": "{0} (requer grau {1})"
+	},
+	{
+		"id": "-1000021091",
+		"key": "estate_val_price",
+		"en|ch|tc|kr": "{0:#,##0} cédulas espirituais (= {1:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000021092",
+		"key": "estate_val_notes",
+		"en|ch|tc|kr": "{0:#,##0} cédulas espirituais"
+	},
+	{
+		"id": "-1000021093",
+		"key": "estate_val_tax",
+		"en|ch|tc|kr": "{0:#,##0}/mês, em vez da taxa de entrada"
+	},
+	{
+		"id": "-1000021094",
+		"key": "estate_val_tax_town",
+		"en|ch|tc|kr": "{0:#,##0}/mês para a cidade"
+	},
+	{
+		"id": "-1000021095",
+		"key": "estate_val_hut",
+		"en|ch|tc|kr": "Uma cabana de palha (construída com o terreno)"
+	},
+	{
+		"id": "-1000021096",
+		"key": "estate_note_grow",
+		"en|ch|tc|kr": "Uma casa maior depois ocupa os terrenos ao redor: eles são comprados com a melhoria (terreno livre, ou casas de mortais pelo valor do terreno e metade da casa)."
+	},
+	{
+		"id": "-1000021097",
+		"key": "estate_buy_plot",
+		"en|ch|tc|kr": "Comprar este terreno ({0:#,##0} cédulas)"
+	},
+	{
+		"id": "-1000021098",
+		"key": "clan_card_members",
+		"en|ch|tc|kr": "{0} membro(s) · {1}"
+	},
+	{
+		"id": "-1000021099",
+		"key": "clan_card_elders",
+		"en|ch|tc|kr": "Anciãos: {0}"
+	},
+	{
+		"id": "-1000021100",
+		"key": "clan_relations",
+		"en|ch|tc|kr": "Relações entre os clãs"
+	},
+	{
+		"id": "-1000021101",
+		"key": "elder_card_line",
+		"en|ch|tc|kr": "Reino {0} · {1:#,##0}/mês"
+	},
+	{
+		"id": "-1000021102",
+		"key": "elder_card_loyalty",
+		"en|ch|tc|kr": "Lealdade {0}"
+	},
+	{
+		"id": "-1000021103",
+		"key": "elder_card_cand",
+		"en|ch|tc|kr": "Reino {0} · intimidade {1}"
+	},
+	{
+		"id": "-1000021104",
+		"key": "elder_card_accept",
+		"en|ch|tc|kr": "{0:#,##0}/mês · aceita {1}%"
+	},
+	{
+		"id": "-1000021105",
+		"key": "log_clan_elder_hunter_fell",
+		"en|ch|tc|kr": "{0}: {1} de {2} caiu caçando o traidor {3}; o ódio do clã cresce."
+	},
+	{
+		"id": "-1000021106",
+		"key": "log_clan_elder_pardoned",
+		"en|ch|tc|kr": "{0}: {1} perdoa {2}; a caçada acabou."
+	},
+	{
+		"id": "-1000021107",
+		"key": "elder_hunts_button",
+		"en|ch|tc|kr": "Traidores caçados ({0})"
+	},
+	{
+		"id": "-1000021108",
+		"key": "elder_hunts_title",
+		"en|ch|tc|kr": "Traidores caçados pelos clãs de {0}"
+	},
+	{
+		"id": "-1000021109",
+		"key": "elder_hunts_rules",
+		"en|ch|tc|kr": "Um clã caça um traidor (um desertor, um vira-casaca) até se passarem {0} meses sem um caçador morto. Um ataque requer caçadores perto do traidor que o queiram morto (não parentes, não amigos). Cada ataque repelido traz mais caçadores; cada caçador morto faz o ódio do clã crescer e a caçada recomeçar. A caçada fica mais difícil a cada mês que o traidor permanece escondido."
+	},
+	{
+		"id": "-1000021110",
+		"key": "elder_hunts_none",
+		"en|ch|tc|kr": "Nenhum clã desta cidade está caçando ninguém."
+	},
+	{
+		"id": "-1000021111",
+		"key": "elder_hunts_by",
+		"en|ch|tc|kr": "Caçado por {0}"
+	},
+	{
+		"id": "-1000021112",
+		"key": "elder_hunts_line",
+		"en|ch|tc|kr": "{0} meses, repelidos {1}, caídos {2}, {3:0.0}%/mês, {4} caçadores por perto"
+	},
+	{
+		"id": "-1000021113",
+		"key": "elder_hunt_pardon",
+		"en|ch|tc|kr": "Perdoar"
+	},
+	{
+		"id": "-1000021114",
+		"key": "elder_hunt_no_money",
+		"en|ch|tc|kr": "Você não tem pedras espirituais suficientes."
+	},
+	{
+		"id": "-1000021116",
+		"key": "estate_fx_M",
+		"en|ch|tc|kr": "+ aluguel da loja {0:0}% do imposto · - ladrões {1:0.#}% por mês (−{2:0.#}% das pedras)"
+	},
+	{
+		"id": "-1000021117",
+		"key": "estate_fx_N",
+		"en|ch|tc|kr": "+ reputação {0} por mês por nível da casa, presentes {1:0.#}% por mês · - um mês sem pagar: −{2} de reputação por nível"
+	},
+	{
+		"id": "-1000021118",
+		"key": "estate_fx_R",
+		"en|ch|tc|kr": "+ manutenção da casa −{0:0}%, vizinhos {1:0.#}% por mês (humor, uma erva) · imposto simples"
+	},
+	{
+		"id": "-1000021119",
+		"key": "estate_fx_C",
+		"en|ch|tc|kr": "+ exp. de ofício {0:0.#}% do nível por mês por nível · - incêndios {1:0.#}% por mês (um cômodo −1 nível)"
+	},
+	{
+		"id": "-1000021120",
+		"key": "estate_fx_O",
+		"en|ch|tc|kr": "+ mais barato, sala silenciosa +{0:0}% de exp. · - saques {1:0.#}% por mês (as ervas do jardim, −{2:0.#}% das pedras)"
+	},
+	{
+		"id": "-1000021121",
+		"key": "log_estate_rent",
+		"en|ch|tc|kr": "{0}: a loja da sua casa pagou {1:#,##0} pedras espirituais de aluguel."
+	},
+	{
+		"id": "-1000021122",
+		"key": "log_estate_theft",
+		"en|ch|tc|kr": "{0}: um ladrão do mercado levou {1:#,##0} pedras espirituais suas."
+	},
+	{
+		"id": "-1000021123",
+		"key": "log_estate_noble_gift",
+		"en|ch|tc|kr": "{0}: uma família nobre do bairro lhe enviou um presente: {1}."
+	},
+	{
+		"id": "-1000021124",
+		"key": "log_estate_noble_shame",
+		"en|ch|tc|kr": "{0}: o bairro nobre comenta seu imposto não pago (reputação −{1})."
+	},
+	{
+		"id": "-1000021125",
+		"key": "log_estate_neighbours",
+		"en|ch|tc|kr": "{0}: os vizinhos trouxeram uma refeição e {1}."
+	},
+	{
+		"id": "-1000021126",
+		"key": "log_estate_fire",
+		"en|ch|tc|kr": "{0}: um incêndio nas oficinas vizinhas danificou seu(sua) {1} (−1 nível)."
+	},
+	{
+		"id": "-1000021127",
+		"key": "log_estate_raid",
+		"en|ch|tc|kr": "{0}: saqueadores atacaram os arredores: {1:#,##0} pedras espirituais e {2} ervas do seu jardim se foram."
+	},
+	{
+		"id": "-1000021128",
+		"key": "estate_building",
+		"en|ch|tc|kr": "Construindo um(a) {0}: faltam {1} meses"
+	},
+	{
+		"id": "-1000021129",
+		"key": "estate_building_label",
+		"en|ch|tc|kr": "Construindo · {0} m"
+	},
+	{
+		"id": "-1000021130",
+		"key": "estate_row_building",
+		"en|ch|tc|kr": "Construindo"
+	},
+	{
+		"id": "-1000021131",
+		"key": "log_estate_building",
+		"en|ch|tc|kr": "{0}: construindo um(a) {1} ({2:#,##0} pedras espirituais, {3} meses)."
+	},
+	{
+		"id": "-1000021132",
+		"key": "log_estate_built",
+		"en|ch|tc|kr": "{0}: seu(sua) {1} está construído(a)."
+	},
+	{
+		"id": "-1000021133",
+		"key": "clanarts_button",
+		"en|ch|tc|kr": "Artes do Clã"
+	},
+	{
+		"id": "-1000021134",
+		"key": "clanarts_title",
+		"en|ch|tc|kr": "Artes de {0}"
+	},
+	{
+		"id": "-1000021135",
+		"key": "clanarts_empty",
+		"en|ch|tc|kr": "Vazio"
+	},
+	{
+		"id": "-1000021136",
+		"key": "clanarts_grade",
+		"en|ch|tc|kr": "Grau {0}"
+	},
+	{
+		"id": "-1000021137",
+		"key": "clanarts_tier1",
+		"en|ch|tc|kr": "Só o líder"
+	},
+	{
+		"id": "-1000021138",
+		"key": "clanarts_tier2",
+		"en|ch|tc|kr": "Anciãos e acima"
+	},
+	{
+		"id": "-1000021139",
+		"key": "clanarts_tier3",
+		"en|ch|tc|kr": "Todos os membros"
+	},
+	{
+		"id": "-1000021140",
+		"key": "clanarts_hint_head",
+		"en|ch|tc|kr": "Clique num lugar para colocar ali uma das suas técnicas. Os membros aprendem as artes de suas fileiras; um filho do clã, ao crescer, as usa como suas."
+	},
+	{
+		"id": "-1000021141",
+		"key": "clanarts_hint_member",
+		"en|ch|tc|kr": "Clique numa arte das suas fileiras para aprendê-la."
+	},
+	{
+		"id": "-1000021142",
+		"key": "clanarts_not_allowed_1",
+		"en|ch|tc|kr": "Só o líder do clã pode aprender esta arte."
+	},
+	{
+		"id": "-1000021143",
+		"key": "clanarts_not_allowed_2",
+		"en|ch|tc|kr": "Só os anciãos e o líder do clã podem aprender esta arte."
+	},
+	{
+		"id": "-1000021144",
+		"key": "clanarts_not_allowed_3",
+		"en|ch|tc|kr": "Só os membros do clã podem aprender esta arte."
+	},
+	{
+		"id": "-1000021145",
+		"key": "clanarts_known",
+		"en|ch|tc|kr": "Você já conhece {0}."
+	},
+	{
+		"id": "-1000021146",
+		"key": "clanarts_learn_confirm",
+		"en|ch|tc|kr": "Aprender {0} das artes do clã?"
+	},
+	{
+		"id": "-1000021147",
+		"key": "clanarts_pick_title",
+		"en|ch|tc|kr": "Lugar {0} ({1}): escolha uma arte"
+	},
+	{
+		"id": "-1000021148",
+		"key": "clanarts_clear",
+		"en|ch|tc|kr": "Esvaziar o lugar"
+	},
+	{
+		"id": "-1000021149",
+		"key": "log_clanarts_learnt",
+		"en|ch|tc|kr": "{0} aprendeu {1} das artes de {2}."
+	},
+	{
+		"id": "-1000021150",
+		"key": "log_clanarts_set",
+		"en|ch|tc|kr": "Artes do clã: {0} definida ({1})."
+	},
+	{
+		"id": "-1000021151",
+		"key": "estate_town_cap",
+		"en|ch|tc|kr": "O máximo que a cidade permite agora ({0}): eleve-a para {1} primeiro."
+	},
+	{
+		"id": "-1000021152",
+		"key": "estate_palace_noroom",
+		"en|ch|tc|kr": "Sem espaço para o(a) {0}: seu terreno é de {1} x {2} lotes, e os lotes ao redor do palácio são ruas, água ou casas de cultivadores."
+	},
+	{
+		"id": "-1000021153",
+		"key": "estate_palace_land",
+		"en|ch|tc|kr": "Seu terreno: {0} x {1} lotes (mais {2} ocupados ao redor do palácio, {3} deles casas de mortais compradas)."
+	},
+	{
+		"id": "-1000021154",
+		"key": "estate_move_house",
+		"en|ch|tc|kr": "Mudar a casa"
+	},
+	{
+		"id": "-1000021155",
+		"key": "estate_move_palace",
+		"en|ch|tc|kr": "Mudar o palácio"
+	},
+	{
+		"id": "-1000021156",
+		"key": "estate_move_hint",
+		"en|ch|tc|kr": "Mudando o(a) {0} ({1} x {2} lotes): clique num lote de terreno livre ou numa casa de mortais onde ele deve ficar."
+	},
+	{
+		"id": "-1000021157",
+		"key": "estate_move_cancel",
+		"en|ch|tc|kr": "Cancelar a mudança"
+	},
+	{
+		"id": "-1000021158",
+		"key": "estate_move_noroom",
+		"en|ch|tc|kr": "Sem espaço aqui para o(a) {0}: são necessários {1} x {2} lotes de terreno livre ou casas de mortais ao redor deste lote."
+	},
+	{
+		"id": "-1000021159",
+		"key": "estate_move_confirm",
+		"en|ch|tc|kr": "Mudar o(a) {0} para o(a) {1} ({2} x {3} lotes)?\nO novo terreno: {4:#,##0} ({5} lotes, {6} casas de mortais compradas)\nO terreno antigo vendido, terreno livre de novo: -{7:#,##0}\nMudança e nova construção: {8:#,##0}"
+	},
+	{
+		"id": "-1000021160",
+		"key": "estate_move_budget",
+		"en|ch|tc|kr": "Pago com o orçamento da cidade: {0:#,##0} (orçamento {1:#,##0})."
+	},
+	{
+		"id": "-1000021161",
+		"key": "estate_move_notes",
+		"en|ch|tc|kr": "Preço: {0:#,##0} pedras espirituais, {1} cédulas espirituais."
+	},
+	{
+		"id": "-1000021162",
+		"key": "estate_move_done",
+		"en|ch|tc|kr": "O(a) {0} está em seu novo terreno; o terreno antigo voltou a ser livre."
+	},
+	{
+		"id": "-1000021163",
+		"key": "estate_move_advice",
+		"en|ch|tc|kr": "Mude o palácio para um terreno com mais espaço para ampliá-lo."
+	},
+	{
+		"id": "-1000021164",
+		"key": "estate_palace_expand",
+		"en|ch|tc|kr": "Ampliar para {0} ({1:#,##0})"
+	},
+	{
+		"id": "-1000021165",
+		"key": "estate_row_palace_land",
+		"en|ch|tc|kr": "Seu terreno"
+	},
+	{
+		"id": "-1000021166",
+		"key": "estate_val_palace_land",
+		"en|ch|tc|kr": "{0} x {1} lotes"
+	},
+	{
+		"id": "-1000021167",
+		"key": "estate_row_budget",
+		"en|ch|tc|kr": "Orçamento da cidade"
+	},
+	{
+		"id": "-1000021168",
+		"key": "log_estate_move",
+		"en|ch|tc|kr": "{0}: o(a) {1} mudou para um novo terreno ({2:#,##0} pedras espirituais)."
+	}
+]

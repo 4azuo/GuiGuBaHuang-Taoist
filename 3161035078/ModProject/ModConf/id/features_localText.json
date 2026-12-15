@@ -1,0 +1,3547 @@
+[
+	{
+		"id": "-1000006232",
+		"key": "secl_basis_0",
+		"en|ch|tc|kr": "Golok"
+	},
+	{
+		"id": "-1000006242",
+		"key": "secl_basis_10",
+		"en|ch|tc|kr": "Tanah"
+	},
+	{
+		"id": "-1000006237",
+		"key": "secl_basis_5",
+		"en|ch|tc|kr": "Jari"
+	},
+	{
+		"id": "-1000006238",
+		"key": "secl_basis_6",
+		"en|ch|tc|kr": "Api"
+	},
+	{
+		"id": "-1000006235",
+		"key": "secl_basis_3",
+		"en|ch|tc|kr": "Tinju"
+	},
+	{
+		"id": "-1000006236",
+		"key": "secl_basis_4",
+		"en|ch|tc|kr": "Telapak"
+	},
+	{
+		"id": "-1000006233",
+		"key": "secl_basis_1",
+		"en|ch|tc|kr": "Tombak"
+	},
+	{
+		"id": "-1000006234",
+		"key": "secl_basis_2",
+		"en|ch|tc|kr": "Pedang"
+	},
+	{
+		"id": "-1000006459",
+		"key": "monst_trait_Thunder",
+		"en|ch|tc|kr": "Petir"
+	},
+	{
+		"id": "-1000006241",
+		"key": "secl_basis_9",
+		"en|ch|tc|kr": "Angin"
+	},
+	{
+		"id": "-1000006243",
+		"key": "secl_basis_11",
+		"en|ch|tc|kr": "Kayu"
+	},
+	{
+		"id": "-1000006420",
+		"key": "statsrc_artisan",
+		"en|ch|tc|kr": "Dao Perajin"
+	},
+	{
+		"id": "-1000006105",
+		"key": "enc_wounded_o3",
+		"en|ch|tc|kr": "Lanjut berjalan"
+	},
+	{
+		"id": "-1000006303",
+		"key": "family_tree_node",
+		"en|ch|tc|kr": "{0} ({1})"
+	},
+	{
+		"id": "-1000006239",
+		"key": "secl_basis_7",
+		"en|ch|tc|kr": "Air"
+	},
+	{
+		"id": "-1000006240",
+		"key": "secl_basis_8",
+		"en|ch|tc|kr": "Kilat"
+	},
+	{
+		"id": "-1000006080",
+		"key": "loan_collector_o3",
+		"en|ch|tc|kr": "Bertarung"
+	},
+	{
+		"id": "-1000006165",
+		"key": "wanted_ambush_o1",
+		"en|ch|tc|kr": "Bertarung"
+	},
+	{
+		"id": "-1000006000",
+		"key": "log_title",
+		"en|ch|tc|kr": "Catatan Taoist"
+	},
+	{
+		"id": "-1000006001",
+		"key": "log_line",
+		"en|ch|tc|kr": "Tahun {0}, Bulan {1}: {2}"
+	},
+	{
+		"id": "-1000006002",
+		"key": "log_empty",
+		"en|ch|tc|kr": "Belum ada apa-apa."
+	},
+	{
+		"id": "-1000006003",
+		"key": "log_tax_paid",
+		"en|ch|tc|kr": "Membayar pajak {0:#,##0} [icon:zm_lingshi] di {1}."
+	},
+	{
+		"id": "-1000006004",
+		"key": "log_storage_fee",
+		"en|ch|tc|kr": "Membayar biaya penyimpanan {0:#,##0} [icon:zm_lingshi]."
+	},
+	{
+		"id": "-1000006005",
+		"key": "log_market_sold",
+		"en|ch|tc|kr": "Menjual {0} x {1} seharga {2:#,##0} [icon:zm_lingshi] kepada {3}."
+	},
+	{
+		"id": "-1000006006",
+		"key": "log_market_bought",
+		"en|ch|tc|kr": "Membeli {0} x {1} seharga {2:#,##0} [icon:zm_lingshi] dari {3}."
+	},
+	{
+		"id": "-1000006007",
+		"key": "log_stalker_paid",
+		"en|ch|tc|kr": "Menyuap penguntit {0} dengan {1:#,##0} [icon:zm_lingshi]."
+	},
+	{
+		"id": "-1000006008",
+		"key": "log_team_friend",
+		"en|ch|tc|kr": "{0} begitu sering bertarung di sisimu sehingga kini menganggapmu teman (tidak digaji lagi)."
+	},
+	{
+		"id": "-1000006009",
+		"key": "log_town_call",
+		"en|ch|tc|kr": "{0} diserang oleh {1}; kamu dipanggil kembali untuk mempertahankannya."
+	},
+	{
+		"id": "-1000006010",
+		"key": "log_town_defended",
+		"en|ch|tc|kr": "{0} bertahan berkat kamu. +{1} reputasi."
+	},
+	{
+		"id": "-1000006011",
+		"key": "log_refine_reroll",
+		"en|ch|tc|kr": "Mengacak ulang slot #{1} dari {0}: {2} -> {3} ({4:#,##0} [icon:zm_lingshi])."
+	},
+	{
+		"id": "-1000006020",
+		"key": "town_call",
+		"en|ch|tc|kr": "Seekor burung pembawa pesan menjatuhkan surat bernoda darah: {0} diserang oleh {1}! Temboknya tak akan bertahan lama. Sebagai {2}-nya, kota memanggilmu kembali."
+	},
+	{
+		"id": "-1000006021",
+		"key": "town_call_o1",
+		"en|ch|tc|kr": "Bergegas kembali dan pertahankan kota"
+	},
+	{
+		"id": "-1000006022",
+		"key": "town_call_o2",
+		"en|ch|tc|kr": "Percayakan pada para penjaga"
+	},
+	{
+		"id": "-1000006023",
+		"key": "town_taxstat",
+		"en|ch|tc|kr": "Bulan lalu: {0:#,##0} [icon:zm_lingshi] dari {1} penduduk; {2} tak bisa membayar dan meninggalkan kota"
+	},
+	{
+		"id": "-1000006024",
+		"key": "town_taxstat_none",
+		"en|ch|tc|kr": "Belum ada pajak yang dipungut"
+	},
+	{
+		"id": "-1000006030",
+		"key": "market_history",
+		"en|ch|tc|kr": "Transaksi terbaru: rata-rata {0:#,##0} (min {1:#,##0}, maks {2:#,##0}, {3} transaksi)"
+	},
+	{
+		"id": "-1000006031",
+		"key": "market_nohistory",
+		"en|ch|tc|kr": "Tidak ada transaksi terbaru untuk item ini"
+	},
+	{
+		"id": "-1000006032",
+		"key": "market_offer_title",
+		"en|ch|tc|kr": "Tawaran baru untuk daganganmu"
+	},
+	{
+		"id": "-1000006033",
+		"key": "market_offer_line",
+		"en|ch|tc|kr": "{0}: {1} menawar {2:#,##0} ({3} pembeli)"
+	},
+	{
+		"id": "-1000006034",
+		"key": "market_buyorders",
+		"en|ch|tc|kr": "Pesanan Beli"
+	},
+	{
+		"id": "-1000006035",
+		"key": "market_buyorders_desc",
+		"en|ch|tc|kr": "Minta sebuah item dengan harga tertentu: batu roh ditahan sekarang, dan warga yang memilikinya bisa menjualnya kepadamu setiap bulan. Pesanan yang tak terpenuhi dikembalikan setelah {0} bulan."
+	},
+	{
+		"id": "-1000006036",
+		"key": "market_buyorders_none",
+		"en|ch|tc|kr": "Kamu tidak punya pesanan beli."
+	},
+	{
+		"id": "-1000006037",
+		"key": "market_buyorder_line",
+		"en|ch|tc|kr": "{0} x {1} seharga {2:#,##0} di {3} (sisa {4} bulan)"
+	},
+	{
+		"id": "-1000006038",
+		"key": "market_buyorder_new",
+		"en|ch|tc|kr": "Pesanan beli baru"
+	},
+	{
+		"id": "-1000006039",
+		"key": "market_buyorder_pick",
+		"en|ch|tc|kr": "Pilih item yang kamu inginkan"
+	},
+	{
+		"id": "-1000006040",
+		"key": "market_buyorder_unitprice",
+		"en|ch|tc|kr": "Harga satuan"
+	},
+	{
+		"id": "-1000006041",
+		"key": "market_buyorder_total",
+		"en|ch|tc|kr": "Ditahan: {0:#,##0} [icon:zm_lingshi], peluang penjual menerima tiap bulan: {1:0}%"
+	},
+	{
+		"id": "-1000006042",
+		"key": "market_buyorder_place",
+		"en|ch|tc|kr": "Pasang pesanan"
+	},
+	{
+		"id": "-1000006043",
+		"key": "market_buyorder_fail",
+		"en|ch|tc|kr": "Batu roh tidak cukup, atau sudah ada {0} pesanan."
+	},
+	{
+		"id": "-1000006044",
+		"key": "market_buyorder_filled",
+		"en|ch|tc|kr": "Pesanan beli: {2} menjual {0} x {1} kepadamu seharga {3:#,##0} [icon:zm_lingshi]."
+	},
+	{
+		"id": "-1000006045",
+		"key": "log_buyorder_new",
+		"en|ch|tc|kr": "Pesanan beli dipasang: {0} x {1} seharga {2:#,##0} di {3}."
+	},
+	{
+		"id": "-1000006046",
+		"key": "log_buyorder_cancel",
+		"en|ch|tc|kr": "Pesanan beli dibatalkan: {0} x {1}, {2:#,##0} [icon:zm_lingshi] dikembalikan."
+	},
+	{
+		"id": "-1000006047",
+		"key": "log_buyorder_expired",
+		"en|ch|tc|kr": "Pesanan beli kedaluwarsa: {0} x {1}, {2:#,##0} [icon:zm_lingshi] dikembalikan."
+	},
+	{
+		"id": "-1000006050",
+		"key": "refine_pick",
+		"en|ch|tc|kr": "Pilih item untuk melihat kemajuan pemurniannya"
+	},
+	{
+		"id": "-1000006051",
+		"key": "refine_progress",
+		"en|ch|tc|kr": "Level pemurnian {0} ({1:#,##0} / {2:#,##0} exp) — {3}"
+	},
+	{
+		"id": "-1000006052",
+		"key": "refine_nextslot",
+		"en|ch|tc|kr": "slot berikutnya terbuka di level {0}"
+	},
+	{
+		"id": "-1000006053",
+		"key": "refine_allslots",
+		"en|ch|tc|kr": "semua slot terbuka"
+	},
+	{
+		"id": "-1000006054",
+		"key": "refine_reroll",
+		"en|ch|tc|kr": "Acak ulang slot"
+	},
+	{
+		"id": "-1000006055",
+		"key": "refine_reroll_btn",
+		"en|ch|tc|kr": "Acak ulang ({0:#,##0})"
+	},
+	{
+		"id": "-1000006056",
+		"key": "refine_reroll_desc",
+		"en|ch|tc|kr": "Pengacakan ulang memberi slot yang terbuka tipe, kualitas, dan kekuatan acak yang baru. Pandai besi menyimpan batu rohnya."
+	},
+	{
+		"id": "-1000006060",
+		"key": "loan_title",
+		"en|ch|tc|kr": "Pinjaman bank"
+	},
+	{
+		"id": "-1000006061",
+		"key": "loan_terms",
+		"en|ch|tc|kr": "Bunga {0:0}% per bulan, jatuh tempo dalam {1} bulan. Terlambat: +{2:0}% per bulan."
+	},
+	{
+		"id": "-1000006062",
+		"key": "loan_warning",
+		"en|ch|tc|kr": "Utang yang tak dibayar ditagih secara paksa. Yang dua kali mengalahkan penagih masuk daftar hitam: tak ada pinjaman di mana pun, rekening di sini ditutup dan pajak di sini menjadi tiga kali lipat."
+	},
+	{
+		"id": "-1000006063",
+		"key": "loan_limit",
+		"en|ch|tc|kr": "Kamu bisa meminjam hingga {0:#,##0} [icon:zm_lingshi] (brankas bank: {1:#,##0})."
+	},
+	{
+		"id": "-1000006064",
+		"key": "loan_amount",
+		"en|ch|tc|kr": "Jumlah"
+	},
+	{
+		"id": "-1000006065",
+		"key": "loan_borrow",
+		"en|ch|tc|kr": "Pinjam"
+	},
+	{
+		"id": "-1000006066",
+		"key": "loan_state",
+		"en|ch|tc|kr": "Pinjaman dari {0}: meminjam {1:#,##0}, utang {2:#,##0}, jatuh tempo dalam {3} bulan"
+	},
+	{
+		"id": "-1000006067",
+		"key": "loan_state_blacklist",
+		"en|ch|tc|kr": "Kamu masuk daftar hitam bank {0}. Tidak ada bank yang mau meminjamimu."
+	},
+	{
+		"id": "-1000006068",
+		"key": "loan_repay_amount",
+		"en|ch|tc|kr": "Bayar"
+	},
+	{
+		"id": "-1000006069",
+		"key": "loan_repay",
+		"en|ch|tc|kr": "Bayar"
+	},
+	{
+		"id": "-1000006070",
+		"key": "loan_err_blacklist",
+		"en|ch|tc|kr": "Petugas menggeleng: namamu ada di daftar hitam."
+	},
+	{
+		"id": "-1000006071",
+		"key": "loan_err_loan",
+		"en|ch|tc|kr": "Lunasi dulu pinjamanmu yang sekarang."
+	},
+	{
+		"id": "-1000006072",
+		"key": "loan_err_account",
+		"en|ch|tc|kr": "Buka rekening di bank ini dulu."
+	},
+	{
+		"id": "-1000006073",
+		"key": "loan_err_limit",
+		"en|ch|tc|kr": "Jumlah itu melebihi batasmu."
+	},
+	{
+		"id": "-1000006074",
+		"key": "loan_err_budget",
+		"en|ch|tc|kr": "Brankas bank tidak menyimpan sebanyak itu."
+	},
+	{
+		"id": "-1000006075",
+		"key": "loan_letter",
+		"en|ch|tc|kr": "Surat dari bank {0}: \"Pinjaman Anda terlambat {2} bulan. Kini Anda berutang {1:#,##0} [icon:zm_lingshi]. Kami yakin ini hanya kelalaian.\""
+	},
+	{
+		"id": "-1000006076",
+		"key": "loan_letter_o1",
+		"en|ch|tc|kr": "Simpan suratnya"
+	},
+	{
+		"id": "-1000006077",
+		"key": "loan_collector",
+		"en|ch|tc|kr": "\"Bank {0} mengirim salam.\" Si penagih membunyikan buku jarinya. \"{1:#,##0} [icon:zm_lingshi]. Hari ini.\""
+	},
+	{
+		"id": "-1000006078",
+		"key": "loan_collector_o1",
+		"en|ch|tc|kr": "Bayar {0:#,##0} [icon:zm_lingshi]"
+	},
+	{
+		"id": "-1000006321",
+		"key": "wanted_owe_pay",
+		"en|ch|tc|kr": "Bayar {0:#,##0} [icon:zm_lingshi]"
+	},
+	{
+		"id": "-1000006079",
+		"key": "loan_collector_o2",
+		"en|ch|tc|kr": "Serahkan apa yang kupunya"
+	},
+	{
+		"id": "-1000006081",
+		"key": "loan_paid",
+		"en|ch|tc|kr": "Si penagih menghitung batu dua kali, mengangguk, lalu pergi. Utang lunas."
+	},
+	{
+		"id": "-1000006082",
+		"key": "loan_seized",
+		"en|ch|tc|kr": "Si penagih mengambil barang senilai {0:#,##0} [icon:zm_lingshi]. Utang lunas, tetapi reputasimu tercoreng."
+	},
+	{
+		"id": "-1000006083",
+		"key": "loan_seized_part",
+		"en|ch|tc|kr": "Si penagih mengambil barang senilai {0:#,##0} [icon:zm_lingshi]. Kamu masih berutang {1:#,##0}."
+	},
+	{
+		"id": "-1000006084",
+		"key": "loan_lost",
+		"en|ch|tc|kr": "Kalah, kamu melihat si penagih mengosongkan tasmu: barang senilai {0:#,##0} [icon:zm_lingshi]. Sisa utang: {1:#,##0}."
+	},
+	{
+		"id": "-1000006085",
+		"key": "loan_beaten",
+		"en|ch|tc|kr": "Si penagih pergi terpincang-pincang. \"Bank tidak lupa,\" ludahnya. \"Lain kali kami kirim yang lebih kuat.\""
+	},
+	{
+		"id": "-1000006086",
+		"key": "loan_blacklisted",
+		"en|ch|tc|kr": "Bank {1} merelakan {0:#,##0} [icon:zm_lingshi]-nya — dan juga kamu. Namamu masuk daftar hitam: tak ada pinjaman lagi, rekeningmu di sana ditutup dan penjaganya akan memungut pajak tiga kali lipat darimu."
+	},
+	{
+		"id": "-1000006087",
+		"key": "log_loan_borrow",
+		"en|ch|tc|kr": "Meminjam {0:#,##0} [icon:zm_lingshi] dari bank {1} (jatuh tempo dalam {2} bulan)."
+	},
+	{
+		"id": "-1000006088",
+		"key": "log_loan_repay",
+		"en|ch|tc|kr": "Membayar {0:#,##0} [icon:zm_lingshi] (sisa utang {1:#,##0})."
+	},
+	{
+		"id": "-1000006089",
+		"key": "log_loan_closed",
+		"en|ch|tc|kr": "Pinjaman lunas."
+	},
+	{
+		"id": "-1000006090",
+		"key": "log_loan_overdue",
+		"en|ch|tc|kr": "Pinjaman terlambat {0} bulan: utang {1:#,##0}."
+	},
+	{
+		"id": "-1000006091",
+		"key": "log_loan_collector",
+		"en|ch|tc|kr": "Penagih utang {0} datang menagih {1:#,##0} [icon:zm_lingshi]."
+	},
+	{
+		"id": "-1000006092",
+		"key": "log_loan_seized",
+		"en|ch|tc|kr": "Barang senilai {0:#,##0} disita untuk utang (sisa utang {1:#,##0})."
+	},
+	{
+		"id": "-1000006093",
+		"key": "log_loan_beaten",
+		"en|ch|tc|kr": "Mengalahkan penagih utang ({0} sejauh ini)."
+	},
+	{
+		"id": "-1000006094",
+		"key": "log_loan_blacklisted",
+		"en|ch|tc|kr": "Masuk daftar hitam bank {0}."
+	},
+	{
+		"id": "-1000006100",
+		"key": "enc_leave",
+		"en|ch|tc|kr": "Lanjutkan"
+	},
+	{
+		"id": "-1000006534",
+		"key": "family_night_o1",
+		"en|ch|tc|kr": "Lanjutkan"
+	},
+	{
+		"id": "-1000006101",
+		"key": "enc_nomoney",
+		"en|ch|tc|kr": "Batu rohmu tidak cukup."
+	},
+	{
+		"id": "-1000006102",
+		"key": "enc_wounded",
+		"en|ch|tc|kr": "Seorang kultivator tergeletak di pinggir jalan, jubahnya basah oleh darah. \"Tolong… obat… apa saja…\""
+	},
+	{
+		"id": "-1000006103",
+		"key": "enc_wounded_o1",
+		"en|ch|tc|kr": "Belikan dia obat ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006104",
+		"key": "enc_wounded_o2",
+		"en|ch|tc|kr": "Geledah barang-barangnya"
+	},
+	{
+		"id": "-1000006106",
+		"key": "enc_wounded_r1",
+		"en|ch|tc|kr": "Wajahnya kembali berwarna. Ia menggenggam tanganmu: \"Aku takkan melupakan ini.\" Sebelum pergi ia menyelipkan {0} ke telapak tanganmu."
+	},
+	{
+		"id": "-1000006107",
+		"key": "enc_wounded_r2",
+		"en|ch|tc|kr": "Kamu mengambil {0:#,##0} [icon:zm_lingshi] dari kantongnya. Matanya mengikutimu, penuh kebencian."
+	},
+	{
+		"id": "-1000006108",
+		"key": "enc_chess",
+		"en|ch|tc|kr": "Seorang lelaki tua duduk sendirian di depan papan batu di tengah kabut. \"Satu permainan, anak muda? Taruhan {0:#,##0} [icon:zm_lingshi] membuatnya menarik.\""
+	},
+	{
+		"id": "-1000006109",
+		"key": "enc_chess_o1",
+		"en|ch|tc|kr": "Bermain (peluang menang {0:0}%)"
+	},
+	{
+		"id": "-1000006110",
+		"key": "enc_chess_o2",
+		"en|ch|tc|kr": "Membungkuk dan menolak"
+	},
+	{
+		"id": "-1000006290",
+		"key": "enc_heaven_o2",
+		"en|ch|tc|kr": "Membungkuk dan menolak"
+	},
+	{
+		"id": "-1000006111",
+		"key": "enc_chess_win",
+		"en|ch|tc|kr": "Lelaki tua itu tertawa dan menyapu bidak-bidaknya. \"Pikiran yang tajam!\" Mengikuti langkahnya membuka pemahamanmu. (+{0:#,##0} exp, +{1:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006112",
+		"key": "enc_chess_lose",
+		"en|ch|tc|kr": "Permainan berakhir dalam beberapa puluh langkah. Lelaki tua itu mengantongi taruhanmu dengan senyum lembut. (-{0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006113",
+		"key": "enc_peddler",
+		"en|ch|tc|kr": "Seorang pedagang keliling berkerudung membuka mantelnya: deretan kotak tersegel. \"Masing-masing berisi harta… atau kosong. {0:#,##0} [icon:zm_lingshi] sekotak.\""
+	},
+	{
+		"id": "-1000006114",
+		"key": "enc_peddler_o1",
+		"en|ch|tc|kr": "Beli sekotak"
+	},
+	{
+		"id": "-1000006115",
+		"key": "enc_peddler_o2",
+		"en|ch|tc|kr": "Menawar"
+	},
+	{
+		"id": "-1000006116",
+		"key": "enc_peddler_o3",
+		"en|ch|tc|kr": "Abaikan dia"
+	},
+	{
+		"id": "-1000006117",
+		"key": "enc_peddler_item",
+		"en|ch|tc|kr": "Di dalam kotak ada {0}."
+	},
+	{
+		"id": "-1000006118",
+		"key": "enc_peddler_deal",
+		"en|ch|tc|kr": "\"Baiklah, baiklah — diskon untuk teman.\" Kamu membayar {1:#,##0}. Di dalam kotak ada {0}."
+	},
+	{
+		"id": "-1000006119",
+		"key": "enc_peddler_empty",
+		"en|ch|tc|kr": "Kotaknya kosong. Entah di mana, seorang pedagang sedang tertawa."
+	},
+	{
+		"id": "-1000006120",
+		"key": "enc_peddler_leave",
+		"en|ch|tc|kr": "\"Tak ada tawar-menawar untuk si pelit!\" Ia menghilang ke kerumunan."
+	},
+	{
+		"id": "-1000006121",
+		"key": "enc_cave",
+		"en|ch|tc|kr": "Setelah gempa, sebuah lereng runtuh, menyingkap lorong gelap yang berbau energi roh kuno."
+	},
+	{
+		"id": "-1000006122",
+		"key": "enc_cave_o1",
+		"en|ch|tc|kr": "Jelajahi lorong"
+	},
+	{
+		"id": "-1000006123",
+		"key": "enc_cave_o2",
+		"en|ch|tc|kr": "Tampaknya rapuh — pergi"
+	},
+	{
+		"id": "-1000006124",
+		"key": "enc_cave_items",
+		"en|ch|tc|kr": "Di antara reruntuhan kamu menemukan: {0}."
+	},
+	{
+		"id": "-1000006125",
+		"key": "enc_cave_stones",
+		"en|ch|tc|kr": "Simpanan yang terlupakan berisi {0:#,##0} [icon:zm_lingshi] tergeletak di peti yang lapuk."
+	},
+	{
+		"id": "-1000006126",
+		"key": "enc_cave_hurt",
+		"en|ch|tc|kr": "Langit-langit runtuh. Kamu merangkak keluar dengan memar dan berdarah. (-{0:#,##0} vitalitas)"
+	},
+	{
+		"id": "-1000006127",
+		"key": "enc_cub",
+		"en|ch|tc|kr": "Seekor binatang roh kecil dengan kaki terluka mengawasimu dari semak, terlalu lemah untuk lari."
+	},
+	{
+		"id": "-1000006128",
+		"key": "enc_cub_o1",
+		"en|ch|tc|kr": "Beri dia herbal"
+	},
+	{
+		"id": "-1000006129",
+		"key": "enc_cub_o2",
+		"en|ch|tc|kr": "Biarkan saja"
+	},
+	{
+		"id": "-1000006130",
+		"key": "enc_cub_r",
+		"en|ch|tc|kr": "Anak binatang itu makan, menjilat tanganmu, lalu pergi terpincang. Sejenak kamu merasa langit tersenyum padamu. (+{0} keberuntungan)"
+	},
+	{
+		"id": "-1000006301",
+		"key": "enc_cub_r0",
+		"en|ch|tc|kr": "Anak binatang itu makan, menjilat tanganmu, lalu pergi terpincang ke semak. Tak terjadi apa-apa lagi, tetapi hatimu terasa lebih ringan."
+	},
+	{
+		"id": "-1000006131",
+		"key": "enc_cub_noherb",
+		"en|ch|tc|kr": "Kamu merogoh tasmu — tak ada satu herbal pun. Anak binatang itu menyelinap pergi."
+	},
+	{
+		"id": "-1000006132",
+		"key": "enc_festival",
+		"en|ch|tc|kr": "Lentera memenuhi jalan-jalan {0}: kota merayakan hari jadinya. Ikut dalam perayaan seharga {1:#,##0} [icon:zm_lingshi]."
+	},
+	{
+		"id": "-1000006133",
+		"key": "enc_festival_o1",
+		"en|ch|tc|kr": "Ikut festival"
+	},
+	{
+		"id": "-1000006134",
+		"key": "enc_festival_o2",
+		"en|ch|tc|kr": "Tidak hari ini"
+	},
+	{
+		"id": "-1000006135",
+		"key": "enc_festival_r",
+		"en|ch|tc|kr": "Kamu minum, tertawa, dan melepas lentera ke langit malam. (+{0} suasana hati, warga makin menyukaimu)"
+	},
+	{
+		"id": "-1000006025",
+		"key": "town_tax_help",
+		"en|ch|tc|kr": "Setiap bulan setiap NPC yang tinggal di kota membayar pajak ke anggaran dan beristirahat di penginapan (HP/MP/SP penuh).\n- NPC yang tak bisa membayar meninggalkan kota dan membenci penguasa (-5).\n- Pajak di atas 1% uang NPC: NPC tidak menyukai penguasa (-1 per bulan); di bawah 0,1%: NPC menyukai penguasa (+1 per bulan).\n- Pemain membayar saat memasuki bangunan yang dijaga kota (menyelinap masuk bisa memicu perkelahian dengan penjaga); penjaga kota tidak membayar apa pun.\nPajak lebih tinggi = anggaran lebih besar (bangunan, gaji penjaga, peningkatan ke kota besar) tetapi penduduk lebih sedikit dan lebih marah."
+	},
+	{
+		"id": "-1000006095",
+		"key": "loan_err_off",
+		"en|ch|tc|kr": "Pinjaman bank dimatikan di konfigurasi S&M."
+	},
+	{
+		"id": "-1000006150",
+		"key": "wanted_title",
+		"en|ch|tc|kr": "Hadiah buronan"
+	},
+	{
+		"id": "-1000006151",
+		"key": "wanted_post",
+		"en|ch|tc|kr": "Pasang hadiah buronan"
+	},
+	{
+		"id": "-1000006310",
+		"key": "wanted_post_list",
+		"en|ch|tc|kr": "Pasang hadiah buronan"
+	},
+	{
+		"id": "-1000006152",
+		"key": "wanted_list",
+		"en|ch|tc|kr": "Daftar buronan"
+	},
+	{
+		"id": "-1000006153",
+		"key": "wanted_post_desc",
+		"en|ch|tc|kr": "Dicari: {0} (tingkat {1}), dipasang oleh {2}"
+	},
+	{
+		"id": "-1000006154",
+		"key": "wanted_post_budget",
+		"en|ch|tc|kr": "Anggaran kota: {0:#,##0} — hadiah minimum: {1:#,##0}"
+	},
+	{
+		"id": "-1000006155",
+		"key": "wanted_reward",
+		"en|ch|tc|kr": "Hadiah"
+	},
+	{
+		"id": "-1000006156",
+		"key": "wanted_post_rule",
+		"en|ch|tc|kr": "Hadiah keluar dari anggaran kota sekarang (dengan biaya bulan yang dipilih). Yang menerimanya memburu target; hadiah lebih besar membuat perburuan datang lebih cepat. Tak diklaim hingga bulannya habis (atau target mati dengan cara lain): hadiah dikembalikan."
+	},
+	{
+		"id": "-1000006157",
+		"key": "wanted_posted",
+		"en|ch|tc|kr": "Pengumuman buronan {0} dipaku di gerbang kota."
+	},
+	{
+		"id": "-1000006158",
+		"key": "wanted_err_off",
+		"en|ch|tc|kr": "Hadiah buronan dimatikan di konfigurasi S&M."
+	},
+	{
+		"id": "-1000006159",
+		"key": "wanted_err_target",
+		"en|ch|tc|kr": "Target ini tidak bisa dijadikan buronan."
+	},
+	{
+		"id": "-1000006160",
+		"key": "wanted_err_already",
+		"en|ch|tc|kr": "Kota ini sudah memasang hadiah untuknya."
+	},
+	{
+		"id": "-1000006161",
+		"key": "wanted_err_min",
+		"en|ch|tc|kr": "Hadiahnya di bawah minimum."
+	},
+	{
+		"id": "-1000006162",
+		"key": "wanted_err_budget",
+		"en|ch|tc|kr": "Anggaran kota terlalu kecil."
+	},
+	{
+		"id": "-1000006163",
+		"key": "wanted_on_player",
+		"en|ch|tc|kr": "Sebuah pengumuman berkibar di setiap gerbang {0}: potretmu, dan hadiah {1:#,##0} [icon:zm_lingshi]. Pemburu hadiah akan datang."
+	},
+	{
+		"id": "-1000006164",
+		"key": "wanted_ambush",
+		"en|ch|tc|kr": "\"{0} membayar {1:#,##0} [icon:zm_lingshi] untuk kepalamu. Bukan masalah pribadi.\" Si pemburu hadiah menghadang jalanmu."
+	},
+	{
+		"id": "-1000006166",
+		"key": "wanted_ambush_o2",
+		"en|ch|tc|kr": "Bayar kota untuk membersihkan namaku ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006167",
+		"key": "wanted_done",
+		"en|ch|tc|kr": "{0} telah menjatuhkan {1}. Hadiahmu sebesar {2:#,##0} [icon:zm_lingshi] telah dibayar."
+	},
+	{
+		"id": "-1000006168",
+		"key": "wanted_list_desc",
+		"en|ch|tc|kr": "Daftar buronan: klik potret untuk melihat hadiahnya. Bunuh unit yang dicari dalam pertarungan untuk menerima hadiahnya."
+	},
+	{
+		"id": "-1000006169",
+		"key": "wanted_none",
+		"en|ch|tc|kr": "Tidak ada buronan saat ini."
+	},
+	{
+		"id": "-1000006170",
+		"key": "wanted_line",
+		"en|ch|tc|kr": "{0} (tingkat {1}) — {2:#,##0} — {3} (sisa {4} bulan)"
+	},
+	{
+		"id": "-1000006171",
+		"key": "log_wanted_post",
+		"en|ch|tc|kr": "{0} memasang hadiah {2:#,##0} untuk {1}."
+	},
+	{
+		"id": "-1000006172",
+		"key": "log_wanted_claimed",
+		"en|ch|tc|kr": "{0} mengklaim hadiah {2:#,##0} untuk {1}."
+	},
+	{
+		"id": "-1000006173",
+		"key": "log_wanted_expired",
+		"en|ch|tc|kr": "Hadiah untuk {0} kedaluwarsa; {1:#,##0} kembali ke {2}."
+	},
+	{
+		"id": "-1000006174",
+		"key": "log_wanted_dead",
+		"en|ch|tc|kr": "{0} mati sebelum pemburu mana pun menangkapnya; {1:#,##0} kembali ke {2}."
+	},
+	{
+		"id": "-1000006175",
+		"key": "log_wanted_cancel",
+		"en|ch|tc|kr": "Hadiah untuk {0} dibatalkan; {1:#,##0} kembali ke {2}."
+	},
+	{
+		"id": "-1000006176",
+		"key": "log_wanted_cleared",
+		"en|ch|tc|kr": "Kamu membersihkan namamu; hadiah ditarik ({1:#,##0} kembali ke {2})."
+	},
+	{
+		"id": "-1000006177",
+		"key": "log_wanted_failed",
+		"en|ch|tc|kr": "{0} memburu {1} dan gagal."
+	},
+	{
+		"id": "-1000006178",
+		"key": "log_wanted_ambush",
+		"en|ch|tc|kr": "Pemburu hadiah {0} menyergapmu (dicari oleh {1})."
+	},
+	{
+		"id": "-1000006179",
+		"key": "log_wanted_player_claimed",
+		"en|ch|tc|kr": "Kamu membunuh {0} dan menerima hadiah {1:#,##0} dari {2}."
+	},
+	{
+		"id": "-1000006180",
+		"key": "wanted_detail",
+		"en|ch|tc|kr": "Hadiah {0:#,##0} — {1} (dipasang oleh {2}) — sisa {3} bulan"
+	},
+	{
+		"id": "-1000006190",
+		"key": "taoistMonthLogTitle",
+		"en|ch|tc|kr": "Taoist"
+	},
+	{
+		"id": "-1000006191",
+		"key": "secl_SpiritVein",
+		"en|ch|tc|kr": "Jauh di bawah bebatuan, sebuah urat roh sedang terbangun, qi-nya setebal kabut. Menyerapnya butuh {0} tahun (sisa umur: {1} tahun). Masuk pengasingan?"
+	},
+	{
+		"id": "-1000006192",
+		"key": "secl_Inheritance",
+		"en|ch|tc|kr": "Di balik dinding yang runtuh ada gua seorang master yang telah lama tiada, warisannya tersegel dalam bilah giok. Memahaminya butuh {0} tahun (sisa umur: {1} tahun). Masuk pengasingan?"
+	},
+	{
+		"id": "-1000006193",
+		"key": "secl_OldTree",
+		"en|ch|tc|kr": "Sebuah pohon purba berdengung dengan Dao musim. Duduk di bawahnya selama {0} tahun bisa menempa fondasimu (sisa umur: {1} tahun). Masuk pengasingan?"
+	},
+	{
+		"id": "-1000006194",
+		"key": "secl_HeartDemon",
+		"en|ch|tc|kr": "Pikiranmu terpelintir; wajah-wajah yang pernah kamu kalahkan muncul di lautan kesadaranmu. Iblis hati! Kamu tak punya pilihan selain duduk dan melawannya. Ini bisa memakan {0} tahun."
+	},
+	{
+		"id": "-1000006195",
+		"key": "secl_TimeRealm",
+		"en|ch|tc|kr": "Kamu melangkah melewati celah yang berkilauan. Di dalam, seakan hanya beberapa hari berlalu... tetapi saat keluar, {0} tahun telah lewat di dunia."
+	},
+	{
+		"id": "-1000006196",
+		"key": "secl_warn_life",
+		"en|ch|tc|kr": "<color=#ff4040>Peringatan: ini lebih lama dari sisa umurmu ({0} tahun)!</color>"
+	},
+	{
+		"id": "-1000006197",
+		"key": "secl_o1",
+		"en|ch|tc|kr": "Masuk pengasingan ({0} tahun)"
+	},
+	{
+		"id": "-1000006198",
+		"key": "secl_o2",
+		"en|ch|tc|kr": "Tidak sekarang"
+	},
+	{
+		"id": "-1000006199",
+		"key": "secl_forced_o1",
+		"en|ch|tc|kr": "..."
+	},
+	{
+		"id": "-1000006200",
+		"key": "secl_end_o1",
+		"en|ch|tc|kr": "Keluar dari pengasingan"
+	},
+	{
+		"id": "-1000006201",
+		"key": "secl_name_SpiritVein",
+		"en|ch|tc|kr": "Urat roh"
+	},
+	{
+		"id": "-1000006202",
+		"key": "secl_name_Inheritance",
+		"en|ch|tc|kr": "Warisan kuno"
+	},
+	{
+		"id": "-1000006203",
+		"key": "secl_name_OldTree",
+		"en|ch|tc|kr": "Pohon purba"
+	},
+	{
+		"id": "-1000006204",
+		"key": "secl_name_HeartDemon",
+		"en|ch|tc|kr": "Iblis hati"
+	},
+	{
+		"id": "-1000006205",
+		"key": "secl_name_TimeRealm",
+		"en|ch|tc|kr": "Celah waktu"
+	},
+	{
+		"id": "-1000006206",
+		"key": "secl_res_SpiritVein",
+		"en|ch|tc|kr": "Urat roh itu mengering; qi-nya kini milikmu."
+	},
+	{
+		"id": "-1000006207",
+		"key": "secl_res_Inheritance",
+		"en|ch|tc|kr": "Warisan sang master terukir di hatimu (Bakat naik). Di gua itu kamu juga menemukan: {0}."
+	},
+	{
+		"id": "-1000006208",
+		"key": "secl_res_OldTree",
+		"en|ch|tc|kr": "Fondasimu tertempa: {1} +{0}."
+	},
+	{
+		"id": "-1000006209",
+		"key": "secl_res_HeartDemon_win",
+		"en|ch|tc|kr": "Kamu menebas iblis hati itu. Hati Dao-mu lebih teguh dari sebelumnya (Bakat +3, Keberuntungan +1)."
+	},
+	{
+		"id": "-1000006210",
+		"key": "secl_res_HeartDemon_lose",
+		"en|ch|tc|kr": "Iblis hati terusir, tetapi ia menggerogoti kultivasimu (-{0:#,##0} exp)."
+	},
+	{
+		"id": "-1000006211",
+		"key": "secl_res_TimeRealm",
+		"en|ch|tc|kr": "Dari celah itu kamu membawa pulang: {0}."
+	},
+	{
+		"id": "-1000006212",
+		"key": "secl_summary",
+		"en|ch|tc|kr": "Tahun dalam pengasingan: {0}\nExp diperoleh: {1:#,##0}\nHarga di dunia: +{2}%\nTeman yang telah tiada: {3}\nKelahiran dalam keluargamu: {4}\nUsia: {5} (sisa umur: {6} tahun)"
+	},
+	{
+		"id": "-1000006213",
+		"key": "log_secl_start",
+		"en|ch|tc|kr": "Masuk pengasingan ({0}, {1} tahun)"
+	},
+	{
+		"id": "-1000006214",
+		"key": "log_secl_end",
+		"en|ch|tc|kr": "Keluar dari pengasingan ({0}) setelah {1} tahun, +{2:#,##0} exp"
+	},
+	{
+		"id": "-1000006215",
+		"key": "log_secl_declined",
+		"en|ch|tc|kr": "Menolak pengasingan ({0})"
+	},
+	{
+		"id": "-1000006216",
+		"key": "family_birth",
+		"en|ch|tc|kr": "Kabar baik! {0} telah melahirkan anakmu. Dalam {1} tahun anak itu cukup umur untuk menapaki jalan kultivasi."
+	},
+	{
+		"id": "-1000006217",
+		"key": "family_birth_o1",
+		"en|ch|tc|kr": "Luar biasa!"
+	},
+	{
+		"id": "-1000006218",
+		"key": "family_grown",
+		"en|ch|tc|kr": "Hari ini aku berumur enam belas tahun. Biarkan aku menempuh jalan kultivasi, seperti dirimu!"
+	},
+	{
+		"id": "-1000006219",
+		"key": "family_grown_o1",
+		"en|ch|tc|kr": "Pergilah, dan buat keluarga bangga."
+	},
+	{
+		"id": "-1000006220",
+		"key": "family_btn",
+		"en|ch|tc|kr": "Keluarga"
+	},
+	{
+		"id": "-1000006257",
+		"key": "fund_button",
+		"en|ch|tc|kr": "Keluarga"
+	},
+	{
+		"id": "-1000006221",
+		"key": "family_title",
+		"en|ch|tc|kr": "Keluarga {0}"
+	},
+	{
+		"id": "-1000006222",
+		"key": "family_parents",
+		"en|ch|tc|kr": "Orang tua: {0}"
+	},
+	{
+		"id": "-1000006223",
+		"key": "family_spouse",
+		"en|ch|tc|kr": "Pendamping Dao: {0}"
+	},
+	{
+		"id": "-1000006224",
+		"key": "family_children",
+		"en|ch|tc|kr": "Anak: {0}"
+	},
+	{
+		"id": "-1000006225",
+		"key": "family_unborn",
+		"en|ch|tc|kr": "Seorang anak sedang tumbuh (dewasa dalam {0} tahun)"
+	},
+	{
+		"id": "-1000006226",
+		"key": "family_siblings",
+		"en|ch|tc|kr": "Saudara: {0}"
+	},
+	{
+		"id": "-1000006227",
+		"key": "family_dead",
+		"en|ch|tc|kr": " (almarhum)"
+	},
+	{
+		"id": "-1000006228",
+		"key": "log_family_married",
+		"en|ch|tc|kr": "{0} dan {1} menjadi pendamping Dao"
+	},
+	{
+		"id": "-1000006229",
+		"key": "log_family_birth",
+		"en|ch|tc|kr": "{0} dan {1} dikaruniai anak"
+	},
+	{
+		"id": "-1000006230",
+		"key": "log_family_grown",
+		"en|ch|tc|kr": "{0}, anak {1} dan {2}, telah dewasa"
+	},
+	{
+		"id": "-1000006231",
+		"key": "log_family_revenge",
+		"en|ch|tc|kr": "{0} memasang hadiah untukmu karena membunuh {1} ({2})"
+	},
+	{
+		"id": "-1000006244",
+		"key": "family_inherit",
+		"en|ch|tc|kr": "Umurmu hampir habis. Sebelum napas terakhirmu, kamu bisa mewariskan warisanmu kepada salah satu keturunanmu dan terus bermain sebagai dia.\nIa mewarisi harta, utang, dan ikatanmu (persahabatan separuh hangatnya, permusuhan sepenuhnya); reputasi, jabatan, dan hadiah atas kepalamu ikut mati bersamamu."
+	},
+	{
+		"id": "-1000006245",
+		"key": "family_inherit_o",
+		"en|ch|tc|kr": "Wariskan kepada {0} ({1} tahun, {2})"
+	},
+	{
+		"id": "-1000006246",
+		"key": "family_inherit_no",
+		"en|ch|tc|kr": "Biarlah perjalananku berakhir di sini"
+	},
+	{
+		"id": "-1000006247",
+		"key": "family_inherited",
+		"en|ch|tc|kr": "{0} telah kembali ke langit dan bumi. {1} meneruskan warisan: generasi ke-{2} keluarga menapaki jalan kultivasi."
+	},
+	{
+		"id": "-1000006248",
+		"key": "family_inherited_o1",
+		"en|ch|tc|kr": "Lanjutkan"
+	},
+	{
+		"id": "-1000006249",
+		"key": "log_family_inherit",
+		"en|ch|tc|kr": "{0} meninggal; {1} meneruskan warisan (generasi {2})"
+	},
+	{
+		"id": "-1000006250",
+		"key": "log_npc_fortune",
+		"en|ch|tc|kr": "{0} mendapat keberuntungan dan maju dalam kultivasi"
+	},
+	{
+		"id": "-1000006251",
+		"key": "log_npc_inheritance",
+		"en|ch|tc|kr": "{0} menemukan warisan kuno dan melompat jauh dalam kultivasi"
+	},
+	{
+		"id": "-1000006252",
+		"key": "skip_progress",
+		"en|ch|tc|kr": "Waktu berlalu... {0} / {1} bulan (Tahun {2}, Bulan {3})"
+	},
+	{
+		"id": "-1000006253",
+		"key": "family_inherit_skills",
+		"en|ch|tc|kr": "{0} berlutut di hadapanmu. Bagaimana dengan teknik-teknikmu?"
+	},
+	{
+		"id": "-1000006254",
+		"key": "family_inherit_skills_keep",
+		"en|ch|tc|kr": "Wariskan teknikku"
+	},
+	{
+		"id": "-1000006255",
+		"key": "family_inherit_skills_own",
+		"en|ch|tc|kr": "Biarkan {0} memakai tekniknya sendiri"
+	},
+	{
+		"id": "-1000006256",
+		"key": "log_wanted_heir",
+		"en|ch|tc|kr": "Hadiah untuk {0} ({1:#,##0}) berakhir dengan kematiannya; hadiah kembali ke {2}."
+	},
+	{
+		"id": "-1000006258",
+		"key": "fund_title",
+		"en|ch|tc|kr": "Rumah tangga {0} (generasi {1})"
+	},
+	{
+		"id": "-1000006259",
+		"key": "fund_members",
+		"en|ch|tc|kr": "Anggota: {0} dewasa, {1} anak"
+	},
+	{
+		"id": "-1000006260",
+		"key": "fund_upkeep",
+		"en|ch|tc|kr": "Biaya hidup: {0:#,##0} per bulan (anggota {1:#,##0}, anak {2:#,##0})"
+	},
+	{
+		"id": "-1000006261",
+		"key": "fund_year",
+		"en|ch|tc|kr": "Tahun ini: dibayar {0:#,##0}, tak dibayar {1:#,##0}; hadiah {2:#,##0} batu dan {3} item; {4} item diambil kembali"
+	},
+	{
+		"id": "-1000006262",
+		"key": "fund_stored",
+		"en|ch|tc|kr": "Item hadiah di gudang bank: {0}"
+	},
+	{
+		"id": "-1000006263",
+		"key": "fund_last",
+		"en|ch|tc|kr": "Terbaru:"
+	},
+	{
+		"id": "-1000006264",
+		"key": "fund_when",
+		"en|ch|tc|kr": "T{0} B{1}: "
+	},
+	{
+		"id": "-1000006265",
+		"key": "fund_entry_Upkeep",
+		"en|ch|tc|kr": "biaya hidup dibayar {1:#,##0}"
+	},
+	{
+		"id": "-1000006266",
+		"key": "fund_entry_Unpaid",
+		"en|ch|tc|kr": "biaya hidup tak dibayar {1:#,##0}: keluarga kecewa"
+	},
+	{
+		"id": "-1000006267",
+		"key": "fund_entry_GiftStones",
+		"en|ch|tc|kr": "{0} membawa {1:#,##0} [icon:zm_lingshi]"
+	},
+	{
+		"id": "-1000006268",
+		"key": "fund_entry_GiftItem",
+		"en|ch|tc|kr": "{0} membawa {2}"
+	},
+	{
+		"id": "-1000006269",
+		"key": "fund_entry_Used",
+		"en|ch|tc|kr": "{0} mengambil {2} dari gudang"
+	},
+	{
+		"id": "-1000006270",
+		"key": "fund_help",
+		"en|ch|tc|kr": "Setiap bulan rumah tangga (pendamping, keturunan dewasa, anak-anak) memakan biaya batu roh sesuai tingkat, dibayar dari uangmu, lalu dari batu di gudang bankmu. Biaya yang tak dibayar membuat semua anggota kecewa.\nSesekali seorang anggota membawa batu roh atau item berharga ke gudang bankmu; anggota yang sedang kesulitan juga bisa mengambil kembali salah satu hadiah itu."
+	},
+	{
+		"id": "-1000006271",
+		"key": "fund_tree",
+		"en|ch|tc|kr": "Silsilah keluarga"
+	},
+	{
+		"id": "-1000006272",
+		"key": "log_family_unpaid",
+		"en|ch|tc|kr": "Biaya rumah tangga tak dibayar ({0:#,##0}): keluarga kecewa."
+	},
+	{
+		"id": "-1000006273",
+		"key": "log_family_gift_stones",
+		"en|ch|tc|kr": "{0} membawa {1:#,##0} [icon:zm_lingshi] ke gudang keluarga."
+	},
+	{
+		"id": "-1000006274",
+		"key": "log_family_gift_item",
+		"en|ch|tc|kr": "{0} membawa {1} ke gudang keluarga."
+	},
+	{
+		"id": "-1000006275",
+		"key": "log_family_used",
+		"en|ch|tc|kr": "{0} sedang kesulitan dan mengambil {1} dari gudang keluarga."
+	},
+	{
+		"id": "-1000006276",
+		"key": "secl_interrupted",
+		"en|ch|tc|kr": "Pengasinganmu terhenti setelah {0} bulan: sesuatu di dunia membutuhkanmu."
+	},
+	{
+		"id": "-1000006277",
+		"key": "log_story_end",
+		"en|ch|tc|kr": "Kisah \"{0}\" berakhir: {1}."
+	},
+	{
+		"id": "-1000006278",
+		"key": "log_story_item",
+		"en|ch|tc|kr": "Diterima: {0}."
+	},
+	{
+		"id": "-1000006279",
+		"key": "log_story_gift",
+		"en|ch|tc|kr": "{0} mengirimimu {1}."
+	},
+	{
+		"id": "-1000006280",
+		"key": "log_story_benefactor",
+		"en|ch|tc|kr": "{0} melunasi hadiah atas kepalamu."
+	},
+	{
+		"id": "-1000006281",
+		"key": "log_story_tea",
+		"en|ch|tc|kr": "{0} mengirimimu teh dan kue (suasana hati naik)."
+	},
+	{
+		"id": "-1000006282",
+		"key": "log_story_lesson",
+		"en|ch|tc|kr": "Pelajaran Nenek Shi, diwariskan dalam keluarga (+1 dasar)."
+	},
+	{
+		"id": "-1000006283",
+		"key": "log_story_ali",
+		"en|ch|tc|kr": "{0} telah dewasa."
+	},
+	{
+		"id": "-1000006284",
+		"key": "secl_name_Garden",
+		"en|ch|tc|kr": "Taman pohon pir"
+	},
+	{
+		"id": "-1000006285",
+		"key": "secl_res_Garden",
+		"en|ch|tc|kr": "Di bawah pohon pir, musim-musim berlalu bagai tarikan napas."
+	},
+	{
+		"id": "-1000006286",
+		"key": "log_score_start",
+		"en|ch|tc|kr": "Skor S&M {0:#,##0} P: perjalanan dimulai dengan +{1} poin kemampuan dan +{2:#,##0} [icon:zm_lingshi]."
+	},
+	{
+		"id": "-1000006287",
+		"key": "log_score_inherit",
+		"en|ch|tc|kr": "Pengaturan mudah ({1:#,##0} P): keturunan kehilangan {0:#,##0} [icon:zm_lingshi] dari warisan."
+	},
+	{
+		"id": "-1000006288",
+		"key": "enc_heaven",
+		"en|ch|tc|kr": "Seorang dewa berambut putih keluar dari awan: \"Sedikit yang menempuh jalan sulit yang kau pilih. Maukah kau menjalani ujianku?\""
+	},
+	{
+		"id": "-1000006289",
+		"key": "enc_heaven_o1",
+		"en|ch|tc|kr": "Terima ujian"
+	},
+	{
+		"id": "-1000006291",
+		"key": "enc_heaven_win",
+		"en|ch|tc|kr": "Kamu lulus ujian langit: +{0:#,##0} exp dan {1}."
+	},
+	{
+		"id": "-1000006292",
+		"key": "enc_heaven_lose",
+		"en|ch|tc|kr": "Ujiannya terlalu berat: kamu kehilangan {0:#,##0} HP."
+	},
+	{
+		"id": "-1000006293",
+		"key": "log_date",
+		"en|ch|tc|kr": "Tahun {0}, Bulan {1}"
+	},
+	{
+		"id": "-1000006294",
+		"key": "market_bo_h_item",
+		"en|ch|tc|kr": "Item"
+	},
+	{
+		"id": "-1000006295",
+		"key": "market_bo_h_count",
+		"en|ch|tc|kr": "Jumlah"
+	},
+	{
+		"id": "-1000006296",
+		"key": "market_bo_h_price",
+		"en|ch|tc|kr": "Harga satuan"
+	},
+	{
+		"id": "-1000006297",
+		"key": "market_bo_h_town",
+		"en|ch|tc|kr": "Kota"
+	},
+	{
+		"id": "-1000006298",
+		"key": "market_bo_h_left",
+		"en|ch|tc|kr": "Sisa waktu"
+	},
+	{
+		"id": "-1000006299",
+		"key": "market_bo_left",
+		"en|ch|tc|kr": "{0} bulan"
+	},
+	{
+		"id": "-1000006300",
+		"key": "log_custom_destiny",
+		"en|ch|tc|kr": "{0} takdir dipilih, skor S&M -{1} P."
+	},
+	{
+		"id": "-1000006302",
+		"key": "family_tree_title",
+		"en|ch|tc|kr": "Keturunan"
+	},
+	{
+		"id": "-1000006304",
+		"key": "family_tree_young",
+		"en|ch|tc|kr": "{0} ({1}, belum dewasa)"
+	},
+	{
+		"id": "-1000006305",
+		"key": "family_tree_more",
+		"en|ch|tc|kr": "dan lainnya…"
+	},
+	{
+		"id": "-1000006306",
+		"key": "family_child_named",
+		"en|ch|tc|kr": "Anak itu diberi nama {0}."
+	},
+	{
+		"id": "-1000006307",
+		"key": "wanted_post_purse",
+		"en|ch|tc|kr": "Batu rohmu: {0:#,##0} — hadiah minimum: {1:#,##0}"
+	},
+	{
+		"id": "-1000006308",
+		"key": "wanted_post_rule_personal",
+		"en|ch|tc|kr": "Kamu membayar sekarang deposit {0}% dari hadiah (ditahan untuk pemburu) dan biaya (disimpan kota). Saat target terbunuh kamu berutang sisanya kepada pembunuhnya: pemasang yang tidak membayar akan dicari oleh penguasa kota. Tak diklaim hingga bulannya habis (atau target mati dengan cara lain): deposit dikembalikan."
+	},
+	{
+		"id": "-1000006309",
+		"key": "wanted_err_money",
+		"en|ch|tc|kr": "Batu rohmu tidak cukup untuk deposit dan biaya."
+	},
+	{
+		"id": "-1000006311",
+		"key": "wanted_post_list_desc",
+		"en|ch|tc|kr": "Kultivator yang kamu kenal, yang paling dibenci lebih dulu: klik potret, lalu \"Pasang hadiah buronan\"."
+	},
+	{
+		"id": "-1000006312",
+		"key": "wanted_post_none",
+		"en|ch|tc|kr": "Kamu tidak mengenal siapa pun untuk dipasangi hadiah."
+	},
+	{
+		"id": "-1000006313",
+		"key": "wanted_detail_personal",
+		"en|ch|tc|kr": "Dipasang dari kantong pemasang: {0:#,##0} ditahan, {1:#,##0} terutang setelah pembunuhan"
+	},
+	{
+		"id": "-1000006314",
+		"key": "log_wanted_post_personal",
+		"en|ch|tc|kr": "{3} memasang hadiah {2:#,##0} untuk {1} di {0} (dari kantongnya sendiri)."
+	},
+	{
+		"id": "-1000006315",
+		"key": "log_wanted_wounded",
+		"en|ch|tc|kr": "{0} berhasil mengejar {1}, yang kabur dengan luka parah."
+	},
+	{
+		"id": "-1000006316",
+		"key": "log_wanted_hunter_died",
+		"en|ch|tc|kr": "Pemburu hadiah {0} memburu {1} dan terbunuh."
+	},
+	{
+		"id": "-1000006317",
+		"key": "log_wanted_poster_gone",
+		"en|ch|tc|kr": "Pemasang hadiah untuk {0} sudah tiada: tak ada yang membayar sisa {1:#,##0}."
+	},
+	{
+		"id": "-1000006318",
+		"key": "log_wanted_rest_paid",
+		"en|ch|tc|kr": "{0} membayar {1} sisa hadiah sebesar {2:#,##0}."
+	},
+	{
+		"id": "-1000006319",
+		"key": "log_wanted_defaulted",
+		"en|ch|tc|kr": "{0} tidak membayar {1} sisa hadiah sebesar {2:#,##0}; penguasa {3} mendengarnya."
+	},
+	{
+		"id": "-1000006320",
+		"key": "wanted_owe",
+		"en|ch|tc|kr": "{0} telah menjatuhkan {1} dan datang menagih sisa hadiahmu: {2:#,##0} [icon:zm_lingshi]. Jika kamu tak membayar, penguasa kota akan memasang harga atas kepalamu."
+	},
+	{
+		"id": "-1000006322",
+		"key": "wanted_owe_refuse",
+		"en|ch|tc|kr": "Tolak"
+	},
+	{
+		"id": "-1000006323",
+		"key": "wanted_unpaid",
+		"en|ch|tc|kr": "Kamu membawa kepada {0} bukti bahwa {1} telah mati. {0} memalingkan muka: \"Sisanya... {2:#,##0} [icon:zm_lingshi]? Masa sedang sulit. Ambil depositnya dan bersyukurlah.\" Penguasa {3} tak akan senang mendengar ini."
+	},
+	{
+		"id": "-1000006324",
+		"key": "wanted_unpaid_o1",
+		"en|ch|tc|kr": "Laporkan ke penguasa kota"
+	},
+	{
+		"id": "-1000006325",
+		"key": "wanted_unpaid_o2",
+		"en|ch|tc|kr": "Tagih dengan paksa"
+	},
+	{
+		"id": "-1000006326",
+		"key": "wanted_unpaid_o3",
+		"en|ch|tc|kr": "Relakan saja"
+	},
+	{
+		"id": "-1000006327",
+		"key": "wanted_unpaid_reported",
+		"en|ch|tc|kr": "Penguasa {1} mendengarkanmu. Tak lama kemudian pengumuman dengan wajah {0} tergantung di gerbang."
+	},
+	{
+		"id": "-1000006328",
+		"key": "log_wanted_forgiven",
+		"en|ch|tc|kr": "Kamu membebaskan {0} dari utang {1:#,##0}; ia akan mengingatnya."
+	},
+	{
+		"id": "-1000006329",
+		"key": "log_wanted_collected",
+		"en|ch|tc|kr": "Kamu mengambil {1:#,##0} dari {0} dengan paksa."
+	},
+	{
+		"id": "-1000006330",
+		"key": "wanted_collected",
+		"en|ch|tc|kr": "Kalah, {0} menyerahkan {1:#,##0} dari {2:#,##0} yang terutang."
+	},
+	{
+		"id": "-1000006331",
+		"key": "wanted_collect_failed",
+		"en|ch|tc|kr": "{0} mengusirmu. Utangnya tetap tak terbayar."
+	},
+	{
+		"id": "-1000006332",
+		"key": "log_hunt_spotted_player",
+		"en|ch|tc|kr": "Kamu merasa diawasi: {0} berkeliaran di sekitar {1}, menunggumu pergi. Ia tak akan kehilangan jejakmu sekarang."
+	},
+	{
+		"id": "-1000006333",
+		"key": "log_hunt_waits",
+		"en|ch|tc|kr": "{0} menemukan {2} di {1} tetapi tak berani menyerang di sana; ia menunggu {2} pergi."
+	},
+	{
+		"id": "-1000006334",
+		"key": "town_law_intervene",
+		"en|ch|tc|kr": "{0}: \"Tak ada pertumpahan darah di jalanan {1}!\" Penguasa kota dan para penjaga turun tangan membela {2}."
+	},
+	{
+		"id": "-1000006335",
+		"key": "log_town_law",
+		"en|ch|tc|kr": "{0}: kamu menyerang {1} di kota; penguasa kota dan para penjaga turun tangan. Penguasa kota akan mengingatnya."
+	},
+	{
+		"id": "-1000006336",
+		"key": "log_slicelife_level",
+		"en|ch|tc|kr": "Sepotong Kehidupan: level {0} selesai; level berikutnya dimulai sekarang."
+	},
+	{
+		"id": "-1000006337",
+		"key": "log_slicelife_locked",
+		"en|ch|tc|kr": "Sepotong Kehidupan: level {0} selesai; level berikutnya dibuka pada tahun {1}."
+	},
+	{
+		"id": "-1000006338",
+		"key": "log_challenge_level",
+		"en|ch|tc|kr": "Master Tantangan: level {0} selesai."
+	},
+	{
+		"id": "-1000006339",
+		"key": "log_slicelife_done",
+		"en|ch|tc|kr": "Sepotong Kehidupan: level {0} selesai, yang terakhir."
+	},
+	{
+		"id": "-1000006341",
+		"key": "wanted_months",
+		"en|ch|tc|kr": "Bulan dipasang"
+	},
+	{
+		"id": "-1000006342",
+		"key": "wanted_cost_town",
+		"en|ch|tc|kr": "Biaya sekarang: {0:#,##0} dari anggaran (hadiah {1:#,##0} ditahan, biaya {2:#,##0})"
+	},
+	{
+		"id": "-1000006343",
+		"key": "wanted_cost_purse",
+		"en|ch|tc|kr": "Biaya sekarang: {0:#,##0} batu roh (deposit {1:#,##0}, biaya {2:#,##0})"
+	},
+	{
+		"id": "-1000006344",
+		"key": "wanted_post_rule_local",
+		"en|ch|tc|kr": "Hadiah hanya berlaku di {0}: hanya kultivator yang berada di sana yang bisa mengambilnya (sekitar satu peluang dari sepuluh per bulan, jika ada yang cukup kuat dan mau). Pasang di lebih banyak kota agar diburu di mana-mana. Biaya: {1:0.#} % dari hadiah + {2:0.#} % per bulan dipasang."
+	},
+	{
+		"id": "-1000006345",
+		"key": "wanted_detail_taker",
+		"en|ch|tc|kr": "Diambil oleh {0} ({1} bulan lalu): sedang membuntuti."
+	},
+	{
+		"id": "-1000006346",
+		"key": "wanted_detail_open",
+		"en|ch|tc|kr": "Terbuka: belum ada warga kota yang mengambilnya."
+	},
+	{
+		"id": "-1000006347",
+		"key": "log_wanted_taken",
+		"en|ch|tc|kr": "{0} mengambil hadiahmu untuk {1} di {2}."
+	},
+	{
+		"id": "-1000006348",
+		"key": "log_wanted_taken_on_player",
+		"en|ch|tc|kr": "{0} mengambil hadiah atas dirimu di {2}: seorang pemburu sedang membuntutimu."
+	},
+	{
+		"id": "-1000006349",
+		"key": "log_wanted_dropped",
+		"en|ch|tc|kr": "{0} melepaskan hadiah untuk {1} ({2}): kini terbuka lagi."
+	},
+	{
+		"id": "-1000006350",
+		"key": "wanted_intel_button",
+		"en|ch|tc|kr": "Pesanan informasi"
+	},
+	{
+		"id": "-1000006351",
+		"key": "wanted_intel_title",
+		"en|ch|tc|kr": "Pesanan informasi"
+	},
+	{
+		"id": "-1000006352",
+		"key": "wanted_intel_desc",
+		"en|ch|tc|kr": "Para informan kota mencari kultivator berdasarkan apa yang bisa kamu ceritakan. Mereka hanya tahu apa yang bisa kamu lihat sendiri: nama yang tak pernah terdengar, ranah yang tak terukur, atau minat yang tak pernah diceritakan tidak cocok dengan apa pun. Biarkan kolom kosong untuk apa saja."
+	},
+	{
+		"id": "-1000006353",
+		"key": "wanted_intel_name",
+		"en|ch|tc|kr": "Nama"
+	},
+	{
+		"id": "-1000006354",
+		"key": "wanted_intel_keyword",
+		"en|ch|tc|kr": "Kata kunci (sekte, deskripsi)"
+	},
+	{
+		"id": "-1000006355",
+		"key": "wanted_intel_hobby",
+		"en|ch|tc|kr": "Minat"
+	},
+	{
+		"id": "-1000006356",
+		"key": "wanted_intel_trait",
+		"en|ch|tc|kr": "Sifat"
+	},
+	{
+		"id": "-1000006357",
+		"key": "wanted_intel_side",
+		"en|ch|tc|kr": "Haluan"
+	},
+	{
+		"id": "-1000006358",
+		"key": "wanted_intel_realm",
+		"en|ch|tc|kr": "Ranah"
+	},
+	{
+		"id": "-1000006359",
+		"key": "wanted_intel_sex",
+		"en|ch|tc|kr": "Jenis kelamin"
+	},
+	{
+		"id": "-1000006360",
+		"key": "wanted_intel_any",
+		"en|ch|tc|kr": "Apa saja"
+	},
+	{
+		"id": "-1000006361",
+		"key": "wanted_intel_righteous",
+		"en|ch|tc|kr": "Lurus"
+	},
+	{
+		"id": "-1000006362",
+		"key": "wanted_intel_neutral",
+		"en|ch|tc|kr": "Netral"
+	},
+	{
+		"id": "-1000006363",
+		"key": "wanted_intel_demonic",
+		"en|ch|tc|kr": "Iblis"
+	},
+	{
+		"id": "-1000006364",
+		"key": "wanted_intel_male",
+		"en|ch|tc|kr": "Pria"
+	},
+	{
+		"id": "-1000006365",
+		"key": "wanted_intel_female",
+		"en|ch|tc|kr": "Wanita"
+	},
+	{
+		"id": "-1000006366",
+		"key": "wanted_intel_search",
+		"en|ch|tc|kr": "Cari ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006367",
+		"key": "wanted_intel_rule",
+		"en|ch|tc|kr": "Biayanya masuk ke kota. Klik kultivator yang ditemukan untuk membeli info lebih lanjut."
+	},
+	{
+		"id": "-1000006368",
+		"key": "wanted_intel_empty",
+		"en|ch|tc|kr": "Beri tahu informan sesuatu untuk dicari."
+	},
+	{
+		"id": "-1000006369",
+		"key": "wanted_intel_none",
+		"en|ch|tc|kr": "Para informan tidak menemukan siapa pun yang cocok."
+	},
+	{
+		"id": "-1000006370",
+		"key": "wanted_intel_found",
+		"en|ch|tc|kr": "Para informan menemukan {0} kultivator (yang terdekat lebih dulu). Klik salah satu untuk membeli informasi."
+	},
+	{
+		"id": "-1000006371",
+		"key": "wanted_intel_shop",
+		"en|ch|tc|kr": "Informan: informasi untuk dijual"
+	},
+	{
+		"id": "-1000006372",
+		"key": "wanted_intel_buy_name",
+		"en|ch|tc|kr": "Nama ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006373",
+		"key": "wanted_intel_buy_realm",
+		"en|ch|tc|kr": "Ranah ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006374",
+		"key": "wanted_intel_buy_side",
+		"en|ch|tc|kr": "Haluan, jabatan ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006375",
+		"key": "wanted_intel_buy_hobbies",
+		"en|ch|tc|kr": "Minat ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006376",
+		"key": "wanted_intel_buy_traits",
+		"en|ch|tc|kr": "Sifat ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006377",
+		"key": "wanted_intel_buy_skills",
+		"en|ch|tc|kr": "Jurus ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006378",
+		"key": "wanted_intel_buy_location",
+		"en|ch|tc|kr": "Terakhir terlihat di ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006379",
+		"key": "wanted_intel_kind_name",
+		"en|ch|tc|kr": "nama"
+	},
+	{
+		"id": "-1000006380",
+		"key": "wanted_intel_kind_realm",
+		"en|ch|tc|kr": "ranah"
+	},
+	{
+		"id": "-1000006381",
+		"key": "wanted_intel_kind_side",
+		"en|ch|tc|kr": "haluan"
+	},
+	{
+		"id": "-1000006382",
+		"key": "wanted_intel_kind_hobbies",
+		"en|ch|tc|kr": "minat"
+	},
+	{
+		"id": "-1000006383",
+		"key": "wanted_intel_kind_traits",
+		"en|ch|tc|kr": "sifat"
+	},
+	{
+		"id": "-1000006384",
+		"key": "wanted_intel_kind_skills",
+		"en|ch|tc|kr": "jurus"
+	},
+	{
+		"id": "-1000006385",
+		"key": "wanted_intel_kind_location",
+		"en|ch|tc|kr": "tempat terakhir terlihat"
+	},
+	{
+		"id": "-1000006386",
+		"key": "wanted_intel_location",
+		"en|ch|tc|kr": "{0} terakhir terlihat dekat {1} ({2}, {3}), {4} sel darimu."
+	},
+	{
+		"id": "-1000006387",
+		"key": "log_wanted_intel",
+		"en|ch|tc|kr": "Kamu membeli {1} milik {0} dari para informan ({2:#,##0} batu roh)."
+	},
+	{
+		"id": "-1000006388",
+		"key": "wanted_intel_sect",
+		"en|ch|tc|kr": "Sekte (anggota dari)"
+	},
+	{
+		"id": "-1000006389",
+		"key": "wanted_intel_place",
+		"en|ch|tc|kr": "Tempat (kota / sekte tempatnya berada sekarang)"
+	},
+	{
+		"id": "-1000006390",
+		"key": "wanted_intel_shop_btn",
+		"en|ch|tc|kr": "Beli informasi"
+	},
+	{
+		"id": "-1000006391",
+		"key": "wanted_intel_shop_desc",
+		"en|ch|tc|kr": "Apa yang diketahui informan tentang {0} (batu rohmu: {1:#,##0})"
+	},
+	{
+		"id": "-1000006392",
+		"key": "wanted_intel_known",
+		"en|ch|tc|kr": "Diketahui: {0}"
+	},
+	{
+		"id": "-1000006393",
+		"key": "wanted_intel_who",
+		"en|ch|tc|kr": "Sang kultivator"
+	},
+	{
+		"id": "-1000006394",
+		"key": "wanted_intel_where",
+		"en|ch|tc|kr": "Lokasi dan haluan"
+	},
+	{
+		"id": "-1000006395",
+		"key": "wanted_intel_fee_rule",
+		"en|ch|tc|kr": "Mencari di kota atau sekte lain berbiaya x{0}. Paling banyak {1} kultivator, yang terdekat lebih dulu."
+	},
+	{
+		"id": "-1000006396",
+		"key": "wanted_intel_location_need_name",
+		"en|ch|tc|kr": "Terakhir terlihat di: beli namanya dulu"
+	},
+	{
+		"id": "-1000006397",
+		"key": "log_story_lost",
+		"en|ch|tc|kr": "Kisah \"{0}\" berakhir lebih awal: {1} sudah tiada."
+	},
+	{
+		"id": "-1000006398",
+		"key": "log_story_lost_anon",
+		"en|ch|tc|kr": "Kisah \"{0}\" berakhir lebih awal: salah satu tokohnya sudah tiada."
+	},
+	{
+		"id": "-1000006399",
+		"key": "skip_stop",
+		"en|ch|tc|kr": "Berhenti"
+	},
+	{
+		"id": "-1000006400",
+		"key": "secl_stopped",
+		"en|ch|tc|kr": "Kamu keluar dari pengasingan setelah {0} bulan, atas kehendakmu sendiri."
+	},
+	{
+		"id": "-1000006401",
+		"key": "coma_text",
+		"en|ch|tc|kr": "Tubuhmu ambruk. Kamu terbaring pingsan selama {0} bulan, setengah terkubur di tempat kamu jatuh; kultivasimu tetap utuh."
+	},
+	{
+		"id": "-1000006402",
+		"key": "coma_robbed",
+		"en|ch|tc|kr": "Seseorang mengosongkan kantongmu saat kamu tertidur: {0:#,##0} batu roh hilang."
+	},
+	{
+		"id": "-1000006403",
+		"key": "coma_o1",
+		"en|ch|tc|kr": "Bangun"
+	},
+	{
+		"id": "-1000006404",
+		"key": "log_coma",
+		"en|ch|tc|kr": "Kalah: {0} bulan koma, kultivasi tetap utuh."
+	},
+	{
+		"id": "-1000006405",
+		"key": "log_coma_robbed",
+		"en|ch|tc|kr": "Kalah: {0} bulan koma, kultivasi tetap utuh; dirampok {1:#,##0} batu roh."
+	},
+	{
+		"id": "-1000006406",
+		"key": "log_story_bounty",
+		"en|ch|tc|kr": "Kisah \"{0}\": {1} memasang hadiah atas dirimu."
+	},
+	{
+		"id": "-1000006407",
+		"key": "log_story_guided",
+		"en|ch|tc|kr": "Bimbingan sisa petir: ujian petir kali ini menyambar lebih lembut."
+	},
+	{
+		"id": "-1000006408",
+		"key": "log_story_reborn",
+		"en|ch|tc|kr": "Sisa petir terlahir kembali: {0}, seorang teman."
+	},
+	{
+		"id": "-1000006409",
+		"key": "log_story_reborn_enemy",
+		"en|ch|tc|kr": "Sisa petir terlahir kembali: {0}, yang mengingat kebohonganmu."
+	},
+	{
+		"id": "-1000006410",
+		"key": "log_story_avenge",
+		"en|ch|tc|kr": "{0} bersumpah membalas dendam: hadiah buronan untuk {1}, yang menjatuhkanmu."
+	},
+	{
+		"id": "-1000006411",
+		"key": "log_story_manor",
+		"en|ch|tc|kr": "{0}: jalan lama dirobohkan, rumahmu kini menjadi {1}."
+	},
+	{
+		"id": "-1000006412",
+		"key": "log_story_manor_garden",
+		"en|ch|tc|kr": "{0}: halaman istana kecilmu meluas ke jalan lama: kebun herbal level {1}."
+	},
+	{
+		"id": "-1000006413",
+		"key": "log_story_manor_stones",
+		"en|ch|tc|kr": "{0}: tanah jalan lama dijual untukmu: {1:#,##0} batu roh."
+	},
+	{
+		"id": "-1000006414",
+		"key": "log_story_street_tax",
+		"en|ch|tc|kr": "{0}: jalan lama membayar {1}% pajak rumahmu."
+	},
+	{
+		"id": "-1000006415",
+		"key": "statsrc_const",
+		"en|ch|tc|kr": "Konstitusi"
+	},
+	{
+		"id": "-1000006416",
+		"key": "statsrc_body",
+		"en|ch|tc|kr": "Pemurnian tubuh"
+	},
+	{
+		"id": "-1000006417",
+		"key": "statsrc_heart",
+		"en|ch|tc|kr": "Hati Dao"
+	},
+	{
+		"id": "-1000006418",
+		"key": "statsrc_sense",
+		"en|ch|tc|kr": "Indra roh"
+	},
+	{
+		"id": "-1000006419",
+		"key": "statsrc_merit",
+		"en|ch|tc|kr": "Jasa"
+	},
+	{
+		"id": "-1000006421",
+		"key": "statsrc_story",
+		"en|ch|tc|kr": "Alur cerita"
+	},
+	{
+		"id": "-1000006422",
+		"key": "statsrc_title",
+		"en|ch|tc|kr": "Statistik khusus dan sumbernya"
+	},
+	{
+		"id": "-1000006423",
+		"key": "statsrc_hint",
+		"en|ch|tc|kr": "Nilai = dasar + pemurnian + sumber (konstitusi, tubuh, hati Dao, indra roh, jasa, perajin, alur cerita, mod lain), dipotong pada batasnya."
+	},
+	{
+		"id": "-1000006424",
+		"key": "statsrc_base",
+		"en|ch|tc|kr": "dasar {0}"
+	},
+	{
+		"id": "-1000006425",
+		"key": "statsrc_refine",
+		"en|ch|tc|kr": "pemurnian {0}"
+	},
+	{
+		"id": "-1000006426",
+		"key": "statsrc_cut",
+		"en|ch|tc|kr": "dibatasi {0}"
+	},
+	{
+		"id": "-1000006427",
+		"key": "statsrc_resist_title",
+		"en|ch|tc|kr": "Status Dao of Creation"
+	},
+	{
+		"id": "-1000006428",
+		"key": "statsrc_nodoc",
+		"en|ch|tc|kr": "Dao of Creation tidak dimuat: tidak ada status."
+	},
+	{
+		"id": "-1000006429",
+		"key": "statsrc_resist",
+		"en|ch|tc|kr": "{0} {1}% (Taoist {2}%)"
+	},
+	{
+		"id": "-1000006430",
+		"key": "statsrc_resist_none",
+		"en|ch|tc|kr": "Tidak ada ketahanan terhadap statusnya."
+	},
+	{
+		"id": "-1000006431",
+		"key": "statsrc_inflict",
+		"en|ch|tc|kr": "{2} serangan: {0} {1}% ({3} dtk)"
+	},
+	{
+		"id": "-1000006432",
+		"key": "statsrc_inflict_none",
+		"en|ch|tc|kr": "Seranganmu tidak memberi status."
+	},
+	{
+		"id": "-1000006433",
+		"key": "status_Poison",
+		"en|ch|tc|kr": "Racun"
+	},
+	{
+		"id": "-1000006434",
+		"key": "status_Paralyze",
+		"en|ch|tc|kr": "Lumpuh"
+	},
+	{
+		"id": "-1000006435",
+		"key": "status_Burn",
+		"en|ch|tc|kr": "Terbakar"
+	},
+	{
+		"id": "-1000006436",
+		"key": "status_Bleed",
+		"en|ch|tc|kr": "Pendarahan"
+	},
+	{
+		"id": "-1000006437",
+		"key": "status_Weaken",
+		"en|ch|tc|kr": "Pelemahan"
+	},
+	{
+		"id": "-1000006438",
+		"key": "status_Knockback",
+		"en|ch|tc|kr": "Dorongan"
+	},
+	{
+		"id": "-1000006439",
+		"key": "status_Root",
+		"en|ch|tc|kr": "Terpaku"
+	},
+	{
+		"id": "-1000006440",
+		"key": "status_ArmorBreak",
+		"en|ch|tc|kr": "Pecah zirah"
+	},
+	{
+		"id": "-1000006441",
+		"key": "status_Stun",
+		"en|ch|tc|kr": "Pingsan"
+	},
+	{
+		"id": "-1000006442",
+		"key": "status_Seal",
+		"en|ch|tc|kr": "Segel"
+	},
+	{
+		"id": "-1000006443",
+		"key": "status_Blind",
+		"en|ch|tc|kr": "Buta"
+	},
+	{
+		"id": "-1000006444",
+		"key": "statsrc_battle",
+		"en|ch|tc|kr": "Pertarungan: {0}"
+	},
+	{
+		"id": "-1000006445",
+		"key": "statsrc_res_part",
+		"en|ch|tc|kr": "Tahan {0} {1}%"
+	},
+	{
+		"id": "-1000006446",
+		"key": "statsrc_top",
+		"en|ch|tc|kr": "Di level {0}: {1}"
+	},
+	{
+		"id": "-1000006447",
+		"key": "wardpill_n1",
+		"en|ch|tc|kr": "Pil Penawar Racun"
+	},
+	{
+		"id": "-1000006448",
+		"key": "wardpill_n2",
+		"en|ch|tc|kr": "Pil Penenang Roh"
+	},
+	{
+		"id": "-1000006449",
+		"key": "wardpill_n3",
+		"en|ch|tc|kr": "Pil Es-Api"
+	},
+	{
+		"id": "-1000006450",
+		"key": "wardpill_desc1",
+		"en|ch|tc|kr": "Dibawa di tas: tertelan sendiri dalam pertarungan saat racun atau pendarahan akan mengenaimu; menahan keduanya 60% selama 60 dtk (Dao of Creation)."
+	},
+	{
+		"id": "-1000006451",
+		"key": "wardpill_desc2",
+		"en|ch|tc|kr": "Dibawa di tas: tertelan sendiri dalam pertarungan saat pingsan, lumpuh, atau segel akan mengenaimu; menahannya 50% selama 60 dtk (Dao of Creation)."
+	},
+	{
+		"id": "-1000006452",
+		"key": "wardpill_desc3",
+		"en|ch|tc|kr": "Dibawa di tas: tertelan sendiri dalam pertarungan saat terbakar, kedinginan, atau beku akan mengenaimu; menahannya 50% selama 60 dtk (Dao of Creation)."
+	},
+	{
+		"id": "-1000006453",
+		"key": "log_ward_pill",
+		"en|ch|tc|kr": "{0} tertelan: statusnya ditahan {1}% selama {2} dtk."
+	},
+	{
+		"id": "-1000006454",
+		"key": "monst_trait_Swift",
+		"en|ch|tc|kr": "Gesit"
+	},
+	{
+		"id": "-1000006455",
+		"key": "monst_trait_Ironhide",
+		"en|ch|tc|kr": "Kulit Besi"
+	},
+	{
+		"id": "-1000006456",
+		"key": "monst_trait_Burning",
+		"en|ch|tc|kr": "Membara"
+	},
+	{
+		"id": "-1000006457",
+		"key": "monst_trait_Venomous",
+		"en|ch|tc|kr": "Berbisa"
+	},
+	{
+		"id": "-1000006458",
+		"key": "monst_trait_Frost",
+		"en|ch|tc|kr": "Beku"
+	},
+	{
+		"id": "-1000006460",
+		"key": "ach_title",
+		"en|ch|tc|kr": "Pencapaian"
+	},
+	{
+		"id": "-1000006467",
+		"key": "statsrc_achieve",
+		"en|ch|tc|kr": "Pencapaian"
+	},
+	{
+		"id": "-1000006461",
+		"key": "ach_button",
+		"en|ch|tc|kr": "Pencapaian: {0} aktif (-{1} P)"
+	},
+	{
+		"id": "-1000006462",
+		"key": "ach_cost",
+		"en|ch|tc|kr": "Biaya yang aktif: -{0} P"
+	},
+	{
+		"id": "-1000006463",
+		"key": "ach_tier_name",
+		"en|ch|tc|kr": "{0} · Tingkat {1}"
+	},
+	{
+		"id": "-1000006464",
+		"key": "ach_tier_cond",
+		"en|ch|tc|kr": "Raih \"{0}\" dalam save di tingkat kesulitan {1} atau lebih sulit dengan skor S&M minimal {2} P."
+	},
+	{
+		"id": "-1000006465",
+		"key": "ach_resist",
+		"en|ch|tc|kr": "Ketahanan {0} +{1} %"
+	},
+	{
+		"id": "-1000006466",
+		"key": "ach_stat_grade",
+		"en|ch|tc|kr": "{0} +{1} x ranah"
+	},
+	{
+		"id": "-1000006468",
+		"key": "log_achievements",
+		"en|ch|tc|kr": "{0} pencapaian dari permainan sebelumnya berlaku untuk kehidupan ini (skor S&M -{1} P)."
+	},
+	{
+		"id": "-1000006469",
+		"key": "log_story_disciples",
+		"en|ch|tc|kr": "{0} mengirimimu {1} murid dari sektenya; mereka bergabung dengan timmu."
+	},
+	{
+		"id": "-1000006470",
+		"key": "log_story_hostile_town",
+		"en|ch|tc|kr": "Para penjaga {0} ingat siapa yang membiarkan kota jatuh: mereka menyerangmu."
+	},
+	{
+		"id": "-1000006471",
+		"key": "log_story_spread",
+		"en|ch|tc|kr": "Teratai Merah menyebar: {0} jatuh di bawah kekuasaannya (pajak dua kali lipat)."
+	},
+	{
+		"id": "-1000006472",
+		"key": "log_story_ruled",
+		"en|ch|tc|kr": "Kamu memerintah {0} atas nama Teratai Merah."
+	},
+	{
+		"id": "-1000006473",
+		"key": "log_story_oxfist",
+		"en|ch|tc|kr": "Ia meninggalkan \"Tinju Kerbau\"-nya untukmu: {0}."
+	},
+	{
+		"id": "-1000006474",
+		"key": "log_story_rival_war",
+		"en|ch|tc|kr": "{0}, rivalmu, bergabung dengan musuh dalam perang kota ini."
+	},
+	{
+		"id": "-1000006475",
+		"key": "log_story_missed",
+		"en|ch|tc|kr": "Kisah \"{0}\": kamu tidak datang; momen itu berlalu tanpamu."
+	},
+	{
+		"id": "-1000006476",
+		"key": "log_story_disciple_uncle",
+		"en|ch|tc|kr": "{0}, murid {1}, memanggilmu \"paman\"."
+	},
+	{
+		"id": "-1000006477",
+		"key": "log_story_poisoned",
+		"en|ch|tc|kr": "Kisah \"{0}\": batu roh itu beracun; kamu kehilangan separuh kesehatan dan HP."
+	},
+	{
+		"id": "-1000006478",
+		"key": "ach_group_story",
+		"en|ch|tc|kr": "Taoist - Alur Cerita"
+	},
+	{
+		"id": "-1000006479",
+		"key": "ach_group_path",
+		"en|ch|tc|kr": "Taoist - Jalan"
+	},
+	{
+		"id": "-1000006480",
+		"key": "ach_own_story_first_n",
+		"en|ch|tc|kr": "Pada Suatu Masa"
+	},
+	{
+		"id": "-1000006481",
+		"key": "ach_own_story_first_c",
+		"en|ch|tc|kr": "Selesaikan sebuah alur cerita (akhir apa pun)."
+	},
+	{
+		"id": "-1000006482",
+		"key": "ach_own_story_line_n",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000006486",
+		"key": "ach_own_best_n",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000006483",
+		"key": "ach_own_story_line_c",
+		"en|ch|tc|kr": "Selesaikan alur cerita \"{0}\" (akhir apa pun)."
+	},
+	{
+		"id": "-1000006484",
+		"key": "ach_own_story_all_n",
+		"en|ch|tc|kr": "Semua Kisah Telah Diceritakan"
+	},
+	{
+		"id": "-1000006485",
+		"key": "ach_own_story_all_c",
+		"en|ch|tc|kr": "Selesaikan semua alur cerita dalam satu save (Q dan R hanya dihitung dengan Dao of Creation)."
+	},
+	{
+		"id": "-1000006487",
+		"key": "ach_own_best_c",
+		"en|ch|tc|kr": "Capai akhir \"{0}\" dari \"{1}\"."
+	},
+	{
+		"id": "-1000006488",
+		"key": "ach_own_endings_n",
+		"en|ch|tc|kr": "{0} Akhir"
+	},
+	{
+		"id": "-1000006489",
+		"key": "ach_own_endings_c",
+		"en|ch|tc|kr": "Capai {0} akhir alur cerita dalam satu save."
+	},
+	{
+		"id": "-1000006490",
+		"key": "ach_own_craft_n",
+		"en|ch|tc|kr": "Grandmaster {0}"
+	},
+	{
+		"id": "-1000006491",
+		"key": "ach_own_craft_c",
+		"en|ch|tc|kr": "Capai peringkat {1} keahlian {0}."
+	},
+	{
+		"id": "-1000006492",
+		"key": "ach_own_grand_artisan_n",
+		"en|ch|tc|kr": "Seratus Keahlian"
+	},
+	{
+		"id": "-1000006493",
+		"key": "ach_own_grand_artisan_c",
+		"en|ch|tc|kr": "Capai peringkat terakhir semua keahlian."
+	},
+	{
+		"id": "-1000006494",
+		"key": "ach_own_estate_first_n",
+		"en|ch|tc|kr": "Atap Milik Sendiri"
+	},
+	{
+		"id": "-1000006495",
+		"key": "ach_own_estate_first_c",
+		"en|ch|tc|kr": "Miliki rumah di sebuah kota."
+	},
+	{
+		"id": "-1000006496",
+		"key": "ach_own_estate_manor_n",
+		"en|ch|tc|kr": "Tuan Istana"
+	},
+	{
+		"id": "-1000006497",
+		"key": "ach_own_estate_manor_c",
+		"en|ch|tc|kr": "Miliki rumah dengan level tertinggi."
+	},
+	{
+		"id": "-1000006498",
+		"key": "ach_own_estate_three_n",
+		"en|ch|tc|kr": "Tiga Rumah"
+	},
+	{
+		"id": "-1000006499",
+		"key": "ach_own_estate_three_c",
+		"en|ch|tc|kr": "Miliki 3 rumah."
+	},
+	{
+		"id": "-1000006500",
+		"key": "ach_own_town_master_n",
+		"en|ch|tc|kr": "Penguasa Kota"
+	},
+	{
+		"id": "-1000006501",
+		"key": "ach_own_town_master_c",
+		"en|ch|tc|kr": "Jadilah penguasa sebuah kota."
+	},
+	{
+		"id": "-1000006502",
+		"key": "ach_own_town_masters3_n",
+		"en|ch|tc|kr": "Penguasa Tiga Kota"
+	},
+	{
+		"id": "-1000006503",
+		"key": "ach_own_town_masters3_c",
+		"en|ch|tc|kr": "Jadilah penguasa 3 kota sekaligus."
+	},
+	{
+		"id": "-1000006504",
+		"key": "ach_own_merit_first_n",
+		"en|ch|tc|kr": "Sebuah Kebaikan"
+	},
+	{
+		"id": "-1000006505",
+		"key": "ach_own_merit_first_c",
+		"en|ch|tc|kr": "Capai level jasa pertama."
+	},
+	{
+		"id": "-1000006506",
+		"key": "ach_own_merit_max_n",
+		"en|ch|tc|kr": "Jasa Tanpa Batas"
+	},
+	{
+		"id": "-1000006507",
+		"key": "ach_own_merit_max_c",
+		"en|ch|tc|kr": "Capai level jasa terakhir."
+	},
+	{
+		"id": "-1000006508",
+		"key": "ach_own_constitution_n",
+		"en|ch|tc|kr": "Tubuh yang Bangkit"
+	},
+	{
+		"id": "-1000006509",
+		"key": "ach_own_constitution_c",
+		"en|ch|tc|kr": "Bangkitkan sebuah konstitusi istimewa."
+	},
+	{
+		"id": "-1000006510",
+		"key": "ach_own_constitutions_all_n",
+		"en|ch|tc|kr": "Tubuh Selaksa Jalan"
+	},
+	{
+		"id": "-1000006511",
+		"key": "ach_own_constitutions_all_c",
+		"en|ch|tc|kr": "Bangkitkan semua konstitusi istimewa."
+	},
+	{
+		"id": "-1000006512",
+		"key": "ach_own_family_gen3_n",
+		"en|ch|tc|kr": "Generasi Ketiga"
+	},
+	{
+		"id": "-1000006513",
+		"key": "ach_own_family_gen3_c",
+		"en|ch|tc|kr": "Lanjutkan sebagai keturunan hingga generasi ke-3."
+	},
+	{
+		"id": "-1000006514",
+		"key": "ach_own_family_gen5_n",
+		"en|ch|tc|kr": "Klan Sepanjang Zaman"
+	},
+	{
+		"id": "-1000006515",
+		"key": "ach_own_family_gen5_c",
+		"en|ch|tc|kr": "Lanjutkan sebagai keturunan hingga generasi ke-5."
+	},
+	{
+		"id": "-1000006516",
+		"key": "ach_own_team5_n",
+		"en|ch|tc|kr": "Persaudaraan"
+	},
+	{
+		"id": "-1000006517",
+		"key": "ach_own_team5_c",
+		"en|ch|tc|kr": "Miliki 5 anggota dalam timmu."
+	},
+	{
+		"id": "-1000006518",
+		"key": "family_pregnant",
+		"en|ch|tc|kr": "Hamil"
+	},
+	{
+		"id": "-1000006519",
+		"key": "family_pregnant_desc",
+		"en|ch|tc|kr": "Sedang mengandung: serangan -20%, pertahanan -15%, HP maks -10%, MP maks -10% hingga melahirkan."
+	},
+	{
+		"id": "-1000006520",
+		"key": "family_pregnant_self",
+		"en|ch|tc|kr": "Kamu sedang mengandung anak {0}. Ia akan lahir dalam sekitar {1} bulan; sampai saat itu kekuatanmu berkurang."
+	},
+	{
+		"id": "-1000006521",
+		"key": "family_pregnant_news",
+		"en|ch|tc|kr": "Kabar baik! {0} sedang mengandung anakmu. Ia akan lahir dalam sekitar {1} bulan."
+	},
+	{
+		"id": "-1000006522",
+		"key": "family_birth_twins",
+		"en|ch|tc|kr": "Kabar baik! {0} telah melahirkan anak kembar, anak-anakmu. Dalam {1} tahun mereka cukup umur untuk menapaki jalan kultivasi."
+	},
+	{
+		"id": "-1000006523",
+		"key": "family_birth_self",
+		"en|ch|tc|kr": "Kamu telah melahirkan anak {0}. Dalam {1} tahun anak itu cukup umur untuk menapaki jalan kultivasi."
+	},
+	{
+		"id": "-1000006524",
+		"key": "family_birth_self_twins",
+		"en|ch|tc|kr": "Kamu telah melahirkan anak kembar, anak-anak {0}. Dalam {1} tahun mereka cukup umur untuk menapaki jalan kultivasi."
+	},
+	{
+		"id": "-1000006525",
+		"key": "log_family_pregnant",
+		"en|ch|tc|kr": "{0} sedang mengandung anak {1}"
+	},
+	{
+		"id": "-1000006526",
+		"key": "log_family_twins",
+		"en|ch|tc|kr": "{0} dan {1} dikaruniai anak kembar"
+	},
+	{
+		"id": "-1000006527",
+		"key": "family_night_btn",
+		"en|ch|tc|kr": "Keintiman"
+	},
+	{
+		"id": "-1000006528",
+		"key": "family_night_0",
+		"en|ch|tc|kr": "Kamu melewati malam yang lembut bersama {0}. Kehangatan bertahan di antara kalian hingga fajar."
+	},
+	{
+		"id": "-1000006529",
+		"key": "family_night_1",
+		"en|ch|tc|kr": "Kamu melewati malam bersama {0}, meski kelelahan menarik kalian berdua."
+	},
+	{
+		"id": "-1000006530",
+		"key": "family_night_2",
+		"en|ch|tc|kr": "Kamu berbaring bersama {0}, tetapi kalian berdua kelelahan; malam itu lebih terasa kewajiban daripada kenikmatan."
+	},
+	{
+		"id": "-1000006531",
+		"key": "family_night_3",
+		"en|ch|tc|kr": "Kamu mendatangi {0} lagi, tetapi tubuh kalian terkuras. {0} mendorongmu dengan lembut: \"Istirahatlah, sebelum kamu merusak fondasimu.\""
+	},
+	{
+		"id": "-1000006532",
+		"key": "family_night_pill",
+		"en|ch|tc|kr": "Kamu sudah menelan {0} sebelumnya."
+	},
+	{
+		"id": "-1000006533",
+		"key": "family_night_tired",
+		"en|ch|tc|kr": "Kelelahan: {0} (serangan, pertahanan, dan lainnya turun; hilang dengan istirahat)."
+	},
+	{
+		"id": "-1000006535",
+		"key": "family_fatigue_1",
+		"en|ch|tc|kr": "Letih"
+	},
+	{
+		"id": "-1000006536",
+		"key": "family_fatigue_2",
+		"en|ch|tc|kr": "Kelelahan"
+	},
+	{
+		"id": "-1000006537",
+		"key": "family_fatigue_3",
+		"en|ch|tc|kr": "Terkuras"
+	},
+	{
+		"id": "-1000006538",
+		"key": "family_fatigue_desc1",
+		"en|ch|tc|kr": "Terlalu banyak malam berturut-turut. Serangan, pertahanan, dan MP maks -5%. Hilang dengan istirahat (2 poin per bulan)."
+	},
+	{
+		"id": "-1000006539",
+		"key": "family_fatigue_desc2",
+		"en|ch|tc|kr": "Terkuras oleh gairah. Serangan, pertahanan, HP maks, dan MP maks -10%. Hilang dengan istirahat (2 poin per bulan)."
+	},
+	{
+		"id": "-1000006540",
+		"key": "family_fatigue_desc3",
+		"en|ch|tc|kr": "Esensi vital terkuras. Serangan, pertahanan, HP maks, dan MP maks -20%; pembuahan jauh lebih sulit. Hilang dengan istirahat (2 poin per bulan)."
+	},
+	{
+		"id": "-1000006541",
+		"key": "family_pill_n1",
+		"en|ch|tc|kr": "Pil Bunga Musim Semi"
+	},
+	{
+		"id": "-1000006542",
+		"key": "family_pill_n2",
+		"en|ch|tc|kr": "Pil Teratai Kembar"
+	},
+	{
+		"id": "-1000006543",
+		"key": "family_pill_n3",
+		"en|ch|tc|kr": "Pil Seratus Anak"
+	},
+	{
+		"id": "-1000006544",
+		"key": "family_pill_desc1",
+		"en|ch|tc|kr": "Pil ringan yang menghangatkan tubuh untuk pembuahan. Tertelan sendiri pada malam bersama pendamping Dao-mu: peluang pembuahan +2%. Diberikan kepada wanita yang bukan pasanganmu, itu penghinaan; pria menerimanya dengan senang hati."
+	},
+	{
+		"id": "-1000006545",
+		"key": "family_pill_desc2",
+		"en|ch|tc|kr": "Pil halus yang menyelaraskan yin dan yang. Tertelan sendiri pada malam bersama pendamping Dao-mu: peluang pembuahan +4%. Diberikan kepada wanita yang bukan pasanganmu, itu penghinaan; pria menerimanya dengan senang hati."
+	},
+	{
+		"id": "-1000006546",
+		"key": "family_pill_desc3",
+		"en|ch|tc|kr": "Pil langka yang dicari setiap klan yang mendambakan pewaris. Tertelan sendiri pada malam bersama pendamping Dao-mu: peluang pembuahan +6%. Diberikan kepada wanita yang bukan pasanganmu, itu penghinaan; pria menerimanya dengan senang hati."
+	},
+	{
+		"id": "-1000006547",
+		"key": "family_gift_offended",
+		"en|ch|tc|kr": "Wajah {0} memerah karena marah: \"Kau kira aku ini apa?!\" (keakraban {1:+0;-0})"
+	},
+	{
+		"id": "-1000006548",
+		"key": "family_gift_man",
+		"en|ch|tc|kr": "{0} menyeringai dan mengantongi pil itu: \"Hadiah yang perhatian, kawan!\" (keakraban {1:+0;-0})"
+	},
+	{
+		"id": "-1000006549",
+		"key": "family_gift_partner",
+		"en|ch|tc|kr": "{0} tersipu, lalu tersenyum dan menyembunyikan pil itu di lengan bajunya. (keakraban {1:+0;-0})"
+	},
+	{
+		"id": "-1000006550",
+		"key": "log_family_fatigue",
+		"en|ch|tc|kr": "Kelelahan setelah semalam: {0}"
+	},
+	{
+		"id": "-1000006551",
+		"key": "log_family_pill",
+		"en|ch|tc|kr": "Menelan {0} sebelum malam itu"
+	},
+	{
+		"id": "-1000006552",
+		"key": "family_life_intim",
+		"en|ch|tc|kr": "(Keakraban {0}: {1:+0;-0})"
+	},
+	{
+		"id": "-1000006611",
+		"key": "wanted_refuse_town",
+		"en|ch|tc|kr": "Ha! Hadiah buronan untukku, di luar sini? Tidak ada papan buronan di alam liar. Pergilah ke kota: papannya menerima hadiah itu, dan hanya kota itu yang akan memburuku."
+	},
+	{
+		"id": "-1000006612",
+		"key": "wanted_refuse_posted",
+		"en|ch|tc|kr": "Sudah ada harga atas kepalaku di {0}. Papan mereka hanya menerima satu hadiah per orang: tunggu sampai diklaim atau kedaluwarsa."
+	},
+	{
+		"id": "-1000006613",
+		"key": "wanted_refuse_budget",
+		"en|ch|tc|kr": "Kamu akan membayar hadiahku dari kas {0} sebagai penguasanya, tetapi kepalaku butuh {1:#,##0} batu roh (hadiah dan biaya papan) dan kasnya hanya berisi {2:#,##0}."
+	},
+	{
+		"id": "-1000006614",
+		"key": "wanted_refuse_purse",
+		"en|ch|tc|kr": "Kepalaku bernilai setidaknya {0:#,##0} batu roh. Untuk memasangnya kamu membayar {1:#,##0} sekarang (deposit pemburu dan biaya papan untuk {3} bulan), dan kantongmu hanya berisi {2:#,##0}. Kembalilah saat lebih kaya."
+	},
+	{
+		"id": "-1000006615",
+		"key": "wanted_refuse_o1",
+		"en|ch|tc|kr": "Begitu."
+	},
+	{
+		"id": "-1000006616",
+		"key": "hire_refuse_member",
+		"en|ch|tc|kr": "Kamu sudah berjalan di bawah panji pemimpin lain. Tinggalkan tim itu dulu; lalu kita bisa bicara soal pergi bersama."
+	},
+	{
+		"id": "-1000006617",
+		"key": "hire_refuse_stones",
+		"en|ch|tc|kr": "Pedangku tidak gratis: aku minta {0:#,##0} batu roh untuk bergabung denganmu, dan kantongmu hanya berisi {1:#,##0}. Teman sejati (keakraban {2}+) akan kuikuti tanpa bayaran."
+	},
+	{
+		"id": "-1000006618",
+		"key": "hire_refuse_reputation",
+		"en|ch|tc|kr": "Namamu belum cukup dikenal: aku hanya mengikuti orang dengan reputasi {0:#,##0} atau lebih, dan kamu punya {1:#,##0}."
+	},
+	{
+		"id": "-1000006619",
+		"key": "hire_refuse_o1",
+		"en|ch|tc|kr": "Mengerti."
+	},
+	{
+		"id": "-1000006620",
+		"key": "family_life_meal",
+		"en|ch|tc|kr": "{0} meletakkan panci yang mengepul di meja dan menyeka tangannya di lengan baju. \"Rebusan herbal roh! Yah... herbalnya memang herbal roh. Apa yang terjadi setelahnya cukup aku dan tungku yang tahu.\""
+	},
+	{
+		"id": "-1000006621",
+		"key": "family_life_meal_o1",
+		"en|ch|tc|kr": "Cicipi dengan berani"
+	},
+	{
+		"id": "-1000006622",
+		"key": "family_life_meal_o2",
+		"en|ch|tc|kr": "\"Kenapa tungkunya berasap?\""
+	},
+	{
+		"id": "-1000006623",
+		"key": "family_life_meal_o3",
+		"en|ch|tc|kr": "\"Aku sudah makan di penginapan.\""
+	},
+	{
+		"id": "-1000006624",
+		"key": "family_life_meal_taste",
+		"en|ch|tc|kr": "Rasanya... renyah. Rebusan seharusnya tidak renyah. {0} memperhatikanmu mengunyah dengan mata berbinar penuh harap."
+	},
+	{
+		"id": "-1000006625",
+		"key": "family_life_meal_taste_o1",
+		"en|ch|tc|kr": "\"Enak! Rasanya seperti di rumah.\""
+	},
+	{
+		"id": "-1000006626",
+		"key": "family_life_meal_taste_o2",
+		"en|ch|tc|kr": "\"Jujur? Rasanya... menarik.\""
+	},
+	{
+		"id": "-1000006627",
+		"key": "family_life_meal_honest",
+		"en|ch|tc|kr": "{0} menyipitkan mata. \"Menarik. Seperti racun yang belum pernah kamu temui?\""
+	},
+	{
+		"id": "-1000006628",
+		"key": "family_life_meal_honest_o1",
+		"en|ch|tc|kr": "\"Seperti harta yang belum pernah kutemui!\""
+	},
+	{
+		"id": "-1000006629",
+		"key": "family_life_meal_honest_o2",
+		"en|ch|tc|kr": "\"...Seperti racun, ya.\""
+	},
+	{
+		"id": "-1000006630",
+		"key": "family_life_meal_smoke",
+		"en|ch|tc|kr": "{0} berbalik. \"Nasinya!\" Bersama kalian menyelamatkan apa yang bisa diselamatkan: setengah panci nasi dan sebagian besar alismu."
+	},
+	{
+		"id": "-1000006631",
+		"key": "family_life_meal_smoke_o1",
+		"en|ch|tc|kr": "Tertawa dan memasak bersama"
+	},
+	{
+		"id": "-1000006632",
+		"key": "family_life_meal_smoke_o2",
+		"en|ch|tc|kr": "Beli mi dari penginapan"
+	},
+	{
+		"id": "-1000006633",
+		"key": "family_life_meal_end_inn",
+		"en|ch|tc|kr": "{0} menatapmu. Lalu pancinya. Lalu kamu. \"Penginapan.\" Kalian makan malam kedua dalam keheningan total."
+	},
+	{
+		"id": "-1000006634",
+		"key": "family_life_meal_end_home",
+		"en|ch|tc|kr": "{0} berseri-seri begitu cerah sampai kamu hampir melupakan renyahnya. \"Kalau begitu akan kubuat setiap hari!\" Kamu khawatir akan gigimu, tetapi tetap tersenyum."
+	},
+	{
+		"id": "-1000006635",
+		"key": "family_life_meal_end_treasure",
+		"en|ch|tc|kr": "{0} mendengus tertawa. \"Pandai bicara. Makanlah, pemburu harta.\" Kamu menghabiskan mangkuknya. Sampai remah renyah terakhir."
+	},
+	{
+		"id": "-1000006636",
+		"key": "family_life_meal_end_poison",
+		"en|ch|tc|kr": "Hening. Lalu {0} mencicipinya, tersedak, dan tertawa terbahak-bahak. \"Astaga, ini MEMANG racun!\" Makan malamnya roti dan tawa."
+	},
+	{
+		"id": "-1000006637",
+		"key": "family_life_meal_end_together",
+		"en|ch|tc|kr": "Kalian memasak berdampingan, siku beradu, tepung di mana-mana. Makanannya terlambat, sederhana, dan yang terbaik yang kamu santap dalam beberapa bulan."
+	},
+	{
+		"id": "-1000006638",
+		"key": "family_life_meal_end_noodles",
+		"en|ch|tc|kr": "Kalian makan mi penginapan di ambang pintu. {0} mencuri telur dari mangkukmu tanpa sepatah kata. Adil."
+	},
+	{
+		"id": "-1000006639",
+		"key": "family_life_quarrel",
+		"en|ch|tc|kr": "{0} sedang menyapu halaman dengan sangat berisik. Sangat, sangat berisik. Saat kamu menyapa, sapu yang menjawab."
+	},
+	{
+		"id": "-1000006640",
+		"key": "family_life_quarrel_o1",
+		"en|ch|tc|kr": "\"Apa aku... berbuat sesuatu?\""
+	},
+	{
+		"id": "-1000006641",
+		"key": "family_life_quarrel_o2",
+		"en|ch|tc|kr": "Menyelinap ke ruang kultivasi"
+	},
+	{
+		"id": "-1000006642",
+		"key": "family_life_quarrel_what",
+		"en|ch|tc|kr": "\"Berbuat sesuatu? Kamu TIDAK berbuat APA-APA. Tiga bulan. Tak satu surat pun. Aku lebih banyak bicara dengan ayam daripada denganmu.\""
+	},
+	{
+		"id": "-1000006643",
+		"key": "family_life_quarrel_what_o1",
+		"en|ch|tc|kr": "Minta maaf dengan tulus"
+	},
+	{
+		"id": "-1000006644",
+		"key": "family_life_quarrel_what_o2",
+		"en|ch|tc|kr": "\"Tapi ayam itu pendengar yang baik.\""
+	},
+	{
+		"id": "-1000006645",
+		"key": "family_life_quarrel_what_o3",
+		"en|ch|tc|kr": "Keluarkan hadiah ({0} batu roh)"
+	},
+	{
+		"id": "-1000006646",
+		"key": "family_life_quarrel_hide",
+		"en|ch|tc|kr": "Sesaat kemudian pintu bergeser terbuka. {0} meletakkan secangkir teh, berkata \"Nikmati KESENDIRIANMU\", lalu menutupnya. Tehnya dingin. Disengaja."
+	},
+	{
+		"id": "-1000006647",
+		"key": "family_life_quarrel_hide_o1",
+		"en|ch|tc|kr": "Keluar dan minta maaf"
+	},
+	{
+		"id": "-1000006648",
+		"key": "family_life_quarrel_hide_o2",
+		"en|ch|tc|kr": "Minum teh dingin itu dan lanjut berkultivasi"
+	},
+	{
+		"id": "-1000006649",
+		"key": "family_life_quarrel_sorry",
+		"en|ch|tc|kr": "Kamu mengambil sapu dari tangan {0} dengan lembut. \"Maaf. Seharusnya aku menulis surat. Aku merindukanmu setiap hari.\" {0} terisak. \"...Setiap hari?\""
+	},
+	{
+		"id": "-1000006650",
+		"key": "family_life_quarrel_sorry_o1",
+		"en|ch|tc|kr": "\"Setiap hari, tanpa kecuali.\""
+	},
+	{
+		"id": "-1000006651",
+		"key": "family_life_quarrel_sorry_o2",
+		"en|ch|tc|kr": "\"Yah... hampir setiap hari.\""
+	},
+	{
+		"id": "-1000006652",
+		"key": "family_life_quarrel_chickens",
+		"en|ch|tc|kr": "{0} menatapmu. Lalu sapu itu mengenaimu, pelan tapi sangat tepat, tiga kali."
+	},
+	{
+		"id": "-1000006653",
+		"key": "family_life_quarrel_chickens_o1",
+		"en|ch|tc|kr": "Menyerah dan peluk {0}"
+	},
+	{
+		"id": "-1000006654",
+		"key": "family_life_quarrel_chickens_o2",
+		"en|ch|tc|kr": "Lari"
+	},
+	{
+		"id": "-1000006655",
+		"key": "family_life_quarrel_end_gift",
+		"en|ch|tc|kr": "{0} menerima hadiah itu dengan \"hmph\" yang keras. Lalu membolak-baliknya dua kali, dan senyum lolos meski sudah ditahan sekuat tenaga."
+	},
+	{
+		"id": "-1000006656",
+		"key": "family_life_quarrel_end_empty",
+		"en|ch|tc|kr": "Kamu merogoh kantong dengan sangat percaya diri. Kosong. {0} melihat tanganmu keluar dengan hampa, dan menyapu lebih keras lagi."
+	},
+	{
+		"id": "-1000006657",
+		"key": "family_life_quarrel_end_cold",
+		"en|ch|tc|kr": "Kamu berkultivasi. Tehnya dingin. Makan malamnya dingin. Ranjang malam ini juga dingin."
+	},
+	{
+		"id": "-1000006658",
+		"key": "family_life_quarrel_end_everyday",
+		"en|ch|tc|kr": "{0} memukul dadamu, tidak terlalu keras, lalu bersandar di sana. \"Lain kali, tulis surat. Satu baris saja. Meski hanya 'masih hidup'.\""
+	},
+	{
+		"id": "-1000006659",
+		"key": "family_life_quarrel_end_most",
+		"en|ch|tc|kr": "{0} mengerang dan tertawa sekaligus. \"Hampir setiap hari. Hebat. Kuterima, dasar bodoh.\""
+	},
+	{
+		"id": "-1000006660",
+		"key": "family_life_quarrel_end_hug",
+		"en|ch|tc|kr": "Kamu memeluk seseorang dan sebatang sapu sekaligus. Setelah beberapa saat, hanya sapunya yang masih marah."
+	},
+	{
+		"id": "-1000006661",
+		"key": "family_life_quarrel_end_run",
+		"en|ch|tc|kr": "Kamu lari. {0} mengejarmu dua kali mengelilingi halaman. Para tetangga bertepuk tangan. Kamu tidur di gudang kayu."
+	},
+	{
+		"id": "-1000006662",
+		"key": "family_life_jealous",
+		"en|ch|tc|kr": "{0} sedang menggosok pedang. {0} tidak memakai pedang. \"Jadi,\" datang pertanyaan itu, tanpa menoleh, \"siapa {1}?\""
+	},
+	{
+		"id": "-1000006663",
+		"key": "family_life_jealous_o1",
+		"en|ch|tc|kr": "\"Teman. Hanya teman.\""
+	},
+	{
+		"id": "-1000006664",
+		"key": "family_life_jealous_o2",
+		"en|ch|tc|kr": "\"Kamu... cemburu?\""
+	},
+	{
+		"id": "-1000006665",
+		"key": "family_life_jealous_o3",
+		"en|ch|tc|kr": "\"Bukan urusanmu.\""
+	},
+	{
+		"id": "-1000006666",
+		"key": "family_life_jealous_friend",
+		"en|ch|tc|kr": "\"Teman.\" Gosokannya makin cepat. \"Teman yang kamu ajak tertawa di kedai teh. Aku dengar. Semua orang dengar.\""
+	},
+	{
+		"id": "-1000006667",
+		"key": "family_life_jealous_friend_o1",
+		"en|ch|tc|kr": "Jelaskan semuanya dengan jujur"
+	},
+	{
+		"id": "-1000006668",
+		"key": "family_life_jealous_friend_o2",
+		"en|ch|tc|kr": "Bersumpah menjauhi {1}"
+	},
+	{
+		"id": "-1000006669",
+		"key": "family_life_jealous_jealous",
+		"en|ch|tc|kr": "\"Cemburu? Aku?\" Pedangnya berdecit. \"Aku kultivator berhati tenang.\" Pedangnya berdecit lagi, lebih keras."
+	},
+	{
+		"id": "-1000006670",
+		"key": "family_life_jealous_jealous_o1",
+		"en|ch|tc|kr": "\"Kamu imut kalau sedang cemburu.\""
+	},
+	{
+		"id": "-1000006671",
+		"key": "family_life_jealous_jealous_o2",
+		"en|ch|tc|kr": "Jelaskan dengan jujur"
+	},
+	{
+		"id": "-1000006672",
+		"key": "family_life_jealous_end_trust",
+		"en|ch|tc|kr": "{0} mendengarkan sampai habis, meletakkan pedang, dan menghela napas. \"Baiklah. Aku percaya. Tapi lain kali kamu ke kedai teh, aku ikut.\""
+	},
+	{
+		"id": "-1000006673",
+		"key": "family_life_jealous_end_doubt",
+		"en|ch|tc|kr": "{0} tidak percaya sepatah kata pun. Pedang itu digosok semalaman. Kamu bisa mendengarnya dari kamar tidur."
+	},
+	{
+		"id": "-1000006674",
+		"key": "family_life_jealous_end_swear",
+		"en|ch|tc|kr": "Kamu bersumpah menjauhi {1}. {0} meletakkan pedang dan bergelayut di lenganmu sepanjang malam. {1} akan mendengarnya, dan tidak akan senang."
+	},
+	{
+		"id": "-1000006675",
+		"key": "family_life_jealous_end_cute",
+		"en|ch|tc|kr": "{0} memerah sampai ke telinga dan mengancammu dengan pedang. Itu ancaman paling menggemaskan yang pernah kamu terima."
+	},
+	{
+		"id": "-1000006676",
+		"key": "family_life_jealous_end_cold",
+		"en|ch|tc|kr": "Mata {0} memerah. \"Kalau begitu aku juga bukan urusanmu.\" Pintu tertutup pelan. Itu lebih buruk daripada dibanting."
+	},
+	{
+		"id": "-1000006677",
+		"key": "family_life_ill",
+		"en|ch|tc|kr": "{0} bersin, dan kilat kecil melesat keluar dari hidungnya. Serangan balik qi: demam, menggigil, dan rupanya, percikan api."
+	},
+	{
+		"id": "-1000006678",
+		"key": "family_life_ill_o1",
+		"en|ch|tc|kr": "Tidurkan {0} dan temani"
+	},
+	{
+		"id": "-1000006679",
+		"key": "family_life_ill_o2",
+		"en|ch|tc|kr": "Beli obat terbaik ({0} batu roh)"
+	},
+	{
+		"id": "-1000006680",
+		"key": "family_life_ill_o3",
+		"en|ch|tc|kr": "\"Kamu akan baik-baik saja, aku harus berkultivasi.\""
+	},
+	{
+		"id": "-1000006681",
+		"key": "family_life_ill_bed",
+		"en|ch|tc|kr": "\"Aku baik-baik saja,\" kata {0}, dari balik tiga selimut. \"Pergilah berkultivasi.\" Lalu, lebih pelan: \"...Temani sebentar?\""
+	},
+	{
+		"id": "-1000006682",
+		"key": "family_life_ill_bed_o1",
+		"en|ch|tc|kr": "Buatkan bubur untuk {0}"
+	},
+	{
+		"id": "-1000006683",
+		"key": "family_life_ill_bed_o2",
+		"en|ch|tc|kr": "Ceritakan bagaimana kalian bertemu"
+	},
+	{
+		"id": "-1000006684",
+		"key": "family_life_ill_congee",
+		"en|ch|tc|kr": "Buburmu... kental. Sangat kental. Sendoknya berdiri sendiri. {0} menatapnya dengan penuh hormat."
+	},
+	{
+		"id": "-1000006685",
+		"key": "family_life_ill_congee_o1",
+		"en|ch|tc|kr": "\"Ini kekentalan obat.\""
+	},
+	{
+		"id": "-1000006686",
+		"key": "family_life_ill_congee_o2",
+		"en|ch|tc|kr": "Suapi sesendok demi sesendok"
+	},
+	{
+		"id": "-1000006687",
+		"key": "family_life_ill_end_medicine",
+		"en|ch|tc|kr": "Obatnya bekerja cepat. Menjelang malam {0} sudah duduk, tanpa percikan, dan mengeluh kamu membayar terlalu mahal. Memang benar."
+	},
+	{
+		"id": "-1000006688",
+		"key": "family_life_ill_end_nomoney",
+		"en|ch|tc|kr": "Si tabib menertawakan kantongmu. Kamu pulang dengan sekantong herbal gratis dan ceramah. {0} pulih perlahan, sedikit kecewa."
+	},
+	{
+		"id": "-1000006689",
+		"key": "family_life_ill_end_alone",
+		"en|ch|tc|kr": "{0} pulih sendirian. Penyakit itu merenggut setahun umurnya, dan sedikit kehangatan dari cara {0} menatapmu."
+	},
+	{
+		"id": "-1000006690",
+		"key": "family_life_ill_end_story",
+		"en|ch|tc|kr": "Kamu menceritakan bagaimana kalian bertemu: dengan buruk, lengkap dengan efek suara. {0} mengoreksi setiap detail dan tertidur sambil tersenyum di tengah koreksi ketiga."
+	},
+	{
+		"id": "-1000006691",
+		"key": "family_life_ill_end_thick",
+		"en|ch|tc|kr": "{0} tertawa sampai terbatuk, menghabiskan setiap suap, dan demamnya turun keesokan pagi. Kekentalan obat, memang."
+	},
+	{
+		"id": "-1000006692",
+		"key": "family_life_ill_end_feed",
+		"en|ch|tc|kr": "Kamu meniup setiap sendok. {0} pura-pura mengeluh dan membuka mulut setiap kali. Demamnya turun keesokan pagi."
+	},
+	{
+		"id": "-1000006693",
+		"key": "family_life_anniv",
+		"en|ch|tc|kr": "Kamu pulang dan mendapati lilin di mana-mana dan {0} dalam jubah terbaiknya. \"Kamu tahu hari ini hari apa?\" Ada bahaya dalam senyum itu."
+	},
+	{
+		"id": "-1000006694",
+		"key": "family_life_anniv_o1",
+		"en|ch|tc|kr": "\"Tentu! Hari jadi kita.\""
+	},
+	{
+		"id": "-1000006695",
+		"key": "family_life_anniv_o2",
+		"en|ch|tc|kr": "\"...Selasa?\""
+	},
+	{
+		"id": "-1000006696",
+		"key": "family_life_anniv_yes",
+		"en|ch|tc|kr": "Senyum {0} menjadi senyum sungguhan. \"Jawaban benar. Lalu? Mana hadiahku?\""
+	},
+	{
+		"id": "-1000006697",
+		"key": "family_life_anniv_yes_o1",
+		"en|ch|tc|kr": "Pesta di kota ({0} batu roh)"
+	},
+	{
+		"id": "-1000006698",
+		"key": "family_life_anniv_yes_o2",
+		"en|ch|tc|kr": "Bunga yang dipetik di jalan pulang"
+	},
+	{
+		"id": "-1000006699",
+		"key": "family_life_anniv_yes_o3",
+		"en|ch|tc|kr": "\"Akulah hadiahnya.\""
+	},
+	{
+		"id": "-1000006700",
+		"key": "family_life_anniv_tuesday",
+		"en|ch|tc|kr": "Lilin-lilin berkedip. Mata {0} berkedut. \"Selasa.\""
+	},
+	{
+		"id": "-1000006701",
+		"key": "family_life_anniv_tuesday_o1",
+		"en|ch|tc|kr": "\"...Selasa, hari jadi kita! Kena kamu!\""
+	},
+	{
+		"id": "-1000006702",
+		"key": "family_life_anniv_tuesday_o2",
+		"en|ch|tc|kr": "Berlutut dan mohon ampun"
+	},
+	{
+		"id": "-1000006703",
+		"key": "family_life_anniv_end_feast",
+		"en|ch|tc|kr": "Pesta, lentera, pemusik yang hanya tahu dua lagu. {0} ikut menyanyikan keduanya, sumbang, dan akan mengingat malam ini bertahun-tahun."
+	},
+	{
+		"id": "-1000006704",
+		"key": "family_life_anniv_end_stroll",
+		"en|ch|tc|kr": "Kantongmu tidak setuju dengan pesta. Kalian malah berjalan-jalan di jalanan berlentera, berbagi satu ubi bakar. {0} bilang ini lebih baik daripada pesta. Hampir."
+	},
+	{
+		"id": "-1000006705",
+		"key": "family_life_anniv_end_flower",
+		"en|ch|tc|kr": "Bunganya agak penyok. {0} tetap menyelipkannya di balik telinga dan menolak melepasnya sepanjang malam."
+	},
+	{
+		"id": "-1000006706",
+		"key": "family_life_anniv_end_me",
+		"en|ch|tc|kr": "{0} menatapmu dari atas ke bawah, sangat perlahan. \"...Bisa diterima. Nyaris.\" Lalu {0} menarikmu dengan kerah."
+	},
+	{
+		"id": "-1000006707",
+		"key": "family_life_anniv_end_save",
+		"en|ch|tc|kr": "{0} hampir percaya. Hampir. \"Penyelamatan yang bagus. Tapi kamu tetap tidur di sisi ranjang yang dingin.\""
+	},
+	{
+		"id": "-1000006708",
+		"key": "family_life_anniv_end_kneel",
+		"en|ch|tc|kr": "Kamu berlutut. {0} meniup lilin satu per satu, perlahan, sambil menatapmu. Tahun depan kamu akan ingat. Kamu akan ingat selamanya."
+	},
+	{
+		"id": "-1000006709",
+		"key": "family_life_dual",
+		"en|ch|tc|kr": "{0} duduk bersila di ranjang dan menepuk tempat di depannya. \"Kultivasi ganda malam ini. Hanya qi! ...Sebagian besar qi.\""
+	},
+	{
+		"id": "-1000006710",
+		"key": "family_life_dual_o1",
+		"en|ch|tc|kr": "Duduk"
+	},
+	{
+		"id": "-1000006711",
+		"key": "family_life_dual_o2",
+		"en|ch|tc|kr": "Tolak dengan sopan"
+	},
+	{
+		"id": "-1000006712",
+		"key": "family_life_dual_sit",
+		"en|ch|tc|kr": "Telapak bertemu telapak, qi-mu bertemu qi {0}, hangat dan mantap. Lalu, dalam keheningan meditasi yang terdalam, perut {0} berbunyi."
+	},
+	{
+		"id": "-1000006713",
+		"key": "family_life_dual_sit_o1",
+		"en|ch|tc|kr": "Tetap fokus"
+	},
+	{
+		"id": "-1000006714",
+		"key": "family_life_dual_sit_o2",
+		"en|ch|tc|kr": "Tertawa terbahak-bahak"
+	},
+	{
+		"id": "-1000006715",
+		"key": "family_life_dual_end_no",
+		"en|ch|tc|kr": "{0} menghela napas dramatis dan menjatuhkan diri ke bantal. \"Baiklah. Aku berkultivasi dengan kucing saja.\""
+	},
+	{
+		"id": "-1000006716",
+		"key": "family_life_dual_end_focus",
+		"en|ch|tc|kr": "Kamu menahan tawa dan menuntun qi hingga fajar. Kamu mendapat {2} exp; {0} juga makin kuat. Kalian berdua kelelahan, dan kalian berdua tersenyum."
+	},
+	{
+		"id": "-1000006717",
+		"key": "family_life_dual_end_laugh",
+		"en|ch|tc|kr": "Qi buyar saat kalian berdua ambruk tertawa. Kalian mengulang tiga kali. Saat fajar kamu tetap mendapat {2} exp, dan masing-masing cegukan."
+	},
+	{
+		"id": "-1000006718",
+		"key": "family_life_stars",
+		"en|ch|tc|kr": "{0} menyeretmu naik ke atap dengan selimut dan dua cawan arak. \"Lihat, bintang-bintang keluar. Bersikaplah romantis.\""
+	},
+	{
+		"id": "-1000006719",
+		"key": "family_life_stars_o1",
+		"en|ch|tc|kr": "Namai sebuah bintang dengan nama {0}"
+	},
+	{
+		"id": "-1000006720",
+		"key": "family_life_stars_o2",
+		"en|ch|tc|kr": "Tunjukkan bahwa atapnya bocor"
+	},
+	{
+		"id": "-1000006721",
+		"key": "family_life_stars_o3",
+		"en|ch|tc|kr": "Kembali berkultivasi"
+	},
+	{
+		"id": "-1000006722",
+		"key": "family_life_stars_name",
+		"en|ch|tc|kr": "\"Yang itu,\" katamu sambil menunjuk. \"Kunamai dengan namamu.\" {0} menyipitkan mata. \"Itu lentera di atap sebelah.\""
+	},
+	{
+		"id": "-1000006723",
+		"key": "family_life_stars_name_o1",
+		"en|ch|tc|kr": "\"Lentera yang sangat terang. Sepertimu.\""
+	},
+	{
+		"id": "-1000006724",
+		"key": "family_life_stars_name_o2",
+		"en|ch|tc|kr": "Cium {0} alih-alih menjawab"
+	},
+	{
+		"id": "-1000006725",
+		"key": "family_life_stars_roof",
+		"en|ch|tc|kr": "{0} menatapmu lama. \"Aku membawakanmu arak di bawah bintang, dan kamu bicara soal atap.\""
+	},
+	{
+		"id": "-1000006726",
+		"key": "family_life_stars_roof_o1",
+		"en|ch|tc|kr": "\"...Besok kuperbaiki. Demi kita.\""
+	},
+	{
+		"id": "-1000006727",
+		"key": "family_life_stars_roof_o2",
+		"en|ch|tc|kr": "Perbaiki atap sekarang juga"
+	},
+	{
+		"id": "-1000006728",
+		"key": "family_life_stars_end_leave",
+		"en|ch|tc|kr": "{0} tetap sendirian di atap sedikit lebih lama, meminum kedua cawan arak. Bintang-bintang tidak peduli. {0} peduli."
+	},
+	{
+		"id": "-1000006729",
+		"key": "family_life_stars_end_lantern",
+		"en|ch|tc|kr": "{0} tertawa dan menarik selimut menutupi kalian berdua. Kamu menamai setiap lentera di kota dengan nama {0}, satu per satu, hingga fajar."
+	},
+	{
+		"id": "-1000006730",
+		"key": "family_life_stars_end_night",
+		"en|ch|tc|kr": "Araknya terlupakan. Bintang-bintang juga. Atap, ternyata, bukan tempat paling nyaman, jadi kalian tidak lama di sana."
+	},
+	{
+		"id": "-1000006731",
+		"key": "family_life_stars_end_kiss",
+		"en|ch|tc|kr": "Kamu mencium {0} di bawah bintang, dengan lembut, mengingat si kecil. {0} bersandar di bahumu hingga langit memucat."
+	},
+	{
+		"id": "-1000006732",
+		"key": "family_life_stars_end_tomorrow",
+		"en|ch|tc|kr": "{0} mengerang, lalu tertawa dan bersandar di bahumu. \"Kamu kultivator paling tidak romantis di kolong langit. Tapi milikku.\""
+	},
+	{
+		"id": "-1000006733",
+		"key": "family_life_stars_end_fix",
+		"en|ch|tc|kr": "Kamu memperbaiki atap di bawah cahaya bintang sementara {0} meminum kedua cawan arak dan bersorak untuk setiap paku. Anehnya, malam itu indah."
+	},
+	{
+		"id": "-1000006734",
+		"key": "family_life_crave",
+		"en|ch|tc|kr": "Tengah malam. {0} mengguncangmu hingga bangun. \"Bayinya mau Persik Madu Giok.\" \"...Bayinya bilang begitu?\" \"Bayinya sangat jelas.\""
+	},
+	{
+		"id": "-1000006735",
+		"key": "family_life_crave_o1",
+		"en|ch|tc|kr": "Cari di pasar malam ({0} batu roh)"
+	},
+	{
+		"id": "-1000006736",
+		"key": "family_life_crave_o2",
+		"en|ch|tc|kr": "\"Bisakah bayinya menunggu sampai pagi?\""
+	},
+	{
+		"id": "-1000006737",
+		"key": "family_life_crave_wait",
+		"en|ch|tc|kr": "{0} terisak. Lalu, sangat pelan: \"Anak kita akan tumbuh dengan tahu kamu tidak mau dia punya persik.\""
+	},
+	{
+		"id": "-1000006738",
+		"key": "family_life_crave_wait_o1",
+		"en|ch|tc|kr": "Bangun dan pergi"
+	},
+	{
+		"id": "-1000006739",
+		"key": "family_life_crave_wait_o2",
+		"en|ch|tc|kr": "Tawarkan lobak acar sebagai gantinya"
+	},
+	{
+		"id": "-1000006740",
+		"key": "family_life_crave_end_peach",
+		"en|ch|tc|kr": "Kamu kembali saat fajar membawa persik, terengah-engah. {0} menghabiskannya dalam empat gigitan, menangis sedikit, dan menyatakanmu pasangan terbaik di kolong langit."
+	},
+	{
+		"id": "-1000006741",
+		"key": "family_life_crave_end_berries",
+		"en|ch|tc|kr": "Tak ada uang untuk Persik Madu Giok; kamu kembali dengan buah beri liar dan tangan tergores. {0} tertawa, menghabiskan semuanya, dan mencium goresanmu."
+	},
+	{
+		"id": "-1000006742",
+		"key": "family_life_crave_end_radish",
+		"en|ch|tc|kr": "{0} memandang lobak itu. Lobak itu balas memandang. Beberapa tarikan napas kemudian lobaknya lenyap, dan {0} minta satu lagi. Kehamilan itu misteri."
+	},
+	{
+		"id": "-1000006743",
+		"key": "family_night_noenergy",
+		"en|ch|tc|kr": "{0} menatapmu dan menggeleng. \"Kamu hampir tak bisa berdiri. Tidurlah dulu.\" (stamina dibutuhkan {1}, tersisa {2})"
+	},
+	{
+		"id": "-1000006744",
+		"key": "family_long_stage1",
+		"en|ch|tc|kr": "merindukanmu"
+	},
+	{
+		"id": "-1000006745",
+		"key": "family_long_stage2",
+		"en|ch|tc|kr": "merajuk"
+	},
+	{
+		"id": "-1000006746",
+		"key": "family_long_stage3",
+		"en|ch|tc|kr": "siap untuk pertengkaran besar"
+	},
+	{
+		"id": "-1000006747",
+		"key": "family_long_stage4",
+		"en|ch|tc|kr": "di ambang batas"
+	},
+	{
+		"id": "-1000006748",
+		"key": "log_family_longing",
+		"en|ch|tc|kr": "{0} merindukanmu: {1}"
+	},
+	{
+		"id": "-1000006749",
+		"key": "family_long_visit",
+		"en|ch|tc|kr": "{0} muncul di ambang pintu, berdebu dari perjalanan, dan memelukmu erat.\n\"Akhirnya kutemukan juga kamu. Tahukah kamu sudah berapa lama?\""
+	},
+	{
+		"id": "-1000006750",
+		"key": "family_long_visit_o1",
+		"en|ch|tc|kr": "Temani dia malam ini"
+	},
+	{
+		"id": "-1000006751",
+		"key": "family_long_visit_o2",
+		"en|ch|tc|kr": "\"Aku sedang sibuk.\""
+	},
+	{
+		"id": "-1000006752",
+		"key": "family_long_visit_busy",
+		"en|ch|tc|kr": "{0} tetap tersenyum, tetapi matanya tidak.\n\"Tentu. Kamu selalu sibuk.\""
+	},
+	{
+		"id": "-1000006753",
+		"key": "family_sulk_1",
+		"en|ch|tc|kr": "Jubah cadanganmu lenyap. Semuanya. {0} sedang membaca di taman dan sama sekali tidak melihatmu."
+	},
+	{
+		"id": "-1000006754",
+		"key": "family_sulk_2",
+		"en|ch|tc|kr": "Makan malamnya sangat asin. {0} memperhatikanmu makan dengan wajah datar sempurna."
+	},
+	{
+		"id": "-1000006755",
+		"key": "family_sulk_3",
+		"en|ch|tc|kr": "Sepucuk surat menunggu di bantalmu, tulisan tangan {0}: \"Kepada orang asing yang kadang tidur di sini...\""
+	},
+	{
+		"id": "-1000006756",
+		"key": "family_sulk_o1",
+		"en|ch|tc|kr": "Tebus kesalahanmu"
+	},
+	{
+		"id": "-1000006757",
+		"key": "family_sulk_o2",
+		"en|ch|tc|kr": "Pura-pura tak terjadi apa-apa"
+	},
+	{
+		"id": "-1000006758",
+		"key": "family_sulk_made_up",
+		"en|ch|tc|kr": "{0} terisak, menggenggam tanganmu, dan tidak melepaskannya sepanjang malam."
+	},
+	{
+		"id": "-1000006759",
+		"key": "family_sulk_ignored",
+		"en|ch|tc|kr": "{0} tidak berkata apa-apa. Keheningan di rumah sedikit lebih berat."
+	},
+	{
+		"id": "-1000006760",
+		"key": "family_fight_1",
+		"en|ch|tc|kr": "{0} menghalangi pintu.\n\"Dua tahun. DUA TAHUN. Duduk. Tidak - berdiri. Kita selesaikan ini, bagaimanapun caranya.\""
+	},
+	{
+		"id": "-1000006761",
+		"key": "family_fight_o1",
+		"en|ch|tc|kr": "\"Kalau begitu kita selesaikan. Tanding.\""
+	},
+	{
+		"id": "-1000006762",
+		"key": "family_fight_o2",
+		"en|ch|tc|kr": "Minta maaf dengan sungguh-sungguh"
+	},
+	{
+		"id": "-1000006763",
+		"key": "family_fight_o3",
+		"en|ch|tc|kr": "Pergi keluar"
+	},
+	{
+		"id": "-1000006764",
+		"key": "family_fight_lost",
+		"en|ch|tc|kr": "{0} berdiri di atasmu, terengah-engah, lalu mulai tertawa dan menangis sekaligus.\n\"Merasa lebih baik? Karena aku iya.\""
+	},
+	{
+		"id": "-1000006765",
+		"key": "family_fight_won",
+		"en|ch|tc|kr": "{0} bangun dari lantai, kaku dan diam. Menang adalah hal yang salah."
+	},
+	{
+		"id": "-1000006766",
+		"key": "family_fight_sorry",
+		"en|ch|tc|kr": "Kamu meminta maaf dengan sungguh-sungguh, lama sekali. {0} mendengarkan semuanya, dan sebagian es mencair."
+	},
+	{
+		"id": "-1000006767",
+		"key": "family_fight_walk",
+		"en|ch|tc|kr": "Kamu pergi keluar. Di belakangmu, sesuatu dari porselen menghantam dinding."
+	},
+	{
+		"id": "-1000006768",
+		"key": "family_affair",
+		"en|ch|tc|kr": "Kamu pulang lebih awal. {0} tidak sendirian: {1} juga ada di sana, dan tak ada yang berpura-pura sebaliknya."
+	},
+	{
+		"id": "-1000006769",
+		"key": "family_affair_o1",
+		"en|ch|tc|kr": "Maafkan"
+	},
+	{
+		"id": "-1000006770",
+		"key": "family_affair_o2",
+		"en|ch|tc|kr": "Tantang {1}"
+	},
+	{
+		"id": "-1000006771",
+		"key": "family_affair_o3",
+		"en|ch|tc|kr": "\"Sudah berakhir.\""
+	},
+	{
+		"id": "-1000006772",
+		"key": "family_affair_forgive",
+		"en|ch|tc|kr": "Kamu memaafkan. {0} menangis, dan bersumpah hubungannya dengan {1} sudah berakhir. Sesuatu di antara kalian tetap retak."
+	},
+	{
+		"id": "-1000006773",
+		"key": "family_affair_fought",
+		"en|ch|tc|kr": "Pertarungan dengan {1} berakhir. {0} menyaksikan semuanya dan kini tak mampu menatap matamu."
+	},
+	{
+		"id": "-1000006774",
+		"key": "family_affair_parted",
+		"en|ch|tc|kr": "Kamu meninggalkan rumah untuk {0} dan tidak membawa apa pun selain pedangmu. Pernikahan berakhir."
+	},
+	{
+		"id": "-1000006775",
+		"key": "family_divorce",
+		"en|ch|tc|kr": "{0} duduk di hadapanmu, sangat tenang, yang justru lebih buruk.\n\"Aku ingin mengakhiri ini. Aku menunggumu selama tiga tahun. Aku lelah menunggu.\""
+	},
+	{
+		"id": "-1000006776",
+		"key": "family_divorce_o1",
+		"en|ch|tc|kr": "\"Kalau itu yang kamu mau.\""
+	},
+	{
+		"id": "-1000006777",
+		"key": "family_divorce_o2",
+		"en|ch|tc|kr": "\"Beri aku kesempatan untuk memperbaikinya.\""
+	},
+	{
+		"id": "-1000006778",
+		"key": "family_divorce_done",
+		"en|ch|tc|kr": "{0} mengangguk, mengemas satu tas kecil, dan pergi sebelum pagi. Pernikahan berakhir."
+	},
+	{
+		"id": "-1000006779",
+		"key": "family_divorce_quest",
+		"en|ch|tc|kr": "{0} tetap pergi. Tapi di pintu: \"Kalau kamu sungguh-sungguh, kamu tahu di mana mencariku.\"\n(Misi: Merajut Kembali Ikatan)"
+	},
+	{
+		"id": "-1000006780",
+		"key": "log_family_divorce",
+		"en|ch|tc|kr": "Pernikahanmu dengan {0} telah berakhir"
+	},
+	{
+		"id": "-1000006781",
+		"key": "log_family_affair",
+		"en|ch|tc|kr": "{0} berselingkuh dengan {1}"
+	},
+	{
+		"id": "-1000006782",
+		"key": "log_family_affair_fight",
+		"en|ch|tc|kr": "Kamu menantang {0}, sang kekasih gelap"
+	},
+	{
+		"id": "-1000006783",
+		"key": "log_team_spoils",
+		"en|ch|tc|kr": "{0} mencuri {1} dari rampasan dan meninggalkan timmu"
+	},
+	{
+		"id": "-1000006784",
+		"key": "team_spoils_say0",
+		"en|ch|tc|kr": "Kau kira aku sudah lupa? Aku mengikutimu hanya untuk menunggu saat ini. Harta ini cicilan pertama dari apa yang kau utangkan padaku."
+	},
+	{
+		"id": "-1000006785",
+		"key": "team_spoils_say1",
+		"en|ch|tc|kr": "Harta seperti ini sia-sia di tanganmu. Maafkan aku, pemimpin... tidak, aku tak memintanya. Kekuatan tak menunggu siapa pun, begitu pula aku."
+	},
+	{
+		"id": "-1000006786",
+		"key": "team_spoils_say2",
+		"en|ch|tc|kr": "Di setiap jalan yang kita tempuh, aku menelan keraguanku. Tidak lagi. Jalanmu bukan jalanku; harta ini akan lebih berguna bagi jalanku daripada jalanmu."
+	},
+	{
+		"id": "-1000006787",
+		"key": "team_spoils_say3",
+		"en|ch|tc|kr": "Kesetiaan? Aku menempuh jalan bengkok, ingat. Aku bertahan selama menguntungkan, dan hari ini sangat menguntungkan. Simpan nyawamu, pemimpin. Ini kusimpan."
+	},
+	{
+		"id": "-1000006788",
+		"key": "team_spoils_why0",
+		"en|ch|tc|kr": "dendam terhadapmu (keakraban -160 atau lebih rendah): pembenci hanya menunggu kesempatan"
+	},
+	{
+		"id": "-1000006789",
+		"key": "team_spoils_why1",
+		"en|ch|tc|kr": "hati yang serakah (sifat Egois, Jahat, atau Haus Kuasa): harta besar lebih berat daripada ikatan"
+	},
+	{
+		"id": "-1000006790",
+		"key": "team_spoils_why2",
+		"en|ch|tc|kr": "jalan yang berlawanan: haluan kalian (lurus - iblis) berbeda lebih jauh daripada yang bisa dijembatani ikatan kalian"
+	},
+	{
+		"id": "-1000006791",
+		"key": "team_spoils_why3",
+		"en|ch|tc|kr": "kultivator jahat (haluan iblis jauh di atas haluan lurus): orang jahat hanya setia selama menguntungkan, sedekat apa pun mereka"
+	},
+	{
+		"id": "-1000006792",
+		"key": "team_spoils_note",
+		"en|ch|tc|kr": "[{0} mengambil {1} (level {2}) dari rampasan pertarungan dan meninggalkan timmu.\nAlasan: {3}.\nHarta level 5 ke atas menggoda setiap anggota yang tidak setia, makin kecil godaannya makin dekat ia denganmu (orang jahat hanya separuh tertahan oleh ikatan); teman tak pernah berbalik melawanmu dalam pertarungan, tetapi rampasan tetap bisa menggodanya. Kamu dan {0} kini saling membenci (+{4}).]"
+	},
+	{
+		"id": "-1000006793",
+		"key": "team_spoils_o1",
+		"en|ch|tc|kr": "Jadi begitulah dirimu yang sebenarnya..."
+	},
+	{
+		"id": "-1000006794",
+		"key": "team_betray_note",
+		"en|ch|tc|kr": "[{0} berbalik melawanmu dalam pertarungan dan meninggalkan timmu.\nAlasan: {1}.\nDalam pertarungan, anggota yang tidak setia (dendam, hati serakah, jalan berlawanan, kejahatan) bisa berbalik melawanmu, makin kecil kemungkinannya makin dekat ia; teman (keakraban 180 atau lebih) tak pernah melakukannya. Kamu dan {0} kini saling membenci (+{2}).]"
+	},
+	{
+		"id": "-1000006795",
+		"key": "log_team_betray",
+		"en|ch|tc|kr": "{0} berbalik melawanmu dalam pertarungan dan meninggalkan timmu"
+	},
+	{
+		"id": "-1000006796",
+		"key": "ach_own_pol_seat_n",
+		"en|ch|tc|kr": "Kursi di Meja"
+	},
+	{
+		"id": "-1000006797",
+		"key": "ach_own_pol_seat_c",
+		"en|ch|tc|kr": "Duduki kursi di dewan sebuah kota."
+	},
+	{
+		"id": "-1000006798",
+		"key": "ach_own_pol_heir_n",
+		"en|ch|tc|kr": "Sang Pewaris"
+	},
+	{
+		"id": "-1000006799",
+		"key": "ach_own_pol_heir_c",
+		"en|ch|tc|kr": "Jadilah pewaris atau penguasa sebuah kota."
+	},
+	{
+		"id": "-1000006800",
+		"key": "ach_own_pol_usurper_n",
+		"en|ch|tc|kr": "Perebut Kuasa"
+	},
+	{
+		"id": "-1000006801",
+		"key": "ach_own_pol_usurper_c",
+		"en|ch|tc|kr": "Rebut sebuah kota dengan paksa."
+	},
+	{
+		"id": "-1000006802",
+		"key": "ach_own_pol_alliance_n",
+		"en|ch|tc|kr": "Melawan Dunia"
+	},
+	{
+		"id": "-1000006803",
+		"key": "ach_own_pol_alliance_c",
+		"en|ch|tc|kr": "Pukul mundur aliansi kaum lurus."
+	},
+	{
+		"id": "-1000006804",
+		"key": "ach_own_pol_vassals3_n",
+		"en|ch|tc|kr": "Maharaja"
+	},
+	{
+		"id": "-1000006805",
+		"key": "ach_own_pol_vassals3_c",
+		"en|ch|tc|kr": "Kuasai kota-kota dengan 3 bawahan."
+	},
+	{
+		"id": "-1000006806",
+		"key": "ach_own_pol_vassals8_n",
+		"en|ch|tc|kr": "Penguasa Banyak Gerbang"
+	},
+	{
+		"id": "-1000006807",
+		"key": "ach_own_pol_vassals8_c",
+		"en|ch|tc|kr": "Kuasai kota-kota dengan 8 bawahan."
+	},
+	{
+		"id": "-1000006808",
+		"key": "ach_own_pol_immortal_city_n",
+		"en|ch|tc|kr": "Kota Abadi"
+	},
+	{
+		"id": "-1000006809",
+		"key": "ach_own_pol_immortal_city_c",
+		"en|ch|tc|kr": "Kuasai kota level terakhir."
+	},
+	{
+		"id": "-1000006810",
+		"key": "ach_own_pol_leader_n",
+		"en|ch|tc|kr": "Pemimpin Aliansi"
+	},
+	{
+		"id": "-1000006811",
+		"key": "ach_own_pol_leader_c",
+		"en|ch|tc|kr": "Terpilih sebagai pemimpin aliansi sebuah area."
+	}
+]

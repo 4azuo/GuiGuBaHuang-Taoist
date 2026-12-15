@@ -1,0 +1,67 @@
+[
+	{
+		"id": "-1000012011",
+		"key": "note_buy_fail",
+		"en|ch|tc|kr": "Batu roh tidak cukup."
+	},
+	{
+		"id": "484410200",
+		"key": "item_name484410200",
+		"en|ch|tc|kr": "Uang Kertas Roh"
+	},
+	{
+		"id": "-1000012001",
+		"key": "item_desc484410200",
+		"en|ch|tc|kr": "Uang kertas bank senilai 10.000 batu roh. Ditukar di bank kota (dengan biaya); rumah, tanah, dan ruangan dibayar lebih dulu dengan uang kertas di tas."
+	},
+	{
+		"id": "-1000012002",
+		"key": "note_button",
+		"en|ch|tc|kr": "Uang kertas roh"
+	},
+	{
+		"id": "-1000012003",
+		"key": "note_title",
+		"en|ch|tc|kr": "Uang kertas roh"
+	},
+	{
+		"id": "-1000012004",
+		"key": "note_have",
+		"en|ch|tc|kr": "Batu roh: {0:#,##0} [icon:zm_lingshi] · Uang kertas roh: {1:#,##0} (1 lembar = {2:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000012005",
+		"key": "note_fee",
+		"en|ch|tc|kr": "Biaya bank {0}%: selembar uang kertas seharga {1:#,##0} [icon:zm_lingshi], ditukar kembali {2:#,##0} [icon:zm_lingshi]"
+	},
+	{
+		"id": "-1000012006",
+		"key": "note_hint",
+		"en|ch|tc|kr": "Batu roh dibatasi 2.147.483.647; simpan jumlah besar dalam uang kertas (di tas atau gudang)."
+	},
+	{
+		"id": "-1000012007",
+		"key": "note_buy",
+		"en|ch|tc|kr": "Beli {0}"
+	},
+	{
+		"id": "-1000012008",
+		"key": "note_sell",
+		"en|ch|tc|kr": "Tukar kembali {0}"
+	},
+	{
+		"id": "-1000012009",
+		"key": "note_buy_max",
+		"en|ch|tc|kr": "Beli sebanyak mungkin"
+	},
+	{
+		"id": "-1000012010",
+		"key": "note_sell_all",
+		"en|ch|tc|kr": "Tukar kembali semua"
+	},
+	{
+		"id": "-1000012012",
+		"key": "note_sell_fail",
+		"en|ch|tc|kr": "Uang kertas tidak cukup, atau batu roh akan melewati batasnya."
+	}
+]

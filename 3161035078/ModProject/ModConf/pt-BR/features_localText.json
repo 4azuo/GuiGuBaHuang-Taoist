@@ -1,0 +1,3547 @@
+[
+	{
+		"id": "-1000006232",
+		"key": "secl_basis_0",
+		"en|ch|tc|kr": "Lâmina"
+	},
+	{
+		"id": "-1000006242",
+		"key": "secl_basis_10",
+		"en|ch|tc|kr": "Terra"
+	},
+	{
+		"id": "-1000006237",
+		"key": "secl_basis_5",
+		"en|ch|tc|kr": "Dedo"
+	},
+	{
+		"id": "-1000006238",
+		"key": "secl_basis_6",
+		"en|ch|tc|kr": "Fogo"
+	},
+	{
+		"id": "-1000006235",
+		"key": "secl_basis_3",
+		"en|ch|tc|kr": "Punho"
+	},
+	{
+		"id": "-1000006236",
+		"key": "secl_basis_4",
+		"en|ch|tc|kr": "Palma"
+	},
+	{
+		"id": "-1000006233",
+		"key": "secl_basis_1",
+		"en|ch|tc|kr": "Lança"
+	},
+	{
+		"id": "-1000006234",
+		"key": "secl_basis_2",
+		"en|ch|tc|kr": "Espada"
+	},
+	{
+		"id": "-1000006459",
+		"key": "monst_trait_Thunder",
+		"en|ch|tc|kr": "Trovão"
+	},
+	{
+		"id": "-1000006241",
+		"key": "secl_basis_9",
+		"en|ch|tc|kr": "Vento"
+	},
+	{
+		"id": "-1000006243",
+		"key": "secl_basis_11",
+		"en|ch|tc|kr": "Madeira"
+	},
+	{
+		"id": "-1000006420",
+		"key": "statsrc_artisan",
+		"en|ch|tc|kr": "Dao do Artesão"
+	},
+	{
+		"id": "-1000006105",
+		"key": "enc_wounded_o3",
+		"en|ch|tc|kr": "Seguir caminho"
+	},
+	{
+		"id": "-1000006303",
+		"key": "family_tree_node",
+		"en|ch|tc|kr": "{0} ({1})"
+	},
+	{
+		"id": "-1000006239",
+		"key": "secl_basis_7",
+		"en|ch|tc|kr": "Água"
+	},
+	{
+		"id": "-1000006240",
+		"key": "secl_basis_8",
+		"en|ch|tc|kr": "Relâmpago"
+	},
+	{
+		"id": "-1000006080",
+		"key": "loan_collector_o3",
+		"en|ch|tc|kr": "Lutar"
+	},
+	{
+		"id": "-1000006165",
+		"key": "wanted_ambush_o1",
+		"en|ch|tc|kr": "Lutar"
+	},
+	{
+		"id": "-1000006000",
+		"key": "log_title",
+		"en|ch|tc|kr": "Registro do Taoist"
+	},
+	{
+		"id": "-1000006001",
+		"key": "log_line",
+		"en|ch|tc|kr": "Ano {0}, Mês {1}: {2}"
+	},
+	{
+		"id": "-1000006002",
+		"key": "log_empty",
+		"en|ch|tc|kr": "Nada ainda."
+	},
+	{
+		"id": "-1000006003",
+		"key": "log_tax_paid",
+		"en|ch|tc|kr": "Pagou {0:#,##0} [icon:zm_lingshi] de imposto em {1}."
+	},
+	{
+		"id": "-1000006004",
+		"key": "log_storage_fee",
+		"en|ch|tc|kr": "Pagou {0:#,##0} [icon:zm_lingshi] de taxas de armazenamento."
+	},
+	{
+		"id": "-1000006005",
+		"key": "log_market_sold",
+		"en|ch|tc|kr": "Vendeu {0} x {1} por {2:#,##0} [icon:zm_lingshi] para {3}."
+	},
+	{
+		"id": "-1000006006",
+		"key": "log_market_bought",
+		"en|ch|tc|kr": "Comprou {0} x {1} por {2:#,##0} [icon:zm_lingshi] de {3}."
+	},
+	{
+		"id": "-1000006007",
+		"key": "log_stalker_paid",
+		"en|ch|tc|kr": "Pagou ao perseguidor {0} {1:#,##0} [icon:zm_lingshi]."
+	},
+	{
+		"id": "-1000006008",
+		"key": "log_team_friend",
+		"en|ch|tc|kr": "{0} lutou ao seu lado tantas vezes que agora chama você de amigo (sem mais salário)."
+	},
+	{
+		"id": "-1000006009",
+		"key": "log_town_call",
+		"en|ch|tc|kr": "{0} foi atacada por {1}; você foi chamado de volta para defendê-la."
+	},
+	{
+		"id": "-1000006010",
+		"key": "log_town_defended",
+		"en|ch|tc|kr": "{0} resistiu graças a você. +{1} de reputação."
+	},
+	{
+		"id": "-1000006011",
+		"key": "log_refine_reroll",
+		"en|ch|tc|kr": "Rerrolou o espaço nº {1} de {0}: {2} -> {3} ({4:#,##0} [icon:zm_lingshi])."
+	},
+	{
+		"id": "-1000006020",
+		"key": "town_call",
+		"en|ch|tc|kr": "Um pássaro mensageiro deixa cair um bilhete manchado de sangue: {0} está sendo atacada por {1}! Os muros não vão aguentar muito. Como seu {2}, a cidade chama você de volta."
+	},
+	{
+		"id": "-1000006021",
+		"key": "town_call_o1",
+		"en|ch|tc|kr": "Voltar correndo e defender a cidade"
+	},
+	{
+		"id": "-1000006022",
+		"key": "town_call_o2",
+		"en|ch|tc|kr": "Confiar nos guardiões"
+	},
+	{
+		"id": "-1000006023",
+		"key": "town_taxstat",
+		"en|ch|tc|kr": "Mês passado: {0:#,##0} [icon:zm_lingshi] de {1} moradores; {2} não puderam pagar e deixaram a cidade"
+	},
+	{
+		"id": "-1000006024",
+		"key": "town_taxstat_none",
+		"en|ch|tc|kr": "Nenhum imposto coletado ainda"
+	},
+	{
+		"id": "-1000006030",
+		"key": "market_history",
+		"en|ch|tc|kr": "Negócios recentes: média {0:#,##0} (mín. {1:#,##0}, máx. {2:#,##0}, {3} negócios)"
+	},
+	{
+		"id": "-1000006031",
+		"key": "market_nohistory",
+		"en|ch|tc|kr": "Nenhum negócio recente para este item"
+	},
+	{
+		"id": "-1000006032",
+		"key": "market_offer_title",
+		"en|ch|tc|kr": "Novas ofertas nos seus anúncios"
+	},
+	{
+		"id": "-1000006033",
+		"key": "market_offer_line",
+		"en|ch|tc|kr": "{0}: {1} oferece {2:#,##0} ({3} compradores)"
+	},
+	{
+		"id": "-1000006034",
+		"key": "market_buyorders",
+		"en|ch|tc|kr": "Ordens de Compra"
+	},
+	{
+		"id": "-1000006035",
+		"key": "market_buyorders_desc",
+		"en|ch|tc|kr": "Peça um item a um preço: as pedras espirituais ficam retidas agora, e os moradores que o possuem podem vendê-lo a você a cada mês. Ordens não atendidas são reembolsadas após {0} meses."
+	},
+	{
+		"id": "-1000006036",
+		"key": "market_buyorders_none",
+		"en|ch|tc|kr": "Você não tem ordens de compra."
+	},
+	{
+		"id": "-1000006037",
+		"key": "market_buyorder_line",
+		"en|ch|tc|kr": "{0} x {1} a {2:#,##0} em {3} (faltam {4} meses)"
+	},
+	{
+		"id": "-1000006038",
+		"key": "market_buyorder_new",
+		"en|ch|tc|kr": "Nova ordem de compra"
+	},
+	{
+		"id": "-1000006039",
+		"key": "market_buyorder_pick",
+		"en|ch|tc|kr": "Escolha o item que você quer"
+	},
+	{
+		"id": "-1000006040",
+		"key": "market_buyorder_unitprice",
+		"en|ch|tc|kr": "Preço unitário"
+	},
+	{
+		"id": "-1000006041",
+		"key": "market_buyorder_total",
+		"en|ch|tc|kr": "Retido: {0:#,##0} [icon:zm_lingshi], chance de um vendedor aceitar a cada mês: {1:0}%"
+	},
+	{
+		"id": "-1000006042",
+		"key": "market_buyorder_place",
+		"en|ch|tc|kr": "Fazer a ordem"
+	},
+	{
+		"id": "-1000006043",
+		"key": "market_buyorder_fail",
+		"en|ch|tc|kr": "Pedras espirituais insuficientes, ou já há {0} ordens."
+	},
+	{
+		"id": "-1000006044",
+		"key": "market_buyorder_filled",
+		"en|ch|tc|kr": "Ordem de compra: {2} vendeu a você {0} x {1} por {3:#,##0} [icon:zm_lingshi]."
+	},
+	{
+		"id": "-1000006045",
+		"key": "log_buyorder_new",
+		"en|ch|tc|kr": "Ordem de compra feita: {0} x {1} a {2:#,##0} em {3}."
+	},
+	{
+		"id": "-1000006046",
+		"key": "log_buyorder_cancel",
+		"en|ch|tc|kr": "Ordem de compra cancelada: {0} x {1}, {2:#,##0} [icon:zm_lingshi] reembolsados."
+	},
+	{
+		"id": "-1000006047",
+		"key": "log_buyorder_expired",
+		"en|ch|tc|kr": "Ordem de compra expirada: {0} x {1}, {2:#,##0} [icon:zm_lingshi] reembolsados."
+	},
+	{
+		"id": "-1000006050",
+		"key": "refine_pick",
+		"en|ch|tc|kr": "Selecione um item para ver o progresso do refinamento"
+	},
+	{
+		"id": "-1000006051",
+		"key": "refine_progress",
+		"en|ch|tc|kr": "Nível de refinamento {0} ({1:#,##0} / {2:#,##0} exp.) — {3}"
+	},
+	{
+		"id": "-1000006052",
+		"key": "refine_nextslot",
+		"en|ch|tc|kr": "próximo espaço desbloqueia no nível {0}"
+	},
+	{
+		"id": "-1000006053",
+		"key": "refine_allslots",
+		"en|ch|tc|kr": "todos os espaços desbloqueados"
+	},
+	{
+		"id": "-1000006054",
+		"key": "refine_reroll",
+		"en|ch|tc|kr": "Rerrolar espaços"
+	},
+	{
+		"id": "-1000006055",
+		"key": "refine_reroll_btn",
+		"en|ch|tc|kr": "Rerrolar ({0:#,##0})"
+	},
+	{
+		"id": "-1000006056",
+		"key": "refine_reroll_desc",
+		"en|ch|tc|kr": "Uma rerrolagem dá a um espaço desbloqueado um novo tipo, qualidade e força aleatórios. O ferreiro fica com as pedras espirituais."
+	},
+	{
+		"id": "-1000006060",
+		"key": "loan_title",
+		"en|ch|tc|kr": "Empréstimo bancário"
+	},
+	{
+		"id": "-1000006061",
+		"key": "loan_terms",
+		"en|ch|tc|kr": "Juros de {0:0}% ao mês, vence em {1} meses. Em atraso: +{2:0}% ao mês."
+	},
+	{
+		"id": "-1000006062",
+		"key": "loan_warning",
+		"en|ch|tc|kr": "Dívidas não pagas são cobradas à força. Quem vence os cobradores duas vezes entra na lista negra: nenhum empréstimo em lugar nenhum, a conta aqui é encerrada e os impostos aqui triplicam."
+	},
+	{
+		"id": "-1000006063",
+		"key": "loan_limit",
+		"en|ch|tc|kr": "Você pode pegar até {0:#,##0} [icon:zm_lingshi] (cofre do banco: {1:#,##0})."
+	},
+	{
+		"id": "-1000006064",
+		"key": "loan_amount",
+		"en|ch|tc|kr": "Valor"
+	},
+	{
+		"id": "-1000006065",
+		"key": "loan_borrow",
+		"en|ch|tc|kr": "Pegar emprestado"
+	},
+	{
+		"id": "-1000006066",
+		"key": "loan_state",
+		"en|ch|tc|kr": "Empréstimo de {0}: pegou {1:#,##0}, deve {2:#,##0}, vence em {3} meses"
+	},
+	{
+		"id": "-1000006067",
+		"key": "loan_state_blacklist",
+		"en|ch|tc|kr": "Você está na lista negra do banco de {0}. Nenhum banco vai lhe emprestar."
+	},
+	{
+		"id": "-1000006068",
+		"key": "loan_repay_amount",
+		"en|ch|tc|kr": "Pagar"
+	},
+	{
+		"id": "-1000006069",
+		"key": "loan_repay",
+		"en|ch|tc|kr": "Pagar"
+	},
+	{
+		"id": "-1000006070",
+		"key": "loan_err_blacklist",
+		"en|ch|tc|kr": "O atendente balança a cabeça: seu nome está na lista negra."
+	},
+	{
+		"id": "-1000006071",
+		"key": "loan_err_loan",
+		"en|ch|tc|kr": "Pague primeiro seu empréstimo atual."
+	},
+	{
+		"id": "-1000006072",
+		"key": "loan_err_account",
+		"en|ch|tc|kr": "Abra primeiro uma conta neste banco."
+	},
+	{
+		"id": "-1000006073",
+		"key": "loan_err_limit",
+		"en|ch|tc|kr": "Esse valor está acima do seu limite."
+	},
+	{
+		"id": "-1000006074",
+		"key": "loan_err_budget",
+		"en|ch|tc|kr": "O cofre do banco não tem tanto."
+	},
+	{
+		"id": "-1000006075",
+		"key": "loan_letter",
+		"en|ch|tc|kr": "Uma carta do banco de {0}: \"Seu empréstimo está {2} mês(es) atrasado. Agora você deve {1:#,##0} [icon:zm_lingshi]. Confiamos que seja um descuido.\""
+	},
+	{
+		"id": "-1000006076",
+		"key": "loan_letter_o1",
+		"en|ch|tc|kr": "Guardar a carta"
+	},
+	{
+		"id": "-1000006077",
+		"key": "loan_collector",
+		"en|ch|tc|kr": "\"O banco de {0} manda lembranças.\" O cobrador estala os dedos. \"{1:#,##0} [icon:zm_lingshi]. Hoje.\""
+	},
+	{
+		"id": "-1000006078",
+		"key": "loan_collector_o1",
+		"en|ch|tc|kr": "Pagar {0:#,##0} [icon:zm_lingshi]"
+	},
+	{
+		"id": "-1000006321",
+		"key": "wanted_owe_pay",
+		"en|ch|tc|kr": "Pagar {0:#,##0} [icon:zm_lingshi]"
+	},
+	{
+		"id": "-1000006079",
+		"key": "loan_collector_o2",
+		"en|ch|tc|kr": "Entregar o que eu tenho"
+	},
+	{
+		"id": "-1000006081",
+		"key": "loan_paid",
+		"en|ch|tc|kr": "O cobrador conta as pedras duas vezes, acena e vai embora. A dívida está quitada."
+	},
+	{
+		"id": "-1000006082",
+		"key": "loan_seized",
+		"en|ch|tc|kr": "O cobrador leva bens no valor de {0:#,##0} [icon:zm_lingshi]. A dívida está quitada, mas sua reputação sofre."
+	},
+	{
+		"id": "-1000006083",
+		"key": "loan_seized_part",
+		"en|ch|tc|kr": "O cobrador leva bens no valor de {0:#,##0} [icon:zm_lingshi]. Você ainda deve {1:#,##0}."
+	},
+	{
+		"id": "-1000006084",
+		"key": "loan_lost",
+		"en|ch|tc|kr": "Derrotado, você vê o cobrador esvaziar sua bolsa: {0:#,##0} [icon:zm_lingshi] em bens. Ainda devido: {1:#,##0}."
+	},
+	{
+		"id": "-1000006085",
+		"key": "loan_beaten",
+		"en|ch|tc|kr": "O cobrador sai mancando. \"O banco não esquece\", ele cospe. \"Da próxima vez mandamos alguém mais forte.\""
+	},
+	{
+		"id": "-1000006086",
+		"key": "loan_blacklisted",
+		"en|ch|tc|kr": "O banco de {1} desiste dos seus {0:#,##0} [icon:zm_lingshi] — e de você. Seu nome vai para a lista negra: nada de empréstimos, sua conta lá é encerrada e os guardas de lá vão cobrar de você o triplo de imposto."
+	},
+	{
+		"id": "-1000006087",
+		"key": "log_loan_borrow",
+		"en|ch|tc|kr": "Pegou {0:#,##0} [icon:zm_lingshi] emprestado do banco de {1} (vence em {2} meses)."
+	},
+	{
+		"id": "-1000006088",
+		"key": "log_loan_repay",
+		"en|ch|tc|kr": "Pagou {0:#,##0} [icon:zm_lingshi] (ainda deve {1:#,##0})."
+	},
+	{
+		"id": "-1000006089",
+		"key": "log_loan_closed",
+		"en|ch|tc|kr": "O empréstimo está quitado."
+	},
+	{
+		"id": "-1000006090",
+		"key": "log_loan_overdue",
+		"en|ch|tc|kr": "Empréstimo atrasado há {0} mês(es): deve {1:#,##0}."
+	},
+	{
+		"id": "-1000006091",
+		"key": "log_loan_collector",
+		"en|ch|tc|kr": "O cobrador {0} veio buscar {1:#,##0} [icon:zm_lingshi]."
+	},
+	{
+		"id": "-1000006092",
+		"key": "log_loan_seized",
+		"en|ch|tc|kr": "Bens no valor de {0:#,##0} confiscados pela dívida (ainda deve {1:#,##0})."
+	},
+	{
+		"id": "-1000006093",
+		"key": "log_loan_beaten",
+		"en|ch|tc|kr": "Derrotou um cobrador ({0} até agora)."
+	},
+	{
+		"id": "-1000006094",
+		"key": "log_loan_blacklisted",
+		"en|ch|tc|kr": "Na lista negra do banco de {0}."
+	},
+	{
+		"id": "-1000006100",
+		"key": "enc_leave",
+		"en|ch|tc|kr": "Continuar"
+	},
+	{
+		"id": "-1000006534",
+		"key": "family_night_o1",
+		"en|ch|tc|kr": "Continuar"
+	},
+	{
+		"id": "-1000006101",
+		"key": "enc_nomoney",
+		"en|ch|tc|kr": "Você não tem pedras espirituais suficientes."
+	},
+	{
+		"id": "-1000006102",
+		"key": "enc_wounded",
+		"en|ch|tc|kr": "Um cultivador jaz à beira da estrada, as vestes encharcadas de sangue. \"Por favor… remédio… qualquer coisa…\""
+	},
+	{
+		"id": "-1000006103",
+		"key": "enc_wounded_o1",
+		"en|ch|tc|kr": "Comprar remédio para ele ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006104",
+		"key": "enc_wounded_o2",
+		"en|ch|tc|kr": "Revistar os pertences dele"
+	},
+	{
+		"id": "-1000006106",
+		"key": "enc_wounded_r1",
+		"en|ch|tc|kr": "A cor volta ao rosto dele. Ele aperta sua mão: \"Não vou esquecer isso.\" Antes de partir, ele coloca um(a) {0} na sua palma."
+	},
+	{
+		"id": "-1000006107",
+		"key": "enc_wounded_r2",
+		"en|ch|tc|kr": "Você tira {0:#,##0} [icon:zm_lingshi] da bolsa dele. Os olhos dele seguem você, cheios de ódio."
+	},
+	{
+		"id": "-1000006108",
+		"key": "enc_chess",
+		"en|ch|tc|kr": "Um velho está sentado sozinho diante de um tabuleiro de pedra na névoa. \"Uma partida, jovem? Uma aposta de {0:#,##0} [icon:zm_lingshi] deixa tudo mais interessante.\""
+	},
+	{
+		"id": "-1000006109",
+		"key": "enc_chess_o1",
+		"en|ch|tc|kr": "Jogar ({0:0}% de chance de vencer)"
+	},
+	{
+		"id": "-1000006110",
+		"key": "enc_chess_o2",
+		"en|ch|tc|kr": "Curvar-se e recusar"
+	},
+	{
+		"id": "-1000006290",
+		"key": "enc_heaven_o2",
+		"en|ch|tc|kr": "Curvar-se e recusar"
+	},
+	{
+		"id": "-1000006111",
+		"key": "enc_chess_win",
+		"en|ch|tc|kr": "O velho ri e varre as pedras. \"Que mente afiada!\" Seguir as jogadas dele abriu sua compreensão. (+{0:#,##0} exp., +{1:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006112",
+		"key": "enc_chess_lose",
+		"en|ch|tc|kr": "A partida termina em poucas dezenas de lances. O velho embolsa sua aposta com um sorriso gentil. (-{0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006113",
+		"key": "enc_peddler",
+		"en|ch|tc|kr": "Um mascate encapuzado abre o casaco: fileiras de caixas lacradas. \"Cada uma guarda um tesouro… ou nada. {0:#,##0} [icon:zm_lingshi] a caixa.\""
+	},
+	{
+		"id": "-1000006114",
+		"key": "enc_peddler_o1",
+		"en|ch|tc|kr": "Comprar uma caixa"
+	},
+	{
+		"id": "-1000006115",
+		"key": "enc_peddler_o2",
+		"en|ch|tc|kr": "Pechinchar"
+	},
+	{
+		"id": "-1000006116",
+		"key": "enc_peddler_o3",
+		"en|ch|tc|kr": "Ignorá-lo"
+	},
+	{
+		"id": "-1000006117",
+		"key": "enc_peddler_item",
+		"en|ch|tc|kr": "Dentro da caixa há um(a) {0}."
+	},
+	{
+		"id": "-1000006118",
+		"key": "enc_peddler_deal",
+		"en|ch|tc|kr": "\"Tá bom, tá bom — um desconto para um amigo.\" Você paga {1:#,##0}. Dentro da caixa há um(a) {0}."
+	},
+	{
+		"id": "-1000006119",
+		"key": "enc_peddler_empty",
+		"en|ch|tc|kr": "A caixa está vazia. Em algum lugar, um mascate está rindo."
+	},
+	{
+		"id": "-1000006120",
+		"key": "enc_peddler_leave",
+		"en|ch|tc|kr": "\"Nada de pechincha para os pão-duros!\" Ele some na multidão."
+	},
+	{
+		"id": "-1000006121",
+		"key": "enc_cave",
+		"en|ch|tc|kr": "Depois de um tremor, uma encosta desabou, revelando uma passagem escura que cheira a antiga energia espiritual."
+	},
+	{
+		"id": "-1000006122",
+		"key": "enc_cave_o1",
+		"en|ch|tc|kr": "Explorar a passagem"
+	},
+	{
+		"id": "-1000006123",
+		"key": "enc_cave_o2",
+		"en|ch|tc|kr": "Parece instável — ir embora"
+	},
+	{
+		"id": "-1000006124",
+		"key": "enc_cave_items",
+		"en|ch|tc|kr": "Entre os escombros você encontra: {0}."
+	},
+	{
+		"id": "-1000006125",
+		"key": "enc_cave_stones",
+		"en|ch|tc|kr": "Um esconderijo esquecido de {0:#,##0} [icon:zm_lingshi] está num baú apodrecido."
+	},
+	{
+		"id": "-1000006126",
+		"key": "enc_cave_hurt",
+		"en|ch|tc|kr": "O teto cede. Você sai rastejando, machucado e sangrando. (-{0:#,##0} de vitalidade)"
+	},
+	{
+		"id": "-1000006127",
+		"key": "enc_cub",
+		"en|ch|tc|kr": "Uma pequena fera espiritual com a pata ferida observa você dos arbustos, fraca demais para fugir."
+	},
+	{
+		"id": "-1000006128",
+		"key": "enc_cub_o1",
+		"en|ch|tc|kr": "Dar-lhe uma erva"
+	},
+	{
+		"id": "-1000006129",
+		"key": "enc_cub_o2",
+		"en|ch|tc|kr": "Deixá-la em paz"
+	},
+	{
+		"id": "-1000006130",
+		"key": "enc_cub_r",
+		"en|ch|tc|kr": "O filhote come, lambe sua mão e se afasta mancando. Por um instante você sente os céus sorrirem para você. (+{0} de sorte)"
+	},
+	{
+		"id": "-1000006301",
+		"key": "enc_cub_r0",
+		"en|ch|tc|kr": "O filhote come, lambe sua mão e se afasta mancando pelos arbustos. Nada mais acontece, mas seu coração fica mais leve."
+	},
+	{
+		"id": "-1000006131",
+		"key": "enc_cub_noherb",
+		"en|ch|tc|kr": "Você revira a bolsa — nem uma erva sequer. O filhote escapa."
+	},
+	{
+		"id": "-1000006132",
+		"key": "enc_festival",
+		"en|ch|tc|kr": "Lanternas enchem as ruas de {0}: a cidade comemora o dia da sua fundação. Participar das festividades custa {1:#,##0} [icon:zm_lingshi]."
+	},
+	{
+		"id": "-1000006133",
+		"key": "enc_festival_o1",
+		"en|ch|tc|kr": "Participar do festival"
+	},
+	{
+		"id": "-1000006134",
+		"key": "enc_festival_o2",
+		"en|ch|tc|kr": "Hoje não"
+	},
+	{
+		"id": "-1000006135",
+		"key": "enc_festival_r",
+		"en|ch|tc|kr": "Você bebe, ri e solta uma lanterna no céu noturno. (+{0} de humor, os moradores gostam mais de você)"
+	},
+	{
+		"id": "-1000006025",
+		"key": "town_tax_help",
+		"en|ch|tc|kr": "Todo mês cada NPC que fica na cidade paga o imposto ao orçamento e descansa na estalagem (HP/MP/SP cheios).\n- Um NPC que não pode pagar deixa a cidade e passa a odiar o senhor (-5).\n- Imposto acima de 1% do dinheiro de um NPC: o NPC antipatiza com o senhor (-1 por mês); abaixo de 0,1%: o NPC gosta do senhor (+1 por mês).\n- O jogador paga ao entrar num prédio guardado pela cidade (entrar escondido pode iniciar uma luta com um guarda); os guardiões da cidade não pagam nada.\nImposto maior = mais orçamento (prédios, pagamento dos guardiões, elevação a cidade grande), mas menos moradores e mais irritados."
+	},
+	{
+		"id": "-1000006095",
+		"key": "loan_err_off",
+		"en|ch|tc|kr": "Os empréstimos bancários estão desativados nas configurações do S&M."
+	},
+	{
+		"id": "-1000006150",
+		"key": "wanted_title",
+		"en|ch|tc|kr": "Recompensa"
+	},
+	{
+		"id": "-1000006151",
+		"key": "wanted_post",
+		"en|ch|tc|kr": "Oferecer uma recompensa"
+	},
+	{
+		"id": "-1000006310",
+		"key": "wanted_post_list",
+		"en|ch|tc|kr": "Oferecer uma recompensa"
+	},
+	{
+		"id": "-1000006152",
+		"key": "wanted_list",
+		"en|ch|tc|kr": "Lista de procurados"
+	},
+	{
+		"id": "-1000006153",
+		"key": "wanted_post_desc",
+		"en|ch|tc|kr": "Procurado: {0} (grau {1}), anunciado por {2}"
+	},
+	{
+		"id": "-1000006154",
+		"key": "wanted_post_budget",
+		"en|ch|tc|kr": "Orçamento da cidade: {0:#,##0} — recompensa mínima: {1:#,##0}"
+	},
+	{
+		"id": "-1000006155",
+		"key": "wanted_reward",
+		"en|ch|tc|kr": "Recompensa"
+	},
+	{
+		"id": "-1000006156",
+		"key": "wanted_post_rule",
+		"en|ch|tc|kr": "A recompensa sai do orçamento da cidade agora (com a taxa dos meses escolhidos). Quem a aceitar caça o alvo; recompensas maiores fazem a caçada vir mais cedo. Não reclamada ao fim dos meses (ou se o alvo morrer de outro jeito): a recompensa é reembolsada."
+	},
+	{
+		"id": "-1000006157",
+		"key": "wanted_posted",
+		"en|ch|tc|kr": "O cartaz de procurado de {0} é pregado no portão da cidade."
+	},
+	{
+		"id": "-1000006158",
+		"key": "wanted_err_off",
+		"en|ch|tc|kr": "As recompensas estão desativadas nas configurações do S&M."
+	},
+	{
+		"id": "-1000006159",
+		"key": "wanted_err_target",
+		"en|ch|tc|kr": "Este alvo não pode ser procurado."
+	},
+	{
+		"id": "-1000006160",
+		"key": "wanted_err_already",
+		"en|ch|tc|kr": "Esta cidade já tem uma recompensa por ele."
+	},
+	{
+		"id": "-1000006161",
+		"key": "wanted_err_min",
+		"en|ch|tc|kr": "A recompensa está abaixo do mínimo."
+	},
+	{
+		"id": "-1000006162",
+		"key": "wanted_err_budget",
+		"en|ch|tc|kr": "O orçamento da cidade é pequeno demais."
+	},
+	{
+		"id": "-1000006163",
+		"key": "wanted_on_player",
+		"en|ch|tc|kr": "Um cartaz tremula em cada portão de {0}: seu retrato e uma recompensa de {1:#,##0} [icon:zm_lingshi]. Caçadores de recompensas virão."
+	},
+	{
+		"id": "-1000006164",
+		"key": "wanted_ambush",
+		"en|ch|tc|kr": "\"{0} paga {1:#,##0} [icon:zm_lingshi] pela sua cabeça. Nada pessoal.\" O caçador de recompensas bloqueia seu caminho."
+	},
+	{
+		"id": "-1000006166",
+		"key": "wanted_ambush_o2",
+		"en|ch|tc|kr": "Pagar à cidade para limpar meu nome ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006167",
+		"key": "wanted_done",
+		"en|ch|tc|kr": "{0} abateu {1}. Sua recompensa de {2:#,##0} [icon:zm_lingshi] foi paga."
+	},
+	{
+		"id": "-1000006168",
+		"key": "wanted_list_desc",
+		"en|ch|tc|kr": "Lista de procurados: clique num retrato para ver a recompensa. Mate uma unidade procurada numa batalha para receber a recompensa."
+	},
+	{
+		"id": "-1000006169",
+		"key": "wanted_none",
+		"en|ch|tc|kr": "Ninguém é procurado no momento."
+	},
+	{
+		"id": "-1000006170",
+		"key": "wanted_line",
+		"en|ch|tc|kr": "{0} (grau {1}) — {2:#,##0} — {3} (faltam {4} meses)"
+	},
+	{
+		"id": "-1000006171",
+		"key": "log_wanted_post",
+		"en|ch|tc|kr": "{0} pôs uma recompensa de {2:#,##0} por {1}."
+	},
+	{
+		"id": "-1000006172",
+		"key": "log_wanted_claimed",
+		"en|ch|tc|kr": "{0} reclamou a recompensa de {2:#,##0} por {1}."
+	},
+	{
+		"id": "-1000006173",
+		"key": "log_wanted_expired",
+		"en|ch|tc|kr": "A recompensa por {0} expirou; {1:#,##0} voltam para {2}."
+	},
+	{
+		"id": "-1000006174",
+		"key": "log_wanted_dead",
+		"en|ch|tc|kr": "{0} morreu antes que algum caçador o pegasse; {1:#,##0} voltam para {2}."
+	},
+	{
+		"id": "-1000006175",
+		"key": "log_wanted_cancel",
+		"en|ch|tc|kr": "Recompensa por {0} cancelada; {1:#,##0} voltam para {2}."
+	},
+	{
+		"id": "-1000006176",
+		"key": "log_wanted_cleared",
+		"en|ch|tc|kr": "Você limpou seu nome; a recompensa foi retirada ({1:#,##0} voltam para {2})."
+	},
+	{
+		"id": "-1000006177",
+		"key": "log_wanted_failed",
+		"en|ch|tc|kr": "{0} foi atrás de {1} e falhou."
+	},
+	{
+		"id": "-1000006178",
+		"key": "log_wanted_ambush",
+		"en|ch|tc|kr": "O caçador de recompensas {0} emboscou você (procurado por {1})."
+	},
+	{
+		"id": "-1000006179",
+		"key": "log_wanted_player_claimed",
+		"en|ch|tc|kr": "Você matou {0} e recebeu a recompensa de {1:#,##0} de {2}."
+	},
+	{
+		"id": "-1000006180",
+		"key": "wanted_detail",
+		"en|ch|tc|kr": "Recompensa {0:#,##0} — {1} (anunciada por {2}) — faltam {3} meses"
+	},
+	{
+		"id": "-1000006190",
+		"key": "taoistMonthLogTitle",
+		"en|ch|tc|kr": "Taoist"
+	},
+	{
+		"id": "-1000006191",
+		"key": "secl_SpiritVein",
+		"en|ch|tc|kr": "Nas profundezas das rochas um veio espiritual está despertando, seu qi denso como névoa. Absorvê-lo levaria {0} anos (vida restante: {1} anos). Entrar em reclusão?"
+	},
+	{
+		"id": "-1000006192",
+		"key": "secl_Inheritance",
+		"en|ch|tc|kr": "Atrás de uma parede desabada está a caverna de um mestre há muito desaparecido, seu legado selado em tiras de jade. Compreendê-lo levaria {0} anos (vida restante: {1} anos). Entrar em reclusão?"
+	},
+	{
+		"id": "-1000006193",
+		"key": "secl_OldTree",
+		"en|ch|tc|kr": "Uma árvore antiga vibra com o Dao das estações. Sentar-se sob ela por {0} anos poderia temperar sua fundação (vida restante: {1} anos). Entrar em reclusão?"
+	},
+	{
+		"id": "-1000006194",
+		"key": "secl_HeartDemon",
+		"en|ch|tc|kr": "Seus pensamentos se retorcem; os rostos dos que você derrotou surgem no seu mar de consciência. Um demônio do coração! Você não tem escolha senão sentar e combatê-lo. Isso pode levar {0} anos."
+	},
+	{
+		"id": "-1000006195",
+		"key": "secl_TimeRealm",
+		"en|ch|tc|kr": "Você atravessa uma fenda cintilante. Lá dentro, parecem passar só alguns dias... mas ao sair, {0} anos se passaram no mundo."
+	},
+	{
+		"id": "-1000006196",
+		"key": "secl_warn_life",
+		"en|ch|tc|kr": "<color=#ff4040>Aviso: isto é mais longo que sua vida restante ({0} anos)!</color>"
+	},
+	{
+		"id": "-1000006197",
+		"key": "secl_o1",
+		"en|ch|tc|kr": "Entrar em reclusão ({0} anos)"
+	},
+	{
+		"id": "-1000006198",
+		"key": "secl_o2",
+		"en|ch|tc|kr": "Agora não"
+	},
+	{
+		"id": "-1000006199",
+		"key": "secl_forced_o1",
+		"en|ch|tc|kr": "..."
+	},
+	{
+		"id": "-1000006200",
+		"key": "secl_end_o1",
+		"en|ch|tc|kr": "Sair da reclusão"
+	},
+	{
+		"id": "-1000006201",
+		"key": "secl_name_SpiritVein",
+		"en|ch|tc|kr": "Veio espiritual"
+	},
+	{
+		"id": "-1000006202",
+		"key": "secl_name_Inheritance",
+		"en|ch|tc|kr": "Herança antiga"
+	},
+	{
+		"id": "-1000006203",
+		"key": "secl_name_OldTree",
+		"en|ch|tc|kr": "Árvore antiga"
+	},
+	{
+		"id": "-1000006204",
+		"key": "secl_name_HeartDemon",
+		"en|ch|tc|kr": "Demônio do coração"
+	},
+	{
+		"id": "-1000006205",
+		"key": "secl_name_TimeRealm",
+		"en|ch|tc|kr": "Fenda temporal"
+	},
+	{
+		"id": "-1000006206",
+		"key": "secl_res_SpiritVein",
+		"en|ch|tc|kr": "O veio espiritual se esgota; seu qi agora é seu."
+	},
+	{
+		"id": "-1000006207",
+		"key": "secl_res_Inheritance",
+		"en|ch|tc|kr": "O legado do mestre está gravado em seu coração (Talento aumenta). Na caverna você também encontra: {0}."
+	},
+	{
+		"id": "-1000006208",
+		"key": "secl_res_OldTree",
+		"en|ch|tc|kr": "Sua fundação foi temperada: {1} +{0}."
+	},
+	{
+		"id": "-1000006209",
+		"key": "secl_res_HeartDemon_win",
+		"en|ch|tc|kr": "Você corta o demônio do coração. Seu coração do Dao está mais firme do que nunca (Talento +3, Sorte +1)."
+	},
+	{
+		"id": "-1000006210",
+		"key": "secl_res_HeartDemon_lose",
+		"en|ch|tc|kr": "O demônio do coração foi expulso, mas roeu seu cultivo (-{0:#,##0} de exp.)."
+	},
+	{
+		"id": "-1000006211",
+		"key": "secl_res_TimeRealm",
+		"en|ch|tc|kr": "Da fenda você traz: {0}."
+	},
+	{
+		"id": "-1000006212",
+		"key": "secl_summary",
+		"en|ch|tc|kr": "Anos em reclusão: {0}\nExp. ganha: {1:#,##0}\nPreços no mundo: +{2}%\nAmigos que faleceram: {3}\nNascimentos na sua família: {4}\nIdade: {5} (vida restante: {6} anos)"
+	},
+	{
+		"id": "-1000006213",
+		"key": "log_secl_start",
+		"en|ch|tc|kr": "Entrou em reclusão ({0}, {1} anos)"
+	},
+	{
+		"id": "-1000006214",
+		"key": "log_secl_end",
+		"en|ch|tc|kr": "Saiu da reclusão ({0}) após {1} anos, +{2:#,##0} de exp."
+	},
+	{
+		"id": "-1000006215",
+		"key": "log_secl_declined",
+		"en|ch|tc|kr": "Recusou uma reclusão ({0})"
+	},
+	{
+		"id": "-1000006216",
+		"key": "family_birth",
+		"en|ch|tc|kr": "Boas notícias! {0} deu à luz seu filho. Em {1} anos a criança terá idade para trilhar o caminho do cultivo."
+	},
+	{
+		"id": "-1000006217",
+		"key": "family_birth_o1",
+		"en|ch|tc|kr": "Maravilhoso!"
+	},
+	{
+		"id": "-1000006218",
+		"key": "family_grown",
+		"en|ch|tc|kr": "Hoje faço dezesseis anos. Deixe-me trilhar o caminho do cultivo, como você fez!"
+	},
+	{
+		"id": "-1000006219",
+		"key": "family_grown_o1",
+		"en|ch|tc|kr": "Vá, e deixe a família orgulhosa."
+	},
+	{
+		"id": "-1000006220",
+		"key": "family_btn",
+		"en|ch|tc|kr": "Família"
+	},
+	{
+		"id": "-1000006257",
+		"key": "fund_button",
+		"en|ch|tc|kr": "Família"
+	},
+	{
+		"id": "-1000006221",
+		"key": "family_title",
+		"en|ch|tc|kr": "Família de {0}"
+	},
+	{
+		"id": "-1000006222",
+		"key": "family_parents",
+		"en|ch|tc|kr": "Pais: {0}"
+	},
+	{
+		"id": "-1000006223",
+		"key": "family_spouse",
+		"en|ch|tc|kr": "Companheiro do Dao: {0}"
+	},
+	{
+		"id": "-1000006224",
+		"key": "family_children",
+		"en|ch|tc|kr": "Filhos: {0}"
+	},
+	{
+		"id": "-1000006225",
+		"key": "family_unborn",
+		"en|ch|tc|kr": "Uma criança crescendo (atinge a maioridade em {0} anos)"
+	},
+	{
+		"id": "-1000006226",
+		"key": "family_siblings",
+		"en|ch|tc|kr": "Irmãos: {0}"
+	},
+	{
+		"id": "-1000006227",
+		"key": "family_dead",
+		"en|ch|tc|kr": " (falecido)"
+	},
+	{
+		"id": "-1000006228",
+		"key": "log_family_married",
+		"en|ch|tc|kr": "{0} e {1} tornaram-se companheiros do Dao"
+	},
+	{
+		"id": "-1000006229",
+		"key": "log_family_birth",
+		"en|ch|tc|kr": "{0} e {1} tiveram um filho"
+	},
+	{
+		"id": "-1000006230",
+		"key": "log_family_grown",
+		"en|ch|tc|kr": "{0}, filho de {1} e {2}, atingiu a maioridade"
+	},
+	{
+		"id": "-1000006231",
+		"key": "log_family_revenge",
+		"en|ch|tc|kr": "{0} pôs uma recompensa por você por matar {1} ({2})"
+	},
+	{
+		"id": "-1000006244",
+		"key": "family_inherit",
+		"en|ch|tc|kr": "Sua vida está chegando ao fim. Antes do último suspiro, você pode passar seu legado a um dos seus descendentes e continuar jogando como ele.\nEle herda seus pertences, suas dívidas e seus laços (amizades com metade do calor, inimizades inteiras); sua reputação, seus cargos e as recompensas pela sua cabeça morrem com você."
+	},
+	{
+		"id": "-1000006245",
+		"key": "family_inherit_o",
+		"en|ch|tc|kr": "Passar para {0} ({1} anos, {2})"
+	},
+	{
+		"id": "-1000006246",
+		"key": "family_inherit_no",
+		"en|ch|tc|kr": "Que minha jornada termine aqui"
+	},
+	{
+		"id": "-1000006247",
+		"key": "family_inherited",
+		"en|ch|tc|kr": "{0} retornou ao céu e à terra. {1} assume o legado: a geração {2} da família trilha o caminho do cultivo."
+	},
+	{
+		"id": "-1000006248",
+		"key": "family_inherited_o1",
+		"en|ch|tc|kr": "Seguir em frente"
+	},
+	{
+		"id": "-1000006249",
+		"key": "log_family_inherit",
+		"en|ch|tc|kr": "{0} faleceu; {1} assumiu o legado (geração {2})"
+	},
+	{
+		"id": "-1000006250",
+		"key": "log_npc_fortune",
+		"en|ch|tc|kr": "{0} encontrou uma fortuna e progrediu no cultivo"
+	},
+	{
+		"id": "-1000006251",
+		"key": "log_npc_inheritance",
+		"en|ch|tc|kr": "{0} encontrou uma herança antiga e deu um salto no cultivo"
+	},
+	{
+		"id": "-1000006252",
+		"key": "skip_progress",
+		"en|ch|tc|kr": "O tempo passa... {0} / {1} meses (Ano {2}, Mês {3})"
+	},
+	{
+		"id": "-1000006253",
+		"key": "family_inherit_skills",
+		"en|ch|tc|kr": "{0} se ajoelha diante de você. E as suas técnicas?"
+	},
+	{
+		"id": "-1000006254",
+		"key": "family_inherit_skills_keep",
+		"en|ch|tc|kr": "Transmitir minhas técnicas"
+	},
+	{
+		"id": "-1000006255",
+		"key": "family_inherit_skills_own",
+		"en|ch|tc|kr": "Deixar {0} manter as próprias técnicas"
+	},
+	{
+		"id": "-1000006256",
+		"key": "log_wanted_heir",
+		"en|ch|tc|kr": "A recompensa por {0} ({1:#,##0}) terminou com a morte dele; o valor voltou para {2}."
+	},
+	{
+		"id": "-1000006258",
+		"key": "fund_title",
+		"en|ch|tc|kr": "Casa de {0} (geração {1})"
+	},
+	{
+		"id": "-1000006259",
+		"key": "fund_members",
+		"en|ch|tc|kr": "Membros: {0} adultos, {1} crianças"
+	},
+	{
+		"id": "-1000006260",
+		"key": "fund_upkeep",
+		"en|ch|tc|kr": "Manutenção: {0:#,##0} por mês (membros {1:#,##0}, crianças {2:#,##0})"
+	},
+	{
+		"id": "-1000006261",
+		"key": "fund_year",
+		"en|ch|tc|kr": "Este ano: pago {0:#,##0}, não pago {1:#,##0}; presentes {2:#,##0} pedras e {3} itens; {4} itens retirados"
+	},
+	{
+		"id": "-1000006262",
+		"key": "fund_stored",
+		"en|ch|tc|kr": "Itens presenteados no depósito do banco: {0}"
+	},
+	{
+		"id": "-1000006263",
+		"key": "fund_last",
+		"en|ch|tc|kr": "Recentes:"
+	},
+	{
+		"id": "-1000006264",
+		"key": "fund_when",
+		"en|ch|tc|kr": "A{0} M{1}: "
+	},
+	{
+		"id": "-1000006265",
+		"key": "fund_entry_Upkeep",
+		"en|ch|tc|kr": "manutenção paga {1:#,##0}"
+	},
+	{
+		"id": "-1000006266",
+		"key": "fund_entry_Unpaid",
+		"en|ch|tc|kr": "manutenção não paga {1:#,##0}: a família está chateada"
+	},
+	{
+		"id": "-1000006267",
+		"key": "fund_entry_GiftStones",
+		"en|ch|tc|kr": "{0} trouxe {1:#,##0} [icon:zm_lingshi]"
+	},
+	{
+		"id": "-1000006268",
+		"key": "fund_entry_GiftItem",
+		"en|ch|tc|kr": "{0} trouxe {2}"
+	},
+	{
+		"id": "-1000006269",
+		"key": "fund_entry_Used",
+		"en|ch|tc|kr": "{0} pegou {2} do depósito"
+	},
+	{
+		"id": "-1000006270",
+		"key": "fund_help",
+		"en|ch|tc|kr": "Todo mês a casa (companheiro, descendentes adultos, crianças) custa pedras espirituais conforme o grau, pagas do seu dinheiro e depois das pedras no seu depósito do banco. Manutenção não paga chateia todos os membros.\nDe vez em quando um membro traz pedras espirituais ou um item precioso para o seu depósito do banco; um membro necessitado também pode pegar de volta um desses presentes."
+	},
+	{
+		"id": "-1000006271",
+		"key": "fund_tree",
+		"en|ch|tc|kr": "Árvore genealógica"
+	},
+	{
+		"id": "-1000006272",
+		"key": "log_family_unpaid",
+		"en|ch|tc|kr": "Manutenção da casa não paga ({0:#,##0}): a família está chateada."
+	},
+	{
+		"id": "-1000006273",
+		"key": "log_family_gift_stones",
+		"en|ch|tc|kr": "{0} trouxe {1:#,##0} [icon:zm_lingshi] para o depósito da família."
+	},
+	{
+		"id": "-1000006274",
+		"key": "log_family_gift_item",
+		"en|ch|tc|kr": "{0} trouxe {1} para o depósito da família."
+	},
+	{
+		"id": "-1000006275",
+		"key": "log_family_used",
+		"en|ch|tc|kr": "{0} estava necessitado e pegou {1} do depósito da família."
+	},
+	{
+		"id": "-1000006276",
+		"key": "secl_interrupted",
+		"en|ch|tc|kr": "Sua reclusão foi interrompida após {0} meses: algo no mundo precisa de você."
+	},
+	{
+		"id": "-1000006277",
+		"key": "log_story_end",
+		"en|ch|tc|kr": "História \"{0}\" terminou: {1}."
+	},
+	{
+		"id": "-1000006278",
+		"key": "log_story_item",
+		"en|ch|tc|kr": "Recebido: {0}."
+	},
+	{
+		"id": "-1000006279",
+		"key": "log_story_gift",
+		"en|ch|tc|kr": "{0} lhe enviou {1}."
+	},
+	{
+		"id": "-1000006280",
+		"key": "log_story_benefactor",
+		"en|ch|tc|kr": "{0} pagou a recompensa pela sua cabeça."
+	},
+	{
+		"id": "-1000006281",
+		"key": "log_story_tea",
+		"en|ch|tc|kr": "{0} lhe enviou chá e bolos (humor melhora)."
+	},
+	{
+		"id": "-1000006282",
+		"key": "log_story_lesson",
+		"en|ch|tc|kr": "A lição da Vovó Shi, transmitida na família (+1 de base)."
+	},
+	{
+		"id": "-1000006283",
+		"key": "log_story_ali",
+		"en|ch|tc|kr": "{0} atingiu a maioridade."
+	},
+	{
+		"id": "-1000006284",
+		"key": "secl_name_Garden",
+		"en|ch|tc|kr": "Jardim da pereira"
+	},
+	{
+		"id": "-1000006285",
+		"key": "secl_res_Garden",
+		"en|ch|tc|kr": "Sob a pereira, as estações passaram como respirações."
+	},
+	{
+		"id": "-1000006286",
+		"key": "log_score_start",
+		"en|ch|tc|kr": "Pontuação S&M {0:#,##0} P: a jornada começa com +{1} pontos de habilidade e +{2:#,##0} [icon:zm_lingshi]."
+	},
+	{
+		"id": "-1000006287",
+		"key": "log_score_inherit",
+		"en|ch|tc|kr": "Configurações fáceis ({1:#,##0} P): o descendente perdeu {0:#,##0} [icon:zm_lingshi] da herança."
+	},
+	{
+		"id": "-1000006288",
+		"key": "enc_heaven",
+		"en|ch|tc|kr": "Um imortal de cabelos brancos sai das nuvens: \"Poucos trilham o caminho difícil que você escolheu. Aceita a minha provação?\""
+	},
+	{
+		"id": "-1000006289",
+		"key": "enc_heaven_o1",
+		"en|ch|tc|kr": "Aceitar a provação"
+	},
+	{
+		"id": "-1000006291",
+		"key": "enc_heaven_win",
+		"en|ch|tc|kr": "Você passou na provação celestial: +{0:#,##0} de exp. e {1}."
+	},
+	{
+		"id": "-1000006292",
+		"key": "enc_heaven_lose",
+		"en|ch|tc|kr": "A provação foi difícil demais: você perdeu {0:#,##0} de HP."
+	},
+	{
+		"id": "-1000006293",
+		"key": "log_date",
+		"en|ch|tc|kr": "Ano {0}, Mês {1}"
+	},
+	{
+		"id": "-1000006294",
+		"key": "market_bo_h_item",
+		"en|ch|tc|kr": "Item"
+	},
+	{
+		"id": "-1000006295",
+		"key": "market_bo_h_count",
+		"en|ch|tc|kr": "Quantidade"
+	},
+	{
+		"id": "-1000006296",
+		"key": "market_bo_h_price",
+		"en|ch|tc|kr": "Preço unitário"
+	},
+	{
+		"id": "-1000006297",
+		"key": "market_bo_h_town",
+		"en|ch|tc|kr": "Cidade"
+	},
+	{
+		"id": "-1000006298",
+		"key": "market_bo_h_left",
+		"en|ch|tc|kr": "Tempo restante"
+	},
+	{
+		"id": "-1000006299",
+		"key": "market_bo_left",
+		"en|ch|tc|kr": "{0} meses"
+	},
+	{
+		"id": "-1000006300",
+		"key": "log_custom_destiny",
+		"en|ch|tc|kr": "{0} destinos escolhidos, pontuação S&M -{1} P."
+	},
+	{
+		"id": "-1000006302",
+		"key": "family_tree_title",
+		"en|ch|tc|kr": "Descendentes"
+	},
+	{
+		"id": "-1000006304",
+		"key": "family_tree_young",
+		"en|ch|tc|kr": "{0} ({1}, ainda criança)"
+	},
+	{
+		"id": "-1000006305",
+		"key": "family_tree_more",
+		"en|ch|tc|kr": "e mais…"
+	},
+	{
+		"id": "-1000006306",
+		"key": "family_child_named",
+		"en|ch|tc|kr": "A criança se chama {0}."
+	},
+	{
+		"id": "-1000006307",
+		"key": "wanted_post_purse",
+		"en|ch|tc|kr": "Suas pedras espirituais: {0:#,##0} — recompensa mínima: {1:#,##0}"
+	},
+	{
+		"id": "-1000006308",
+		"key": "wanted_post_rule_personal",
+		"en|ch|tc|kr": "Você paga agora um depósito de {0}% da recompensa (retido para o caçador) e a taxa (que fica com a cidade). Quando o alvo for morto, você deve o resto ao matador: quem anuncia e não paga passa a ser procurado pelo senhor da cidade. Não reclamada ao fim dos meses (ou se o alvo morrer de outro jeito): o depósito volta."
+	},
+	{
+		"id": "-1000006309",
+		"key": "wanted_err_money",
+		"en|ch|tc|kr": "Você não tem pedras espirituais suficientes para o depósito e a taxa."
+	},
+	{
+		"id": "-1000006311",
+		"key": "wanted_post_list_desc",
+		"en|ch|tc|kr": "Os cultivadores que você conhece, os mais odiados primeiro: clique num retrato e depois em \"Oferecer uma recompensa\"."
+	},
+	{
+		"id": "-1000006312",
+		"key": "wanted_post_none",
+		"en|ch|tc|kr": "Você não conhece ninguém para pôr uma recompensa."
+	},
+	{
+		"id": "-1000006313",
+		"key": "wanted_detail_personal",
+		"en|ch|tc|kr": "Anunciada com a bolsa de quem anunciou: {0:#,##0} retidos, {1:#,##0} devidos após a morte"
+	},
+	{
+		"id": "-1000006314",
+		"key": "log_wanted_post_personal",
+		"en|ch|tc|kr": "{3} pôs uma recompensa de {2:#,##0} por {1} em {0} (do próprio bolso)."
+	},
+	{
+		"id": "-1000006315",
+		"key": "log_wanted_wounded",
+		"en|ch|tc|kr": "{0} alcançou {1}, que escapou gravemente ferido."
+	},
+	{
+		"id": "-1000006316",
+		"key": "log_wanted_hunter_died",
+		"en|ch|tc|kr": "O caçador de recompensas {0} foi atrás de {1} e foi morto."
+	},
+	{
+		"id": "-1000006317",
+		"key": "log_wanted_poster_gone",
+		"en|ch|tc|kr": "Quem anunciou a recompensa por {0} se foi: ninguém paga os {1:#,##0} restantes."
+	},
+	{
+		"id": "-1000006318",
+		"key": "log_wanted_rest_paid",
+		"en|ch|tc|kr": "{0} pagou a {1} os {2:#,##0} restantes da recompensa."
+	},
+	{
+		"id": "-1000006319",
+		"key": "log_wanted_defaulted",
+		"en|ch|tc|kr": "{0} não pagou a {1} os {2:#,##0} restantes da recompensa; o senhor de {3} fica sabendo."
+	},
+	{
+		"id": "-1000006320",
+		"key": "wanted_owe",
+		"en|ch|tc|kr": "{0} abateu {1} e vem cobrar o resto da sua recompensa: {2:#,##0} [icon:zm_lingshi]. Se você não pagar, o senhor da cidade porá um preço na sua cabeça."
+	},
+	{
+		"id": "-1000006322",
+		"key": "wanted_owe_refuse",
+		"en|ch|tc|kr": "Recusar"
+	},
+	{
+		"id": "-1000006323",
+		"key": "wanted_unpaid",
+		"en|ch|tc|kr": "Você leva a {0} a prova de que {1} está morto. {0} desvia o olhar: \"O resto... {2:#,##0} [icon:zm_lingshi]? Os tempos estão difíceis. Fique com o depósito e dê-se por satisfeito.\" O senhor de {3} não gostaria de saber disso."
+	},
+	{
+		"id": "-1000006324",
+		"key": "wanted_unpaid_o1",
+		"en|ch|tc|kr": "Denunciar ao senhor da cidade"
+	},
+	{
+		"id": "-1000006325",
+		"key": "wanted_unpaid_o2",
+		"en|ch|tc|kr": "Cobrar à força"
+	},
+	{
+		"id": "-1000006326",
+		"key": "wanted_unpaid_o3",
+		"en|ch|tc|kr": "Deixar pra lá"
+	},
+	{
+		"id": "-1000006327",
+		"key": "wanted_unpaid_reported",
+		"en|ch|tc|kr": "O senhor de {1} ouve você. Logo um cartaz com o rosto de {0} é pendurado no portão."
+	},
+	{
+		"id": "-1000006328",
+		"key": "log_wanted_forgiven",
+		"en|ch|tc|kr": "Você perdoou a {0} os {1:#,##0} devidos; ele vai se lembrar disso."
+	},
+	{
+		"id": "-1000006329",
+		"key": "log_wanted_collected",
+		"en|ch|tc|kr": "Você tirou {1:#,##0} de {0} à força."
+	},
+	{
+		"id": "-1000006330",
+		"key": "wanted_collected",
+		"en|ch|tc|kr": "Derrotado, {0} entrega {1:#,##0} dos {2:#,##0} devidos."
+	},
+	{
+		"id": "-1000006331",
+		"key": "wanted_collect_failed",
+		"en|ch|tc|kr": "{0} expulsou você. A dívida continua sem pagamento."
+	},
+	{
+		"id": "-1000006332",
+		"key": "log_hunt_spotted_player",
+		"en|ch|tc|kr": "Você se sente observado: {0} ronda {1}, esperando você sair. Agora não vai mais perder seu rastro."
+	},
+	{
+		"id": "-1000006333",
+		"key": "log_hunt_waits",
+		"en|ch|tc|kr": "{0} encontrou {2} em {1}, mas não ousa atacar ali; espera {2} sair."
+	},
+	{
+		"id": "-1000006334",
+		"key": "town_law_intervene",
+		"en|ch|tc|kr": "{0}: \"Nada de sangue nas ruas de {1}!\" O senhor da cidade e os guardas intervêm a favor de {2}."
+	},
+	{
+		"id": "-1000006335",
+		"key": "log_town_law",
+		"en|ch|tc|kr": "{0}: você atacou {1} na cidade; o senhor da cidade e os guardas intervieram. O senhor da cidade vai se lembrar disso."
+	},
+	{
+		"id": "-1000006336",
+		"key": "log_slicelife_level",
+		"en|ch|tc|kr": "Vida Cotidiana: nível {0} concluído; o próximo nível começa agora."
+	},
+	{
+		"id": "-1000006337",
+		"key": "log_slicelife_locked",
+		"en|ch|tc|kr": "Vida Cotidiana: nível {0} concluído; o próximo nível abre no ano {1}."
+	},
+	{
+		"id": "-1000006338",
+		"key": "log_challenge_level",
+		"en|ch|tc|kr": "Mestre dos Desafios: nível {0} concluído."
+	},
+	{
+		"id": "-1000006339",
+		"key": "log_slicelife_done",
+		"en|ch|tc|kr": "Vida Cotidiana: nível {0} concluído, o último."
+	},
+	{
+		"id": "-1000006341",
+		"key": "wanted_months",
+		"en|ch|tc|kr": "Meses anunciada"
+	},
+	{
+		"id": "-1000006342",
+		"key": "wanted_cost_town",
+		"en|ch|tc|kr": "Custo agora: {0:#,##0} do orçamento (recompensa {1:#,##0} retida, taxa {2:#,##0})"
+	},
+	{
+		"id": "-1000006343",
+		"key": "wanted_cost_purse",
+		"en|ch|tc|kr": "Custo agora: {0:#,##0} pedras espirituais (depósito {1:#,##0}, taxa {2:#,##0})"
+	},
+	{
+		"id": "-1000006344",
+		"key": "wanted_post_rule_local",
+		"en|ch|tc|kr": "A recompensa vale só em {0}: só um cultivador que esteja lá pode aceitá-la (cerca de uma chance em dez por mês, se alguém lá for forte e disposto o bastante). Anuncie em mais cidades para ser caçado em toda parte. Taxa: {1:0.#} % da recompensa + {2:0.#} % por mês anunciada."
+	},
+	{
+		"id": "-1000006345",
+		"key": "wanted_detail_taker",
+		"en|ch|tc|kr": "Aceita por {0} (há {1} meses): no rastro."
+	},
+	{
+		"id": "-1000006346",
+		"key": "wanted_detail_open",
+		"en|ch|tc|kr": "Aberta: ninguém da cidade a aceitou ainda."
+	},
+	{
+		"id": "-1000006347",
+		"key": "log_wanted_taken",
+		"en|ch|tc|kr": "{0} aceitou sua recompensa por {1} em {2}."
+	},
+	{
+		"id": "-1000006348",
+		"key": "log_wanted_taken_on_player",
+		"en|ch|tc|kr": "{0} aceitou a recompensa por você em {2}: um caçador está no seu rastro."
+	},
+	{
+		"id": "-1000006349",
+		"key": "log_wanted_dropped",
+		"en|ch|tc|kr": "{0} desistiu da recompensa por {1} ({2}): ela está aberta de novo."
+	},
+	{
+		"id": "-1000006350",
+		"key": "wanted_intel_button",
+		"en|ch|tc|kr": "Encomenda de informações"
+	},
+	{
+		"id": "-1000006351",
+		"key": "wanted_intel_title",
+		"en|ch|tc|kr": "Encomenda de informações"
+	},
+	{
+		"id": "-1000006352",
+		"key": "wanted_intel_desc",
+		"en|ch|tc|kr": "Os informantes da cidade procuram um cultivador pelo que você sabe dizer dele. Eles só sabem o que você mesmo pôde ver: um nome nunca ouvido, um reino insondável ou interesses nunca contados não batem com nada. Deixe um campo vazio para qualquer valor."
+	},
+	{
+		"id": "-1000006353",
+		"key": "wanted_intel_name",
+		"en|ch|tc|kr": "Nome"
+	},
+	{
+		"id": "-1000006354",
+		"key": "wanted_intel_keyword",
+		"en|ch|tc|kr": "Palavra-chave (seita, descrição)"
+	},
+	{
+		"id": "-1000006355",
+		"key": "wanted_intel_hobby",
+		"en|ch|tc|kr": "Interesse"
+	},
+	{
+		"id": "-1000006356",
+		"key": "wanted_intel_trait",
+		"en|ch|tc|kr": "Traço"
+	},
+	{
+		"id": "-1000006357",
+		"key": "wanted_intel_side",
+		"en|ch|tc|kr": "Posição"
+	},
+	{
+		"id": "-1000006358",
+		"key": "wanted_intel_realm",
+		"en|ch|tc|kr": "Reino"
+	},
+	{
+		"id": "-1000006359",
+		"key": "wanted_intel_sex",
+		"en|ch|tc|kr": "Sexo"
+	},
+	{
+		"id": "-1000006360",
+		"key": "wanted_intel_any",
+		"en|ch|tc|kr": "Qualquer"
+	},
+	{
+		"id": "-1000006361",
+		"key": "wanted_intel_righteous",
+		"en|ch|tc|kr": "Justo"
+	},
+	{
+		"id": "-1000006362",
+		"key": "wanted_intel_neutral",
+		"en|ch|tc|kr": "Neutro"
+	},
+	{
+		"id": "-1000006363",
+		"key": "wanted_intel_demonic",
+		"en|ch|tc|kr": "Demoníaco"
+	},
+	{
+		"id": "-1000006364",
+		"key": "wanted_intel_male",
+		"en|ch|tc|kr": "Masculino"
+	},
+	{
+		"id": "-1000006365",
+		"key": "wanted_intel_female",
+		"en|ch|tc|kr": "Feminino"
+	},
+	{
+		"id": "-1000006366",
+		"key": "wanted_intel_search",
+		"en|ch|tc|kr": "Procurar ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006367",
+		"key": "wanted_intel_rule",
+		"en|ch|tc|kr": "A taxa vai para a cidade. Clique num cultivador encontrado para comprar mais sobre ele."
+	},
+	{
+		"id": "-1000006368",
+		"key": "wanted_intel_empty",
+		"en|ch|tc|kr": "Diga aos informantes algo para procurar."
+	},
+	{
+		"id": "-1000006369",
+		"key": "wanted_intel_none",
+		"en|ch|tc|kr": "Os informantes não encontraram ninguém correspondente."
+	},
+	{
+		"id": "-1000006370",
+		"key": "wanted_intel_found",
+		"en|ch|tc|kr": "Os informantes encontraram {0} cultivadores (os mais próximos primeiro). Clique num deles para comprar informações."
+	},
+	{
+		"id": "-1000006371",
+		"key": "wanted_intel_shop",
+		"en|ch|tc|kr": "Informantes: informações à venda"
+	},
+	{
+		"id": "-1000006372",
+		"key": "wanted_intel_buy_name",
+		"en|ch|tc|kr": "Nome ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006373",
+		"key": "wanted_intel_buy_realm",
+		"en|ch|tc|kr": "Reino ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006374",
+		"key": "wanted_intel_buy_side",
+		"en|ch|tc|kr": "Posição, cargo ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006375",
+		"key": "wanted_intel_buy_hobbies",
+		"en|ch|tc|kr": "Interesses ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006376",
+		"key": "wanted_intel_buy_traits",
+		"en|ch|tc|kr": "Traços ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006377",
+		"key": "wanted_intel_buy_skills",
+		"en|ch|tc|kr": "Técnicas ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006378",
+		"key": "wanted_intel_buy_location",
+		"en|ch|tc|kr": "Onde foi visto por último ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006379",
+		"key": "wanted_intel_kind_name",
+		"en|ch|tc|kr": "o nome"
+	},
+	{
+		"id": "-1000006380",
+		"key": "wanted_intel_kind_realm",
+		"en|ch|tc|kr": "o reino"
+	},
+	{
+		"id": "-1000006381",
+		"key": "wanted_intel_kind_side",
+		"en|ch|tc|kr": "a posição"
+	},
+	{
+		"id": "-1000006382",
+		"key": "wanted_intel_kind_hobbies",
+		"en|ch|tc|kr": "os interesses"
+	},
+	{
+		"id": "-1000006383",
+		"key": "wanted_intel_kind_traits",
+		"en|ch|tc|kr": "os traços"
+	},
+	{
+		"id": "-1000006384",
+		"key": "wanted_intel_kind_skills",
+		"en|ch|tc|kr": "as técnicas"
+	},
+	{
+		"id": "-1000006385",
+		"key": "wanted_intel_kind_location",
+		"en|ch|tc|kr": "onde foi visto"
+	},
+	{
+		"id": "-1000006386",
+		"key": "wanted_intel_location",
+		"en|ch|tc|kr": "{0} foi visto por último perto de {1} ({2}, {3}), a {4} células de você."
+	},
+	{
+		"id": "-1000006387",
+		"key": "log_wanted_intel",
+		"en|ch|tc|kr": "Você comprou {1} de {0} dos informantes ({2:#,##0} pedras espirituais)."
+	},
+	{
+		"id": "-1000006388",
+		"key": "wanted_intel_sect",
+		"en|ch|tc|kr": "Seita (membro de)"
+	},
+	{
+		"id": "-1000006389",
+		"key": "wanted_intel_place",
+		"en|ch|tc|kr": "Lugar (cidade / seita onde está agora)"
+	},
+	{
+		"id": "-1000006390",
+		"key": "wanted_intel_shop_btn",
+		"en|ch|tc|kr": "Comprar informações"
+	},
+	{
+		"id": "-1000006391",
+		"key": "wanted_intel_shop_desc",
+		"en|ch|tc|kr": "O que os informantes sabem de {0} (suas pedras espirituais: {1:#,##0})"
+	},
+	{
+		"id": "-1000006392",
+		"key": "wanted_intel_known",
+		"en|ch|tc|kr": "Conhecido: {0}"
+	},
+	{
+		"id": "-1000006393",
+		"key": "wanted_intel_who",
+		"en|ch|tc|kr": "O cultivador"
+	},
+	{
+		"id": "-1000006394",
+		"key": "wanted_intel_where",
+		"en|ch|tc|kr": "Paradeiro e posição"
+	},
+	{
+		"id": "-1000006395",
+		"key": "wanted_intel_fee_rule",
+		"en|ch|tc|kr": "Procurar em outra cidade ou seita custa x{0}. No máximo {1} cultivadores, os mais próximos primeiro."
+	},
+	{
+		"id": "-1000006396",
+		"key": "wanted_intel_location_need_name",
+		"en|ch|tc|kr": "Onde foi visto por último: compre o nome primeiro"
+	},
+	{
+		"id": "-1000006397",
+		"key": "log_story_lost",
+		"en|ch|tc|kr": "História \"{0}\" terminou antes da hora: {1} se foi."
+	},
+	{
+		"id": "-1000006398",
+		"key": "log_story_lost_anon",
+		"en|ch|tc|kr": "História \"{0}\" terminou antes da hora: uma das pessoas dela se foi."
+	},
+	{
+		"id": "-1000006399",
+		"key": "skip_stop",
+		"en|ch|tc|kr": "Parar"
+	},
+	{
+		"id": "-1000006400",
+		"key": "secl_stopped",
+		"en|ch|tc|kr": "Você saiu da reclusão após {0} meses, por vontade própria."
+	},
+	{
+		"id": "-1000006401",
+		"key": "coma_text",
+		"en|ch|tc|kr": "Seu corpo cede. Você fica inconsciente por {0} meses, meio enterrado onde caiu; seu cultivo se mantém."
+	},
+	{
+		"id": "-1000006402",
+		"key": "coma_robbed",
+		"en|ch|tc|kr": "Alguém esvaziou sua bolsa enquanto você dormia: {0:#,##0} pedras espirituais se foram."
+	},
+	{
+		"id": "-1000006403",
+		"key": "coma_o1",
+		"en|ch|tc|kr": "Acordar"
+	},
+	{
+		"id": "-1000006404",
+		"key": "log_coma",
+		"en|ch|tc|kr": "Derrotado: {0} meses em coma, o cultivo mantido."
+	},
+	{
+		"id": "-1000006405",
+		"key": "log_coma_robbed",
+		"en|ch|tc|kr": "Derrotado: {0} meses em coma, o cultivo mantido; roubado em {1:#,##0} pedras espirituais."
+	},
+	{
+		"id": "-1000006406",
+		"key": "log_story_bounty",
+		"en|ch|tc|kr": "História \"{0}\": {1} pôs uma recompensa por você."
+	},
+	{
+		"id": "-1000006407",
+		"key": "log_story_guided",
+		"en|ch|tc|kr": "A orientação do remanescente do trovão: esta provação de raios atingiu mais suave."
+	},
+	{
+		"id": "-1000006408",
+		"key": "log_story_reborn",
+		"en|ch|tc|kr": "O remanescente do trovão renasce: {0}, um amigo."
+	},
+	{
+		"id": "-1000006409",
+		"key": "log_story_reborn_enemy",
+		"en|ch|tc|kr": "O remanescente do trovão renasce: {0}, que se lembra da sua mentira."
+	},
+	{
+		"id": "-1000006410",
+		"key": "log_story_avenge",
+		"en|ch|tc|kr": "{0} jurou vingança: uma recompensa por {1}, que derrubou você."
+	},
+	{
+		"id": "-1000006411",
+		"key": "log_story_manor",
+		"en|ch|tc|kr": "{0}: a rua velha foi demolida, sua casa agora é um(a) {1}."
+	},
+	{
+		"id": "-1000006412",
+		"key": "log_story_manor_garden",
+		"en|ch|tc|kr": "{0}: os terrenos do seu solar se estendem sobre a rua velha: jardim de ervas nível {1}."
+	},
+	{
+		"id": "-1000006413",
+		"key": "log_story_manor_stones",
+		"en|ch|tc|kr": "{0}: o terreno da rua velha foi vendido para você: {1:#,##0} pedras espirituais."
+	},
+	{
+		"id": "-1000006414",
+		"key": "log_story_street_tax",
+		"en|ch|tc|kr": "{0}: a rua velha paga {1}% do seu imposto da casa."
+	},
+	{
+		"id": "-1000006415",
+		"key": "statsrc_const",
+		"en|ch|tc|kr": "Constituição"
+	},
+	{
+		"id": "-1000006416",
+		"key": "statsrc_body",
+		"en|ch|tc|kr": "Refinamento corporal"
+	},
+	{
+		"id": "-1000006417",
+		"key": "statsrc_heart",
+		"en|ch|tc|kr": "Coração do Dao"
+	},
+	{
+		"id": "-1000006418",
+		"key": "statsrc_sense",
+		"en|ch|tc|kr": "Sentido espiritual"
+	},
+	{
+		"id": "-1000006419",
+		"key": "statsrc_merit",
+		"en|ch|tc|kr": "Mérito"
+	},
+	{
+		"id": "-1000006421",
+		"key": "statsrc_story",
+		"en|ch|tc|kr": "Histórias"
+	},
+	{
+		"id": "-1000006422",
+		"key": "statsrc_title",
+		"en|ch|tc|kr": "Atributos especiais e suas fontes"
+	},
+	{
+		"id": "-1000006423",
+		"key": "statsrc_hint",
+		"en|ch|tc|kr": "Valor = base + refinos + fontes (constituições, corpo, coração do Dao, sentido espiritual, mérito, artesão, histórias, outros mods), limitado ao teto."
+	},
+	{
+		"id": "-1000006424",
+		"key": "statsrc_base",
+		"en|ch|tc|kr": "base {0}"
+	},
+	{
+		"id": "-1000006425",
+		"key": "statsrc_refine",
+		"en|ch|tc|kr": "refinos {0}"
+	},
+	{
+		"id": "-1000006426",
+		"key": "statsrc_cut",
+		"en|ch|tc|kr": "limitado a {0}"
+	},
+	{
+		"id": "-1000006427",
+		"key": "statsrc_resist_title",
+		"en|ch|tc|kr": "Estados do Dao of Creation"
+	},
+	{
+		"id": "-1000006428",
+		"key": "statsrc_nodoc",
+		"en|ch|tc|kr": "Dao of Creation não está carregado: sem estados."
+	},
+	{
+		"id": "-1000006429",
+		"key": "statsrc_resist",
+		"en|ch|tc|kr": "{0} {1}% (Taoist {2}%)"
+	},
+	{
+		"id": "-1000006430",
+		"key": "statsrc_resist_none",
+		"en|ch|tc|kr": "Nenhuma resistência aos seus estados."
+	},
+	{
+		"id": "-1000006431",
+		"key": "statsrc_inflict",
+		"en|ch|tc|kr": "{2} golpes: {0} {1}% ({3} s)"
+	},
+	{
+		"id": "-1000006432",
+		"key": "statsrc_inflict_none",
+		"en|ch|tc|kr": "Seus golpes não aplicam estados."
+	},
+	{
+		"id": "-1000006433",
+		"key": "status_Poison",
+		"en|ch|tc|kr": "Veneno"
+	},
+	{
+		"id": "-1000006434",
+		"key": "status_Paralyze",
+		"en|ch|tc|kr": "Paralisia"
+	},
+	{
+		"id": "-1000006435",
+		"key": "status_Burn",
+		"en|ch|tc|kr": "Queimadura"
+	},
+	{
+		"id": "-1000006436",
+		"key": "status_Bleed",
+		"en|ch|tc|kr": "Sangramento"
+	},
+	{
+		"id": "-1000006437",
+		"key": "status_Weaken",
+		"en|ch|tc|kr": "Enfraquecimento"
+	},
+	{
+		"id": "-1000006438",
+		"key": "status_Knockback",
+		"en|ch|tc|kr": "Repulsão"
+	},
+	{
+		"id": "-1000006439",
+		"key": "status_Root",
+		"en|ch|tc|kr": "Enraizamento"
+	},
+	{
+		"id": "-1000006440",
+		"key": "status_ArmorBreak",
+		"en|ch|tc|kr": "Quebra de armadura"
+	},
+	{
+		"id": "-1000006441",
+		"key": "status_Stun",
+		"en|ch|tc|kr": "Atordoamento"
+	},
+	{
+		"id": "-1000006442",
+		"key": "status_Seal",
+		"en|ch|tc|kr": "Selo"
+	},
+	{
+		"id": "-1000006443",
+		"key": "status_Blind",
+		"en|ch|tc|kr": "Cegueira"
+	},
+	{
+		"id": "-1000006444",
+		"key": "statsrc_battle",
+		"en|ch|tc|kr": "Batalha: {0}"
+	},
+	{
+		"id": "-1000006445",
+		"key": "statsrc_res_part",
+		"en|ch|tc|kr": "Resist. a {0} {1}%"
+	},
+	{
+		"id": "-1000006446",
+		"key": "statsrc_top",
+		"en|ch|tc|kr": "No nível {0}: {1}"
+	},
+	{
+		"id": "-1000006447",
+		"key": "wardpill_n1",
+		"en|ch|tc|kr": "Pílula Antídoto"
+	},
+	{
+		"id": "-1000006448",
+		"key": "wardpill_n2",
+		"en|ch|tc|kr": "Pílula Acalma-Espírito"
+	},
+	{
+		"id": "-1000006449",
+		"key": "wardpill_n3",
+		"en|ch|tc|kr": "Pílula Gelo-Fogo"
+	},
+	{
+		"id": "-1000006450",
+		"key": "wardpill_desc1",
+		"en|ch|tc|kr": "Levada na bolsa: engolida sozinha numa batalha quando veneno ou sangramento está prestes a atingir você; resiste a eles 60% por 60 s (Dao of Creation)."
+	},
+	{
+		"id": "-1000006451",
+		"key": "wardpill_desc2",
+		"en|ch|tc|kr": "Levada na bolsa: engolida sozinha numa batalha quando atordoamento, paralisia ou selo está prestes a atingir você; resiste a eles 50% por 60 s (Dao of Creation)."
+	},
+	{
+		"id": "-1000006452",
+		"key": "wardpill_desc3",
+		"en|ch|tc|kr": "Levada na bolsa: engolida sozinha numa batalha quando queimadura, resfriamento ou congelamento está prestes a atingir você; resiste a eles 50% por 60 s (Dao of Creation)."
+	},
+	{
+		"id": "-1000006453",
+		"key": "log_ward_pill",
+		"en|ch|tc|kr": "{0} engolida: seus estados resistidos {1}% por {2} s."
+	},
+	{
+		"id": "-1000006454",
+		"key": "monst_trait_Swift",
+		"en|ch|tc|kr": "Ágil"
+	},
+	{
+		"id": "-1000006455",
+		"key": "monst_trait_Ironhide",
+		"en|ch|tc|kr": "Pele de Ferro"
+	},
+	{
+		"id": "-1000006456",
+		"key": "monst_trait_Burning",
+		"en|ch|tc|kr": "Flamejante"
+	},
+	{
+		"id": "-1000006457",
+		"key": "monst_trait_Venomous",
+		"en|ch|tc|kr": "Venenoso"
+	},
+	{
+		"id": "-1000006458",
+		"key": "monst_trait_Frost",
+		"en|ch|tc|kr": "Gélido"
+	},
+	{
+		"id": "-1000006460",
+		"key": "ach_title",
+		"en|ch|tc|kr": "Conquistas"
+	},
+	{
+		"id": "-1000006467",
+		"key": "statsrc_achieve",
+		"en|ch|tc|kr": "Conquistas"
+	},
+	{
+		"id": "-1000006461",
+		"key": "ach_button",
+		"en|ch|tc|kr": "Conquistas: {0} ativas (-{1} P)"
+	},
+	{
+		"id": "-1000006462",
+		"key": "ach_cost",
+		"en|ch|tc|kr": "Custo das ativas: -{0} P"
+	},
+	{
+		"id": "-1000006463",
+		"key": "ach_tier_name",
+		"en|ch|tc|kr": "{0} · Nível {1}"
+	},
+	{
+		"id": "-1000006464",
+		"key": "ach_tier_cond",
+		"en|ch|tc|kr": "Obtenha \"{0}\" num jogo salvo na dificuldade {1} ou mais difícil com uma pontuação S&M de pelo menos {2} P."
+	},
+	{
+		"id": "-1000006465",
+		"key": "ach_resist",
+		"en|ch|tc|kr": "Resistência a {0} +{1} %"
+	},
+	{
+		"id": "-1000006466",
+		"key": "ach_stat_grade",
+		"en|ch|tc|kr": "{0} +{1} x reino"
+	},
+	{
+		"id": "-1000006468",
+		"key": "log_achievements",
+		"en|ch|tc|kr": "{0} conquistas de jogos anteriores valem nesta vida (pontuação S&M -{1} P)."
+	},
+	{
+		"id": "-1000006469",
+		"key": "log_story_disciples",
+		"en|ch|tc|kr": "{0} enviou a você {1} discípulos da seita dela; eles entram na sua equipe."
+	},
+	{
+		"id": "-1000006470",
+		"key": "log_story_hostile_town",
+		"en|ch|tc|kr": "Os guardas de {0} lembram quem deixou a cidade cair: eles atacam você."
+	},
+	{
+		"id": "-1000006471",
+		"key": "log_story_spread",
+		"en|ch|tc|kr": "O Lótus Vermelho se espalha: {0} cai sob seu domínio (impostos dobrados)."
+	},
+	{
+		"id": "-1000006472",
+		"key": "log_story_ruled",
+		"en|ch|tc|kr": "Você governa {0} em nome do Lótus Vermelho."
+	},
+	{
+		"id": "-1000006473",
+		"key": "log_story_oxfist",
+		"en|ch|tc|kr": "Ele lhe deixou seu \"Punho do Boi\": {0}."
+	},
+	{
+		"id": "-1000006474",
+		"key": "log_story_rival_war",
+		"en|ch|tc|kr": "{0}, seu rival, se junta aos inimigos desta guerra da cidade."
+	},
+	{
+		"id": "-1000006475",
+		"key": "log_story_missed",
+		"en|ch|tc|kr": "História \"{0}\": você não veio; o momento passou sem você."
+	},
+	{
+		"id": "-1000006476",
+		"key": "log_story_disciple_uncle",
+		"en|ch|tc|kr": "{0}, discípulo de {1}, chama você de \"tio\"."
+	},
+	{
+		"id": "-1000006477",
+		"key": "log_story_poisoned",
+		"en|ch|tc|kr": "História \"{0}\": as pedras espirituais estavam envenenadas; você perde metade da saúde e do HP."
+	},
+	{
+		"id": "-1000006478",
+		"key": "ach_group_story",
+		"en|ch|tc|kr": "Taoist - Histórias"
+	},
+	{
+		"id": "-1000006479",
+		"key": "ach_group_path",
+		"en|ch|tc|kr": "Taoist - Caminhos"
+	},
+	{
+		"id": "-1000006480",
+		"key": "ach_own_story_first_n",
+		"en|ch|tc|kr": "Era uma Vez"
+	},
+	{
+		"id": "-1000006481",
+		"key": "ach_own_story_first_c",
+		"en|ch|tc|kr": "Conclua uma história (qualquer final)."
+	},
+	{
+		"id": "-1000006482",
+		"key": "ach_own_story_line_n",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000006486",
+		"key": "ach_own_best_n",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000006483",
+		"key": "ach_own_story_line_c",
+		"en|ch|tc|kr": "Conclua a história \"{0}\" (qualquer final)."
+	},
+	{
+		"id": "-1000006484",
+		"key": "ach_own_story_all_n",
+		"en|ch|tc|kr": "Todas as Histórias Contadas"
+	},
+	{
+		"id": "-1000006485",
+		"key": "ach_own_story_all_c",
+		"en|ch|tc|kr": "Conclua todas as histórias num só jogo salvo (Q e R só contam com Dao of Creation)."
+	},
+	{
+		"id": "-1000006487",
+		"key": "ach_own_best_c",
+		"en|ch|tc|kr": "Alcance o final \"{0}\" de \"{1}\"."
+	},
+	{
+		"id": "-1000006488",
+		"key": "ach_own_endings_n",
+		"en|ch|tc|kr": "{0} Finais"
+	},
+	{
+		"id": "-1000006489",
+		"key": "ach_own_endings_c",
+		"en|ch|tc|kr": "Alcance {0} finais de histórias num só jogo salvo."
+	},
+	{
+		"id": "-1000006490",
+		"key": "ach_own_craft_n",
+		"en|ch|tc|kr": "Grão-mestre de {0}"
+	},
+	{
+		"id": "-1000006491",
+		"key": "ach_own_craft_c",
+		"en|ch|tc|kr": "Alcance o nível {1} do ofício {0}."
+	},
+	{
+		"id": "-1000006492",
+		"key": "ach_own_grand_artisan_n",
+		"en|ch|tc|kr": "Cem Ofícios"
+	},
+	{
+		"id": "-1000006493",
+		"key": "ach_own_grand_artisan_c",
+		"en|ch|tc|kr": "Alcance o último nível de todos os ofícios."
+	},
+	{
+		"id": "-1000006494",
+		"key": "ach_own_estate_first_n",
+		"en|ch|tc|kr": "Um Teto para Chamar de Seu"
+	},
+	{
+		"id": "-1000006495",
+		"key": "ach_own_estate_first_c",
+		"en|ch|tc|kr": "Tenha uma casa numa cidade."
+	},
+	{
+		"id": "-1000006496",
+		"key": "ach_own_estate_manor_n",
+		"en|ch|tc|kr": "Senhor do Solar"
+	},
+	{
+		"id": "-1000006497",
+		"key": "ach_own_estate_manor_c",
+		"en|ch|tc|kr": "Tenha uma casa do nível mais alto."
+	},
+	{
+		"id": "-1000006498",
+		"key": "ach_own_estate_three_n",
+		"en|ch|tc|kr": "Três Lares"
+	},
+	{
+		"id": "-1000006499",
+		"key": "ach_own_estate_three_c",
+		"en|ch|tc|kr": "Tenha 3 casas."
+	},
+	{
+		"id": "-1000006500",
+		"key": "ach_own_town_master_n",
+		"en|ch|tc|kr": "Senhor da Cidade"
+	},
+	{
+		"id": "-1000006501",
+		"key": "ach_own_town_master_c",
+		"en|ch|tc|kr": "Torne-se senhor de uma cidade."
+	},
+	{
+		"id": "-1000006502",
+		"key": "ach_own_town_masters3_n",
+		"en|ch|tc|kr": "Senhor de Três Cidades"
+	},
+	{
+		"id": "-1000006503",
+		"key": "ach_own_town_masters3_c",
+		"en|ch|tc|kr": "Seja senhor de 3 cidades ao mesmo tempo."
+	},
+	{
+		"id": "-1000006504",
+		"key": "ach_own_merit_first_n",
+		"en|ch|tc|kr": "Uma Boa Ação"
+	},
+	{
+		"id": "-1000006505",
+		"key": "ach_own_merit_first_c",
+		"en|ch|tc|kr": "Alcance o primeiro nível de mérito."
+	},
+	{
+		"id": "-1000006506",
+		"key": "ach_own_merit_max_n",
+		"en|ch|tc|kr": "Mérito Sem Limites"
+	},
+	{
+		"id": "-1000006507",
+		"key": "ach_own_merit_max_c",
+		"en|ch|tc|kr": "Alcance o último nível de mérito."
+	},
+	{
+		"id": "-1000006508",
+		"key": "ach_own_constitution_n",
+		"en|ch|tc|kr": "Corpo Despertado"
+	},
+	{
+		"id": "-1000006509",
+		"key": "ach_own_constitution_c",
+		"en|ch|tc|kr": "Desperte uma constituição especial."
+	},
+	{
+		"id": "-1000006510",
+		"key": "ach_own_constitutions_all_n",
+		"en|ch|tc|kr": "Corpo dos Mil Caminhos"
+	},
+	{
+		"id": "-1000006511",
+		"key": "ach_own_constitutions_all_c",
+		"en|ch|tc|kr": "Desperte todas as constituições especiais."
+	},
+	{
+		"id": "-1000006512",
+		"key": "ach_own_family_gen3_n",
+		"en|ch|tc|kr": "Terceira Geração"
+	},
+	{
+		"id": "-1000006513",
+		"key": "ach_own_family_gen3_c",
+		"en|ch|tc|kr": "Continue como descendente até a 3ª geração."
+	},
+	{
+		"id": "-1000006514",
+		"key": "ach_own_family_gen5_n",
+		"en|ch|tc|kr": "Clã das Eras"
+	},
+	{
+		"id": "-1000006515",
+		"key": "ach_own_family_gen5_c",
+		"en|ch|tc|kr": "Continue como descendente até a 5ª geração."
+	},
+	{
+		"id": "-1000006516",
+		"key": "ach_own_team5_n",
+		"en|ch|tc|kr": "Irmandade"
+	},
+	{
+		"id": "-1000006517",
+		"key": "ach_own_team5_c",
+		"en|ch|tc|kr": "Tenha 5 membros na sua equipe."
+	},
+	{
+		"id": "-1000006518",
+		"key": "family_pregnant",
+		"en|ch|tc|kr": "Grávida"
+	},
+	{
+		"id": "-1000006519",
+		"key": "family_pregnant_desc",
+		"en|ch|tc|kr": "Esperando um filho: ataque -20%, defesa -15%, HP máx. -10%, MP máx. -10% até o nascimento."
+	},
+	{
+		"id": "-1000006520",
+		"key": "family_pregnant_self",
+		"en|ch|tc|kr": "Você está esperando um filho de {0}. Ele nascerá em cerca de {1} mês(es); até lá sua força fica reduzida."
+	},
+	{
+		"id": "-1000006521",
+		"key": "family_pregnant_news",
+		"en|ch|tc|kr": "Boas notícias! {0} está esperando um filho seu. Ele nascerá em cerca de {1} mês(es)."
+	},
+	{
+		"id": "-1000006522",
+		"key": "family_birth_twins",
+		"en|ch|tc|kr": "Boas notícias! {0} deu à luz gêmeos, seus filhos. Em {1} anos eles terão idade para trilhar o caminho do cultivo."
+	},
+	{
+		"id": "-1000006523",
+		"key": "family_birth_self",
+		"en|ch|tc|kr": "Você deu à luz o filho de {0}. Em {1} anos a criança terá idade para trilhar o caminho do cultivo."
+	},
+	{
+		"id": "-1000006524",
+		"key": "family_birth_self_twins",
+		"en|ch|tc|kr": "Você deu à luz gêmeos, filhos de {0}. Em {1} anos eles terão idade para trilhar o caminho do cultivo."
+	},
+	{
+		"id": "-1000006525",
+		"key": "log_family_pregnant",
+		"en|ch|tc|kr": "{0} está esperando um filho de {1}"
+	},
+	{
+		"id": "-1000006526",
+		"key": "log_family_twins",
+		"en|ch|tc|kr": "{0} e {1} tiveram gêmeos"
+	},
+	{
+		"id": "-1000006527",
+		"key": "family_night_btn",
+		"en|ch|tc|kr": "Intimidade"
+	},
+	{
+		"id": "-1000006528",
+		"key": "family_night_0",
+		"en|ch|tc|kr": "Você passa uma noite terna com {0}. O calor permanece entre vocês até o amanhecer."
+	},
+	{
+		"id": "-1000006529",
+		"key": "family_night_1",
+		"en|ch|tc|kr": "Você passa a noite com {0}, embora o cansaço pese sobre os dois."
+	},
+	{
+		"id": "-1000006530",
+		"key": "family_night_2",
+		"en|ch|tc|kr": "Você se deita com {0}, mas ambos estão exaustos; a noite é mais dever que prazer."
+	},
+	{
+		"id": "-1000006531",
+		"key": "family_night_3",
+		"en|ch|tc|kr": "Você procura {0} de novo, mas seus corpos estão esgotados. {0} o afasta com delicadeza: \"Descanse, antes que arruíne sua fundação.\""
+	},
+	{
+		"id": "-1000006532",
+		"key": "family_night_pill",
+		"en|ch|tc|kr": "Você engoliu um(a) {0} antes."
+	},
+	{
+		"id": "-1000006533",
+		"key": "family_night_tired",
+		"en|ch|tc|kr": "Fadiga: {0} (ataque, defesa e mais reduzidos; passa com descanso)."
+	},
+	{
+		"id": "-1000006535",
+		"key": "family_fatigue_1",
+		"en|ch|tc|kr": "Cansado"
+	},
+	{
+		"id": "-1000006536",
+		"key": "family_fatigue_2",
+		"en|ch|tc|kr": "Exausto"
+	},
+	{
+		"id": "-1000006537",
+		"key": "family_fatigue_3",
+		"en|ch|tc|kr": "Esgotado"
+	},
+	{
+		"id": "-1000006538",
+		"key": "family_fatigue_desc1",
+		"en|ch|tc|kr": "Noites demais seguidas. Ataque, defesa e MP máx. -5%. Passa com descanso (2 pontos por mês)."
+	},
+	{
+		"id": "-1000006539",
+		"key": "family_fatigue_desc2",
+		"en|ch|tc|kr": "Desgastado pela paixão. Ataque, defesa, HP máx. e MP máx. -10%. Passa com descanso (2 pontos por mês)."
+	},
+	{
+		"id": "-1000006540",
+		"key": "family_fatigue_desc3",
+		"en|ch|tc|kr": "Essência vital esgotada. Ataque, defesa, HP máx. e MP máx. -20%; conceber fica bem mais difícil. Passa com descanso (2 pontos por mês)."
+	},
+	{
+		"id": "-1000006541",
+		"key": "family_pill_n1",
+		"en|ch|tc|kr": "Pílula Flor da Primavera"
+	},
+	{
+		"id": "-1000006542",
+		"key": "family_pill_n2",
+		"en|ch|tc|kr": "Pílula Lótus Gêmeo"
+	},
+	{
+		"id": "-1000006543",
+		"key": "family_pill_n3",
+		"en|ch|tc|kr": "Pílula Cem Filhos"
+	},
+	{
+		"id": "-1000006544",
+		"key": "family_pill_desc1",
+		"en|ch|tc|kr": "Uma pílula suave que aquece o corpo para conceber. Engolida sozinha numa noite com seu companheiro do Dao: chance de concepção +2%. Dada a uma mulher que não é sua parceira, é um insulto; os homens a aceitam de bom grado."
+	},
+	{
+		"id": "-1000006545",
+		"key": "family_pill_desc2",
+		"en|ch|tc|kr": "Uma pílula refinada que harmoniza yin e yang. Engolida sozinha numa noite com seu companheiro do Dao: chance de concepção +4%. Dada a uma mulher que não é sua parceira, é um insulto; os homens a aceitam de bom grado."
+	},
+	{
+		"id": "-1000006546",
+		"key": "family_pill_desc3",
+		"en|ch|tc|kr": "Uma pílula rara procurada por todo clã que anseia por herdeiros. Engolida sozinha numa noite com seu companheiro do Dao: chance de concepção +6%. Dada a uma mulher que não é sua parceira, é um insulto; os homens a aceitam de bom grado."
+	},
+	{
+		"id": "-1000006547",
+		"key": "family_gift_offended",
+		"en|ch|tc|kr": "{0} fica vermelha de raiva: \"Pelo que você me toma?!\" (intimidade {1:+0;-0})"
+	},
+	{
+		"id": "-1000006548",
+		"key": "family_gift_man",
+		"en|ch|tc|kr": "{0} sorri e guarda a pílula: \"Um presente atencioso, amigo!\" (intimidade {1:+0;-0})"
+	},
+	{
+		"id": "-1000006549",
+		"key": "family_gift_partner",
+		"en|ch|tc|kr": "{0} cora, depois sorri e esconde a pílula na manga. (intimidade {1:+0;-0})"
+	},
+	{
+		"id": "-1000006550",
+		"key": "log_family_fatigue",
+		"en|ch|tc|kr": "Fadiga após uma noite: {0}"
+	},
+	{
+		"id": "-1000006551",
+		"key": "log_family_pill",
+		"en|ch|tc|kr": "Engoliu um(a) {0} antes da noite"
+	},
+	{
+		"id": "-1000006552",
+		"key": "family_life_intim",
+		"en|ch|tc|kr": "(Intimidade de {0}: {1:+0;-0})"
+	},
+	{
+		"id": "-1000006611",
+		"key": "wanted_refuse_town",
+		"en|ch|tc|kr": "Ha! Uma recompensa por mim, aqui fora? Não há quadro de recompensas na natureza. Vá a uma cidade: o quadro dela recebe a recompensa, e só aquela cidade vai me caçar."
+	},
+	{
+		"id": "-1000006612",
+		"key": "wanted_refuse_posted",
+		"en|ch|tc|kr": "Já há um preço pela minha cabeça em {0}. O quadro de lá aceita uma recompensa por pessoa: espere até ela ser reclamada ou expirar."
+	},
+	{
+		"id": "-1000006613",
+		"key": "wanted_refuse_budget",
+		"en|ch|tc|kr": "Você pagaria a minha recompensa com os cofres de {0} como seu senhor, mas a minha cabeça exige {1:#,##0} pedras espirituais (a recompensa e a taxa do quadro) e os cofres só têm {2:#,##0}."
+	},
+	{
+		"id": "-1000006614",
+		"key": "wanted_refuse_purse",
+		"en|ch|tc|kr": "Minha cabeça vale pelo menos {0:#,##0} pedras espirituais. Para anunciá-la você paga {1:#,##0} agora (o depósito do caçador e a taxa do quadro por {3} meses), e sua bolsa só tem {2:#,##0}. Volte mais rico."
+	},
+	{
+		"id": "-1000006615",
+		"key": "wanted_refuse_o1",
+		"en|ch|tc|kr": "Entendo."
+	},
+	{
+		"id": "-1000006616",
+		"key": "hire_refuse_member",
+		"en|ch|tc|kr": "Você já viaja sob a bandeira de outro líder. Saia dessa equipe primeiro; depois podemos falar de seguir juntos."
+	},
+	{
+		"id": "-1000006617",
+		"key": "hire_refuse_stones",
+		"en|ch|tc|kr": "Minha espada não é de graça: peço {0:#,##0} pedras espirituais para me juntar a você, e sua bolsa só tem {1:#,##0}. Um amigo de verdade (intimidade {2}+) eu seguiria por nada."
+	},
+	{
+		"id": "-1000006618",
+		"key": "hire_refuse_reputation",
+		"en|ch|tc|kr": "Seu nome ainda não é conhecido o bastante: só sigo alguém com {0:#,##0} de reputação ou mais, e você tem {1:#,##0}."
+	},
+	{
+		"id": "-1000006619",
+		"key": "hire_refuse_o1",
+		"en|ch|tc|kr": "Entendido."
+	},
+	{
+		"id": "-1000006620",
+		"key": "family_life_meal",
+		"en|ch|tc|kr": "{0} põe uma panela fumegante na mesa e limpa as mãos na manga. \"Ensopado de ervas espirituais! Bem... as ervas eram espirituais. O que aconteceu depois fica entre mim e o fogão.\""
+	},
+	{
+		"id": "-1000006621",
+		"key": "family_life_meal_o1",
+		"en|ch|tc|kr": "Provar com coragem"
+	},
+	{
+		"id": "-1000006622",
+		"key": "family_life_meal_o2",
+		"en|ch|tc|kr": "\"Por que o fogão está soltando fumaça?\""
+	},
+	{
+		"id": "-1000006623",
+		"key": "family_life_meal_o3",
+		"en|ch|tc|kr": "\"Eu já comi na estalagem.\""
+	},
+	{
+		"id": "-1000006624",
+		"key": "family_life_meal_taste",
+		"en|ch|tc|kr": "Está... crocante. Ensopado não devia ser crocante. {0} observa você mastigar com olhos brilhantes e esperançosos."
+	},
+	{
+		"id": "-1000006625",
+		"key": "family_life_meal_taste_o1",
+		"en|ch|tc|kr": "\"Delicioso! Tem gosto de casa.\""
+	},
+	{
+		"id": "-1000006626",
+		"key": "family_life_meal_taste_o2",
+		"en|ch|tc|kr": "\"Sinceramente? É... interessante.\""
+	},
+	{
+		"id": "-1000006627",
+		"key": "family_life_meal_honest",
+		"en|ch|tc|kr": "{0} aperta os olhos. \"Interessante. Como um veneno que você nunca viu?\""
+	},
+	{
+		"id": "-1000006628",
+		"key": "family_life_meal_honest_o1",
+		"en|ch|tc|kr": "\"Como um tesouro que eu nunca vi!\""
+	},
+	{
+		"id": "-1000006629",
+		"key": "family_life_meal_honest_o2",
+		"en|ch|tc|kr": "\"...Como um veneno, sim.\""
+	},
+	{
+		"id": "-1000006630",
+		"key": "family_life_meal_smoke",
+		"en|ch|tc|kr": "{0} dá meia-volta. \"O arroz!\" Juntos vocês salvam o que dá: meia panela de arroz e a maior parte das suas sobrancelhas."
+	},
+	{
+		"id": "-1000006631",
+		"key": "family_life_meal_smoke_o1",
+		"en|ch|tc|kr": "Rir e cozinhar juntos"
+	},
+	{
+		"id": "-1000006632",
+		"key": "family_life_meal_smoke_o2",
+		"en|ch|tc|kr": "Comprar macarrão na estalagem"
+	},
+	{
+		"id": "-1000006633",
+		"key": "family_life_meal_end_inn",
+		"en|ch|tc|kr": "{0} encara você. Depois a panela. Depois você. \"A estalagem.\" Vocês comem um segundo jantar, em completo silêncio."
+	},
+	{
+		"id": "-1000006634",
+		"key": "family_life_meal_end_home",
+		"en|ch|tc|kr": "{0} se ilumina tanto que você quase esquece a crocância. \"Então vou fazer todo dia!\" Você teme pelos seus dentes, e sorri mesmo assim."
+	},
+	{
+		"id": "-1000006635",
+		"key": "family_life_meal_end_treasure",
+		"en|ch|tc|kr": "{0} ri pelo nariz. \"Que lábia. Então coma, caçador de tesouros.\" Você termina a tigela. Cada pedacinho crocante."
+	},
+	{
+		"id": "-1000006636",
+		"key": "family_life_meal_end_poison",
+		"en|ch|tc|kr": "Silêncio. Então {0} prova, engasga e cai na gargalhada. \"Céus, É veneno mesmo!\" O jantar é pão e risadas."
+	},
+	{
+		"id": "-1000006637",
+		"key": "family_life_meal_end_together",
+		"en|ch|tc|kr": "Vocês cozinham lado a lado, cotovelos se esbarrando, farinha por todo lado. A refeição sai tarde, simples, e é a melhor que você comeu em meses."
+	},
+	{
+		"id": "-1000006638",
+		"key": "family_life_meal_end_noodles",
+		"en|ch|tc|kr": "Vocês comem macarrão da estalagem na soleira da porta. {0} rouba o ovo da sua tigela sem dizer nada. Justo."
+	},
+	{
+		"id": "-1000006639",
+		"key": "family_life_quarrel",
+		"en|ch|tc|kr": "{0} está varrendo o quintal muito alto. Muito, muito alto. Quando você diz olá, a vassoura responde por ele."
+	},
+	{
+		"id": "-1000006640",
+		"key": "family_life_quarrel_o1",
+		"en|ch|tc|kr": "\"Eu... fiz alguma coisa?\""
+	},
+	{
+		"id": "-1000006641",
+		"key": "family_life_quarrel_o2",
+		"en|ch|tc|kr": "Escapulir para a sala de cultivo"
+	},
+	{
+		"id": "-1000006642",
+		"key": "family_life_quarrel_what",
+		"en|ch|tc|kr": "\"Fez alguma coisa? Você NÃO fez NADA. Três meses. Nem uma carta. Conversei mais com as galinhas do que com você.\""
+	},
+	{
+		"id": "-1000006643",
+		"key": "family_life_quarrel_what_o1",
+		"en|ch|tc|kr": "Pedir desculpas sinceramente"
+	},
+	{
+		"id": "-1000006644",
+		"key": "family_life_quarrel_what_o2",
+		"en|ch|tc|kr": "\"Mas as galinhas sabem ouvir.\""
+	},
+	{
+		"id": "-1000006645",
+		"key": "family_life_quarrel_what_o3",
+		"en|ch|tc|kr": "Tirar um presente ({0} pedras espirituais)"
+	},
+	{
+		"id": "-1000006646",
+		"key": "family_life_quarrel_hide",
+		"en|ch|tc|kr": "Um instante depois a porta desliza. {0} deixa uma xícara de chá, diz \"Aproveite sua SOLIDÃO\" e fecha a porta. O chá está frio. De propósito."
+	},
+	{
+		"id": "-1000006647",
+		"key": "family_life_quarrel_hide_o1",
+		"en|ch|tc|kr": "Sair e pedir desculpas"
+	},
+	{
+		"id": "-1000006648",
+		"key": "family_life_quarrel_hide_o2",
+		"en|ch|tc|kr": "Beber o chá frio e continuar cultivando"
+	},
+	{
+		"id": "-1000006649",
+		"key": "family_life_quarrel_sorry",
+		"en|ch|tc|kr": "Você tira a vassoura das mãos de {0} com delicadeza. \"Desculpe. Eu devia ter escrito. Senti sua falta todos os dias.\" {0} funga. \"...Todos os dias?\""
+	},
+	{
+		"id": "-1000006650",
+		"key": "family_life_quarrel_sorry_o1",
+		"en|ch|tc|kr": "\"Todos, sem exceção.\""
+	},
+	{
+		"id": "-1000006651",
+		"key": "family_life_quarrel_sorry_o2",
+		"en|ch|tc|kr": "\"Bem... quase todos.\""
+	},
+	{
+		"id": "-1000006652",
+		"key": "family_life_quarrel_chickens",
+		"en|ch|tc|kr": "{0} encara você. Então a vassoura acerta você, de leve mas com muita precisão, três vezes."
+	},
+	{
+		"id": "-1000006653",
+		"key": "family_life_quarrel_chickens_o1",
+		"en|ch|tc|kr": "Render-se e abraçar {0}"
+	},
+	{
+		"id": "-1000006654",
+		"key": "family_life_quarrel_chickens_o2",
+		"en|ch|tc|kr": "Correr"
+	},
+	{
+		"id": "-1000006655",
+		"key": "family_life_quarrel_end_gift",
+		"en|ch|tc|kr": "{0} pega o presente com um \"hmpf\" bem alto. Depois o vira duas vezes, e um sorriso escapa apesar de todo esforço."
+	},
+	{
+		"id": "-1000006656",
+		"key": "family_life_quarrel_end_empty",
+		"en|ch|tc|kr": "Você enfia a mão na bolsa com muita confiança. Está vazia. {0} vê sua mão sair sem nada e varre ainda mais alto."
+	},
+	{
+		"id": "-1000006657",
+		"key": "family_life_quarrel_end_cold",
+		"en|ch|tc|kr": "Você cultiva. O chá está frio. O jantar está frio. A cama, esta noite, também está fria."
+	},
+	{
+		"id": "-1000006658",
+		"key": "family_life_quarrel_end_everyday",
+		"en|ch|tc|kr": "{0} bate no seu peito, não muito forte, e depois se encosta nele. \"Da próxima vez, escreva. Nem que seja uma linha. Nem que seja 'ainda vivo'.\""
+	},
+	{
+		"id": "-1000006659",
+		"key": "family_life_quarrel_end_most",
+		"en|ch|tc|kr": "{0} geme e ri ao mesmo tempo. \"Quase todos. Maravilha. Eu aceito, seu bobo.\""
+	},
+	{
+		"id": "-1000006660",
+		"key": "family_life_quarrel_end_hug",
+		"en|ch|tc|kr": "Você abraça uma pessoa e uma vassoura ao mesmo tempo. Depois de um tempo, só a vassoura continua brava."
+	},
+	{
+		"id": "-1000006661",
+		"key": "family_life_quarrel_end_run",
+		"en|ch|tc|kr": "Você corre. {0} persegue você duas voltas pelo quintal. Os vizinhos aplaudem. Você dorme no depósito de lenha."
+	},
+	{
+		"id": "-1000006662",
+		"key": "family_life_jealous",
+		"en|ch|tc|kr": "{0} está polindo uma espada. {0} não usa espada. \"Então\", vem a pergunta, sem levantar os olhos, \"quem é {1}?\""
+	},
+	{
+		"id": "-1000006663",
+		"key": "family_life_jealous_o1",
+		"en|ch|tc|kr": "\"Um amigo. Só um amigo.\""
+	},
+	{
+		"id": "-1000006664",
+		"key": "family_life_jealous_o2",
+		"en|ch|tc|kr": "\"Você está... com ciúmes?\""
+	},
+	{
+		"id": "-1000006665",
+		"key": "family_life_jealous_o3",
+		"en|ch|tc|kr": "\"Não é da sua conta.\""
+	},
+	{
+		"id": "-1000006666",
+		"key": "family_life_jealous_friend",
+		"en|ch|tc|kr": "\"Um amigo.\" O polimento acelera. \"Um amigo com quem você ri na casa de chá. Eu ouvi. Todo mundo ouviu.\""
+	},
+	{
+		"id": "-1000006667",
+		"key": "family_life_jealous_friend_o1",
+		"en|ch|tc|kr": "Explicar tudo com sinceridade"
+	},
+	{
+		"id": "-1000006668",
+		"key": "family_life_jealous_friend_o2",
+		"en|ch|tc|kr": "Jurar se afastar de {1}"
+	},
+	{
+		"id": "-1000006669",
+		"key": "family_life_jealous_jealous",
+		"en|ch|tc|kr": "\"Ciúmes? Eu?\" A espada range. \"Sou um cultivador de coração calmo.\" A espada range de novo, mais alto."
+	},
+	{
+		"id": "-1000006670",
+		"key": "family_life_jealous_jealous_o1",
+		"en|ch|tc|kr": "\"Você fica fofo com ciúmes.\""
+	},
+	{
+		"id": "-1000006671",
+		"key": "family_life_jealous_jealous_o2",
+		"en|ch|tc|kr": "Explicar com sinceridade"
+	},
+	{
+		"id": "-1000006672",
+		"key": "family_life_jealous_end_trust",
+		"en|ch|tc|kr": "{0} ouve até o fim, larga a espada e suspira. \"Está bem. Eu acredito. Mas da próxima vez que for à casa de chá, eu vou junto.\""
+	},
+	{
+		"id": "-1000006673",
+		"key": "family_life_jealous_end_doubt",
+		"en|ch|tc|kr": "{0} não acredita numa palavra. A espada é polida a noite toda. Dá para ouvir do quarto."
+	},
+	{
+		"id": "-1000006674",
+		"key": "family_life_jealous_end_swear",
+		"en|ch|tc|kr": "Você jura se afastar de {1}. {0} larga a espada e fica agarrado ao seu braço a noite toda. {1} vai ficar sabendo, e não vai gostar."
+	},
+	{
+		"id": "-1000006675",
+		"key": "family_life_jealous_end_cute",
+		"en|ch|tc|kr": "{0} fica vermelho até as orelhas e ameaça você com a espada. É a ameaça mais fofa que você já recebeu."
+	},
+	{
+		"id": "-1000006676",
+		"key": "family_life_jealous_end_cold",
+		"en|ch|tc|kr": "Os olhos de {0} ficam vermelhos. \"Então eu também não sou da sua.\" A porta se fecha devagar. Isso é pior que uma batida."
+	},
+	{
+		"id": "-1000006677",
+		"key": "family_life_ill",
+		"en|ch|tc|kr": "{0} espirra, e um raiozinho sai do nariz. Um contragolpe de qi: febre, calafrios e, pelo visto, faíscas."
+	},
+	{
+		"id": "-1000006678",
+		"key": "family_life_ill_o1",
+		"en|ch|tc|kr": "Pôr {0} na cama e ficar junto"
+	},
+	{
+		"id": "-1000006679",
+		"key": "family_life_ill_o2",
+		"en|ch|tc|kr": "Comprar o melhor remédio ({0} pedras espirituais)"
+	},
+	{
+		"id": "-1000006680",
+		"key": "family_life_ill_o3",
+		"en|ch|tc|kr": "\"Você vai ficar bem, eu preciso cultivar.\""
+	},
+	{
+		"id": "-1000006681",
+		"key": "family_life_ill_bed",
+		"en|ch|tc|kr": "\"Estou bem\", diz {0}, debaixo de três cobertores. \"Vá cultivar.\" Depois, mais baixo: \"...Fica um pouquinho?\""
+	},
+	{
+		"id": "-1000006682",
+		"key": "family_life_ill_bed_o1",
+		"en|ch|tc|kr": "Fazer mingau de arroz para {0}"
+	},
+	{
+		"id": "-1000006683",
+		"key": "family_life_ill_bed_o2",
+		"en|ch|tc|kr": "Contar a história de como vocês se conheceram"
+	},
+	{
+		"id": "-1000006684",
+		"key": "family_life_ill_congee",
+		"en|ch|tc|kr": "Seu mingau está... grosso. Muito grosso. A colher fica em pé sozinha. {0} olha para ele com profundo respeito."
+	},
+	{
+		"id": "-1000006685",
+		"key": "family_life_ill_congee_o1",
+		"en|ch|tc|kr": "\"É uma espessura medicinal.\""
+	},
+	{
+		"id": "-1000006686",
+		"key": "family_life_ill_congee_o2",
+		"en|ch|tc|kr": "Dar na boca, colherada por colherada"
+	},
+	{
+		"id": "-1000006687",
+		"key": "family_life_ill_end_medicine",
+		"en|ch|tc|kr": "O remédio age rápido. À noite {0} já está sentado, sem faíscas, reclamando que você pagou demais. Você pagou."
+	},
+	{
+		"id": "-1000006688",
+		"key": "family_life_ill_end_nomoney",
+		"en|ch|tc|kr": "O boticário ri da sua bolsa. Você volta com um saco de ervas de graça e um sermão. {0} se recupera devagar, um pouco magoado."
+	},
+	{
+		"id": "-1000006689",
+		"key": "family_life_ill_end_alone",
+		"en|ch|tc|kr": "{0} se recupera sozinho. A doença levou um ano de vida, e um pouco do calor no jeito como {0} olha para você."
+	},
+	{
+		"id": "-1000006690",
+		"key": "family_life_ill_end_story",
+		"en|ch|tc|kr": "Você conta como se conheceram: mal, com efeitos sonoros. {0} corrige cada detalhe e adormece sorrindo no meio da terceira correção."
+	},
+	{
+		"id": "-1000006691",
+		"key": "family_life_ill_end_thick",
+		"en|ch|tc|kr": "{0} ri até tossir, come cada colherada, e a febre cede na manhã seguinte. Espessura medicinal, de fato."
+	},
+	{
+		"id": "-1000006692",
+		"key": "family_life_ill_end_feed",
+		"en|ch|tc|kr": "Você assopra cada colherada. {0} finge reclamar e abre a boca todas as vezes. A febre cede na manhã seguinte."
+	},
+	{
+		"id": "-1000006693",
+		"key": "family_life_anniv",
+		"en|ch|tc|kr": "Você chega em casa e há velas por toda parte, e {0} com suas melhores vestes. \"Sabe que dia é hoje?\" Há perigo naquele sorriso."
+	},
+	{
+		"id": "-1000006694",
+		"key": "family_life_anniv_o1",
+		"en|ch|tc|kr": "\"Claro! Nosso aniversário.\""
+	},
+	{
+		"id": "-1000006695",
+		"key": "family_life_anniv_o2",
+		"en|ch|tc|kr": "\"...Terça-feira?\""
+	},
+	{
+		"id": "-1000006696",
+		"key": "family_life_anniv_yes",
+		"en|ch|tc|kr": "O sorriso de {0} vira um sorriso de verdade. \"Resposta certa. E então? Cadê meu presente?\""
+	},
+	{
+		"id": "-1000006697",
+		"key": "family_life_anniv_yes_o1",
+		"en|ch|tc|kr": "Um banquete na cidade ({0} pedras espirituais)"
+	},
+	{
+		"id": "-1000006698",
+		"key": "family_life_anniv_yes_o2",
+		"en|ch|tc|kr": "Uma flor colhida no caminho de casa"
+	},
+	{
+		"id": "-1000006699",
+		"key": "family_life_anniv_yes_o3",
+		"en|ch|tc|kr": "\"O presente sou eu.\""
+	},
+	{
+		"id": "-1000006700",
+		"key": "family_life_anniv_tuesday",
+		"en|ch|tc|kr": "As velas tremulam. O olho de {0} treme. \"Terça-feira.\""
+	},
+	{
+		"id": "-1000006701",
+		"key": "family_life_anniv_tuesday_o1",
+		"en|ch|tc|kr": "\"...Terça-feira, nosso aniversário! Te peguei!\""
+	},
+	{
+		"id": "-1000006702",
+		"key": "family_life_anniv_tuesday_o2",
+		"en|ch|tc|kr": "Ajoelhar e implorar perdão"
+	},
+	{
+		"id": "-1000006703",
+		"key": "family_life_anniv_end_feast",
+		"en|ch|tc|kr": "Um banquete, lanternas, um músico que só sabe duas músicas. {0} canta as duas, mal, e vai lembrar desta noite por anos."
+	},
+	{
+		"id": "-1000006704",
+		"key": "family_life_anniv_end_stroll",
+		"en|ch|tc|kr": "Sua bolsa discorda do banquete. Em vez disso vocês passeiam pelas ruas iluminadas, dividindo uma batata-doce assada. {0} diz que é melhor que um banquete. Quase."
+	},
+	{
+		"id": "-1000006705",
+		"key": "family_life_anniv_end_flower",
+		"en|ch|tc|kr": "É uma flor meio amassada. {0} a prende atrás da orelha mesmo assim e se recusa a tirá-la pelo resto da noite."
+	},
+	{
+		"id": "-1000006706",
+		"key": "family_life_anniv_end_me",
+		"en|ch|tc|kr": "{0} olha você de cima a baixo, bem devagar. \"...Aceitável. Por pouco.\" Então {0} puxa você pela gola."
+	},
+	{
+		"id": "-1000006707",
+		"key": "family_life_anniv_end_save",
+		"en|ch|tc|kr": "{0} quase acredita. Quase. \"Boa saída. Mesmo assim você dorme no lado frio da cama.\""
+	},
+	{
+		"id": "-1000006708",
+		"key": "family_life_anniv_end_kneel",
+		"en|ch|tc|kr": "Você se ajoelha. {0} apaga as velas uma a uma, devagar, encarando você. Ano que vem você vai lembrar. Vai lembrar para sempre."
+	},
+	{
+		"id": "-1000006709",
+		"key": "family_life_dual",
+		"en|ch|tc|kr": "{0} se senta de pernas cruzadas na cama e dá tapinhas no lugar à frente. \"Cultivo duplo hoje à noite. Só qi! ...Quase só qi.\""
+	},
+	{
+		"id": "-1000006710",
+		"key": "family_life_dual_o1",
+		"en|ch|tc|kr": "Sentar"
+	},
+	{
+		"id": "-1000006711",
+		"key": "family_life_dual_o2",
+		"en|ch|tc|kr": "Recusar educadamente"
+	},
+	{
+		"id": "-1000006712",
+		"key": "family_life_dual_sit",
+		"en|ch|tc|kr": "Palma com palma, seu qi encontra o de {0}, quente e estável. Então, no silêncio mais profundo da meditação, o estômago de {0} ronca."
+	},
+	{
+		"id": "-1000006713",
+		"key": "family_life_dual_sit_o1",
+		"en|ch|tc|kr": "Manter o foco"
+	},
+	{
+		"id": "-1000006714",
+		"key": "family_life_dual_sit_o2",
+		"en|ch|tc|kr": "Cair na gargalhada"
+	},
+	{
+		"id": "-1000006715",
+		"key": "family_life_dual_end_no",
+		"en|ch|tc|kr": "{0} suspira dramaticamente e cai de costas nos travesseiros. \"Tá bom. Vou cultivar com o gato.\""
+	},
+	{
+		"id": "-1000006716",
+		"key": "family_life_dual_end_focus",
+		"en|ch|tc|kr": "Você segura o riso e guia o qi até o amanhecer. Você ganha {2} de exp.; {0} também fica mais forte. Os dois estão exaustos, e os dois estão sorrindo."
+	},
+	{
+		"id": "-1000006717",
+		"key": "family_life_dual_end_laugh",
+		"en|ch|tc|kr": "O qi se dispersa quando os dois desabam de tanto rir. Vocês recomeçam três vezes. Ao amanhecer você ganhou {2} de exp. mesmo assim, e uma crise de soluço para cada um."
+	},
+	{
+		"id": "-1000006718",
+		"key": "family_life_stars",
+		"en|ch|tc|kr": "{0} arrasta você para o telhado com um cobertor e duas taças de vinho. \"Olha, as estrelas saíram. Seja romântico.\""
+	},
+	{
+		"id": "-1000006719",
+		"key": "family_life_stars_o1",
+		"en|ch|tc|kr": "Dar o nome de {0} a uma estrela"
+	},
+	{
+		"id": "-1000006720",
+		"key": "family_life_stars_o2",
+		"en|ch|tc|kr": "Observar que o telhado está com goteira"
+	},
+	{
+		"id": "-1000006721",
+		"key": "family_life_stars_o3",
+		"en|ch|tc|kr": "Voltar a cultivar"
+	},
+	{
+		"id": "-1000006722",
+		"key": "family_life_stars_name",
+		"en|ch|tc|kr": "\"Aquela\", você diz, apontando. \"Dou a ela o seu nome.\" {0} aperta os olhos. \"Aquilo é uma lanterna no telhado vizinho.\""
+	},
+	{
+		"id": "-1000006723",
+		"key": "family_life_stars_name_o1",
+		"en|ch|tc|kr": "\"Uma lanterna muito brilhante. Como você.\""
+	},
+	{
+		"id": "-1000006724",
+		"key": "family_life_stars_name_o2",
+		"en|ch|tc|kr": "Beijar {0} em vez de responder"
+	},
+	{
+		"id": "-1000006725",
+		"key": "family_life_stars_roof",
+		"en|ch|tc|kr": "{0} olha para você por um bom tempo. \"Eu trago vinho sob as estrelas, e você fala do telhado.\""
+	},
+	{
+		"id": "-1000006726",
+		"key": "family_life_stars_roof_o1",
+		"en|ch|tc|kr": "\"...Eu conserto amanhã. Por nós.\""
+	},
+	{
+		"id": "-1000006727",
+		"key": "family_life_stars_roof_o2",
+		"en|ch|tc|kr": "Consertar o telhado agora mesmo"
+	},
+	{
+		"id": "-1000006728",
+		"key": "family_life_stars_end_leave",
+		"en|ch|tc|kr": "{0} fica sozinho no telhado mais um pouco, bebendo as duas taças de vinho. As estrelas não se importam. {0} se importa."
+	},
+	{
+		"id": "-1000006729",
+		"key": "family_life_stars_end_lantern",
+		"en|ch|tc|kr": "{0} ri e puxa o cobertor sobre os dois. Você dá o nome de {0} a cada lanterna da cidade, uma a uma, até o amanhecer."
+	},
+	{
+		"id": "-1000006730",
+		"key": "family_life_stars_end_night",
+		"en|ch|tc|kr": "O vinho é esquecido. As estrelas também. O telhado, no fim das contas, não é o lugar mais confortável, então vocês não ficam lá por muito tempo."
+	},
+	{
+		"id": "-1000006731",
+		"key": "family_life_stars_end_kiss",
+		"en|ch|tc|kr": "Você beija {0} sob as estrelas, com delicadeza, pensando no pequeno. {0} se apoia no seu ombro até o céu clarear."
+	},
+	{
+		"id": "-1000006732",
+		"key": "family_life_stars_end_tomorrow",
+		"en|ch|tc|kr": "{0} geme, depois ri e se apoia no seu ombro. \"Você é o cultivador menos romântico sob o céu. Mas é meu.\""
+	},
+	{
+		"id": "-1000006733",
+		"key": "family_life_stars_end_fix",
+		"en|ch|tc|kr": "Você conserta o telhado à luz das estrelas enquanto {0} bebe as duas taças de vinho e comemora cada prego. Estranhamente, é uma noite linda."
+	},
+	{
+		"id": "-1000006734",
+		"key": "family_life_crave",
+		"en|ch|tc|kr": "Meia-noite. {0} sacode você para acordar. \"O bebê quer um Pêssego de Mel de Jade.\" \"...O bebê disse isso?\" \"O bebê foi muito claro.\""
+	},
+	{
+		"id": "-1000006735",
+		"key": "family_life_crave_o1",
+		"en|ch|tc|kr": "Procurar no mercado noturno ({0} pedras espirituais)"
+	},
+	{
+		"id": "-1000006736",
+		"key": "family_life_crave_o2",
+		"en|ch|tc|kr": "\"O bebê pode esperar até de manhã?\""
+	},
+	{
+		"id": "-1000006737",
+		"key": "family_life_crave_wait",
+		"en|ch|tc|kr": "{0} funga. Depois, bem baixinho: \"Nosso filho vai crescer sabendo que você não queria que ele tivesse um pêssego.\""
+	},
+	{
+		"id": "-1000006738",
+		"key": "family_life_crave_wait_o1",
+		"en|ch|tc|kr": "Levantar e ir"
+	},
+	{
+		"id": "-1000006739",
+		"key": "family_life_crave_wait_o2",
+		"en|ch|tc|kr": "Oferecer um rabanete em conserva no lugar"
+	},
+	{
+		"id": "-1000006740",
+		"key": "family_life_crave_end_peach",
+		"en|ch|tc|kr": "Você volta ao amanhecer com o pêssego, sem fôlego. {0} o come em quatro mordidas, chora um pouco e declara você o melhor cônjuge sob o céu."
+	},
+	{
+		"id": "-1000006741",
+		"key": "family_life_crave_end_berries",
+		"en|ch|tc|kr": "Sem dinheiro para um Pêssego de Mel de Jade; você volta com frutinhas silvestres e as mãos arranhadas. {0} ri, come todas e beija os arranhões."
+	},
+	{
+		"id": "-1000006742",
+		"key": "family_life_crave_end_radish",
+		"en|ch|tc|kr": "{0} olha o rabanete. O rabanete olha de volta. Poucos instantes depois ele sumiu, e {0} pede outro. A gravidez é um mistério."
+	},
+	{
+		"id": "-1000006743",
+		"key": "family_night_noenergy",
+		"en|ch|tc|kr": "{0} olha para você e balança a cabeça. \"Você mal se aguenta em pé. Durma primeiro.\" (vigor necessário {1}, restam {2})"
+	},
+	{
+		"id": "-1000006744",
+		"key": "family_long_stage1",
+		"en|ch|tc|kr": "com saudade de você"
+	},
+	{
+		"id": "-1000006745",
+		"key": "family_long_stage2",
+		"en|ch|tc|kr": "emburrado"
+	},
+	{
+		"id": "-1000006746",
+		"key": "family_long_stage3",
+		"en|ch|tc|kr": "pronto para uma grande briga"
+	},
+	{
+		"id": "-1000006747",
+		"key": "family_long_stage4",
+		"en|ch|tc|kr": "no limite"
+	},
+	{
+		"id": "-1000006748",
+		"key": "log_family_longing",
+		"en|ch|tc|kr": "{0} sente sua falta: {1}"
+	},
+	{
+		"id": "-1000006749",
+		"key": "family_long_visit",
+		"en|ch|tc|kr": "{0} aparece na porta, empoeirado da estrada, e joga os braços ao seu redor.\n\"Finalmente te encontrei. Sabe quanto tempo faz?\""
+	},
+	{
+		"id": "-1000006750",
+		"key": "family_long_visit_o1",
+		"en|ch|tc|kr": "Ficar com ele esta noite"
+	},
+	{
+		"id": "-1000006751",
+		"key": "family_long_visit_o2",
+		"en|ch|tc|kr": "\"Estou ocupado agora.\""
+	},
+	{
+		"id": "-1000006752",
+		"key": "family_long_visit_busy",
+		"en|ch|tc|kr": "{0} continua sorrindo, mas os olhos não.\n\"Claro. Você sempre está.\""
+	},
+	{
+		"id": "-1000006753",
+		"key": "family_sulk_1",
+		"en|ch|tc|kr": "Suas vestes de reserva sumiram. Todas. {0} está lendo no jardim e definitivamente não está olhando para você."
+	},
+	{
+		"id": "-1000006754",
+		"key": "family_sulk_2",
+		"en|ch|tc|kr": "O jantar está salgadíssimo. {0} observa você comer com o rosto completamente inexpressivo."
+	},
+	{
+		"id": "-1000006755",
+		"key": "family_sulk_3",
+		"en|ch|tc|kr": "Uma carta espera no seu travesseiro, com a letra de {0}: \"Querido estranho que às vezes dorme aqui...\""
+	},
+	{
+		"id": "-1000006756",
+		"key": "family_sulk_o1",
+		"en|ch|tc|kr": "Fazer as pazes"
+	},
+	{
+		"id": "-1000006757",
+		"key": "family_sulk_o2",
+		"en|ch|tc|kr": "Fingir que nada aconteceu"
+	},
+	{
+		"id": "-1000006758",
+		"key": "family_sulk_made_up",
+		"en|ch|tc|kr": "{0} funga, pega sua mão e não a solta pelo resto da noite."
+	},
+	{
+		"id": "-1000006759",
+		"key": "family_sulk_ignored",
+		"en|ch|tc|kr": "{0} não diz nada. O silêncio na casa fica um pouco mais pesado."
+	},
+	{
+		"id": "-1000006760",
+		"key": "family_fight_1",
+		"en|ch|tc|kr": "{0} bloqueia a porta.\n\"Dois anos. DOIS ANOS. Sente-se. Não - fique de pé. Vamos resolver isso, de um jeito ou de outro.\""
+	},
+	{
+		"id": "-1000006761",
+		"key": "family_fight_o1",
+		"en|ch|tc|kr": "\"Então vamos resolver. Um duelo.\""
+	},
+	{
+		"id": "-1000006762",
+		"key": "family_fight_o2",
+		"en|ch|tc|kr": "Pedir desculpas, de verdade"
+	},
+	{
+		"id": "-1000006763",
+		"key": "family_fight_o3",
+		"en|ch|tc|kr": "Sair"
+	},
+	{
+		"id": "-1000006764",
+		"key": "family_fight_lost",
+		"en|ch|tc|kr": "{0} fica de pé sobre você, ofegante, e começa a rir e chorar ao mesmo tempo.\n\"Se sente melhor? Porque eu me sinto.\""
+	},
+	{
+		"id": "-1000006765",
+		"key": "family_fight_won",
+		"en|ch|tc|kr": "{0} se levanta do chão, rígido e calado. Vencer foi a coisa errada a fazer."
+	},
+	{
+		"id": "-1000006766",
+		"key": "family_fight_sorry",
+		"en|ch|tc|kr": "Você pede desculpas, de verdade, por muito tempo. {0} ouve tudo, e parte do gelo derrete."
+	},
+	{
+		"id": "-1000006767",
+		"key": "family_fight_walk",
+		"en|ch|tc|kr": "Você sai. Atrás de você, algo de porcelana encontra a parede."
+	},
+	{
+		"id": "-1000006768",
+		"key": "family_affair",
+		"en|ch|tc|kr": "Você chega cedo em casa. {0} não está sozinho: {1} também está lá, e ninguém finge o contrário."
+	},
+	{
+		"id": "-1000006769",
+		"key": "family_affair_o1",
+		"en|ch|tc|kr": "Perdoar"
+	},
+	{
+		"id": "-1000006770",
+		"key": "family_affair_o2",
+		"en|ch|tc|kr": "Desafiar {1}"
+	},
+	{
+		"id": "-1000006771",
+		"key": "family_affair_o3",
+		"en|ch|tc|kr": "\"Acabou.\""
+	},
+	{
+		"id": "-1000006772",
+		"key": "family_affair_forgive",
+		"en|ch|tc|kr": "Você perdoa. {0} chora e jura que acabou com {1}. Algo entre vocês continua rachado."
+	},
+	{
+		"id": "-1000006773",
+		"key": "family_affair_fought",
+		"en|ch|tc|kr": "A luta com {1} termina. {0} assistiu a tudo e agora não consegue encarar você."
+	},
+	{
+		"id": "-1000006774",
+		"key": "family_affair_parted",
+		"en|ch|tc|kr": "Você deixa a casa para {0} e não leva nada além da espada. O casamento acabou."
+	},
+	{
+		"id": "-1000006775",
+		"key": "family_divorce",
+		"en|ch|tc|kr": "{0} se senta à sua frente, muito calmo, o que é pior.\n\"Quero terminar. Esperei você por três anos. Cansei de esperar.\""
+	},
+	{
+		"id": "-1000006776",
+		"key": "family_divorce_o1",
+		"en|ch|tc|kr": "\"Se é isso que você quer.\""
+	},
+	{
+		"id": "-1000006777",
+		"key": "family_divorce_o2",
+		"en|ch|tc|kr": "\"Me dê uma chance de consertar.\""
+	},
+	{
+		"id": "-1000006778",
+		"key": "family_divorce_done",
+		"en|ch|tc|kr": "{0} acena, arruma uma pequena bolsa e vai embora de manhã. O casamento acabou."
+	},
+	{
+		"id": "-1000006779",
+		"key": "family_divorce_quest",
+		"en|ch|tc|kr": "{0} vai embora mesmo assim. Mas, na porta: \"Se estiver falando sério, sabe onde me encontrar.\"\n(Missão: Reatando o Laço)"
+	},
+	{
+		"id": "-1000006780",
+		"key": "log_family_divorce",
+		"en|ch|tc|kr": "Seu casamento com {0} terminou"
+	},
+	{
+		"id": "-1000006781",
+		"key": "log_family_affair",
+		"en|ch|tc|kr": "{0} teve um caso com {1}"
+	},
+	{
+		"id": "-1000006782",
+		"key": "log_family_affair_fight",
+		"en|ch|tc|kr": "Você desafiou {0}, o amante"
+	},
+	{
+		"id": "-1000006783",
+		"key": "log_team_spoils",
+		"en|ch|tc|kr": "{0} roubou {1} do espólio e deixou sua equipe"
+	},
+	{
+		"id": "-1000006784",
+		"key": "team_spoils_say0",
+		"en|ch|tc|kr": "Achou que eu tinha esquecido? Eu te segui só para esperar este momento. Este tesouro é o primeiro pagamento do que você me deve."
+	},
+	{
+		"id": "-1000006785",
+		"key": "team_spoils_say1",
+		"en|ch|tc|kr": "Um tesouro desses seria desperdiçado com você. Perdoe-me, líder... não, não peço perdão. O poder não espera ninguém, e eu também não."
+	},
+	{
+		"id": "-1000006786",
+		"key": "team_spoils_say2",
+		"en|ch|tc|kr": "Em cada estrada que trilhamos engoli minhas dúvidas. Chega. Seu caminho não é o meu; este tesouro servirá melhor ao meu caminho do que ao seu."
+	},
+	{
+		"id": "-1000006787",
+		"key": "team_spoils_say3",
+		"en|ch|tc|kr": "Lealdade? Eu trilho o caminho torto, lembra? Fiquei enquanto compensava, e hoje compensou bem. Fique com sua vida, líder. Eu fico com isto."
+	},
+	{
+		"id": "-1000006788",
+		"key": "team_spoils_why0",
+		"en|ch|tc|kr": "um rancor contra você (intimidade -160 ou menos): quem odeia só espera a oportunidade"
+	},
+	{
+		"id": "-1000006789",
+		"key": "team_spoils_why1",
+		"en|ch|tc|kr": "um coração ganancioso (traço Egoísta, Mau ou Sedento de Poder): um grande tesouro pesa mais que um laço"
+	},
+	{
+		"id": "-1000006790",
+		"key": "team_spoils_why2",
+		"en|ch|tc|kr": "o caminho oposto: suas posições (justo - demoníaco) diferem mais do que seu laço consegue superar"
+	},
+	{
+		"id": "-1000006791",
+		"key": "team_spoils_why3",
+		"en|ch|tc|kr": "um cultivador maligno (posição demoníaca muito acima da justa): os malignos só mantêm a lealdade enquanto compensa, por mais próximos que sejam"
+	},
+	{
+		"id": "-1000006792",
+		"key": "team_spoils_note",
+		"en|ch|tc|kr": "[{0} pegou {1} (nível {2}) do espólio da batalha e deixou sua equipe.\nPor quê: {3}.\nUm tesouro de nível 5 ou mais tenta todo membro que não é leal, menos quanto mais próximo ele é (um maligno é contido pelo laço só pela metade); um amigo nunca se volta contra você numa batalha, mas o espólio ainda pode tentá-lo. Você e {0} agora se odeiam (+{4}).]"
+	},
+	{
+		"id": "-1000006793",
+		"key": "team_spoils_o1",
+		"en|ch|tc|kr": "Então era isso que você era..."
+	},
+	{
+		"id": "-1000006794",
+		"key": "team_betray_note",
+		"en|ch|tc|kr": "[{0} se voltou contra você na batalha e deixou sua equipe.\nPor quê: {1}.\nNuma batalha, um membro que não é leal (um rancor, um coração ganancioso, o caminho oposto, maldade) pode se voltar contra você, menos quanto mais próximo ele é; um amigo (intimidade 180 ou mais) nunca o faz. Você e {0} agora se odeiam (+{2}).]"
+	},
+	{
+		"id": "-1000006795",
+		"key": "log_team_betray",
+		"en|ch|tc|kr": "{0} se voltou contra você numa batalha e deixou sua equipe"
+	},
+	{
+		"id": "-1000006796",
+		"key": "ach_own_pol_seat_n",
+		"en|ch|tc|kr": "Um Lugar à Mesa"
+	},
+	{
+		"id": "-1000006797",
+		"key": "ach_own_pol_seat_c",
+		"en|ch|tc|kr": "Ocupe um assento no conselho de uma cidade."
+	},
+	{
+		"id": "-1000006798",
+		"key": "ach_own_pol_heir_n",
+		"en|ch|tc|kr": "O Herdeiro"
+	},
+	{
+		"id": "-1000006799",
+		"key": "ach_own_pol_heir_c",
+		"en|ch|tc|kr": "Seja o herdeiro ou o senhor de uma cidade."
+	},
+	{
+		"id": "-1000006800",
+		"key": "ach_own_pol_usurper_n",
+		"en|ch|tc|kr": "Usurpador"
+	},
+	{
+		"id": "-1000006801",
+		"key": "ach_own_pol_usurper_c",
+		"en|ch|tc|kr": "Tome uma cidade à força."
+	},
+	{
+		"id": "-1000006802",
+		"key": "ach_own_pol_alliance_n",
+		"en|ch|tc|kr": "Contra o Mundo"
+	},
+	{
+		"id": "-1000006803",
+		"key": "ach_own_pol_alliance_c",
+		"en|ch|tc|kr": "Repila a aliança justa."
+	},
+	{
+		"id": "-1000006804",
+		"key": "ach_own_pol_vassals3_n",
+		"en|ch|tc|kr": "Suserano"
+	},
+	{
+		"id": "-1000006805",
+		"key": "ach_own_pol_vassals3_c",
+		"en|ch|tc|kr": "Governe cidades com 3 vassalos."
+	},
+	{
+		"id": "-1000006806",
+		"key": "ach_own_pol_vassals8_n",
+		"en|ch|tc|kr": "Senhor de Muitos Portões"
+	},
+	{
+		"id": "-1000006807",
+		"key": "ach_own_pol_vassals8_c",
+		"en|ch|tc|kr": "Governe cidades com 8 vassalos."
+	},
+	{
+		"id": "-1000006808",
+		"key": "ach_own_pol_immortal_city_n",
+		"en|ch|tc|kr": "Cidade Imortal"
+	},
+	{
+		"id": "-1000006809",
+		"key": "ach_own_pol_immortal_city_c",
+		"en|ch|tc|kr": "Governe uma cidade do último nível."
+	},
+	{
+		"id": "-1000006810",
+		"key": "ach_own_pol_leader_n",
+		"en|ch|tc|kr": "Líder da Aliança"
+	},
+	{
+		"id": "-1000006811",
+		"key": "ach_own_pol_leader_c",
+		"en|ch|tc|kr": "Seja escolhido líder da aliança de uma área."
+	}
+]

@@ -1,0 +1,2592 @@
+[
+	{
+		"id": "-1000025381",
+		"key": "siege_leave",
+		"en|ch|tc|kr": "Ayrıl"
+	},
+	{
+		"id": "-1000025268",
+		"key": "politics_goal_option",
+		"en|ch|tc|kr": "{0} ({1})"
+	},
+	{
+		"id": "-1000025072",
+		"key": "politics_ambush_fight",
+		"en|ch|tc|kr": "Savaş"
+	},
+	{
+		"id": "-1000025025",
+		"key": "politics_ballot_for",
+		"en|ch|tc|kr": "evet"
+	},
+	{
+		"id": "-1000025026",
+		"key": "politics_ballot_against",
+		"en|ch|tc|kr": "hayır"
+	},
+	{
+		"id": "-1000025192",
+		"key": "politics_seize_leave",
+		"en|ch|tc|kr": "Şimdi değil"
+	},
+	{
+		"id": "-1000025270",
+		"key": "politics_goal_cancel",
+		"en|ch|tc|kr": "Şimdi değil"
+	},
+	{
+		"id": "-1000025466",
+		"key": "politics_forger_leave",
+		"en|ch|tc|kr": "Şimdi değil"
+	},
+	{
+		"id": "-1000025005",
+		"key": "politics_ok",
+		"en|ch|tc|kr": "..."
+	},
+	{
+		"id": "-1000025219",
+		"key": "politics_level_1",
+		"en|ch|tc|kr": "Şehir"
+	},
+	{
+		"id": "-1000025293",
+		"key": "politics_protect_refuse",
+		"en|ch|tc|kr": "Reddet"
+	},
+	{
+		"id": "-1000025446",
+		"key": "politics_marriage_refuse",
+		"en|ch|tc|kr": "Reddet"
+	},
+	{
+		"id": "-1000025491",
+		"key": "politics_supervisor_refuse",
+		"en|ch|tc|kr": "Reddet"
+	},
+	{
+		"id": "-1000025296",
+		"key": "politics_rebel_free",
+		"en|ch|tc|kr": "Boş ver"
+	},
+	{
+		"id": "-1000025224",
+		"key": "politics_level_6",
+		"en|ch|tc|kr": "Ölümsüz Şehir"
+	},
+	{
+		"id": "-1000025058",
+		"key": "politics_duel_accept",
+		"en|ch|tc|kr": "Düelloyu kabul et"
+	},
+	{
+		"id": "-1000025390",
+		"key": "politics_coup_strike",
+		"en|ch|tc|kr": "İlk sen vur"
+	},
+	{
+		"id": "-1000025041",
+		"key": "politics_giveup",
+		"en|ch|tc|kr": "Vazgeç"
+	},
+	{
+		"id": "-1000025354",
+		"key": "politics_border_back",
+		"en|ch|tc|kr": "Geri dön"
+	},
+	{
+		"id": "-1000025000",
+		"key": "politics_rank_0",
+		"en|ch|tc|kr": "Muhafız"
+	},
+	{
+		"id": "-1000025001",
+		"key": "politics_rank_1",
+		"en|ch|tc|kr": "Kıdemli Muhafız"
+	},
+	{
+		"id": "-1000025002",
+		"key": "politics_rank_2",
+		"en|ch|tc|kr": "Sağ Kol"
+	},
+	{
+		"id": "-1000025003",
+		"key": "politics_rank_3",
+		"en|ch|tc|kr": "Varis"
+	},
+	{
+		"id": "-1000025004",
+		"key": "politics_none",
+		"en|ch|tc|kr": "yok"
+	},
+	{
+		"id": "-1000025006",
+		"key": "politics_err_off",
+		"en|ch|tc|kr": "Şehir meclisine şu an başvurulamaz."
+	},
+	{
+		"id": "-1000025007",
+		"key": "politics_err_seated",
+		"en|ch|tc|kr": "Zaten bir şehir meclisinde koltuğun var."
+	},
+	{
+		"id": "-1000025008",
+		"key": "politics_err_no_master",
+		"en|ch|tc|kr": "Bu şehrin seni dinleyecek bir efendisi yok."
+	},
+	{
+		"id": "-1000025009",
+		"key": "politics_err_asked",
+		"en|ch|tc|kr": "Bu yıl bu şehre zaten başvurdun."
+	},
+	{
+		"id": "-1000025010",
+		"key": "politics_err_full",
+		"en|ch|tc|kr": "Meclis dolu ({3} koltuk)."
+	},
+	{
+		"id": "-1000025011",
+		"key": "politics_err_grade",
+		"en|ch|tc|kr": "Buradaki bir koltuk {1} âlemi ya da üstünü gerektirir."
+	},
+	{
+		"id": "-1000025012",
+		"key": "politics_err_karma",
+		"en|ch|tc|kr": "Meclis karmaya batmış birine koltuk vermez."
+	},
+	{
+		"id": "-1000025013",
+		"key": "politics_err_reputation",
+		"en|ch|tc|kr": "Sesinin duyulması için {2} itibar gerekiyor."
+	},
+	{
+		"id": "-1000025014",
+		"key": "politics_err_master",
+		"en|ch|tc|kr": "Şehir efendisi sana yeterince güvenmiyor ({0} yakınlık gerekli)."
+	},
+	{
+		"id": "-1000025015",
+		"key": "politics_err_hated",
+		"en|ch|tc|kr": "Bu şehrin bir muhafızı sana düşman ({4} ya da daha az yakınlık)."
+	},
+	{
+		"id": "-1000025016",
+		"key": "politics_err_not_guardian",
+		"en|ch|tc|kr": "Bu şehrin görevlerini yalnızca onun muhafızı alabilir."
+	},
+	{
+		"id": "-1000025017",
+		"key": "politics_err_too_many",
+		"en|ch|tc|kr": "Aynı anda {0} görev alabilirsin."
+	},
+	{
+		"id": "-1000025018",
+		"key": "politics_err_taken",
+		"en|ch|tc|kr": "Bu görevi zaten aldın."
+	},
+	{
+		"id": "-1000025019",
+		"key": "politics_seat_button",
+		"en|ch|tc|kr": "Koltuk iste"
+	},
+	{
+		"id": "-1000025020",
+		"key": "politics_seat_confirm",
+		"en|ch|tc|kr": "Meclisten koltuk istensin mi? Efendisi ve muhafızları oy verir (efendinin oyu iki sayılır). Bir şehre yılda bir kez başvurabilirsin."
+	},
+	{
+		"id": "-1000025021",
+		"key": "politics_seat_title",
+		"en|ch|tc|kr": "Oylama"
+	},
+	{
+		"id": "-1000025022",
+		"key": "politics_seat_ballot",
+		"en|ch|tc|kr": "{0} meclisinde senin için bir koltuk:"
+	},
+	{
+		"id": "-1000025023",
+		"key": "politics_ballot_master",
+		"en|ch|tc|kr": "{0} (efendi, {1} oy): {2}"
+	},
+	{
+		"id": "-1000025024",
+		"key": "politics_ballot_line",
+		"en|ch|tc|kr": "{0} ({1} oy): {2}"
+	},
+	{
+		"id": "-1000025027",
+		"key": "politics_ballot_passed",
+		"en|ch|tc|kr": "Kabul edildi: {1} oydan {0}."
+	},
+	{
+		"id": "-1000025028",
+		"key": "politics_ballot_failed",
+		"en|ch|tc|kr": "Reddedildi: {1} oydan {0}."
+	},
+	{
+		"id": "-1000025029",
+		"key": "politics_hall_button",
+		"en|ch|tc|kr": "Muhafızlar Salonu"
+	},
+	{
+		"id": "-1000025030",
+		"key": "politics_hall_title",
+		"en|ch|tc|kr": "{0} Muhafızlar Salonu"
+	},
+	{
+		"id": "-1000025031",
+		"key": "politics_hall_rules",
+		"en|ch|tc|kr": "Görevler şehre katkı ve bütçesinden bir ödül kazandırır; başarısız olan ya da bırakılan bir görev katkısının yarısına mal olur. Rütbeler: Muhafız, Kıdemli Muhafız (500), Sağ Kol (1.500), Varis (3.000): rütbe başına maaş +%20; Varis iki oy kullanır. Efendi her yıl Varisini değerlendirir: koltuğu devredebilir... ya da sana karşı komplo kurabilir."
+	},
+	{
+		"id": "-1000025032",
+		"key": "politics_hall_me",
+		"en|ch|tc|kr": "Sen: {0}, katkı {1}{2} - maaş +%{3}, {4} oy"
+	},
+	{
+		"id": "-1000025033",
+		"key": "politics_hall_next",
+		"en|ch|tc|kr": " (sonraki: {0}'de {1})"
+	},
+	{
+		"id": "-1000025034",
+		"key": "politics_hall_master",
+		"en|ch|tc|kr": "Efendi: {0} - Varis: {1}"
+	},
+	{
+		"id": "-1000025035",
+		"key": "politics_hall_contrib",
+		"en|ch|tc|kr": "{0} {1} ({2})"
+	},
+	{
+		"id": "-1000025036",
+		"key": "politics_hall_board",
+		"en|ch|tc|kr": "Ayın görevleri (en fazla {0} al)"
+	},
+	{
+		"id": "-1000025037",
+		"key": "politics_hall_board_none",
+		"en|ch|tc|kr": "Bu ay görev yok."
+	},
+	{
+		"id": "-1000025038",
+		"key": "politics_hall_taken",
+		"en|ch|tc|kr": "Görevlerin"
+	},
+	{
+		"id": "-1000025039",
+		"key": "politics_hall_hint",
+		"en|ch|tc|kr": "Devriye: noktaya ulaş. Eskort: şehre gir. Vergi: haritada vergi kaçıranla buluş. Savunma: bir savaşta ya da dalgada şehir için savaş."
+	},
+	{
+		"id": "-1000025040",
+		"key": "politics_take",
+		"en|ch|tc|kr": "Al"
+	},
+	{
+		"id": "-1000025042",
+		"key": "politics_giveup_confirm",
+		"en|ch|tc|kr": "Bu görev bırakılsın mı? {0} katkı kaybedersin."
+	},
+	{
+		"id": "-1000025043",
+		"key": "politics_task_patrol",
+		"en|ch|tc|kr": "Devriye: ({0}, {1}) noktasına ulaş"
+	},
+	{
+		"id": "-1000025044",
+		"key": "politics_task_escort",
+		"en|ch|tc|kr": "Bir kervanı {0} şehrine eskort et"
+	},
+	{
+		"id": "-1000025045",
+		"key": "politics_task_tax",
+		"en|ch|tc|kr": "{0} vergisini topla (en son {1}, {2} konumunda görüldü)"
+	},
+	{
+		"id": "-1000025046",
+		"key": "politics_task_defend",
+		"en|ch|tc|kr": "Şehri bir sonraki savaşında ya da canavar dalgasında savun"
+	},
+	{
+		"id": "-1000025047",
+		"key": "politics_task_ambush",
+		"en|ch|tc|kr": "Efendinin işi: ({0}, {1}) noktasını teftiş et"
+	},
+	{
+		"id": "-1000025048",
+		"key": "politics_task_line",
+		"en|ch|tc|kr": "{0} - +{1} katkı, {2:#,##0} [icon:zm_lingshi], {3} ay"
+	},
+	{
+		"id": "-1000025049",
+		"key": "politics_task_line_job",
+		"en|ch|tc|kr": "{0} - {1} ay"
+	},
+	{
+		"id": "-1000025050",
+		"key": "politics_task_done",
+		"en|ch|tc|kr": "Görev tamamlandı: {0}\nKatkı +{1}, ödül {2:#,##0} ruh taşı."
+	},
+	{
+		"id": "-1000025051",
+		"key": "politics_tax_meet",
+		"en|ch|tc|kr": "{1} şehrine vergi borcu olan {0} kişisini buluyorsun: {2:#,##0} ruh taşı."
+	},
+	{
+		"id": "-1000025052",
+		"key": "politics_tax_demand",
+		"en|ch|tc|kr": "Vergiyi iste (reddedip savaşabilir)"
+	},
+	{
+		"id": "-1000025053",
+		"key": "politics_tax_leave",
+		"en|ch|tc|kr": "Boş ver (görev bırakılır)"
+	},
+	{
+		"id": "-1000025054",
+		"key": "politics_handover",
+		"en|ch|tc|kr": "{0} efendisi {1} seni salonda yalnız kabul ediyor. \"Yıllar üzerime çöktü ve şehrin daha genç ellere ihtiyacı var. Ona herkesten iyi hizmet ettin. Koltuğumu al - ve bunu da önündeki yol için ({2:#,##0} ruh taşı).\""
+	},
+	{
+		"id": "-1000025055",
+		"key": "politics_handover_accept",
+		"en|ch|tc|kr": "Koltuğu kabul et"
+	},
+	{
+		"id": "-1000025056",
+		"key": "politics_handover_decline",
+		"en|ch|tc|kr": "Henüz değil"
+	},
+	{
+		"id": "-1000025057",
+		"key": "politics_duel",
+		"en|ch|tc|kr": "{0} efendisi {1} kadehini bırakıyor. \"Varis'in şimdiden efendi gibi davrandığı söyleniyor. Bırak salon hangimizin koltuğa layık olduğunu görsün - bir idman dövüşü, burada ve şimdi.\" Masanın karşısındaki bakış bunun idman olmadığını söylüyor."
+	},
+	{
+		"id": "-1000025059",
+		"key": "politics_duel_refuse",
+		"en|ch|tc|kr": "Reddet (katkı -%30)"
+	},
+	{
+		"id": "-1000025060",
+		"key": "politics_duel_won",
+		"en|ch|tc|kr": "{0} bütün salonun önünde yeniliyor. {1} meclisi seni efendisi ilan ediyor."
+	},
+	{
+		"id": "-1000025061",
+		"key": "politics_duel_lost",
+		"en|ch|tc|kr": "{0} seni yeniyor. {1} meclisinden kovuluyorsun, katkın kayboluyor."
+	},
+	{
+		"id": "-1000025062",
+		"key": "politics_banquet",
+		"en|ch|tc|kr": "{0} ziyafetinde {1} kadehini bizzat dolduruyor. Şaraptan hafif, acı bir koku yükseliyor - zehir."
+	},
+	{
+		"id": "-1000025063",
+		"key": "politics_banquet_drink",
+		"en|ch|tc|kr": "Yine de iç (zehirlenirsin)"
+	},
+	{
+		"id": "-1000025064",
+		"key": "politics_banquet_expose",
+		"en|ch|tc|kr": "Komployu konukların önünde ifşa et (bir kanıt)"
+	},
+	{
+		"id": "-1000025065",
+		"key": "politics_banquet_strike",
+		"en|ch|tc|kr": "İlk sen vur (meclis seni yargılayacak)"
+	},
+	{
+		"id": "-1000025066",
+		"key": "politics_poisoned",
+		"en|ch|tc|kr": "{0} ziyafetinde {1} kişisinin doldurduğu şarap damarlarını yakıyor. Hastalanıyorsun: HP -%40, ömür -1 yıl, bir yıl boyunca saldırı, savunma ve maks HP -%20."
+	},
+	{
+		"id": "-1000025067",
+		"key": "politics_proof",
+		"en|ch|tc|kr": "{0} komplosunun kanıtı sende. Muhafızlar Salonu'nda efendiyi devirmek için meclisi toplayabilirsin ({1} ay içinde; oyların üçte ikisi)."
+	},
+	{
+		"id": "-1000025068",
+		"key": "politics_job",
+		"en|ch|tc|kr": "{0} efendisi {1} sana mühürlü bir emir veriyor: \"({2}, {3}) civarında bir şeyler kıpırdıyor. Yalnız git ve hallet - sessizce.\""
+	},
+	{
+		"id": "-1000025069",
+		"key": "politics_job_accept",
+		"en|ch|tc|kr": "Git (3 ay)"
+	},
+	{
+		"id": "-1000025070",
+		"key": "politics_job_decline",
+		"en|ch|tc|kr": "Reddet (katkı -%10)"
+	},
+	{
+		"id": "-1000025071",
+		"key": "politics_ambush",
+		"en|ch|tc|kr": "Orada seni katillerden başka kimse beklemiyor: {0}. {1} kişisinin verdiği iş bir tuzaktı."
+	},
+	{
+		"id": "-1000025073",
+		"key": "politics_depose",
+		"en|ch|tc|kr": "Efendiyi devir"
+	},
+	{
+		"id": "-1000025074",
+		"key": "politics_depose_confirm",
+		"en|ch|tc|kr": "Kanıtını meclise gösterip {0} kişisini devirmek için oylama başlatılsın mı? Oyların üçte ikisi gerekir; başarısız olursa kanıt boşa gider ve efendi senden nefret eder."
+	},
+	{
+		"id": "-1000025075",
+		"key": "politics_depose_title",
+		"en|ch|tc|kr": "Devirme"
+	},
+	{
+		"id": "-1000025076",
+		"key": "politics_depose_ballot",
+		"en|ch|tc|kr": "{0} efendisi {1} devrilsin (üçte iki gerekli):"
+	},
+	{
+		"id": "-1000025077",
+		"key": "politics_poison_destiny",
+		"en|ch|tc|kr": "Zehirlenmiş"
+	},
+	{
+		"id": "-1000025078",
+		"key": "politics_poison_destiny_desc",
+		"en|ch|tc|kr": "Bir şehir efendisinin ziyafetinden zehir. 12 ay boyunca SAL -%20, SAV -%20, maks HP -%20."
+	},
+	{
+		"id": "-1000025079",
+		"key": "log_politics_rank",
+		"en|ch|tc|kr": "{0}: {1} rütbesine yükseldin (katkı {2})."
+	},
+	{
+		"id": "-1000025080",
+		"key": "log_politics_seat",
+		"en|ch|tc|kr": "{0} meclisi sana bir koltuk verdi."
+	},
+	{
+		"id": "-1000025081",
+		"key": "log_politics_seat_refused",
+		"en|ch|tc|kr": "{0} meclisi isteğini reddetti."
+	},
+	{
+		"id": "-1000025082",
+		"key": "log_politics_master",
+		"en|ch|tc|kr": "Artık {0} şehrinin efendisisin."
+	},
+	{
+		"id": "-1000025083",
+		"key": "log_politics_task_taken",
+		"en|ch|tc|kr": "{0}: görev alındı - {1}."
+	},
+	{
+		"id": "-1000025084",
+		"key": "log_politics_task_done",
+		"en|ch|tc|kr": "{0}: görev tamamlandı - {1} (katkı +{2}, {3:#,##0} ruh taşı)."
+	},
+	{
+		"id": "-1000025085",
+		"key": "log_politics_task_late",
+		"en|ch|tc|kr": "{0}: görev başarısız, çok geç - {1} (katkı -{2})."
+	},
+	{
+		"id": "-1000025086",
+		"key": "log_politics_task_dropped",
+		"en|ch|tc|kr": "{0}: görev bırakıldı - {1} (katkı -{2})."
+	},
+	{
+		"id": "-1000025087",
+		"key": "log_politics_task_failed",
+		"en|ch|tc|kr": "{0}: görev başarısız - {1} (katkı -{2})."
+	},
+	{
+		"id": "-1000025088",
+		"key": "log_politics_handover",
+		"en|ch|tc|kr": "{1} sana {0} efendiliğinin koltuğunu devretti."
+	},
+	{
+		"id": "-1000025089",
+		"key": "log_politics_handover_declined",
+		"en|ch|tc|kr": "{1} tarafından teklif edilen {0} efendiliği koltuğunu reddettin."
+	},
+	{
+		"id": "-1000025090",
+		"key": "log_politics_duel_refused",
+		"en|ch|tc|kr": "{0}: {1} kişisinin düellosunu reddettin."
+	},
+	{
+		"id": "-1000025091",
+		"key": "log_politics_duel_lost",
+		"en|ch|tc|kr": "{0}: düelloda yenildin ve meclisten kovuldun."
+	},
+	{
+		"id": "-1000025092",
+		"key": "log_politics_poisoned",
+		"en|ch|tc|kr": "{0}: {1} ziyafetinde zehirlendin."
+	},
+	{
+		"id": "-1000025093",
+		"key": "log_politics_exposed_poison",
+		"en|ch|tc|kr": "{0}: {1} kişisinin zehrini ifşa ettin."
+	},
+	{
+		"id": "-1000025094",
+		"key": "log_politics_exposed_ambush",
+		"en|ch|tc|kr": "{0}: {1} tarafından kurulan pusuyu ortaya çıkardın."
+	},
+	{
+		"id": "-1000025095",
+		"key": "log_politics_job_declined",
+		"en|ch|tc|kr": "{0}: {1} kişisinin işini reddettin."
+	},
+	{
+		"id": "-1000025096",
+		"key": "log_politics_ambush_lost",
+		"en|ch|tc|kr": "{0}: efendinin işindeki katiller seni yendi."
+	},
+	{
+		"id": "-1000025097",
+		"key": "log_politics_deposed",
+		"en|ch|tc|kr": "{0}: meclis {1} kişisini devirdi; efendi sensin."
+	},
+	{
+		"id": "-1000025098",
+		"key": "log_politics_depose_failed",
+		"en|ch|tc|kr": "{0}: meclis {1} kişisini efendi olarak tuttu."
+	},
+	{
+		"id": "-1000025099",
+		"key": "politics_policies_button",
+		"en|ch|tc|kr": "Politikalar"
+	},
+	{
+		"id": "-1000025100",
+		"key": "politics_policies_title",
+		"en|ch|tc|kr": "{0} Politikaları"
+	},
+	{
+		"id": "-1000025101",
+		"key": "politics_policies_rules",
+		"en|ch|tc|kr": "Aynı anda {0} politika. Meclis her öneriyi oylar (efendi ve Varis'in 2'şer oyu var); bir üye {1} ayda bir öneride bulunur. Bir politika kaldırılana kadar yürürlükte kalır."
+	},
+	{
+		"id": "-1000025102",
+		"key": "politics_policies_rules_sect",
+		"en|ch|tc|kr": "Aynı anda {0} politika. Tarikat ustası (2 oy) ve yaşlılar oy verir; tarikat politikaları tarikata ve çevresindeki dünyaya etki eder. Bir meclis üyesi {1} ayda bir öneride bulunur."
+	},
+	{
+		"id": "-1000025103",
+		"key": "politics_policies_council",
+		"en|ch|tc|kr": "Efendi: {0} - meclis: {1} üye, {2} oy - {3}"
+	},
+	{
+		"id": "-1000025104",
+		"key": "politics_policies_member",
+		"en|ch|tc|kr": "meclistesin"
+	},
+	{
+		"id": "-1000025105",
+		"key": "politics_policies_outsider",
+		"en|ch|tc|kr": "üye değilsin"
+	},
+	{
+		"id": "-1000025106",
+		"key": "politics_stability",
+		"en|ch|tc|kr": "İstikrar: {0} / 100 - toplanan vergiler %{1}"
+	},
+	{
+		"id": "-1000025107",
+		"key": "politics_policies_active",
+		"en|ch|tc|kr": "Yürürlükte ({0} / {1})"
+	},
+	{
+		"id": "-1000025108",
+		"key": "politics_policies_others",
+		"en|ch|tc|kr": "Diğer politikalar"
+	},
+	{
+		"id": "-1000025109",
+		"key": "politics_repeal",
+		"en|ch|tc|kr": "Kaldır"
+	},
+	{
+		"id": "-1000025110",
+		"key": "politics_propose",
+		"en|ch|tc|kr": "Öner"
+	},
+	{
+		"id": "-1000025111",
+		"key": "politics_policy_line",
+		"en|ch|tc|kr": "{0}: {1}"
+	},
+	{
+		"id": "-1000025112",
+		"key": "politics_policy_votes",
+		"en|ch|tc|kr": " - beklenen {0:0.#} / {1} oy"
+	},
+	{
+		"id": "-1000025113",
+		"key": "politics_policy_replaces",
+		"en|ch|tc|kr": " ({0} yerine)"
+	},
+	{
+		"id": "-1000025114",
+		"key": "politics_ballot_enact",
+		"en|ch|tc|kr": "{0}: {1} yürürlüğe girsin mi?"
+	},
+	{
+		"id": "-1000025115",
+		"key": "politics_ballot_repeal",
+		"en|ch|tc|kr": "{0}: {1} kaldırılsın mı?"
+	},
+	{
+		"id": "-1000025116",
+		"key": "politics_vote_ask",
+		"en|ch|tc|kr": "{0} meclisinde {1} yeni bir politika öneriyor: {2} ({3}). Oyun ne?"
+	},
+	{
+		"id": "-1000025117",
+		"key": "politics_vote_ask_repeal",
+		"en|ch|tc|kr": "{0} meclisinde {1}, {2} politikasının kaldırılmasını öneriyor ({3}). Oyun ne?"
+	},
+	{
+		"id": "-1000025118",
+		"key": "politics_vote_yes",
+		"en|ch|tc|kr": "Evet oyu ver"
+	},
+	{
+		"id": "-1000025119",
+		"key": "politics_vote_no",
+		"en|ch|tc|kr": "Hayır oyu ver"
+	},
+	{
+		"id": "-1000025120",
+		"key": "politics_refused_martial",
+		"en|ch|tc|kr": "{0} sıkıyönetim altında: karmaya batmış kimse giremez."
+	},
+	{
+		"id": "-1000025121",
+		"key": "politics_refused_gates",
+		"en|ch|tc|kr": "{0} kapılarını yabancılara kapattı."
+	},
+	{
+		"id": "-1000025122",
+		"key": "politics_err_policy_kind",
+		"en|ch|tc|kr": "Bu politika burası için değil."
+	},
+	{
+		"id": "-1000025123",
+		"key": "politics_err_not_council",
+		"en|ch|tc|kr": "Yalnızca meclis üyesi öneride bulunabilir."
+	},
+	{
+		"id": "-1000025124",
+		"key": "politics_err_proposed",
+		"en|ch|tc|kr": "Burada {0} ayda bir öneride bulunabilirsin."
+	},
+	{
+		"id": "-1000025125",
+		"key": "politics_err_not_active",
+		"en|ch|tc|kr": "Bu politika yürürlükte değil."
+	},
+	{
+		"id": "-1000025126",
+		"key": "politics_err_active",
+		"en|ch|tc|kr": "Bu politika zaten yürürlükte."
+	},
+	{
+		"id": "-1000025127",
+		"key": "politics_err_slots",
+		"en|ch|tc|kr": "En fazla {1} politika: önce birini kaldır."
+	},
+	{
+		"id": "-1000025128",
+		"key": "log_politics_enacted",
+		"en|ch|tc|kr": "{0}, {1} politikasını yürürlüğe koydu."
+	},
+	{
+		"id": "-1000025129",
+		"key": "log_politics_repealed",
+		"en|ch|tc|kr": "{0}, {1} politikasını kaldırdı."
+	},
+	{
+		"id": "-1000025130",
+		"key": "politics_policy_light_tax",
+		"en|ch|tc|kr": "Hafif Vergiler"
+	},
+	{
+		"id": "-1000025131",
+		"key": "politics_policy_light_tax_desc",
+		"en|ch|tc|kr": "vergiler x0,6, ölümlüler +%5, yılda istikrar +5"
+	},
+	{
+		"id": "-1000025132",
+		"key": "politics_policy_heavy_tax",
+		"en|ch|tc|kr": "Ağır Vergiler"
+	},
+	{
+		"id": "-1000025133",
+		"key": "politics_policy_heavy_tax_desc",
+		"en|ch|tc|kr": "vergiler x1,6, ölümlüler -%10, yılda istikrar -10"
+	},
+	{
+		"id": "-1000025134",
+		"key": "politics_policy_open_gates",
+		"en|ch|tc|kr": "Açık Kapılar"
+	},
+	{
+		"id": "-1000025135",
+		"key": "politics_policy_open_gates_desc",
+		"en|ch|tc|kr": "ölümlüler +%20, yılda istikrar -5"
+	},
+	{
+		"id": "-1000025136",
+		"key": "politics_policy_martial_law",
+		"en|ch|tc|kr": "Sıkıyönetim"
+	},
+	{
+		"id": "-1000025137",
+		"key": "politics_policy_martial_law_desc",
+		"en|ch|tc|kr": "yılda istikrar +15, ticaret (vergiler) x0,8, karma dışarıda tutulur"
+	},
+	{
+		"id": "-1000025138",
+		"key": "politics_policy_merchant_guild",
+		"en|ch|tc|kr": "Tüccarlar Loncası"
+	},
+	{
+		"id": "-1000025139",
+		"key": "politics_policy_merchant_guild_desc",
+		"en|ch|tc|kr": "bütçe yıllık gelirin +%15'i"
+	},
+	{
+		"id": "-1000025140",
+		"key": "politics_policy_conscription",
+		"en|ch|tc|kr": "Askere Alma"
+	},
+	{
+		"id": "-1000025141",
+		"key": "politics_policy_conscription_desc",
+		"en|ch|tc|kr": "savaş canları +%30, ölümlüler -%15"
+	},
+	{
+		"id": "-1000025142",
+		"key": "politics_policy_hunt_demons",
+		"en|ch|tc|kr": "İblis Avı"
+	},
+	{
+		"id": "-1000025143",
+		"key": "politics_policy_hunt_demons_desc",
+		"en|ch|tc|kr": "kötü gelişimciler her ay kovulur, yılda istikrar +5"
+	},
+	{
+		"id": "-1000025144",
+		"key": "politics_policy_shelter_outcasts",
+		"en|ch|tc|kr": "Dışlanmışlara Sığınak"
+	},
+	{
+		"id": "-1000025145",
+		"key": "politics_policy_shelter_outcasts_desc",
+		"en|ch|tc|kr": "kötü gelişimciler yarı öder, doğru yoldaki oyuncu iki kat; yılda istikrar -5"
+	},
+	{
+		"id": "-1000025146",
+		"key": "politics_policy_craft_patronage",
+		"en|ch|tc|kr": "Zanaat Himayesi"
+	},
+	{
+		"id": "-1000025147",
+		"key": "politics_policy_craft_patronage_desc",
+		"en|ch|tc|kr": "şehirde zanaat deneyimi +%10, yılda bütçe -%5"
+	},
+	{
+		"id": "-1000025148",
+		"key": "politics_policy_fortify",
+		"en|ch|tc|kr": "Tahkimat"
+	},
+	{
+		"id": "-1000025149",
+		"key": "politics_policy_fortify_desc",
+		"en|ch|tc|kr": "savunma canları +%20, istikrar +5, yılda bütçe -%5; sur maliyeti -%30, daha erken yükselir"
+	},
+	{
+		"id": "-1000025150",
+		"key": "politics_policy_open_recruit",
+		"en|ch|tc|kr": "Açık Alım"
+	},
+	{
+		"id": "-1000025151",
+		"key": "politics_policy_open_recruit_desc",
+		"en|ch|tc|kr": "bölgedeki şehirler her yıl ölümlülerinin %5'ini kaybeder"
+	},
+	{
+		"id": "-1000025152",
+		"key": "politics_policy_closed_gates",
+		"en|ch|tc|kr": "Kapalı Kapılar"
+	},
+	{
+		"id": "-1000025153",
+		"key": "politics_policy_closed_gates_desc",
+		"en|ch|tc|kr": "yabancılar dışarıda tutulur, ziyaretçi vergisi yok"
+	},
+	{
+		"id": "-1000025154",
+		"key": "politics_policy_crusade",
+		"en|ch|tc|kr": "İblislere Karşı Haçlı Seferi"
+	},
+	{
+		"id": "-1000025155",
+		"key": "politics_policy_crusade_desc",
+		"en|ch|tc|kr": "tarikatın yakınındaki kötü gelişimciler kaçar (yılda %20) ve ustasından nefret eder"
+	},
+	{
+		"id": "-1000025156",
+		"key": "politics_policy_blood_rituals",
+		"en|ch|tc|kr": "Kan Ayinleri"
+	},
+	{
+		"id": "-1000025157",
+		"key": "politics_policy_blood_rituals_desc",
+		"en|ch|tc|kr": "yılda bütçe +%10; bölgedeki şehirler ölümlülerinin %10'unu kaybeder"
+	},
+	{
+		"id": "-1000025158",
+		"key": "politics_policy_pill_trade",
+		"en|ch|tc|kr": "Hap Ticareti"
+	},
+	{
+		"id": "-1000025159",
+		"key": "politics_policy_pill_trade_desc",
+		"en|ch|tc|kr": "yılda bütçe +200 temel vergi"
+	},
+	{
+		"id": "-1000025160",
+		"key": "politics_policy_missionary",
+		"en|ch|tc|kr": "Misyonerlik"
+	},
+	{
+		"id": "-1000025161",
+		"key": "politics_policy_missionary_desc",
+		"en|ch|tc|kr": "tarikatın yakınındaki gelişimciler onun tarafına meyleder (yılda +5)"
+	},
+	{
+		"id": "-1000025162",
+		"key": "politics_policy_tax_amnesty",
+		"en|ch|tc|kr": "Vergi Affı"
+	},
+	{
+		"id": "-1000025163",
+		"key": "politics_policy_tax_amnesty_desc",
+		"en|ch|tc|kr": "ödeyemeyenler kalabilir; vergiler x0,9, yılda istikrar +5"
+	},
+	{
+		"id": "-1000025164",
+		"key": "politics_policy_open_market",
+		"en|ch|tc|kr": "Serbest Pazar"
+	},
+	{
+		"id": "-1000025165",
+		"key": "politics_policy_open_market_desc",
+		"en|ch|tc|kr": "giriş vergisi yok, vergiler x0,9, ölümlüler +%10"
+	},
+	{
+		"id": "-1000025166",
+		"key": "politics_policy_guard_patrols",
+		"en|ch|tc|kr": "Muhafız Devriyeleri"
+	},
+	{
+		"id": "-1000025167",
+		"key": "politics_policy_guard_patrols_desc",
+		"en|ch|tc|kr": "şehre canavar dalgaları x0,5, yılda bütçe -%3"
+	},
+	{
+		"id": "-1000025168",
+		"key": "politics_policy_generous_stipends",
+		"en|ch|tc|kr": "Cömert Maaşlar"
+	},
+	{
+		"id": "-1000025169",
+		"key": "politics_policy_generous_stipends_desc",
+		"en|ch|tc|kr": "muhafız maaşı x1,3, efendiyi daha çok severler (yılda +10)"
+	},
+	{
+		"id": "-1000025170",
+		"key": "politics_policy_festival",
+		"en|ch|tc|kr": "Şenlikler"
+	},
+	{
+		"id": "-1000025171",
+		"key": "politics_policy_festival_desc",
+		"en|ch|tc|kr": "yılda istikrar +10, yılda bütçe -%3"
+	},
+	{
+		"id": "-1000025172",
+		"key": "politics_policy_war_chest",
+		"en|ch|tc|kr": "Savaş Kasası"
+	},
+	{
+		"id": "-1000025173",
+		"key": "politics_policy_war_chest_desc",
+		"en|ch|tc|kr": "saldırı canları +%20, yılda istikrar -5"
+	},
+	{
+		"id": "-1000025174",
+		"key": "politics_policy_isolation",
+		"en|ch|tc|kr": "İnziva"
+	},
+	{
+		"id": "-1000025175",
+		"key": "politics_policy_isolation_desc",
+		"en|ch|tc|kr": "ona karşı şehir savaşları x0,5, vergiler x0,7, ölümlüler -%10, yılda istikrar +5"
+	},
+	{
+		"id": "-1000025176",
+		"key": "politics_policy_beast_hunts",
+		"en|ch|tc|kr": "Canavar Avları"
+	},
+	{
+		"id": "-1000025177",
+		"key": "politics_policy_beast_hunts_desc",
+		"en|ch|tc|kr": "tarikata canavar dalgaları x0,5, bölgesindeki şehirlere x0,75; yılda bütçe -%3"
+	},
+	{
+		"id": "-1000025178",
+		"key": "politics_policy_alliance_pact",
+		"en|ch|tc|kr": "İttifak Antlaşması"
+	},
+	{
+		"id": "-1000025179",
+		"key": "politics_policy_alliance_pact_desc",
+		"en|ch|tc|kr": "bölgede onun yanında olan efendiler yılda +30 yakınlık, diğerleri -30"
+	},
+	{
+		"id": "-1000025180",
+		"key": "politics_policy_wandering_disciples",
+		"en|ch|tc|kr": "Gezgin Müritler"
+	},
+	{
+		"id": "-1000025181",
+		"key": "politics_policy_wandering_disciples_desc",
+		"en|ch|tc|kr": "bölgedeki şehirler: yılda istikrar +5 (doğru yol tarikatı) ya da -5 (kötü tarikat)"
+	},
+	{
+		"id": "-1000025182",
+		"key": "politics_policy_secret_arts",
+		"en|ch|tc|kr": "Gizli Sanatlar"
+	},
+	{
+		"id": "-1000025183",
+		"key": "politics_policy_secret_arts_desc",
+		"en|ch|tc|kr": "yabancılar ziyaretçi vergisini x3 öder"
+	},
+	{
+		"id": "-1000025184",
+		"key": "politics_policy_sect_retreat",
+		"en|ch|tc|kr": "Tarikat İnzivası"
+	},
+	{
+		"id": "-1000025185",
+		"key": "politics_policy_sect_retreat_desc",
+		"en|ch|tc|kr": "her yıl üyeleri tarikata geri döner"
+	},
+	{
+		"id": "-1000025186",
+		"key": "politics_title",
+		"en|ch|tc|kr": "Şehir siyaseti"
+	},
+	{
+		"id": "-1000025187",
+		"key": "politics_seize_button",
+		"en|ch|tc|kr": "Şehri ele geçir"
+	},
+	{
+		"id": "-1000025188",
+		"key": "politics_err_seize",
+		"en|ch|tc|kr": "Bu şehri şu an ele geçiremezsin."
+	},
+	{
+		"id": "-1000025189",
+		"key": "politics_err_ruin",
+		"en|ch|tc|kr": "Bu şehir bir harabe."
+	},
+	{
+		"id": "-1000025190",
+		"key": "politics_seize_text",
+		"en|ch|tc|kr": "{0} kılıç zoruyla senin olabilir. Efendisi {1} ve {2} muhafız, {3} şehir bekçisiyle birlikte ölümüne savaşacak; şehrin {4} doğru yol gelişimcisi onlara yardıma gelebilir. Karma -{5} ve çevredeki doğru yol şehirleri bunu affetmeyecek."
+	},
+	{
+		"id": "-1000025191",
+		"key": "politics_seize_go",
+		"en|ch|tc|kr": "Saldır"
+	},
+	{
+		"id": "-1000025193",
+		"key": "politics_seize_won",
+		"en|ch|tc|kr": "{0} artık senin. Efendisi ve muhafızları düştü; bütçenin yarısı çatışmada yandı ve pek çok ölümlü kaçtı. Çevredeki doğru yol şehirleri toplanıyor..."
+	},
+	{
+		"id": "-1000025194",
+		"key": "politics_seize_lost",
+		"en|ch|tc|kr": "{0} savunucuları seni püskürttü. Karma -{1}."
+	},
+	{
+		"id": "-1000025195",
+		"key": "politics_alliance_warn",
+		"en|ch|tc|kr": "Bir casus haber getiriyor: doğru yol şehirleri {0} şehrinde sana karşı bir ittifak topluyor. Yaklaşık {2} ay içinde {1} üzerine yürüyecekler."
+	},
+	{
+		"id": "-1000025196",
+		"key": "politics_alliance_text",
+		"en|ch|tc|kr": "Doğru yol ittifakının ordusu {0} önünde duruyor: {1}. Elçisi suçlamayı okuyor: \"Gaspçı, çekil ya da temizlen!\""
+	},
+	{
+		"id": "-1000025197",
+		"key": "politics_alliance_fight",
+		"en|ch|tc|kr": "Savaş (şehri savun)"
+	},
+	{
+		"id": "-1000025198",
+		"key": "politics_alliance_pay",
+		"en|ch|tc|kr": "Fidyeyi öde (bütçeden {0:#,##0})"
+	},
+	{
+		"id": "-1000025199",
+		"key": "politics_alliance_stepdown",
+		"en|ch|tc|kr": "Çekil (şehri bırak)"
+	},
+	{
+		"id": "-1000025200",
+		"key": "politics_alliance_flee",
+		"en|ch|tc|kr": "Kaç (her yerde aranırsın)"
+	},
+	{
+		"id": "-1000025201",
+		"key": "politics_alliance_won",
+		"en|ch|tc|kr": "İttifak {0} surlarına çarpıp dağıldı. Yaklaşık {1} yıl sonra daha güçlü dönecek."
+	},
+	{
+		"id": "-1000025202",
+		"key": "politics_alliance_lost",
+		"en|ch|tc|kr": "İttifak {0} şehrini senden aldı; şimdi onu doğru yoldan bir efendi yönetiyor."
+	},
+	{
+		"id": "-1000025203",
+		"key": "politics_alliance_paid",
+		"en|ch|tc|kr": "İttifak fidyeyi alıp {0} şehrini sana bıraktı - şimdilik ({1} yıl)."
+	},
+	{
+		"id": "-1000025204",
+		"key": "politics_alliance_no_money",
+		"en|ch|tc|kr": "Bütçe fidyeyi ödeyemez."
+	},
+	{
+		"id": "-1000025205",
+		"key": "politics_legit",
+		"en|ch|tc|kr": "{0}: dünya onu nasıl ele geçirdiğini unuttu. Artık hiçbir ittifak onun için gelmeyecek."
+	},
+	{
+		"id": "-1000025206",
+		"key": "merit_src_usurp",
+		"en|ch|tc|kr": "bir şehrin gaspı"
+	},
+	{
+		"id": "-1000025207",
+		"key": "merit_src_usurp_fail",
+		"en|ch|tc|kr": "başarısız bir gasp"
+	},
+	{
+		"id": "-1000025208",
+		"key": "log_politics_usurp_start",
+		"en|ch|tc|kr": "{0}: şehre saldırıyorsun ({1} savunucu, {2} kişi yardıma gelebilir)."
+	},
+	{
+		"id": "-1000025209",
+		"key": "log_politics_usurped",
+		"en|ch|tc|kr": "{0}: şehri zorla ele geçirdin."
+	},
+	{
+		"id": "-1000025210",
+		"key": "log_politics_usurp_failed",
+		"en|ch|tc|kr": "{0}: şehre saldırın başarısız oldu."
+	},
+	{
+		"id": "-1000025211",
+		"key": "log_politics_alliance_warn",
+		"en|ch|tc|kr": "{0}: doğru yol ittifakı {1} şehrinde toplanıyor."
+	},
+	{
+		"id": "-1000025212",
+		"key": "log_politics_alliance_fight",
+		"en|ch|tc|kr": "{0}: doğru yol ittifakıyla yüzleşiyorsun ({1} gelişimci)."
+	},
+	{
+		"id": "-1000025213",
+		"key": "log_politics_alliance_won",
+		"en|ch|tc|kr": "{0}: doğru yol ittifakı püskürtüldü ({1} kez)."
+	},
+	{
+		"id": "-1000025214",
+		"key": "log_politics_alliance_lost",
+		"en|ch|tc|kr": "{0}: doğru yol ittifakı şehri geri aldı."
+	},
+	{
+		"id": "-1000025215",
+		"key": "log_politics_alliance_paid",
+		"en|ch|tc|kr": "{0}: ittifaka ödeme yapıldı ({1:#,##0} ruh taşı)."
+	},
+	{
+		"id": "-1000025216",
+		"key": "log_politics_stepped_down",
+		"en|ch|tc|kr": "{0}: ittifak karşısında çekildin."
+	},
+	{
+		"id": "-1000025217",
+		"key": "log_politics_fled",
+		"en|ch|tc|kr": "{0}: ittifaktan kaçtın; aranıyorsun."
+	},
+	{
+		"id": "-1000025218",
+		"key": "log_politics_legit",
+		"en|ch|tc|kr": "{0}: dünya gaspı unuttu."
+	},
+	{
+		"id": "-1000025220",
+		"key": "politics_level_2",
+		"en|ch|tc|kr": "Büyük Kasaba"
+	},
+	{
+		"id": "-1000025221",
+		"key": "politics_level_3",
+		"en|ch|tc|kr": "Şehir"
+	},
+	{
+		"id": "-1000025222",
+		"key": "politics_level_4",
+		"en|ch|tc|kr": "Büyük Şehir"
+	},
+	{
+		"id": "-1000025223",
+		"key": "politics_level_5",
+		"en|ch|tc|kr": "Başkent"
+	},
+	{
+		"id": "-1000025225",
+		"key": "politics_res_0",
+		"en|ch|tc|kr": "Ruh Kerestesi"
+	},
+	{
+		"id": "-1000025226",
+		"key": "politics_res_1",
+		"en|ch|tc|kr": "Gök Mavisi Granit"
+	},
+	{
+		"id": "-1000025227",
+		"key": "politics_res_2",
+		"en|ch|tc|kr": "Mistik Demir"
+	},
+	{
+		"id": "-1000025228",
+		"key": "politics_res_3",
+		"en|ch|tc|kr": "Ruh Otu"
+	},
+	{
+		"id": "-1000025229",
+		"key": "politics_res_4",
+		"en|ch|tc|kr": "Yıldız Denizi İncisi"
+	},
+	{
+		"id": "-1000025230",
+		"key": "politics_res_button",
+		"en|ch|tc|kr": "Kaynaklar ve seviye"
+	},
+	{
+		"id": "-1000025231",
+		"key": "politics_res_title",
+		"en|ch|tc|kr": "{0} kaynakları"
+	},
+	{
+		"id": "-1000025232",
+		"key": "politics_level_line",
+		"en|ch|tc|kr": "{0} (seviye {1}) - {2} koltuk, {3} politika, {4} hücre içinde talep - bütçe {5:#,##0}"
+	},
+	{
+		"id": "-1000025233",
+		"key": "politics_level_ready",
+		"en|ch|tc|kr": "{0} olmaya hazır."
+	},
+	{
+		"id": "-1000025234",
+		"key": "politics_level_up",
+		"en|ch|tc|kr": "{0} seviyesine yükselt"
+	},
+	{
+		"id": "-1000025235",
+		"key": "politics_level_next",
+		"en|ch|tc|kr": "{0} olmak için şehrin eksikleri:"
+	},
+	{
+		"id": "-1000025236",
+		"key": "politics_level_max",
+		"en|ch|tc|kr": "En yüksek seviye."
+	},
+	{
+		"id": "-1000025237",
+		"key": "politics_need_budget",
+		"en|ch|tc|kr": "bütçe {0:#,##0}"
+	},
+	{
+		"id": "-1000025238",
+		"key": "politics_need_res",
+		"en|ch|tc|kr": "{0} {1:#,##0} / {2:#,##0}"
+	},
+	{
+		"id": "-1000025239",
+		"key": "politics_need_palace",
+		"en|ch|tc|kr": "saray seviyesi {0}"
+	},
+	{
+		"id": "-1000025240",
+		"key": "politics_need_master",
+		"en|ch|tc|kr": "{0} âleminde bir efendi"
+	},
+	{
+		"id": "-1000025241",
+		"key": "politics_res_stocks",
+		"en|ch|tc|kr": "Stoklar (yıllık: üretim)"
+	},
+	{
+		"id": "-1000025242",
+		"key": "politics_res_line",
+		"en|ch|tc|kr": "{0}: {1:#,##0} (yılda +{2:#,##0}) - al {5}: {3:#,##0} [icon:zm_lingshi], sat: {4:#,##0} [icon:zm_lingshi]"
+	},
+	{
+		"id": "-1000025243",
+		"key": "politics_buy",
+		"en|ch|tc|kr": "Al"
+	},
+	{
+		"id": "-1000025244",
+		"key": "politics_sell",
+		"en|ch|tc|kr": "Sat"
+	},
+	{
+		"id": "-1000025245",
+		"key": "politics_spots_held",
+		"en|ch|tc|kr": "Sahip olunan cevher damarları ve ot vadileri ({0})"
+	},
+	{
+		"id": "-1000025246",
+		"key": "politics_spot_line",
+		"en|ch|tc|kr": "({1}, {2}) konumunda {0}, {3} hücre uzakta"
+	},
+	{
+		"id": "-1000025247",
+		"key": "politics_spots_free",
+		"en|ch|tc|kr": "{0} hücre içindeki boş olanlar (bir talep: bütçeden {1:#,##0})"
+	},
+	{
+		"id": "-1000025248",
+		"key": "politics_claim",
+		"en|ch|tc|kr": "Talep et"
+	},
+	{
+		"id": "-1000025249",
+		"key": "politics_err_held",
+		"en|ch|tc|kr": "Başka bir şehir ona sahip."
+	},
+	{
+		"id": "-1000025250",
+		"key": "politics_err_far",
+		"en|ch|tc|kr": "Şehre çok uzak."
+	},
+	{
+		"id": "-1000025251",
+		"key": "politics_err_budget",
+		"en|ch|tc|kr": "Bütçe yetmiyor."
+	},
+	{
+		"id": "-1000025252",
+		"key": "politics_err_pearl_sell",
+		"en|ch|tc|kr": "Yıldız denizi incileri geri alınmaz."
+	},
+	{
+		"id": "-1000025253",
+		"key": "politics_err_pearl_auction",
+		"en|ch|tc|kr": "İnciler yalnızca müzayede evi olan bir şehirde satılır."
+	},
+	{
+		"id": "-1000025254",
+		"key": "politics_err_pearl_year",
+		"en|ch|tc|kr": "Müzayede evi yılda {0} inci satıyor: hiç kalmadı."
+	},
+	{
+		"id": "-1000025255",
+		"key": "politics_err_stock",
+		"en|ch|tc|kr": "Stokta yeterli yok."
+	},
+	{
+		"id": "-1000025256",
+		"key": "log_politics_claimed",
+		"en|ch|tc|kr": "{0}, ({2}, {3}) konumundaki {1} için talepte bulundu."
+	},
+	{
+		"id": "-1000025257",
+		"key": "log_politics_level",
+		"en|ch|tc|kr": "{0}, {1} oldu."
+	},
+	{
+		"id": "-1000025258",
+		"key": "politics_goal_pillage",
+		"en|ch|tc|kr": "Yağmala"
+	},
+	{
+		"id": "-1000025259",
+		"key": "politics_goal_pillage_desc",
+		"en|ch|tc|kr": "bütçesinin yarısı kazananlara"
+	},
+	{
+		"id": "-1000025260",
+		"key": "politics_goal_spot",
+		"en|ch|tc|kr": "Bir yer al"
+	},
+	{
+		"id": "-1000025261",
+		"key": "politics_goal_spot_desc",
+		"en|ch|tc|kr": "sahip olduğu bir cevher damarı / ot vadisi bizim olur"
+	},
+	{
+		"id": "-1000025262",
+		"key": "politics_goal_vassal",
+		"en|ch|tc|kr": "Vasal yap"
+	},
+	{
+		"id": "-1000025263",
+		"key": "politics_goal_vassal_desc",
+		"en|ch|tc|kr": "meclisini korur, yıllık haraç öder"
+	},
+	{
+		"id": "-1000025264",
+		"key": "politics_goal_annex",
+		"en|ch|tc|kr": "İlhak et"
+	},
+	{
+		"id": "-1000025265",
+		"key": "politics_goal_annex_desc",
+		"en|ch|tc|kr": "küçük bir şehir: meclisi feshedilir, muhafızlarımızdan biri efendisi olur"
+	},
+	{
+		"id": "-1000025266",
+		"key": "politics_goal_liberate",
+		"en|ch|tc|kr": "Kurtar"
+	},
+	{
+		"id": "-1000025267",
+		"key": "politics_goal_liberate_desc",
+		"en|ch|tc|kr": "vasalları serbest bırakılır"
+	},
+	{
+		"id": "-1000025269",
+		"key": "politics_goal_ask",
+		"en|ch|tc|kr": "{0} şehrine savaş. Savaşın amacı ne?"
+	},
+	{
+		"id": "-1000025271",
+		"key": "politics_err_war_bond",
+		"en|ch|tc|kr": "Bir vasal savaş başlatamaz, efendisiyle ya da kendi vasalıyla da savaşamaz."
+	},
+	{
+		"id": "-1000025272",
+		"key": "politics_vassals_button",
+		"en|ch|tc|kr": "Vasallar"
+	},
+	{
+		"id": "-1000025273",
+		"key": "politics_vassals_title",
+		"en|ch|tc|kr": "{0} bağları"
+	},
+	{
+		"id": "-1000025274",
+		"key": "politics_vassals_rules",
+		"en|ch|tc|kr": "Bir vasal meclisini korur, yıllık haraç öder (gelirinin ve üretiminin bir payı), savaş başlatmaz ve efendisi tarafından savunulur. Sadakati güce, haraca, efendiler arası dostluğa ve savaşlara bağlıdır; 20'nin altında isyan edebilir. Tarikatlar bölgelerindeki küçük şehirleri daha hafif bir haraçla korur."
+	},
+	{
+		"id": "-1000025275",
+		"key": "politics_vassals_free",
+		"en|ch|tc|kr": "Özgür: efendisi yok."
+	},
+	{
+		"id": "-1000025276",
+		"key": "politics_vassals_overlord",
+		"en|ch|tc|kr": "{0} vasalı - haraç %{1}, sadakat {2}"
+	},
+	{
+		"id": "-1000025277",
+		"key": "politics_vassals_protected",
+		"en|ch|tc|kr": "{0} koruması altında - haraç %{1}, sadakat {2}"
+	},
+	{
+		"id": "-1000025278",
+		"key": "politics_vassals_list",
+		"en|ch|tc|kr": "Vasallar ve himayeler ({0} / {1})"
+	},
+	{
+		"id": "-1000025279",
+		"key": "politics_vassal_line",
+		"en|ch|tc|kr": "{0} ({1}) - haraç %{2}, sadakat {3}, yılda yaklaşık {4:#,##0} [icon:zm_lingshi]"
+	},
+	{
+		"id": "-1000025280",
+		"key": "politics_kind_vassal",
+		"en|ch|tc|kr": "vasal"
+	},
+	{
+		"id": "-1000025281",
+		"key": "politics_kind_protectorate",
+		"en|ch|tc|kr": "himaye"
+	},
+	{
+		"id": "-1000025282",
+		"key": "politics_free_vassal",
+		"en|ch|tc|kr": "Serbest bırak"
+	},
+	{
+		"id": "-1000025283",
+		"key": "politics_demand_submission",
+		"en|ch|tc|kr": "Boyun eğmesini iste"
+	},
+	{
+		"id": "-1000025284",
+		"key": "politics_err_not_master",
+		"en|ch|tc|kr": "Bunu yalnızca bir şehir efendisi yapabilir."
+	},
+	{
+		"id": "-1000025285",
+		"key": "politics_err_level4",
+		"en|ch|tc|kr": "Şehrin en az Büyük Şehir (seviye 4) olmalı."
+	},
+	{
+		"id": "-1000025286",
+		"key": "politics_err_already_vassal",
+		"en|ch|tc|kr": "Zaten bir efendiye bağlı."
+	},
+	{
+		"id": "-1000025287",
+		"key": "politics_err_vassal_slots",
+		"en|ch|tc|kr": "Şehrinde başka bir vasala yer yok."
+	},
+	{
+		"id": "-1000025288",
+		"key": "politics_submitted",
+		"en|ch|tc|kr": "{0}, {1} gücü karşısında eğilip onun vasalı oluyor."
+	},
+	{
+		"id": "-1000025289",
+		"key": "politics_submit_refused",
+		"en|ch|tc|kr": "{0} boyun eğmeyi reddediyor. Efendisi ve yaşlıları ({1}) savaşmaya hazır."
+	},
+	{
+		"id": "-1000025290",
+		"key": "politics_submit_lost",
+		"en|ch|tc|kr": "{0}, {1} saldırısını püskürttü."
+	},
+	{
+		"id": "-1000025291",
+		"key": "politics_protect_ask",
+		"en|ch|tc|kr": "{0}, {1} şehrini korumasına almayı teklif ediyor: yaşlıları yıllık gelirinin %{2}'si karşılığında şehri savunacak."
+	},
+	{
+		"id": "-1000025292",
+		"key": "politics_protect_accept",
+		"en|ch|tc|kr": "Korumayı kabul et"
+	},
+	{
+		"id": "-1000025294",
+		"key": "politics_rebel_ask",
+		"en|ch|tc|kr": "{0} haraç ödemeyi bıraktı ve bağımsızlığını ilan ediyor."
+	},
+	{
+		"id": "-1000025295",
+		"key": "politics_rebel_crush",
+		"en|ch|tc|kr": "İsyanı bastır (bir savaş)"
+	},
+	{
+		"id": "-1000025297",
+		"key": "log_politics_spot_taken",
+		"en|ch|tc|kr": "{0}, {1} şehrinin {2} yerini aldı."
+	},
+	{
+		"id": "-1000025298",
+		"key": "log_politics_vassal",
+		"en|ch|tc|kr": "{0}, {1} şehrinin vasalı oldu."
+	},
+	{
+		"id": "-1000025299",
+		"key": "log_politics_protectorate",
+		"en|ch|tc|kr": "{0}, {1} koruması altına girdi."
+	},
+	{
+		"id": "-1000025300",
+		"key": "log_politics_annexed",
+		"en|ch|tc|kr": "{0}, {1} tarafından ilhak edildi; efendisi {2}."
+	},
+	{
+		"id": "-1000025301",
+		"key": "log_politics_liberated",
+		"en|ch|tc|kr": "{0}, {1} egemenliğinden kurtarıldı."
+	},
+	{
+		"id": "-1000025302",
+		"key": "log_politics_freed",
+		"en|ch|tc|kr": "{0}, {1} egemenliğinden özgür."
+	},
+	{
+		"id": "-1000025303",
+		"key": "log_politics_rebel",
+		"en|ch|tc|kr": "{0}, {1} şehrine isyan etti."
+	},
+	{
+		"id": "-1000025304",
+		"key": "log_politics_rebel_crushed",
+		"en|ch|tc|kr": "{1}, {0} isyanını bastırdı."
+	},
+	{
+		"id": "-1000025305",
+		"key": "log_politics_rebel_free",
+		"en|ch|tc|kr": "{0}, {1} şehrinden bağımsızlığını kazandı."
+	},
+	{
+		"id": "-1000025306",
+		"key": "politics_map_button",
+		"en|ch|tc|kr": "Topraklar"
+	},
+	{
+		"id": "-1000025307",
+		"key": "politics_map_title",
+		"en|ch|tc|kr": "Dünyanın toprakları"
+	},
+	{
+		"id": "-1000025308",
+		"key": "politics_map_legend",
+		"en|ch|tc|kr": "Her şehir menzilindeki toprağı, her tarikat kendi arazisini efendisinin renginde tutar (vasal daha açık); sınırlar belirgin çizilir. Bunları oyunun dünya haritası üzerinde göster."
+	},
+	{
+		"id": "-1000025309",
+		"key": "politics_map_owner",
+		"en|ch|tc|kr": "{0} ({1}) - {2} vasal, {3} hücre"
+	},
+	{
+		"id": "-1000025310",
+		"key": "politics_map_sect",
+		"en|ch|tc|kr": "tarikat"
+	},
+	{
+		"id": "-1000025311",
+		"key": "politics_map_show",
+		"en|ch|tc|kr": "Dünya haritasında göster"
+	},
+	{
+		"id": "-1000025312",
+		"key": "politics_map_hide",
+		"en|ch|tc|kr": "Dünya haritasından gizle"
+	},
+	{
+		"id": "-1000025313",
+		"key": "politics_area_seal_borders",
+		"en|ch|tc|kr": "Sınırları mühürle"
+	},
+	{
+		"id": "-1000025314",
+		"key": "politics_area_seal_borders_desc",
+		"en|ch|tc|kr": "muhafızlar komşu tek numaralı bölgelere giden yolcuları durdurur; bölgenin geçitleri başka hiçbir bölgeye ulaşmaz"
+	},
+	{
+		"id": "-1000025315",
+		"key": "politics_area_common_defense",
+		"en|ch|tc|kr": "Ortak savunma"
+	},
+	{
+		"id": "-1000025316",
+		"key": "politics_area_common_defense_desc",
+		"en|ch|tc|kr": "bölgenin bir savunucusu savaşta +%20 can"
+	},
+	{
+		"id": "-1000025317",
+		"key": "politics_area_heroes_call",
+		"en|ch|tc|kr": "Kahramanlara çağrı"
+	},
+	{
+		"id": "-1000025318",
+		"key": "politics_area_heroes_call_desc",
+		"en|ch|tc|kr": "fon gezginleri işe alır (yılda 5.000): savunuculara +%20 can daha"
+	},
+	{
+		"id": "-1000025319",
+		"key": "politics_area_truce",
+		"en|ch|tc|kr": "Ateşkes"
+	},
+	{
+		"id": "-1000025320",
+		"key": "politics_area_truce_desc",
+		"en|ch|tc|kr": "üyeler arasında savaş yok; bozan bölgedeki her efendinin nefretini kazanır"
+	},
+	{
+		"id": "-1000025321",
+		"key": "politics_area_vein_accord",
+		"en|ch|tc|kr": "Ruh damarı anlaşması"
+	},
+	{
+		"id": "-1000025322",
+		"key": "politics_area_vein_accord_desc",
+		"en|ch|tc|kr": "maden ya da ot vadisi için savaş yok; sahip olunan yerler fona %10 öder"
+	},
+	{
+		"id": "-1000025323",
+		"key": "politics_area_ban_demonic_arts",
+		"en|ch|tc|kr": "Şeytani sanatlara yasak"
+	},
+	{
+		"id": "-1000025324",
+		"key": "politics_area_ban_demonic_arts_desc",
+		"en|ch|tc|kr": "Kan ayinleri ve Dışlanmışlara sığınak bölgede kaldırılır ve yasaklanır"
+	},
+	{
+		"id": "-1000025325",
+		"key": "politics_area_disaster_relief",
+		"en|ch|tc|kr": "Afet yardımı"
+	},
+	{
+		"id": "-1000025326",
+		"key": "politics_area_disaster_relief_desc",
+		"en|ch|tc|kr": "fon kaybedilen bir savaşın kayıplarının yarısını geri öder"
+	},
+	{
+		"id": "-1000025327",
+		"key": "politics_area_portal_network",
+		"en|ch|tc|kr": "Geçit ağı"
+	},
+	{
+		"id": "-1000025328",
+		"key": "politics_area_portal_network_desc",
+		"en|ch|tc|kr": "bölge içindeki geçitler ücretsiz"
+	},
+	{
+		"id": "-1000025329",
+		"key": "politics_area_joint_caravans",
+		"en|ch|tc|kr": "Ortak kervanlar"
+	},
+	{
+		"id": "-1000025330",
+		"key": "politics_area_joint_caravans_desc",
+		"en|ch|tc|kr": "bölgedeki eskort görevleri +%50 öder"
+	},
+	{
+		"id": "-1000025331",
+		"key": "politics_assembly_title",
+		"en|ch|tc|kr": "Bölge meclisi"
+	},
+	{
+		"id": "-1000025332",
+		"key": "politics_assembly_window",
+		"en|ch|tc|kr": "{0}. bölge meclisi"
+	},
+	{
+		"id": "-1000025333",
+		"key": "politics_assembly_button",
+		"en|ch|tc|kr": "{0}. bölge meclisi"
+	},
+	{
+		"id": "-1000025334",
+		"key": "politics_assembly_rules",
+		"en|ch|tc|kr": "Bölgedeki şehirlerin ve tarikatların efendileri her {0} yılda bir ittifak lideri seçer (şehir seviyesi kadar, tarikat 3 ağırlığındadır; vasal efendisini izler). Lider bir fon yönetir (her bütçenin yıllık %{1}'i) ve bölge politikaları önerir (en fazla {2}), meclis ağırlığa göre oylar; lider bir şehre ya da tarikata emir veremez. Lidere karşı bir kaldırma 2/3 gerektirir."
+	},
+	{
+		"id": "-1000025335",
+		"key": "politics_assembly_leader",
+		"en|ch|tc|kr": "Lider: {0} ({1}), sonraki meclis {2} yıl sonra; fon {3}"
+	},
+	{
+		"id": "-1000025336",
+		"key": "politics_assembly_no_leader",
+		"en|ch|tc|kr": "Henüz lider yok: meclis yeni yılda toplanır."
+	},
+	{
+		"id": "-1000025337",
+		"key": "politics_assembly_no_leader_short",
+		"en|ch|tc|kr": "henüz lider yok"
+	},
+	{
+		"id": "-1000025338",
+		"key": "politics_assembly_members",
+		"en|ch|tc|kr": "{0} üye, {1} oy; {2}"
+	},
+	{
+		"id": "-1000025339",
+		"key": "politics_assembly_you",
+		"en|ch|tc|kr": "sen: {0} efendisi ({1} oy)"
+	},
+	{
+		"id": "-1000025340",
+		"key": "politics_assembly_stand",
+		"en|ch|tc|kr": "İttifak liderliğine aday ol"
+	},
+	{
+		"id": "-1000025341",
+		"key": "politics_assembly_withdraw",
+		"en|ch|tc|kr": "Seçimden çekil"
+	},
+	{
+		"id": "-1000025342",
+		"key": "politics_assembly_ask",
+		"en|ch|tc|kr": "{0}. bölge meclisi ittifak liderini seçmek için toplanıyor. Kime oy veriyorsun?"
+	},
+	{
+		"id": "-1000025343",
+		"key": "politics_assembly_option",
+		"en|ch|tc|kr": "{1} şehrinden {0} (güç {2})"
+	},
+	{
+		"id": "-1000025344",
+		"key": "politics_assembly_head",
+		"en|ch|tc|kr": "{0}. bölge meclisi:"
+	},
+	{
+		"id": "-1000025345",
+		"key": "politics_assembly_line",
+		"en|ch|tc|kr": "{0} ({1}): {3} için {2} oy"
+	},
+	{
+		"id": "-1000025346",
+		"key": "politics_assembly_result",
+		"en|ch|tc|kr": "İttifak lideri: {0} ({2} oydan {1})."
+	},
+	{
+		"id": "-1000025347",
+		"key": "politics_area_vote_ask",
+		"en|ch|tc|kr": "{0}. bölge meclisi: ittifak lideri {1}, {2} öneriyor ({3}). Oyun ne?"
+	},
+	{
+		"id": "-1000025348",
+		"key": "politics_area_ballot_enact",
+		"en|ch|tc|kr": "Bölge {0}: {1} yürürlüğe girsin mi?"
+	},
+	{
+		"id": "-1000025349",
+		"key": "politics_area_ballot_repeal",
+		"en|ch|tc|kr": "Bölge {0}: {1} kaldırılsın mı?"
+	},
+	{
+		"id": "-1000025350",
+		"key": "politics_err_no_leader",
+		"en|ch|tc|kr": "Bölgenin henüz bir ittifak lideri yok."
+	},
+	{
+		"id": "-1000025351",
+		"key": "politics_err_not_assembly",
+		"en|ch|tc|kr": "Mecliste yalnızca bölgedeki bir şehrin ya da tarikatın efendisi oturur."
+	},
+	{
+		"id": "-1000025352",
+		"key": "politics_err_banned",
+		"en|ch|tc|kr": "İttifak liderinin Şeytani sanatlara yasağı bu politikayı burada yasaklıyor."
+	},
+	{
+		"id": "-1000025353",
+		"key": "politics_border_stop",
+		"en|ch|tc|kr": "Sınır muhafızları yolu kesiyor: \"{0}. bölgenin ittifak lideri {1} sınırları mühürledi. Kimse geçemez.\""
+	},
+	{
+		"id": "-1000025355",
+		"key": "politics_border_fight",
+		"en|ch|tc|kr": "Savaşarak geç"
+	},
+	{
+		"id": "-1000025356",
+		"key": "politics_border_portal",
+		"en|ch|tc|kr": "Sınır {0} tarafından mühürlendi."
+	},
+	{
+		"id": "-1000025357",
+		"key": "log_politics_area_leader",
+		"en|ch|tc|kr": "Bölge {0}: {2} şehrinden {1} yeni ittifak lideri."
+	},
+	{
+		"id": "-1000025358",
+		"key": "log_politics_area_enacted",
+		"en|ch|tc|kr": "{0}. bölge {1} politikasını yürürlüğe koydu."
+	},
+	{
+		"id": "-1000025359",
+		"key": "log_politics_area_repealed",
+		"en|ch|tc|kr": "{0}. bölge {1} politikasını kaldırdı."
+	},
+	{
+		"id": "-1000025360",
+		"key": "log_politics_truce_broken",
+		"en|ch|tc|kr": "{0}. bölgenin ateşkesini bozdun: efendileri senden nefret ediyor."
+	},
+	{
+		"id": "-1000025361",
+		"key": "log_politics_relief",
+		"en|ch|tc|kr": "İttifak fonu kayıpları için {0} şehrine {1} ödedi."
+	},
+	{
+		"id": "-1000025362",
+		"key": "log_politics_border_crossed",
+		"en|ch|tc|kr": "{0}. bölgenin mühürlü sınırından savaşarak geçtin."
+	},
+	{
+		"id": "-1000025363",
+		"key": "politics_riot_ask",
+		"en|ch|tc|kr": "{0} şehrinde ayaklanma çıkıyor (istikrar {1}): ölümlüler pazarı yağmalıyor ve muhafızlarla çatışıyor. Efendi ne emrediyor?"
+	},
+	{
+		"id": "-1000025364",
+		"key": "politics_riot_crush",
+		"en|ch|tc|kr": "Bastır (ölümlüler -%{0}, istikrar +{1})"
+	},
+	{
+		"id": "-1000025365",
+		"key": "politics_riot_appease",
+		"en|ch|tc|kr": "Yatıştır (bütçeden {0:#,##0}, istikrar +{1})"
+	},
+	{
+		"id": "-1000025366",
+		"key": "politics_riot_ignore",
+		"en|ch|tc|kr": "Kendiliğinden sönsün (bütçenin %{0}'i yağmalanır)"
+	},
+	{
+		"id": "-1000025367",
+		"key": "log_politics_riot_0",
+		"en|ch|tc|kr": "{0} şehrindeki ayaklanma bastırıldı."
+	},
+	{
+		"id": "-1000025368",
+		"key": "log_politics_riot_1",
+		"en|ch|tc|kr": "{0} isyancıları yatıştırıldı."
+	},
+	{
+		"id": "-1000025369",
+		"key": "log_politics_riot_2",
+		"en|ch|tc|kr": "{0} şehrindeki ayaklanma hazineyi yağmaladıktan sonra söndü."
+	},
+	{
+		"id": "-1000025370",
+		"key": "log_politics_plague",
+		"en|ch|tc|kr": "{0} şehrini bir salgın vuruyor: Ruh Otu olmadan ölümlüler ölüyor."
+	},
+	{
+		"id": "-1000025371",
+		"key": "politics_wall_granite",
+		"en|ch|tc|kr": "Şehrin Gök Mavisi Graniti: {0:#,##0} (stokta {1:#,##0})."
+	},
+	{
+		"id": "-1000025372",
+		"key": "politics_wall_no_granite",
+		"en|ch|tc|kr": "Şehirde Gök Mavisi Granit eksik: {0:#,##0} gerekli, stokta {1:#,##0} (Kaynaklar ve seviye: satın al ya da üretimi bekle)."
+	},
+	{
+		"id": "-1000025373",
+		"key": "politics_upkeep_line",
+		"en|ch|tc|kr": "Yıllık gider: Ruh Otu {0:#,##0} (ölümlüler; eksikse: salgın), {2} muhafız için Mistik Demir {1:#,##0} ({3})"
+	},
+	{
+		"id": "-1000025374",
+		"key": "politics_upkeep_armed",
+		"en|ch|tc|kr": "silahlı: muhafızlar x1,5, savunma x1,1"
+	},
+	{
+		"id": "-1000025375",
+		"key": "politics_upkeep_unarmed",
+		"en|ch|tc|kr": "silahsız: demir yetersiz"
+	},
+	{
+		"id": "-1000025376",
+		"key": "siege_ask_war",
+		"en|ch|tc|kr": "{0}, {1} kuvvetleri tarafından kuşatıldı: kapılarında savaş kızışıyor (karara {2} ay var). Kimin tarafını tutuyorsun?"
+	},
+	{
+		"id": "-1000025377",
+		"key": "siege_ask_wave",
+		"en|ch|tc|kr": "Bir canavar dalgası {0} şehrini kuşatıyor: surları hâlâ dayanıyor (karara {2} ay var). Yardım edecek misin?"
+	},
+	{
+		"id": "-1000025378",
+		"key": "siege_ask_sect",
+		"en|ch|tc|kr": "{1}, {0} tarikatını vasalı yapmak için kuşatıyor (karara {2} ay var). Kimin tarafını tutuyorsun?"
+	},
+	{
+		"id": "-1000025379",
+		"key": "siege_help_def",
+		"en|ch|tc|kr": "{0} şehrini savun"
+	},
+	{
+		"id": "-1000025380",
+		"key": "siege_help_atk",
+		"en|ch|tc|kr": "{0} ile birlikte savaş"
+	},
+	{
+		"id": "-1000025382",
+		"key": "siege_sect_saved",
+		"en|ch|tc|kr": "Kuşatmayı kırdın: {0}, {1} egemenliğinden özgür kalıyor."
+	},
+	{
+		"id": "-1000025383",
+		"key": "siege_sect_fell",
+		"en|ch|tc|kr": "Kuşatma galip geldi: {0} artık {1} şehrinin vasalı."
+	},
+	{
+		"id": "-1000025384",
+		"key": "log_siege_start",
+		"en|ch|tc|kr": "{1}, {0} şehrini kuşatıyor."
+	},
+	{
+		"id": "-1000025385",
+		"key": "log_siege_wave",
+		"en|ch|tc|kr": "Canavarlar {0} şehrini kuşatıyor."
+	},
+	{
+		"id": "-1000025386",
+		"key": "log_siege_sect_held",
+		"en|ch|tc|kr": "{0}, {1} kuşatmasına dayandı."
+	},
+	{
+		"id": "-1000025387",
+		"key": "politics_election",
+		"en|ch|tc|kr": "{0} efendisi varissiz öldü: meclis {1} kişisini seçti. Oy pusulaları:"
+	},
+	{
+		"id": "-1000025388",
+		"key": "log_politics_elected",
+		"en|ch|tc|kr": "{0} meclisi {1} kişisini efendi seçti."
+	},
+	{
+		"id": "-1000025389",
+		"key": "politics_coup_master",
+		"en|ch|tc|kr": "Muhafızların {1}, {0} şehrini senden almak için komplo kuruyor. Sadık bir hizmetkâr onlar harekete geçmeden mektuplarını sana getirdi."
+	},
+	{
+		"id": "-1000025391",
+		"key": "politics_coup_bribe",
+		"en|ch|tc|kr": "Onları satın al (bütçeden {0:#,##0})"
+	},
+	{
+		"id": "-1000025392",
+		"key": "log_politics_coup_bribed",
+		"en|ch|tc|kr": "{0} komplocularını satın aldın."
+	},
+	{
+		"id": "-1000025393",
+		"key": "politics_coup_ask",
+		"en|ch|tc|kr": "{1}, {0} efendisi {2} kişisine karşı komplo kuruyor ve seni de yanlarında istiyor."
+	},
+	{
+		"id": "-1000025394",
+		"key": "politics_coup_join",
+		"en|ch|tc|kr": "Komploculara katıl"
+	},
+	{
+		"id": "-1000025395",
+		"key": "politics_coup_warn",
+		"en|ch|tc|kr": "Efendiyi uyar"
+	},
+	{
+		"id": "-1000025396",
+		"key": "politics_coup_out",
+		"en|ch|tc|kr": "Uzak dur"
+	},
+	{
+		"id": "-1000025397",
+		"key": "log_politics_coup_expelled",
+		"en|ch|tc|kr": "{0} şehrindeki darbe başarısız oldu: komplocularla birlikte meclisten atıldın."
+	},
+	{
+		"id": "-1000025398",
+		"key": "log_politics_coup_won",
+		"en|ch|tc|kr": "{0} şehrinde darbe: {1}, {2} kişisinin koltuğunu aldı."
+	},
+	{
+		"id": "-1000025399",
+		"key": "log_politics_coup_failed",
+		"en|ch|tc|kr": "{0} şehrindeki darbe başarısız oldu: {1} meclisten atıldı."
+	},
+	{
+		"id": "-1000025400",
+		"key": "log_politics_coup_warned",
+		"en|ch|tc|kr": "{1} kişisini {0} şehrindeki komploya karşı uyardın: komplocular atıldı."
+	},
+	{
+		"id": "-1000025401",
+		"key": "log_politics_coup_crushed",
+		"en|ch|tc|kr": "{0} komplocularını ezdin: kovuldular."
+	},
+	{
+		"id": "-1000025402",
+		"key": "log_politics_coup_lost",
+		"en|ch|tc|kr": "{0} komplocuları kazandı: {1} koltuğunu aldı."
+	},
+	{
+		"id": "-1000025403",
+		"key": "politics_embezzle",
+		"en|ch|tc|kr": "{0} defterleri tutmuyor: {1} hazineden para çalıyor ({2:#,##0} eksik)."
+	},
+	{
+		"id": "-1000025404",
+		"key": "politics_embezzle_accuse",
+		"en|ch|tc|kr": "Onu meclis önünde suçla"
+	},
+	{
+		"id": "-1000025405",
+		"key": "politics_embezzle_share",
+		"en|ch|tc|kr": "Susmak için pay al ({0:#,##0})"
+	},
+	{
+		"id": "-1000025406",
+		"key": "politics_embezzle_quiet",
+		"en|ch|tc|kr": "Hiçbir şey söyleme"
+	},
+	{
+		"id": "-1000025407",
+		"key": "merit_src_embezzle",
+		"en|ch|tc|kr": "Bir zimmetçiyi örtbas etmek"
+	},
+	{
+		"id": "-1000025408",
+		"key": "log_politics_embezzle_share",
+		"en|ch|tc|kr": "{0} şehrindeki hırsızlığı örtbas etmek için {1} kişisinden {2:#,##0} aldın."
+	},
+	{
+		"id": "-1000025409",
+		"key": "log_politics_embezzle_caught",
+		"en|ch|tc|kr": "{1}, {0} şehrinde zimmete para geçirirken yakalandı ve kovuldu."
+	},
+	{
+		"id": "-1000025410",
+		"key": "politics_trial",
+		"en|ch|tc|kr": "{1} kişisinin {0} meclisi önündeki yargılanması:"
+	},
+	{
+		"id": "-1000025411",
+		"key": "log_politics_trial_won",
+		"en|ch|tc|kr": "{1}, {0} şehrinde mahkûm edildi: {2:#,##0} hazineye döndü."
+	},
+	{
+		"id": "-1000025412",
+		"key": "log_politics_trial_failed",
+		"en|ch|tc|kr": "{0} meclisi {1} kişisini beraat ettirdi: onu suçladığını unutmayacak."
+	},
+	{
+		"id": "-1000025413",
+		"key": "log_politics_refugees",
+		"en|ch|tc|kr": "{2} karşısındaki yenilginin ardından {0} şehrinden {1:#,##0} ölümlü kaçtı."
+	},
+	{
+		"id": "-1000025414",
+		"key": "politics_exile_back",
+		"en|ch|tc|kr": "{0} şehrinden kovduğun efendi {1}, koltuğunu geri almak için {2} kiralık katille geri döndü."
+	},
+	{
+		"id": "-1000025415",
+		"key": "politics_exile_fight",
+		"en|ch|tc|kr": "Onlarla yüzleş"
+	},
+	{
+		"id": "-1000025416",
+		"key": "log_politics_exile_beaten",
+		"en|ch|tc|kr": "{0} şehrinin eski efendisi {1} kişisini kesin olarak püskürttün."
+	},
+	{
+		"id": "-1000025417",
+		"key": "log_politics_exile_won",
+		"en|ch|tc|kr": "{1}, {0} şehrini geri aldı: koltuğunu kaybettin."
+	},
+	{
+		"id": "-1000025418",
+		"key": "politics_assassin",
+		"en|ch|tc|kr": "{0} tarafından gönderilen bir suikastçı gölgelerden saldırıyor: {1}!"
+	},
+	{
+		"id": "-1000025419",
+		"key": "politics_assassin_fight",
+		"en|ch|tc|kr": "Karşılık ver"
+	},
+	{
+		"id": "-1000025420",
+		"key": "log_politics_assassin_beaten",
+		"en|ch|tc|kr": "{0} suikastçısını öldürdün ya da kovdun."
+	},
+	{
+		"id": "-1000025421",
+		"key": "log_politics_assassin_lost",
+		"en|ch|tc|kr": "{0} suikastçısı seni yaralayıp kaçtı."
+	},
+	{
+		"id": "-1000025422",
+		"key": "politics_task_herbs",
+		"en|ch|tc|kr": "({0}, {1}) konumundaki ot vadisinden Ruh Otu topla ve {2} şehrine getir"
+	},
+	{
+		"id": "-1000025423",
+		"key": "politics_task_herbs_back",
+		"en|ch|tc|kr": "Ruh Otlarını {2} şehrine geri getir"
+	},
+	{
+		"id": "-1000025424",
+		"key": "politics_herbs_gathered",
+		"en|ch|tc|kr": "Ruh Otlarını topladın: salgına karşı {0} şehrine geri götür."
+	},
+	{
+		"id": "-1000025425",
+		"key": "politics_err_spy_there",
+		"en|ch|tc|kr": "Bu şehirde zaten bir casusun var."
+	},
+	{
+		"id": "-1000025426",
+		"key": "politics_err_no_spy",
+		"en|ch|tc|kr": "Bu şehrin hiçbir muhafızı sana yeterince güvenmiyor ({1} yakınlık gerekli)."
+	},
+	{
+		"id": "-1000025427",
+		"key": "politics_err_money",
+		"en|ch|tc|kr": "{0:#,##0} ruh taşına ihtiyacın var."
+	},
+	{
+		"id": "-1000025428",
+		"key": "politics_spy_button",
+		"en|ch|tc|kr": "Casus yerleştir"
+	},
+	{
+		"id": "-1000025429",
+		"key": "politics_intel_button",
+		"en|ch|tc|kr": "İstihbarat"
+	},
+	{
+		"id": "-1000025432",
+		"key": "politics_intel_title",
+		"en|ch|tc|kr": "İstihbarat"
+	},
+	{
+		"id": "-1000025430",
+		"key": "politics_spy_confirm",
+		"en|ch|tc|kr": "Meclis hakkında bilgi vermesi için {0} kişisine {1:#,##0} ruh taşı ödensin mi? Bir casus yılda %{2} ihtimalle yakalanır."
+	},
+	{
+		"id": "-1000025431",
+		"key": "politics_spy_planted",
+		"en|ch|tc|kr": "{0} sana meclisten haber gönderecek."
+	},
+	{
+		"id": "-1000025433",
+		"key": "politics_intel_head",
+		"en|ch|tc|kr": "{1} kişisinin {0} hakkında anlattıkları:"
+	},
+	{
+		"id": "-1000025434",
+		"key": "politics_intel_master",
+		"en|ch|tc|kr": "Efendi: {0} (seninle yakınlığı {1}) - bütçe {2:#,##0} - istikrar {3}"
+	},
+	{
+		"id": "-1000025435",
+		"key": "politics_intel_stocks",
+		"en|ch|tc|kr": "Stoklar: {0}"
+	},
+	{
+		"id": "-1000025436",
+		"key": "politics_intel_policies",
+		"en|ch|tc|kr": "Politikalar: {0}"
+	},
+	{
+		"id": "-1000025437",
+		"key": "politics_intel_vassals",
+		"en|ch|tc|kr": "Vasallar: {0} - efendi: {1}"
+	},
+	{
+		"id": "-1000025438",
+		"key": "politics_intel_plot",
+		"en|ch|tc|kr": "Efendiye karşı bir komplo hazırlanıyor: {0}."
+	},
+	{
+		"id": "-1000025439",
+		"key": "politics_intel_calm",
+		"en|ch|tc|kr": "Meclis sakin."
+	},
+	{
+		"id": "-1000025440",
+		"key": "log_politics_spy",
+		"en|ch|tc|kr": "{1} artık senin için {0} şehrini gözetliyor."
+	},
+	{
+		"id": "-1000025441",
+		"key": "log_politics_spy_warned",
+		"en|ch|tc|kr": "Casusun {0}, {2} şehrini {1} saldırısına karşı uyardı."
+	},
+	{
+		"id": "-1000025442",
+		"key": "log_politics_spy_caught",
+		"en|ch|tc|kr": "Casusun {0}, {1} şehrinde yakalandı: oranın efendisi bunu unutmayacak."
+	},
+	{
+		"id": "-1000025443",
+		"key": "log_politics_marriage",
+		"en|ch|tc|kr": "{1} şehrinden {0}, {3} şehrinden {2} ile evlendi: iki şehir birbirine bağlandı."
+	},
+	{
+		"id": "-1000025444",
+		"key": "politics_marriage_ask",
+		"en|ch|tc|kr": "{1} efendisi {0}, {2} için çocuğun {3} kişisini istiyor: şehirlerinizi birbirine bağlayacak bir evlilik."
+	},
+	{
+		"id": "-1000025445",
+		"key": "politics_marriage_accept",
+		"en|ch|tc|kr": "Evliliği kabul et"
+	},
+	{
+		"id": "-1000025447",
+		"key": "log_politics_marriage_refused",
+		"en|ch|tc|kr": "{1} şehrinden {0} kişisinin teklif ettiği evliliği reddettin."
+	},
+	{
+		"id": "-1000025448",
+		"key": "politics_tournament",
+		"en|ch|tc|kr": "{0} şenliği turnuvasını düzenliyor: yenilmesi gereken şampiyon {1} (ödül {2:#,##0} ruh taşı)."
+	},
+	{
+		"id": "-1000025449",
+		"key": "politics_tournament_enter",
+		"en|ch|tc|kr": "Turnuvaya katıl"
+	},
+	{
+		"id": "-1000025450",
+		"key": "politics_tournament_watch",
+		"en|ch|tc|kr": "Sadece izle"
+	},
+	{
+		"id": "-1000025451",
+		"key": "log_politics_tournament_won",
+		"en|ch|tc|kr": "{0} turnuvasını kazandın ({1:#,##0} ruh taşı)."
+	},
+	{
+		"id": "-1000025452",
+		"key": "log_politics_tournament_lost",
+		"en|ch|tc|kr": "{0} turnuvasını kaybettin."
+	},
+	{
+		"id": "-1000025453",
+		"key": "politics_err_no_conflicts",
+		"en|ch|tc|kr": "Bu bölgede şehir çatışması yok: tek bir şehir var."
+	},
+	{
+		"id": "-1000025454",
+		"key": "log_clan_goods",
+		"en|ch|tc|kr": "Klan malları: {0}, evlerinin mallarını {1} kişisine verdi ({2})."
+	},
+	{
+		"id": "-1000025455",
+		"key": "politics_frame",
+		"en|ch|tc|kr": "{0}: salonda {1}, elinde sahte bir defterle seni meclis önünde hazineden çalmakla suçluyor. Şehir başına ödül koyuyor; meclis seni {2} ay içinde yargılayacak.\nKötü şöhretli bir adamın ({3}, {4}) civarında saklandığı görüldü: sahtekâr o mu?"
+	},
+	{
+		"id": "-1000025456",
+		"key": "politics_frame_ok",
+		"en|ch|tc|kr": "Adımı temizleyeceğim"
+	},
+	{
+		"id": "-1000025457",
+		"key": "log_politics_framed",
+		"en|ch|tc|kr": "{0}: {1} seni meclis önünde hırsızlıkla suçladı (bir tuzak)."
+	},
+	{
+		"id": "-1000025458",
+		"key": "log_politics_frame_bounty_dropped",
+		"en|ch|tc|kr": "{0} için konan ödül geri alındı ({1:#,##0}, {2} hesabına iade edildi)."
+	},
+	{
+		"id": "-1000025459",
+		"key": "politics_err_no_charge",
+		"en|ch|tc|kr": "Burada sana karşı bir suçlama yok."
+	},
+	{
+		"id": "-1000025460",
+		"key": "politics_err_bribes",
+		"en|ch|tc|kr": "Kalan tanıklar satın alınamaz (en fazla {0})."
+	},
+	{
+		"id": "-1000025461",
+		"key": "merit_src_bribe",
+		"en|ch|tc|kr": "bir tanığa rüşvet"
+	},
+	{
+		"id": "-1000025462",
+		"key": "log_politics_bribed",
+		"en|ch|tc|kr": "{0}: bir tanığa rüşvet verildi ({1:#,##0} ruh taşı); kanıt artık {2}."
+	},
+	{
+		"id": "-1000025463",
+		"key": "log_politics_confessed",
+		"en|ch|tc|kr": "{0}: suçlamayı itiraf ettin ({1:#,##0} para cezası, katkının yarısı)."
+	},
+	{
+		"id": "-1000025464",
+		"key": "politics_forger",
+		"en|ch|tc|kr": "{0} burada saklanıyor - {1} şehrinde aleyhine defteri sahteleyen adam. Onu yakalayıp konuşturalım mı?"
+	},
+	{
+		"id": "-1000025465",
+		"key": "politics_forger_fight",
+		"en|ch|tc|kr": "Onu yakala"
+	},
+	{
+		"id": "-1000025467",
+		"key": "log_politics_forger_caught",
+		"en|ch|tc|kr": "{0}: sahtekâr yakalandı ve itiraf etti - tuzağı {1} emretmiş (bir kanıt)."
+	},
+	{
+		"id": "-1000025468",
+		"key": "log_politics_forger_escaped",
+		"en|ch|tc|kr": "{0}: sahtekâr kaçtı; şimdi ({1}, {2}) civarında saklanıyor."
+	},
+	{
+		"id": "-1000025469",
+		"key": "politics_trial_guilty",
+		"en|ch|tc|kr": "{0} meclisi seni suçlu buldu (kanıt {1}): koltuğunu ve katkını kaybediyorsun; ödül geçerli kalıyor.\n{2}"
+	},
+	{
+		"id": "-1000025470",
+		"key": "politics_trial_acquitted",
+		"en|ch|tc|kr": "{0} meclisi seni beraat ettirdi (kanıt {1}): ödül geri alındı.\n{2}"
+	},
+	{
+		"id": "-1000025471",
+		"key": "politics_ballot_guilty",
+		"en|ch|tc|kr": "{0}: suçlu ({1})"
+	},
+	{
+		"id": "-1000025472",
+		"key": "politics_ballot_innocent",
+		"en|ch|tc|kr": "{0}: suçsuz ({1})"
+	},
+	{
+		"id": "-1000025473",
+		"key": "log_politics_frame_guilty",
+		"en|ch|tc|kr": "{0}: sahte suçlamadan suçlu bulunarak meclisten ihraç edildin."
+	},
+	{
+		"id": "-1000025474",
+		"key": "log_politics_frame_acquitted",
+		"en|ch|tc|kr": "{0}: sahte suçlamadan beraat ettin."
+	},
+	{
+		"id": "-1000025475",
+		"key": "log_politics_frame_exposed",
+		"en|ch|tc|kr": "{0}: tuzak çöktü - arkasında {1} vardı (bir kanıt)."
+	},
+	{
+		"id": "-1000025476",
+		"key": "politics_bandits",
+		"en|ch|tc|kr": "{1} yolunun yarısında haydutlar yolu kesiyor: {0}. \"Yükü bırak ve yürü git.\""
+	},
+	{
+		"id": "-1000025477",
+		"key": "politics_bandits_fight",
+		"en|ch|tc|kr": "Yük için savaş"
+	},
+	{
+		"id": "-1000025478",
+		"key": "politics_bandits_yield",
+		"en|ch|tc|kr": "Yükü teslim et"
+	},
+	{
+		"id": "-1000025479",
+		"key": "log_politics_cargo_lost",
+		"en|ch|tc|kr": "{0}: yük haydutlara kaptırıldı ({1}); -{2} katkı."
+	},
+	{
+		"id": "-1000025480",
+		"key": "log_politics_bandits_beaten",
+		"en|ch|tc|kr": "{0} yolundaki haydutlar püskürtüldü: eskort daha fazla ödeyecek."
+	},
+	{
+		"id": "-1000025481",
+		"key": "politics_seize_outcasts",
+		"en|ch|tc|kr": "Şehrin dışlanmışları yanında savaşacak: {0}."
+	},
+	{
+		"id": "-1000025482",
+		"key": "politics_outcasts_seated",
+		"en|ch|tc|kr": "Yanında savaşan {0} dışlanmış meclisinde koltuk alıyor."
+	},
+	{
+		"id": "-1000025483",
+		"key": "log_politics_outcasts_seated",
+		"en|ch|tc|kr": "{0}: yanında savaşan {1} dışlanmış mecliste oturuyor."
+	},
+	{
+		"id": "-1000025484",
+		"key": "politics_alliance_submit",
+		"en|ch|tc|kr": "Boyun eğ: {0} şehrinin vasalı ol (haraç %{1}, denetimli)"
+	},
+	{
+		"id": "-1000025485",
+		"key": "politics_alliance_submitted",
+		"en|ch|tc|kr": "{0}, {1} şehrine boyun eğiyor: gelirinin %{2}'sini ödeyen, politikaları izlenen bir vasal. İttifak çekiliyor - bağ sürdükçe."
+	},
+	{
+		"id": "-1000025486",
+		"key": "log_politics_submitted_alliance",
+		"en|ch|tc|kr": "{0}, vasal olarak {1} şehrine boyun eğdi; ittifak çekildi."
+	},
+	{
+		"id": "-1000025487",
+		"key": "politics_submit_broken",
+		"en|ch|tc|kr": "{0} ile efendisi arasındaki bağ koptu: doğru yol ittifakı yeniden toplanıyor (yaklaşık {1} ay)."
+	},
+	{
+		"id": "-1000025488",
+		"key": "log_politics_submit_broken",
+		"en|ch|tc|kr": "{0}: artık vasal değil - doğru yol ittifakı yeniden toplanıyor."
+	},
+	{
+		"id": "-1000025489",
+		"key": "politics_supervisor",
+		"en|ch|tc|kr": "{0} şehrinden bir elçi: \"{1} efendisinin işleri gitgide kararıyor. Efendimiz {2:#,##0} para cezası istiyor - yoksa aramızdaki bağ biter.\""
+	},
+	{
+		"id": "-1000025490",
+		"key": "politics_supervisor_pay",
+		"en|ch|tc|kr": "Cezayı öde"
+	},
+	{
+		"id": "-1000025492",
+		"key": "log_politics_supervisor_paid",
+		"en|ch|tc|kr": "{0}: efendiye {1:#,##0} para cezası ödendi."
+	},
+	{
+		"id": "-1000025493",
+		"key": "log_politics_supervisor_refused",
+		"en|ch|tc|kr": "{0}, {1} cezasını reddetti: bağ koptu."
+	},
+	{
+		"id": "-1000025494",
+		"key": "politics_cause_none",
+		"en|ch|tc|kr": "haklı bir gerekçe yok"
+	},
+	{
+		"id": "-1000025495",
+		"key": "politics_cause_hatred",
+		"en|ch|tc|kr": "efendiler arasında derin bir nefret"
+	},
+	{
+		"id": "-1000025496",
+		"key": "politics_cause_spot",
+		"en|ch|tc|kr": "cevher damarı ya da ot vadisi bizim talep alanımızda"
+	},
+	{
+		"id": "-1000025497",
+		"key": "politics_cause_rebel",
+		"en|ch|tc|kr": "bize isyan etti"
+	},
+	{
+		"id": "-1000025498",
+		"key": "politics_cause_grudge",
+		"en|ch|tc|kr": "bize saldırdı"
+	},
+	{
+		"id": "-1000025499",
+		"key": "politics_cause_usurper",
+		"en|ch|tc|kr": "efendisi onu zorla ele geçirdi"
+	},
+	{
+		"id": "-1000025500",
+		"key": "politics_cause_line",
+		"en|ch|tc|kr": "Haklı gerekçe: {0}."
+	},
+	{
+		"id": "-1000025501",
+		"key": "politics_cause_none_warn",
+		"en|ch|tc|kr": "Haklı gerekçe yok: bölgenin efendileri seninkinden nefret edecek (+{0}), şehrinin istikrarı -{1}."
+	},
+	{
+		"id": "-1000025502",
+		"key": "log_politics_no_cause",
+		"en|ch|tc|kr": "{0}, haklı bir gerekçe olmadan {1} şehrine saldırdı: bölge öfkeli."
+	},
+	{
+		"id": "-1000025503",
+		"key": "politics_torn",
+		"en|ch|tc|kr": "Meclisinde oturduğun {1}, tarikatın {0} kuşatıyor. İkisi de seni çağırıyor."
+	},
+	{
+		"id": "-1000025504",
+		"key": "politics_torn_sect",
+		"en|ch|tc|kr": "{0} yanında dur (meclisten ayrıl)"
+	},
+	{
+		"id": "-1000025505",
+		"key": "politics_torn_town",
+		"en|ch|tc|kr": "{0} yanında dur (tarikattan ayrıl)"
+	},
+	{
+		"id": "-1000025506",
+		"key": "politics_torn_neither",
+		"en|ch|tc|kr": "Taraf tutma"
+	},
+	{
+		"id": "-1000025507",
+		"key": "log_politics_torn_sect",
+		"en|ch|tc|kr": "{1} karşısında {0} yanında durdun: meclisinden ayrıldın."
+	},
+	{
+		"id": "-1000025508",
+		"key": "log_politics_torn_town",
+		"en|ch|tc|kr": "{0} karşısında {1} yanında durdun: tarikattan ayrıldın."
+	},
+	{
+		"id": "-1000025509",
+		"key": "log_politics_torn_neither",
+		"en|ch|tc|kr": "{0} ile {1} arasında taraf tutmadın: ikisi de seni daha az takdir ediyor."
+	},
+	{
+		"id": "-1000025510",
+		"key": "log_politics_sect_pills",
+		"en|ch|tc|kr": "Vasal tarikat {0} haplarını gönderdi: {1}."
+	},
+	{
+		"id": "-1000025511",
+		"key": "politics_charge_line",
+		"en|ch|tc|kr": "{0} tarafından suçlandın: kanıt {1} / 100, duruşma {2} ay sonra"
+	},
+	{
+		"id": "-1000025512",
+		"key": "politics_charge_forger",
+		"en|ch|tc|kr": "Sahtekâr ({0}, {1}) civarında saklanıyor: adını temizlemek için onu yakala."
+	},
+	{
+		"id": "-1000025513",
+		"key": "politics_charge_forger_caught",
+		"en|ch|tc|kr": "Sahtekâr yakalandı: itirafı senin elinde."
+	},
+	{
+		"id": "-1000025514",
+		"key": "politics_bribe_confirm",
+		"en|ch|tc|kr": "{0:#,##0} ruh taşı karşılığında bir tanığa rüşvet verilsin mi? Kanıt -{1}; karma -{2}."
+	},
+	{
+		"id": "-1000025515",
+		"key": "politics_bribe_btn",
+		"en|ch|tc|kr": "Bir tanığa rüşvet ver ({0}/{1})"
+	},
+	{
+		"id": "-1000025516",
+		"key": "politics_confess_confirm",
+		"en|ch|tc|kr": "İtiraf edilsin mi? Ruh taşlarının %{0}'ı ve katkının %{1}'i kadar para cezası; koltuğunu korursun ve ödül geri alınır."
+	},
+	{
+		"id": "-1000025517",
+		"key": "politics_confess_btn",
+		"en|ch|tc|kr": "İtiraf et"
+	}
+]

@@ -1,0 +1,357 @@
+[
+	{
+		"id": "-1000015061",
+		"key": "sense_scan_hostile",
+		"en|ch|tc|kr": "bermusuhan"
+	},
+	{
+		"id": "-1000015069",
+		"key": "heart_story",
+		"en|ch|tc|kr": "sebuah alur cerita"
+	},
+	{
+		"id": "-1000015070",
+		"key": "sense_story",
+		"en|ch|tc|kr": "sebuah alur cerita"
+	},
+	{
+		"id": "-1000015000",
+		"key": "heart_button",
+		"en|ch|tc|kr": "Hati Dao"
+	},
+	{
+		"id": "-1000015001",
+		"key": "heart_title",
+		"en|ch|tc|kr": "Hati Dao"
+	},
+	{
+		"id": "-1000015002",
+		"key": "heart_npc",
+		"en|ch|tc|kr": "Hati Dao: {0}"
+	},
+	{
+		"id": "-1000015003",
+		"key": "heart_lvl_0",
+		"en|ch|tc|kr": "Goyah"
+	},
+	{
+		"id": "-1000015004",
+		"key": "heart_lvl_1",
+		"en|ch|tc|kr": "Mantap"
+	},
+	{
+		"id": "-1000015005",
+		"key": "heart_lvl_2",
+		"en|ch|tc|kr": "Teguh"
+	},
+	{
+		"id": "-1000015006",
+		"key": "heart_lvl_3",
+		"en|ch|tc|kr": "Tak Tergoyahkan"
+	},
+	{
+		"id": "-1000015007",
+		"key": "heart_lvl_4",
+		"en|ch|tc|kr": "Hati Berlian"
+	},
+	{
+		"id": "-1000015008",
+		"key": "heart_lvl_5",
+		"en|ch|tc|kr": "Hati Langit"
+	},
+	{
+		"id": "-1000015009",
+		"key": "heart_value",
+		"en|ch|tc|kr": "[icon:xinqing] Hati Dao {0:#,##0} / {1:#,##0}"
+	},
+	{
+		"id": "-1000015010",
+		"key": "heart_value_top",
+		"en|ch|tc|kr": "[icon:xinqing] Hati Dao {0:#,##0} (level puncak: kelebihannya menjadi esensi)"
+	},
+	{
+		"id": "-1000015011",
+		"key": "heart_essence",
+		"en|ch|tc|kr": "[icon:daodian] Esensi hati {0:#,##0} ({1} langkah): [icon:nianli] SP maks +{2} %"
+	},
+	{
+		"id": "-1000015012",
+		"key": "heart_effects",
+		"en|ch|tc|kr": "[icon:nianli] SP maks +{0} %, [icon:lingli] MP maks +{1} %; [icon:huxin] iblis hati dikalahkan {2:0} %, [icon:jingli] terobosan tubuh +{3:0}, [icon:hudun] serangan balik dan kecelakaan -{4:0} %"
+	},
+	{
+		"id": "-1000015013",
+		"key": "heart_level_line",
+		"en|ch|tc|kr": "{0}: {1:#,##0} - [icon:nianli] SP +{2} %, [icon:lingli] MP +{3} %, [icon:huxin] iblis hati {4:0} %"
+	},
+	{
+		"id": "-1000015014",
+		"key": "heart_help",
+		"en|ch|tc|kr": "Naik: iblis hati dikalahkan, janji ditepati, pengasingan, terobosan, suasana hati baik. Turun: kalah dari iblis hati, pengkhianatan, janji diingkari, kegagalan, suasana hati buruk."
+	},
+	{
+		"id": "-1000015015",
+		"key": "log_heart_up",
+		"en|ch|tc|kr": "Hati Dao +{0}: {1}."
+	},
+	{
+		"id": "-1000015016",
+		"key": "log_heart_down",
+		"en|ch|tc|kr": "Hati Dao -{0}: {1}."
+	},
+	{
+		"id": "-1000015017",
+		"key": "log_heart_level",
+		"en|ch|tc|kr": "Hati Dao: {0}."
+	},
+	{
+		"id": "-1000015018",
+		"key": "heart_src_betrayal",
+		"en|ch|tc|kr": "ikatan dikhianati"
+	},
+	{
+		"id": "-1000015019",
+		"key": "heart_src_demon_win",
+		"en|ch|tc|kr": "iblis hati dikalahkan"
+	},
+	{
+		"id": "-1000015020",
+		"key": "heart_src_demon_lose",
+		"en|ch|tc|kr": "kalah dari iblis hati"
+	},
+	{
+		"id": "-1000015021",
+		"key": "heart_src_seclusion",
+		"en|ch|tc|kr": "pengasingan"
+	},
+	{
+		"id": "-1000015022",
+		"key": "heart_src_break_ok",
+		"en|ch|tc|kr": "terobosan tubuh"
+	},
+	{
+		"id": "-1000015023",
+		"key": "heart_src_break_fail",
+		"en|ch|tc|kr": "terobosan gagal"
+	},
+	{
+		"id": "-1000015024",
+		"key": "heart_src_promise_kept",
+		"en|ch|tc|kr": "janji ditepati"
+	},
+	{
+		"id": "-1000015025",
+		"key": "heart_src_promise_broken",
+		"en|ch|tc|kr": "janji diingkari"
+	},
+	{
+		"id": "-1000015026",
+		"key": "sense_button",
+		"en|ch|tc|kr": "Indra Roh"
+	},
+	{
+		"id": "-1000015027",
+		"key": "sense_title",
+		"en|ch|tc|kr": "Indra Roh"
+	},
+	{
+		"id": "-1000015028",
+		"key": "sense_npc",
+		"en|ch|tc|kr": "Indra roh: {0}"
+	},
+	{
+		"id": "-1000015029",
+		"key": "sense_lvl_0",
+		"en|ch|tc|kr": "Tertidur"
+	},
+	{
+		"id": "-1000015030",
+		"key": "sense_lvl_1",
+		"en|ch|tc|kr": "Persepsi Roh"
+	},
+	{
+		"id": "-1000015031",
+		"key": "sense_lvl_2",
+		"en|ch|tc|kr": "Pikiran Ilahi"
+	},
+	{
+		"id": "-1000015032",
+		"key": "sense_lvl_3",
+		"en|ch|tc|kr": "Indra di Luar Tubuh"
+	},
+	{
+		"id": "-1000015033",
+		"key": "sense_lvl_4",
+		"en|ch|tc|kr": "Ranah Indra"
+	},
+	{
+		"id": "-1000015034",
+		"key": "sense_lvl_5",
+		"en|ch|tc|kr": "Indra Langit"
+	},
+	{
+		"id": "-1000015035",
+		"key": "sense_exp",
+		"en|ch|tc|kr": "[icon:nianli] Indra roh {0:#,##0} / {1:#,##0}"
+	},
+	{
+		"id": "-1000015036",
+		"key": "sense_exp_top",
+		"en|ch|tc|kr": "[icon:nianli] Indra roh {0:#,##0} (level puncak: kelebihannya menjadi esensi)"
+	},
+	{
+		"id": "-1000015037",
+		"key": "sense_essence",
+		"en|ch|tc|kr": "[icon:daodian] Esensi indra {0:#,##0} ({1} langkah): [icon:nianli] SP maks +{2} %"
+	},
+	{
+		"id": "-1000015038",
+		"key": "sense_effects",
+		"en|ch|tc|kr": "[icon:nianli] SP maks +{0} %, [icon:lingli] MP maks +{1} %; [icon:shanbiD] penyergapan terdeteksi {2:0} %, [icon:huxin] iblis hati -{3:0} %, [icon:fanwei] pindai {4} sel; [icon:hudun] penyergapan terhindar: {5}"
+	},
+	{
+		"id": "-1000015039",
+		"key": "sense_scan_done",
+		"en|ch|tc|kr": "Kamu sudah memindai sekitar bulan ini."
+	},
+	{
+		"id": "-1000015040",
+		"key": "sense_scan_button",
+		"en|ch|tc|kr": "[icon:fanwei] Pindai sekitar ({0} sel, +{1} exp, sebulan sekali)"
+	},
+	{
+		"id": "-1000015041",
+		"key": "sense_scan_result",
+		"en|ch|tc|kr": "Indramu menyebar: {0} kultivator di sekitar, {1} bermusuhan; yang terkuat adalah {2} (tingkat {3}). Herbal di sel: {4:#,##0}, bijih: {5:#,##0}."
+	},
+	{
+		"id": "-1000015042",
+		"key": "sense_level_line",
+		"en|ch|tc|kr": "{0}: {1:#,##0} - [icon:nianli] SP +{2} %, [icon:lingli] MP +{3} %, [icon:shanbiD] penyergapan terdeteksi {4:0} %"
+	},
+	{
+		"id": "-1000015043",
+		"key": "sense_help",
+		"en|ch|tc|kr": "Exp setiap bulan (berdasarkan Bakat), dalam pengasingan, dari iblis hati yang dikalahkan, dan dari pindaian sebulan sekali."
+	},
+	{
+		"id": "-1000015044",
+		"key": "log_sense_level",
+		"en|ch|tc|kr": "Indra roh: {0}."
+	},
+	{
+		"id": "-1000015045",
+		"key": "log_sense_ambush",
+		"en|ch|tc|kr": "Indra rohmu merasakan {0} datang: kamu menyelinap pergi."
+	},
+	{
+		"id": "-1000015046",
+		"key": "sense_ambush",
+		"en|ch|tc|kr": "Di tepi indra rohmu, niat membunuh bergerak: {0}, seorang pemburu hadiah, mengintai di depan. Kamu berbelok sebelum ia melihatmu."
+	},
+	{
+		"id": "-1000015047",
+		"key": "sense_scan_spot",
+		"en|ch|tc|kr": "{0} terdekat: {1} sel ke arah {2}."
+	},
+	{
+		"id": "-1000015048",
+		"key": "sense_dir_0",
+		"en|ch|tc|kr": "utara"
+	},
+	{
+		"id": "-1000015049",
+		"key": "sense_dir_1",
+		"en|ch|tc|kr": "timur laut"
+	},
+	{
+		"id": "-1000015050",
+		"key": "sense_dir_2",
+		"en|ch|tc|kr": "timur"
+	},
+	{
+		"id": "-1000015051",
+		"key": "sense_dir_3",
+		"en|ch|tc|kr": "tenggara"
+	},
+	{
+		"id": "-1000015052",
+		"key": "sense_dir_4",
+		"en|ch|tc|kr": "selatan"
+	},
+	{
+		"id": "-1000015053",
+		"key": "sense_dir_5",
+		"en|ch|tc|kr": "barat daya"
+	},
+	{
+		"id": "-1000015054",
+		"key": "sense_dir_6",
+		"en|ch|tc|kr": "barat"
+	},
+	{
+		"id": "-1000015055",
+		"key": "sense_dir_7",
+		"en|ch|tc|kr": "barat laut"
+	},
+	{
+		"id": "-1000015056",
+		"key": "sense_scan_title",
+		"en|ch|tc|kr": "Indra Roh - Pindai"
+	},
+	{
+		"id": "-1000015057",
+		"key": "sense_scan_summary",
+		"en|ch|tc|kr": "{0} kultivator di sekitar, {1} bermusuhan · herbal di sel {2:#,##0} · bijih {3:#,##0}"
+	},
+	{
+		"id": "-1000015058",
+		"key": "sense_scan_people",
+		"en|ch|tc|kr": "Kultivator di sekitar"
+	},
+	{
+		"id": "-1000015059",
+		"key": "sense_scan_nobody",
+		"en|ch|tc|kr": "Tak ada siapa pun dalam jangkauan."
+	},
+	{
+		"id": "-1000015060",
+		"key": "sense_scan_unit",
+		"en|ch|tc|kr": "Tingkat {0} · {1}"
+	},
+	{
+		"id": "-1000015062",
+		"key": "sense_scan_neutral",
+		"en|ch|tc|kr": "tenang"
+	},
+	{
+		"id": "-1000015063",
+		"key": "sense_scan_more",
+		"en|ch|tc|kr": "... dan {0} lagi"
+	},
+	{
+		"id": "-1000015064",
+		"key": "sense_scan_places",
+		"en|ch|tc|kr": "Tempat"
+	},
+	{
+		"id": "-1000015065",
+		"key": "sense_scan_noplace",
+		"en|ch|tc|kr": "Tak ada tempat penting dalam jangkauan."
+	},
+	{
+		"id": "-1000015066",
+		"key": "sense_scan_place",
+		"en|ch|tc|kr": "Area {0} · {1} sel ke arah {2}"
+	},
+	{
+		"id": "-1000015067",
+		"key": "sense_scan_place_far",
+		"en|ch|tc|kr": "Area {0} · {1} sel ke arah {2} (di luar jangkauan: yang terdekat)"
+	},
+	{
+		"id": "-1000015068",
+		"key": "sense_scan_hint",
+		"en|ch|tc|kr": "Klik sebuah nama untuk melihat kultivatornya."
+	}
+]

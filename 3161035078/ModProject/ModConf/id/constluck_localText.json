@@ -1,0 +1,702 @@
+[
+	{
+		"id": "-1000018042",
+		"key": "constluck420303002",
+		"en|ch|tc|kr": "Tulang Besi"
+	},
+	{
+		"id": "-1000018000",
+		"key": "constluck420301001",
+		"en|ch|tc|kr": "Daging Herbal"
+	},
+	{
+		"id": "-1000018001",
+		"key": "constluck420301001desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 1: +10% pemulihan ramuan (dalam pertarungan) · CD Item(%) +1.5% · Dao of Creation: Tahan racun 2%"
+	},
+	{
+		"id": "-1000018002",
+		"key": "constluck420301002",
+		"en|ch|tc|kr": "Kulit Eliksir"
+	},
+	{
+		"id": "-1000018003",
+		"key": "constluck420301002desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 2: +20% pemulihan ramuan (dalam pertarungan) · CD Item(%) +3% · Dao of Creation: Tahan racun 4%"
+	},
+	{
+		"id": "-1000018004",
+		"key": "constluck420301003",
+		"en|ch|tc|kr": "Seratus Herbal"
+	},
+	{
+		"id": "-1000018005",
+		"key": "constluck420301003desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 3: +30% pemulihan ramuan (dalam pertarungan) · CD Item(%) +4.5% · Dao of Creation: Tahan racun 6%"
+	},
+	{
+		"id": "-1000018006",
+		"key": "constluck420301004",
+		"en|ch|tc|kr": "Sumsum Pil"
+	},
+	{
+		"id": "-1000018007",
+		"key": "constluck420301004desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 4: +40% pemulihan ramuan (dalam pertarungan) · CD Item(%) +6% · Dao of Creation: Tahan racun 8%"
+	},
+	{
+		"id": "-1000018008",
+		"key": "constluck420301005",
+		"en|ch|tc|kr": "Roh Herbal"
+	},
+	{
+		"id": "-1000018009",
+		"key": "constluck420301005desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 5: +50% pemulihan ramuan (dalam pertarungan) · CD Item(%) +7.5% · Dao of Creation: Tahan racun 10%"
+	},
+	{
+		"id": "-1000018010",
+		"key": "constluck420301006",
+		"en|ch|tc|kr": "Eliksir Emas"
+	},
+	{
+		"id": "-1000018011",
+		"key": "constluck420301006desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 6: +60% pemulihan ramuan (dalam pertarungan) · CD Item(%) +9% · Dao of Creation: Tahan racun 12%"
+	},
+	{
+		"id": "-1000018012",
+		"key": "constluck420301007",
+		"en|ch|tc|kr": "Selaksa Pil"
+	},
+	{
+		"id": "-1000018013",
+		"key": "constluck420301007desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 7: +70% pemulihan ramuan (dalam pertarungan) · CD Item(%) +10.5% · Dao of Creation: Tahan racun 14%"
+	},
+	{
+		"id": "-1000018014",
+		"key": "constluck420301008",
+		"en|ch|tc|kr": "Herbal Abadi"
+	},
+	{
+		"id": "-1000018015",
+		"key": "constluck420301008desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 8: +80% pemulihan ramuan (dalam pertarungan) · CD Item(%) +12% · Dao of Creation: Tahan racun 16%"
+	},
+	{
+		"id": "-1000018016",
+		"key": "constluck420301009",
+		"en|ch|tc|kr": "Bijak Pil"
+	},
+	{
+		"id": "-1000018017",
+		"key": "constluck420301009desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 9: +90% pemulihan ramuan (dalam pertarungan) · CD Item(%) +13.5% · Dao of Creation: Tahan racun 18%"
+	},
+	{
+		"id": "-1000018018",
+		"key": "constluck420301010",
+		"en|ch|tc|kr": "Raja Obat"
+	},
+	{
+		"id": "-1000018019",
+		"key": "constluck420301010desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 10: +100% pemulihan ramuan (dalam pertarungan) · CD Item(%) +15% · Dao of Creation: Tahan racun 20%"
+	},
+	{
+		"id": "-1000018020",
+		"key": "constluck420302001",
+		"en|ch|tc|kr": "Embrio Pedang"
+	},
+	{
+		"id": "-1000018021",
+		"key": "constluck420302001desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 1: +1% serangan, +5% pedang (dalam pertarungan) · SKrit(%) +0.3% · SKrit(%Dmg) +0.03x"
+	},
+	{
+		"id": "-1000018022",
+		"key": "constluck420302002",
+		"en|ch|tc|kr": "Pedang Besi"
+	},
+	{
+		"id": "-1000018023",
+		"key": "constluck420302002desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 2: +2% serangan, +10% pedang (dalam pertarungan) · SKrit(%) +0.6% · SKrit(%Dmg) +0.06x"
+	},
+	{
+		"id": "-1000018024",
+		"key": "constluck420302003",
+		"en|ch|tc|kr": "Niat Pedang"
+	},
+	{
+		"id": "-1000018025",
+		"key": "constluck420302003desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 3: +3% serangan, +15% pedang (dalam pertarungan) · SKrit(%) +0.9% · SKrit(%Dmg) +0.09x"
+	},
+	{
+		"id": "-1000018026",
+		"key": "constluck420302004",
+		"en|ch|tc|kr": "Bilah Roh"
+	},
+	{
+		"id": "-1000018027",
+		"key": "constluck420302004desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 4: +4% serangan, +20% pedang (dalam pertarungan) · SKrit(%) +1.2% · SKrit(%Dmg) +0.12x"
+	},
+	{
+		"id": "-1000018028",
+		"key": "constluck420302005",
+		"en|ch|tc|kr": "Hati Pedang"
+	},
+	{
+		"id": "-1000018029",
+		"key": "constluck420302005desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 5: +5% serangan, +25% pedang (dalam pertarungan) · SKrit(%) +1.5% · SKrit(%Dmg) +0.15x"
+	},
+	{
+		"id": "-1000018030",
+		"key": "constluck420302006",
+		"en|ch|tc|kr": "Jiwa Pedang"
+	},
+	{
+		"id": "-1000018031",
+		"key": "constluck420302006desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 6: +6% serangan, +30% pedang (dalam pertarungan) · SKrit(%) +1.8% · SKrit(%Dmg) +0.18x"
+	},
+	{
+		"id": "-1000018032",
+		"key": "constluck420302007",
+		"en|ch|tc|kr": "Pembelah Langit"
+	},
+	{
+		"id": "-1000018033",
+		"key": "constluck420302007desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 7: +7% serangan, +35% pedang (dalam pertarungan) · SKrit(%) +2.1% · SKrit(%Dmg) +0.21x"
+	},
+	{
+		"id": "-1000018034",
+		"key": "constluck420302008",
+		"en|ch|tc|kr": "Penguasa Pedang"
+	},
+	{
+		"id": "-1000018035",
+		"key": "constluck420302008desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 8: +8% serangan, +40% pedang (dalam pertarungan) · SKrit(%) +2.4% · SKrit(%Dmg) +0.24x"
+	},
+	{
+		"id": "-1000018036",
+		"key": "constluck420302009",
+		"en|ch|tc|kr": "Pedang Tertinggi"
+	},
+	{
+		"id": "-1000018037",
+		"key": "constluck420302009desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 9: +9% serangan, +45% pedang (dalam pertarungan) · SKrit(%) +2.7% · SKrit(%Dmg) +0.27x"
+	},
+	{
+		"id": "-1000018038",
+		"key": "constluck420302010",
+		"en|ch|tc|kr": "Pedang Purba"
+	},
+	{
+		"id": "-1000018039",
+		"key": "constluck420302010desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 10: +10% serangan, +50% pedang (dalam pertarungan) · SKrit(%) +3% · SKrit(%Dmg) +0.30x"
+	},
+	{
+		"id": "-1000018040",
+		"key": "constluck420303001",
+		"en|ch|tc|kr": "Kulit Perunggu"
+	},
+	{
+		"id": "-1000018041",
+		"key": "constluck420303001desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 1: +3% pertahanan, +2% HP maks (dalam pertarungan) · Tangkis(%Maks) +1% · Tangkis(Dmg) +3% dari dasarnya · Dao of Creation: Tahan dorongan 3%, Tahan pecah zirah 3%, Tahan pingsan 3%"
+	},
+	{
+		"id": "-1000018043",
+		"key": "constluck420303002desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 2: +6% pertahanan, +4% HP maks (dalam pertarungan) · Tangkis(%Maks) +2% · Tangkis(Dmg) +6% dari dasarnya · Dao of Creation: Tahan dorongan 6%, Tahan pecah zirah 6%, Tahan pingsan 6%"
+	},
+	{
+		"id": "-1000018044",
+		"key": "constluck420303003",
+		"en|ch|tc|kr": "Pemecah Batu"
+	},
+	{
+		"id": "-1000018045",
+		"key": "constluck420303003desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 3: +9% pertahanan, +6% HP maks (dalam pertarungan) · Tangkis(%Maks) +3% · Tangkis(Dmg) +9% dari dasarnya · Dao of Creation: Tahan dorongan 9%, Tahan pecah zirah 9%, Tahan pingsan 9%"
+	},
+	{
+		"id": "-1000018046",
+		"key": "constluck420303004",
+		"en|ch|tc|kr": "Lonceng Emas"
+	},
+	{
+		"id": "-1000018047",
+		"key": "constluck420303004desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 4: +12% pertahanan, +8% HP maks (dalam pertarungan) · Tangkis(%Maks) +4% · Tangkis(Dmg) +12% dari dasarnya · Netralkan +1 · Dao of Creation: Tahan dorongan 12%, Tahan pecah zirah 12%, Tahan pingsan 12%"
+	},
+	{
+		"id": "-1000018048",
+		"key": "constluck420303005",
+		"en|ch|tc|kr": "Vajra"
+	},
+	{
+		"id": "-1000018049",
+		"key": "constluck420303005desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 5: +15% pertahanan, +10% HP maks (dalam pertarungan) · Tangkis(%Maks) +5% · Tangkis(Dmg) +15% dari dasarnya · Netralkan +1 · Dao of Creation: Tahan dorongan 15%, Tahan pecah zirah 15%, Tahan pingsan 15%"
+	},
+	{
+		"id": "-1000018050",
+		"key": "constluck420303006",
+		"en|ch|tc|kr": "Tak Terpatahkan"
+	},
+	{
+		"id": "-1000018051",
+		"key": "constluck420303006desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 6: +18% pertahanan, +12% HP maks (dalam pertarungan) · Tangkis(%Maks) +6% · Tangkis(Dmg) +18% dari dasarnya · Netralkan +1 · Dao of Creation: Tahan dorongan 18%, Tahan pecah zirah 18%, Tahan pingsan 18%"
+	},
+	{
+		"id": "-1000018052",
+		"key": "constluck420303007",
+		"en|ch|tc|kr": "Emas Arhat"
+	},
+	{
+		"id": "-1000018053",
+		"key": "constluck420303007desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 7: +21% pertahanan, +14% HP maks (dalam pertarungan) · Tangkis(%Maks) +7% · Tangkis(Dmg) +21% dari dasarnya · Netralkan +1 · Dao of Creation: Tahan dorongan 21%, Tahan pecah zirah 21%, Tahan pingsan 21%"
+	},
+	{
+		"id": "-1000018054",
+		"key": "constluck420303008",
+		"en|ch|tc|kr": "Vajra Bodhi"
+	},
+	{
+		"id": "-1000018055",
+		"key": "constluck420303008desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 8: +24% pertahanan, +16% HP maks (dalam pertarungan) · Tangkis(%Maks) +8% · Tangkis(Dmg) +24% dari dasarnya · Netralkan +2 · Dao of Creation: Tahan dorongan 24%, Tahan pecah zirah 24%, Tahan pingsan 24%"
+	},
+	{
+		"id": "-1000018056",
+		"key": "constluck420303009",
+		"en|ch|tc|kr": "Cahaya Buddha"
+	},
+	{
+		"id": "-1000018057",
+		"key": "constluck420303009desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 9: +27% pertahanan, +18% HP maks (dalam pertarungan) · Tangkis(%Maks) +9% · Tangkis(Dmg) +27% dari dasarnya · Netralkan +2 · Dao of Creation: Tahan dorongan 27%, Tahan pecah zirah 27%, Tahan pingsan 27%"
+	},
+	{
+		"id": "-1000018058",
+		"key": "constluck420303010",
+		"en|ch|tc|kr": "Abadi"
+	},
+	{
+		"id": "-1000018059",
+		"key": "constluck420303010desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 10: +30% pertahanan, +20% HP maks (dalam pertarungan) · Tangkis(%Maks) +10% · Tangkis(Dmg) +30% dari dasarnya · Netralkan +2 · Dao of Creation: Tahan dorongan 30%, Tahan pecah zirah 30%, Tahan pingsan 30%"
+	},
+	{
+		"id": "-1000018060",
+		"key": "constluck420304001",
+		"en|ch|tc|kr": "Sentuhan Roh"
+	},
+	{
+		"id": "-1000018061",
+		"key": "constluck420304001desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 1: +4% MP maks, +1% serangan (dalam pertarungan) · Perisai +3% dari dasarnya · Pulihkan MP +10% dari dasarnya · Dao of Creation: Tahan segel 3%"
+	},
+	{
+		"id": "-1000018062",
+		"key": "constluck420304002",
+		"en|ch|tc|kr": "Roh Jernih"
+	},
+	{
+		"id": "-1000018063",
+		"key": "constluck420304002desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 2: +8% MP maks, +2% serangan (dalam pertarungan) · Perisai +6% dari dasarnya · Pulihkan MP +20% dari dasarnya · Dao of Creation: Tahan segel 6%"
+	},
+	{
+		"id": "-1000018064",
+		"key": "constluck420304003",
+		"en|ch|tc|kr": "Mata Air Roh"
+	},
+	{
+		"id": "-1000018065",
+		"key": "constluck420304003desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 3: +12% MP maks, +3% serangan (dalam pertarungan) · Perisai +9% dari dasarnya · Pulihkan MP +30% dari dasarnya · Dao of Creation: Tahan segel 9%"
+	},
+	{
+		"id": "-1000018066",
+		"key": "constluck420304004",
+		"en|ch|tc|kr": "Urat Roh"
+	},
+	{
+		"id": "-1000018067",
+		"key": "constluck420304004desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 4: +16% MP maks, +4% serangan (dalam pertarungan) · Perisai +12% dari dasarnya · Pulihkan MP +40% dari dasarnya · Dao of Creation: Tahan segel 12%"
+	},
+	{
+		"id": "-1000018068",
+		"key": "constluck420304005",
+		"en|ch|tc|kr": "Roh Bawaan"
+	},
+	{
+		"id": "-1000018069",
+		"key": "constluck420304005desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 5: +20% MP maks, +5% serangan (dalam pertarungan) · Perisai +15% dari dasarnya · Pulihkan MP +50% dari dasarnya · Dao of Creation: Tahan segel 15%"
+	},
+	{
+		"id": "-1000018070",
+		"key": "constluck420304006",
+		"en|ch|tc|kr": "Qi Ungu"
+	},
+	{
+		"id": "-1000018071",
+		"key": "constluck420304006desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 6: +24% MP maks, +6% serangan (dalam pertarungan) · Perisai +18% dari dasarnya · Pulihkan MP +60% dari dasarnya · Dao of Creation: Tahan segel 18%"
+	},
+	{
+		"id": "-1000018072",
+		"key": "constluck420304007",
+		"en|ch|tc|kr": "Lahir dari Langit"
+	},
+	{
+		"id": "-1000018073",
+		"key": "constluck420304007desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 7: +28% MP maks, +7% serangan (dalam pertarungan) · Perisai +21% dari dasarnya · Pulihkan MP +70% dari dasarnya · Dao of Creation: Tahan segel 21%"
+	},
+	{
+		"id": "-1000018074",
+		"key": "constluck420304008",
+		"en|ch|tc|kr": "Roh Bintang"
+	},
+	{
+		"id": "-1000018075",
+		"key": "constluck420304008desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 8: +32% MP maks, +8% serangan (dalam pertarungan) · Perisai +24% dari dasarnya · Pulihkan MP +80% dari dasarnya · Dao of Creation: Tahan segel 24%"
+	},
+	{
+		"id": "-1000018076",
+		"key": "constluck420304009",
+		"en|ch|tc|kr": "Roh Kekacauan"
+	},
+	{
+		"id": "-1000018077",
+		"key": "constluck420304009desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 9: +36% MP maks, +9% serangan (dalam pertarungan) · Perisai +27% dari dasarnya · Pulihkan MP +90% dari dasarnya · Dao of Creation: Tahan segel 27%"
+	},
+	{
+		"id": "-1000018078",
+		"key": "constluck420304010",
+		"en|ch|tc|kr": "Tubuh Dao"
+	},
+	{
+		"id": "-1000018079",
+		"key": "constluck420304010desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 10: +40% MP maks, +10% serangan (dalam pertarungan) · Perisai +30% dari dasarnya · Pulihkan MP +100% dari dasarnya · Dao of Creation: Tahan segel 30%"
+	},
+	{
+		"id": "-1000018080",
+		"key": "constluck420305001",
+		"en|ch|tc|kr": "Darah Sisik"
+	},
+	{
+		"id": "-1000018081",
+		"key": "constluck420305001desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 1: +4% HP maks, +1% serangan (dalam pertarungan) · Pulihkan HP +10% dari dasarnya · Curi(HP) +0.2% · Dao of Creation: Tahan pendarahan 3%, Tahan pelemahan 3%"
+	},
+	{
+		"id": "-1000018082",
+		"key": "constluck420305002",
+		"en|ch|tc|kr": "Darah Ular"
+	},
+	{
+		"id": "-1000018083",
+		"key": "constluck420305002desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 2: +8% HP maks, +2% serangan (dalam pertarungan) · Pulihkan HP +20% dari dasarnya · Curi(HP) +0.4% · Dao of Creation: Tahan pendarahan 6%, Tahan pelemahan 6%"
+	},
+	{
+		"id": "-1000018084",
+		"key": "constluck420305003",
+		"en|ch|tc|kr": "Darah Jiao"
+	},
+	{
+		"id": "-1000018085",
+		"key": "constluck420305003desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 3: +12% HP maks, +3% serangan (dalam pertarungan) · Pulihkan HP +30% dari dasarnya · Curi(HP) +0.6% · Dao of Creation: Tahan pendarahan 9%, Tahan pelemahan 9%"
+	},
+	{
+		"id": "-1000018086",
+		"key": "constluck420305004",
+		"en|ch|tc|kr": "Darah Qiu"
+	},
+	{
+		"id": "-1000018087",
+		"key": "constluck420305004desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 4: +16% HP maks, +4% serangan (dalam pertarungan) · Pulihkan HP +40% dari dasarnya · Curi(HP) +0.8% · Dao of Creation: Tahan pendarahan 12%, Tahan pelemahan 12%"
+	},
+	{
+		"id": "-1000018088",
+		"key": "constluck420305005",
+		"en|ch|tc|kr": "Darah Naga"
+	},
+	{
+		"id": "-1000018089",
+		"key": "constluck420305005desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 5: +20% HP maks, +5% serangan (dalam pertarungan) · Pulihkan HP +50% dari dasarnya · Curi(HP) +1% · Dao of Creation: Tahan pendarahan 15%, Tahan pelemahan 15%"
+	},
+	{
+		"id": "-1000018090",
+		"key": "constluck420305006",
+		"en|ch|tc|kr": "Naga Sejati"
+	},
+	{
+		"id": "-1000018091",
+		"key": "constluck420305006desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 6: +24% HP maks, +6% serangan (dalam pertarungan) · Pulihkan HP +60% dari dasarnya · Curi(HP) +1.2% · Dao of Creation: Tahan pendarahan 18%, Tahan pelemahan 18%"
+	},
+	{
+		"id": "-1000018092",
+		"key": "constluck420305007",
+		"en|ch|tc|kr": "Naga Biru"
+	},
+	{
+		"id": "-1000018093",
+		"key": "constluck420305007desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 7: +28% HP maks, +7% serangan (dalam pertarungan) · Pulihkan HP +70% dari dasarnya · Curi(HP) +1.4% · Dao of Creation: Tahan pendarahan 21%, Tahan pelemahan 21%"
+	},
+	{
+		"id": "-1000018094",
+		"key": "constluck420305008",
+		"en|ch|tc|kr": "Leluhur Naga"
+	},
+	{
+		"id": "-1000018095",
+		"key": "constluck420305008desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 8: +32% HP maks, +8% serangan (dalam pertarungan) · Pulihkan HP +80% dari dasarnya · Curi(HP) +1.6% · Dao of Creation: Tahan pendarahan 24%, Tahan pelemahan 24%"
+	},
+	{
+		"id": "-1000018096",
+		"key": "constluck420305009",
+		"en|ch|tc|kr": "Kaisar Naga"
+	},
+	{
+		"id": "-1000018097",
+		"key": "constluck420305009desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 9: +36% HP maks, +9% serangan (dalam pertarungan) · Pulihkan HP +90% dari dasarnya · Curi(HP) +1.8% · Dao of Creation: Tahan pendarahan 27%, Tahan pelemahan 27%"
+	},
+	{
+		"id": "-1000018098",
+		"key": "constluck420305010",
+		"en|ch|tc|kr": "Dewa Naga"
+	},
+	{
+		"id": "-1000018099",
+		"key": "constluck420305010desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 10: +40% HP maks, +10% serangan (dalam pertarungan) · Pulihkan HP +100% dari dasarnya · Curi(HP) +2% · Dao of Creation: Tahan pendarahan 30%, Tahan pelemahan 30%"
+	},
+	{
+		"id": "-1000018100",
+		"key": "constluck420306001",
+		"en|ch|tc|kr": "Tersambar Petir"
+	},
+	{
+		"id": "-1000018101",
+		"key": "constluck420306001desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 1: +1% serangan, +5% petir (dalam pertarungan) · SKrit(%) +0.2% · Dao of Creation: Tahan lumpuh 5%"
+	},
+	{
+		"id": "-1000018102",
+		"key": "constluck420306002",
+		"en|ch|tc|kr": "Ditempa Petir"
+	},
+	{
+		"id": "-1000018103",
+		"key": "constluck420306002desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 2: +2% serangan, +10% petir (dalam pertarungan) · SKrit(%) +0.4% · Dao of Creation: Tahan lumpuh 10%"
+	},
+	{
+		"id": "-1000018104",
+		"key": "constluck420306003",
+		"en|ch|tc|kr": "Urat Petir"
+	},
+	{
+		"id": "-1000018105",
+		"key": "constluck420306003desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 3: +3% serangan, +15% petir (dalam pertarungan) · SKrit(%) +0.6% · Dao of Creation: Tahan lumpuh 15%"
+	},
+	{
+		"id": "-1000018106",
+		"key": "constluck420306004",
+		"en|ch|tc|kr": "Petir Ungu"
+	},
+	{
+		"id": "-1000018107",
+		"key": "constluck420306004desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 4: +4% serangan, +20% petir (dalam pertarungan) · SKrit(%) +0.8% · Dao of Creation: Tahan lumpuh 20%"
+	},
+	{
+		"id": "-1000018108",
+		"key": "constluck420306005",
+		"en|ch|tc|kr": "Roh Petir"
+	},
+	{
+		"id": "-1000018109",
+		"key": "constluck420306005desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 5: +5% serangan, +25% petir (dalam pertarungan) · SKrit(%) +1% · Dao of Creation: Tahan lumpuh 25%"
+	},
+	{
+		"id": "-1000018110",
+		"key": "constluck420306006",
+		"en|ch|tc|kr": "Lima Petir"
+	},
+	{
+		"id": "-1000018111",
+		"key": "constluck420306006desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 6: +6% serangan, +30% petir (dalam pertarungan) · SKrit(%) +1.2% · Dao of Creation: Tahan lumpuh 30%"
+	},
+	{
+		"id": "-1000018112",
+		"key": "constluck420306007",
+		"en|ch|tc|kr": "Petir Langit"
+	},
+	{
+		"id": "-1000018113",
+		"key": "constluck420306007desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 7: +7% serangan, +35% petir (dalam pertarungan) · SKrit(%) +1.4% · Dao of Creation: Tahan lumpuh 35%"
+	},
+	{
+		"id": "-1000018114",
+		"key": "constluck420306008",
+		"en|ch|tc|kr": "Kesengsaraan"
+	},
+	{
+		"id": "-1000018115",
+		"key": "constluck420306008desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 8: +8% serangan, +40% petir (dalam pertarungan) · SKrit(%) +1.6% · Dao of Creation: Tahan lumpuh 40%"
+	},
+	{
+		"id": "-1000018116",
+		"key": "constluck420306009",
+		"en|ch|tc|kr": "Kaisar Petir"
+	},
+	{
+		"id": "-1000018117",
+		"key": "constluck420306009desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 9: +9% serangan, +45% petir (dalam pertarungan) · SKrit(%) +1.8% · Dao of Creation: Tahan lumpuh 45%"
+	},
+	{
+		"id": "-1000018118",
+		"key": "constluck420306010",
+		"en|ch|tc|kr": "Petir Ilahi"
+	},
+	{
+		"id": "-1000018119",
+		"key": "constluck420306010desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 10: +10% serangan, +50% petir (dalam pertarungan) · SKrit(%) +2% · Dao of Creation: Tahan lumpuh 50%"
+	},
+	{
+		"id": "-1000018120",
+		"key": "constluck420307001",
+		"en|ch|tc|kr": "Pencicip Racun"
+	},
+	{
+		"id": "-1000018121",
+		"key": "constluck420307001desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 1: +2% pertahanan, +5% kayu (dalam pertarungan) · Dao of Creation: Tahan racun 6%"
+	},
+	{
+		"id": "-1000018122",
+		"key": "constluck420307002",
+		"en|ch|tc|kr": "Kebal Racun"
+	},
+	{
+		"id": "-1000018123",
+		"key": "constluck420307002desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 2: +4% pertahanan, +10% kayu (dalam pertarungan) · Dao of Creation: Tahan racun 12%"
+	},
+	{
+		"id": "-1000018124",
+		"key": "constluck420307003",
+		"en|ch|tc|kr": "Seratus Racun"
+	},
+	{
+		"id": "-1000018125",
+		"key": "constluck420307003desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 3: +6% pertahanan, +15% kayu (dalam pertarungan) · Dao of Creation: Tahan racun 18%"
+	},
+	{
+		"id": "-1000018126",
+		"key": "constluck420307004",
+		"en|ch|tc|kr": "Urat Racun"
+	},
+	{
+		"id": "-1000018127",
+		"key": "constluck420307004desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 4: +8% pertahanan, +20% kayu (dalam pertarungan) · Dao of Creation: Tahan racun 24%"
+	},
+	{
+		"id": "-1000018128",
+		"key": "constluck420307005",
+		"en|ch|tc|kr": "Roh Racun"
+	},
+	{
+		"id": "-1000018129",
+		"key": "constluck420307005desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 5: +10% pertahanan, +25% kayu (dalam pertarungan) · Netralkan (tanpa Dao of Creation) +1 · Dao of Creation: Tahan racun 30%"
+	},
+	{
+		"id": "-1000018130",
+		"key": "constluck420307006",
+		"en|ch|tc|kr": "Pemakan Racun"
+	},
+	{
+		"id": "-1000018131",
+		"key": "constluck420307006desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 6: +12% pertahanan, +30% kayu (dalam pertarungan) · Netralkan (tanpa Dao of Creation) +1 · Dao of Creation: Tahan racun 36%"
+	},
+	{
+		"id": "-1000018132",
+		"key": "constluck420307007",
+		"en|ch|tc|kr": "Selaksa Racun"
+	},
+	{
+		"id": "-1000018133",
+		"key": "constluck420307007desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 7: +14% pertahanan, +35% kayu (dalam pertarungan) · Netralkan (tanpa Dao of Creation) +1 · Dao of Creation: Tahan racun 42%"
+	},
+	{
+		"id": "-1000018134",
+		"key": "constluck420307008",
+		"en|ch|tc|kr": "Raja Racun"
+	},
+	{
+		"id": "-1000018135",
+		"key": "constluck420307008desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 8: +16% pertahanan, +40% kayu (dalam pertarungan) · Netralkan (tanpa Dao of Creation) +1 · Dao of Creation: Tahan racun 48%"
+	},
+	{
+		"id": "-1000018136",
+		"key": "constluck420307009",
+		"en|ch|tc|kr": "Santo Racun"
+	},
+	{
+		"id": "-1000018137",
+		"key": "constluck420307009desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 9: +18% pertahanan, +45% kayu (dalam pertarungan) · Netralkan (tanpa Dao of Creation) +1 · Dao of Creation: Tahan racun 54%"
+	},
+	{
+		"id": "-1000018138",
+		"key": "constluck420307010",
+		"en|ch|tc|kr": "Leluhur Racun"
+	},
+	{
+		"id": "-1000018139",
+		"key": "constluck420307010desc",
+		"en|ch|tc|kr": "Konstitusi, tingkat 10: +20% pertahanan, +50% kayu (dalam pertarungan) · Netralkan (tanpa Dao of Creation) +2 · Dao of Creation: Tahan racun 60%"
+	}
+]

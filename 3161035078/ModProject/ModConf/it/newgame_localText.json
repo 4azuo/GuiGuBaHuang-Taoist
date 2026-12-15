@@ -1,0 +1,97 @@
+[
+	{
+		"id": "-1000005010",
+		"key": "newgame014",
+		"en|ch|tc|kr": "Nome"
+	},
+	{
+		"id": "-1000005000",
+		"key": "newgame000",
+		"en|ch|tc|kr": "Artefatti:"
+	},
+	{
+		"id": "-1000005001",
+		"key": "newgame001",
+		"en|ch|tc|kr": "Giada Bagua"
+	},
+	{
+		"id": "-1000005002",
+		"key": "newgame002",
+		"en|ch|tc|kr": "Occhio della Provvidenza"
+	},
+	{
+		"id": "-1000005003",
+		"key": "newgame003",
+		"en|ch|tc|kr": "Vaso Demoniaco"
+	},
+	{
+		"id": "-1000005004",
+		"key": "newgame004",
+		"en|ch|tc|kr": "Salta l'introduzione"
+	},
+	{
+		"id": "-1000005005",
+		"key": "newgame005",
+		"en|ch|tc|kr": "Gli artefatti spuntati vengono dati all'inizio (anche più di uno). Salta l'introduzione: niente storia iniziale né prima battaglia."
+	},
+	{
+		"id": "-1000005006",
+		"key": "newgame010",
+		"en|ch|tc|kr": "Scegli liberamente i destini"
+	},
+	{
+		"id": "-1000005007",
+		"key": "newgame011",
+		"en|ch|tc|kr": "Destini scelti: {0} (-{1} P)"
+	},
+	{
+		"id": "-1000005008",
+		"key": "newgame012",
+		"en|ch|tc|kr": "Scegli i destini"
+	},
+	{
+		"id": "-1000005009",
+		"key": "newgame013",
+		"en|ch|tc|kr": "Ogni destino scelto qui abbassa il punteggio S&M (P) del nuovo salvataggio: da -{0} P (bianco) a -{1} P (rosso) ciascuno. Continuare?"
+	},
+	{
+		"id": "-1000005011",
+		"key": "newgame015",
+		"en|ch|tc|kr": "Descrizione"
+	},
+	{
+		"id": "-1000005012",
+		"key": "newgame016",
+		"en|ch|tc|kr": "Qualità"
+	},
+	{
+		"id": "-1000005013",
+		"key": "newgame017",
+		"en|ch|tc|kr": "Tutti"
+	},
+	{
+		"id": "-1000005014",
+		"key": "newgame018",
+		"en|ch|tc|kr": "Scelti ({0})"
+	},
+	{
+		"id": "-1000005015",
+		"key": "newgame019",
+		"en|ch|tc|kr": "Punteggio S&M: {0} P - {1} P = {2} P (ogni destino scelto lo abbassa)"
+	},
+	{
+		"id": "-1000005016",
+		"key": "newgame020",
+		"en|ch|tc|kr": "Tutti i destini"
+	},
+	{
+		"id": "-1000005017",
+		"key": "newgame021",
+		"en|ch|tc|kr": "Clicca su un destino per leggerlo per intero"
+	},
+	{
+		"id": "-1000005018",
+		"key": "newgame022",
+		"en|ch|tc|kr": "{0} / {1} mostrati"
+	}
+]

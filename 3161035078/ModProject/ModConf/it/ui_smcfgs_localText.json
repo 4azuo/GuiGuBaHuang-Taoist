@@ -1,0 +1,1037 @@
+[
+	{
+		"id": "-1000001001",
+		"key": "smcfgs001",
+		"en|ch|tc|kr": "ATT"
+	},
+	{
+		"id": "-1000001207",
+		"key": "smcfgs207",
+		"en|ch|tc|kr": "Tassa sulla casa"
+	},
+	{
+		"id": "-1000001110",
+		"key": "smcfgs110",
+		"en|ch|tc|kr": "Taoist"
+	},
+	{
+		"id": "-1000001132",
+		"key": "smcfgs132",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000001193",
+		"key": "smcfgs193",
+		"en|ch|tc|kr": "Nessun merito"
+	},
+	{
+		"id": "-1000001182",
+		"key": "sm_records_title",
+		"en|ch|tc|kr": "Record dei punteggi"
+	},
+	{
+		"id": "-1000001000",
+		"key": "smcfgs000",
+		"en|ch|tc|kr": "Mostro:"
+	},
+	{
+		"id": "-1000001002",
+		"key": "smcfgs002",
+		"en|ch|tc|kr": "DIF"
+	},
+	{
+		"id": "-1000001003",
+		"key": "smcfgs003",
+		"en|ch|tc|kr": "HP max"
+	},
+	{
+		"id": "-1000001004",
+		"key": "smcfgs004",
+		"en|ch|tc|kr": "Base"
+	},
+	{
+		"id": "-1000001005",
+		"key": "smcfgs005",
+		"en|ch|tc|kr": "(Inclusi Spada, Lama, Lancia, Pugno, Dito, Palmo, Fuoco, Acqua, Tuono, Legno, Vento, Terra)"
+	},
+	{
+		"id": "-1000001006",
+		"key": "smcfgs006",
+		"en|ch|tc|kr": "Frequenza mostri speciali"
+	},
+	{
+		"id": "-1000001007",
+		"key": "smcfgs007",
+		"en|ch|tc|kr": "Economia:"
+	},
+	{
+		"id": "-1000001008",
+		"key": "smcfgs008",
+		"en|ch|tc|kr": "Aliquota fiscale"
+	},
+	{
+		"id": "-1000001009",
+		"key": "smcfgs009",
+		"en|ch|tc|kr": "Tasso d'inflazione"
+	},
+	{
+		"id": "-1000001010",
+		"key": "smcfgs010",
+		"en|ch|tc|kr": "Costo di costruzione"
+	},
+	{
+		"id": "-1000001011",
+		"key": "smcfgs011",
+		"en|ch|tc|kr": "Costo del conto bancario"
+	},
+	{
+		"id": "-1000001012",
+		"key": "smcfgs012",
+		"en|ch|tc|kr": "Commissione bancaria"
+	},
+	{
+		"id": "-1000001013",
+		"key": "smcfgs013",
+		"en|ch|tc|kr": "Costo di raffinamento"
+	},
+	{
+		"id": "-1000001014",
+		"key": "smcfgs014",
+		"en|ch|tc|kr": "Commissione di scambio della setta"
+	},
+	{
+		"id": "-1000001015",
+		"key": "smcfgs015",
+		"en|ch|tc|kr": "Valore degli oggetti"
+	},
+	{
+		"id": "-1000001016",
+		"key": "smcfgs016",
+		"en|ch|tc|kr": "NPC:"
+	},
+	{
+		"id": "-1000001017",
+		"key": "smcfgs017",
+		"en|ch|tc|kr": "Tasso di crescita"
+	},
+	{
+		"id": "-1000001018",
+		"key": "smcfgs018",
+		"en|ch|tc|kr": "Varie:"
+	},
+	{
+		"id": "-1000001019",
+		"key": "smcfgs019",
+		"en|ch|tc|kr": "EXP per salire di livello"
+	},
+	{
+		"id": "-1000001020",
+		"key": "smcfgs020",
+		"en|ch|tc|kr": "Sistemi:"
+	},
+	{
+		"id": "-1000001021",
+		"key": "smcfgs021",
+		"en|ch|tc|kr": "Nascondi pulsante Salva"
+	},
+	{
+		"id": "-1000001022",
+		"key": "smcfgs022",
+		"en|ch|tc|kr": "Nascondi pulsante Ricarica"
+	},
+	{
+		"id": "-1000001023",
+		"key": "smcfgs023",
+		"en|ch|tc|kr": "Una sola vita"
+	},
+	{
+		"id": "-1000001024",
+		"key": "smcfgs024",
+		"en|ch|tc|kr": "Nascondi mappa di battaglia"
+	},
+	{
+		"id": "-1000001025",
+		"key": "smcfgs025",
+		"en|ch|tc|kr": "Livello di destino prioritario"
+	},
+	{
+		"id": "-1000001026",
+		"key": "smcfgs026",
+		"en|ch|tc|kr": "Predefinito"
+	},
+	{
+		"id": "-1000001044",
+		"key": "smcfgs044",
+		"en|ch|tc|kr": "Predefinito"
+	},
+	{
+		"id": "-1000001027",
+		"key": "smcfgs027",
+		"en|ch|tc|kr": "Bianco"
+	},
+	{
+		"id": "-1000001028",
+		"key": "smcfgs028",
+		"en|ch|tc|kr": "Verde"
+	},
+	{
+		"id": "-1000001029",
+		"key": "smcfgs029",
+		"en|ch|tc|kr": "Blu"
+	},
+	{
+		"id": "-1000001030",
+		"key": "smcfgs030",
+		"en|ch|tc|kr": "Viola"
+	},
+	{
+		"id": "-1000001031",
+		"key": "smcfgs031",
+		"en|ch|tc|kr": "Giallo"
+	},
+	{
+		"id": "-1000001032",
+		"key": "smcfgs032",
+		"en|ch|tc|kr": "Rosso"
+	},
+	{
+		"id": "-1000001033",
+		"key": "smcfgs033",
+		"en|ch|tc|kr": "Portale solo in metropoli e sette"
+	},
+	{
+		"id": "-1000001034",
+		"key": "smcfgs034",
+		"en|ch|tc|kr": "Nessuno scambio nella setta"
+	},
+	{
+		"id": "-1000001035",
+		"key": "smcfgs035",
+		"en|ch|tc|kr": "Nessuna rinascita"
+	},
+	{
+		"id": "-1000001036",
+		"key": "smcfgs036",
+		"en|ch|tc|kr": "Consenti avanzamento naturale"
+	},
+	{
+		"id": "-1000001037",
+		"key": "smcfgs037",
+		"en|ch|tc|kr": "(In questo modo i tuoi attributi/proprietà non crescono)"
+	},
+	{
+		"id": "-1000001038",
+		"key": "smcfgs038",
+		"en|ch|tc|kr": "I boss hanno lo scudo"
+	},
+	{
+		"id": "-1000001039",
+		"key": "smcfgs039",
+		"en|ch|tc|kr": "Nessuna crescita dalle battaglie"
+	},
+	{
+		"id": "-1000001040",
+		"key": "smcfgs040",
+		"en|ch|tc|kr": "Nessuna EXP dalle battaglie"
+	},
+	{
+		"id": "-1000001041",
+		"key": "smcfgs041",
+		"en|ch|tc|kr": "Attiva trainer"
+	},
+	{
+		"id": "-1000001042",
+		"key": "smcfgs042",
+		"en|ch|tc|kr": "(Opzione sconsigliata! Tasto rapido in gioco: 【Ctrl+1】)"
+	},
+	{
+		"id": "-1000001043",
+		"key": "smcfgs043",
+		"en|ch|tc|kr": "Punteggio totale: {0}P"
+	},
+	{
+		"id": "-1000001045",
+		"key": "smcfgs045",
+		"en|ch|tc|kr": "Livello"
+	},
+	{
+		"id": "-1000001046",
+		"key": "smcfgs046",
+		"en|ch|tc|kr": "Devi iniziare una nuova partita per applicare queste impostazioni!"
+	},
+	{
+		"id": "-1000001047",
+		"key": "smcfgs047",
+		"en|ch|tc|kr": "Numero di NPC"
+	},
+	{
+		"id": "-1000001048",
+		"key": "smcfgs048",
+		"en|ch|tc|kr": "(Stima: RAM ~{0} MB, ~{1} s al mese)"
+	},
+	{
+		"id": "-1000001049",
+		"key": "smcfgs049",
+		"en|ch|tc|kr": "(Inclusi Scudo, Esplosione e Moltiplicazione)"
+	},
+	{
+		"id": "-1000001050",
+		"key": "smcfgs050",
+		"en|ch|tc|kr": "Sviluppo graduale delle città"
+	},
+	{
+		"id": "-1000001051",
+		"key": "smcfgs051",
+		"en|ch|tc|kr": "Velocità di crescita"
+	},
+	{
+		"id": "-1000001052",
+		"key": "smcfgs052",
+		"en|ch|tc|kr": "(Inclusi giocatore, NPC e mostri)"
+	},
+	{
+		"id": "-1000001053",
+		"key": "smcfgs053",
+		"en|ch|tc|kr": "ogni {1} mesi ({0}P)"
+	},
+	{
+		"id": "-1000001054",
+		"key": "smcfgs054",
+		"en|ch|tc|kr": "Esporta impostazioni"
+	},
+	{
+		"id": "-1000001055",
+		"key": "smcfgs055",
+		"en|ch|tc|kr": "Importa impostazioni"
+	},
+	{
+		"id": "-1000001056",
+		"key": "smcfgs056",
+		"en|ch|tc|kr": "Perdi oggetti alla morte"
+	},
+	{
+		"id": "-1000001057",
+		"key": "smcfgs057",
+		"en|ch|tc|kr": "(Includi la prima città)"
+	},
+	{
+		"id": "-1000001058",
+		"key": "smcfgs058",
+		"en|ch|tc|kr": "Mostri in base al giocatore"
+	},
+	{
+		"id": "-1000001059",
+		"key": "smcfgs059",
+		"en|ch|tc|kr": "Salvataggio automatico dopo una sconfitta"
+	},
+	{
+		"id": "-1000001060",
+		"key": "smcfgs060",
+		"en|ch|tc|kr": "(Salvato dopo la guarigione: il coma, o un mese)"
+	},
+	{
+		"id": "-1000001101",
+		"key": "smcfgs101",
+		"en|ch|tc|kr": "{1}% ({0}P)"
+	},
+	{
+		"id": "-1000001102",
+		"key": "smcfgs102",
+		"en|ch|tc|kr": "({0} P)"
+	},
+	{
+		"id": "-1000001103",
+		"key": "smcfgs103",
+		"en|ch|tc|kr": "{1} ({0}P)"
+	},
+	{
+		"id": "-1000001104",
+		"key": "smcfgs104",
+		"en|ch|tc|kr": "Avvio"
+	},
+	{
+		"id": "-1000001105",
+		"key": "smcfgs105",
+		"en|ch|tc|kr": "Power Up: un personaggio specializzato in tutti gli aspetti.\nSpeed Up: un personaggio specializzato in velocità.\nTaoist: un personaggio specializzato in magia.\nPro Atk: un personaggio specializzato in attacco.\nPro Def: un personaggio specializzato in difesa.\nAngelo: un angelo dal cuore gentile, votato alla difesa e alla protezione.\nMalvagio: un demone evitato da tutti, votato all'attacco.\nMercante: un commerciante che schiaccia gli altri con la ricchezza."
+	},
+	{
+		"id": "-1000001106",
+		"key": "smcfgs106",
+		"en|ch|tc|kr": "Ruolo del giocatore"
+	},
+	{
+		"id": "-1000001107",
+		"key": "smcfgs107",
+		"en|ch|tc|kr": "Casuale"
+	},
+	{
+		"id": "-1000001163",
+		"key": "smcfgs163",
+		"en|ch|tc|kr": "Casuale"
+	},
+	{
+		"id": "-1000001108",
+		"key": "smcfgs108",
+		"en|ch|tc|kr": "Power Up"
+	},
+	{
+		"id": "-1000001109",
+		"key": "smcfgs109",
+		"en|ch|tc|kr": "Speed Up"
+	},
+	{
+		"id": "-1000001111",
+		"key": "smcfgs111",
+		"en|ch|tc|kr": "Pro Atk"
+	},
+	{
+		"id": "-1000001112",
+		"key": "smcfgs112",
+		"en|ch|tc|kr": "Pro Def"
+	},
+	{
+		"id": "-1000001113",
+		"key": "smcfgs113",
+		"en|ch|tc|kr": "Angelo"
+	},
+	{
+		"id": "-1000001114",
+		"key": "smcfgs114",
+		"en|ch|tc|kr": "Malvagio"
+	},
+	{
+		"id": "-1000001115",
+		"key": "smcfgs115",
+		"en|ch|tc|kr": "Mercante"
+	},
+	{
+		"id": "-1000001116",
+		"key": "smcfgs116",
+		"en|ch|tc|kr": "Oggetti del mercato"
+	},
+	{
+		"id": "-1000001117",
+		"key": "smcfgs117",
+		"en|ch|tc|kr": "Probabilità di adesione NPC"
+	},
+	{
+		"id": "-1000001118",
+		"key": "smcfgs118",
+		"en|ch|tc|kr": "Probabilità di essere attaccati"
+	},
+	{
+		"id": "-1000001119",
+		"key": "smcfgs119",
+		"en|ch|tc|kr": "(Attenzione: questa funzione consuma molta RAM e può causare rallentamenti)"
+	},
+	{
+		"id": "-1000001120",
+		"key": "smcfgs120",
+		"en|ch|tc|kr": "Dati del salvataggio"
+	},
+	{
+		"id": "-1000001121",
+		"key": "smcfgs121",
+		"en|ch|tc|kr": "Impostazioni della mod"
+	},
+	{
+		"id": "-1000001122",
+		"key": "smcfgs122",
+		"en|ch|tc|kr": "Nessuna tassa"
+	},
+	{
+		"id": "-1000001123",
+		"key": "smcfgs123",
+		"en|ch|tc|kr": "Nessun oggetto al mercato"
+	},
+	{
+		"id": "-1000001124",
+		"key": "smcfgs124",
+		"en|ch|tc|kr": "Nessun inseguitore"
+	},
+	{
+		"id": "-1000001125",
+		"key": "smcfgs125",
+		"en|ch|tc|kr": "Nessuna coltivazione del Qi"
+	},
+	{
+		"id": "-1000001126",
+		"key": "smcfgs126",
+		"en|ch|tc|kr": "(Gli NPC devono comunque pagare le tasse)"
+	},
+	{
+		"id": "-1000001127",
+		"key": "smcfgs127",
+		"en|ch|tc|kr": "Hardcore:"
+	},
+	{
+		"id": "-1000001128",
+		"key": "smcfgs128",
+		"en|ch|tc|kr": "(Questa impostazione influisce sul tempo di elaborazione mensile)"
+	},
+	{
+		"id": "-1000001129",
+		"key": "smcfgs129",
+		"en|ch|tc|kr": "Perdi longevità alla morte/sconfitta"
+	},
+	{
+		"id": "-1000001130",
+		"key": "smcfgs130",
+		"en|ch|tc|kr": "Max venditori per città"
+	},
+	{
+		"id": "-1000001131",
+		"key": "smcfgs131",
+		"en|ch|tc|kr": "Max acquirenti per oggetto in vendita"
+	},
+	{
+		"id": "-1000001133",
+		"key": "smcfgs133",
+		"en|ch|tc|kr": "Max oggetti per venditore"
+	},
+	{
+		"id": "-1000001134",
+		"key": "smcfgs134",
+		"en|ch|tc|kr": "Attivo solo nell'area attuale/vicina"
+	},
+	{
+		"id": "-1000001135",
+		"key": "smcfgs135",
+		"en|ch|tc|kr": "(Velocizza l'elaborazione, ma influisce sugli NPC)"
+	},
+	{
+		"id": "-1000001136",
+		"key": "smcfgs136",
+		"en|ch|tc|kr": "Distruggi edifici dopo la guerra tra città"
+	},
+	{
+		"id": "-1000001137",
+		"key": "smcfgs137",
+		"en|ch|tc|kr": "Consenti riparazione delle armi divine"
+	},
+	{
+		"id": "-1000001138",
+		"key": "smcfgs138",
+		"en|ch|tc|kr": "Tutte le funzioni si applicano alle unità più vicine"
+	},
+	{
+		"id": "-1000001139",
+		"key": "smcfgs139",
+		"en|ch|tc|kr": "Perdi denaro alla morte"
+	},
+	{
+		"id": "-1000001150",
+		"key": "smcfgs150",
+		"en|ch|tc|kr": "Funzioni aggiuntive"
+	},
+	{
+		"id": "-1000001151",
+		"key": "smcfgs151",
+		"en|ch|tc|kr": "Nessun incontro casuale"
+	},
+	{
+		"id": "-1000001152",
+		"key": "smcfgs152",
+		"en|ch|tc|kr": "Nessun prestito bancario"
+	},
+	{
+		"id": "-1000001153",
+		"key": "smcfgs153",
+		"en|ch|tc|kr": "Nessun ordine d'acquisto al mercato"
+	},
+	{
+		"id": "-1000001154",
+		"key": "smcfgs154",
+		"en|ch|tc|kr": "Nessuna taglia (avvisi di ricercato)"
+	},
+	{
+		"id": "-1000001155",
+		"key": "smcfgs155",
+		"en|ch|tc|kr": "Queste funzioni sono attive per impostazione predefinita. Disattivarne una cambia il punteggio di difficoltà: più difficile senza una funzione che aiuta (prestiti, incontri, famiglia), più facile senza una che ostacola (taglie, ritiro forzato). Disattivarne una mantiene ciò che è già in corso (un prestito può ancora essere rimborsato, gli ordini esistenti vengono ancora evasi)."
+	},
+	{
+		"id": "-1000001156",
+		"key": "smcfgs156",
+		"en|ch|tc|kr": "Nessun evento di ritiro"
+	},
+	{
+		"id": "-1000001157",
+		"key": "smcfgs157",
+		"en|ch|tc|kr": "Nessun ritiro forzato"
+	},
+	{
+		"id": "-1000001158",
+		"key": "smcfgs158",
+		"en|ch|tc|kr": "Nessun sistema familiare (nascite)"
+	},
+	{
+		"id": "-1000001160",
+		"key": "smcfgs160",
+		"en|ch|tc|kr": "Cognome del figlio"
+	},
+	{
+		"id": "-1000001161",
+		"key": "smcfgs161",
+		"en|ch|tc|kr": "Padre"
+	},
+	{
+		"id": "-1000001162",
+		"key": "smcfgs162",
+		"en|ch|tc|kr": "Madre"
+	},
+	{
+		"id": "-1000001164",
+		"key": "smcfgs164",
+		"en|ch|tc|kr": "Continua come discendente"
+	},
+	{
+		"id": "-1000001165",
+		"key": "smcfgs165",
+		"en|ch|tc|kr": "Incontri casuali (% al mese)"
+	},
+	{
+		"id": "-1000001166",
+		"key": "smcfgs166",
+		"en|ch|tc|kr": "Eventi di ritiro (% al mese)"
+	},
+	{
+		"id": "-1000001167",
+		"key": "smcfgs167",
+		"en|ch|tc|kr": "Nessuna trama degli NPC"
+	},
+	{
+		"id": "-1000001168",
+		"key": "smcfgs168",
+		"en|ch|tc|kr": "Trame degli NPC"
+	},
+	{
+		"id": "-1000001169",
+		"key": "smcfgs169",
+		"en|ch|tc|kr": "Spada Fredda: una spadaccina esiliata, incastrata dalla sua maestra; riabilita il suo nome o cadi con lei."
+	},
+	{
+		"id": "-1000001170",
+		"key": "smcfgs170",
+		"en|ch|tc|kr": "Il Debito del Vecchio Huang: un vecchio mercante imbroglione indebitato con il Loto Rosso; la sua ultima carovana, la sua città."
+	},
+	{
+		"id": "-1000001171",
+		"key": "smcfgs171",
+		"en|ch|tc|kr": "La Fornace Esplosiva: un giovane alchimista maldestro, l'esame della Gilda e una ricetta rubata."
+	},
+	{
+		"id": "-1000001172",
+		"key": "smcfgs172",
+		"en|ch|tc|kr": "Fratelli Giurati: un attaccabrighe, un poeta e una donna tra loro; un debito di sangue e una guerra tra città."
+	},
+	{
+		"id": "-1000001173",
+		"key": "smcfgs173",
+		"en|ch|tc|kr": "L'Orto di Erbe della Nonna: una vecchia erborista, un orfano da crescere, un giardino per il ritiro."
+	},
+	{
+		"id": "-1000001174",
+		"key": "smcfgs174",
+		"en|ch|tc|kr": "Loto Rosso: la dama dietro le altre storie; i tuoi alleati contro il suo padiglione."
+	},
+	{
+		"id": "-1000001175",
+		"key": "sm_title_0",
+		"en|ch|tc|kr": "Viandante Spensierato"
+	},
+	{
+		"id": "-1000001176",
+		"key": "sm_title_1",
+		"en|ch|tc|kr": "Via Mortale"
+	},
+	{
+		"id": "-1000001177",
+		"key": "sm_title_2",
+		"en|ch|tc|kr": "Cercatore del Dao"
+	},
+	{
+		"id": "-1000001178",
+		"key": "sm_title_3",
+		"en|ch|tc|kr": "Asceta"
+	},
+	{
+		"id": "-1000001179",
+		"key": "sm_title_4",
+		"en|ch|tc|kr": "Asura"
+	},
+	{
+		"id": "-1000001180",
+		"key": "sm_title_5",
+		"en|ch|tc|kr": "Sfidante del Cielo"
+	},
+	{
+		"id": "-1000001181",
+		"key": "sm_title_line",
+		"en|ch|tc|kr": "{0} · {1:#,##0} P · ricompense {2}%"
+	},
+	{
+		"id": "-1000001183",
+		"key": "sm_records_desc",
+		"en|ch|tc|kr": "Ogni personaggio di ogni salvataggio: il punteggio S&M (P) delle sue impostazioni, il suo titolo, il reame migliore, gli anni e le generazioni."
+	},
+	{
+		"id": "-1000001184",
+		"key": "sm_records_none",
+		"en|ch|tc|kr": "Ancora nessun record: gioca un salvataggio per vederlo qui."
+	},
+	{
+		"id": "-1000001185",
+		"key": "sm_records_line",
+		"en|ch|tc|kr": "{0}. {1} — {2} · {3:#,##0} P · grado {4} · anno {5} · generazione {6} · {7}"
+	},
+	{
+		"id": "-1000001186",
+		"key": "smcfgs186",
+		"en|ch|tc|kr": "La Scommessa dei Cent'Anni: un rivale orgoglioso che scommette su tutto; una vita di scommesse, debiti di vita e un'ultima puntata."
+	},
+	{
+		"id": "-1000001187",
+		"key": "smcfgs187",
+		"en|ch|tc|kr": "La Locanda sulla Strada: la locanda di una vedova nella tua prima città; uno strozzino, un figlio, un nipote, tre generazioni da proteggere."
+	},
+	{
+		"id": "-1000001188",
+		"key": "smcfgs188",
+		"en|ch|tc|kr": "La Tomba Sigillata: uno studioso cortese, mezza mappa e una tomba sigillata da novemila anni; soci, fino al tesoro."
+	},
+	{
+		"id": "-1000001189",
+		"key": "smcfgs189",
+		"en|ch|tc|kr": "Il Discepolo Maledetto: un ragazzo con un marchio demoniaco; crescilo con misericordia, forza o libertà, e diventerà ciò che insegni."
+	},
+	{
+		"id": "-1000001190",
+		"key": "smcfgs190",
+		"en|ch|tc|kr": "Il Residuo del Tuono: una voce antica nel fulmine; un immortale caduto che vuole una seconda possibilità."
+	},
+	{
+		"id": "-1000001191",
+		"key": "smcfgs191",
+		"en|ch|tc|kr": "Il Demone del Cuore: il tuo passato torna nei sogni; affronta ciò che ogni altra storia ha fatto di te."
+	},
+	{
+		"id": "-1000001192",
+		"key": "smcfgs192",
+		"en|ch|tc|kr": "Nessuna coltivazione del corpo"
+	},
+	{
+		"id": "-1000001194",
+		"key": "smcfgs194",
+		"en|ch|tc|kr": "Nessun Dao dell'Artigiano"
+	},
+	{
+		"id": "-1000001195",
+		"key": "smcfgs195",
+		"en|ch|tc|kr": "Nessun cuore del Dao"
+	},
+	{
+		"id": "-1000001196",
+		"key": "smcfgs196",
+		"en|ch|tc|kr": "Nessun senso spirituale"
+	},
+	{
+		"id": "-1000001197",
+		"key": "smcfgs197",
+		"en|ch|tc|kr": "Vie di coltivazione"
+	},
+	{
+		"id": "-1000001198",
+		"key": "smcfgs198",
+		"en|ch|tc|kr": "Proprietà"
+	},
+	{
+		"id": "-1000001199",
+		"key": "smcfgs199",
+		"en|ch|tc|kr": "EXP di raffinamento del corpo"
+	},
+	{
+		"id": "-1000001200",
+		"key": "smcfgs200",
+		"en|ch|tc|kr": "Merito ottenuto"
+	},
+	{
+		"id": "-1000001201",
+		"key": "smcfgs201",
+		"en|ch|tc|kr": "EXP del Dao dell'Artigiano"
+	},
+	{
+		"id": "-1000001202",
+		"key": "smcfgs202",
+		"en|ch|tc|kr": "Cuore del Dao ottenuto"
+	},
+	{
+		"id": "-1000001203",
+		"key": "smcfgs203",
+		"en|ch|tc|kr": "EXP del senso spirituale"
+	},
+	{
+		"id": "-1000001204",
+		"key": "smcfgs204",
+		"en|ch|tc|kr": "Nessuna proprietà (nessun lotto da comprare)"
+	},
+	{
+		"id": "-1000001205",
+		"key": "smcfgs205",
+		"en|ch|tc|kr": "Gli NPC non comprano case"
+	},
+	{
+		"id": "-1000001206",
+		"key": "smcfgs206",
+		"en|ch|tc|kr": "Prezzi di case e terreni"
+	},
+	{
+		"id": "-1000001208",
+		"key": "smcfgs208",
+		"en|ch|tc|kr": "La Forgia del Vecchio Tie: un vecchio fabbro si è ustionato la mano; supera il suo esame, porta minerale da una vena, tieni viva la sua forgia (Dao dell'Artigiano)."
+	},
+	{
+		"id": "-1000001209",
+		"key": "smcfgs209",
+		"en|ch|tc|kr": "La Casa sulla Vecchia Strada: una cantina sotto la tua casa, i vicini della tua via, e ciò che ne fai (proprietà)."
+	},
+	{
+		"id": "-1000001210",
+		"key": "smcfgs210",
+		"en|ch|tc|kr": "Ceneri della Città: un bambino è sopravvissuto a una città passata a fil di spada, e cresce chiedendosi chi sia stato (merito e karma)."
+	},
+	{
+		"id": "-1000001211",
+		"key": "smcfgs211",
+		"en|ch|tc|kr": "Un Battito nella Pietra: il tuo senso spirituale trova un raffinatore del corpo per metà pietrificato dalla sua tribolazione (senso spirituale, raffinamento del corpo)."
+	},
+	{
+		"id": "-1000001212",
+		"key": "smcfgs212",
+		"en|ch|tc|kr": "L'Arte Senza Nome: un discepolo reietto crea un'arte marziale, e la vecchia setta la vuole (richiede la mod Dao of Creation)."
+	},
+	{
+		"id": "-1000001213",
+		"key": "smcfgs213",
+		"en|ch|tc|kr": "Per Un Solo Erede: un vecchio maestro scrive un'ultima arte e mette alla prova due eredi (richiede la mod Dao of Creation)."
+	},
+	{
+		"id": "-1000001214",
+		"key": "smcfgs214",
+		"en|ch|tc|kr": "Frequenza scudo"
+	},
+	{
+		"id": "-1000001215",
+		"key": "smcfgs215",
+		"en|ch|tc|kr": "Frequenza esplosione"
+	},
+	{
+		"id": "-1000001216",
+		"key": "smcfgs216",
+		"en|ch|tc|kr": "Frequenza moltiplicazione"
+	},
+	{
+		"id": "-1000001217",
+		"key": "smcfgs217",
+		"en|ch|tc|kr": "Mostri senza scudo"
+	},
+	{
+		"id": "-1000001218",
+		"key": "smcfgs218",
+		"en|ch|tc|kr": "Base: le statistiche di arma ed elemento dei mostri.\n- I loro colpi di quel tipo fanno più male.\n- I tuoi colpi di quel tipo fanno loro meno male.\n- Più parata; Vento: schivata e velocità; Terra, Pugno, Palmo, Dito: difesa; Legno: recupero HP.\nLa base sale già con il reame e la difficoltà; questa percentuale si aggiunge sopra."
+	},
+	{
+		"id": "-1000001219",
+		"key": "smcfgs219",
+		"en|ch|tc|kr": "Aggiunge HP max ai mostri in base al tuo attacco:\nil tuo attacco x difficoltà (Normale 1 - Caos 5) x\n- {0} per i mostri comuni\n- {1} per le élite\n- {2} per i boss\n- {3} per i mostri di tipo NPC\nPiù forte colpisci, più HP hanno.\nNon le evocazioni: seguono il loro padrone."
+	},
+	{
+		"id": "-1000001220",
+		"key": "smcfgs220",
+		"en|ch|tc|kr": "Mesi di un turno di crescita (tu, NPC e mostri).\n- Più basso: tutto cresce più in fretta, gioco più difficile, elaborazione mensile più lunga.\n- Più alto: crescita più lenta, gioco più facile, elaborazione mensile più breve.\nOgni turno aumenta attacco, difesa e HP dei mostri (x reame x difficoltà), anche con i cursori sopra a 0. Le evocazioni non crescono da sole: seguono il loro padrone."
+	},
+	{
+		"id": "-1000001221",
+		"key": "smcfgs221",
+		"en|ch|tc|kr": "Probabilità = valore x reame x difficoltà (Normale 1 - Caos 5), modificata da ciascuna percentuale (-100%: disattivo).\n- Scudo {0}%: assorbe il {3}% degli HP max (comuni), il {4}% (élite)\n- Esplode alla morte {1}%\n- Si moltiplica alla morte {2}%\nI boss hanno lo scudo: sempre, {5}% degli HP max. Mostri senza scudo: disattiva tutti questi scudi."
+	},
+	{
+		"id": "-1000001222",
+		"key": "smcfgs222",
+		"en|ch|tc|kr": "La difficoltà aumenta anche le statistiche di NPC e mostri (impostazioni S&M escluse).\n\nMostri, Taoist:\n- Base, crescita col tempo e uccisioni x{1:0.##}\n- Rinascite, probabilità di scudo / esplosione / moltiplicazione, danno minimo x{0}\n- Evocazioni: nessuna crescita propria, una quota del padrone (che ce l'ha già)"
+	},
+	{
+		"id": "-1000001223",
+		"key": "smcfgs223",
+		"en|ch|tc|kr": "Punteggio S&M consigliato: fino a {0:#,##0} P."
+	},
+	{
+		"id": "-1000001224",
+		"key": "smcfgs224",
+		"en|ch|tc|kr": "Consigliato per i nuovi giocatori e per qualsiasi punteggio S&M."
+	},
+	{
+		"id": "-1000001225",
+		"key": "smcfgs225",
+		"en|ch|tc|kr": "Abilità e pillole"
+	},
+	{
+		"id": "-1000001226",
+		"key": "smcfgs226",
+		"en|ch|tc|kr": "EXP di padronanza delle abilità"
+	},
+	{
+		"id": "-1000001227",
+		"key": "smcfgs227",
+		"en|ch|tc|kr": "Costo MP delle abilità"
+	},
+	{
+		"id": "-1000001228",
+		"key": "smcfgs228",
+		"en|ch|tc|kr": "Ricarica delle abilità"
+	},
+	{
+		"id": "-1000001229",
+		"key": "smcfgs229",
+		"en|ch|tc|kr": "Base richiesta (base)"
+	},
+	{
+		"id": "-1000001230",
+		"key": "smcfgs230",
+		"en|ch|tc|kr": "Base richiesta (per livello)"
+	},
+	{
+		"id": "-1000001231",
+		"key": "smcfgs231",
+		"en|ch|tc|kr": "Punti Dao richiesti (base)"
+	},
+	{
+		"id": "-1000001232",
+		"key": "smcfgs232",
+		"en|ch|tc|kr": "Punti Dao richiesti (per livello)"
+	},
+	{
+		"id": "-1000001233",
+		"key": "smcfgs233",
+		"en|ch|tc|kr": "Effetto delle pillole di potenziamento"
+	},
+	{
+		"id": "-1000001234",
+		"key": "smcfgs234",
+		"en|ch|tc|kr": "Ogni percentuale si aggiunge a x1 dei valori di ModConf/mod_configs.json (per grado 1-10): -50% li dimezza, +100% li raddoppia. Un'abilità più costosa, più lenta o più ardua è più difficile (+P); pillole di potenziamento più forti sono più facili (-P). I valori vengono ricalcolati ogni volta che si carica un salvataggio."
+	},
+	{
+		"id": "-1000001235",
+		"key": "smcfgs235",
+		"en|ch|tc|kr": "Il Testamento del Re della Medicina: un vecchio alchimista custodisce le pagine strappate di un guaritore leggendario (Nucleo d'Oro e oltre)."
+	},
+	{
+		"id": "-1000001236",
+		"key": "smcfgs236",
+		"en|ch|tc|kr": "Opzioni della mod {0} (non contano nel punteggio S&M)"
+	},
+	{
+		"id": "-1000001237",
+		"key": "smcfgs237",
+		"en|ch|tc|kr": "Nessuna costituzione"
+	},
+	{
+		"id": "-1000001238",
+		"key": "smcfgs238",
+		"en|ch|tc|kr": "Costituzioni: corpi speciali (Corpo di Pillola, Osso di Spada, Corpo Vajra, Spirito Innato, Sangue di Drago, Corpo del Tuono, Corpo Velenoso), quanti ne riesci a coltivare, ognuno sviluppato a modo suo (pozioni, arti marziali, tesori, prove, storie, dalla nascita). Disattivo: +1.000 P."
+	},
+	{
+		"id": "-1000001239",
+		"key": "smcfgs239",
+		"en|ch|tc|kr": "Conserva i dati di bilanciamento"
+	},
+	{
+		"id": "-1000001240",
+		"key": "smcfgs240",
+		"en|ch|tc|kr": "solo su questo PC; inviali con un rapporto di bilanciamento"
+	},
+	{
+		"id": "-1000001241",
+		"key": "smcfgs241",
+		"en|ch|tc|kr": "Prestazioni: {0}"
+	},
+	{
+		"id": "-1000001242",
+		"key": "smcfgs242",
+		"en|ch|tc|kr": "ATTIVO"
+	},
+	{
+		"id": "-1000001243",
+		"key": "smcfgs243",
+		"en|ch|tc|kr": "DISATTIVO"
+	},
+	{
+		"id": "-1000001244",
+		"key": "smcfgs244",
+		"en|ch|tc|kr": "Nessuna informazione NPC nascosta"
+	},
+	{
+		"id": "-1000001245",
+		"key": "smcfgs245",
+		"en|ch|tc|kr": "Informazioni NPC nascoste: la finestra dell'NPC mostra ciò che riesci a percepire (divario di reame, senso spirituale, intuizione, fortuna) e ciò che l'NPC ti dice (intimità, un saluto per il nome). Osservare da vicino qualcuno molto più in alto può ritorcersi contro; i coltivatori ostili ti trovano con la loro percezione contro il tuo occultamento (talismani). Disattivo: ogni NPC per intero."
+	},
+	{
+		"id": "-1000001246",
+		"key": "smcfgs246",
+		"en|ch|tc|kr": "(Solo NPC entro 3 aree; quelli lontani smettono di crescere. ~-9% di tempo mensile)"
+	},
+	{
+		"id": "-1000001247",
+		"key": "smcfgs247",
+		"en|ch|tc|kr": "(Mercati solo entro 2 aree. Disattivo: ~+3% di tempo mensile, RAM +3%)"
+	},
+	{
+		"id": "-1000001248",
+		"key": "smcfgs248",
+		"en|ch|tc|kr": "Coma quando ucciso"
+	},
+	{
+		"id": "-1000001249",
+		"key": "smcfgs249",
+		"en|ch|tc|kr": "Perdi EXP quando ucciso"
+	},
+	{
+		"id": "-1000001250",
+		"key": "smcfgs252",
+		"en|ch|tc|kr": "Mostri senza tratti"
+	},
+	{
+		"id": "-1000001251",
+		"key": "smcfgs253",
+		"en|ch|tc|kr": "Attacco, difesa e HP dei mostri (comuni, élite, boss, tipo NPC).\nLe evocazioni non ricevono queste percentuali: i servitori dei boss, gli artefatti e le abilità dei coltivatori, i guardiani delle sette e il tuo animale sono una quota del padrone, che le ha già (SummonBalance di monst_stronger_configs.json)."
+	},
+	{
+		"id": "-1000001252",
+		"key": "smcfgs254",
+		"en|ch|tc|kr": "Nessun divorzio né relazioni"
+	},
+	{
+		"id": "-1000001253",
+		"key": "smcfgs255",
+		"en|ch|tc|kr": "Il Registro Celeste (reame 9): uno scrivano celeste controlla tutta la tua vita; testimoni dalle tue storie; il verdetto alla tua ultima svolta."
+	},
+	{
+		"id": "-1000001254",
+		"key": "smcfgs256",
+		"en|ch|tc|kr": "Il Primo Sangue (reame 10): l'antenato di ogni stirpe si risveglia sotto il mare; un anziano rivale, un consiglio, una scelta per il mondo intero."
+	},
+	{
+		"id": "-1000001255",
+		"key": "smcfgs257",
+		"en|ch|tc|kr": "La Campana della Bilancia (merito): la campana di un vecchio monaco suona solo per azioni che nessuno vede; una città affamata e un venditore di merito."
+	},
+	{
+		"id": "-1000001256",
+		"key": "smcfgs258",
+		"en|ch|tc|kr": "L'Esattore (karma): i morti del tuo passato mandano un esattore; un orfano con una spada; un patto per spostare i tuoi peccati."
+	},
+	{
+		"id": "-1000001257",
+		"key": "smcfgs259",
+		"en|ch|tc|kr": "Ricucire il Legame: quando un compagno trascurato ti lascia, una missione per riconquistarlo."
+	}
+]

@@ -1,0 +1,502 @@
+[
+	{
+		"id": "-1000023000",
+		"key": "hunter_rank_0",
+		"en|ch|tc|kr": "Pemula"
+	},
+	{
+		"id": "-1000023001",
+		"key": "hunter_rank_1",
+		"en|ch|tc|kr": "Pelacak"
+	},
+	{
+		"id": "-1000023093",
+		"key": "hunter_destiny1",
+		"en|ch|tc|kr": "Pelacak"
+	},
+	{
+		"id": "-1000023002",
+		"key": "hunter_rank_2",
+		"en|ch|tc|kr": "Pemburu"
+	},
+	{
+		"id": "-1000023095",
+		"key": "hunter_destiny2",
+		"en|ch|tc|kr": "Pemburu"
+	},
+	{
+		"id": "-1000023003",
+		"key": "hunter_rank_3",
+		"en|ch|tc|kr": "Pemburu Termasyhur"
+	},
+	{
+		"id": "-1000023097",
+		"key": "hunter_destiny3",
+		"en|ch|tc|kr": "Pemburu Termasyhur"
+	},
+	{
+		"id": "-1000023004",
+		"key": "hunter_rank_4",
+		"en|ch|tc|kr": "Legenda"
+	},
+	{
+		"id": "-1000023099",
+		"key": "hunter_destiny4",
+		"en|ch|tc|kr": "Legenda"
+	},
+	{
+		"id": "-1000023005",
+		"key": "hunter_info",
+		"en|ch|tc|kr": "Pemburu hadiah: {0} (ketenaran {1:#,##0})"
+	},
+	{
+		"id": "-1000023006",
+		"key": "hunter_board",
+		"en|ch|tc|kr": "Ketenaran pemburumu: {0} ({1:#,##0})"
+	},
+	{
+		"id": "-1000023007",
+		"key": "hunter_challenge",
+		"en|ch|tc|kr": "{0}, seorang {1}, menghadang jalanmu dan menghunus pedang.\n\"Katanya kamu pemburu terbaik di sekitar sini. Mari kita lihat. Bukan sampai mati - hanya demi nama.\""
+	},
+	{
+		"id": "-1000023008",
+		"key": "hunter_challenge_o1",
+		"en|ch|tc|kr": "Terima duel"
+	},
+	{
+		"id": "-1000023009",
+		"key": "hunter_challenge_o2",
+		"en|ch|tc|kr": "Tolak (kehilangan sedikit ketenaran)"
+	},
+	{
+		"id": "-1000023010",
+		"key": "log_hunter_rank",
+		"en|ch|tc|kr": "Peringkat pemburumu sekarang: {0}."
+	},
+	{
+		"id": "-1000023011",
+		"key": "log_hunter_fame_kill",
+		"en|ch|tc|kr": "Ketenaran pemburu {0:+#,##0;-#,##0} untuk hadiah itu (sekarang {1:#,##0})."
+	},
+	{
+		"id": "-1000023012",
+		"key": "log_hunter_fame_fail",
+		"en|ch|tc|kr": "Perburuan gagal: ketenaran pemburu {0:+#,##0;-#,##0} (sekarang {1:#,##0})."
+	},
+	{
+		"id": "-1000023013",
+		"key": "log_hunter_fame_fade",
+		"en|ch|tc|kr": "Tak ada hadiah yang diklaim selama dua tahun: ketenaran pemburumu memudar ({0:+#,##0;-#,##0}, sekarang {1:#,##0})."
+	},
+	{
+		"id": "-1000023014",
+		"key": "log_hunter_target_fled",
+		"en|ch|tc|kr": "{0} mengenali {1} yang termasyhur dan melarikan diri."
+	},
+	{
+		"id": "-1000023015",
+		"key": "log_hunter_vengeance",
+		"en|ch|tc|kr": "{0} tidak lupa siapa yang kamu bunuh: hadiah buronan untukmu di {1}."
+	},
+	{
+		"id": "-1000023016",
+		"key": "log_hunter_declined",
+		"en|ch|tc|kr": "Kamu menolak tantangan: ketenaran pemburu {0:+#,##0;-#,##0} (sekarang {1:#,##0})."
+	},
+	{
+		"id": "-1000023017",
+		"key": "log_hunter_duel_won",
+		"en|ch|tc|kr": "Kamu memenangkan duel para pemburu: ketenaran {0:+#,##0;-#,##0} (sekarang {1:#,##0})."
+	},
+	{
+		"id": "-1000023018",
+		"key": "log_hunter_duel_lost",
+		"en|ch|tc|kr": "Kamu kalah dalam duel para pemburu: ketenaran {0:+#,##0;-#,##0} (sekarang {1:#,##0})."
+	},
+	{
+		"id": "-1000023019",
+		"key": "log_hunter_slipped",
+		"en|ch|tc|kr": "Kamu sudah menandai {0} dengan indra rohmu: kamu menyelinap pergi sebelum penyergapan."
+	},
+	{
+		"id": "-1000023020",
+		"key": "wanted_ambush_o3",
+		"en|ch|tc|kr": "Menyelinap pergi (kamu sudah menduganya)"
+	},
+	{
+		"id": "-1000023021",
+		"key": "wanted_ambush_marked",
+		"en|ch|tc|kr": "Indra rohmu sudah lama menandai orang ini. \"{0} membayar {1:#,##0} [icon:zm_lingshi] untuk kepalamu,\" kata si pemburu hadiah, agak kesal karena kamu sudah menunggu."
+	},
+	{
+		"id": "-1000023022",
+		"key": "sense_mark",
+		"en|ch|tc|kr": "Mencurigakan"
+	},
+	{
+		"id": "-1000023023",
+		"key": "sense_mark_why",
+		"en|ch|tc|kr": "Mencurigakan: {0}"
+	},
+	{
+		"id": "-1000023024",
+		"key": "sense_mark_taker",
+		"en|ch|tc|kr": "mengambil hadiah atas dirimu"
+	},
+	{
+		"id": "-1000023025",
+		"key": "sense_mark_tail",
+		"en|ch|tc|kr": "mengikutimu berbulan-bulan"
+	},
+	{
+		"id": "-1000023026",
+		"key": "sense_mark_hate",
+		"en|ch|tc|kr": "membencimu"
+	},
+	{
+		"id": "-1000023027",
+		"key": "sense_mark_demonic",
+		"en|ch|tc|kr": "kultivator iblis sekuat dirimu"
+	},
+	{
+		"id": "-1000023028",
+		"key": "sense_presence",
+		"en|ch|tc|kr": "Kehadiran tak dikenal"
+	},
+	{
+		"id": "-1000023029",
+		"key": "sense_presence_at",
+		"en|ch|tc|kr": "{0} sel ke arah {1}"
+	},
+	{
+		"id": "-1000023030",
+		"key": "wanted_anonymous",
+		"en|ch|tc|kr": "pemasang anonim"
+	},
+	{
+		"id": "-1000023031",
+		"key": "wanted_anonymous_toggle",
+		"en|ch|tc|kr": "Anonim"
+	},
+	{
+		"id": "-1000023032",
+		"key": "wanted_anonymous_hint",
+		"en|ch|tc|kr": "(nama disembunyikan: seluruh hadiah sekarang, biaya x2)"
+	},
+	{
+		"id": "-1000023033",
+		"key": "log_hunter_party",
+		"en|ch|tc|kr": "{0} mengambil hadiah untuk {2} bersama rombongan: {1} pemburu."
+	},
+	{
+		"id": "-1000023034",
+		"key": "log_hunter_party_split",
+		"en|ch|tc|kr": "Hadiah dibagi: {0}."
+	},
+	{
+		"id": "-1000023035",
+		"key": "log_hunter_party_joins",
+		"en|ch|tc|kr": "Rombongan pemburu ikut bertarung: {0}."
+	},
+	{
+		"id": "-1000023036",
+		"key": "log_hunter_struck_first",
+		"en|ch|tc|kr": "{0} tahu bahwa {1} mengambil hadiah itu dan menyerang lebih dulu: {1} melepaskannya."
+	},
+	{
+		"id": "-1000023037",
+		"key": "log_hunter_struck_failed",
+		"en|ch|tc|kr": "{0} menyerang {1} lebih dulu dan gagal."
+	},
+	{
+		"id": "-1000023038",
+		"key": "wanted_strike",
+		"en|ch|tc|kr": "Kabar sampai kepadamu: {0}, seorang {1}, telah mengambil hadiah {3:#,##0} [icon:zm_lingshi] atas dirimu di {2} (pemburu: {4}). Kamu tahu di mana ia berada - untuk saat ini."
+	},
+	{
+		"id": "-1000023039",
+		"key": "wanted_strike_o1",
+		"en|ch|tc|kr": "Serang lebih dulu"
+	},
+	{
+		"id": "-1000023040",
+		"key": "wanted_strike_o2",
+		"en|ch|tc|kr": "Bayar agar ia melepas hadiahnya ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000023041",
+		"key": "wanted_strike_o3",
+		"en|ch|tc|kr": "Biarkan ia datang"
+	},
+	{
+		"id": "-1000023042",
+		"key": "log_hunter_paid_off",
+		"en|ch|tc|kr": "Kamu membayar {0} {1:#,##0} agar melepas hadiah atas dirimu."
+	},
+	{
+		"id": "-1000023043",
+		"key": "log_hunter_you_struck",
+		"en|ch|tc|kr": "Kamu menyerang lebih dulu dan mengalahkan {0}: ia melepas hadiah atas dirimu."
+	},
+	{
+		"id": "-1000023044",
+		"key": "log_hunter_you_struck_lost",
+		"en|ch|tc|kr": "Kamu menyerang {0} lebih dulu dan kalah."
+	},
+	{
+		"id": "-1000023045",
+		"key": "wanted_hire_button",
+		"en|ch|tc|kr": "Sewa Pemburu"
+	},
+	{
+		"id": "-1000023046",
+		"key": "wanted_hire_none",
+		"en|ch|tc|kr": "Kamu tidak punya hadiah yang terbuka: pasang satu dulu."
+	},
+	{
+		"id": "-1000023047",
+		"key": "wanted_hire_which",
+		"en|ch|tc|kr": "Hadiah mana yang butuh pemburu?"
+	},
+	{
+		"id": "-1000023048",
+		"key": "wanted_hire_bounty",
+		"en|ch|tc|kr": "{0} ({1:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000023049",
+		"key": "wanted_hire_nobody",
+		"en|ch|tc|kr": "Tak ada pemburu ternama di area ini yang mau mengambilnya."
+	},
+	{
+		"id": "-1000023050",
+		"key": "wanted_hire_desc",
+		"en|ch|tc|kr": "Pemburu sewaan untuk {0} (hadiah {1:#,##0}): klik sebuah nama"
+	},
+	{
+		"id": "-1000023051",
+		"key": "wanted_hire_btn",
+		"en|ch|tc|kr": "Sewa ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000023052",
+		"key": "log_hunter_hired",
+		"en|ch|tc|kr": "Kamu menyewa {0} untuk memburu {1} seharga {2:#,##0}."
+	},
+	{
+		"id": "-1000023053",
+		"key": "wanted_intel_kind_hunters",
+		"en|ch|tc|kr": "siapa yang memburuku"
+	},
+	{
+		"id": "-1000023054",
+		"key": "wanted_intel_hunters_btn",
+		"en|ch|tc|kr": "Siapa yang memburuku? ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000023055",
+		"key": "wanted_hunters_title",
+		"en|ch|tc|kr": "Siapa yang Memburuku"
+	},
+	{
+		"id": "-1000023056",
+		"key": "wanted_hunters_line",
+		"en|ch|tc|kr": "{0}: {1:#,##0} [icon:zm_lingshi], sisa {2} bulan, dipasang oleh {3}; pemburu: {4}"
+	},
+	{
+		"id": "-1000023057",
+		"key": "wanted_hunters_open",
+		"en|ch|tc|kr": "belum ada"
+	},
+	{
+		"id": "-1000023058",
+		"key": "wanted_hunters_none",
+		"en|ch|tc|kr": "Tidak ada hadiah atas kepalamu. Untuk saat ini."
+	},
+	{
+		"id": "-1000023059",
+		"key": "wanted_hunters_rule",
+		"en|ch|tc|kr": "Selama {0} bulan kamu tahu siapa yang mengambil hadiah atas dirimu, dan bisa menyerang lebih dulu."
+	},
+	{
+		"id": "-1000023060",
+		"key": "wanted_seen_fresh",
+		"en|ch|tc|kr": "Terakhir terlihat: {0} ({1}, {2}), {3} bulan lalu"
+	},
+	{
+		"id": "-1000023061",
+		"key": "wanted_seen_stale",
+		"en|ch|tc|kr": "Terakhir terlihat: {0} ({1}, {2}), {3} bulan lalu - basi"
+	},
+	{
+		"id": "-1000023062",
+		"key": "log_hunter_followed",
+		"en|ch|tc|kr": "Indra rohmu merasakan {0} mengikutimu; ditandai."
+	},
+	{
+		"id": "-1000023063",
+		"key": "log_hunter_job",
+		"en|ch|tc|kr": "Kamu menerima pesanan atas {0} ({1:#,##0}, biaya {3:#,##0} [icon:zm_lingshi]). {2}"
+	},
+	{
+		"id": "-1000023064",
+		"key": "log_hunter_mate_alone",
+		"en|ch|tc|kr": "Kamu menyingkir: {0} menghadapi {1} sendirian, dan tak akan melupakannya. Ia meninggalkan timmu."
+	},
+	{
+		"id": "-1000023065",
+		"key": "log_hunter_mate_ambush",
+		"en|ch|tc|kr": "{0} datang mengincar rekanmu {1}."
+	},
+	{
+		"id": "-1000023066",
+		"key": "log_hunter_mate_saved",
+		"en|ch|tc|kr": "Kamu dan {0} mengusir {1}."
+	},
+	{
+		"id": "-1000023067",
+		"key": "log_hunter_mate_taken",
+		"en|ch|tc|kr": "{0} tumbang oleh {1}: hadiah telah diklaim."
+	},
+	{
+		"id": "-1000023068",
+		"key": "wanted_commission",
+		"en|ch|tc|kr": "\"{0}? Untuk hadiah {1:#,##0} [icon:zm_lingshi]...\" Si {3} menimbangnya. \"Biayaku {2:#,##0} [icon:zm_lingshi], dibayar sekarang. Setelah itu kepalanya sama saja sudah milikmu.\""
+	},
+	{
+		"id": "-1000023069",
+		"key": "wanted_commission_btn",
+		"en|ch|tc|kr": "Pesan perburuan"
+	},
+	{
+		"id": "-1000023070",
+		"key": "wanted_followed",
+		"en|ch|tc|kr": "Indra rohmu menyentuh seseorang yang mengikutimu: {0}, {1} sel ke arah {2}."
+	},
+	{
+		"id": "-1000023071",
+		"key": "wanted_followed_o1",
+		"en|ch|tc|kr": "Hadapi sekarang"
+	},
+	{
+		"id": "-1000023072",
+		"key": "wanted_job",
+		"en|ch|tc|kr": "{0} mengirim kabar: seorang {1} ada di kota. \"{2}, tingkat {3}, {4:#,##0} [icon:zm_lingshi] di papan, dan belum ada yang mengambilnya. Ambil, dan {5:#,##0} [icon:zm_lingshi] milikmu sekarang; hadiahnya ditahan untukmu setahun, dan aku tahu di mana ia terlihat.\""
+	},
+	{
+		"id": "-1000023073",
+		"key": "wanted_job_o1",
+		"en|ch|tc|kr": "Terima pekerjaan"
+	},
+	{
+		"id": "-1000023074",
+		"key": "wanted_job_o2",
+		"en|ch|tc|kr": "Tidak kali ini"
+	},
+	{
+		"id": "-1000023075",
+		"key": "wanted_mate_ambush",
+		"en|ch|tc|kr": "{0} menghadang jalan. \"Rekanmu {1} bernilai {3:#,##0} [icon:zm_lingshi] di {2}. Minggirlah dan ini bukan pertarunganmu.\""
+	},
+	{
+		"id": "-1000023076",
+		"key": "wanted_mate_o1",
+		"en|ch|tc|kr": "Bertarung di sisinya"
+	},
+	{
+		"id": "-1000023077",
+		"key": "wanted_mate_o2",
+		"en|ch|tc|kr": "Bayar kota untuk membersihkan namanya ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000023078",
+		"key": "wanted_mate_o3",
+		"en|ch|tc|kr": "Menyingkir"
+	},
+	{
+		"id": "-1000023080",
+		"key": "log_hunter_commissioned",
+		"en|ch|tc|kr": "{0} memesan {1} atas {2} (biaya {3:#,##0} [icon:zm_lingshi])."
+	},
+	{
+		"id": "-1000023081",
+		"key": "wanted_jobs_on",
+		"en|ch|tc|kr": "Pesanan: AKTIF"
+	},
+	{
+		"id": "-1000023082",
+		"key": "wanted_jobs_off",
+		"en|ch|tc|kr": "Pesanan: NONAKTIF"
+	},
+	{
+		"id": "-1000023085",
+		"key": "effect_name903151130",
+		"en|ch|tc|kr": "Inisiatif"
+	},
+	{
+		"id": "-1000023086",
+		"key": "effect_desc903151130",
+		"en|ch|tc|kr": "Menyerang lebih dulu: ATK +20%."
+	},
+	{
+		"id": "-1000023087",
+		"key": "effect_name903151131",
+		"en|ch|tc|kr": "Lengah"
+	},
+	{
+		"id": "-1000023088",
+		"key": "effect_desc903151131",
+		"en|ch|tc|kr": "Diserang sebelum sempat bertindak: DEF -20%."
+	},
+	{
+		"id": "-1000023089",
+		"key": "effect_name903151132",
+		"en|ch|tc|kr": "Disergap"
+	},
+	{
+		"id": "-1000023090",
+		"key": "effect_desc903151132",
+		"en|ch|tc|kr": "Terkejut: DEF -15%."
+	},
+	{
+		"id": "-1000023091",
+		"key": "effect_name903151133",
+		"en|ch|tc|kr": "Penyergapan"
+	},
+	{
+		"id": "-1000023092",
+		"key": "effect_desc903151133",
+		"en|ch|tc|kr": "Menyerang dari persembunyian: ATK +15%."
+	},
+	{
+		"id": "-1000023094",
+		"key": "hunter_destiny1_desc",
+		"en|ch|tc|kr": "Pemburu hadiah yang telah belajar mengikuti jejak. ATK +3%, DEF +2%."
+	},
+	{
+		"id": "-1000023096",
+		"key": "hunter_destiny2_desc",
+		"en|ch|tc|kr": "Pemburu hadiah yang cukup bernama. ATK +6%, DEF +4%, Keberuntungan -1 (kerabat yang diburu mengingatnya)."
+	},
+	{
+		"id": "-1000023098",
+		"key": "hunter_destiny3_desc",
+		"en|ch|tc|kr": "Pemburu hadiah yang dikenal di setiap kota: rival dan utang darah mengikutinya. ATK +10%, DEF +6%, HP Maks +5%, Keberuntungan -2."
+	},
+	{
+		"id": "-1000023100",
+		"key": "hunter_destiny4_desc",
+		"en|ch|tc|kr": "Nama yang dibisikkan para buronan. ATK +15%, DEF +10%, HP Maks +8%, Keberuntungan -3."
+	},
+	{
+		"id": "-1000023101",
+		"key": "log_hunter_job_refused",
+		"en|ch|tc|kr": "Kamu menolak pesanan ({0} berturut-turut): ketenaran pemburu -{1:#,##0}."
+	},
+	{
+		"id": "-1000023102",
+		"key": "log_hunter_job_failed",
+		"en|ch|tc|kr": "Setahun yang ditahan untukmu atas {0} telah habis dan pekerjaannya belum selesai: {1:#,##0} [icon:zm_lingshi] dikembalikan ke pemasang, ketenaran pemburu -{2:#,##0}."
+	}
+]

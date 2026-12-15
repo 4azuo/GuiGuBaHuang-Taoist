@@ -1,0 +1,2592 @@
+[
+	{
+		"id": "-1000025381",
+		"key": "siege_leave",
+		"en|ch|tc|kr": "Pergi"
+	},
+	{
+		"id": "-1000025268",
+		"key": "politics_goal_option",
+		"en|ch|tc|kr": "{0} ({1})"
+	},
+	{
+		"id": "-1000025072",
+		"key": "politics_ambush_fight",
+		"en|ch|tc|kr": "Bertarung"
+	},
+	{
+		"id": "-1000025025",
+		"key": "politics_ballot_for",
+		"en|ch|tc|kr": "setuju"
+	},
+	{
+		"id": "-1000025026",
+		"key": "politics_ballot_against",
+		"en|ch|tc|kr": "menolak"
+	},
+	{
+		"id": "-1000025192",
+		"key": "politics_seize_leave",
+		"en|ch|tc|kr": "Tidak sekarang"
+	},
+	{
+		"id": "-1000025270",
+		"key": "politics_goal_cancel",
+		"en|ch|tc|kr": "Tidak sekarang"
+	},
+	{
+		"id": "-1000025466",
+		"key": "politics_forger_leave",
+		"en|ch|tc|kr": "Tidak sekarang"
+	},
+	{
+		"id": "-1000025005",
+		"key": "politics_ok",
+		"en|ch|tc|kr": "..."
+	},
+	{
+		"id": "-1000025219",
+		"key": "politics_level_1",
+		"en|ch|tc|kr": "Kota"
+	},
+	{
+		"id": "-1000025293",
+		"key": "politics_protect_refuse",
+		"en|ch|tc|kr": "Tolak"
+	},
+	{
+		"id": "-1000025446",
+		"key": "politics_marriage_refuse",
+		"en|ch|tc|kr": "Tolak"
+	},
+	{
+		"id": "-1000025491",
+		"key": "politics_supervisor_refuse",
+		"en|ch|tc|kr": "Tolak"
+	},
+	{
+		"id": "-1000025296",
+		"key": "politics_rebel_free",
+		"en|ch|tc|kr": "Relakan saja"
+	},
+	{
+		"id": "-1000025224",
+		"key": "politics_level_6",
+		"en|ch|tc|kr": "Kota Abadi"
+	},
+	{
+		"id": "-1000025058",
+		"key": "politics_duel_accept",
+		"en|ch|tc|kr": "Terima duel"
+	},
+	{
+		"id": "-1000025390",
+		"key": "politics_coup_strike",
+		"en|ch|tc|kr": "Serang lebih dulu"
+	},
+	{
+		"id": "-1000025041",
+		"key": "politics_giveup",
+		"en|ch|tc|kr": "Menyerah"
+	},
+	{
+		"id": "-1000025354",
+		"key": "politics_border_back",
+		"en|ch|tc|kr": "Berbalik"
+	},
+	{
+		"id": "-1000025000",
+		"key": "politics_rank_0",
+		"en|ch|tc|kr": "Penjaga"
+	},
+	{
+		"id": "-1000025001",
+		"key": "politics_rank_1",
+		"en|ch|tc|kr": "Penjaga Senior"
+	},
+	{
+		"id": "-1000025002",
+		"key": "politics_rank_2",
+		"en|ch|tc|kr": "Tangan Kanan"
+	},
+	{
+		"id": "-1000025003",
+		"key": "politics_rank_3",
+		"en|ch|tc|kr": "Pewaris"
+	},
+	{
+		"id": "-1000025004",
+		"key": "politics_none",
+		"en|ch|tc|kr": "tidak ada"
+	},
+	{
+		"id": "-1000025006",
+		"key": "politics_err_off",
+		"en|ch|tc|kr": "Dewan kota tidak bisa dimintai sekarang."
+	},
+	{
+		"id": "-1000025007",
+		"key": "politics_err_seated",
+		"en|ch|tc|kr": "Kamu sudah menduduki kursi di dewan sebuah kota."
+	},
+	{
+		"id": "-1000025008",
+		"key": "politics_err_no_master",
+		"en|ch|tc|kr": "Kota ini tak punya penguasa untuk mendengarmu."
+	},
+	{
+		"id": "-1000025009",
+		"key": "politics_err_asked",
+		"en|ch|tc|kr": "Kamu sudah mengajukan ke kota ini tahun ini."
+	},
+	{
+		"id": "-1000025010",
+		"key": "politics_err_full",
+		"en|ch|tc|kr": "Dewan sudah penuh ({3} kursi)."
+	},
+	{
+		"id": "-1000025011",
+		"key": "politics_err_grade",
+		"en|ch|tc|kr": "Kursi di sini membutuhkan ranah {1} atau lebih tinggi."
+	},
+	{
+		"id": "-1000025012",
+		"key": "politics_err_karma",
+		"en|ch|tc|kr": "Dewan tidak akan memberi kursi kepada orang yang berlumur karma."
+	},
+	{
+		"id": "-1000025013",
+		"key": "politics_err_reputation",
+		"en|ch|tc|kr": "Kamu butuh {2} reputasi agar didengar."
+	},
+	{
+		"id": "-1000025014",
+		"key": "politics_err_master",
+		"en|ch|tc|kr": "Penguasa kota belum cukup memercayaimu (butuh keakraban {0})."
+	},
+	{
+		"id": "-1000025015",
+		"key": "politics_err_hated",
+		"en|ch|tc|kr": "Seorang penjaga kota ini memusuhimu (keakraban {4} atau kurang)."
+	},
+	{
+		"id": "-1000025016",
+		"key": "politics_err_not_guardian",
+		"en|ch|tc|kr": "Hanya penjaga kota ini yang bisa mengambil tugasnya."
+	},
+	{
+		"id": "-1000025017",
+		"key": "politics_err_too_many",
+		"en|ch|tc|kr": "Kamu bisa mengambil {0} tugas sekaligus."
+	},
+	{
+		"id": "-1000025018",
+		"key": "politics_err_taken",
+		"en|ch|tc|kr": "Kamu sudah mengambil tugas ini."
+	},
+	{
+		"id": "-1000025019",
+		"key": "politics_seat_button",
+		"en|ch|tc|kr": "Minta kursi"
+	},
+	{
+		"id": "-1000025020",
+		"key": "politics_seat_confirm",
+		"en|ch|tc|kr": "Minta kursi kepada dewan? Penguasa dan para penjaganya memberi suara (suara penguasa dihitung dua kali). Kamu bisa mengajukan ke sebuah kota sekali setahun."
+	},
+	{
+		"id": "-1000025021",
+		"key": "politics_seat_title",
+		"en|ch|tc|kr": "Pemungutan suara"
+	},
+	{
+		"id": "-1000025022",
+		"key": "politics_seat_ballot",
+		"en|ch|tc|kr": "Kursi untukmu di dewan {0}:"
+	},
+	{
+		"id": "-1000025023",
+		"key": "politics_ballot_master",
+		"en|ch|tc|kr": "{0} (penguasa, {1} suara): {2}"
+	},
+	{
+		"id": "-1000025024",
+		"key": "politics_ballot_line",
+		"en|ch|tc|kr": "{0} ({1} suara): {2}"
+	},
+	{
+		"id": "-1000025027",
+		"key": "politics_ballot_passed",
+		"en|ch|tc|kr": "Disetujui: {0} dari {1} suara."
+	},
+	{
+		"id": "-1000025028",
+		"key": "politics_ballot_failed",
+		"en|ch|tc|kr": "Ditolak: {0} dari {1} suara."
+	},
+	{
+		"id": "-1000025029",
+		"key": "politics_hall_button",
+		"en|ch|tc|kr": "Aula Penjaga"
+	},
+	{
+		"id": "-1000025030",
+		"key": "politics_hall_title",
+		"en|ch|tc|kr": "Aula Penjaga {0}"
+	},
+	{
+		"id": "-1000025031",
+		"key": "politics_hall_rules",
+		"en|ch|tc|kr": "Tugas memberi kontribusi bagi kota dan hadiah dari anggarannya; tugas yang gagal atau ditinggalkan memakan separuh kontribusinya. Pangkat: Penjaga, Penjaga Senior (500), Tangan Kanan (1.500), Pewaris (3.000): gaji +20 % per pangkat; Pewaris memberi dua suara. Setiap tahun penguasa menilai Pewarisnya: ia mungkin menyerahkan kursinya... atau bersekongkol melawanmu."
+	},
+	{
+		"id": "-1000025032",
+		"key": "politics_hall_me",
+		"en|ch|tc|kr": "Kamu: {0}, kontribusi {1}{2} - gaji +{3} %, {4} suara"
+	},
+	{
+		"id": "-1000025033",
+		"key": "politics_hall_next",
+		"en|ch|tc|kr": " (berikutnya: {1} di {0})"
+	},
+	{
+		"id": "-1000025034",
+		"key": "politics_hall_master",
+		"en|ch|tc|kr": "Penguasa: {0} - Pewaris: {1}"
+	},
+	{
+		"id": "-1000025035",
+		"key": "politics_hall_contrib",
+		"en|ch|tc|kr": "{0} {1} ({2})"
+	},
+	{
+		"id": "-1000025036",
+		"key": "politics_hall_board",
+		"en|ch|tc|kr": "Tugas bulan ini (ambil paling banyak {0})"
+	},
+	{
+		"id": "-1000025037",
+		"key": "politics_hall_board_none",
+		"en|ch|tc|kr": "Tidak ada tugas bulan ini."
+	},
+	{
+		"id": "-1000025038",
+		"key": "politics_hall_taken",
+		"en|ch|tc|kr": "Tugasmu"
+	},
+	{
+		"id": "-1000025039",
+		"key": "politics_hall_hint",
+		"en|ch|tc|kr": "Patroli: capai titiknya. Kawal: masuki kota. Pajak: temui pengemplang di peta. Bertahan: bertarung untuk kota dalam perang atau gelombang."
+	},
+	{
+		"id": "-1000025040",
+		"key": "politics_take",
+		"en|ch|tc|kr": "Ambil"
+	},
+	{
+		"id": "-1000025042",
+		"key": "politics_giveup_confirm",
+		"en|ch|tc|kr": "Tinggalkan tugas ini? Kamu kehilangan {0} kontribusi."
+	},
+	{
+		"id": "-1000025043",
+		"key": "politics_task_patrol",
+		"en|ch|tc|kr": "Patroli: capai ({0}, {1})"
+	},
+	{
+		"id": "-1000025044",
+		"key": "politics_task_escort",
+		"en|ch|tc|kr": "Kawal kafilah ke {0}"
+	},
+	{
+		"id": "-1000025045",
+		"key": "politics_task_tax",
+		"en|ch|tc|kr": "Tagih pajak {0} (terakhir terlihat di {1}, {2})"
+	},
+	{
+		"id": "-1000025046",
+		"key": "politics_task_defend",
+		"en|ch|tc|kr": "Pertahankan kota dalam perang atau gelombang monster berikutnya"
+	},
+	{
+		"id": "-1000025047",
+		"key": "politics_task_ambush",
+		"en|ch|tc|kr": "Tugas dari penguasa: periksa ({0}, {1})"
+	},
+	{
+		"id": "-1000025048",
+		"key": "politics_task_line",
+		"en|ch|tc|kr": "{0} - +{1} kontribusi, {2:#,##0} [icon:zm_lingshi], {3} bulan"
+	},
+	{
+		"id": "-1000025049",
+		"key": "politics_task_line_job",
+		"en|ch|tc|kr": "{0} - {1} bulan"
+	},
+	{
+		"id": "-1000025050",
+		"key": "politics_task_done",
+		"en|ch|tc|kr": "Tugas selesai: {0}\nKontribusi +{1}, hadiah {2:#,##0} batu roh."
+	},
+	{
+		"id": "-1000025051",
+		"key": "politics_tax_meet",
+		"en|ch|tc|kr": "Kamu menemukan {0}, yang berutang pajak kepada {1}: {2:#,##0} batu roh."
+	},
+	{
+		"id": "-1000025052",
+		"key": "politics_tax_demand",
+		"en|ch|tc|kr": "Tuntut pajaknya (ia bisa menolak dan bertarung)"
+	},
+	{
+		"id": "-1000025053",
+		"key": "politics_tax_leave",
+		"en|ch|tc|kr": "Biarkan saja (tugas ditinggalkan)"
+	},
+	{
+		"id": "-1000025054",
+		"key": "politics_handover",
+		"en|ch|tc|kr": "{1}, penguasa {0}, menerimamu sendirian di aula. \"Usia membebaniku, dan kota butuh tangan yang lebih muda. Kamu melayaninya lebih baik dari siapa pun. Ambillah kursiku - dan ini, untuk perjalanan ke depan ({2:#,##0} batu roh).\""
+	},
+	{
+		"id": "-1000025055",
+		"key": "politics_handover_accept",
+		"en|ch|tc|kr": "Terima kursinya"
+	},
+	{
+		"id": "-1000025056",
+		"key": "politics_handover_decline",
+		"en|ch|tc|kr": "Belum"
+	},
+	{
+		"id": "-1000025057",
+		"key": "politics_duel",
+		"en|ch|tc|kr": "{1}, penguasa {0}, meletakkan cawannya. \"Katanya sang Pewaris sudah bertindak seperti penguasa. Biarlah aula melihat siapa di antara kita yang layak duduk di kursi ini - sebuah tanding, di sini dan sekarang.\" Tatapan dari seberang meja berkata ini bukan sekadar tanding."
+	},
+	{
+		"id": "-1000025059",
+		"key": "politics_duel_refuse",
+		"en|ch|tc|kr": "Tolak (kontribusi -30 %)"
+	},
+	{
+		"id": "-1000025060",
+		"key": "politics_duel_won",
+		"en|ch|tc|kr": "{0} dikalahkan di hadapan seluruh aula. Dewan {1} mengangkatmu sebagai penguasanya."
+	},
+	{
+		"id": "-1000025061",
+		"key": "politics_duel_lost",
+		"en|ch|tc|kr": "{0} mengalahkanmu. Kamu diusir dari dewan {1}, kontribusimu lenyap."
+	},
+	{
+		"id": "-1000025062",
+		"key": "politics_banquet",
+		"en|ch|tc|kr": "Di perjamuan {0}, {1} sendiri yang mengisi cawanmu. Aroma pahit samar tercium dari arak itu - racun."
+	},
+	{
+		"id": "-1000025063",
+		"key": "politics_banquet_drink",
+		"en|ch|tc|kr": "Minum saja (teracuni)"
+	},
+	{
+		"id": "-1000025064",
+		"key": "politics_banquet_expose",
+		"en|ch|tc|kr": "Bongkar persekongkolan itu di depan para tamu (sebuah bukti)"
+	},
+	{
+		"id": "-1000025065",
+		"key": "politics_banquet_strike",
+		"en|ch|tc|kr": "Serang lebih dulu (dewan akan mengadilimu)"
+	},
+	{
+		"id": "-1000025066",
+		"key": "politics_poisoned",
+		"en|ch|tc|kr": "Di perjamuan {0}, arak yang dituang {1} membakar nadimu. Kamu jatuh sakit: HP -40 %, umur -1 tahun, serangan, pertahanan, dan HP maks -20 % selama setahun."
+	},
+	{
+		"id": "-1000025067",
+		"key": "politics_proof",
+		"en|ch|tc|kr": "Kamu memegang bukti persekongkolan {0}. Di Aula Penjaga kamu bisa memanggil dewan untuk melengserkan penguasa (dalam {1} bulan; dua pertiga suara)."
+	},
+	{
+		"id": "-1000025068",
+		"key": "politics_job",
+		"en|ch|tc|kr": "{1}, penguasa {0}, menyerahkan perintah tersegel kepadamu: \"Ada sesuatu yang bergerak di ({2}, {3}). Pergilah sendiri dan urus - diam-diam.\""
+	},
+	{
+		"id": "-1000025069",
+		"key": "politics_job_accept",
+		"en|ch|tc|kr": "Pergi (3 bulan)"
+	},
+	{
+		"id": "-1000025070",
+		"key": "politics_job_decline",
+		"en|ch|tc|kr": "Tolak (kontribusi -10 %)"
+	},
+	{
+		"id": "-1000025071",
+		"key": "politics_ambush",
+		"en|ch|tc|kr": "Tak ada yang menunggu di sana selain pembunuh: {0}. Tugas dari {1} itu jebakan."
+	},
+	{
+		"id": "-1000025073",
+		"key": "politics_depose",
+		"en|ch|tc|kr": "Lengserkan penguasa"
+	},
+	{
+		"id": "-1000025074",
+		"key": "politics_depose_confirm",
+		"en|ch|tc|kr": "Tunjukkan buktimu kepada dewan dan adakan pemungutan suara untuk melengserkan {0}? Dibutuhkan dua pertiga suara; jika gagal, bukti terbuang dan penguasa membencimu."
+	},
+	{
+		"id": "-1000025075",
+		"key": "politics_depose_title",
+		"en|ch|tc|kr": "Pelengseran"
+	},
+	{
+		"id": "-1000025076",
+		"key": "politics_depose_ballot",
+		"en|ch|tc|kr": "Lengserkan {1}, penguasa {0} (butuh dua pertiga):"
+	},
+	{
+		"id": "-1000025077",
+		"key": "politics_poison_destiny",
+		"en|ch|tc|kr": "Teracuni"
+	},
+	{
+		"id": "-1000025078",
+		"key": "politics_poison_destiny_desc",
+		"en|ch|tc|kr": "Racun dari perjamuan penguasa kota. ATK -20%, DEF -20%, HP maks -20% selama 12 bulan."
+	},
+	{
+		"id": "-1000025079",
+		"key": "log_politics_rank",
+		"en|ch|tc|kr": "{0}: kamu naik menjadi {1} (kontribusi {2})."
+	},
+	{
+		"id": "-1000025080",
+		"key": "log_politics_seat",
+		"en|ch|tc|kr": "Dewan {0} memberimu kursi."
+	},
+	{
+		"id": "-1000025081",
+		"key": "log_politics_seat_refused",
+		"en|ch|tc|kr": "Dewan {0} menolak permintaanmu."
+	},
+	{
+		"id": "-1000025082",
+		"key": "log_politics_master",
+		"en|ch|tc|kr": "Kini kamu penguasa {0}."
+	},
+	{
+		"id": "-1000025083",
+		"key": "log_politics_task_taken",
+		"en|ch|tc|kr": "{0}: tugas diambil - {1}."
+	},
+	{
+		"id": "-1000025084",
+		"key": "log_politics_task_done",
+		"en|ch|tc|kr": "{0}: tugas selesai - {1} (kontribusi +{2}, {3:#,##0} batu roh)."
+	},
+	{
+		"id": "-1000025085",
+		"key": "log_politics_task_late",
+		"en|ch|tc|kr": "{0}: tugas gagal, terlambat - {1} (kontribusi -{2})."
+	},
+	{
+		"id": "-1000025086",
+		"key": "log_politics_task_dropped",
+		"en|ch|tc|kr": "{0}: tugas ditinggalkan - {1} (kontribusi -{2})."
+	},
+	{
+		"id": "-1000025087",
+		"key": "log_politics_task_failed",
+		"en|ch|tc|kr": "{0}: tugas gagal - {1} (kontribusi -{2})."
+	},
+	{
+		"id": "-1000025088",
+		"key": "log_politics_handover",
+		"en|ch|tc|kr": "{1} menyerahkan kursi penguasa {0} kepadamu."
+	},
+	{
+		"id": "-1000025089",
+		"key": "log_politics_handover_declined",
+		"en|ch|tc|kr": "Kamu menolak kursi penguasa {0} yang ditawarkan {1}."
+	},
+	{
+		"id": "-1000025090",
+		"key": "log_politics_duel_refused",
+		"en|ch|tc|kr": "{0}: kamu menolak duel dari {1}."
+	},
+	{
+		"id": "-1000025091",
+		"key": "log_politics_duel_lost",
+		"en|ch|tc|kr": "{0}: kalah dalam duel, kamu diusir dari dewan."
+	},
+	{
+		"id": "-1000025092",
+		"key": "log_politics_poisoned",
+		"en|ch|tc|kr": "{0}: teracuni di perjamuan {1}."
+	},
+	{
+		"id": "-1000025093",
+		"key": "log_politics_exposed_poison",
+		"en|ch|tc|kr": "{0}: kamu membongkar racun {1}."
+	},
+	{
+		"id": "-1000025094",
+		"key": "log_politics_exposed_ambush",
+		"en|ch|tc|kr": "{0}: kamu membongkar penyergapan yang dipasang {1}."
+	},
+	{
+		"id": "-1000025095",
+		"key": "log_politics_job_declined",
+		"en|ch|tc|kr": "{0}: kamu menolak tugas dari {1}."
+	},
+	{
+		"id": "-1000025096",
+		"key": "log_politics_ambush_lost",
+		"en|ch|tc|kr": "{0}: para pembunuh dari tugas penguasa mengalahkanmu."
+	},
+	{
+		"id": "-1000025097",
+		"key": "log_politics_deposed",
+		"en|ch|tc|kr": "{0}: dewan melengserkan {1}; kamu penguasanya."
+	},
+	{
+		"id": "-1000025098",
+		"key": "log_politics_depose_failed",
+		"en|ch|tc|kr": "{0}: dewan mempertahankan {1} sebagai penguasa."
+	},
+	{
+		"id": "-1000025099",
+		"key": "politics_policies_button",
+		"en|ch|tc|kr": "Kebijakan"
+	},
+	{
+		"id": "-1000025100",
+		"key": "politics_policies_title",
+		"en|ch|tc|kr": "Kebijakan {0}"
+	},
+	{
+		"id": "-1000025101",
+		"key": "politics_policies_rules",
+		"en|ch|tc|kr": "{0} kebijakan sekaligus. Dewan memberi suara untuk setiap usulan (penguasa dan Pewaris punya 2 suara); seorang anggota mengusulkan sekali tiap {1} bulan. Kebijakan berlaku sampai dicabut."
+	},
+	{
+		"id": "-1000025102",
+		"key": "politics_policies_rules_sect",
+		"en|ch|tc|kr": "{0} kebijakan sekaligus. Ketua sekte (2 suara) dan para tetua memberi suara; kebijakan sekte berlaku untuk sekte dan dunia di sekitarnya. Seorang anggota dewan mengusulkan sekali tiap {1} bulan."
+	},
+	{
+		"id": "-1000025103",
+		"key": "politics_policies_council",
+		"en|ch|tc|kr": "Penguasa: {0} - dewan: {1} anggota, {2} suara - {3}"
+	},
+	{
+		"id": "-1000025104",
+		"key": "politics_policies_member",
+		"en|ch|tc|kr": "kamu duduk di dalamnya"
+	},
+	{
+		"id": "-1000025105",
+		"key": "politics_policies_outsider",
+		"en|ch|tc|kr": "kamu bukan anggota"
+	},
+	{
+		"id": "-1000025106",
+		"key": "politics_stability",
+		"en|ch|tc|kr": "Stabilitas: {0} / 100 - pajak terkumpul {1} %"
+	},
+	{
+		"id": "-1000025107",
+		"key": "politics_policies_active",
+		"en|ch|tc|kr": "Berlaku ({0} / {1})"
+	},
+	{
+		"id": "-1000025108",
+		"key": "politics_policies_others",
+		"en|ch|tc|kr": "Kebijakan lain"
+	},
+	{
+		"id": "-1000025109",
+		"key": "politics_repeal",
+		"en|ch|tc|kr": "Cabut"
+	},
+	{
+		"id": "-1000025110",
+		"key": "politics_propose",
+		"en|ch|tc|kr": "Usulkan"
+	},
+	{
+		"id": "-1000025111",
+		"key": "politics_policy_line",
+		"en|ch|tc|kr": "{0}: {1}"
+	},
+	{
+		"id": "-1000025112",
+		"key": "politics_policy_votes",
+		"en|ch|tc|kr": " - perkiraan {0:0.#} / {1} suara"
+	},
+	{
+		"id": "-1000025113",
+		"key": "politics_policy_replaces",
+		"en|ch|tc|kr": " (menggantikan {0})"
+	},
+	{
+		"id": "-1000025114",
+		"key": "politics_ballot_enact",
+		"en|ch|tc|kr": "{0}: berlakukan {1}?"
+	},
+	{
+		"id": "-1000025115",
+		"key": "politics_ballot_repeal",
+		"en|ch|tc|kr": "{0}: cabut {1}?"
+	},
+	{
+		"id": "-1000025116",
+		"key": "politics_vote_ask",
+		"en|ch|tc|kr": "Di dewan {0}, {1} mengusulkan kebijakan baru: {2} ({3}). Apa pilihanmu?"
+	},
+	{
+		"id": "-1000025117",
+		"key": "politics_vote_ask_repeal",
+		"en|ch|tc|kr": "Di dewan {0}, {1} mengusulkan pencabutan {2} ({3}). Apa pilihanmu?"
+	},
+	{
+		"id": "-1000025118",
+		"key": "politics_vote_yes",
+		"en|ch|tc|kr": "Setuju"
+	},
+	{
+		"id": "-1000025119",
+		"key": "politics_vote_no",
+		"en|ch|tc|kr": "Menolak"
+	},
+	{
+		"id": "-1000025120",
+		"key": "politics_refused_martial",
+		"en|ch|tc|kr": "{0} di bawah darurat militer: siapa pun yang berlumur karma dilarang masuk."
+	},
+	{
+		"id": "-1000025121",
+		"key": "politics_refused_gates",
+		"en|ch|tc|kr": "{0} menutup gerbangnya bagi orang luar."
+	},
+	{
+		"id": "-1000025122",
+		"key": "politics_err_policy_kind",
+		"en|ch|tc|kr": "Kebijakan ini bukan untuk tempat ini."
+	},
+	{
+		"id": "-1000025123",
+		"key": "politics_err_not_council",
+		"en|ch|tc|kr": "Hanya anggota dewan yang bisa mengusulkan."
+	},
+	{
+		"id": "-1000025124",
+		"key": "politics_err_proposed",
+		"en|ch|tc|kr": "Kamu bisa mengusulkan di sini sekali tiap {0} bulan."
+	},
+	{
+		"id": "-1000025125",
+		"key": "politics_err_not_active",
+		"en|ch|tc|kr": "Kebijakan ini tidak berlaku."
+	},
+	{
+		"id": "-1000025126",
+		"key": "politics_err_active",
+		"en|ch|tc|kr": "Kebijakan ini sudah berlaku."
+	},
+	{
+		"id": "-1000025127",
+		"key": "politics_err_slots",
+		"en|ch|tc|kr": "Paling banyak {1} kebijakan: cabut satu dulu."
+	},
+	{
+		"id": "-1000025128",
+		"key": "log_politics_enacted",
+		"en|ch|tc|kr": "{0} memberlakukan kebijakan {1}."
+	},
+	{
+		"id": "-1000025129",
+		"key": "log_politics_repealed",
+		"en|ch|tc|kr": "{0} mencabut kebijakan {1}."
+	},
+	{
+		"id": "-1000025130",
+		"key": "politics_policy_light_tax",
+		"en|ch|tc|kr": "Pajak Ringan"
+	},
+	{
+		"id": "-1000025131",
+		"key": "politics_policy_light_tax_desc",
+		"en|ch|tc|kr": "pajak x0,6, manusia fana +5 %, stabilitas +5 per tahun"
+	},
+	{
+		"id": "-1000025132",
+		"key": "politics_policy_heavy_tax",
+		"en|ch|tc|kr": "Pajak Berat"
+	},
+	{
+		"id": "-1000025133",
+		"key": "politics_policy_heavy_tax_desc",
+		"en|ch|tc|kr": "pajak x1,6, manusia fana -10 %, stabilitas -10 per tahun"
+	},
+	{
+		"id": "-1000025134",
+		"key": "politics_policy_open_gates",
+		"en|ch|tc|kr": "Gerbang Terbuka"
+	},
+	{
+		"id": "-1000025135",
+		"key": "politics_policy_open_gates_desc",
+		"en|ch|tc|kr": "manusia fana +20 %, stabilitas -5 per tahun"
+	},
+	{
+		"id": "-1000025136",
+		"key": "politics_policy_martial_law",
+		"en|ch|tc|kr": "Darurat Militer"
+	},
+	{
+		"id": "-1000025137",
+		"key": "politics_policy_martial_law_desc",
+		"en|ch|tc|kr": "stabilitas +15 per tahun, perdagangan (pajak) x0,8, karma dicegah masuk"
+	},
+	{
+		"id": "-1000025138",
+		"key": "politics_policy_merchant_guild",
+		"en|ch|tc|kr": "Serikat Pedagang"
+	},
+	{
+		"id": "-1000025139",
+		"key": "politics_policy_merchant_guild_desc",
+		"en|ch|tc|kr": "anggaran +15 % dari pendapatan tahunan"
+	},
+	{
+		"id": "-1000025140",
+		"key": "politics_policy_conscription",
+		"en|ch|tc|kr": "Wajib Militer"
+	},
+	{
+		"id": "-1000025141",
+		"key": "politics_policy_conscription_desc",
+		"en|ch|tc|kr": "nyawa perang +30 %, manusia fana -15 %"
+	},
+	{
+		"id": "-1000025142",
+		"key": "politics_policy_hunt_demons",
+		"en|ch|tc|kr": "Buru Kaum Iblis"
+	},
+	{
+		"id": "-1000025143",
+		"key": "politics_policy_hunt_demons_desc",
+		"en|ch|tc|kr": "kultivator jahat diusir setiap bulan, stabilitas +5 per tahun"
+	},
+	{
+		"id": "-1000025144",
+		"key": "politics_policy_shelter_outcasts",
+		"en|ch|tc|kr": "Lindungi Kaum Terbuang"
+	},
+	{
+		"id": "-1000025145",
+		"key": "politics_policy_shelter_outcasts_desc",
+		"en|ch|tc|kr": "kultivator jahat membayar separuh, pemain lurus dua kali lipat; stabilitas -5 per tahun"
+	},
+	{
+		"id": "-1000025146",
+		"key": "politics_policy_craft_patronage",
+		"en|ch|tc|kr": "Patronase Keahlian"
+	},
+	{
+		"id": "-1000025147",
+		"key": "politics_policy_craft_patronage_desc",
+		"en|ch|tc|kr": "exp keahlian +10 % di kota, anggaran -5 % per tahun"
+	},
+	{
+		"id": "-1000025148",
+		"key": "politics_policy_fortify",
+		"en|ch|tc|kr": "Perkuat Benteng"
+	},
+	{
+		"id": "-1000025149",
+		"key": "politics_policy_fortify_desc",
+		"en|ch|tc|kr": "nyawa pertahanan +20 %, stabilitas +5, anggaran -5 % per tahun; tembok kota biaya -30 %, dibangun lebih cepat"
+	},
+	{
+		"id": "-1000025150",
+		"key": "politics_policy_open_recruit",
+		"en|ch|tc|kr": "Rekrutmen Terbuka"
+	},
+	{
+		"id": "-1000025151",
+		"key": "politics_policy_open_recruit_desc",
+		"en|ch|tc|kr": "kota-kota di area kehilangan 5 % manusia fana per tahun"
+	},
+	{
+		"id": "-1000025152",
+		"key": "politics_policy_closed_gates",
+		"en|ch|tc|kr": "Gerbang Tertutup"
+	},
+	{
+		"id": "-1000025153",
+		"key": "politics_policy_closed_gates_desc",
+		"en|ch|tc|kr": "orang luar dicegah masuk, tanpa pajak pengunjung"
+	},
+	{
+		"id": "-1000025154",
+		"key": "politics_policy_crusade",
+		"en|ch|tc|kr": "Perang Suci Melawan Iblis"
+	},
+	{
+		"id": "-1000025155",
+		"key": "politics_policy_crusade_desc",
+		"en|ch|tc|kr": "kultivator jahat di dekat sekte melarikan diri (20 % per tahun) dan membenci ketuanya"
+	},
+	{
+		"id": "-1000025156",
+		"key": "politics_policy_blood_rituals",
+		"en|ch|tc|kr": "Ritual Darah"
+	},
+	{
+		"id": "-1000025157",
+		"key": "politics_policy_blood_rituals_desc",
+		"en|ch|tc|kr": "anggaran +10 % per tahun; kota-kota di area kehilangan 10 % manusia fana"
+	},
+	{
+		"id": "-1000025158",
+		"key": "politics_policy_pill_trade",
+		"en|ch|tc|kr": "Perdagangan Pil"
+	},
+	{
+		"id": "-1000025159",
+		"key": "politics_policy_pill_trade_desc",
+		"en|ch|tc|kr": "anggaran +200 pajak dasar per tahun"
+	},
+	{
+		"id": "-1000025160",
+		"key": "politics_policy_missionary",
+		"en|ch|tc|kr": "Misi Dakwah"
+	},
+	{
+		"id": "-1000025161",
+		"key": "politics_policy_missionary_desc",
+		"en|ch|tc|kr": "kultivator di dekat sekte condong ke pihaknya (+5 per tahun)"
+	},
+	{
+		"id": "-1000025162",
+		"key": "politics_policy_tax_amnesty",
+		"en|ch|tc|kr": "Pengampunan Pajak"
+	},
+	{
+		"id": "-1000025163",
+		"key": "politics_policy_tax_amnesty_desc",
+		"en|ch|tc|kr": "yang tak mampu membayar boleh tinggal; pajak x0,9, stabilitas +5 per tahun"
+	},
+	{
+		"id": "-1000025164",
+		"key": "politics_policy_open_market",
+		"en|ch|tc|kr": "Pasar Terbuka"
+	},
+	{
+		"id": "-1000025165",
+		"key": "politics_policy_open_market_desc",
+		"en|ch|tc|kr": "tanpa pajak masuk, pajak x0,9, manusia fana +10 %"
+	},
+	{
+		"id": "-1000025166",
+		"key": "politics_policy_guard_patrols",
+		"en|ch|tc|kr": "Patroli Penjaga"
+	},
+	{
+		"id": "-1000025167",
+		"key": "politics_policy_guard_patrols_desc",
+		"en|ch|tc|kr": "gelombang monster ke kota x0,5, anggaran -3 % per tahun"
+	},
+	{
+		"id": "-1000025168",
+		"key": "politics_policy_generous_stipends",
+		"en|ch|tc|kr": "Tunjangan Murah Hati"
+	},
+	{
+		"id": "-1000025169",
+		"key": "politics_policy_generous_stipends_desc",
+		"en|ch|tc|kr": "gaji penjaga x1,3, mereka makin menyukai penguasa (+10 per tahun)"
+	},
+	{
+		"id": "-1000025170",
+		"key": "politics_policy_festival",
+		"en|ch|tc|kr": "Festival"
+	},
+	{
+		"id": "-1000025171",
+		"key": "politics_policy_festival_desc",
+		"en|ch|tc|kr": "stabilitas +10 per tahun, anggaran -3 % per tahun"
+	},
+	{
+		"id": "-1000025172",
+		"key": "politics_policy_war_chest",
+		"en|ch|tc|kr": "Kas Perang"
+	},
+	{
+		"id": "-1000025173",
+		"key": "politics_policy_war_chest_desc",
+		"en|ch|tc|kr": "nyawa penyerangan +20 %, stabilitas -5 per tahun"
+	},
+	{
+		"id": "-1000025174",
+		"key": "politics_policy_isolation",
+		"en|ch|tc|kr": "Isolasi"
+	},
+	{
+		"id": "-1000025175",
+		"key": "politics_policy_isolation_desc",
+		"en|ch|tc|kr": "perang kota melawannya x0,5, pajak x0,7, manusia fana -10 %, stabilitas +5 per tahun"
+	},
+	{
+		"id": "-1000025176",
+		"key": "politics_policy_beast_hunts",
+		"en|ch|tc|kr": "Perburuan Binatang"
+	},
+	{
+		"id": "-1000025177",
+		"key": "politics_policy_beast_hunts_desc",
+		"en|ch|tc|kr": "gelombang monster ke sekte x0,5 dan ke kota-kota di areanya x0,75; anggaran -3 % per tahun"
+	},
+	{
+		"id": "-1000025178",
+		"key": "politics_policy_alliance_pact",
+		"en|ch|tc|kr": "Pakta Aliansi"
+	},
+	{
+		"id": "-1000025179",
+		"key": "politics_policy_alliance_pact_desc",
+		"en|ch|tc|kr": "penguasa di area yang berpihak padanya +30 keakraban per tahun, yang lain -30"
+	},
+	{
+		"id": "-1000025180",
+		"key": "politics_policy_wandering_disciples",
+		"en|ch|tc|kr": "Murid Pengembara"
+	},
+	{
+		"id": "-1000025181",
+		"key": "politics_policy_wandering_disciples_desc",
+		"en|ch|tc|kr": "kota-kota di area: stabilitas +5 per tahun (sekte lurus) atau -5 (sekte jahat)"
+	},
+	{
+		"id": "-1000025182",
+		"key": "politics_policy_secret_arts",
+		"en|ch|tc|kr": "Seni Rahasia"
+	},
+	{
+		"id": "-1000025183",
+		"key": "politics_policy_secret_arts_desc",
+		"en|ch|tc|kr": "orang luar membayar pajak pengunjung x3"
+	},
+	{
+		"id": "-1000025184",
+		"key": "politics_policy_sect_retreat",
+		"en|ch|tc|kr": "Retret Sekte"
+	},
+	{
+		"id": "-1000025185",
+		"key": "politics_policy_sect_retreat_desc",
+		"en|ch|tc|kr": "setiap tahun anggotanya kembali ke sekte"
+	},
+	{
+		"id": "-1000025186",
+		"key": "politics_title",
+		"en|ch|tc|kr": "Politik kota"
+	},
+	{
+		"id": "-1000025187",
+		"key": "politics_seize_button",
+		"en|ch|tc|kr": "Rebut kota"
+	},
+	{
+		"id": "-1000025188",
+		"key": "politics_err_seize",
+		"en|ch|tc|kr": "Kamu tidak bisa merebut kota ini sekarang."
+	},
+	{
+		"id": "-1000025189",
+		"key": "politics_err_ruin",
+		"en|ch|tc|kr": "Kota ini tinggal reruntuhan."
+	},
+	{
+		"id": "-1000025190",
+		"key": "politics_seize_text",
+		"en|ch|tc|kr": "{0} akan menjadi milikmu dengan pedang. Penguasanya {1} dan {2} penjaga akan bertarung sampai mati, bersama {3} pengawal kota; {4} kultivator lurus di kota mungkin datang membantu. Karma -{5}, dan kota-kota lurus di sekitar tidak akan memaafkannya."
+	},
+	{
+		"id": "-1000025191",
+		"key": "politics_seize_go",
+		"en|ch|tc|kr": "Serang"
+	},
+	{
+		"id": "-1000025193",
+		"key": "politics_seize_won",
+		"en|ch|tc|kr": "{0} milikmu. Penguasa dan para penjaganya gugur; separuh anggaran terbakar dalam pertempuran dan banyak manusia fana melarikan diri. Kota-kota lurus di sekitar sedang berkumpul..."
+	},
+	{
+		"id": "-1000025194",
+		"key": "politics_seize_lost",
+		"en|ch|tc|kr": "Para pembela {0} mengusirmu. Karma -{1}."
+	},
+	{
+		"id": "-1000025195",
+		"key": "politics_alliance_warn",
+		"en|ch|tc|kr": "Seorang mata-mata membawa kabar: kota-kota lurus sedang menghimpun aliansi melawanmu di {0}. Mereka akan menyerbu {1} dalam sekitar {2} bulan."
+	},
+	{
+		"id": "-1000025196",
+		"key": "politics_alliance_text",
+		"en|ch|tc|kr": "Pasukan aliansi kaum lurus berdiri di depan {0}: {1}. Utusannya membacakan dakwaan: \"Perebut kuasa, turunlah atau dibasmi!\""
+	},
+	{
+		"id": "-1000025197",
+		"key": "politics_alliance_fight",
+		"en|ch|tc|kr": "Bertarung (pertahankan kota)"
+	},
+	{
+		"id": "-1000025198",
+		"key": "politics_alliance_pay",
+		"en|ch|tc|kr": "Bayar tebusan ({0:#,##0} dari anggaran)"
+	},
+	{
+		"id": "-1000025199",
+		"key": "politics_alliance_stepdown",
+		"en|ch|tc|kr": "Turun takhta (tinggalkan kota)"
+	},
+	{
+		"id": "-1000025200",
+		"key": "politics_alliance_flee",
+		"en|ch|tc|kr": "Kabur (dicari di mana-mana)"
+	},
+	{
+		"id": "-1000025201",
+		"key": "politics_alliance_won",
+		"en|ch|tc|kr": "Aliansi itu hancur di tembok {0}. Mereka akan kembali dalam sekitar {1} tahun, lebih kuat."
+	},
+	{
+		"id": "-1000025202",
+		"key": "politics_alliance_lost",
+		"en|ch|tc|kr": "Aliansi merebut {0} darimu; kini seorang penguasa lurus memegangnya."
+	},
+	{
+		"id": "-1000025203",
+		"key": "politics_alliance_paid",
+		"en|ch|tc|kr": "Aliansi mengambil tebusan dan membiarkan {0} untukmu - untuk sementara ({1} tahun)."
+	},
+	{
+		"id": "-1000025204",
+		"key": "politics_alliance_no_money",
+		"en|ch|tc|kr": "Anggaran tidak bisa membayar tebusan."
+	},
+	{
+		"id": "-1000025205",
+		"key": "politics_legit",
+		"en|ch|tc|kr": "{0}: dunia telah lupa bagaimana kamu merebutnya. Tak ada aliansi yang akan datang lagi."
+	},
+	{
+		"id": "-1000025206",
+		"key": "merit_src_usurp",
+		"en|ch|tc|kr": "perebutan kekuasaan sebuah kota"
+	},
+	{
+		"id": "-1000025207",
+		"key": "merit_src_usurp_fail",
+		"en|ch|tc|kr": "perebutan kekuasaan yang gagal"
+	},
+	{
+		"id": "-1000025208",
+		"key": "log_politics_usurp_start",
+		"en|ch|tc|kr": "{0}: kamu menyerang kota ({1} pembela, {2} mungkin datang membantu)."
+	},
+	{
+		"id": "-1000025209",
+		"key": "log_politics_usurped",
+		"en|ch|tc|kr": "{0}: kamu merebut kota dengan paksa."
+	},
+	{
+		"id": "-1000025210",
+		"key": "log_politics_usurp_failed",
+		"en|ch|tc|kr": "{0}: seranganmu ke kota gagal."
+	},
+	{
+		"id": "-1000025211",
+		"key": "log_politics_alliance_warn",
+		"en|ch|tc|kr": "{0}: aliansi kaum lurus berkumpul di {1}."
+	},
+	{
+		"id": "-1000025212",
+		"key": "log_politics_alliance_fight",
+		"en|ch|tc|kr": "{0}: kamu menghadapi aliansi kaum lurus ({1} kultivator)."
+	},
+	{
+		"id": "-1000025213",
+		"key": "log_politics_alliance_won",
+		"en|ch|tc|kr": "{0}: aliansi kaum lurus dipukul mundur ({1} kali)."
+	},
+	{
+		"id": "-1000025214",
+		"key": "log_politics_alliance_lost",
+		"en|ch|tc|kr": "{0}: aliansi kaum lurus merebut kembali kota."
+	},
+	{
+		"id": "-1000025215",
+		"key": "log_politics_alliance_paid",
+		"en|ch|tc|kr": "{0}: aliansi telah dibayar ({1:#,##0} batu roh)."
+	},
+	{
+		"id": "-1000025216",
+		"key": "log_politics_stepped_down",
+		"en|ch|tc|kr": "{0}: kamu turun takhta di hadapan aliansi."
+	},
+	{
+		"id": "-1000025217",
+		"key": "log_politics_fled",
+		"en|ch|tc|kr": "{0}: kamu kabur dari aliansi; kamu jadi buronan."
+	},
+	{
+		"id": "-1000025218",
+		"key": "log_politics_legit",
+		"en|ch|tc|kr": "{0}: dunia telah melupakan perebutan kekuasaan itu."
+	},
+	{
+		"id": "-1000025220",
+		"key": "politics_level_2",
+		"en|ch|tc|kr": "Kota Agung"
+	},
+	{
+		"id": "-1000025221",
+		"key": "politics_level_3",
+		"en|ch|tc|kr": "Kota Besar"
+	},
+	{
+		"id": "-1000025222",
+		"key": "politics_level_4",
+		"en|ch|tc|kr": "Kota Besar Agung"
+	},
+	{
+		"id": "-1000025223",
+		"key": "politics_level_5",
+		"en|ch|tc|kr": "Ibu Kota"
+	},
+	{
+		"id": "-1000025225",
+		"key": "politics_res_0",
+		"en|ch|tc|kr": "Kayu Roh"
+	},
+	{
+		"id": "-1000025226",
+		"key": "politics_res_1",
+		"en|ch|tc|kr": "Granit Biru"
+	},
+	{
+		"id": "-1000025227",
+		"key": "politics_res_2",
+		"en|ch|tc|kr": "Besi Mistis"
+	},
+	{
+		"id": "-1000025228",
+		"key": "politics_res_3",
+		"en|ch|tc|kr": "Herbal Roh"
+	},
+	{
+		"id": "-1000025229",
+		"key": "politics_res_4",
+		"en|ch|tc|kr": "Mutiara Laut Bintang"
+	},
+	{
+		"id": "-1000025230",
+		"key": "politics_res_button",
+		"en|ch|tc|kr": "Sumber daya & level"
+	},
+	{
+		"id": "-1000025231",
+		"key": "politics_res_title",
+		"en|ch|tc|kr": "Sumber daya {0}"
+	},
+	{
+		"id": "-1000025232",
+		"key": "politics_level_line",
+		"en|ch|tc|kr": "{0} (level {1}) - {2} kursi, {3} kebijakan, klaim dalam {4} sel - anggaran {5:#,##0}"
+	},
+	{
+		"id": "-1000025233",
+		"key": "politics_level_ready",
+		"en|ch|tc|kr": "Siap menjadi {0}."
+	},
+	{
+		"id": "-1000025234",
+		"key": "politics_level_up",
+		"en|ch|tc|kr": "Naikkan ke {0}"
+	},
+	{
+		"id": "-1000025235",
+		"key": "politics_level_next",
+		"en|ch|tc|kr": "Untuk menjadi {0}, kota masih kekurangan:"
+	},
+	{
+		"id": "-1000025236",
+		"key": "politics_level_max",
+		"en|ch|tc|kr": "Level tertinggi."
+	},
+	{
+		"id": "-1000025237",
+		"key": "politics_need_budget",
+		"en|ch|tc|kr": "anggaran {0:#,##0}"
+	},
+	{
+		"id": "-1000025238",
+		"key": "politics_need_res",
+		"en|ch|tc|kr": "{0} {1:#,##0} / {2:#,##0}"
+	},
+	{
+		"id": "-1000025239",
+		"key": "politics_need_palace",
+		"en|ch|tc|kr": "istana level {0}"
+	},
+	{
+		"id": "-1000025240",
+		"key": "politics_need_master",
+		"en|ch|tc|kr": "penguasa ranah {0}"
+	},
+	{
+		"id": "-1000025241",
+		"key": "politics_res_stocks",
+		"en|ch|tc|kr": "Stok (per tahun: produksi)"
+	},
+	{
+		"id": "-1000025242",
+		"key": "politics_res_line",
+		"en|ch|tc|kr": "{0}: {1:#,##0} (+{2:#,##0} per tahun) - beli {5}: {3:#,##0} [icon:zm_lingshi], jual: {4:#,##0} [icon:zm_lingshi]"
+	},
+	{
+		"id": "-1000025243",
+		"key": "politics_buy",
+		"en|ch|tc|kr": "Beli"
+	},
+	{
+		"id": "-1000025244",
+		"key": "politics_sell",
+		"en|ch|tc|kr": "Jual"
+	},
+	{
+		"id": "-1000025245",
+		"key": "politics_spots_held",
+		"en|ch|tc|kr": "Urat bijih dan lembah herbal yang dikuasai ({0})"
+	},
+	{
+		"id": "-1000025246",
+		"key": "politics_spot_line",
+		"en|ch|tc|kr": "{0} di ({1}, {2}), {3} sel jauhnya"
+	},
+	{
+		"id": "-1000025247",
+		"key": "politics_spots_free",
+		"en|ch|tc|kr": "Yang bebas dalam {0} sel (satu klaim: {1:#,##0} dari anggaran)"
+	},
+	{
+		"id": "-1000025248",
+		"key": "politics_claim",
+		"en|ch|tc|kr": "Klaim"
+	},
+	{
+		"id": "-1000025249",
+		"key": "politics_err_held",
+		"en|ch|tc|kr": "Kota lain menguasainya."
+	},
+	{
+		"id": "-1000025250",
+		"key": "politics_err_far",
+		"en|ch|tc|kr": "Terlalu jauh dari kota."
+	},
+	{
+		"id": "-1000025251",
+		"key": "politics_err_budget",
+		"en|ch|tc|kr": "Anggaran tidak cukup."
+	},
+	{
+		"id": "-1000025252",
+		"key": "politics_err_pearl_sell",
+		"en|ch|tc|kr": "Mutiara laut bintang tidak dibeli kembali."
+	},
+	{
+		"id": "-1000025253",
+		"key": "politics_err_pearl_auction",
+		"en|ch|tc|kr": "Mutiara hanya dijual oleh kota yang punya balai lelang."
+	},
+	{
+		"id": "-1000025254",
+		"key": "politics_err_pearl_year",
+		"en|ch|tc|kr": "Balai lelang menjual {0} mutiara per tahun: sudah habis."
+	},
+	{
+		"id": "-1000025255",
+		"key": "politics_err_stock",
+		"en|ch|tc|kr": "Stok tidak cukup."
+	},
+	{
+		"id": "-1000025256",
+		"key": "log_politics_claimed",
+		"en|ch|tc|kr": "{0} mengklaim {1} di ({2}, {3})."
+	},
+	{
+		"id": "-1000025257",
+		"key": "log_politics_level",
+		"en|ch|tc|kr": "{0} menjadi {1}."
+	},
+	{
+		"id": "-1000025258",
+		"key": "politics_goal_pillage",
+		"en|ch|tc|kr": "Jarah"
+	},
+	{
+		"id": "-1000025259",
+		"key": "politics_goal_pillage_desc",
+		"en|ch|tc|kr": "separuh anggarannya untuk pemenang"
+	},
+	{
+		"id": "-1000025260",
+		"key": "politics_goal_spot",
+		"en|ch|tc|kr": "Rebut sebuah lokasi"
+	},
+	{
+		"id": "-1000025261",
+		"key": "politics_goal_spot_desc",
+		"en|ch|tc|kr": "urat bijih / lembah herbal yang dikuasainya menjadi milik kita"
+	},
+	{
+		"id": "-1000025262",
+		"key": "politics_goal_vassal",
+		"en|ch|tc|kr": "Jadikan bawahan"
+	},
+	{
+		"id": "-1000025263",
+		"key": "politics_goal_vassal_desc",
+		"en|ch|tc|kr": "ia mempertahankan dewannya, membayar upeti tahunan"
+	},
+	{
+		"id": "-1000025264",
+		"key": "politics_goal_annex",
+		"en|ch|tc|kr": "Caplok"
+	},
+	{
+		"id": "-1000025265",
+		"key": "politics_goal_annex_desc",
+		"en|ch|tc|kr": "kota kecil: dewannya dibubarkan, salah satu penjaga kita menjadi penguasanya"
+	},
+	{
+		"id": "-1000025266",
+		"key": "politics_goal_liberate",
+		"en|ch|tc|kr": "Bebaskan"
+	},
+	{
+		"id": "-1000025267",
+		"key": "politics_goal_liberate_desc",
+		"en|ch|tc|kr": "bawahan-bawahannya dibebaskan"
+	},
+	{
+		"id": "-1000025269",
+		"key": "politics_goal_ask",
+		"en|ch|tc|kr": "Perang melawan {0}. Apa tujuan perang ini?"
+	},
+	{
+		"id": "-1000025271",
+		"key": "politics_err_war_bond",
+		"en|ch|tc|kr": "Bawahan tidak bisa memulai perang, maupun melawan junjungannya atau bawahannya sendiri."
+	},
+	{
+		"id": "-1000025272",
+		"key": "politics_vassals_button",
+		"en|ch|tc|kr": "Bawahan"
+	},
+	{
+		"id": "-1000025273",
+		"key": "politics_vassals_title",
+		"en|ch|tc|kr": "Ikatan {0}"
+	},
+	{
+		"id": "-1000025274",
+		"key": "politics_vassals_rules",
+		"en|ch|tc|kr": "Bawahan mempertahankan dewannya, membayar upeti tahunan (bagian dari pendapatan dan produksinya), tidak memulai perang, dan dilindungi junjungannya. Kesetiaannya mengikuti kekuatan, upeti, persahabatan para penguasa, dan perang; di bawah 20 ia bisa memberontak. Sekte melindungi kota-kota kecil di areanya dengan upeti yang lebih ringan."
+	},
+	{
+		"id": "-1000025275",
+		"key": "politics_vassals_free",
+		"en|ch|tc|kr": "Bebas: tanpa junjungan."
+	},
+	{
+		"id": "-1000025276",
+		"key": "politics_vassals_overlord",
+		"en|ch|tc|kr": "Bawahan {0} - upeti {1} %, kesetiaan {2}"
+	},
+	{
+		"id": "-1000025277",
+		"key": "politics_vassals_protected",
+		"en|ch|tc|kr": "Di bawah perlindungan {0} - upeti {1} %, kesetiaan {2}"
+	},
+	{
+		"id": "-1000025278",
+		"key": "politics_vassals_list",
+		"en|ch|tc|kr": "Bawahan dan wilayah lindungan ({0} / {1})"
+	},
+	{
+		"id": "-1000025279",
+		"key": "politics_vassal_line",
+		"en|ch|tc|kr": "{0} ({1}) - upeti {2} %, kesetiaan {3}, sekitar {4:#,##0} [icon:zm_lingshi] per tahun"
+	},
+	{
+		"id": "-1000025280",
+		"key": "politics_kind_vassal",
+		"en|ch|tc|kr": "bawahan"
+	},
+	{
+		"id": "-1000025281",
+		"key": "politics_kind_protectorate",
+		"en|ch|tc|kr": "wilayah lindungan"
+	},
+	{
+		"id": "-1000025282",
+		"key": "politics_free_vassal",
+		"en|ch|tc|kr": "Bebaskan"
+	},
+	{
+		"id": "-1000025283",
+		"key": "politics_demand_submission",
+		"en|ch|tc|kr": "Tuntut ketundukan"
+	},
+	{
+		"id": "-1000025284",
+		"key": "politics_err_not_master",
+		"en|ch|tc|kr": "Hanya penguasa kota yang bisa melakukannya."
+	},
+	{
+		"id": "-1000025285",
+		"key": "politics_err_level4",
+		"en|ch|tc|kr": "Kotamu harus berupa Kota Besar Agung (level 4) atau lebih."
+	},
+	{
+		"id": "-1000025286",
+		"key": "politics_err_already_vassal",
+		"en|ch|tc|kr": "Ia sudah terikat dengan junjungan."
+	},
+	{
+		"id": "-1000025287",
+		"key": "politics_err_vassal_slots",
+		"en|ch|tc|kr": "Kotamu tidak punya ruang untuk bawahan lain."
+	},
+	{
+		"id": "-1000025288",
+		"key": "politics_submitted",
+		"en|ch|tc|kr": "{0} tunduk di hadapan kekuatan {1} dan menjadi bawahannya."
+	},
+	{
+		"id": "-1000025289",
+		"key": "politics_submit_refused",
+		"en|ch|tc|kr": "{0} menolak tunduk. Penguasa dan para tetuanya ({1}) siap bertarung."
+	},
+	{
+		"id": "-1000025290",
+		"key": "politics_submit_lost",
+		"en|ch|tc|kr": "{0} memukul mundur serangan {1}."
+	},
+	{
+		"id": "-1000025291",
+		"key": "politics_protect_ask",
+		"en|ch|tc|kr": "{0} menawarkan untuk melindungi {1}: para tetuanya akan mempertahankan kota itu, dengan imbalan {2} % pendapatan tahunannya."
+	},
+	{
+		"id": "-1000025292",
+		"key": "politics_protect_accept",
+		"en|ch|tc|kr": "Terima perlindungan"
+	},
+	{
+		"id": "-1000025294",
+		"key": "politics_rebel_ask",
+		"en|ch|tc|kr": "{0} berhenti membayar upeti dan menyatakan diri merdeka."
+	},
+	{
+		"id": "-1000025295",
+		"key": "politics_rebel_crush",
+		"en|ch|tc|kr": "Hancurkan pemberontakan (perang)"
+	},
+	{
+		"id": "-1000025297",
+		"key": "log_politics_spot_taken",
+		"en|ch|tc|kr": "{0} merebut {2} milik {1}."
+	},
+	{
+		"id": "-1000025298",
+		"key": "log_politics_vassal",
+		"en|ch|tc|kr": "{0} menjadi bawahan {1}."
+	},
+	{
+		"id": "-1000025299",
+		"key": "log_politics_protectorate",
+		"en|ch|tc|kr": "{0} berada di bawah perlindungan {1}."
+	},
+	{
+		"id": "-1000025300",
+		"key": "log_politics_annexed",
+		"en|ch|tc|kr": "{0} dicaplok oleh {1}; {2} menjadi penguasanya."
+	},
+	{
+		"id": "-1000025301",
+		"key": "log_politics_liberated",
+		"en|ch|tc|kr": "{0} dibebaskan dari {1}."
+	},
+	{
+		"id": "-1000025302",
+		"key": "log_politics_freed",
+		"en|ch|tc|kr": "{0} bebas dari {1}."
+	},
+	{
+		"id": "-1000025303",
+		"key": "log_politics_rebel",
+		"en|ch|tc|kr": "{0} memberontak terhadap {1}."
+	},
+	{
+		"id": "-1000025304",
+		"key": "log_politics_rebel_crushed",
+		"en|ch|tc|kr": "{1} menghancurkan pemberontakan {0}."
+	},
+	{
+		"id": "-1000025305",
+		"key": "log_politics_rebel_free",
+		"en|ch|tc|kr": "{0} memenangkan kebebasannya dari {1}."
+	},
+	{
+		"id": "-1000025306",
+		"key": "politics_map_button",
+		"en|ch|tc|kr": "Wilayah"
+	},
+	{
+		"id": "-1000025307",
+		"key": "politics_map_title",
+		"en|ch|tc|kr": "Wilayah dunia"
+	},
+	{
+		"id": "-1000025308",
+		"key": "politics_map_legend",
+		"en|ch|tc|kr": "Setiap kota menguasai tanah dalam jangkauannya, setiap sekte wilayahnya, dengan warna junjungannya (bawahan lebih terang); perbatasan digambar tegas. Tampilkan di atas peta dunia permainan."
+	},
+	{
+		"id": "-1000025309",
+		"key": "politics_map_owner",
+		"en|ch|tc|kr": "{0} ({1}) - {2} bawahan, {3} sel"
+	},
+	{
+		"id": "-1000025310",
+		"key": "politics_map_sect",
+		"en|ch|tc|kr": "sekte"
+	},
+	{
+		"id": "-1000025311",
+		"key": "politics_map_show",
+		"en|ch|tc|kr": "Tampilkan di peta dunia"
+	},
+	{
+		"id": "-1000025312",
+		"key": "politics_map_hide",
+		"en|ch|tc|kr": "Sembunyikan dari peta dunia"
+	},
+	{
+		"id": "-1000025313",
+		"key": "politics_area_seal_borders",
+		"en|ch|tc|kr": "Segel perbatasan"
+	},
+	{
+		"id": "-1000025314",
+		"key": "politics_area_seal_borders_desc",
+		"en|ch|tc|kr": "penjaga menghentikan pelancong ke area ganjil di sebelahnya; portal area ini tidak menjangkau area lain"
+	},
+	{
+		"id": "-1000025315",
+		"key": "politics_area_common_defense",
+		"en|ch|tc|kr": "Pertahanan bersama"
+	},
+	{
+		"id": "-1000025316",
+		"key": "politics_area_common_defense_desc",
+		"en|ch|tc|kr": "pembela area mendapat +20 % nyawa dalam perang"
+	},
+	{
+		"id": "-1000025317",
+		"key": "politics_area_heroes_call",
+		"en|ch|tc|kr": "Panggilan pahlawan"
+	},
+	{
+		"id": "-1000025318",
+		"key": "politics_area_heroes_call_desc",
+		"en|ch|tc|kr": "dana menyewa pengembara (5.000 per tahun): pembela mendapat +20 % nyawa lagi"
+	},
+	{
+		"id": "-1000025319",
+		"key": "politics_area_truce",
+		"en|ch|tc|kr": "Gencatan senjata"
+	},
+	{
+		"id": "-1000025320",
+		"key": "politics_area_truce_desc",
+		"en|ch|tc|kr": "tak ada perang antaranggota; pelanggar dibenci semua penguasa di area"
+	},
+	{
+		"id": "-1000025321",
+		"key": "politics_area_vein_accord",
+		"en|ch|tc|kr": "Kesepakatan urat roh"
+	},
+	{
+		"id": "-1000025322",
+		"key": "politics_area_vein_accord_desc",
+		"en|ch|tc|kr": "tak ada perang memperebutkan tambang atau lembah herbal; lokasi yang dikuasai membayar 10 % ke dana"
+	},
+	{
+		"id": "-1000025323",
+		"key": "politics_area_ban_demonic_arts",
+		"en|ch|tc|kr": "Larangan seni iblis"
+	},
+	{
+		"id": "-1000025324",
+		"key": "politics_area_ban_demonic_arts_desc",
+		"en|ch|tc|kr": "Ritual darah dan Lindungi kaum terbuang dicabut dan dilarang di area"
+	},
+	{
+		"id": "-1000025325",
+		"key": "politics_area_disaster_relief",
+		"en|ch|tc|kr": "Bantuan bencana"
+	},
+	{
+		"id": "-1000025326",
+		"key": "politics_area_disaster_relief_desc",
+		"en|ch|tc|kr": "dana mengganti separuh kerugian perang yang kalah"
+	},
+	{
+		"id": "-1000025327",
+		"key": "politics_area_portal_network",
+		"en|ch|tc|kr": "Jaringan portal"
+	},
+	{
+		"id": "-1000025328",
+		"key": "politics_area_portal_network_desc",
+		"en|ch|tc|kr": "portal di dalam area gratis"
+	},
+	{
+		"id": "-1000025329",
+		"key": "politics_area_joint_caravans",
+		"en|ch|tc|kr": "Kafilah bersama"
+	},
+	{
+		"id": "-1000025330",
+		"key": "politics_area_joint_caravans_desc",
+		"en|ch|tc|kr": "tugas pengawalan di area dibayar +50 %"
+	},
+	{
+		"id": "-1000025331",
+		"key": "politics_assembly_title",
+		"en|ch|tc|kr": "Majelis area"
+	},
+	{
+		"id": "-1000025332",
+		"key": "politics_assembly_window",
+		"en|ch|tc|kr": "Majelis area {0}"
+	},
+	{
+		"id": "-1000025333",
+		"key": "politics_assembly_button",
+		"en|ch|tc|kr": "Majelis area {0}"
+	},
+	{
+		"id": "-1000025334",
+		"key": "politics_assembly_rules",
+		"en|ch|tc|kr": "Para penguasa kota dan sekte di area memilih pemimpin aliansi setiap {0} tahun (bobot kota = levelnya, sekte 3; bawahan mengikuti junjungannya). Pemimpin mengelola dana ({1} % dari setiap anggaran per tahun) dan mengusulkan kebijakan area (paling banyak {2}), yang dipilih majelis menurut bobot; ia tak bisa memerintah kota atau sekte. Pencabutan yang melawan pemimpin butuh 2/3."
+	},
+	{
+		"id": "-1000025335",
+		"key": "politics_assembly_leader",
+		"en|ch|tc|kr": "Pemimpin: {0} ({1}), majelis berikutnya dalam {2} tahun; dana {3}"
+	},
+	{
+		"id": "-1000025336",
+		"key": "politics_assembly_no_leader",
+		"en|ch|tc|kr": "Belum ada pemimpin: majelis bersidang saat tahun baru."
+	},
+	{
+		"id": "-1000025337",
+		"key": "politics_assembly_no_leader_short",
+		"en|ch|tc|kr": "belum ada pemimpin"
+	},
+	{
+		"id": "-1000025338",
+		"key": "politics_assembly_members",
+		"en|ch|tc|kr": "{0} anggota, {1} suara; {2}"
+	},
+	{
+		"id": "-1000025339",
+		"key": "politics_assembly_you",
+		"en|ch|tc|kr": "kamu: penguasa {0} ({1} suara)"
+	},
+	{
+		"id": "-1000025340",
+		"key": "politics_assembly_stand",
+		"en|ch|tc|kr": "Mencalonkan diri sebagai pemimpin aliansi"
+	},
+	{
+		"id": "-1000025341",
+		"key": "politics_assembly_withdraw",
+		"en|ch|tc|kr": "Mundur dari pemilihan"
+	},
+	{
+		"id": "-1000025342",
+		"key": "politics_assembly_ask",
+		"en|ch|tc|kr": "Majelis area {0} bersidang untuk memilih pemimpin aliansinya. Siapa pilihanmu?"
+	},
+	{
+		"id": "-1000025343",
+		"key": "politics_assembly_option",
+		"en|ch|tc|kr": "{0} dari {1} (kekuatan {2})"
+	},
+	{
+		"id": "-1000025344",
+		"key": "politics_assembly_head",
+		"en|ch|tc|kr": "Majelis area {0}:"
+	},
+	{
+		"id": "-1000025345",
+		"key": "politics_assembly_line",
+		"en|ch|tc|kr": "{0} ({1}): {2} suara untuk {3}"
+	},
+	{
+		"id": "-1000025346",
+		"key": "politics_assembly_result",
+		"en|ch|tc|kr": "Pemimpin aliansi: {0} ({1} dari {2} suara)."
+	},
+	{
+		"id": "-1000025347",
+		"key": "politics_area_vote_ask",
+		"en|ch|tc|kr": "Majelis area {0}: pemimpin aliansi {1} mengusulkan {2} ({3}). Apa pilihanmu?"
+	},
+	{
+		"id": "-1000025348",
+		"key": "politics_area_ballot_enact",
+		"en|ch|tc|kr": "Area {0}: berlakukan {1}?"
+	},
+	{
+		"id": "-1000025349",
+		"key": "politics_area_ballot_repeal",
+		"en|ch|tc|kr": "Area {0}: cabut {1}?"
+	},
+	{
+		"id": "-1000025350",
+		"key": "politics_err_no_leader",
+		"en|ch|tc|kr": "Area ini belum punya pemimpin aliansi."
+	},
+	{
+		"id": "-1000025351",
+		"key": "politics_err_not_assembly",
+		"en|ch|tc|kr": "Hanya penguasa kota atau sekte di area ini yang duduk di majelis."
+	},
+	{
+		"id": "-1000025352",
+		"key": "politics_err_banned",
+		"en|ch|tc|kr": "Larangan seni iblis dari pemimpin aliansi melarang kebijakan ini di sini."
+	},
+	{
+		"id": "-1000025353",
+		"key": "politics_border_stop",
+		"en|ch|tc|kr": "Penjaga perbatasan menghadang jalan: \"Pemimpin aliansi area {0}, {1}, telah menyegel perbatasan. Tak ada yang boleh lewat.\""
+	},
+	{
+		"id": "-1000025355",
+		"key": "politics_border_fight",
+		"en|ch|tc|kr": "Terobos dengan bertarung"
+	},
+	{
+		"id": "-1000025356",
+		"key": "politics_border_portal",
+		"en|ch|tc|kr": "Perbatasan disegel oleh {0}."
+	},
+	{
+		"id": "-1000025357",
+		"key": "log_politics_area_leader",
+		"en|ch|tc|kr": "Area {0}: {1} dari {2} adalah pemimpin aliansi yang baru."
+	},
+	{
+		"id": "-1000025358",
+		"key": "log_politics_area_enacted",
+		"en|ch|tc|kr": "Area {0} memberlakukan {1}."
+	},
+	{
+		"id": "-1000025359",
+		"key": "log_politics_area_repealed",
+		"en|ch|tc|kr": "Area {0} mencabut {1}."
+	},
+	{
+		"id": "-1000025360",
+		"key": "log_politics_truce_broken",
+		"en|ch|tc|kr": "Kamu melanggar gencatan senjata area {0}: para penguasanya membencimu."
+	},
+	{
+		"id": "-1000025361",
+		"key": "log_politics_relief",
+		"en|ch|tc|kr": "Dana aliansi membayar {1} kepada {0} atas kerugiannya."
+	},
+	{
+		"id": "-1000025362",
+		"key": "log_politics_border_crossed",
+		"en|ch|tc|kr": "Kamu menerobos perbatasan tersegel area {0} dengan bertarung."
+	},
+	{
+		"id": "-1000025363",
+		"key": "politics_riot_ask",
+		"en|ch|tc|kr": "Kerusuhan pecah di {0} (stabilitas {1}): manusia fana menjarah pasar dan melawan penjaga. Apa perintah sang penguasa?"
+	},
+	{
+		"id": "-1000025364",
+		"key": "politics_riot_crush",
+		"en|ch|tc|kr": "Tumpas (manusia fana -{0}%, stabilitas +{1})"
+	},
+	{
+		"id": "-1000025365",
+		"key": "politics_riot_appease",
+		"en|ch|tc|kr": "Tenangkan mereka ({0:#,##0} dari anggaran, stabilitas +{1})"
+	},
+	{
+		"id": "-1000025366",
+		"key": "politics_riot_ignore",
+		"en|ch|tc|kr": "Biarkan padam sendiri (anggaran -{0}% dijarah)"
+	},
+	{
+		"id": "-1000025367",
+		"key": "log_politics_riot_0",
+		"en|ch|tc|kr": "Kerusuhan di {0} telah ditumpas."
+	},
+	{
+		"id": "-1000025368",
+		"key": "log_politics_riot_1",
+		"en|ch|tc|kr": "Para perusuh di {0} telah ditenangkan."
+	},
+	{
+		"id": "-1000025369",
+		"key": "log_politics_riot_2",
+		"en|ch|tc|kr": "Kerusuhan di {0} padam setelah menjarah kas."
+	},
+	{
+		"id": "-1000025370",
+		"key": "log_politics_plague",
+		"en|ch|tc|kr": "Wabah melanda {0}: tanpa Herbal Roh manusia fana mati."
+	},
+	{
+		"id": "-1000025371",
+		"key": "politics_wall_granite",
+		"en|ch|tc|kr": "Granit Biru kota: {0:#,##0} (stok {1:#,##0})."
+	},
+	{
+		"id": "-1000025372",
+		"key": "politics_wall_no_granite",
+		"en|ch|tc|kr": "Kota kekurangan Granit Biru: butuh {0:#,##0}, stok {1:#,##0} (Sumber daya & level: beli atau tunggu produksi)."
+	},
+	{
+		"id": "-1000025373",
+		"key": "politics_upkeep_line",
+		"en|ch|tc|kr": "Biaya per tahun: Herbal Roh {0:#,##0} (manusia fana; jika kurang: wabah), Besi Mistis {1:#,##0} untuk {2} penjaga ({3})"
+	},
+	{
+		"id": "-1000025374",
+		"key": "politics_upkeep_armed",
+		"en|ch|tc|kr": "bersenjata: penjaga x1,5, pertahanan x1,1"
+	},
+	{
+		"id": "-1000025375",
+		"key": "politics_upkeep_unarmed",
+		"en|ch|tc|kr": "tidak bersenjata: besi tidak cukup"
+	},
+	{
+		"id": "-1000025376",
+		"key": "siege_ask_war",
+		"en|ch|tc|kr": "{0} dikepung pasukan {1}: pertempuran berkecamuk di gerbangnya ({2} bulan sebelum ditentukan). Kamu memihak siapa?"
+	},
+	{
+		"id": "-1000025377",
+		"key": "siege_ask_wave",
+		"en|ch|tc|kr": "Gelombang monster mengepung {0}: temboknya masih bertahan ({2} bulan sebelum ditentukan). Maukah kamu membantu?"
+	},
+	{
+		"id": "-1000025378",
+		"key": "siege_ask_sect",
+		"en|ch|tc|kr": "{1} mengepung sekte {0} untuk menjadikannya bawahan ({2} bulan sebelum ditentukan). Kamu memihak siapa?"
+	},
+	{
+		"id": "-1000025379",
+		"key": "siege_help_def",
+		"en|ch|tc|kr": "Pertahankan {0}"
+	},
+	{
+		"id": "-1000025380",
+		"key": "siege_help_atk",
+		"en|ch|tc|kr": "Bertarung bersama {0}"
+	},
+	{
+		"id": "-1000025382",
+		"key": "siege_sect_saved",
+		"en|ch|tc|kr": "Kamu mematahkan pengepungan: {0} tetap bebas dari {1}."
+	},
+	{
+		"id": "-1000025383",
+		"key": "siege_sect_fell",
+		"en|ch|tc|kr": "Pengepungan berhasil: {0} kini bawahan {1}."
+	},
+	{
+		"id": "-1000025384",
+		"key": "log_siege_start",
+		"en|ch|tc|kr": "{1} mengepung {0}."
+	},
+	{
+		"id": "-1000025385",
+		"key": "log_siege_wave",
+		"en|ch|tc|kr": "Monster mengepung {0}."
+	},
+	{
+		"id": "-1000025386",
+		"key": "log_siege_sect_held",
+		"en|ch|tc|kr": "{0} bertahan dari pengepungan {1}."
+	},
+	{
+		"id": "-1000025387",
+		"key": "politics_election",
+		"en|ch|tc|kr": "Penguasa {0} wafat tanpa pewaris: dewan memilih {1}. Surat suaranya:"
+	},
+	{
+		"id": "-1000025388",
+		"key": "log_politics_elected",
+		"en|ch|tc|kr": "Dewan {0} memilih {1} sebagai penguasanya."
+	},
+	{
+		"id": "-1000025389",
+		"key": "politics_coup_master",
+		"en|ch|tc|kr": "Para penjagamu {1} bersekongkol merebut {0} darimu. Seorang pelayan setia membawakan surat-surat mereka kepadamu sebelum mereka bertindak."
+	},
+	{
+		"id": "-1000025391",
+		"key": "politics_coup_bribe",
+		"en|ch|tc|kr": "Suap mereka ({0:#,##0} dari anggaran)"
+	},
+	{
+		"id": "-1000025392",
+		"key": "log_politics_coup_bribed",
+		"en|ch|tc|kr": "Kamu menyuap para komplotan {0}."
+	},
+	{
+		"id": "-1000025393",
+		"key": "politics_coup_ask",
+		"en|ch|tc|kr": "{1} bersekongkol melawan {2}, penguasa {0}, dan ingin kamu ikut."
+	},
+	{
+		"id": "-1000025394",
+		"key": "politics_coup_join",
+		"en|ch|tc|kr": "Ikut komplotan"
+	},
+	{
+		"id": "-1000025395",
+		"key": "politics_coup_warn",
+		"en|ch|tc|kr": "Peringatkan penguasa"
+	},
+	{
+		"id": "-1000025396",
+		"key": "politics_coup_out",
+		"en|ch|tc|kr": "Jangan ikut campur"
+	},
+	{
+		"id": "-1000025397",
+		"key": "log_politics_coup_expelled",
+		"en|ch|tc|kr": "Kudeta di {0} gagal: kamu diusir dari dewan bersama para komplotan."
+	},
+	{
+		"id": "-1000025398",
+		"key": "log_politics_coup_won",
+		"en|ch|tc|kr": "Kudeta di {0}: {1} merebut kursi {2}."
+	},
+	{
+		"id": "-1000025399",
+		"key": "log_politics_coup_failed",
+		"en|ch|tc|kr": "Kudeta di {0} gagal: {1} diusir dari dewan."
+	},
+	{
+		"id": "-1000025400",
+		"key": "log_politics_coup_warned",
+		"en|ch|tc|kr": "Kamu memperingatkan {1} tentang persekongkolan di {0}: para komplotan diusir."
+	},
+	{
+		"id": "-1000025401",
+		"key": "log_politics_coup_crushed",
+		"en|ch|tc|kr": "Kamu menumpas para komplotan {0}: mereka diusir."
+	},
+	{
+		"id": "-1000025402",
+		"key": "log_politics_coup_lost",
+		"en|ch|tc|kr": "Para komplotan {0} menang: {1} merebut kursimu."
+	},
+	{
+		"id": "-1000025403",
+		"key": "politics_embezzle",
+		"en|ch|tc|kr": "Pembukuan {0} tidak cocok: {1} telah menggelapkan kas ({2:#,##0} hilang)."
+	},
+	{
+		"id": "-1000025404",
+		"key": "politics_embezzle_accuse",
+		"en|ch|tc|kr": "Tuduh dia di hadapan dewan"
+	},
+	{
+		"id": "-1000025405",
+		"key": "politics_embezzle_share",
+		"en|ch|tc|kr": "Ambil bagian agar tutup mulut ({0:#,##0})"
+	},
+	{
+		"id": "-1000025406",
+		"key": "politics_embezzle_quiet",
+		"en|ch|tc|kr": "Diam saja"
+	},
+	{
+		"id": "-1000025407",
+		"key": "merit_src_embezzle",
+		"en|ch|tc|kr": "Menutupi penggelap"
+	},
+	{
+		"id": "-1000025408",
+		"key": "log_politics_embezzle_share",
+		"en|ch|tc|kr": "Kamu menerima {2:#,##0} dari {1} untuk merahasiakan pencurian di {0}."
+	},
+	{
+		"id": "-1000025409",
+		"key": "log_politics_embezzle_caught",
+		"en|ch|tc|kr": "{1} tertangkap menggelapkan dana di {0} dan diusir."
+	},
+	{
+		"id": "-1000025410",
+		"key": "politics_trial",
+		"en|ch|tc|kr": "Pengadilan {1} di hadapan dewan {0}:"
+	},
+	{
+		"id": "-1000025411",
+		"key": "log_politics_trial_won",
+		"en|ch|tc|kr": "{1} dinyatakan bersalah di {0}: {2:#,##0} kembali ke kas."
+	},
+	{
+		"id": "-1000025412",
+		"key": "log_politics_trial_failed",
+		"en|ch|tc|kr": "Dewan {0} membebaskan {1}: ia tak akan lupa kamu menuduhnya."
+	},
+	{
+		"id": "-1000025413",
+		"key": "log_politics_refugees",
+		"en|ch|tc|kr": "{1:#,##0} manusia fana melarikan diri dari {0} setelah dikalahkan oleh {2}."
+	},
+	{
+		"id": "-1000025414",
+		"key": "politics_exile_back",
+		"en|ch|tc|kr": "{1}, penguasa yang kamu usir dari {0}, kembali dengan {2} pembunuh bayaran untuk merebut kembali kursinya."
+	},
+	{
+		"id": "-1000025415",
+		"key": "politics_exile_fight",
+		"en|ch|tc|kr": "Hadapi mereka"
+	},
+	{
+		"id": "-1000025416",
+		"key": "log_politics_exile_beaten",
+		"en|ch|tc|kr": "Kamu memukul mundur {1}, mantan penguasa {0}, untuk selamanya."
+	},
+	{
+		"id": "-1000025417",
+		"key": "log_politics_exile_won",
+		"en|ch|tc|kr": "{1} merebut kembali {0}: kamu kehilangan kursimu."
+	},
+	{
+		"id": "-1000025418",
+		"key": "politics_assassin",
+		"en|ch|tc|kr": "Seorang pembunuh yang dikirim {0} menyerang dari bayang-bayang: {1}!"
+	},
+	{
+		"id": "-1000025419",
+		"key": "politics_assassin_fight",
+		"en|ch|tc|kr": "Melawan balik"
+	},
+	{
+		"id": "-1000025420",
+		"key": "log_politics_assassin_beaten",
+		"en|ch|tc|kr": "Kamu membunuh atau mengusir pembunuh dari {0}."
+	},
+	{
+		"id": "-1000025421",
+		"key": "log_politics_assassin_lost",
+		"en|ch|tc|kr": "Pembunuh dari {0} melukaimu lalu kabur."
+	},
+	{
+		"id": "-1000025422",
+		"key": "politics_task_herbs",
+		"en|ch|tc|kr": "Kumpulkan Herbal Roh di lembah herbal ({0}, {1}) dan bawa ke {2}"
+	},
+	{
+		"id": "-1000025423",
+		"key": "politics_task_herbs_back",
+		"en|ch|tc|kr": "Bawa Herbal Roh kembali ke {2}"
+	},
+	{
+		"id": "-1000025424",
+		"key": "politics_herbs_gathered",
+		"en|ch|tc|kr": "Kamu sudah mengumpulkan Herbal Roh: bawa kembali ke {0} untuk melawan wabah."
+	},
+	{
+		"id": "-1000025425",
+		"key": "politics_err_spy_there",
+		"en|ch|tc|kr": "Kamu sudah punya mata-mata di kota ini."
+	},
+	{
+		"id": "-1000025426",
+		"key": "politics_err_no_spy",
+		"en|ch|tc|kr": "Tak ada penjaga kota ini yang cukup memercayaimu (butuh keakraban {1})."
+	},
+	{
+		"id": "-1000025427",
+		"key": "politics_err_money",
+		"en|ch|tc|kr": "Kamu butuh {0:#,##0} batu roh."
+	},
+	{
+		"id": "-1000025428",
+		"key": "politics_spy_button",
+		"en|ch|tc|kr": "Tanam mata-mata"
+	},
+	{
+		"id": "-1000025429",
+		"key": "politics_intel_button",
+		"en|ch|tc|kr": "Intelijen"
+	},
+	{
+		"id": "-1000025432",
+		"key": "politics_intel_title",
+		"en|ch|tc|kr": "Intelijen"
+	},
+	{
+		"id": "-1000025430",
+		"key": "politics_spy_confirm",
+		"en|ch|tc|kr": "Bayar {0} {1:#,##0} batu roh untuk melaporkan dewan? Mata-mata tertangkap dengan peluang {2}% per tahun."
+	},
+	{
+		"id": "-1000025431",
+		"key": "politics_spy_planted",
+		"en|ch|tc|kr": "{0} akan mengirimimu kabar tentang dewan."
+	},
+	{
+		"id": "-1000025433",
+		"key": "politics_intel_head",
+		"en|ch|tc|kr": "Yang diceritakan {1} tentang {0}:"
+	},
+	{
+		"id": "-1000025434",
+		"key": "politics_intel_master",
+		"en|ch|tc|kr": "Penguasa: {0} (keakraban denganmu {1}) - anggaran {2:#,##0} - stabilitas {3}"
+	},
+	{
+		"id": "-1000025435",
+		"key": "politics_intel_stocks",
+		"en|ch|tc|kr": "Stok: {0}"
+	},
+	{
+		"id": "-1000025436",
+		"key": "politics_intel_policies",
+		"en|ch|tc|kr": "Kebijakan: {0}"
+	},
+	{
+		"id": "-1000025437",
+		"key": "politics_intel_vassals",
+		"en|ch|tc|kr": "Bawahan: {0} - junjungan: {1}"
+	},
+	{
+		"id": "-1000025438",
+		"key": "politics_intel_plot",
+		"en|ch|tc|kr": "Persekongkolan sedang disusun melawan penguasa: {0}."
+	},
+	{
+		"id": "-1000025439",
+		"key": "politics_intel_calm",
+		"en|ch|tc|kr": "Dewan tenang."
+	},
+	{
+		"id": "-1000025440",
+		"key": "log_politics_spy",
+		"en|ch|tc|kr": "{1} kini memata-matai {0} untukmu."
+	},
+	{
+		"id": "-1000025441",
+		"key": "log_politics_spy_warned",
+		"en|ch|tc|kr": "Mata-matamu {0} memperingatkan {2} tentang serangan {1}."
+	},
+	{
+		"id": "-1000025442",
+		"key": "log_politics_spy_caught",
+		"en|ch|tc|kr": "Mata-matamu {0} tertangkap di {1}: penguasanya tak akan lupa."
+	},
+	{
+		"id": "-1000025443",
+		"key": "log_politics_marriage",
+		"en|ch|tc|kr": "{0} dari {1} menikahi {2} dari {3}: kedua kota pun terikat."
+	},
+	{
+		"id": "-1000025444",
+		"key": "politics_marriage_ask",
+		"en|ch|tc|kr": "{0}, penguasa {1}, meminang anakmu {3} untuk {2}: pernikahan untuk mengikat kota kalian."
+	},
+	{
+		"id": "-1000025445",
+		"key": "politics_marriage_accept",
+		"en|ch|tc|kr": "Terima perjodohan"
+	},
+	{
+		"id": "-1000025447",
+		"key": "log_politics_marriage_refused",
+		"en|ch|tc|kr": "Kamu menolak perjodohan yang ditawarkan {0} dari {1}."
+	},
+	{
+		"id": "-1000025448",
+		"key": "politics_tournament",
+		"en|ch|tc|kr": "Festival {0} mengadakan turnamen: {1} adalah juara yang harus dikalahkan (hadiah {2:#,##0} batu roh)."
+	},
+	{
+		"id": "-1000025449",
+		"key": "politics_tournament_enter",
+		"en|ch|tc|kr": "Ikut turnamen"
+	},
+	{
+		"id": "-1000025450",
+		"key": "politics_tournament_watch",
+		"en|ch|tc|kr": "Menonton saja"
+	},
+	{
+		"id": "-1000025451",
+		"key": "log_politics_tournament_won",
+		"en|ch|tc|kr": "Kamu memenangkan turnamen {0} ({1:#,##0} batu roh)."
+	},
+	{
+		"id": "-1000025452",
+		"key": "log_politics_tournament_lost",
+		"en|ch|tc|kr": "Kamu kalah di turnamen {0}."
+	},
+	{
+		"id": "-1000025453",
+		"key": "politics_err_no_conflicts",
+		"en|ch|tc|kr": "Tidak ada konflik kota di area ini: hanya ada satu kota."
+	},
+	{
+		"id": "-1000025454",
+		"key": "log_clan_goods",
+		"en|ch|tc|kr": "Harta klan: {0} memberi {1} harta dari rumah-rumahnya ({2})."
+	},
+	{
+		"id": "-1000025455",
+		"key": "politics_frame",
+		"en|ch|tc|kr": "{0}: di aula, {1} menuduhmu di hadapan dewan mencuri dari kas - buku besar palsu di tanganmu. Kota memasang hadiah atas dirimu; dewan akan mengadilimu dalam {2} bulan.\nSeorang pria bereputasi buruk terlihat bersembunyi di ({3}, {4}): si pemalsu?"
+	},
+	{
+		"id": "-1000025456",
+		"key": "politics_frame_ok",
+		"en|ch|tc|kr": "Akan kubersihkan namaku"
+	},
+	{
+		"id": "-1000025457",
+		"key": "log_politics_framed",
+		"en|ch|tc|kr": "{0}: {1} menuduhmu mencuri di hadapan dewan (sebuah fitnah)."
+	},
+	{
+		"id": "-1000025458",
+		"key": "log_politics_frame_bounty_dropped",
+		"en|ch|tc|kr": "Hadiah untuk {0} ditarik ({1:#,##0} dikembalikan ke {2})."
+	},
+	{
+		"id": "-1000025459",
+		"key": "politics_err_no_charge",
+		"en|ch|tc|kr": "Tidak ada tuduhan terhadapmu di sini."
+	},
+	{
+		"id": "-1000025460",
+		"key": "politics_err_bribes",
+		"en|ch|tc|kr": "Saksi yang tersisa tak bisa disuap (paling banyak {0})."
+	},
+	{
+		"id": "-1000025461",
+		"key": "merit_src_bribe",
+		"en|ch|tc|kr": "menyuap saksi"
+	},
+	{
+		"id": "-1000025462",
+		"key": "log_politics_bribed",
+		"en|ch|tc|kr": "{0}: seorang saksi disuap ({1:#,##0} batu roh); bukti kini {2}."
+	},
+	{
+		"id": "-1000025463",
+		"key": "log_politics_confessed",
+		"en|ch|tc|kr": "{0}: kamu mengakui tuduhan itu (denda {1:#,##0}, separuh kontribusimu)."
+	},
+	{
+		"id": "-1000025464",
+		"key": "politics_forger",
+		"en|ch|tc|kr": "{0} bersembunyi di sini - pria yang memalsukan buku besar terhadapmu di {1}. Tangkap dan paksa ia bicara?"
+	},
+	{
+		"id": "-1000025465",
+		"key": "politics_forger_fight",
+		"en|ch|tc|kr": "Tangkap dia"
+	},
+	{
+		"id": "-1000025467",
+		"key": "log_politics_forger_caught",
+		"en|ch|tc|kr": "{0}: si pemalsu tertangkap dan mengaku - {1} yang memerintahkan fitnah itu (sebuah bukti)."
+	},
+	{
+		"id": "-1000025468",
+		"key": "log_politics_forger_escaped",
+		"en|ch|tc|kr": "{0}: si pemalsu kabur; kini ia bersembunyi di ({1}, {2})."
+	},
+	{
+		"id": "-1000025469",
+		"key": "politics_trial_guilty",
+		"en|ch|tc|kr": "Dewan {0} menyatakanmu bersalah (bukti {1}): kamu kehilangan kursi dan kontribusimu; hadiah buronan tetap berlaku.\n{2}"
+	},
+	{
+		"id": "-1000025470",
+		"key": "politics_trial_acquitted",
+		"en|ch|tc|kr": "Dewan {0} membebaskanmu (bukti {1}): hadiah buronan ditarik.\n{2}"
+	},
+	{
+		"id": "-1000025471",
+		"key": "politics_ballot_guilty",
+		"en|ch|tc|kr": "{0}: bersalah ({1})"
+	},
+	{
+		"id": "-1000025472",
+		"key": "politics_ballot_innocent",
+		"en|ch|tc|kr": "{0}: tidak bersalah ({1})"
+	},
+	{
+		"id": "-1000025473",
+		"key": "log_politics_frame_guilty",
+		"en|ch|tc|kr": "{0}: dinyatakan bersalah atas tuduhan palsu, kamu dikeluarkan dari dewan."
+	},
+	{
+		"id": "-1000025474",
+		"key": "log_politics_frame_acquitted",
+		"en|ch|tc|kr": "{0}: dibebaskan dari tuduhan palsu."
+	},
+	{
+		"id": "-1000025475",
+		"key": "log_politics_frame_exposed",
+		"en|ch|tc|kr": "{0}: fitnah itu terbongkar - {1} dalangnya (sebuah bukti)."
+	},
+	{
+		"id": "-1000025476",
+		"key": "politics_bandits",
+		"en|ch|tc|kr": "Di tengah jalan menuju {1}, para bandit menghadang: {0}. \"Tinggalkan muatannya dan pergilah.\""
+	},
+	{
+		"id": "-1000025477",
+		"key": "politics_bandits_fight",
+		"en|ch|tc|kr": "Bertarung demi muatan"
+	},
+	{
+		"id": "-1000025478",
+		"key": "politics_bandits_yield",
+		"en|ch|tc|kr": "Serahkan muatannya"
+	},
+	{
+		"id": "-1000025479",
+		"key": "log_politics_cargo_lost",
+		"en|ch|tc|kr": "{0}: muatan hilang dirampas bandit ({1}); -{2} kontribusi."
+	},
+	{
+		"id": "-1000025480",
+		"key": "log_politics_bandits_beaten",
+		"en|ch|tc|kr": "Para bandit di jalan menuju {0} dipukul mundur: pengawalan akan dibayar lebih."
+	},
+	{
+		"id": "-1000025481",
+		"key": "politics_seize_outcasts",
+		"en|ch|tc|kr": "Kaum terbuang kota akan bertarung di sisimu: {0}."
+	},
+	{
+		"id": "-1000025482",
+		"key": "politics_outcasts_seated",
+		"en|ch|tc|kr": "{0} kaum terbuang yang bertarung di sisimu mendapat kursi di dewanmu."
+	},
+	{
+		"id": "-1000025483",
+		"key": "log_politics_outcasts_seated",
+		"en|ch|tc|kr": "{0}: {1} kaum terbuang yang bertarung di sisimu duduk di dewan."
+	},
+	{
+		"id": "-1000025484",
+		"key": "politics_alliance_submit",
+		"en|ch|tc|kr": "Tunduk: menjadi bawahan {0} (upeti {1} %, diawasi)"
+	},
+	{
+		"id": "-1000025485",
+		"key": "politics_alliance_submitted",
+		"en|ch|tc|kr": "{0} tunduk kepada {1}: bawahan yang membayar {2} % pendapatannya, kebijakannya diawasi. Aliansi mundur - selama ikatan bertahan."
+	},
+	{
+		"id": "-1000025486",
+		"key": "log_politics_submitted_alliance",
+		"en|ch|tc|kr": "{0} tunduk kepada {1} sebagai bawahannya; aliansi mundur."
+	},
+	{
+		"id": "-1000025487",
+		"key": "politics_submit_broken",
+		"en|ch|tc|kr": "Ikatan {0} dengan junjungannya putus: aliansi kaum lurus berkumpul lagi (sekitar {1} bulan)."
+	},
+	{
+		"id": "-1000025488",
+		"key": "log_politics_submit_broken",
+		"en|ch|tc|kr": "{0}: bukan lagi bawahan - aliansi kaum lurus berkumpul lagi."
+	},
+	{
+		"id": "-1000025489",
+		"key": "politics_supervisor",
+		"en|ch|tc|kr": "Utusan {0}: \"Perbuatan penguasa {1} makin gelap. Junjungan kami menuntut denda {2:#,##0} - atau ikatan di antara kita berakhir.\""
+	},
+	{
+		"id": "-1000025490",
+		"key": "politics_supervisor_pay",
+		"en|ch|tc|kr": "Bayar denda"
+	},
+	{
+		"id": "-1000025492",
+		"key": "log_politics_supervisor_paid",
+		"en|ch|tc|kr": "{0}: denda {1:#,##0} dibayar kepada junjungan."
+	},
+	{
+		"id": "-1000025493",
+		"key": "log_politics_supervisor_refused",
+		"en|ch|tc|kr": "{0} menolak denda dari {1}: ikatan putus."
+	},
+	{
+		"id": "-1000025494",
+		"key": "politics_cause_none",
+		"en|ch|tc|kr": "tanpa alasan yang sah"
+	},
+	{
+		"id": "-1000025495",
+		"key": "politics_cause_hatred",
+		"en|ch|tc|kr": "kebencian mendalam antarpenguasa"
+	},
+	{
+		"id": "-1000025496",
+		"key": "politics_cause_spot",
+		"en|ch|tc|kr": "urat bijih atau lembah herbalnya berada dalam klaim kita"
+	},
+	{
+		"id": "-1000025497",
+		"key": "politics_cause_rebel",
+		"en|ch|tc|kr": "ia memberontak terhadap kita"
+	},
+	{
+		"id": "-1000025498",
+		"key": "politics_cause_grudge",
+		"en|ch|tc|kr": "ia menyerang kita"
+	},
+	{
+		"id": "-1000025499",
+		"key": "politics_cause_usurper",
+		"en|ch|tc|kr": "penguasanya merebutnya dengan paksa"
+	},
+	{
+		"id": "-1000025500",
+		"key": "politics_cause_line",
+		"en|ch|tc|kr": "Alasan sah: {0}."
+	},
+	{
+		"id": "-1000025501",
+		"key": "politics_cause_none_warn",
+		"en|ch|tc|kr": "Tanpa alasan sah: para penguasa di area akan membenci penguasamu (+{0}), stabilitas kotamu -{1}."
+	},
+	{
+		"id": "-1000025502",
+		"key": "log_politics_no_cause",
+		"en|ch|tc|kr": "{0} menyerang {1} tanpa alasan sah: area itu murka."
+	},
+	{
+		"id": "-1000025503",
+		"key": "politics_torn",
+		"en|ch|tc|kr": "{1}, tempatmu duduk di dewan, mengepung {0}, sektemu. Keduanya memanggilmu."
+	},
+	{
+		"id": "-1000025504",
+		"key": "politics_torn_sect",
+		"en|ch|tc|kr": "Berpihak pada {0} (tinggalkan dewan)"
+	},
+	{
+		"id": "-1000025505",
+		"key": "politics_torn_town",
+		"en|ch|tc|kr": "Berpihak pada {0} (tinggalkan sekte)"
+	},
+	{
+		"id": "-1000025506",
+		"key": "politics_torn_neither",
+		"en|ch|tc|kr": "Tidak memihak"
+	},
+	{
+		"id": "-1000025507",
+		"key": "log_politics_torn_sect",
+		"en|ch|tc|kr": "Kamu berpihak pada {0} melawan {1}: kamu meninggalkan dewannya."
+	},
+	{
+		"id": "-1000025508",
+		"key": "log_politics_torn_town",
+		"en|ch|tc|kr": "Kamu berpihak pada {1} melawan {0}: kamu meninggalkan sekte."
+	},
+	{
+		"id": "-1000025509",
+		"key": "log_politics_torn_neither",
+		"en|ch|tc|kr": "Kamu tidak memihak antara {0} dan {1}: keduanya kurang menghargaimu."
+	},
+	{
+		"id": "-1000025510",
+		"key": "log_politics_sect_pills",
+		"en|ch|tc|kr": "Sekte bawahan {0} mengirim pil-pilnya: {1}."
+	},
+	{
+		"id": "-1000025511",
+		"key": "politics_charge_line",
+		"en|ch|tc|kr": "Dituduh oleh {0}: bukti {1} / 100, sidang dalam {2} bulan"
+	},
+	{
+		"id": "-1000025512",
+		"key": "politics_charge_forger",
+		"en|ch|tc|kr": "Si pemalsu bersembunyi di ({0}, {1}): tangkap dia untuk membersihkan namamu."
+	},
+	{
+		"id": "-1000025513",
+		"key": "politics_charge_forger_caught",
+		"en|ch|tc|kr": "Si pemalsu tertangkap: pengakuannya ada di tanganmu."
+	},
+	{
+		"id": "-1000025514",
+		"key": "politics_bribe_confirm",
+		"en|ch|tc|kr": "Suap saksi seharga {0:#,##0} batu roh? Bukti -{1}; karma -{2}."
+	},
+	{
+		"id": "-1000025515",
+		"key": "politics_bribe_btn",
+		"en|ch|tc|kr": "Suap saksi ({0}/{1})"
+	},
+	{
+		"id": "-1000025516",
+		"key": "politics_confess_confirm",
+		"en|ch|tc|kr": "Mengaku? Denda {0} % dari batu rohmu dan {1} % dari kontribusimu; kamu tetap memegang kursi dan hadiah buronan ditarik."
+	},
+	{
+		"id": "-1000025517",
+		"key": "politics_confess_btn",
+		"en|ch|tc|kr": "Mengaku"
+	}
+]

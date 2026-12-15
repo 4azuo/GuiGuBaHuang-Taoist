@@ -1,0 +1,1037 @@
+[
+	{
+		"id": "-1000001001",
+		"key": "smcfgs001",
+		"en|ch|tc|kr": "SAL"
+	},
+	{
+		"id": "-1000001207",
+		"key": "smcfgs207",
+		"en|ch|tc|kr": "Ev vergisi"
+	},
+	{
+		"id": "-1000001110",
+		"key": "smcfgs110",
+		"en|ch|tc|kr": "Taoist"
+	},
+	{
+		"id": "-1000001132",
+		"key": "smcfgs132",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000001193",
+		"key": "smcfgs193",
+		"en|ch|tc|kr": "Erdem yok"
+	},
+	{
+		"id": "-1000001182",
+		"key": "sm_records_title",
+		"en|ch|tc|kr": "Puan kayıtları"
+	},
+	{
+		"id": "-1000001000",
+		"key": "smcfgs000",
+		"en|ch|tc|kr": "Canavar:"
+	},
+	{
+		"id": "-1000001002",
+		"key": "smcfgs002",
+		"en|ch|tc|kr": "SAV"
+	},
+	{
+		"id": "-1000001003",
+		"key": "smcfgs003",
+		"en|ch|tc|kr": "Maks HP"
+	},
+	{
+		"id": "-1000001004",
+		"key": "smcfgs004",
+		"en|ch|tc|kr": "Temel"
+	},
+	{
+		"id": "-1000001005",
+		"key": "smcfgs005",
+		"en|ch|tc|kr": "(Kılıç, Pala, Mızrak, Yumruk, Parmak, Avuç, Ateş, Su, Yıldırım, Ağaç, Rüzgâr, Toprak dahil)"
+	},
+	{
+		"id": "-1000001006",
+		"key": "smcfgs006",
+		"en|ch|tc|kr": "Özel Canavar Oranı"
+	},
+	{
+		"id": "-1000001007",
+		"key": "smcfgs007",
+		"en|ch|tc|kr": "Ekonomi:"
+	},
+	{
+		"id": "-1000001008",
+		"key": "smcfgs008",
+		"en|ch|tc|kr": "Vergi Oranı"
+	},
+	{
+		"id": "-1000001009",
+		"key": "smcfgs009",
+		"en|ch|tc|kr": "Enflasyon Oranı"
+	},
+	{
+		"id": "-1000001010",
+		"key": "smcfgs010",
+		"en|ch|tc|kr": "İnşa Maliyeti"
+	},
+	{
+		"id": "-1000001011",
+		"key": "smcfgs011",
+		"en|ch|tc|kr": "Banka Hesabı Maliyeti"
+	},
+	{
+		"id": "-1000001012",
+		"key": "smcfgs012",
+		"en|ch|tc|kr": "Banka Ücreti"
+	},
+	{
+		"id": "-1000001013",
+		"key": "smcfgs013",
+		"en|ch|tc|kr": "Arıtma Maliyeti"
+	},
+	{
+		"id": "-1000001014",
+		"key": "smcfgs014",
+		"en|ch|tc|kr": "Tarikat Takas Ücreti"
+	},
+	{
+		"id": "-1000001015",
+		"key": "smcfgs015",
+		"en|ch|tc|kr": "Eşya Değeri"
+	},
+	{
+		"id": "-1000001016",
+		"key": "smcfgs016",
+		"en|ch|tc|kr": "NPC:"
+	},
+	{
+		"id": "-1000001017",
+		"key": "smcfgs017",
+		"en|ch|tc|kr": "Büyüme Oranı"
+	},
+	{
+		"id": "-1000001018",
+		"key": "smcfgs018",
+		"en|ch|tc|kr": "Çeşitli:"
+	},
+	{
+		"id": "-1000001019",
+		"key": "smcfgs019",
+		"en|ch|tc|kr": "Seviye Atlama EXP"
+	},
+	{
+		"id": "-1000001020",
+		"key": "smcfgs020",
+		"en|ch|tc|kr": "Sistemler:"
+	},
+	{
+		"id": "-1000001021",
+		"key": "smcfgs021",
+		"en|ch|tc|kr": "Kaydet Düğmesini Gizle"
+	},
+	{
+		"id": "-1000001022",
+		"key": "smcfgs022",
+		"en|ch|tc|kr": "Yeniden Yükle Düğmesini Gizle"
+	},
+	{
+		"id": "-1000001023",
+		"key": "smcfgs023",
+		"en|ch|tc|kr": "Tek can"
+	},
+	{
+		"id": "-1000001024",
+		"key": "smcfgs024",
+		"en|ch|tc|kr": "Savaş Haritasını Gizle"
+	},
+	{
+		"id": "-1000001025",
+		"key": "smcfgs025",
+		"en|ch|tc|kr": "Öncelikli Kader Seviyesi"
+	},
+	{
+		"id": "-1000001026",
+		"key": "smcfgs026",
+		"en|ch|tc|kr": "Varsayılan"
+	},
+	{
+		"id": "-1000001044",
+		"key": "smcfgs044",
+		"en|ch|tc|kr": "Varsayılan"
+	},
+	{
+		"id": "-1000001027",
+		"key": "smcfgs027",
+		"en|ch|tc|kr": "Beyaz"
+	},
+	{
+		"id": "-1000001028",
+		"key": "smcfgs028",
+		"en|ch|tc|kr": "Yeşil"
+	},
+	{
+		"id": "-1000001029",
+		"key": "smcfgs029",
+		"en|ch|tc|kr": "Mavi"
+	},
+	{
+		"id": "-1000001030",
+		"key": "smcfgs030",
+		"en|ch|tc|kr": "Mor"
+	},
+	{
+		"id": "-1000001031",
+		"key": "smcfgs031",
+		"en|ch|tc|kr": "Sarı"
+	},
+	{
+		"id": "-1000001032",
+		"key": "smcfgs032",
+		"en|ch|tc|kr": "Kırmızı"
+	},
+	{
+		"id": "-1000001033",
+		"key": "smcfgs033",
+		"en|ch|tc|kr": "Portal Yalnızca Büyük Şehir ve Tarikatta"
+	},
+	{
+		"id": "-1000001034",
+		"key": "smcfgs034",
+		"en|ch|tc|kr": "Tarikat Takası Yok"
+	},
+	{
+		"id": "-1000001035",
+		"key": "smcfgs035",
+		"en|ch|tc|kr": "Yeniden Doğuş Yok"
+	},
+	{
+		"id": "-1000001036",
+		"key": "smcfgs036",
+		"en|ch|tc|kr": "Doğal Yükselmeye İzin Ver"
+	},
+	{
+		"id": "-1000001037",
+		"key": "smcfgs037",
+		"en|ch|tc|kr": "(Bu yolla nitelik/özelliklerin artmaz)"
+	},
+	{
+		"id": "-1000001038",
+		"key": "smcfgs038",
+		"en|ch|tc|kr": "Patronların Kalkanı Var"
+	},
+	{
+		"id": "-1000001039",
+		"key": "smcfgs039",
+		"en|ch|tc|kr": "Savaşlardan Büyüme Yok"
+	},
+	{
+		"id": "-1000001040",
+		"key": "smcfgs040",
+		"en|ch|tc|kr": "Savaşlardan EXP Yok"
+	},
+	{
+		"id": "-1000001041",
+		"key": "smcfgs041",
+		"en|ch|tc|kr": "Trainer'ı Etkinleştir"
+	},
+	{
+		"id": "-1000001042",
+		"key": "smcfgs042",
+		"en|ch|tc|kr": "(Bu seçeneği kullanmanız önerilmez! Oyun içi kısayol: 【Ctrl+1】)"
+	},
+	{
+		"id": "-1000001043",
+		"key": "smcfgs043",
+		"en|ch|tc|kr": "Toplam puan: {0}P"
+	},
+	{
+		"id": "-1000001045",
+		"key": "smcfgs045",
+		"en|ch|tc|kr": "Seviye"
+	},
+	{
+		"id": "-1000001046",
+		"key": "smcfgs046",
+		"en|ch|tc|kr": "Bu ayarları uygulamak için yeni bir oyun başlatman gerekiyor!"
+	},
+	{
+		"id": "-1000001047",
+		"key": "smcfgs047",
+		"en|ch|tc|kr": "NPC Sayısı"
+	},
+	{
+		"id": "-1000001048",
+		"key": "smcfgs048",
+		"en|ch|tc|kr": "(Tahmini: RAM ~{0} MB, ayda ~{1} sn)"
+	},
+	{
+		"id": "-1000001049",
+		"key": "smcfgs049",
+		"en|ch|tc|kr": "(Kalkan, Patlama ve Çoğalma dahil)"
+	},
+	{
+		"id": "-1000001050",
+		"key": "smcfgs050",
+		"en|ch|tc|kr": "Şehirler Zamanla Gelişsin"
+	},
+	{
+		"id": "-1000001051",
+		"key": "smcfgs051",
+		"en|ch|tc|kr": "Büyüme hızı"
+	},
+	{
+		"id": "-1000001052",
+		"key": "smcfgs052",
+		"en|ch|tc|kr": "(Oyuncu, NPC ve canavarlar dahil)"
+	},
+	{
+		"id": "-1000001053",
+		"key": "smcfgs053",
+		"en|ch|tc|kr": "her {1} ayda ({0}P)"
+	},
+	{
+		"id": "-1000001054",
+		"key": "smcfgs054",
+		"en|ch|tc|kr": "Ayarları Dışa Aktar"
+	},
+	{
+		"id": "-1000001055",
+		"key": "smcfgs055",
+		"en|ch|tc|kr": "Ayarları İçe Aktar"
+	},
+	{
+		"id": "-1000001056",
+		"key": "smcfgs056",
+		"en|ch|tc|kr": "Ölünce Eşya Kaybı"
+	},
+	{
+		"id": "-1000001057",
+		"key": "smcfgs057",
+		"en|ch|tc|kr": "(İlk Şehri Dahil Et)"
+	},
+	{
+		"id": "-1000001058",
+		"key": "smcfgs058",
+		"en|ch|tc|kr": "Canavarlar Oyuncuya Bağlı"
+	},
+	{
+		"id": "-1000001059",
+		"key": "smcfgs059",
+		"en|ch|tc|kr": "Yenilgiden Sonra Otomatik Kayıt"
+	},
+	{
+		"id": "-1000001060",
+		"key": "smcfgs060",
+		"en|ch|tc|kr": "(İyileşmeden sonra kaydedilir: koma veya bir ay)"
+	},
+	{
+		"id": "-1000001101",
+		"key": "smcfgs101",
+		"en|ch|tc|kr": "%{1} ({0}P)"
+	},
+	{
+		"id": "-1000001102",
+		"key": "smcfgs102",
+		"en|ch|tc|kr": "({0} P)"
+	},
+	{
+		"id": "-1000001103",
+		"key": "smcfgs103",
+		"en|ch|tc|kr": "{1} ({0}P)"
+	},
+	{
+		"id": "-1000001104",
+		"key": "smcfgs104",
+		"en|ch|tc|kr": "Başlangıç"
+	},
+	{
+		"id": "-1000001105",
+		"key": "smcfgs105",
+		"en|ch|tc|kr": "Power Up: her yönde uzmanlaşmış bir karakter.\nSpeed Up: hızda uzmanlaşmış bir karakter.\nTaoist: büyüde uzmanlaşmış bir karakter.\nPro Atk: saldırıda uzmanlaşmış bir karakter.\nPro Def: savunmada uzmanlaşmış bir karakter.\nMelek: savunma ve korumaya odaklı iyi kalpli bir melek.\nKötü: herkesin uzak durduğu, saldırıya odaklı bir iblis.\nTüccar: başkalarını servetiyle ezen bir tacir."
+	},
+	{
+		"id": "-1000001106",
+		"key": "smcfgs106",
+		"en|ch|tc|kr": "Oyuncu Rolü"
+	},
+	{
+		"id": "-1000001107",
+		"key": "smcfgs107",
+		"en|ch|tc|kr": "Rastgele"
+	},
+	{
+		"id": "-1000001163",
+		"key": "smcfgs163",
+		"en|ch|tc|kr": "Rastgele"
+	},
+	{
+		"id": "-1000001108",
+		"key": "smcfgs108",
+		"en|ch|tc|kr": "Power Up"
+	},
+	{
+		"id": "-1000001109",
+		"key": "smcfgs109",
+		"en|ch|tc|kr": "Speed Up"
+	},
+	{
+		"id": "-1000001111",
+		"key": "smcfgs111",
+		"en|ch|tc|kr": "Pro Atk"
+	},
+	{
+		"id": "-1000001112",
+		"key": "smcfgs112",
+		"en|ch|tc|kr": "Pro Def"
+	},
+	{
+		"id": "-1000001113",
+		"key": "smcfgs113",
+		"en|ch|tc|kr": "Melek"
+	},
+	{
+		"id": "-1000001114",
+		"key": "smcfgs114",
+		"en|ch|tc|kr": "Kötü"
+	},
+	{
+		"id": "-1000001115",
+		"key": "smcfgs115",
+		"en|ch|tc|kr": "Tüccar"
+	},
+	{
+		"id": "-1000001116",
+		"key": "smcfgs116",
+		"en|ch|tc|kr": "Pazar Eşyaları"
+	},
+	{
+		"id": "-1000001117",
+		"key": "smcfgs117",
+		"en|ch|tc|kr": "NPC Katılma Oranı"
+	},
+	{
+		"id": "-1000001118",
+		"key": "smcfgs118",
+		"en|ch|tc|kr": "Saldırıya Uğrama Oranı"
+	},
+	{
+		"id": "-1000001119",
+		"key": "smcfgs119",
+		"en|ch|tc|kr": "(Uyarı: Bu özellik çok RAM tüketir ve takılmalara neden olabilir)"
+	},
+	{
+		"id": "-1000001120",
+		"key": "smcfgs120",
+		"en|ch|tc|kr": "Kayıt Verisi"
+	},
+	{
+		"id": "-1000001121",
+		"key": "smcfgs121",
+		"en|ch|tc|kr": "Mod Ayarları"
+	},
+	{
+		"id": "-1000001122",
+		"key": "smcfgs122",
+		"en|ch|tc|kr": "Vergi Yok"
+	},
+	{
+		"id": "-1000001123",
+		"key": "smcfgs123",
+		"en|ch|tc|kr": "Pazar Eşyası Yok"
+	},
+	{
+		"id": "-1000001124",
+		"key": "smcfgs124",
+		"en|ch|tc|kr": "Takipçi Yok"
+	},
+	{
+		"id": "-1000001125",
+		"key": "smcfgs125",
+		"en|ch|tc|kr": "Qi Gelişimi Yok"
+	},
+	{
+		"id": "-1000001126",
+		"key": "smcfgs126",
+		"en|ch|tc|kr": "(NPC'ler yine de vergi ödemek zorunda)"
+	},
+	{
+		"id": "-1000001127",
+		"key": "smcfgs127",
+		"en|ch|tc|kr": "Hardcore:"
+	},
+	{
+		"id": "-1000001128",
+		"key": "smcfgs128",
+		"en|ch|tc|kr": "(Bu ayar aylık işlem süresini etkiler)"
+	},
+	{
+		"id": "-1000001129",
+		"key": "smcfgs129",
+		"en|ch|tc|kr": "Ölünce/Yenilince Ömür Kaybı"
+	},
+	{
+		"id": "-1000001130",
+		"key": "smcfgs130",
+		"en|ch|tc|kr": "Şehir Başına Maks Satıcı"
+	},
+	{
+		"id": "-1000001131",
+		"key": "smcfgs131",
+		"en|ch|tc|kr": "Satılan Eşya Başına Maks Alıcı"
+	},
+	{
+		"id": "-1000001133",
+		"key": "smcfgs133",
+		"en|ch|tc|kr": "Satıcı Başına Maks Eşya"
+	},
+	{
+		"id": "-1000001134",
+		"key": "smcfgs134",
+		"en|ch|tc|kr": "Yalnızca Mevcut/Yakın Bölgede Etkin"
+	},
+	{
+		"id": "-1000001135",
+		"key": "smcfgs135",
+		"en|ch|tc|kr": "(İşlemi hızlandırır ama NPC'leri etkiler)"
+	},
+	{
+		"id": "-1000001136",
+		"key": "smcfgs136",
+		"en|ch|tc|kr": "Şehir Savaşından Sonra Binaları Yık"
+	},
+	{
+		"id": "-1000001137",
+		"key": "smcfgs137",
+		"en|ch|tc|kr": "İlahi Silah Onarımına İzin Ver"
+	},
+	{
+		"id": "-1000001138",
+		"key": "smcfgs138",
+		"en|ch|tc|kr": "Tüm İşlevler En Yakın Birimlere Uygulanır"
+	},
+	{
+		"id": "-1000001139",
+		"key": "smcfgs139",
+		"en|ch|tc|kr": "Ölünce Para Kaybı"
+	},
+	{
+		"id": "-1000001150",
+		"key": "smcfgs150",
+		"en|ch|tc|kr": "Ek özellikler"
+	},
+	{
+		"id": "-1000001151",
+		"key": "smcfgs151",
+		"en|ch|tc|kr": "Rastgele karşılaşma yok"
+	},
+	{
+		"id": "-1000001152",
+		"key": "smcfgs152",
+		"en|ch|tc|kr": "Banka kredisi yok"
+	},
+	{
+		"id": "-1000001153",
+		"key": "smcfgs153",
+		"en|ch|tc|kr": "Pazar alım emri yok"
+	},
+	{
+		"id": "-1000001154",
+		"key": "smcfgs154",
+		"en|ch|tc|kr": "Ödül yok (aranıyor ilanları)"
+	},
+	{
+		"id": "-1000001155",
+		"key": "smcfgs155",
+		"en|ch|tc|kr": "Bu özellikler varsayılan olarak açıktır. Birini kapatmak zorluk puanını değiştirir: yardım eden bir özellik olmadan daha zor (krediler, karşılaşmalar, aile), zarar veren bir özellik olmadan daha kolay (ödüller, zorunlu inziva). Birini kapatmak zaten süren şeyleri korur (bir kredi yine ödenebilir, mevcut emirler yine karşılanır)."
+	},
+	{
+		"id": "-1000001156",
+		"key": "smcfgs156",
+		"en|ch|tc|kr": "İnziva olayı yok"
+	},
+	{
+		"id": "-1000001157",
+		"key": "smcfgs157",
+		"en|ch|tc|kr": "Zorunlu inziva yok"
+	},
+	{
+		"id": "-1000001158",
+		"key": "smcfgs158",
+		"en|ch|tc|kr": "Aile sistemi yok (doğumlar)"
+	},
+	{
+		"id": "-1000001160",
+		"key": "smcfgs160",
+		"en|ch|tc|kr": "Çocuğun soyadı"
+	},
+	{
+		"id": "-1000001161",
+		"key": "smcfgs161",
+		"en|ch|tc|kr": "Baba"
+	},
+	{
+		"id": "-1000001162",
+		"key": "smcfgs162",
+		"en|ch|tc|kr": "Anne"
+	},
+	{
+		"id": "-1000001164",
+		"key": "smcfgs164",
+		"en|ch|tc|kr": "Torun olarak devam et"
+	},
+	{
+		"id": "-1000001165",
+		"key": "smcfgs165",
+		"en|ch|tc|kr": "Rastgele karşılaşmalar (aylık %)"
+	},
+	{
+		"id": "-1000001166",
+		"key": "smcfgs166",
+		"en|ch|tc|kr": "İnziva olayları (aylık %)"
+	},
+	{
+		"id": "-1000001167",
+		"key": "smcfgs167",
+		"en|ch|tc|kr": "NPC hikâyeleri yok"
+	},
+	{
+		"id": "-1000001168",
+		"key": "smcfgs168",
+		"en|ch|tc|kr": "NPC hikâyeleri"
+	},
+	{
+		"id": "-1000001169",
+		"key": "smcfgs169",
+		"en|ch|tc|kr": "Soğuk Kılıç: ustası tarafından tuzağa düşürülmüş sürgün bir kılıç ustası kadın; adını temizle ya da onunla birlikte düş."
+	},
+	{
+		"id": "-1000001170",
+		"key": "smcfgs170",
+		"en|ch|tc|kr": "Yaşlı Huang'ın Borcu: Kızıl Lotus'a borçlu hilekâr yaşlı bir tüccar; son kervanı, şehri."
+	},
+	{
+		"id": "-1000001171",
+		"key": "smcfgs171",
+		"en|ch|tc|kr": "Patlayan Ocak: sakar genç bir simyacı, Lonca sınavı ve çalınmış bir tarif."
+	},
+	{
+		"id": "-1000001172",
+		"key": "smcfgs172",
+		"en|ch|tc|kr": "Kan Kardeşleri: bir kavgacı, bir şair ve aralarında bir kadın; bir kan borcu ve bir şehir savaşı."
+	},
+	{
+		"id": "-1000001173",
+		"key": "smcfgs173",
+		"en|ch|tc|kr": "Ninenin Şifalı Bitki Bahçesi: yaşlı bir şifacı, büyütülecek bir yetim, inziva için bir bahçe."
+	},
+	{
+		"id": "-1000001174",
+		"key": "smcfgs174",
+		"en|ch|tc|kr": "Kızıl Lotus: diğer hikâyelerin ardındaki hanım; onun köşküne karşı müttefiklerin."
+	},
+	{
+		"id": "-1000001175",
+		"key": "sm_title_0",
+		"en|ch|tc|kr": "Kaygısız Gezgin"
+	},
+	{
+		"id": "-1000001176",
+		"key": "sm_title_1",
+		"en|ch|tc|kr": "Ölümlü Yol"
+	},
+	{
+		"id": "-1000001177",
+		"key": "sm_title_2",
+		"en|ch|tc|kr": "Dao Arayıcısı"
+	},
+	{
+		"id": "-1000001178",
+		"key": "sm_title_3",
+		"en|ch|tc|kr": "Çileci"
+	},
+	{
+		"id": "-1000001179",
+		"key": "sm_title_4",
+		"en|ch|tc|kr": "Asura"
+	},
+	{
+		"id": "-1000001180",
+		"key": "sm_title_5",
+		"en|ch|tc|kr": "Göklere Meydan Okuyan"
+	},
+	{
+		"id": "-1000001181",
+		"key": "sm_title_line",
+		"en|ch|tc|kr": "{0} · {1:#,##0} P · ödüller %{2}"
+	},
+	{
+		"id": "-1000001183",
+		"key": "sm_records_desc",
+		"en|ch|tc|kr": "Her kaydın her karakteri: ayarlarının S&M puanı (P), unvanı, en iyi âlemi, yılları ve nesilleri."
+	},
+	{
+		"id": "-1000001184",
+		"key": "sm_records_none",
+		"en|ch|tc|kr": "Henüz kayıt yok: burada görmek için bir kayıt oyna."
+	},
+	{
+		"id": "-1000001185",
+		"key": "sm_records_line",
+		"en|ch|tc|kr": "{0}. {1} — {2} · {3:#,##0} P · derece {4} · yıl {5} · nesil {6} · {7}"
+	},
+	{
+		"id": "-1000001186",
+		"key": "smcfgs186",
+		"en|ch|tc|kr": "Yüz Yıllık Bahis: her şeye bahse giren gururlu bir rakip; bir ömür süren bahisler, can borçları ve son bir bahis."
+	},
+	{
+		"id": "-1000001187",
+		"key": "smcfgs187",
+		"en|ch|tc|kr": "Yol Kenarı Hanı: ilk şehrindeki bir dul kadının hanı; bir tefeci, bir oğul, bir torun, korunacak üç nesil."
+	},
+	{
+		"id": "-1000001188",
+		"key": "smcfgs188",
+		"en|ch|tc|kr": "Mühürlü Mezar: kibar bir âlim, yarım bir harita ve dokuz bin yıldır mühürlü bir mezar; hazineye kadar ortaklar."
+	},
+	{
+		"id": "-1000001189",
+		"key": "smcfgs189",
+		"en|ch|tc|kr": "Lanetli Mürit: iblis damgalı bir çocuk; onu merhametle, güçle ya da özgürlükle yetiştir, ona ne öğretirsen o olur."
+	},
+	{
+		"id": "-1000001190",
+		"key": "smcfgs190",
+		"en|ch|tc|kr": "Yıldırım Kalıntısı: şimşekte yankılanan kadim bir ses; ikinci bir şans isteyen düşmüş bir ölümsüz."
+	},
+	{
+		"id": "-1000001191",
+		"key": "smcfgs191",
+		"en|ch|tc|kr": "Kalp İblisi: kendi geçmişin rüyalarda geri döner; diğer bütün hikâyelerin seni neye dönüştürdüğüyle yüzleş."
+	},
+	{
+		"id": "-1000001192",
+		"key": "smcfgs192",
+		"en|ch|tc|kr": "Beden gelişimi yok"
+	},
+	{
+		"id": "-1000001194",
+		"key": "smcfgs194",
+		"en|ch|tc|kr": "Zanaatkâr Dao'su yok"
+	},
+	{
+		"id": "-1000001195",
+		"key": "smcfgs195",
+		"en|ch|tc|kr": "Dao kalbi yok"
+	},
+	{
+		"id": "-1000001196",
+		"key": "smcfgs196",
+		"en|ch|tc|kr": "Ruh duyusu yok"
+	},
+	{
+		"id": "-1000001197",
+		"key": "smcfgs197",
+		"en|ch|tc|kr": "Gelişim yolları"
+	},
+	{
+		"id": "-1000001198",
+		"key": "smcfgs198",
+		"en|ch|tc|kr": "Mülkler"
+	},
+	{
+		"id": "-1000001199",
+		"key": "smcfgs199",
+		"en|ch|tc|kr": "Beden arıtma EXP"
+	},
+	{
+		"id": "-1000001200",
+		"key": "smcfgs200",
+		"en|ch|tc|kr": "Kazanılan erdem"
+	},
+	{
+		"id": "-1000001201",
+		"key": "smcfgs201",
+		"en|ch|tc|kr": "Zanaatkâr Dao'su EXP"
+	},
+	{
+		"id": "-1000001202",
+		"key": "smcfgs202",
+		"en|ch|tc|kr": "Kazanılan Dao kalbi"
+	},
+	{
+		"id": "-1000001203",
+		"key": "smcfgs203",
+		"en|ch|tc|kr": "Ruh duyusu EXP"
+	},
+	{
+		"id": "-1000001204",
+		"key": "smcfgs204",
+		"en|ch|tc|kr": "Mülk yok (satın alınacak arsa yok)"
+	},
+	{
+		"id": "-1000001205",
+		"key": "smcfgs205",
+		"en|ch|tc|kr": "NPC'ler ev satın almaz"
+	},
+	{
+		"id": "-1000001206",
+		"key": "smcfgs206",
+		"en|ch|tc|kr": "Ev ve arsa fiyatları"
+	},
+	{
+		"id": "-1000001208",
+		"key": "smcfgs208",
+		"en|ch|tc|kr": "Yaşlı Tie'nin Demirhanesi: yaşlı bir demirci elini yaktı; sınavına gir, bir maden damarından cevher getir, demirhanesini yaşat (Zanaatkâr Dao'su)."
+	},
+	{
+		"id": "-1000001209",
+		"key": "smcfgs209",
+		"en|ch|tc|kr": "Eski Sokaktaki Ev: evinin altındaki bir mahzen, sokağındaki komşular ve onlardan ne yaptığın (mülkler)."
+	},
+	{
+		"id": "-1000001210",
+		"key": "smcfgs210",
+		"en|ch|tc|kr": "Şehrin Külleri: kılıçtan geçirilen bir şehirden bir çocuk sağ kurtuldu ve bunu kimin yaptığını sorarak büyüyor (erdem ve karma)."
+	},
+	{
+		"id": "-1000001211",
+		"key": "smcfgs211",
+		"en|ch|tc|kr": "Taştaki Kalp Atışı: ruh duyun, çilesi yüzünden yarı yarıya taşa dönmüş bir beden arıtıcısı buluyor (ruh duyusu, beden arıtma)."
+	},
+	{
+		"id": "-1000001212",
+		"key": "smcfgs212",
+		"en|ch|tc|kr": "İsimsiz Sanat: dışlanmış bir mürit bir dövüş sanatı yaratıyor ve eski tarikat onu istiyor (Dao of Creation modu gerekir)."
+	},
+	{
+		"id": "-1000001213",
+		"key": "smcfgs213",
+		"en|ch|tc|kr": "Yalnızca Tek Bir Varis İçin: yaşlı bir usta son bir sanat yazıyor ve iki varisi sınıyor (Dao of Creation modu gerekir)."
+	},
+	{
+		"id": "-1000001214",
+		"key": "smcfgs214",
+		"en|ch|tc|kr": "Kalkan Oranı"
+	},
+	{
+		"id": "-1000001215",
+		"key": "smcfgs215",
+		"en|ch|tc|kr": "Patlama Oranı"
+	},
+	{
+		"id": "-1000001216",
+		"key": "smcfgs216",
+		"en|ch|tc|kr": "Çoğalma Oranı"
+	},
+	{
+		"id": "-1000001217",
+		"key": "smcfgs217",
+		"en|ch|tc|kr": "Canavar Kalkanı Yok"
+	},
+	{
+		"id": "-1000001218",
+		"key": "smcfgs218",
+		"en|ch|tc|kr": "Temel: canavarların silah ve element değerleri.\n- O türden vuruşları daha çok acıtır.\n- Senin o türden vuruşların onları daha az acıtır.\n- Daha fazla blok; Rüzgâr: kaçınma ve hız; Toprak, Yumruk, Avuç, Parmak: savunma; Ağaç: HP yenilenmesi.\nTemel zaten âlem ve zorlukla artar; bu oran üstüne eklenir."
+	},
+	{
+		"id": "-1000001219",
+		"key": "smcfgs219",
+		"en|ch|tc|kr": "Canavarlara saldırına göre maks HP ekler:\nsaldırın x zorluk (Normal 1 - Kaos 5) x\n- sıradan canavarlar için {0}\n- seçkinler için {1}\n- patronlar için {2}\n- NPC türü canavarlar için {3}\nNe kadar sert vurursan o kadar çok HP'leri olur.\nÇağrılmışlar hariç: sahiplerine uyarlar."
+	},
+	{
+		"id": "-1000001220",
+		"key": "smcfgs220",
+		"en|ch|tc|kr": "Bir büyüme turunun ay sayısı (sen, NPC'ler ve canavarlar).\n- Düşük: her şey daha hızlı büyür, oyun zorlaşır, aylık işlem uzar.\n- Yüksek: büyüme yavaşlar, oyun kolaylaşır, aylık işlem kısalır.\nHer tur canavarların saldırısını, savunmasını ve HP'sini artırır (x âlem x zorluk), yukarıdaki kaydırıcılar 0 olsa bile. Çağrılmışlar kendi başına büyümez: sahiplerine uyarlar."
+	},
+	{
+		"id": "-1000001221",
+		"key": "smcfgs221",
+		"en|ch|tc|kr": "Şans = değer x âlem x zorluk (Normal 1 - Kaos 5), her oranla değişir (-%100: kapalı).\n- Kalkan %{0}: maks HP'nin %{3}'ünü emer (sıradan), %{4} (seçkin)\n- Ölünce patlama %{1}\n- Ölünce çoğalma %{2}\nPatronların Kalkanı Var: her zaman, maks HP'nin %{5}'i. Canavar Kalkanı Yok: bu kalkanların hepsini kapatır."
+	},
+	{
+		"id": "-1000001222",
+		"key": "smcfgs222",
+		"en|ch|tc|kr": "Zorluk NPC'lerin ve canavarların değerlerini de artırır (S&M Ayarları hariç).\n\nCanavarlar, Taoist:\n- Temel, zamanla ve öldürmelerle büyüme x{1:0.##}\n- Yeniden doğuşlar, kalkan / patlama / çoğalma şansları, en düşük hasar x{0}\n- Çağrılmışlar: kendi büyümeleri yok, sahiplerinden bir pay (sahipleri zaten sahip)"
+	},
+	{
+		"id": "-1000001223",
+		"key": "smcfgs223",
+		"en|ch|tc|kr": "Önerilen S&M puanı: en fazla {0:#,##0} P."
+	},
+	{
+		"id": "-1000001224",
+		"key": "smcfgs224",
+		"en|ch|tc|kr": "Yeni oyuncular ve her S&M puanı için önerilir."
+	},
+	{
+		"id": "-1000001225",
+		"key": "smcfgs225",
+		"en|ch|tc|kr": "Beceriler ve haplar"
+	},
+	{
+		"id": "-1000001226",
+		"key": "smcfgs226",
+		"en|ch|tc|kr": "Beceri ustalığı EXP"
+	},
+	{
+		"id": "-1000001227",
+		"key": "smcfgs227",
+		"en|ch|tc|kr": "Beceri MP maliyeti"
+	},
+	{
+		"id": "-1000001228",
+		"key": "smcfgs228",
+		"en|ch|tc|kr": "Beceri bekleme süresi"
+	},
+	{
+		"id": "-1000001229",
+		"key": "smcfgs229",
+		"en|ch|tc|kr": "Gereken temel (taban)"
+	},
+	{
+		"id": "-1000001230",
+		"key": "smcfgs230",
+		"en|ch|tc|kr": "Gereken temel (seviye başına)"
+	},
+	{
+		"id": "-1000001231",
+		"key": "smcfgs231",
+		"en|ch|tc|kr": "Gereken Dao puanı (taban)"
+	},
+	{
+		"id": "-1000001232",
+		"key": "smcfgs232",
+		"en|ch|tc|kr": "Gereken Dao puanı (seviye başına)"
+	},
+	{
+		"id": "-1000001233",
+		"key": "smcfgs233",
+		"en|ch|tc|kr": "Güçlendirme hapı etkisi"
+	},
+	{
+		"id": "-1000001234",
+		"key": "smcfgs234",
+		"en|ch|tc|kr": "Her oran, ModConf/mod_configs.json değerlerinin x1'ine eklenir (derece 1-10'a göre): -%50 yarıya indirir, +%100 iki katına çıkarır. Daha pahalı, daha yavaş veya daha zor bir beceri oyunu zorlaştırır (+P); daha güçlü güçlendirme hapları kolaylaştırır (-P). Değerler her kayıt yüklendiğinde yeniden hesaplanır."
+	},
+	{
+		"id": "-1000001235",
+		"key": "smcfgs235",
+		"en|ch|tc|kr": "İlaç Kralının Vasiyeti: yaşlı bir simyacı efsanevi bir şifacının yırtık sayfalarını saklıyor (Altın Çekirdek ve üstü)."
+	},
+	{
+		"id": "-1000001236",
+		"key": "smcfgs236",
+		"en|ch|tc|kr": "{0} modunun seçenekleri (S&M puanına sayılmaz)"
+	},
+	{
+		"id": "-1000001237",
+		"key": "smcfgs237",
+		"en|ch|tc|kr": "Bünye yok"
+	},
+	{
+		"id": "-1000001238",
+		"key": "smcfgs238",
+		"en|ch|tc|kr": "Bünyeler: özel bedenler (Hap Bedeni, Kılıç Kemiği, Vajra Bedeni, Doğuştan Ruh, Ejderha Kanı, Yıldırım Bedeni, Zehir Bedeni), geliştirebildiğin kadar, her biri kendi yolunda gelişir (iksirler, dövüş sanatları, hazineler, sınavlar, hikâyeler, doğuştan). Kapalı: +1.000 P."
+	},
+	{
+		"id": "-1000001239",
+		"key": "smcfgs239",
+		"en|ch|tc|kr": "Denge verilerini sakla"
+	},
+	{
+		"id": "-1000001240",
+		"key": "smcfgs240",
+		"en|ch|tc|kr": "yalnızca bu bilgisayarda; bir denge raporuyla gönder"
+	},
+	{
+		"id": "-1000001241",
+		"key": "smcfgs241",
+		"en|ch|tc|kr": "Performans: {0}"
+	},
+	{
+		"id": "-1000001242",
+		"key": "smcfgs242",
+		"en|ch|tc|kr": "AÇIK"
+	},
+	{
+		"id": "-1000001243",
+		"key": "smcfgs243",
+		"en|ch|tc|kr": "KAPALI"
+	},
+	{
+		"id": "-1000001244",
+		"key": "smcfgs244",
+		"en|ch|tc|kr": "Gizli NPC bilgisi yok"
+	},
+	{
+		"id": "-1000001245",
+		"key": "smcfgs245",
+		"en|ch|tc|kr": "Gizli NPC bilgisi: NPC penceresi algılayabildiklerini (âlem farkı, ruh duyusu, kavrayış, şans) ve NPC'nin sana anlattıklarını (yakınlık, ismine bir selam) gösterir. Çok üstündeki birine yakından bakmak ters tepebilir; düşman gelişimciler seni, kendi algılarıyla senin gizlenmene (tılsımlar) karşı bulur. Kapalı: her NPC tam olarak."
+	},
+	{
+		"id": "-1000001246",
+		"key": "smcfgs246",
+		"en|ch|tc|kr": "(Yalnızca 3 bölge içindeki NPC'ler; uzaktakiler büyümeyi bırakır. Aylık süre ~-%9)"
+	},
+	{
+		"id": "-1000001247",
+		"key": "smcfgs247",
+		"en|ch|tc|kr": "(Pazarlar yalnızca 2 bölge içinde. Kapalı: aylık süre ~+%3, RAM +%3)"
+	},
+	{
+		"id": "-1000001248",
+		"key": "smcfgs248",
+		"en|ch|tc|kr": "Öldürülünce Koma"
+	},
+	{
+		"id": "-1000001249",
+		"key": "smcfgs249",
+		"en|ch|tc|kr": "Öldürülünce EXP Kaybı"
+	},
+	{
+		"id": "-1000001250",
+		"key": "smcfgs252",
+		"en|ch|tc|kr": "Canavar Özelliği Yok"
+	},
+	{
+		"id": "-1000001251",
+		"key": "smcfgs253",
+		"en|ch|tc|kr": "Canavarların saldırısı, savunması ve HP'si (sıradan, seçkin, patron, NPC türü).\nÇağrılmışlar bu oranları almaz: patron yardakçıları, gelişimcilerin eserleri ve becerileri, tarikat muhafızları ve evcil hayvanın, zaten bunlara sahip olan sahiplerinin bir payıdır (monst_stronger_configs.json içindeki SummonBalance)."
+	},
+	{
+		"id": "-1000001252",
+		"key": "smcfgs254",
+		"en|ch|tc|kr": "Boşanma veya ilişki yok"
+	},
+	{
+		"id": "-1000001253",
+		"key": "smcfgs255",
+		"en|ch|tc|kr": "Göksel Defter (âlem 9): göksel bir kâtip bütün hayatını denetler; hikâyelerinden tanıklar; son atılımında karar."
+	},
+	{
+		"id": "-1000001254",
+		"key": "smcfgs256",
+		"en|ch|tc|kr": "İlk Kan (âlem 10): her soyun atası denizin altında uyanır; rakip bir yaşlı, bir meclis, bütün dünya için bir seçim."
+	},
+	{
+		"id": "-1000001255",
+		"key": "smcfgs257",
+		"en|ch|tc|kr": "Terazi Çanı (erdem): yaşlı bir keşişin çanı yalnızca kimsenin görmediği iyilikler için çalar; aç bir şehir ve bir erdem satıcısı."
+	},
+	{
+		"id": "-1000001256",
+		"key": "smcfgs258",
+		"en|ch|tc|kr": "Borç Tahsildarı (karma): geçmişinin ölüleri bir tahsildar gönderir; kılıçlı bir yetim; günahlarını devretmek için bir pazarlık."
+	},
+	{
+		"id": "-1000001257",
+		"key": "smcfgs259",
+		"en|ch|tc|kr": "Bağı Onarmak: ihmal edilen bir yoldaş seni terk ettiğinde, onu geri kazanmak için bir görev."
+	}
+]

@@ -1,0 +1,237 @@
+[
+	{
+		"id": "420103001",
+		"key": "rebirth420101001desc",
+		"en|ch|tc|kr": "+%5 Maks HP"
+	},
+	{
+		"id": "420103002",
+		"key": "rebirth420101002desc",
+		"en|ch|tc|kr": "+%10 Maks HP"
+	},
+	{
+		"id": "420103003",
+		"key": "rebirth420101003desc",
+		"en|ch|tc|kr": "+%15 Maks HP"
+	},
+	{
+		"id": "420103004",
+		"key": "rebirth420101004desc",
+		"en|ch|tc|kr": "+%20 Maks HP"
+	},
+	{
+		"id": "420103005",
+		"key": "rebirth420101005desc",
+		"en|ch|tc|kr": "+%25 Maks HP"
+	},
+	{
+		"id": "420103006",
+		"key": "rebirth420101006desc",
+		"en|ch|tc|kr": "+%30 Maks HP"
+	},
+	{
+		"id": "420103007",
+		"key": "rebirth420101007desc",
+		"en|ch|tc|kr": "+%35 Maks HP"
+	},
+	{
+		"id": "420103008",
+		"key": "rebirth420101008desc",
+		"en|ch|tc|kr": "+%40 Maks HP"
+	},
+	{
+		"id": "420103009",
+		"key": "rebirth420101009desc",
+		"en|ch|tc|kr": "+%45 Maks HP"
+	},
+	{
+		"id": "420103010",
+		"key": "rebirth420101010desc",
+		"en|ch|tc|kr": "+%50 Maks HP"
+	},
+	{
+		"id": "420102001",
+		"key": "rebirth420101001",
+		"en|ch|tc|kr": "İkinci Hayat"
+	},
+	{
+		"id": "420102002",
+		"key": "rebirth420101002",
+		"en|ch|tc|kr": "Geçmişin Bilgeliği"
+	},
+	{
+		"id": "420102003",
+		"key": "rebirth420101003",
+		"en|ch|tc|kr": "Yaşlı Ruh"
+	},
+	{
+		"id": "420102004",
+		"key": "rebirth420101004",
+		"en|ch|tc|kr": "Çark Yolcusu"
+	},
+	{
+		"id": "420102005",
+		"key": "rebirth420101005",
+		"en|ch|tc|kr": "Nirvana Bedeni"
+	},
+	{
+		"id": "420102006",
+		"key": "rebirth420101006",
+		"en|ch|tc|kr": "Anka Bedeni"
+	},
+	{
+		"id": "420102007",
+		"key": "rebirth420101007",
+		"en|ch|tc|kr": "Sayısız Hayat"
+	},
+	{
+		"id": "420102008",
+		"key": "rebirth420101008",
+		"en|ch|tc|kr": "Samsara Kıran"
+	},
+	{
+		"id": "420102009",
+		"key": "rebirth420101009",
+		"en|ch|tc|kr": "Ölümsüz Ruh"
+	},
+	{
+		"id": "420102010",
+		"key": "rebirth420101010",
+		"en|ch|tc|kr": "Ebedi Olan"
+	},
+	{
+		"id": "420109999",
+		"key": "rebirth420109999dialog",
+		"en|ch|tc|kr": "Şeftali çiçeklerinin altında gözlerimi yeniden açıyorum. Bedenim genç, gelişimim gitti — ama bütün bir hayatın anıları kaldı. Bu sefer hangi yolların hiçbir yere çıkmadığını biliyorum."
+	},
+	{
+		"id": "420103100",
+		"key": "rebirth420103100",
+		"en|ch|tc|kr": "Tarikattan ayrılmalısın!"
+	},
+	{
+		"id": "420103101",
+		"key": "rebirth420103101",
+		"en|ch|tc|kr": "İtibar sıfırlanacak!"
+	},
+	{
+		"id": "420103102",
+		"key": "rebirth420103102",
+		"en|ch|tc|kr": "Yeniden Doğuş"
+	},
+	{
+		"id": "420103103",
+		"key": "rebirth420103103",
+		"en|ch|tc|kr": "Bu mekanik karakterinin seviyesini, deneyimini ve itibarını sıfırlar.\nAynı seviyeye döndüğünde karakterin daha güçlü olur."
+	},
+	{
+		"id": "420109998",
+		"key": "rebirth420109998",
+		"en|ch|tc|kr": "Yeniden başla"
+	},
+	{
+		"id": "420103104",
+		"key": "rebirth_off",
+		"en|ch|tc|kr": "Yeniden doğuş kapalı (S&M ayarları)."
+	},
+	{
+		"id": "420103105",
+		"key": "rebirth_need_grade",
+		"en|ch|tc|kr": "Derecen son yeniden doğuşunun derecesinin ({0}) üstünde olmalı."
+	},
+	{
+		"id": "420103106",
+		"key": "rebirth_need_town",
+		"en|ch|tc|kr": "Yeniden doğuş {1}. bölge ya da üstündeki bir şehirde yapılır (son yeniden doğuşun {0} üstünde ve en az kendi derecen)."
+	},
+	{
+		"id": "420103107",
+		"key": "rebirth_button",
+		"en|ch|tc|kr": "Yeniden doğuş {0}"
+	},
+	{
+		"id": "420103108",
+		"key": "rebirth_help_now",
+		"en|ch|tc|kr": "Yeniden doğuşlar: {0}, sonuncusu {1} âleminde, tüm yeniden doğuşların âlemleri: {2}"
+	},
+	{
+		"id": "420103109",
+		"key": "rebirth_help_cond",
+		"en|ch|tc|kr": "Koşullar"
+	},
+	{
+		"id": "420103110",
+		"key": "rebirth_help_c_on",
+		"en|ch|tc|kr": "Yeniden doğuş açık (S&M ayarları)"
+	},
+	{
+		"id": "420103111",
+		"key": "rebirth_help_c_grade",
+		"en|ch|tc|kr": "{0} âlemi ya da üstü (son yeniden doğuşunun üstünde)"
+	},
+	{
+		"id": "420103112",
+		"key": "rebirth_help_c_town",
+		"en|ch|tc|kr": "{0}. bölge ya da üstündeki bir şehirde (son yeniden doğuşunun üstünde ve en az kendi âlemin)"
+	},
+	{
+		"id": "420103113",
+		"key": "rebirth_help_c_sect",
+		"en|ch|tc|kr": "Bir tarikatta olmamak"
+	},
+	{
+		"id": "420103114",
+		"key": "rebirth_help_gain",
+		"en|ch|tc|kr": "Kazanımlar"
+	},
+	{
+		"id": "420103115",
+		"key": "rebirth_help_g1",
+		"en|ch|tc|kr": "Her seferinde bir yeniden doğuş kaderi, seviye başına +%5 maks HP (en fazla 10)"
+	},
+	{
+		"id": "420103116",
+		"key": "rebirth_help_g2",
+		"en|ch|tc|kr": "Sanatlarını, eşyalarını, temellerini ve mülklerini korursun: aynı âlemde yeniden daha güçlüsün"
+	},
+	{
+		"id": "420103117",
+		"key": "rebirth_help_g3",
+		"en|ch|tc|kr": "Minimum hasar ve DP / SP arıtma bonusları tüm yeniden doğuşların âlemleriyle büyür (şimdi +{0})"
+	},
+	{
+		"id": "420103118",
+		"key": "rebirth_help_cost",
+		"en|ch|tc|kr": "Bedeller"
+	},
+	{
+		"id": "420103119",
+		"key": "rebirth_help_x1",
+		"en|ch|tc|kr": "Âlem ve deneyim başa döner, itibar 0"
+	},
+	{
+		"id": "420103120",
+		"key": "rebirth_help_x2",
+		"en|ch|tc|kr": "Canavarlar daha güçlü: şimdi +%{0} saldırı, savunma ve HP (tüm yeniden doğuşların âlemleri x %{1} x zorluk)"
+	},
+	{
+		"id": "420103121",
+		"key": "rebirth_help_x3",
+		"en|ch|tc|kr": "Tarikatından ayrılırsın; eser onarımı daha pahalı"
+	},
+	{
+		"id": "420103122",
+		"key": "rebirth_help_levels",
+		"en|ch|tc|kr": "Yeniden doğuş kaderleri"
+	},
+	{
+		"id": "420103123",
+		"key": "rebirth_help_ready",
+		"en|ch|tc|kr": "Yeniden doğmaya hazır"
+	},
+	{
+		"id": "420103124",
+		"key": "rebirth_help_notready",
+		"en|ch|tc|kr": "Koşullar sağlanmadı"
+	}
+]

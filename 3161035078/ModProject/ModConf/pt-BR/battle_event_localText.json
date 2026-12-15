@@ -1,0 +1,197 @@
+[
+	{
+		"id": "480110100",
+		"key": "battleevent480110100",
+		"en|ch|tc|kr": "Lutem à vontade — quando a poeira baixar, o saque é meu."
+	},
+	{
+		"id": "480110200",
+		"key": "battleevent480110200",
+		"en|ch|tc|kr": "Aguente firme, amigo — estou com você!"
+	},
+	{
+		"id": "480110300",
+		"key": "battleevent480110300",
+		"en|ch|tc|kr": "Quem tocar num discípulo da nossa seita torna-se inimigo da seita inteira!"
+	},
+	{
+		"id": "480110400",
+		"key": "battleevent480110400",
+		"en|ch|tc|kr": "Briga dentro dos muros da cidade? Larguem as armas, ou a guarda vai derrubar vocês!"
+	},
+	{
+		"id": "480110500",
+		"key": "battleevent480110500",
+		"en|ch|tc|kr": "Já te segui por tempo demais. A partir de hoje nossos caminhos se separam — na ponta da espada."
+	},
+	{
+		"id": "480110501",
+		"key": "battleevent480110501",
+		"en|ch|tc|kr": "Eu me juntei a você para trilhar o caminho justo, não para vê-lo manchá-lo de sangue. Hoje eu acerto as contas!"
+	},
+	{
+		"id": "480110502",
+		"key": "battleevent480110502",
+		"en|ch|tc|kr": "Poupe-me dos seus sermões, \"justo\". Vou levar sua cabeça e seus tesouros."
+	},
+	{
+		"id": "480110600",
+		"key": "battleevent480110600",
+		"en|ch|tc|kr": "Eu vi você pegar o tesouro do rei das feras. Entregue-o e talvez eu te deixe ir embora."
+	},
+	{
+		"id": "480110601",
+		"key": "battleevent480110601",
+		"en|ch|tc|kr": "Seu anel de armazenamento está pesado, não está? Deixe-me aliviar a carga."
+	},
+	{
+		"id": "480110602",
+		"key": "battleevent480110602",
+		"en|ch|tc|kr": "Pense nisso como um empréstimo… que você nunca mais vai ver."
+	},
+	{
+		"id": "480111990",
+		"key": "battleevent480111990typeDesc",
+		"en|ch|tc|kr": "Guerra"
+	},
+	{
+		"id": "480112990",
+		"key": "battleevent480112990name",
+		"en|ch|tc|kr": "Guerra da Cidade"
+	},
+	{
+		"id": "480113990",
+		"key": "battleevent480113990vicDesc",
+		"en|ch|tc|kr": "Derrote seus oponentes."
+	},
+	{
+		"id": "480112991",
+		"key": "battleevent480112991name",
+		"en|ch|tc|kr": "Onda de Monstros"
+	},
+	{
+		"id": "480113991",
+		"key": "battleevent480113991vicDesc",
+		"en|ch|tc|kr": "Mate todos os monstros."
+	},
+	{
+		"id": "480112890",
+		"key": "battleevent480112890",
+		"en|ch|tc|kr": "Tambores de guerra trovejam sobre os muros; flechas e feitiços caem como chuva. Você está preso entre dois exércitos — escolha o lado que for, o outro vai se lembrar."
+	},
+	{
+		"id": "480112891",
+		"key": "battleevent480112891",
+		"en|ch|tc|kr": "Defender a cidade"
+	},
+	{
+		"id": "480112892",
+		"key": "battleevent480112892",
+		"en|ch|tc|kr": "Juntar-se aos atacantes"
+	},
+	{
+		"id": "480112893",
+		"key": "battleevent480112893",
+		"en|ch|tc|kr": "Escapar enquanto pode"
+	},
+	{
+		"id": "480112894",
+		"key": "battleevent480112894",
+		"en|ch|tc|kr": "As forças de {0} estão atacando os portões de {1}! Os defensores chamam qualquer cultivador disposto a lutar."
+	},
+	{
+		"id": "480112895",
+		"key": "battleevent480112895",
+		"en|ch|tc|kr": "{0} está sitiada! Fumaça sobe dos muros, e o destino da cidade está por um fio."
+	},
+	{
+		"id": "480112898",
+		"key": "battleevent480112898",
+		"en|ch|tc|kr": "Não é minha luta"
+	},
+	{
+		"id": "480112899",
+		"key": "battleevent480112899",
+		"en|ch|tc|kr": "Atender ao chamado"
+	},
+	{
+		"id": "480114101",
+		"key": "battleevent480110100_1",
+		"en|ch|tc|kr": "Dois coelhos com uma cajadada só. Obrigado a vocês dois por se enfraquecerem."
+	},
+	{
+		"id": "480114102",
+		"key": "battleevent480110100_2",
+		"en|ch|tc|kr": "Estou te seguindo há três dias. Hoje seu anel de armazenamento muda de dono."
+	},
+	{
+		"id": "480114103",
+		"key": "battleevent480110100_3",
+		"en|ch|tc|kr": "O Céu dá, e eu pego. Não me culpe — culpe a sua sorte."
+	},
+	{
+		"id": "480114201",
+		"key": "battleevent480110200_1",
+		"en|ch|tc|kr": "Depois disso você me deve uma jarra de vinho."
+	},
+	{
+		"id": "480114202",
+		"key": "battleevent480110200_2",
+		"en|ch|tc|kr": "Mexendo com meu amigo? Então vai ter que se ver comigo também."
+	},
+	{
+		"id": "480114301",
+		"key": "battleevent480110300_1",
+		"en|ch|tc|kr": "Júnior, para trás. Deixe-me mostrar a eles as técnicas da nossa seita."
+	},
+	{
+		"id": "480114302",
+		"key": "battleevent480110300_2",
+		"en|ch|tc|kr": "As regras da seita são claras: nunca abandonamos os nossos."
+	},
+	{
+		"id": "480114401",
+		"key": "battleevent480110400_1",
+		"en|ch|tc|kr": "Por ordem do Senhor da Cidade: arruaceiros serão punidos na hora!"
+	},
+	{
+		"id": "480114402",
+		"key": "battleevent480110400_2",
+		"en|ch|tc|kr": "Esta cidade tem leis. Você vai aprendê-las do jeito difícil."
+	},
+	{
+		"id": "480114501",
+		"key": "battleevent480110500_1",
+		"en|ch|tc|kr": "Alguém me ofereceu mais do que você jamais ofereceu. Nada pessoal."
+	},
+	{
+		"id": "480114511",
+		"key": "battleevent480110501_1",
+		"en|ch|tc|kr": "Cada inocente que você feriu pesa na minha consciência. Chega!"
+	},
+	{
+		"id": "480114521",
+		"key": "battleevent480110502_1",
+		"en|ch|tc|kr": "A justiça não vai te salvar aqui. No jianghu, só a força fala."
+	},
+	{
+		"id": "480114610",
+		"key": "battleevent480110610",
+		"en|ch|tc|kr": "Então venha pegar!"
+	},
+	{
+		"id": "480114611",
+		"key": "battleevent480110611",
+		"en|ch|tc|kr": "Pagar a eles ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "480114612",
+		"key": "battleevent480110612",
+		"en|ch|tc|kr": "O perseguidor pesa a bolsa, sorri e some com os outros."
+	},
+	{
+		"id": "480114613",
+		"key": "battleevent480110613",
+		"en|ch|tc|kr": "Você não tem tantas pedras espirituais. O perseguidor saca uma lâmina."
+	}
+]

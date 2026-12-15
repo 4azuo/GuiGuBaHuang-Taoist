@@ -1,0 +1,102 @@
+[
+	{
+		"id": "420053005",
+		"key": "apprentice420051005desc",
+		"en|ch|tc|kr": "+%10 Maks HP"
+	},
+	{
+		"id": "420053010",
+		"key": "apprentice420051010desc",
+		"en|ch|tc|kr": "+%20 Maks HP"
+	},
+	{
+		"id": "420052001",
+		"key": "apprentice420051001",
+		"en|ch|tc|kr": "Ot Toplayıcı"
+	},
+	{
+		"id": "420053001",
+		"key": "apprentice420051001desc",
+		"en|ch|tc|kr": "+%2 Maks HP"
+	},
+	{
+		"id": "420052002",
+		"key": "apprentice420051002",
+		"en|ch|tc|kr": "Ot Arayıcı"
+	},
+	{
+		"id": "420053002",
+		"key": "apprentice420051002desc",
+		"en|ch|tc|kr": "+%4 Maks HP"
+	},
+	{
+		"id": "420052003",
+		"key": "apprentice420051003",
+		"en|ch|tc|kr": "Ot Çiftçisi"
+	},
+	{
+		"id": "420053003",
+		"key": "apprentice420051003desc",
+		"en|ch|tc|kr": "+%6 Maks HP"
+	},
+	{
+		"id": "420052004",
+		"key": "apprentice420051004",
+		"en|ch|tc|kr": "Ruh Bahçıvanı"
+	},
+	{
+		"id": "420053004",
+		"key": "apprentice420051004desc",
+		"en|ch|tc|kr": "+%8 Maks HP"
+	},
+	{
+		"id": "420052005",
+		"key": "apprentice420051005",
+		"en|ch|tc|kr": "Şifalı Ot Uzmanı"
+	},
+	{
+		"id": "420052006",
+		"key": "apprentice420051006",
+		"en|ch|tc|kr": "Büyük Ot Uzmanı"
+	},
+	{
+		"id": "420053006",
+		"key": "apprentice420051006desc",
+		"en|ch|tc|kr": "+%12 Maks HP"
+	},
+	{
+		"id": "420052007",
+		"key": "apprentice420051007",
+		"en|ch|tc|kr": "Ot Patriği"
+	},
+	{
+		"id": "420053007",
+		"key": "apprentice420051007desc",
+		"en|ch|tc|kr": "+%14 Maks HP"
+	},
+	{
+		"id": "420052008",
+		"key": "apprentice420051008",
+		"en|ch|tc|kr": "Ot Muhteremi"
+	},
+	{
+		"id": "420053008",
+		"key": "apprentice420051008desc",
+		"en|ch|tc|kr": "+%16 Maks HP"
+	},
+	{
+		"id": "420052009",
+		"key": "apprentice420051009",
+		"en|ch|tc|kr": "Ot Ermişi"
+	},
+	{
+		"id": "420053009",
+		"key": "apprentice420051009desc",
+		"en|ch|tc|kr": "+%18 Maks HP"
+	},
+	{
+		"id": "420052010",
+		"key": "apprentice420051010",
+		"en|ch|tc|kr": "Shennong'un Varisi"
+	}
+]

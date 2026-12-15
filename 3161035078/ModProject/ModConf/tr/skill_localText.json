@@ -1,0 +1,22 @@
+[
+	{
+		"id": "1000011000",
+		"key": "skill1000011000",
+		"en|ch|tc|kr": "Yerçekimi Kuyusu"
+	},
+	{
+		"id": "1000012000",
+		"key": "skill1000012000",
+		"en|ch|tc|kr": "Bir çember oluşturur. Kimse kaçamaz."
+	},
+	{
+		"id": "1000011001",
+		"key": "skill1000011001",
+		"en|ch|tc|kr": "Göksel Kılıç Yağmuru"
+	},
+	{
+		"id": "1000012001",
+		"key": "skill1000012001",
+		"en|ch|tc|kr": "Kılıç yağmuru oluşturur."
+	}
+]

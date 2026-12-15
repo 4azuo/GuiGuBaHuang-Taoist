@@ -1,0 +1,27 @@
+[
+	{
+		"id": "480030100",
+		"key": "commission480030100",
+		"en|ch|tc|kr": "Wysłano prośbę..."
+	},
+	{
+		"id": "480030300",
+		"key": "commission480030300",
+		"en|ch|tc|kr": "- - - - -"
+	},
+	{
+		"id": "480030400",
+		"key": "commission480030400",
+		"en|ch|tc|kr": "Koszt {0:#,##0} [icon:zm_lingshi] (+{1:#,##0} opłaty)"
+	},
+	{
+		"id": "480030500",
+		"key": "commission480030500",
+		"en|ch|tc|kr": "Koszt {0:#,##0} [icon:zm_lingshi] (+{1:#,##0} opłaty) i {2:#,##0} Stopnia Burmistrza"
+	},
+	{
+		"id": "480030600",
+		"key": "commission480030600",
+		"en|ch|tc|kr": "Koszt {0:0} mies. ({1:0.0}% szans na sukces + szczęście)"
+	}
+]

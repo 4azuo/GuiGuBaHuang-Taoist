@@ -1,0 +1,702 @@
+[
+	{
+		"id": "-1000018042",
+		"key": "constluck420303002",
+		"en|ch|tc|kr": "Żelazne Kości"
+	},
+	{
+		"id": "-1000018000",
+		"key": "constluck420301001",
+		"en|ch|tc|kr": "Ziołowe Ciało"
+	},
+	{
+		"id": "-1000018001",
+		"key": "constluck420301001desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 1: +10% odnowy z mikstur (w walce) · Odnowienie przedm.(%) +1.5% · Dao of Creation: Odporność na truciznę 2%"
+	},
+	{
+		"id": "-1000018002",
+		"key": "constluck420301002",
+		"en|ch|tc|kr": "Skóra Eliksiru"
+	},
+	{
+		"id": "-1000018003",
+		"key": "constluck420301002desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 2: +20% odnowy z mikstur (w walce) · Odnowienie przedm.(%) +3% · Dao of Creation: Odporność na truciznę 4%"
+	},
+	{
+		"id": "-1000018004",
+		"key": "constluck420301003",
+		"en|ch|tc|kr": "Sto Ziół"
+	},
+	{
+		"id": "-1000018005",
+		"key": "constluck420301003desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 3: +30% odnowy z mikstur (w walce) · Odnowienie przedm.(%) +4.5% · Dao of Creation: Odporność na truciznę 6%"
+	},
+	{
+		"id": "-1000018006",
+		"key": "constluck420301004",
+		"en|ch|tc|kr": "Szpik Pigułki"
+	},
+	{
+		"id": "-1000018007",
+		"key": "constluck420301004desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 4: +40% odnowy z mikstur (w walce) · Odnowienie przedm.(%) +6% · Dao of Creation: Odporność na truciznę 8%"
+	},
+	{
+		"id": "-1000018008",
+		"key": "constluck420301005",
+		"en|ch|tc|kr": "Duch Ziół"
+	},
+	{
+		"id": "-1000018009",
+		"key": "constluck420301005desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 5: +50% odnowy z mikstur (w walce) · Odnowienie przedm.(%) +7.5% · Dao of Creation: Odporność na truciznę 10%"
+	},
+	{
+		"id": "-1000018010",
+		"key": "constluck420301006",
+		"en|ch|tc|kr": "Złoty Eliksir"
+	},
+	{
+		"id": "-1000018011",
+		"key": "constluck420301006desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 6: +60% odnowy z mikstur (w walce) · Odnowienie przedm.(%) +9% · Dao of Creation: Odporność na truciznę 12%"
+	},
+	{
+		"id": "-1000018012",
+		"key": "constluck420301007",
+		"en|ch|tc|kr": "Miriada Pigułek"
+	},
+	{
+		"id": "-1000018013",
+		"key": "constluck420301007desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 7: +70% odnowy z mikstur (w walce) · Odnowienie przedm.(%) +10.5% · Dao of Creation: Odporność na truciznę 14%"
+	},
+	{
+		"id": "-1000018014",
+		"key": "constluck420301008",
+		"en|ch|tc|kr": "Nieśmiertelne Zioło"
+	},
+	{
+		"id": "-1000018015",
+		"key": "constluck420301008desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 8: +80% odnowy z mikstur (w walce) · Odnowienie przedm.(%) +12% · Dao of Creation: Odporność na truciznę 16%"
+	},
+	{
+		"id": "-1000018016",
+		"key": "constluck420301009",
+		"en|ch|tc|kr": "Mędrzec Pigułek"
+	},
+	{
+		"id": "-1000018017",
+		"key": "constluck420301009desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 9: +90% odnowy z mikstur (w walce) · Odnowienie przedm.(%) +13.5% · Dao of Creation: Odporność na truciznę 18%"
+	},
+	{
+		"id": "-1000018018",
+		"key": "constluck420301010",
+		"en|ch|tc|kr": "Król Medycyny"
+	},
+	{
+		"id": "-1000018019",
+		"key": "constluck420301010desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 10: +100% odnowy z mikstur (w walce) · Odnowienie przedm.(%) +15% · Dao of Creation: Odporność na truciznę 20%"
+	},
+	{
+		"id": "-1000018020",
+		"key": "constluck420302001",
+		"en|ch|tc|kr": "Zarodek Miecza"
+	},
+	{
+		"id": "-1000018021",
+		"key": "constluck420302001desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 1: +1% ataku, +5% miecza (w walce) · SKryt(%) +0.3% · SKryt(%Obr.) +0.03x"
+	},
+	{
+		"id": "-1000018022",
+		"key": "constluck420302002",
+		"en|ch|tc|kr": "Żelazny Miecz"
+	},
+	{
+		"id": "-1000018023",
+		"key": "constluck420302002desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 2: +2% ataku, +10% miecza (w walce) · SKryt(%) +0.6% · SKryt(%Obr.) +0.06x"
+	},
+	{
+		"id": "-1000018024",
+		"key": "constluck420302003",
+		"en|ch|tc|kr": "Intencja Miecza"
+	},
+	{
+		"id": "-1000018025",
+		"key": "constluck420302003desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 3: +3% ataku, +15% miecza (w walce) · SKryt(%) +0.9% · SKryt(%Obr.) +0.09x"
+	},
+	{
+		"id": "-1000018026",
+		"key": "constluck420302004",
+		"en|ch|tc|kr": "Duchowe Ostrze"
+	},
+	{
+		"id": "-1000018027",
+		"key": "constluck420302004desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 4: +4% ataku, +20% miecza (w walce) · SKryt(%) +1.2% · SKryt(%Obr.) +0.12x"
+	},
+	{
+		"id": "-1000018028",
+		"key": "constluck420302005",
+		"en|ch|tc|kr": "Serce Miecza"
+	},
+	{
+		"id": "-1000018029",
+		"key": "constluck420302005desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 5: +5% ataku, +25% miecza (w walce) · SKryt(%) +1.5% · SKryt(%Obr.) +0.15x"
+	},
+	{
+		"id": "-1000018030",
+		"key": "constluck420302006",
+		"en|ch|tc|kr": "Dusza Miecza"
+	},
+	{
+		"id": "-1000018031",
+		"key": "constluck420302006desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 6: +6% ataku, +30% miecza (w walce) · SKryt(%) +1.8% · SKryt(%Obr.) +0.18x"
+	},
+	{
+		"id": "-1000018032",
+		"key": "constluck420302007",
+		"en|ch|tc|kr": "Rozcinacz Niebios"
+	},
+	{
+		"id": "-1000018033",
+		"key": "constluck420302007desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 7: +7% ataku, +35% miecza (w walce) · SKryt(%) +2.1% · SKryt(%Obr.) +0.21x"
+	},
+	{
+		"id": "-1000018034",
+		"key": "constluck420302008",
+		"en|ch|tc|kr": "Władca Miecza"
+	},
+	{
+		"id": "-1000018035",
+		"key": "constluck420302008desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 8: +8% ataku, +40% miecza (w walce) · SKryt(%) +2.4% · SKryt(%Obr.) +0.24x"
+	},
+	{
+		"id": "-1000018036",
+		"key": "constluck420302009",
+		"en|ch|tc|kr": "Najwyższy Miecz"
+	},
+	{
+		"id": "-1000018037",
+		"key": "constluck420302009desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 9: +9% ataku, +45% miecza (w walce) · SKryt(%) +2.7% · SKryt(%Obr.) +0.27x"
+	},
+	{
+		"id": "-1000018038",
+		"key": "constluck420302010",
+		"en|ch|tc|kr": "Pierwotny Miecz"
+	},
+	{
+		"id": "-1000018039",
+		"key": "constluck420302010desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 10: +10% ataku, +50% miecza (w walce) · SKryt(%) +3% · SKryt(%Obr.) +0.30x"
+	},
+	{
+		"id": "-1000018040",
+		"key": "constluck420303001",
+		"en|ch|tc|kr": "Brązowa Skóra"
+	},
+	{
+		"id": "-1000018041",
+		"key": "constluck420303001desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 1: +3% obrony, +2% maks. HP (w walce) · Blok(%Maks) +1% · Blok(Obr.) +3% podstawy · Dao of Creation: Odporność na odrzucenie 3%, Odporność na rozbicie pancerza 3%, Odporność na ogłuszenie 3%"
+	},
+	{
+		"id": "-1000018043",
+		"key": "constluck420303002desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 2: +6% obrony, +4% maks. HP (w walce) · Blok(%Maks) +2% · Blok(Obr.) +6% podstawy · Dao of Creation: Odporność na odrzucenie 6%, Odporność na rozbicie pancerza 6%, Odporność na ogłuszenie 6%"
+	},
+	{
+		"id": "-1000018044",
+		"key": "constluck420303003",
+		"en|ch|tc|kr": "Kruszyciel Skał"
+	},
+	{
+		"id": "-1000018045",
+		"key": "constluck420303003desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 3: +9% obrony, +6% maks. HP (w walce) · Blok(%Maks) +3% · Blok(Obr.) +9% podstawy · Dao of Creation: Odporność na odrzucenie 9%, Odporność na rozbicie pancerza 9%, Odporność na ogłuszenie 9%"
+	},
+	{
+		"id": "-1000018046",
+		"key": "constluck420303004",
+		"en|ch|tc|kr": "Złoty Dzwon"
+	},
+	{
+		"id": "-1000018047",
+		"key": "constluck420303004desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 4: +12% obrony, +8% maks. HP (w walce) · Blok(%Maks) +4% · Blok(Obr.) +12% podstawy · Anulowanie +1 · Dao of Creation: Odporność na odrzucenie 12%, Odporność na rozbicie pancerza 12%, Odporność na ogłuszenie 12%"
+	},
+	{
+		"id": "-1000018048",
+		"key": "constluck420303005",
+		"en|ch|tc|kr": "Wadżra"
+	},
+	{
+		"id": "-1000018049",
+		"key": "constluck420303005desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 5: +15% obrony, +10% maks. HP (w walce) · Blok(%Maks) +5% · Blok(Obr.) +15% podstawy · Anulowanie +1 · Dao of Creation: Odporność na odrzucenie 15%, Odporność na rozbicie pancerza 15%, Odporność na ogłuszenie 15%"
+	},
+	{
+		"id": "-1000018050",
+		"key": "constluck420303006",
+		"en|ch|tc|kr": "Niezniszczalny"
+	},
+	{
+		"id": "-1000018051",
+		"key": "constluck420303006desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 6: +18% obrony, +12% maks. HP (w walce) · Blok(%Maks) +6% · Blok(Obr.) +18% podstawy · Anulowanie +1 · Dao of Creation: Odporność na odrzucenie 18%, Odporność na rozbicie pancerza 18%, Odporność na ogłuszenie 18%"
+	},
+	{
+		"id": "-1000018052",
+		"key": "constluck420303007",
+		"en|ch|tc|kr": "Złoto Arhata"
+	},
+	{
+		"id": "-1000018053",
+		"key": "constluck420303007desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 7: +21% obrony, +14% maks. HP (w walce) · Blok(%Maks) +7% · Blok(Obr.) +21% podstawy · Anulowanie +1 · Dao of Creation: Odporność na odrzucenie 21%, Odporność na rozbicie pancerza 21%, Odporność na ogłuszenie 21%"
+	},
+	{
+		"id": "-1000018054",
+		"key": "constluck420303008",
+		"en|ch|tc|kr": "Wadżra Bodhi"
+	},
+	{
+		"id": "-1000018055",
+		"key": "constluck420303008desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 8: +24% obrony, +16% maks. HP (w walce) · Blok(%Maks) +8% · Blok(Obr.) +24% podstawy · Anulowanie +2 · Dao of Creation: Odporność na odrzucenie 24%, Odporność na rozbicie pancerza 24%, Odporność na ogłuszenie 24%"
+	},
+	{
+		"id": "-1000018056",
+		"key": "constluck420303009",
+		"en|ch|tc|kr": "Światło Buddy"
+	},
+	{
+		"id": "-1000018057",
+		"key": "constluck420303009desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 9: +27% obrony, +18% maks. HP (w walce) · Blok(%Maks) +9% · Blok(Obr.) +27% podstawy · Anulowanie +2 · Dao of Creation: Odporność na odrzucenie 27%, Odporność na rozbicie pancerza 27%, Odporność na ogłuszenie 27%"
+	},
+	{
+		"id": "-1000018058",
+		"key": "constluck420303010",
+		"en|ch|tc|kr": "Nieśmiertelny"
+	},
+	{
+		"id": "-1000018059",
+		"key": "constluck420303010desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 10: +30% obrony, +20% maks. HP (w walce) · Blok(%Maks) +10% · Blok(Obr.) +30% podstawy · Anulowanie +2 · Dao of Creation: Odporność na odrzucenie 30%, Odporność na rozbicie pancerza 30%, Odporność na ogłuszenie 30%"
+	},
+	{
+		"id": "-1000018060",
+		"key": "constluck420304001",
+		"en|ch|tc|kr": "Duchowy Dotyk"
+	},
+	{
+		"id": "-1000018061",
+		"key": "constluck420304001desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 1: +4% maks. MP, +1% ataku (w walce) · Tarcza +3% podstawy · Leczenie MP +10% podstawy · Dao of Creation: Odporność na pieczęć 3%"
+	},
+	{
+		"id": "-1000018062",
+		"key": "constluck420304002",
+		"en|ch|tc|kr": "Czysty Duch"
+	},
+	{
+		"id": "-1000018063",
+		"key": "constluck420304002desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 2: +8% maks. MP, +2% ataku (w walce) · Tarcza +6% podstawy · Leczenie MP +20% podstawy · Dao of Creation: Odporność na pieczęć 6%"
+	},
+	{
+		"id": "-1000018064",
+		"key": "constluck420304003",
+		"en|ch|tc|kr": "Duchowe Źródło"
+	},
+	{
+		"id": "-1000018065",
+		"key": "constluck420304003desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 3: +12% maks. MP, +3% ataku (w walce) · Tarcza +9% podstawy · Leczenie MP +30% podstawy · Dao of Creation: Odporność na pieczęć 9%"
+	},
+	{
+		"id": "-1000018066",
+		"key": "constluck420304004",
+		"en|ch|tc|kr": "Duchowa Żyła"
+	},
+	{
+		"id": "-1000018067",
+		"key": "constluck420304004desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 4: +16% maks. MP, +4% ataku (w walce) · Tarcza +12% podstawy · Leczenie MP +40% podstawy · Dao of Creation: Odporność na pieczęć 12%"
+	},
+	{
+		"id": "-1000018068",
+		"key": "constluck420304005",
+		"en|ch|tc|kr": "Wrodzony Duch"
+	},
+	{
+		"id": "-1000018069",
+		"key": "constluck420304005desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 5: +20% maks. MP, +5% ataku (w walce) · Tarcza +15% podstawy · Leczenie MP +50% podstawy · Dao of Creation: Odporność na pieczęć 15%"
+	},
+	{
+		"id": "-1000018070",
+		"key": "constluck420304006",
+		"en|ch|tc|kr": "Purpurowe Qi"
+	},
+	{
+		"id": "-1000018071",
+		"key": "constluck420304006desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 6: +24% maks. MP, +6% ataku (w walce) · Tarcza +18% podstawy · Leczenie MP +60% podstawy · Dao of Creation: Odporność na pieczęć 18%"
+	},
+	{
+		"id": "-1000018072",
+		"key": "constluck420304007",
+		"en|ch|tc|kr": "Zrodzony z Niebios"
+	},
+	{
+		"id": "-1000018073",
+		"key": "constluck420304007desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 7: +28% maks. MP, +7% ataku (w walce) · Tarcza +21% podstawy · Leczenie MP +70% podstawy · Dao of Creation: Odporność na pieczęć 21%"
+	},
+	{
+		"id": "-1000018074",
+		"key": "constluck420304008",
+		"en|ch|tc|kr": "Gwiezdny Duch"
+	},
+	{
+		"id": "-1000018075",
+		"key": "constluck420304008desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 8: +32% maks. MP, +8% ataku (w walce) · Tarcza +24% podstawy · Leczenie MP +80% podstawy · Dao of Creation: Odporność na pieczęć 24%"
+	},
+	{
+		"id": "-1000018076",
+		"key": "constluck420304009",
+		"en|ch|tc|kr": "Duch Chaosu"
+	},
+	{
+		"id": "-1000018077",
+		"key": "constluck420304009desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 9: +36% maks. MP, +9% ataku (w walce) · Tarcza +27% podstawy · Leczenie MP +90% podstawy · Dao of Creation: Odporność na pieczęć 27%"
+	},
+	{
+		"id": "-1000018078",
+		"key": "constluck420304010",
+		"en|ch|tc|kr": "Ciało Dao"
+	},
+	{
+		"id": "-1000018079",
+		"key": "constluck420304010desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 10: +40% maks. MP, +10% ataku (w walce) · Tarcza +30% podstawy · Leczenie MP +100% podstawy · Dao of Creation: Odporność na pieczęć 30%"
+	},
+	{
+		"id": "-1000018080",
+		"key": "constluck420305001",
+		"en|ch|tc|kr": "Krew Łusek"
+	},
+	{
+		"id": "-1000018081",
+		"key": "constluck420305001desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 1: +4% maks. HP, +1% ataku (w walce) · Leczenie HP +10% podstawy · Kradzież(HP) +0.2% · Dao of Creation: Odporność na krwawienie 3%, Odporność na osłabienie 3%"
+	},
+	{
+		"id": "-1000018082",
+		"key": "constluck420305002",
+		"en|ch|tc|kr": "Krew Węża"
+	},
+	{
+		"id": "-1000018083",
+		"key": "constluck420305002desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 2: +8% maks. HP, +2% ataku (w walce) · Leczenie HP +20% podstawy · Kradzież(HP) +0.4% · Dao of Creation: Odporność na krwawienie 6%, Odporność na osłabienie 6%"
+	},
+	{
+		"id": "-1000018084",
+		"key": "constluck420305003",
+		"en|ch|tc|kr": "Krew Jiao"
+	},
+	{
+		"id": "-1000018085",
+		"key": "constluck420305003desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 3: +12% maks. HP, +3% ataku (w walce) · Leczenie HP +30% podstawy · Kradzież(HP) +0.6% · Dao of Creation: Odporność na krwawienie 9%, Odporność na osłabienie 9%"
+	},
+	{
+		"id": "-1000018086",
+		"key": "constluck420305004",
+		"en|ch|tc|kr": "Krew Qiu"
+	},
+	{
+		"id": "-1000018087",
+		"key": "constluck420305004desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 4: +16% maks. HP, +4% ataku (w walce) · Leczenie HP +40% podstawy · Kradzież(HP) +0.8% · Dao of Creation: Odporność na krwawienie 12%, Odporność na osłabienie 12%"
+	},
+	{
+		"id": "-1000018088",
+		"key": "constluck420305005",
+		"en|ch|tc|kr": "Smocza Krew"
+	},
+	{
+		"id": "-1000018089",
+		"key": "constluck420305005desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 5: +20% maks. HP, +5% ataku (w walce) · Leczenie HP +50% podstawy · Kradzież(HP) +1% · Dao of Creation: Odporność na krwawienie 15%, Odporność na osłabienie 15%"
+	},
+	{
+		"id": "-1000018090",
+		"key": "constluck420305006",
+		"en|ch|tc|kr": "Prawdziwy Smok"
+	},
+	{
+		"id": "-1000018091",
+		"key": "constluck420305006desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 6: +24% maks. HP, +6% ataku (w walce) · Leczenie HP +60% podstawy · Kradzież(HP) +1.2% · Dao of Creation: Odporność na krwawienie 18%, Odporność na osłabienie 18%"
+	},
+	{
+		"id": "-1000018092",
+		"key": "constluck420305007",
+		"en|ch|tc|kr": "Lazurowy Smok"
+	},
+	{
+		"id": "-1000018093",
+		"key": "constluck420305007desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 7: +28% maks. HP, +7% ataku (w walce) · Leczenie HP +70% podstawy · Kradzież(HP) +1.4% · Dao of Creation: Odporność na krwawienie 21%, Odporność na osłabienie 21%"
+	},
+	{
+		"id": "-1000018094",
+		"key": "constluck420305008",
+		"en|ch|tc|kr": "Smoczy Przodek"
+	},
+	{
+		"id": "-1000018095",
+		"key": "constluck420305008desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 8: +32% maks. HP, +8% ataku (w walce) · Leczenie HP +80% podstawy · Kradzież(HP) +1.6% · Dao of Creation: Odporność na krwawienie 24%, Odporność na osłabienie 24%"
+	},
+	{
+		"id": "-1000018096",
+		"key": "constluck420305009",
+		"en|ch|tc|kr": "Smoczy Cesarz"
+	},
+	{
+		"id": "-1000018097",
+		"key": "constluck420305009desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 9: +36% maks. HP, +9% ataku (w walce) · Leczenie HP +90% podstawy · Kradzież(HP) +1.8% · Dao of Creation: Odporność na krwawienie 27%, Odporność na osłabienie 27%"
+	},
+	{
+		"id": "-1000018098",
+		"key": "constluck420305010",
+		"en|ch|tc|kr": "Smoczy Bóg"
+	},
+	{
+		"id": "-1000018099",
+		"key": "constluck420305010desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 10: +40% maks. HP, +10% ataku (w walce) · Leczenie HP +100% podstawy · Kradzież(HP) +2% · Dao of Creation: Odporność na krwawienie 30%, Odporność na osłabienie 30%"
+	},
+	{
+		"id": "-1000018100",
+		"key": "constluck420306001",
+		"en|ch|tc|kr": "Rażony Gromem"
+	},
+	{
+		"id": "-1000018101",
+		"key": "constluck420306001desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 1: +1% ataku, +5% gromu (w walce) · SKryt(%) +0.2% · Dao of Creation: Odporność na paraliż 5%"
+	},
+	{
+		"id": "-1000018102",
+		"key": "constluck420306002",
+		"en|ch|tc|kr": "Wykuty w Gromie"
+	},
+	{
+		"id": "-1000018103",
+		"key": "constluck420306002desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 2: +2% ataku, +10% gromu (w walce) · SKryt(%) +0.4% · Dao of Creation: Odporność na paraliż 10%"
+	},
+	{
+		"id": "-1000018104",
+		"key": "constluck420306003",
+		"en|ch|tc|kr": "Żyła Gromu"
+	},
+	{
+		"id": "-1000018105",
+		"key": "constluck420306003desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 3: +3% ataku, +15% gromu (w walce) · SKryt(%) +0.6% · Dao of Creation: Odporność na paraliż 15%"
+	},
+	{
+		"id": "-1000018106",
+		"key": "constluck420306004",
+		"en|ch|tc|kr": "Purpurowy Grom"
+	},
+	{
+		"id": "-1000018107",
+		"key": "constluck420306004desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 4: +4% ataku, +20% gromu (w walce) · SKryt(%) +0.8% · Dao of Creation: Odporność na paraliż 20%"
+	},
+	{
+		"id": "-1000018108",
+		"key": "constluck420306005",
+		"en|ch|tc|kr": "Duch Gromu"
+	},
+	{
+		"id": "-1000018109",
+		"key": "constluck420306005desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 5: +5% ataku, +25% gromu (w walce) · SKryt(%) +1% · Dao of Creation: Odporność na paraliż 25%"
+	},
+	{
+		"id": "-1000018110",
+		"key": "constluck420306006",
+		"en|ch|tc|kr": "Pięć Gromów"
+	},
+	{
+		"id": "-1000018111",
+		"key": "constluck420306006desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 6: +6% ataku, +30% gromu (w walce) · SKryt(%) +1.2% · Dao of Creation: Odporność na paraliż 30%"
+	},
+	{
+		"id": "-1000018112",
+		"key": "constluck420306007",
+		"en|ch|tc|kr": "Niebiański Grom"
+	},
+	{
+		"id": "-1000018113",
+		"key": "constluck420306007desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 7: +7% ataku, +35% gromu (w walce) · SKryt(%) +1.4% · Dao of Creation: Odporność na paraliż 35%"
+	},
+	{
+		"id": "-1000018114",
+		"key": "constluck420306008",
+		"en|ch|tc|kr": "Próba Niebios"
+	},
+	{
+		"id": "-1000018115",
+		"key": "constluck420306008desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 8: +8% ataku, +40% gromu (w walce) · SKryt(%) +1.6% · Dao of Creation: Odporność na paraliż 40%"
+	},
+	{
+		"id": "-1000018116",
+		"key": "constluck420306009",
+		"en|ch|tc|kr": "Cesarz Gromu"
+	},
+	{
+		"id": "-1000018117",
+		"key": "constluck420306009desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 9: +9% ataku, +45% gromu (w walce) · SKryt(%) +1.8% · Dao of Creation: Odporność na paraliż 45%"
+	},
+	{
+		"id": "-1000018118",
+		"key": "constluck420306010",
+		"en|ch|tc|kr": "Boski Grom"
+	},
+	{
+		"id": "-1000018119",
+		"key": "constluck420306010desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 10: +10% ataku, +50% gromu (w walce) · SKryt(%) +2% · Dao of Creation: Odporność na paraliż 50%"
+	},
+	{
+		"id": "-1000018120",
+		"key": "constluck420307001",
+		"en|ch|tc|kr": "Smakosz Jadów"
+	},
+	{
+		"id": "-1000018121",
+		"key": "constluck420307001desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 1: +2% obrony, +5% drewna (w walce) · Dao of Creation: Odporność na truciznę 6%"
+	},
+	{
+		"id": "-1000018122",
+		"key": "constluck420307002",
+		"en|ch|tc|kr": "Odporny na Trucizny"
+	},
+	{
+		"id": "-1000018123",
+		"key": "constluck420307002desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 2: +4% obrony, +10% drewna (w walce) · Dao of Creation: Odporność na truciznę 12%"
+	},
+	{
+		"id": "-1000018124",
+		"key": "constluck420307003",
+		"en|ch|tc|kr": "Sto Trucizn"
+	},
+	{
+		"id": "-1000018125",
+		"key": "constluck420307003desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 3: +6% obrony, +15% drewna (w walce) · Dao of Creation: Odporność na truciznę 18%"
+	},
+	{
+		"id": "-1000018126",
+		"key": "constluck420307004",
+		"en|ch|tc|kr": "Żyła Jadu"
+	},
+	{
+		"id": "-1000018127",
+		"key": "constluck420307004desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 4: +8% obrony, +20% drewna (w walce) · Dao of Creation: Odporność na truciznę 24%"
+	},
+	{
+		"id": "-1000018128",
+		"key": "constluck420307005",
+		"en|ch|tc|kr": "Duch Jadu"
+	},
+	{
+		"id": "-1000018129",
+		"key": "constluck420307005desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 5: +10% obrony, +25% drewna (w walce) · Anulowanie (bez Dao of Creation) +1 · Dao of Creation: Odporność na truciznę 30%"
+	},
+	{
+		"id": "-1000018130",
+		"key": "constluck420307006",
+		"en|ch|tc|kr": "Pożeracz Trucizn"
+	},
+	{
+		"id": "-1000018131",
+		"key": "constluck420307006desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 6: +12% obrony, +30% drewna (w walce) · Anulowanie (bez Dao of Creation) +1 · Dao of Creation: Odporność na truciznę 36%"
+	},
+	{
+		"id": "-1000018132",
+		"key": "constluck420307007",
+		"en|ch|tc|kr": "Miriada Jadów"
+	},
+	{
+		"id": "-1000018133",
+		"key": "constluck420307007desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 7: +14% obrony, +35% drewna (w walce) · Anulowanie (bez Dao of Creation) +1 · Dao of Creation: Odporność na truciznę 42%"
+	},
+	{
+		"id": "-1000018134",
+		"key": "constluck420307008",
+		"en|ch|tc|kr": "Król Jadów"
+	},
+	{
+		"id": "-1000018135",
+		"key": "constluck420307008desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 8: +16% obrony, +40% drewna (w walce) · Anulowanie (bez Dao of Creation) +1 · Dao of Creation: Odporność na truciznę 48%"
+	},
+	{
+		"id": "-1000018136",
+		"key": "constluck420307009",
+		"en|ch|tc|kr": "Święty Jadów"
+	},
+	{
+		"id": "-1000018137",
+		"key": "constluck420307009desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 9: +18% obrony, +45% drewna (w walce) · Anulowanie (bez Dao of Creation) +1 · Dao of Creation: Odporność na truciznę 54%"
+	},
+	{
+		"id": "-1000018138",
+		"key": "constluck420307010",
+		"en|ch|tc|kr": "Przodek Jadów"
+	},
+	{
+		"id": "-1000018139",
+		"key": "constluck420307010desc",
+		"en|ch|tc|kr": "Konstytucja, poziom 10: +20% obrony, +50% drewna (w walce) · Anulowanie (bez Dao of Creation) +2 · Dao of Creation: Odporność na truciznę 60%"
+	}
+]

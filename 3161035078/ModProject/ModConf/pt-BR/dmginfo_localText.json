@@ -1,0 +1,382 @@
+[
+	{
+		"id": "-1000009054",
+		"key": "dmginfo_b_blade",
+		"en|ch|tc|kr": "Lâmina"
+	},
+	{
+		"id": "-1000009064",
+		"key": "dmginfo_b_earth",
+		"en|ch|tc|kr": "Terra"
+	},
+	{
+		"id": "-1000009059",
+		"key": "dmginfo_b_finger",
+		"en|ch|tc|kr": "Dedo"
+	},
+	{
+		"id": "-1000009060",
+		"key": "dmginfo_b_fire",
+		"en|ch|tc|kr": "Fogo"
+	},
+	{
+		"id": "-1000009057",
+		"key": "dmginfo_b_fist",
+		"en|ch|tc|kr": "Punho"
+	},
+	{
+		"id": "-1000009058",
+		"key": "dmginfo_b_palm",
+		"en|ch|tc|kr": "Palma"
+	},
+	{
+		"id": "-1000009055",
+		"key": "dmginfo_b_spear",
+		"en|ch|tc|kr": "Lança"
+	},
+	{
+		"id": "-1000009056",
+		"key": "dmginfo_b_sword",
+		"en|ch|tc|kr": "Espada"
+	},
+	{
+		"id": "-1000009063",
+		"key": "dmginfo_b_wind",
+		"en|ch|tc|kr": "Vento"
+	},
+	{
+		"id": "-1000009065",
+		"key": "dmginfo_b_wood",
+		"en|ch|tc|kr": "Madeira"
+	},
+	{
+		"id": "-1000009000",
+		"key": "dmginfo_title",
+		"en|ch|tc|kr": "Cálculo de Dano"
+	},
+	{
+		"id": "-1000009002",
+		"key": "dmginfo_hotkey",
+		"en|ch|tc|kr": "Cálculo de Dano"
+	},
+	{
+		"id": "-1000009001",
+		"key": "dmginfo_button",
+		"en|ch|tc|kr": "Calc. Dano"
+	},
+	{
+		"id": "-1000009003",
+		"key": "dmginfo_monster",
+		"en|ch|tc|kr": "Monstro (grau {0})"
+	},
+	{
+		"id": "-1000009004",
+		"key": "dmginfo_target",
+		"en|ch|tc|kr": "Alvo: {0} (grau {1})"
+	},
+	{
+		"id": "-1000009005",
+		"key": "dmginfo_target_self",
+		"en|ch|tc|kr": "Alvo: um cultivador com os seus próprios números (sem batalha, ou nenhum inimigo atingido ainda)"
+	},
+	{
+		"id": "-1000009006",
+		"key": "dmginfo_attack",
+		"en|ch|tc|kr": "Seu ataque"
+	},
+	{
+		"id": "-1000009007",
+		"key": "dmginfo_defense",
+		"en|ch|tc|kr": "Sua defesa"
+	},
+	{
+		"id": "-1000009008",
+		"key": "dmginfo_atk",
+		"en|ch|tc|kr": "ATQ: {0}"
+	},
+	{
+		"id": "-1000009009",
+		"key": "dmginfo_def",
+		"en|ch|tc|kr": "DEF: {0}"
+	},
+	{
+		"id": "-1000009010",
+		"key": "dmginfo_hp",
+		"en|ch|tc|kr": "HP: {0} / {1}"
+	},
+	{
+		"id": "-1000009011",
+		"key": "dmginfo_time",
+		"en|ch|tc|kr": "Multiplicador de tempo de batalha: x{0}"
+	},
+	{
+		"id": "-1000009012",
+		"key": "dmginfo_skill",
+		"en|ch|tc|kr": "Bônus de técnica ({0}): +{1}"
+	},
+	{
+		"id": "-1000009013",
+		"key": "dmginfo_basis",
+		"en|ch|tc|kr": "Bônus de base ({0} {1}): +{2}"
+	},
+	{
+		"id": "-1000009014",
+		"key": "dmginfo_mp",
+		"en|ch|tc|kr": "Bônus de MP ({0}% de MP): +{1}"
+	},
+	{
+		"id": "-1000009015",
+		"key": "dmginfo_sp",
+		"en|ch|tc|kr": "Bônus de SP ({0}% de SP, Núcleo Dourado+): +{1}"
+	},
+	{
+		"id": "-1000009016",
+		"key": "dmginfo_dp",
+		"en|ch|tc|kr": "Bônus de DP ({0}% de DP, Iluminação+): +{1}"
+	},
+	{
+		"id": "-1000009017",
+		"key": "dmginfo_crit",
+		"en|ch|tc|kr": "Supercrítico: {0}% de chance, dano x{1}"
+	},
+	{
+		"id": "-1000009018",
+		"key": "dmginfo_kill",
+		"en|ch|tc|kr": "Morte instantânea (monstros): {0}%"
+	},
+	{
+		"id": "-1000009019",
+		"key": "dmginfo_mindmg",
+		"en|ch|tc|kr": "Dano mínimo: {0} x grau do alvo {1} = {2}"
+	},
+	{
+		"id": "-1000009020",
+		"key": "dmginfo_steal",
+		"en|ch|tc|kr": "Roubo: HP {0}, MP {1}, SP {2}"
+	},
+	{
+		"id": "-1000009021",
+		"key": "dmginfo_evade",
+		"en|ch|tc|kr": "Esquiva: {0}% (limite {1}% + passo {2}%)"
+	},
+	{
+		"id": "-1000009022",
+		"key": "dmginfo_block",
+		"en|ch|tc|kr": "Bloqueio: {0}% de chance (limite {1}%), -{2} de dano"
+	},
+	{
+		"id": "-1000009023",
+		"key": "dmginfo_basisdef",
+		"en|ch|tc|kr": "Defesa de base ({0} {1}): -{2}"
+	},
+	{
+		"id": "-1000009024",
+		"key": "dmginfo_mpblock",
+		"en|ch|tc|kr": "Escudo de MP: até {0} bloqueios de -{1} (razão {2})"
+	},
+	{
+		"id": "-1000009025",
+		"key": "dmginfo_spblock",
+		"en|ch|tc|kr": "Escudo de SP (Núcleo Dourado+): -{0}"
+	},
+	{
+		"id": "-1000009026",
+		"key": "dmginfo_dpblock",
+		"en|ch|tc|kr": "Escudo de DP (Iluminação+): -{0}"
+	},
+	{
+		"id": "-1000009027",
+		"key": "dmginfo_foe",
+		"en|ch|tc|kr": "ATQ {0}, DEF {1}, HP {2} / {3}, esquiva {4}%, bloqueio {5}%"
+	},
+	{
+		"id": "-1000009028",
+		"key": "dmginfo_example_dealt",
+		"en|ch|tc|kr": "Exemplo de golpe que você dá (base = ATQ, sem aleatoriedade):"
+	},
+	{
+		"id": "-1000009029",
+		"key": "dmginfo_example_crit",
+		"en|ch|tc|kr": "O mesmo com um supercrítico:"
+	},
+	{
+		"id": "-1000009030",
+		"key": "dmginfo_example_taken",
+		"en|ch|tc|kr": "Exemplo de golpe que você recebe (base = ATQ do alvo):"
+	},
+	{
+		"id": "-1000009031",
+		"key": "dmginfo_last",
+		"en|ch|tc|kr": "Últimos golpes desta batalha"
+	},
+	{
+		"id": "-1000009032",
+		"key": "dmginfo_last_dealt",
+		"en|ch|tc|kr": "Causado:"
+	},
+	{
+		"id": "-1000009033",
+		"key": "dmginfo_last_taken",
+		"en|ch|tc|kr": "Recebido:"
+	},
+	{
+		"id": "-1000009034",
+		"key": "dmginfo_none",
+		"en|ch|tc|kr": "nenhum ainda"
+	},
+	{
+		"id": "-1000009035",
+		"key": "dmginfo_paused",
+		"en|ch|tc|kr": "A batalha fica pausada enquanto esta janela estiver aberta."
+	},
+	{
+		"id": "-1000009036",
+		"key": "dmginfo_step_base",
+		"en|ch|tc|kr": "base"
+	},
+	{
+		"id": "-1000009037",
+		"key": "dmginfo_step_time",
+		"en|ch|tc|kr": "+tempo"
+	},
+	{
+		"id": "-1000009038",
+		"key": "dmginfo_step_skill",
+		"en|ch|tc|kr": "+técnica"
+	},
+	{
+		"id": "-1000009039",
+		"key": "dmginfo_step_basis",
+		"en|ch|tc|kr": "+base"
+	},
+	{
+		"id": "-1000009040",
+		"key": "dmginfo_step_skillbasis",
+		"en|ch|tc|kr": "+técnica/base"
+	},
+	{
+		"id": "-1000009041",
+		"key": "dmginfo_step_mp",
+		"en|ch|tc|kr": "+MP"
+	},
+	{
+		"id": "-1000009042",
+		"key": "dmginfo_step_sp",
+		"en|ch|tc|kr": "+SP"
+	},
+	{
+		"id": "-1000009043",
+		"key": "dmginfo_step_dp",
+		"en|ch|tc|kr": "+DP"
+	},
+	{
+		"id": "-1000009044",
+		"key": "dmginfo_step_crit",
+		"en|ch|tc|kr": "crítico"
+	},
+	{
+		"id": "-1000009045",
+		"key": "dmginfo_step_block",
+		"en|ch|tc|kr": "bloqueio"
+	},
+	{
+		"id": "-1000009046",
+		"key": "dmginfo_step_basisdef",
+		"en|ch|tc|kr": "-def. de base"
+	},
+	{
+		"id": "-1000009047",
+		"key": "dmginfo_step_mpblock",
+		"en|ch|tc|kr": "-escudo MP"
+	},
+	{
+		"id": "-1000009048",
+		"key": "dmginfo_step_spblock",
+		"en|ch|tc|kr": "-escudo SP"
+	},
+	{
+		"id": "-1000009049",
+		"key": "dmginfo_step_dpblock",
+		"en|ch|tc|kr": "-escudo DP"
+	},
+	{
+		"id": "-1000009050",
+		"key": "dmginfo_step_min",
+		"en|ch|tc|kr": "final"
+	},
+	{
+		"id": "-1000009051",
+		"key": "dmginfo_step_nullified",
+		"en|ch|tc|kr": "anulado"
+	},
+	{
+		"id": "-1000009052",
+		"key": "dmginfo_step_kill",
+		"en|ch|tc|kr": "morte instantânea"
+	},
+	{
+		"id": "-1000009053",
+		"key": "dmginfo_step_evaded",
+		"en|ch|tc|kr": "esquivado"
+	},
+	{
+		"id": "-1000009061",
+		"key": "dmginfo_b_froze",
+		"en|ch|tc|kr": "Água"
+	},
+	{
+		"id": "-1000009062",
+		"key": "dmginfo_b_thunder",
+		"en|ch|tc|kr": "Relâmpago"
+	},
+	{
+		"id": "-1000009066",
+		"key": "dmginfo_foes_monsters",
+		"en|ch|tc|kr": "Monstros recentes"
+	},
+	{
+		"id": "-1000009067",
+		"key": "dmginfo_foes_humans",
+		"en|ch|tc|kr": "Cultivadores recentes"
+	},
+	{
+		"id": "-1000009068",
+		"key": "dmginfo_foes_none",
+		"en|ch|tc|kr": "Nenhum enfrentado ainda: lute uma batalha, os inimigos ficam guardados aqui com seus números daquele momento."
+	},
+	{
+		"id": "-1000009069",
+		"key": "dmginfo_foe_grade",
+		"en|ch|tc|kr": "Grau {0} · Ano {1}, Mês {2}"
+	},
+	{
+		"id": "-1000009070",
+		"key": "dmginfo_foe_dealt",
+		"en|ch|tc|kr": "Você causa {0:#,##0} (crít. {1:#,##0}) · {2} golpes"
+	},
+	{
+		"id": "-1000009071",
+		"key": "dmginfo_foe_taken",
+		"en|ch|tc|kr": "Você recebe {0:#,##0} · cai em {1} golpes"
+	},
+	{
+		"id": "-1000009072",
+		"key": "dmginfo_foes_hint",
+		"en|ch|tc|kr": "Próxima página: os últimos monstros e cultivadores que você enfrentou, com o dano nos dois sentidos."
+	},
+	{
+		"id": "-1000009073",
+		"key": "dmginfo_rail_1",
+		"en|ch|tc|kr": "Cálculo de dano"
+	},
+	{
+		"id": "-1000009074",
+		"key": "dmginfo_rail_2",
+		"en|ch|tc|kr": "Inimigos recentes"
+	},
+	{
+		"id": "-1000009075",
+		"key": "dmginfo_rail_3",
+		"en|ch|tc|kr": "Atributos especiais"
+	}
+]

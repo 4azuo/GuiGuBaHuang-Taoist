@@ -1,0 +1,592 @@
+[
+	{
+		"id": "500020012",
+		"key": "other500020012",
+		"en|ch|tc|kr": "Odpraw"
+	},
+	{
+		"id": "500020045",
+		"key": "other500020045",
+		"en|ch|tc|kr": "Odejdź"
+	},
+	{
+		"id": "500020040",
+		"key": "other500020040",
+		"en|ch|tc|kr": "Targ"
+	},
+	{
+		"id": "500020052",
+		"key": "other500020052",
+		"en|ch|tc|kr": "Targ"
+	},
+	{
+		"id": "500020096",
+		"key": "other500020096",
+		"en|ch|tc|kr": "Ilość"
+	},
+	{
+		"id": "500020011",
+		"key": "other500020011",
+		"en|ch|tc|kr": "Miasto"
+	},
+	{
+		"id": "500020000",
+		"key": "other500020000",
+		"en|ch|tc|kr": "Wymień Wkład"
+	},
+	{
+		"id": "500020001",
+		"key": "other500020001",
+		"en|ch|tc|kr": "Wybierz przedmiot"
+	},
+	{
+		"id": "500020002",
+		"key": "other500020002",
+		"en|ch|tc|kr": "Wybierz materiały"
+	},
+	{
+		"id": "500020003",
+		"key": "other500020003",
+		"en|ch|tc|kr": "Prowizja"
+	},
+	{
+		"id": "500020004",
+		"key": "other500020004",
+		"en|ch|tc|kr": "Opłata: darmowa dla mistrzów-kupców i strażników"
+	},
+	{
+		"id": "500020005",
+		"key": "other500020005",
+		"en|ch|tc|kr": "Zarządzanie miastem"
+	},
+	{
+		"id": "500020006",
+		"key": "other500020006",
+		"en|ch|tc|kr": "Ulepsz"
+	},
+	{
+		"id": "500020007",
+		"key": "other500020007",
+		"en|ch|tc|kr": "Czy na pewno chcesz zwolnić tę osobę?"
+	},
+	{
+		"id": "500020008",
+		"key": "other500020008",
+		"en|ch|tc|kr": "Czy na pewno chcesz dodać tę osobę?"
+	},
+	{
+		"id": "500020009",
+		"key": "other500020009",
+		"en|ch|tc|kr": "Czy na pewno chcesz odejść?"
+	},
+	{
+		"id": "500020010",
+		"key": "other500020010",
+		"en|ch|tc|kr": "Czy na pewno chcesz wypowiedzieć wojnę temu miastu?"
+	},
+	{
+		"id": "500020013",
+		"key": "other500020013",
+		"en|ch|tc|kr": "Zatrudnij"
+	},
+	{
+		"id": "500020014",
+		"key": "other500020014",
+		"en|ch|tc|kr": "Wypowiedz wojnę"
+	},
+	{
+		"id": "500020015",
+		"key": "other500020015",
+		"en|ch|tc|kr": "Wpłać"
+	},
+	{
+		"id": "500020016",
+		"key": "other500020016",
+		"en|ch|tc|kr": "Wypłać"
+	},
+	{
+		"id": "500020017",
+		"key": "other500020017",
+		"en|ch|tc|kr": "Zbuduj"
+	},
+	{
+		"id": "500020018",
+		"key": "other500020018",
+		"en|ch|tc|kr": "Twoja postać awansuje bez żadnych wymaganych przedmiotów. Ale atrybuty postaci nie wzrosną."
+	},
+	{
+		"id": "500020019",
+		"key": "other500020019",
+		"en|ch|tc|kr": "Gdy postać zapełni dośw. na każdym etapie, sama trenuje Qi, by stać się silniejszą.\nZależy od SP."
+	},
+	{
+		"id": "500020020",
+		"key": "other500020020",
+		"en|ch|tc|kr": "Jak zostać strażnikiem miasta? Zależy to od twojej reputacji i budżetu miasta.\nJeśli miasto ma budżet na zatrudnienie strażnika, zatrudni osobę o najwyższej reputacji w mieście.\nA gdy władca miasta przegra, strażnik o najwyższej reputacji zostanie kolejnym władcą miasta."
+	},
+	{
+		"id": "500020021",
+		"key": "other500020021",
+		"en|ch|tc|kr": "Ziemia drży pod twoimi stopami, a bitwa szaleje. {0} walczy, by chronić swój dom. {1} dąży do podboju. Twój wybór określi teraz twoją ścieżkę!\nTak: Pomóż {0}\nNie: Pomóż {1}"
+	},
+	{
+		"id": "500020022",
+		"key": "other500020022",
+		"en|ch|tc|kr": "Ostrzeżenie"
+	},
+	{
+		"id": "500020023",
+		"key": "other500020023",
+		"en|ch|tc|kr": "Twoje miasto ({0}) jest atakowane!\nChcesz pomóc?"
+	},
+	{
+		"id": "500020024",
+		"key": "other500020024",
+		"en|ch|tc|kr": "Twoja sekta ({0}) jest atakowana!\nChcesz pomóc?"
+	},
+	{
+		"id": "500020025",
+		"key": "other500020025",
+		"en|ch|tc|kr": "Budżet miasta jest niewystarczający!"
+	},
+	{
+		"id": "500020026",
+		"key": "other500020026",
+		"en|ch|tc|kr": "Otrzymałeś od Władcy Miasta {0} zaproszenie na stanowisko strażnika.\nChcesz zostać Strażnikiem Miasta?"
+	},
+	{
+		"id": "500020027",
+		"key": "other500020027",
+		"en|ch|tc|kr": "Strażnik przy bramie wyciąga rękę: „Podatek wynosi {0:#,##0} [icon:zm_lingshi].” Twoja sakiewka nie jest aż tak ciężka."
+	},
+	{
+		"id": "500020028",
+		"key": "other500020028",
+		"en|ch|tc|kr": "Za każdym razem, gdy zginiesz w walce, tracisz życie. A gdy twój wiek dobiegnie końca, twój zapis zostanie usunięty. Uważaj."
+	},
+	{
+		"id": "500020029",
+		"key": "other500020029",
+		"en|ch|tc|kr": "Czy na pewno chcesz pominąć {0} r.?"
+	},
+	{
+		"id": "500020030",
+		"key": "other500020030",
+		"en|ch|tc|kr": "Pomiń {0} r."
+	},
+	{
+		"id": "500020031",
+		"key": "other500020031",
+		"en|ch|tc|kr": "Czy na pewno chcesz pominąć {0} r.?\n(Bez comiesięcznych wydarzeń)"
+	},
+	{
+		"id": "500020032",
+		"key": "other500020032",
+		"en|ch|tc|kr": "≫"
+	},
+	{
+		"id": "500020033",
+		"key": "other500020033",
+		"en|ch|tc|kr": "Wpływa na twoje obrażenia i obronę przed obrażeniami tego samego typu.\nSpecjalne Palce, Dłonie i Pięści również zwiększają obronę."
+	},
+	{
+		"id": "500020034",
+		"key": "other500020034",
+		"en|ch|tc|kr": "Wpływa na twoje obrażenia i obronę przed obrażeniami tego samego typu.\nOgień → Obrażenia krytyczne\nWoda → Odnowa MP\nWiatr → Unik\nZiemia → Obrona\nGrom → Szansa na krytyk i mniejsze obrażenia z prób\nDrewno → Odnowa HP"
+	},
+	{
+		"id": "500020035",
+		"key": "other500020035",
+		"en|ch|tc|kr": "Tytuł zostanie przyznany po osiągnięciu określonego wyniku."
+	},
+	{
+		"id": "500020036",
+		"key": "other500020036",
+		"en|ch|tc|kr": "Punkty umiejętności wpływają na HP/MP zależnie od poziomu postaci."
+	},
+	{
+		"id": "500020037",
+		"key": "other500020037",
+		"en|ch|tc|kr": "Poziom techniki rośnie przez wykonywanie odpowiednich czynności."
+	},
+	{
+		"id": "500020038",
+		"key": "other500020038",
+		"en|ch|tc|kr": "HP/MP wpływają na tarczę przy wejściu do walki.\nWnikliwość i szczęście mają duży wpływ na losowe wydarzenia oraz szybkość rozwoju i nauki."
+	},
+	{
+		"id": "500020039",
+		"key": "other500020039",
+		"en|ch|tc|kr": "Nie graj z innym modem, który zwiększa trudność gry."
+	},
+	{
+		"id": "500020041",
+		"key": "other500020041",
+		"en|ch|tc|kr": "Tutaj możesz kupować/sprzedawać przedmioty z NPC. Ale mogą cię znienawidzić i okraść."
+	},
+	{
+		"id": "500020042",
+		"key": "other500020042",
+		"en|ch|tc|kr": "{0:#,##0} [icon:zm_lingshi]/rok"
+	},
+	{
+		"id": "500020043",
+		"key": "other500020043",
+		"en|ch|tc|kr": "{0:#,##0} [icon:zm_lingshi]/mies."
+	},
+	{
+		"id": "500020044",
+		"key": "other500020044",
+		"en|ch|tc|kr": "Wślizgnij się, gdy odwróci wzrok"
+	},
+	{
+		"id": "500020046",
+		"key": "other500020046",
+		"en|ch|tc|kr": "[INFO] Taoist"
+	},
+	{
+		"id": "500020047",
+		"key": "other500020047",
+		"en|ch|tc|kr": "Lista sprzedaży"
+	},
+	{
+		"id": "500020053",
+		"key": "other500020053",
+		"en|ch|tc|kr": "Lista sprzedaży"
+	},
+	{
+		"id": "500020048",
+		"key": "other500020048",
+		"en|ch|tc|kr": "Krok 1"
+	},
+	{
+		"id": "500020049",
+		"key": "other500020049",
+		"en|ch|tc|kr": "Krok 2"
+	},
+	{
+		"id": "500020050",
+		"key": "other500020050",
+		"en|ch|tc|kr": "Rafinuj"
+	},
+	{
+		"id": "500020051",
+		"key": "other500020051",
+		"en|ch|tc|kr": "Sukces! Poziom {0} → {1} (+{2:#,##0} dośw.)"
+	},
+	{
+		"id": "500020054",
+		"key": "other500020054",
+		"en|ch|tc|kr": "Zatrudnij ludzi"
+	},
+	{
+		"id": "500020055",
+		"key": "other500020055",
+		"en|ch|tc|kr": "Zarejestruj"
+	},
+	{
+		"id": "500020061",
+		"key": "other500020061",
+		"en|ch|tc|kr": "Zarejestruj"
+	},
+	{
+		"id": "500020056",
+		"key": "other500020056",
+		"en|ch|tc|kr": "{0:#,##0} [icon:zm_lingshi] → {1:#,##0} Wkładu"
+	},
+	{
+		"id": "500020057",
+		"key": "other500020057",
+		"en|ch|tc|kr": "Kurs wymiany {0:#,##0} [icon:zm_lingshi] → 1 Wkładu"
+	},
+	{
+		"id": "500020058",
+		"key": "other500020058",
+		"en|ch|tc|kr": "Wybierz przedmioty"
+	},
+	{
+		"id": "500020059",
+		"key": "other500020059",
+		"en|ch|tc|kr": "Wyczyść"
+	},
+	{
+		"id": "500020060",
+		"key": "other500020060",
+		"en|ch|tc|kr": "Moje przedmioty"
+	},
+	{
+		"id": "500020062",
+		"key": "other500020062",
+		"en|ch|tc|kr": "Cena łączna"
+	},
+	{
+		"id": "500020063",
+		"key": "other500020063",
+		"en|ch|tc|kr": "Min：{0:#,##0}　　　Sprzedaż：{1:#,##0}　　　Maks：{2:#,##0}　　　Twoja：{3:#,##0}"
+	},
+	{
+		"id": "500020064",
+		"key": "other500020064",
+		"en|ch|tc|kr": "W dół"
+	},
+	{
+		"id": "500020065",
+		"key": "other500020065",
+		"en|ch|tc|kr": "Musisz być w mieście!"
+	},
+	{
+		"id": "500020066",
+		"key": "other500020066",
+		"en|ch|tc|kr": "W górę"
+	},
+	{
+		"id": "500020067",
+		"key": "other500020067",
+		"en|ch|tc|kr": "Negocjuj"
+	},
+	{
+		"id": "500020068",
+		"key": "other500020068",
+		"en|ch|tc|kr": "Kultywuj"
+	},
+	{
+		"id": "500020069",
+		"key": "other500020069",
+		"en|ch|tc|kr": "Do kultywacji potrzebujesz {0:#,##0} [icon:zm_lingshi]."
+	},
+	{
+		"id": "500020070",
+		"key": "other500020070",
+		"en|ch|tc|kr": "{0:#,##0} [icon:zm_lingshi] → {1:#,##0} dośw."
+	},
+	{
+		"id": "500020071",
+		"key": "other500020071",
+		"en|ch|tc|kr": "Przekaż Qi"
+	},
+	{
+		"id": "500020072",
+		"key": "other500020072",
+		"en|ch|tc|kr": "Przyjmij Qi"
+	},
+	{
+		"id": "500020073",
+		"key": "other500020073",
+		"en|ch|tc|kr": "Zależy od twojej wnikliwości i podstaw (korzeni)."
+	},
+	{
+		"id": "500020074",
+		"key": "other500020074",
+		"en|ch|tc|kr": "Umowa"
+	},
+	{
+		"id": "500020075",
+		"key": "other500020075",
+		"en|ch|tc|kr": "Wartość łączna： {0:#,##0}"
+	},
+	{
+		"id": "500020076",
+		"key": "other500020076",
+		"en|ch|tc|kr": "Wstecz"
+	},
+	{
+		"id": "500020077",
+		"key": "other500020077",
+		"en|ch|tc|kr": "Zrezygnuj"
+	},
+	{
+		"id": "500020078",
+		"key": "other500020078",
+		"en|ch|tc|kr": "Podaliśmy sobie ręce, a teraz się wycofujesz? Mój czas jest wart więcej niż twoje wymówki."
+	},
+	{
+		"id": "500020079",
+		"key": "other500020079",
+		"en|ch|tc|kr": "Uczciwa cena, szybko zapłacona. Przyjemnie robić z tobą interesy."
+	},
+	{
+		"id": "500020080",
+		"key": "other500020080",
+		"en|ch|tc|kr": "Sprzedałeś komuś innemu? Po tym, jak kazałeś mi czekać cały miesiąc?"
+	},
+	{
+		"id": "500020081",
+		"key": "other500020081",
+		"en|ch|tc|kr": "Podnosić cenę po umowie? Bezwstyd."
+	},
+	{
+		"id": "500020082",
+		"key": "other500020082",
+		"en|ch|tc|kr": "Dociera do ciebie wieść: [{0}], o który się targowałeś, sprzedano innemu kupcowi."
+	},
+	{
+		"id": "500020083",
+		"key": "other500020083",
+		"en|ch|tc|kr": "Nieznany"
+	},
+	{
+		"id": "500020084",
+		"key": "other500020084",
+		"en|ch|tc|kr": "Wybierz przedmiot."
+	},
+	{
+		"id": "500020085",
+		"key": "other500020085",
+		"en|ch|tc|kr": "Targ VIP"
+	},
+	{
+		"id": "500020086",
+		"key": "other500020086",
+		"en|ch|tc|kr": "Chcesz zapłacić {0:#,##0} [icon:zm_lingshi] za naszą usługę?"
+	},
+	{
+		"id": "500020087",
+		"key": "other500020087",
+		"en|ch|tc|kr": "Nie masz dość duchowych kamieni!"
+	},
+	{
+		"id": "500020116",
+		"key": "other500020116",
+		"en|ch|tc|kr": "Nie masz dość duchowych kamieni!"
+	},
+	{
+		"id": "500020088",
+		"key": "other500020088",
+		"en|ch|tc|kr": "Myślałeś, że odejdziesz bez płacenia? Zastanów się jeszcze raz."
+	},
+	{
+		"id": "500020089",
+		"key": "other500020089",
+		"en|ch|tc|kr": "Obrażenia x{0}"
+	},
+	{
+		"id": "500020090",
+		"key": "other500020090",
+		"en|ch|tc|kr": "Anuluj"
+	},
+	{
+		"id": "500020091",
+		"key": "other500020091",
+		"en|ch|tc|kr": "Min：{0}　　　Sprzedaż：{1}　　　Maks：{2}"
+	},
+	{
+		"id": "500020092",
+		"key": "other500020092",
+		"en|ch|tc|kr": "Transakcje"
+	},
+	{
+		"id": "500020093",
+		"key": "other500020093",
+		"en|ch|tc|kr": "Anulowane? To następnym razem nie marnuj mojego czasu na targowanie."
+	},
+	{
+		"id": "500020094",
+		"key": "other500020094",
+		"en|ch|tc|kr": "Anonimowo (za opłatą)"
+	},
+	{
+		"id": "500020095",
+		"key": "other500020095",
+		"en|ch|tc|kr": "Cena sprzedaży"
+	},
+	{
+		"id": "500020097",
+		"key": "other500020097",
+		"en|ch|tc|kr": "Opłata za anonimowość = 10% ceny sprzedaży"
+	},
+	{
+		"id": "500020098",
+		"key": "other500020098",
+		"en|ch|tc|kr": "Wybierz przedmiot"
+	},
+	{
+		"id": "500020099",
+		"key": "other500020099",
+		"en|ch|tc|kr": "Nieprawidłowa ilość"
+	},
+	{
+		"id": "500020100",
+		"key": "other500020100",
+		"en|ch|tc|kr": "Nieprawidłowa cena"
+	},
+	{
+		"id": "500020101",
+		"key": "other500020101",
+		"en|ch|tc|kr": "Musisz być w mieście, by sprzedawać przedmioty"
+	},
+	{
+		"id": "500020102",
+		"key": "other500020102",
+		"en|ch|tc|kr": "Błąd"
+	},
+	{
+		"id": "500020103",
+		"key": "other500020103",
+		"en|ch|tc|kr": "Zarejestrowano sprzedaż: {0} x{1} za {2}"
+	},
+	{
+		"id": "500020104",
+		"key": "other500020104",
+		"en|ch|tc|kr": "Za mało pieniędzy na opłatę za anonimowość"
+	},
+	{
+		"id": "500020105",
+		"key": "other500020105",
+		"en|ch|tc|kr": "Sukces"
+	},
+	{
+		"id": "500020106",
+		"key": "other500020106",
+		"en|ch|tc|kr": "Zarejestrowano anonimową sprzedaż: {0} x{1} za {2} (opłata: {3})"
+	},
+	{
+		"id": "500020107",
+		"key": "other500020107",
+		"en|ch|tc|kr": "Cena sprzedaży: {0} | Opłata za anonimowość: {1} (płatna z góry)"
+	},
+	{
+		"id": "500020108",
+		"key": "other500020108",
+		"en|ch|tc|kr": "Cena sprzedaży: {0}"
+	},
+	{
+		"id": "500020109",
+		"key": "other500020109",
+		"en|ch|tc|kr": "Obecnie nikt nie negocjuje w sprawie tego przedmiotu."
+	},
+	{
+		"id": "500020110",
+		"key": "other500020110",
+		"en|ch|tc|kr": "Nie znaleziono odpowiednich kupców."
+	},
+	{
+		"id": "500020111",
+		"key": "other500020111",
+		"en|ch|tc|kr": "Lista transakcji"
+	},
+	{
+		"id": "500020112",
+		"key": "other500020112",
+		"en|ch|tc|kr": "Sprzedajesz ten przedmiot za {0}!"
+	},
+	{
+		"id": "500020113",
+		"key": "other500020113",
+		"en|ch|tc|kr": "Napraw"
+	},
+	{
+		"id": "500020114",
+		"key": "other500020114",
+		"en|ch|tc|kr": "Dodaj punkt"
+	},
+	{
+		"id": "500020115",
+		"key": "other500020115",
+		"en|ch|tc|kr": "Koszt {0:#,##0}.\nCzy na pewno?"
+	},
+	{
+		"id": "500020117",
+		"key": "other500020117",
+		"en|ch|tc|kr": "Zawróć"
+	}
+]

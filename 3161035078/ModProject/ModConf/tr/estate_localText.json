@@ -1,0 +1,1407 @@
+[
+	{
+		"id": "-1000021027",
+		"key": "elder_dismiss",
+		"en|ch|tc|kr": "Gönder"
+	},
+	{
+		"id": "-1000011040",
+		"key": "estate_house_title",
+		"en|ch|tc|kr": "{0} - {1}"
+	},
+	{
+		"id": "-1000011000",
+		"key": "estate_button",
+		"en|ch|tc|kr": "Arsalar"
+	},
+	{
+		"id": "-1000011001",
+		"key": "estate_title",
+		"en|ch|tc|kr": "{0} - arsalar"
+	},
+	{
+		"id": "-1000011002",
+		"key": "estate_population",
+		"en|ch|tc|kr": "Ölümlüler: {0:#,##0} ({1:#,##0} hedefine doğru) · ölümlü vergisi {2:#,##0}/ay · inşa edilmiş arsalar {3}/{4}"
+	},
+	{
+		"id": "-1000011003",
+		"key": "estate_hint",
+		"en|ch|tc|kr": "Satın alıp evini kurmak için boş bir arsaya tıkla (şehir başına bir ev)."
+	},
+	{
+		"id": "-1000011004",
+		"key": "estate_mine",
+		"en|ch|tc|kr": "Evin: {0}, {1} · vergi {2:#,##0}/ay · girmek için tıkla"
+	},
+	{
+		"id": "-1000011005",
+		"key": "estate_legend",
+		"en|ch|tc|kr": "Bölgeye göre arsa fiyatı ve ev vergisi: {0}. Altın: senin evin; mavi: bir gelişimcinin evi."
+	},
+	{
+		"id": "-1000011006",
+		"key": "estate_one_house",
+		"en|ch|tc|kr": "Bu şehirde zaten bir evin var (şehir başına bir ev)."
+	},
+	{
+		"id": "-1000011010",
+		"key": "estate_done",
+		"en|ch|tc|kr": "İnşa edildi: {0}!"
+	},
+	{
+		"id": "-1000011011",
+		"key": "estate_grade",
+		"en|ch|tc|kr": "{0} için gelişim derecesi {1} gerekir."
+	},
+	{
+		"id": "-1000011012",
+		"key": "estate_not_free",
+		"en|ch|tc|kr": "Bu arsa boş değil."
+	},
+	{
+		"id": "-1000011013",
+		"key": "estate_manage_line",
+		"en|ch|tc|kr": "Ölümlüler: {0:#,##0} -> {1:#,##0}, ölümlü vergisi {2:#,##0}/ay"
+	},
+	{
+		"id": "-1000011014",
+		"key": "estate_house_1",
+		"en|ch|tc|kr": "Saman Kulübe"
+	},
+	{
+		"id": "-1000011015",
+		"key": "estate_house_2",
+		"en|ch|tc|kr": "Kiremitli Ev"
+	},
+	{
+		"id": "-1000011016",
+		"key": "estate_house_3",
+		"en|ch|tc|kr": "Avlulu Ev"
+	},
+	{
+		"id": "-1000011017",
+		"key": "estate_house_4",
+		"en|ch|tc|kr": "Konak"
+	},
+	{
+		"id": "-1000011018",
+		"key": "estate_house_5",
+		"en|ch|tc|kr": "Malikâne"
+	},
+	{
+		"id": "-1000011019",
+		"key": "estate_house_6",
+		"en|ch|tc|kr": "Ölümsüz Saray"
+	},
+	{
+		"id": "-1000011020",
+		"key": "log_estate_buy",
+		"en|ch|tc|kr": "{0} içinde bir arsa satın alıp saman bir kulübe yaptın ({1:#,##0} ruh taşı)."
+	},
+	{
+		"id": "-1000011021",
+		"key": "log_estate_upgrade",
+		"en|ch|tc|kr": "{0}: ev {1} oldu ({2:#,##0} ruh taşı)."
+	},
+	{
+		"id": "-1000011022",
+		"key": "log_estate_seized",
+		"en|ch|tc|kr": "{0}: {1}, ödenmemiş vergiler yüzünden geri alındı."
+	},
+	{
+		"id": "-1000011023",
+		"key": "log_estate_unpaid",
+		"en|ch|tc|kr": "{0}: {1:#,##0} ev vergisi ödenmedi (ev geri alınmadan önce {2} ay)."
+	},
+	{
+		"id": "-1000011024",
+		"key": "estate_district_M",
+		"en|ch|tc|kr": "Pazar"
+	},
+	{
+		"id": "-1000011025",
+		"key": "estate_district_N",
+		"en|ch|tc|kr": "Soylular Mahallesi"
+	},
+	{
+		"id": "-1000011026",
+		"key": "estate_district_R",
+		"en|ch|tc|kr": "Konut Mahallesi"
+	},
+	{
+		"id": "-1000011027",
+		"key": "estate_district_C",
+		"en|ch|tc|kr": "Zanaatkârlar Mahallesi"
+	},
+	{
+		"id": "-1000011028",
+		"key": "estate_district_O",
+		"en|ch|tc|kr": "Kenar Mahalle"
+	},
+	{
+		"id": "-1000011029",
+		"key": "estate_palace_1",
+		"en|ch|tc|kr": "Belediye Binası"
+	},
+	{
+		"id": "-1000011030",
+		"key": "estate_palace_2",
+		"en|ch|tc|kr": "Büyük Belediye Binası"
+	},
+	{
+		"id": "-1000011031",
+		"key": "estate_palace_3",
+		"en|ch|tc|kr": "Efendi Sarayı"
+	},
+	{
+		"id": "-1000011032",
+		"key": "estate_palace_4",
+		"en|ch|tc|kr": "Yeşim Saray"
+	},
+	{
+		"id": "-1000011033",
+		"key": "estate_palace_5",
+		"en|ch|tc|kr": "Göksel Köşk"
+	},
+	{
+		"id": "-1000011034",
+		"key": "estate_palace_label",
+		"en|ch|tc|kr": "Şehir efendisi (seviye {0})"
+	},
+	{
+		"id": "-1000011035",
+		"key": "estate_palace_confirm",
+		"en|ch|tc|kr": "Saray seviyesi {0}: +%{1} ölümlü, yıllık bütçe +%{6}.\nŞehir bütçesinden ({4:#,##0}) {3:#,##0} [icon:zm_lingshi] ödeyerek {2} haline getirilsin mi? Sonra +%{5} ölümlü, yıllık bütçe +%{7}."
+	},
+	{
+		"id": "-1000011036",
+		"key": "estate_palace_budget",
+		"en|ch|tc|kr": "Şehir bütçesi {0:#,##0} [icon:zm_lingshi] ödeyemez."
+	},
+	{
+		"id": "-1000011037",
+		"key": "estate_palace_info",
+		"en|ch|tc|kr": "Şehir efendisi: {0}. Saray seviyesi {1}: +%{2} ölümlü, yıllık bütçe +%{3}."
+	},
+	{
+		"id": "-1000011038",
+		"key": "log_estate_palace",
+		"en|ch|tc|kr": "{0}: saray {1} haline getirildi (şehir bütçesinden {2:#,##0})."
+	},
+	{
+		"id": "-1000011039",
+		"key": "estate_tax_free",
+		"en|ch|tc|kr": "Vergi: muaf (senin evin)\nŞehrin muhafızlarını gör"
+	},
+	{
+		"id": "-1000011041",
+		"key": "estate_house_facts",
+		"en|ch|tc|kr": "{0} · refah {1} · ev seviyesi {2} · vergi {3:#,##0}/ay"
+	},
+	{
+		"id": "-1000011042",
+		"key": "estate_house_rooms",
+		"en|ch|tc|kr": "Odalar: {0}/{1} (ev seviyesi başına bir)"
+	},
+	{
+		"id": "-1000011043",
+		"key": "estate_upgrade_btn",
+		"en|ch|tc|kr": "{0} seviyesine yükselt (derece {2}): {1:#,##0}"
+	},
+	{
+		"id": "-1000011044",
+		"key": "estate_herbs_btn",
+		"en|ch|tc|kr": "Otları topla ({0})"
+	},
+	{
+		"id": "-1000011045",
+		"key": "estate_herbs_done",
+		"en|ch|tc|kr": "{0} ot çantaya kondu."
+	},
+	{
+		"id": "-1000011046",
+		"key": "estate_back_map",
+		"en|ch|tc|kr": "Şehir haritası"
+	},
+	{
+		"id": "-1000011047",
+		"key": "estate_back_house",
+		"en|ch|tc|kr": "Eve dön"
+	},
+	{
+		"id": "-1000011048",
+		"key": "estate_rooms_title",
+		"en|ch|tc|kr": "Odalar"
+	},
+	{
+		"id": "-1000011049",
+		"key": "estate_room_1",
+		"en|ch|tc|kr": "Sessiz Oda"
+	},
+	{
+		"id": "-1000011050",
+		"key": "estate_room_2",
+		"en|ch|tc|kr": "Antrenman Alanı"
+	},
+	{
+		"id": "-1000011051",
+		"key": "estate_room_3",
+		"en|ch|tc|kr": "Ot Bahçesi"
+	},
+	{
+		"id": "-1000011052",
+		"key": "estate_room_4",
+		"en|ch|tc|kr": "Ruh Toplama Dizilimi"
+	},
+	{
+		"id": "-1000011053",
+		"key": "estate_room_5",
+		"en|ch|tc|kr": "Ata Salonu"
+	},
+	{
+		"id": "-1000011054",
+		"key": "estate_room_eff_1",
+		"en|ch|tc|kr": "şehirde geçirilen bir ay: gelişim deneyimi evrenin +%{0} kadarı"
+	},
+	{
+		"id": "-1000011055",
+		"key": "estate_room_eff_2",
+		"en|ch|tc|kr": "şehirde geçirilen bir ay: beden arıtma +{0}"
+	},
+	{
+		"id": "-1000011056",
+		"key": "estate_room_eff_3",
+		"en|ch|tc|kr": "ayda {0} ot (en fazla {1})"
+	},
+	{
+		"id": "-1000011057",
+		"key": "estate_room_eff_4",
+		"en|ch|tc|kr": "Şehirde toplanan Qi +%{0}"
+	},
+	{
+		"id": "-1000011058",
+		"key": "estate_room_eff_5",
+		"en|ch|tc|kr": "ev bakım gideri -%{0}"
+	},
+	{
+		"id": "-1000011059",
+		"key": "estate_room_up",
+		"en|ch|tc|kr": "Yükselt: {0:#,##0}"
+	},
+	{
+		"id": "-1000011060",
+		"key": "estate_room_empty",
+		"en|ch|tc|kr": "Boş oda"
+	},
+	{
+		"id": "-1000011061",
+		"key": "estate_room_build",
+		"en|ch|tc|kr": "Oda inşa et"
+	},
+	{
+		"id": "-1000011062",
+		"key": "estate_room_more",
+		"en|ch|tc|kr": "Daha büyük bir evin daha çok odası olur."
+	},
+	{
+		"id": "-1000011063",
+		"key": "estate_room_new",
+		"en|ch|tc|kr": "İnşa et: {0:#,##0}"
+	},
+	{
+		"id": "-1000011064",
+		"key": "estate_room_hint",
+		"en|ch|tc|kr": "Her odanın 3 seviyesi var; sessiz oda, antrenman alanı ve dizilim, ayı şehirde geçirdiğinde işe yarar."
+	},
+	{
+		"id": "-1000011065",
+		"key": "estate_room_noslot",
+		"en|ch|tc|kr": "Boş oda yok: önce evi yükselt."
+	},
+	{
+		"id": "-1000011066",
+		"key": "estate_room_max",
+		"en|ch|tc|kr": "Bu oda en yüksek seviyede."
+	},
+	{
+		"id": "-1000011067",
+		"key": "log_estate_room",
+		"en|ch|tc|kr": "{0}: {1} seviye {2} inşa edildi ({3:#,##0} ruh taşı)."
+	},
+	{
+		"id": "-1000011068",
+		"key": "estate_buy_room",
+		"en|ch|tc|kr": "Bu arsada en fazla {0} sığar (daha büyük bir ev çevredeki arsaları kaplar)."
+	},
+	{
+		"id": "-1000011069",
+		"key": "estate_noroom",
+		"en|ch|tc|kr": "Burada {0} için yer yok: evin çevresinde boş ya da ölümlülere ait {1} x {2} arsalık bir blok gerekir (yol, su veya başka sahip olmadan)."
+	},
+	{
+		"id": "-1000011070",
+		"key": "estate_upgrade_land",
+		"en|ch|tc|kr": "Evin çevresinde {0} arsa daha kaplar (arazi ve ölümlüler satın alındı: {1:#,##0} banknot, maliyete dahil)"
+	},
+	{
+		"id": "-1000011071",
+		"key": "estate_terrain_0",
+		"en|ch|tc|kr": "Ova"
+	},
+	{
+		"id": "-1000011072",
+		"key": "estate_terrain_1",
+		"en|ch|tc|kr": "Nehir"
+	},
+	{
+		"id": "-1000011073",
+		"key": "estate_terrain_2",
+		"en|ch|tc|kr": "Göl"
+	},
+	{
+		"id": "-1000011074",
+		"key": "estate_terrain_3",
+		"en|ch|tc|kr": "Orman"
+	},
+	{
+		"id": "-1000011075",
+		"key": "estate_wall_line",
+		"en|ch|tc|kr": "Sur seviyesi {0}: savunma +%{1}"
+	},
+	{
+		"id": "-1000011076",
+		"key": "estate_wall_btn",
+		"en|ch|tc|kr": "Sur seviyesi {0} (+%{1}): güçlendir"
+	},
+	{
+		"id": "-1000011077",
+		"key": "estate_wall_confirm",
+		"en|ch|tc|kr": "Şehir surları şehir bütçesinden ({2:#,##0}) {1:#,##0} [icon:zm_lingshi] ödenerek {0}. seviyeye güçlendirilsin mi?\nŞehir saldırılara karşı +%{3} daha iyi savunur."
+	},
+	{
+		"id": "-1000011078",
+		"key": "log_estate_wall",
+		"en|ch|tc|kr": "{0}: şehir surları {1}. seviyeye güçlendirildi (şehir bütçesinden {2:#,##0})."
+	},
+	{
+		"id": "-1000011079",
+		"key": "estate_roads_0",
+		"en|ch|tc|kr": "dört yol ağzı"
+	},
+	{
+		"id": "-1000011080",
+		"key": "estate_roads_1",
+		"en|ch|tc|kr": "T kavşağı"
+	},
+	{
+		"id": "-1000011081",
+		"key": "estate_roads_2",
+		"en|ch|tc|kr": "çevre yolu"
+	},
+	{
+		"id": "-1000011082",
+		"key": "estate_roads_3",
+		"en|ch|tc|kr": "iki cadde"
+	},
+	{
+		"id": "-1000011083",
+		"key": "estate_no_notes",
+		"en|ch|tc|kr": "Evler, araziler ve odalar ruh banknotuyla ödenir: {0:#,##0} gerekli, çantada {1:#,##0} var. Ruh taşlarını bir şehrin bankasında bozdur."
+	},
+	{
+		"id": "-1000011084",
+		"key": "estate_building_built",
+		"en|ch|tc|kr": "İnşa edildi"
+	},
+	{
+		"id": "-1000011085",
+		"key": "estate_building_none",
+		"en|ch|tc|kr": "Bu şehirde değil"
+	},
+	{
+		"id": "-1000011086",
+		"key": "estate_city_btn",
+		"en|ch|tc|kr": "Büyük Şehre yükselt: {0:#,##0}"
+	},
+	{
+		"id": "-1000011088",
+		"key": "estate_info_grown",
+		"en|ch|tc|kr": "Buradaki ölümlüler zenginleşti: evleri bir {0} haline geldi."
+	},
+	{
+		"id": "-1000011089",
+		"key": "clan_name",
+		"en|ch|tc|kr": "{0} klanı"
+	},
+	{
+		"id": "-1000011090",
+		"key": "clan_button",
+		"en|ch|tc|kr": "Klanlar ({0})"
+	},
+	{
+		"id": "-1000011091",
+		"key": "clan_title",
+		"en|ch|tc|kr": "{0} - gelişimci klanları"
+	},
+	{
+		"id": "-1000011092",
+		"key": "clan_none",
+		"en|ch|tc|kr": "Henüz buraya hiçbir gelişimci klanı yerleşmedi: şehirde evi ve ailesi olan bir gelişimci."
+	},
+	{
+		"id": "-1000011094",
+		"key": "clan_relation",
+		"en|ch|tc|kr": "{0} - {1}: {2} ({3})"
+	},
+	{
+		"id": "-1000011095",
+		"key": "clan_rel_feud",
+		"en|ch|tc|kr": "kan davası"
+	},
+	{
+		"id": "-1000011096",
+		"key": "clan_rel_hostile",
+		"en|ch|tc|kr": "düşman"
+	},
+	{
+		"id": "-1000011097",
+		"key": "clan_rel_neutral",
+		"en|ch|tc|kr": "tarafsız"
+	},
+	{
+		"id": "-1000011098",
+		"key": "clan_rel_allied",
+		"en|ch|tc|kr": "müttefik"
+	},
+	{
+		"id": "-1000011099",
+		"key": "clan_hint",
+		"en|ch|tc|kr": "İlişkiler üyelerin dostluğuna, evliliklere ve kavgalara göre şekillenir. Düşman klanlar kavga edebilir; bir kan davası savaşla bitebilir."
+	},
+	{
+		"id": "-1000011100",
+		"key": "clan_brawl_ask",
+		"en|ch|tc|kr": "{0}: {1} klanından {2}, {3} klanından {4} ile kavga çıkarıyor. Araya girecek misin?"
+	},
+	{
+		"id": "-1000011101",
+		"key": "clan_war_ask",
+		"en|ch|tc|kr": "{0}: {1}, {3} üzerine yürüyor! Onlara {2} önderlik ediyor; {4} senin tarafını savunuyor. Araya girecek misin?"
+	},
+	{
+		"id": "-1000011102",
+		"key": "clan_step_in",
+		"en|ch|tc|kr": "Araya gir"
+	},
+	{
+		"id": "-1000011103",
+		"key": "clan_stay_out",
+		"en|ch|tc|kr": "Uzak dur"
+	},
+	{
+		"id": "-1000011104",
+		"key": "clan_won",
+		"en|ch|tc|kr": "Zafer: {0}, {1} karşısında üstün geldi."
+	},
+	{
+		"id": "-1000011105",
+		"key": "clan_lost",
+		"en|ch|tc|kr": "Yenilgi: {0}, {1} karşısında üstün geldi."
+	},
+	{
+		"id": "-1000011106",
+		"key": "log_clan_brawl",
+		"en|ch|tc|kr": "{0}: {1} ({2}), bir kavgada {3} ({4}) kişisini yendi."
+	},
+	{
+		"id": "-1000011107",
+		"key": "log_clan_brawl_death",
+		"en|ch|tc|kr": "{0}: {1} ({2}), bir kavgada {3} ({4}) kişisini öldürdü."
+	},
+	{
+		"id": "-1000011108",
+		"key": "log_clan_war",
+		"en|ch|tc|kr": "{0}: {1}, bir klan savaşında {2} klanını yendi; {3} düştü, kaybedenler evlerini kaybetti."
+	},
+	{
+		"id": "-1000011109",
+		"key": "log_clan_extinct",
+		"en|ch|tc|kr": "{0}: {1} yok edildi."
+	},
+	{
+		"id": "-1000011110",
+		"key": "estate_plot_where",
+		"en|ch|tc|kr": "Arsa no. {0} (şehir haritasında sütun {1}, satır {2})"
+	},
+	{
+		"id": "-1000011112",
+		"key": "estate_mortal_buy",
+		"en|ch|tc|kr": "Bu evi satın al ({0:#,##0} banknot)"
+	},
+	{
+		"id": "-1000011113",
+		"key": "log_estate_buy_mortal",
+		"en|ch|tc|kr": "{0} içinde bir ölümlü evi satın aldın: bir {1} ({2:#,##0} ruh taşı)."
+	},
+	{
+		"id": "-1000011114",
+		"key": "dlg_yes",
+		"en|ch|tc|kr": "Evet"
+	},
+	{
+		"id": "-1000011115",
+		"key": "dlg_no",
+		"en|ch|tc|kr": "Hayır"
+	},
+	{
+		"id": "-1000011116",
+		"key": "dlg_ok",
+		"en|ch|tc|kr": "Tamam"
+	},
+	{
+		"id": "-1000011117",
+		"key": "dlg_close",
+		"en|ch|tc|kr": "Kapat"
+	},
+	{
+		"id": "-1000021000",
+		"key": "elder_err_dead",
+		"en|ch|tc|kr": "{0} hizmet edemez: korunacak klan yok."
+	},
+	{
+		"id": "-1000021001",
+		"key": "elder_err_kin",
+		"en|ch|tc|kr": "{0} klanın akrabası: bir yaşlı, kan bağı olmayan bir yabancıdır."
+	},
+	{
+		"id": "-1000021002",
+		"key": "elder_err_grade",
+		"en|ch|tc|kr": "{0} yeterince güçlü değil: bu bölgede bir yaşlının daha yüksek bir âlemde olması gerekir."
+	},
+	{
+		"id": "-1000021003",
+		"key": "elder_err_busy",
+		"en|ch|tc|kr": "{0} zaten bir klanı koruyor."
+	},
+	{
+		"id": "-1000021004",
+		"key": "elder_err_head",
+		"en|ch|tc|kr": "{0} bu şehirde bir klanın başında."
+	},
+	{
+		"id": "-1000021005",
+		"key": "elder_err_hunted",
+		"en|ch|tc|kr": "{0} klandan kaçtı: davet edilmez, avlanır."
+	},
+	{
+		"id": "-1000021006",
+		"key": "elder_err_full",
+		"en|ch|tc|kr": "{1}, evinin barındırabileceği kadar yaşlıya sahip: daha büyük bir ev daha fazlasını barındırır."
+	},
+	{
+		"id": "-1000021007",
+		"key": "elder_err_asked",
+		"en|ch|tc|kr": "{0} bu yıl zaten bir cevap verdi."
+	},
+	{
+		"id": "-1000021008",
+		"key": "elder_refused",
+		"en|ch|tc|kr": "{0}, {1} klanını korumayı reddediyor. Gelecek yıl tekrar sor: daha fazla yakınlık, daha fazla ün ya da daha büyük bir ev yardımcı olur."
+	},
+	{
+		"id": "-1000021009",
+		"key": "elder_accepted",
+		"en|ch|tc|kr": "{0} kabul ediyor: bundan sonra {1} klanını koruyan bir yaşlı."
+	},
+	{
+		"id": "-1000021010",
+		"key": "elder_council_ask",
+		"en|ch|tc|kr": "{0}: {1}, {2} klanına karşı bir savaş meclisi topluyor. Yaşlılarından biri olarak bir oyun var (liderin {3} oyu var). Savaş mı?"
+	},
+	{
+		"id": "-1000021011",
+		"key": "elder_vote_yes",
+		"en|ch|tc|kr": "Savaştan yana"
+	},
+	{
+		"id": "-1000021012",
+		"key": "elder_vote_no",
+		"en|ch|tc|kr": "Savaşa karşı"
+	},
+	{
+		"id": "-1000021013",
+		"key": "elder_deserted",
+		"en|ch|tc|kr": "Korumaya yemin ettiğin {0} klanının savaşından uzak durdun. Artık bir firarisin: avcıları peşine düşecek."
+	},
+	{
+		"id": "-1000021014",
+		"key": "elder_invited",
+		"en|ch|tc|kr": "{1} klanından {0} sana güveniyor: klanın koruyucu yaşlısı olmanı istiyorlar. Ayda {2:#,##0} ruh taşı maaş ve yıllık adak olarak {3} aylık daha. İşlerinde söz hakkın olmayacak ama savaşlarında oyun olacak (liderin {4} oyu var); klanın bir savaşından kaçmak seni avlanan bir firari yapar."
+	},
+	{
+		"id": "-1000021015",
+		"key": "elder_accept",
+		"en|ch|tc|kr": "Kabul et"
+	},
+	{
+		"id": "-1000021016",
+		"key": "elder_decline",
+		"en|ch|tc|kr": "Reddet"
+	},
+	{
+		"id": "-1000021017",
+		"key": "elder_joined",
+		"en|ch|tc|kr": "Artık {0} klanının koruyucu yaşlısısın (aylık maaş {1:#,##0})."
+	},
+	{
+		"id": "-1000021018",
+		"key": "elder_hunt_ask",
+		"en|ch|tc|kr": "{1} klanından {0} yolunu kesiyor: \"Hain! Klan affetmez.\" (püskürtülen saldırılar: {2}, düşen avcılar: {3})"
+	},
+	{
+		"id": "-1000021019",
+		"key": "elder_hunt_fight",
+		"en|ch|tc|kr": "Savaş"
+	},
+	{
+		"id": "-1000021020",
+		"key": "elder_hunt_pay",
+		"en|ch|tc|kr": "Anlaşmak için {0:#,##0} ruh taşı öde"
+	},
+	{
+		"id": "-1000021021",
+		"key": "elder_hunt_won",
+		"en|ch|tc|kr": "{0} klanının avcılarını püskürttün ({1} saldırı püskürtüldü, {2} avcı düştü). Geri gelecekler, daha kalabalık."
+	},
+	{
+		"id": "-1000021022",
+		"key": "elder_hunt_lost",
+		"en|ch|tc|kr": "{0} klanının avcısı seni yendi: av sürüyor."
+	},
+	{
+		"id": "-1000021023",
+		"key": "elder_title",
+		"en|ch|tc|kr": "{1} klanından {0} - yaşlılar"
+	},
+	{
+		"id": "-1000021024",
+		"key": "elder_rules",
+		"en|ch|tc|kr": "Yaşlılar klanı korur: akrabalığı olmayan yabancılar, burada {0} âlemi ya da üstü. Klanın işlerinde söz hakları yoktur; savaşlarında oy verirler (senin {1} oyun var) ve savaşırlar. Her ay maaş, yılda bir adak alırlar; ödenmezlerse sadakatlerini yitirir, sadakatsiz bir yaşlı savaştan kaçabilir."
+	},
+	{
+		"id": "-1000021025",
+		"key": "elder_current",
+		"en|ch|tc|kr": "Yaşlılar: {0} / {1}"
+	},
+	{
+		"id": "-1000021026",
+		"key": "elder_none",
+		"en|ch|tc|kr": "Henüz klanı koruyan bir yaşlı yok."
+	},
+	{
+		"id": "-1000021028",
+		"key": "elder_candidates",
+		"en|ch|tc|kr": "Bölgede hizmet edebilecek gelişimciler ({0} âlemi ya da üstü)"
+	},
+	{
+		"id": "-1000021029",
+		"key": "elder_no_candidate",
+		"en|ch|tc|kr": "Bölgede şu an hizmet edebilecek gelişimci yok."
+	},
+	{
+		"id": "-1000021030",
+		"key": "elder_invite",
+		"en|ch|tc|kr": "Davet et"
+	},
+	{
+		"id": "-1000021031",
+		"key": "elder_hint",
+		"en|ch|tc|kr": "Davet edilen bir gelişimci bir yıl boyunca reddeder. Yakınlık, ün ve daha büyük bir ev kabul etmesini sağlar."
+	},
+	{
+		"id": "-1000021032",
+		"key": "elder_council_title",
+		"en|ch|tc|kr": "{1} - {0} savaş meclisi"
+	},
+	{
+		"id": "-1000021033",
+		"key": "elder_council_rules",
+		"en|ch|tc|kr": "Savaşı meclis ilan eder: senin {0} oyun var, {1} yaşlının her birinin bir oyu var; {2} oyun yarısından fazlası gerekir. Sadakati düşük yaşlılar savaştan kaçabilir."
+	},
+	{
+		"id": "-1000021034",
+		"key": "elder_council_none",
+		"en|ch|tc|kr": "Şehirde senin klanına düşman bir klan yok."
+	},
+	{
+		"id": "-1000021035",
+		"key": "elder_council_line",
+		"en|ch|tc|kr": "{0}: ilişki {1}, {2} üye, {3} yaşlı, kazanma %{4}"
+	},
+	{
+		"id": "-1000021036",
+		"key": "elder_declare",
+		"en|ch|tc|kr": "Savaş ilan et"
+	},
+	{
+		"id": "-1000021037",
+		"key": "elder_ballot_head",
+		"en|ch|tc|kr": "{0} klanının {1} klanına karşı savaşı: meclis oy veriyor."
+	},
+	{
+		"id": "-1000021038",
+		"key": "elder_ballot_line_head",
+		"en|ch|tc|kr": "Lider {0} ({1} oy): {2}"
+	},
+	{
+		"id": "-1000021039",
+		"key": "elder_ballot_line",
+		"en|ch|tc|kr": "Yaşlı {0} ({1} oy): {2}"
+	},
+	{
+		"id": "-1000021040",
+		"key": "elder_ballot_for",
+		"en|ch|tc|kr": "evet"
+	},
+	{
+		"id": "-1000021041",
+		"key": "elder_ballot_against",
+		"en|ch|tc|kr": "hayır"
+	},
+	{
+		"id": "-1000021042",
+		"key": "elder_ballot_passed",
+		"en|ch|tc|kr": "{1} oydan {0} evet: savaş ilan edildi."
+	},
+	{
+		"id": "-1000021043",
+		"key": "elder_ballot_failed",
+		"en|ch|tc|kr": "{1} oydan {0} evet: savaş reddedildi."
+	},
+	{
+		"id": "-1000021044",
+		"key": "elder_to_war",
+		"en|ch|tc|kr": "Savaşa"
+	},
+	{
+		"id": "-1000021045",
+		"key": "elder_button",
+		"en|ch|tc|kr": "Yaşlılar ({0}/{1})"
+	},
+	{
+		"id": "-1000021046",
+		"key": "elder_council_button",
+		"en|ch|tc|kr": "Savaş meclisi"
+	},
+	{
+		"id": "-1000021047",
+		"key": "elder_post",
+		"en|ch|tc|kr": "{0} klanını yaşlı olarak koruyorsun: ayda {1:#,##0} ruh taşı."
+	},
+	{
+		"id": "-1000021048",
+		"key": "elder_resign",
+		"en|ch|tc|kr": "İstifa et"
+	},
+	{
+		"id": "-1000021049",
+		"key": "elder_resign_confirm",
+		"en|ch|tc|kr": "{0} klanındaki yaşlılık görevini barış içinde bırakmak istiyor musun?"
+	},
+	{
+		"id": "-1000021050",
+		"key": "log_clan_elder_join",
+		"en|ch|tc|kr": "{0}: {1}, {2} klanının yaşlısı oldu."
+	},
+	{
+		"id": "-1000021051",
+		"key": "log_clan_elder_fled",
+		"en|ch|tc|kr": "{0}: yaşlı {1}, {2} klanının savaşından kaçtı; klan firariyi avlıyor."
+	},
+	{
+		"id": "-1000021052",
+		"key": "log_clan_elder_voted_down",
+		"en|ch|tc|kr": "{0}: {1} klanının yaşlıları {2} klanına karşı savaşı reddetti."
+	},
+	{
+		"id": "-1000021053",
+		"key": "log_clan_elder_clan_gone",
+		"en|ch|tc|kr": "{0}: {1} artık yaşlı değil: {2} artık yok."
+	},
+	{
+		"id": "-1000021054",
+		"key": "log_clan_elder_left_unpaid",
+		"en|ch|tc|kr": "{0}: yaşlı {1}, maaşı ödenmediği için {2} klanından ayrıldı."
+	},
+	{
+		"id": "-1000021055",
+		"key": "log_clan_elder_dismissed",
+		"en|ch|tc|kr": "{0}: yaşlı {1}, {2} tarafından görevden alındı."
+	},
+	{
+		"id": "-1000021056",
+		"key": "log_clan_elder_resigned",
+		"en|ch|tc|kr": "{0}: {1}, {2} klanının yaşlılığından istifa etti."
+	},
+	{
+		"id": "-1000021057",
+		"key": "log_clan_elder_offering",
+		"en|ch|tc|kr": "{0}: {1}, {2} klanından yıllık adağı aldı: {3:#,##0} ruh taşı."
+	},
+	{
+		"id": "-1000021058",
+		"key": "log_clan_elder_hunted_down",
+		"en|ch|tc|kr": "{0}: firari {1}, {2} klanından {3} tarafından avlandı."
+	},
+	{
+		"id": "-1000021059",
+		"key": "log_clan_elder_hunt_over",
+		"en|ch|tc|kr": "{0}: {2}, {1} kişisini avlamaktan vazgeçti."
+	},
+	{
+		"id": "-1000021060",
+		"key": "log_clan_elder_hunt_paid",
+		"en|ch|tc|kr": "{0}: {1} klanına {2:#,##0} ruh taşı ödedin; av sona erdi."
+	},
+	{
+		"id": "-1000021061",
+		"key": "log_clan_succession",
+		"en|ch|tc|kr": "{0}: {1} ailenin reisi oldu: {2} devam ediyor."
+	},
+	{
+		"id": "-1000021062",
+		"key": "clan_succession_player",
+		"en|ch|tc|kr": "Ailenin reisi öldü: {0} artık senin ve {1} klanının başındasın. Diğer klanlarla ilişkileri, yaşlıları ve davaları da artık senin."
+	},
+	{
+		"id": "-1000021063",
+		"key": "clan_inherit_head",
+		"en|ch|tc|kr": "{0}: ailenin bir sonraki reisi olarak {1} klanı yönetmeye devam ediyor; aile onunla kalıyor."
+	},
+	{
+		"id": "-1000021064",
+		"key": "clan_inherit_member",
+		"en|ch|tc|kr": "{0}: {1} ailenin bir sonraki reisi ve {3} ona geçiyor; sen {2} üyesi olarak devam ediyorsun."
+	},
+	{
+		"id": "-1000021065",
+		"key": "estate_ruin_label",
+		"en|ch|tc|kr": "Harabeler"
+	},
+	{
+		"id": "-1000021066",
+		"key": "clan_ruin_info",
+		"en|ch|tc|kr": "{1} klanının {0} harabeleri: klan {2} yıl önce düştü, sürdürecek kimse kalmadı. Salonlarda otlar bitiyor; {3} ay içinde arazi ölümlüler için arsalara bölünecek, bir klan onu merkez yapmazsa."
+	},
+	{
+		"id": "-1000021067",
+		"key": "clan_ruin_buy_info",
+		"en|ch|tc|kr": "{0} banknot karşılığında kendi merkezin olarak onar (sende {1} var)."
+	},
+	{
+		"id": "-1000021068",
+		"key": "clan_ruin_buy",
+		"en|ch|tc|kr": "Onar ({0} banknot)"
+	},
+	{
+		"id": "-1000021069",
+		"key": "clan_ruin_bought",
+		"en|ch|tc|kr": "{0} artık senin: onarıldı, ailenin merkezi."
+	},
+	{
+		"id": "-1000021070",
+		"key": "log_clan_ruin_split",
+		"en|ch|tc|kr": "{0}: {1} harabeleri ölümlüler için arsalara bölündü."
+	},
+	{
+		"id": "-1000021071",
+		"key": "log_clan_ruin_taken",
+		"en|ch|tc|kr": "{0}: {1}, {2} harabelerini merkez edindi ({3})."
+	},
+	{
+		"id": "-1000021072",
+		"key": "elder_betray_ours",
+		"en|ch|tc|kr": "Savaşın ortasında {1} klanının yaşlısı {0} sana karşı dönüyor ve {2} için savaşıyor!"
+	},
+	{
+		"id": "-1000021073",
+		"key": "elder_betray_theirs",
+		"en|ch|tc|kr": "Savaşın ortasında {1} klanının yaşlısı {0} kendi klanına karşı dönüyor ve {2} için savaşıyor!"
+	},
+	{
+		"id": "-1000021074",
+		"key": "elder_betray_fight",
+		"en|ch|tc|kr": "Savaşmaya devam et"
+	},
+	{
+		"id": "-1000021075",
+		"key": "log_clan_elder_betrayed",
+		"en|ch|tc|kr": "{0}: yaşlı {1}, {3} ile savaşın ortasında {2} klanına ihanet etti; klan haini avlıyor."
+	},
+	{
+		"id": "-1000021076",
+		"key": "log_clan_elder_turncoat",
+		"en|ch|tc|kr": "{0}: dönek {1}, {2} klanının yaşlısı oluyor."
+	},
+	{
+		"id": "-1000021077",
+		"key": "elder_turncoat_joined",
+		"en|ch|tc|kr": "Savaşta senin için taraf değiştiren {0}, artık klanını yaşlı olarak koruyor."
+	},
+	{
+		"id": "-1000021078",
+		"key": "estate_row_who",
+		"en|ch|tc|kr": "Burada kim yaşıyor"
+	},
+	{
+		"id": "-1000021079",
+		"key": "estate_row_district",
+		"en|ch|tc|kr": "Bölge"
+	},
+	{
+		"id": "-1000021115",
+		"key": "estate_row_district_fx",
+		"en|ch|tc|kr": "Bölge"
+	},
+	{
+		"id": "-1000021080",
+		"key": "estate_row_land",
+		"en|ch|tc|kr": "Arazi değeri"
+	},
+	{
+		"id": "-1000021081",
+		"key": "estate_row_house",
+		"en|ch|tc|kr": "Ev"
+	},
+	{
+		"id": "-1000021082",
+		"key": "estate_row_price",
+		"en|ch|tc|kr": "Fiyat"
+	},
+	{
+		"id": "-1000021083",
+		"key": "estate_row_have",
+		"en|ch|tc|kr": "Sende olan"
+	},
+	{
+		"id": "-1000021084",
+		"key": "estate_row_tax",
+		"en|ch|tc|kr": "Ev vergisi"
+	},
+	{
+		"id": "-1000021085",
+		"key": "estate_val_mortals",
+		"en|ch|tc|kr": "Ölümlüler"
+	},
+	{
+		"id": "-1000021086",
+		"key": "estate_val_shop",
+		"en|ch|tc|kr": "Bir ölümlü dükkânı (işlek cadde ticaret getirir)"
+	},
+	{
+		"id": "-1000021087",
+		"key": "estate_val_free",
+		"en|ch|tc|kr": "Boş arazi"
+	},
+	{
+		"id": "-1000021088",
+		"key": "estate_val_owner",
+		"en|ch|tc|kr": "Gelişimci {0}"
+	},
+	{
+		"id": "-1000021089",
+		"key": "estate_val_district",
+		"en|ch|tc|kr": "{0} · refah {1}"
+	},
+	{
+		"id": "-1000021090",
+		"key": "estate_val_grade",
+		"en|ch|tc|kr": "{0} (derece {1} gerekir)"
+	},
+	{
+		"id": "-1000021091",
+		"key": "estate_val_price",
+		"en|ch|tc|kr": "{0:#,##0} ruh banknotu (= {1:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000021092",
+		"key": "estate_val_notes",
+		"en|ch|tc|kr": "{0:#,##0} ruh banknotu"
+	},
+	{
+		"id": "-1000021093",
+		"key": "estate_val_tax",
+		"en|ch|tc|kr": "{0:#,##0}/ay, giriş vergisi yerine"
+	},
+	{
+		"id": "-1000021094",
+		"key": "estate_val_tax_town",
+		"en|ch|tc|kr": "şehre {0:#,##0}/ay"
+	},
+	{
+		"id": "-1000021095",
+		"key": "estate_val_hut",
+		"en|ch|tc|kr": "Saman bir kulübe (araziyle birlikte inşa edilir)"
+	},
+	{
+		"id": "-1000021096",
+		"key": "estate_note_grow",
+		"en|ch|tc|kr": "Daha büyük bir ev sonradan çevredeki arsaları kaplar: bunlar yükseltmeyle satın alınır (boş arazi ya da arazi değeri ve ev değerinin yarısıyla ölümlü evleri)."
+	},
+	{
+		"id": "-1000021097",
+		"key": "estate_buy_plot",
+		"en|ch|tc|kr": "Bu arsayı satın al ({0:#,##0} banknot)"
+	},
+	{
+		"id": "-1000021098",
+		"key": "clan_card_members",
+		"en|ch|tc|kr": "{0} üye · {1}"
+	},
+	{
+		"id": "-1000021099",
+		"key": "clan_card_elders",
+		"en|ch|tc|kr": "Yaşlılar: {0}"
+	},
+	{
+		"id": "-1000021100",
+		"key": "clan_relations",
+		"en|ch|tc|kr": "Klanlar arası ilişkiler"
+	},
+	{
+		"id": "-1000021101",
+		"key": "elder_card_line",
+		"en|ch|tc|kr": "Âlem {0} · {1:#,##0}/ay"
+	},
+	{
+		"id": "-1000021102",
+		"key": "elder_card_loyalty",
+		"en|ch|tc|kr": "Sadakat {0}"
+	},
+	{
+		"id": "-1000021103",
+		"key": "elder_card_cand",
+		"en|ch|tc|kr": "Âlem {0} · yakınlık {1}"
+	},
+	{
+		"id": "-1000021104",
+		"key": "elder_card_accept",
+		"en|ch|tc|kr": "{0:#,##0}/ay · kabul %{1}"
+	},
+	{
+		"id": "-1000021105",
+		"key": "log_clan_elder_hunter_fell",
+		"en|ch|tc|kr": "{0}: {2} klanından {1}, hain {3} kişisini avlarken düştü; klanın nefreti büyüyor."
+	},
+	{
+		"id": "-1000021106",
+		"key": "log_clan_elder_pardoned",
+		"en|ch|tc|kr": "{0}: {1}, {2} kişisini affediyor; av sona erdi."
+	},
+	{
+		"id": "-1000021107",
+		"key": "elder_hunts_button",
+		"en|ch|tc|kr": "Avlanan hainler ({0})"
+	},
+	{
+		"id": "-1000021108",
+		"key": "elder_hunts_title",
+		"en|ch|tc|kr": "{0} klanlarınca avlanan hainler"
+	},
+	{
+		"id": "-1000021109",
+		"key": "elder_hunts_rules",
+		"en|ch|tc|kr": "Bir klan bir haini (bir firari, bir dönek) {0} ay boyunca hiçbir avcı öldürülmeyene kadar avlar. Bir saldırı için hainin yakınında onun ölmesini isteyen avcılar gerekir (akrabaları değil, dostları değil). Püskürtülen her saldırı daha fazla avcı getirir; öldürülen her avcı klanın nefretini büyütür ve avı yeniden başlatır. Hain saklandıkça av her ay daha da zorlaşır."
+	},
+	{
+		"id": "-1000021110",
+		"key": "elder_hunts_none",
+		"en|ch|tc|kr": "Bu şehirde hiçbir klan kimseyi avlamıyor."
+	},
+	{
+		"id": "-1000021111",
+		"key": "elder_hunts_by",
+		"en|ch|tc|kr": "Avlayan: {0}"
+	},
+	{
+		"id": "-1000021112",
+		"key": "elder_hunts_line",
+		"en|ch|tc|kr": "{0} ay, püskürtülen {1}, düşen {2}, aylık %{3:0.0}, yakında {4} avcı"
+	},
+	{
+		"id": "-1000021113",
+		"key": "elder_hunt_pardon",
+		"en|ch|tc|kr": "Affet"
+	},
+	{
+		"id": "-1000021114",
+		"key": "elder_hunt_no_money",
+		"en|ch|tc|kr": "Yeterli ruh taşın yok."
+	},
+	{
+		"id": "-1000021116",
+		"key": "estate_fx_M",
+		"en|ch|tc|kr": "+ dükkân kirası verginin %{0:0}'ı · - hırsızlar ayda %{1:0.#} (taşların −%{2:0.#}'ı)"
+	},
+	{
+		"id": "-1000021117",
+		"key": "estate_fx_N",
+		"en|ch|tc|kr": "+ ev seviyesi başına ayda {0} itibar, hediyeler ayda %{1:0.#} · - ödenmeyen bir ay: seviye başına −{2} itibar"
+	},
+	{
+		"id": "-1000021118",
+		"key": "estate_fx_R",
+		"en|ch|tc|kr": "+ ev bakım gideri −%{0:0}, komşular ayda %{1:0.#} (ruh hâli, bir ot) · sade vergi"
+	},
+	{
+		"id": "-1000021119",
+		"key": "estate_fx_C",
+		"en|ch|tc|kr": "+ seviye başına ayda rütbenin %{0:0.#}'ı kadar zanaat deneyimi · - yangınlar ayda %{1:0.#} (bir oda −1 seviye)"
+	},
+	{
+		"id": "-1000021120",
+		"key": "estate_fx_O",
+		"en|ch|tc|kr": "+ en ucuz, sessiz oda +%{0:0} deneyim · - yağmalar ayda %{1:0.#} (bahçenin otları, taşların −%{2:0.#}'ı)"
+	},
+	{
+		"id": "-1000021121",
+		"key": "log_estate_rent",
+		"en|ch|tc|kr": "{0}: evindeki dükkân {1:#,##0} ruh taşı kira ödedi."
+	},
+	{
+		"id": "-1000021122",
+		"key": "log_estate_theft",
+		"en|ch|tc|kr": "{0}: pazardaki bir hırsız senden {1:#,##0} ruh taşı aldı."
+	},
+	{
+		"id": "-1000021123",
+		"key": "log_estate_noble_gift",
+		"en|ch|tc|kr": "{0}: mahallenin soylu bir ailesi sana bir hediye gönderdi: {1}."
+	},
+	{
+		"id": "-1000021124",
+		"key": "log_estate_noble_shame",
+		"en|ch|tc|kr": "{0}: soylular mahallesi ödenmemiş vergini konuşuyor (itibar −{1})."
+	},
+	{
+		"id": "-1000021125",
+		"key": "log_estate_neighbours",
+		"en|ch|tc|kr": "{0}: komşular bir yemek ve {1} getirdi."
+	},
+	{
+		"id": "-1000021126",
+		"key": "log_estate_fire",
+		"en|ch|tc|kr": "{0}: yandaki atölyelerde çıkan yangın {1} odana zarar verdi (−1 seviye)."
+	},
+	{
+		"id": "-1000021127",
+		"key": "log_estate_raid",
+		"en|ch|tc|kr": "{0}: yağmacılar kenar mahalleye saldırdı: {1:#,##0} ruh taşı ve bahçenden {2} ot gitti."
+	},
+	{
+		"id": "-1000021128",
+		"key": "estate_building",
+		"en|ch|tc|kr": "{0} inşa ediliyor: {1} ay kaldı"
+	},
+	{
+		"id": "-1000021129",
+		"key": "estate_building_label",
+		"en|ch|tc|kr": "İnşaat · {0} ay"
+	},
+	{
+		"id": "-1000021130",
+		"key": "estate_row_building",
+		"en|ch|tc|kr": "İnşaat"
+	},
+	{
+		"id": "-1000021131",
+		"key": "log_estate_building",
+		"en|ch|tc|kr": "{0}: {1} inşa ediliyor ({2:#,##0} ruh taşı, {3} ay)."
+	},
+	{
+		"id": "-1000021132",
+		"key": "log_estate_built",
+		"en|ch|tc|kr": "{0}: {1} inşa edildi."
+	},
+	{
+		"id": "-1000021133",
+		"key": "clanarts_button",
+		"en|ch|tc|kr": "Klan Sanatları"
+	},
+	{
+		"id": "-1000021134",
+		"key": "clanarts_title",
+		"en|ch|tc|kr": "{0} Sanatları"
+	},
+	{
+		"id": "-1000021135",
+		"key": "clanarts_empty",
+		"en|ch|tc|kr": "Boş"
+	},
+	{
+		"id": "-1000021136",
+		"key": "clanarts_grade",
+		"en|ch|tc|kr": "Derece {0}"
+	},
+	{
+		"id": "-1000021137",
+		"key": "clanarts_tier1",
+		"en|ch|tc|kr": "Yalnızca lider"
+	},
+	{
+		"id": "-1000021138",
+		"key": "clanarts_tier2",
+		"en|ch|tc|kr": "Yaşlılar ve üstü"
+	},
+	{
+		"id": "-1000021139",
+		"key": "clanarts_tier3",
+		"en|ch|tc|kr": "Her üye"
+	},
+	{
+		"id": "-1000021140",
+		"key": "clanarts_hint_head",
+		"en|ch|tc|kr": "Tekniklerinden birini oraya koymak için bir yere tıkla. Üyeler kendi sıralarındaki sanatları öğrenir; klanın büyüyen bir çocuğu onları kendi sanatı gibi kullanır."
+	},
+	{
+		"id": "-1000021141",
+		"key": "clanarts_hint_member",
+		"en|ch|tc|kr": "Öğrenmek için kendi sıralarındaki bir sanata tıkla."
+	},
+	{
+		"id": "-1000021142",
+		"key": "clanarts_not_allowed_1",
+		"en|ch|tc|kr": "Bu sanatı yalnızca klanın lideri öğrenebilir."
+	},
+	{
+		"id": "-1000021143",
+		"key": "clanarts_not_allowed_2",
+		"en|ch|tc|kr": "Bu sanatı yalnızca yaşlılar ve klanın lideri öğrenebilir."
+	},
+	{
+		"id": "-1000021144",
+		"key": "clanarts_not_allowed_3",
+		"en|ch|tc|kr": "Bu sanatı yalnızca klanın üyeleri öğrenebilir."
+	},
+	{
+		"id": "-1000021145",
+		"key": "clanarts_known",
+		"en|ch|tc|kr": "{0} tekniğini zaten biliyorsun."
+	},
+	{
+		"id": "-1000021146",
+		"key": "clanarts_learn_confirm",
+		"en|ch|tc|kr": "{0} klan sanatlarından öğrenilsin mi?"
+	},
+	{
+		"id": "-1000021147",
+		"key": "clanarts_pick_title",
+		"en|ch|tc|kr": "Yer {0} ({1}): bir sanat seç"
+	},
+	{
+		"id": "-1000021148",
+		"key": "clanarts_clear",
+		"en|ch|tc|kr": "Yeri boşalt"
+	},
+	{
+		"id": "-1000021149",
+		"key": "log_clanarts_learnt",
+		"en|ch|tc|kr": "{0}, {2} sanatlarından {1} öğrendi."
+	},
+	{
+		"id": "-1000021150",
+		"key": "log_clanarts_set",
+		"en|ch|tc|kr": "Klan sanatları: {0} ayarlandı ({1})."
+	},
+	{
+		"id": "-1000021151",
+		"key": "estate_town_cap",
+		"en|ch|tc|kr": "Şehrin şu an izin verdiği en üst seviye ({0}): önce onu {1} seviyesine yükselt."
+	},
+	{
+		"id": "-1000021152",
+		"key": "estate_palace_noroom",
+		"en|ch|tc|kr": "{0} için yer yok: arazisi {1} x {2} arsa, sarayın çevresindeki arsalar ise yol, su ya da gelişimci evleri."
+	},
+	{
+		"id": "-1000021153",
+		"key": "estate_palace_land",
+		"en|ch|tc|kr": "Arazisi: {0} x {1} arsa (sarayın çevresinde {2} arsa daha, bunların {3} tanesi satın alınan ölümlü evleri)."
+	},
+	{
+		"id": "-1000021154",
+		"key": "estate_move_house",
+		"en|ch|tc|kr": "Evi taşı"
+	},
+	{
+		"id": "-1000021155",
+		"key": "estate_move_palace",
+		"en|ch|tc|kr": "Sarayı taşı"
+	},
+	{
+		"id": "-1000021156",
+		"key": "estate_move_hint",
+		"en|ch|tc|kr": "{0} taşınıyor ({1} x {2} arsa): gitmesi gereken yerdeki boş bir arsaya ya da bir ölümlü evine tıkla."
+	},
+	{
+		"id": "-1000021157",
+		"key": "estate_move_cancel",
+		"en|ch|tc|kr": "Taşımayı iptal et"
+	},
+	{
+		"id": "-1000021158",
+		"key": "estate_move_noroom",
+		"en|ch|tc|kr": "Burada {0} için yer yok: bu arsanın çevresinde {1} x {2} boş arsa ya da ölümlü evi gerekir."
+	},
+	{
+		"id": "-1000021159",
+		"key": "estate_move_confirm",
+		"en|ch|tc|kr": "{0}, {1} bölgesine taşınsın mı ({2} x {3} arsa)?\nYeni arazi: {4:#,##0} ({5} arsa, {6} ölümlü evi satın alınır)\nEski arazi satılır, yine boş arazi olur: -{7:#,##0}\nTaşıma ve yeniden inşa: {8:#,##0}"
+	},
+	{
+		"id": "-1000021160",
+		"key": "estate_move_budget",
+		"en|ch|tc|kr": "Şehir bütçesinden ödendi: {0:#,##0} (bütçe {1:#,##0})."
+	},
+	{
+		"id": "-1000021161",
+		"key": "estate_move_notes",
+		"en|ch|tc|kr": "Fiyat: {0:#,##0} ruh taşı, {1} ruh banknotu."
+	},
+	{
+		"id": "-1000021162",
+		"key": "estate_move_done",
+		"en|ch|tc|kr": "{0} yeni arazisinde duruyor; eski arazi yeniden boş."
+	},
+	{
+		"id": "-1000021163",
+		"key": "estate_move_advice",
+		"en|ch|tc|kr": "Genişletmek için sarayı daha geniş bir araziye taşı."
+	},
+	{
+		"id": "-1000021164",
+		"key": "estate_palace_expand",
+		"en|ch|tc|kr": "{0} haline genişlet ({1:#,##0})"
+	},
+	{
+		"id": "-1000021165",
+		"key": "estate_row_palace_land",
+		"en|ch|tc|kr": "Arazisi"
+	},
+	{
+		"id": "-1000021166",
+		"key": "estate_val_palace_land",
+		"en|ch|tc|kr": "{0} x {1} arsa"
+	},
+	{
+		"id": "-1000021167",
+		"key": "estate_row_budget",
+		"en|ch|tc|kr": "Şehir bütçesi"
+	},
+	{
+		"id": "-1000021168",
+		"key": "log_estate_move",
+		"en|ch|tc|kr": "{0}: {1} yeni araziye taşındı ({2:#,##0} ruh taşı)."
+	}
+]

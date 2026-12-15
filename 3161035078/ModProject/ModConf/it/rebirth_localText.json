@@ -1,0 +1,237 @@
+[
+	{
+		"id": "420103001",
+		"key": "rebirth420101001desc",
+		"en|ch|tc|kr": "+5% HP max"
+	},
+	{
+		"id": "420103002",
+		"key": "rebirth420101002desc",
+		"en|ch|tc|kr": "+10% HP max"
+	},
+	{
+		"id": "420103003",
+		"key": "rebirth420101003desc",
+		"en|ch|tc|kr": "+15% HP max"
+	},
+	{
+		"id": "420103004",
+		"key": "rebirth420101004desc",
+		"en|ch|tc|kr": "+20% HP max"
+	},
+	{
+		"id": "420103005",
+		"key": "rebirth420101005desc",
+		"en|ch|tc|kr": "+25% HP max"
+	},
+	{
+		"id": "420103006",
+		"key": "rebirth420101006desc",
+		"en|ch|tc|kr": "+30% HP max"
+	},
+	{
+		"id": "420103007",
+		"key": "rebirth420101007desc",
+		"en|ch|tc|kr": "+35% HP max"
+	},
+	{
+		"id": "420103008",
+		"key": "rebirth420101008desc",
+		"en|ch|tc|kr": "+40% HP max"
+	},
+	{
+		"id": "420103009",
+		"key": "rebirth420101009desc",
+		"en|ch|tc|kr": "+45% HP max"
+	},
+	{
+		"id": "420103010",
+		"key": "rebirth420101010desc",
+		"en|ch|tc|kr": "+50% HP max"
+	},
+	{
+		"id": "420102001",
+		"key": "rebirth420101001",
+		"en|ch|tc|kr": "Seconda Vita"
+	},
+	{
+		"id": "420102002",
+		"key": "rebirth420101002",
+		"en|ch|tc|kr": "Saggezza Passata"
+	},
+	{
+		"id": "420102003",
+		"key": "rebirth420101003",
+		"en|ch|tc|kr": "Anima Antica"
+	},
+	{
+		"id": "420102004",
+		"key": "rebirth420101004",
+		"en|ch|tc|kr": "Viandante della Ruota"
+	},
+	{
+		"id": "420102005",
+		"key": "rebirth420101005",
+		"en|ch|tc|kr": "Corpo del Nirvana"
+	},
+	{
+		"id": "420102006",
+		"key": "rebirth420101006",
+		"en|ch|tc|kr": "Corpo della Fenice"
+	},
+	{
+		"id": "420102007",
+		"key": "rebirth420101007",
+		"en|ch|tc|kr": "Miriade di Vite"
+	},
+	{
+		"id": "420102008",
+		"key": "rebirth420101008",
+		"en|ch|tc|kr": "Spezzatore del Samsara"
+	},
+	{
+		"id": "420102009",
+		"key": "rebirth420101009",
+		"en|ch|tc|kr": "Anima Immortale"
+	},
+	{
+		"id": "420102010",
+		"key": "rebirth420101010",
+		"en|ch|tc|kr": "L'Eterno"
+	},
+	{
+		"id": "420109999",
+		"key": "rebirth420109999dialog",
+		"en|ch|tc|kr": "Sotto i fiori di pesco riapro gli occhi. Il mio corpo è giovane, la mia coltivazione è svanita — eppure i ricordi di una vita intera restano. Questa volta so quali strade non portano da nessuna parte."
+	},
+	{
+		"id": "420103100",
+		"key": "rebirth420103100",
+		"en|ch|tc|kr": "Devi lasciare la setta!"
+	},
+	{
+		"id": "420103101",
+		"key": "rebirth420103101",
+		"en|ch|tc|kr": "La reputazione verrà azzerata!"
+	},
+	{
+		"id": "420103102",
+		"key": "rebirth420103102",
+		"en|ch|tc|kr": "Rinascita"
+	},
+	{
+		"id": "420103103",
+		"key": "rebirth420103103",
+		"en|ch|tc|kr": "Questa meccanica azzererà livello, esp e reputazione del tuo personaggio.\nQuando tornerai allo stesso livello, il tuo personaggio sarà più forte."
+	},
+	{
+		"id": "420109998",
+		"key": "rebirth420109998",
+		"en|ch|tc|kr": "Ricomincia"
+	},
+	{
+		"id": "420103104",
+		"key": "rebirth_off",
+		"en|ch|tc|kr": "La rinascita è disattivata (impostazioni di S&M)."
+	},
+	{
+		"id": "420103105",
+		"key": "rebirth_need_grade",
+		"en|ch|tc|kr": "Il tuo grado deve essere superiore a quello della tua ultima rinascita ({0})."
+	},
+	{
+		"id": "420103106",
+		"key": "rebirth_need_town",
+		"en|ch|tc|kr": "La rinascita si fa in una città dell'area {1} o superiore (oltre la tua ultima rinascita, {0}, e almeno pari al tuo grado)."
+	},
+	{
+		"id": "420103107",
+		"key": "rebirth_button",
+		"en|ch|tc|kr": "Rinascita {0}"
+	},
+	{
+		"id": "420103108",
+		"key": "rebirth_help_now",
+		"en|ch|tc|kr": "Rinascite: {0}, l'ultima al regno {1}, regni di tutte le rinascite: {2}"
+	},
+	{
+		"id": "420103109",
+		"key": "rebirth_help_cond",
+		"en|ch|tc|kr": "Condizioni"
+	},
+	{
+		"id": "420103110",
+		"key": "rebirth_help_c_on",
+		"en|ch|tc|kr": "Rinascita attivata (impostazioni di S&M)"
+	},
+	{
+		"id": "420103111",
+		"key": "rebirth_help_c_grade",
+		"en|ch|tc|kr": "Regno {0} o superiore (oltre la tua ultima rinascita)"
+	},
+	{
+		"id": "420103112",
+		"key": "rebirth_help_c_town",
+		"en|ch|tc|kr": "In una città dell'area {0} o superiore (oltre la tua ultima rinascita e almeno pari al tuo regno)"
+	},
+	{
+		"id": "420103113",
+		"key": "rebirth_help_c_sect",
+		"en|ch|tc|kr": "Non in una setta"
+	},
+	{
+		"id": "420103114",
+		"key": "rebirth_help_gain",
+		"en|ch|tc|kr": "Guadagni"
+	},
+	{
+		"id": "420103115",
+		"key": "rebirth_help_g1",
+		"en|ch|tc|kr": "Un destino di rinascita ogni volta, +5% HP max per livello (fino a 10)"
+	},
+	{
+		"id": "420103116",
+		"key": "rebirth_help_g2",
+		"en|ch|tc|kr": "Conservi arti, oggetti, basi e proprietà: allo stesso regno di nuovo, sei più forte"
+	},
+	{
+		"id": "420103117",
+		"key": "rebirth_help_g3",
+		"en|ch|tc|kr": "Danni minimi e bonus di raffinamento DP / SP crescono con i regni di tutte le rinascite (ora +{0})"
+	},
+	{
+		"id": "420103118",
+		"key": "rebirth_help_cost",
+		"en|ch|tc|kr": "Costi"
+	},
+	{
+		"id": "420103119",
+		"key": "rebirth_help_x1",
+		"en|ch|tc|kr": "Regno ed esperienza tornano all'inizio, reputazione 0"
+	},
+	{
+		"id": "420103120",
+		"key": "rebirth_help_x2",
+		"en|ch|tc|kr": "Mostri più forti: +{0}% attacco, difesa e HP ora (regni di tutte le rinascite x {1}% x difficoltà)"
+	},
+	{
+		"id": "420103121",
+		"key": "rebirth_help_x3",
+		"en|ch|tc|kr": "Lasci la tua setta; riparare gli artefatti costa di più"
+	},
+	{
+		"id": "420103122",
+		"key": "rebirth_help_levels",
+		"en|ch|tc|kr": "Destini di rinascita"
+	},
+	{
+		"id": "420103123",
+		"key": "rebirth_help_ready",
+		"en|ch|tc|kr": "Pronto a rinascere"
+	},
+	{
+		"id": "420103124",
+		"key": "rebirth_help_notready",
+		"en|ch|tc|kr": "Condizioni non soddisfatte"
+	}
+]

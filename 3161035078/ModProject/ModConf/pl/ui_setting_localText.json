@@ -1,0 +1,102 @@
+[
+	{
+		"id": "-1000003007",
+		"key": "setting007",
+		"en|ch|tc|kr": "Brak"
+	},
+	{
+		"id": "-1000003020",
+		"key": "setting_stories",
+		"en|ch|tc|kr": "Historie"
+	},
+	{
+		"id": "-1000003000",
+		"key": "setting000",
+		"en|ch|tc|kr": "Ustawienia Taoist"
+	},
+	{
+		"id": "-1000003001",
+		"key": "setting001",
+		"en|ch|tc|kr": "Zastosuj przy następnym zdarzeniu."
+	},
+	{
+		"id": "-1000003002",
+		"key": "setting002",
+		"en|ch|tc|kr": "Ukryj mnożnik obrażeń"
+	},
+	{
+		"id": "-1000003003",
+		"key": "setting003",
+		"en|ch|tc|kr": "Ukryj wyjątki"
+	},
+	{
+		"id": "-1000003004",
+		"key": "setting004",
+		"en|ch|tc|kr": "(Włącz, jeśli chcesz zgłaszać błędy)"
+	},
+	{
+		"id": "-1000003005",
+		"key": "setting005",
+		"en|ch|tc|kr": "Skróty boskich artefaktów"
+	},
+	{
+		"id": "-1000003006",
+		"key": "setting006",
+		"en|ch|tc|kr": "Kliknij wiersz, potem naciśnij klawisz (Esc anuluje, Backspace czyści). Mapa: otwiera okno artefaktu; walka: używa jego umiejętności. Klawisz artefaktu z gry nadal działa."
+	},
+	{
+		"id": "-1000003008",
+		"key": "setting008",
+		"en|ch|tc|kr": "{0} jest już używany w skrótach gry. Wybierz inny klawisz."
+	},
+	{
+		"id": "-1000003010",
+		"key": "setting010",
+		"en|ch|tc|kr": "Wyświetlanie"
+	},
+	{
+		"id": "-1000003011",
+		"key": "setting011",
+		"en|ch|tc|kr": "Powiadomienia i dziennik"
+	},
+	{
+		"id": "-1000003012",
+		"key": "setting012",
+		"en|ch|tc|kr": "Powiadamiaj o ofertach rynku i zrealizowanych zleceniach kupna"
+	},
+	{
+		"id": "-1000003013",
+		"key": "setting013",
+		"en|ch|tc|kr": "Otwórz dziennik Taoist"
+	},
+	{
+		"id": "-1000003014",
+		"key": "setting014",
+		"en|ch|tc|kr": "Losowe spotkania"
+	},
+	{
+		"id": "-1000003015",
+		"key": "setting015",
+		"en|ch|tc|kr": "Inne skróty"
+	},
+	{
+		"id": "-1000003016",
+		"key": "setting016",
+		"en|ch|tc|kr": "Rekordy wyników"
+	},
+	{
+		"id": "-1000003017",
+		"key": "setting017",
+		"en|ch|tc|kr": "Ukryj przycisk obliczania obrażeń"
+	},
+	{
+		"id": "-1000003018",
+		"key": "setting_feature_keys",
+		"en|ch|tc|kr": "Skróty funkcji"
+	},
+	{
+		"id": "-1000003019",
+		"key": "setting_feature_keys_help",
+		"en|ch|tc|kr": "Klawisz otwiera okno funkcji na mapie świata (tych samych funkcji co panel Taoist na mapie). Kliknij wiersz, potem naciśnij klawisz (Esc anuluje, Backspace czyści). Klawisze używane przez grę są odrzucane."
+	}
+]

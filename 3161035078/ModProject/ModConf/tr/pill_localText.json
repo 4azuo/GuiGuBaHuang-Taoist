@@ -1,0 +1,87 @@
+[
+	{
+		"id": "-1000016000",
+		"key": "pill_title",
+		"en|ch|tc|kr": "Hap Bedeni"
+	},
+	{
+		"id": "-1000016001",
+		"key": "pill_summary",
+		"en|ch|tc|kr": "Hap Bedeni kademe {0} (âlem sınırı {1}), {2} hap puanı (sonraki kademe: {3}).\nSavaşta içilen her iksir kendi derecesini ekler.\n- Kademeler: +%{4} iksir iyileşmesi\n- Simya: kendi yaptığın bir iksir türüyle +%{5}\n- Dokuz Dönüşlü Altın Hap: {6} (iksir başına maks HP / MP'nin +%10'u)\n- İlaç Kralı'nın Vasiyeti: {7}"
+	},
+	{
+		"id": "-1000016002",
+		"key": "pill_yes",
+		"en|ch|tc|kr": "evet"
+	},
+	{
+		"id": "-1000016003",
+		"key": "pill_no",
+		"en|ch|tc|kr": "hayır"
+	},
+	{
+		"id": "-1000016004",
+		"key": "pill_king_heal",
+		"en|ch|tc|kr": "+%30 iyileşme"
+	},
+	{
+		"id": "-1000016005",
+		"key": "pill_king_focus",
+		"en|ch|tc|kr": "bir iksirin odağının yarısı geri"
+	},
+	{
+		"id": "-1000016006",
+		"key": "log_pill_tier",
+		"en|ch|tc|kr": "Hap Bedeni: kademe {0} (+%{1} iksir iyileşmesi)."
+	},
+	{
+		"id": "-1000016007",
+		"key": "log_pill_capped",
+		"en|ch|tc|kr": "Hap Bedeni: {0}. kademe âleminin sınırı; daha ileri gitmek için atılım yap."
+	},
+	{
+		"id": "-1000016008",
+		"key": "log_pill_nineturn",
+		"en|ch|tc|kr": "Dokuz Dönüşlü Altın Hap'ı arıttın: artık her iksir maks HP / MP'nin %10'u kadar fazlasını veriyor."
+	},
+	{
+		"id": "-1000016009",
+		"key": "log_pill_king_heal",
+		"en|ch|tc|kr": "İlaç Kralı'nın Vasiyeti: iksirlerin %30 daha fazla iyileştirir."
+	},
+	{
+		"id": "-1000016010",
+		"key": "log_pill_king_focus",
+		"en|ch|tc|kr": "İlaç Kralı'nın Vasiyeti: bir iksirin odağının yarısı geri gelir."
+	},
+	{
+		"id": "-1000016011",
+		"key": "pill_nineturn",
+		"en|ch|tc|kr": "Yıkık bir ocaktan dokuz renkli bir duman yükseliyor. İçinde bir hap kendi kendine dönüyor - bin yıldır tamamlanmamış Dokuz Dönüşlü Altın Hap.\nAteş için {1} ot ve {0:#,##0} [icon:zm_lingshi] ruh taşı gerekiyor."
+	},
+	{
+		"id": "-1000016012",
+		"key": "pill_nineturn_o1",
+		"en|ch|tc|kr": "Hapı tamamla"
+	},
+	{
+		"id": "-1000016013",
+		"key": "pill_nineturn_o2",
+		"en|ch|tc|kr": "Bırak"
+	},
+	{
+		"id": "-1000016014",
+		"key": "pill_nineturn_leave",
+		"en|ch|tc|kr": "Uzaklaşıyorsun. Arkanda dokuz renkli duman dağılıyor ve ocak soğuyor."
+	},
+	{
+		"id": "-1000016015",
+		"key": "pill_nineturn_noherb",
+		"en|ch|tc|kr": "Ocağı beslemek için {1} ot gerekiyor. Sen bulamadan duman dağılıyor."
+	},
+	{
+		"id": "-1000016016",
+		"key": "pill_nineturn_done",
+		"en|ch|tc|kr": "Dokuz gün dokuz gece. Son sabah hap dönmeyi bırakıp avucuna gömülüyor, bir kalp atışı kadar sıcak.\nArtık içtiğin her iksir maks HP / MP'nin %10'u kadar fazlasını veriyor."
+	}
+]

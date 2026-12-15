@@ -1,0 +1,427 @@
+[
+	{
+		"id": "-1000010000",
+		"key": "body_button",
+		"en|ch|tc|kr": "Pemurnian Tubuh"
+	},
+	{
+		"id": "-1000010001",
+		"key": "body_title",
+		"en|ch|tc|kr": "Pemurnian Tubuh"
+	},
+	{
+		"id": "-1000010002",
+		"key": "body_none",
+		"en|ch|tc|kr": "Bukan pemurni tubuh"
+	},
+	{
+		"id": "-1000010003",
+		"key": "body_realm_layer",
+		"en|ch|tc|kr": "{0} - {1}"
+	},
+	{
+		"id": "-1000010004",
+		"key": "body_realm_1",
+		"en|ch|tc|kr": "Kulit Tembaga"
+	},
+	{
+		"id": "-1000010005",
+		"key": "body_realm_2",
+		"en|ch|tc|kr": "Tulang Besi"
+	},
+	{
+		"id": "-1000010006",
+		"key": "body_realm_3",
+		"en|ch|tc|kr": "Sumsum Giok"
+	},
+	{
+		"id": "-1000010007",
+		"key": "body_realm_4",
+		"en|ch|tc|kr": "Tubuh Emas"
+	},
+	{
+		"id": "-1000010008",
+		"key": "body_realm_5",
+		"en|ch|tc|kr": "Tubuh Abadi"
+	},
+	{
+		"id": "-1000010009",
+		"key": "body_layer_1",
+		"en|ch|tc|kr": "Awal"
+	},
+	{
+		"id": "-1000010010",
+		"key": "body_layer_2",
+		"en|ch|tc|kr": "Tengah"
+	},
+	{
+		"id": "-1000010011",
+		"key": "body_layer_3",
+		"en|ch|tc|kr": "Akhir"
+	},
+	{
+		"id": "-1000010012",
+		"key": "body_npc",
+		"en|ch|tc|kr": "Tubuh: {0}"
+	},
+	{
+		"id": "-1000010013",
+		"key": "body_intro",
+		"en|ch|tc|kr": "Tempa daging seperti orang lain menempa Qi: pukulan yang diterima dalam pertarungan, latihan harian, dan mandi obat mengeraskan kulit, tulang, dan sumsum.\nLima ranah: Kulit Tembaga, Tulang Besi, Sumsum Giok, Tubuh Emas, Tubuh Abadi (masing-masing 3 lapisan).\nBonus: HP maks, pertahanan, dasar tinju / telapak / jari, serta HP / pertahanan / serangan lebih besar di setiap terobosan kultivasi."
+	},
+	{
+		"id": "-1000010014",
+		"key": "body_start",
+		"en|ch|tc|kr": "Mulai pemurnian tubuh"
+	},
+	{
+		"id": "-1000010015",
+		"key": "body_start_confirm",
+		"en|ch|tc|kr": "Tubuh yang kuat menyerap energi spiritual: sesuai ranahnya, pemurni tubuh butuh x1,1 hingga x1,5 exp kultivasi dan mengumpulkan Qi 10 % hingga 30 % lebih sedikit, tetapi mendapat lebih banyak di setiap terobosan. Mulai pemurnian tubuh?"
+	},
+	{
+		"id": "-1000010016",
+		"key": "body_top",
+		"en|ch|tc|kr": "[icon:daodian] Tubuh berada di puncaknya: apa yang didapat sekarang menjadi esensinya"
+	},
+	{
+		"id": "-1000010017",
+		"key": "body_bottleneck",
+		"en|ch|tc|kr": "Hambatan: terobos ke ranah berikutnya"
+	},
+	{
+		"id": "-1000010018",
+		"key": "body_exp",
+		"en|ch|tc|kr": "[icon:jingli] Penempaan: {0:#,##0} / {1:#,##0}"
+	},
+	{
+		"id": "-1000010019",
+		"key": "body_injured",
+		"en|ch|tc|kr": "Tubuh terluka: {0} bulan (bonus separuh, tanpa latihan)"
+	},
+	{
+		"id": "-1000010020",
+		"key": "body_bonus_hp",
+		"en|ch|tc|kr": "[icon:jiankang] HP maks +{0:#,##0}"
+	},
+	{
+		"id": "-1000010021",
+		"key": "body_bonus_def",
+		"en|ch|tc|kr": "[icon:fangyu] Pertahanan +{0:#,##0}"
+	},
+	{
+		"id": "-1000010022",
+		"key": "body_bonus_basis",
+		"en|ch|tc|kr": "[icon:quanfa] Tinju / [icon:zhangfa] Telapak / [icon:zhifa] Jari +{0}"
+	},
+	{
+		"id": "-1000010023",
+		"key": "body_bonus_qi",
+		"en|ch|tc|kr": "[icon:jianyidu] Qi terkumpul -{0}%"
+	},
+	{
+		"id": "-1000010024",
+		"key": "body_bath",
+		"en|ch|tc|kr": "Mandi obat (+{0:#,##0} penempaan)"
+	},
+	{
+		"id": "-1000010025",
+		"key": "body_bath_done",
+		"en|ch|tc|kr": "Satu mandi obat per bulan: tubuh butuh waktu untuk menyerapnya."
+	},
+	{
+		"id": "-1000010026",
+		"key": "body_bath_bottleneck",
+		"en|ch|tc|kr": "Tubuh sedang di hambatan: mandi tak berguna sampai ia menerobos."
+	},
+	{
+		"id": "-1000010027",
+		"key": "body_break",
+		"en|ch|tc|kr": "Terobos ({0:0}%)"
+	},
+	{
+		"id": "-1000010028",
+		"key": "body_break_grade",
+		"en|ch|tc|kr": "{0} membutuhkan tingkat kultivasi minimal {1}."
+	},
+	{
+		"id": "-1000010029",
+		"key": "body_break_ok",
+		"en|ch|tc|kr": "Tubuh menerobos: {0}!"
+	},
+	{
+		"id": "-1000010030",
+		"key": "body_break_fail",
+		"en|ch|tc|kr": "Terobosan gagal: separuh penempaan hilang dan tubuh terluka selama {0} bulan."
+	},
+	{
+		"id": "-1000010031",
+		"key": "body_help",
+		"en|ch|tc|kr": "Exp: kerusakan yang diterima dalam pertarungan, latihan tiap bulan, satu mandi obat per bulan. Lapisan terakhir sebuah ranah membutuhkan terobosan."
+	},
+	{
+		"id": "-1000010032",
+		"key": "log_body_start",
+		"en|ch|tc|kr": "Memulai pemurnian tubuh."
+	},
+	{
+		"id": "-1000010033",
+		"key": "log_body_layer",
+		"en|ch|tc|kr": "Pemurnian tubuh: {0}."
+	},
+	{
+		"id": "-1000010034",
+		"key": "log_body_realm",
+		"en|ch|tc|kr": "Tubuh menerobos: {0}."
+	},
+	{
+		"id": "-1000010035",
+		"key": "log_body_fail",
+		"en|ch|tc|kr": "Terobosan tubuh gagal: terluka selama {0} bulan."
+	},
+	{
+		"id": "-1000010036",
+		"key": "body_bonus_break",
+		"en|ch|tc|kr": "Dari terobosan: [icon:jiankang] HP +{0:#,##0}, [icon:fangyu] pertahanan +{1:#,##0}, [icon:gongji] serangan +{2:#,##0}"
+	},
+	{
+		"id": "-1000010037",
+		"key": "body_break_rates",
+		"en|ch|tc|kr": "Setiap terobosan kultivasi: [icon:jiankang] +{0}% HP, [icon:fangyu] +{1}% pertahanan, [icon:gongji] +{2}% serangan dari yang diberikannya"
+	},
+	{
+		"id": "-1000010038",
+		"key": "body_exp_rate",
+		"en|ch|tc|kr": "[icon:wuxing] Exp kultivasi yang dibutuhkan x{0:0.00} (diserap tubuh: {1:#,##0})"
+	},
+	{
+		"id": "-1000010039",
+		"key": "log_body_breakbonus",
+		"en|ch|tc|kr": "Tubuh menarik kekuatan dari terobosan: total HP +{0:#,##0}, pertahanan +{1:#,##0}, serangan +{2:#,##0}."
+	},
+	{
+		"id": "-1000010040",
+		"key": "body_bath_need",
+		"en|ch|tc|kr": "Mandi obat membutuhkan harta alam dan herbal yang ditampilkan di bawah tombol, di dalam tas."
+	},
+	{
+		"id": "-1000010041",
+		"key": "body_bath_have",
+		"en|ch|tc|kr": "Harta alam seperti {0} atau yang lebih langka: {1} / {2}"
+	},
+	{
+		"id": "-1000010042",
+		"key": "body_herbs_have",
+		"en|ch|tc|kr": "Herbal atau pil (eliksir dihitung 10, embun 5): {0} / {1}"
+	},
+	{
+		"id": "-1000010043",
+		"key": "body_break_need",
+		"en|ch|tc|kr": "Terobosan tubuh membutuhkan harta alam dan herbal yang ditampilkan di bawah tombol, di dalam tas; semuanya terpakai meski gagal."
+	},
+	{
+		"id": "-1000010044",
+		"key": "body_essence",
+		"en|ch|tc|kr": "[icon:daodian] Esensi tubuh: {0:#,##0} ([icon:jiankang] HP maks +{1}%, [icon:fangyu] pertahanan +{2}%, [icon:quanfa] tinju / telapak / jari +{3})"
+	},
+	{
+		"id": "-1000010045",
+		"key": "body_bath_dose",
+		"en|ch|tc|kr": "Mandi x{0}: +{1:#,##0}"
+	},
+	{
+		"id": "-1000010046",
+		"key": "body_break_dose",
+		"en|ch|tc|kr": "Terobos x{0}: {1:0}% (+{2}% bonus)"
+	},
+	{
+		"id": "-1000010047",
+		"key": "body_dose_hint",
+		"en|ch|tc|kr": "Peringatan: x2 / x3 memberi +20% / +50% tetapi lebih berisiko. Serangan balik atau terobosan yang gagal menghabiskan umur: bila tak tersisa, sang kultivator mati. Tubuh yang tangguh (HP maks, pertahanan, tinju / telapak / jari) sedikit menurunkan risikonya."
+	},
+	{
+		"id": "-1000010048",
+		"key": "body_backlash",
+		"en|ch|tc|kr": "Serangan balik: tanpa penempaan, tubuh terluka selama sebulan, {0} bulan umur hilang."
+	},
+	{
+		"id": "-1000010049",
+		"key": "body_life_lost",
+		"en|ch|tc|kr": "Dosis kuat menghabiskan {0} bulan umur."
+	},
+	{
+		"id": "-1000010050",
+		"key": "body_temper",
+		"en|ch|tc|kr": "[icon:hudun] Tubuh tertempa: [icon:jiankang] HP maks +{0}%, [icon:fangyu] pertahanan +{1}%"
+	},
+	{
+		"id": "-1000010051",
+		"key": "body_risk",
+		"en|ch|tc|kr": "[icon:shouming] Serangan balik {0:0.#}% (sekitar {1} bulan umur)"
+	},
+	{
+		"id": "-1000010052",
+		"key": "body_break_risk",
+		"en|ch|tc|kr": "[icon:shouming] Gagal: sekitar {0} bulan umur"
+	},
+	{
+		"id": "-1000010053",
+		"key": "body_need_treasure",
+		"en|ch|tc|kr": "{0}+: {1} / {2}"
+	},
+	{
+		"id": "-1000010054",
+		"key": "body_need_herbs",
+		"en|ch|tc|kr": "Herbal {0}%: {1} tinggi, {2} menengah, atau {3} rendah"
+	},
+	{
+		"id": "-1000010055",
+		"key": "body_materials_hint",
+		"en|ch|tc|kr": "Harta alam: 天材地宝, batu dewa, embun abadi, bola (atau yang lebih langka). Herbal dan bahan roh dengan level item {0}+ untuk tingkatmu (yang lebih rendah tak berguna): rendah = batas bawahmu, menengah = +1, tinggi = +2 atau lebih; eliksir dihitung dua kali lipat."
+	},
+	{
+		"id": "-1000010056",
+		"key": "body_deadly",
+		"en|ch|tc|kr": "[icon:shouming] Umur tidak tersisa: sang kultivator akan mati."
+	},
+	{
+		"id": "-1000010057",
+		"key": "log_body_deadly",
+		"en|ch|tc|kr": "Pemurnian tubuh menghabiskan {0} bulan umur: tidak ada yang tersisa."
+	},
+	{
+		"id": "-1000010058",
+		"key": "body_life_left",
+		"en|ch|tc|kr": "[icon:shouming] Sisa umur: {0} th {1} bln"
+	},
+	{
+		"id": "-1000010059",
+		"key": "body_place_1",
+		"en|ch|tc|kr": "Air terjun"
+	},
+	{
+		"id": "-1000010076",
+		"key": "secl_name_Waterfall",
+		"en|ch|tc|kr": "Air terjun"
+	},
+	{
+		"id": "-1000010060",
+		"key": "body_place_2",
+		"en|ch|tc|kr": "Kolam lava"
+	},
+	{
+		"id": "-1000010077",
+		"key": "secl_name_Lava",
+		"en|ch|tc|kr": "Kolam lava"
+	},
+	{
+		"id": "-1000010061",
+		"key": "body_place_3",
+		"en|ch|tc|kr": "Kolam petir"
+	},
+	{
+		"id": "-1000010078",
+		"key": "secl_name_Thunder",
+		"en|ch|tc|kr": "Kolam petir"
+	},
+	{
+		"id": "-1000010064",
+		"key": "body_place_o",
+		"en|ch|tc|kr": "Tinggal {0} tahun (sekitar {1} exp tubuh)"
+	},
+	{
+		"id": "-1000010065",
+		"key": "body_place_no",
+		"en|ch|tc|kr": "Pergi"
+	},
+	{
+		"id": "-1000010066",
+		"key": "body_place_text_1",
+		"en|ch|tc|kr": "Di perjalanan kamu mendengar gemuruh: air terjun jatuh dari tebing, airnya menghantam batu bagai sepuluh ribu tinju. Seorang pemurni tubuh bisa berdiri di bawahnya bertahun-tahun, sampai kulitnya tak lagi merasakannya. (Sisa umur: {0} tahun)"
+	},
+	{
+		"id": "-1000010067",
+		"key": "body_place_text_2",
+		"en|ch|tc|kr": "Tanah memanas: di sebuah ceruk gunung, kolam lava mendidih merah. Hanya tubuh bertulang besi yang bisa duduk di dalamnya dan membiarkan api membakar kotoran dari sumsum. (Sisa umur: {0} tahun)"
+	},
+	{
+		"id": "-1000010068",
+		"key": "body_place_text_3",
+		"en|ch|tc|kr": "Awan berkumpul di atas kolam gelap dan petir menyambarnya tanpa henti: kolam petir. Tubuh emas bisa berendam di dalamnya, disambar seribu kali sehari. (Sisa umur: {0} tahun)"
+	},
+	{
+		"id": "-1000010069",
+		"key": "body_trib_button",
+		"en|ch|tc|kr": "Kesengsaraan tubuh (pertarungan)"
+	},
+	{
+		"id": "-1000010070",
+		"key": "body_trib_hint",
+		"en|ch|tc|kr": "Bertahan dari petir dengan MP paling banyak {0} %: pasti berhasil, penempaan +{1} %; tumbang: dianggap gagal"
+	},
+	{
+		"id": "-1000010071",
+		"key": "body_trib_ok",
+		"en|ch|tc|kr": "Daging bertahan di bawah petir. Tubuh menerobos ke {0}."
+	},
+	{
+		"id": "-1000010072",
+		"key": "body_trib_fail",
+		"en|ch|tc|kr": "Tubuh tumbang di bawah petir: terluka selama {0} bulan, separuh exp hilang."
+	},
+	{
+		"id": "-1000010073",
+		"key": "log_body_trib_start",
+		"en|ch|tc|kr": "Tubuh menghadapi kesengsaraan petir untuk memasuki {0}."
+	},
+	{
+		"id": "-1000010074",
+		"key": "body_sect",
+		"en|ch|tc|kr": "Sektemu {0} mengajarkan pemurnian tubuh: latihan x{1}."
+	},
+	{
+		"id": "-1000010075",
+		"key": "body_sect_ui",
+		"en|ch|tc|kr": "Sekte ini bertarung dengan tangan kosong dan mengajarkan pemurnian tubuh (anggota berlatih x{0})."
+	},
+	{
+		"id": "-1000010079",
+		"key": "secl_res_Waterfall",
+		"en|ch|tc|kr": "Airnya tak lagi menyakitkan. Tubuh: {0} (+{1} lapisan)."
+	},
+	{
+		"id": "-1000010080",
+		"key": "secl_res_Lava",
+		"en|ch|tc|kr": "Api menembus sumsum dan membuatnya bersih. Tubuh: {0} (+{1} lapisan)."
+	},
+	{
+		"id": "-1000010081",
+		"key": "secl_res_Thunder",
+		"en|ch|tc|kr": "Seribu sambaran sehari, bertahun-tahun: tubuh berdengung seperti lonceng. Tubuh: {0} (+{1} lapisan)."
+	},
+	{
+		"id": "-1000010082",
+		"key": "log_body_place_left",
+		"en|ch|tc|kr": "Menemukan {0} lalu melanjutkan perjalanan."
+	},
+	{
+		"id": "-1000010083",
+		"key": "log_npc_body_place",
+		"en|ch|tc|kr": "{0} pergi menempa tubuh di {1} selama {2} tahun."
+	},
+	{
+		"id": "-1000010084",
+		"key": "log_npc_body_place_end",
+		"en|ch|tc|kr": "{0} kembali dari {1}: {2}."
+	},
+	{
+		"id": "-1000010085",
+		"key": "log_npc_body_trib_ok",
+		"en|ch|tc|kr": "{0} selamat dari kesengsaraan tubuh: {1}."
+	},
+	{
+		"id": "-1000010086",
+		"key": "log_npc_body_trib_fail",
+		"en|ch|tc|kr": "{0} gugur dalam kesengsaraan tubuh ({1})."
+	}
+]

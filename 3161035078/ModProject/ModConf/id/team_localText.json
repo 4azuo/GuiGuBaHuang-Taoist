@@ -1,0 +1,77 @@
+[
+	{
+		"id": "420041120",
+		"key": "team420041120desc",
+		"en|ch|tc|kr": "team420041120desc"
+	},
+	{
+		"id": "420041130",
+		"key": "team420041130",
+		"en|ch|tc|kr": "Yakin ingin memberhentikan orang ini?"
+	},
+	{
+		"id": "420041128",
+		"key": "team420041128",
+		"en|ch|tc|kr": "Yakin ingin menambahkan orang ini?"
+	},
+	{
+		"id": "420041131",
+		"key": "team420041131",
+		"en|ch|tc|kr": "Rekrut Orang"
+	},
+	{
+		"id": "420041121",
+		"key": "team420041121",
+		"en|ch|tc|kr": "Tim"
+	},
+	{
+		"id": "420041123",
+		"key": "team420041123drama",
+		"en|ch|tc|kr": "Jalan di depan panjang dan berbahaya. Bagaimana kalau kita menempuhnya bersama untuk sementara?"
+	},
+	{
+		"id": "420041124",
+		"key": "team420041124dramaOpt1",
+		"en|ch|tc|kr": "Dengan senang hati — dua pedang lebih baik dari satu"
+	},
+	{
+		"id": "420041125",
+		"key": "team420041125dramaOpt2",
+		"en|ch|tc|kr": "Aku lebih suka mengembara sendiri"
+	},
+	{
+		"id": "420041126",
+		"key": "team420041126",
+		"en|ch|tc|kr": "Bubarkan Tim"
+	},
+	{
+		"id": "420041127",
+		"key": "team420041127",
+		"en|ch|tc|kr": "Kelola Tim"
+	},
+	{
+		"id": "420041129",
+		"key": "team420041129",
+		"en|ch|tc|kr": "Kamu harus keluar dari tim saat ini!"
+	},
+	{
+		"id": "420041132",
+		"key": "team420041132",
+		"en|ch|tc|kr": "Kamu tak perlu membayar teman!"
+	},
+	{
+		"id": "420041133",
+		"key": "team420041133",
+		"en|ch|tc|kr": "Bentuk tim"
+	},
+	{
+		"id": "420041134",
+		"key": "team420041134",
+		"en|ch|tc|kr": "Yakin ingin membubarkan timmu?"
+	},
+	{
+		"id": "420041140",
+		"key": "team420041140drama",
+		"en|ch|tc|kr": "Kalau begitu semoga jalanmu lancar. Carilah aku jika kamu berubah pikiran."
+	}
+]

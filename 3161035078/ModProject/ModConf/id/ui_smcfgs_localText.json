@@ -1,0 +1,1037 @@
+[
+	{
+		"id": "-1000001001",
+		"key": "smcfgs001",
+		"en|ch|tc|kr": "ATK"
+	},
+	{
+		"id": "-1000001207",
+		"key": "smcfgs207",
+		"en|ch|tc|kr": "Pajak rumah"
+	},
+	{
+		"id": "-1000001110",
+		"key": "smcfgs110",
+		"en|ch|tc|kr": "Taoist"
+	},
+	{
+		"id": "-1000001132",
+		"key": "smcfgs132",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000001193",
+		"key": "smcfgs193",
+		"en|ch|tc|kr": "Tanpa jasa"
+	},
+	{
+		"id": "-1000001182",
+		"key": "sm_records_title",
+		"en|ch|tc|kr": "Catatan skor"
+	},
+	{
+		"id": "-1000001000",
+		"key": "smcfgs000",
+		"en|ch|tc|kr": "Monster:"
+	},
+	{
+		"id": "-1000001002",
+		"key": "smcfgs002",
+		"en|ch|tc|kr": "PER"
+	},
+	{
+		"id": "-1000001003",
+		"key": "smcfgs003",
+		"en|ch|tc|kr": "HP Maks"
+	},
+	{
+		"id": "-1000001004",
+		"key": "smcfgs004",
+		"en|ch|tc|kr": "Dasar"
+	},
+	{
+		"id": "-1000001005",
+		"key": "smcfgs005",
+		"en|ch|tc|kr": "(Termasuk Pedang, Golok, Tombak, Tinju, Jari, Telapak, Api, Air, Petir, Kayu, Angin, Tanah)"
+	},
+	{
+		"id": "-1000001006",
+		"key": "smcfgs006",
+		"en|ch|tc|kr": "Tingkat Monster Khusus"
+	},
+	{
+		"id": "-1000001007",
+		"key": "smcfgs007",
+		"en|ch|tc|kr": "Ekonomi:"
+	},
+	{
+		"id": "-1000001008",
+		"key": "smcfgs008",
+		"en|ch|tc|kr": "Tarif Pajak"
+	},
+	{
+		"id": "-1000001009",
+		"key": "smcfgs009",
+		"en|ch|tc|kr": "Tingkat Inflasi"
+	},
+	{
+		"id": "-1000001010",
+		"key": "smcfgs010",
+		"en|ch|tc|kr": "Biaya Bangunan"
+	},
+	{
+		"id": "-1000001011",
+		"key": "smcfgs011",
+		"en|ch|tc|kr": "Biaya Rekening Bank"
+	},
+	{
+		"id": "-1000001012",
+		"key": "smcfgs012",
+		"en|ch|tc|kr": "Biaya Bank"
+	},
+	{
+		"id": "-1000001013",
+		"key": "smcfgs013",
+		"en|ch|tc|kr": "Biaya Tempa"
+	},
+	{
+		"id": "-1000001014",
+		"key": "smcfgs014",
+		"en|ch|tc|kr": "Biaya Penukaran Sekte"
+	},
+	{
+		"id": "-1000001015",
+		"key": "smcfgs015",
+		"en|ch|tc|kr": "Nilai Barang"
+	},
+	{
+		"id": "-1000001016",
+		"key": "smcfgs016",
+		"en|ch|tc|kr": "NPC:"
+	},
+	{
+		"id": "-1000001017",
+		"key": "smcfgs017",
+		"en|ch|tc|kr": "Laju Pertumbuhan"
+	},
+	{
+		"id": "-1000001018",
+		"key": "smcfgs018",
+		"en|ch|tc|kr": "Lain-lain:"
+	},
+	{
+		"id": "-1000001019",
+		"key": "smcfgs019",
+		"en|ch|tc|kr": "EXP Naik Level"
+	},
+	{
+		"id": "-1000001020",
+		"key": "smcfgs020",
+		"en|ch|tc|kr": "Sistem:"
+	},
+	{
+		"id": "-1000001021",
+		"key": "smcfgs021",
+		"en|ch|tc|kr": "Sembunyikan Tombol Simpan"
+	},
+	{
+		"id": "-1000001022",
+		"key": "smcfgs022",
+		"en|ch|tc|kr": "Sembunyikan Tombol Muat Ulang"
+	},
+	{
+		"id": "-1000001023",
+		"key": "smcfgs023",
+		"en|ch|tc|kr": "Satu nyawa"
+	},
+	{
+		"id": "-1000001024",
+		"key": "smcfgs024",
+		"en|ch|tc|kr": "Sembunyikan Peta Pertempuran"
+	},
+	{
+		"id": "-1000001025",
+		"key": "smcfgs025",
+		"en|ch|tc|kr": "Level Takdir Prioritas"
+	},
+	{
+		"id": "-1000001026",
+		"key": "smcfgs026",
+		"en|ch|tc|kr": "Bawaan"
+	},
+	{
+		"id": "-1000001044",
+		"key": "smcfgs044",
+		"en|ch|tc|kr": "Bawaan"
+	},
+	{
+		"id": "-1000001027",
+		"key": "smcfgs027",
+		"en|ch|tc|kr": "Putih"
+	},
+	{
+		"id": "-1000001028",
+		"key": "smcfgs028",
+		"en|ch|tc|kr": "Hijau"
+	},
+	{
+		"id": "-1000001029",
+		"key": "smcfgs029",
+		"en|ch|tc|kr": "Biru"
+	},
+	{
+		"id": "-1000001030",
+		"key": "smcfgs030",
+		"en|ch|tc|kr": "Ungu"
+	},
+	{
+		"id": "-1000001031",
+		"key": "smcfgs031",
+		"en|ch|tc|kr": "Kuning"
+	},
+	{
+		"id": "-1000001032",
+		"key": "smcfgs032",
+		"en|ch|tc|kr": "Merah"
+	},
+	{
+		"id": "-1000001033",
+		"key": "smcfgs033",
+		"en|ch|tc|kr": "Portal Hanya di Kota Besar dan Sekte"
+	},
+	{
+		"id": "-1000001034",
+		"key": "smcfgs034",
+		"en|ch|tc|kr": "Tanpa Penukaran Sekte"
+	},
+	{
+		"id": "-1000001035",
+		"key": "smcfgs035",
+		"en|ch|tc|kr": "Tanpa Kelahiran Kembali"
+	},
+	{
+		"id": "-1000001036",
+		"key": "smcfgs036",
+		"en|ch|tc|kr": "Izinkan Naik Tingkat Secara Alami"
+	},
+	{
+		"id": "-1000001037",
+		"key": "smcfgs037",
+		"en|ch|tc|kr": "(Dengan cara ini atribut/propertimu tidak bertambah)"
+	},
+	{
+		"id": "-1000001038",
+		"key": "smcfgs038",
+		"en|ch|tc|kr": "Bos Memiliki Perisai"
+	},
+	{
+		"id": "-1000001039",
+		"key": "smcfgs039",
+		"en|ch|tc|kr": "Tanpa Pertumbuhan dari Pertempuran"
+	},
+	{
+		"id": "-1000001040",
+		"key": "smcfgs040",
+		"en|ch|tc|kr": "Tanpa EXP dari Pertempuran"
+	},
+	{
+		"id": "-1000001041",
+		"key": "smcfgs041",
+		"en|ch|tc|kr": "Aktifkan Trainer"
+	},
+	{
+		"id": "-1000001042",
+		"key": "smcfgs042",
+		"en|ch|tc|kr": "(Tidak disarankan memakai opsi ini! Tombol pintas dalam game: 【Ctrl+1】)"
+	},
+	{
+		"id": "-1000001043",
+		"key": "smcfgs043",
+		"en|ch|tc|kr": "Skor total: {0}P"
+	},
+	{
+		"id": "-1000001045",
+		"key": "smcfgs045",
+		"en|ch|tc|kr": "Level"
+	},
+	{
+		"id": "-1000001046",
+		"key": "smcfgs046",
+		"en|ch|tc|kr": "Kamu harus memulai game baru untuk menerapkan pengaturan ini!"
+	},
+	{
+		"id": "-1000001047",
+		"key": "smcfgs047",
+		"en|ch|tc|kr": "Jumlah NPC"
+	},
+	{
+		"id": "-1000001048",
+		"key": "smcfgs048",
+		"en|ch|tc|kr": "(Perkiraan: RAM ~{0} MB, ~{1} dtk per bulan)"
+	},
+	{
+		"id": "-1000001049",
+		"key": "smcfgs049",
+		"en|ch|tc|kr": "(Termasuk Perisai, Ledakan, dan Penggandaan)"
+	},
+	{
+		"id": "-1000001050",
+		"key": "smcfgs050",
+		"en|ch|tc|kr": "Kota Berkembang Seiring Waktu"
+	},
+	{
+		"id": "-1000001051",
+		"key": "smcfgs051",
+		"en|ch|tc|kr": "Kecepatan pertumbuhan"
+	},
+	{
+		"id": "-1000001052",
+		"key": "smcfgs052",
+		"en|ch|tc|kr": "(Termasuk pemain, NPC, dan monster)"
+	},
+	{
+		"id": "-1000001053",
+		"key": "smcfgs053",
+		"en|ch|tc|kr": "setiap {1} bulan ({0}P)"
+	},
+	{
+		"id": "-1000001054",
+		"key": "smcfgs054",
+		"en|ch|tc|kr": "Ekspor Pengaturan"
+	},
+	{
+		"id": "-1000001055",
+		"key": "smcfgs055",
+		"en|ch|tc|kr": "Impor Pengaturan"
+	},
+	{
+		"id": "-1000001056",
+		"key": "smcfgs056",
+		"en|ch|tc|kr": "Kehilangan Barang Saat Mati"
+	},
+	{
+		"id": "-1000001057",
+		"key": "smcfgs057",
+		"en|ch|tc|kr": "(Termasuk Kota Pertama)"
+	},
+	{
+		"id": "-1000001058",
+		"key": "smcfgs058",
+		"en|ch|tc|kr": "Monster Bergantung pada Pemain"
+	},
+	{
+		"id": "-1000001059",
+		"key": "smcfgs059",
+		"en|ch|tc|kr": "Simpan Otomatis Setelah Kalah"
+	},
+	{
+		"id": "-1000001060",
+		"key": "smcfgs060",
+		"en|ch|tc|kr": "(Disimpan setelah pemulihan: koma, atau sebulan)"
+	},
+	{
+		"id": "-1000001101",
+		"key": "smcfgs101",
+		"en|ch|tc|kr": "{1}% ({0}P)"
+	},
+	{
+		"id": "-1000001102",
+		"key": "smcfgs102",
+		"en|ch|tc|kr": "({0} P)"
+	},
+	{
+		"id": "-1000001103",
+		"key": "smcfgs103",
+		"en|ch|tc|kr": "{1} ({0}P)"
+	},
+	{
+		"id": "-1000001104",
+		"key": "smcfgs104",
+		"en|ch|tc|kr": "Awal"
+	},
+	{
+		"id": "-1000001105",
+		"key": "smcfgs105",
+		"en|ch|tc|kr": "Power Up: karakter yang unggul di semua aspek.\nSpeed Up: karakter yang unggul dalam kecepatan.\nTaoist: karakter yang unggul dalam sihir.\nPro Atk: karakter yang unggul dalam serangan.\nPro Def: karakter yang unggul dalam pertahanan.\nMalaikat: malaikat berhati baik, fokus pada pertahanan dan perlindungan.\nJahat: iblis yang dijauhi semua orang, fokus pada serangan.\nPedagang: saudagar yang menghancurkan orang lain dengan kekayaan."
+	},
+	{
+		"id": "-1000001106",
+		"key": "smcfgs106",
+		"en|ch|tc|kr": "Peran Pemain"
+	},
+	{
+		"id": "-1000001107",
+		"key": "smcfgs107",
+		"en|ch|tc|kr": "Acak"
+	},
+	{
+		"id": "-1000001163",
+		"key": "smcfgs163",
+		"en|ch|tc|kr": "Acak"
+	},
+	{
+		"id": "-1000001108",
+		"key": "smcfgs108",
+		"en|ch|tc|kr": "Power Up"
+	},
+	{
+		"id": "-1000001109",
+		"key": "smcfgs109",
+		"en|ch|tc|kr": "Speed Up"
+	},
+	{
+		"id": "-1000001111",
+		"key": "smcfgs111",
+		"en|ch|tc|kr": "Pro Atk"
+	},
+	{
+		"id": "-1000001112",
+		"key": "smcfgs112",
+		"en|ch|tc|kr": "Pro Def"
+	},
+	{
+		"id": "-1000001113",
+		"key": "smcfgs113",
+		"en|ch|tc|kr": "Malaikat"
+	},
+	{
+		"id": "-1000001114",
+		"key": "smcfgs114",
+		"en|ch|tc|kr": "Jahat"
+	},
+	{
+		"id": "-1000001115",
+		"key": "smcfgs115",
+		"en|ch|tc|kr": "Pedagang"
+	},
+	{
+		"id": "-1000001116",
+		"key": "smcfgs116",
+		"en|ch|tc|kr": "Barang Pasar"
+	},
+	{
+		"id": "-1000001117",
+		"key": "smcfgs117",
+		"en|ch|tc|kr": "Tingkat Bergabung NPC"
+	},
+	{
+		"id": "-1000001118",
+		"key": "smcfgs118",
+		"en|ch|tc|kr": "Tingkat Diserang"
+	},
+	{
+		"id": "-1000001119",
+		"key": "smcfgs119",
+		"en|ch|tc|kr": "(Peringatan: fitur ini memakan banyak RAM dan dapat menyebabkan lag)"
+	},
+	{
+		"id": "-1000001120",
+		"key": "smcfgs120",
+		"en|ch|tc|kr": "Data Save"
+	},
+	{
+		"id": "-1000001121",
+		"key": "smcfgs121",
+		"en|ch|tc|kr": "Pengaturan Mod"
+	},
+	{
+		"id": "-1000001122",
+		"key": "smcfgs122",
+		"en|ch|tc|kr": "Tanpa Pajak"
+	},
+	{
+		"id": "-1000001123",
+		"key": "smcfgs123",
+		"en|ch|tc|kr": "Tanpa Barang Pasar"
+	},
+	{
+		"id": "-1000001124",
+		"key": "smcfgs124",
+		"en|ch|tc|kr": "Tanpa Penguntit"
+	},
+	{
+		"id": "-1000001125",
+		"key": "smcfgs125",
+		"en|ch|tc|kr": "Tanpa Kultivasi Qi"
+	},
+	{
+		"id": "-1000001126",
+		"key": "smcfgs126",
+		"en|ch|tc|kr": "(NPC tetap harus membayar pajak)"
+	},
+	{
+		"id": "-1000001127",
+		"key": "smcfgs127",
+		"en|ch|tc|kr": "Hardcore:"
+	},
+	{
+		"id": "-1000001128",
+		"key": "smcfgs128",
+		"en|ch|tc|kr": "(Pengaturan ini memengaruhi waktu proses bulanan)"
+	},
+	{
+		"id": "-1000001129",
+		"key": "smcfgs129",
+		"en|ch|tc|kr": "Kehilangan Umur Saat Mati/Kalah"
+	},
+	{
+		"id": "-1000001130",
+		"key": "smcfgs130",
+		"en|ch|tc|kr": "Maks Penjual per Kota"
+	},
+	{
+		"id": "-1000001131",
+		"key": "smcfgs131",
+		"en|ch|tc|kr": "Maks Pembeli per Barang Dijual"
+	},
+	{
+		"id": "-1000001133",
+		"key": "smcfgs133",
+		"en|ch|tc|kr": "Maks Barang per Penjual"
+	},
+	{
+		"id": "-1000001134",
+		"key": "smcfgs134",
+		"en|ch|tc|kr": "Hanya Aktif di Area Saat Ini/Terdekat"
+	},
+	{
+		"id": "-1000001135",
+		"key": "smcfgs135",
+		"en|ch|tc|kr": "(Mempercepat proses, tetapi memengaruhi NPC)"
+	},
+	{
+		"id": "-1000001136",
+		"key": "smcfgs136",
+		"en|ch|tc|kr": "Hancurkan Bangunan Setelah Perang Kota"
+	},
+	{
+		"id": "-1000001137",
+		"key": "smcfgs137",
+		"en|ch|tc|kr": "Izinkan Perbaikan Senjata Dewa"
+	},
+	{
+		"id": "-1000001138",
+		"key": "smcfgs138",
+		"en|ch|tc|kr": "Semua Fungsi Berlaku pada Unit Terdekat"
+	},
+	{
+		"id": "-1000001139",
+		"key": "smcfgs139",
+		"en|ch|tc|kr": "Kehilangan Uang Saat Mati"
+	},
+	{
+		"id": "-1000001150",
+		"key": "smcfgs150",
+		"en|ch|tc|kr": "Fitur tambahan"
+	},
+	{
+		"id": "-1000001151",
+		"key": "smcfgs151",
+		"en|ch|tc|kr": "Tanpa pertemuan acak"
+	},
+	{
+		"id": "-1000001152",
+		"key": "smcfgs152",
+		"en|ch|tc|kr": "Tanpa pinjaman bank"
+	},
+	{
+		"id": "-1000001153",
+		"key": "smcfgs153",
+		"en|ch|tc|kr": "Tanpa pesanan beli di pasar"
+	},
+	{
+		"id": "-1000001154",
+		"key": "smcfgs154",
+		"en|ch|tc|kr": "Tanpa hadiah buronan (poster dicari)"
+	},
+	{
+		"id": "-1000001155",
+		"key": "smcfgs155",
+		"en|ch|tc|kr": "Fitur-fitur ini aktif secara bawaan. Mematikan salah satunya mengubah skor kesulitan: lebih sulit tanpa fitur yang membantu (pinjaman, pertemuan, keluarga), lebih mudah tanpa fitur yang merugikan (hadiah buronan, pengasingan paksa). Mematikan salah satunya mempertahankan yang sudah berjalan (pinjaman tetap bisa dilunasi, pesanan yang ada tetap dipenuhi)."
+	},
+	{
+		"id": "-1000001156",
+		"key": "smcfgs156",
+		"en|ch|tc|kr": "Tanpa event pengasingan"
+	},
+	{
+		"id": "-1000001157",
+		"key": "smcfgs157",
+		"en|ch|tc|kr": "Tanpa pengasingan paksa"
+	},
+	{
+		"id": "-1000001158",
+		"key": "smcfgs158",
+		"en|ch|tc|kr": "Tanpa sistem keluarga (kelahiran)"
+	},
+	{
+		"id": "-1000001160",
+		"key": "smcfgs160",
+		"en|ch|tc|kr": "Marga anak"
+	},
+	{
+		"id": "-1000001161",
+		"key": "smcfgs161",
+		"en|ch|tc|kr": "Ayah"
+	},
+	{
+		"id": "-1000001162",
+		"key": "smcfgs162",
+		"en|ch|tc|kr": "Ibu"
+	},
+	{
+		"id": "-1000001164",
+		"key": "smcfgs164",
+		"en|ch|tc|kr": "Lanjutkan sebagai keturunan"
+	},
+	{
+		"id": "-1000001165",
+		"key": "smcfgs165",
+		"en|ch|tc|kr": "Pertemuan acak (% per bulan)"
+	},
+	{
+		"id": "-1000001166",
+		"key": "smcfgs166",
+		"en|ch|tc|kr": "Event pengasingan (% per bulan)"
+	},
+	{
+		"id": "-1000001167",
+		"key": "smcfgs167",
+		"en|ch|tc|kr": "Tanpa alur cerita NPC"
+	},
+	{
+		"id": "-1000001168",
+		"key": "smcfgs168",
+		"en|ch|tc|kr": "Alur cerita NPC"
+	},
+	{
+		"id": "-1000001169",
+		"key": "smcfgs169",
+		"en|ch|tc|kr": "Pedang Dingin: seorang pendekar pedang wanita yang diasingkan karena difitnah gurunya; bersihkan namanya atau jatuh bersamanya."
+	},
+	{
+		"id": "-1000001170",
+		"key": "smcfgs170",
+		"en|ch|tc|kr": "Utang Huang Tua: seorang pedagang tua curang yang berutang pada Teratai Merah; kafilah terakhirnya, kotanya."
+	},
+	{
+		"id": "-1000001171",
+		"key": "smcfgs171",
+		"en|ch|tc|kr": "Tungku yang Meledak: seorang alkemis muda yang ceroboh, ujian Serikat, dan resep yang dicuri."
+	},
+	{
+		"id": "-1000001172",
+		"key": "smcfgs172",
+		"en|ch|tc|kr": "Saudara Angkat: seorang petarung jalanan, seorang penyair, dan seorang wanita di antara mereka; utang darah dan perang kota."
+	},
+	{
+		"id": "-1000001173",
+		"key": "smcfgs173",
+		"en|ch|tc|kr": "Kebun Herbal Nenek: seorang tabib herbal tua, seorang yatim untuk dibesarkan, sebuah kebun untuk pengasingan."
+	},
+	{
+		"id": "-1000001174",
+		"key": "smcfgs174",
+		"en|ch|tc|kr": "Teratai Merah: sang nyonya di balik kisah-kisah lain; sekutumu melawan paviliunnya."
+	},
+	{
+		"id": "-1000001175",
+		"key": "sm_title_0",
+		"en|ch|tc|kr": "Pengembara Santai"
+	},
+	{
+		"id": "-1000001176",
+		"key": "sm_title_1",
+		"en|ch|tc|kr": "Jalan Fana"
+	},
+	{
+		"id": "-1000001177",
+		"key": "sm_title_2",
+		"en|ch|tc|kr": "Pencari Dao"
+	},
+	{
+		"id": "-1000001178",
+		"key": "sm_title_3",
+		"en|ch|tc|kr": "Pertapa"
+	},
+	{
+		"id": "-1000001179",
+		"key": "sm_title_4",
+		"en|ch|tc|kr": "Asura"
+	},
+	{
+		"id": "-1000001180",
+		"key": "sm_title_5",
+		"en|ch|tc|kr": "Penantang Langit"
+	},
+	{
+		"id": "-1000001181",
+		"key": "sm_title_line",
+		"en|ch|tc|kr": "{0} · {1:#,##0} P · hadiah {2}%"
+	},
+	{
+		"id": "-1000001183",
+		"key": "sm_records_desc",
+		"en|ch|tc|kr": "Setiap karakter dari setiap save: skor S&M (P) pengaturannya, gelarnya, alam terbaik, tahun, dan generasi."
+	},
+	{
+		"id": "-1000001184",
+		"key": "sm_records_none",
+		"en|ch|tc|kr": "Belum ada catatan: mainkan sebuah save untuk melihatnya di sini."
+	},
+	{
+		"id": "-1000001185",
+		"key": "sm_records_line",
+		"en|ch|tc|kr": "{0}. {1} — {2} · {3:#,##0} P · tingkat {4} · tahun {5} · generasi {6} · {7}"
+	},
+	{
+		"id": "-1000001186",
+		"key": "smcfgs186",
+		"en|ch|tc|kr": "Taruhan Seratus Tahun: seorang rival angkuh yang bertaruh atas segalanya; seumur hidup taruhan, utang nyawa, dan taruhan terakhir."
+	},
+	{
+		"id": "-1000001187",
+		"key": "smcfgs187",
+		"en|ch|tc|kr": "Penginapan Tepi Jalan: penginapan seorang janda di kota pertamamu; seorang lintah darat, seorang putra, seorang cucu, tiga generasi untuk dilindungi."
+	},
+	{
+		"id": "-1000001188",
+		"key": "smcfgs188",
+		"en|ch|tc|kr": "Makam Tersegel: seorang cendekiawan sopan, separuh peta, dan makam yang tersegel sembilan ribu tahun; rekan, sampai harta karun ditemukan."
+	},
+	{
+		"id": "-1000001189",
+		"key": "smcfgs189",
+		"en|ch|tc|kr": "Murid Terkutuk: seorang bocah dengan tanda iblis; besarkan dia dengan belas kasih, kekuatan, atau kebebasan, dan dia menjadi apa yang kamu ajarkan."
+	},
+	{
+		"id": "-1000001190",
+		"key": "smcfgs190",
+		"en|ch|tc|kr": "Sisa Guntur: suara kuno dalam petir; seorang abadi yang jatuh dan menginginkan kesempatan kedua."
+	},
+	{
+		"id": "-1000001191",
+		"key": "smcfgs191",
+		"en|ch|tc|kr": "Iblis Hati: masa lalumu sendiri kembali dalam mimpi; hadapi apa yang telah dibentuk semua kisah lain darimu."
+	},
+	{
+		"id": "-1000001192",
+		"key": "smcfgs192",
+		"en|ch|tc|kr": "Tanpa kultivasi tubuh"
+	},
+	{
+		"id": "-1000001194",
+		"key": "smcfgs194",
+		"en|ch|tc|kr": "Tanpa Dao Perajin"
+	},
+	{
+		"id": "-1000001195",
+		"key": "smcfgs195",
+		"en|ch|tc|kr": "Tanpa hati Dao"
+	},
+	{
+		"id": "-1000001196",
+		"key": "smcfgs196",
+		"en|ch|tc|kr": "Tanpa indra roh"
+	},
+	{
+		"id": "-1000001197",
+		"key": "smcfgs197",
+		"en|ch|tc|kr": "Jalur kultivasi"
+	},
+	{
+		"id": "-1000001198",
+		"key": "smcfgs198",
+		"en|ch|tc|kr": "Properti"
+	},
+	{
+		"id": "-1000001199",
+		"key": "smcfgs199",
+		"en|ch|tc|kr": "EXP penempaan tubuh"
+	},
+	{
+		"id": "-1000001200",
+		"key": "smcfgs200",
+		"en|ch|tc|kr": "Jasa yang didapat"
+	},
+	{
+		"id": "-1000001201",
+		"key": "smcfgs201",
+		"en|ch|tc|kr": "EXP Dao Perajin"
+	},
+	{
+		"id": "-1000001202",
+		"key": "smcfgs202",
+		"en|ch|tc|kr": "Hati Dao yang didapat"
+	},
+	{
+		"id": "-1000001203",
+		"key": "smcfgs203",
+		"en|ch|tc|kr": "EXP indra roh"
+	},
+	{
+		"id": "-1000001204",
+		"key": "smcfgs204",
+		"en|ch|tc|kr": "Tanpa properti (tak ada lahan untuk dibeli)"
+	},
+	{
+		"id": "-1000001205",
+		"key": "smcfgs205",
+		"en|ch|tc|kr": "NPC tidak membeli rumah"
+	},
+	{
+		"id": "-1000001206",
+		"key": "smcfgs206",
+		"en|ch|tc|kr": "Harga rumah dan tanah"
+	},
+	{
+		"id": "-1000001208",
+		"key": "smcfgs208",
+		"en|ch|tc|kr": "Tempa Tie Tua: seorang pandai besi tua membakar tangannya; ikuti ujiannya, bawa bijih dari urat tambang, jaga tempanya tetap hidup (Dao Perajin)."
+	},
+	{
+		"id": "-1000001209",
+		"key": "smcfgs209",
+		"en|ch|tc|kr": "Rumah di Jalan Lama: ruang bawah tanah di bawah rumahmu, para tetangga di jalanmu, dan apa yang kamu jadikan dari mereka (properti)."
+	},
+	{
+		"id": "-1000001210",
+		"key": "smcfgs210",
+		"en|ch|tc|kr": "Abu Kota: seorang anak selamat dari kota yang dibantai, dan tumbuh besar sambil bertanya siapa pelakunya (jasa dan karma)."
+	},
+	{
+		"id": "-1000001211",
+		"key": "smcfgs211",
+		"en|ch|tc|kr": "Detak Jantung di Batu: indra rohmu menemukan seorang penempa tubuh yang separuh membatu karena kesengsaraannya (indra roh, penempaan tubuh)."
+	},
+	{
+		"id": "-1000001212",
+		"key": "smcfgs212",
+		"en|ch|tc|kr": "Seni Tanpa Nama: seorang murid buangan menciptakan seni bela diri, dan sekte lamanya menginginkannya (butuh mod Dao of Creation)."
+	},
+	{
+		"id": "-1000001213",
+		"key": "smcfgs213",
+		"en|ch|tc|kr": "Hanya untuk Satu Pewaris: seorang guru tua menulis satu seni terakhir dan menguji dua pewaris (butuh mod Dao of Creation)."
+	},
+	{
+		"id": "-1000001214",
+		"key": "smcfgs214",
+		"en|ch|tc|kr": "Tingkat Perisai"
+	},
+	{
+		"id": "-1000001215",
+		"key": "smcfgs215",
+		"en|ch|tc|kr": "Tingkat Ledakan"
+	},
+	{
+		"id": "-1000001216",
+		"key": "smcfgs216",
+		"en|ch|tc|kr": "Tingkat Penggandaan"
+	},
+	{
+		"id": "-1000001217",
+		"key": "smcfgs217",
+		"en|ch|tc|kr": "Monster Tanpa Perisai"
+	},
+	{
+		"id": "-1000001218",
+		"key": "smcfgs218",
+		"en|ch|tc|kr": "Dasar: statistik senjata dan elemen para monster.\n- Serangan mereka dari jenis itu lebih menyakitkan.\n- Seranganmu dari jenis itu kurang menyakiti mereka.\n- Lebih banyak tangkisan; Angin: menghindar dan kecepatan; Tanah, Tinju, Telapak, Jari: pertahanan; Kayu: pemulihan HP.\nDasar sudah naik seiring alam dan kesulitan; tingkat ini ditambahkan di atasnya."
+	},
+	{
+		"id": "-1000001219",
+		"key": "smcfgs219",
+		"en|ch|tc|kr": "Menambah HP maks monster berdasarkan seranganmu:\nseranganmu x kesulitan (Normal 1 - Kaos 5) x\n- {0} untuk monster biasa\n- {1} untuk elite\n- {2} untuk bos\n- {3} untuk monster jenis NPC\nSemakin kuat seranganmu, semakin banyak HP mereka.\nTidak berlaku untuk panggilan: mereka mengikuti pemiliknya."
+	},
+	{
+		"id": "-1000001220",
+		"key": "smcfgs220",
+		"en|ch|tc|kr": "Jumlah bulan satu giliran pertumbuhan (kamu, NPC, dan monster).\n- Lebih rendah: semuanya tumbuh lebih cepat, game lebih sulit, proses bulanan lebih lama.\n- Lebih tinggi: pertumbuhan lebih lambat, game lebih mudah, proses bulanan lebih singkat.\nSetiap giliran menaikkan serangan, pertahanan, dan HP monster (x alam x kesulitan), meski penggeser di atas bernilai 0. Panggilan tidak tumbuh sendiri: mereka mengikuti pemiliknya."
+	},
+	{
+		"id": "-1000001221",
+		"key": "smcfgs221",
+		"en|ch|tc|kr": "Peluang = nilai x alam x kesulitan (Normal 1 - Kaos 5), diubah oleh setiap tingkat (-100%: mati).\n- Perisai {0}%: menyerap {3}% HP maks (biasa), {4}% (elite)\n- Meledak saat mati {1}%\n- Berganda saat mati {2}%\nBos Memiliki Perisai: selalu, {5}% HP maks. Monster Tanpa Perisai: mematikan semua perisai ini."
+	},
+	{
+		"id": "-1000001222",
+		"key": "smcfgs222",
+		"en|ch|tc|kr": "Kesulitan juga menaikkan statistik NPC dan monster (Pengaturan S&M tidak termasuk).\n\nMonster, Taoist:\n- Dasar, pertumbuhan seiring waktu dan pembunuhan x{1:0.##}\n- Kelahiran kembali, peluang perisai / ledakan / penggandaan, kerusakan minimum x{0}\n- Panggilan: tanpa pertumbuhan sendiri, bagian dari pemiliknya (yang sudah memilikinya)"
+	},
+	{
+		"id": "-1000001223",
+		"key": "smcfgs223",
+		"en|ch|tc|kr": "Skor S&M yang disarankan: hingga {0:#,##0} P."
+	},
+	{
+		"id": "-1000001224",
+		"key": "smcfgs224",
+		"en|ch|tc|kr": "Disarankan untuk pemain baru dan untuk skor S&M berapa pun."
+	},
+	{
+		"id": "-1000001225",
+		"key": "smcfgs225",
+		"en|ch|tc|kr": "Keahlian & pil"
+	},
+	{
+		"id": "-1000001226",
+		"key": "smcfgs226",
+		"en|ch|tc|kr": "EXP penguasaan keahlian"
+	},
+	{
+		"id": "-1000001227",
+		"key": "smcfgs227",
+		"en|ch|tc|kr": "Biaya MP keahlian"
+	},
+	{
+		"id": "-1000001228",
+		"key": "smcfgs228",
+		"en|ch|tc|kr": "Cooldown keahlian"
+	},
+	{
+		"id": "-1000001229",
+		"key": "smcfgs229",
+		"en|ch|tc|kr": "Dasar yang dibutuhkan (dasar)"
+	},
+	{
+		"id": "-1000001230",
+		"key": "smcfgs230",
+		"en|ch|tc|kr": "Dasar yang dibutuhkan (per level)"
+	},
+	{
+		"id": "-1000001231",
+		"key": "smcfgs231",
+		"en|ch|tc|kr": "Poin Dao yang dibutuhkan (dasar)"
+	},
+	{
+		"id": "-1000001232",
+		"key": "smcfgs232",
+		"en|ch|tc|kr": "Poin Dao yang dibutuhkan (per level)"
+	},
+	{
+		"id": "-1000001233",
+		"key": "smcfgs233",
+		"en|ch|tc|kr": "Efek pil penguat"
+	},
+	{
+		"id": "-1000001234",
+		"key": "smcfgs234",
+		"en|ch|tc|kr": "Setiap tingkat ditambahkan ke x1 dari nilai di ModConf/mod_configs.json (per tingkatan 1-10): -50% membaginya dua, +100% menggandakannya. Keahlian yang lebih mahal, lebih lambat, atau lebih sulit membuat game lebih sulit (+P); pil penguat yang lebih kuat membuatnya lebih mudah (-P). Nilai dihitung ulang setiap kali save dimuat."
+	},
+	{
+		"id": "-1000001235",
+		"key": "smcfgs235",
+		"en|ch|tc|kr": "Wasiat Raja Obat: seorang alkemis tua menyimpan halaman-halaman robek seorang tabib legendaris (Inti Emas ke atas)."
+	},
+	{
+		"id": "-1000001236",
+		"key": "smcfgs236",
+		"en|ch|tc|kr": "Opsi mod {0} (tidak dihitung dalam skor S&M)"
+	},
+	{
+		"id": "-1000001237",
+		"key": "smcfgs237",
+		"en|ch|tc|kr": "Tanpa konstitusi"
+	},
+	{
+		"id": "-1000001238",
+		"key": "smcfgs238",
+		"en|ch|tc|kr": "Konstitusi: tubuh khusus (Tubuh Pil, Tulang Pedang, Tubuh Vajra, Roh Bawaan, Darah Naga, Tubuh Guntur, Tubuh Racun), sebanyak yang bisa kamu kultivasikan, masing-masing tumbuh dengan caranya sendiri (ramuan, seni bela diri, harta, ujian, kisah, bawaan lahir). Mati: +1.000 P."
+	},
+	{
+		"id": "-1000001239",
+		"key": "smcfgs239",
+		"en|ch|tc|kr": "Simpan angka keseimbangan"
+	},
+	{
+		"id": "-1000001240",
+		"key": "smcfgs240",
+		"en|ch|tc|kr": "hanya di PC ini; kirim bersama laporan keseimbangan"
+	},
+	{
+		"id": "-1000001241",
+		"key": "smcfgs241",
+		"en|ch|tc|kr": "Performa: {0}"
+	},
+	{
+		"id": "-1000001242",
+		"key": "smcfgs242",
+		"en|ch|tc|kr": "AKTIF"
+	},
+	{
+		"id": "-1000001243",
+		"key": "smcfgs243",
+		"en|ch|tc|kr": "MATI"
+	},
+	{
+		"id": "-1000001244",
+		"key": "smcfgs244",
+		"en|ch|tc|kr": "Tanpa info NPC tersembunyi"
+	},
+	{
+		"id": "-1000001245",
+		"key": "smcfgs245",
+		"en|ch|tc|kr": "Info NPC tersembunyi: jendela NPC menampilkan apa yang bisa kamu rasakan (selisih alam, indra roh, pemahaman, keberuntungan) dan apa yang diceritakan NPC kepadamu (keakraban, sapaan untuk nama). Mengamati dari dekat seseorang yang jauh di atasmu bisa berbalik merugikan; kultivator yang bermusuhan menemukanmu dengan persepsi mereka melawan penyembunyianmu (jimat). Mati: setiap NPC terlihat lengkap."
+	},
+	{
+		"id": "-1000001246",
+		"key": "smcfgs246",
+		"en|ch|tc|kr": "(Hanya NPC dalam 3 area; yang jauh berhenti tumbuh. ~-9% waktu bulanan)"
+	},
+	{
+		"id": "-1000001247",
+		"key": "smcfgs247",
+		"en|ch|tc|kr": "(Pasar hanya dalam 2 area. Mati: ~+3% waktu bulanan, RAM +3%)"
+	},
+	{
+		"id": "-1000001248",
+		"key": "smcfgs248",
+		"en|ch|tc|kr": "Koma Saat Terbunuh"
+	},
+	{
+		"id": "-1000001249",
+		"key": "smcfgs249",
+		"en|ch|tc|kr": "Kehilangan EXP Saat Terbunuh"
+	},
+	{
+		"id": "-1000001250",
+		"key": "smcfgs252",
+		"en|ch|tc|kr": "Monster Tanpa Sifat"
+	},
+	{
+		"id": "-1000001251",
+		"key": "smcfgs253",
+		"en|ch|tc|kr": "Serangan, pertahanan, dan HP monster (biasa, elite, bos, jenis NPC).\nPanggilan tidak terkena tingkat ini: anak buah bos, artefak dan keahlian kultivator, penjaga sekte, dan peliharaanmu adalah bagian dari pemiliknya, yang sudah memilikinya (SummonBalance di monst_stronger_configs.json)."
+	},
+	{
+		"id": "-1000001252",
+		"key": "smcfgs254",
+		"en|ch|tc|kr": "Tanpa perceraian atau perselingkuhan"
+	},
+	{
+		"id": "-1000001253",
+		"key": "smcfgs255",
+		"en|ch|tc|kr": "Buku Besar Surgawi (alam 9): seorang juru tulis surgawi mengaudit seluruh hidupmu; saksi dari kisah-kisahmu; vonis pada terobosan terakhirmu."
+	},
+	{
+		"id": "-1000001254",
+		"key": "smcfgs256",
+		"en|ch|tc|kr": "Darah Pertama (alam 10): leluhur setiap garis darah terbangun di bawah laut; seorang tetua saingan, sebuah dewan, pilihan bagi seluruh dunia."
+	},
+	{
+		"id": "-1000001255",
+		"key": "smcfgs257",
+		"en|ch|tc|kr": "Lonceng Timbangan (jasa): lonceng seorang biksu tua hanya berbunyi untuk perbuatan yang tak dilihat siapa pun; kota yang kelaparan dan seorang penjual jasa."
+	},
+	{
+		"id": "-1000001256",
+		"key": "smcfgs258",
+		"en|ch|tc|kr": "Penagih Utang (karma): para arwah dari masa lalumu mengirim seorang penagih; seorang yatim dengan pedang; tawaran untuk memindahkan dosamu."
+	},
+	{
+		"id": "-1000001257",
+		"key": "smcfgs259",
+		"en|ch|tc|kr": "Memperbaiki Ikatan: saat pendamping yang terabaikan meninggalkanmu, sebuah misi untuk memenangkan hatinya kembali."
+	}
+]

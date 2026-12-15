@@ -1,0 +1,102 @@
+[
+	{
+		"id": "-1000003007",
+		"key": "setting007",
+		"en|ch|tc|kr": "Yok"
+	},
+	{
+		"id": "-1000003020",
+		"key": "setting_stories",
+		"en|ch|tc|kr": "Hikâyeler"
+	},
+	{
+		"id": "-1000003000",
+		"key": "setting000",
+		"en|ch|tc|kr": "Taoist Ayarları"
+	},
+	{
+		"id": "-1000003001",
+		"key": "setting001",
+		"en|ch|tc|kr": "Bir sonraki olayda uygulanır."
+	},
+	{
+		"id": "-1000003002",
+		"key": "setting002",
+		"en|ch|tc|kr": "Hasar Çarpanını Gizle"
+	},
+	{
+		"id": "-1000003003",
+		"key": "setting003",
+		"en|ch|tc|kr": "İstisnaları Gizle"
+	},
+	{
+		"id": "-1000003004",
+		"key": "setting004",
+		"en|ch|tc|kr": "(Hata bildirmek istiyorsan aç)"
+	},
+	{
+		"id": "-1000003005",
+		"key": "setting005",
+		"en|ch|tc|kr": "İlahi eser kısayolları"
+	},
+	{
+		"id": "-1000003006",
+		"key": "setting006",
+		"en|ch|tc|kr": "Bir satıra tıkla, sonra bir tuşa bas (Esc iptal eder, Backspace temizler). Harita: eser penceresini açar; savaş: becerisini kullanır. Oyunun eser tuşu çalışmaya devam eder."
+	},
+	{
+		"id": "-1000003008",
+		"key": "setting008",
+		"en|ch|tc|kr": "{0} zaten oyunun tuş atamalarında kullanılıyor. Başka bir tuş seç."
+	},
+	{
+		"id": "-1000003010",
+		"key": "setting010",
+		"en|ch|tc|kr": "Görünüm"
+	},
+	{
+		"id": "-1000003011",
+		"key": "setting011",
+		"en|ch|tc|kr": "Bildirimler ve günlük"
+	},
+	{
+		"id": "-1000003012",
+		"key": "setting012",
+		"en|ch|tc|kr": "Pazar tekliflerini ve gerçekleşen alım emirlerini bildir"
+	},
+	{
+		"id": "-1000003013",
+		"key": "setting013",
+		"en|ch|tc|kr": "Taoist günlüğünü aç"
+	},
+	{
+		"id": "-1000003014",
+		"key": "setting014",
+		"en|ch|tc|kr": "Rastgele karşılaşmalar"
+	},
+	{
+		"id": "-1000003015",
+		"key": "setting015",
+		"en|ch|tc|kr": "Diğer kısayollar"
+	},
+	{
+		"id": "-1000003016",
+		"key": "setting016",
+		"en|ch|tc|kr": "Puan kayıtları"
+	},
+	{
+		"id": "-1000003017",
+		"key": "setting017",
+		"en|ch|tc|kr": "Hasar Hesaplama düğmesini gizle"
+	},
+	{
+		"id": "-1000003018",
+		"key": "setting_feature_keys",
+		"en|ch|tc|kr": "Özellik kısayolları"
+	},
+	{
+		"id": "-1000003019",
+		"key": "setting_feature_keys_help",
+		"en|ch|tc|kr": "Bir tuş, dünya haritasında bir özelliğin penceresini açar (haritadaki Taoist panelinin özellikleriyle aynı). Bir satıra tıkla, sonra bir tuşa bas (Esc iptal eder, Backspace temizler). Oyunun kullandığı tuşlar reddedilir."
+	}
+]

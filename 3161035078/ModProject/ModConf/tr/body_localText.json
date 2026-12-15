@@ -1,0 +1,427 @@
+[
+	{
+		"id": "-1000010000",
+		"key": "body_button",
+		"en|ch|tc|kr": "Beden Arıtma"
+	},
+	{
+		"id": "-1000010001",
+		"key": "body_title",
+		"en|ch|tc|kr": "Beden Arıtma"
+	},
+	{
+		"id": "-1000010002",
+		"key": "body_none",
+		"en|ch|tc|kr": "Beden arıtıcı değil"
+	},
+	{
+		"id": "-1000010003",
+		"key": "body_realm_layer",
+		"en|ch|tc|kr": "{0} - {1}"
+	},
+	{
+		"id": "-1000010004",
+		"key": "body_realm_1",
+		"en|ch|tc|kr": "Bakır Deri"
+	},
+	{
+		"id": "-1000010005",
+		"key": "body_realm_2",
+		"en|ch|tc|kr": "Demir Kemik"
+	},
+	{
+		"id": "-1000010006",
+		"key": "body_realm_3",
+		"en|ch|tc|kr": "Yeşim İlik"
+	},
+	{
+		"id": "-1000010007",
+		"key": "body_realm_4",
+		"en|ch|tc|kr": "Altın Beden"
+	},
+	{
+		"id": "-1000010008",
+		"key": "body_realm_5",
+		"en|ch|tc|kr": "Ölümsüz Beden"
+	},
+	{
+		"id": "-1000010009",
+		"key": "body_layer_1",
+		"en|ch|tc|kr": "Erken"
+	},
+	{
+		"id": "-1000010010",
+		"key": "body_layer_2",
+		"en|ch|tc|kr": "Orta"
+	},
+	{
+		"id": "-1000010011",
+		"key": "body_layer_3",
+		"en|ch|tc|kr": "Geç"
+	},
+	{
+		"id": "-1000010012",
+		"key": "body_npc",
+		"en|ch|tc|kr": "Beden: {0}"
+	},
+	{
+		"id": "-1000010013",
+		"key": "body_intro",
+		"en|ch|tc|kr": "Başkaları Qi'lerini nasıl çeliğe çeviriyorsa sen de bedenini öyle su ver: savaşta yenen darbeler, günlük antrenman ve şifalı banyolar deriyi, kemiği ve iliği sertleştirir.\nBeş âlem: Bakır Deri, Demir Kemik, Yeşim İlik, Altın Beden, Ölümsüz Beden (her biri 3 katman).\nBonuslar: maks HP, savunma, yumruk / avuç / parmak temeli ve gelişimin her atılımında daha fazla HP / savunma / saldırı."
+	},
+	{
+		"id": "-1000010014",
+		"key": "body_start",
+		"en|ch|tc|kr": "Beden arıtmaya başla"
+	},
+	{
+		"id": "-1000010015",
+		"key": "body_start_confirm",
+		"en|ch|tc|kr": "Güçlü bir beden ruhsal enerjiyi içer: âlemine göre bir beden arıtıcı x1,1 ile x1,5 arası gelişim deneyimi gerektirir ve %10 ile %30 arası daha az Qi toplar, ama her atılımda daha fazla kazanır. Beden arıtmaya başlansın mı?"
+	},
+	{
+		"id": "-1000010016",
+		"key": "body_top",
+		"en|ch|tc|kr": "[icon:daodian] Beden zirvesinde: şimdi kazandığı her şey özü olur"
+	},
+	{
+		"id": "-1000010017",
+		"key": "body_bottleneck",
+		"en|ch|tc|kr": "Darboğaz: bir sonraki âleme atılım yap"
+	},
+	{
+		"id": "-1000010018",
+		"key": "body_exp",
+		"en|ch|tc|kr": "[icon:jingli] Su verme: {0:#,##0} / {1:#,##0}"
+	},
+	{
+		"id": "-1000010019",
+		"key": "body_injured",
+		"en|ch|tc|kr": "Yaralı beden: {0} ay (bonuslar yarıya iner, antrenman yok)"
+	},
+	{
+		"id": "-1000010020",
+		"key": "body_bonus_hp",
+		"en|ch|tc|kr": "[icon:jiankang] Maks HP +{0:#,##0}"
+	},
+	{
+		"id": "-1000010021",
+		"key": "body_bonus_def",
+		"en|ch|tc|kr": "[icon:fangyu] Savunma +{0:#,##0}"
+	},
+	{
+		"id": "-1000010022",
+		"key": "body_bonus_basis",
+		"en|ch|tc|kr": "[icon:quanfa] Yumruk / [icon:zhangfa] Avuç / [icon:zhifa] Parmak +{0}"
+	},
+	{
+		"id": "-1000010023",
+		"key": "body_bonus_qi",
+		"en|ch|tc|kr": "[icon:jianyidu] Toplanan Qi -{0}%"
+	},
+	{
+		"id": "-1000010024",
+		"key": "body_bath",
+		"en|ch|tc|kr": "Şifalı banyo (+{0:#,##0} su verme)"
+	},
+	{
+		"id": "-1000010025",
+		"key": "body_bath_done",
+		"en|ch|tc|kr": "Ayda bir şifalı banyo: bedenin onu emmesi için zaman gerekir."
+	},
+	{
+		"id": "-1000010026",
+		"key": "body_bath_bottleneck",
+		"en|ch|tc|kr": "Beden bir darboğazda: atılım yapana kadar banyo işe yaramaz."
+	},
+	{
+		"id": "-1000010027",
+		"key": "body_break",
+		"en|ch|tc|kr": "Atılım yap ({0:0}%)"
+	},
+	{
+		"id": "-1000010028",
+		"key": "body_break_grade",
+		"en|ch|tc|kr": "{0} için en az {1} gelişim derecesi gerekir."
+	},
+	{
+		"id": "-1000010029",
+		"key": "body_break_ok",
+		"en|ch|tc|kr": "Beden atılım yaptı: {0}!"
+	},
+	{
+		"id": "-1000010030",
+		"key": "body_break_fail",
+		"en|ch|tc|kr": "Atılım başarısız: su vermenin yarısı kaybolur ve beden {0} ay yaralı kalır."
+	},
+	{
+		"id": "-1000010031",
+		"key": "body_help",
+		"en|ch|tc|kr": "Deneyim: savaşta alınan hasar, her ay antrenman, ayda bir şifalı banyo. Bir âlemin son katmanı atılım gerektirir."
+	},
+	{
+		"id": "-1000010032",
+		"key": "log_body_start",
+		"en|ch|tc|kr": "Beden arıtmaya başladın."
+	},
+	{
+		"id": "-1000010033",
+		"key": "log_body_layer",
+		"en|ch|tc|kr": "Beden arıtma: {0}."
+	},
+	{
+		"id": "-1000010034",
+		"key": "log_body_realm",
+		"en|ch|tc|kr": "Beden atılım yaptı: {0}."
+	},
+	{
+		"id": "-1000010035",
+		"key": "log_body_fail",
+		"en|ch|tc|kr": "Bir beden atılımı başarısız oldu: {0} ay yaralı."
+	},
+	{
+		"id": "-1000010036",
+		"key": "body_bonus_break",
+		"en|ch|tc|kr": "Atılımlardan: [icon:jiankang] HP +{0:#,##0}, [icon:fangyu] savunma +{1:#,##0}, [icon:gongji] saldırı +{2:#,##0}"
+	},
+	{
+		"id": "-1000010037",
+		"key": "body_break_rates",
+		"en|ch|tc|kr": "Gelişimin her atılımında: verdiğinin [icon:jiankang] +%{0} HP, [icon:fangyu] +%{1} savunma, [icon:gongji] +%{2} saldırı fazlası"
+	},
+	{
+		"id": "-1000010038",
+		"key": "body_exp_rate",
+		"en|ch|tc|kr": "[icon:wuxing] Gereken gelişim deneyimi x{0:0.00} (beden tarafından emilen: {1:#,##0})"
+	},
+	{
+		"id": "-1000010039",
+		"key": "log_body_breakbonus",
+		"en|ch|tc|kr": "Beden atılımdan güç aldı: toplamda HP +{0:#,##0}, savunma +{1:#,##0}, saldırı +{2:#,##0}."
+	},
+	{
+		"id": "-1000010040",
+		"key": "body_bath_need",
+		"en|ch|tc|kr": "Şifalı banyo için düğmenin altında gösterilen doğal hazineler ve otlar çantada olmalı."
+	},
+	{
+		"id": "-1000010041",
+		"key": "body_bath_have",
+		"en|ch|tc|kr": "{0} gibi ya da daha nadir doğal hazineler: {1} / {2}"
+	},
+	{
+		"id": "-1000010042",
+		"key": "body_herbs_have",
+		"en|ch|tc|kr": "Otlar veya haplar (bir iksir 10, bir çiy 5 sayılır): {0} / {1}"
+	},
+	{
+		"id": "-1000010043",
+		"key": "body_break_need",
+		"en|ch|tc|kr": "Bedenin atılımı için düğmenin altında gösterilen doğal hazineler ve otlar çantada olmalı; başarısız olsa bile harcanırlar."
+	},
+	{
+		"id": "-1000010044",
+		"key": "body_essence",
+		"en|ch|tc|kr": "[icon:daodian] Beden özü: {0:#,##0} ([icon:jiankang] maks HP +{1}%, [icon:fangyu] savunma +{2}%, [icon:quanfa] yumruk / avuç / parmak +{3})"
+	},
+	{
+		"id": "-1000010045",
+		"key": "body_bath_dose",
+		"en|ch|tc|kr": "Banyo x{0}: +{1:#,##0}"
+	},
+	{
+		"id": "-1000010046",
+		"key": "body_break_dose",
+		"en|ch|tc|kr": "Atılım x{0}: {1:0}% (+{2}% bonus)"
+	},
+	{
+		"id": "-1000010047",
+		"key": "body_dose_hint",
+		"en|ch|tc|kr": "Uyarı: x2 / x3, +%20 / +%50 verir ama risk daha yüksektir. Bir geri tepme ya da başarısız atılım ömre mal olur: ömür kalmayınca gelişimci ölür. Dayanıklı bir beden (maks HP, savunma, yumruk / avuç / parmak) riskleri biraz azaltır."
+	},
+	{
+		"id": "-1000010048",
+		"key": "body_backlash",
+		"en|ch|tc|kr": "Geri tepme: su verme yok, beden bir ay yaralı, {0} ay ömür kaybedildi."
+	},
+	{
+		"id": "-1000010049",
+		"key": "body_life_lost",
+		"en|ch|tc|kr": "Güçlü doz {0} ay ömre mal oldu."
+	},
+	{
+		"id": "-1000010050",
+		"key": "body_temper",
+		"en|ch|tc|kr": "[icon:hudun] Su verilmiş beden: [icon:jiankang] maks HP +{0}%, [icon:fangyu] savunma +{1}%"
+	},
+	{
+		"id": "-1000010051",
+		"key": "body_risk",
+		"en|ch|tc|kr": "[icon:shouming] Geri tepme {0:0.#}% (yaklaşık {1} ay ömür)"
+	},
+	{
+		"id": "-1000010052",
+		"key": "body_break_risk",
+		"en|ch|tc|kr": "[icon:shouming] Başarısızlık: yaklaşık {0} ay ömür"
+	},
+	{
+		"id": "-1000010053",
+		"key": "body_need_treasure",
+		"en|ch|tc|kr": "{0}+: {1} / {2}"
+	},
+	{
+		"id": "-1000010054",
+		"key": "body_need_herbs",
+		"en|ch|tc|kr": "Otlar {0}%: {1} yüksek, {2} orta veya {3} düşük"
+	},
+	{
+		"id": "-1000010055",
+		"key": "body_materials_hint",
+		"en|ch|tc|kr": "Doğal hazineler: 天材地宝, ilahi taşlar, ölümsüz çiyler, küreler (ya da daha nadirleri). Derecen için {0}+ eşya seviyesinde otlar ve ruh malzemeleri (daha düşükler işe yaramaz): düşük = alt sınırın, orta = +1, yüksek = +2 veya fazlası; bir iksir iki kat sayılır."
+	},
+	{
+		"id": "-1000010056",
+		"key": "body_deadly",
+		"en|ch|tc|kr": "[icon:shouming] Ömür kalmadı: gelişimci ölecek."
+	},
+	{
+		"id": "-1000010057",
+		"key": "log_body_deadly",
+		"en|ch|tc|kr": "Beden arıtma {0} ay ömre mal oldu: hiç kalmadı."
+	},
+	{
+		"id": "-1000010058",
+		"key": "body_life_left",
+		"en|ch|tc|kr": "[icon:shouming] Kalan ömür: {0} y {1} a"
+	},
+	{
+		"id": "-1000010059",
+		"key": "body_place_1",
+		"en|ch|tc|kr": "Şelale"
+	},
+	{
+		"id": "-1000010076",
+		"key": "secl_name_Waterfall",
+		"en|ch|tc|kr": "Şelale"
+	},
+	{
+		"id": "-1000010060",
+		"key": "body_place_2",
+		"en|ch|tc|kr": "Lav havuzu"
+	},
+	{
+		"id": "-1000010077",
+		"key": "secl_name_Lava",
+		"en|ch|tc|kr": "Lav havuzu"
+	},
+	{
+		"id": "-1000010061",
+		"key": "body_place_3",
+		"en|ch|tc|kr": "Yıldırım havuzu"
+	},
+	{
+		"id": "-1000010078",
+		"key": "secl_name_Thunder",
+		"en|ch|tc|kr": "Yıldırım havuzu"
+	},
+	{
+		"id": "-1000010064",
+		"key": "body_place_o",
+		"en|ch|tc|kr": "{0} yıl kal (yaklaşık {1} beden deneyimi)"
+	},
+	{
+		"id": "-1000010065",
+		"key": "body_place_no",
+		"en|ch|tc|kr": "Ayrıl"
+	},
+	{
+		"id": "-1000010066",
+		"key": "body_place_text_1",
+		"en|ch|tc|kr": "Yolda bir uğultu duyuyorsun: bir uçurumdan şelale dökülüyor, suyu kayaları on bin yumruk gibi dövüyor. Bir beden arıtıcı yıllarca altında durabilir, ta ki deri onu hissetmeyene kadar. (Kalan ömür: {0} yıl)"
+	},
+	{
+		"id": "-1000010067",
+		"key": "body_place_text_2",
+		"en|ch|tc|kr": "Zemin ısınıyor: dağın bir oyuğunda kıpkırmızı bir lav havuzu kaynıyor. Ancak demir kemikli bir beden içine oturabilir ve ateşin ilikteki kirleri yakmasına izin verebilir. (Kalan ömür: {0} yıl)"
+	},
+	{
+		"id": "-1000010068",
+		"key": "body_place_text_3",
+		"en|ch|tc|kr": "Karanlık bir havuzun üstünde bulutlar toplanıyor ve içine durmadan yıldırım düşüyor: bir yıldırım havuzu. Altın bir beden içinde yıkanabilir, günde bin kez çarpılarak. (Kalan ömür: {0} yıl)"
+	},
+	{
+		"id": "-1000010069",
+		"key": "body_trib_button",
+		"en|ch|tc|kr": "Beden sınavı (savaş)"
+	},
+	{
+		"id": "-1000010070",
+		"key": "body_trib_hint",
+		"en|ch|tc|kr": "En fazla %{0} MP ile yıldırımlardan sağ çık: kesin başarı, su verme +%{1}; düşersen: başarısızlık sayılır"
+	},
+	{
+		"id": "-1000010071",
+		"key": "body_trib_ok",
+		"en|ch|tc|kr": "Et yıldırımların altında dayandı. Beden {0} âlemine atılım yapıyor."
+	},
+	{
+		"id": "-1000010072",
+		"key": "body_trib_fail",
+		"en|ch|tc|kr": "Beden yıldırımların altında düştü: {0} ay yaralı, deneyimin yarısı kaybedildi."
+	},
+	{
+		"id": "-1000010073",
+		"key": "log_body_trib_start",
+		"en|ch|tc|kr": "Beden {0} âlemine girmek için yıldırım sınavıyla yüzleşti."
+	},
+	{
+		"id": "-1000010074",
+		"key": "body_sect",
+		"en|ch|tc|kr": "Tarikatın {0} beden arıtma öğretiyor: antrenman x{1}."
+	},
+	{
+		"id": "-1000010075",
+		"key": "body_sect_ui",
+		"en|ch|tc|kr": "Bu tarikat çıplak elle dövüşür ve beden arıtma öğretir (üyeler x{0} antrenman yapar)."
+	},
+	{
+		"id": "-1000010079",
+		"key": "secl_res_Waterfall",
+		"en|ch|tc|kr": "Su artık acıtmıyor. Beden: {0} (+{1} katman)."
+	},
+	{
+		"id": "-1000010080",
+		"key": "secl_res_Lava",
+		"en|ch|tc|kr": "Ateş ilikten geçti ve onu temiz bıraktı. Beden: {0} (+{1} katman)."
+	},
+	{
+		"id": "-1000010081",
+		"key": "secl_res_Thunder",
+		"en|ch|tc|kr": "Yıllarca günde bin darbe: beden bir çan gibi uğulduyor. Beden: {0} (+{1} katman)."
+	},
+	{
+		"id": "-1000010082",
+		"key": "log_body_place_left",
+		"en|ch|tc|kr": "Bir {0} buldun ve yoluna devam ettin."
+	},
+	{
+		"id": "-1000010083",
+		"key": "log_npc_body_place",
+		"en|ch|tc|kr": "{0}, bedenine su vermek için {2} yıllığına bir {1} yerine gitti."
+	},
+	{
+		"id": "-1000010084",
+		"key": "log_npc_body_place_end",
+		"en|ch|tc|kr": "{0}, {1} yerinden döndü: {2}."
+	},
+	{
+		"id": "-1000010085",
+		"key": "log_npc_body_trib_ok",
+		"en|ch|tc|kr": "{0} beden sınavından sağ çıktı: {1}."
+	},
+	{
+		"id": "-1000010086",
+		"key": "log_npc_body_trib_fail",
+		"en|ch|tc|kr": "{0} beden sınavında düştü ({1})."
+	}
+]

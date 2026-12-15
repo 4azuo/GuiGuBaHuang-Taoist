@@ -1,0 +1,542 @@
+[
+	{
+		"id": "-1000008062",
+		"key": "ui_appr_alchemy",
+		"en|ch|tc|kr": "Alkimia"
+	},
+	{
+		"id": "-1000008065",
+		"key": "ui_appr_talismans",
+		"en|ch|tc|kr": "Jimat"
+	},
+	{
+		"id": "-1000008067",
+		"key": "ui_appr_mining",
+		"en|ch|tc|kr": "Penambangan"
+	},
+	{
+		"id": "-1000008094",
+		"key": "ui_quick_log",
+		"en|ch|tc|kr": "Catatan Taoist"
+	},
+	{
+		"id": "-1000008100",
+		"key": "ui_quick_title",
+		"en|ch|tc|kr": "Taoist"
+	},
+	{
+		"id": "-1000008109",
+		"key": "ui_rail_stories",
+		"en|ch|tc|kr": "Alur cerita"
+	},
+	{
+		"id": "-1000008095",
+		"key": "ui_quick_donate",
+		"en|ch|tc|kr": "Sumbangkan"
+	},
+	{
+		"id": "-1000008020",
+		"key": "ui_qi_transfer",
+		"en|ch|tc|kr": "Transfer Qi"
+	},
+	{
+		"id": "-1000008079",
+		"key": "ui_panel_back",
+		"en|ch|tc|kr": "Kembali"
+	},
+	{
+		"id": "-1000008032",
+		"key": "ui_error",
+		"en|ch|tc|kr": "Galat"
+	},
+	{
+		"id": "-1000008097",
+		"key": "ui_quick_team",
+		"en|ch|tc|kr": "Tim"
+	},
+	{
+		"id": "-1000008000",
+		"key": "ui_bank_open",
+		"en|ch|tc|kr": "Buka rekening ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000008001",
+		"key": "ui_team_info",
+		"en|ch|tc|kr": "Tim: {0}"
+	},
+	{
+		"id": "-1000008002",
+		"key": "ui_team_hire_cost",
+		"en|ch|tc|kr": "{0} [icon:zm_lingshi] ({1:#,##0}/bulan)"
+	},
+	{
+		"id": "-1000008003",
+		"key": "ui_reputations",
+		"en|ch|tc|kr": "{0} reputasi"
+	},
+	{
+		"id": "-1000008004",
+		"key": "ui_reputations_n",
+		"en|ch|tc|kr": "{0:#,##0} reputasi"
+	},
+	{
+		"id": "-1000008005",
+		"key": "ui_require_stones",
+		"en|ch|tc|kr": "Butuh {0:#,##0} [icon:zm_lingshi]"
+	},
+	{
+		"id": "-1000008006",
+		"key": "ui_require_reputations",
+		"en|ch|tc|kr": "Butuh {0:#,##0} reputasi"
+	},
+	{
+		"id": "-1000008007",
+		"key": "ui_team_payment",
+		"en|ch|tc|kr": "Pembayaran: {0} [icon:zm_lingshi]/bulan"
+	},
+	{
+		"id": "-1000008008",
+		"key": "ui_town_info",
+		"en|ch|tc|kr": "Kota: {0}"
+	},
+	{
+		"id": "-1000008009",
+		"key": "ui_base_tax",
+		"en|ch|tc|kr": "Pajak Dasar:"
+	},
+	{
+		"id": "-1000008010",
+		"key": "ui_per_month",
+		"en|ch|tc|kr": "{0} [icon:zm_lingshi]/bulan"
+	},
+	{
+		"id": "-1000008011",
+		"key": "ui_building_cost",
+		"en|ch|tc|kr": "{0}　／　Biaya: {1:#,##0}"
+	},
+	{
+		"id": "-1000008012",
+		"key": "ui_building_built",
+		"en|ch|tc|kr": "{0} dibangun!"
+	},
+	{
+		"id": "-1000008013",
+		"key": "ui_building_no_budget",
+		"en|ch|tc|kr": "Anggaran saat ini tidak cukup untuk membangun ini!\n{0:#,##0}"
+	},
+	{
+		"id": "-1000008014",
+		"key": "ui_upgrade_city",
+		"en|ch|tc|kr": "Tingkatkan menjadi Kota Besar\n{0:#,##0}"
+	},
+	{
+		"id": "-1000008015",
+		"key": "ui_mission_owned",
+		"en|ch|tc|kr": "{0:#,##0} [icon:zm_lingshi], {1:#,##0} Derajat Wali Kota"
+	},
+	{
+		"id": "-1000008016",
+		"key": "ui_qi",
+		"en|ch|tc|kr": "[icon:jianyidu] Qi: {0}"
+	},
+	{
+		"id": "-1000008017",
+		"key": "ui_atk",
+		"en|ch|tc|kr": "[icon:gongji] SER: {0}"
+	},
+	{
+		"id": "-1000008018",
+		"key": "ui_hp",
+		"en|ch|tc|kr": "[icon:jiankang] HP: {0}"
+	},
+	{
+		"id": "-1000008019",
+		"key": "ui_mp",
+		"en|ch|tc|kr": "[icon:lingli] MP: {0}"
+	},
+	{
+		"id": "-1000008021",
+		"key": "ui_qi_change",
+		"en|ch|tc|kr": "Qi {0}→{1}"
+	},
+	{
+		"id": "-1000008022",
+		"key": "ui_price_rate",
+		"en|ch|tc|kr": "Tingkat harga: {0:0.00}%"
+	},
+	{
+		"id": "-1000008023",
+		"key": "ui_over_price",
+		"en|ch|tc|kr": "Harga terlalu tinggi"
+	},
+	{
+		"id": "-1000008024",
+		"key": "ui_market_owned",
+		"en|ch|tc|kr": "Dimiliki: {0:#,##0} [icon:zm_lingshi]"
+	},
+	{
+		"id": "-1000008025",
+		"key": "ui_market_total",
+		"en|ch|tc|kr": "Total: {0:#,##0} ({1:#,##0})"
+	},
+	{
+		"id": "-1000008026",
+		"key": "ui_market_budget",
+		"en|ch|tc|kr": "Pasar: {0:#,##0} [icon:zm_lingshi]"
+	},
+	{
+		"id": "-1000008028",
+		"key": "ui_market_budget_fmt",
+		"en|ch|tc|kr": "Pasar: {0:#,##0} [icon:zm_lingshi]"
+	},
+	{
+		"id": "-1000008027",
+		"key": "ui_market_budget_max",
+		"en|ch|tc|kr": "/{0:#,##0} [icon:zm_lingshi]"
+	},
+	{
+		"id": "-1000008029",
+		"key": "ui_storage_debt",
+		"en|ch|tc|kr": "Kamu harus membayar utangmu ({0:#,##0} [icon:zm_lingshi]) bulan depan!"
+	},
+	{
+		"id": "-1000008030",
+		"key": "ui_storage_value",
+		"en|ch|tc|kr": "Simpanan: {0:#,##0} [icon:zm_lingshi] ({1:#,##0} tunai, {2:#,##0} barang)"
+	},
+	{
+		"id": "-1000008031",
+		"key": "ui_storage_fee",
+		"en|ch|tc|kr": "Biaya: {0:0.0}% (-{1:#,##0} [icon:zm_lingshi] per bulan)"
+	},
+	{
+		"id": "-1000008033",
+		"key": "ui_file_errors",
+		"en|ch|tc|kr": "File ini memiliki beberapa kesalahan!"
+	},
+	{
+		"id": "-1000008034",
+		"key": "ui_info",
+		"en|ch|tc|kr": "Info"
+	},
+	{
+		"id": "-1000008035",
+		"key": "ui_tax_town",
+		"en|ch|tc|kr": "Pajak: {0:#,##0} [icon:zm_lingshi]\nLihat para penjaga kota"
+	},
+	{
+		"id": "-1000008036",
+		"key": "ui_tax",
+		"en|ch|tc|kr": "Pajak: {0:#,##0} [icon:zm_lingshi]"
+	},
+	{
+		"id": "-1000008037",
+		"key": "ui_adj_hp",
+		"en|ch|tc|kr": "+HP: {0}"
+	},
+	{
+		"id": "-1000008038",
+		"key": "ui_adj_mp",
+		"en|ch|tc|kr": "+MP: {0}"
+	},
+	{
+		"id": "-1000008039",
+		"key": "ui_adj_sp",
+		"en|ch|tc|kr": "+SP: {0}"
+	},
+	{
+		"id": "-1000008040",
+		"key": "ui_adj_atk",
+		"en|ch|tc|kr": "+SER: {0}"
+	},
+	{
+		"id": "-1000008041",
+		"key": "ui_adj_def",
+		"en|ch|tc|kr": "+PER: {0}"
+	},
+	{
+		"id": "-1000008042",
+		"key": "ui_basic",
+		"en|ch|tc|kr": "Dasar:"
+	},
+	{
+		"id": "-1000008043",
+		"key": "ui_expert_lvl",
+		"en|ch|tc|kr": "Level Ahli: {0} ({1}/{2})"
+	},
+	{
+		"id": "-1000008044",
+		"key": "ui_refine_lvl",
+		"en|ch|tc|kr": "Tempa ({0}):"
+	},
+	{
+		"id": "-1000008045",
+		"key": "ui_adj_speed",
+		"en|ch|tc|kr": "+Kecepatan: {0} (Dalam Pertempuran)"
+	},
+	{
+		"id": "-1000008046",
+		"key": "ui_adj_evade",
+		"en|ch|tc|kr": "+Menghindar(%): {0}% (Dalam Pertempuran)"
+	},
+	{
+		"id": "-1000008047",
+		"key": "ui_adj_mpcost",
+		"en|ch|tc|kr": "+Biaya MP: {0} (Dalam Pertempuran)"
+	},
+	{
+		"id": "-1000008048",
+		"key": "ui_adj_dmg",
+		"en|ch|tc|kr": "+Kerusakan: {0} (Dalam Pertempuran)"
+	},
+	{
+		"id": "-1000008049",
+		"key": "ui_modlib_too_old",
+		"en|ch|tc|kr": "Taoist {0} tidak didukung di ModLib {1}!\nSilakan pasang ModLib {2} atau lebih baru."
+	},
+	{
+		"id": "-1000008050",
+		"key": "ui_town_buildup_notice",
+		"en|ch|tc|kr": "Save ini mengaktifkan \"Kota Berkembang Seiring Waktu\" (pengaturan S&M).\nKota dan sekte dimulai tanpa bangunan tambahannya (portal, lelang, tempa, pasar buku dan pakaian, papan buronan, aula latihan dan portal sekte); wilayah pertama tetap memilikinya kecuali \"Termasuk Kota Pertama\" AKTIF. Setiap bulan kota atau sekte dengan anggaran cukup dapat membangun ulang satu; penguasa kota membangunnya dari anggaran kota.\n\nMATIKAN untuk save ini? Semua bangunan kembali sekarang dan skor S&M kehilangan poin opsi ini."
+	},
+	{
+		"id": "-1000008051",
+		"key": "ui_town_buildup_off",
+		"en|ch|tc|kr": "\"Kota Berkembang Seiring Waktu\" MATI: kota dan sekte mendapatkan kembali bangunannya."
+	},
+	{
+		"id": "-1000008052",
+		"key": "ui_town_portal_notice",
+		"en|ch|tc|kr": "Save ini mengaktifkan \"Portal Hanya di Kota Besar dan Sekte\" (pengaturan S&M).\nKota kecil tidak punya portal: hanya kota besar dan sekte yang memilikinya, dan kota kecil tak pernah membangunnya ulang, sehingga perjalanan lebih lama.\n\nMATIKAN untuk save ini? Kota kecil mendapatkan portalnya kembali sekarang (di mana \"Kota Berkembang Seiring Waktu\" menghapusnya, mereka membangunnya ulang seiring waktu) dan skor S&M kehilangan poin opsi ini."
+	},
+	{
+		"id": "-1000008053",
+		"key": "ui_town_portal_off",
+		"en|ch|tc|kr": "\"Portal Hanya di Kota Besar dan Sekte\" MATI: kota kecil bisa memiliki portal lagi."
+	},
+	{
+		"id": "-1000008054",
+		"key": "ui_appr_title",
+		"en|ch|tc|kr": "Peringkat perajin"
+	},
+	{
+		"id": "-1000008055",
+		"key": "ui_appr_header",
+		"en|ch|tc|kr": "{0}: {1} poin, {2}"
+	},
+	{
+		"id": "-1000008056",
+		"key": "ui_appr_none",
+		"en|ch|tc|kr": "belum ada peringkat"
+	},
+	{
+		"id": "-1000008057",
+		"key": "ui_appr_rank",
+		"en|ch|tc|kr": "peringkat {0}: {1}"
+	},
+	{
+		"id": "-1000008058",
+		"key": "ui_appr_line",
+		"en|ch|tc|kr": "Peringkat {0} {1}: {2} {3}+, {4}"
+	},
+	{
+		"id": "-1000008059",
+		"key": "ui_appr_note",
+		"en|ch|tc|kr": "Setiap peringkat adalah takdir: datang saat nilai seni itu mencapai ambang batas, dan berubah mengikutinya."
+	},
+	{
+		"id": "-1000008060",
+		"key": "ui_appr_prev",
+		"en|ch|tc|kr": "Sebelumnya"
+	},
+	{
+		"id": "-1000008061",
+		"key": "ui_appr_next",
+		"en|ch|tc|kr": "Berikutnya"
+	},
+	{
+		"id": "-1000008063",
+		"key": "ui_appr_forge",
+		"en|ch|tc|kr": "Tempa"
+	},
+	{
+		"id": "-1000008064",
+		"key": "ui_appr_fengshui",
+		"en|ch|tc|kr": "Feng Shui"
+	},
+	{
+		"id": "-1000008066",
+		"key": "ui_appr_herbology",
+		"en|ch|tc|kr": "Herbologi"
+	},
+	{
+		"id": "-1000008068",
+		"key": "ui_trainee_title_martial",
+		"en|ch|tc|kr": "Peringkat bela diri"
+	},
+	{
+		"id": "-1000008069",
+		"key": "ui_trainee_title_magic",
+		"en|ch|tc|kr": "Peringkat mantra"
+	},
+	{
+		"id": "-1000008070",
+		"key": "ui_trainee_martial",
+		"en|ch|tc|kr": "Dasar bela diri (jumlah)"
+	},
+	{
+		"id": "-1000008071",
+		"key": "ui_trainee_magic",
+		"en|ch|tc|kr": "Akar roh (jumlah)"
+	},
+	{
+		"id": "-1000008072",
+		"key": "ui_panel_ranks",
+		"en|ch|tc|kr": "Peringkat"
+	},
+	{
+		"id": "-1000008073",
+		"key": "ui_panel_rank",
+		"en|ch|tc|kr": "Peringkat"
+	},
+	{
+		"id": "-1000008074",
+		"key": "ui_panel_title",
+		"en|ch|tc|kr": "Gelar"
+	},
+	{
+		"id": "-1000008075",
+		"key": "ui_panel_needs",
+		"en|ch|tc|kr": "Syarat"
+	},
+	{
+		"id": "-1000008076",
+		"key": "ui_panel_effect",
+		"en|ch|tc|kr": "Efek"
+	},
+	{
+		"id": "-1000008077",
+		"key": "ui_panel_next",
+		"en|ch|tc|kr": "Berikutnya: {0} pada {1} ({2}%)"
+	},
+	{
+		"id": "-1000008078",
+		"key": "ui_panel_top",
+		"en|ch|tc|kr": "Peringkat tertinggi tercapai"
+	},
+	{
+		"id": "-1000008080",
+		"key": "ui_appr_overview",
+		"en|ch|tc|kr": "Enam seni"
+	},
+	{
+		"id": "-1000008081",
+		"key": "ui_appr_value",
+		"en|ch|tc|kr": "{0} poin"
+	},
+	{
+		"id": "-1000008082",
+		"key": "ui_appr_to_next",
+		"en|ch|tc|kr": "peringkat berikutnya pada {0}"
+	},
+	{
+		"id": "-1000008083",
+		"key": "ui_appr_overview_hint",
+		"en|ch|tc|kr": "Tekan ? pada sebuah seni untuk melihat 10 peringkatnya."
+	},
+	{
+		"id": "-1000008084",
+		"key": "ui_merchant_title",
+		"en|ch|tc|kr": "Peringkat pedagang"
+	},
+	{
+		"id": "-1000008085",
+		"key": "ui_merchant_money",
+		"en|ch|tc|kr": "Batu roh"
+	},
+	{
+		"id": "-1000008086",
+		"key": "ui_merchant_note",
+		"en|ch|tc|kr": "Peringkat pedagang yang tercapai tetap dipertahankan, meski batu roh berkurang."
+	},
+	{
+		"id": "-1000008087",
+		"key": "ui_othermods_title",
+		"en|ch|tc|kr": "Mod lain dari Fouru"
+	},
+	{
+		"id": "-1000008088",
+		"key": "ui_othermods_doc",
+		"en|ch|tc|kr": "Ciptakan seni bela dirimu sendiri: pahami efek yang kamu lihat dalam pertempuran, bentuk, lalu leburkan dua seni menjadi satu. Mod untuk pendukung."
+	},
+	{
+		"id": "-1000008089",
+		"key": "ui_othermods_discord",
+		"en|ch|tc|kr": "Dapatkan di Discord"
+	},
+	{
+		"id": "-1000008090",
+		"key": "ui_othermods_open",
+		"en|ch|tc|kr": "Buka"
+	},
+	{
+		"id": "-1000008091",
+		"key": "ui_support_info",
+		"en|ch|tc|kr": "Dunia kultivasi yang sepenuhnya baru: alam yang diseimbangkan ulang, ekonomi yang hidup, sekte dan kota yang berkembang, alur cerita, perajin, penempaan tubuh... dibangun dan diseimbangkan selama bertahun-tahun. Dukunganmu membuat konten baru terus hadir."
+	},
+	{
+		"id": "-1000008096",
+		"key": "ui_quick_scan",
+		"en|ch|tc|kr": "Pindai sekitar"
+	},
+	{
+		"id": "-1000008098",
+		"key": "ui_quick_settings",
+		"en|ch|tc|kr": "Pengaturan"
+	},
+	{
+		"id": "-1000008099",
+		"key": "ui_quick_donated",
+		"en|ch|tc|kr": "Kamu berdonasi kepada {0}: jasa +{1}."
+	},
+	{
+		"id": "-1000008101",
+		"key": "ui_quick_ready",
+		"en|ch|tc|kr": "Siap"
+	},
+	{
+		"id": "-1000008102",
+		"key": "ui_quick_need_town",
+		"en|ch|tc|kr": "Hanya di kota"
+	},
+	{
+		"id": "-1000008103",
+		"key": "ui_quick_done_month",
+		"en|ch|tc|kr": "Sudah bulan ini"
+	},
+	{
+		"id": "-1000008104",
+		"key": "ui_quick_wounded",
+		"en|ch|tc|kr": "Indra roh terluka"
+	},
+	{
+		"id": "-1000008105",
+		"key": "ui_quick_no_team",
+		"en|ch|tc|kr": "Tidak ada anggota tim"
+	},
+	{
+		"id": "-1000008106",
+		"key": "ui_quick_off",
+		"en|ch|tc|kr": "Mati"
+	},
+	{
+		"id": "-1000008107",
+		"key": "ui_othermods_mr",
+		"en|ch|tc|kr": "Bermain sebagai salah satu dari enam ras: manusia, binatang iblis, iblis, roh, naga, atau hantu, masing-masing dengan kekuatan, kelemahan, dan umurnya; ras-ras di dunia hidup, berteman, dan saling membenci."
+	},
+	{
+		"id": "-1000008108",
+		"key": "ui_rail_pages",
+		"en|ch|tc|kr": "Halaman"
+	}
+]

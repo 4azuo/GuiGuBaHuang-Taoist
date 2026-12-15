@@ -1,0 +1,77 @@
+[
+	{
+		"id": "420041120",
+		"key": "team420041120desc",
+		"en|ch|tc|kr": "team420041120desc"
+	},
+	{
+		"id": "420041130",
+		"key": "team420041130",
+		"en|ch|tc|kr": "Czy na pewno chcesz zwolnić tę osobę?"
+	},
+	{
+		"id": "420041128",
+		"key": "team420041128",
+		"en|ch|tc|kr": "Czy na pewno chcesz dodać tę osobę?"
+	},
+	{
+		"id": "420041131",
+		"key": "team420041131",
+		"en|ch|tc|kr": "Zatrudnij ludzi"
+	},
+	{
+		"id": "420041121",
+		"key": "team420041121",
+		"en|ch|tc|kr": "Drużyna"
+	},
+	{
+		"id": "420041123",
+		"key": "team420041123drama",
+		"en|ch|tc|kr": "Droga przed nami jest długa i niebezpieczna. Może przejdziemy ją razem przez jakiś czas?"
+	},
+	{
+		"id": "420041124",
+		"key": "team420041124dramaOpt1",
+		"en|ch|tc|kr": "Chętnie — dwa miecze to więcej niż jeden"
+	},
+	{
+		"id": "420041125",
+		"key": "team420041125dramaOpt2",
+		"en|ch|tc|kr": "Wolę podróżować sam"
+	},
+	{
+		"id": "420041126",
+		"key": "team420041126",
+		"en|ch|tc|kr": "Rozwiąż drużynę"
+	},
+	{
+		"id": "420041127",
+		"key": "team420041127",
+		"en|ch|tc|kr": "Zarządzaj drużyną"
+	},
+	{
+		"id": "420041129",
+		"key": "team420041129",
+		"en|ch|tc|kr": "Musisz opuścić obecną drużynę!"
+	},
+	{
+		"id": "420041132",
+		"key": "team420041132",
+		"en|ch|tc|kr": "Za przyjaciół nie musisz płacić!"
+	},
+	{
+		"id": "420041133",
+		"key": "team420041133",
+		"en|ch|tc|kr": "Utwórz drużynę"
+	},
+	{
+		"id": "420041134",
+		"key": "team420041134",
+		"en|ch|tc|kr": "Czy na pewno chcesz rozwiązać swoją drużynę?"
+	},
+	{
+		"id": "420041140",
+		"key": "team420041140drama",
+		"en|ch|tc|kr": "Niech więc droga będzie dla ciebie łaskawa. Znajdź mnie, jeśli zmienisz zdanie."
+	}
+]

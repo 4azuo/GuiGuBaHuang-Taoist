@@ -1,0 +1,17 @@
+[
+	{
+		"id": "999999001",
+		"key": "gamemsg999999001",
+		"en|ch|tc|kr": "Taoist modu, kayıtlı verilerin işleyişini değiştiren büyük bir güncelleme aldı. Tuhaf davranışlardan kaçınmak için lütfen yeni bir karakter başlat. Eski kaydın yine de yüklenebilir ama amaçlandığı gibi oynanmayabilir."
+	},
+	{
+		"id": "999999101",
+		"key": "gameopt999999101",
+		"en|ch|tc|kr": "Anlaşıldı"
+	},
+	{
+		"id": "999999201",
+		"key": "gameopt999999201",
+		"en|ch|tc|kr": "Bir daha gösterme"
+	}
+]

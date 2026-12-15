@@ -1,0 +1,3547 @@
+[
+	{
+		"id": "-1000006232",
+		"key": "secl_basis_0",
+		"en|ch|tc|kr": "Pala"
+	},
+	{
+		"id": "-1000006242",
+		"key": "secl_basis_10",
+		"en|ch|tc|kr": "Toprak"
+	},
+	{
+		"id": "-1000006237",
+		"key": "secl_basis_5",
+		"en|ch|tc|kr": "Parmak"
+	},
+	{
+		"id": "-1000006238",
+		"key": "secl_basis_6",
+		"en|ch|tc|kr": "Ateş"
+	},
+	{
+		"id": "-1000006235",
+		"key": "secl_basis_3",
+		"en|ch|tc|kr": "Yumruk"
+	},
+	{
+		"id": "-1000006236",
+		"key": "secl_basis_4",
+		"en|ch|tc|kr": "Avuç"
+	},
+	{
+		"id": "-1000006233",
+		"key": "secl_basis_1",
+		"en|ch|tc|kr": "Mızrak"
+	},
+	{
+		"id": "-1000006234",
+		"key": "secl_basis_2",
+		"en|ch|tc|kr": "Kılıç"
+	},
+	{
+		"id": "-1000006459",
+		"key": "monst_trait_Thunder",
+		"en|ch|tc|kr": "Gök Gürültüsü"
+	},
+	{
+		"id": "-1000006241",
+		"key": "secl_basis_9",
+		"en|ch|tc|kr": "Rüzgar"
+	},
+	{
+		"id": "-1000006243",
+		"key": "secl_basis_11",
+		"en|ch|tc|kr": "Ağaç"
+	},
+	{
+		"id": "-1000006420",
+		"key": "statsrc_artisan",
+		"en|ch|tc|kr": "Zanaatkârın Dao'su"
+	},
+	{
+		"id": "-1000006105",
+		"key": "enc_wounded_o3",
+		"en|ch|tc|kr": "Yoluna devam et"
+	},
+	{
+		"id": "-1000006303",
+		"key": "family_tree_node",
+		"en|ch|tc|kr": "{0} ({1})"
+	},
+	{
+		"id": "-1000006239",
+		"key": "secl_basis_7",
+		"en|ch|tc|kr": "Su"
+	},
+	{
+		"id": "-1000006240",
+		"key": "secl_basis_8",
+		"en|ch|tc|kr": "Şimşek"
+	},
+	{
+		"id": "-1000006080",
+		"key": "loan_collector_o3",
+		"en|ch|tc|kr": "Savaş"
+	},
+	{
+		"id": "-1000006165",
+		"key": "wanted_ambush_o1",
+		"en|ch|tc|kr": "Savaş"
+	},
+	{
+		"id": "-1000006000",
+		"key": "log_title",
+		"en|ch|tc|kr": "Taoist günlüğü"
+	},
+	{
+		"id": "-1000006001",
+		"key": "log_line",
+		"en|ch|tc|kr": "Yıl {0}, Ay {1}: {2}"
+	},
+	{
+		"id": "-1000006002",
+		"key": "log_empty",
+		"en|ch|tc|kr": "Henüz bir şey yok."
+	},
+	{
+		"id": "-1000006003",
+		"key": "log_tax_paid",
+		"en|ch|tc|kr": "{1} içinde {0:#,##0} [icon:zm_lingshi] vergi ödendi."
+	},
+	{
+		"id": "-1000006004",
+		"key": "log_storage_fee",
+		"en|ch|tc|kr": "{0:#,##0} [icon:zm_lingshi] depolama ücreti ödendi."
+	},
+	{
+		"id": "-1000006005",
+		"key": "log_market_sold",
+		"en|ch|tc|kr": "{0} x {1}, {2:#,##0} [icon:zm_lingshi] karşılığında {3} kişisine satıldı."
+	},
+	{
+		"id": "-1000006006",
+		"key": "log_market_bought",
+		"en|ch|tc|kr": "{0} x {1}, {2:#,##0} [icon:zm_lingshi] karşılığında {3} kişisinden alındı."
+	},
+	{
+		"id": "-1000006007",
+		"key": "log_stalker_paid",
+		"en|ch|tc|kr": "Takipçi {0} kişisine {1:#,##0} [icon:zm_lingshi] ödeyip başından savdın."
+	},
+	{
+		"id": "-1000006008",
+		"key": "log_team_friend",
+		"en|ch|tc|kr": "{0} yanında o kadar sık savaştı ki artık sana dost diyor (artık maaş yok)."
+	},
+	{
+		"id": "-1000006009",
+		"key": "log_town_call",
+		"en|ch|tc|kr": "{0}, {1} tarafından saldırıya uğradı; savunmak için geri çağrıldın."
+	},
+	{
+		"id": "-1000006010",
+		"key": "log_town_defended",
+		"en|ch|tc|kr": "{0} senin sayende dayandı. +{1} itibar."
+	},
+	{
+		"id": "-1000006011",
+		"key": "log_refine_reroll",
+		"en|ch|tc|kr": "{0} eşyasının #{1} yuvası yeniden atıldı: {2} -> {3} ({4:#,##0} [icon:zm_lingshi])."
+	},
+	{
+		"id": "-1000006020",
+		"key": "town_call",
+		"en|ch|tc|kr": "Bir haberci kuş kanlı bir not düşürüyor: {0}, {1} tarafından saldırı altında! Surlar uzun dayanmayacak. Şehir, {2} olarak seni geri çağırıyor."
+	},
+	{
+		"id": "-1000006021",
+		"key": "town_call_o1",
+		"en|ch|tc|kr": "Hemen dön ve şehri savun"
+	},
+	{
+		"id": "-1000006022",
+		"key": "town_call_o2",
+		"en|ch|tc|kr": "Muhafızlara güven"
+	},
+	{
+		"id": "-1000006023",
+		"key": "town_taxstat",
+		"en|ch|tc|kr": "Geçen ay: {1} sakinden {0:#,##0} [icon:zm_lingshi]; {2} kişi ödeyemedi ve şehri terk etti"
+	},
+	{
+		"id": "-1000006024",
+		"key": "town_taxstat_none",
+		"en|ch|tc|kr": "Henüz vergi toplanmadı"
+	},
+	{
+		"id": "-1000006030",
+		"key": "market_history",
+		"en|ch|tc|kr": "Son işlemler: ort. {0:#,##0} (min {1:#,##0}, maks {2:#,##0}, {3} işlem)"
+	},
+	{
+		"id": "-1000006031",
+		"key": "market_nohistory",
+		"en|ch|tc|kr": "Bu eşya için son işlem yok"
+	},
+	{
+		"id": "-1000006032",
+		"key": "market_offer_title",
+		"en|ch|tc|kr": "İlanlarına yeni teklifler"
+	},
+	{
+		"id": "-1000006033",
+		"key": "market_offer_line",
+		"en|ch|tc|kr": "{0}: {1} {2:#,##0} teklif ediyor ({3} alıcı)"
+	},
+	{
+		"id": "-1000006034",
+		"key": "market_buyorders",
+		"en|ch|tc|kr": "Alım Emirleri"
+	},
+	{
+		"id": "-1000006035",
+		"key": "market_buyorders_desc",
+		"en|ch|tc|kr": "Bir eşyayı belirli bir fiyattan iste: ruh taşları şimdi bloke edilir ve ona sahip şehir halkı her ay sana satabilir. Karşılanmayan emirler {0} ay sonra iade edilir."
+	},
+	{
+		"id": "-1000006036",
+		"key": "market_buyorders_none",
+		"en|ch|tc|kr": "Hiç alım emrin yok."
+	},
+	{
+		"id": "-1000006037",
+		"key": "market_buyorder_line",
+		"en|ch|tc|kr": "{3} içinde {2:#,##0} fiyatla {0} x {1} ({4} ay kaldı)"
+	},
+	{
+		"id": "-1000006038",
+		"key": "market_buyorder_new",
+		"en|ch|tc|kr": "Yeni alım emri"
+	},
+	{
+		"id": "-1000006039",
+		"key": "market_buyorder_pick",
+		"en|ch|tc|kr": "İstediğin eşyayı seç"
+	},
+	{
+		"id": "-1000006040",
+		"key": "market_buyorder_unitprice",
+		"en|ch|tc|kr": "Birim fiyat"
+	},
+	{
+		"id": "-1000006041",
+		"key": "market_buyorder_total",
+		"en|ch|tc|kr": "Bloke: {0:#,##0} [icon:zm_lingshi], bir satıcının her ay kabul etme şansı: %{1:0}"
+	},
+	{
+		"id": "-1000006042",
+		"key": "market_buyorder_place",
+		"en|ch|tc|kr": "Emri ver"
+	},
+	{
+		"id": "-1000006043",
+		"key": "market_buyorder_fail",
+		"en|ch|tc|kr": "Yeterli ruh taşı yok ya da zaten {0} emir var."
+	},
+	{
+		"id": "-1000006044",
+		"key": "market_buyorder_filled",
+		"en|ch|tc|kr": "Alım emri: {2} sana {3:#,##0} [icon:zm_lingshi] karşılığında {0} x {1} sattı."
+	},
+	{
+		"id": "-1000006045",
+		"key": "log_buyorder_new",
+		"en|ch|tc|kr": "Alım emri verildi: {3} içinde {2:#,##0} fiyatla {0} x {1}."
+	},
+	{
+		"id": "-1000006046",
+		"key": "log_buyorder_cancel",
+		"en|ch|tc|kr": "Alım emri iptal edildi: {0} x {1}, {2:#,##0} [icon:zm_lingshi] iade edildi."
+	},
+	{
+		"id": "-1000006047",
+		"key": "log_buyorder_expired",
+		"en|ch|tc|kr": "Alım emrinin süresi doldu: {0} x {1}, {2:#,##0} [icon:zm_lingshi] iade edildi."
+	},
+	{
+		"id": "-1000006050",
+		"key": "refine_pick",
+		"en|ch|tc|kr": "Arıtma ilerlemesini görmek için bir eşya seç"
+	},
+	{
+		"id": "-1000006051",
+		"key": "refine_progress",
+		"en|ch|tc|kr": "Arıtma seviyesi {0} ({1:#,##0} / {2:#,##0} deneyim) — {3}"
+	},
+	{
+		"id": "-1000006052",
+		"key": "refine_nextslot",
+		"en|ch|tc|kr": "sonraki yuva {0}. seviyede açılır"
+	},
+	{
+		"id": "-1000006053",
+		"key": "refine_allslots",
+		"en|ch|tc|kr": "tüm yuvalar açık"
+	},
+	{
+		"id": "-1000006054",
+		"key": "refine_reroll",
+		"en|ch|tc|kr": "Yuvaları yeniden at"
+	},
+	{
+		"id": "-1000006055",
+		"key": "refine_reroll_btn",
+		"en|ch|tc|kr": "Yeniden at ({0:#,##0})"
+	},
+	{
+		"id": "-1000006056",
+		"key": "refine_reroll_desc",
+		"en|ch|tc|kr": "Yeniden atma, açık bir yuvaya rastgele yeni bir tür, kalite ve güç verir. Ruh taşları demircide kalır."
+	},
+	{
+		"id": "-1000006060",
+		"key": "loan_title",
+		"en|ch|tc|kr": "Banka kredisi"
+	},
+	{
+		"id": "-1000006061",
+		"key": "loan_terms",
+		"en|ch|tc|kr": "Aylık faiz %{0:0}, {1} ay içinde ödenmeli. Gecikirse: ayda +%{2:0}."
+	},
+	{
+		"id": "-1000006062",
+		"key": "loan_warning",
+		"en|ch|tc|kr": "Ödenmeyen borçlar zorla tahsil edilir. Tahsildarları iki kez yenenler kara listeye alınır: hiçbir yerde kredi yok, buradaki hesap kapanır ve buradaki vergiler üç katına çıkar."
+	},
+	{
+		"id": "-1000006063",
+		"key": "loan_limit",
+		"en|ch|tc|kr": "En fazla {0:#,##0} [icon:zm_lingshi] borç alabilirsin (banka kasası: {1:#,##0})."
+	},
+	{
+		"id": "-1000006064",
+		"key": "loan_amount",
+		"en|ch|tc|kr": "Miktar"
+	},
+	{
+		"id": "-1000006065",
+		"key": "loan_borrow",
+		"en|ch|tc|kr": "Borç al"
+	},
+	{
+		"id": "-1000006066",
+		"key": "loan_state",
+		"en|ch|tc|kr": "{0} kredisi: alınan {1:#,##0}, borç {2:#,##0}, {3} ay içinde ödenmeli"
+	},
+	{
+		"id": "-1000006067",
+		"key": "loan_state_blacklist",
+		"en|ch|tc|kr": "{0} bankasının kara listesindesin. Hiçbir banka sana borç vermez."
+	},
+	{
+		"id": "-1000006068",
+		"key": "loan_repay_amount",
+		"en|ch|tc|kr": "Geri öde"
+	},
+	{
+		"id": "-1000006069",
+		"key": "loan_repay",
+		"en|ch|tc|kr": "Geri öde"
+	},
+	{
+		"id": "-1000006070",
+		"key": "loan_err_blacklist",
+		"en|ch|tc|kr": "Memur başını sallıyor: adın kara listede."
+	},
+	{
+		"id": "-1000006071",
+		"key": "loan_err_loan",
+		"en|ch|tc|kr": "Önce mevcut kredini öde."
+	},
+	{
+		"id": "-1000006072",
+		"key": "loan_err_account",
+		"en|ch|tc|kr": "Önce bu bankada bir hesap aç."
+	},
+	{
+		"id": "-1000006073",
+		"key": "loan_err_limit",
+		"en|ch|tc|kr": "Bu miktar sınırının üstünde."
+	},
+	{
+		"id": "-1000006074",
+		"key": "loan_err_budget",
+		"en|ch|tc|kr": "Banka kasasında o kadar yok."
+	},
+	{
+		"id": "-1000006075",
+		"key": "loan_letter",
+		"en|ch|tc|kr": "{0} bankasından bir mektup: \"Krediniz {2} aydır gecikmede. Şu an {1:#,##0} [icon:zm_lingshi] borcunuz var. Bunun bir dalgınlık olduğuna inanıyoruz.\""
+	},
+	{
+		"id": "-1000006076",
+		"key": "loan_letter_o1",
+		"en|ch|tc|kr": "Mektubu kaldır"
+	},
+	{
+		"id": "-1000006077",
+		"key": "loan_collector",
+		"en|ch|tc|kr": "\"{0} bankası selamlarını yolladı.\" Tahsildar parmaklarını çıtlatıyor. \"{1:#,##0} [icon:zm_lingshi]. Bugün.\""
+	},
+	{
+		"id": "-1000006078",
+		"key": "loan_collector_o1",
+		"en|ch|tc|kr": "{0:#,##0} [icon:zm_lingshi] öde"
+	},
+	{
+		"id": "-1000006321",
+		"key": "wanted_owe_pay",
+		"en|ch|tc|kr": "{0:#,##0} [icon:zm_lingshi] öde"
+	},
+	{
+		"id": "-1000006079",
+		"key": "loan_collector_o2",
+		"en|ch|tc|kr": "Elimdekini ver"
+	},
+	{
+		"id": "-1000006081",
+		"key": "loan_paid",
+		"en|ch|tc|kr": "Tahsildar taşları iki kez sayıyor, başını sallıyor ve gidiyor. Borç kapandı."
+	},
+	{
+		"id": "-1000006082",
+		"key": "loan_seized",
+		"en|ch|tc|kr": "Tahsildar {0:#,##0} [icon:zm_lingshi] değerinde mal alıyor. Borç kapandı ama itibarın zarar görüyor."
+	},
+	{
+		"id": "-1000006083",
+		"key": "loan_seized_part",
+		"en|ch|tc|kr": "Tahsildar {0:#,##0} [icon:zm_lingshi] değerinde mal alıyor. Hâlâ {1:#,##0} borcun var."
+	},
+	{
+		"id": "-1000006084",
+		"key": "loan_lost",
+		"en|ch|tc|kr": "Yenilmiş halde tahsildarın çantanı boşaltmasını izliyorsun: {0:#,##0} [icon:zm_lingshi] değerinde mal. Kalan borç: {1:#,##0}."
+	},
+	{
+		"id": "-1000006085",
+		"key": "loan_beaten",
+		"en|ch|tc|kr": "Tahsildar topallayarak uzaklaşıyor. \"Banka unutmaz,\" diye tükürüyor. \"Bir dahakine daha güçlü birini yollarız.\""
+	},
+	{
+		"id": "-1000006086",
+		"key": "loan_blacklisted",
+		"en|ch|tc|kr": "{1} bankası {0:#,##0} [icon:zm_lingshi] alacağından — ve senden — vazgeçiyor. Adın kara listeye giriyor: artık kredi yok, oradaki hesabın kapanıyor ve muhafızları senden üç kat vergi alacak."
+	},
+	{
+		"id": "-1000006087",
+		"key": "log_loan_borrow",
+		"en|ch|tc|kr": "{1} bankasından {0:#,##0} [icon:zm_lingshi] borç alındı ({2} ay içinde ödenmeli)."
+	},
+	{
+		"id": "-1000006088",
+		"key": "log_loan_repay",
+		"en|ch|tc|kr": "{0:#,##0} [icon:zm_lingshi] geri ödendi (kalan borç {1:#,##0})."
+	},
+	{
+		"id": "-1000006089",
+		"key": "log_loan_closed",
+		"en|ch|tc|kr": "Kredi kapandı."
+	},
+	{
+		"id": "-1000006090",
+		"key": "log_loan_overdue",
+		"en|ch|tc|kr": "Kredi {0} aydır gecikmede: borç {1:#,##0}."
+	},
+	{
+		"id": "-1000006091",
+		"key": "log_loan_collector",
+		"en|ch|tc|kr": "Borç tahsildarı {0}, {1:#,##0} [icon:zm_lingshi] için geldi."
+	},
+	{
+		"id": "-1000006092",
+		"key": "log_loan_seized",
+		"en|ch|tc|kr": "Borç için {0:#,##0} değerinde mala el konuldu (kalan borç {1:#,##0})."
+	},
+	{
+		"id": "-1000006093",
+		"key": "log_loan_beaten",
+		"en|ch|tc|kr": "Bir borç tahsildarını yendin (şimdiye kadar {0})."
+	},
+	{
+		"id": "-1000006094",
+		"key": "log_loan_blacklisted",
+		"en|ch|tc|kr": "{0} bankasının kara listesine alındın."
+	},
+	{
+		"id": "-1000006100",
+		"key": "enc_leave",
+		"en|ch|tc|kr": "Devam"
+	},
+	{
+		"id": "-1000006534",
+		"key": "family_night_o1",
+		"en|ch|tc|kr": "Devam"
+	},
+	{
+		"id": "-1000006101",
+		"key": "enc_nomoney",
+		"en|ch|tc|kr": "Yeterli ruh taşın yok."
+	},
+	{
+		"id": "-1000006102",
+		"key": "enc_wounded",
+		"en|ch|tc|kr": "Yol kenarında cübbesi kana bulanmış bir gelişimci yatıyor. \"Lütfen… ilaç… ne olursa…\""
+	},
+	{
+		"id": "-1000006103",
+		"key": "enc_wounded_o1",
+		"en|ch|tc|kr": "Ona ilaç al ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006104",
+		"key": "enc_wounded_o2",
+		"en|ch|tc|kr": "Eşyalarını ara"
+	},
+	{
+		"id": "-1000006106",
+		"key": "enc_wounded_r1",
+		"en|ch|tc|kr": "Yüzüne renk geri geliyor. Elini sıkıca tutuyor: \"Bunu unutmayacağım.\" Gitmeden önce avucuna bir {0} bırakıyor."
+	},
+	{
+		"id": "-1000006107",
+		"key": "enc_wounded_r2",
+		"en|ch|tc|kr": "Kesesinden {0:#,##0} [icon:zm_lingshi] alıyorsun. Gözleri nefretle seni izliyor."
+	},
+	{
+		"id": "-1000006108",
+		"key": "enc_chess",
+		"en|ch|tc|kr": "Sisin içinde yaşlı bir adam bir taş tahtanın başında tek başına oturuyor. \"Bir oyun, genç? {0:#,##0} [icon:zm_lingshi] bahis işi ilginçleştirir.\""
+	},
+	{
+		"id": "-1000006109",
+		"key": "enc_chess_o1",
+		"en|ch|tc|kr": "Oyna (%{0:0} kazanma şansı)"
+	},
+	{
+		"id": "-1000006110",
+		"key": "enc_chess_o2",
+		"en|ch|tc|kr": "Eğil ve reddet"
+	},
+	{
+		"id": "-1000006290",
+		"key": "enc_heaven_o2",
+		"en|ch|tc|kr": "Eğil ve reddet"
+	},
+	{
+		"id": "-1000006111",
+		"key": "enc_chess_win",
+		"en|ch|tc|kr": "Yaşlı adam gülüp taşları süpürüyor. \"Keskin bir zihin!\" Hamlelerini izlemek kavrayışını açtı. (+{0:#,##0} deneyim, +{1:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006112",
+		"key": "enc_chess_lose",
+		"en|ch|tc|kr": "Oyun birkaç düzine hamlede bitiyor. Yaşlı adam bahsini nazik bir gülümsemeyle cebine koyuyor. (-{0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006113",
+		"key": "enc_peddler",
+		"en|ch|tc|kr": "Kapüşonlu bir seyyar satıcı paltosunu açıyor: sıra sıra mühürlü kutular. \"Her birinde bir hazine… ya da hiçbir şey. Kutusu {0:#,##0} [icon:zm_lingshi].\""
+	},
+	{
+		"id": "-1000006114",
+		"key": "enc_peddler_o1",
+		"en|ch|tc|kr": "Bir kutu al"
+	},
+	{
+		"id": "-1000006115",
+		"key": "enc_peddler_o2",
+		"en|ch|tc|kr": "Pazarlık et"
+	},
+	{
+		"id": "-1000006116",
+		"key": "enc_peddler_o3",
+		"en|ch|tc|kr": "Onu görmezden gel"
+	},
+	{
+		"id": "-1000006117",
+		"key": "enc_peddler_item",
+		"en|ch|tc|kr": "Kutunun içinde bir {0} var."
+	},
+	{
+		"id": "-1000006118",
+		"key": "enc_peddler_deal",
+		"en|ch|tc|kr": "\"Peki, peki — dosta indirim.\" {1:#,##0} ödüyorsun. Kutunun içinde bir {0} var."
+	},
+	{
+		"id": "-1000006119",
+		"key": "enc_peddler_empty",
+		"en|ch|tc|kr": "Kutu boş. Bir yerlerde bir seyyar satıcı gülüyor."
+	},
+	{
+		"id": "-1000006120",
+		"key": "enc_peddler_leave",
+		"en|ch|tc|kr": "\"Cimrilere pazarlık yok!\" Kalabalığın içinde kayboluyor."
+	},
+	{
+		"id": "-1000006121",
+		"key": "enc_cave",
+		"en|ch|tc|kr": "Bir sarsıntının ardından bir yamaç çökmüş, eski ruh enerjisi kokan karanlık bir geçit ortaya çıkmış."
+	},
+	{
+		"id": "-1000006122",
+		"key": "enc_cave_o1",
+		"en|ch|tc|kr": "Geçidi keşfet"
+	},
+	{
+		"id": "-1000006123",
+		"key": "enc_cave_o2",
+		"en|ch|tc|kr": "Sağlam görünmüyor — uzaklaş"
+	},
+	{
+		"id": "-1000006124",
+		"key": "enc_cave_items",
+		"en|ch|tc|kr": "Molozların arasında şunu buluyorsun: {0}."
+	},
+	{
+		"id": "-1000006125",
+		"key": "enc_cave_stones",
+		"en|ch|tc|kr": "Çürümüş bir sandıkta unutulmuş {0:#,##0} [icon:zm_lingshi] duruyor."
+	},
+	{
+		"id": "-1000006126",
+		"key": "enc_cave_hurt",
+		"en|ch|tc|kr": "Tavan çöküyor. Yara bere içinde, kanlar içinde sürünerek çıkıyorsun. (-{0:#,##0} canlılık)"
+	},
+	{
+		"id": "-1000006127",
+		"key": "enc_cub",
+		"en|ch|tc|kr": "Patisi yaralı küçük bir ruh canavarı çalıların arasından seni izliyor, kaçamayacak kadar zayıf."
+	},
+	{
+		"id": "-1000006128",
+		"key": "enc_cub_o1",
+		"en|ch|tc|kr": "Ona bir ot ver"
+	},
+	{
+		"id": "-1000006129",
+		"key": "enc_cub_o2",
+		"en|ch|tc|kr": "Kendi haline bırak"
+	},
+	{
+		"id": "-1000006130",
+		"key": "enc_cub_r",
+		"en|ch|tc|kr": "Yavru yiyor, elini yalıyor ve topallayarak uzaklaşıyor. Bir an göklerin sana gülümsediğini hissediyorsun. (+{0} şans)"
+	},
+	{
+		"id": "-1000006301",
+		"key": "enc_cub_r0",
+		"en|ch|tc|kr": "Yavru yiyor, elini yalıyor ve topallayarak çalılara gidiyor. Başka bir şey olmuyor ama kalbin hafifliyor."
+	},
+	{
+		"id": "-1000006131",
+		"key": "enc_cub_noherb",
+		"en|ch|tc|kr": "Çantanı karıştırıyorsun — tek bir ot bile yok. Yavru sıvışıyor."
+	},
+	{
+		"id": "-1000006132",
+		"key": "enc_festival",
+		"en|ch|tc|kr": "Fenerler {0} sokaklarını dolduruyor: şehir kuruluş gününü kutluyor. Şenliğe katılmak {1:#,##0} [icon:zm_lingshi] tutuyor."
+	},
+	{
+		"id": "-1000006133",
+		"key": "enc_festival_o1",
+		"en|ch|tc|kr": "Şenliğe katıl"
+	},
+	{
+		"id": "-1000006134",
+		"key": "enc_festival_o2",
+		"en|ch|tc|kr": "Bugün değil"
+	},
+	{
+		"id": "-1000006135",
+		"key": "enc_festival_r",
+		"en|ch|tc|kr": "İçiyor, gülüyor ve gece göğüne bir fener bırakıyorsun. (+{0} ruh hâli, şehir halkı seni daha çok seviyor)"
+	},
+	{
+		"id": "-1000006025",
+		"key": "town_tax_help",
+		"en|ch|tc|kr": "Her ay şehirde kalan her NPC bütçeye vergi öder ve handa dinlenir (HP/MP/SP dolu).\n- Ödeyemeyen bir NPC şehri terk eder ve efendiden nefret eder (-5).\n- Vergi bir NPC'nin parasının %1'inin üstündeyse: NPC efendiden hoşlanmaz (ayda -1); %0,1'in altındaysa: NPC efendiyi sever (ayda +1).\n- Oyuncu, şehrin koruduğu bir binaya girerken öder (gizlice girmek bir muhafızla kavga başlatabilir); şehir muhafızları hiçbir şey ödemez.\nDaha yüksek vergi = daha çok bütçe (binalar, muhafız maaşı, büyük şehre yükseltme) ama daha az ve daha öfkeli sakin."
+	},
+	{
+		"id": "-1000006095",
+		"key": "loan_err_off",
+		"en|ch|tc|kr": "Banka kredileri S&M ayarlarında kapalı."
+	},
+	{
+		"id": "-1000006150",
+		"key": "wanted_title",
+		"en|ch|tc|kr": "Ödül"
+	},
+	{
+		"id": "-1000006151",
+		"key": "wanted_post",
+		"en|ch|tc|kr": "Ödül koy"
+	},
+	{
+		"id": "-1000006310",
+		"key": "wanted_post_list",
+		"en|ch|tc|kr": "Ödül koy"
+	},
+	{
+		"id": "-1000006152",
+		"key": "wanted_list",
+		"en|ch|tc|kr": "Aranan listesi"
+	},
+	{
+		"id": "-1000006153",
+		"key": "wanted_post_desc",
+		"en|ch|tc|kr": "Aranıyor: {0} (derece {1}), ödülü koyan {2}"
+	},
+	{
+		"id": "-1000006154",
+		"key": "wanted_post_budget",
+		"en|ch|tc|kr": "Şehir bütçesi: {0:#,##0} — en düşük ödül: {1:#,##0}"
+	},
+	{
+		"id": "-1000006155",
+		"key": "wanted_reward",
+		"en|ch|tc|kr": "Ödül"
+	},
+	{
+		"id": "-1000006156",
+		"key": "wanted_post_rule",
+		"en|ch|tc|kr": "Ödül şimdi şehir bütçesinden çıkar (seçilen ayların ücretiyle). Onu alan hedefi avlar; daha yüksek ödüller avın daha erken gelmesini sağlar. Süresi dolana kadar alınmazsa (ya da hedef başka şekilde ölürse): ödül iade edilir."
+	},
+	{
+		"id": "-1000006157",
+		"key": "wanted_posted",
+		"en|ch|tc|kr": "{0} için aranıyor ilanı şehir kapısına çakılıyor."
+	},
+	{
+		"id": "-1000006158",
+		"key": "wanted_err_off",
+		"en|ch|tc|kr": "Ödüller S&M ayarlarında kapalı."
+	},
+	{
+		"id": "-1000006159",
+		"key": "wanted_err_target",
+		"en|ch|tc|kr": "Bu hedef aranan ilan edilemez."
+	},
+	{
+		"id": "-1000006160",
+		"key": "wanted_err_already",
+		"en|ch|tc|kr": "Bu şehir onun başına zaten ödül koymuş."
+	},
+	{
+		"id": "-1000006161",
+		"key": "wanted_err_min",
+		"en|ch|tc|kr": "Ödül en düşük miktarın altında."
+	},
+	{
+		"id": "-1000006162",
+		"key": "wanted_err_budget",
+		"en|ch|tc|kr": "Şehir bütçesi çok küçük."
+	},
+	{
+		"id": "-1000006163",
+		"key": "wanted_on_player",
+		"en|ch|tc|kr": "{0} şehrinin her kapısında bir ilan dalgalanıyor: senin portren ve {1:#,##0} [icon:zm_lingshi] ödül. Ödül avcıları gelecek."
+	},
+	{
+		"id": "-1000006164",
+		"key": "wanted_ambush",
+		"en|ch|tc|kr": "\"{0} kafan için {1:#,##0} [icon:zm_lingshi] ödüyor. Kişisel değil.\" Ödül avcısı yolunu kesiyor."
+	},
+	{
+		"id": "-1000006166",
+		"key": "wanted_ambush_o2",
+		"en|ch|tc|kr": "Adımı temizlemek için şehre öde ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006167",
+		"key": "wanted_done",
+		"en|ch|tc|kr": "{0}, {1} kişisini alaşağı etti. {2:#,##0} [icon:zm_lingshi] ödülün ödendi."
+	},
+	{
+		"id": "-1000006168",
+		"key": "wanted_list_desc",
+		"en|ch|tc|kr": "Aranan listesi: ödülü görmek için bir portreye tıkla. Ödülünü almak için aranan birimi bir savaşta öldür."
+	},
+	{
+		"id": "-1000006169",
+		"key": "wanted_none",
+		"en|ch|tc|kr": "Şu an kimse aranmıyor."
+	},
+	{
+		"id": "-1000006170",
+		"key": "wanted_line",
+		"en|ch|tc|kr": "{0} (derece {1}) — {2:#,##0} — {3} ({4} ay kaldı)"
+	},
+	{
+		"id": "-1000006171",
+		"key": "log_wanted_post",
+		"en|ch|tc|kr": "{0}, {1} kişisinin başına {2:#,##0} ödül koydu."
+	},
+	{
+		"id": "-1000006172",
+		"key": "log_wanted_claimed",
+		"en|ch|tc|kr": "{0}, {1} kişisinin başındaki {2:#,##0} ödülü aldı."
+	},
+	{
+		"id": "-1000006173",
+		"key": "log_wanted_expired",
+		"en|ch|tc|kr": "{0} için konan ödülün süresi doldu; {1:#,##0}, {2} hesabına geri döndü."
+	},
+	{
+		"id": "-1000006174",
+		"key": "log_wanted_dead",
+		"en|ch|tc|kr": "{0}, hiçbir avcı yakalayamadan öldü; {1:#,##0}, {2} hesabına geri döndü."
+	},
+	{
+		"id": "-1000006175",
+		"key": "log_wanted_cancel",
+		"en|ch|tc|kr": "{0} için konan ödül iptal edildi; {1:#,##0}, {2} hesabına geri döndü."
+	},
+	{
+		"id": "-1000006176",
+		"key": "log_wanted_cleared",
+		"en|ch|tc|kr": "Adını temizledin; ödül geri çekildi ({1:#,##0}, {2} hesabına geri döndü)."
+	},
+	{
+		"id": "-1000006177",
+		"key": "log_wanted_failed",
+		"en|ch|tc|kr": "{0}, {1} peşine düştü ve başarısız oldu."
+	},
+	{
+		"id": "-1000006178",
+		"key": "log_wanted_ambush",
+		"en|ch|tc|kr": "Ödül avcısı {0} sana pusu kurdu (arayan: {1})."
+	},
+	{
+		"id": "-1000006179",
+		"key": "log_wanted_player_claimed",
+		"en|ch|tc|kr": "{0} kişisini öldürdün ve {2} tarafından konan {1:#,##0} ödülü aldın."
+	},
+	{
+		"id": "-1000006180",
+		"key": "wanted_detail",
+		"en|ch|tc|kr": "Ödül {0:#,##0} — {1} (koyan {2}) — {3} ay kaldı"
+	},
+	{
+		"id": "-1000006190",
+		"key": "taoistMonthLogTitle",
+		"en|ch|tc|kr": "Taoist"
+	},
+	{
+		"id": "-1000006191",
+		"key": "secl_SpiritVein",
+		"en|ch|tc|kr": "Kayaların derinlerinde bir ruh damarı uyanıyor, qi'si sis kadar yoğun. Onu emmek {0} yıl sürer (kalan ömür: {1} yıl). İnzivaya çekilinsin mi?"
+	},
+	{
+		"id": "-1000006192",
+		"key": "secl_Inheritance",
+		"en|ch|tc|kr": "Çökmüş bir duvarın ardında çoktan göçüp gitmiş bir ustanın mağarası var, mirası yeşim levhalara mühürlenmiş. Onu kavramak {0} yıl sürer (kalan ömür: {1} yıl). İnzivaya çekilinsin mi?"
+	},
+	{
+		"id": "-1000006193",
+		"key": "secl_OldTree",
+		"en|ch|tc|kr": "Kadim bir ağaç mevsimlerin Dao'suyla uğulduyor. Altında {0} yıl oturmak temelini sağlamlaştırabilir (kalan ömür: {1} yıl). İnzivaya çekilinsin mi?"
+	},
+	{
+		"id": "-1000006194",
+		"key": "secl_HeartDemon",
+		"en|ch|tc|kr": "Düşüncelerin bükülüyor; yendiklerinin yüzleri bilinç denizinde yükseliyor. Bir kalp iblisi! Oturup onunla savaşmaktan başka çaren yok. Bu {0} yıl sürebilir."
+	},
+	{
+		"id": "-1000006195",
+		"key": "secl_TimeRealm",
+		"en|ch|tc|kr": "Işıldayan bir yarıktan geçiyorsun. İçeride yalnızca birkaç gün geçmiş gibi... ama dışarı çıktığında dünyada {0} yıl geçmiş."
+	},
+	{
+		"id": "-1000006196",
+		"key": "secl_warn_life",
+		"en|ch|tc|kr": "<color=#ff4040>Uyarı: bu, kalan ömründen ({0} yıl) daha uzun!</color>"
+	},
+	{
+		"id": "-1000006197",
+		"key": "secl_o1",
+		"en|ch|tc|kr": "İnzivaya çekil ({0} yıl)"
+	},
+	{
+		"id": "-1000006198",
+		"key": "secl_o2",
+		"en|ch|tc|kr": "Şimdi değil"
+	},
+	{
+		"id": "-1000006199",
+		"key": "secl_forced_o1",
+		"en|ch|tc|kr": "..."
+	},
+	{
+		"id": "-1000006200",
+		"key": "secl_end_o1",
+		"en|ch|tc|kr": "İnzivadan çık"
+	},
+	{
+		"id": "-1000006201",
+		"key": "secl_name_SpiritVein",
+		"en|ch|tc|kr": "Ruh damarı"
+	},
+	{
+		"id": "-1000006202",
+		"key": "secl_name_Inheritance",
+		"en|ch|tc|kr": "Kadim miras"
+	},
+	{
+		"id": "-1000006203",
+		"key": "secl_name_OldTree",
+		"en|ch|tc|kr": "Kadim ağaç"
+	},
+	{
+		"id": "-1000006204",
+		"key": "secl_name_HeartDemon",
+		"en|ch|tc|kr": "Kalp iblisi"
+	},
+	{
+		"id": "-1000006205",
+		"key": "secl_name_TimeRealm",
+		"en|ch|tc|kr": "Zaman yarığı"
+	},
+	{
+		"id": "-1000006206",
+		"key": "secl_res_SpiritVein",
+		"en|ch|tc|kr": "Ruh damarı kuruyor; qi'si artık senin."
+	},
+	{
+		"id": "-1000006207",
+		"key": "secl_res_Inheritance",
+		"en|ch|tc|kr": "Ustanın mirası kalbine kazındı (Yetenek arttı). Mağarada ayrıca şunu buluyorsun: {0}."
+	},
+	{
+		"id": "-1000006208",
+		"key": "secl_res_OldTree",
+		"en|ch|tc|kr": "Temelin sağlamlaştı: {1} +{0}."
+	},
+	{
+		"id": "-1000006209",
+		"key": "secl_res_HeartDemon_win",
+		"en|ch|tc|kr": "Kalp iblisini yarıp geçiyorsun. Dao kalbin hiç olmadığı kadar sağlam (Yetenek +3, Şans +1)."
+	},
+	{
+		"id": "-1000006210",
+		"key": "secl_res_HeartDemon_lose",
+		"en|ch|tc|kr": "Kalp iblisi kovuldu ama gelişimini kemirdi (-{0:#,##0} deneyim)."
+	},
+	{
+		"id": "-1000006211",
+		"key": "secl_res_TimeRealm",
+		"en|ch|tc|kr": "Yarıktan geri getirdiğin: {0}."
+	},
+	{
+		"id": "-1000006212",
+		"key": "secl_summary",
+		"en|ch|tc|kr": "İnzivada geçen yıllar: {0}\nKazanılan deneyim: {1:#,##0}\nDünyadaki fiyatlar: +%{2}\nVefat eden dostlar: {3}\nAilende doğumlar: {4}\nYaş: {5} (kalan ömür: {6} yıl)"
+	},
+	{
+		"id": "-1000006213",
+		"key": "log_secl_start",
+		"en|ch|tc|kr": "İnzivaya çekildi ({0}, {1} yıl)"
+	},
+	{
+		"id": "-1000006214",
+		"key": "log_secl_end",
+		"en|ch|tc|kr": "{1} yıl sonra inzivadan çıktı ({0}), +{2:#,##0} deneyim"
+	},
+	{
+		"id": "-1000006215",
+		"key": "log_secl_declined",
+		"en|ch|tc|kr": "Bir inzivayı reddetti ({0})"
+	},
+	{
+		"id": "-1000006216",
+		"key": "family_birth",
+		"en|ch|tc|kr": "Müjde! {0} çocuğunu dünyaya getirdi. {1} yıl sonra çocuk gelişim yoluna adım atacak yaşa gelecek."
+	},
+	{
+		"id": "-1000006217",
+		"key": "family_birth_o1",
+		"en|ch|tc|kr": "Harika!"
+	},
+	{
+		"id": "-1000006218",
+		"key": "family_grown",
+		"en|ch|tc|kr": "Bugün on altı yaşındayım. Senin gibi gelişim yolunda yürümeme izin ver!"
+	},
+	{
+		"id": "-1000006219",
+		"key": "family_grown_o1",
+		"en|ch|tc|kr": "Git ve aileyi gururlandır."
+	},
+	{
+		"id": "-1000006220",
+		"key": "family_btn",
+		"en|ch|tc|kr": "Aile"
+	},
+	{
+		"id": "-1000006257",
+		"key": "fund_button",
+		"en|ch|tc|kr": "Aile"
+	},
+	{
+		"id": "-1000006221",
+		"key": "family_title",
+		"en|ch|tc|kr": "{0} ailesi"
+	},
+	{
+		"id": "-1000006222",
+		"key": "family_parents",
+		"en|ch|tc|kr": "Ebeveynler: {0}"
+	},
+	{
+		"id": "-1000006223",
+		"key": "family_spouse",
+		"en|ch|tc|kr": "Dao yoldaşı: {0}"
+	},
+	{
+		"id": "-1000006224",
+		"key": "family_children",
+		"en|ch|tc|kr": "Çocuklar: {0}"
+	},
+	{
+		"id": "-1000006225",
+		"key": "family_unborn",
+		"en|ch|tc|kr": "Büyüyen bir çocuk ({0} yıl sonra reşit olur)"
+	},
+	{
+		"id": "-1000006226",
+		"key": "family_siblings",
+		"en|ch|tc|kr": "Kardeşler: {0}"
+	},
+	{
+		"id": "-1000006227",
+		"key": "family_dead",
+		"en|ch|tc|kr": " (merhum)"
+	},
+	{
+		"id": "-1000006228",
+		"key": "log_family_married",
+		"en|ch|tc|kr": "{0} ve {1} Dao yoldaşı oldu"
+	},
+	{
+		"id": "-1000006229",
+		"key": "log_family_birth",
+		"en|ch|tc|kr": "{0} ve {1} bir çocuk sahibi oldu"
+	},
+	{
+		"id": "-1000006230",
+		"key": "log_family_grown",
+		"en|ch|tc|kr": "{1} ve {2} çocuğu {0} reşit oldu"
+	},
+	{
+		"id": "-1000006231",
+		"key": "log_family_revenge",
+		"en|ch|tc|kr": "{0}, {1} kişisini öldürdüğün için başına ödül koydu ({2})"
+	},
+	{
+		"id": "-1000006244",
+		"key": "family_inherit",
+		"en|ch|tc|kr": "Ömrün tükeniyor. Son nefesinden önce mirasını torunlarından birine devredebilir ve onunla oynamaya devam edebilirsin.\nO senin eşyalarını, borçlarını ve bağlarını alır (dostluklar yarı sıcaklıkta, düşmanlıklar tam); itibarın, makamların ve başındaki ödüller seninle birlikte ölür."
+	},
+	{
+		"id": "-1000006245",
+		"key": "family_inherit_o",
+		"en|ch|tc|kr": "{0} kişisine devret ({1} yaş, {2})"
+	},
+	{
+		"id": "-1000006246",
+		"key": "family_inherit_no",
+		"en|ch|tc|kr": "Yolculuğum burada bitsin"
+	},
+	{
+		"id": "-1000006247",
+		"key": "family_inherited",
+		"en|ch|tc|kr": "{0} göğe ve yere döndü. {1} mirası devralıyor: ailenin {2}. kuşağı gelişim yolunda yürüyor."
+	},
+	{
+		"id": "-1000006248",
+		"key": "family_inherited_o1",
+		"en|ch|tc|kr": "Devam et"
+	},
+	{
+		"id": "-1000006249",
+		"key": "log_family_inherit",
+		"en|ch|tc|kr": "{0} vefat etti; {1} mirası devraldı ({2}. kuşak)"
+	},
+	{
+		"id": "-1000006250",
+		"key": "log_npc_fortune",
+		"en|ch|tc|kr": "{0} bir talihle karşılaştı ve gelişimde ilerledi"
+	},
+	{
+		"id": "-1000006251",
+		"key": "log_npc_inheritance",
+		"en|ch|tc|kr": "{0} kadim bir miras buldu ve gelişimde büyük bir sıçrama yaptı"
+	},
+	{
+		"id": "-1000006252",
+		"key": "skip_progress",
+		"en|ch|tc|kr": "Zaman geçiyor... {0} / {1} ay (Yıl {2}, Ay {3})"
+	},
+	{
+		"id": "-1000006253",
+		"key": "family_inherit_skills",
+		"en|ch|tc|kr": "{0} önünde diz çöküyor. Tekniklerin ne olacak?"
+	},
+	{
+		"id": "-1000006254",
+		"key": "family_inherit_skills_keep",
+		"en|ch|tc|kr": "Tekniklerimi aktar"
+	},
+	{
+		"id": "-1000006255",
+		"key": "family_inherit_skills_own",
+		"en|ch|tc|kr": "{0} kendi tekniklerini korusun"
+	},
+	{
+		"id": "-1000006256",
+		"key": "log_wanted_heir",
+		"en|ch|tc|kr": "{0} için konan ödül ({1:#,##0}) onun ölümüyle sona erdi; ödül {2} hesabına geri döndü."
+	},
+	{
+		"id": "-1000006258",
+		"key": "fund_title",
+		"en|ch|tc|kr": "{0} hanesi ({1}. kuşak)"
+	},
+	{
+		"id": "-1000006259",
+		"key": "fund_members",
+		"en|ch|tc|kr": "Üyeler: {0} yetişkin, {1} çocuk"
+	},
+	{
+		"id": "-1000006260",
+		"key": "fund_upkeep",
+		"en|ch|tc|kr": "Geçim gideri: ayda {0:#,##0} (üyeler {1:#,##0}, çocuklar {2:#,##0})"
+	},
+	{
+		"id": "-1000006261",
+		"key": "fund_year",
+		"en|ch|tc|kr": "Bu yıl: ödenen {0:#,##0}, ödenmeyen {1:#,##0}; hediyeler {2:#,##0} taş ve {3} eşya; {4} eşya geri alındı"
+	},
+	{
+		"id": "-1000006262",
+		"key": "fund_stored",
+		"en|ch|tc|kr": "Banka deposundaki hediye eşyalar: {0}"
+	},
+	{
+		"id": "-1000006263",
+		"key": "fund_last",
+		"en|ch|tc|kr": "Son olaylar:"
+	},
+	{
+		"id": "-1000006264",
+		"key": "fund_when",
+		"en|ch|tc|kr": "Y{0} A{1}: "
+	},
+	{
+		"id": "-1000006265",
+		"key": "fund_entry_Upkeep",
+		"en|ch|tc|kr": "geçim gideri ödendi {1:#,##0}"
+	},
+	{
+		"id": "-1000006266",
+		"key": "fund_entry_Unpaid",
+		"en|ch|tc|kr": "geçim gideri ödenmedi {1:#,##0}: aile üzgün"
+	},
+	{
+		"id": "-1000006267",
+		"key": "fund_entry_GiftStones",
+		"en|ch|tc|kr": "{0}, {1:#,##0} [icon:zm_lingshi] getirdi"
+	},
+	{
+		"id": "-1000006268",
+		"key": "fund_entry_GiftItem",
+		"en|ch|tc|kr": "{0}, {2} getirdi"
+	},
+	{
+		"id": "-1000006269",
+		"key": "fund_entry_Used",
+		"en|ch|tc|kr": "{0}, depodan {2} aldı"
+	},
+	{
+		"id": "-1000006270",
+		"key": "fund_help",
+		"en|ch|tc|kr": "Her ay hane (yoldaş, yetişkin torunlar, çocuklar) dereceye göre ruh taşına mal olur; önce senin paranla, sonra banka deposundaki taşlarla ödenir. Ödenmeyen geçim gideri tüm üyeleri üzer.\nArada bir bir üye banka deposuna ruh taşı ya da değerli bir eşya getirir; ihtiyaç içindeki bir üye bu hediyelerden birini geri de alabilir."
+	},
+	{
+		"id": "-1000006271",
+		"key": "fund_tree",
+		"en|ch|tc|kr": "Soy ağacı"
+	},
+	{
+		"id": "-1000006272",
+		"key": "log_family_unpaid",
+		"en|ch|tc|kr": "Hane geçim gideri ödenmedi ({0:#,##0}): aile üzgün."
+	},
+	{
+		"id": "-1000006273",
+		"key": "log_family_gift_stones",
+		"en|ch|tc|kr": "{0}, aile deposuna {1:#,##0} [icon:zm_lingshi] getirdi."
+	},
+	{
+		"id": "-1000006274",
+		"key": "log_family_gift_item",
+		"en|ch|tc|kr": "{0}, aile deposuna {1} getirdi."
+	},
+	{
+		"id": "-1000006275",
+		"key": "log_family_used",
+		"en|ch|tc|kr": "{0} sıkıntıdaydı ve aile deposundan {1} aldı."
+	},
+	{
+		"id": "-1000006276",
+		"key": "secl_interrupted",
+		"en|ch|tc|kr": "İnzivan {0} ay sonra kesildi: dünyada bir şeyin sana ihtiyacı var."
+	},
+	{
+		"id": "-1000006277",
+		"key": "log_story_end",
+		"en|ch|tc|kr": "\"{0}\" hikâyesi sona erdi: {1}."
+	},
+	{
+		"id": "-1000006278",
+		"key": "log_story_item",
+		"en|ch|tc|kr": "Alındı: {0}."
+	},
+	{
+		"id": "-1000006279",
+		"key": "log_story_gift",
+		"en|ch|tc|kr": "{0} sana {1} gönderdi."
+	},
+	{
+		"id": "-1000006280",
+		"key": "log_story_benefactor",
+		"en|ch|tc|kr": "{0} başındaki ödülü ödedi."
+	},
+	{
+		"id": "-1000006281",
+		"key": "log_story_tea",
+		"en|ch|tc|kr": "{0} sana çay ve kek gönderdi (ruh hâli yükseldi)."
+	},
+	{
+		"id": "-1000006282",
+		"key": "log_story_lesson",
+		"en|ch|tc|kr": "Shi Nine'nin dersi, ailede kuşaktan kuşağa aktarıldı (+1 temel)."
+	},
+	{
+		"id": "-1000006283",
+		"key": "log_story_ali",
+		"en|ch|tc|kr": "{0} reşit oldu."
+	},
+	{
+		"id": "-1000006284",
+		"key": "secl_name_Garden",
+		"en|ch|tc|kr": "Armut ağacı bahçesi"
+	},
+	{
+		"id": "-1000006285",
+		"key": "secl_res_Garden",
+		"en|ch|tc|kr": "Armut ağacının altında mevsimler nefes gibi geçti."
+	},
+	{
+		"id": "-1000006286",
+		"key": "log_score_start",
+		"en|ch|tc|kr": "S&M puanı {0:#,##0} P: yolculuk +{1} yetenek puanı ve +{2:#,##0} [icon:zm_lingshi] ile başlıyor."
+	},
+	{
+		"id": "-1000006287",
+		"key": "log_score_inherit",
+		"en|ch|tc|kr": "Kolay ayarlar ({1:#,##0} P): torun mirasın {0:#,##0} [icon:zm_lingshi] kadarını kaybetti."
+	},
+	{
+		"id": "-1000006288",
+		"key": "enc_heaven",
+		"en|ch|tc|kr": "Ak saçlı bir ölümsüz bulutların arasından çıkıyor: \"Seçtiğin zor yolda pek az kişi yürür. Sınavımı kabul eder misin?\""
+	},
+	{
+		"id": "-1000006289",
+		"key": "enc_heaven_o1",
+		"en|ch|tc|kr": "Sınavı kabul et"
+	},
+	{
+		"id": "-1000006291",
+		"key": "enc_heaven_win",
+		"en|ch|tc|kr": "Göksel sınavı geçtin: +{0:#,##0} deneyim ve {1}."
+	},
+	{
+		"id": "-1000006292",
+		"key": "enc_heaven_lose",
+		"en|ch|tc|kr": "Sınav çok zordu: {0:#,##0} HP kaybettin."
+	},
+	{
+		"id": "-1000006293",
+		"key": "log_date",
+		"en|ch|tc|kr": "Yıl {0}, Ay {1}"
+	},
+	{
+		"id": "-1000006294",
+		"key": "market_bo_h_item",
+		"en|ch|tc|kr": "Eşya"
+	},
+	{
+		"id": "-1000006295",
+		"key": "market_bo_h_count",
+		"en|ch|tc|kr": "Miktar"
+	},
+	{
+		"id": "-1000006296",
+		"key": "market_bo_h_price",
+		"en|ch|tc|kr": "Birim fiyat"
+	},
+	{
+		"id": "-1000006297",
+		"key": "market_bo_h_town",
+		"en|ch|tc|kr": "Şehir"
+	},
+	{
+		"id": "-1000006298",
+		"key": "market_bo_h_left",
+		"en|ch|tc|kr": "Kalan süre"
+	},
+	{
+		"id": "-1000006299",
+		"key": "market_bo_left",
+		"en|ch|tc|kr": "{0} ay"
+	},
+	{
+		"id": "-1000006300",
+		"key": "log_custom_destiny",
+		"en|ch|tc|kr": "{0} kader seçildi, S&M puanı -{1} P."
+	},
+	{
+		"id": "-1000006302",
+		"key": "family_tree_title",
+		"en|ch|tc|kr": "Torunlar"
+	},
+	{
+		"id": "-1000006304",
+		"key": "family_tree_young",
+		"en|ch|tc|kr": "{0} ({1}, reşit değil)"
+	},
+	{
+		"id": "-1000006305",
+		"key": "family_tree_more",
+		"en|ch|tc|kr": "ve dahası…"
+	},
+	{
+		"id": "-1000006306",
+		"key": "family_child_named",
+		"en|ch|tc|kr": "Çocuğun adı {0}."
+	},
+	{
+		"id": "-1000006307",
+		"key": "wanted_post_purse",
+		"en|ch|tc|kr": "Ruh taşların: {0:#,##0} — en düşük ödül: {1:#,##0}"
+	},
+	{
+		"id": "-1000006308",
+		"key": "wanted_post_rule_personal",
+		"en|ch|tc|kr": "Şimdi ödülün %{0}'ı kadar bir depozito (avcı için bloke edilir) ve ücreti (şehirde kalır) ödersin. Hedef öldürüldüğünde kalanını öldürene borçlanırsın: ödemeyen ilan sahibi şehir efendisi tarafından aranır. Süresi dolana kadar alınmazsa (ya da hedef başka şekilde ölürse): depozito geri gelir."
+	},
+	{
+		"id": "-1000006309",
+		"key": "wanted_err_money",
+		"en|ch|tc|kr": "Depozito ve ücret için yeterli ruh taşın yok."
+	},
+	{
+		"id": "-1000006311",
+		"key": "wanted_post_list_desc",
+		"en|ch|tc|kr": "Tanıdığın gelişimciler, en çok nefret edilenler önce: bir portreye, sonra \"Ödül koy\"a tıkla."
+	},
+	{
+		"id": "-1000006312",
+		"key": "wanted_post_none",
+		"en|ch|tc|kr": "Başına ödül koyabileceğin kimseyi tanımıyorsun."
+	},
+	{
+		"id": "-1000006313",
+		"key": "wanted_detail_personal",
+		"en|ch|tc|kr": "İlan sahibinin kesesinden: {0:#,##0} bloke, öldürmeden sonra {1:#,##0} borç"
+	},
+	{
+		"id": "-1000006314",
+		"key": "log_wanted_post_personal",
+		"en|ch|tc|kr": "{3}, {0} içinde {1} kişisinin başına {2:#,##0} ödül koydu (kendi kesesinden)."
+	},
+	{
+		"id": "-1000006315",
+		"key": "log_wanted_wounded",
+		"en|ch|tc|kr": "{0}, {1} kişisine yetişti; o da ağır yaralı halde kaçtı."
+	},
+	{
+		"id": "-1000006316",
+		"key": "log_wanted_hunter_died",
+		"en|ch|tc|kr": "Ödül avcısı {0}, {1} peşine düştü ve öldürüldü."
+	},
+	{
+		"id": "-1000006317",
+		"key": "log_wanted_poster_gone",
+		"en|ch|tc|kr": "{0} için ödül koyan artık yok: kalan {1:#,##0} kimse ödemeyecek."
+	},
+	{
+		"id": "-1000006318",
+		"key": "log_wanted_rest_paid",
+		"en|ch|tc|kr": "{0}, ödülün kalan {2:#,##0} kısmını {1} kişisine ödedi."
+	},
+	{
+		"id": "-1000006319",
+		"key": "log_wanted_defaulted",
+		"en|ch|tc|kr": "{0}, ödülün kalan {2:#,##0} kısmını {1} kişisine ödemedi; {3} efendisi bunu duyuyor."
+	},
+	{
+		"id": "-1000006320",
+		"key": "wanted_owe",
+		"en|ch|tc|kr": "{0}, {1} kişisini alaşağı etti ve ödülünün kalanı için geliyor: {2:#,##0} [icon:zm_lingshi]. Ödemezsen şehir efendisi başına ödül koyacak."
+	},
+	{
+		"id": "-1000006322",
+		"key": "wanted_owe_refuse",
+		"en|ch|tc|kr": "Reddet"
+	},
+	{
+		"id": "-1000006323",
+		"key": "wanted_unpaid",
+		"en|ch|tc|kr": "{0} kişisine {1}'in öldüğünün kanıtını getiriyorsun. {0} gözlerini kaçırıyor: \"Kalanı mı... {2:#,##0} [icon:zm_lingshi]? Zor zamanlar. Depozitoyu al ve buna şükret.\" {3} efendisi bunu duymaktan hoşlanmazdı."
+	},
+	{
+		"id": "-1000006324",
+		"key": "wanted_unpaid_o1",
+		"en|ch|tc|kr": "Şehir efendisine bildir"
+	},
+	{
+		"id": "-1000006325",
+		"key": "wanted_unpaid_o2",
+		"en|ch|tc|kr": "Zorla tahsil et"
+	},
+	{
+		"id": "-1000006326",
+		"key": "wanted_unpaid_o3",
+		"en|ch|tc|kr": "Boş ver"
+	},
+	{
+		"id": "-1000006327",
+		"key": "wanted_unpaid_reported",
+		"en|ch|tc|kr": "{1} efendisi seni dinliyor. Kısa süre sonra kapıda {0} yüzünü taşıyan bir ilan asılıyor."
+	},
+	{
+		"id": "-1000006328",
+		"key": "log_wanted_forgiven",
+		"en|ch|tc|kr": "{0} kişisinin {1:#,##0} borcunu bağışladın; bunu hatırlayacak."
+	},
+	{
+		"id": "-1000006329",
+		"key": "log_wanted_collected",
+		"en|ch|tc|kr": "{0} kişisinden zorla {1:#,##0} aldın."
+	},
+	{
+		"id": "-1000006330",
+		"key": "wanted_collected",
+		"en|ch|tc|kr": "Yenilen {0}, {2:#,##0} borcun {1:#,##0} kadarını teslim ediyor."
+	},
+	{
+		"id": "-1000006331",
+		"key": "wanted_collect_failed",
+		"en|ch|tc|kr": "{0} seni kovdu. Borç ödenmeden kalıyor."
+	},
+	{
+		"id": "-1000006332",
+		"key": "log_hunt_spotted_player",
+		"en|ch|tc|kr": "İzlendiğini hissediyorsun: {0}, {1} çevresinde pusuda, ayrılmanı bekliyor. Artık izini kaybetmeyecek."
+	},
+	{
+		"id": "-1000006333",
+		"key": "log_hunt_waits",
+		"en|ch|tc|kr": "{0}, {2} kişisini {1} içinde buldu ama orada saldırmaya cesaret edemiyor; {2}'in ayrılmasını bekliyor."
+	},
+	{
+		"id": "-1000006334",
+		"key": "town_law_intervene",
+		"en|ch|tc|kr": "{0}: \"{1} sokaklarında kan dökülmeyecek!\" Şehir efendisi ve muhafızlar {2} için araya giriyor."
+	},
+	{
+		"id": "-1000006335",
+		"key": "log_town_law",
+		"en|ch|tc|kr": "{0}: şehirde {1} kişisine saldırdın; şehir efendisi ve muhafızlar araya girdi. Şehir efendisi bunu unutmayacak."
+	},
+	{
+		"id": "-1000006336",
+		"key": "log_slicelife_level",
+		"en|ch|tc|kr": "Gündelik Hayat: {0}. seviye tamamlandı; sonraki seviye şimdi başlıyor."
+	},
+	{
+		"id": "-1000006337",
+		"key": "log_slicelife_locked",
+		"en|ch|tc|kr": "Gündelik Hayat: {0}. seviye tamamlandı; sonraki seviye {1}. yılda açılıyor."
+	},
+	{
+		"id": "-1000006338",
+		"key": "log_challenge_level",
+		"en|ch|tc|kr": "Meydan Okuma Ustası: {0}. seviye tamamlandı."
+	},
+	{
+		"id": "-1000006339",
+		"key": "log_slicelife_done",
+		"en|ch|tc|kr": "Gündelik Hayat: {0}. seviye tamamlandı, sonuncusu."
+	},
+	{
+		"id": "-1000006341",
+		"key": "wanted_months",
+		"en|ch|tc|kr": "İlan süresi (ay)"
+	},
+	{
+		"id": "-1000006342",
+		"key": "wanted_cost_town",
+		"en|ch|tc|kr": "Şimdiki maliyet: bütçeden {0:#,##0} (ödül {1:#,##0} bloke, ücret {2:#,##0})"
+	},
+	{
+		"id": "-1000006343",
+		"key": "wanted_cost_purse",
+		"en|ch|tc|kr": "Şimdiki maliyet: {0:#,##0} ruh taşı (depozito {1:#,##0}, ücret {2:#,##0})"
+	},
+	{
+		"id": "-1000006344",
+		"key": "wanted_post_rule_local",
+		"en|ch|tc|kr": "Ödül yalnızca {0} içinde geçerli: onu yalnızca orada bulunan bir gelişimci alabilir (orada yeterince güçlü ve istekli biri varsa ayda yaklaşık onda bir şans). Her yerde avlanmak için daha çok şehirde ilan ver. Ücret: ödülün %{1:0.#}'ı + ilan edilen her ay için %{2:0.#}."
+	},
+	{
+		"id": "-1000006345",
+		"key": "wanted_detail_taker",
+		"en|ch|tc|kr": "{0} tarafından alındı ({1} ay önce): izinde."
+	},
+	{
+		"id": "-1000006346",
+		"key": "wanted_detail_open",
+		"en|ch|tc|kr": "Açık: şehirden henüz kimse almadı."
+	},
+	{
+		"id": "-1000006347",
+		"key": "log_wanted_taken",
+		"en|ch|tc|kr": "{0}, {2} içinde {1} için koyduğun ödülü aldı."
+	},
+	{
+		"id": "-1000006348",
+		"key": "log_wanted_taken_on_player",
+		"en|ch|tc|kr": "{0}, {2} içinde senin başındaki ödülü aldı: bir avcı izinde."
+	},
+	{
+		"id": "-1000006349",
+		"key": "log_wanted_dropped",
+		"en|ch|tc|kr": "{0}, {1} ödülünden vazgeçti ({2}): yeniden açık."
+	},
+	{
+		"id": "-1000006350",
+		"key": "wanted_intel_button",
+		"en|ch|tc|kr": "Bilgi siparişi"
+	},
+	{
+		"id": "-1000006351",
+		"key": "wanted_intel_title",
+		"en|ch|tc|kr": "Bilgi siparişi"
+	},
+	{
+		"id": "-1000006352",
+		"key": "wanted_intel_desc",
+		"en|ch|tc|kr": "Şehrin muhbirleri bir gelişimciyi senin anlatabildiklerine göre arar. Yalnızca senin görebildiğini bilirler: hiç duyulmamış bir isim, akıl almaz bir âlem ya da hiç anlatılmamış ilgi alanları hiçbir şeyle eşleşmez. Herhangi biri için alanı boş bırak."
+	},
+	{
+		"id": "-1000006353",
+		"key": "wanted_intel_name",
+		"en|ch|tc|kr": "İsim"
+	},
+	{
+		"id": "-1000006354",
+		"key": "wanted_intel_keyword",
+		"en|ch|tc|kr": "Anahtar kelime (tarikat, açıklama)"
+	},
+	{
+		"id": "-1000006355",
+		"key": "wanted_intel_hobby",
+		"en|ch|tc|kr": "İlgi alanı"
+	},
+	{
+		"id": "-1000006356",
+		"key": "wanted_intel_trait",
+		"en|ch|tc|kr": "Özellik"
+	},
+	{
+		"id": "-1000006357",
+		"key": "wanted_intel_side",
+		"en|ch|tc|kr": "Yönelim"
+	},
+	{
+		"id": "-1000006358",
+		"key": "wanted_intel_realm",
+		"en|ch|tc|kr": "Âlem"
+	},
+	{
+		"id": "-1000006359",
+		"key": "wanted_intel_sex",
+		"en|ch|tc|kr": "Cinsiyet"
+	},
+	{
+		"id": "-1000006360",
+		"key": "wanted_intel_any",
+		"en|ch|tc|kr": "Herhangi"
+	},
+	{
+		"id": "-1000006361",
+		"key": "wanted_intel_righteous",
+		"en|ch|tc|kr": "Doğru yol"
+	},
+	{
+		"id": "-1000006362",
+		"key": "wanted_intel_neutral",
+		"en|ch|tc|kr": "Tarafsız"
+	},
+	{
+		"id": "-1000006363",
+		"key": "wanted_intel_demonic",
+		"en|ch|tc|kr": "Şeytani"
+	},
+	{
+		"id": "-1000006364",
+		"key": "wanted_intel_male",
+		"en|ch|tc|kr": "Erkek"
+	},
+	{
+		"id": "-1000006365",
+		"key": "wanted_intel_female",
+		"en|ch|tc|kr": "Kadın"
+	},
+	{
+		"id": "-1000006366",
+		"key": "wanted_intel_search",
+		"en|ch|tc|kr": "Ara ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006367",
+		"key": "wanted_intel_rule",
+		"en|ch|tc|kr": "Ücret şehre gider. Hakkında daha fazlasını satın almak için bulunan bir gelişimciye tıkla."
+	},
+	{
+		"id": "-1000006368",
+		"key": "wanted_intel_empty",
+		"en|ch|tc|kr": "Muhbirlere aranacak bir şey söyle."
+	},
+	{
+		"id": "-1000006369",
+		"key": "wanted_intel_none",
+		"en|ch|tc|kr": "Muhbirler eşleşen kimseyi bulamadı."
+	},
+	{
+		"id": "-1000006370",
+		"key": "wanted_intel_found",
+		"en|ch|tc|kr": "Muhbirler {0} gelişimci buldu (en yakınlar önce). Bilgi satın almak için birine tıkla."
+	},
+	{
+		"id": "-1000006371",
+		"key": "wanted_intel_shop",
+		"en|ch|tc|kr": "Muhbirler: satılık bilgiler"
+	},
+	{
+		"id": "-1000006372",
+		"key": "wanted_intel_buy_name",
+		"en|ch|tc|kr": "İsim ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006373",
+		"key": "wanted_intel_buy_realm",
+		"en|ch|tc|kr": "Âlem ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006374",
+		"key": "wanted_intel_buy_side",
+		"en|ch|tc|kr": "Yönelim, makam ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006375",
+		"key": "wanted_intel_buy_hobbies",
+		"en|ch|tc|kr": "İlgi alanları ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006376",
+		"key": "wanted_intel_buy_traits",
+		"en|ch|tc|kr": "Özellikler ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006377",
+		"key": "wanted_intel_buy_skills",
+		"en|ch|tc|kr": "Teknikler ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006378",
+		"key": "wanted_intel_buy_location",
+		"en|ch|tc|kr": "En son görüldüğü yer ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000006379",
+		"key": "wanted_intel_kind_name",
+		"en|ch|tc|kr": "ismi"
+	},
+	{
+		"id": "-1000006380",
+		"key": "wanted_intel_kind_realm",
+		"en|ch|tc|kr": "âlemi"
+	},
+	{
+		"id": "-1000006381",
+		"key": "wanted_intel_kind_side",
+		"en|ch|tc|kr": "yönelimi"
+	},
+	{
+		"id": "-1000006382",
+		"key": "wanted_intel_kind_hobbies",
+		"en|ch|tc|kr": "ilgi alanları"
+	},
+	{
+		"id": "-1000006383",
+		"key": "wanted_intel_kind_traits",
+		"en|ch|tc|kr": "özellikleri"
+	},
+	{
+		"id": "-1000006384",
+		"key": "wanted_intel_kind_skills",
+		"en|ch|tc|kr": "teknikleri"
+	},
+	{
+		"id": "-1000006385",
+		"key": "wanted_intel_kind_location",
+		"en|ch|tc|kr": "görüldüğü yer"
+	},
+	{
+		"id": "-1000006386",
+		"key": "wanted_intel_location",
+		"en|ch|tc|kr": "{0} en son {1} yakınında görüldü ({2}, {3}), senden {4} hücre uzakta."
+	},
+	{
+		"id": "-1000006387",
+		"key": "log_wanted_intel",
+		"en|ch|tc|kr": "Muhbirlerden {0} hakkında {1} bilgisini satın aldın ({2:#,##0} ruh taşı)."
+	},
+	{
+		"id": "-1000006388",
+		"key": "wanted_intel_sect",
+		"en|ch|tc|kr": "Tarikat (üyesi olduğu)"
+	},
+	{
+		"id": "-1000006389",
+		"key": "wanted_intel_place",
+		"en|ch|tc|kr": "Yer (şu an bulunduğu şehir / tarikat)"
+	},
+	{
+		"id": "-1000006390",
+		"key": "wanted_intel_shop_btn",
+		"en|ch|tc|kr": "Bilgi satın al"
+	},
+	{
+		"id": "-1000006391",
+		"key": "wanted_intel_shop_desc",
+		"en|ch|tc|kr": "Muhbirlerin {0} hakkında bildikleri (ruh taşların: {1:#,##0})"
+	},
+	{
+		"id": "-1000006392",
+		"key": "wanted_intel_known",
+		"en|ch|tc|kr": "Bilinen: {0}"
+	},
+	{
+		"id": "-1000006393",
+		"key": "wanted_intel_who",
+		"en|ch|tc|kr": "Gelişimci"
+	},
+	{
+		"id": "-1000006394",
+		"key": "wanted_intel_where",
+		"en|ch|tc|kr": "Yer ve yönelim"
+	},
+	{
+		"id": "-1000006395",
+		"key": "wanted_intel_fee_rule",
+		"en|ch|tc|kr": "Başka bir şehirde ya da tarikatta aramak x{0} tutar. En fazla {1} gelişimci, en yakınlar önce."
+	},
+	{
+		"id": "-1000006396",
+		"key": "wanted_intel_location_need_name",
+		"en|ch|tc|kr": "En son görüldüğü yer: önce ismini satın al"
+	},
+	{
+		"id": "-1000006397",
+		"key": "log_story_lost",
+		"en|ch|tc|kr": "\"{0}\" hikâyesi erken bitti: {1} artık yok."
+	},
+	{
+		"id": "-1000006398",
+		"key": "log_story_lost_anon",
+		"en|ch|tc|kr": "\"{0}\" hikâyesi erken bitti: kişilerinden biri artık yok."
+	},
+	{
+		"id": "-1000006399",
+		"key": "skip_stop",
+		"en|ch|tc|kr": "Dur"
+	},
+	{
+		"id": "-1000006400",
+		"key": "secl_stopped",
+		"en|ch|tc|kr": "{0} ay sonra kendi isteğinle inzivadan çıktın."
+	},
+	{
+		"id": "-1000006401",
+		"key": "coma_text",
+		"en|ch|tc|kr": "Bedenin pes ediyor. Düştüğün yerde yarı gömülü halde {0} ay baygın yatıyorsun; gelişimin yerinde kalıyor."
+	},
+	{
+		"id": "-1000006402",
+		"key": "coma_robbed",
+		"en|ch|tc|kr": "Sen uyurken biri keseni boşalttı: {0:#,##0} ruh taşı gitti."
+	},
+	{
+		"id": "-1000006403",
+		"key": "coma_o1",
+		"en|ch|tc|kr": "Uyan"
+	},
+	{
+		"id": "-1000006404",
+		"key": "log_coma",
+		"en|ch|tc|kr": "Yenildin: {0} ay koma, gelişim korundu."
+	},
+	{
+		"id": "-1000006405",
+		"key": "log_coma_robbed",
+		"en|ch|tc|kr": "Yenildin: {0} ay koma, gelişim korundu; {1:#,##0} ruh taşın çalındı."
+	},
+	{
+		"id": "-1000006406",
+		"key": "log_story_bounty",
+		"en|ch|tc|kr": "\"{0}\" hikâyesi: {1} başına ödül koydu."
+	},
+	{
+		"id": "-1000006407",
+		"key": "log_story_guided",
+		"en|ch|tc|kr": "Yıldırım kalıntısının rehberliği: bu yıldırım sınavı daha hafif çarptı."
+	},
+	{
+		"id": "-1000006408",
+		"key": "log_story_reborn",
+		"en|ch|tc|kr": "Yıldırım kalıntısı yeniden doğdu: {0}, bir dost."
+	},
+	{
+		"id": "-1000006409",
+		"key": "log_story_reborn_enemy",
+		"en|ch|tc|kr": "Yıldırım kalıntısı yeniden doğdu: yalanını hatırlayan {0}."
+	},
+	{
+		"id": "-1000006410",
+		"key": "log_story_avenge",
+		"en|ch|tc|kr": "{0} intikam yemini etti: seni yere seren {1} için bir ödül."
+	},
+	{
+		"id": "-1000006411",
+		"key": "log_story_manor",
+		"en|ch|tc|kr": "{0}: eski sokak yıkıldı, evin artık bir {1}."
+	},
+	{
+		"id": "-1000006412",
+		"key": "log_story_manor_garden",
+		"en|ch|tc|kr": "{0}: malikânenin arazisi eski sokağa yayıldı: ot bahçesi seviye {1}."
+	},
+	{
+		"id": "-1000006413",
+		"key": "log_story_manor_stones",
+		"en|ch|tc|kr": "{0}: eski sokağın arazisi senin için satıldı: {1:#,##0} ruh taşı."
+	},
+	{
+		"id": "-1000006414",
+		"key": "log_story_street_tax",
+		"en|ch|tc|kr": "{0}: eski sokak ev verginin %{1}'ini ödüyor."
+	},
+	{
+		"id": "-1000006415",
+		"key": "statsrc_const",
+		"en|ch|tc|kr": "Bünye"
+	},
+	{
+		"id": "-1000006416",
+		"key": "statsrc_body",
+		"en|ch|tc|kr": "Beden arıtma"
+	},
+	{
+		"id": "-1000006417",
+		"key": "statsrc_heart",
+		"en|ch|tc|kr": "Dao kalbi"
+	},
+	{
+		"id": "-1000006418",
+		"key": "statsrc_sense",
+		"en|ch|tc|kr": "Ruh duyusu"
+	},
+	{
+		"id": "-1000006419",
+		"key": "statsrc_merit",
+		"en|ch|tc|kr": "Erdem"
+	},
+	{
+		"id": "-1000006421",
+		"key": "statsrc_story",
+		"en|ch|tc|kr": "Hikâyeler"
+	},
+	{
+		"id": "-1000006422",
+		"key": "statsrc_title",
+		"en|ch|tc|kr": "Özel nitelikler ve kaynakları"
+	},
+	{
+		"id": "-1000006423",
+		"key": "statsrc_hint",
+		"en|ch|tc|kr": "Değer = temel + arıtmalar + kaynaklar (bünyeler, beden, Dao kalbi, ruh duyusu, erdem, zanaatkâr, hikâyeler, diğer modlar), sınırda kesilir."
+	},
+	{
+		"id": "-1000006424",
+		"key": "statsrc_base",
+		"en|ch|tc|kr": "temel {0}"
+	},
+	{
+		"id": "-1000006425",
+		"key": "statsrc_refine",
+		"en|ch|tc|kr": "arıtmalar {0}"
+	},
+	{
+		"id": "-1000006426",
+		"key": "statsrc_cut",
+		"en|ch|tc|kr": "{0} ile sınırlı"
+	},
+	{
+		"id": "-1000006427",
+		"key": "statsrc_resist_title",
+		"en|ch|tc|kr": "Dao of Creation durumları"
+	},
+	{
+		"id": "-1000006428",
+		"key": "statsrc_nodoc",
+		"en|ch|tc|kr": "Dao of Creation yüklü değil: durum yok."
+	},
+	{
+		"id": "-1000006429",
+		"key": "statsrc_resist",
+		"en|ch|tc|kr": "{0} {1}% (Taoist {2}%)"
+	},
+	{
+		"id": "-1000006430",
+		"key": "statsrc_resist_none",
+		"en|ch|tc|kr": "Durumlarına karşı direnç yok."
+	},
+	{
+		"id": "-1000006431",
+		"key": "statsrc_inflict",
+		"en|ch|tc|kr": "{2} darbe: {0} {1}% ({3} sn)"
+	},
+	{
+		"id": "-1000006432",
+		"key": "statsrc_inflict_none",
+		"en|ch|tc|kr": "Darbelerin durum uygulamıyor."
+	},
+	{
+		"id": "-1000006433",
+		"key": "status_Poison",
+		"en|ch|tc|kr": "Zehir"
+	},
+	{
+		"id": "-1000006434",
+		"key": "status_Paralyze",
+		"en|ch|tc|kr": "Felç"
+	},
+	{
+		"id": "-1000006435",
+		"key": "status_Burn",
+		"en|ch|tc|kr": "Yanık"
+	},
+	{
+		"id": "-1000006436",
+		"key": "status_Bleed",
+		"en|ch|tc|kr": "Kanama"
+	},
+	{
+		"id": "-1000006437",
+		"key": "status_Weaken",
+		"en|ch|tc|kr": "Zayıflatma"
+	},
+	{
+		"id": "-1000006438",
+		"key": "status_Knockback",
+		"en|ch|tc|kr": "Geri itme"
+	},
+	{
+		"id": "-1000006439",
+		"key": "status_Root",
+		"en|ch|tc|kr": "Kök salma"
+	},
+	{
+		"id": "-1000006440",
+		"key": "status_ArmorBreak",
+		"en|ch|tc|kr": "Zırh kırma"
+	},
+	{
+		"id": "-1000006441",
+		"key": "status_Stun",
+		"en|ch|tc|kr": "Sersemletme"
+	},
+	{
+		"id": "-1000006442",
+		"key": "status_Seal",
+		"en|ch|tc|kr": "Mühür"
+	},
+	{
+		"id": "-1000006443",
+		"key": "status_Blind",
+		"en|ch|tc|kr": "Körlük"
+	},
+	{
+		"id": "-1000006444",
+		"key": "statsrc_battle",
+		"en|ch|tc|kr": "Savaş: {0}"
+	},
+	{
+		"id": "-1000006445",
+		"key": "statsrc_res_part",
+		"en|ch|tc|kr": "{0} direnci {1}%"
+	},
+	{
+		"id": "-1000006446",
+		"key": "statsrc_top",
+		"en|ch|tc|kr": "{0}. seviyede: {1}"
+	},
+	{
+		"id": "-1000006447",
+		"key": "wardpill_n1",
+		"en|ch|tc|kr": "Panzehir Hapı"
+	},
+	{
+		"id": "-1000006448",
+		"key": "wardpill_n2",
+		"en|ch|tc|kr": "Ruh Sakinleştirme Hapı"
+	},
+	{
+		"id": "-1000006449",
+		"key": "wardpill_n3",
+		"en|ch|tc|kr": "Ayaz-Ateş Hapı"
+	},
+	{
+		"id": "-1000006450",
+		"key": "wardpill_desc1",
+		"en|ch|tc|kr": "Çantada taşınır: bir savaşta zehir ya da kanama sana isabet etmek üzereyken kendiliğinden yutulur; 60 sn boyunca onlara %60 direnç (Dao of Creation)."
+	},
+	{
+		"id": "-1000006451",
+		"key": "wardpill_desc2",
+		"en|ch|tc|kr": "Çantada taşınır: bir savaşta sersemletme, felç ya da mühür sana isabet etmek üzereyken kendiliğinden yutulur; 60 sn boyunca onlara %50 direnç (Dao of Creation)."
+	},
+	{
+		"id": "-1000006452",
+		"key": "wardpill_desc3",
+		"en|ch|tc|kr": "Çantada taşınır: bir savaşta yanık, üşüme ya da donma sana isabet etmek üzereyken kendiliğinden yutulur; 60 sn boyunca onlara %50 direnç (Dao of Creation)."
+	},
+	{
+		"id": "-1000006453",
+		"key": "log_ward_pill",
+		"en|ch|tc|kr": "{0} yutuldu: durumlarına {2} sn boyunca %{1} direnç."
+	},
+	{
+		"id": "-1000006454",
+		"key": "monst_trait_Swift",
+		"en|ch|tc|kr": "Çevik"
+	},
+	{
+		"id": "-1000006455",
+		"key": "monst_trait_Ironhide",
+		"en|ch|tc|kr": "Demir Deri"
+	},
+	{
+		"id": "-1000006456",
+		"key": "monst_trait_Burning",
+		"en|ch|tc|kr": "Yakıcı"
+	},
+	{
+		"id": "-1000006457",
+		"key": "monst_trait_Venomous",
+		"en|ch|tc|kr": "Zehirli"
+	},
+	{
+		"id": "-1000006458",
+		"key": "monst_trait_Frost",
+		"en|ch|tc|kr": "Ayaz"
+	},
+	{
+		"id": "-1000006460",
+		"key": "ach_title",
+		"en|ch|tc|kr": "Başarımlar"
+	},
+	{
+		"id": "-1000006467",
+		"key": "statsrc_achieve",
+		"en|ch|tc|kr": "Başarımlar"
+	},
+	{
+		"id": "-1000006461",
+		"key": "ach_button",
+		"en|ch|tc|kr": "Başarımlar: {0} açık (-{1} P)"
+	},
+	{
+		"id": "-1000006462",
+		"key": "ach_cost",
+		"en|ch|tc|kr": "Açık olanların maliyeti: -{0} P"
+	},
+	{
+		"id": "-1000006463",
+		"key": "ach_tier_name",
+		"en|ch|tc|kr": "{0} · Kademe {1}"
+	},
+	{
+		"id": "-1000006464",
+		"key": "ach_tier_cond",
+		"en|ch|tc|kr": "\"{0}\" başarımını {1} ya da daha zor zorlukta, en az {2} P S&M puanıyla bir kayıtta elde et."
+	},
+	{
+		"id": "-1000006465",
+		"key": "ach_resist",
+		"en|ch|tc|kr": "{0} direnci +{1} %"
+	},
+	{
+		"id": "-1000006466",
+		"key": "ach_stat_grade",
+		"en|ch|tc|kr": "{0} +{1} x âlem"
+	},
+	{
+		"id": "-1000006468",
+		"key": "log_achievements",
+		"en|ch|tc|kr": "Önceki oyunlardan {0} başarım bu hayatta geçerli (S&M puanı -{1} P)."
+	},
+	{
+		"id": "-1000006469",
+		"key": "log_story_disciples",
+		"en|ch|tc|kr": "{0} sana tarikatından {1} mürit gönderdi; ekibine katılıyorlar."
+	},
+	{
+		"id": "-1000006470",
+		"key": "log_story_hostile_town",
+		"en|ch|tc|kr": "{0} muhafızları şehrin düşmesine kimin izin verdiğini hatırlıyor: sana saldırıyorlar."
+	},
+	{
+		"id": "-1000006471",
+		"key": "log_story_spread",
+		"en|ch|tc|kr": "Kızıl Nilüfer yayılıyor: {0} onun egemenliğine giriyor (vergiler iki katı)."
+	},
+	{
+		"id": "-1000006472",
+		"key": "log_story_ruled",
+		"en|ch|tc|kr": "{0} şehrini Kızıl Nilüfer adına yönetiyorsun."
+	},
+	{
+		"id": "-1000006473",
+		"key": "log_story_oxfist",
+		"en|ch|tc|kr": "Sana \"Öküz Yumruğu\"nu bıraktı: {0}."
+	},
+	{
+		"id": "-1000006474",
+		"key": "log_story_rival_war",
+		"en|ch|tc|kr": "Rakibin {0}, bu şehir savaşında düşmanlara katılıyor."
+	},
+	{
+		"id": "-1000006475",
+		"key": "log_story_missed",
+		"en|ch|tc|kr": "\"{0}\" hikâyesi: gelmedin; o an sensiz geçti."
+	},
+	{
+		"id": "-1000006476",
+		"key": "log_story_disciple_uncle",
+		"en|ch|tc|kr": "{1} müridi {0} sana \"amca\" diyor."
+	},
+	{
+		"id": "-1000006477",
+		"key": "log_story_poisoned",
+		"en|ch|tc|kr": "\"{0}\" hikâyesi: ruh taşları zehirliydi; sağlığının ve HP'nin yarısını kaybediyorsun."
+	},
+	{
+		"id": "-1000006478",
+		"key": "ach_group_story",
+		"en|ch|tc|kr": "Taoist - Hikâyeler"
+	},
+	{
+		"id": "-1000006479",
+		"key": "ach_group_path",
+		"en|ch|tc|kr": "Taoist - Yollar"
+	},
+	{
+		"id": "-1000006480",
+		"key": "ach_own_story_first_n",
+		"en|ch|tc|kr": "Bir Varmış Bir Yokmuş"
+	},
+	{
+		"id": "-1000006481",
+		"key": "ach_own_story_first_c",
+		"en|ch|tc|kr": "Bir hikâyeyi bitir (herhangi bir son)."
+	},
+	{
+		"id": "-1000006482",
+		"key": "ach_own_story_line_n",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000006486",
+		"key": "ach_own_best_n",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000006483",
+		"key": "ach_own_story_line_c",
+		"en|ch|tc|kr": "\"{0}\" hikâyesini bitir (herhangi bir son)."
+	},
+	{
+		"id": "-1000006484",
+		"key": "ach_own_story_all_n",
+		"en|ch|tc|kr": "Anlatılan Tüm Masallar"
+	},
+	{
+		"id": "-1000006485",
+		"key": "ach_own_story_all_c",
+		"en|ch|tc|kr": "Tek bir kayıtta tüm hikâyeleri bitir (Q ve R yalnızca Dao of Creation ile sayılır)."
+	},
+	{
+		"id": "-1000006487",
+		"key": "ach_own_best_c",
+		"en|ch|tc|kr": "\"{1}\" hikâyesinin \"{0}\" sonuna ulaş."
+	},
+	{
+		"id": "-1000006488",
+		"key": "ach_own_endings_n",
+		"en|ch|tc|kr": "{0} Son"
+	},
+	{
+		"id": "-1000006489",
+		"key": "ach_own_endings_c",
+		"en|ch|tc|kr": "Tek bir kayıtta {0} hikâye sonuna ulaş."
+	},
+	{
+		"id": "-1000006490",
+		"key": "ach_own_craft_n",
+		"en|ch|tc|kr": "{0} Büyük Ustası"
+	},
+	{
+		"id": "-1000006491",
+		"key": "ach_own_craft_c",
+		"en|ch|tc|kr": "{0} zanaatında {1} rütbesine ulaş."
+	},
+	{
+		"id": "-1000006492",
+		"key": "ach_own_grand_artisan_n",
+		"en|ch|tc|kr": "Yüz Zanaat"
+	},
+	{
+		"id": "-1000006493",
+		"key": "ach_own_grand_artisan_c",
+		"en|ch|tc|kr": "Tüm zanaatların son rütbesine ulaş."
+	},
+	{
+		"id": "-1000006494",
+		"key": "ach_own_estate_first_n",
+		"en|ch|tc|kr": "Kendi Çatım"
+	},
+	{
+		"id": "-1000006495",
+		"key": "ach_own_estate_first_c",
+		"en|ch|tc|kr": "Bir şehirde ev sahibi ol."
+	},
+	{
+		"id": "-1000006496",
+		"key": "ach_own_estate_manor_n",
+		"en|ch|tc|kr": "Malikânenin Efendisi"
+	},
+	{
+		"id": "-1000006497",
+		"key": "ach_own_estate_manor_c",
+		"en|ch|tc|kr": "En yüksek seviyede bir eve sahip ol."
+	},
+	{
+		"id": "-1000006498",
+		"key": "ach_own_estate_three_n",
+		"en|ch|tc|kr": "Üç Yuva"
+	},
+	{
+		"id": "-1000006499",
+		"key": "ach_own_estate_three_c",
+		"en|ch|tc|kr": "3 eve sahip ol."
+	},
+	{
+		"id": "-1000006500",
+		"key": "ach_own_town_master_n",
+		"en|ch|tc|kr": "Şehir Efendisi"
+	},
+	{
+		"id": "-1000006501",
+		"key": "ach_own_town_master_c",
+		"en|ch|tc|kr": "Bir şehrin efendisi ol."
+	},
+	{
+		"id": "-1000006502",
+		"key": "ach_own_town_masters3_n",
+		"en|ch|tc|kr": "Üç Şehrin Efendisi"
+	},
+	{
+		"id": "-1000006503",
+		"key": "ach_own_town_masters3_c",
+		"en|ch|tc|kr": "Aynı anda 3 şehrin efendisi ol."
+	},
+	{
+		"id": "-1000006504",
+		"key": "ach_own_merit_first_n",
+		"en|ch|tc|kr": "Bir İyilik"
+	},
+	{
+		"id": "-1000006505",
+		"key": "ach_own_merit_first_c",
+		"en|ch|tc|kr": "Erdemin ilk seviyesine ulaş."
+	},
+	{
+		"id": "-1000006506",
+		"key": "ach_own_merit_max_n",
+		"en|ch|tc|kr": "Sınırsız Erdem"
+	},
+	{
+		"id": "-1000006507",
+		"key": "ach_own_merit_max_c",
+		"en|ch|tc|kr": "Erdemin son seviyesine ulaş."
+	},
+	{
+		"id": "-1000006508",
+		"key": "ach_own_constitution_n",
+		"en|ch|tc|kr": "Uyanmış Beden"
+	},
+	{
+		"id": "-1000006509",
+		"key": "ach_own_constitution_c",
+		"en|ch|tc|kr": "Özel bir bünyeyi uyandır."
+	},
+	{
+		"id": "-1000006510",
+		"key": "ach_own_constitutions_all_n",
+		"en|ch|tc|kr": "Sayısız Yolun Bedeni"
+	},
+	{
+		"id": "-1000006511",
+		"key": "ach_own_constitutions_all_c",
+		"en|ch|tc|kr": "Tüm özel bünyeleri uyandır."
+	},
+	{
+		"id": "-1000006512",
+		"key": "ach_own_family_gen3_n",
+		"en|ch|tc|kr": "Üçüncü Kuşak"
+	},
+	{
+		"id": "-1000006513",
+		"key": "ach_own_family_gen3_c",
+		"en|ch|tc|kr": "Torun olarak 3. kuşağa kadar devam et."
+	},
+	{
+		"id": "-1000006514",
+		"key": "ach_own_family_gen5_n",
+		"en|ch|tc|kr": "Çağların Klanı"
+	},
+	{
+		"id": "-1000006515",
+		"key": "ach_own_family_gen5_c",
+		"en|ch|tc|kr": "Torun olarak 5. kuşağa kadar devam et."
+	},
+	{
+		"id": "-1000006516",
+		"key": "ach_own_team5_n",
+		"en|ch|tc|kr": "Yoldaşlık"
+	},
+	{
+		"id": "-1000006517",
+		"key": "ach_own_team5_c",
+		"en|ch|tc|kr": "Ekibinde 5 üye olsun."
+	},
+	{
+		"id": "-1000006518",
+		"key": "family_pregnant",
+		"en|ch|tc|kr": "Hamile"
+	},
+	{
+		"id": "-1000006519",
+		"key": "family_pregnant_desc",
+		"en|ch|tc|kr": "Çocuk bekleniyor: doğuma kadar saldırı -%20, savunma -%15, maks HP -%10, maks MP -%10."
+	},
+	{
+		"id": "-1000006520",
+		"key": "family_pregnant_self",
+		"en|ch|tc|kr": "{0} kişisinden çocuk bekliyorsun. Yaklaşık {1} ay içinde doğacak; o zamana kadar gücün azalmış durumda."
+	},
+	{
+		"id": "-1000006521",
+		"key": "family_pregnant_news",
+		"en|ch|tc|kr": "Müjde! {0} senden çocuk bekliyor. Yaklaşık {1} ay içinde doğacak."
+	},
+	{
+		"id": "-1000006522",
+		"key": "family_birth_twins",
+		"en|ch|tc|kr": "Müjde! {0} ikiz dünyaya getirdi, senin çocuklarını. {1} yıl sonra gelişim yoluna adım atacak yaşa gelecekler."
+	},
+	{
+		"id": "-1000006523",
+		"key": "family_birth_self",
+		"en|ch|tc|kr": "{0} kişisinin çocuğunu dünyaya getirdin. {1} yıl sonra çocuk gelişim yoluna adım atacak yaşa gelecek."
+	},
+	{
+		"id": "-1000006524",
+		"key": "family_birth_self_twins",
+		"en|ch|tc|kr": "{0} kişisinden ikiz dünyaya getirdin. {1} yıl sonra gelişim yoluna adım atacak yaşa gelecekler."
+	},
+	{
+		"id": "-1000006525",
+		"key": "log_family_pregnant",
+		"en|ch|tc|kr": "{0}, {1} kişisinden çocuk bekliyor"
+	},
+	{
+		"id": "-1000006526",
+		"key": "log_family_twins",
+		"en|ch|tc|kr": "{0} ve {1} ikiz sahibi oldu"
+	},
+	{
+		"id": "-1000006527",
+		"key": "family_night_btn",
+		"en|ch|tc|kr": "Yakınlık"
+	},
+	{
+		"id": "-1000006528",
+		"key": "family_night_0",
+		"en|ch|tc|kr": "{0} ile şefkatli bir gece geçiriyorsun. Sıcaklık şafağa kadar aranızda kalıyor."
+	},
+	{
+		"id": "-1000006529",
+		"key": "family_night_1",
+		"en|ch|tc|kr": "Yorgunluk ikinizi de çekiştirse de geceyi {0} ile geçiriyorsun."
+	},
+	{
+		"id": "-1000006530",
+		"key": "family_night_2",
+		"en|ch|tc|kr": "{0} ile yatıyorsun ama ikiniz de bitkinsiniz; gece zevkten çok görev gibi."
+	},
+	{
+		"id": "-1000006531",
+		"key": "family_night_3",
+		"en|ch|tc|kr": "Yine {0} kişisinin yanına gidiyorsun ama bedenleriniz tükenmiş. {0} seni nazikçe itiyor: \"Dinlen, temelini mahvetmeden önce.\""
+	},
+	{
+		"id": "-1000006532",
+		"key": "family_night_pill",
+		"en|ch|tc|kr": "Önceden bir {0} yutmuştun."
+	},
+	{
+		"id": "-1000006533",
+		"key": "family_night_tired",
+		"en|ch|tc|kr": "Yorgunluk: {0} (saldırı, savunma ve dahası düştü; dinlendikçe geçer)."
+	},
+	{
+		"id": "-1000006535",
+		"key": "family_fatigue_1",
+		"en|ch|tc|kr": "Yorgun"
+	},
+	{
+		"id": "-1000006536",
+		"key": "family_fatigue_2",
+		"en|ch|tc|kr": "Bitkin"
+	},
+	{
+		"id": "-1000006537",
+		"key": "family_fatigue_3",
+		"en|ch|tc|kr": "Tükenmiş"
+	},
+	{
+		"id": "-1000006538",
+		"key": "family_fatigue_desc1",
+		"en|ch|tc|kr": "Art arda çok fazla gece. Saldırı, savunma ve maks MP -%5. Dinlendikçe geçer (ayda 2 puan)."
+	},
+	{
+		"id": "-1000006539",
+		"key": "family_fatigue_desc2",
+		"en|ch|tc|kr": "Tutkudan bitap. Saldırı, savunma, maks HP ve maks MP -%10. Dinlendikçe geçer (ayda 2 puan)."
+	},
+	{
+		"id": "-1000006540",
+		"key": "family_fatigue_desc3",
+		"en|ch|tc|kr": "Yaşam özü tükendi. Saldırı, savunma, maks HP ve maks MP -%20; gebe kalmak çok daha zor. Dinlendikçe geçer (ayda 2 puan)."
+	},
+	{
+		"id": "-1000006541",
+		"key": "family_pill_n1",
+		"en|ch|tc|kr": "Bahar Çiçeği Hapı"
+	},
+	{
+		"id": "-1000006542",
+		"key": "family_pill_n2",
+		"en|ch|tc|kr": "İkiz Nilüfer Hapı"
+	},
+	{
+		"id": "-1000006543",
+		"key": "family_pill_n3",
+		"en|ch|tc|kr": "Yüz Çocuk Hapı"
+	},
+	{
+		"id": "-1000006544",
+		"key": "family_pill_desc1",
+		"en|ch|tc|kr": "Bedeni gebeliğe hazırlayan hafif bir hap. Dao yoldaşınla geçen bir gecede kendiliğinden yutulur: gebelik şansı +%2. Partnerin olmayan bir kadına verilirse hakarettir; erkekler memnuniyetle alır."
+	},
+	{
+		"id": "-1000006545",
+		"key": "family_pill_desc2",
+		"en|ch|tc|kr": "Yin ve yang'ı uyumlu kılan rafine bir hap. Dao yoldaşınla geçen bir gecede kendiliğinden yutulur: gebelik şansı +%4. Partnerin olmayan bir kadına verilirse hakarettir; erkekler memnuniyetle alır."
+	},
+	{
+		"id": "-1000006546",
+		"key": "family_pill_desc3",
+		"en|ch|tc|kr": "Varis özleyen her klanın aradığı nadir bir hap. Dao yoldaşınla geçen bir gecede kendiliğinden yutulur: gebelik şansı +%6. Partnerin olmayan bir kadına verilirse hakarettir; erkekler memnuniyetle alır."
+	},
+	{
+		"id": "-1000006547",
+		"key": "family_gift_offended",
+		"en|ch|tc|kr": "{0} öfkeden kızarıyor: \"Beni ne sanıyorsun?!\" (yakınlık {1:+0;-0})"
+	},
+	{
+		"id": "-1000006548",
+		"key": "family_gift_man",
+		"en|ch|tc|kr": "{0} sırıtıp hapı cebine koyuyor: \"Ne düşünceli bir hediye, dostum!\" (yakınlık {1:+0;-0})"
+	},
+	{
+		"id": "-1000006549",
+		"key": "family_gift_partner",
+		"en|ch|tc|kr": "{0} kızarıyor, sonra gülümseyip hapı yenine saklıyor. (yakınlık {1:+0;-0})"
+	},
+	{
+		"id": "-1000006550",
+		"key": "log_family_fatigue",
+		"en|ch|tc|kr": "Bir gecenin ardından yorgunluk: {0}"
+	},
+	{
+		"id": "-1000006551",
+		"key": "log_family_pill",
+		"en|ch|tc|kr": "Geceden önce bir {0} yutuldu"
+	},
+	{
+		"id": "-1000006552",
+		"key": "family_life_intim",
+		"en|ch|tc|kr": "({0} yakınlığı: {1:+0;-0})"
+	},
+	{
+		"id": "-1000006611",
+		"key": "wanted_refuse_town",
+		"en|ch|tc|kr": "Ha! Burada, açıkta benim başıma ödül mü? Vahşi doğada ödül panosu yok. Bir şehre git: ödülü onun panosu alır ve beni yalnızca o şehir avlar."
+	},
+	{
+		"id": "-1000006612",
+		"key": "wanted_refuse_posted",
+		"en|ch|tc|kr": "{0} şehrinde başıma zaten bir fiyat konmuş. Onların panosu kişi başına bir ödül alır: alınmasını ya da süresinin dolmasını bekle."
+	},
+	{
+		"id": "-1000006613",
+		"key": "wanted_refuse_budget",
+		"en|ch|tc|kr": "Ödülümü {0} efendisi olarak hazinesinden ödeyecektin ama kafam {1:#,##0} ruh taşı istiyor (ödül ve pano ücreti), hazinede ise yalnızca {2:#,##0} var."
+	},
+	{
+		"id": "-1000006614",
+		"key": "wanted_refuse_purse",
+		"en|ch|tc|kr": "Kafam en az {0:#,##0} ruh taşı eder. İlan vermek için şimdi {1:#,##0} ödersin (avcının depozitosu ve {3} aylık pano ücreti), kesende ise yalnızca {2:#,##0} var. Daha zengin olunca gel."
+	},
+	{
+		"id": "-1000006615",
+		"key": "wanted_refuse_o1",
+		"en|ch|tc|kr": "Anlıyorum."
+	},
+	{
+		"id": "-1000006616",
+		"key": "hire_refuse_member",
+		"en|ch|tc|kr": "Zaten başka bir liderin sancağı altında yolculuk ediyorsun. Önce o ekipten ayrıl; sonra birlikte gitmeyi konuşuruz."
+	},
+	{
+		"id": "-1000006617",
+		"key": "hire_refuse_stones",
+		"en|ch|tc|kr": "Kılıcım bedava değil: sana katılmak için {0:#,##0} ruh taşı istiyorum, kesende ise yalnızca {1:#,##0} var. Gerçek bir dostun (yakınlık {2}+) peşinden karşılıksız giderim."
+	},
+	{
+		"id": "-1000006618",
+		"key": "hire_refuse_reputation",
+		"en|ch|tc|kr": "Adın henüz yeterince tanınmıyor: yalnızca {0:#,##0} ya da daha fazla itibarı olanları izlerim, sende {1:#,##0} var."
+	},
+	{
+		"id": "-1000006619",
+		"key": "hire_refuse_o1",
+		"en|ch|tc|kr": "Anlaşıldı."
+	},
+	{
+		"id": "-1000006620",
+		"key": "family_life_meal",
+		"en|ch|tc|kr": "{0} masaya buharı tüten bir tencere koyuyor ve ellerini yenine siliyor. \"Ruh otu yahnisi! Şey... otlar ruh otuydu. Sonra olanlar benimle ocak arasında kalsın.\""
+	},
+	{
+		"id": "-1000006621",
+		"key": "family_life_meal_o1",
+		"en|ch|tc|kr": "Cesurca tat"
+	},
+	{
+		"id": "-1000006622",
+		"key": "family_life_meal_o2",
+		"en|ch|tc|kr": "\"Ocak neden tütüyor?\""
+	},
+	{
+		"id": "-1000006623",
+		"key": "family_life_meal_o3",
+		"en|ch|tc|kr": "\"Ben handa yedim zaten.\""
+	},
+	{
+		"id": "-1000006624",
+		"key": "family_life_meal_taste",
+		"en|ch|tc|kr": "Bu... çıtır çıtır. Yahni çıtır olmamalı. {0} parlayan, umut dolu gözlerle çiğnemeni izliyor."
+	},
+	{
+		"id": "-1000006625",
+		"key": "family_life_meal_taste_o1",
+		"en|ch|tc|kr": "\"Nefis! Ev gibi kokuyor.\""
+	},
+	{
+		"id": "-1000006626",
+		"key": "family_life_meal_taste_o2",
+		"en|ch|tc|kr": "\"Dürüst olayım mı? Bu... ilginç.\""
+	},
+	{
+		"id": "-1000006627",
+		"key": "family_life_meal_honest",
+		"en|ch|tc|kr": "{0} gözlerini kısıyor. \"İlginç. Daha önce hiç görmediğin bir zehir gibi mi?\""
+	},
+	{
+		"id": "-1000006628",
+		"key": "family_life_meal_honest_o1",
+		"en|ch|tc|kr": "\"Daha önce hiç görmediğim bir hazine gibi!\""
+	},
+	{
+		"id": "-1000006629",
+		"key": "family_life_meal_honest_o2",
+		"en|ch|tc|kr": "\"...Zehir gibi, evet.\""
+	},
+	{
+		"id": "-1000006630",
+		"key": "family_life_meal_smoke",
+		"en|ch|tc|kr": "{0} hızla dönüyor. \"Pilav!\" Birlikte kurtarılabileni kurtarıyorsunuz: yarım tencere pilav ve kaşlarının çoğu."
+	},
+	{
+		"id": "-1000006631",
+		"key": "family_life_meal_smoke_o1",
+		"en|ch|tc|kr": "Gülün ve birlikte yemek yapın"
+	},
+	{
+		"id": "-1000006632",
+		"key": "family_life_meal_smoke_o2",
+		"en|ch|tc|kr": "Handan erişte al"
+	},
+	{
+		"id": "-1000006633",
+		"key": "family_life_meal_end_inn",
+		"en|ch|tc|kr": "{0} sana bakıyor. Sonra tencereye. Sonra yine sana. \"Han.\" İkinci akşam yemeğini tam bir sessizlik içinde yiyorsunuz."
+	},
+	{
+		"id": "-1000006634",
+		"key": "family_life_meal_end_home",
+		"en|ch|tc|kr": "{0} öyle parlıyor ki çıtırlığı neredeyse unutuyorsun. \"O zaman her gün yaparım!\" Dişlerin için endişeleniyorsun ve yine de gülümsüyorsun."
+	},
+	{
+		"id": "-1000006635",
+		"key": "family_life_meal_end_treasure",
+		"en|ch|tc|kr": "{0} kahkahayı burnundan kaçırıyor. \"Tatlı dilli. Ye o zaman, hazine avcısı.\" Kâseyi bitiriyorsun. Her çıtır parçasına kadar."
+	},
+	{
+		"id": "-1000006636",
+		"key": "family_life_meal_end_poison",
+		"en|ch|tc|kr": "Sessizlik. Sonra {0} tadıyor, boğuluyor ve kahkahayı basıyor. \"Tanrım, bu GERÇEKTEN zehir!\" Akşam yemeği ekmek ve kahkaha."
+	},
+	{
+		"id": "-1000006637",
+		"key": "family_life_meal_end_together",
+		"en|ch|tc|kr": "Yan yana yemek yapıyorsunuz, dirsekler çarpışıyor, her yer un. Yemek geç geliyor, sade ve aylardır yediğin en güzeli."
+	},
+	{
+		"id": "-1000006638",
+		"key": "family_life_meal_end_noodles",
+		"en|ch|tc|kr": "Kapı eşiğinde handan alınan erişteyi yiyorsunuz. {0} tek kelime etmeden kâsendeki yumurtayı çalıyor. Adil."
+	},
+	{
+		"id": "-1000006639",
+		"key": "family_life_quarrel",
+		"en|ch|tc|kr": "{0} avluyu çok gürültülü süpürüyor. Çok, çok gürültülü. Merhaba dediğinde onun yerine süpürge cevap veriyor."
+	},
+	{
+		"id": "-1000006640",
+		"key": "family_life_quarrel_o1",
+		"en|ch|tc|kr": "\"Ben... bir şey mi yaptım?\""
+	},
+	{
+		"id": "-1000006641",
+		"key": "family_life_quarrel_o2",
+		"en|ch|tc|kr": "Gelişim odasına sıvış"
+	},
+	{
+		"id": "-1000006642",
+		"key": "family_life_quarrel_what",
+		"en|ch|tc|kr": "\"Bir şey mi yaptın? HİÇBİR ŞEY yapmadın. Üç ay. Tek bir mektup bile yok. Tavuklarla seninle konuştuğumdan daha çok konuştum.\""
+	},
+	{
+		"id": "-1000006643",
+		"key": "family_life_quarrel_what_o1",
+		"en|ch|tc|kr": "İçtenlikle özür dile"
+	},
+	{
+		"id": "-1000006644",
+		"key": "family_life_quarrel_what_o2",
+		"en|ch|tc|kr": "\"Ama tavuklar iyi dinleyicidir.\""
+	},
+	{
+		"id": "-1000006645",
+		"key": "family_life_quarrel_what_o3",
+		"en|ch|tc|kr": "Bir hediye çıkar ({0} ruh taşı)"
+	},
+	{
+		"id": "-1000006646",
+		"key": "family_life_quarrel_hide",
+		"en|ch|tc|kr": "Bir an sonra kapı kayarak açılıyor. {0} bir fincan çay bırakıyor, \"YALNIZLIĞININ tadını çıkar\" diyor ve kapıyı kapatıyor. Çay soğuk. Bilerek."
+	},
+	{
+		"id": "-1000006647",
+		"key": "family_life_quarrel_hide_o1",
+		"en|ch|tc|kr": "Dışarı çık ve özür dile"
+	},
+	{
+		"id": "-1000006648",
+		"key": "family_life_quarrel_hide_o2",
+		"en|ch|tc|kr": "Soğuk çayı iç ve gelişime devam et"
+	},
+	{
+		"id": "-1000006649",
+		"key": "family_life_quarrel_sorry",
+		"en|ch|tc|kr": "Süpürgeyi {0} kişisinin elinden nazikçe alıyorsun. \"Özür dilerim. Yazmalıydım. Seni her gün özledim.\" {0} burnunu çekiyor. \"...Her gün mü?\""
+	},
+	{
+		"id": "-1000006650",
+		"key": "family_life_quarrel_sorry_o1",
+		"en|ch|tc|kr": "\"Her bir gün.\""
+	},
+	{
+		"id": "-1000006651",
+		"key": "family_life_quarrel_sorry_o2",
+		"en|ch|tc|kr": "\"Şey... çoğu gün.\""
+	},
+	{
+		"id": "-1000006652",
+		"key": "family_life_quarrel_chickens",
+		"en|ch|tc|kr": "{0} sana bakıyor. Sonra süpürge sana, hafifçe ama çok isabetli şekilde, üç kez iniyor."
+	},
+	{
+		"id": "-1000006653",
+		"key": "family_life_quarrel_chickens_o1",
+		"en|ch|tc|kr": "Teslim ol ve {0} kişisine sarıl"
+	},
+	{
+		"id": "-1000006654",
+		"key": "family_life_quarrel_chickens_o2",
+		"en|ch|tc|kr": "Kaç"
+	},
+	{
+		"id": "-1000006655",
+		"key": "family_life_quarrel_end_gift",
+		"en|ch|tc|kr": "{0} hediyeyi yüksek sesli bir \"hıh\" ile alıyor. Sonra iki kez çeviriyor ve tüm çabasına rağmen bir gülümseme kaçıyor."
+	},
+	{
+		"id": "-1000006656",
+		"key": "family_life_quarrel_end_empty",
+		"en|ch|tc|kr": "Büyük bir özgüvenle kesene uzanıyorsun. Boş. {0} elinin boş çıktığını görüp daha da gürültülü süpürüyor."
+	},
+	{
+		"id": "-1000006657",
+		"key": "family_life_quarrel_end_cold",
+		"en|ch|tc|kr": "Gelişime devam ediyorsun. Çay soğuk. Yemek soğuk. Bu gece yatak da soğuk."
+	},
+	{
+		"id": "-1000006658",
+		"key": "family_life_quarrel_end_everyday",
+		"en|ch|tc|kr": "{0} göğsüne vuruyor, çok sert değil, sonra ona yaslanıyor. \"Bir dahakine yaz. Tek satır bile olsa. 'Hâlâ hayattayım' bile olsa.\""
+	},
+	{
+		"id": "-1000006659",
+		"key": "family_life_quarrel_end_most",
+		"en|ch|tc|kr": "{0} aynı anda inliyor ve gülüyor. \"Çoğu gün. Harika. Kabulüm, seni aptal.\""
+	},
+	{
+		"id": "-1000006660",
+		"key": "family_life_quarrel_end_hug",
+		"en|ch|tc|kr": "Aynı anda bir insana ve bir süpürgeye sarılıyorsun. Bir süre sonra yalnızca süpürge hâlâ kızgın."
+	},
+	{
+		"id": "-1000006661",
+		"key": "family_life_quarrel_end_run",
+		"en|ch|tc|kr": "Kaçıyorsun. {0} seni avlunun etrafında iki tur kovalıyor. Komşular alkışlıyor. Odunlukta uyuyorsun."
+	},
+	{
+		"id": "-1000006662",
+		"key": "family_life_jealous",
+		"en|ch|tc|kr": "{0} bir kılıç parlatıyor. {0} kılıç kullanmaz. \"Eee,\" diye geliyor soru, başını kaldırmadan, \"{1} kim?\""
+	},
+	{
+		"id": "-1000006663",
+		"key": "family_life_jealous_o1",
+		"en|ch|tc|kr": "\"Bir arkadaş. Sadece arkadaş.\""
+	},
+	{
+		"id": "-1000006664",
+		"key": "family_life_jealous_o2",
+		"en|ch|tc|kr": "\"Sen... kıskanıyor musun?\""
+	},
+	{
+		"id": "-1000006665",
+		"key": "family_life_jealous_o3",
+		"en|ch|tc|kr": "\"Seni ilgilendirmez.\""
+	},
+	{
+		"id": "-1000006666",
+		"key": "family_life_jealous_friend",
+		"en|ch|tc|kr": "\"Bir arkadaş.\" Parlatma hızlanıyor. \"Çayevinde birlikte güldüğün bir arkadaş. Duydum. Herkes duydu.\""
+	},
+	{
+		"id": "-1000006667",
+		"key": "family_life_jealous_friend_o1",
+		"en|ch|tc|kr": "Her şeyi dürüstçe anlat"
+	},
+	{
+		"id": "-1000006668",
+		"key": "family_life_jealous_friend_o2",
+		"en|ch|tc|kr": "{1} kişisinden uzak duracağına yemin et"
+	},
+	{
+		"id": "-1000006669",
+		"key": "family_life_jealous_jealous",
+		"en|ch|tc|kr": "\"Kıskanmak mı? Ben mi?\" Kılıç gıcırdıyor. \"Ben kalbi sakin bir gelişimciyim.\" Kılıç yine gıcırdıyor, daha yüksek sesle."
+	},
+	{
+		"id": "-1000006670",
+		"key": "family_life_jealous_jealous_o1",
+		"en|ch|tc|kr": "\"Kıskanınca çok tatlı oluyorsun.\""
+	},
+	{
+		"id": "-1000006671",
+		"key": "family_life_jealous_jealous_o2",
+		"en|ch|tc|kr": "Dürüstçe anlat"
+	},
+	{
+		"id": "-1000006672",
+		"key": "family_life_jealous_end_trust",
+		"en|ch|tc|kr": "{0} sonuna kadar dinliyor, kılıcı bırakıyor ve iç çekiyor. \"Peki. Sana inanıyorum. Ama bir dahaki sefer çayevine gittiğinde ben de geliyorum.\""
+	},
+	{
+		"id": "-1000006673",
+		"key": "family_life_jealous_end_doubt",
+		"en|ch|tc|kr": "{0} tek kelimesine inanmıyor. Kılıç bütün gece parlatılıyor. Yatak odasından duyabiliyorsun."
+	},
+	{
+		"id": "-1000006674",
+		"key": "family_life_jealous_end_swear",
+		"en|ch|tc|kr": "{1} kişisinden uzak duracağına yemin ediyorsun. {0} kılıcı bırakıp bütün akşam koluna yapışıyor. {1} bunu duyacak ve hoşlanmayacak."
+	},
+	{
+		"id": "-1000006675",
+		"key": "family_life_jealous_end_cute",
+		"en|ch|tc|kr": "{0} kulaklarına kadar kızarıp seni kılıçla tehdit ediyor. Hayatında aldığın en sevimli tehdit."
+	},
+	{
+		"id": "-1000006676",
+		"key": "family_life_jealous_end_cold",
+		"en|ch|tc|kr": "{0} kişisinin gözleri kızarıyor. \"O zaman ben de seni ilgilendirmem.\" Kapı yavaşça kapanıyor. Bu, çarpılmasından daha kötü."
+	},
+	{
+		"id": "-1000006677",
+		"key": "family_life_ill",
+		"en|ch|tc|kr": "{0} hapşırıyor ve burnundan minicik bir şimşek fırlıyor. Bir qi geri tepmesi: ateş, titreme ve görünüşe göre kıvılcımlar."
+	},
+	{
+		"id": "-1000006678",
+		"key": "family_life_ill_o1",
+		"en|ch|tc|kr": "{0} kişisini yatır ve yanında kal"
+	},
+	{
+		"id": "-1000006679",
+		"key": "family_life_ill_o2",
+		"en|ch|tc|kr": "En iyi ilacı al ({0} ruh taşı)"
+	},
+	{
+		"id": "-1000006680",
+		"key": "family_life_ill_o3",
+		"en|ch|tc|kr": "\"İyileşirsin, benim gelişim yapmam lazım.\""
+	},
+	{
+		"id": "-1000006681",
+		"key": "family_life_ill_bed",
+		"en|ch|tc|kr": "\"İyiyim,\" diyor {0}, üç battaniyenin altından. \"Git gelişimini yap.\" Sonra daha alçak sesle: \"...Biraz kalır mısın?\""
+	},
+	{
+		"id": "-1000006682",
+		"key": "family_life_ill_bed_o1",
+		"en|ch|tc|kr": "{0} için pirinç lapası yap"
+	},
+	{
+		"id": "-1000006683",
+		"key": "family_life_ill_bed_o2",
+		"en|ch|tc|kr": "Nasıl tanıştığınızı anlat"
+	},
+	{
+		"id": "-1000006684",
+		"key": "family_life_ill_congee",
+		"en|ch|tc|kr": "Lapan... koyu. Çok koyu. Kaşık kendi kendine dik duruyor. {0} ona derin bir saygıyla bakıyor."
+	},
+	{
+		"id": "-1000006685",
+		"key": "family_life_ill_congee_o1",
+		"en|ch|tc|kr": "\"Bu şifalı koyuluk.\""
+	},
+	{
+		"id": "-1000006686",
+		"key": "family_life_ill_congee_o2",
+		"en|ch|tc|kr": "Kaşık kaşık yedir"
+	},
+	{
+		"id": "-1000006687",
+		"key": "family_life_ill_end_medicine",
+		"en|ch|tc|kr": "İlaç hızlı etki ediyor. Akşama {0} kıvılcımsız halde oturmuş, fazla para ödediğinden yakınıyor. Ödedin de."
+	},
+	{
+		"id": "-1000006688",
+		"key": "family_life_ill_end_nomoney",
+		"en|ch|tc|kr": "Aktar kesene gülüyor. Bir torba bedava ot ve bir nasihatle dönüyorsun. {0} yavaş yavaş, biraz kırgın iyileşiyor."
+	},
+	{
+		"id": "-1000006689",
+		"key": "family_life_ill_end_alone",
+		"en|ch|tc|kr": "{0} yalnız başına iyileşiyor. Hastalık bir yıl ömür ve {0} kişisinin sana bakışındaki sıcaklığın bir kısmını aldı."
+	},
+	{
+		"id": "-1000006690",
+		"key": "family_life_ill_end_story",
+		"en|ch|tc|kr": "Nasıl tanıştığınızı anlatıyorsun: kötü, ses efektleriyle. {0} her ayrıntıyı düzeltiyor ve üçüncü düzeltmenin ortasında gülümseyerek uyuyakalıyor."
+	},
+	{
+		"id": "-1000006691",
+		"key": "family_life_ill_end_thick",
+		"en|ch|tc|kr": "{0} öksürene kadar gülüyor, her lokmayı yiyor ve ateşi ertesi sabah düşüyor. Şifalı koyuluk, gerçekten."
+	},
+	{
+		"id": "-1000006692",
+		"key": "family_life_ill_end_feed",
+		"en|ch|tc|kr": "Her kaşığı üflüyorsun. {0} şikâyet eder gibi yapıp her seferinde ağzını açıyor. Ateş ertesi sabah düşüyor."
+	},
+	{
+		"id": "-1000006693",
+		"key": "family_life_anniv",
+		"en|ch|tc|kr": "Eve geldiğinde her yerde mumlar ve en güzel giysileri içinde {0} var. \"Bugün ne günü biliyor musun?\" O gülümsemede tehlike var."
+	},
+	{
+		"id": "-1000006694",
+		"key": "family_life_anniv_o1",
+		"en|ch|tc|kr": "\"Elbette! Yıldönümümüz.\""
+	},
+	{
+		"id": "-1000006695",
+		"key": "family_life_anniv_o2",
+		"en|ch|tc|kr": "\"...Salı mı?\""
+	},
+	{
+		"id": "-1000006696",
+		"key": "family_life_anniv_yes",
+		"en|ch|tc|kr": "{0} kişisinin gülümsemesi gerçeğe dönüşüyor. \"Doğru cevap. Eee? Hediyem nerede?\""
+	},
+	{
+		"id": "-1000006697",
+		"key": "family_life_anniv_yes_o1",
+		"en|ch|tc|kr": "Şehirde bir ziyafet ({0} ruh taşı)"
+	},
+	{
+		"id": "-1000006698",
+		"key": "family_life_anniv_yes_o2",
+		"en|ch|tc|kr": "Eve dönerken koparılmış bir çiçek"
+	},
+	{
+		"id": "-1000006699",
+		"key": "family_life_anniv_yes_o3",
+		"en|ch|tc|kr": "\"Hediye benim.\""
+	},
+	{
+		"id": "-1000006700",
+		"key": "family_life_anniv_tuesday",
+		"en|ch|tc|kr": "Mumlar titriyor. {0} kişisinin gözü seğiriyor. \"Salı.\""
+	},
+	{
+		"id": "-1000006701",
+		"key": "family_life_anniv_tuesday_o1",
+		"en|ch|tc|kr": "\"...Salı, yıldönümümüz! Yakaladım seni!\""
+	},
+	{
+		"id": "-1000006702",
+		"key": "family_life_anniv_tuesday_o2",
+		"en|ch|tc|kr": "Diz çök ve af dile"
+	},
+	{
+		"id": "-1000006703",
+		"key": "family_life_anniv_end_feast",
+		"en|ch|tc|kr": "Bir ziyafet, fenerler, yalnızca iki şarkı bilen bir müzisyen. {0} ikisine de kötü bir sesle eşlik ediyor ve bu geceyi yıllarca hatırlayacak."
+	},
+	{
+		"id": "-1000006704",
+		"key": "family_life_anniv_end_stroll",
+		"en|ch|tc|kr": "Kesen ziyafete karşı çıkıyor. Bunun yerine fenerlerle aydınlanmış sokaklarda bir közlenmiş tatlı patatesi paylaşarak yürüyorsunuz. {0} bunun ziyafetten iyi olduğunu söylüyor. Neredeyse."
+	},
+	{
+		"id": "-1000006705",
+		"key": "family_life_anniv_end_flower",
+		"en|ch|tc|kr": "Biraz ezilmiş bir çiçek. {0} yine de onu kulağının arkasına takıyor ve gecenin geri kalanında çıkarmayı reddediyor."
+	},
+	{
+		"id": "-1000006706",
+		"key": "family_life_anniv_end_me",
+		"en|ch|tc|kr": "{0} seni tepeden tırnağa, çok yavaşça süzüyor. \"...Kabul edilebilir. Zar zor.\" Sonra {0} seni yakandan çekiyor."
+	},
+	{
+		"id": "-1000006707",
+		"key": "family_life_anniv_end_save",
+		"en|ch|tc|kr": "{0} neredeyse inanıyor. Neredeyse. \"İyi kurtardın. Yine de yatağın soğuk tarafında yatıyorsun.\""
+	},
+	{
+		"id": "-1000006708",
+		"key": "family_life_anniv_end_kneel",
+		"en|ch|tc|kr": "Diz çöküyorsun. {0} mumları tek tek, yavaşça, sana bakarak söndürüyor. Seneye hatırlayacaksın. Sonsuza dek hatırlayacaksın."
+	},
+	{
+		"id": "-1000006709",
+		"key": "family_life_dual",
+		"en|ch|tc|kr": "{0} yatakta bağdaş kurup önündeki yere hafifçe vuruyor. \"Bu gece çift gelişim. Sadece qi! ...Çoğunlukla qi.\""
+	},
+	{
+		"id": "-1000006710",
+		"key": "family_life_dual_o1",
+		"en|ch|tc|kr": "Otur"
+	},
+	{
+		"id": "-1000006711",
+		"key": "family_life_dual_o2",
+		"en|ch|tc|kr": "Kibarca reddet"
+	},
+	{
+		"id": "-1000006712",
+		"key": "family_life_dual_sit",
+		"en|ch|tc|kr": "Avuç avuca, qi'n {0} kişisininkiyle buluşuyor, sıcak ve dengeli. Sonra meditasyonun en derin sessizliğinde {0} kişisinin midesi guruldıyor."
+	},
+	{
+		"id": "-1000006713",
+		"key": "family_life_dual_sit_o1",
+		"en|ch|tc|kr": "Odaklan"
+	},
+	{
+		"id": "-1000006714",
+		"key": "family_life_dual_sit_o2",
+		"en|ch|tc|kr": "Kahkahayı bas"
+	},
+	{
+		"id": "-1000006715",
+		"key": "family_life_dual_end_no",
+		"en|ch|tc|kr": "{0} dramatik bir iç çekişle yastıklara düşüyor. \"Peki. Kediyle gelişim yaparım.\""
+	},
+	{
+		"id": "-1000006716",
+		"key": "family_life_dual_end_focus",
+		"en|ch|tc|kr": "Kahkahanı tutup qi'yi şafağa kadar yönlendiriyorsun. {2} deneyim kazanıyorsun; {0} da güçleniyor. İkiniz de bitkinsiniz ve ikiniz de gülümsüyorsunuz."
+	},
+	{
+		"id": "-1000006717",
+		"key": "family_life_dual_end_laugh",
+		"en|ch|tc|kr": "İkiniz de gülmekten yığılınca qi dağılıyor. Üç kez baştan başlıyorsunuz. Şafakta yine de {2} deneyim kazanmışsın, ve ikinizde de hıçkırık."
+	},
+	{
+		"id": "-1000006718",
+		"key": "family_life_stars",
+		"en|ch|tc|kr": "{0} seni bir battaniye ve iki kadeh şarapla çatıya sürüklüyor. \"Bak, yıldızlar çıktı. Romantik ol.\""
+	},
+	{
+		"id": "-1000006719",
+		"key": "family_life_stars_o1",
+		"en|ch|tc|kr": "Bir yıldıza {0} adını ver"
+	},
+	{
+		"id": "-1000006720",
+		"key": "family_life_stars_o2",
+		"en|ch|tc|kr": "Çatının aktığını söyle"
+	},
+	{
+		"id": "-1000006721",
+		"key": "family_life_stars_o3",
+		"en|ch|tc|kr": "Gelişime geri dön"
+	},
+	{
+		"id": "-1000006722",
+		"key": "family_life_stars_name",
+		"en|ch|tc|kr": "\"Şu,\" diyorsun işaret ederek. \"Ona senin adını veriyorum.\" {0} gözlerini kısıyor. \"O, yan çatıdaki bir fener.\""
+	},
+	{
+		"id": "-1000006723",
+		"key": "family_life_stars_name_o1",
+		"en|ch|tc|kr": "\"Çok parlak bir fener. Senin gibi.\""
+	},
+	{
+		"id": "-1000006724",
+		"key": "family_life_stars_name_o2",
+		"en|ch|tc|kr": "Cevap vermek yerine {0} kişisini öp"
+	},
+	{
+		"id": "-1000006725",
+		"key": "family_life_stars_roof",
+		"en|ch|tc|kr": "{0} uzun uzun sana bakıyor. \"Sana yıldızların altında şarap getiriyorum, sen çatıdan bahsediyorsun.\""
+	},
+	{
+		"id": "-1000006726",
+		"key": "family_life_stars_roof_o1",
+		"en|ch|tc|kr": "\"...Yarın tamir ederim. Bizim için.\""
+	},
+	{
+		"id": "-1000006727",
+		"key": "family_life_stars_roof_o2",
+		"en|ch|tc|kr": "Çatıyı hemen şimdi tamir et"
+	},
+	{
+		"id": "-1000006728",
+		"key": "family_life_stars_end_leave",
+		"en|ch|tc|kr": "{0} iki kadeh şarabı da içerek çatıda bir süre daha yalnız kalıyor. Yıldızların umurunda değil. {0} kişisinin umurunda."
+	},
+	{
+		"id": "-1000006729",
+		"key": "family_life_stars_end_lantern",
+		"en|ch|tc|kr": "{0} gülüp battaniyeyi ikinizin üstüne çekiyor. Şafağa kadar şehirdeki her fenere tek tek {0} adını veriyorsun."
+	},
+	{
+		"id": "-1000006730",
+		"key": "family_life_stars_end_night",
+		"en|ch|tc|kr": "Şarap unutuluyor. Yıldızlar da. Çatı, anlaşılan o ki en rahat yer değil, o yüzden orada uzun kalmıyorsunuz."
+	},
+	{
+		"id": "-1000006731",
+		"key": "family_life_stars_end_kiss",
+		"en|ch|tc|kr": "{0} kişisini yıldızların altında, minikten ötürü dikkatlice, nazikçe öpüyorsun. {0} gökyüzü ağarana kadar omzuna yaslanıyor."
+	},
+	{
+		"id": "-1000006732",
+		"key": "family_life_stars_end_tomorrow",
+		"en|ch|tc|kr": "{0} inliyor, sonra gülüp omzuna yaslanıyor. \"Gök kubbenin altındaki en romantik olmayan gelişimcisin. Ama benimsin.\""
+	},
+	{
+		"id": "-1000006733",
+		"key": "family_life_stars_end_fix",
+		"en|ch|tc|kr": "Yıldız ışığında çatıyı tamir ederken {0} iki kadeh şarabı da içip her çivide tezahürat yapıyor. Tuhaf ama çok güzel bir gece."
+	},
+	{
+		"id": "-1000006734",
+		"key": "family_life_crave",
+		"en|ch|tc|kr": "Gece yarısı. {0} seni sarsarak uyandırıyor. \"Bebek Yeşim Bal Şeftalisi istiyor.\" \"...Bebek bunu mu söyledi?\" \"Bebek çok netti.\""
+	},
+	{
+		"id": "-1000006735",
+		"key": "family_life_crave_o1",
+		"en|ch|tc|kr": "Gece pazarında ara ({0} ruh taşı)"
+	},
+	{
+		"id": "-1000006736",
+		"key": "family_life_crave_o2",
+		"en|ch|tc|kr": "\"Bebek sabaha kadar bekleyemez mi?\""
+	},
+	{
+		"id": "-1000006737",
+		"key": "family_life_crave_wait",
+		"en|ch|tc|kr": "{0} burnunu çekiyor. Sonra çok alçak sesle: \"Çocuğumuz, onun bir şeftalisi olmasını istemediğini bilerek büyüyecek.\""
+	},
+	{
+		"id": "-1000006738",
+		"key": "family_life_crave_wait_o1",
+		"en|ch|tc|kr": "Kalk ve git"
+	},
+	{
+		"id": "-1000006739",
+		"key": "family_life_crave_wait_o2",
+		"en|ch|tc|kr": "Onun yerine turşu turp öner"
+	},
+	{
+		"id": "-1000006740",
+		"key": "family_life_crave_end_peach",
+		"en|ch|tc|kr": "Şafakta şeftaliyle, nefes nefese dönüyorsun. {0} onu dört lokmada yiyor, biraz ağlıyor ve seni gök kubbenin altındaki en iyi eş ilan ediyor."
+	},
+	{
+		"id": "-1000006741",
+		"key": "family_life_crave_end_berries",
+		"en|ch|tc|kr": "Yeşim Bal Şeftalisi için para yok; yabani böğürtlenler ve çizik içindeki ellerle dönüyorsun. {0} gülüp hepsini yiyor ve çiziklerini öpüyor."
+	},
+	{
+		"id": "-1000006742",
+		"key": "family_life_crave_end_radish",
+		"en|ch|tc|kr": "{0} turpa bakıyor. Turp da ona bakıyor. Birkaç nefes sonra turp yok olmuş ve {0} bir tane daha istiyor. Hamilelik bir muamma."
+	},
+	{
+		"id": "-1000006743",
+		"key": "family_night_noenergy",
+		"en|ch|tc|kr": "{0} sana bakıp başını sallıyor. \"Zar zor ayakta duruyorsun. Önce uyu.\" (gereken dayanıklılık {1}, kalan {2})"
+	},
+	{
+		"id": "-1000006744",
+		"key": "family_long_stage1",
+		"en|ch|tc|kr": "seni özlüyor"
+	},
+	{
+		"id": "-1000006745",
+		"key": "family_long_stage2",
+		"en|ch|tc|kr": "küskün"
+	},
+	{
+		"id": "-1000006746",
+		"key": "family_long_stage3",
+		"en|ch|tc|kr": "büyük bir kavgaya hazır"
+	},
+	{
+		"id": "-1000006747",
+		"key": "family_long_stage4",
+		"en|ch|tc|kr": "patlamak üzere"
+	},
+	{
+		"id": "-1000006748",
+		"key": "log_family_longing",
+		"en|ch|tc|kr": "{0} seni özlüyor: {1}"
+	},
+	{
+		"id": "-1000006749",
+		"key": "family_long_visit",
+		"en|ch|tc|kr": "{0} yolun tozu üstünde kapıda beliriyor ve kollarını sana doluyor.\n\"Sonunda buldum seni. Ne kadar zaman oldu biliyor musun?\""
+	},
+	{
+		"id": "-1000006750",
+		"key": "family_long_visit_o1",
+		"en|ch|tc|kr": "Bu gece onunla kal"
+	},
+	{
+		"id": "-1000006751",
+		"key": "family_long_visit_o2",
+		"en|ch|tc|kr": "\"Şu an meşgulüm.\""
+	},
+	{
+		"id": "-1000006752",
+		"key": "family_long_visit_busy",
+		"en|ch|tc|kr": "{0} gülümsemeye devam ediyor ama gözleri gülmüyor.\n\"Elbette. Sen hep meşgulsün.\""
+	},
+	{
+		"id": "-1000006753",
+		"key": "family_sulk_1",
+		"en|ch|tc|kr": "Yedek cübbelerin kayboldu. Hepsi. {0} bahçede kitap okuyor ve kesinlikle sana bakmıyor."
+	},
+	{
+		"id": "-1000006754",
+		"key": "family_sulk_2",
+		"en|ch|tc|kr": "Akşam yemeği aşırı tuzlu. {0} yemeni tamamen ifadesiz bir yüzle izliyor."
+	},
+	{
+		"id": "-1000006755",
+		"key": "family_sulk_3",
+		"en|ch|tc|kr": "Yastığında {0} kişisinin el yazısıyla bir mektup bekliyor: \"Arada bir burada uyuyan sevgili yabancı...\""
+	},
+	{
+		"id": "-1000006756",
+		"key": "family_sulk_o1",
+		"en|ch|tc|kr": "Gönlünü al"
+	},
+	{
+		"id": "-1000006757",
+		"key": "family_sulk_o2",
+		"en|ch|tc|kr": "Hiçbir şey olmamış gibi davran"
+	},
+	{
+		"id": "-1000006758",
+		"key": "family_sulk_made_up",
+		"en|ch|tc|kr": "{0} burnunu çekiyor, elini tutuyor ve akşamın geri kalanında bırakmıyor."
+	},
+	{
+		"id": "-1000006759",
+		"key": "family_sulk_ignored",
+		"en|ch|tc|kr": "{0} hiçbir şey söylemiyor. Evdeki sessizlik biraz daha ağırlaşıyor."
+	},
+	{
+		"id": "-1000006760",
+		"key": "family_fight_1",
+		"en|ch|tc|kr": "{0} kapıyı kesiyor.\n\"İki yıl. İKİ YIL. Otur. Hayır - kalk. Bunu şöyle ya da böyle halledeceğiz.\""
+	},
+	{
+		"id": "-1000006761",
+		"key": "family_fight_o1",
+		"en|ch|tc|kr": "\"O zaman halledelim. Bir idman dövüşü.\""
+	},
+	{
+		"id": "-1000006762",
+		"key": "family_fight_o2",
+		"en|ch|tc|kr": "Gerektiği gibi özür dile"
+	},
+	{
+		"id": "-1000006763",
+		"key": "family_fight_o3",
+		"en|ch|tc|kr": "Çıkıp git"
+	},
+	{
+		"id": "-1000006764",
+		"key": "family_fight_lost",
+		"en|ch|tc|kr": "{0} soluk soluğa tepende dikiliyor, sonra aynı anda gülmeye ve ağlamaya başlıyor.\n\"Daha iyi hissediyor musun? Çünkü ben hissediyorum.\""
+	},
+	{
+		"id": "-1000006765",
+		"key": "family_fight_won",
+		"en|ch|tc|kr": "{0} yerden kalkıyor, kaskatı ve sessiz. Kazanmak yanlış bir hamleydi."
+	},
+	{
+		"id": "-1000006766",
+		"key": "family_fight_sorry",
+		"en|ch|tc|kr": "Gerektiği gibi, uzun uzun özür diliyorsun. {0} hepsini dinliyor ve buzun bir kısmı eriyor."
+	},
+	{
+		"id": "-1000006767",
+		"key": "family_fight_walk",
+		"en|ch|tc|kr": "Çıkıp gidiyorsun. Arkanda porselenden bir şey duvarla buluşuyor."
+	},
+	{
+		"id": "-1000006768",
+		"key": "family_affair",
+		"en|ch|tc|kr": "Eve erken dönüyorsun. {0} yalnız değil: {1} de orada ve kimse aksini iddia etmiyor."
+	},
+	{
+		"id": "-1000006769",
+		"key": "family_affair_o1",
+		"en|ch|tc|kr": "Affet"
+	},
+	{
+		"id": "-1000006770",
+		"key": "family_affair_o2",
+		"en|ch|tc|kr": "{1} kişisine meydan oku"
+	},
+	{
+		"id": "-1000006771",
+		"key": "family_affair_o3",
+		"en|ch|tc|kr": "\"Bitti.\""
+	},
+	{
+		"id": "-1000006772",
+		"key": "family_affair_forgive",
+		"en|ch|tc|kr": "Affediyorsun. {0} ağlıyor ve {1} ile işin bittiğine yemin ediyor. Aranızda bir şey çatlak kalıyor."
+	},
+	{
+		"id": "-1000006773",
+		"key": "family_affair_fought",
+		"en|ch|tc|kr": "{1} ile dövüş bitiyor. {0} her şeyi izledi ve şimdi gözlerine bakamıyor."
+	},
+	{
+		"id": "-1000006774",
+		"key": "family_affair_parted",
+		"en|ch|tc|kr": "Evi {0} kişisine bırakıp kılıcından başka hiçbir şey almıyorsun. Evlilik bitti."
+	},
+	{
+		"id": "-1000006775",
+		"key": "family_divorce",
+		"en|ch|tc|kr": "{0} karşına oturuyor, çok sakin, ki bu daha kötü.\n\"Bunu bitirmek istiyorum. Seni üç yıl bekledim. Beklemekten yoruldum.\""
+	},
+	{
+		"id": "-1000006776",
+		"key": "family_divorce_o1",
+		"en|ch|tc|kr": "\"İstediğin buysa.\""
+	},
+	{
+		"id": "-1000006777",
+		"key": "family_divorce_o2",
+		"en|ch|tc|kr": "\"Düzeltmem için bana bir şans ver.\""
+	},
+	{
+		"id": "-1000006778",
+		"key": "family_divorce_done",
+		"en|ch|tc|kr": "{0} başını sallıyor, küçük bir çanta hazırlıyor ve sabaha gitmiş oluyor. Evlilik bitti."
+	},
+	{
+		"id": "-1000006779",
+		"key": "family_divorce_quest",
+		"en|ch|tc|kr": "{0} yine de gidiyor. Ama kapıda: \"Ciddiysen beni nerede bulacağını biliyorsun.\"\n(Görev: Bağı Onarmak)"
+	},
+	{
+		"id": "-1000006780",
+		"key": "log_family_divorce",
+		"en|ch|tc|kr": "{0} ile evliliğin sona erdi"
+	},
+	{
+		"id": "-1000006781",
+		"key": "log_family_affair",
+		"en|ch|tc|kr": "{0}, {1} ile ilişki yaşadı"
+	},
+	{
+		"id": "-1000006782",
+		"key": "log_family_affair_fight",
+		"en|ch|tc|kr": "Sevgili {0} kişisine meydan okudun"
+	},
+	{
+		"id": "-1000006783",
+		"key": "log_team_spoils",
+		"en|ch|tc|kr": "{0} ganimetten {1} çalıp ekibinden ayrıldı"
+	},
+	{
+		"id": "-1000006784",
+		"key": "team_spoils_say0",
+		"en|ch|tc|kr": "Unuttuğumu mu sandın? Seni yalnızca bu anı beklemek için takip ettim. Bu hazine, bana olan borcunun ilk taksiti."
+	},
+	{
+		"id": "-1000006785",
+		"key": "team_spoils_say1",
+		"en|ch|tc|kr": "Böyle bir hazine sende ziyan olur. Affet beni lider... hayır, af dilemiyorum. Güç kimseyi beklemez, ben de beklemem."
+	},
+	{
+		"id": "-1000006786",
+		"key": "team_spoils_say2",
+		"en|ch|tc|kr": "Yürüdüğümüz her yolda şüphelerimi yuttum. Artık değil. Senin yolun benim yolum değil; bu hazine benim yoluma seninkinden daha iyi hizmet eder."
+	},
+	{
+		"id": "-1000006787",
+		"key": "team_spoils_say3",
+		"en|ch|tc|kr": "Sadakat mi? Ben eğri yolda yürürüm, hatırla. Kârlı olduğu sürece kaldım, bugün de çok kârlıydı. Canın sende kalsın lider. Bu da bende."
+	},
+	{
+		"id": "-1000006788",
+		"key": "team_spoils_why0",
+		"en|ch|tc|kr": "sana karşı kin (yakınlık -160 ya da daha düşük): nefret eden yalnızca fırsat bekler"
+	},
+	{
+		"id": "-1000006789",
+		"key": "team_spoils_why1",
+		"en|ch|tc|kr": "açgözlü bir kalp (Bencil, Kötü ya da Güç Düşkünü özelliği): büyük bir hazine bir bağdan daha ağır basar"
+	},
+	{
+		"id": "-1000006790",
+		"key": "team_spoils_why2",
+		"en|ch|tc|kr": "ters yol: yönelimleriniz (doğru yol - şeytani) bağınızın kapatabileceğinden daha farklı"
+	},
+	{
+		"id": "-1000006791",
+		"key": "team_spoils_why3",
+		"en|ch|tc|kr": "kötü bir gelişimci (şeytani yönelim doğru yolun çok üstünde): kötüler ne kadar yakın olurlarsa olsunlar yalnızca kârlı olduğu sürece sadık kalır"
+	},
+	{
+		"id": "-1000006792",
+		"key": "team_spoils_note",
+		"en|ch|tc|kr": "[{0} savaşın ganimetinden {1} (seviye {2}) alıp ekibinden ayrıldı.\nNeden: {3}.\nSeviye 5 ya da üstü bir hazine sadık olmayan her üyeyi baştan çıkarır; ne kadar yakınsa o kadar az (kötü birini bağ ancak yarı yarıya tutar); bir dost savaşta asla sana karşı dönmez ama ganimet yine de onu baştan çıkarabilir. Sen ve {0} artık birbirinizden nefret ediyorsunuz (+{4}).]"
+	},
+	{
+		"id": "-1000006793",
+		"key": "team_spoils_o1",
+		"en|ch|tc|kr": "Demek gerçekte buymuşsun..."
+	},
+	{
+		"id": "-1000006794",
+		"key": "team_betray_note",
+		"en|ch|tc|kr": "[{0} savaşta sana karşı döndü ve ekibinden ayrıldı.\nNeden: {1}.\nSavaşta sadık olmayan bir üye (bir kin, açgözlü bir kalp, ters yol, kötülük) sana karşı dönebilir; ne kadar yakınsa o kadar az; bir dost (yakınlık 180 ya da fazlası) asla dönmez. Sen ve {0} artık birbirinizden nefret ediyorsunuz (+{2}).]"
+	},
+	{
+		"id": "-1000006795",
+		"key": "log_team_betray",
+		"en|ch|tc|kr": "{0} bir savaşta sana karşı döndü ve ekibinden ayrıldı"
+	},
+	{
+		"id": "-1000006796",
+		"key": "ach_own_pol_seat_n",
+		"en|ch|tc|kr": "Masada Bir Yer"
+	},
+	{
+		"id": "-1000006797",
+		"key": "ach_own_pol_seat_c",
+		"en|ch|tc|kr": "Bir şehir meclisinde koltuk sahibi ol."
+	},
+	{
+		"id": "-1000006798",
+		"key": "ach_own_pol_heir_n",
+		"en|ch|tc|kr": "Varis"
+	},
+	{
+		"id": "-1000006799",
+		"key": "ach_own_pol_heir_c",
+		"en|ch|tc|kr": "Bir şehrin varisi ya da efendisi ol."
+	},
+	{
+		"id": "-1000006800",
+		"key": "ach_own_pol_usurper_n",
+		"en|ch|tc|kr": "Gaspçı"
+	},
+	{
+		"id": "-1000006801",
+		"key": "ach_own_pol_usurper_c",
+		"en|ch|tc|kr": "Bir şehri zorla ele geçir."
+	},
+	{
+		"id": "-1000006802",
+		"key": "ach_own_pol_alliance_n",
+		"en|ch|tc|kr": "Dünyaya Karşı"
+	},
+	{
+		"id": "-1000006803",
+		"key": "ach_own_pol_alliance_c",
+		"en|ch|tc|kr": "Doğru yol ittifakını püskürt."
+	},
+	{
+		"id": "-1000006804",
+		"key": "ach_own_pol_vassals3_n",
+		"en|ch|tc|kr": "Hükümdar"
+	},
+	{
+		"id": "-1000006805",
+		"key": "ach_own_pol_vassals3_c",
+		"en|ch|tc|kr": "3 vasalla şehirler yönet."
+	},
+	{
+		"id": "-1000006806",
+		"key": "ach_own_pol_vassals8_n",
+		"en|ch|tc|kr": "Pek Çok Kapının Efendisi"
+	},
+	{
+		"id": "-1000006807",
+		"key": "ach_own_pol_vassals8_c",
+		"en|ch|tc|kr": "8 vasalla şehirler yönet."
+	},
+	{
+		"id": "-1000006808",
+		"key": "ach_own_pol_immortal_city_n",
+		"en|ch|tc|kr": "Ölümsüz Şehir"
+	},
+	{
+		"id": "-1000006809",
+		"key": "ach_own_pol_immortal_city_c",
+		"en|ch|tc|kr": "Son seviyedeki bir şehri yönet."
+	},
+	{
+		"id": "-1000006810",
+		"key": "ach_own_pol_leader_n",
+		"en|ch|tc|kr": "İttifak Lideri"
+	},
+	{
+		"id": "-1000006811",
+		"key": "ach_own_pol_leader_c",
+		"en|ch|tc|kr": "Bir bölgenin ittifak lideri seçil."
+	}
+]

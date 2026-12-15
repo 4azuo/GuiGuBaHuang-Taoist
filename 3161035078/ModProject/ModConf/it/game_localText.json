@@ -1,0 +1,17 @@
+[
+	{
+		"id": "999999001",
+		"key": "gamemsg999999001",
+		"en|ch|tc|kr": "La mod Taoist ha ricevuto un grande aggiornamento che cambia il funzionamento dei dati salvati. Per evitare comportamenti strani, inizia un nuovo personaggio. Il tuo vecchio salvataggio si può ancora caricare, ma potrebbe non funzionare come previsto."
+	},
+	{
+		"id": "999999101",
+		"key": "gameopt999999101",
+		"en|ch|tc|kr": "Capito"
+	},
+	{
+		"id": "999999201",
+		"key": "gameopt999999201",
+		"en|ch|tc|kr": "Non mostrare più"
+	}
+]

@@ -1,0 +1,442 @@
+[
+	{
+		"id": "-1000013043",
+		"key": "enc_flood_o2",
+		"en|ch|tc|kr": "Seguir caminho"
+	},
+	{
+		"id": "-1000013047",
+		"key": "enc_plague_o2",
+		"en|ch|tc|kr": "Seguir caminho"
+	},
+	{
+		"id": "-1000013066",
+		"key": "merit_massacre_o2",
+		"en|ch|tc|kr": "Partir"
+	},
+	{
+		"id": "-1000013000",
+		"key": "merit_button",
+		"en|ch|tc|kr": "Mérito"
+	},
+	{
+		"id": "-1000013001",
+		"key": "merit_title",
+		"en|ch|tc|kr": "Mérito"
+	},
+	{
+		"id": "-1000013009",
+		"key": "merit_lvl_6",
+		"en|ch|tc|kr": "Mérito Sem Limites"
+	},
+	{
+		"id": "-1000013002",
+		"key": "merit_npc",
+		"en|ch|tc|kr": "Mérito: {0}"
+	},
+	{
+		"id": "-1000013003",
+		"key": "merit_lvl_0",
+		"en|ch|tc|kr": "Sem mérito"
+	},
+	{
+		"id": "-1000013004",
+		"key": "merit_lvl_1",
+		"en|ch|tc|kr": "Bom Carma"
+	},
+	{
+		"id": "-1000013005",
+		"key": "merit_lvl_2",
+		"en|ch|tc|kr": "Virtude Acumulada"
+	},
+	{
+		"id": "-1000013006",
+		"key": "merit_lvl_3",
+		"en|ch|tc|kr": "Virtude Abençoada"
+	},
+	{
+		"id": "-1000013007",
+		"key": "merit_lvl_4",
+		"en|ch|tc|kr": "Luz Dourada"
+	},
+	{
+		"id": "-1000013008",
+		"key": "merit_lvl_5",
+		"en|ch|tc|kr": "Santo do Mérito"
+	},
+	{
+		"id": "-1000013010",
+		"key": "merit_lvl_m1",
+		"en|ch|tc|kr": "Pecador"
+	},
+	{
+		"id": "-1000013011",
+		"key": "merit_lvl_m2",
+		"en|ch|tc|kr": "Perverso"
+	},
+	{
+		"id": "-1000013012",
+		"key": "merit_lvl_m3",
+		"en|ch|tc|kr": "Condenado"
+	},
+	{
+		"id": "-1000013013",
+		"key": "merit_points",
+		"en|ch|tc|kr": "[icon:zm_mingyu] Mérito {0:#,##0} / {1:#,##0}"
+	},
+	{
+		"id": "-1000013014",
+		"key": "merit_points_top",
+		"en|ch|tc|kr": "[icon:zm_mingyu] Mérito {0:#,##0} (nível máximo: o mérito extra vira essência)"
+	},
+	{
+		"id": "-1000013015",
+		"key": "merit_essence",
+		"en|ch|tc|kr": "[icon:daodian] Essência do mérito {0:#,##0} ({1} passos): [icon:gongji] ataque +{2} %, [icon:fangyu] defesa +{3} %"
+	},
+	{
+		"id": "-1000013016",
+		"key": "merit_bonus",
+		"en|ch|tc|kr": "[icon:gongji] Ataque {0:+0.#;-0.#;0} %, [icon:fangyu] defesa {1:+0.#;-0.#;0} %, [icon:xingyun] Sorte {2:+0;-0;0}"
+	},
+	{
+		"id": "-1000013017",
+		"key": "merit_lightning",
+		"en|ch|tc|kr": "[icon:leilinggen] Raios das provações e tribulações corporais: {0:+0;-0;0} % de dano"
+	},
+	{
+		"id": "-1000013018",
+		"key": "merit_intim",
+		"en|ch|tc|kr": "[icon:shengwang] Todo mês, os cultivadores perto de você: justos {0:+0;-0;0}, malignos {1:+0;-0;0} (amizade; abaixo de zero: ódio)"
+	},
+	{
+		"id": "-1000013019",
+		"key": "merit_bounty_warn",
+		"en|ch|tc|kr": "[icon:zhandouxiaoguo] Seu carma é pesado: todo ano os senhores justos das cidades ao seu redor põem uma recompensa por você (2 cidades em Perverso, 4 em Condenado)."
+	},
+	{
+		"id": "-1000013020",
+		"key": "merit_level_line",
+		"en|ch|tc|kr": "{0}: {1:#,##0} - [icon:gongji] ataque {2:+0.#;-0.#;0} %, [icon:fangyu] defesa {3:+0.#;-0.#;0} %, [icon:xingyun] Sorte {4:+0;-0;0}"
+	},
+	{
+		"id": "-1000013021",
+		"key": "merit_donate",
+		"en|ch|tc|kr": "Doar {1:#,##0} [icon:zm_lingshi] ao povo de {0} (+{2} de mérito, uma vez por mês)"
+	},
+	{
+		"id": "-1000013022",
+		"key": "merit_donate_done",
+		"en|ch|tc|kr": "Você já doou este mês."
+	},
+	{
+		"id": "-1000013023",
+		"key": "merit_help",
+		"en|ch|tc|kr": "Mérito: mate feras e cultivadores malignos, ajude as pessoas (encontros, doações). Carma: mate justos, roube, vire as costas; no caminho do carma as feras não contam mais, seus golpes drenam HP, mas os raios atingem mais forte e as cidades anunciam recompensas."
+	},
+	{
+		"id": "-1000013024",
+		"key": "log_merit_gain",
+		"en|ch|tc|kr": "Mérito +{0}: {1}."
+	},
+	{
+		"id": "-1000013025",
+		"key": "log_merit_loss",
+		"en|ch|tc|kr": "Carma +{0}: {1}."
+	},
+	{
+		"id": "-1000013026",
+		"key": "log_merit_level",
+		"en|ch|tc|kr": "Mérito: {0}."
+	},
+	{
+		"id": "-1000013027",
+		"key": "log_merit_bounty",
+		"en|ch|tc|kr": "{0} pôs uma recompensa de {2:#,##0} por você em {1} por causa do seu carma."
+	},
+	{
+		"id": "-1000013028",
+		"key": "merit_src_beast",
+		"en|ch|tc|kr": "uma fera abatida"
+	},
+	{
+		"id": "-1000013029",
+		"key": "merit_src_kill_good",
+		"en|ch|tc|kr": "um cultivador justo morto"
+	},
+	{
+		"id": "-1000013030",
+		"key": "merit_src_kill_evil",
+		"en|ch|tc|kr": "um cultivador maligno abatido"
+	},
+	{
+		"id": "-1000013031",
+		"key": "merit_src_kill",
+		"en|ch|tc|kr": "um cultivador morto"
+	},
+	{
+		"id": "-1000013032",
+		"key": "merit_src_donate",
+		"en|ch|tc|kr": "uma doação ao povo"
+	},
+	{
+		"id": "-1000013033",
+		"key": "merit_src_wounded",
+		"en|ch|tc|kr": "um cultivador ferido curado"
+	},
+	{
+		"id": "-1000013034",
+		"key": "merit_src_rob",
+		"en|ch|tc|kr": "um cultivador ferido roubado"
+	},
+	{
+		"id": "-1000013035",
+		"key": "merit_src_cub",
+		"en|ch|tc|kr": "um filhote de fera alimentado"
+	},
+	{
+		"id": "-1000013036",
+		"key": "merit_src_festival",
+		"en|ch|tc|kr": "um festival da cidade"
+	},
+	{
+		"id": "-1000013037",
+		"key": "merit_src_flood",
+		"en|ch|tc|kr": "socorro às vítimas da enchente"
+	},
+	{
+		"id": "-1000013038",
+		"key": "merit_src_plague",
+		"en|ch|tc|kr": "os doentes de uma peste curados"
+	},
+	{
+		"id": "-1000013039",
+		"key": "merit_src_raid",
+		"en|ch|tc|kr": "uma aldeia salva das feras"
+	},
+	{
+		"id": "-1000013040",
+		"key": "merit_src_flee",
+		"en|ch|tc|kr": "uma aldeia abandonada às feras"
+	},
+	{
+		"id": "-1000013041",
+		"key": "enc_flood",
+		"en|ch|tc|kr": "O rio transbordou perto de {0}: casas se foram, famílias dormem nos telhados. A cidade pede aos cultivadores {1:#,##0} [icon:zm_lingshi] para reconstruir."
+	},
+	{
+		"id": "-1000013042",
+		"key": "enc_flood_o1",
+		"en|ch|tc|kr": "Doar"
+	},
+	{
+		"id": "-1000013044",
+		"key": "enc_flood_r",
+		"en|ch|tc|kr": "O povo da cidade vai lembrar seu nome. Mérito +{0}."
+	},
+	{
+		"id": "-1000013045",
+		"key": "enc_plague",
+		"en|ch|tc|kr": "Uma peste se espalha em {0}; os curandeiros ficaram sem ervas. {1} ervas da sua bolsa poderiam salvar muitos."
+	},
+	{
+		"id": "-1000013046",
+		"key": "enc_plague_o1",
+		"en|ch|tc|kr": "Dar as ervas"
+	},
+	{
+		"id": "-1000013048",
+		"key": "enc_plague_r",
+		"en|ch|tc|kr": "As febres cedem uma após a outra. Mérito +{0}."
+	},
+	{
+		"id": "-1000013049",
+		"key": "enc_plague_noherb",
+		"en|ch|tc|kr": "Você não tem ervas suficientes."
+	},
+	{
+		"id": "-1000013050",
+		"key": "enc_raid",
+		"en|ch|tc|kr": "Feras descem da montanha sobre uma aldeia; os mortais correm. Você poderia se colocar entre eles ({0:0} % de chance de expulsá-las)."
+	},
+	{
+		"id": "-1000013051",
+		"key": "enc_raid_o1",
+		"en|ch|tc|kr": "Expulsá-las"
+	},
+	{
+		"id": "-1000013052",
+		"key": "enc_raid_o2",
+		"en|ch|tc|kr": "Ir embora"
+	},
+	{
+		"id": "-1000013053",
+		"key": "enc_raid_win",
+		"en|ch|tc|kr": "As feras fogem para a montanha. Mérito +{0}, {1:#,##0} de HP perdidos."
+	},
+	{
+		"id": "-1000013054",
+		"key": "enc_raid_lose",
+		"en|ch|tc|kr": "As feras eram muitas, mas os aldeões escaparam enquanto você lutava. Mérito +{0}, {1:#,##0} de HP perdidos."
+	},
+	{
+		"id": "-1000013055",
+		"key": "enc_raid_flee",
+		"en|ch|tc|kr": "Atrás de você, a aldeia arde."
+	},
+	{
+		"id": "-1000013056",
+		"key": "merit_flat",
+		"en|ch|tc|kr": "Fixo: [icon:gongji] ataque {0:+0;-0;0}, [icon:fangyu] defesa {1:+0;-0;0}"
+	},
+	{
+		"id": "-1000013057",
+		"key": "merit_src_defend",
+		"en|ch|tc|kr": "um inimigo abatido defendendo uma cidade"
+	},
+	{
+		"id": "-1000013058",
+		"key": "merit_src_attack",
+		"en|ch|tc|kr": "um defensor abatido atacando uma cidade"
+	},
+	{
+		"id": "-1000013059",
+		"key": "merit_gift",
+		"en|ch|tc|kr": "Pessoas que você ajudou um dia o encontraram na estrada e puseram um presente em suas mãos: {0}."
+	},
+	{
+		"id": "-1000013060",
+		"key": "merit_revenge",
+		"en|ch|tc|kr": "Um parente de uma das suas vítimas esperava nas sombras. A lâmina o encontrou antes que você o visse: {0:#,##0} de HP perdidos, e a maldição dele fica com você."
+	},
+	{
+		"id": "-1000013061",
+		"key": "log_merit_gift",
+		"en|ch|tc|kr": "Pessoas gratas trouxeram um presente: {0}."
+	},
+	{
+		"id": "-1000013062",
+		"key": "log_merit_revenge",
+		"en|ch|tc|kr": "Os parentes de uma vítima se vingaram: {0:#,##0} de HP perdidos."
+	},
+	{
+		"id": "-1000013063",
+		"key": "merit_massacre_button",
+		"en|ch|tc|kr": "Massacrar {0} (o caminho do mal)"
+	},
+	{
+		"id": "-1000013064",
+		"key": "merit_massacre_text",
+		"en|ch|tc|kr": "Você olha {0} do alto. Seu senhor {1}, {2} cultivadores da cidade e {3} guardas ficariam contra você; {4} outros fugiriam. Vença, e o senhor da cidade morre com os caídos, e quase todos os seus {5:#,##0} mortais com eles. Carma +{6:#,##0}; uma recompensa vai segui-lo. É uma batalha real: você pode morrer."
+	},
+	{
+		"id": "-1000013065",
+		"key": "merit_massacre_o1",
+		"en|ch|tc|kr": "Massacrar a cidade"
+	},
+	{
+		"id": "-1000013067",
+		"key": "merit_massacre_ok",
+		"en|ch|tc|kr": "{0} caiu. {1} cultivadores morreram com seu senhor, {2:#,##0} mortais pereceram, {3:#,##0} pedras espirituais saqueadas."
+	},
+	{
+		"id": "-1000013068",
+		"key": "merit_massacre_fail",
+		"en|ch|tc|kr": "{0} resistiu. Você fugiu com a vida e um carma mais pesado."
+	},
+	{
+		"id": "-1000013069",
+		"key": "merit_ruin",
+		"en|ch|tc|kr": "{0} é uma ruína: poucos mortais vivem lá agora."
+	},
+	{
+		"id": "-1000013070",
+		"key": "merit_src_massacre",
+		"en|ch|tc|kr": "o massacre de uma cidade"
+	},
+	{
+		"id": "-1000013071",
+		"key": "merit_src_massacre_fail",
+		"en|ch|tc|kr": "um massacre fracassado"
+	},
+	{
+		"id": "-1000013072",
+		"key": "log_merit_massacre_start",
+		"en|ch|tc|kr": "Você se voltou contra {0}: {1} defensores, {2} fugiram."
+	},
+	{
+		"id": "-1000013073",
+		"key": "log_merit_massacre",
+		"en|ch|tc|kr": "Massacre de {0}: {1} cultivadores e {2:#,##0} mortais morreram, {3:#,##0} pedras espirituais saqueadas."
+	},
+	{
+		"id": "-1000013074",
+		"key": "merit_story",
+		"en|ch|tc|kr": "uma história"
+	},
+	{
+		"id": "-1000013076",
+		"key": "merit_src_story",
+		"en|ch|tc|kr": "uma história"
+	},
+	{
+		"id": "-1000013075",
+		"key": "merit_leech",
+		"en|ch|tc|kr": "[icon:zhandouxiaoguo] Dreno do carma: seus golpes curam você em {0} % do dano (no máximo {1} % do seu HP máx. por golpe)."
+	},
+	{
+		"id": "-1000013077",
+		"key": "merit_destiny_desc1",
+		"en|ch|tc|kr": "O mérito reunido por boas ações o empurra para o caminho justo: posição justa +10. O mérito também dá ataque +1 %, defesa +1,5 %, Sorte +0, raios -5 % (veja a janela de Mérito)."
+	},
+	{
+		"id": "-1000013078",
+		"key": "merit_destiny_desc2",
+		"en|ch|tc|kr": "O mérito reunido por boas ações o empurra para o caminho justo: posição justa +20. O mérito também dá ataque +2 %, defesa +3 %, Sorte +1, raios -10 % (veja a janela de Mérito)."
+	},
+	{
+		"id": "-1000013079",
+		"key": "merit_destiny_desc3",
+		"en|ch|tc|kr": "O mérito reunido por boas ações o empurra para o caminho justo: posição justa +30. O mérito também dá ataque +3 %, defesa +4,5 %, Sorte +1, raios -15 % (veja a janela de Mérito)."
+	},
+	{
+		"id": "-1000013080",
+		"key": "merit_destiny_desc4",
+		"en|ch|tc|kr": "O mérito reunido por boas ações o empurra para o caminho justo: posição justa +40. O mérito também dá ataque +4 %, defesa +6 %, Sorte +2, raios -20 % (veja a janela de Mérito)."
+	},
+	{
+		"id": "-1000013081",
+		"key": "merit_destiny_desc5",
+		"en|ch|tc|kr": "O mérito reunido por boas ações o empurra para o caminho justo: posição justa +50. O mérito também dá ataque +5 %, defesa +7,5 %, Sorte +2, raios -25 % (veja a janela de Mérito)."
+	},
+	{
+		"id": "-1000013082",
+		"key": "merit_destiny_desc6",
+		"en|ch|tc|kr": "O mérito reunido por boas ações o empurra para o caminho justo: posição justa +60. O mérito também dá ataque +6 %, defesa +9 %, Sorte +3, raios -30 % (veja a janela de Mérito)."
+	},
+	{
+		"id": "-1000013083",
+		"key": "merit_destiny_descm1",
+		"en|ch|tc|kr": "O carma reunido por más ações o arrasta para o caminho demoníaco: posição demoníaca +10. O carma também dá ataque +4 %, defesa -2 %, seus golpes drenam 2 % do dano, raios +15 % (veja a janela de Mérito)."
+	},
+	{
+		"id": "-1000013084",
+		"key": "merit_destiny_descm2",
+		"en|ch|tc|kr": "O carma reunido por más ações o arrasta para o caminho demoníaco: posição demoníaca +20. O carma também dá ataque +8 %, defesa -4 %, seus golpes drenam 4 % do dano, raios +30 % (veja a janela de Mérito)."
+	},
+	{
+		"id": "-1000013085",
+		"key": "merit_destiny_descm3",
+		"en|ch|tc|kr": "O carma reunido por más ações o arrasta para o caminho demoníaco: posição demoníaca +30. O carma também dá ataque +12 %, defesa -6 %, seus golpes drenam 6 % do dano, raios +45 % (veja a janela de Mérito)."
+	},
+	{
+		"id": "-1000013086",
+		"key": "merit_stand_up",
+		"en|ch|tc|kr": "[icon:xingyun] Destino do mérito: posição justa +{0}"
+	},
+	{
+		"id": "-1000013087",
+		"key": "merit_stand_down",
+		"en|ch|tc|kr": "[icon:xingyun] Destino do carma: posição demoníaca +{0}"
+	}
+]

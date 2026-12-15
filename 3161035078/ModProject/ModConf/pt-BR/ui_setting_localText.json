@@ -1,0 +1,102 @@
+[
+	{
+		"id": "-1000003007",
+		"key": "setting007",
+		"en|ch|tc|kr": "Nenhum"
+	},
+	{
+		"id": "-1000003020",
+		"key": "setting_stories",
+		"en|ch|tc|kr": "Histórias"
+	},
+	{
+		"id": "-1000003000",
+		"key": "setting000",
+		"en|ch|tc|kr": "Configurações do Taoist"
+	},
+	{
+		"id": "-1000003001",
+		"key": "setting001",
+		"en|ch|tc|kr": "Aplica no próximo evento."
+	},
+	{
+		"id": "-1000003002",
+		"key": "setting002",
+		"en|ch|tc|kr": "Ocultar multiplicador de dano"
+	},
+	{
+		"id": "-1000003003",
+		"key": "setting003",
+		"en|ch|tc|kr": "Ocultar exceções"
+	},
+	{
+		"id": "-1000003004",
+		"key": "setting004",
+		"en|ch|tc|kr": "(Ative se quiser relatar bugs)"
+	},
+	{
+		"id": "-1000003005",
+		"key": "setting005",
+		"en|ch|tc|kr": "Atalhos dos artefatos divinos"
+	},
+	{
+		"id": "-1000003006",
+		"key": "setting006",
+		"en|ch|tc|kr": "Clique numa linha e pressione uma tecla (Esc cancela, Backspace limpa). Mapa: abre a janela do artefato; batalha: usa sua habilidade. A tecla de artefato do jogo continua funcionando."
+	},
+	{
+		"id": "-1000003008",
+		"key": "setting008",
+		"en|ch|tc|kr": "{0} já é usada pelos atalhos do jogo. Escolha outra tecla."
+	},
+	{
+		"id": "-1000003010",
+		"key": "setting010",
+		"en|ch|tc|kr": "Exibição"
+	},
+	{
+		"id": "-1000003011",
+		"key": "setting011",
+		"en|ch|tc|kr": "Notificações e registro"
+	},
+	{
+		"id": "-1000003012",
+		"key": "setting012",
+		"en|ch|tc|kr": "Notificar ofertas do mercado e ordens de compra atendidas"
+	},
+	{
+		"id": "-1000003013",
+		"key": "setting013",
+		"en|ch|tc|kr": "Abrir o registro do Taoist"
+	},
+	{
+		"id": "-1000003014",
+		"key": "setting014",
+		"en|ch|tc|kr": "Encontros aleatórios"
+	},
+	{
+		"id": "-1000003015",
+		"key": "setting015",
+		"en|ch|tc|kr": "Outros atalhos"
+	},
+	{
+		"id": "-1000003016",
+		"key": "setting016",
+		"en|ch|tc|kr": "Registros de pontuação"
+	},
+	{
+		"id": "-1000003017",
+		"key": "setting017",
+		"en|ch|tc|kr": "Ocultar botão de cálculo de dano"
+	},
+	{
+		"id": "-1000003018",
+		"key": "setting_feature_keys",
+		"en|ch|tc|kr": "Atalhos de funções"
+	},
+	{
+		"id": "-1000003019",
+		"key": "setting_feature_keys_help",
+		"en|ch|tc|kr": "Uma tecla abre a janela de uma função no mapa-múndi (as mesmas funções do painel Taoist do mapa). Clique numa linha e pressione uma tecla (Esc cancela, Backspace limpa). Teclas usadas pelo jogo são recusadas."
+	}
+]

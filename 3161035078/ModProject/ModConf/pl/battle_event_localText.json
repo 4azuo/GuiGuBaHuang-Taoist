@@ -1,0 +1,197 @@
+[
+	{
+		"id": "480110100",
+		"key": "battleevent480110100",
+		"en|ch|tc|kr": "Walczcie, ile chcecie — kiedy kurz opadnie, łup będzie mój."
+	},
+	{
+		"id": "480110200",
+		"key": "battleevent480110200",
+		"en|ch|tc|kr": "Trzymaj się, przyjacielu — osłaniam cię!"
+	},
+	{
+		"id": "480110300",
+		"key": "battleevent480110300",
+		"en|ch|tc|kr": "Kto podniesie rękę na ucznia naszej sekty, ten staje się wrogiem całej sekty!"
+	},
+	{
+		"id": "480110400",
+		"key": "battleevent480110400",
+		"en|ch|tc|kr": "Bójka w murach miasta? Rzućcie broń, albo straż was powali!"
+	},
+	{
+		"id": "480110500",
+		"key": "battleevent480110500",
+		"en|ch|tc|kr": "Dość długo za tobą szedłem. Od dziś nasze drogi się rozchodzą — na ostrzu miecza."
+	},
+	{
+		"id": "480110501",
+		"key": "battleevent480110501",
+		"en|ch|tc|kr": "Dołączyłem do ciebie, by kroczyć prawą ścieżką, a nie patrzeć, jak plamisz ją krwią. Dziś to naprawię!"
+	},
+	{
+		"id": "480110502",
+		"key": "battleevent480110502",
+		"en|ch|tc|kr": "Daruj sobie kazania, „prawy”. Wezmę twoją głowę i twoje skarby."
+	},
+	{
+		"id": "480110600",
+		"key": "battleevent480110600",
+		"en|ch|tc|kr": "Widziałem, jak zabrałeś skarb króla bestii. Oddaj go, a może pozwolę ci odejść."
+	},
+	{
+		"id": "480110601",
+		"key": "battleevent480110601",
+		"en|ch|tc|kr": "Twój pierścień przechowywania jest ciężki, prawda? Pozwól, że ulżę ci w tym ciężarze."
+	},
+	{
+		"id": "480110602",
+		"key": "battleevent480110602",
+		"en|ch|tc|kr": "Traktuj to jak pożyczkę… której już nigdy nie zobaczysz."
+	},
+	{
+		"id": "480111990",
+		"key": "battleevent480111990typeDesc",
+		"en|ch|tc|kr": "Wojna"
+	},
+	{
+		"id": "480112990",
+		"key": "battleevent480112990name",
+		"en|ch|tc|kr": "Wojna o miasto"
+	},
+	{
+		"id": "480113990",
+		"key": "battleevent480113990vicDesc",
+		"en|ch|tc|kr": "Pokonaj przeciwników."
+	},
+	{
+		"id": "480112991",
+		"key": "battleevent480112991name",
+		"en|ch|tc|kr": "Fala potworów"
+	},
+	{
+		"id": "480113991",
+		"key": "battleevent480113991vicDesc",
+		"en|ch|tc|kr": "Zabij wszystkie potwory."
+	},
+	{
+		"id": "480112890",
+		"key": "battleevent480112890",
+		"en|ch|tc|kr": "Bębny wojenne grzmią nad murami; strzały i zaklęcia spadają jak deszcz. Utknąłeś między dwiema armiami — którąkolwiek stronę wybierzesz, druga to zapamięta."
+	},
+	{
+		"id": "480112891",
+		"key": "battleevent480112891",
+		"en|ch|tc|kr": "Broń miasta"
+	},
+	{
+		"id": "480112892",
+		"key": "battleevent480112892",
+		"en|ch|tc|kr": "Dołącz do atakujących"
+	},
+	{
+		"id": "480112893",
+		"key": "battleevent480112893",
+		"en|ch|tc|kr": "Wymknij się, póki możesz"
+	},
+	{
+		"id": "480112894",
+		"key": "battleevent480112894",
+		"en|ch|tc|kr": "Siły {0} szturmują bramy {1}! Obrońcy wzywają każdego kultywatora gotowego do walki."
+	},
+	{
+		"id": "480112895",
+		"key": "battleevent480112895",
+		"en|ch|tc|kr": "{0} jest oblegane! Dym unosi się nad murami, a los miasta wisi na włosku."
+	},
+	{
+		"id": "480112898",
+		"key": "battleevent480112898",
+		"en|ch|tc|kr": "To nie moja walka"
+	},
+	{
+		"id": "480112899",
+		"key": "battleevent480112899",
+		"en|ch|tc|kr": "Odpowiedz na wezwanie"
+	},
+	{
+		"id": "480114101",
+		"key": "battleevent480110100_1",
+		"en|ch|tc|kr": "Dwie pieczenie na jednym ogniu. Dzięki wam obu, że się nawzajem osłabiliście."
+	},
+	{
+		"id": "480114102",
+		"key": "battleevent480110100_2",
+		"en|ch|tc|kr": "Śledzę cię od trzech dni. Dziś twój pierścień przechowywania zmienia właściciela."
+	},
+	{
+		"id": "480114103",
+		"key": "battleevent480110100_3",
+		"en|ch|tc|kr": "Niebo daje, a ja biorę. Nie wiń mnie — wiń swój los."
+	},
+	{
+		"id": "480114201",
+		"key": "battleevent480110200_1",
+		"en|ch|tc|kr": "Po tym wszystkim wisisz mi dzban wina."
+	},
+	{
+		"id": "480114202",
+		"key": "battleevent480110200_2",
+		"en|ch|tc|kr": "Zaczepiasz mojego przyjaciela? To odpowiesz też przede mną."
+	},
+	{
+		"id": "480114301",
+		"key": "battleevent480110300_1",
+		"en|ch|tc|kr": "Młodszy, cofnij się. Pokażę im techniki naszej sekty."
+	},
+	{
+		"id": "480114302",
+		"key": "battleevent480110300_2",
+		"en|ch|tc|kr": "Zasady sekty są jasne: nigdy nie porzucamy swoich."
+	},
+	{
+		"id": "480114401",
+		"key": "battleevent480110400_1",
+		"en|ch|tc|kr": "Z rozkazu Władcy Miasta: wichrzyciele zostaną ukarani na miejscu!"
+	},
+	{
+		"id": "480114402",
+		"key": "battleevent480110400_2",
+		"en|ch|tc|kr": "To miasto ma swoje prawa. Poznasz je na własnej skórze."
+	},
+	{
+		"id": "480114501",
+		"key": "battleevent480110500_1",
+		"en|ch|tc|kr": "Ktoś zaoferował mi więcej, niż ty kiedykolwiek. Nic osobistego."
+	},
+	{
+		"id": "480114511",
+		"key": "battleevent480110501_1",
+		"en|ch|tc|kr": "Każdy niewinny, którego skrzywdziłeś, ciąży mi na sumieniu. Dość!"
+	},
+	{
+		"id": "480114521",
+		"key": "battleevent480110502_1",
+		"en|ch|tc|kr": "Prawość cię tu nie ocali. W jianghu przemawia tylko siła."
+	},
+	{
+		"id": "480114610",
+		"key": "battleevent480110610",
+		"en|ch|tc|kr": "To przyjdź i weź!"
+	},
+	{
+		"id": "480114611",
+		"key": "battleevent480110611",
+		"en|ch|tc|kr": "Zapłać im ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "480114612",
+		"key": "battleevent480110612",
+		"en|ch|tc|kr": "Prześladowca waży sakiewkę, uśmiecha się i znika razem z resztą."
+	},
+	{
+		"id": "480114613",
+		"key": "battleevent480110613",
+		"en|ch|tc|kr": "Nie masz tylu duchowych kamieni. Prześladowca dobywa ostrza."
+	}
+]

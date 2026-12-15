@@ -1,0 +1,542 @@
+[
+	{
+		"id": "-1000008062",
+		"key": "ui_appr_alchemy",
+		"en|ch|tc|kr": "Alchemia"
+	},
+	{
+		"id": "-1000008065",
+		"key": "ui_appr_talismans",
+		"en|ch|tc|kr": "Talizmany"
+	},
+	{
+		"id": "-1000008067",
+		"key": "ui_appr_mining",
+		"en|ch|tc|kr": "Górnictwo"
+	},
+	{
+		"id": "-1000008094",
+		"key": "ui_quick_log",
+		"en|ch|tc|kr": "Dziennik Taoist"
+	},
+	{
+		"id": "-1000008100",
+		"key": "ui_quick_title",
+		"en|ch|tc|kr": "Taoist"
+	},
+	{
+		"id": "-1000008109",
+		"key": "ui_rail_stories",
+		"en|ch|tc|kr": "Historie"
+	},
+	{
+		"id": "-1000008095",
+		"key": "ui_quick_donate",
+		"en|ch|tc|kr": "Przekaż datek"
+	},
+	{
+		"id": "-1000008020",
+		"key": "ui_qi_transfer",
+		"en|ch|tc|kr": "Przekaż Qi"
+	},
+	{
+		"id": "-1000008079",
+		"key": "ui_panel_back",
+		"en|ch|tc|kr": "Wstecz"
+	},
+	{
+		"id": "-1000008032",
+		"key": "ui_error",
+		"en|ch|tc|kr": "Błąd"
+	},
+	{
+		"id": "-1000008097",
+		"key": "ui_quick_team",
+		"en|ch|tc|kr": "Drużyna"
+	},
+	{
+		"id": "-1000008000",
+		"key": "ui_bank_open",
+		"en|ch|tc|kr": "Otwórz konto ({0:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000008001",
+		"key": "ui_team_info",
+		"en|ch|tc|kr": "Drużyna: {0}"
+	},
+	{
+		"id": "-1000008002",
+		"key": "ui_team_hire_cost",
+		"en|ch|tc|kr": "{0} [icon:zm_lingshi] ({1:#,##0}/mies.)"
+	},
+	{
+		"id": "-1000008003",
+		"key": "ui_reputations",
+		"en|ch|tc|kr": "Reputacja: {0}"
+	},
+	{
+		"id": "-1000008004",
+		"key": "ui_reputations_n",
+		"en|ch|tc|kr": "Reputacja: {0:#,##0}"
+	},
+	{
+		"id": "-1000008005",
+		"key": "ui_require_stones",
+		"en|ch|tc|kr": "Wymaga {0:#,##0} [icon:zm_lingshi]"
+	},
+	{
+		"id": "-1000008006",
+		"key": "ui_require_reputations",
+		"en|ch|tc|kr": "Wymaga reputacji: {0:#,##0}"
+	},
+	{
+		"id": "-1000008007",
+		"key": "ui_team_payment",
+		"en|ch|tc|kr": "Płatność: {0} [icon:zm_lingshi]/mies."
+	},
+	{
+		"id": "-1000008008",
+		"key": "ui_town_info",
+		"en|ch|tc|kr": "Miasto: {0}"
+	},
+	{
+		"id": "-1000008009",
+		"key": "ui_base_tax",
+		"en|ch|tc|kr": "Podatek bazowy:"
+	},
+	{
+		"id": "-1000008010",
+		"key": "ui_per_month",
+		"en|ch|tc|kr": "{0} [icon:zm_lingshi]/mies."
+	},
+	{
+		"id": "-1000008011",
+		"key": "ui_building_cost",
+		"en|ch|tc|kr": "{0}　／　Koszt: {1:#,##0}"
+	},
+	{
+		"id": "-1000008012",
+		"key": "ui_building_built",
+		"en|ch|tc|kr": "Zbudowano: {0}!"
+	},
+	{
+		"id": "-1000008013",
+		"key": "ui_building_no_budget",
+		"en|ch|tc|kr": "Obecny budżet nie wystarczy, by to zbudować!\n{0:#,##0}"
+	},
+	{
+		"id": "-1000008014",
+		"key": "ui_upgrade_city",
+		"en|ch|tc|kr": "Rozbuduj do Metropolii\n{0:#,##0}"
+	},
+	{
+		"id": "-1000008015",
+		"key": "ui_mission_owned",
+		"en|ch|tc|kr": "{0:#,##0} [icon:zm_lingshi], {1:#,##0} Stopnia Burmistrza"
+	},
+	{
+		"id": "-1000008016",
+		"key": "ui_qi",
+		"en|ch|tc|kr": "[icon:jianyidu] Qi: {0}"
+	},
+	{
+		"id": "-1000008017",
+		"key": "ui_atk",
+		"en|ch|tc|kr": "[icon:gongji] ATK: {0}"
+	},
+	{
+		"id": "-1000008018",
+		"key": "ui_hp",
+		"en|ch|tc|kr": "[icon:jiankang] HP: {0}"
+	},
+	{
+		"id": "-1000008019",
+		"key": "ui_mp",
+		"en|ch|tc|kr": "[icon:lingli] MP: {0}"
+	},
+	{
+		"id": "-1000008021",
+		"key": "ui_qi_change",
+		"en|ch|tc|kr": "Qi {0}→{1}"
+	},
+	{
+		"id": "-1000008022",
+		"key": "ui_price_rate",
+		"en|ch|tc|kr": "Wskaźnik ceny: {0:0.00}%"
+	},
+	{
+		"id": "-1000008023",
+		"key": "ui_over_price",
+		"en|ch|tc|kr": "Cena zbyt wysoka"
+	},
+	{
+		"id": "-1000008024",
+		"key": "ui_market_owned",
+		"en|ch|tc|kr": "Posiadane: {0:#,##0} [icon:zm_lingshi]"
+	},
+	{
+		"id": "-1000008025",
+		"key": "ui_market_total",
+		"en|ch|tc|kr": "Razem: {0:#,##0} ({1:#,##0})"
+	},
+	{
+		"id": "-1000008026",
+		"key": "ui_market_budget",
+		"en|ch|tc|kr": "Rynek: {0:#,##0} [icon:zm_lingshi]"
+	},
+	{
+		"id": "-1000008028",
+		"key": "ui_market_budget_fmt",
+		"en|ch|tc|kr": "Rynek: {0:#,##0} [icon:zm_lingshi]"
+	},
+	{
+		"id": "-1000008027",
+		"key": "ui_market_budget_max",
+		"en|ch|tc|kr": "/{0:#,##0} [icon:zm_lingshi]"
+	},
+	{
+		"id": "-1000008029",
+		"key": "ui_storage_debt",
+		"en|ch|tc|kr": "W przyszłym miesiącu musisz spłacić dług ({0:#,##0} [icon:zm_lingshi])!"
+	},
+	{
+		"id": "-1000008030",
+		"key": "ui_storage_value",
+		"en|ch|tc|kr": "Depozyt: {0:#,##0} [icon:zm_lingshi] ({1:#,##0} gotówki, {2:#,##0} w przedmiotach)"
+	},
+	{
+		"id": "-1000008031",
+		"key": "ui_storage_fee",
+		"en|ch|tc|kr": "Opłata: {0:0.0}% (-{1:#,##0} [icon:zm_lingshi] miesięcznie)"
+	},
+	{
+		"id": "-1000008033",
+		"key": "ui_file_errors",
+		"en|ch|tc|kr": "Ten plik zawiera błędy!"
+	},
+	{
+		"id": "-1000008034",
+		"key": "ui_info",
+		"en|ch|tc|kr": "Info"
+	},
+	{
+		"id": "-1000008035",
+		"key": "ui_tax_town",
+		"en|ch|tc|kr": "Podatek: {0:#,##0} [icon:zm_lingshi]\nZobacz strażników miasta"
+	},
+	{
+		"id": "-1000008036",
+		"key": "ui_tax",
+		"en|ch|tc|kr": "Podatek: {0:#,##0} [icon:zm_lingshi]"
+	},
+	{
+		"id": "-1000008037",
+		"key": "ui_adj_hp",
+		"en|ch|tc|kr": "+HP: {0}"
+	},
+	{
+		"id": "-1000008038",
+		"key": "ui_adj_mp",
+		"en|ch|tc|kr": "+MP: {0}"
+	},
+	{
+		"id": "-1000008039",
+		"key": "ui_adj_sp",
+		"en|ch|tc|kr": "+SP: {0}"
+	},
+	{
+		"id": "-1000008040",
+		"key": "ui_adj_atk",
+		"en|ch|tc|kr": "+ATK: {0}"
+	},
+	{
+		"id": "-1000008041",
+		"key": "ui_adj_def",
+		"en|ch|tc|kr": "+OBR: {0}"
+	},
+	{
+		"id": "-1000008042",
+		"key": "ui_basic",
+		"en|ch|tc|kr": "Podstawa:"
+	},
+	{
+		"id": "-1000008043",
+		"key": "ui_expert_lvl",
+		"en|ch|tc|kr": "Poziom eksperta: {0} ({1}/{2})"
+	},
+	{
+		"id": "-1000008044",
+		"key": "ui_refine_lvl",
+		"en|ch|tc|kr": "Uszlachetnianie ({0}):"
+	},
+	{
+		"id": "-1000008045",
+		"key": "ui_adj_speed",
+		"en|ch|tc|kr": "+Szybkość: {0} (w walce)"
+	},
+	{
+		"id": "-1000008046",
+		"key": "ui_adj_evade",
+		"en|ch|tc|kr": "+Unik(%): {0}% (w walce)"
+	},
+	{
+		"id": "-1000008047",
+		"key": "ui_adj_mpcost",
+		"en|ch|tc|kr": "+Koszt MP: {0} (w walce)"
+	},
+	{
+		"id": "-1000008048",
+		"key": "ui_adj_dmg",
+		"en|ch|tc|kr": "+Obrażenia: {0} (w walce)"
+	},
+	{
+		"id": "-1000008049",
+		"key": "ui_modlib_too_old",
+		"en|ch|tc|kr": "Taoist {0} nie jest obsługiwany w ModLib {1}!\nZainstaluj ModLib {2} lub nowszy."
+	},
+	{
+		"id": "-1000008050",
+		"key": "ui_town_buildup_notice",
+		"en|ch|tc|kr": "Ten zapis ma WŁĄCZONE „Stopniowa rozbudowa miast” (ustawienia S&M).\nMiasta i sekty zaczynają bez dodatkowych budynków (portal, aukcja, kuźnia, targi ksiąg i ubrań, tablica nagród, sala treningowa i portal sekty); pierwszy region je zachowuje, chyba że WŁĄCZONE jest „Także pierwsze miasto”. Co miesiąc miasto lub sekta z wystarczającym budżetem może odbudować jeden; władca miasta buduje je z budżetu miasta.\n\nWYŁĄCZYĆ dla tego zapisu? Wszystkie budynki wracają od razu, a wynik S&M traci punkty tej opcji."
+	},
+	{
+		"id": "-1000008051",
+		"key": "ui_town_buildup_off",
+		"en|ch|tc|kr": "„Stopniowa rozbudowa miast” jest WYŁĄCZONE: miasta i sekty odzyskały swoje budynki."
+	},
+	{
+		"id": "-1000008052",
+		"key": "ui_town_portal_notice",
+		"en|ch|tc|kr": "Ten zapis ma WŁĄCZONE „Portal tylko w metropoliach i sektach” (ustawienia S&M).\nMałe miasta nie mają portalu: zachowują go tylko metropolie i sekty, a małe miasta nigdy go nie odbudowują, więc podróże trwają dłużej.\n\nWYŁĄCZYĆ dla tego zapisu? Małe miasta odzyskują portal od razu (tam, gdzie usunęła go „Stopniowa rozbudowa miast”, odbudowują go z czasem), a wynik S&M traci punkty tej opcji."
+	},
+	{
+		"id": "-1000008053",
+		"key": "ui_town_portal_off",
+		"en|ch|tc|kr": "„Portal tylko w metropoliach i sektach” jest WYŁĄCZONE: małe miasta znów mogą mieć portal."
+	},
+	{
+		"id": "-1000008054",
+		"key": "ui_appr_title",
+		"en|ch|tc|kr": "Rangi rzemieślnika"
+	},
+	{
+		"id": "-1000008055",
+		"key": "ui_appr_header",
+		"en|ch|tc|kr": "{0}: {1} pkt, {2}"
+	},
+	{
+		"id": "-1000008056",
+		"key": "ui_appr_none",
+		"en|ch|tc|kr": "jeszcze bez rangi"
+	},
+	{
+		"id": "-1000008057",
+		"key": "ui_appr_rank",
+		"en|ch|tc|kr": "ranga {0}: {1}"
+	},
+	{
+		"id": "-1000008058",
+		"key": "ui_appr_line",
+		"en|ch|tc|kr": "Ranga {0} {1}: {2} {3}+, {4}"
+	},
+	{
+		"id": "-1000008059",
+		"key": "ui_appr_note",
+		"en|ch|tc|kr": "Każda ranga to przeznaczenie: przychodzi, gdy wartość sztuki osiągnie próg, i zmienia się razem z nią."
+	},
+	{
+		"id": "-1000008060",
+		"key": "ui_appr_prev",
+		"en|ch|tc|kr": "Poprzednia"
+	},
+	{
+		"id": "-1000008061",
+		"key": "ui_appr_next",
+		"en|ch|tc|kr": "Następna"
+	},
+	{
+		"id": "-1000008063",
+		"key": "ui_appr_forge",
+		"en|ch|tc|kr": "Kowalstwo"
+	},
+	{
+		"id": "-1000008064",
+		"key": "ui_appr_fengshui",
+		"en|ch|tc|kr": "Feng Shui"
+	},
+	{
+		"id": "-1000008066",
+		"key": "ui_appr_herbology",
+		"en|ch|tc|kr": "Zielarstwo"
+	},
+	{
+		"id": "-1000008068",
+		"key": "ui_trainee_title_martial",
+		"en|ch|tc|kr": "Rangi walki"
+	},
+	{
+		"id": "-1000008069",
+		"key": "ui_trainee_title_magic",
+		"en|ch|tc|kr": "Rangi zaklęć"
+	},
+	{
+		"id": "-1000008070",
+		"key": "ui_trainee_martial",
+		"en|ch|tc|kr": "Podstawy walki (suma)"
+	},
+	{
+		"id": "-1000008071",
+		"key": "ui_trainee_magic",
+		"en|ch|tc|kr": "Duchowe korzenie (suma)"
+	},
+	{
+		"id": "-1000008072",
+		"key": "ui_panel_ranks",
+		"en|ch|tc|kr": "Rangi"
+	},
+	{
+		"id": "-1000008073",
+		"key": "ui_panel_rank",
+		"en|ch|tc|kr": "Ranga"
+	},
+	{
+		"id": "-1000008074",
+		"key": "ui_panel_title",
+		"en|ch|tc|kr": "Tytuł"
+	},
+	{
+		"id": "-1000008075",
+		"key": "ui_panel_needs",
+		"en|ch|tc|kr": "Wymaga"
+	},
+	{
+		"id": "-1000008076",
+		"key": "ui_panel_effect",
+		"en|ch|tc|kr": "Efekt"
+	},
+	{
+		"id": "-1000008077",
+		"key": "ui_panel_next",
+		"en|ch|tc|kr": "Następna: {0} przy {1} ({2}%)"
+	},
+	{
+		"id": "-1000008078",
+		"key": "ui_panel_top",
+		"en|ch|tc|kr": "Osiągnięto najwyższą rangę"
+	},
+	{
+		"id": "-1000008080",
+		"key": "ui_appr_overview",
+		"en|ch|tc|kr": "Sześć sztuk"
+	},
+	{
+		"id": "-1000008081",
+		"key": "ui_appr_value",
+		"en|ch|tc|kr": "{0} pkt"
+	},
+	{
+		"id": "-1000008082",
+		"key": "ui_appr_to_next",
+		"en|ch|tc|kr": "następna ranga przy {0}"
+	},
+	{
+		"id": "-1000008083",
+		"key": "ui_appr_overview_hint",
+		"en|ch|tc|kr": "Naciśnij ? przy sztuce, by zobaczyć jej 10 rang."
+	},
+	{
+		"id": "-1000008084",
+		"key": "ui_merchant_title",
+		"en|ch|tc|kr": "Rangi kupca"
+	},
+	{
+		"id": "-1000008085",
+		"key": "ui_merchant_money",
+		"en|ch|tc|kr": "Duchowe kamienie"
+	},
+	{
+		"id": "-1000008086",
+		"key": "ui_merchant_note",
+		"en|ch|tc|kr": "Osiągnięta ranga kupca zostaje, nawet gdy duchowych kamieni ubywa."
+	},
+	{
+		"id": "-1000008087",
+		"key": "ui_othermods_title",
+		"en|ch|tc|kr": "Więcej modów od Fouru"
+	},
+	{
+		"id": "-1000008088",
+		"key": "ui_othermods_doc",
+		"en|ch|tc|kr": "Twórz własne sztuki walki: pojmij efekty, które widzisz w walce, ukształtuj je, a potem połącz dwie sztuki w jedną. Mod dla wspierających."
+	},
+	{
+		"id": "-1000008089",
+		"key": "ui_othermods_discord",
+		"en|ch|tc|kr": "Pobierz na Discordzie"
+	},
+	{
+		"id": "-1000008090",
+		"key": "ui_othermods_open",
+		"en|ch|tc|kr": "Otwórz"
+	},
+	{
+		"id": "-1000008091",
+		"key": "ui_support_info",
+		"en|ch|tc|kr": "Zupełnie nowy świat kultywacji: przebalansowane królestwa, żywa gospodarka, rosnące sekty i miasta, fabuły, rzemieślnicy, uszlachetnianie ciała... budowany i balansowany przez lata. Twoje wsparcie sprawia, że nowa zawartość wciąż powstaje."
+	},
+	{
+		"id": "-1000008096",
+		"key": "ui_quick_scan",
+		"en|ch|tc|kr": "Rozejrzyj się"
+	},
+	{
+		"id": "-1000008098",
+		"key": "ui_quick_settings",
+		"en|ch|tc|kr": "Ustawienia"
+	},
+	{
+		"id": "-1000008099",
+		"key": "ui_quick_donated",
+		"en|ch|tc|kr": "Przekazałeś datek dla {0}: zasługi +{1}."
+	},
+	{
+		"id": "-1000008101",
+		"key": "ui_quick_ready",
+		"en|ch|tc|kr": "Gotowe"
+	},
+	{
+		"id": "-1000008102",
+		"key": "ui_quick_need_town",
+		"en|ch|tc|kr": "Tylko w mieście"
+	},
+	{
+		"id": "-1000008103",
+		"key": "ui_quick_done_month",
+		"en|ch|tc|kr": "Wykonano w tym miesiącu"
+	},
+	{
+		"id": "-1000008104",
+		"key": "ui_quick_wounded",
+		"en|ch|tc|kr": "Duchowy zmysł zraniony"
+	},
+	{
+		"id": "-1000008105",
+		"key": "ui_quick_no_team",
+		"en|ch|tc|kr": "Brak członków drużyny"
+	},
+	{
+		"id": "-1000008106",
+		"key": "ui_quick_off",
+		"en|ch|tc|kr": "Wył."
+	},
+	{
+		"id": "-1000008107",
+		"key": "ui_othermods_mr",
+		"en|ch|tc|kr": "Graj jako jedna z sześciu ras: człowiek, demoniczna bestia, diabeł, duch, smok lub upiór, każda ze swoimi mocnymi i słabymi stronami oraz długością życia; rasy świata żyją, przyjaźnią się i nienawidzą."
+	},
+	{
+		"id": "-1000008108",
+		"key": "ui_rail_pages",
+		"en|ch|tc|kr": "Strony"
+	}
+]

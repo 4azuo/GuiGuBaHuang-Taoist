@@ -1,0 +1,87 @@
+[
+	{
+		"id": "-1000016000",
+		"key": "pill_title",
+		"en|ch|tc|kr": "Corpo delle Pillole"
+	},
+	{
+		"id": "-1000016001",
+		"key": "pill_summary",
+		"en|ch|tc|kr": "Corpo delle Pillole livello {0} (limite del regno {1}), {2} punti pillola (livello successivo: {3}).\nOgni pozione presa in battaglia aggiunge il suo grado.\n- Livelli: +{4}% recupero delle pozioni\n- Alchimia: +{5}% con un tipo di pozione che hai creato\n- Pillola d'Oro dei Nove Giri: {6} (+10% degli HP / MP max a pozione)\n- Testamento del Re della Medicina: {7}"
+	},
+	{
+		"id": "-1000016002",
+		"key": "pill_yes",
+		"en|ch|tc|kr": "sì"
+	},
+	{
+		"id": "-1000016003",
+		"key": "pill_no",
+		"en|ch|tc|kr": "no"
+	},
+	{
+		"id": "-1000016004",
+		"key": "pill_king_heal",
+		"en|ch|tc|kr": "+30% recupero"
+	},
+	{
+		"id": "-1000016005",
+		"key": "pill_king_focus",
+		"en|ch|tc|kr": "metà della concentrazione di una pozione restituita"
+	},
+	{
+		"id": "-1000016006",
+		"key": "log_pill_tier",
+		"en|ch|tc|kr": "Corpo delle Pillole: livello {0} (+{1}% recupero delle pozioni)."
+	},
+	{
+		"id": "-1000016007",
+		"key": "log_pill_capped",
+		"en|ch|tc|kr": "Corpo delle Pillole: il livello {0} è il limite del tuo regno; sfonda per andare oltre."
+	},
+	{
+		"id": "-1000016008",
+		"key": "log_pill_nineturn",
+		"en|ch|tc|kr": "Hai raffinato la Pillola d'Oro dei Nove Giri: ogni pozione ora dà il 10% in più dei tuoi HP / MP max."
+	},
+	{
+		"id": "-1000016009",
+		"key": "log_pill_king_heal",
+		"en|ch|tc|kr": "Il Testamento del Re della Medicina: le tue pozioni curano il 30% in più."
+	},
+	{
+		"id": "-1000016010",
+		"key": "log_pill_king_focus",
+		"en|ch|tc|kr": "Il Testamento del Re della Medicina: metà della concentrazione di una pozione ti viene restituita."
+	},
+	{
+		"id": "-1000016011",
+		"key": "pill_nineturn",
+		"en|ch|tc|kr": "Un fumo di nove colori sale da una fornace in rovina. Dentro, una pillola gira da sola - la Pillola d'Oro dei Nove Giri, incompiuta da mille anni.\nRichiede {1} erbe e {0:#,##0} [icon:zm_lingshi] di pietre spirituali per il fuoco."
+	},
+	{
+		"id": "-1000016012",
+		"key": "pill_nineturn_o1",
+		"en|ch|tc|kr": "Completa la pillola"
+	},
+	{
+		"id": "-1000016013",
+		"key": "pill_nineturn_o2",
+		"en|ch|tc|kr": "Lasciala"
+	},
+	{
+		"id": "-1000016014",
+		"key": "pill_nineturn_leave",
+		"en|ch|tc|kr": "Te ne vai. Alle tue spalle il fumo di nove colori svanisce, e la fornace è fredda."
+	},
+	{
+		"id": "-1000016015",
+		"key": "pill_nineturn_noherb",
+		"en|ch|tc|kr": "Ti servono {1} erbe per alimentare la fornace. Il fumo svanisce prima che tu riesca a trovarle."
+	},
+	{
+		"id": "-1000016016",
+		"key": "pill_nineturn_done",
+		"en|ch|tc|kr": "Nove giorni e nove notti. L'ultimo mattino la pillola smette di girare e affonda nel tuo palmo, calda come un battito.\nDa ora in poi ogni pozione che prendi dà il 10% in più dei tuoi HP / MP max."
+	}
+]

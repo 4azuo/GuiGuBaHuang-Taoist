@@ -1,0 +1,87 @@
+[
+	{
+		"id": "-1000016000",
+		"key": "pill_title",
+		"en|ch|tc|kr": "Corpo de Pílulas"
+	},
+	{
+		"id": "-1000016001",
+		"key": "pill_summary",
+		"en|ch|tc|kr": "Corpo de Pílulas nível {0} (limite do reino {1}), {2} pontos de pílula (próximo nível: {3}).\nCada poção tomada numa batalha soma o seu grau.\n- Níveis: +{4}% de recuperação das poções\n- Alquimia: +{5}% com um tipo de poção que você fabricou\n- Pílula Dourada dos Nove Giros: {6} (+10% do HP / MP máx. por poção)\n- Testamento do Rei da Medicina: {7}"
+	},
+	{
+		"id": "-1000016002",
+		"key": "pill_yes",
+		"en|ch|tc|kr": "sim"
+	},
+	{
+		"id": "-1000016003",
+		"key": "pill_no",
+		"en|ch|tc|kr": "não"
+	},
+	{
+		"id": "-1000016004",
+		"key": "pill_king_heal",
+		"en|ch|tc|kr": "+30% de recuperação"
+	},
+	{
+		"id": "-1000016005",
+		"key": "pill_king_focus",
+		"en|ch|tc|kr": "metade do foco de uma poção de volta"
+	},
+	{
+		"id": "-1000016006",
+		"key": "log_pill_tier",
+		"en|ch|tc|kr": "Corpo de Pílulas: nível {0} (+{1}% de recuperação das poções)."
+	},
+	{
+		"id": "-1000016007",
+		"key": "log_pill_capped",
+		"en|ch|tc|kr": "Corpo de Pílulas: o nível {0} é o limite do seu reino; avance para ir além."
+	},
+	{
+		"id": "-1000016008",
+		"key": "log_pill_nineturn",
+		"en|ch|tc|kr": "Você refinou a Pílula Dourada dos Nove Giros: cada poção agora dá 10% a mais do seu HP / MP máx."
+	},
+	{
+		"id": "-1000016009",
+		"key": "log_pill_king_heal",
+		"en|ch|tc|kr": "O Testamento do Rei da Medicina: suas poções curam 30% a mais."
+	},
+	{
+		"id": "-1000016010",
+		"key": "log_pill_king_focus",
+		"en|ch|tc|kr": "O Testamento do Rei da Medicina: metade do foco de uma poção volta."
+	},
+	{
+		"id": "-1000016011",
+		"key": "pill_nineturn",
+		"en|ch|tc|kr": "Fumaça de nove cores sobe de uma fornalha arruinada. Lá dentro, uma pílula gira sozinha - a Pílula Dourada dos Nove Giros, inacabada há mil anos.\nEla precisa de {1} ervas e {0:#,##0} [icon:zm_lingshi] em pedras espirituais para o fogo."
+	},
+	{
+		"id": "-1000016012",
+		"key": "pill_nineturn_o1",
+		"en|ch|tc|kr": "Terminar a pílula"
+	},
+	{
+		"id": "-1000016013",
+		"key": "pill_nineturn_o2",
+		"en|ch|tc|kr": "Deixá-la"
+	},
+	{
+		"id": "-1000016014",
+		"key": "pill_nineturn_leave",
+		"en|ch|tc|kr": "Você vai embora. Atrás de você, a fumaça de nove cores se dissipa, e a fornalha esfria."
+	},
+	{
+		"id": "-1000016015",
+		"key": "pill_nineturn_noherb",
+		"en|ch|tc|kr": "Você precisa de {1} ervas para alimentar a fornalha. A fumaça se dissipa antes que você as encontre."
+	},
+	{
+		"id": "-1000016016",
+		"key": "pill_nineturn_done",
+		"en|ch|tc|kr": "Nove dias e nove noites. Na última manhã a pílula para de girar e afunda na sua palma, quente como um batimento.\nDe agora em diante, cada poção que você toma dá 10% a mais do seu HP / MP máx."
+	}
+]

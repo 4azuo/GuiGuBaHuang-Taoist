@@ -1,0 +1,67 @@
+[
+	{
+		"id": "-1000012011",
+		"key": "note_buy_fail",
+		"en|ch|tc|kr": "Pietre spirituali insufficienti."
+	},
+	{
+		"id": "484410200",
+		"key": "item_name484410200",
+		"en|ch|tc|kr": "Banconota Spirituale"
+	},
+	{
+		"id": "-1000012001",
+		"key": "item_desc484410200",
+		"en|ch|tc|kr": "Una banconota delle banche che vale 10.000 pietre spirituali. Si cambia alla banca di una città (con una tassa); casa, terreno e stanze si pagano prima con le banconote nella borsa."
+	},
+	{
+		"id": "-1000012002",
+		"key": "note_button",
+		"en|ch|tc|kr": "Banconote spirituali"
+	},
+	{
+		"id": "-1000012003",
+		"key": "note_title",
+		"en|ch|tc|kr": "Banconote spirituali"
+	},
+	{
+		"id": "-1000012004",
+		"key": "note_have",
+		"en|ch|tc|kr": "Pietre spirituali: {0:#,##0} [icon:zm_lingshi] · Banconote spirituali: {1:#,##0} (1 banconota = {2:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000012005",
+		"key": "note_fee",
+		"en|ch|tc|kr": "Commissione bancaria {0}%: una banconota costa {1:#,##0} [icon:zm_lingshi], restituisce {2:#,##0} [icon:zm_lingshi]"
+	},
+	{
+		"id": "-1000012006",
+		"key": "note_hint",
+		"en|ch|tc|kr": "Le pietre spirituali sono limitate a 2.147.483.647; tieni le grandi somme in banconote (nella borsa o nel deposito)."
+	},
+	{
+		"id": "-1000012007",
+		"key": "note_buy",
+		"en|ch|tc|kr": "Compra {0}"
+	},
+	{
+		"id": "-1000012008",
+		"key": "note_sell",
+		"en|ch|tc|kr": "Riconverti {0}"
+	},
+	{
+		"id": "-1000012009",
+		"key": "note_buy_max",
+		"en|ch|tc|kr": "Compra tutto quel che posso"
+	},
+	{
+		"id": "-1000012010",
+		"key": "note_sell_all",
+		"en|ch|tc|kr": "Riconverti tutto"
+	},
+	{
+		"id": "-1000012012",
+		"key": "note_sell_fail",
+		"en|ch|tc|kr": "Banconote insufficienti, o le pietre spirituali supererebbero il limite."
+	}
+]

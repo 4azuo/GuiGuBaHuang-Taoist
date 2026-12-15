@@ -1,0 +1,27 @@
+[
+	{
+		"id": "480030100",
+		"key": "commission480030100",
+		"en|ch|tc|kr": "Pedido enviado..."
+	},
+	{
+		"id": "480030300",
+		"key": "commission480030300",
+		"en|ch|tc|kr": "- - - - -"
+	},
+	{
+		"id": "480030400",
+		"key": "commission480030400",
+		"en|ch|tc|kr": "Custo {0:#,##0} [icon:zm_lingshi] (+{1:#,##0} de taxa)"
+	},
+	{
+		"id": "480030500",
+		"key": "commission480030500",
+		"en|ch|tc|kr": "Custo {0:#,##0} [icon:zm_lingshi] (+{1:#,##0} de taxa) e {2:#,##0} de Grau de Prefeito"
+	},
+	{
+		"id": "480030600",
+		"key": "commission480030600",
+		"en|ch|tc|kr": "Custo {0:0} meses ({1:0.0}% de chance de sucesso + sorte)"
+	}
+]

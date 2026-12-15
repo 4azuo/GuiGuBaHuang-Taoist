@@ -1,0 +1,207 @@
+[
+	{
+		"id": "-1000017000",
+		"key": "const_title",
+		"en|ch|tc|kr": "Konstitusi"
+	},
+	{
+		"id": "-1000017001",
+		"key": "const_line",
+		"en|ch|tc|kr": "{0}: tingkat {1} ({2})"
+	},
+	{
+		"id": "-1000017002",
+		"key": "const_progress",
+		"en|ch|tc|kr": "{0} / {1} poin, batas ranah {2}"
+	},
+	{
+		"id": "-1000017003",
+		"key": "const_innate",
+		"en|ch|tc|kr": "bawaan: tumbuh bersama ranahmu"
+	},
+	{
+		"id": "-1000017004",
+		"key": "const_not_born",
+		"en|ch|tc|kr": "hanya bagi yang terlahir dengannya"
+	},
+	{
+		"id": "-1000017005",
+		"key": "const_absorb",
+		"en|ch|tc|kr": "Serap harta"
+	},
+	{
+		"id": "-1000017006",
+		"key": "const_taste",
+		"en|ch|tc|kr": "Cicipi herbal mentah"
+	},
+	{
+		"id": "-1000017007",
+		"key": "const_no_treasure",
+		"en|ch|tc|kr": "Tidak ada harta langit dan bumi di tas (herbal atau bijih level 4 ke atas)."
+	},
+	{
+		"id": "-1000017008",
+		"key": "const_absorbed",
+		"en|ch|tc|kr": "Harta itu melebur ke dalam darahmu. Sesuatu yang kuno dan bersisik bergerak di nadimu (Tubuh Darah Naga)."
+	},
+	{
+		"id": "-1000017009",
+		"key": "const_no_herb",
+		"en|ch|tc|kr": "Tidak ada herbal di tas."
+	},
+	{
+		"id": "-1000017010",
+		"key": "const_tasted",
+		"en|ch|tc|kr": "Pahit, lalu membakar. Kamu kehilangan sedikit HP, dan tubuhmu mengingat racun itu (Tubuh Racun)."
+	},
+	{
+		"id": "-1000017011",
+		"key": "log_const_tier",
+		"en|ch|tc|kr": "Konstitusi {0}: tingkat {1}."
+	},
+	{
+		"id": "-1000017012",
+		"key": "log_const_born",
+		"en|ch|tc|kr": "Kamu terlahir dengan konstitusi langka: {0}."
+	},
+	{
+		"id": "-1000017013",
+		"key": "const_pill",
+		"en|ch|tc|kr": "Tubuh Pil"
+	},
+	{
+		"id": "-1000017014",
+		"key": "const_pill_how",
+		"en|ch|tc|kr": "Ramuan yang diminum dalam pertarungan (tingkatnya)."
+	},
+	{
+		"id": "-1000017015",
+		"key": "const_pill_gain",
+		"en|ch|tc|kr": "Satu tingkat: +10% pemulihan ramuan."
+	},
+	{
+		"id": "-1000017016",
+		"key": "const_swordbone",
+		"en|ch|tc|kr": "Tulang Pedang"
+	},
+	{
+		"id": "-1000017017",
+		"key": "const_swordbone_how",
+		"en|ch|tc|kr": "Serangan dengan seni pedang (satu poin per serangan, x50 per tingkat)."
+	},
+	{
+		"id": "-1000017018",
+		"key": "const_swordbone_gain",
+		"en|ch|tc|kr": "Satu tingkat: +5% dasar pedang, +1% serangan."
+	},
+	{
+		"id": "-1000017019",
+		"key": "const_vajra",
+		"en|ch|tc|kr": "Tubuh Vajra"
+	},
+	{
+		"id": "-1000017020",
+		"key": "const_vajra_how",
+		"en|ch|tc|kr": "Serangan dengan seni tinju, telapak, atau jari (satu poin per serangan, x50 per tingkat)."
+	},
+	{
+		"id": "-1000017021",
+		"key": "const_vajra_gain",
+		"en|ch|tc|kr": "Satu tingkat: +3% pertahanan, +2% HP maks."
+	},
+	{
+		"id": "-1000017022",
+		"key": "const_innatespirit",
+		"en|ch|tc|kr": "Tubuh Roh Bawaan"
+	},
+	{
+		"id": "-1000017023",
+		"key": "const_innatespirit_how",
+		"en|ch|tc|kr": "Terlahir dengannya (langka); tumbuh bersama ranahmu."
+	},
+	{
+		"id": "-1000017024",
+		"key": "const_innatespirit_gain",
+		"en|ch|tc|kr": "Satu tingkat: +4% MP maks, +1% serangan."
+	},
+	{
+		"id": "-1000017025",
+		"key": "const_dragonblood",
+		"en|ch|tc|kr": "Tubuh Darah Naga"
+	},
+	{
+		"id": "-1000017026",
+		"key": "const_dragonblood_how",
+		"en|ch|tc|kr": "Terlahir dengannya (sangat langka), atau dengan menyerap harta langit dan bumi (level² poin, x2 per tingkat)."
+	},
+	{
+		"id": "-1000017027",
+		"key": "const_dragonblood_gain",
+		"en|ch|tc|kr": "Satu tingkat: +4% HP maks, +1% serangan."
+	},
+	{
+		"id": "-1000017028",
+		"key": "const_thunder",
+		"en|ch|tc|kr": "Tubuh Petir"
+	},
+	{
+		"id": "-1000017029",
+		"key": "const_thunder_how",
+		"en|ch|tc|kr": "Ujian petir yang dilalui (10 x poin ranah), alur cerita K (200)."
+	},
+	{
+		"id": "-1000017030",
+		"key": "const_thunder_gain",
+		"en|ch|tc|kr": "Satu tingkat: +5% dasar petir, +1% serangan."
+	},
+	{
+		"id": "-1000017031",
+		"key": "const_venom",
+		"en|ch|tc|kr": "Tubuh Racun"
+	},
+	{
+		"id": "-1000017032",
+		"key": "const_venom_how",
+		"en|ch|tc|kr": "Herbal mentah yang dicicipi (levelnya + 1, -10% HP masing-masing), alur cerita S: racun yang dicicipi (100)."
+	},
+	{
+		"id": "-1000017033",
+		"key": "const_venom_gain",
+		"en|ch|tc|kr": "Satu tingkat: +2% pertahanan, +5% dasar kayu (pemulihan HP)."
+	},
+	{
+		"id": "-1000017034",
+		"key": "const_awakening",
+		"en|ch|tc|kr": "belum bangkit: {0} / {1} poin, lalu peluang {2}% setiap kali (paling banyak {3}%)"
+	},
+	{
+		"id": "-1000017035",
+		"key": "log_const_awaken",
+		"en|ch|tc|kr": "{0} milikmu telah bangkit!"
+	},
+	{
+		"id": "-1000017036",
+		"key": "const_ui_header",
+		"en|ch|tc|kr": "Ranah {0}: konstitusi paling tinggi mencapai tingkat {1}. Kebangkitan: poin tingkat 1, lalu peluang kecil (di bawah 1%) setiap kali poin bertambah."
+	},
+	{
+		"id": "-1000017037",
+		"key": "const_ui_tier",
+		"en|ch|tc|kr": "Tingkat {0}: {1}"
+	},
+	{
+		"id": "-1000017038",
+		"key": "const_ui_locked",
+		"en|ch|tc|kr": "Belum bangkit"
+	},
+	{
+		"id": "-1000017039",
+		"key": "const_ui_owned",
+		"en|ch|tc|kr": "Bangkit ({0})"
+	},
+	{
+		"id": "-1000017040",
+		"key": "const_ui_notyet",
+		"en|ch|tc|kr": "Belum bangkit ({0})"
+	}
+]

@@ -1,0 +1,87 @@
+[
+	{
+		"id": "-1000016000",
+		"key": "pill_title",
+		"en|ch|tc|kr": "Tubuh Pil"
+	},
+	{
+		"id": "-1000016001",
+		"key": "pill_summary",
+		"en|ch|tc|kr": "Tubuh Pil tingkat {0} (batas ranah {1}), {2} poin pil (tingkat berikutnya: {3}).\nSetiap ramuan yang diminum dalam pertarungan menambah tingkatnya.\n- Tingkat: +{4}% pemulihan ramuan\n- Alkimia: +{5}% untuk jenis ramuan yang kamu buat\n- Pil Emas Sembilan Putaran: {6} (+10% HP / MP maks per ramuan)\n- Wasiat Raja Obat: {7}"
+	},
+	{
+		"id": "-1000016002",
+		"key": "pill_yes",
+		"en|ch|tc|kr": "ya"
+	},
+	{
+		"id": "-1000016003",
+		"key": "pill_no",
+		"en|ch|tc|kr": "tidak"
+	},
+	{
+		"id": "-1000016004",
+		"key": "pill_king_heal",
+		"en|ch|tc|kr": "+30% pemulihan"
+	},
+	{
+		"id": "-1000016005",
+		"key": "pill_king_focus",
+		"en|ch|tc|kr": "separuh fokus ramuan kembali"
+	},
+	{
+		"id": "-1000016006",
+		"key": "log_pill_tier",
+		"en|ch|tc|kr": "Tubuh Pil: tingkat {0} (+{1}% pemulihan ramuan)."
+	},
+	{
+		"id": "-1000016007",
+		"key": "log_pill_capped",
+		"en|ch|tc|kr": "Tubuh Pil: tingkat {0} adalah batas ranahmu; terobos untuk melangkah lebih jauh."
+	},
+	{
+		"id": "-1000016008",
+		"key": "log_pill_nineturn",
+		"en|ch|tc|kr": "Kamu memurnikan Pil Emas Sembilan Putaran: setiap ramuan kini memberi 10% HP / MP maksmu lebih banyak."
+	},
+	{
+		"id": "-1000016009",
+		"key": "log_pill_king_heal",
+		"en|ch|tc|kr": "Wasiat Raja Obat: ramuanmu menyembuhkan 30% lebih banyak."
+	},
+	{
+		"id": "-1000016010",
+		"key": "log_pill_king_focus",
+		"en|ch|tc|kr": "Wasiat Raja Obat: separuh fokus ramuan kembali."
+	},
+	{
+		"id": "-1000016011",
+		"key": "pill_nineturn",
+		"en|ch|tc|kr": "Asap sembilan warna mengepul dari tungku yang hancur. Di dalamnya, sebutir pil berputar sendiri - Pil Emas Sembilan Putaran, belum selesai selama seribu tahun.\nIa butuh {1} herbal dan {0:#,##0} [icon:zm_lingshi] batu roh untuk apinya."
+	},
+	{
+		"id": "-1000016012",
+		"key": "pill_nineturn_o1",
+		"en|ch|tc|kr": "Selesaikan pil itu"
+	},
+	{
+		"id": "-1000016013",
+		"key": "pill_nineturn_o2",
+		"en|ch|tc|kr": "Tinggalkan"
+	},
+	{
+		"id": "-1000016014",
+		"key": "pill_nineturn_leave",
+		"en|ch|tc|kr": "Kamu pergi. Di belakangmu, asap sembilan warna memudar, dan tungku itu dingin."
+	},
+	{
+		"id": "-1000016015",
+		"key": "pill_nineturn_noherb",
+		"en|ch|tc|kr": "Kamu butuh {1} herbal untuk mengisi tungku. Asapnya memudar sebelum kamu sempat menemukannya."
+	},
+	{
+		"id": "-1000016016",
+		"key": "pill_nineturn_done",
+		"en|ch|tc|kr": "Sembilan hari sembilan malam. Pada pagi terakhir pil itu berhenti berputar dan tenggelam ke telapak tanganmu, hangat seperti detak jantung.\nMulai sekarang, setiap ramuan yang kamu minum memberi 10% HP / MP maksmu lebih banyak."
+	}
+]

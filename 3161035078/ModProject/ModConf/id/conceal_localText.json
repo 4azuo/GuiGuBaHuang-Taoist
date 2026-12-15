@@ -1,0 +1,392 @@
+[
+	{
+		"id": "-1000019000",
+		"key": "conceal_hidden",
+		"en|ch|tc|kr": "???"
+	},
+	{
+		"id": "-1000019001",
+		"key": "conceal_unknown",
+		"en|ch|tc|kr": "Kultivator tak dikenal"
+	},
+	{
+		"id": "-1000019002",
+		"key": "conceal_unfathomable",
+		"en|ch|tc|kr": "Tak terukur"
+	},
+	{
+		"id": "-1000019003",
+		"key": "conceal_body_special",
+		"en|ch|tc|kr": "Tubuh istimewa (???)"
+	},
+	{
+		"id": "-1000019004",
+		"key": "conceal_body_band",
+		"en|ch|tc|kr": "{0} ({1})"
+	},
+	{
+		"id": "-1000019005",
+		"key": "conceal_band_0",
+		"en|ch|tc|kr": "rendah"
+	},
+	{
+		"id": "-1000019006",
+		"key": "conceal_band_1",
+		"en|ch|tc|kr": "menengah"
+	},
+	{
+		"id": "-1000019007",
+		"key": "conceal_band_2",
+		"en|ch|tc|kr": "tinggi"
+	},
+	{
+		"id": "-1000019008",
+		"key": "conceal_band_3",
+		"en|ch|tc|kr": "puncak"
+	},
+	{
+		"id": "-1000019009",
+		"key": "conceal_backfire_name1",
+		"en|ch|tc|kr": "Ketahuan"
+	},
+	{
+		"id": "-1000019010",
+		"key": "conceal_backfire_name2",
+		"en|ch|tc|kr": "Indra tersentak"
+	},
+	{
+		"id": "-1000019011",
+		"key": "conceal_backfire_name3",
+		"en|ch|tc|kr": "Indra terluka"
+	},
+	{
+		"id": "-1000019012",
+		"key": "conceal_backfire_name4",
+		"en|ch|tc|kr": "Serangan balik"
+	},
+	{
+		"id": "-1000019013",
+		"key": "conceal_backfire_name5",
+		"en|ch|tc|kr": "Guncangan jiwa"
+	},
+	{
+		"id": "-1000019014",
+		"key": "conceal_backfire_b1",
+		"en|ch|tc|kr": "Kamu menyelidiki {0} dengan indra rohmu. Tatapan dingin berbalik ke arahmu: sang kultivator menyadarinya."
+	},
+	{
+		"id": "-1000019015",
+		"key": "conceal_backfire_b2",
+		"en|ch|tc|kr": "Indra rohmu menyentuh {0} dan terpental: kepalamu berdenging, fokusmu buyar."
+	},
+	{
+		"id": "-1000019016",
+		"key": "conceal_backfire_b3",
+		"en|ch|tc|kr": "Aura {0} mengiris indra rohmu bagai pisau: darah naik ke tenggorokanmu."
+	},
+	{
+		"id": "-1000019017",
+		"key": "conceal_backfire_b4",
+		"en|ch|tc|kr": "{0} membalikkan penyelidikanmu kepadamu: serangan baliknya mengoyak meridianmu."
+	},
+	{
+		"id": "-1000019018",
+		"key": "conceal_backfire_b5",
+		"en|ch|tc|kr": "Menatap {0} seperti menatap langit itu sendiri: jiwamu gemetar dan kegelapan turun."
+	},
+	{
+		"id": "-1000019019",
+		"key": "conceal_backfire_wound",
+		"en|ch|tc|kr": "Indra rohmu terluka selama {0} bulan (tanpa pindai, persepsi -1)."
+	},
+	{
+		"id": "-1000019020",
+		"key": "conceal_react_0",
+		"en|ch|tc|kr": "\"Jaga matamu, anak muda.\""
+	},
+	{
+		"id": "-1000019021",
+		"key": "conceal_react_1",
+		"en|ch|tc|kr": "Sang kultivator mengernyit dan mengingat wajahmu."
+	},
+	{
+		"id": "-1000019022",
+		"key": "conceal_react_2",
+		"en|ch|tc|kr": "\"Kau berani mengintipku?\" Dendam pun lahir."
+	},
+	{
+		"id": "-1000019023",
+		"key": "conceal_react_3",
+		"en|ch|tc|kr": "Niat membunuh berkilat di mata sang kultivator."
+	},
+	{
+		"id": "-1000019024",
+		"key": "conceal_react_2_attack",
+		"en|ch|tc|kr": "\"Kita akan menyelesaikan ini.\" Sang kultivator mengikutimu."
+	},
+	{
+		"id": "-1000019025",
+		"key": "conceal_react_3_attack",
+		"en|ch|tc|kr": "\"Kalau begitu, matilah.\" Sang kultivator memburumu."
+	},
+	{
+		"id": "-1000019026",
+		"key": "conceal_react_3_bounty",
+		"en|ch|tc|kr": "Sang kultivator memasang hadiah atas kepalamu."
+	},
+	{
+		"id": "-1000019027",
+		"key": "conceal_stalker_peek",
+		"en|ch|tc|kr": "\"Kau melihat ke tempat yang tak seharusnya.\""
+	},
+	{
+		"id": "-1000019028",
+		"key": "conceal_stalker_body",
+		"en|ch|tc|kr": "\"Tubuh seperti itu sia-sia untukmu. Serahkan.\""
+	},
+	{
+		"id": "-1000019029",
+		"key": "conceal_sense_wounded",
+		"en|ch|tc|kr": "Indra roh terluka: sisa {0} bulan (tanpa pindai)."
+	},
+	{
+		"id": "-1000019030",
+		"key": "log_conceal_backfire",
+		"en|ch|tc|kr": "Menyelidiki {0}: {1}."
+	},
+	{
+		"id": "-1000019031",
+		"key": "log_conceal_talisman",
+		"en|ch|tc|kr": "Dipakai: {0}."
+	},
+	{
+		"id": "-1000019032",
+		"key": "log_conceal_talisman_broken",
+		"en|ch|tc|kr": "{0}: hancur oleh pertarungan."
+	},
+	{
+		"id": "-1000019033",
+		"key": "log_conceal_talisman_end",
+		"en|ch|tc|kr": "{0}: kekuatannya telah habis."
+	},
+	{
+		"id": "-1000019034",
+		"key": "log_conceal_hunter_lost",
+		"en|ch|tc|kr": "Pemburu hadiah {0} kehilangan jejakmu."
+	},
+	{
+		"id": "-1000019035",
+		"key": "log_conceal_stalker_lost",
+		"en|ch|tc|kr": "{0} kehilangan jejakmu."
+	},
+	{
+		"id": "-1000019036",
+		"key": "log_conceal_greedy",
+		"en|ch|tc|kr": "Mata serakah tertuju pada {0} milikmu: seseorang mengikutimu."
+	},
+	{
+		"id": "-1000019037",
+		"key": "conceal_tal_kind1",
+		"en|ch|tc|kr": "Jimat Penyembunyi Napas"
+	},
+	{
+		"id": "-1000019038",
+		"key": "conceal_tal_kind2",
+		"en|ch|tc|kr": "Jimat Penghapus Jejak"
+	},
+	{
+		"id": "-1000019039",
+		"key": "conceal_tal_kind3",
+		"en|ch|tc|kr": "Jimat Penyelubung Langit"
+	},
+	{
+		"id": "-1000019040",
+		"key": "conceal_tal_kind4",
+		"en|ch|tc|kr": "Jimat Penyamar Ranah"
+	},
+	{
+		"id": "-1000019041",
+		"key": "conceal_tal_item",
+		"en|ch|tc|kr": "{0} ({1} bln)"
+	},
+	{
+		"id": "-1000019042",
+		"key": "conceal_tal_none",
+		"en|ch|tc|kr": "tanpa jimat"
+	},
+	{
+		"id": "-1000019043",
+		"key": "conceal_tal_active",
+		"en|ch|tc|kr": "{0}: sisa {1} bulan"
+	},
+	{
+		"id": "-1000019044",
+		"key": "conceal_err_town",
+		"en|ch|tc|kr": "Jimat dijual di kota."
+	},
+	{
+		"id": "-1000019045",
+		"key": "conceal_err_money",
+		"en|ch|tc|kr": "Batu roh tidak cukup."
+	},
+	{
+		"id": "-1000019046",
+		"key": "conceal_err_rank",
+		"en|ch|tc|kr": "Keahlian jimatmu terlalu rendah untuk menggambarnya."
+	},
+	{
+		"id": "-1000019047",
+		"key": "conceal_button",
+		"en|ch|tc|kr": "Penyamaran"
+	},
+	{
+		"id": "-1000019048",
+		"key": "conceal_title",
+		"en|ch|tc|kr": "Penyamaran"
+	},
+	{
+		"id": "-1000019049",
+		"key": "conceal_state",
+		"en|ch|tc|kr": "Indra roh: {0}   Hati Dao: {1}   Jimat: {2}"
+	},
+	{
+		"id": "-1000019050",
+		"key": "conceal_tal_line",
+		"en|ch|tc|kr": "{0}   x{1}   ({2} batu)"
+	},
+	{
+		"id": "-1000019051",
+		"key": "conceal_tal_use",
+		"en|ch|tc|kr": "Gunakan"
+	},
+	{
+		"id": "-1000019052",
+		"key": "conceal_tal_use_low",
+		"en|ch|tc|kr": "Lihat lebih rendah"
+	},
+	{
+		"id": "-1000019053",
+		"key": "conceal_tal_use_high",
+		"en|ch|tc|kr": "Lihat lebih tinggi"
+	},
+	{
+		"id": "-1000019055",
+		"key": "conceal_tal_draw",
+		"en|ch|tc|kr": "Gambar (peringkat {0})"
+	},
+	{
+		"id": "-1000019056",
+		"key": "conceal_help",
+		"en|ch|tc|kr": "Kultivator yang bermusuhan menemukanmu dengan persepsi mereka melawan penyamaranmu (ranah, indra roh, hati Dao, jimat): penguntit, pemburu hadiah, pemburu klan, musuh yang ikut dalam pertarunganmu. Jimat dijual di pasar kota (kota lebih besar, jimat lebih kuat), atau digambar oleh perajin jimat di kota atau sekte (peringkatnya dalam sebulan, 30 % dari harga). Jimat bertahan selama bulannya; pertarungan menghancurkannya (Penyembunyi Napas: hanya pertarungan yang kamu mulai)."
+	},
+	{
+		"id": "-1000019057",
+		"key": "conceal_item_desc1",
+		"en|ch|tc|kr": "Menyembunyikan napas pemakainya: penyamaran +3, penguntit kehilangan jejak (30 % per bulan), pemburu hadiah x0,5. Gunakan dari jendela Penyamaran (jendela takdir)."
+	},
+	{
+		"id": "-1000019058",
+		"key": "conceal_item_desc2",
+		"en|ch|tc|kr": "Menghapus jejak pemakainya: penyamaran +6, penguntit kehilangan jejak (70 % per bulan) dan tak bisa mendekat, pemburu hadiah x0,2. Pertarungan apa pun menghancurkannya."
+	},
+	{
+		"id": "-1000019059",
+		"key": "conceal_item_desc3",
+		"en|ch|tc|kr": "Menyelubungi pemakainya dari langit: penyamaran +9, tak seorang pun menemukannya, \"Tersembunyi\" dari permainan (sama sekali tanpa interaksi NPC, termasuk teman). Pertarungan apa pun atau efek balik menghancurkannya."
+	},
+	{
+		"id": "-1000019060",
+		"key": "conceal_item_desc4",
+		"en|ch|tc|kr": "Menyamarkan ranah pemakainya: kultivator yang bermusuhan melihatmu satu ranah besar lebih rendah (umpan) atau lebih tinggi (gertakan), sesuai pilihanmu. Pertarungan menghancurkannya."
+	},
+	{
+		"id": "-1000019061",
+		"key": "conceal_item_n11",
+		"en|ch|tc|kr": "Jimat Penyembunyi Napas (1 bln)"
+	},
+	{
+		"id": "-1000019062",
+		"key": "conceal_item_n12",
+		"en|ch|tc|kr": "Jimat Penyembunyi Napas (3 bln)"
+	},
+	{
+		"id": "-1000019063",
+		"key": "conceal_item_n13",
+		"en|ch|tc|kr": "Jimat Penyembunyi Napas (6 bln)"
+	},
+	{
+		"id": "-1000019064",
+		"key": "conceal_item_n21",
+		"en|ch|tc|kr": "Jimat Penghapus Jejak (3 bln)"
+	},
+	{
+		"id": "-1000019065",
+		"key": "conceal_item_n22",
+		"en|ch|tc|kr": "Jimat Penghapus Jejak (6 bln)"
+	},
+	{
+		"id": "-1000019066",
+		"key": "conceal_item_n23",
+		"en|ch|tc|kr": "Jimat Penghapus Jejak (12 bln)"
+	},
+	{
+		"id": "-1000019067",
+		"key": "conceal_item_n31",
+		"en|ch|tc|kr": "Jimat Penyelubung Langit (6 bln)"
+	},
+	{
+		"id": "-1000019068",
+		"key": "conceal_item_n32",
+		"en|ch|tc|kr": "Jimat Penyelubung Langit (12 bln)"
+	},
+	{
+		"id": "-1000019069",
+		"key": "conceal_item_n41",
+		"en|ch|tc|kr": "Jimat Penyamar Ranah (6 bln)"
+	},
+	{
+		"id": "-1000019070",
+		"key": "conceal_err_bag",
+		"en|ch|tc|kr": "Tasmu penuh: tidak ada yang dibayar."
+	},
+	{
+		"id": "-1000019071",
+		"key": "conceal_err_shop",
+		"en|ch|tc|kr": "Kota ini tidak menjual jimat tingkat ini: kota yang lebih besar menjualnya."
+	},
+	{
+		"id": "-1000019078",
+		"key": "conceal_err_stock",
+		"en|ch|tc|kr": "Habis terjual bulan ini."
+	},
+	{
+		"id": "-1000019079",
+		"key": "conceal_err_desk",
+		"en|ch|tc|kr": "Gambar jimat di kota atau sekte."
+	},
+	{
+		"id": "-1000019080",
+		"key": "conceal_err_drawn",
+		"en|ch|tc|kr": "Kamu sudah menggambar {0} jimat bulan ini."
+	},
+	{
+		"id": "-1000019081",
+		"key": "conceal_draw_state",
+		"en|ch|tc|kr": "Digambar bulan ini: {0} / {1}"
+	},
+	{
+		"id": "-1000019082",
+		"key": "conceal_stalker_market_seller",
+		"en|ch|tc|kr": "\"Harta seperti itu laku mahal di pasar. Batu roh itu sekarang milikku.\""
+	},
+	{
+		"id": "-1000019083",
+		"key": "conceal_stalker_market_seller_1",
+		"en|ch|tc|kr": "\"Menjual harta dengan wajah terbuka... Kau kira tak ada yang melihat?\""
+	},
+	{
+		"id": "-1000019084",
+		"key": "conceal_market_desc",
+		"en|ch|tc|kr": "Pasar terbuka: kamu melihat kultivator yang berdagang denganmu (tawaran atau kesepakatan membuat mereka dikenal), tetapi mereka juga melihatmu: menjual barang berharga bisa menarik kultivator serakah mengejarmu.\nSerikat pedagang (pasar VIP, daftar anonim): serikat berdiri di antara pembeli dan penjual, tak ada yang melihat siapa pun. Ada biayanya, tetapi tak seorang pun tahu siapa yang membawa batu roh: lebih aman."
+	}
+]

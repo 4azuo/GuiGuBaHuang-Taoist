@@ -1,0 +1,702 @@
+[
+	{
+		"id": "-1000018042",
+		"key": "constluck420303002",
+		"en|ch|tc|kr": "Ossa di Ferro"
+	},
+	{
+		"id": "-1000018000",
+		"key": "constluck420301001",
+		"en|ch|tc|kr": "Carne d'Erbe"
+	},
+	{
+		"id": "-1000018001",
+		"key": "constluck420301001desc",
+		"en|ch|tc|kr": "Costituzione, livello 1: +10% recupero delle pozioni (in battaglia) · Ricarica Oggetti(%) +1.5% · Dao of Creation: Resist. veleno 2%"
+	},
+	{
+		"id": "-1000018002",
+		"key": "constluck420301002",
+		"en|ch|tc|kr": "Pelle d'Elisir"
+	},
+	{
+		"id": "-1000018003",
+		"key": "constluck420301002desc",
+		"en|ch|tc|kr": "Costituzione, livello 2: +20% recupero delle pozioni (in battaglia) · Ricarica Oggetti(%) +3% · Dao of Creation: Resist. veleno 4%"
+	},
+	{
+		"id": "-1000018004",
+		"key": "constluck420301003",
+		"en|ch|tc|kr": "Cento Erbe"
+	},
+	{
+		"id": "-1000018005",
+		"key": "constluck420301003desc",
+		"en|ch|tc|kr": "Costituzione, livello 3: +30% recupero delle pozioni (in battaglia) · Ricarica Oggetti(%) +4.5% · Dao of Creation: Resist. veleno 6%"
+	},
+	{
+		"id": "-1000018006",
+		"key": "constluck420301004",
+		"en|ch|tc|kr": "Midollo di Pillola"
+	},
+	{
+		"id": "-1000018007",
+		"key": "constluck420301004desc",
+		"en|ch|tc|kr": "Costituzione, livello 4: +40% recupero delle pozioni (in battaglia) · Ricarica Oggetti(%) +6% · Dao of Creation: Resist. veleno 8%"
+	},
+	{
+		"id": "-1000018008",
+		"key": "constluck420301005",
+		"en|ch|tc|kr": "Spirito delle Erbe"
+	},
+	{
+		"id": "-1000018009",
+		"key": "constluck420301005desc",
+		"en|ch|tc|kr": "Costituzione, livello 5: +50% recupero delle pozioni (in battaglia) · Ricarica Oggetti(%) +7.5% · Dao of Creation: Resist. veleno 10%"
+	},
+	{
+		"id": "-1000018010",
+		"key": "constluck420301006",
+		"en|ch|tc|kr": "Elisir d'Oro"
+	},
+	{
+		"id": "-1000018011",
+		"key": "constluck420301006desc",
+		"en|ch|tc|kr": "Costituzione, livello 6: +60% recupero delle pozioni (in battaglia) · Ricarica Oggetti(%) +9% · Dao of Creation: Resist. veleno 12%"
+	},
+	{
+		"id": "-1000018012",
+		"key": "constluck420301007",
+		"en|ch|tc|kr": "Miriade di Pillole"
+	},
+	{
+		"id": "-1000018013",
+		"key": "constluck420301007desc",
+		"en|ch|tc|kr": "Costituzione, livello 7: +70% recupero delle pozioni (in battaglia) · Ricarica Oggetti(%) +10.5% · Dao of Creation: Resist. veleno 14%"
+	},
+	{
+		"id": "-1000018014",
+		"key": "constluck420301008",
+		"en|ch|tc|kr": "Erba Immortale"
+	},
+	{
+		"id": "-1000018015",
+		"key": "constluck420301008desc",
+		"en|ch|tc|kr": "Costituzione, livello 8: +80% recupero delle pozioni (in battaglia) · Ricarica Oggetti(%) +12% · Dao of Creation: Resist. veleno 16%"
+	},
+	{
+		"id": "-1000018016",
+		"key": "constluck420301009",
+		"en|ch|tc|kr": "Saggio delle Pillole"
+	},
+	{
+		"id": "-1000018017",
+		"key": "constluck420301009desc",
+		"en|ch|tc|kr": "Costituzione, livello 9: +90% recupero delle pozioni (in battaglia) · Ricarica Oggetti(%) +13.5% · Dao of Creation: Resist. veleno 18%"
+	},
+	{
+		"id": "-1000018018",
+		"key": "constluck420301010",
+		"en|ch|tc|kr": "Re della Medicina"
+	},
+	{
+		"id": "-1000018019",
+		"key": "constluck420301010desc",
+		"en|ch|tc|kr": "Costituzione, livello 10: +100% recupero delle pozioni (in battaglia) · Ricarica Oggetti(%) +15% · Dao of Creation: Resist. veleno 20%"
+	},
+	{
+		"id": "-1000018020",
+		"key": "constluck420302001",
+		"en|ch|tc|kr": "Embrione di Spada"
+	},
+	{
+		"id": "-1000018021",
+		"key": "constluck420302001desc",
+		"en|ch|tc|kr": "Costituzione, livello 1: +1% attacco, +5% spada (in battaglia) · SCrit(%) +0.3% · SCrit(%Danni) +0.03x"
+	},
+	{
+		"id": "-1000018022",
+		"key": "constluck420302002",
+		"en|ch|tc|kr": "Spada di Ferro"
+	},
+	{
+		"id": "-1000018023",
+		"key": "constluck420302002desc",
+		"en|ch|tc|kr": "Costituzione, livello 2: +2% attacco, +10% spada (in battaglia) · SCrit(%) +0.6% · SCrit(%Danni) +0.06x"
+	},
+	{
+		"id": "-1000018024",
+		"key": "constluck420302003",
+		"en|ch|tc|kr": "Intento della Spada"
+	},
+	{
+		"id": "-1000018025",
+		"key": "constluck420302003desc",
+		"en|ch|tc|kr": "Costituzione, livello 3: +3% attacco, +15% spada (in battaglia) · SCrit(%) +0.9% · SCrit(%Danni) +0.09x"
+	},
+	{
+		"id": "-1000018026",
+		"key": "constluck420302004",
+		"en|ch|tc|kr": "Lama Spirituale"
+	},
+	{
+		"id": "-1000018027",
+		"key": "constluck420302004desc",
+		"en|ch|tc|kr": "Costituzione, livello 4: +4% attacco, +20% spada (in battaglia) · SCrit(%) +1.2% · SCrit(%Danni) +0.12x"
+	},
+	{
+		"id": "-1000018028",
+		"key": "constluck420302005",
+		"en|ch|tc|kr": "Cuore della Spada"
+	},
+	{
+		"id": "-1000018029",
+		"key": "constluck420302005desc",
+		"en|ch|tc|kr": "Costituzione, livello 5: +5% attacco, +25% spada (in battaglia) · SCrit(%) +1.5% · SCrit(%Danni) +0.15x"
+	},
+	{
+		"id": "-1000018030",
+		"key": "constluck420302006",
+		"en|ch|tc|kr": "Anima della Spada"
+	},
+	{
+		"id": "-1000018031",
+		"key": "constluck420302006desc",
+		"en|ch|tc|kr": "Costituzione, livello 6: +6% attacco, +30% spada (in battaglia) · SCrit(%) +1.8% · SCrit(%Danni) +0.18x"
+	},
+	{
+		"id": "-1000018032",
+		"key": "constluck420302007",
+		"en|ch|tc|kr": "Fendicielo"
+	},
+	{
+		"id": "-1000018033",
+		"key": "constluck420302007desc",
+		"en|ch|tc|kr": "Costituzione, livello 7: +7% attacco, +35% spada (in battaglia) · SCrit(%) +2.1% · SCrit(%Danni) +0.21x"
+	},
+	{
+		"id": "-1000018034",
+		"key": "constluck420302008",
+		"en|ch|tc|kr": "Sovrano della Spada"
+	},
+	{
+		"id": "-1000018035",
+		"key": "constluck420302008desc",
+		"en|ch|tc|kr": "Costituzione, livello 8: +8% attacco, +40% spada (in battaglia) · SCrit(%) +2.4% · SCrit(%Danni) +0.24x"
+	},
+	{
+		"id": "-1000018036",
+		"key": "constluck420302009",
+		"en|ch|tc|kr": "Spada Suprema"
+	},
+	{
+		"id": "-1000018037",
+		"key": "constluck420302009desc",
+		"en|ch|tc|kr": "Costituzione, livello 9: +9% attacco, +45% spada (in battaglia) · SCrit(%) +2.7% · SCrit(%Danni) +0.27x"
+	},
+	{
+		"id": "-1000018038",
+		"key": "constluck420302010",
+		"en|ch|tc|kr": "Spada Primordiale"
+	},
+	{
+		"id": "-1000018039",
+		"key": "constluck420302010desc",
+		"en|ch|tc|kr": "Costituzione, livello 10: +10% attacco, +50% spada (in battaglia) · SCrit(%) +3% · SCrit(%Danni) +0.30x"
+	},
+	{
+		"id": "-1000018040",
+		"key": "constluck420303001",
+		"en|ch|tc|kr": "Pelle di Bronzo"
+	},
+	{
+		"id": "-1000018041",
+		"key": "constluck420303001desc",
+		"en|ch|tc|kr": "Costituzione, livello 1: +3% difesa, +2% HP max (in battaglia) · Parata(%Max) +1% · Parata(Danni) +3% della base · Dao of Creation: Resist. respinta 3%, Resist. rottura armatura 3%, Resist. stordimento 3%"
+	},
+	{
+		"id": "-1000018043",
+		"key": "constluck420303002desc",
+		"en|ch|tc|kr": "Costituzione, livello 2: +6% difesa, +4% HP max (in battaglia) · Parata(%Max) +2% · Parata(Danni) +6% della base · Dao of Creation: Resist. respinta 6%, Resist. rottura armatura 6%, Resist. stordimento 6%"
+	},
+	{
+		"id": "-1000018044",
+		"key": "constluck420303003",
+		"en|ch|tc|kr": "Spaccaroccia"
+	},
+	{
+		"id": "-1000018045",
+		"key": "constluck420303003desc",
+		"en|ch|tc|kr": "Costituzione, livello 3: +9% difesa, +6% HP max (in battaglia) · Parata(%Max) +3% · Parata(Danni) +9% della base · Dao of Creation: Resist. respinta 9%, Resist. rottura armatura 9%, Resist. stordimento 9%"
+	},
+	{
+		"id": "-1000018046",
+		"key": "constluck420303004",
+		"en|ch|tc|kr": "Campana d'Oro"
+	},
+	{
+		"id": "-1000018047",
+		"key": "constluck420303004desc",
+		"en|ch|tc|kr": "Costituzione, livello 4: +12% difesa, +8% HP max (in battaglia) · Parata(%Max) +4% · Parata(Danni) +12% della base · Annulla +1 · Dao of Creation: Resist. respinta 12%, Resist. rottura armatura 12%, Resist. stordimento 12%"
+	},
+	{
+		"id": "-1000018048",
+		"key": "constluck420303005",
+		"en|ch|tc|kr": "Vajra"
+	},
+	{
+		"id": "-1000018049",
+		"key": "constluck420303005desc",
+		"en|ch|tc|kr": "Costituzione, livello 5: +15% difesa, +10% HP max (in battaglia) · Parata(%Max) +5% · Parata(Danni) +15% della base · Annulla +1 · Dao of Creation: Resist. respinta 15%, Resist. rottura armatura 15%, Resist. stordimento 15%"
+	},
+	{
+		"id": "-1000018050",
+		"key": "constluck420303006",
+		"en|ch|tc|kr": "Infrangibile"
+	},
+	{
+		"id": "-1000018051",
+		"key": "constluck420303006desc",
+		"en|ch|tc|kr": "Costituzione, livello 6: +18% difesa, +12% HP max (in battaglia) · Parata(%Max) +6% · Parata(Danni) +18% della base · Annulla +1 · Dao of Creation: Resist. respinta 18%, Resist. rottura armatura 18%, Resist. stordimento 18%"
+	},
+	{
+		"id": "-1000018052",
+		"key": "constluck420303007",
+		"en|ch|tc|kr": "Oro di Arhat"
+	},
+	{
+		"id": "-1000018053",
+		"key": "constluck420303007desc",
+		"en|ch|tc|kr": "Costituzione, livello 7: +21% difesa, +14% HP max (in battaglia) · Parata(%Max) +7% · Parata(Danni) +21% della base · Annulla +1 · Dao of Creation: Resist. respinta 21%, Resist. rottura armatura 21%, Resist. stordimento 21%"
+	},
+	{
+		"id": "-1000018054",
+		"key": "constluck420303008",
+		"en|ch|tc|kr": "Vajra Bodhi"
+	},
+	{
+		"id": "-1000018055",
+		"key": "constluck420303008desc",
+		"en|ch|tc|kr": "Costituzione, livello 8: +24% difesa, +16% HP max (in battaglia) · Parata(%Max) +8% · Parata(Danni) +24% della base · Annulla +2 · Dao of Creation: Resist. respinta 24%, Resist. rottura armatura 24%, Resist. stordimento 24%"
+	},
+	{
+		"id": "-1000018056",
+		"key": "constluck420303009",
+		"en|ch|tc|kr": "Luce del Buddha"
+	},
+	{
+		"id": "-1000018057",
+		"key": "constluck420303009desc",
+		"en|ch|tc|kr": "Costituzione, livello 9: +27% difesa, +18% HP max (in battaglia) · Parata(%Max) +9% · Parata(Danni) +27% della base · Annulla +2 · Dao of Creation: Resist. respinta 27%, Resist. rottura armatura 27%, Resist. stordimento 27%"
+	},
+	{
+		"id": "-1000018058",
+		"key": "constluck420303010",
+		"en|ch|tc|kr": "Immortale"
+	},
+	{
+		"id": "-1000018059",
+		"key": "constluck420303010desc",
+		"en|ch|tc|kr": "Costituzione, livello 10: +30% difesa, +20% HP max (in battaglia) · Parata(%Max) +10% · Parata(Danni) +30% della base · Annulla +2 · Dao of Creation: Resist. respinta 30%, Resist. rottura armatura 30%, Resist. stordimento 30%"
+	},
+	{
+		"id": "-1000018060",
+		"key": "constluck420304001",
+		"en|ch|tc|kr": "Tocco Spirituale"
+	},
+	{
+		"id": "-1000018061",
+		"key": "constluck420304001desc",
+		"en|ch|tc|kr": "Costituzione, livello 1: +4% MP max, +1% attacco (in battaglia) · Scudo +3% della base · Cura MP +10% della base · Dao of Creation: Resist. sigillo 3%"
+	},
+	{
+		"id": "-1000018062",
+		"key": "constluck420304002",
+		"en|ch|tc|kr": "Spirito Limpido"
+	},
+	{
+		"id": "-1000018063",
+		"key": "constluck420304002desc",
+		"en|ch|tc|kr": "Costituzione, livello 2: +8% MP max, +2% attacco (in battaglia) · Scudo +6% della base · Cura MP +20% della base · Dao of Creation: Resist. sigillo 6%"
+	},
+	{
+		"id": "-1000018064",
+		"key": "constluck420304003",
+		"en|ch|tc|kr": "Fonte Spirituale"
+	},
+	{
+		"id": "-1000018065",
+		"key": "constluck420304003desc",
+		"en|ch|tc|kr": "Costituzione, livello 3: +12% MP max, +3% attacco (in battaglia) · Scudo +9% della base · Cura MP +30% della base · Dao of Creation: Resist. sigillo 9%"
+	},
+	{
+		"id": "-1000018066",
+		"key": "constluck420304004",
+		"en|ch|tc|kr": "Vena Spirituale"
+	},
+	{
+		"id": "-1000018067",
+		"key": "constluck420304004desc",
+		"en|ch|tc|kr": "Costituzione, livello 4: +16% MP max, +4% attacco (in battaglia) · Scudo +12% della base · Cura MP +40% della base · Dao of Creation: Resist. sigillo 12%"
+	},
+	{
+		"id": "-1000018068",
+		"key": "constluck420304005",
+		"en|ch|tc|kr": "Spirito Innato"
+	},
+	{
+		"id": "-1000018069",
+		"key": "constluck420304005desc",
+		"en|ch|tc|kr": "Costituzione, livello 5: +20% MP max, +5% attacco (in battaglia) · Scudo +15% della base · Cura MP +50% della base · Dao of Creation: Resist. sigillo 15%"
+	},
+	{
+		"id": "-1000018070",
+		"key": "constluck420304006",
+		"en|ch|tc|kr": "Qi Viola"
+	},
+	{
+		"id": "-1000018071",
+		"key": "constluck420304006desc",
+		"en|ch|tc|kr": "Costituzione, livello 6: +24% MP max, +6% attacco (in battaglia) · Scudo +18% della base · Cura MP +60% della base · Dao of Creation: Resist. sigillo 18%"
+	},
+	{
+		"id": "-1000018072",
+		"key": "constluck420304007",
+		"en|ch|tc|kr": "Nato dal Cielo"
+	},
+	{
+		"id": "-1000018073",
+		"key": "constluck420304007desc",
+		"en|ch|tc|kr": "Costituzione, livello 7: +28% MP max, +7% attacco (in battaglia) · Scudo +21% della base · Cura MP +70% della base · Dao of Creation: Resist. sigillo 21%"
+	},
+	{
+		"id": "-1000018074",
+		"key": "constluck420304008",
+		"en|ch|tc|kr": "Spirito Stellare"
+	},
+	{
+		"id": "-1000018075",
+		"key": "constluck420304008desc",
+		"en|ch|tc|kr": "Costituzione, livello 8: +32% MP max, +8% attacco (in battaglia) · Scudo +24% della base · Cura MP +80% della base · Dao of Creation: Resist. sigillo 24%"
+	},
+	{
+		"id": "-1000018076",
+		"key": "constluck420304009",
+		"en|ch|tc|kr": "Spirito del Caos"
+	},
+	{
+		"id": "-1000018077",
+		"key": "constluck420304009desc",
+		"en|ch|tc|kr": "Costituzione, livello 9: +36% MP max, +9% attacco (in battaglia) · Scudo +27% della base · Cura MP +90% della base · Dao of Creation: Resist. sigillo 27%"
+	},
+	{
+		"id": "-1000018078",
+		"key": "constluck420304010",
+		"en|ch|tc|kr": "Corpo del Dao"
+	},
+	{
+		"id": "-1000018079",
+		"key": "constluck420304010desc",
+		"en|ch|tc|kr": "Costituzione, livello 10: +40% MP max, +10% attacco (in battaglia) · Scudo +30% della base · Cura MP +100% della base · Dao of Creation: Resist. sigillo 30%"
+	},
+	{
+		"id": "-1000018080",
+		"key": "constluck420305001",
+		"en|ch|tc|kr": "Sangue di Squame"
+	},
+	{
+		"id": "-1000018081",
+		"key": "constluck420305001desc",
+		"en|ch|tc|kr": "Costituzione, livello 1: +4% HP max, +1% attacco (in battaglia) · Cura HP +10% della base · Furto(HP) +0.2% · Dao of Creation: Resist. sanguinamento 3%, Resist. indebolimento 3%"
+	},
+	{
+		"id": "-1000018082",
+		"key": "constluck420305002",
+		"en|ch|tc|kr": "Sangue di Serpente"
+	},
+	{
+		"id": "-1000018083",
+		"key": "constluck420305002desc",
+		"en|ch|tc|kr": "Costituzione, livello 2: +8% HP max, +2% attacco (in battaglia) · Cura HP +20% della base · Furto(HP) +0.4% · Dao of Creation: Resist. sanguinamento 6%, Resist. indebolimento 6%"
+	},
+	{
+		"id": "-1000018084",
+		"key": "constluck420305003",
+		"en|ch|tc|kr": "Sangue di Jiao"
+	},
+	{
+		"id": "-1000018085",
+		"key": "constluck420305003desc",
+		"en|ch|tc|kr": "Costituzione, livello 3: +12% HP max, +3% attacco (in battaglia) · Cura HP +30% della base · Furto(HP) +0.6% · Dao of Creation: Resist. sanguinamento 9%, Resist. indebolimento 9%"
+	},
+	{
+		"id": "-1000018086",
+		"key": "constluck420305004",
+		"en|ch|tc|kr": "Sangue di Qiu"
+	},
+	{
+		"id": "-1000018087",
+		"key": "constluck420305004desc",
+		"en|ch|tc|kr": "Costituzione, livello 4: +16% HP max, +4% attacco (in battaglia) · Cura HP +40% della base · Furto(HP) +0.8% · Dao of Creation: Resist. sanguinamento 12%, Resist. indebolimento 12%"
+	},
+	{
+		"id": "-1000018088",
+		"key": "constluck420305005",
+		"en|ch|tc|kr": "Sangue di Drago"
+	},
+	{
+		"id": "-1000018089",
+		"key": "constluck420305005desc",
+		"en|ch|tc|kr": "Costituzione, livello 5: +20% HP max, +5% attacco (in battaglia) · Cura HP +50% della base · Furto(HP) +1% · Dao of Creation: Resist. sanguinamento 15%, Resist. indebolimento 15%"
+	},
+	{
+		"id": "-1000018090",
+		"key": "constluck420305006",
+		"en|ch|tc|kr": "Vero Drago"
+	},
+	{
+		"id": "-1000018091",
+		"key": "constluck420305006desc",
+		"en|ch|tc|kr": "Costituzione, livello 6: +24% HP max, +6% attacco (in battaglia) · Cura HP +60% della base · Furto(HP) +1.2% · Dao of Creation: Resist. sanguinamento 18%, Resist. indebolimento 18%"
+	},
+	{
+		"id": "-1000018092",
+		"key": "constluck420305007",
+		"en|ch|tc|kr": "Drago Azzurro"
+	},
+	{
+		"id": "-1000018093",
+		"key": "constluck420305007desc",
+		"en|ch|tc|kr": "Costituzione, livello 7: +28% HP max, +7% attacco (in battaglia) · Cura HP +70% della base · Furto(HP) +1.4% · Dao of Creation: Resist. sanguinamento 21%, Resist. indebolimento 21%"
+	},
+	{
+		"id": "-1000018094",
+		"key": "constluck420305008",
+		"en|ch|tc|kr": "Antenato Drago"
+	},
+	{
+		"id": "-1000018095",
+		"key": "constluck420305008desc",
+		"en|ch|tc|kr": "Costituzione, livello 8: +32% HP max, +8% attacco (in battaglia) · Cura HP +80% della base · Furto(HP) +1.6% · Dao of Creation: Resist. sanguinamento 24%, Resist. indebolimento 24%"
+	},
+	{
+		"id": "-1000018096",
+		"key": "constluck420305009",
+		"en|ch|tc|kr": "Imperatore Drago"
+	},
+	{
+		"id": "-1000018097",
+		"key": "constluck420305009desc",
+		"en|ch|tc|kr": "Costituzione, livello 9: +36% HP max, +9% attacco (in battaglia) · Cura HP +90% della base · Furto(HP) +1.8% · Dao of Creation: Resist. sanguinamento 27%, Resist. indebolimento 27%"
+	},
+	{
+		"id": "-1000018098",
+		"key": "constluck420305010",
+		"en|ch|tc|kr": "Dio Drago"
+	},
+	{
+		"id": "-1000018099",
+		"key": "constluck420305010desc",
+		"en|ch|tc|kr": "Costituzione, livello 10: +40% HP max, +10% attacco (in battaglia) · Cura HP +100% della base · Furto(HP) +2% · Dao of Creation: Resist. sanguinamento 30%, Resist. indebolimento 30%"
+	},
+	{
+		"id": "-1000018100",
+		"key": "constluck420306001",
+		"en|ch|tc|kr": "Colpito dal Tuono"
+	},
+	{
+		"id": "-1000018101",
+		"key": "constluck420306001desc",
+		"en|ch|tc|kr": "Costituzione, livello 1: +1% attacco, +5% tuono (in battaglia) · SCrit(%) +0.2% · Dao of Creation: Resist. paralisi 5%"
+	},
+	{
+		"id": "-1000018102",
+		"key": "constluck420306002",
+		"en|ch|tc|kr": "Forgiato dal Tuono"
+	},
+	{
+		"id": "-1000018103",
+		"key": "constluck420306002desc",
+		"en|ch|tc|kr": "Costituzione, livello 2: +2% attacco, +10% tuono (in battaglia) · SCrit(%) +0.4% · Dao of Creation: Resist. paralisi 10%"
+	},
+	{
+		"id": "-1000018104",
+		"key": "constluck420306003",
+		"en|ch|tc|kr": "Vena del Tuono"
+	},
+	{
+		"id": "-1000018105",
+		"key": "constluck420306003desc",
+		"en|ch|tc|kr": "Costituzione, livello 3: +3% attacco, +15% tuono (in battaglia) · SCrit(%) +0.6% · Dao of Creation: Resist. paralisi 15%"
+	},
+	{
+		"id": "-1000018106",
+		"key": "constluck420306004",
+		"en|ch|tc|kr": "Tuono Viola"
+	},
+	{
+		"id": "-1000018107",
+		"key": "constluck420306004desc",
+		"en|ch|tc|kr": "Costituzione, livello 4: +4% attacco, +20% tuono (in battaglia) · SCrit(%) +0.8% · Dao of Creation: Resist. paralisi 20%"
+	},
+	{
+		"id": "-1000018108",
+		"key": "constluck420306005",
+		"en|ch|tc|kr": "Spirito del Tuono"
+	},
+	{
+		"id": "-1000018109",
+		"key": "constluck420306005desc",
+		"en|ch|tc|kr": "Costituzione, livello 5: +5% attacco, +25% tuono (in battaglia) · SCrit(%) +1% · Dao of Creation: Resist. paralisi 25%"
+	},
+	{
+		"id": "-1000018110",
+		"key": "constluck420306006",
+		"en|ch|tc|kr": "Cinque Tuoni"
+	},
+	{
+		"id": "-1000018111",
+		"key": "constluck420306006desc",
+		"en|ch|tc|kr": "Costituzione, livello 6: +6% attacco, +30% tuono (in battaglia) · SCrit(%) +1.2% · Dao of Creation: Resist. paralisi 30%"
+	},
+	{
+		"id": "-1000018112",
+		"key": "constluck420306007",
+		"en|ch|tc|kr": "Tuono Celeste"
+	},
+	{
+		"id": "-1000018113",
+		"key": "constluck420306007desc",
+		"en|ch|tc|kr": "Costituzione, livello 7: +7% attacco, +35% tuono (in battaglia) · SCrit(%) +1.4% · Dao of Creation: Resist. paralisi 35%"
+	},
+	{
+		"id": "-1000018114",
+		"key": "constluck420306008",
+		"en|ch|tc|kr": "Tribolazione"
+	},
+	{
+		"id": "-1000018115",
+		"key": "constluck420306008desc",
+		"en|ch|tc|kr": "Costituzione, livello 8: +8% attacco, +40% tuono (in battaglia) · SCrit(%) +1.6% · Dao of Creation: Resist. paralisi 40%"
+	},
+	{
+		"id": "-1000018116",
+		"key": "constluck420306009",
+		"en|ch|tc|kr": "Imperatore del Tuono"
+	},
+	{
+		"id": "-1000018117",
+		"key": "constluck420306009desc",
+		"en|ch|tc|kr": "Costituzione, livello 9: +9% attacco, +45% tuono (in battaglia) · SCrit(%) +1.8% · Dao of Creation: Resist. paralisi 45%"
+	},
+	{
+		"id": "-1000018118",
+		"key": "constluck420306010",
+		"en|ch|tc|kr": "Tuono Divino"
+	},
+	{
+		"id": "-1000018119",
+		"key": "constluck420306010desc",
+		"en|ch|tc|kr": "Costituzione, livello 10: +10% attacco, +50% tuono (in battaglia) · SCrit(%) +2% · Dao of Creation: Resist. paralisi 50%"
+	},
+	{
+		"id": "-1000018120",
+		"key": "constluck420307001",
+		"en|ch|tc|kr": "Assaggiatore di Veleni"
+	},
+	{
+		"id": "-1000018121",
+		"key": "constluck420307001desc",
+		"en|ch|tc|kr": "Costituzione, livello 1: +2% difesa, +5% legno (in battaglia) · Dao of Creation: Resist. veleno 6%"
+	},
+	{
+		"id": "-1000018122",
+		"key": "constluck420307002",
+		"en|ch|tc|kr": "Immune ai Veleni"
+	},
+	{
+		"id": "-1000018123",
+		"key": "constluck420307002desc",
+		"en|ch|tc|kr": "Costituzione, livello 2: +4% difesa, +10% legno (in battaglia) · Dao of Creation: Resist. veleno 12%"
+	},
+	{
+		"id": "-1000018124",
+		"key": "constluck420307003",
+		"en|ch|tc|kr": "Cento Veleni"
+	},
+	{
+		"id": "-1000018125",
+		"key": "constluck420307003desc",
+		"en|ch|tc|kr": "Costituzione, livello 3: +6% difesa, +15% legno (in battaglia) · Dao of Creation: Resist. veleno 18%"
+	},
+	{
+		"id": "-1000018126",
+		"key": "constluck420307004",
+		"en|ch|tc|kr": "Vena Velenosa"
+	},
+	{
+		"id": "-1000018127",
+		"key": "constluck420307004desc",
+		"en|ch|tc|kr": "Costituzione, livello 4: +8% difesa, +20% legno (in battaglia) · Dao of Creation: Resist. veleno 24%"
+	},
+	{
+		"id": "-1000018128",
+		"key": "constluck420307005",
+		"en|ch|tc|kr": "Spirito Velenoso"
+	},
+	{
+		"id": "-1000018129",
+		"key": "constluck420307005desc",
+		"en|ch|tc|kr": "Costituzione, livello 5: +10% difesa, +25% legno (in battaglia) · Annulla (senza Dao of Creation) +1 · Dao of Creation: Resist. veleno 30%"
+	},
+	{
+		"id": "-1000018130",
+		"key": "constluck420307006",
+		"en|ch|tc|kr": "Divoratore di Veleni"
+	},
+	{
+		"id": "-1000018131",
+		"key": "constluck420307006desc",
+		"en|ch|tc|kr": "Costituzione, livello 6: +12% difesa, +30% legno (in battaglia) · Annulla (senza Dao of Creation) +1 · Dao of Creation: Resist. veleno 36%"
+	},
+	{
+		"id": "-1000018132",
+		"key": "constluck420307007",
+		"en|ch|tc|kr": "Miriade di Veleni"
+	},
+	{
+		"id": "-1000018133",
+		"key": "constluck420307007desc",
+		"en|ch|tc|kr": "Costituzione, livello 7: +14% difesa, +35% legno (in battaglia) · Annulla (senza Dao of Creation) +1 · Dao of Creation: Resist. veleno 42%"
+	},
+	{
+		"id": "-1000018134",
+		"key": "constluck420307008",
+		"en|ch|tc|kr": "Re dei Veleni"
+	},
+	{
+		"id": "-1000018135",
+		"key": "constluck420307008desc",
+		"en|ch|tc|kr": "Costituzione, livello 8: +16% difesa, +40% legno (in battaglia) · Annulla (senza Dao of Creation) +1 · Dao of Creation: Resist. veleno 48%"
+	},
+	{
+		"id": "-1000018136",
+		"key": "constluck420307009",
+		"en|ch|tc|kr": "Santo dei Veleni"
+	},
+	{
+		"id": "-1000018137",
+		"key": "constluck420307009desc",
+		"en|ch|tc|kr": "Costituzione, livello 9: +18% difesa, +45% legno (in battaglia) · Annulla (senza Dao of Creation) +1 · Dao of Creation: Resist. veleno 54%"
+	},
+	{
+		"id": "-1000018138",
+		"key": "constluck420307010",
+		"en|ch|tc|kr": "Antenato dei Veleni"
+	},
+	{
+		"id": "-1000018139",
+		"key": "constluck420307010desc",
+		"en|ch|tc|kr": "Costituzione, livello 10: +20% difesa, +50% legno (in battaglia) · Annulla (senza Dao of Creation) +2 · Dao of Creation: Resist. veleno 60%"
+	}
+]

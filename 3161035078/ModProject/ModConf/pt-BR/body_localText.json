@@ -1,0 +1,427 @@
+[
+	{
+		"id": "-1000010000",
+		"key": "body_button",
+		"en|ch|tc|kr": "Refinamento Corporal"
+	},
+	{
+		"id": "-1000010001",
+		"key": "body_title",
+		"en|ch|tc|kr": "Refinamento Corporal"
+	},
+	{
+		"id": "-1000010002",
+		"key": "body_none",
+		"en|ch|tc|kr": "Não é um refinador corporal"
+	},
+	{
+		"id": "-1000010003",
+		"key": "body_realm_layer",
+		"en|ch|tc|kr": "{0} - {1}"
+	},
+	{
+		"id": "-1000010004",
+		"key": "body_realm_1",
+		"en|ch|tc|kr": "Pele de Cobre"
+	},
+	{
+		"id": "-1000010005",
+		"key": "body_realm_2",
+		"en|ch|tc|kr": "Osso de Ferro"
+	},
+	{
+		"id": "-1000010006",
+		"key": "body_realm_3",
+		"en|ch|tc|kr": "Medula de Jade"
+	},
+	{
+		"id": "-1000010007",
+		"key": "body_realm_4",
+		"en|ch|tc|kr": "Corpo Dourado"
+	},
+	{
+		"id": "-1000010008",
+		"key": "body_realm_5",
+		"en|ch|tc|kr": "Corpo Imortal"
+	},
+	{
+		"id": "-1000010009",
+		"key": "body_layer_1",
+		"en|ch|tc|kr": "Inicial"
+	},
+	{
+		"id": "-1000010010",
+		"key": "body_layer_2",
+		"en|ch|tc|kr": "Médio"
+	},
+	{
+		"id": "-1000010011",
+		"key": "body_layer_3",
+		"en|ch|tc|kr": "Final"
+	},
+	{
+		"id": "-1000010012",
+		"key": "body_npc",
+		"en|ch|tc|kr": "Corpo: {0}"
+	},
+	{
+		"id": "-1000010013",
+		"key": "body_intro",
+		"en|ch|tc|kr": "Tempere a carne como outros temperam o Qi: golpes recebidos em batalha, treino diário e banhos medicinais endurecem pele, ossos e medula.\nCinco reinos: Pele de Cobre, Osso de Ferro, Medula de Jade, Corpo Dourado, Corpo Imortal (3 camadas cada).\nBônus: HP máx., defesa, base de punho / palma / dedo, e mais HP / defesa / ataque a cada avanço do cultivo."
+	},
+	{
+		"id": "-1000010014",
+		"key": "body_start",
+		"en|ch|tc|kr": "Começar o refinamento corporal"
+	},
+	{
+		"id": "-1000010015",
+		"key": "body_start_confirm",
+		"en|ch|tc|kr": "Um corpo forte bebe a energia espiritual: conforme seu reino, um refinador corporal precisa de x1,1 a x1,5 de exp. de cultivo e reúne de 10 % a 30 % menos Qi, mas ganha mais a cada avanço. Começar o refinamento corporal?"
+	},
+	{
+		"id": "-1000010016",
+		"key": "body_top",
+		"en|ch|tc|kr": "[icon:daodian] O corpo está no auge: o que ganhar agora se torna sua essência"
+	},
+	{
+		"id": "-1000010017",
+		"key": "body_bottleneck",
+		"en|ch|tc|kr": "Gargalo: avance para o próximo reino"
+	},
+	{
+		"id": "-1000010018",
+		"key": "body_exp",
+		"en|ch|tc|kr": "[icon:jingli] Têmpera: {0:#,##0} / {1:#,##0}"
+	},
+	{
+		"id": "-1000010019",
+		"key": "body_injured",
+		"en|ch|tc|kr": "Corpo ferido: {0} mês(es) (bônus pela metade, sem treino)"
+	},
+	{
+		"id": "-1000010020",
+		"key": "body_bonus_hp",
+		"en|ch|tc|kr": "[icon:jiankang] HP máx. +{0:#,##0}"
+	},
+	{
+		"id": "-1000010021",
+		"key": "body_bonus_def",
+		"en|ch|tc|kr": "[icon:fangyu] Defesa +{0:#,##0}"
+	},
+	{
+		"id": "-1000010022",
+		"key": "body_bonus_basis",
+		"en|ch|tc|kr": "[icon:quanfa] Punho / [icon:zhangfa] Palma / [icon:zhifa] Dedo +{0}"
+	},
+	{
+		"id": "-1000010023",
+		"key": "body_bonus_qi",
+		"en|ch|tc|kr": "[icon:jianyidu] Qi reunido -{0}%"
+	},
+	{
+		"id": "-1000010024",
+		"key": "body_bath",
+		"en|ch|tc|kr": "Banho medicinal (+{0:#,##0} de têmpera)"
+	},
+	{
+		"id": "-1000010025",
+		"key": "body_bath_done",
+		"en|ch|tc|kr": "Um banho medicinal por mês: o corpo precisa de tempo para absorvê-lo."
+	},
+	{
+		"id": "-1000010026",
+		"key": "body_bath_bottleneck",
+		"en|ch|tc|kr": "O corpo está num gargalo: um banho não faz nada até ele avançar."
+	},
+	{
+		"id": "-1000010027",
+		"key": "body_break",
+		"en|ch|tc|kr": "Avançar ({0:0}%)"
+	},
+	{
+		"id": "-1000010028",
+		"key": "body_break_grade",
+		"en|ch|tc|kr": "{0} exige um grau de cultivo de pelo menos {1}."
+	},
+	{
+		"id": "-1000010029",
+		"key": "body_break_ok",
+		"en|ch|tc|kr": "O corpo avança: {0}!"
+	},
+	{
+		"id": "-1000010030",
+		"key": "body_break_fail",
+		"en|ch|tc|kr": "O avanço falha: metade da têmpera é perdida e o corpo fica ferido por {0} meses."
+	},
+	{
+		"id": "-1000010031",
+		"key": "body_help",
+		"en|ch|tc|kr": "Exp.: dano recebido em batalha, treino todo mês, um banho medicinal por mês. A última camada de um reino exige um avanço."
+	},
+	{
+		"id": "-1000010032",
+		"key": "log_body_start",
+		"en|ch|tc|kr": "Começou o refinamento corporal."
+	},
+	{
+		"id": "-1000010033",
+		"key": "log_body_layer",
+		"en|ch|tc|kr": "Refinamento corporal: {0}."
+	},
+	{
+		"id": "-1000010034",
+		"key": "log_body_realm",
+		"en|ch|tc|kr": "O corpo avançou: {0}."
+	},
+	{
+		"id": "-1000010035",
+		"key": "log_body_fail",
+		"en|ch|tc|kr": "Um avanço corporal falhou: ferido por {0} meses."
+	},
+	{
+		"id": "-1000010036",
+		"key": "body_bonus_break",
+		"en|ch|tc|kr": "Dos avanços: [icon:jiankang] HP +{0:#,##0}, [icon:fangyu] defesa +{1:#,##0}, [icon:gongji] ataque +{2:#,##0}"
+	},
+	{
+		"id": "-1000010037",
+		"key": "body_break_rates",
+		"en|ch|tc|kr": "A cada avanço do cultivo: [icon:jiankang] +{0}% de HP, [icon:fangyu] +{1}% de defesa, [icon:gongji] +{2}% de ataque do que ele concede"
+	},
+	{
+		"id": "-1000010038",
+		"key": "body_exp_rate",
+		"en|ch|tc|kr": "[icon:wuxing] Exp. de cultivo necessária x{0:0.00} (absorvida pelo corpo: {1:#,##0})"
+	},
+	{
+		"id": "-1000010039",
+		"key": "log_body_breakbonus",
+		"en|ch|tc|kr": "O corpo tirou força do avanço: no total HP +{0:#,##0}, defesa +{1:#,##0}, ataque +{2:#,##0}."
+	},
+	{
+		"id": "-1000010040",
+		"key": "body_bath_need",
+		"en|ch|tc|kr": "Um banho medicinal requer os tesouros naturais e as ervas mostrados sob o botão, na bolsa."
+	},
+	{
+		"id": "-1000010041",
+		"key": "body_bath_have",
+		"en|ch|tc|kr": "Tesouros naturais como {0} ou mais raros: {1} / {2}"
+	},
+	{
+		"id": "-1000010042",
+		"key": "body_herbs_have",
+		"en|ch|tc|kr": "Ervas ou pílulas (um elixir vale 10, um orvalho 5): {0} / {1}"
+	},
+	{
+		"id": "-1000010043",
+		"key": "body_break_need",
+		"en|ch|tc|kr": "Um avanço do corpo requer os tesouros naturais e as ervas mostrados sob o botão, na bolsa; eles são gastos mesmo se falhar."
+	},
+	{
+		"id": "-1000010044",
+		"key": "body_essence",
+		"en|ch|tc|kr": "[icon:daodian] Essência do corpo: {0:#,##0} ([icon:jiankang] HP máx. +{1}%, [icon:fangyu] defesa +{2}%, [icon:quanfa] punho / palma / dedo +{3})"
+	},
+	{
+		"id": "-1000010045",
+		"key": "body_bath_dose",
+		"en|ch|tc|kr": "Banho x{0}: +{1:#,##0}"
+	},
+	{
+		"id": "-1000010046",
+		"key": "body_break_dose",
+		"en|ch|tc|kr": "Avanço x{0}: {1:0}% (+{2}% de bônus)"
+	},
+	{
+		"id": "-1000010047",
+		"key": "body_dose_hint",
+		"en|ch|tc|kr": "Aviso: x2 / x3 dão +20% / +50%, mas arriscam mais. Um contragolpe ou um avanço fracassado custa vida: quando não resta nenhuma, o cultivador morre. Um corpo resistente (HP máx., defesa, punho / palma / dedo) reduz um pouco os riscos."
+	},
+	{
+		"id": "-1000010048",
+		"key": "body_backlash",
+		"en|ch|tc|kr": "Contragolpe: sem têmpera, o corpo fica ferido por um mês, {0} mês(es) de vida são perdidos."
+	},
+	{
+		"id": "-1000010049",
+		"key": "body_life_lost",
+		"en|ch|tc|kr": "A dose forte custou {0} mês(es) de vida."
+	},
+	{
+		"id": "-1000010050",
+		"key": "body_temper",
+		"en|ch|tc|kr": "[icon:hudun] Corpo temperado: [icon:jiankang] HP máx. +{0}%, [icon:fangyu] defesa +{1}%"
+	},
+	{
+		"id": "-1000010051",
+		"key": "body_risk",
+		"en|ch|tc|kr": "[icon:shouming] Contragolpe {0:0.#}% (cerca de {1} meses de vida)"
+	},
+	{
+		"id": "-1000010052",
+		"key": "body_break_risk",
+		"en|ch|tc|kr": "[icon:shouming] Fracasso: cerca de {0} meses de vida"
+	},
+	{
+		"id": "-1000010053",
+		"key": "body_need_treasure",
+		"en|ch|tc|kr": "{0}+: {1} / {2}"
+	},
+	{
+		"id": "-1000010054",
+		"key": "body_need_herbs",
+		"en|ch|tc|kr": "Ervas {0}%: {1} altas, {2} médias ou {3} baixas"
+	},
+	{
+		"id": "-1000010055",
+		"key": "body_materials_hint",
+		"en|ch|tc|kr": "Tesouros naturais: 天材地宝, pedras divinas, orvalhos imortais, orbes (ou mais raros). Ervas e materiais espirituais de nível de item {0}+ para o seu grau (os inferiores são inúteis): baixa = seu mínimo, média = +1, alta = +2 ou mais; um elixir vale o dobro."
+	},
+	{
+		"id": "-1000010056",
+		"key": "body_deadly",
+		"en|ch|tc|kr": "[icon:shouming] Não resta vida: o cultivador vai morrer."
+	},
+	{
+		"id": "-1000010057",
+		"key": "log_body_deadly",
+		"en|ch|tc|kr": "O refinamento corporal custou {0} meses de vida: não resta nenhuma."
+	},
+	{
+		"id": "-1000010058",
+		"key": "body_life_left",
+		"en|ch|tc|kr": "[icon:shouming] Vida restante: {0} a {1} m"
+	},
+	{
+		"id": "-1000010059",
+		"key": "body_place_1",
+		"en|ch|tc|kr": "Cachoeira"
+	},
+	{
+		"id": "-1000010076",
+		"key": "secl_name_Waterfall",
+		"en|ch|tc|kr": "Cachoeira"
+	},
+	{
+		"id": "-1000010060",
+		"key": "body_place_2",
+		"en|ch|tc|kr": "Poço de lava"
+	},
+	{
+		"id": "-1000010077",
+		"key": "secl_name_Lava",
+		"en|ch|tc|kr": "Poço de lava"
+	},
+	{
+		"id": "-1000010061",
+		"key": "body_place_3",
+		"en|ch|tc|kr": "Poço do trovão"
+	},
+	{
+		"id": "-1000010078",
+		"key": "secl_name_Thunder",
+		"en|ch|tc|kr": "Poço do trovão"
+	},
+	{
+		"id": "-1000010064",
+		"key": "body_place_o",
+		"en|ch|tc|kr": "Ficar {0} ano(s) (cerca de {1} de exp. corporal)"
+	},
+	{
+		"id": "-1000010065",
+		"key": "body_place_no",
+		"en|ch|tc|kr": "Partir"
+	},
+	{
+		"id": "-1000010066",
+		"key": "body_place_text_1",
+		"en|ch|tc|kr": "No caminho você ouve um rugido: uma cachoeira despenca de um penhasco, sua água golpeando as rochas como dez mil punhos. Um refinador corporal poderia ficar sob ela por anos, até a pele não senti-la mais. (Vida restante: {0} anos)"
+	},
+	{
+		"id": "-1000010067",
+		"key": "body_place_text_2",
+		"en|ch|tc|kr": "O chão esquenta: numa cavidade da montanha, um poço de lava ferve vermelho. Só um corpo de ossos de ferro poderia sentar-se nele e deixar o fogo queimar as impurezas da medula. (Vida restante: {0} anos)"
+	},
+	{
+		"id": "-1000010068",
+		"key": "body_place_text_3",
+		"en|ch|tc|kr": "Nuvens se juntam sobre um poço escuro e raios caem nele sem fim: um poço do trovão. Um corpo dourado poderia banhar-se nele, atingido mil vezes por dia. (Vida restante: {0} anos)"
+	},
+	{
+		"id": "-1000010069",
+		"key": "body_trib_button",
+		"en|ch|tc|kr": "Tribulação corporal (batalha)"
+	},
+	{
+		"id": "-1000010070",
+		"key": "body_trib_hint",
+		"en|ch|tc|kr": "Sobreviva aos raios com no máximo {0} % de MP: sucesso garantido, têmpera +{1} %; se cair: como um fracasso"
+	},
+	{
+		"id": "-1000010071",
+		"key": "body_trib_ok",
+		"en|ch|tc|kr": "A carne resistiu sob os raios. O corpo avança para {0}."
+	},
+	{
+		"id": "-1000010072",
+		"key": "body_trib_fail",
+		"en|ch|tc|kr": "O corpo caiu sob os raios: ferido por {0} meses, metade da exp. perdida."
+	},
+	{
+		"id": "-1000010073",
+		"key": "log_body_trib_start",
+		"en|ch|tc|kr": "O corpo enfrentou a tribulação dos raios para entrar em {0}."
+	},
+	{
+		"id": "-1000010074",
+		"key": "body_sect",
+		"en|ch|tc|kr": "Sua seita {0} ensina refinamento corporal: treino x{1}."
+	},
+	{
+		"id": "-1000010075",
+		"key": "body_sect_ui",
+		"en|ch|tc|kr": "Esta seita luta de mãos nuas e ensina refinamento corporal (membros treinam x{0})."
+	},
+	{
+		"id": "-1000010079",
+		"key": "secl_res_Waterfall",
+		"en|ch|tc|kr": "A água não dói mais. Corpo: {0} (+{1} camadas)."
+	},
+	{
+		"id": "-1000010080",
+		"key": "secl_res_Lava",
+		"en|ch|tc|kr": "O fogo atravessou a medula e a deixou limpa. Corpo: {0} (+{1} camadas)."
+	},
+	{
+		"id": "-1000010081",
+		"key": "secl_res_Thunder",
+		"en|ch|tc|kr": "Mil golpes por dia, durante anos: o corpo vibra como um sino. Corpo: {0} (+{1} camadas)."
+	},
+	{
+		"id": "-1000010082",
+		"key": "log_body_place_left",
+		"en|ch|tc|kr": "Encontrou um(a) {0} e seguiu caminho."
+	},
+	{
+		"id": "-1000010083",
+		"key": "log_npc_body_place",
+		"en|ch|tc|kr": "{0} foi temperar o corpo em um(a) {1} por {2} anos."
+	},
+	{
+		"id": "-1000010084",
+		"key": "log_npc_body_place_end",
+		"en|ch|tc|kr": "{0} voltou do(a) {1}: {2}."
+	},
+	{
+		"id": "-1000010085",
+		"key": "log_npc_body_trib_ok",
+		"en|ch|tc|kr": "{0} sobreviveu à tribulação corporal: {1}."
+	},
+	{
+		"id": "-1000010086",
+		"key": "log_npc_body_trib_fail",
+		"en|ch|tc|kr": "{0} caiu na tribulação corporal ({1})."
+	}
+]

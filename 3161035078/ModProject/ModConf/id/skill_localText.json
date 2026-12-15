@@ -1,0 +1,22 @@
+[
+	{
+		"id": "1000011000",
+		"key": "skill1000011000",
+		"en|ch|tc|kr": "Sumur Gravitasi"
+	},
+	{
+		"id": "1000012000",
+		"key": "skill1000012000",
+		"en|ch|tc|kr": "Ciptakan lingkaran. Tak ada yang bisa lolos."
+	},
+	{
+		"id": "1000011001",
+		"key": "skill1000011001",
+		"en|ch|tc|kr": "Hujan Pedang Surgawi"
+	},
+	{
+		"id": "1000012001",
+		"key": "skill1000012001",
+		"en|ch|tc|kr": "Ciptakan hujan pedang."
+	}
+]

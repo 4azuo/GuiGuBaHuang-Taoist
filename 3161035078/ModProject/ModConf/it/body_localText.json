@@ -1,0 +1,427 @@
+[
+	{
+		"id": "-1000010000",
+		"key": "body_button",
+		"en|ch|tc|kr": "Raffinamento del Corpo"
+	},
+	{
+		"id": "-1000010001",
+		"key": "body_title",
+		"en|ch|tc|kr": "Raffinamento del Corpo"
+	},
+	{
+		"id": "-1000010002",
+		"key": "body_none",
+		"en|ch|tc|kr": "Non raffina il corpo"
+	},
+	{
+		"id": "-1000010003",
+		"key": "body_realm_layer",
+		"en|ch|tc|kr": "{0} - {1}"
+	},
+	{
+		"id": "-1000010004",
+		"key": "body_realm_1",
+		"en|ch|tc|kr": "Pelle di Rame"
+	},
+	{
+		"id": "-1000010005",
+		"key": "body_realm_2",
+		"en|ch|tc|kr": "Ossa di Ferro"
+	},
+	{
+		"id": "-1000010006",
+		"key": "body_realm_3",
+		"en|ch|tc|kr": "Midollo di Giada"
+	},
+	{
+		"id": "-1000010007",
+		"key": "body_realm_4",
+		"en|ch|tc|kr": "Corpo d'Oro"
+	},
+	{
+		"id": "-1000010008",
+		"key": "body_realm_5",
+		"en|ch|tc|kr": "Corpo Immortale"
+	},
+	{
+		"id": "-1000010009",
+		"key": "body_layer_1",
+		"en|ch|tc|kr": "Iniziale"
+	},
+	{
+		"id": "-1000010010",
+		"key": "body_layer_2",
+		"en|ch|tc|kr": "Medio"
+	},
+	{
+		"id": "-1000010011",
+		"key": "body_layer_3",
+		"en|ch|tc|kr": "Avanzato"
+	},
+	{
+		"id": "-1000010012",
+		"key": "body_npc",
+		"en|ch|tc|kr": "Corpo: {0}"
+	},
+	{
+		"id": "-1000010013",
+		"key": "body_intro",
+		"en|ch|tc|kr": "Tempra la carne come altri temprano il Qi: i colpi subiti in battaglia, l'allenamento quotidiano e i bagni medicinali induriscono pelle, ossa e midollo.\nCinque regni: Pelle di Rame, Ossa di Ferro, Midollo di Giada, Corpo d'Oro, Corpo Immortale (3 strati ciascuno).\nBonus: HP max, difesa, base di pugno / palmo / dito, e più HP / difesa / attacco a ogni svolta della coltivazione."
+	},
+	{
+		"id": "-1000010014",
+		"key": "body_start",
+		"en|ch|tc|kr": "Intraprendi il raffinamento del corpo"
+	},
+	{
+		"id": "-1000010015",
+		"key": "body_start_confirm",
+		"en|ch|tc|kr": "Un corpo forte beve l'energia spirituale: in base al suo regno, chi raffina il corpo richiede da x1,1 a x1,5 di esp. di coltivazione e raccoglie dal 10 % al 30 % di Qi in meno, ma guadagna di più a ogni svolta. Intraprendere il raffinamento del corpo?"
+	},
+	{
+		"id": "-1000010016",
+		"key": "body_top",
+		"en|ch|tc|kr": "[icon:daodian] Il corpo è al suo apice: ciò che guadagna ora diventa la sua essenza"
+	},
+	{
+		"id": "-1000010017",
+		"key": "body_bottleneck",
+		"en|ch|tc|kr": "Collo di bottiglia: sfonda verso il regno successivo"
+	},
+	{
+		"id": "-1000010018",
+		"key": "body_exp",
+		"en|ch|tc|kr": "[icon:jingli] Tempra: {0:#,##0} / {1:#,##0}"
+	},
+	{
+		"id": "-1000010019",
+		"key": "body_injured",
+		"en|ch|tc|kr": "Corpo ferito: {0} mese/i (bonus dimezzati, niente allenamento)"
+	},
+	{
+		"id": "-1000010020",
+		"key": "body_bonus_hp",
+		"en|ch|tc|kr": "[icon:jiankang] HP max +{0:#,##0}"
+	},
+	{
+		"id": "-1000010021",
+		"key": "body_bonus_def",
+		"en|ch|tc|kr": "[icon:fangyu] Difesa +{0:#,##0}"
+	},
+	{
+		"id": "-1000010022",
+		"key": "body_bonus_basis",
+		"en|ch|tc|kr": "[icon:quanfa] Pugno / [icon:zhangfa] Palmo / [icon:zhifa] Dito +{0}"
+	},
+	{
+		"id": "-1000010023",
+		"key": "body_bonus_qi",
+		"en|ch|tc|kr": "[icon:jianyidu] Qi raccolto -{0}%"
+	},
+	{
+		"id": "-1000010024",
+		"key": "body_bath",
+		"en|ch|tc|kr": "Bagno medicinale (+{0:#,##0} tempra)"
+	},
+	{
+		"id": "-1000010025",
+		"key": "body_bath_done",
+		"en|ch|tc|kr": "Un bagno medicinale al mese: il corpo ha bisogno di tempo per assorbirlo."
+	},
+	{
+		"id": "-1000010026",
+		"key": "body_bath_bottleneck",
+		"en|ch|tc|kr": "Il corpo è a un collo di bottiglia: un bagno non serve a nulla finché non sfonda."
+	},
+	{
+		"id": "-1000010027",
+		"key": "body_break",
+		"en|ch|tc|kr": "Sfonda ({0:0}%)"
+	},
+	{
+		"id": "-1000010028",
+		"key": "body_break_grade",
+		"en|ch|tc|kr": "{0} richiede un grado di coltivazione di almeno {1}."
+	},
+	{
+		"id": "-1000010029",
+		"key": "body_break_ok",
+		"en|ch|tc|kr": "Il corpo sfonda: {0}!"
+	},
+	{
+		"id": "-1000010030",
+		"key": "body_break_fail",
+		"en|ch|tc|kr": "La svolta fallisce: metà della tempra è persa e il corpo resta ferito per {0} mesi."
+	},
+	{
+		"id": "-1000010031",
+		"key": "body_help",
+		"en|ch|tc|kr": "Esp: danni subiti in battaglia, allenamento ogni mese, un bagno medicinale al mese. L'ultimo strato di un regno richiede una svolta."
+	},
+	{
+		"id": "-1000010032",
+		"key": "log_body_start",
+		"en|ch|tc|kr": "Hai intrapreso il raffinamento del corpo."
+	},
+	{
+		"id": "-1000010033",
+		"key": "log_body_layer",
+		"en|ch|tc|kr": "Raffinamento del corpo: {0}."
+	},
+	{
+		"id": "-1000010034",
+		"key": "log_body_realm",
+		"en|ch|tc|kr": "Il corpo ha sfondato: {0}."
+	},
+	{
+		"id": "-1000010035",
+		"key": "log_body_fail",
+		"en|ch|tc|kr": "Una svolta del corpo è fallita: ferito per {0} mesi."
+	},
+	{
+		"id": "-1000010036",
+		"key": "body_bonus_break",
+		"en|ch|tc|kr": "Dalle svolte: [icon:jiankang] HP +{0:#,##0}, [icon:fangyu] difesa +{1:#,##0}, [icon:gongji] attacco +{2:#,##0}"
+	},
+	{
+		"id": "-1000010037",
+		"key": "body_break_rates",
+		"en|ch|tc|kr": "A ogni svolta della coltivazione: [icon:jiankang] +{0}% HP, [icon:fangyu] +{1}% difesa, [icon:gongji] +{2}% attacco di quanto concede"
+	},
+	{
+		"id": "-1000010038",
+		"key": "body_exp_rate",
+		"en|ch|tc|kr": "[icon:wuxing] Esp. di coltivazione richiesta x{0:0.00} (assorbita dal corpo: {1:#,##0})"
+	},
+	{
+		"id": "-1000010039",
+		"key": "log_body_breakbonus",
+		"en|ch|tc|kr": "Il corpo ha tratto forza dalla svolta: in totale HP +{0:#,##0}, difesa +{1:#,##0}, attacco +{2:#,##0}."
+	},
+	{
+		"id": "-1000010040",
+		"key": "body_bath_need",
+		"en|ch|tc|kr": "Un bagno medicinale richiede i tesori naturali e le erbe indicati sotto il pulsante, nella borsa."
+	},
+	{
+		"id": "-1000010041",
+		"key": "body_bath_have",
+		"en|ch|tc|kr": "Tesori naturali come {0} o più rari: {1} / {2}"
+	},
+	{
+		"id": "-1000010042",
+		"key": "body_herbs_have",
+		"en|ch|tc|kr": "Erbe o pillole (un elisir vale 10, una rugiada 5): {0} / {1}"
+	},
+	{
+		"id": "-1000010043",
+		"key": "body_break_need",
+		"en|ch|tc|kr": "Una svolta del corpo richiede i tesori naturali e le erbe indicati sotto il pulsante, nella borsa; vengono consumati anche se fallisce."
+	},
+	{
+		"id": "-1000010044",
+		"key": "body_essence",
+		"en|ch|tc|kr": "[icon:daodian] Essenza del corpo: {0:#,##0} ([icon:jiankang] HP max +{1}%, [icon:fangyu] difesa +{2}%, [icon:quanfa] pugno / palmo / dito +{3})"
+	},
+	{
+		"id": "-1000010045",
+		"key": "body_bath_dose",
+		"en|ch|tc|kr": "Bagno x{0}: +{1:#,##0}"
+	},
+	{
+		"id": "-1000010046",
+		"key": "body_break_dose",
+		"en|ch|tc|kr": "Svolta x{0}: {1:0}% (+{2}% bonus)"
+	},
+	{
+		"id": "-1000010047",
+		"key": "body_dose_hint",
+		"en|ch|tc|kr": "Attenzione: x2 / x3 danno +20% / +50% ma rischiano di più. Un contraccolpo o una svolta fallita costano vita: quando non ne resta, il coltivatore muore. Un corpo robusto (HP max, difesa, pugno / palmo / dito) riduce un po' i rischi."
+	},
+	{
+		"id": "-1000010048",
+		"key": "body_backlash",
+		"en|ch|tc|kr": "Contraccolpo: niente tempra, il corpo resta ferito per un mese, si perdono {0} mese/i di vita."
+	},
+	{
+		"id": "-1000010049",
+		"key": "body_life_lost",
+		"en|ch|tc|kr": "La dose forte è costata {0} mese/i di vita."
+	},
+	{
+		"id": "-1000010050",
+		"key": "body_temper",
+		"en|ch|tc|kr": "[icon:hudun] Corpo temprato: [icon:jiankang] HP max +{0}%, [icon:fangyu] difesa +{1}%"
+	},
+	{
+		"id": "-1000010051",
+		"key": "body_risk",
+		"en|ch|tc|kr": "[icon:shouming] Contraccolpo {0:0.#}% (circa {1} mesi di vita)"
+	},
+	{
+		"id": "-1000010052",
+		"key": "body_break_risk",
+		"en|ch|tc|kr": "[icon:shouming] Fallimento: circa {0} mesi di vita"
+	},
+	{
+		"id": "-1000010053",
+		"key": "body_need_treasure",
+		"en|ch|tc|kr": "{0}+: {1} / {2}"
+	},
+	{
+		"id": "-1000010054",
+		"key": "body_need_herbs",
+		"en|ch|tc|kr": "Erbe {0}%: {1} alte, {2} medie o {3} basse"
+	},
+	{
+		"id": "-1000010055",
+		"key": "body_materials_hint",
+		"en|ch|tc|kr": "Tesori naturali: 天材地宝, pietre divine, rugiade immortali, sfere (o più rari). Erbe e materiali spirituali di livello oggetto {0}+ per il tuo grado (quelli inferiori sono inutili): basso = il tuo minimo, medio = +1, alto = +2 o più; un elisir vale il doppio."
+	},
+	{
+		"id": "-1000010056",
+		"key": "body_deadly",
+		"en|ch|tc|kr": "[icon:shouming] Non resta più vita: il coltivatore morirà."
+	},
+	{
+		"id": "-1000010057",
+		"key": "log_body_deadly",
+		"en|ch|tc|kr": "Il raffinamento del corpo è costato {0} mesi di vita: non ne resta più."
+	},
+	{
+		"id": "-1000010058",
+		"key": "body_life_left",
+		"en|ch|tc|kr": "[icon:shouming] Vita rimasta: {0} a {1} m"
+	},
+	{
+		"id": "-1000010059",
+		"key": "body_place_1",
+		"en|ch|tc|kr": "Cascata"
+	},
+	{
+		"id": "-1000010076",
+		"key": "secl_name_Waterfall",
+		"en|ch|tc|kr": "Cascata"
+	},
+	{
+		"id": "-1000010060",
+		"key": "body_place_2",
+		"en|ch|tc|kr": "Pozza di lava"
+	},
+	{
+		"id": "-1000010077",
+		"key": "secl_name_Lava",
+		"en|ch|tc|kr": "Pozza di lava"
+	},
+	{
+		"id": "-1000010061",
+		"key": "body_place_3",
+		"en|ch|tc|kr": "Pozza del tuono"
+	},
+	{
+		"id": "-1000010078",
+		"key": "secl_name_Thunder",
+		"en|ch|tc|kr": "Pozza del tuono"
+	},
+	{
+		"id": "-1000010064",
+		"key": "body_place_o",
+		"en|ch|tc|kr": "Resta {0} anno/i (circa {1} esp. del corpo)"
+	},
+	{
+		"id": "-1000010065",
+		"key": "body_place_no",
+		"en|ch|tc|kr": "Vai via"
+	},
+	{
+		"id": "-1000010066",
+		"key": "body_place_text_1",
+		"en|ch|tc|kr": "Lungo la strada senti un ruggito: una cascata precipita da una rupe, l'acqua batte le rocce come diecimila pugni. Chi raffina il corpo potrebbe starci sotto per anni, finché la pelle non la sente più. (Vita rimasta: {0} anni)"
+	},
+	{
+		"id": "-1000010067",
+		"key": "body_place_text_2",
+		"en|ch|tc|kr": "Il terreno si scalda: in una cavità della montagna ribolle rossa una pozza di lava. Solo un corpo dalle ossa di ferro potrebbe sedervisi e lasciare che il fuoco bruci le impurità del midollo. (Vita rimasta: {0} anni)"
+	},
+	{
+		"id": "-1000010068",
+		"key": "body_place_text_3",
+		"en|ch|tc|kr": "Le nubi si addensano su una pozza scura e i fulmini vi cadono senza fine: una pozza del tuono. Un corpo d'oro potrebbe bagnarvisi, colpito mille volte al giorno. (Vita rimasta: {0} anni)"
+	},
+	{
+		"id": "-1000010069",
+		"key": "body_trib_button",
+		"en|ch|tc|kr": "Tribolazione del corpo (battaglia)"
+	},
+	{
+		"id": "-1000010070",
+		"key": "body_trib_hint",
+		"en|ch|tc|kr": "Sopravvivi ai fulmini con al massimo {0} % di MP: successo sicuro, tempra +{1} %; se cadi: come un fallimento"
+	},
+	{
+		"id": "-1000010071",
+		"key": "body_trib_ok",
+		"en|ch|tc|kr": "La carne ha resistito sotto i fulmini. Il corpo sfonda in {0}."
+	},
+	{
+		"id": "-1000010072",
+		"key": "body_trib_fail",
+		"en|ch|tc|kr": "Il corpo è caduto sotto i fulmini: ferito per {0} mesi, metà dell'esp. persa."
+	},
+	{
+		"id": "-1000010073",
+		"key": "log_body_trib_start",
+		"en|ch|tc|kr": "Il corpo ha affrontato la tribolazione dei fulmini per entrare in {0}."
+	},
+	{
+		"id": "-1000010074",
+		"key": "body_sect",
+		"en|ch|tc|kr": "La tua setta {0} insegna il raffinamento del corpo: allenamento x{1}."
+	},
+	{
+		"id": "-1000010075",
+		"key": "body_sect_ui",
+		"en|ch|tc|kr": "Questa setta combatte a mani nude e insegna il raffinamento del corpo (i membri si allenano x{0})."
+	},
+	{
+		"id": "-1000010079",
+		"key": "secl_res_Waterfall",
+		"en|ch|tc|kr": "L'acqua non fa più male. Corpo: {0} (+{1} strati)."
+	},
+	{
+		"id": "-1000010080",
+		"key": "secl_res_Lava",
+		"en|ch|tc|kr": "Il fuoco ha attraversato il midollo e l'ha lasciato puro. Corpo: {0} (+{1} strati)."
+	},
+	{
+		"id": "-1000010081",
+		"key": "secl_res_Thunder",
+		"en|ch|tc|kr": "Mille colpi al giorno, per anni: il corpo risuona come una campana. Corpo: {0} (+{1} strati)."
+	},
+	{
+		"id": "-1000010082",
+		"key": "log_body_place_left",
+		"en|ch|tc|kr": "Trovato: {0}, e hai proseguito."
+	},
+	{
+		"id": "-1000010083",
+		"key": "log_npc_body_place",
+		"en|ch|tc|kr": "{0} è andato a temprare il corpo presso: {1} per {2} anni."
+	},
+	{
+		"id": "-1000010084",
+		"key": "log_npc_body_place_end",
+		"en|ch|tc|kr": "{0} è tornato da: {1}: {2}."
+	},
+	{
+		"id": "-1000010085",
+		"key": "log_npc_body_trib_ok",
+		"en|ch|tc|kr": "{0} è sopravvissuto alla tribolazione del corpo: {1}."
+	},
+	{
+		"id": "-1000010086",
+		"key": "log_npc_body_trib_fail",
+		"en|ch|tc|kr": "{0} è caduto nella tribolazione del corpo ({1})."
+	}
+]

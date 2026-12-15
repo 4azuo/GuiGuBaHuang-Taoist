@@ -1,0 +1,1037 @@
+[
+	{
+		"id": "-1000001001",
+		"key": "smcfgs001",
+		"en|ch|tc|kr": "ATK"
+	},
+	{
+		"id": "-1000001207",
+		"key": "smcfgs207",
+		"en|ch|tc|kr": "Podatek od domu"
+	},
+	{
+		"id": "-1000001110",
+		"key": "smcfgs110",
+		"en|ch|tc|kr": "Taoist"
+	},
+	{
+		"id": "-1000001132",
+		"key": "smcfgs132",
+		"en|ch|tc|kr": "{0}"
+	},
+	{
+		"id": "-1000001193",
+		"key": "smcfgs193",
+		"en|ch|tc|kr": "Brak zasług"
+	},
+	{
+		"id": "-1000001182",
+		"key": "sm_records_title",
+		"en|ch|tc|kr": "Rekordy wyników"
+	},
+	{
+		"id": "-1000001000",
+		"key": "smcfgs000",
+		"en|ch|tc|kr": "Potwór:"
+	},
+	{
+		"id": "-1000001002",
+		"key": "smcfgs002",
+		"en|ch|tc|kr": "OBR"
+	},
+	{
+		"id": "-1000001003",
+		"key": "smcfgs003",
+		"en|ch|tc|kr": "Maks. HP"
+	},
+	{
+		"id": "-1000001004",
+		"key": "smcfgs004",
+		"en|ch|tc|kr": "Podstawa"
+	},
+	{
+		"id": "-1000001005",
+		"key": "smcfgs005",
+		"en|ch|tc|kr": "(W tym Miecz, Ostrze, Włócznia, Pięść, Palec, Dłoń, Ogień, Woda, Grom, Drewno, Wiatr, Ziemia)"
+	},
+	{
+		"id": "-1000001006",
+		"key": "smcfgs006",
+		"en|ch|tc|kr": "Częstość specjalnych potworów"
+	},
+	{
+		"id": "-1000001007",
+		"key": "smcfgs007",
+		"en|ch|tc|kr": "Gospodarka:"
+	},
+	{
+		"id": "-1000001008",
+		"key": "smcfgs008",
+		"en|ch|tc|kr": "Stawka podatku"
+	},
+	{
+		"id": "-1000001009",
+		"key": "smcfgs009",
+		"en|ch|tc|kr": "Stopa inflacji"
+	},
+	{
+		"id": "-1000001010",
+		"key": "smcfgs010",
+		"en|ch|tc|kr": "Koszt budowy"
+	},
+	{
+		"id": "-1000001011",
+		"key": "smcfgs011",
+		"en|ch|tc|kr": "Koszt konta bankowego"
+	},
+	{
+		"id": "-1000001012",
+		"key": "smcfgs012",
+		"en|ch|tc|kr": "Opłata bankowa"
+	},
+	{
+		"id": "-1000001013",
+		"key": "smcfgs013",
+		"en|ch|tc|kr": "Koszt uszlachetniania"
+	},
+	{
+		"id": "-1000001014",
+		"key": "smcfgs014",
+		"en|ch|tc|kr": "Opłata za wymianę w sekcie"
+	},
+	{
+		"id": "-1000001015",
+		"key": "smcfgs015",
+		"en|ch|tc|kr": "Wartość przedmiotów"
+	},
+	{
+		"id": "-1000001016",
+		"key": "smcfgs016",
+		"en|ch|tc|kr": "NPC:"
+	},
+	{
+		"id": "-1000001017",
+		"key": "smcfgs017",
+		"en|ch|tc|kr": "Tempo wzrostu"
+	},
+	{
+		"id": "-1000001018",
+		"key": "smcfgs018",
+		"en|ch|tc|kr": "Różne:"
+	},
+	{
+		"id": "-1000001019",
+		"key": "smcfgs019",
+		"en|ch|tc|kr": "EXP na poziom"
+	},
+	{
+		"id": "-1000001020",
+		"key": "smcfgs020",
+		"en|ch|tc|kr": "Systemy:"
+	},
+	{
+		"id": "-1000001021",
+		"key": "smcfgs021",
+		"en|ch|tc|kr": "Ukryj przycisk zapisu"
+	},
+	{
+		"id": "-1000001022",
+		"key": "smcfgs022",
+		"en|ch|tc|kr": "Ukryj przycisk wczytania"
+	},
+	{
+		"id": "-1000001023",
+		"key": "smcfgs023",
+		"en|ch|tc|kr": "Jedno życie"
+	},
+	{
+		"id": "-1000001024",
+		"key": "smcfgs024",
+		"en|ch|tc|kr": "Ukryj mapę bitwy"
+	},
+	{
+		"id": "-1000001025",
+		"key": "smcfgs025",
+		"en|ch|tc|kr": "Priorytetowy poziom przeznaczenia"
+	},
+	{
+		"id": "-1000001026",
+		"key": "smcfgs026",
+		"en|ch|tc|kr": "Domyślny"
+	},
+	{
+		"id": "-1000001044",
+		"key": "smcfgs044",
+		"en|ch|tc|kr": "Domyślny"
+	},
+	{
+		"id": "-1000001027",
+		"key": "smcfgs027",
+		"en|ch|tc|kr": "Biały"
+	},
+	{
+		"id": "-1000001028",
+		"key": "smcfgs028",
+		"en|ch|tc|kr": "Zielony"
+	},
+	{
+		"id": "-1000001029",
+		"key": "smcfgs029",
+		"en|ch|tc|kr": "Niebieski"
+	},
+	{
+		"id": "-1000001030",
+		"key": "smcfgs030",
+		"en|ch|tc|kr": "Fioletowy"
+	},
+	{
+		"id": "-1000001031",
+		"key": "smcfgs031",
+		"en|ch|tc|kr": "Żółty"
+	},
+	{
+		"id": "-1000001032",
+		"key": "smcfgs032",
+		"en|ch|tc|kr": "Czerwony"
+	},
+	{
+		"id": "-1000001033",
+		"key": "smcfgs033",
+		"en|ch|tc|kr": "Portal tylko w metropoliach i sektach"
+	},
+	{
+		"id": "-1000001034",
+		"key": "smcfgs034",
+		"en|ch|tc|kr": "Brak wymiany w sekcie"
+	},
+	{
+		"id": "-1000001035",
+		"key": "smcfgs035",
+		"en|ch|tc|kr": "Brak odrodzenia"
+	},
+	{
+		"id": "-1000001036",
+		"key": "smcfgs036",
+		"en|ch|tc|kr": "Zezwól na naturalny awans"
+	},
+	{
+		"id": "-1000001037",
+		"key": "smcfgs037",
+		"en|ch|tc|kr": "(W ten sposób twoje atrybuty/właściwości nie rosną)"
+	},
+	{
+		"id": "-1000001038",
+		"key": "smcfgs038",
+		"en|ch|tc|kr": "Bossowie mają tarczę"
+	},
+	{
+		"id": "-1000001039",
+		"key": "smcfgs039",
+		"en|ch|tc|kr": "Brak wzrostu z walk"
+	},
+	{
+		"id": "-1000001040",
+		"key": "smcfgs040",
+		"en|ch|tc|kr": "Brak EXP z walk"
+	},
+	{
+		"id": "-1000001041",
+		"key": "smcfgs041",
+		"en|ch|tc|kr": "Włącz trainer"
+	},
+	{
+		"id": "-1000001042",
+		"key": "smcfgs042",
+		"en|ch|tc|kr": "(Nie zalecamy tej opcji! Skrót w grze: 【Ctrl+1】)"
+	},
+	{
+		"id": "-1000001043",
+		"key": "smcfgs043",
+		"en|ch|tc|kr": "Wynik łączny: {0}P"
+	},
+	{
+		"id": "-1000001045",
+		"key": "smcfgs045",
+		"en|ch|tc|kr": "Poziom"
+	},
+	{
+		"id": "-1000001046",
+		"key": "smcfgs046",
+		"en|ch|tc|kr": "Musisz rozpocząć nową grę, by zastosować te ustawienia!"
+	},
+	{
+		"id": "-1000001047",
+		"key": "smcfgs047",
+		"en|ch|tc|kr": "Liczba NPC"
+	},
+	{
+		"id": "-1000001048",
+		"key": "smcfgs048",
+		"en|ch|tc|kr": "(Szacunkowo: RAM ~{0} MB, ~{1} s na miesiąc)"
+	},
+	{
+		"id": "-1000001049",
+		"key": "smcfgs049",
+		"en|ch|tc|kr": "(W tym Tarcza, Wybuch i Mnożenie)"
+	},
+	{
+		"id": "-1000001050",
+		"key": "smcfgs050",
+		"en|ch|tc|kr": "Stopniowa rozbudowa miast"
+	},
+	{
+		"id": "-1000001051",
+		"key": "smcfgs051",
+		"en|ch|tc|kr": "Tempo wzrostu"
+	},
+	{
+		"id": "-1000001052",
+		"key": "smcfgs052",
+		"en|ch|tc|kr": "(W tym gracz, NPC i potwory)"
+	},
+	{
+		"id": "-1000001053",
+		"key": "smcfgs053",
+		"en|ch|tc|kr": "co {1} mies. ({0}P)"
+	},
+	{
+		"id": "-1000001054",
+		"key": "smcfgs054",
+		"en|ch|tc|kr": "Eksportuj ustawienia"
+	},
+	{
+		"id": "-1000001055",
+		"key": "smcfgs055",
+		"en|ch|tc|kr": "Importuj ustawienia"
+	},
+	{
+		"id": "-1000001056",
+		"key": "smcfgs056",
+		"en|ch|tc|kr": "Utrata przedmiotów po śmierci"
+	},
+	{
+		"id": "-1000001057",
+		"key": "smcfgs057",
+		"en|ch|tc|kr": "(Także pierwsze miasto)"
+	},
+	{
+		"id": "-1000001058",
+		"key": "smcfgs058",
+		"en|ch|tc|kr": "Potwory zależne od gracza"
+	},
+	{
+		"id": "-1000001059",
+		"key": "smcfgs059",
+		"en|ch|tc|kr": "Autozapis po porażce"
+	},
+	{
+		"id": "-1000001060",
+		"key": "smcfgs060",
+		"en|ch|tc|kr": "(Zapis po wyleczeniu: śpiączka lub miesiąc)"
+	},
+	{
+		"id": "-1000001101",
+		"key": "smcfgs101",
+		"en|ch|tc|kr": "{1}% ({0}P)"
+	},
+	{
+		"id": "-1000001102",
+		"key": "smcfgs102",
+		"en|ch|tc|kr": "({0} P)"
+	},
+	{
+		"id": "-1000001103",
+		"key": "smcfgs103",
+		"en|ch|tc|kr": "{1} ({0}P)"
+	},
+	{
+		"id": "-1000001104",
+		"key": "smcfgs104",
+		"en|ch|tc|kr": "Start"
+	},
+	{
+		"id": "-1000001105",
+		"key": "smcfgs105",
+		"en|ch|tc|kr": "Power Up: postać wyspecjalizowana we wszystkim.\nSpeed Up: postać wyspecjalizowana w szybkości.\nTaoist: postać wyspecjalizowana w magii.\nPro Atk: postać wyspecjalizowana w ataku.\nPro Def: postać wyspecjalizowana w obronie.\nAnioł: dobroduszny anioł skupiony na obronie i ochronie.\nZło: demon unikany przez wszystkich, skupiony na ataku.\nKupiec: handlarz, który miażdży innych bogactwem."
+	},
+	{
+		"id": "-1000001106",
+		"key": "smcfgs106",
+		"en|ch|tc|kr": "Rola gracza"
+	},
+	{
+		"id": "-1000001107",
+		"key": "smcfgs107",
+		"en|ch|tc|kr": "Losowa"
+	},
+	{
+		"id": "-1000001163",
+		"key": "smcfgs163",
+		"en|ch|tc|kr": "Losowa"
+	},
+	{
+		"id": "-1000001108",
+		"key": "smcfgs108",
+		"en|ch|tc|kr": "Power Up"
+	},
+	{
+		"id": "-1000001109",
+		"key": "smcfgs109",
+		"en|ch|tc|kr": "Speed Up"
+	},
+	{
+		"id": "-1000001111",
+		"key": "smcfgs111",
+		"en|ch|tc|kr": "Pro Atk"
+	},
+	{
+		"id": "-1000001112",
+		"key": "smcfgs112",
+		"en|ch|tc|kr": "Pro Def"
+	},
+	{
+		"id": "-1000001113",
+		"key": "smcfgs113",
+		"en|ch|tc|kr": "Anioł"
+	},
+	{
+		"id": "-1000001114",
+		"key": "smcfgs114",
+		"en|ch|tc|kr": "Zło"
+	},
+	{
+		"id": "-1000001115",
+		"key": "smcfgs115",
+		"en|ch|tc|kr": "Kupiec"
+	},
+	{
+		"id": "-1000001116",
+		"key": "smcfgs116",
+		"en|ch|tc|kr": "Przedmioty rynku"
+	},
+	{
+		"id": "-1000001117",
+		"key": "smcfgs117",
+		"en|ch|tc|kr": "Szansa dołączenia NPC"
+	},
+	{
+		"id": "-1000001118",
+		"key": "smcfgs118",
+		"en|ch|tc|kr": "Szansa bycia zaatakowanym"
+	},
+	{
+		"id": "-1000001119",
+		"key": "smcfgs119",
+		"en|ch|tc|kr": "(Uwaga: ta funkcja zużywa dużo RAM i może powodować spowolnienia)"
+	},
+	{
+		"id": "-1000001120",
+		"key": "smcfgs120",
+		"en|ch|tc|kr": "Dane zapisu"
+	},
+	{
+		"id": "-1000001121",
+		"key": "smcfgs121",
+		"en|ch|tc|kr": "Ustawienia moda"
+	},
+	{
+		"id": "-1000001122",
+		"key": "smcfgs122",
+		"en|ch|tc|kr": "Bez podatków"
+	},
+	{
+		"id": "-1000001123",
+		"key": "smcfgs123",
+		"en|ch|tc|kr": "Bez przedmiotów na rynku"
+	},
+	{
+		"id": "-1000001124",
+		"key": "smcfgs124",
+		"en|ch|tc|kr": "Bez prześladowców"
+	},
+	{
+		"id": "-1000001125",
+		"key": "smcfgs125",
+		"en|ch|tc|kr": "Bez kultywacji Qi"
+	},
+	{
+		"id": "-1000001126",
+		"key": "smcfgs126",
+		"en|ch|tc|kr": "(NPC nadal muszą płacić podatki)"
+	},
+	{
+		"id": "-1000001127",
+		"key": "smcfgs127",
+		"en|ch|tc|kr": "Hardcore:"
+	},
+	{
+		"id": "-1000001128",
+		"key": "smcfgs128",
+		"en|ch|tc|kr": "(To ustawienie wpływa na czas przetwarzania miesiąca)"
+	},
+	{
+		"id": "-1000001129",
+		"key": "smcfgs129",
+		"en|ch|tc|kr": "Utrata długowieczności po śmierci/porażce"
+	},
+	{
+		"id": "-1000001130",
+		"key": "smcfgs130",
+		"en|ch|tc|kr": "Maks. sprzedawców na miasto"
+	},
+	{
+		"id": "-1000001131",
+		"key": "smcfgs131",
+		"en|ch|tc|kr": "Maks. kupujących na wystawiony przedmiot"
+	},
+	{
+		"id": "-1000001133",
+		"key": "smcfgs133",
+		"en|ch|tc|kr": "Maks. przedmiotów u sprzedawcy"
+	},
+	{
+		"id": "-1000001134",
+		"key": "smcfgs134",
+		"en|ch|tc|kr": "Aktywne tylko w bieżącym/pobliskim obszarze"
+	},
+	{
+		"id": "-1000001135",
+		"key": "smcfgs135",
+		"en|ch|tc|kr": "(Przyspiesza przetwarzanie, ale wpływa na NPC)"
+	},
+	{
+		"id": "-1000001136",
+		"key": "smcfgs136",
+		"en|ch|tc|kr": "Niszcz budynki po wojnie miast"
+	},
+	{
+		"id": "-1000001137",
+		"key": "smcfgs137",
+		"en|ch|tc|kr": "Zezwól na naprawę boskiej broni"
+	},
+	{
+		"id": "-1000001138",
+		"key": "smcfgs138",
+		"en|ch|tc|kr": "Wszystkie funkcje dotyczą najbliższych jednostek"
+	},
+	{
+		"id": "-1000001139",
+		"key": "smcfgs139",
+		"en|ch|tc|kr": "Utrata pieniędzy po śmierci"
+	},
+	{
+		"id": "-1000001150",
+		"key": "smcfgs150",
+		"en|ch|tc|kr": "Dodatkowe funkcje"
+	},
+	{
+		"id": "-1000001151",
+		"key": "smcfgs151",
+		"en|ch|tc|kr": "Bez losowych spotkań"
+	},
+	{
+		"id": "-1000001152",
+		"key": "smcfgs152",
+		"en|ch|tc|kr": "Bez pożyczek bankowych"
+	},
+	{
+		"id": "-1000001153",
+		"key": "smcfgs153",
+		"en|ch|tc|kr": "Bez zleceń kupna na rynku"
+	},
+	{
+		"id": "-1000001154",
+		"key": "smcfgs154",
+		"en|ch|tc|kr": "Bez nagród (listów gończych)"
+	},
+	{
+		"id": "-1000001155",
+		"key": "smcfgs155",
+		"en|ch|tc|kr": "Te funkcje są domyślnie włączone. Wyłączenie jednej zmienia wynik trudności: trudniej bez funkcji, która pomaga (pożyczki, spotkania, rodzina), łatwiej bez tej, która szkodzi (nagrody, przymusowe odosobnienie). Wyłączenie zachowuje to, co już trwa (pożyczkę wciąż można spłacić, istniejące zlecenia są nadal realizowane)."
+	},
+	{
+		"id": "-1000001156",
+		"key": "smcfgs156",
+		"en|ch|tc|kr": "Bez zdarzeń odosobnienia"
+	},
+	{
+		"id": "-1000001157",
+		"key": "smcfgs157",
+		"en|ch|tc|kr": "Bez przymusowego odosobnienia"
+	},
+	{
+		"id": "-1000001158",
+		"key": "smcfgs158",
+		"en|ch|tc|kr": "Bez systemu rodziny (narodzin)"
+	},
+	{
+		"id": "-1000001160",
+		"key": "smcfgs160",
+		"en|ch|tc|kr": "Nazwisko dziecka"
+	},
+	{
+		"id": "-1000001161",
+		"key": "smcfgs161",
+		"en|ch|tc|kr": "Ojciec"
+	},
+	{
+		"id": "-1000001162",
+		"key": "smcfgs162",
+		"en|ch|tc|kr": "Matka"
+	},
+	{
+		"id": "-1000001164",
+		"key": "smcfgs164",
+		"en|ch|tc|kr": "Kontynuuj jako potomek"
+	},
+	{
+		"id": "-1000001165",
+		"key": "smcfgs165",
+		"en|ch|tc|kr": "Losowe spotkania (% na miesiąc)"
+	},
+	{
+		"id": "-1000001166",
+		"key": "smcfgs166",
+		"en|ch|tc|kr": "Zdarzenia odosobnienia (% na miesiąc)"
+	},
+	{
+		"id": "-1000001167",
+		"key": "smcfgs167",
+		"en|ch|tc|kr": "Bez fabuł NPC"
+	},
+	{
+		"id": "-1000001168",
+		"key": "smcfgs168",
+		"en|ch|tc|kr": "Fabuły NPC"
+	},
+	{
+		"id": "-1000001169",
+		"key": "smcfgs169",
+		"en|ch|tc|kr": "Zimny Miecz: wygnana szermierka wrobiona przez swoją mistrzynię; oczyść jej imię albo upadnij razem z nią."
+	},
+	{
+		"id": "-1000001170",
+		"key": "smcfgs170",
+		"en|ch|tc|kr": "Dług Starego Huanga: oszukańczy stary kupiec zadłużony u Czerwonego Lotosu; jego ostatnia karawana, jego miasto."
+	},
+	{
+		"id": "-1000001171",
+		"key": "smcfgs171",
+		"en|ch|tc|kr": "Wybuchający Piec: niezdarny młody alchemik, egzamin Gildii i skradziona receptura."
+	},
+	{
+		"id": "-1000001172",
+		"key": "smcfgs172",
+		"en|ch|tc|kr": "Zaprzysiężeni Bracia: zabijaka, poeta i kobieta między nimi; dług krwi i wojna miast."
+	},
+	{
+		"id": "-1000001173",
+		"key": "smcfgs173",
+		"en|ch|tc|kr": "Ogród Ziół Babci: stara zielarka, sierota do wychowania, ogród na odosobnienie."
+	},
+	{
+		"id": "-1000001174",
+		"key": "smcfgs174",
+		"en|ch|tc|kr": "Czerwony Lotos: dama stojąca za innymi historiami; twoi sojusznicy przeciw jej pawilonowi."
+	},
+	{
+		"id": "-1000001175",
+		"key": "sm_title_0",
+		"en|ch|tc|kr": "Beztroski Wędrowiec"
+	},
+	{
+		"id": "-1000001176",
+		"key": "sm_title_1",
+		"en|ch|tc|kr": "Śmiertelna Ścieżka"
+	},
+	{
+		"id": "-1000001177",
+		"key": "sm_title_2",
+		"en|ch|tc|kr": "Poszukiwacz Dao"
+	},
+	{
+		"id": "-1000001178",
+		"key": "sm_title_3",
+		"en|ch|tc|kr": "Asceta"
+	},
+	{
+		"id": "-1000001179",
+		"key": "sm_title_4",
+		"en|ch|tc|kr": "Asura"
+	},
+	{
+		"id": "-1000001180",
+		"key": "sm_title_5",
+		"en|ch|tc|kr": "Buntownik Niebios"
+	},
+	{
+		"id": "-1000001181",
+		"key": "sm_title_line",
+		"en|ch|tc|kr": "{0} · {1:#,##0} P · nagrody {2}%"
+	},
+	{
+		"id": "-1000001183",
+		"key": "sm_records_desc",
+		"en|ch|tc|kr": "Każda postać z każdego zapisu: wynik S&M (P) jej ustawień, tytuł, najlepsze królestwo, lata i pokolenia."
+	},
+	{
+		"id": "-1000001184",
+		"key": "sm_records_none",
+		"en|ch|tc|kr": "Brak rekordów: zagraj zapisem, by go tu zobaczyć."
+	},
+	{
+		"id": "-1000001185",
+		"key": "sm_records_line",
+		"en|ch|tc|kr": "{0}. {1} — {2} · {3:#,##0} P · stopień {4} · rok {5} · pokolenie {6} · {7}"
+	},
+	{
+		"id": "-1000001186",
+		"key": "smcfgs186",
+		"en|ch|tc|kr": "Stuletni Zakład: dumny rywal, który zakłada się o wszystko; całe życie zakładów, długi życia i ostatni zakład."
+	},
+	{
+		"id": "-1000001187",
+		"key": "smcfgs187",
+		"en|ch|tc|kr": "Przydrożna Gospoda: gospoda wdowy w twoim pierwszym mieście; lichwiarz, syn, wnuk, trzy pokolenia do ochrony."
+	},
+	{
+		"id": "-1000001188",
+		"key": "smcfgs188",
+		"en|ch|tc|kr": "Zapieczętowany Grobowiec: uprzejmy uczony, pół mapy i grobowiec zapieczętowany od dziewięciu tysięcy lat; wspólnicy, aż do skarbu."
+	},
+	{
+		"id": "-1000001189",
+		"key": "smcfgs189",
+		"en|ch|tc|kr": "Przeklęty Uczeń: chłopiec ze znamieniem demona; wychowaj go z litością, siłą lub wolnością, a stanie się tym, czego go nauczysz."
+	},
+	{
+		"id": "-1000001190",
+		"key": "smcfgs190",
+		"en|ch|tc|kr": "Pozostałość Gromu: pradawny głos w błyskawicy; upadły nieśmiertelny, który chce drugiej szansy."
+	},
+	{
+		"id": "-1000001191",
+		"key": "smcfgs191",
+		"en|ch|tc|kr": "Demon Serca: twoja przeszłość wraca w snach; zmierz się z tym, co zrobiły z ciebie wszystkie inne historie."
+	},
+	{
+		"id": "-1000001192",
+		"key": "smcfgs192",
+		"en|ch|tc|kr": "Bez kultywacji ciała"
+	},
+	{
+		"id": "-1000001194",
+		"key": "smcfgs194",
+		"en|ch|tc|kr": "Bez Dao Rzemieślnika"
+	},
+	{
+		"id": "-1000001195",
+		"key": "smcfgs195",
+		"en|ch|tc|kr": "Bez serca Dao"
+	},
+	{
+		"id": "-1000001196",
+		"key": "smcfgs196",
+		"en|ch|tc|kr": "Bez duchowego zmysłu"
+	},
+	{
+		"id": "-1000001197",
+		"key": "smcfgs197",
+		"en|ch|tc|kr": "Ścieżki kultywacji"
+	},
+	{
+		"id": "-1000001198",
+		"key": "smcfgs198",
+		"en|ch|tc|kr": "Posiadłości"
+	},
+	{
+		"id": "-1000001199",
+		"key": "smcfgs199",
+		"en|ch|tc|kr": "EXP uszlachetniania ciała"
+	},
+	{
+		"id": "-1000001200",
+		"key": "smcfgs200",
+		"en|ch|tc|kr": "Zdobyte zasługi"
+	},
+	{
+		"id": "-1000001201",
+		"key": "smcfgs201",
+		"en|ch|tc|kr": "EXP Dao Rzemieślnika"
+	},
+	{
+		"id": "-1000001202",
+		"key": "smcfgs202",
+		"en|ch|tc|kr": "Zdobyte serce Dao"
+	},
+	{
+		"id": "-1000001203",
+		"key": "smcfgs203",
+		"en|ch|tc|kr": "EXP duchowego zmysłu"
+	},
+	{
+		"id": "-1000001204",
+		"key": "smcfgs204",
+		"en|ch|tc|kr": "Bez posiadłości (brak działek do kupienia)"
+	},
+	{
+		"id": "-1000001205",
+		"key": "smcfgs205",
+		"en|ch|tc|kr": "NPC nie kupują domów"
+	},
+	{
+		"id": "-1000001206",
+		"key": "smcfgs206",
+		"en|ch|tc|kr": "Ceny domów i ziemi"
+	},
+	{
+		"id": "-1000001208",
+		"key": "smcfgs208",
+		"en|ch|tc|kr": "Kuźnia Starego Tie: stary kowal poparzył rękę; zdaj jego egzamin, przynieś rudę z żyły kopalni, utrzymaj jego kuźnię przy życiu (Dao Rzemieślnika)."
+	},
+	{
+		"id": "-1000001209",
+		"key": "smcfgs209",
+		"en|ch|tc|kr": "Dom przy Starej Ulicy: piwnica pod twoim domem, sąsiedzi z twojej ulicy i to, co z nich zrobisz (posiadłości)."
+	},
+	{
+		"id": "-1000001210",
+		"key": "smcfgs210",
+		"en|ch|tc|kr": "Popioły Miasta: dziecko przeżyło rzeź miasta i dorasta, pytając, kto to zrobił (zasługi i karma)."
+	},
+	{
+		"id": "-1000001211",
+		"key": "smcfgs211",
+		"en|ch|tc|kr": "Bicie Serca w Kamieniu: twój duchowy zmysł znajduje uszlachetniającego ciało, w połowie zamienionego w kamień przez swoją próbę (duchowy zmysł, uszlachetnianie ciała)."
+	},
+	{
+		"id": "-1000001212",
+		"key": "smcfgs212",
+		"en|ch|tc|kr": "Sztuka bez Imienia: wyrzutek tworzy sztukę walki, a stara sekta jej pragnie (wymaga moda Dao of Creation)."
+	},
+	{
+		"id": "-1000001213",
+		"key": "smcfgs213",
+		"en|ch|tc|kr": "Tylko dla Jednego Dziedzica: stary mistrz pisze ostatnią sztukę i poddaje próbie dwóch dziedziców (wymaga moda Dao of Creation)."
+	},
+	{
+		"id": "-1000001214",
+		"key": "smcfgs214",
+		"en|ch|tc|kr": "Częstość tarczy"
+	},
+	{
+		"id": "-1000001215",
+		"key": "smcfgs215",
+		"en|ch|tc|kr": "Częstość wybuchu"
+	},
+	{
+		"id": "-1000001216",
+		"key": "smcfgs216",
+		"en|ch|tc|kr": "Częstość mnożenia"
+	},
+	{
+		"id": "-1000001217",
+		"key": "smcfgs217",
+		"en|ch|tc|kr": "Potwory bez tarczy"
+	},
+	{
+		"id": "-1000001218",
+		"key": "smcfgs218",
+		"en|ch|tc|kr": "Podstawa: statystyki broni i żywiołów potworów.\n- Ich ciosy tego typu bolą bardziej.\n- Twoje ciosy tego typu ranią je słabiej.\n- Więcej bloków; Wiatr: unik i szybkość; Ziemia, Pięść, Dłoń, Palec: obrona; Drewno: odnowa HP.\nPodstawa i tak rośnie z królestwem i trudnością; ten współczynnik dodaje się na wierzch."
+	},
+	{
+		"id": "-1000001219",
+		"key": "smcfgs219",
+		"en|ch|tc|kr": "Dodaje potworom maks. HP na podstawie twojego ataku:\ntwój atak x trudność (Normalny 1 - Chaos 5) x\n- {0} dla zwykłych potworów\n- {1} dla elit\n- {2} dla bossów\n- {3} dla potworów typu NPC\nIm mocniej uderzasz, tym więcej mają HP.\nNie dotyczy przywołańców: idą za swoim właścicielem."
+	},
+	{
+		"id": "-1000001220",
+		"key": "smcfgs220",
+		"en|ch|tc|kr": "Liczba miesięcy jednej tury wzrostu (ty, NPC i potwory).\n- Mniej: wszystko rośnie szybciej, trudniejsza gra, dłuższe przetwarzanie miesiąca.\n- Więcej: wolniejszy wzrost, łatwiejsza gra, krótsze przetwarzanie miesiąca.\nKażda tura podnosi atak, obronę i HP potworów (x królestwo x trudność), nawet gdy suwaki powyżej są na 0. Przywołańce nie rosną same: idą za swoim właścicielem."
+	},
+	{
+		"id": "-1000001221",
+		"key": "smcfgs221",
+		"en|ch|tc|kr": "Szansa = wartość x królestwo x trudność (Normalny 1 - Chaos 5), zmieniona przez każdy współczynnik (-100%: wył.).\n- Tarcza {0}%: pochłania {3}% maks. HP (zwykłe), {4}% (elity)\n- Wybuch po śmierci {1}%\n- Rozmnożenie po śmierci {2}%\nBossowie mają tarczę: zawsze, {5}% maks. HP. Potwory bez tarczy: wyłącza każdą z tych tarcz."
+	},
+	{
+		"id": "-1000001222",
+		"key": "smcfgs222",
+		"en|ch|tc|kr": "Trudność podnosi też statystyki NPC i potworów (bez ustawień S&M).\n\nPotwory, Taoist:\n- Podstawa, wzrost z czasem i zabójstwami x{1:0.##}\n- Odrodzenia, szanse tarczy / wybuchu / rozmnożenia, minimalne obrażenia x{0}\n- Przywołańce: bez własnego wzrostu, część właściciela (który już go ma)"
+	},
+	{
+		"id": "-1000001223",
+		"key": "smcfgs223",
+		"en|ch|tc|kr": "Zalecany wynik S&M: do {0:#,##0} P."
+	},
+	{
+		"id": "-1000001224",
+		"key": "smcfgs224",
+		"en|ch|tc|kr": "Zalecane dla nowych graczy i dla dowolnego wyniku S&M."
+	},
+	{
+		"id": "-1000001225",
+		"key": "smcfgs225",
+		"en|ch|tc|kr": "Umiejętności i pigułki"
+	},
+	{
+		"id": "-1000001226",
+		"key": "smcfgs226",
+		"en|ch|tc|kr": "EXP biegłości umiejętności"
+	},
+	{
+		"id": "-1000001227",
+		"key": "smcfgs227",
+		"en|ch|tc|kr": "Koszt MP umiejętności"
+	},
+	{
+		"id": "-1000001228",
+		"key": "smcfgs228",
+		"en|ch|tc|kr": "Czas odnowienia umiejętności"
+	},
+	{
+		"id": "-1000001229",
+		"key": "smcfgs229",
+		"en|ch|tc|kr": "Wymagana podstawa (bazowo)"
+	},
+	{
+		"id": "-1000001230",
+		"key": "smcfgs230",
+		"en|ch|tc|kr": "Wymagana podstawa (na poziom)"
+	},
+	{
+		"id": "-1000001231",
+		"key": "smcfgs231",
+		"en|ch|tc|kr": "Wymagane punkty Dao (bazowo)"
+	},
+	{
+		"id": "-1000001232",
+		"key": "smcfgs232",
+		"en|ch|tc|kr": "Wymagane punkty Dao (na poziom)"
+	},
+	{
+		"id": "-1000001233",
+		"key": "smcfgs233",
+		"en|ch|tc|kr": "Efekt pigułek wzmocnienia"
+	},
+	{
+		"id": "-1000001234",
+		"key": "smcfgs234",
+		"en|ch|tc|kr": "Każdy współczynnik dodaje się do x1 wartości z ModConf/mod_configs.json (wg stopnia 1-10): -50% je połowi, +100% podwaja. Droższa, wolniejsza lub trudniejsza umiejętność to trudniejsza gra (+P); silniejsze pigułki wzmocnienia to łatwiejsza (-P). Wartości są przeliczane przy każdym wczytaniu zapisu."
+	},
+	{
+		"id": "-1000001235",
+		"key": "smcfgs235",
+		"en|ch|tc|kr": "Testament Króla Medycyny: stary alchemik przechowuje podarte strony legendarnego uzdrowiciela (Złoty Rdzeń i wyżej)."
+	},
+	{
+		"id": "-1000001236",
+		"key": "smcfgs236",
+		"en|ch|tc|kr": "Opcje moda {0} (nie liczą się do wyniku S&M)"
+	},
+	{
+		"id": "-1000001237",
+		"key": "smcfgs237",
+		"en|ch|tc|kr": "Bez konstytucji"
+	},
+	{
+		"id": "-1000001238",
+		"key": "smcfgs238",
+		"en|ch|tc|kr": "Konstytucje: szczególne ciała (Ciało Pigułki, Kość Miecza, Ciało Wadżry, Wrodzony Duch, Smocza Krew, Ciało Gromu, Jadowite Ciało), tyle, ile zdołasz wykultywować, każde rozwijane na swój sposób (mikstury, sztuki walki, skarby, próby, historie, od urodzenia). Wył.: +1000 P."
+	},
+	{
+		"id": "-1000001239",
+		"key": "smcfgs239",
+		"en|ch|tc|kr": "Zachowuj dane balansu"
+	},
+	{
+		"id": "-1000001240",
+		"key": "smcfgs240",
+		"en|ch|tc|kr": "tylko na tym komputerze; wyślij je z raportem balansu"
+	},
+	{
+		"id": "-1000001241",
+		"key": "smcfgs241",
+		"en|ch|tc|kr": "Wydajność: {0}"
+	},
+	{
+		"id": "-1000001242",
+		"key": "smcfgs242",
+		"en|ch|tc|kr": "WŁ."
+	},
+	{
+		"id": "-1000001243",
+		"key": "smcfgs243",
+		"en|ch|tc|kr": "WYŁ."
+	},
+	{
+		"id": "-1000001244",
+		"key": "smcfgs244",
+		"en|ch|tc|kr": "Bez ukrytych informacji o NPC"
+	},
+	{
+		"id": "-1000001245",
+		"key": "smcfgs245",
+		"en|ch|tc|kr": "Ukryte informacje o NPC: okno NPC pokazuje to, co potrafisz dostrzec (różnica królestw, duchowy zmysł, wgląd, szczęście), i to, co NPC ci mówi (zażyłość, powitanie po imieniu). Przyglądanie się z bliska komuś znacznie wyżej może się zemścić; wrodzy kultywatorzy znajdują cię swoją percepcją przeciw twojemu ukryciu (talizmany). Wył.: każdy NPC w pełni."
+	},
+	{
+		"id": "-1000001246",
+		"key": "smcfgs246",
+		"en|ch|tc|kr": "(Tylko NPC w promieniu 3 obszarów; dalsi przestają rosnąć. ~-9% czasu miesiąca)"
+	},
+	{
+		"id": "-1000001247",
+		"key": "smcfgs247",
+		"en|ch|tc|kr": "(Rynki tylko w promieniu 2 obszarów. Wył.: ~+3% czasu miesiąca, RAM +3%)"
+	},
+	{
+		"id": "-1000001248",
+		"key": "smcfgs248",
+		"en|ch|tc|kr": "Śpiączka po zabiciu"
+	},
+	{
+		"id": "-1000001249",
+		"key": "smcfgs249",
+		"en|ch|tc|kr": "Utrata EXP po zabiciu"
+	},
+	{
+		"id": "-1000001250",
+		"key": "smcfgs252",
+		"en|ch|tc|kr": "Potwory bez cech"
+	},
+	{
+		"id": "-1000001251",
+		"key": "smcfgs253",
+		"en|ch|tc|kr": "Atak, obrona i HP potworów (zwykłe, elity, bossowie, typ NPC).\nPrzywołańce nie dostają tych współczynników: sługi bossów, artefakty i umiejętności kultywatorów, strażnicy sekt i twój pupil to część właściciela, który już je ma (SummonBalance w monst_stronger_configs.json)."
+	},
+	{
+		"id": "-1000001252",
+		"key": "smcfgs254",
+		"en|ch|tc|kr": "Bez rozwodów i romansów"
+	},
+	{
+		"id": "-1000001253",
+		"key": "smcfgs255",
+		"en|ch|tc|kr": "Niebiańska Księga (królestwo 9): niebiański urzędnik kontroluje całe twoje życie; świadkowie z twoich historii; wyrok przy ostatnim przełomie."
+	},
+	{
+		"id": "-1000001254",
+		"key": "smcfgs256",
+		"en|ch|tc|kr": "Pierwsza Krew (królestwo 10): przodek każdego rodu budzi się pod morzem; rywalizujący starszy, rada, wybór dla całego świata."
+	},
+	{
+		"id": "-1000001255",
+		"key": "smcfgs257",
+		"en|ch|tc|kr": "Dzwon Wagi (zasługi): dzwon starego mnicha dzwoni tylko dla czynów, których nikt nie widzi; głodujące miasto i sprzedawca zasług."
+	},
+	{
+		"id": "-1000001256",
+		"key": "smcfgs258",
+		"en|ch|tc|kr": "Poborca Długów (karma): umarli z twojej przeszłości przysyłają poborcę; sierota z mieczem; układ, by przenieść twoje grzechy."
+	},
+	{
+		"id": "-1000001257",
+		"key": "smcfgs259",
+		"en|ch|tc|kr": "Naprawa Więzi: gdy zaniedbany towarzysz cię opuszcza, zadanie, by go odzyskać."
+	}
+]

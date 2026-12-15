@@ -1,0 +1,432 @@
+[
+	{
+		"id": "-1000014000",
+		"key": "artisan_button",
+		"en|ch|tc|kr": "Dao Rzemieślnika"
+	},
+	{
+		"id": "-1000014001",
+		"key": "artisan_title_window",
+		"en|ch|tc|kr": "Dao Rzemieślnika"
+	},
+	{
+		"id": "-1000014002",
+		"key": "artisan_craft_1",
+		"en|ch|tc|kr": "Alchemia"
+	},
+	{
+		"id": "-1000014003",
+		"key": "artisan_craft_2",
+		"en|ch|tc|kr": "Kucie artefaktów"
+	},
+	{
+		"id": "-1000014004",
+		"key": "artisan_craft_3",
+		"en|ch|tc|kr": "Talizmany"
+	},
+	{
+		"id": "-1000014005",
+		"key": "artisan_rank_0",
+		"en|ch|tc|kr": "Nowicjusz"
+	},
+	{
+		"id": "-1000014006",
+		"key": "artisan_rank_1",
+		"en|ch|tc|kr": "Uczeń"
+	},
+	{
+		"id": "-1000014007",
+		"key": "artisan_rank_2",
+		"en|ch|tc|kr": "Rzemieślnik"
+	},
+	{
+		"id": "-1000014008",
+		"key": "artisan_rank_3",
+		"en|ch|tc|kr": "Mistrz"
+	},
+	{
+		"id": "-1000014009",
+		"key": "artisan_rank_4",
+		"en|ch|tc|kr": "Arcymistrz"
+	},
+	{
+		"id": "-1000014010",
+		"key": "artisan_rank_5",
+		"en|ch|tc|kr": "Święty"
+	},
+	{
+		"id": "-1000014011",
+		"key": "artisan_none",
+		"en|ch|tc|kr": "Brak rzemiosła"
+	},
+	{
+		"id": "-1000014012",
+		"key": "artisan_title",
+		"en|ch|tc|kr": "{1}: {0}"
+	},
+	{
+		"id": "-1000014013",
+		"key": "artisan_npc",
+		"en|ch|tc|kr": "Rzemiosło: {0}"
+	},
+	{
+		"id": "-1000014014",
+		"key": "artisan_line",
+		"en|ch|tc|kr": "{0}: {1} - wartość {2:#,##0} (ranga +{3}), arcydzieła {4}"
+	},
+	{
+		"id": "-1000014015",
+		"key": "artisan_exp",
+		"en|ch|tc|kr": "[icon:wuxing] Dośw. rzemiosła {0:#,##0} / {1:#,##0}"
+	},
+	{
+		"id": "-1000014016",
+		"key": "artisan_exam_ready",
+		"en|ch|tc|kr": "Gotowy do egzaminu: {0} ({1:0} %): odbywa się w miastach, raz w roku"
+	},
+	{
+		"id": "-1000014017",
+		"key": "artisan_exam_button",
+		"en|ch|tc|kr": "Przystąp do egzaminu: {0} (opłata {1:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000014018",
+		"key": "artisan_top",
+		"en|ch|tc|kr": "Najwyższa ranga rzemiosła."
+	},
+	{
+		"id": "-1000014019",
+		"key": "artisan_exam_NotReady",
+		"en|ch|tc|kr": "Jeszcze nie jesteś gotowy do egzaminu."
+	},
+	{
+		"id": "-1000014020",
+		"key": "artisan_exam_NotInCity",
+		"en|ch|tc|kr": "Egzaminy rzemiosł odbywają się w miastach."
+	},
+	{
+		"id": "-1000014021",
+		"key": "artisan_exam_AlreadyThisYear",
+		"en|ch|tc|kr": "W tym roku już przystąpiłeś do egzaminu: {0}."
+	},
+	{
+		"id": "-1000014022",
+		"key": "artisan_exam_NoMoney",
+		"en|ch|tc|kr": "Opłata wynosi {2:#,##0} duchowych kamieni."
+	},
+	{
+		"id": "-1000014023",
+		"key": "artisan_exam_Passed",
+		"en|ch|tc|kr": "Egzaminatorzy się kłaniają: jesteś teraz {1} ({0})."
+	},
+	{
+		"id": "-1000014024",
+		"key": "artisan_exam_Failed",
+		"en|ch|tc|kr": "Egzaminatorzy kręcą głowami. Wróć za rok."
+	},
+	{
+		"id": "-1000014025",
+		"key": "artisan_masterpieces",
+		"en|ch|tc|kr": "Arcydzieła świata"
+	},
+	{
+		"id": "-1000014026",
+		"key": "artisan_masterpiece_line",
+		"en|ch|tc|kr": "{0} - wykonał(a) {1} ({2})"
+	},
+	{
+		"id": "-1000014027",
+		"key": "artisan_usual",
+		"en|ch|tc|kr": "Przedmioty powyżej poziomu {0} są arcydziełami dla twojego stopnia (dwa poziomy wyżej: piec może wybuchnąć)."
+	},
+	{
+		"id": "-1000014028",
+		"key": "artisan_help",
+		"en|ch|tc|kr": "Twórz w oknach gry (alchemia, kucie, talizmany, feng shui) lub zbieraj zioła i rudy na mapie: każdy przedmiot daje dośw. rzemiosła, arcydzieło dośw. kultywacji. NPC zamawiają przedmioty; Mistrzowie przyjmują uczniów."
+	},
+	{
+		"id": "-1000014029",
+		"key": "log_artisan_rank",
+		"en|ch|tc|kr": "{0}: jesteś teraz {1}."
+	},
+	{
+		"id": "-1000014030",
+		"key": "log_artisan_masterpiece",
+		"en|ch|tc|kr": "Arcydzieło: {0} (+{1:#,##0} dośw. kultywacji)."
+	},
+	{
+		"id": "-1000014031",
+		"key": "log_npc_artisan_masterpiece",
+		"en|ch|tc|kr": "{0} stworzył(a) arcydzieło: {1}."
+	},
+	{
+		"id": "-1000014032",
+		"key": "log_npc_artisan_rank",
+		"en|ch|tc|kr": "{0} zdał(a) egzamin – {1}: {2}."
+	},
+	{
+		"id": "-1000014033",
+		"key": "log_artisan_accident",
+		"en|ch|tc|kr": "{0}: piec wybuchł (utracono {1:#,##0} HP i {2} mies. życia)."
+	},
+	{
+		"id": "-1000014034",
+		"key": "artisan_craft_4",
+		"en|ch|tc|kr": "Feng shui"
+	},
+	{
+		"id": "-1000014035",
+		"key": "artisan_essence",
+		"en|ch|tc|kr": "[icon:daodian] Esencja rzemiosła {0:#,##0} ({1} / {2} kroków do powrotu do prostoty)"
+	},
+	{
+		"id": "-1000014036",
+		"key": "artisan_essence_bonus",
+		"en|ch|tc|kr": "[icon:gongji] Esencja rzemiosł: atak, obrona i maks. HP +{0} %"
+	},
+	{
+		"id": "-1000014037",
+		"key": "artisan_returned",
+		"en|ch|tc|kr": "[icon:daodian] Powrót do prostoty: {0} (każdy to przeznaczenie)"
+	},
+	{
+		"id": "-1000014038",
+		"key": "artisan_return",
+		"en|ch|tc|kr": "Dłonie się zatrzymują. Przez lata każde dzieło – {0} – było walką ognia i woli; teraz powstaje samo, proste jak woda. Powróciłeś do prostoty."
+	},
+	{
+		"id": "-1000014039",
+		"key": "log_artisan_return",
+		"en|ch|tc|kr": "{0}: powróciłeś do prostoty (przeznaczenie)."
+	},
+	{
+		"id": "-1000014040",
+		"key": "log_npc_artisan_return",
+		"en|ch|tc|kr": "{0} powrócił(a) do prostoty w: {1}."
+	},
+	{
+		"id": "-1000014041",
+		"key": "artisan_sell",
+		"en|ch|tc|kr": "[icon:zm_lingshi] Twój tytuł podnosi twoją cenę sprzedaży na targach: +{0:0} %"
+	},
+	{
+		"id": "-1000014042",
+		"key": "artisan_commission_line",
+		"en|ch|tc|kr": "Zamówienie od {0}: {1}, poziom {2}+ za {3:#,##0} [icon:zm_lingshi] (zostało {4} mies.)"
+	},
+	{
+		"id": "-1000014043",
+		"key": "artisan_deliver",
+		"en|ch|tc|kr": "Dostarcz"
+	},
+	{
+		"id": "-1000014044",
+		"key": "artisan_no_item",
+		"en|ch|tc|kr": "Nie masz przedmiotu tego rzemiosła i poziomu wykonanego własnoręcznie."
+	},
+	{
+		"id": "-1000014045",
+		"key": "artisan_apprentice_line",
+		"en|ch|tc|kr": "Uczeń {0} ({1}: {2})"
+	},
+	{
+		"id": "-1000014046",
+		"key": "artisan_dismiss",
+		"en|ch|tc|kr": "Odpraw"
+	},
+	{
+		"id": "-1000014047",
+		"key": "artisan_take_apprentice",
+		"en|ch|tc|kr": "Przyjmij ucznia"
+	},
+	{
+		"id": "-1000014048",
+		"key": "artisan_no_apprentice",
+		"en|ch|tc|kr": "Nikt w pobliżu nie chce się od ciebie uczyć."
+	},
+	{
+		"id": "-1000014049",
+		"key": "log_artisan_commission",
+		"en|ch|tc|kr": "{0} zamawia: {1}, poziom {2}, za {3:#,##0} duchowych kamieni."
+	},
+	{
+		"id": "-1000014050",
+		"key": "log_artisan_commission_late",
+		"en|ch|tc|kr": "Zamówienie od {0} wygasło; zamawiający jest zawiedziony."
+	},
+	{
+		"id": "-1000014051",
+		"key": "log_artisan_delivered",
+		"en|ch|tc|kr": "Dostarczono do {0}: {1:#,##0} duchowych kamieni."
+	},
+	{
+		"id": "-1000014052",
+		"key": "log_artisan_apprentice",
+		"en|ch|tc|kr": "{0} został(a) twoim uczniem w: {1}."
+	},
+	{
+		"id": "-1000014053",
+		"key": "log_artisan_apprentice_gift",
+		"en|ch|tc|kr": "Twój uczeń {0} przyniósł: {1}."
+	},
+	{
+		"id": "-1000014054",
+		"key": "artisan_craft_5",
+		"en|ch|tc|kr": "Zioła"
+	},
+	{
+		"id": "-1000014055",
+		"key": "artisan_craft_6",
+		"en|ch|tc|kr": "Górnictwo"
+	},
+	{
+		"id": "-1000014056",
+		"key": "artisan420201001",
+		"en|ch|tc|kr": "Powrót do prostoty: Alchemia"
+	},
+	{
+		"id": "-1000014057",
+		"key": "artisan420201001desc",
+		"en|ch|tc|kr": "Alchemia powróciła do prostoty: +50 alchemii, +15% ATK, +15% OBR, +15% maks. HP, +3 Szczęścia"
+	},
+	{
+		"id": "-1000014058",
+		"key": "artisan420201002",
+		"en|ch|tc|kr": "Powrót do prostoty: Kucie artefaktów"
+	},
+	{
+		"id": "-1000014059",
+		"key": "artisan420201002desc",
+		"en|ch|tc|kr": "Kucie artefaktów powróciło do prostoty: +50 kucia artefaktów, +15% ATK, +15% OBR, +15% maks. HP, +3 Szczęścia"
+	},
+	{
+		"id": "-1000014060",
+		"key": "artisan420201003",
+		"en|ch|tc|kr": "Powrót do prostoty: Talizmany"
+	},
+	{
+		"id": "-1000014061",
+		"key": "artisan420201003desc",
+		"en|ch|tc|kr": "Talizmany powróciły do prostoty: +50 talizmanów, +15% ATK, +15% OBR, +15% maks. HP, +3 Szczęścia"
+	},
+	{
+		"id": "-1000014062",
+		"key": "artisan420201004",
+		"en|ch|tc|kr": "Powrót do prostoty: Feng shui"
+	},
+	{
+		"id": "-1000014063",
+		"key": "artisan420201004desc",
+		"en|ch|tc|kr": "Feng shui powróciło do prostoty: +50 feng shui, +15% ATK, +15% OBR, +15% maks. HP, +3 Szczęścia"
+	},
+	{
+		"id": "-1000014064",
+		"key": "artisan420201005",
+		"en|ch|tc|kr": "Powrót do prostoty: Zioła"
+	},
+	{
+		"id": "-1000014065",
+		"key": "artisan420201005desc",
+		"en|ch|tc|kr": "Zioła powróciły do prostoty: +50 ziół, +15% ATK, +15% OBR, +15% maks. HP, +3 Szczęścia"
+	},
+	{
+		"id": "-1000014066",
+		"key": "artisan420201006",
+		"en|ch|tc|kr": "Powrót do prostoty: Górnictwo"
+	},
+	{
+		"id": "-1000014067",
+		"key": "artisan420201006desc",
+		"en|ch|tc|kr": "Górnictwo powróciło do prostoty: +50 górnictwa, +15% ATK, +15% OBR, +15% maks. HP, +3 Szczęścia"
+	},
+	{
+		"id": "-1000014068",
+		"key": "artisan_spot_mine",
+		"en|ch|tc|kr": "Żyła rudy"
+	},
+	{
+		"id": "-1000014074",
+		"key": "secl_name_MineVein",
+		"en|ch|tc|kr": "Żyła rudy"
+	},
+	{
+		"id": "-1000014069",
+		"key": "artisan_spot_herb",
+		"en|ch|tc|kr": "Dolina ziół"
+	},
+	{
+		"id": "-1000014075",
+		"key": "secl_name_HerbValley",
+		"en|ch|tc|kr": "Dolina ziół"
+	},
+	{
+		"id": "-1000014070",
+		"key": "artisan_spot_o",
+		"en|ch|tc|kr": "Zostań {0} r. (ok. {1} przedmiotów)"
+	},
+	{
+		"id": "-1000014071",
+		"key": "artisan_spot_no",
+		"en|ch|tc|kr": "Idź dalej"
+	},
+	{
+		"id": "-1000014072",
+		"key": "artisan_spot_mine_text",
+		"en|ch|tc|kr": "Skała tu lśni: bogata żyła rudy w obszarze {0}. Kultywator mógłby zostać na lata, wydobywać rudy i poznawać drogi ziemi. (Pozostałe życie: {1} lat)"
+	},
+	{
+		"id": "-1000014073",
+		"key": "artisan_spot_herb_text",
+		"en|ch|tc|kr": "Osłonięta dolina w obszarze {0}, o ciemnej glebie pełnej ducha: zioła rosłyby tu dobrze. Kultywator mógłby zostać na lata, sadzić je i pielęgnować. (Pozostałe życie: {1} lat)"
+	},
+	{
+		"id": "-1000014076",
+		"key": "secl_res_MineVein",
+		"en|ch|tc|kr": "Lata w żyle dały {0} rud: {1}. Górnictwo +{2:#,##0} dośw."
+	},
+	{
+		"id": "-1000014077",
+		"key": "secl_res_HerbValley",
+		"en|ch|tc|kr": "Plon doliny: {0} ziół: {1}. Zioła +{2:#,##0} dośw."
+	},
+	{
+		"id": "-1000014078",
+		"key": "log_artisan_spot",
+		"en|ch|tc|kr": "{0}: {1} przedmiotów, +{2:#,##0} dośw. rzemiosła."
+	},
+	{
+		"id": "-1000014079",
+		"key": "artisan_card_rank",
+		"en|ch|tc|kr": "[icon:jineng] {0} · [icon:wuxing] wartość {1:#,##0} (ranga +{2}) · [icon:shanghaiweili] arcydzieła {3}"
+	},
+	{
+		"id": "-1000014080",
+		"key": "artisan_section_commissions",
+		"en|ch|tc|kr": "Zamówienia"
+	},
+	{
+		"id": "-1000014081",
+		"key": "artisan_section_apprentices",
+		"en|ch|tc|kr": "Uczniowie"
+	},
+	{
+		"id": "-1000014082",
+		"key": "artisan_take_apprentice_n",
+		"en|ch|tc|kr": "Przyjmij ucznia ({0} / {1})"
+	},
+	{
+		"id": "-1000014083",
+		"key": "artisan_hint_apprentice",
+		"en|ch|tc|kr": "Uczniowie: od {0}"
+	},
+	{
+		"id": "-1000014084",
+		"key": "artisan_hint_apprentice_full",
+		"en|ch|tc|kr": "Uczniowie: {0} / {1}"
+	},
+	{
+		"id": "-1000014085",
+		"key": "artisan_hint_essence",
+		"en|ch|tc|kr": "Esencja rzemiosła: raz {0}"
+	}
+]

@@ -1,0 +1,1407 @@
+[
+	{
+		"id": "-1000021027",
+		"key": "elder_dismiss",
+		"en|ch|tc|kr": "Congeda"
+	},
+	{
+		"id": "-1000011040",
+		"key": "estate_house_title",
+		"en|ch|tc|kr": "{0} - {1}"
+	},
+	{
+		"id": "-1000011000",
+		"key": "estate_button",
+		"en|ch|tc|kr": "Lotti"
+	},
+	{
+		"id": "-1000011001",
+		"key": "estate_title",
+		"en|ch|tc|kr": "{0} - lotti"
+	},
+	{
+		"id": "-1000011002",
+		"key": "estate_population",
+		"en|ch|tc|kr": "Mortali: {0:#,##0} (verso {1:#,##0}) · tassa mortali {2:#,##0}/mese · lotti edificati {3}/{4}"
+	},
+	{
+		"id": "-1000011003",
+		"key": "estate_hint",
+		"en|ch|tc|kr": "Clicca su un lotto libero per comprarlo e costruire la tua casa (una casa per città)."
+	},
+	{
+		"id": "-1000011004",
+		"key": "estate_mine",
+		"en|ch|tc|kr": "La tua casa: {0} in {1} · tassa {2:#,##0}/mese · cliccaci per entrare"
+	},
+	{
+		"id": "-1000011005",
+		"key": "estate_legend",
+		"en|ch|tc|kr": "Prezzo del terreno e tassa sulla casa per quartiere: {0}. Oro: la tua casa; blu: la casa di un coltivatore."
+	},
+	{
+		"id": "-1000011006",
+		"key": "estate_one_house",
+		"en|ch|tc|kr": "Hai già una casa in questa città (una casa per città)."
+	},
+	{
+		"id": "-1000011010",
+		"key": "estate_done",
+		"en|ch|tc|kr": "Costruito: {0}!"
+	},
+	{
+		"id": "-1000011011",
+		"key": "estate_grade",
+		"en|ch|tc|kr": "{0} richiede il grado di coltivazione {1}."
+	},
+	{
+		"id": "-1000011012",
+		"key": "estate_not_free",
+		"en|ch|tc|kr": "Questo lotto non è libero."
+	},
+	{
+		"id": "-1000011013",
+		"key": "estate_manage_line",
+		"en|ch|tc|kr": "Mortali: {0:#,##0} -> {1:#,##0}, tassa mortali {2:#,##0}/mese"
+	},
+	{
+		"id": "-1000011014",
+		"key": "estate_house_1",
+		"en|ch|tc|kr": "Capanna di Paglia"
+	},
+	{
+		"id": "-1000011015",
+		"key": "estate_house_2",
+		"en|ch|tc|kr": "Casa con Tegole"
+	},
+	{
+		"id": "-1000011016",
+		"key": "estate_house_3",
+		"en|ch|tc|kr": "Casa a Corte"
+	},
+	{
+		"id": "-1000011017",
+		"key": "estate_house_4",
+		"en|ch|tc|kr": "Villa"
+	},
+	{
+		"id": "-1000011018",
+		"key": "estate_house_5",
+		"en|ch|tc|kr": "Maniero"
+	},
+	{
+		"id": "-1000011019",
+		"key": "estate_house_6",
+		"en|ch|tc|kr": "Palazzo Immortale"
+	},
+	{
+		"id": "-1000011020",
+		"key": "log_estate_buy",
+		"en|ch|tc|kr": "Hai comprato un lotto a {0} e costruito una capanna di paglia ({1:#,##0} pietre spirituali)."
+	},
+	{
+		"id": "-1000011021",
+		"key": "log_estate_upgrade",
+		"en|ch|tc|kr": "{0}: la casa è diventata: {1} ({2:#,##0} pietre spirituali)."
+	},
+	{
+		"id": "-1000011022",
+		"key": "log_estate_seized",
+		"en|ch|tc|kr": "{0}: {1} è stato confiscato per tasse non pagate."
+	},
+	{
+		"id": "-1000011023",
+		"key": "log_estate_unpaid",
+		"en|ch|tc|kr": "{0}: tassa sulla casa di {1:#,##0} non pagata ({2} mese/i prima della confisca)."
+	},
+	{
+		"id": "-1000011024",
+		"key": "estate_district_M",
+		"en|ch|tc|kr": "Mercato"
+	},
+	{
+		"id": "-1000011025",
+		"key": "estate_district_N",
+		"en|ch|tc|kr": "Quartiere Nobile"
+	},
+	{
+		"id": "-1000011026",
+		"key": "estate_district_R",
+		"en|ch|tc|kr": "Quartiere Residenziale"
+	},
+	{
+		"id": "-1000011027",
+		"key": "estate_district_C",
+		"en|ch|tc|kr": "Quartiere degli Artigiani"
+	},
+	{
+		"id": "-1000011028",
+		"key": "estate_district_O",
+		"en|ch|tc|kr": "Periferia"
+	},
+	{
+		"id": "-1000011029",
+		"key": "estate_palace_1",
+		"en|ch|tc|kr": "Municipio"
+	},
+	{
+		"id": "-1000011030",
+		"key": "estate_palace_2",
+		"en|ch|tc|kr": "Gran Municipio"
+	},
+	{
+		"id": "-1000011031",
+		"key": "estate_palace_3",
+		"en|ch|tc|kr": "Palazzo del Signore"
+	},
+	{
+		"id": "-1000011032",
+		"key": "estate_palace_4",
+		"en|ch|tc|kr": "Palazzo di Giada"
+	},
+	{
+		"id": "-1000011033",
+		"key": "estate_palace_5",
+		"en|ch|tc|kr": "Padiglione Celeste"
+	},
+	{
+		"id": "-1000011034",
+		"key": "estate_palace_label",
+		"en|ch|tc|kr": "Signore della città (livello {0})"
+	},
+	{
+		"id": "-1000011035",
+		"key": "estate_palace_confirm",
+		"en|ch|tc|kr": "Palazzo livello {0}: +{1}% mortali, bilancio annuo +{6}%.\nAmpliarlo in {2} per {3:#,##0} [icon:zm_lingshi] dal bilancio della città ({4:#,##0})? Poi +{5}% mortali, bilancio annuo +{7}%."
+	},
+	{
+		"id": "-1000011036",
+		"key": "estate_palace_budget",
+		"en|ch|tc|kr": "Il bilancio della città non può pagare {0:#,##0} [icon:zm_lingshi]."
+	},
+	{
+		"id": "-1000011037",
+		"key": "estate_palace_info",
+		"en|ch|tc|kr": "Signore della città: {0}. Palazzo livello {1}: +{2}% mortali, bilancio annuo +{3}%."
+	},
+	{
+		"id": "-1000011038",
+		"key": "log_estate_palace",
+		"en|ch|tc|kr": "{0}: il palazzo è stato ampliato in {1} ({2:#,##0} dal bilancio della città)."
+	},
+	{
+		"id": "-1000011039",
+		"key": "estate_tax_free",
+		"en|ch|tc|kr": "Tassa: esente (la tua casa)\nVedi i guardiani della città"
+	},
+	{
+		"id": "-1000011041",
+		"key": "estate_house_facts",
+		"en|ch|tc|kr": "{0} · prosperità {1} · livello casa {2} · tassa {3:#,##0}/mese"
+	},
+	{
+		"id": "-1000011042",
+		"key": "estate_house_rooms",
+		"en|ch|tc|kr": "Stanze: {0}/{1} (una per livello della casa)"
+	},
+	{
+		"id": "-1000011043",
+		"key": "estate_upgrade_btn",
+		"en|ch|tc|kr": "Migliora a {0} (grado {2}): {1:#,##0}"
+	},
+	{
+		"id": "-1000011044",
+		"key": "estate_herbs_btn",
+		"en|ch|tc|kr": "Raccogli le erbe ({0})"
+	},
+	{
+		"id": "-1000011045",
+		"key": "estate_herbs_done",
+		"en|ch|tc|kr": "{0} erba/e messa/e nella borsa."
+	},
+	{
+		"id": "-1000011046",
+		"key": "estate_back_map",
+		"en|ch|tc|kr": "Mappa della città"
+	},
+	{
+		"id": "-1000011047",
+		"key": "estate_back_house",
+		"en|ch|tc|kr": "Torna alla casa"
+	},
+	{
+		"id": "-1000011048",
+		"key": "estate_rooms_title",
+		"en|ch|tc|kr": "Stanze"
+	},
+	{
+		"id": "-1000011049",
+		"key": "estate_room_1",
+		"en|ch|tc|kr": "Stanza Silenziosa"
+	},
+	{
+		"id": "-1000011050",
+		"key": "estate_room_2",
+		"en|ch|tc|kr": "Campo d'Allenamento"
+	},
+	{
+		"id": "-1000011051",
+		"key": "estate_room_3",
+		"en|ch|tc|kr": "Giardino delle Erbe"
+	},
+	{
+		"id": "-1000011052",
+		"key": "estate_room_4",
+		"en|ch|tc|kr": "Formazione di Raccolta Spirituale"
+	},
+	{
+		"id": "-1000011053",
+		"key": "estate_room_5",
+		"en|ch|tc|kr": "Sala degli Antenati"
+	},
+	{
+		"id": "-1000011054",
+		"key": "estate_room_eff_1",
+		"en|ch|tc|kr": "un mese trascorso in città: esp. di coltivazione +{0}% della fase"
+	},
+	{
+		"id": "-1000011055",
+		"key": "estate_room_eff_2",
+		"en|ch|tc|kr": "un mese trascorso in città: raffinamento del corpo +{0}"
+	},
+	{
+		"id": "-1000011056",
+		"key": "estate_room_eff_3",
+		"en|ch|tc|kr": "{0} erba/e al mese (fino a {1})"
+	},
+	{
+		"id": "-1000011057",
+		"key": "estate_room_eff_4",
+		"en|ch|tc|kr": "Qi raccolto in città +{0}%"
+	},
+	{
+		"id": "-1000011058",
+		"key": "estate_room_eff_5",
+		"en|ch|tc|kr": "mantenimento della casa -{0}%"
+	},
+	{
+		"id": "-1000011059",
+		"key": "estate_room_up",
+		"en|ch|tc|kr": "Migliora: {0:#,##0}"
+	},
+	{
+		"id": "-1000011060",
+		"key": "estate_room_empty",
+		"en|ch|tc|kr": "Stanza vuota"
+	},
+	{
+		"id": "-1000011061",
+		"key": "estate_room_build",
+		"en|ch|tc|kr": "Costruisci una stanza"
+	},
+	{
+		"id": "-1000011062",
+		"key": "estate_room_more",
+		"en|ch|tc|kr": "Una casa più grande ha più stanze."
+	},
+	{
+		"id": "-1000011063",
+		"key": "estate_room_new",
+		"en|ch|tc|kr": "Costruisci: {0:#,##0}"
+	},
+	{
+		"id": "-1000011064",
+		"key": "estate_room_hint",
+		"en|ch|tc|kr": "Ogni stanza ha 3 livelli; la stanza silenziosa, il campo d'allenamento e la formazione funzionano quando trascorri il mese in città."
+	},
+	{
+		"id": "-1000011065",
+		"key": "estate_room_noslot",
+		"en|ch|tc|kr": "Nessuna stanza vuota: prima migliora la casa."
+	},
+	{
+		"id": "-1000011066",
+		"key": "estate_room_max",
+		"en|ch|tc|kr": "Questa stanza è al livello massimo."
+	},
+	{
+		"id": "-1000011067",
+		"key": "log_estate_room",
+		"en|ch|tc|kr": "{0}: {1} livello {2} costruita ({3:#,##0} pietre spirituali)."
+	},
+	{
+		"id": "-1000011068",
+		"key": "estate_buy_room",
+		"en|ch|tc|kr": "Spazio su questo lotto fino a: {0} (una casa più grande occupa i lotti intorno)."
+	},
+	{
+		"id": "-1000011069",
+		"key": "estate_noroom",
+		"en|ch|tc|kr": "Non c'è spazio qui per: {0}. Serve un blocco di {1} x {2} lotti intorno alla casa, liberi o di mortali (niente strade, acqua o altri proprietari)."
+	},
+	{
+		"id": "-1000011070",
+		"key": "estate_upgrade_land",
+		"en|ch|tc|kr": "Occupa altri {0} lotto/i intorno alla casa (terreno e mortali rilevati: {1:#,##0} banconote, nel costo)"
+	},
+	{
+		"id": "-1000011071",
+		"key": "estate_terrain_0",
+		"en|ch|tc|kr": "Pianura"
+	},
+	{
+		"id": "-1000011072",
+		"key": "estate_terrain_1",
+		"en|ch|tc|kr": "Fiume"
+	},
+	{
+		"id": "-1000011073",
+		"key": "estate_terrain_2",
+		"en|ch|tc|kr": "Lago"
+	},
+	{
+		"id": "-1000011074",
+		"key": "estate_terrain_3",
+		"en|ch|tc|kr": "Boschi"
+	},
+	{
+		"id": "-1000011075",
+		"key": "estate_wall_line",
+		"en|ch|tc|kr": "Mura livello {0}: difesa +{1}%"
+	},
+	{
+		"id": "-1000011076",
+		"key": "estate_wall_btn",
+		"en|ch|tc|kr": "Mura livello {0} (+{1}%): rafforza"
+	},
+	{
+		"id": "-1000011077",
+		"key": "estate_wall_confirm",
+		"en|ch|tc|kr": "Rafforzare le mura della città al livello {0} per {1:#,##0} [icon:zm_lingshi] dal bilancio della città ({2:#,##0})?\nLa città si difende dagli attacchi +{3}%."
+	},
+	{
+		"id": "-1000011078",
+		"key": "log_estate_wall",
+		"en|ch|tc|kr": "{0}: le mura della città sono state rafforzate al livello {1} ({2:#,##0} dal bilancio della città)."
+	},
+	{
+		"id": "-1000011079",
+		"key": "estate_roads_0",
+		"en|ch|tc|kr": "incrocio"
+	},
+	{
+		"id": "-1000011080",
+		"key": "estate_roads_1",
+		"en|ch|tc|kr": "incrocio a T"
+	},
+	{
+		"id": "-1000011081",
+		"key": "estate_roads_2",
+		"en|ch|tc|kr": "strada ad anello"
+	},
+	{
+		"id": "-1000011082",
+		"key": "estate_roads_3",
+		"en|ch|tc|kr": "due strade"
+	},
+	{
+		"id": "-1000011083",
+		"key": "estate_no_notes",
+		"en|ch|tc|kr": "Case, terreni e stanze si pagano in banconote spirituali: ne servono {0:#,##0}, {1:#,##0} nella borsa. Cambia pietre spirituali alla banca di una città."
+	},
+	{
+		"id": "-1000011084",
+		"key": "estate_building_built",
+		"en|ch|tc|kr": "Costruito"
+	},
+	{
+		"id": "-1000011085",
+		"key": "estate_building_none",
+		"en|ch|tc|kr": "Non in questa città"
+	},
+	{
+		"id": "-1000011086",
+		"key": "estate_city_btn",
+		"en|ch|tc|kr": "Eleva a Metropoli: {0:#,##0}"
+	},
+	{
+		"id": "-1000011088",
+		"key": "estate_info_grown",
+		"en|ch|tc|kr": "I mortali qui hanno prosperato: la loro casa è diventata: {0}."
+	},
+	{
+		"id": "-1000011089",
+		"key": "clan_name",
+		"en|ch|tc|kr": "il clan {0}"
+	},
+	{
+		"id": "-1000011090",
+		"key": "clan_button",
+		"en|ch|tc|kr": "Clan ({0})"
+	},
+	{
+		"id": "-1000011091",
+		"key": "clan_title",
+		"en|ch|tc|kr": "{0} - clan di coltivatori"
+	},
+	{
+		"id": "-1000011092",
+		"key": "clan_none",
+		"en|ch|tc|kr": "Nessun clan di coltivatori si è ancora stabilito qui: un coltivatore con una casa in città e una famiglia."
+	},
+	{
+		"id": "-1000011094",
+		"key": "clan_relation",
+		"en|ch|tc|kr": "{0} - {1}: {2} ({3})"
+	},
+	{
+		"id": "-1000011095",
+		"key": "clan_rel_feud",
+		"en|ch|tc|kr": "faida di sangue"
+	},
+	{
+		"id": "-1000011096",
+		"key": "clan_rel_hostile",
+		"en|ch|tc|kr": "ostile"
+	},
+	{
+		"id": "-1000011097",
+		"key": "clan_rel_neutral",
+		"en|ch|tc|kr": "neutrale"
+	},
+	{
+		"id": "-1000011098",
+		"key": "clan_rel_allied",
+		"en|ch|tc|kr": "alleato"
+	},
+	{
+		"id": "-1000011099",
+		"key": "clan_hint",
+		"en|ch|tc|kr": "Le relazioni seguono l'amicizia dei membri, i matrimoni e le lotte. I clan ostili possono azzuffarsi; una faida di sangue può finire in guerra."
+	},
+	{
+		"id": "-1000011100",
+		"key": "clan_brawl_ask",
+		"en|ch|tc|kr": "{0}: {2} di {1} attacca briga con {4} di {3}. Intervieni?"
+	},
+	{
+		"id": "-1000011101",
+		"key": "clan_war_ask",
+		"en|ch|tc|kr": "{0}: {1} marcia contro {3}! Li guida {2}; {4} difende la tua parte. Intervieni?"
+	},
+	{
+		"id": "-1000011102",
+		"key": "clan_step_in",
+		"en|ch|tc|kr": "Intervieni"
+	},
+	{
+		"id": "-1000011103",
+		"key": "clan_stay_out",
+		"en|ch|tc|kr": "Resta fuori"
+	},
+	{
+		"id": "-1000011104",
+		"key": "clan_won",
+		"en|ch|tc|kr": "Vittoria: {0} prevale su {1}."
+	},
+	{
+		"id": "-1000011105",
+		"key": "clan_lost",
+		"en|ch|tc|kr": "Sconfitta: {0} prevale su {1}."
+	},
+	{
+		"id": "-1000011106",
+		"key": "log_clan_brawl",
+		"en|ch|tc|kr": "{0}: {1} ({2}) ha battuto {3} ({4}) in una rissa."
+	},
+	{
+		"id": "-1000011107",
+		"key": "log_clan_brawl_death",
+		"en|ch|tc|kr": "{0}: {1} ({2}) ha ucciso {3} ({4}) in una rissa."
+	},
+	{
+		"id": "-1000011108",
+		"key": "log_clan_war",
+		"en|ch|tc|kr": "{0}: {1} ha sconfitto {2} in una guerra tra clan; {3} è caduto, i perdenti hanno perso la loro casa."
+	},
+	{
+		"id": "-1000011109",
+		"key": "log_clan_extinct",
+		"en|ch|tc|kr": "{0}: {1} è stato annientato."
+	},
+	{
+		"id": "-1000011110",
+		"key": "estate_plot_where",
+		"en|ch|tc|kr": "Lotto n. {0} (colonna {1}, riga {2} della mappa della città)"
+	},
+	{
+		"id": "-1000011112",
+		"key": "estate_mortal_buy",
+		"en|ch|tc|kr": "Compra questa casa ({0:#,##0} banconote)"
+	},
+	{
+		"id": "-1000011113",
+		"key": "log_estate_buy_mortal",
+		"en|ch|tc|kr": "Hai comprato una casa di mortali a {0}: {1} ({2:#,##0} pietre spirituali)."
+	},
+	{
+		"id": "-1000011114",
+		"key": "dlg_yes",
+		"en|ch|tc|kr": "Sì"
+	},
+	{
+		"id": "-1000011115",
+		"key": "dlg_no",
+		"en|ch|tc|kr": "No"
+	},
+	{
+		"id": "-1000011116",
+		"key": "dlg_ok",
+		"en|ch|tc|kr": "OK"
+	},
+	{
+		"id": "-1000011117",
+		"key": "dlg_close",
+		"en|ch|tc|kr": "Chiudi"
+	},
+	{
+		"id": "-1000021000",
+		"key": "elder_err_dead",
+		"en|ch|tc|kr": "{0} non può servire: nessun clan da proteggere."
+	},
+	{
+		"id": "-1000021001",
+		"key": "elder_err_kin",
+		"en|ch|tc|kr": "{0} è parente del clan: un anziano è un estraneo senza legami di sangue."
+	},
+	{
+		"id": "-1000021002",
+		"key": "elder_err_grade",
+		"en|ch|tc|kr": "{0} non è abbastanza forte: un anziano di quest'area richiede un regno più alto."
+	},
+	{
+		"id": "-1000021003",
+		"key": "elder_err_busy",
+		"en|ch|tc|kr": "{0} protegge già un clan."
+	},
+	{
+		"id": "-1000021004",
+		"key": "elder_err_head",
+		"en|ch|tc|kr": "{0} guida un clan di questa città."
+	},
+	{
+		"id": "-1000021005",
+		"key": "elder_err_hunted",
+		"en|ch|tc|kr": "{0} ha disertato il clan: è braccato, non invitato."
+	},
+	{
+		"id": "-1000021006",
+		"key": "elder_err_full",
+		"en|ch|tc|kr": "{1} ha tanti anziani quanti la sua casa può mantenerne: una casa più grande ne mantiene di più."
+	},
+	{
+		"id": "-1000021007",
+		"key": "elder_err_asked",
+		"en|ch|tc|kr": "{0} ha già dato una risposta quest'anno."
+	},
+	{
+		"id": "-1000021008",
+		"key": "elder_refused",
+		"en|ch|tc|kr": "{0} rifiuta di proteggere {1}. Chiedi di nuovo l'anno prossimo: più intimità, più fama o una casa più grande aiuteranno."
+	},
+	{
+		"id": "-1000021009",
+		"key": "elder_accepted",
+		"en|ch|tc|kr": "{0} accetta: d'ora in poi un anziano che protegge {1}."
+	},
+	{
+		"id": "-1000021010",
+		"key": "elder_council_ask",
+		"en|ch|tc|kr": "{0}: {1} tiene un consiglio di guerra contro {2}. Come uno dei suoi anziani hai un voto (il capo ne ha {3}). Guerra?"
+	},
+	{
+		"id": "-1000021011",
+		"key": "elder_vote_yes",
+		"en|ch|tc|kr": "A favore della guerra"
+	},
+	{
+		"id": "-1000021012",
+		"key": "elder_vote_no",
+		"en|ch|tc|kr": "Contro la guerra"
+	},
+	{
+		"id": "-1000021013",
+		"key": "elder_deserted",
+		"en|ch|tc|kr": "Sei rimasto fuori dalla guerra di {0}, il clan che hai giurato di proteggere. Ora sei un disertore: i suoi cacciatori verranno a cercarti."
+	},
+	{
+		"id": "-1000021014",
+		"key": "elder_invited",
+		"en|ch|tc|kr": "{0} di {1} si fida di te: ti chiede di diventare un anziano guardiano del clan. Stipendio di {2:#,##0} pietre spirituali al mese e altri {3} mesi come offerta annuale. Non avrai voce nei loro affari, ma un voto sulle loro guerre (il capo ne ha {4}); fuggire da una guerra del clan ti rende un disertore, braccato."
+	},
+	{
+		"id": "-1000021015",
+		"key": "elder_accept",
+		"en|ch|tc|kr": "Accetta"
+	},
+	{
+		"id": "-1000021016",
+		"key": "elder_decline",
+		"en|ch|tc|kr": "Rifiuta"
+	},
+	{
+		"id": "-1000021017",
+		"key": "elder_joined",
+		"en|ch|tc|kr": "Ora sei un anziano guardiano di {0} (stipendio di {1:#,##0} al mese)."
+	},
+	{
+		"id": "-1000021018",
+		"key": "elder_hunt_ask",
+		"en|ch|tc|kr": "{0} di {1} ti sbarrano la strada: \"Traditore! Il clan non perdona.\" (attacchi respinti: {2}, cacciatori caduti: {3})"
+	},
+	{
+		"id": "-1000021019",
+		"key": "elder_hunt_fight",
+		"en|ch|tc|kr": "Combatti"
+	},
+	{
+		"id": "-1000021020",
+		"key": "elder_hunt_pay",
+		"en|ch|tc|kr": "Paga {0:#,##0} pietre spirituali per chiudere la faccenda"
+	},
+	{
+		"id": "-1000021021",
+		"key": "elder_hunt_won",
+		"en|ch|tc|kr": "Hai respinto i cacciatori di {0} ({1} attacchi respinti, {2} cacciatori caduti). Torneranno, più numerosi."
+	},
+	{
+		"id": "-1000021022",
+		"key": "elder_hunt_lost",
+		"en|ch|tc|kr": "Il cacciatore di {0} ti ha battuto: la caccia continua."
+	},
+	{
+		"id": "-1000021023",
+		"key": "elder_title",
+		"en|ch|tc|kr": "{0} di {1} - anziani"
+	},
+	{
+		"id": "-1000021024",
+		"key": "elder_rules",
+		"en|ch|tc|kr": "Gli anziani proteggono il clan: estranei senza parentela, regno {0} o superiore qui. Non hanno voce nei suoi affari; votano sulle sue guerre (tu hai {1} voti) e vi combattono. Pagati ogni mese, un'offerta all'anno; se non pagati perdono lealtà, e un anziano sleale può fuggire da una guerra."
+	},
+	{
+		"id": "-1000021025",
+		"key": "elder_current",
+		"en|ch|tc|kr": "Anziani: {0} / {1}"
+	},
+	{
+		"id": "-1000021026",
+		"key": "elder_none",
+		"en|ch|tc|kr": "Nessun anziano protegge ancora il clan."
+	},
+	{
+		"id": "-1000021028",
+		"key": "elder_candidates",
+		"en|ch|tc|kr": "Coltivatori dell'area che potrebbero servire (regno {0} o superiore)"
+	},
+	{
+		"id": "-1000021029",
+		"key": "elder_no_candidate",
+		"en|ch|tc|kr": "Nessun coltivatore dell'area potrebbe servire ora."
+	},
+	{
+		"id": "-1000021030",
+		"key": "elder_invite",
+		"en|ch|tc|kr": "Invita"
+	},
+	{
+		"id": "-1000021031",
+		"key": "elder_hint",
+		"en|ch|tc|kr": "Un coltivatore invitato rifiuta per un anno. Intimità, fama e una casa più grande lo convincono ad accettare."
+	},
+	{
+		"id": "-1000021032",
+		"key": "elder_council_title",
+		"en|ch|tc|kr": "{1} - consiglio di guerra di {0}"
+	},
+	{
+		"id": "-1000021033",
+		"key": "elder_council_rules",
+		"en|ch|tc|kr": "Una guerra la dichiara il consiglio: tu hai {0} voti, ciascuno dei tuoi {1} anziani uno; serve più della metà dei {2} voti. Gli anziani poco leali possono fuggire dalla guerra."
+	},
+	{
+		"id": "-1000021034",
+		"key": "elder_council_none",
+		"en|ch|tc|kr": "Nessun clan della città è ostile al tuo."
+	},
+	{
+		"id": "-1000021035",
+		"key": "elder_council_line",
+		"en|ch|tc|kr": "{0}: relazione {1}, {2} membro/i, {3} anziano/i, vittoria {4}%"
+	},
+	{
+		"id": "-1000021036",
+		"key": "elder_declare",
+		"en|ch|tc|kr": "Dichiara guerra"
+	},
+	{
+		"id": "-1000021037",
+		"key": "elder_ballot_head",
+		"en|ch|tc|kr": "Guerra di {0} contro {1}: il consiglio vota."
+	},
+	{
+		"id": "-1000021038",
+		"key": "elder_ballot_line_head",
+		"en|ch|tc|kr": "Capo {0} ({1} voti): {2}"
+	},
+	{
+		"id": "-1000021039",
+		"key": "elder_ballot_line",
+		"en|ch|tc|kr": "Anziano {0} ({1} voto): {2}"
+	},
+	{
+		"id": "-1000021040",
+		"key": "elder_ballot_for",
+		"en|ch|tc|kr": "a favore"
+	},
+	{
+		"id": "-1000021041",
+		"key": "elder_ballot_against",
+		"en|ch|tc|kr": "contro"
+	},
+	{
+		"id": "-1000021042",
+		"key": "elder_ballot_passed",
+		"en|ch|tc|kr": "{0} voti a favore su {1}: la guerra è dichiarata."
+	},
+	{
+		"id": "-1000021043",
+		"key": "elder_ballot_failed",
+		"en|ch|tc|kr": "{0} voti a favore su {1}: la guerra è respinta."
+	},
+	{
+		"id": "-1000021044",
+		"key": "elder_to_war",
+		"en|ch|tc|kr": "Alla guerra"
+	},
+	{
+		"id": "-1000021045",
+		"key": "elder_button",
+		"en|ch|tc|kr": "Anziani ({0}/{1})"
+	},
+	{
+		"id": "-1000021046",
+		"key": "elder_council_button",
+		"en|ch|tc|kr": "Consiglio di guerra"
+	},
+	{
+		"id": "-1000021047",
+		"key": "elder_post",
+		"en|ch|tc|kr": "Proteggi {0} come anziano: {1:#,##0} pietre spirituali al mese."
+	},
+	{
+		"id": "-1000021048",
+		"key": "elder_resign",
+		"en|ch|tc|kr": "Dimettiti"
+	},
+	{
+		"id": "-1000021049",
+		"key": "elder_resign_confirm",
+		"en|ch|tc|kr": "Lasciare in pace il tuo posto di anziano di {0}?"
+	},
+	{
+		"id": "-1000021050",
+		"key": "log_clan_elder_join",
+		"en|ch|tc|kr": "{0}: {1} è diventato anziano di {2}."
+	},
+	{
+		"id": "-1000021051",
+		"key": "log_clan_elder_fled",
+		"en|ch|tc|kr": "{0}: l'anziano {1} è fuggito dalla guerra di {2}; il clan dà la caccia al disertore."
+	},
+	{
+		"id": "-1000021052",
+		"key": "log_clan_elder_voted_down",
+		"en|ch|tc|kr": "{0}: gli anziani di {1} hanno respinto una guerra contro {2}."
+	},
+	{
+		"id": "-1000021053",
+		"key": "log_clan_elder_clan_gone",
+		"en|ch|tc|kr": "{0}: {1} non è più anziano: {2} non esiste più."
+	},
+	{
+		"id": "-1000021054",
+		"key": "log_clan_elder_left_unpaid",
+		"en|ch|tc|kr": "{0}: l'anziano {1} ha lasciato {2}, non pagato."
+	},
+	{
+		"id": "-1000021055",
+		"key": "log_clan_elder_dismissed",
+		"en|ch|tc|kr": "{0}: l'anziano {1} è stato congedato da {2}."
+	},
+	{
+		"id": "-1000021056",
+		"key": "log_clan_elder_resigned",
+		"en|ch|tc|kr": "{0}: {1} si è dimesso da anziano di {2}."
+	},
+	{
+		"id": "-1000021057",
+		"key": "log_clan_elder_offering",
+		"en|ch|tc|kr": "{0}: {1} ha ricevuto l'offerta annuale di {2}: {3:#,##0} pietre spirituali."
+	},
+	{
+		"id": "-1000021058",
+		"key": "log_clan_elder_hunted_down",
+		"en|ch|tc|kr": "{0}: il disertore {1} è stato braccato e ucciso da {3} di {2}."
+	},
+	{
+		"id": "-1000021059",
+		"key": "log_clan_elder_hunt_over",
+		"en|ch|tc|kr": "{0}: {2} ha smesso di dare la caccia a {1}."
+	},
+	{
+		"id": "-1000021060",
+		"key": "log_clan_elder_hunt_paid",
+		"en|ch|tc|kr": "{0}: hai pagato a {1} {2:#,##0} pietre spirituali; la caccia è finita."
+	},
+	{
+		"id": "-1000021061",
+		"key": "log_clan_succession",
+		"en|ch|tc|kr": "{0}: {1} è diventato il capofamiglia: {2} continua."
+	},
+	{
+		"id": "-1000021062",
+		"key": "clan_succession_player",
+		"en|ch|tc|kr": "Il capo della tua famiglia è morto: ora {0} è tuo, e guidi {1}. Anche le sue relazioni con gli altri clan, i suoi anziani e le sue faide sono tue."
+	},
+	{
+		"id": "-1000021063",
+		"key": "clan_inherit_head",
+		"en|ch|tc|kr": "{0}: come prossimo capofamiglia, {1} continua a guidare il clan; la famiglia resta con esso."
+	},
+	{
+		"id": "-1000021064",
+		"key": "clan_inherit_member",
+		"en|ch|tc|kr": "{0}: {1} è il prossimo capofamiglia e prende {3}; tu resti un membro di {2}."
+	},
+	{
+		"id": "-1000021065",
+		"key": "estate_ruin_label",
+		"en|ch|tc|kr": "Rovine"
+	},
+	{
+		"id": "-1000021066",
+		"key": "clan_ruin_info",
+		"en|ch|tc|kr": "Le rovine di {0} di {1}: il clan è caduto {2} anno/i fa, senza nessuno a portarlo avanti. Le erbacce crescono nelle sale; tra {3} mese/i il terreno sarà diviso in lotti per i mortali, a meno che un clan non ne faccia la sua sede."
+	},
+	{
+		"id": "-1000021067",
+		"key": "clan_ruin_buy_info",
+		"en|ch|tc|kr": "Restaurala come tua sede per {0} banconota/e (ne hai {1})."
+	},
+	{
+		"id": "-1000021068",
+		"key": "clan_ruin_buy",
+		"en|ch|tc|kr": "Restaura ({0} banconote)"
+	},
+	{
+		"id": "-1000021069",
+		"key": "clan_ruin_bought",
+		"en|ch|tc|kr": "{0} è tuo: restaurato, la sede della tua famiglia."
+	},
+	{
+		"id": "-1000021070",
+		"key": "log_clan_ruin_split",
+		"en|ch|tc|kr": "{0}: le rovine di {1} sono state divise in lotti per i mortali."
+	},
+	{
+		"id": "-1000021071",
+		"key": "log_clan_ruin_taken",
+		"en|ch|tc|kr": "{0}: {1} ha preso le rovine di {2} come sede ({3})."
+	},
+	{
+		"id": "-1000021072",
+		"key": "elder_betray_ours",
+		"en|ch|tc|kr": "Nel mezzo della battaglia {0}, un anziano di {1}, si rivolta contro di te e combatte per {2}!"
+	},
+	{
+		"id": "-1000021073",
+		"key": "elder_betray_theirs",
+		"en|ch|tc|kr": "Nel mezzo della battaglia {0}, un anziano di {1}, si rivolta contro il proprio clan e combatte per {2}!"
+	},
+	{
+		"id": "-1000021074",
+		"key": "elder_betray_fight",
+		"en|ch|tc|kr": "Continua a combattere"
+	},
+	{
+		"id": "-1000021075",
+		"key": "log_clan_elder_betrayed",
+		"en|ch|tc|kr": "{0}: l'anziano {1} ha tradito {2} nel mezzo della guerra contro {3}; il clan dà la caccia al traditore."
+	},
+	{
+		"id": "-1000021076",
+		"key": "log_clan_elder_turncoat",
+		"en|ch|tc|kr": "{0}: il voltagabbana {1} diventa anziano di {2}."
+	},
+	{
+		"id": "-1000021077",
+		"key": "elder_turncoat_joined",
+		"en|ch|tc|kr": "{0}, che ha cambiato parte per te in battaglia, ora protegge il tuo clan come anziano."
+	},
+	{
+		"id": "-1000021078",
+		"key": "estate_row_who",
+		"en|ch|tc|kr": "Chi abita qui"
+	},
+	{
+		"id": "-1000021079",
+		"key": "estate_row_district",
+		"en|ch|tc|kr": "Quartiere"
+	},
+	{
+		"id": "-1000021115",
+		"key": "estate_row_district_fx",
+		"en|ch|tc|kr": "Quartiere"
+	},
+	{
+		"id": "-1000021080",
+		"key": "estate_row_land",
+		"en|ch|tc|kr": "Valore del terreno"
+	},
+	{
+		"id": "-1000021081",
+		"key": "estate_row_house",
+		"en|ch|tc|kr": "Casa"
+	},
+	{
+		"id": "-1000021082",
+		"key": "estate_row_price",
+		"en|ch|tc|kr": "Prezzo"
+	},
+	{
+		"id": "-1000021083",
+		"key": "estate_row_have",
+		"en|ch|tc|kr": "Possiedi"
+	},
+	{
+		"id": "-1000021084",
+		"key": "estate_row_tax",
+		"en|ch|tc|kr": "Tassa sulla casa"
+	},
+	{
+		"id": "-1000021085",
+		"key": "estate_val_mortals",
+		"en|ch|tc|kr": "Mortali"
+	},
+	{
+		"id": "-1000021086",
+		"key": "estate_val_shop",
+		"en|ch|tc|kr": "Una bottega di mortali (la via trafficata porta commercio)"
+	},
+	{
+		"id": "-1000021087",
+		"key": "estate_val_free",
+		"en|ch|tc|kr": "Terreno libero"
+	},
+	{
+		"id": "-1000021088",
+		"key": "estate_val_owner",
+		"en|ch|tc|kr": "Il coltivatore {0}"
+	},
+	{
+		"id": "-1000021089",
+		"key": "estate_val_district",
+		"en|ch|tc|kr": "{0} · prosperità {1}"
+	},
+	{
+		"id": "-1000021090",
+		"key": "estate_val_grade",
+		"en|ch|tc|kr": "{0} (richiede grado {1})"
+	},
+	{
+		"id": "-1000021091",
+		"key": "estate_val_price",
+		"en|ch|tc|kr": "{0:#,##0} banconote spirituali (= {1:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000021092",
+		"key": "estate_val_notes",
+		"en|ch|tc|kr": "{0:#,##0} banconote spirituali"
+	},
+	{
+		"id": "-1000021093",
+		"key": "estate_val_tax",
+		"en|ch|tc|kr": "{0:#,##0}/mese, invece della tassa d'ingresso"
+	},
+	{
+		"id": "-1000021094",
+		"key": "estate_val_tax_town",
+		"en|ch|tc|kr": "{0:#,##0}/mese alla città"
+	},
+	{
+		"id": "-1000021095",
+		"key": "estate_val_hut",
+		"en|ch|tc|kr": "Una capanna di paglia (costruita con il terreno)"
+	},
+	{
+		"id": "-1000021096",
+		"key": "estate_note_grow",
+		"en|ch|tc|kr": "Una casa più grande occupa poi i lotti intorno: si comprano con il miglioramento (terreno libero, o case di mortali al prezzo del terreno e metà della casa)."
+	},
+	{
+		"id": "-1000021097",
+		"key": "estate_buy_plot",
+		"en|ch|tc|kr": "Compra questo lotto ({0:#,##0} banconote)"
+	},
+	{
+		"id": "-1000021098",
+		"key": "clan_card_members",
+		"en|ch|tc|kr": "{0} membro/i · {1}"
+	},
+	{
+		"id": "-1000021099",
+		"key": "clan_card_elders",
+		"en|ch|tc|kr": "Anziani: {0}"
+	},
+	{
+		"id": "-1000021100",
+		"key": "clan_relations",
+		"en|ch|tc|kr": "Relazioni tra i clan"
+	},
+	{
+		"id": "-1000021101",
+		"key": "elder_card_line",
+		"en|ch|tc|kr": "Regno {0} · {1:#,##0}/mese"
+	},
+	{
+		"id": "-1000021102",
+		"key": "elder_card_loyalty",
+		"en|ch|tc|kr": "Lealtà {0}"
+	},
+	{
+		"id": "-1000021103",
+		"key": "elder_card_cand",
+		"en|ch|tc|kr": "Regno {0} · intimità {1}"
+	},
+	{
+		"id": "-1000021104",
+		"key": "elder_card_accept",
+		"en|ch|tc|kr": "{0:#,##0}/mese · accetta {1}%"
+	},
+	{
+		"id": "-1000021105",
+		"key": "log_clan_elder_hunter_fell",
+		"en|ch|tc|kr": "{0}: {1} di {2} è caduto dando la caccia al traditore {3}; l'odio del clan cresce."
+	},
+	{
+		"id": "-1000021106",
+		"key": "log_clan_elder_pardoned",
+		"en|ch|tc|kr": "{0}: {1} perdona {2}; la caccia è finita."
+	},
+	{
+		"id": "-1000021107",
+		"key": "elder_hunts_button",
+		"en|ch|tc|kr": "Traditori braccati ({0})"
+	},
+	{
+		"id": "-1000021108",
+		"key": "elder_hunts_title",
+		"en|ch|tc|kr": "Traditori braccati dai clan di {0}"
+	},
+	{
+		"id": "-1000021109",
+		"key": "elder_hunts_rules",
+		"en|ch|tc|kr": "Un clan dà la caccia a un traditore (un disertore, un voltagabbana) finché non passano {0} mesi senza che un cacciatore venga ucciso. Un attacco richiede cacciatori vicino al traditore che lo vogliano morto (non parenti, non amici). Ogni attacco respinto porta più cacciatori; ogni cacciatore ucciso fa crescere l'odio del clan e ricominciare la caccia. La caccia si fa più dura ogni mese che il traditore resta nascosto."
+	},
+	{
+		"id": "-1000021110",
+		"key": "elder_hunts_none",
+		"en|ch|tc|kr": "Nessun clan di questa città sta dando la caccia a qualcuno."
+	},
+	{
+		"id": "-1000021111",
+		"key": "elder_hunts_by",
+		"en|ch|tc|kr": "Braccato da {0}"
+	},
+	{
+		"id": "-1000021112",
+		"key": "elder_hunts_line",
+		"en|ch|tc|kr": "{0} mesi, respinti {1}, caduti {2}, {3:0.0}%/mese, {4} cacciatori vicini"
+	},
+	{
+		"id": "-1000021113",
+		"key": "elder_hunt_pardon",
+		"en|ch|tc|kr": "Perdona"
+	},
+	{
+		"id": "-1000021114",
+		"key": "elder_hunt_no_money",
+		"en|ch|tc|kr": "Non hai abbastanza pietre spirituali."
+	},
+	{
+		"id": "-1000021116",
+		"key": "estate_fx_M",
+		"en|ch|tc|kr": "+ affitto della bottega {0:0}% della tassa · - ladri {1:0.#}% al mese (−{2:0.#}% delle pietre)"
+	},
+	{
+		"id": "-1000021117",
+		"key": "estate_fx_N",
+		"en|ch|tc|kr": "+ reputazione {0} al mese per livello della casa, doni {1:0.#}% al mese · - un mese non pagato: −{2} reputazione per livello"
+	},
+	{
+		"id": "-1000021118",
+		"key": "estate_fx_R",
+		"en|ch|tc|kr": "+ mantenimento della casa −{0:0}%, vicini {1:0.#}% al mese (umore, un'erba) · tassa semplice"
+	},
+	{
+		"id": "-1000021119",
+		"key": "estate_fx_C",
+		"en|ch|tc|kr": "+ esp. di mestiere {0:0.#}% del grado al mese per livello · - incendi {1:0.#}% al mese (una stanza −1 livello)"
+	},
+	{
+		"id": "-1000021120",
+		"key": "estate_fx_O",
+		"en|ch|tc|kr": "+ il più economico, stanza silenziosa +{0:0}% esp · - razzie {1:0.#}% al mese (le erbe del giardino, −{2:0.#}% delle pietre)"
+	},
+	{
+		"id": "-1000021121",
+		"key": "log_estate_rent",
+		"en|ch|tc|kr": "{0}: la bottega della tua casa ha pagato {1:#,##0} pietre spirituali d'affitto."
+	},
+	{
+		"id": "-1000021122",
+		"key": "log_estate_theft",
+		"en|ch|tc|kr": "{0}: un ladro del mercato ti ha preso {1:#,##0} pietre spirituali."
+	},
+	{
+		"id": "-1000021123",
+		"key": "log_estate_noble_gift",
+		"en|ch|tc|kr": "{0}: una famiglia nobile del quartiere ti ha mandato un dono: {1}."
+	},
+	{
+		"id": "-1000021124",
+		"key": "log_estate_noble_shame",
+		"en|ch|tc|kr": "{0}: il quartiere nobile parla della tua tassa non pagata (reputazione −{1})."
+	},
+	{
+		"id": "-1000021125",
+		"key": "log_estate_neighbours",
+		"en|ch|tc|kr": "{0}: i vicini hanno portato un pasto e {1}."
+	},
+	{
+		"id": "-1000021126",
+		"key": "log_estate_fire",
+		"en|ch|tc|kr": "{0}: un incendio nelle botteghe accanto ha danneggiato: {1} (−1 livello)."
+	},
+	{
+		"id": "-1000021127",
+		"key": "log_estate_raid",
+		"en|ch|tc|kr": "{0}: dei predoni hanno colpito la periferia: {1:#,##0} pietre spirituali e {2} erbe del tuo giardino sono sparite."
+	},
+	{
+		"id": "-1000021128",
+		"key": "estate_building",
+		"en|ch|tc|kr": "Costruzione di {0}: {1} mesi rimasti"
+	},
+	{
+		"id": "-1000021129",
+		"key": "estate_building_label",
+		"en|ch|tc|kr": "In costruzione · {0} m"
+	},
+	{
+		"id": "-1000021130",
+		"key": "estate_row_building",
+		"en|ch|tc|kr": "In costruzione"
+	},
+	{
+		"id": "-1000021131",
+		"key": "log_estate_building",
+		"en|ch|tc|kr": "{0}: costruzione di {1} ({2:#,##0} pietre spirituali, {3} mesi)."
+	},
+	{
+		"id": "-1000021132",
+		"key": "log_estate_built",
+		"en|ch|tc|kr": "{0}: {1} è stato costruito."
+	},
+	{
+		"id": "-1000021133",
+		"key": "clanarts_button",
+		"en|ch|tc|kr": "Arti del Clan"
+	},
+	{
+		"id": "-1000021134",
+		"key": "clanarts_title",
+		"en|ch|tc|kr": "Arti di {0}"
+	},
+	{
+		"id": "-1000021135",
+		"key": "clanarts_empty",
+		"en|ch|tc|kr": "Vuoto"
+	},
+	{
+		"id": "-1000021136",
+		"key": "clanarts_grade",
+		"en|ch|tc|kr": "Grado {0}"
+	},
+	{
+		"id": "-1000021137",
+		"key": "clanarts_tier1",
+		"en|ch|tc|kr": "Solo il capo"
+	},
+	{
+		"id": "-1000021138",
+		"key": "clanarts_tier2",
+		"en|ch|tc|kr": "Anziani e superiori"
+	},
+	{
+		"id": "-1000021139",
+		"key": "clanarts_tier3",
+		"en|ch|tc|kr": "Ogni membro"
+	},
+	{
+		"id": "-1000021140",
+		"key": "clanarts_hint_head",
+		"en|ch|tc|kr": "Clicca su un posto per collocarvi una delle tue tecniche. I membri imparano le arti delle loro file; un figlio del clan, una volta cresciuto, le usa come proprie."
+	},
+	{
+		"id": "-1000021141",
+		"key": "clanarts_hint_member",
+		"en|ch|tc|kr": "Clicca su un'arte delle tue file per impararla."
+	},
+	{
+		"id": "-1000021142",
+		"key": "clanarts_not_allowed_1",
+		"en|ch|tc|kr": "Solo il capo del clan può imparare quest'arte."
+	},
+	{
+		"id": "-1000021143",
+		"key": "clanarts_not_allowed_2",
+		"en|ch|tc|kr": "Solo gli anziani e il capo del clan possono imparare quest'arte."
+	},
+	{
+		"id": "-1000021144",
+		"key": "clanarts_not_allowed_3",
+		"en|ch|tc|kr": "Solo i membri del clan possono imparare quest'arte."
+	},
+	{
+		"id": "-1000021145",
+		"key": "clanarts_known",
+		"en|ch|tc|kr": "Conosci già {0}."
+	},
+	{
+		"id": "-1000021146",
+		"key": "clanarts_learn_confirm",
+		"en|ch|tc|kr": "Imparare {0} dalle arti del clan?"
+	},
+	{
+		"id": "-1000021147",
+		"key": "clanarts_pick_title",
+		"en|ch|tc|kr": "Posto {0} ({1}): scegli un'arte"
+	},
+	{
+		"id": "-1000021148",
+		"key": "clanarts_clear",
+		"en|ch|tc|kr": "Svuota il posto"
+	},
+	{
+		"id": "-1000021149",
+		"key": "log_clanarts_learnt",
+		"en|ch|tc|kr": "{0} ha imparato {1} dalle arti di {2}."
+	},
+	{
+		"id": "-1000021150",
+		"key": "log_clanarts_set",
+		"en|ch|tc|kr": "Arti del clan: {0} impostata ({1})."
+	},
+	{
+		"id": "-1000021151",
+		"key": "estate_town_cap",
+		"en|ch|tc|kr": "Il massimo che la città consente ora ({0}): prima elevala a {1}."
+	},
+	{
+		"id": "-1000021152",
+		"key": "estate_palace_noroom",
+		"en|ch|tc|kr": "Non c'è spazio per {0}: il suo terreno è di {1} x {2} lotti, e i lotti intorno al palazzo sono strade, acqua o case di coltivatori."
+	},
+	{
+		"id": "-1000021153",
+		"key": "estate_palace_land",
+		"en|ch|tc|kr": "Il suo terreno: {0} x {1} lotti ({2} in più occupati intorno al palazzo, {3} dei quali case di mortali rilevate)."
+	},
+	{
+		"id": "-1000021154",
+		"key": "estate_move_house",
+		"en|ch|tc|kr": "Sposta la casa"
+	},
+	{
+		"id": "-1000021155",
+		"key": "estate_move_palace",
+		"en|ch|tc|kr": "Sposta il palazzo"
+	},
+	{
+		"id": "-1000021156",
+		"key": "estate_move_hint",
+		"en|ch|tc|kr": "Spostamento di {0} ({1} x {2} lotti): clicca su un lotto di terreno libero o su una casa di mortali dove deve andare."
+	},
+	{
+		"id": "-1000021157",
+		"key": "estate_move_cancel",
+		"en|ch|tc|kr": "Annulla lo spostamento"
+	},
+	{
+		"id": "-1000021158",
+		"key": "estate_move_noroom",
+		"en|ch|tc|kr": "Qui non c'è spazio per {0}: servono {1} x {2} lotti di terreno libero o case di mortali intorno a questo lotto."
+	},
+	{
+		"id": "-1000021159",
+		"key": "estate_move_confirm",
+		"en|ch|tc|kr": "Spostare {0} in {1} ({2} x {3} lotti)?\nIl nuovo terreno: {4:#,##0} ({5} lotti, {6} case di mortali rilevate)\nIl vecchio terreno venduto, di nuovo libero: -{7:#,##0}\nTrasloco e ricostruzione: {8:#,##0}"
+	},
+	{
+		"id": "-1000021160",
+		"key": "estate_move_budget",
+		"en|ch|tc|kr": "Pagato dal bilancio della città: {0:#,##0} (bilancio {1:#,##0})."
+	},
+	{
+		"id": "-1000021161",
+		"key": "estate_move_notes",
+		"en|ch|tc|kr": "Prezzo: {0:#,##0} pietre spirituali, {1} banconote spirituali."
+	},
+	{
+		"id": "-1000021162",
+		"key": "estate_move_done",
+		"en|ch|tc|kr": "{0} sorge sul nuovo terreno; il vecchio terreno è di nuovo libero."
+	},
+	{
+		"id": "-1000021163",
+		"key": "estate_move_advice",
+		"en|ch|tc|kr": "Sposta il palazzo su un terreno con più spazio per ampliarlo."
+	},
+	{
+		"id": "-1000021164",
+		"key": "estate_palace_expand",
+		"en|ch|tc|kr": "Amplia in {0} ({1:#,##0})"
+	},
+	{
+		"id": "-1000021165",
+		"key": "estate_row_palace_land",
+		"en|ch|tc|kr": "Il suo terreno"
+	},
+	{
+		"id": "-1000021166",
+		"key": "estate_val_palace_land",
+		"en|ch|tc|kr": "{0} x {1} lotti"
+	},
+	{
+		"id": "-1000021167",
+		"key": "estate_row_budget",
+		"en|ch|tc|kr": "Bilancio della città"
+	},
+	{
+		"id": "-1000021168",
+		"key": "log_estate_move",
+		"en|ch|tc|kr": "{0}: {1} è stato spostato su un nuovo terreno ({2:#,##0} pietre spirituali)."
+	}
+]

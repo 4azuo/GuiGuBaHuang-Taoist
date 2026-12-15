@@ -1,0 +1,1407 @@
+[
+	{
+		"id": "-1000021027",
+		"key": "elder_dismiss",
+		"en|ch|tc|kr": "Lepaskan"
+	},
+	{
+		"id": "-1000011040",
+		"key": "estate_house_title",
+		"en|ch|tc|kr": "{0} - {1}"
+	},
+	{
+		"id": "-1000011000",
+		"key": "estate_button",
+		"en|ch|tc|kr": "Kavling"
+	},
+	{
+		"id": "-1000011001",
+		"key": "estate_title",
+		"en|ch|tc|kr": "{0} - kavling"
+	},
+	{
+		"id": "-1000011002",
+		"key": "estate_population",
+		"en|ch|tc|kr": "Manusia fana: {0:#,##0} (menuju {1:#,##0}) · pajak fana {2:#,##0}/bulan · kavling terbangun {3}/{4}"
+	},
+	{
+		"id": "-1000011003",
+		"key": "estate_hint",
+		"en|ch|tc|kr": "Klik kavling kosong untuk membelinya dan membangun rumahmu (satu rumah per kota)."
+	},
+	{
+		"id": "-1000011004",
+		"key": "estate_mine",
+		"en|ch|tc|kr": "Rumahmu: {0} di {1} · pajak {2:#,##0}/bulan · klik untuk masuk"
+	},
+	{
+		"id": "-1000011005",
+		"key": "estate_legend",
+		"en|ch|tc|kr": "Harga tanah dan pajak rumah per distrik: {0}. Emas: rumahmu; biru: rumah seorang kultivator."
+	},
+	{
+		"id": "-1000011006",
+		"key": "estate_one_house",
+		"en|ch|tc|kr": "Kamu sudah punya rumah di kota ini (satu rumah per kota)."
+	},
+	{
+		"id": "-1000011010",
+		"key": "estate_done",
+		"en|ch|tc|kr": "Dibangun: {0}!"
+	},
+	{
+		"id": "-1000011011",
+		"key": "estate_grade",
+		"en|ch|tc|kr": "{0} membutuhkan tingkat kultivasi {1}."
+	},
+	{
+		"id": "-1000011012",
+		"key": "estate_not_free",
+		"en|ch|tc|kr": "Kavling ini tidak kosong."
+	},
+	{
+		"id": "-1000011013",
+		"key": "estate_manage_line",
+		"en|ch|tc|kr": "Manusia fana: {0:#,##0} -> {1:#,##0}, pajak fana {2:#,##0}/bulan"
+	},
+	{
+		"id": "-1000011014",
+		"key": "estate_house_1",
+		"en|ch|tc|kr": "Gubuk Jerami"
+	},
+	{
+		"id": "-1000011015",
+		"key": "estate_house_2",
+		"en|ch|tc|kr": "Rumah Genteng"
+	},
+	{
+		"id": "-1000011016",
+		"key": "estate_house_3",
+		"en|ch|tc|kr": "Rumah Berhalaman"
+	},
+	{
+		"id": "-1000011017",
+		"key": "estate_house_4",
+		"en|ch|tc|kr": "Rumah Besar"
+	},
+	{
+		"id": "-1000011018",
+		"key": "estate_house_5",
+		"en|ch|tc|kr": "Istana Kecil"
+	},
+	{
+		"id": "-1000011019",
+		"key": "estate_house_6",
+		"en|ch|tc|kr": "Istana Abadi"
+	},
+	{
+		"id": "-1000011020",
+		"key": "log_estate_buy",
+		"en|ch|tc|kr": "Membeli kavling di {0} dan membangun gubuk jerami ({1:#,##0} batu roh)."
+	},
+	{
+		"id": "-1000011021",
+		"key": "log_estate_upgrade",
+		"en|ch|tc|kr": "{0}: rumah itu menjadi {1} ({2:#,##0} batu roh)."
+	},
+	{
+		"id": "-1000011022",
+		"key": "log_estate_seized",
+		"en|ch|tc|kr": "{0}: {1} disita karena pajak tak dibayar."
+	},
+	{
+		"id": "-1000011023",
+		"key": "log_estate_unpaid",
+		"en|ch|tc|kr": "{0}: pajak rumah {1:#,##0} belum dibayar ({2} bulan sebelum rumah disita)."
+	},
+	{
+		"id": "-1000011024",
+		"key": "estate_district_M",
+		"en|ch|tc|kr": "Pasar"
+	},
+	{
+		"id": "-1000011025",
+		"key": "estate_district_N",
+		"en|ch|tc|kr": "Kawasan Bangsawan"
+	},
+	{
+		"id": "-1000011026",
+		"key": "estate_district_R",
+		"en|ch|tc|kr": "Kawasan Permukiman"
+	},
+	{
+		"id": "-1000011027",
+		"key": "estate_district_C",
+		"en|ch|tc|kr": "Kawasan Perajin"
+	},
+	{
+		"id": "-1000011028",
+		"key": "estate_district_O",
+		"en|ch|tc|kr": "Pinggiran"
+	},
+	{
+		"id": "-1000011029",
+		"key": "estate_palace_1",
+		"en|ch|tc|kr": "Balai Kota"
+	},
+	{
+		"id": "-1000011030",
+		"key": "estate_palace_2",
+		"en|ch|tc|kr": "Balai Kota Agung"
+	},
+	{
+		"id": "-1000011031",
+		"key": "estate_palace_3",
+		"en|ch|tc|kr": "Istana Penguasa"
+	},
+	{
+		"id": "-1000011032",
+		"key": "estate_palace_4",
+		"en|ch|tc|kr": "Istana Giok"
+	},
+	{
+		"id": "-1000011033",
+		"key": "estate_palace_5",
+		"en|ch|tc|kr": "Paviliun Surgawi"
+	},
+	{
+		"id": "-1000011034",
+		"key": "estate_palace_label",
+		"en|ch|tc|kr": "Penguasa kota (level {0})"
+	},
+	{
+		"id": "-1000011035",
+		"key": "estate_palace_confirm",
+		"en|ch|tc|kr": "Istana level {0}: +{1}% manusia fana, anggaran tahunan +{6}%.\nPerluas menjadi {2} seharga {3:#,##0} [icon:zm_lingshi] dari anggaran kota ({4:#,##0})? Lalu +{5}% manusia fana, anggaran tahunan +{7}%."
+	},
+	{
+		"id": "-1000011036",
+		"key": "estate_palace_budget",
+		"en|ch|tc|kr": "Anggaran kota tidak bisa membayar {0:#,##0} [icon:zm_lingshi]."
+	},
+	{
+		"id": "-1000011037",
+		"key": "estate_palace_info",
+		"en|ch|tc|kr": "Penguasa kota: {0}. Istana level {1}: +{2}% manusia fana, anggaran tahunan +{3}%."
+	},
+	{
+		"id": "-1000011038",
+		"key": "log_estate_palace",
+		"en|ch|tc|kr": "{0}: istana diperluas menjadi {1} ({2:#,##0} dari anggaran kota)."
+	},
+	{
+		"id": "-1000011039",
+		"key": "estate_tax_free",
+		"en|ch|tc|kr": "Pajak: bebas (rumahmu)\nLihat para penjaga kota"
+	},
+	{
+		"id": "-1000011041",
+		"key": "estate_house_facts",
+		"en|ch|tc|kr": "{0} · kemakmuran {1} · level rumah {2} · pajak {3:#,##0}/bulan"
+	},
+	{
+		"id": "-1000011042",
+		"key": "estate_house_rooms",
+		"en|ch|tc|kr": "Ruangan: {0}/{1} (satu per level rumah)"
+	},
+	{
+		"id": "-1000011043",
+		"key": "estate_upgrade_btn",
+		"en|ch|tc|kr": "Tingkatkan ke {0} (tingkat {2}): {1:#,##0}"
+	},
+	{
+		"id": "-1000011044",
+		"key": "estate_herbs_btn",
+		"en|ch|tc|kr": "Petik herbal ({0})"
+	},
+	{
+		"id": "-1000011045",
+		"key": "estate_herbs_done",
+		"en|ch|tc|kr": "{0} herbal dimasukkan ke tas."
+	},
+	{
+		"id": "-1000011046",
+		"key": "estate_back_map",
+		"en|ch|tc|kr": "Peta kota"
+	},
+	{
+		"id": "-1000011047",
+		"key": "estate_back_house",
+		"en|ch|tc|kr": "Kembali ke rumah"
+	},
+	{
+		"id": "-1000011048",
+		"key": "estate_rooms_title",
+		"en|ch|tc|kr": "Ruangan"
+	},
+	{
+		"id": "-1000011049",
+		"key": "estate_room_1",
+		"en|ch|tc|kr": "Ruang Hening"
+	},
+	{
+		"id": "-1000011050",
+		"key": "estate_room_2",
+		"en|ch|tc|kr": "Lapangan Latihan"
+	},
+	{
+		"id": "-1000011051",
+		"key": "estate_room_3",
+		"en|ch|tc|kr": "Kebun Herbal"
+	},
+	{
+		"id": "-1000011052",
+		"key": "estate_room_4",
+		"en|ch|tc|kr": "Formasi Pengumpul Roh"
+	},
+	{
+		"id": "-1000011053",
+		"key": "estate_room_5",
+		"en|ch|tc|kr": "Aula Leluhur"
+	},
+	{
+		"id": "-1000011054",
+		"key": "estate_room_eff_1",
+		"en|ch|tc|kr": "sebulan di kota: exp kultivasi +{0}% dari fase"
+	},
+	{
+		"id": "-1000011055",
+		"key": "estate_room_eff_2",
+		"en|ch|tc|kr": "sebulan di kota: pemurnian tubuh +{0}"
+	},
+	{
+		"id": "-1000011056",
+		"key": "estate_room_eff_3",
+		"en|ch|tc|kr": "{0} herbal per bulan (hingga {1})"
+	},
+	{
+		"id": "-1000011057",
+		"key": "estate_room_eff_4",
+		"en|ch|tc|kr": "Qi terkumpul di kota +{0}%"
+	},
+	{
+		"id": "-1000011058",
+		"key": "estate_room_eff_5",
+		"en|ch|tc|kr": "biaya rumah tangga -{0}%"
+	},
+	{
+		"id": "-1000011059",
+		"key": "estate_room_up",
+		"en|ch|tc|kr": "Tingkatkan: {0:#,##0}"
+	},
+	{
+		"id": "-1000011060",
+		"key": "estate_room_empty",
+		"en|ch|tc|kr": "Ruangan kosong"
+	},
+	{
+		"id": "-1000011061",
+		"key": "estate_room_build",
+		"en|ch|tc|kr": "Bangun ruangan"
+	},
+	{
+		"id": "-1000011062",
+		"key": "estate_room_more",
+		"en|ch|tc|kr": "Rumah yang lebih besar punya lebih banyak ruangan."
+	},
+	{
+		"id": "-1000011063",
+		"key": "estate_room_new",
+		"en|ch|tc|kr": "Bangun: {0:#,##0}"
+	},
+	{
+		"id": "-1000011064",
+		"key": "estate_room_hint",
+		"en|ch|tc|kr": "Setiap ruangan punya 3 level; ruang hening, lapangan latihan, dan formasi bekerja saat kamu menghabiskan bulan itu di kota."
+	},
+	{
+		"id": "-1000011065",
+		"key": "estate_room_noslot",
+		"en|ch|tc|kr": "Tidak ada ruangan kosong: tingkatkan rumah dulu."
+	},
+	{
+		"id": "-1000011066",
+		"key": "estate_room_max",
+		"en|ch|tc|kr": "Ruangan ini sudah di level tertinggi."
+	},
+	{
+		"id": "-1000011067",
+		"key": "log_estate_room",
+		"en|ch|tc|kr": "{0}: {1} level {2} dibangun ({3:#,##0} batu roh)."
+	},
+	{
+		"id": "-1000011068",
+		"key": "estate_buy_room",
+		"en|ch|tc|kr": "Kavling ini cukup untuk hingga {0} (rumah yang lebih besar memakai kavling di sekitarnya)."
+	},
+	{
+		"id": "-1000011069",
+		"key": "estate_noroom",
+		"en|ch|tc|kr": "Tidak ada tempat untuk {0} di sini: butuh blok {1} x {2} kavling di sekitar rumah, kosong atau milik manusia fana (tanpa jalan, air, atau pemilik lain)."
+	},
+	{
+		"id": "-1000011070",
+		"key": "estate_upgrade_land",
+		"en|ch|tc|kr": "Memakai {0} kavling lagi di sekitar rumah (tanah dan manusia fana dibeli: {1:#,##0} uang kertas, sudah termasuk biaya)"
+	},
+	{
+		"id": "-1000011071",
+		"key": "estate_terrain_0",
+		"en|ch|tc|kr": "Dataran"
+	},
+	{
+		"id": "-1000011072",
+		"key": "estate_terrain_1",
+		"en|ch|tc|kr": "Sungai"
+	},
+	{
+		"id": "-1000011073",
+		"key": "estate_terrain_2",
+		"en|ch|tc|kr": "Danau"
+	},
+	{
+		"id": "-1000011074",
+		"key": "estate_terrain_3",
+		"en|ch|tc|kr": "Hutan"
+	},
+	{
+		"id": "-1000011075",
+		"key": "estate_wall_line",
+		"en|ch|tc|kr": "Tembok level {0}: pertahanan +{1}%"
+	},
+	{
+		"id": "-1000011076",
+		"key": "estate_wall_btn",
+		"en|ch|tc|kr": "Tembok level {0} (+{1}%): perkuat"
+	},
+	{
+		"id": "-1000011077",
+		"key": "estate_wall_confirm",
+		"en|ch|tc|kr": "Perkuat tembok kota ke level {0} seharga {1:#,##0} [icon:zm_lingshi] dari anggaran kota ({2:#,##0})?\nKota bertahan dari serangan +{3}%."
+	},
+	{
+		"id": "-1000011078",
+		"key": "log_estate_wall",
+		"en|ch|tc|kr": "{0}: tembok kota diperkuat ke level {1} ({2:#,##0} dari anggaran kota)."
+	},
+	{
+		"id": "-1000011079",
+		"key": "estate_roads_0",
+		"en|ch|tc|kr": "perempatan"
+	},
+	{
+		"id": "-1000011080",
+		"key": "estate_roads_1",
+		"en|ch|tc|kr": "pertigaan"
+	},
+	{
+		"id": "-1000011081",
+		"key": "estate_roads_2",
+		"en|ch|tc|kr": "jalan lingkar"
+	},
+	{
+		"id": "-1000011082",
+		"key": "estate_roads_3",
+		"en|ch|tc|kr": "dua jalan"
+	},
+	{
+		"id": "-1000011083",
+		"key": "estate_no_notes",
+		"en|ch|tc|kr": "Rumah, tanah, dan ruangan dibayar dengan uang kertas roh: butuh {0:#,##0}, ada {1:#,##0} di tas. Tukar batu roh di bank kota."
+	},
+	{
+		"id": "-1000011084",
+		"key": "estate_building_built",
+		"en|ch|tc|kr": "Dibangun"
+	},
+	{
+		"id": "-1000011085",
+		"key": "estate_building_none",
+		"en|ch|tc|kr": "Tidak di kota ini"
+	},
+	{
+		"id": "-1000011086",
+		"key": "estate_city_btn",
+		"en|ch|tc|kr": "Tingkatkan ke Kota Besar: {0:#,##0}"
+	},
+	{
+		"id": "-1000011088",
+		"key": "estate_info_grown",
+		"en|ch|tc|kr": "Manusia fana di sini makmur: rumah mereka berkembang menjadi {0}."
+	},
+	{
+		"id": "-1000011089",
+		"key": "clan_name",
+		"en|ch|tc|kr": "klan {0}"
+	},
+	{
+		"id": "-1000011090",
+		"key": "clan_button",
+		"en|ch|tc|kr": "Klan ({0})"
+	},
+	{
+		"id": "-1000011091",
+		"key": "clan_title",
+		"en|ch|tc|kr": "{0} - klan kultivator"
+	},
+	{
+		"id": "-1000011092",
+		"key": "clan_none",
+		"en|ch|tc|kr": "Belum ada klan kultivator yang menetap di sini: kultivator dengan rumah di kota dan keluarga."
+	},
+	{
+		"id": "-1000011094",
+		"key": "clan_relation",
+		"en|ch|tc|kr": "{0} - {1}: {2} ({3})"
+	},
+	{
+		"id": "-1000011095",
+		"key": "clan_rel_feud",
+		"en|ch|tc|kr": "dendam darah"
+	},
+	{
+		"id": "-1000011096",
+		"key": "clan_rel_hostile",
+		"en|ch|tc|kr": "bermusuhan"
+	},
+	{
+		"id": "-1000011097",
+		"key": "clan_rel_neutral",
+		"en|ch|tc|kr": "netral"
+	},
+	{
+		"id": "-1000011098",
+		"key": "clan_rel_allied",
+		"en|ch|tc|kr": "bersekutu"
+	},
+	{
+		"id": "-1000011099",
+		"key": "clan_hint",
+		"en|ch|tc|kr": "Hubungan mengikuti persahabatan anggotanya, pernikahan, dan perkelahian. Klan yang bermusuhan bisa berkelahi; dendam darah bisa berakhir dengan perang."
+	},
+	{
+		"id": "-1000011100",
+		"key": "clan_brawl_ask",
+		"en|ch|tc|kr": "{0}: {2} dari {1} mencari gara-gara dengan {4} dari {3}. Maukah kamu turun tangan?"
+	},
+	{
+		"id": "-1000011101",
+		"key": "clan_war_ask",
+		"en|ch|tc|kr": "{0}: {1} menyerbu {3}! {2} memimpin mereka; {4} membela pihakmu. Maukah kamu turun tangan?"
+	},
+	{
+		"id": "-1000011102",
+		"key": "clan_step_in",
+		"en|ch|tc|kr": "Turun tangan"
+	},
+	{
+		"id": "-1000011103",
+		"key": "clan_stay_out",
+		"en|ch|tc|kr": "Tidak ikut campur"
+	},
+	{
+		"id": "-1000011104",
+		"key": "clan_won",
+		"en|ch|tc|kr": "Kemenangan: {0} mengungguli {1}."
+	},
+	{
+		"id": "-1000011105",
+		"key": "clan_lost",
+		"en|ch|tc|kr": "Kekalahan: {0} mengungguli {1}."
+	},
+	{
+		"id": "-1000011106",
+		"key": "log_clan_brawl",
+		"en|ch|tc|kr": "{0}: {1} ({2}) mengalahkan {3} ({4}) dalam perkelahian."
+	},
+	{
+		"id": "-1000011107",
+		"key": "log_clan_brawl_death",
+		"en|ch|tc|kr": "{0}: {1} ({2}) membunuh {3} ({4}) dalam perkelahian."
+	},
+	{
+		"id": "-1000011108",
+		"key": "log_clan_war",
+		"en|ch|tc|kr": "{0}: {1} mengalahkan {2} dalam perang klan; {3} gugur, yang kalah kehilangan rumah mereka."
+	},
+	{
+		"id": "-1000011109",
+		"key": "log_clan_extinct",
+		"en|ch|tc|kr": "{0}: {1} musnah."
+	},
+	{
+		"id": "-1000011110",
+		"key": "estate_plot_where",
+		"en|ch|tc|kr": "Kavling no. {0} (kolom {1}, baris {2} pada peta kota)"
+	},
+	{
+		"id": "-1000011112",
+		"key": "estate_mortal_buy",
+		"en|ch|tc|kr": "Beli rumah ini ({0:#,##0} uang kertas)"
+	},
+	{
+		"id": "-1000011113",
+		"key": "log_estate_buy_mortal",
+		"en|ch|tc|kr": "Membeli rumah manusia fana di {0}: {1} ({2:#,##0} batu roh)."
+	},
+	{
+		"id": "-1000011114",
+		"key": "dlg_yes",
+		"en|ch|tc|kr": "Ya"
+	},
+	{
+		"id": "-1000011115",
+		"key": "dlg_no",
+		"en|ch|tc|kr": "Tidak"
+	},
+	{
+		"id": "-1000011116",
+		"key": "dlg_ok",
+		"en|ch|tc|kr": "OK"
+	},
+	{
+		"id": "-1000011117",
+		"key": "dlg_close",
+		"en|ch|tc|kr": "Tutup"
+	},
+	{
+		"id": "-1000021000",
+		"key": "elder_err_dead",
+		"en|ch|tc|kr": "{0} tidak bisa mengabdi: tidak ada klan untuk dijaga."
+	},
+	{
+		"id": "-1000021001",
+		"key": "elder_err_kin",
+		"en|ch|tc|kr": "{0} adalah kerabat klan: tetua adalah orang luar tanpa ikatan darah."
+	},
+	{
+		"id": "-1000021002",
+		"key": "elder_err_grade",
+		"en|ch|tc|kr": "{0} kurang kuat: tetua di area ini butuh ranah yang lebih tinggi."
+	},
+	{
+		"id": "-1000021003",
+		"key": "elder_err_busy",
+		"en|ch|tc|kr": "{0} sudah menjaga sebuah klan."
+	},
+	{
+		"id": "-1000021004",
+		"key": "elder_err_head",
+		"en|ch|tc|kr": "{0} memimpin sebuah klan di kota ini."
+	},
+	{
+		"id": "-1000021005",
+		"key": "elder_err_hunted",
+		"en|ch|tc|kr": "{0} membelot dari klan: ia diburu, bukan diundang."
+	},
+	{
+		"id": "-1000021006",
+		"key": "elder_err_full",
+		"en|ch|tc|kr": "{1} sudah punya tetua sebanyak yang bisa ditampung rumahnya: rumah yang lebih besar menampung lebih banyak."
+	},
+	{
+		"id": "-1000021007",
+		"key": "elder_err_asked",
+		"en|ch|tc|kr": "{0} sudah memberi jawaban tahun ini."
+	},
+	{
+		"id": "-1000021008",
+		"key": "elder_refused",
+		"en|ch|tc|kr": "{0} menolak menjaga {1}. Tanyakan lagi tahun depan: keakraban, reputasi, atau rumah yang lebih besar akan membantu."
+	},
+	{
+		"id": "-1000021009",
+		"key": "elder_accepted",
+		"en|ch|tc|kr": "{0} menerima: mulai sekarang menjadi tetua yang menjaga {1}."
+	},
+	{
+		"id": "-1000021010",
+		"key": "elder_council_ask",
+		"en|ch|tc|kr": "{0}: {1} mengadakan dewan perang melawan {2}. Sebagai salah satu tetuanya kamu punya satu suara (pemimpin punya {3}). Perang?"
+	},
+	{
+		"id": "-1000021011",
+		"key": "elder_vote_yes",
+		"en|ch|tc|kr": "Setuju perang"
+	},
+	{
+		"id": "-1000021012",
+		"key": "elder_vote_no",
+		"en|ch|tc|kr": "Menolak perang"
+	},
+	{
+		"id": "-1000021013",
+		"key": "elder_deserted",
+		"en|ch|tc|kr": "Kamu tidak ikut dalam perang {0}, klan yang kamu sumpah untuk jaga. Kini kamu pembelot: pemburunya akan datang mencarimu."
+	},
+	{
+		"id": "-1000021014",
+		"key": "elder_invited",
+		"en|ch|tc|kr": "{0} dari {1} memercayaimu: mereka memintamu menjadi tetua penjaga klan. Gaji {2:#,##0} batu roh per bulan dan {3} bulan lagi sebagai persembahan tahunan. Kamu tak punya suara dalam urusan mereka, tetapi punya suara dalam perang mereka (pemimpin punya {4}); kabur dari perang klan membuatmu pembelot yang diburu."
+	},
+	{
+		"id": "-1000021015",
+		"key": "elder_accept",
+		"en|ch|tc|kr": "Terima"
+	},
+	{
+		"id": "-1000021016",
+		"key": "elder_decline",
+		"en|ch|tc|kr": "Tolak"
+	},
+	{
+		"id": "-1000021017",
+		"key": "elder_joined",
+		"en|ch|tc|kr": "Kini kamu tetua penjaga {0} (gaji {1:#,##0} per bulan)."
+	},
+	{
+		"id": "-1000021018",
+		"key": "elder_hunt_ask",
+		"en|ch|tc|kr": "{0} dari {1} menghadang jalanmu: \"Pengkhianat! Klan tidak memaafkan.\" (serangan ditangkis: {2}, pemburu gugur: {3})"
+	},
+	{
+		"id": "-1000021019",
+		"key": "elder_hunt_fight",
+		"en|ch|tc|kr": "Bertarung"
+	},
+	{
+		"id": "-1000021020",
+		"key": "elder_hunt_pay",
+		"en|ch|tc|kr": "Bayar {0:#,##0} batu roh untuk berdamai"
+	},
+	{
+		"id": "-1000021021",
+		"key": "elder_hunt_won",
+		"en|ch|tc|kr": "Kamu menangkis pemburu {0} ({1} serangan ditangkis, {2} pemburu gugur). Mereka akan kembali, lebih banyak."
+	},
+	{
+		"id": "-1000021022",
+		"key": "elder_hunt_lost",
+		"en|ch|tc|kr": "Pemburu {0} mengalahkanmu: perburuan berlanjut."
+	},
+	{
+		"id": "-1000021023",
+		"key": "elder_title",
+		"en|ch|tc|kr": "{0} dari {1} - tetua"
+	},
+	{
+		"id": "-1000021024",
+		"key": "elder_rules",
+		"en|ch|tc|kr": "Tetua menjaga klan: orang luar tanpa kekerabatan, ranah {0} atau lebih di sini. Mereka tak punya suara dalam urusannya; mereka memberi suara dalam perangnya (kamu punya {1} suara) dan ikut bertarung. Digaji tiap bulan, persembahan setahun sekali; tanpa bayaran mereka kehilangan kesetiaan, tetua yang tak setia bisa kabur dari perang."
+	},
+	{
+		"id": "-1000021025",
+		"key": "elder_current",
+		"en|ch|tc|kr": "Tetua: {0} / {1}"
+	},
+	{
+		"id": "-1000021026",
+		"key": "elder_none",
+		"en|ch|tc|kr": "Belum ada tetua yang menjaga klan."
+	},
+	{
+		"id": "-1000021028",
+		"key": "elder_candidates",
+		"en|ch|tc|kr": "Kultivator di area ini yang bisa mengabdi (ranah {0} atau lebih)"
+	},
+	{
+		"id": "-1000021029",
+		"key": "elder_no_candidate",
+		"en|ch|tc|kr": "Tidak ada kultivator di area ini yang bisa mengabdi sekarang."
+	},
+	{
+		"id": "-1000021030",
+		"key": "elder_invite",
+		"en|ch|tc|kr": "Undang"
+	},
+	{
+		"id": "-1000021031",
+		"key": "elder_hint",
+		"en|ch|tc|kr": "Kultivator yang diundang menolak selama setahun. Keakraban, reputasi, dan rumah yang lebih besar membuat mereka menerima."
+	},
+	{
+		"id": "-1000021032",
+		"key": "elder_council_title",
+		"en|ch|tc|kr": "{1} - dewan perang {0}"
+	},
+	{
+		"id": "-1000021033",
+		"key": "elder_council_rules",
+		"en|ch|tc|kr": "Perang dideklarasikan oleh dewan: kamu punya {0} suara, setiap {1} tetuamu satu; dibutuhkan lebih dari separuh dari {2} suara. Tetua dengan kesetiaan rendah bisa kabur dari perang."
+	},
+	{
+		"id": "-1000021034",
+		"key": "elder_council_none",
+		"en|ch|tc|kr": "Tidak ada klan di kota yang memusuhi klanmu."
+	},
+	{
+		"id": "-1000021035",
+		"key": "elder_council_line",
+		"en|ch|tc|kr": "{0}: hubungan {1}, {2} anggota, {3} tetua, menang {4}%"
+	},
+	{
+		"id": "-1000021036",
+		"key": "elder_declare",
+		"en|ch|tc|kr": "Nyatakan perang"
+	},
+	{
+		"id": "-1000021037",
+		"key": "elder_ballot_head",
+		"en|ch|tc|kr": "Perang {0} melawan {1}: dewan memberi suara."
+	},
+	{
+		"id": "-1000021038",
+		"key": "elder_ballot_line_head",
+		"en|ch|tc|kr": "Pemimpin {0} ({1} suara): {2}"
+	},
+	{
+		"id": "-1000021039",
+		"key": "elder_ballot_line",
+		"en|ch|tc|kr": "Tetua {0} ({1} suara): {2}"
+	},
+	{
+		"id": "-1000021040",
+		"key": "elder_ballot_for",
+		"en|ch|tc|kr": "setuju"
+	},
+	{
+		"id": "-1000021041",
+		"key": "elder_ballot_against",
+		"en|ch|tc|kr": "menolak"
+	},
+	{
+		"id": "-1000021042",
+		"key": "elder_ballot_passed",
+		"en|ch|tc|kr": "{0} dari {1} suara setuju: perang dinyatakan."
+	},
+	{
+		"id": "-1000021043",
+		"key": "elder_ballot_failed",
+		"en|ch|tc|kr": "{0} dari {1} suara setuju: perang ditolak."
+	},
+	{
+		"id": "-1000021044",
+		"key": "elder_to_war",
+		"en|ch|tc|kr": "Berperang"
+	},
+	{
+		"id": "-1000021045",
+		"key": "elder_button",
+		"en|ch|tc|kr": "Tetua ({0}/{1})"
+	},
+	{
+		"id": "-1000021046",
+		"key": "elder_council_button",
+		"en|ch|tc|kr": "Dewan perang"
+	},
+	{
+		"id": "-1000021047",
+		"key": "elder_post",
+		"en|ch|tc|kr": "Kamu menjaga {0} sebagai tetua: {1:#,##0} batu roh per bulan."
+	},
+	{
+		"id": "-1000021048",
+		"key": "elder_resign",
+		"en|ch|tc|kr": "Mengundurkan diri"
+	},
+	{
+		"id": "-1000021049",
+		"key": "elder_resign_confirm",
+		"en|ch|tc|kr": "Tinggalkan jabatan tetua {0} dengan damai?"
+	},
+	{
+		"id": "-1000021050",
+		"key": "log_clan_elder_join",
+		"en|ch|tc|kr": "{0}: {1} menjadi tetua {2}."
+	},
+	{
+		"id": "-1000021051",
+		"key": "log_clan_elder_fled",
+		"en|ch|tc|kr": "{0}: tetua {1} kabur dari perang {2}; klan memburu si pembelot."
+	},
+	{
+		"id": "-1000021052",
+		"key": "log_clan_elder_voted_down",
+		"en|ch|tc|kr": "{0}: para tetua {1} menolak perang melawan {2}."
+	},
+	{
+		"id": "-1000021053",
+		"key": "log_clan_elder_clan_gone",
+		"en|ch|tc|kr": "{0}: {1} bukan lagi tetua: {2} sudah tiada."
+	},
+	{
+		"id": "-1000021054",
+		"key": "log_clan_elder_left_unpaid",
+		"en|ch|tc|kr": "{0}: tetua {1} meninggalkan {2}, tidak dibayar."
+	},
+	{
+		"id": "-1000021055",
+		"key": "log_clan_elder_dismissed",
+		"en|ch|tc|kr": "{0}: tetua {1} diberhentikan oleh {2}."
+	},
+	{
+		"id": "-1000021056",
+		"key": "log_clan_elder_resigned",
+		"en|ch|tc|kr": "{0}: {1} mengundurkan diri sebagai tetua {2}."
+	},
+	{
+		"id": "-1000021057",
+		"key": "log_clan_elder_offering",
+		"en|ch|tc|kr": "{0}: {1} menerima persembahan tahunan dari {2}: {3:#,##0} batu roh."
+	},
+	{
+		"id": "-1000021058",
+		"key": "log_clan_elder_hunted_down",
+		"en|ch|tc|kr": "{0}: pembelot {1} diburu dan dibunuh oleh {3} dari {2}."
+	},
+	{
+		"id": "-1000021059",
+		"key": "log_clan_elder_hunt_over",
+		"en|ch|tc|kr": "{0}: {2} berhenti memburu {1}."
+	},
+	{
+		"id": "-1000021060",
+		"key": "log_clan_elder_hunt_paid",
+		"en|ch|tc|kr": "{0}: kamu membayar {1} {2:#,##0} batu roh; perburuan selesai."
+	},
+	{
+		"id": "-1000021061",
+		"key": "log_clan_succession",
+		"en|ch|tc|kr": "{0}: {1} menjadi kepala keluarga: {2} berlanjut."
+	},
+	{
+		"id": "-1000021062",
+		"key": "clan_succession_player",
+		"en|ch|tc|kr": "Kepala keluargamu telah meninggal: {0} kini milikmu, dan kamu memimpin {1}. Hubungannya dengan klan lain, para tetuanya, dan dendamnya juga menjadi milikmu."
+	},
+	{
+		"id": "-1000021063",
+		"key": "clan_inherit_head",
+		"en|ch|tc|kr": "{0}: sebagai kepala keluarga berikutnya, {1} terus memimpin klan; keluarga tetap bersamanya."
+	},
+	{
+		"id": "-1000021064",
+		"key": "clan_inherit_member",
+		"en|ch|tc|kr": "{0}: {1} adalah kepala keluarga berikutnya dan mengambil {3}; kamu tetap menjadi anggota {2}."
+	},
+	{
+		"id": "-1000021065",
+		"key": "estate_ruin_label",
+		"en|ch|tc|kr": "Reruntuhan"
+	},
+	{
+		"id": "-1000021066",
+		"key": "clan_ruin_info",
+		"en|ch|tc|kr": "Reruntuhan {0} milik {1}: klan itu runtuh {2} tahun lalu, tak ada lagi yang meneruskannya. Rumput liar tumbuh di aula; dalam {3} bulan tanahnya dibagi menjadi kavling untuk manusia fana, kecuali ada klan yang menjadikannya markas."
+	},
+	{
+		"id": "-1000021067",
+		"key": "clan_ruin_buy_info",
+		"en|ch|tc|kr": "Pulihkan sebagai markasmu sendiri seharga {0} uang kertas (kamu punya {1})."
+	},
+	{
+		"id": "-1000021068",
+		"key": "clan_ruin_buy",
+		"en|ch|tc|kr": "Pulihkan ({0} uang kertas)"
+	},
+	{
+		"id": "-1000021069",
+		"key": "clan_ruin_bought",
+		"en|ch|tc|kr": "{0} kini milikmu: dipulihkan, markas keluargamu."
+	},
+	{
+		"id": "-1000021070",
+		"key": "log_clan_ruin_split",
+		"en|ch|tc|kr": "{0}: reruntuhan {1} dibagi menjadi kavling untuk manusia fana."
+	},
+	{
+		"id": "-1000021071",
+		"key": "log_clan_ruin_taken",
+		"en|ch|tc|kr": "{0}: {1} mengambil reruntuhan {2} sebagai markas ({3})."
+	},
+	{
+		"id": "-1000021072",
+		"key": "elder_betray_ours",
+		"en|ch|tc|kr": "Di tengah pertarungan, {0}, tetua {1}, berbalik melawanmu dan bertarung untuk {2}!"
+	},
+	{
+		"id": "-1000021073",
+		"key": "elder_betray_theirs",
+		"en|ch|tc|kr": "Di tengah pertarungan, {0}, tetua {1}, berbalik melawan klannya sendiri dan bertarung untuk {2}!"
+	},
+	{
+		"id": "-1000021074",
+		"key": "elder_betray_fight",
+		"en|ch|tc|kr": "Terus bertarung"
+	},
+	{
+		"id": "-1000021075",
+		"key": "log_clan_elder_betrayed",
+		"en|ch|tc|kr": "{0}: tetua {1} mengkhianati {2} di tengah perangnya dengan {3}; klan memburu si pengkhianat."
+	},
+	{
+		"id": "-1000021076",
+		"key": "log_clan_elder_turncoat",
+		"en|ch|tc|kr": "{0}: si pembelot {1} menjadi tetua {2}."
+	},
+	{
+		"id": "-1000021077",
+		"key": "elder_turncoat_joined",
+		"en|ch|tc|kr": "{0}, yang berpindah pihak untukmu dalam pertarungan, kini menjaga klanmu sebagai tetua."
+	},
+	{
+		"id": "-1000021078",
+		"key": "estate_row_who",
+		"en|ch|tc|kr": "Siapa yang tinggal di sini"
+	},
+	{
+		"id": "-1000021079",
+		"key": "estate_row_district",
+		"en|ch|tc|kr": "Distrik"
+	},
+	{
+		"id": "-1000021115",
+		"key": "estate_row_district_fx",
+		"en|ch|tc|kr": "Distrik"
+	},
+	{
+		"id": "-1000021080",
+		"key": "estate_row_land",
+		"en|ch|tc|kr": "Nilai tanah"
+	},
+	{
+		"id": "-1000021081",
+		"key": "estate_row_house",
+		"en|ch|tc|kr": "Rumah"
+	},
+	{
+		"id": "-1000021082",
+		"key": "estate_row_price",
+		"en|ch|tc|kr": "Harga"
+	},
+	{
+		"id": "-1000021083",
+		"key": "estate_row_have",
+		"en|ch|tc|kr": "Milikmu"
+	},
+	{
+		"id": "-1000021084",
+		"key": "estate_row_tax",
+		"en|ch|tc|kr": "Pajak rumah"
+	},
+	{
+		"id": "-1000021085",
+		"key": "estate_val_mortals",
+		"en|ch|tc|kr": "Manusia fana"
+	},
+	{
+		"id": "-1000021086",
+		"key": "estate_val_shop",
+		"en|ch|tc|kr": "Toko manusia fana (jalan yang ramai membawa dagangan)"
+	},
+	{
+		"id": "-1000021087",
+		"key": "estate_val_free",
+		"en|ch|tc|kr": "Tanah kosong"
+	},
+	{
+		"id": "-1000021088",
+		"key": "estate_val_owner",
+		"en|ch|tc|kr": "Kultivator {0}"
+	},
+	{
+		"id": "-1000021089",
+		"key": "estate_val_district",
+		"en|ch|tc|kr": "{0} · kemakmuran {1}"
+	},
+	{
+		"id": "-1000021090",
+		"key": "estate_val_grade",
+		"en|ch|tc|kr": "{0} (butuh tingkat {1})"
+	},
+	{
+		"id": "-1000021091",
+		"key": "estate_val_price",
+		"en|ch|tc|kr": "{0:#,##0} uang kertas roh (= {1:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000021092",
+		"key": "estate_val_notes",
+		"en|ch|tc|kr": "{0:#,##0} uang kertas roh"
+	},
+	{
+		"id": "-1000021093",
+		"key": "estate_val_tax",
+		"en|ch|tc|kr": "{0:#,##0}/bulan, sebagai ganti pajak masuk"
+	},
+	{
+		"id": "-1000021094",
+		"key": "estate_val_tax_town",
+		"en|ch|tc|kr": "{0:#,##0}/bulan untuk kota"
+	},
+	{
+		"id": "-1000021095",
+		"key": "estate_val_hut",
+		"en|ch|tc|kr": "Gubuk jerami (dibangun bersama tanahnya)"
+	},
+	{
+		"id": "-1000021096",
+		"key": "estate_note_grow",
+		"en|ch|tc|kr": "Rumah yang lebih besar nanti memakai kavling di sekitarnya: dibeli saat peningkatan (tanah kosong, atau rumah manusia fana seharga tanahnya dan separuh rumahnya)."
+	},
+	{
+		"id": "-1000021097",
+		"key": "estate_buy_plot",
+		"en|ch|tc|kr": "Beli kavling ini ({0:#,##0} uang kertas)"
+	},
+	{
+		"id": "-1000021098",
+		"key": "clan_card_members",
+		"en|ch|tc|kr": "{0} anggota · {1}"
+	},
+	{
+		"id": "-1000021099",
+		"key": "clan_card_elders",
+		"en|ch|tc|kr": "Tetua: {0}"
+	},
+	{
+		"id": "-1000021100",
+		"key": "clan_relations",
+		"en|ch|tc|kr": "Hubungan antar klan"
+	},
+	{
+		"id": "-1000021101",
+		"key": "elder_card_line",
+		"en|ch|tc|kr": "Ranah {0} · {1:#,##0}/bulan"
+	},
+	{
+		"id": "-1000021102",
+		"key": "elder_card_loyalty",
+		"en|ch|tc|kr": "Kesetiaan {0}"
+	},
+	{
+		"id": "-1000021103",
+		"key": "elder_card_cand",
+		"en|ch|tc|kr": "Ranah {0} · keakraban {1}"
+	},
+	{
+		"id": "-1000021104",
+		"key": "elder_card_accept",
+		"en|ch|tc|kr": "{0:#,##0}/bulan · menerima {1}%"
+	},
+	{
+		"id": "-1000021105",
+		"key": "log_clan_elder_hunter_fell",
+		"en|ch|tc|kr": "{0}: {1} dari {2} gugur saat memburu pengkhianat {3}; kebencian klan bertambah."
+	},
+	{
+		"id": "-1000021106",
+		"key": "log_clan_elder_pardoned",
+		"en|ch|tc|kr": "{0}: {1} mengampuni {2}; perburuan selesai."
+	},
+	{
+		"id": "-1000021107",
+		"key": "elder_hunts_button",
+		"en|ch|tc|kr": "Pengkhianat yang diburu ({0})"
+	},
+	{
+		"id": "-1000021108",
+		"key": "elder_hunts_title",
+		"en|ch|tc|kr": "Pengkhianat yang diburu klan-klan {0}"
+	},
+	{
+		"id": "-1000021109",
+		"key": "elder_hunts_rules",
+		"en|ch|tc|kr": "Sebuah klan memburu pengkhianat (pembelot, penyeberang) sampai {0} bulan berlalu tanpa pemburu yang terbunuh. Serangan butuh pemburu di dekat pengkhianat yang menginginkan kematiannya (bukan kerabat, bukan teman). Setiap serangan yang ditangkis mendatangkan lebih banyak pemburu; setiap pemburu yang terbunuh menambah kebencian klan dan memulai perburuan lagi. Perburuan makin sulit setiap bulan sang pengkhianat bersembunyi."
+	},
+	{
+		"id": "-1000021110",
+		"key": "elder_hunts_none",
+		"en|ch|tc|kr": "Tidak ada klan di kota ini yang sedang memburu siapa pun."
+	},
+	{
+		"id": "-1000021111",
+		"key": "elder_hunts_by",
+		"en|ch|tc|kr": "Diburu oleh {0}"
+	},
+	{
+		"id": "-1000021112",
+		"key": "elder_hunts_line",
+		"en|ch|tc|kr": "{0} bulan, ditangkis {1}, gugur {2}, {3:0.0}%/bulan, {4} pemburu di dekat"
+	},
+	{
+		"id": "-1000021113",
+		"key": "elder_hunt_pardon",
+		"en|ch|tc|kr": "Ampuni"
+	},
+	{
+		"id": "-1000021114",
+		"key": "elder_hunt_no_money",
+		"en|ch|tc|kr": "Batu rohmu tidak cukup."
+	},
+	{
+		"id": "-1000021116",
+		"key": "estate_fx_M",
+		"en|ch|tc|kr": "+ sewa toko {0:0}% dari pajak · - pencuri {1:0.#}% per bulan (−{2:0.#}% dari batu)"
+	},
+	{
+		"id": "-1000021117",
+		"key": "estate_fx_N",
+		"en|ch|tc|kr": "+ reputasi {0} per bulan per level rumah, hadiah {1:0.#}% per bulan · - sebulan tak dibayar: −{2} reputasi per level"
+	},
+	{
+		"id": "-1000021118",
+		"key": "estate_fx_R",
+		"en|ch|tc|kr": "+ biaya rumah tangga −{0:0}%, tetangga {1:0.#}% per bulan (suasana hati, herbal) · pajak biasa"
+	},
+	{
+		"id": "-1000021119",
+		"key": "estate_fx_C",
+		"en|ch|tc|kr": "+ exp keahlian {0:0.#}% dari peringkat per bulan per level · - kebakaran {1:0.#}% per bulan (satu ruangan −1 level)"
+	},
+	{
+		"id": "-1000021120",
+		"key": "estate_fx_O",
+		"en|ch|tc|kr": "+ termurah, ruang hening +{0:0}% exp · - penjarahan {1:0.#}% per bulan (herbal kebun, −{2:0.#}% dari batu)"
+	},
+	{
+		"id": "-1000021121",
+		"key": "log_estate_rent",
+		"en|ch|tc|kr": "{0}: toko di rumahmu membayar sewa {1:#,##0} batu roh."
+	},
+	{
+		"id": "-1000021122",
+		"key": "log_estate_theft",
+		"en|ch|tc|kr": "{0}: pencuri pasar mengambil {1:#,##0} batu roh darimu."
+	},
+	{
+		"id": "-1000021123",
+		"key": "log_estate_noble_gift",
+		"en|ch|tc|kr": "{0}: keluarga bangsawan di kawasan itu mengirimimu hadiah: {1}."
+	},
+	{
+		"id": "-1000021124",
+		"key": "log_estate_noble_shame",
+		"en|ch|tc|kr": "{0}: kawasan bangsawan membicarakan pajakmu yang tak dibayar (reputasi −{1})."
+	},
+	{
+		"id": "-1000021125",
+		"key": "log_estate_neighbours",
+		"en|ch|tc|kr": "{0}: tetangga membawakan makanan dan {1}."
+	},
+	{
+		"id": "-1000021126",
+		"key": "log_estate_fire",
+		"en|ch|tc|kr": "{0}: kebakaran di bengkel sebelah merusak {1} milikmu (−1 level)."
+	},
+	{
+		"id": "-1000021127",
+		"key": "log_estate_raid",
+		"en|ch|tc|kr": "{0}: penjarah menyerang pinggiran kota: {1:#,##0} batu roh dan {2} herbal dari kebunmu hilang."
+	},
+	{
+		"id": "-1000021128",
+		"key": "estate_building",
+		"en|ch|tc|kr": "Membangun {0}: sisa {1} bulan"
+	},
+	{
+		"id": "-1000021129",
+		"key": "estate_building_label",
+		"en|ch|tc|kr": "Membangun · {0} bln"
+	},
+	{
+		"id": "-1000021130",
+		"key": "estate_row_building",
+		"en|ch|tc|kr": "Membangun"
+	},
+	{
+		"id": "-1000021131",
+		"key": "log_estate_building",
+		"en|ch|tc|kr": "{0}: membangun {1} ({2:#,##0} batu roh, {3} bulan)."
+	},
+	{
+		"id": "-1000021132",
+		"key": "log_estate_built",
+		"en|ch|tc|kr": "{0}: {1} milikmu selesai dibangun."
+	},
+	{
+		"id": "-1000021133",
+		"key": "clanarts_button",
+		"en|ch|tc|kr": "Seni Klan"
+	},
+	{
+		"id": "-1000021134",
+		"key": "clanarts_title",
+		"en|ch|tc|kr": "Seni {0}"
+	},
+	{
+		"id": "-1000021135",
+		"key": "clanarts_empty",
+		"en|ch|tc|kr": "Kosong"
+	},
+	{
+		"id": "-1000021136",
+		"key": "clanarts_grade",
+		"en|ch|tc|kr": "Tingkat {0}"
+	},
+	{
+		"id": "-1000021137",
+		"key": "clanarts_tier1",
+		"en|ch|tc|kr": "Hanya pemimpin"
+	},
+	{
+		"id": "-1000021138",
+		"key": "clanarts_tier2",
+		"en|ch|tc|kr": "Tetua ke atas"
+	},
+	{
+		"id": "-1000021139",
+		"key": "clanarts_tier3",
+		"en|ch|tc|kr": "Semua anggota"
+	},
+	{
+		"id": "-1000021140",
+		"key": "clanarts_hint_head",
+		"en|ch|tc|kr": "Klik sebuah tempat untuk menaruh salah satu teknikmu di sana. Anggota mempelajari seni dari barisnya; anak klan yang sudah dewasa memakainya sebagai miliknya sendiri."
+	},
+	{
+		"id": "-1000021141",
+		"key": "clanarts_hint_member",
+		"en|ch|tc|kr": "Klik seni di barismu untuk mempelajarinya."
+	},
+	{
+		"id": "-1000021142",
+		"key": "clanarts_not_allowed_1",
+		"en|ch|tc|kr": "Hanya pemimpin klan yang boleh mempelajari seni ini."
+	},
+	{
+		"id": "-1000021143",
+		"key": "clanarts_not_allowed_2",
+		"en|ch|tc|kr": "Hanya para tetua dan pemimpin klan yang boleh mempelajari seni ini."
+	},
+	{
+		"id": "-1000021144",
+		"key": "clanarts_not_allowed_3",
+		"en|ch|tc|kr": "Hanya anggota klan yang boleh mempelajari seni ini."
+	},
+	{
+		"id": "-1000021145",
+		"key": "clanarts_known",
+		"en|ch|tc|kr": "Kamu sudah menguasai {0}."
+	},
+	{
+		"id": "-1000021146",
+		"key": "clanarts_learn_confirm",
+		"en|ch|tc|kr": "Pelajari {0} dari seni klan?"
+	},
+	{
+		"id": "-1000021147",
+		"key": "clanarts_pick_title",
+		"en|ch|tc|kr": "Tempat {0} ({1}): pilih seni"
+	},
+	{
+		"id": "-1000021148",
+		"key": "clanarts_clear",
+		"en|ch|tc|kr": "Kosongkan tempat"
+	},
+	{
+		"id": "-1000021149",
+		"key": "log_clanarts_learnt",
+		"en|ch|tc|kr": "{0} mempelajari {1} dari seni {2}."
+	},
+	{
+		"id": "-1000021150",
+		"key": "log_clanarts_set",
+		"en|ch|tc|kr": "Seni klan: {0} ditetapkan ({1})."
+	},
+	{
+		"id": "-1000021151",
+		"key": "estate_town_cap",
+		"en|ch|tc|kr": "Batas tertinggi yang diizinkan kota saat ini ({0}): naikkan ke {1} dulu."
+	},
+	{
+		"id": "-1000021152",
+		"key": "estate_palace_noroom",
+		"en|ch|tc|kr": "Tidak ada tempat untuk {0}: lahannya {1} x {2} kavling, dan kavling di sekitar istana berupa jalan, air, atau rumah kultivator."
+	},
+	{
+		"id": "-1000021153",
+		"key": "estate_palace_land",
+		"en|ch|tc|kr": "Lahannya: {0} x {1} kavling ({2} lagi dipakai di sekitar istana, {3} di antaranya rumah manusia fana yang dibeli)."
+	},
+	{
+		"id": "-1000021154",
+		"key": "estate_move_house",
+		"en|ch|tc|kr": "Pindahkan rumah"
+	},
+	{
+		"id": "-1000021155",
+		"key": "estate_move_palace",
+		"en|ch|tc|kr": "Pindahkan istana"
+	},
+	{
+		"id": "-1000021156",
+		"key": "estate_move_hint",
+		"en|ch|tc|kr": "Memindahkan {0} ({1} x {2} kavling): klik kavling tanah kosong atau rumah manusia fana sebagai lokasi barunya."
+	},
+	{
+		"id": "-1000021157",
+		"key": "estate_move_cancel",
+		"en|ch|tc|kr": "Batalkan pemindahan"
+	},
+	{
+		"id": "-1000021158",
+		"key": "estate_move_noroom",
+		"en|ch|tc|kr": "Tidak ada tempat di sini untuk {0}: butuh {1} x {2} kavling tanah kosong atau rumah manusia fana di sekitar kavling ini."
+	},
+	{
+		"id": "-1000021159",
+		"key": "estate_move_confirm",
+		"en|ch|tc|kr": "Pindahkan {0} ke {1} ({2} x {3} kavling)?\nLahan baru: {4:#,##0} ({5} kavling, {6} rumah manusia fana dibeli)\nLahan lama dijual, kembali kosong: -{7:#,##0}\nPemindahan dan pembangunan ulang: {8:#,##0}"
+	},
+	{
+		"id": "-1000021160",
+		"key": "estate_move_budget",
+		"en|ch|tc|kr": "Dibayar dari anggaran kota: {0:#,##0} (anggaran {1:#,##0})."
+	},
+	{
+		"id": "-1000021161",
+		"key": "estate_move_notes",
+		"en|ch|tc|kr": "Harga: {0:#,##0} batu roh, {1} uang kertas roh."
+	},
+	{
+		"id": "-1000021162",
+		"key": "estate_move_done",
+		"en|ch|tc|kr": "{0} berdiri di lahan barunya; lahan lama kembali kosong."
+	},
+	{
+		"id": "-1000021163",
+		"key": "estate_move_advice",
+		"en|ch|tc|kr": "Pindahkan istana ke lahan yang lebih luas untuk memperluasnya."
+	},
+	{
+		"id": "-1000021164",
+		"key": "estate_palace_expand",
+		"en|ch|tc|kr": "Perluas menjadi {0} ({1:#,##0})"
+	},
+	{
+		"id": "-1000021165",
+		"key": "estate_row_palace_land",
+		"en|ch|tc|kr": "Lahannya"
+	},
+	{
+		"id": "-1000021166",
+		"key": "estate_val_palace_land",
+		"en|ch|tc|kr": "{0} x {1} kavling"
+	},
+	{
+		"id": "-1000021167",
+		"key": "estate_row_budget",
+		"en|ch|tc|kr": "Anggaran kota"
+	},
+	{
+		"id": "-1000021168",
+		"key": "log_estate_move",
+		"en|ch|tc|kr": "{0}: {1} dipindahkan ke lahan baru ({2:#,##0} batu roh)."
+	}
+]

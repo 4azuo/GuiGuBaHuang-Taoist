@@ -1,0 +1,212 @@
+[
+	{
+		"id": "500010000",
+		"key": "adjType500010000",
+		"en|ch|tc|kr": "ATK"
+	},
+	{
+		"id": "500010001",
+		"key": "adjType500010001",
+		"en|ch|tc|kr": "DEF"
+	},
+	{
+		"id": "500010002",
+		"key": "adjType500010002",
+		"en|ch|tc|kr": "HP"
+	},
+	{
+		"id": "500010003",
+		"key": "adjType500010003",
+		"en|ch|tc|kr": "MP"
+	},
+	{
+		"id": "500010004",
+		"key": "adjType500010004",
+		"en|ch|tc|kr": "SP"
+	},
+	{
+		"id": "500010005",
+		"key": "adjType500010005",
+		"en|ch|tc|kr": "Pulihkan HP"
+	},
+	{
+		"id": "500010006",
+		"key": "adjType500010006",
+		"en|ch|tc|kr": "Pulihkan MP"
+	},
+	{
+		"id": "500010007",
+		"key": "adjType500010007",
+		"en|ch|tc|kr": "Pulihkan SP"
+	},
+	{
+		"id": "500010008",
+		"key": "adjType500010008",
+		"en|ch|tc|kr": "Golok"
+	},
+	{
+		"id": "500010009",
+		"key": "adjType500010009",
+		"en|ch|tc|kr": "Tanah"
+	},
+	{
+		"id": "500010010",
+		"key": "adjType500010010",
+		"en|ch|tc|kr": "Jari"
+	},
+	{
+		"id": "500010011",
+		"key": "adjType500010011",
+		"en|ch|tc|kr": "Api"
+	},
+	{
+		"id": "500010012",
+		"key": "adjType500010012",
+		"en|ch|tc|kr": "Tinju"
+	},
+	{
+		"id": "500010013",
+		"key": "adjType500010013",
+		"en|ch|tc|kr": "Es"
+	},
+	{
+		"id": "500010014",
+		"key": "adjType500010014",
+		"en|ch|tc|kr": "Telapak"
+	},
+	{
+		"id": "500010015",
+		"key": "adjType500010015",
+		"en|ch|tc|kr": "Tombak"
+	},
+	{
+		"id": "500010016",
+		"key": "adjType500010016",
+		"en|ch|tc|kr": "Pedang"
+	},
+	{
+		"id": "500010017",
+		"key": "adjType500010017",
+		"en|ch|tc|kr": "Petir"
+	},
+	{
+		"id": "500010018",
+		"key": "adjType500010018",
+		"en|ch|tc|kr": "Angin"
+	},
+	{
+		"id": "500010019",
+		"key": "adjType500010019",
+		"en|ch|tc|kr": "Kayu"
+	},
+	{
+		"id": "500010020",
+		"key": "adjType500010020",
+		"en|ch|tc|kr": "Kecepatan"
+	},
+	{
+		"id": "500010021",
+		"key": "adjType500010021",
+		"en|ch|tc|kr": "Tangkis(%Maks)"
+	},
+	{
+		"id": "500010022",
+		"key": "adjType500010022",
+		"en|ch|tc|kr": "Tangkis(Dmg)"
+	},
+	{
+		"id": "500010023",
+		"key": "adjType500010023",
+		"en|ch|tc|kr": "Hindar(%)"
+	},
+	{
+		"id": "500010024",
+		"key": "adjType500010024",
+		"en|ch|tc|kr": "Hindar(%Maks)"
+	},
+	{
+		"id": "500010025",
+		"key": "adjType500010025",
+		"en|ch|tc|kr": "Netralkan"
+	},
+	{
+		"id": "500010026",
+		"key": "adjType500010026",
+		"en|ch|tc|kr": "Perisai"
+	},
+	{
+		"id": "500010027",
+		"key": "adjType500010027",
+		"en|ch|tc|kr": "SKrit(%)"
+	},
+	{
+		"id": "500010028",
+		"key": "adjType500010028",
+		"en|ch|tc|kr": "SKrit(%Maks)"
+	},
+	{
+		"id": "500010029",
+		"key": "adjType500010029",
+		"en|ch|tc|kr": "SKrit(%Dmg)"
+	},
+	{
+		"id": "500010030",
+		"key": "adjType500010030",
+		"en|ch|tc|kr": "Jurus(%Dmg)"
+	},
+	{
+		"id": "500010031",
+		"key": "adjType500010031",
+		"en|ch|tc|kr": "Dmg Min"
+	},
+	{
+		"id": "500010032",
+		"key": "adjType500010032",
+		"en|ch|tc|kr": "Curi(HP)"
+	},
+	{
+		"id": "500010033",
+		"key": "adjType500010033",
+		"en|ch|tc|kr": "Curi(MP)"
+	},
+	{
+		"id": "500010034",
+		"key": "adjType500010034",
+		"en|ch|tc|kr": "Curi(SP)"
+	},
+	{
+		"id": "500010035",
+		"key": "adjType500010035",
+		"en|ch|tc|kr": "Bunuh(%)"
+	},
+	{
+		"id": "500010036",
+		"key": "adjType500010036",
+		"en|ch|tc|kr": "Buff Peliharaan(%)"
+	},
+	{
+		"id": "500010037",
+		"key": "adjType500010037",
+		"en|ch|tc|kr": "DP"
+	},
+	{
+		"id": "500010038",
+		"key": "adjType500010038",
+		"en|ch|tc|kr": "Pulihkan DP"
+	},
+	{
+		"id": "500010039",
+		"key": "adjType500010039",
+		"en|ch|tc|kr": "CD Item(%)"
+	},
+	{
+		"id": "500010040",
+		"key": "adjType500010040",
+		"en|ch|tc|kr": "CD Jurus(%)"
+	},
+	{
+		"id": "500010041",
+		"key": "adjType500010041",
+		"en|ch|tc|kr": "Kecepatan Kultivasi(%)"
+	}
+]

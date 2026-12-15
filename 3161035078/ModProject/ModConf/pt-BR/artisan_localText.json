@@ -1,0 +1,432 @@
+[
+	{
+		"id": "-1000014000",
+		"key": "artisan_button",
+		"en|ch|tc|kr": "Dao do Artesão"
+	},
+	{
+		"id": "-1000014001",
+		"key": "artisan_title_window",
+		"en|ch|tc|kr": "Dao do Artesão"
+	},
+	{
+		"id": "-1000014002",
+		"key": "artisan_craft_1",
+		"en|ch|tc|kr": "Alquimia"
+	},
+	{
+		"id": "-1000014003",
+		"key": "artisan_craft_2",
+		"en|ch|tc|kr": "Forja de artefatos"
+	},
+	{
+		"id": "-1000014004",
+		"key": "artisan_craft_3",
+		"en|ch|tc|kr": "Talismãs"
+	},
+	{
+		"id": "-1000014005",
+		"key": "artisan_rank_0",
+		"en|ch|tc|kr": "Novato"
+	},
+	{
+		"id": "-1000014006",
+		"key": "artisan_rank_1",
+		"en|ch|tc|kr": "Aprendiz"
+	},
+	{
+		"id": "-1000014007",
+		"key": "artisan_rank_2",
+		"en|ch|tc|kr": "Artesão"
+	},
+	{
+		"id": "-1000014008",
+		"key": "artisan_rank_3",
+		"en|ch|tc|kr": "Mestre"
+	},
+	{
+		"id": "-1000014009",
+		"key": "artisan_rank_4",
+		"en|ch|tc|kr": "Grão-mestre"
+	},
+	{
+		"id": "-1000014010",
+		"key": "artisan_rank_5",
+		"en|ch|tc|kr": "Santo"
+	},
+	{
+		"id": "-1000014011",
+		"key": "artisan_none",
+		"en|ch|tc|kr": "Nenhum ofício"
+	},
+	{
+		"id": "-1000014012",
+		"key": "artisan_title",
+		"en|ch|tc|kr": "{1} de {0}"
+	},
+	{
+		"id": "-1000014013",
+		"key": "artisan_npc",
+		"en|ch|tc|kr": "Ofício: {0}"
+	},
+	{
+		"id": "-1000014014",
+		"key": "artisan_line",
+		"en|ch|tc|kr": "{0}: {1} - valor {2:#,##0} (nível +{3}), obras-primas {4}"
+	},
+	{
+		"id": "-1000014015",
+		"key": "artisan_exp",
+		"en|ch|tc|kr": "[icon:wuxing] Exp. de ofício {0:#,##0} / {1:#,##0}"
+	},
+	{
+		"id": "-1000014016",
+		"key": "artisan_exam_ready",
+		"en|ch|tc|kr": "Pronto para o exame de {0} ({1:0} %): realizado nas cidades, uma vez por ano"
+	},
+	{
+		"id": "-1000014017",
+		"key": "artisan_exam_button",
+		"en|ch|tc|kr": "Fazer o exame de {0} (taxa {1:#,##0} [icon:zm_lingshi])"
+	},
+	{
+		"id": "-1000014018",
+		"key": "artisan_top",
+		"en|ch|tc|kr": "O nível mais alto do ofício."
+	},
+	{
+		"id": "-1000014019",
+		"key": "artisan_exam_NotReady",
+		"en|ch|tc|kr": "Ainda não está pronto para o exame."
+	},
+	{
+		"id": "-1000014020",
+		"key": "artisan_exam_NotInCity",
+		"en|ch|tc|kr": "Os exames dos ofícios são realizados nas cidades."
+	},
+	{
+		"id": "-1000014021",
+		"key": "artisan_exam_AlreadyThisYear",
+		"en|ch|tc|kr": "Você já fez um exame de {0} este ano."
+	},
+	{
+		"id": "-1000014022",
+		"key": "artisan_exam_NoMoney",
+		"en|ch|tc|kr": "A taxa é de {2:#,##0} pedras espirituais."
+	},
+	{
+		"id": "-1000014023",
+		"key": "artisan_exam_Passed",
+		"en|ch|tc|kr": "Os examinadores se curvam: agora você é {1} de {0}."
+	},
+	{
+		"id": "-1000014024",
+		"key": "artisan_exam_Failed",
+		"en|ch|tc|kr": "Os examinadores balançam a cabeça. Volte no ano que vem."
+	},
+	{
+		"id": "-1000014025",
+		"key": "artisan_masterpieces",
+		"en|ch|tc|kr": "Obras-primas do mundo"
+	},
+	{
+		"id": "-1000014026",
+		"key": "artisan_masterpiece_line",
+		"en|ch|tc|kr": "{0} - feito por {1} ({2})"
+	},
+	{
+		"id": "-1000014027",
+		"key": "artisan_usual",
+		"en|ch|tc|kr": "Itens acima do nível {0} são obras-primas para o seu grau (dois níveis acima: a fornalha pode explodir)."
+	},
+	{
+		"id": "-1000014028",
+		"key": "artisan_help",
+		"en|ch|tc|kr": "Pratique ofícios nas janelas do jogo (alquimia, forja, talismãs, feng shui) ou colete ervas e minérios no mapa: cada item dá exp. de ofício, uma obra-prima dá exp. de cultivo. NPCs encomendam itens; Mestres aceitam aprendizes."
+	},
+	{
+		"id": "-1000014029",
+		"key": "log_artisan_rank",
+		"en|ch|tc|kr": "{0}: agora você é {1}."
+	},
+	{
+		"id": "-1000014030",
+		"key": "log_artisan_masterpiece",
+		"en|ch|tc|kr": "Uma obra-prima: {0} (+{1:#,##0} exp. de cultivo)."
+	},
+	{
+		"id": "-1000014031",
+		"key": "log_npc_artisan_masterpiece",
+		"en|ch|tc|kr": "{0} criou uma obra-prima: {1}."
+	},
+	{
+		"id": "-1000014032",
+		"key": "log_npc_artisan_rank",
+		"en|ch|tc|kr": "{0} passou no exame de {1}: {2}."
+	},
+	{
+		"id": "-1000014033",
+		"key": "log_artisan_accident",
+		"en|ch|tc|kr": "{0}: a fornalha explodiu ({1:#,##0} de HP e {2} meses de vida perdidos)."
+	},
+	{
+		"id": "-1000014034",
+		"key": "artisan_craft_4",
+		"en|ch|tc|kr": "Feng shui"
+	},
+	{
+		"id": "-1000014035",
+		"key": "artisan_essence",
+		"en|ch|tc|kr": "[icon:daodian] Essência do ofício {0:#,##0} ({1} / {2} passos para retornar à simplicidade)"
+	},
+	{
+		"id": "-1000014036",
+		"key": "artisan_essence_bonus",
+		"en|ch|tc|kr": "[icon:gongji] Essência dos ofícios: ataque, defesa e HP máx. +{0} %"
+	},
+	{
+		"id": "-1000014037",
+		"key": "artisan_returned",
+		"en|ch|tc|kr": "[icon:daodian] Retornou à simplicidade: {0} (um destino cada)"
+	},
+	{
+		"id": "-1000014038",
+		"key": "artisan_return",
+		"en|ch|tc|kr": "As mãos param. Por anos, cada obra de {0} foi uma luta de fogo e vontade; agora ela se faz sozinha, simples como a água. Você retornou à simplicidade."
+	},
+	{
+		"id": "-1000014039",
+		"key": "log_artisan_return",
+		"en|ch|tc|kr": "{0}: você retornou à simplicidade (um destino)."
+	},
+	{
+		"id": "-1000014040",
+		"key": "log_npc_artisan_return",
+		"en|ch|tc|kr": "{0} retornou à simplicidade em {1}."
+	},
+	{
+		"id": "-1000014041",
+		"key": "artisan_sell",
+		"en|ch|tc|kr": "[icon:zm_lingshi] Seu título aumenta seu preço de venda nos mercados: +{0:0} %"
+	},
+	{
+		"id": "-1000014042",
+		"key": "artisan_commission_line",
+		"en|ch|tc|kr": "Encomenda de {0}: {1}, nível {2}+ por {3:#,##0} [icon:zm_lingshi] ({4} meses restantes)"
+	},
+	{
+		"id": "-1000014043",
+		"key": "artisan_deliver",
+		"en|ch|tc|kr": "Entregar"
+	},
+	{
+		"id": "-1000014044",
+		"key": "artisan_no_item",
+		"en|ch|tc|kr": "Você não tem nenhum item desse ofício e nível feito por você mesmo."
+	},
+	{
+		"id": "-1000014045",
+		"key": "artisan_apprentice_line",
+		"en|ch|tc|kr": "Aprendiz {0} ({1}: {2})"
+	},
+	{
+		"id": "-1000014046",
+		"key": "artisan_dismiss",
+		"en|ch|tc|kr": "Dispensar"
+	},
+	{
+		"id": "-1000014047",
+		"key": "artisan_take_apprentice",
+		"en|ch|tc|kr": "Aceitar um aprendiz"
+	},
+	{
+		"id": "-1000014048",
+		"key": "artisan_no_apprentice",
+		"en|ch|tc|kr": "Ninguém por perto quer aprender com você."
+	},
+	{
+		"id": "-1000014049",
+		"key": "log_artisan_commission",
+		"en|ch|tc|kr": "{0} encomenda {1} de nível {2} por {3:#,##0} pedras espirituais."
+	},
+	{
+		"id": "-1000014050",
+		"key": "log_artisan_commission_late",
+		"en|ch|tc|kr": "A encomenda de {0} expirou; a pessoa ficou decepcionada."
+	},
+	{
+		"id": "-1000014051",
+		"key": "log_artisan_delivered",
+		"en|ch|tc|kr": "Entregue a {0}: {1:#,##0} pedras espirituais."
+	},
+	{
+		"id": "-1000014052",
+		"key": "log_artisan_apprentice",
+		"en|ch|tc|kr": "{0} se tornou seu aprendiz em {1}."
+	},
+	{
+		"id": "-1000014053",
+		"key": "log_artisan_apprentice_gift",
+		"en|ch|tc|kr": "Seu aprendiz {0} trouxe {1}."
+	},
+	{
+		"id": "-1000014054",
+		"key": "artisan_craft_5",
+		"en|ch|tc|kr": "Ervas"
+	},
+	{
+		"id": "-1000014055",
+		"key": "artisan_craft_6",
+		"en|ch|tc|kr": "Mineração"
+	},
+	{
+		"id": "-1000014056",
+		"key": "artisan420201001",
+		"en|ch|tc|kr": "Retorno à Simplicidade: Alquimia"
+	},
+	{
+		"id": "-1000014057",
+		"key": "artisan420201001desc",
+		"en|ch|tc|kr": "Alquimia retornou à simplicidade: +50 alquimia, +15% ATQ, +15% DEF, +15% HP máx., +3 Sorte"
+	},
+	{
+		"id": "-1000014058",
+		"key": "artisan420201002",
+		"en|ch|tc|kr": "Retorno à Simplicidade: Forja de artefatos"
+	},
+	{
+		"id": "-1000014059",
+		"key": "artisan420201002desc",
+		"en|ch|tc|kr": "Forja de artefatos retornou à simplicidade: +50 forja de artefatos, +15% ATQ, +15% DEF, +15% HP máx., +3 Sorte"
+	},
+	{
+		"id": "-1000014060",
+		"key": "artisan420201003",
+		"en|ch|tc|kr": "Retorno à Simplicidade: Talismãs"
+	},
+	{
+		"id": "-1000014061",
+		"key": "artisan420201003desc",
+		"en|ch|tc|kr": "Talismãs retornaram à simplicidade: +50 talismãs, +15% ATQ, +15% DEF, +15% HP máx., +3 Sorte"
+	},
+	{
+		"id": "-1000014062",
+		"key": "artisan420201004",
+		"en|ch|tc|kr": "Retorno à Simplicidade: Feng shui"
+	},
+	{
+		"id": "-1000014063",
+		"key": "artisan420201004desc",
+		"en|ch|tc|kr": "Feng shui retornou à simplicidade: +50 feng shui, +15% ATQ, +15% DEF, +15% HP máx., +3 Sorte"
+	},
+	{
+		"id": "-1000014064",
+		"key": "artisan420201005",
+		"en|ch|tc|kr": "Retorno à Simplicidade: Ervas"
+	},
+	{
+		"id": "-1000014065",
+		"key": "artisan420201005desc",
+		"en|ch|tc|kr": "Ervas retornaram à simplicidade: +50 ervas, +15% ATQ, +15% DEF, +15% HP máx., +3 Sorte"
+	},
+	{
+		"id": "-1000014066",
+		"key": "artisan420201006",
+		"en|ch|tc|kr": "Retorno à Simplicidade: Mineração"
+	},
+	{
+		"id": "-1000014067",
+		"key": "artisan420201006desc",
+		"en|ch|tc|kr": "Mineração retornou à simplicidade: +50 mineração, +15% ATQ, +15% DEF, +15% HP máx., +3 Sorte"
+	},
+	{
+		"id": "-1000014068",
+		"key": "artisan_spot_mine",
+		"en|ch|tc|kr": "Veio de minério"
+	},
+	{
+		"id": "-1000014074",
+		"key": "secl_name_MineVein",
+		"en|ch|tc|kr": "Veio de minério"
+	},
+	{
+		"id": "-1000014069",
+		"key": "artisan_spot_herb",
+		"en|ch|tc|kr": "Vale das ervas"
+	},
+	{
+		"id": "-1000014075",
+		"key": "secl_name_HerbValley",
+		"en|ch|tc|kr": "Vale das ervas"
+	},
+	{
+		"id": "-1000014070",
+		"key": "artisan_spot_o",
+		"en|ch|tc|kr": "Ficar {0} ano(s) (cerca de {1} itens)"
+	},
+	{
+		"id": "-1000014071",
+		"key": "artisan_spot_no",
+		"en|ch|tc|kr": "Seguir caminho"
+	},
+	{
+		"id": "-1000014072",
+		"key": "artisan_spot_mine_text",
+		"en|ch|tc|kr": "A rocha aqui cintila: um rico veio de minério da área {0}. Um cultivador poderia ficar por anos, extrair os minérios e aprender os caminhos da terra. (Vida restante: {1} anos)"
+	},
+	{
+		"id": "-1000014073",
+		"key": "artisan_spot_herb_text",
+		"en|ch|tc|kr": "Um vale abrigado da área {0}, com solo escuro e cheio de espírito: ervas cresceriam bem aqui. Um cultivador poderia ficar por anos, plantando e cuidando delas. (Vida restante: {1} anos)"
+	},
+	{
+		"id": "-1000014076",
+		"key": "secl_res_MineVein",
+		"en|ch|tc|kr": "Os anos no veio renderam {0} minérios: {1}. Mineração +{2:#,##0} exp."
+	},
+	{
+		"id": "-1000014077",
+		"key": "secl_res_HerbValley",
+		"en|ch|tc|kr": "A colheita do vale: {0} ervas: {1}. Ervas +{2:#,##0} exp."
+	},
+	{
+		"id": "-1000014078",
+		"key": "log_artisan_spot",
+		"en|ch|tc|kr": "{0}: {1} itens, +{2:#,##0} exp. de ofício."
+	},
+	{
+		"id": "-1000014079",
+		"key": "artisan_card_rank",
+		"en|ch|tc|kr": "[icon:jineng] {0} · [icon:wuxing] valor {1:#,##0} (nível +{2}) · [icon:shanghaiweili] obras-primas {3}"
+	},
+	{
+		"id": "-1000014080",
+		"key": "artisan_section_commissions",
+		"en|ch|tc|kr": "Encomendas"
+	},
+	{
+		"id": "-1000014081",
+		"key": "artisan_section_apprentices",
+		"en|ch|tc|kr": "Aprendizes"
+	},
+	{
+		"id": "-1000014082",
+		"key": "artisan_take_apprentice_n",
+		"en|ch|tc|kr": "Aceitar um aprendiz ({0} / {1})"
+	},
+	{
+		"id": "-1000014083",
+		"key": "artisan_hint_apprentice",
+		"en|ch|tc|kr": "Aprendizes: a partir de {0}"
+	},
+	{
+		"id": "-1000014084",
+		"key": "artisan_hint_apprentice_full",
+		"en|ch|tc|kr": "Aprendizes: {0} / {1}"
+	},
+	{
+		"id": "-1000014085",
+		"key": "artisan_hint_essence",
+		"en|ch|tc|kr": "Essência do ofício: uma vez {0}"
+	}
+]

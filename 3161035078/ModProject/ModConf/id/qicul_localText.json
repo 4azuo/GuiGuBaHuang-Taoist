@@ -1,0 +1,267 @@
+[
+	{
+		"id": "480010101",
+		"key": "qicul480010101",
+		"en|ch|tc|kr": "Pergi"
+	},
+	{
+		"id": "-1000020027",
+		"key": "qi_give_o4",
+		"en|ch|tc|kr": "Tidak sekarang"
+	},
+	{
+		"id": "484410100",
+		"key": "item_name484410100",
+		"en|ch|tc|kr": "Qi"
+	},
+	{
+		"id": "480010100",
+		"key": "qicul480010100",
+		"en|ch|tc|kr": "Arus hangat mengalir dari telapaknya ke meridianku, berputar sekali, dua kali… lalu mengendap jauh di dantianku."
+	},
+	{
+		"id": "480010102",
+		"key": "qicul480010102",
+		"en|ch|tc|kr": "Qi ini belum sepenuhnya milikku, tetapi seiring waktu akan kujadikan milikku."
+	},
+	{
+		"id": "480010103",
+		"key": "qicul480010103",
+		"en|ch|tc|kr": "Berterima kasih dan mantapkan napas"
+	},
+	{
+		"id": "480010104",
+		"key": "qicul480010104",
+		"en|ch|tc|kr": "Fokus pada aliran Qi"
+	},
+	{
+		"id": "-1000020000",
+		"key": "qi_master_weak",
+		"en|ch|tc|kr": "{0} meletakkan telapak di punggungmu, lalu berhenti. Wajahnya pucat: Qi-nya sendiri menipis. \"Bukan apa-apa... diamlah.\""
+	},
+	{
+		"id": "-1000020001",
+		"key": "qi_master_insists",
+		"en|ch|tc|kr": "{0} terkuras, meridiannya hampir kosong, tetapi ia tak mau berhenti: \"Seorang guru memberi apa yang dimilikinya. Terimalah.\" Melakukannya bisa melumpuhkannya untuk waktu lama."
+	},
+	{
+		"id": "-1000020002",
+		"key": "qi_master_accept",
+		"en|ch|tc|kr": "Terima Qi-nya"
+	},
+	{
+		"id": "-1000020003",
+		"key": "qi_master_decline",
+		"en|ch|tc|kr": "Tolak: istirahatlah dulu, guru"
+	},
+	{
+		"id": "-1000020004",
+		"key": "qi_master_stop",
+		"en|ch|tc|kr": "Hentikan dia, apa pun caranya"
+	},
+	{
+		"id": "-1000020005",
+		"key": "qi_scheme_sensed",
+		"en|ch|tc|kr": "Saat Qi {0} menyentuh meridianmu, indra rohmu bergejolak: arus itu tidak mengalir masuk, melainkan menarik. Ini bukan hadiah."
+	},
+	{
+		"id": "-1000020006",
+		"key": "qi_scheme_o1",
+		"en|ch|tc|kr": "Putuskan aliran seketika"
+	},
+	{
+		"id": "-1000020007",
+		"key": "qi_scheme_o2",
+		"en|ch|tc|kr": "Balikkan arus kepadanya"
+	},
+	{
+		"id": "-1000020008",
+		"key": "qi_scheme_o3",
+		"en|ch|tc|kr": "Putus hubungan dengan guru ini"
+	},
+	{
+		"id": "-1000020009",
+		"key": "qi_cut",
+		"en|ch|tc|kr": "Kamu merenggut meridianmu dari telapak {0}. Tak satu pun dari kalian berkata apa-apa; tak ada yang akan sama lagi."
+	},
+	{
+		"id": "-1000020010",
+		"key": "qi_cut_npc",
+		"en|ch|tc|kr": "Di tengah jalan, {0} mulai menyedot lebih banyak daripada yang kamu beri. Indra rohmu memperingatkan tepat waktu dan kamu menarik diri."
+	},
+	{
+		"id": "-1000020011",
+		"key": "qi_turned",
+		"en|ch|tc|kr": "Kamu mencengkeram arus itu dan membaliknya: {1:#,##0} Qi mengalir dari {0} kepadamu. Matanya menyala penuh kebencian."
+	},
+	{
+		"id": "-1000020012",
+		"key": "qi_turn_failed",
+		"en|ch|tc|kr": "Kamu mencoba membalikkan arus, tetapi {0} lebih kuat: {1:#,##0} Qi-mu tercabut."
+	},
+	{
+		"id": "-1000020013",
+		"key": "qi_left_master",
+		"en|ch|tc|kr": "Kamu berdiri, membungkuk sekali, dan pergi. {0} bukan lagi gurumu."
+	},
+	{
+		"id": "-1000020014",
+		"key": "qi_siphoned",
+		"en|ch|tc|kr": "Ada yang salah. Saat {0} mengangkat telapaknya, kamu lebih lemah, bukan lebih kuat: {1:#,##0} Qi-mu hilang."
+	},
+	{
+		"id": "-1000020015",
+		"key": "qi_tainted",
+		"en|ch|tc|kr": "Qi {0} mengendap dalam dirimu ({1:#,##0}), berat dan dingin. Di malam hari kamu mendengar suara yang bukan milikmu."
+	},
+	{
+		"id": "-1000020016",
+		"key": "qi_src_taint",
+		"en|ch|tc|kr": "Qi yang tercemar"
+	},
+	{
+		"id": "-1000020017",
+		"key": "qi_received",
+		"en|ch|tc|kr": "{0} menerima {1:#,##0} Qi."
+	},
+	{
+		"id": "-1000020018",
+		"key": "qi_msg_strain",
+		"en|ch|tc|kr": "{0} terkuras oleh usahanya dan kehilangan banyak kekuatan."
+	},
+	{
+		"id": "-1000020019",
+		"key": "qi_msg_injury",
+		"en|ch|tc|kr": "{0} ambruk: ia memberi lebih dari yang dimilikinya dan terluka parah."
+	},
+	{
+		"id": "-1000020020",
+		"key": "qi_msg_backfire",
+		"en|ch|tc|kr": "Qi tidak meresap ke {0}: ia mencambuk meridian dan sebagian besar hilang."
+	},
+	{
+		"id": "-1000020021",
+		"key": "qi_msg_empower",
+		"en|ch|tc|kr": "Pemberdayaan: Qi membuka lebar meridian {0} dan mengendap jauh lebih dalam dari yang diharapkan."
+	},
+	{
+		"id": "-1000020022",
+		"key": "qi_give_ask",
+		"en|ch|tc|kr": "Kamu duduk berhadapan dengan {0}. Qi-mu: {1:#,##0}. {2}Berapa banyak yang kamu salurkan?"
+	},
+	{
+		"id": "-1000020023",
+		"key": "qi_give_low",
+		"en|ch|tc|kr": "Cadanganmu sendiri menipis: memberi akan merugikanmu. "
+	},
+	{
+		"id": "-1000020024",
+		"key": "qi_give_o1",
+		"en|ch|tc|kr": "Sedikit (5%)"
+	},
+	{
+		"id": "-1000020025",
+		"key": "qi_give_o2",
+		"en|ch|tc|kr": "Seperti biasa (10%)"
+	},
+	{
+		"id": "-1000020026",
+		"key": "qi_give_o3",
+		"en|ch|tc|kr": "Semampuku (25%, akan sakit)"
+	},
+	{
+		"id": "-1000020028",
+		"key": "log_qi_normal",
+		"en|ch|tc|kr": "{0} menyalurkan Qi kepada {1} ({2:#,##0})."
+	},
+	{
+		"id": "-1000020029",
+		"key": "log_qi_empower",
+		"en|ch|tc|kr": "{0} memberdayakan {1}: Qi mengendap dalam ({2:#,##0})."
+	},
+	{
+		"id": "-1000020030",
+		"key": "log_qi_backfire",
+		"en|ch|tc|kr": "Qi {0} berbalik di dalam {1}: sebagian besar hilang ({2:#,##0} tersisa)."
+	},
+	{
+		"id": "-1000020031",
+		"key": "log_qi_strain",
+		"en|ch|tc|kr": "{0} memaksakan diri menyalurkan Qi kepada {1}."
+	},
+	{
+		"id": "-1000020032",
+		"key": "log_qi_injury",
+		"en|ch|tc|kr": "{0} terluka parah saat menyalurkan Qi kepada {1}."
+	},
+	{
+		"id": "-1000020033",
+		"key": "log_qi_spared",
+		"en|ch|tc|kr": "Kamu mencegah {0} dari transfer Qi yang tak sanggup ia tanggung; ia terharu."
+	},
+	{
+		"id": "-1000020034",
+		"key": "log_qi_siphon",
+		"en|ch|tc|kr": "{0} menyedot {2:#,##0} Qi dari {1} dengan kedok transfer."
+	},
+	{
+		"id": "-1000020035",
+		"key": "log_qi_taint",
+		"en|ch|tc|kr": "{0} menyalurkan Qi tercemar kepada {1} ({2:#,##0}): benih iblis hati."
+	},
+	{
+		"id": "-1000020036",
+		"key": "log_qi_cut",
+		"en|ch|tc|kr": "Kamu merasakan muslihat {0} dan memutus aliran Qi."
+	},
+	{
+		"id": "-1000020037",
+		"key": "log_qi_turned",
+		"en|ch|tc|kr": "Kamu membalikkan muslihat {0} kepadanya dan mengambil {1:#,##0} Qi."
+	},
+	{
+		"id": "-1000020038",
+		"key": "log_qi_turn_failed",
+		"en|ch|tc|kr": "Kamu mencoba membalikkan muslihat {0} dan kehilangan {1:#,##0} Qi."
+	},
+	{
+		"id": "-1000020039",
+		"key": "log_qi_left_master",
+		"en|ch|tc|kr": "Kamu memutus hubungan dengan gurumu {0}."
+	},
+	{
+		"id": "-1000020040",
+		"key": "log_qi_npc_normal",
+		"en|ch|tc|kr": "{0} menyalurkan Qi kepada muridnya {1}."
+	},
+	{
+		"id": "-1000020041",
+		"key": "log_qi_npc_empower",
+		"en|ch|tc|kr": "{0} memberdayakan muridnya {1}."
+	},
+	{
+		"id": "-1000020042",
+		"key": "log_qi_npc_strain",
+		"en|ch|tc|kr": "{0} memaksakan diri menyalurkan Qi kepada muridnya {1}."
+	},
+	{
+		"id": "-1000020043",
+		"key": "log_qi_npc_injury",
+		"en|ch|tc|kr": "{0} terluka parah saat menyalurkan Qi terakhirnya kepada muridnya {1}."
+	},
+	{
+		"id": "-1000020044",
+		"key": "log_qi_npc_backfire",
+		"en|ch|tc|kr": "Qi yang disalurkan {0} kepada muridnya {1} berbalik."
+	},
+	{
+		"id": "-1000020045",
+		"key": "log_qi_npc_siphon",
+		"en|ch|tc|kr": "{0} menyedot muridnya sendiri {1} dengan kedok transfer."
+	},
+	{
+		"id": "-1000020046",
+		"key": "log_qi_npc_taint",
+		"en|ch|tc|kr": "{0} menanam iblis hati pada muridnya {1} dengan Qi yang tercemar."
+	}
+]

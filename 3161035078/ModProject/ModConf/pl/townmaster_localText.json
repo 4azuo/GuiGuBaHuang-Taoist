@@ -1,0 +1,57 @@
+[
+	{
+		"id": "420041111",
+		"key": "townmaster420041111",
+		"en|ch|tc|kr": "Władca Miasta"
+	},
+	{
+		"id": "420041110",
+		"key": "townmaster420041110desc",
+		"en|ch|tc|kr": "Miejsce w radzie miasta (jego władca lub jeden ze strażników). Członkowie rady dbają o bezpieczeństwo miasta i ustalają podatki; przebywając w swoim mieście, co miesiąc są w pełni leczeni, a co roku otrzymują pensję z budżetu miasta."
+	},
+	{
+		"id": "420041112",
+		"key": "townmaster420041112",
+		"en|ch|tc|kr": "Strażnik Miasta"
+	},
+	{
+		"id": "420041113",
+		"key": "townmaster420041113drama",
+		"en|ch|tc|kr": "Starsi kłaniają się i wręczają pieczęć miasta. Od dziś mury, targi i każda dusza za nimi są twoją odpowiedzialnością."
+	},
+	{
+		"id": "420041114",
+		"key": "townmaster420041114drama",
+		"en|ch|tc|kr": "Przybywa posłaniec z zapieczętowanym listem: Władca Miasta {0} usłyszał o twojej sile i prosi, byś został jednym ze strażników miasta."
+	},
+	{
+		"id": "420041115",
+		"key": "townmaster420041114dramaOpt1",
+		"en|ch|tc|kr": "Przyjmij stanowisko"
+	},
+	{
+		"id": "420041116",
+		"key": "townmaster420041114dramaOpt2",
+		"en|ch|tc|kr": "Grzecznie odmów"
+	},
+	{
+		"id": "420041117",
+		"key": "townmaster420041117",
+		"en|ch|tc|kr": "Miasto: {0} & Władca: {1}"
+	},
+	{
+		"id": "420041118",
+		"key": "townmaster420041118",
+		"en|ch|tc|kr": "Budżet: {0:#,##0} [icon:zm_lingshi]"
+	},
+	{
+		"id": "420041119",
+		"key": "townmaster420041119",
+		"en|ch|tc|kr": "Pensja: {0:#,##0} [icon:zm_lingshi]/rok"
+	},
+	{
+		"id": "420041150",
+		"key": "townmaster420041120",
+		"en|ch|tc|kr": "Przyjmij pieczęć"
+	}
+]

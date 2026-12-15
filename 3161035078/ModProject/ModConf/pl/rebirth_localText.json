@@ -1,0 +1,237 @@
+[
+	{
+		"id": "420103001",
+		"key": "rebirth420101001desc",
+		"en|ch|tc|kr": "+5% maks. HP"
+	},
+	{
+		"id": "420103002",
+		"key": "rebirth420101002desc",
+		"en|ch|tc|kr": "+10% maks. HP"
+	},
+	{
+		"id": "420103003",
+		"key": "rebirth420101003desc",
+		"en|ch|tc|kr": "+15% maks. HP"
+	},
+	{
+		"id": "420103004",
+		"key": "rebirth420101004desc",
+		"en|ch|tc|kr": "+20% maks. HP"
+	},
+	{
+		"id": "420103005",
+		"key": "rebirth420101005desc",
+		"en|ch|tc|kr": "+25% maks. HP"
+	},
+	{
+		"id": "420103006",
+		"key": "rebirth420101006desc",
+		"en|ch|tc|kr": "+30% maks. HP"
+	},
+	{
+		"id": "420103007",
+		"key": "rebirth420101007desc",
+		"en|ch|tc|kr": "+35% maks. HP"
+	},
+	{
+		"id": "420103008",
+		"key": "rebirth420101008desc",
+		"en|ch|tc|kr": "+40% maks. HP"
+	},
+	{
+		"id": "420103009",
+		"key": "rebirth420101009desc",
+		"en|ch|tc|kr": "+45% maks. HP"
+	},
+	{
+		"id": "420103010",
+		"key": "rebirth420101010desc",
+		"en|ch|tc|kr": "+50% maks. HP"
+	},
+	{
+		"id": "420102001",
+		"key": "rebirth420101001",
+		"en|ch|tc|kr": "Drugie Życie"
+	},
+	{
+		"id": "420102002",
+		"key": "rebirth420101002",
+		"en|ch|tc|kr": "Dawna Mądrość"
+	},
+	{
+		"id": "420102003",
+		"key": "rebirth420101003",
+		"en|ch|tc|kr": "Stara Dusza"
+	},
+	{
+		"id": "420102004",
+		"key": "rebirth420101004",
+		"en|ch|tc|kr": "Wędrowiec Koła"
+	},
+	{
+		"id": "420102005",
+		"key": "rebirth420101005",
+		"en|ch|tc|kr": "Ciało Nirwany"
+	},
+	{
+		"id": "420102006",
+		"key": "rebirth420101006",
+		"en|ch|tc|kr": "Ciało Feniksa"
+	},
+	{
+		"id": "420102007",
+		"key": "rebirth420101007",
+		"en|ch|tc|kr": "Miriada Żywotów"
+	},
+	{
+		"id": "420102008",
+		"key": "rebirth420101008",
+		"en|ch|tc|kr": "Łamacz Samsary"
+	},
+	{
+		"id": "420102009",
+		"key": "rebirth420101009",
+		"en|ch|tc|kr": "Nieśmiertelna Dusza"
+	},
+	{
+		"id": "420102010",
+		"key": "rebirth420101010",
+		"en|ch|tc|kr": "Wieczny"
+	},
+	{
+		"id": "420109999",
+		"key": "rebirth420109999dialog",
+		"en|ch|tc|kr": "Pod kwiatami brzoskwini znów otwieram oczy. Ciało mam młode, kultywacja przepadła — a jednak wspomnienia całego życia pozostały. Tym razem wiem, które drogi prowadzą donikąd."
+	},
+	{
+		"id": "420103100",
+		"key": "rebirth420103100",
+		"en|ch|tc|kr": "Musisz opuścić sektę!"
+	},
+	{
+		"id": "420103101",
+		"key": "rebirth420103101",
+		"en|ch|tc|kr": "Reputacja zostanie wyzerowana!"
+	},
+	{
+		"id": "420103102",
+		"key": "rebirth420103102",
+		"en|ch|tc|kr": "Odrodzenie"
+	},
+	{
+		"id": "420103103",
+		"key": "rebirth420103103",
+		"en|ch|tc|kr": "Ta mechanika wyzeruje poziom postaci, dośw. i reputację.\nGdy wrócisz do tego samego poziomu, twoja postać będzie silniejsza."
+	},
+	{
+		"id": "420109998",
+		"key": "rebirth420109998",
+		"en|ch|tc|kr": "Zacznij od nowa"
+	},
+	{
+		"id": "420103104",
+		"key": "rebirth_off",
+		"en|ch|tc|kr": "Odrodzenie jest wyłączone (ustawienia S&M)."
+	},
+	{
+		"id": "420103105",
+		"key": "rebirth_need_grade",
+		"en|ch|tc|kr": "Twój stopień musi być wyższy niż stopień ostatniego odrodzenia ({0})."
+	},
+	{
+		"id": "420103106",
+		"key": "rebirth_need_town",
+		"en|ch|tc|kr": "Odrodzenia dokonuje się w mieście obszaru {1} lub wyższego (powyżej ostatniego odrodzenia, {0}, i co najmniej twojego stopnia)."
+	},
+	{
+		"id": "420103107",
+		"key": "rebirth_button",
+		"en|ch|tc|kr": "Odrodzenie {0}"
+	},
+	{
+		"id": "420103108",
+		"key": "rebirth_help_now",
+		"en|ch|tc|kr": "Odrodzenia: {0}, ostatnie w królestwie {1}, królestwa wszystkich odrodzeń: {2}"
+	},
+	{
+		"id": "420103109",
+		"key": "rebirth_help_cond",
+		"en|ch|tc|kr": "Warunki"
+	},
+	{
+		"id": "420103110",
+		"key": "rebirth_help_c_on",
+		"en|ch|tc|kr": "Odrodzenie włączone (ustawienia S&M)"
+	},
+	{
+		"id": "420103111",
+		"key": "rebirth_help_c_grade",
+		"en|ch|tc|kr": "Królestwo {0} lub wyższe (powyżej ostatniego odrodzenia)"
+	},
+	{
+		"id": "420103112",
+		"key": "rebirth_help_c_town",
+		"en|ch|tc|kr": "W mieście obszaru {0} lub wyższego (powyżej ostatniego odrodzenia i co najmniej twojego królestwa)"
+	},
+	{
+		"id": "420103113",
+		"key": "rebirth_help_c_sect",
+		"en|ch|tc|kr": "Nie w sekcie"
+	},
+	{
+		"id": "420103114",
+		"key": "rebirth_help_gain",
+		"en|ch|tc|kr": "Zyski"
+	},
+	{
+		"id": "420103115",
+		"key": "rebirth_help_g1",
+		"en|ch|tc|kr": "Przeznaczenie odrodzenia za każdym razem, +5% maks. HP na poziom (do 10)"
+	},
+	{
+		"id": "420103116",
+		"key": "rebirth_help_g2",
+		"en|ch|tc|kr": "Zachowujesz sztuki, przedmioty, podstawy i właściwości: w tym samym królestwie znów jesteś silniejszy"
+	},
+	{
+		"id": "420103117",
+		"key": "rebirth_help_g3",
+		"en|ch|tc|kr": "Minimalne obrażenia i premie rafinacji DP / SP rosną z królestwami wszystkich odrodzeń (teraz +{0})"
+	},
+	{
+		"id": "420103118",
+		"key": "rebirth_help_cost",
+		"en|ch|tc|kr": "Koszty"
+	},
+	{
+		"id": "420103119",
+		"key": "rebirth_help_x1",
+		"en|ch|tc|kr": "Królestwo i doświadczenie wracają do początku, reputacja 0"
+	},
+	{
+		"id": "420103120",
+		"key": "rebirth_help_x2",
+		"en|ch|tc|kr": "Potwory silniejsze: teraz +{0}% ataku, obrony i HP (królestwa wszystkich odrodzeń x {1}% x trudność)"
+	},
+	{
+		"id": "420103121",
+		"key": "rebirth_help_x3",
+		"en|ch|tc|kr": "Opuszczasz sektę; naprawa artefaktów kosztuje więcej"
+	},
+	{
+		"id": "420103122",
+		"key": "rebirth_help_levels",
+		"en|ch|tc|kr": "Przeznaczenia odrodzenia"
+	},
+	{
+		"id": "420103123",
+		"key": "rebirth_help_ready",
+		"en|ch|tc|kr": "Gotowy do odrodzenia"
+	},
+	{
+		"id": "420103124",
+		"key": "rebirth_help_notready",
+		"en|ch|tc|kr": "Warunki niespełnione"
+	}
+]

@@ -1,0 +1,52 @@
+[
+	{
+		"id": "500030000",
+		"key": "building500030000",
+		"en|ch|tc|kr": "Şehir Işınlanma"
+	},
+	{
+		"id": "500030001",
+		"key": "building500030001",
+		"en|ch|tc|kr": "Şehir Müzayedesi"
+	},
+	{
+		"id": "500030002",
+		"key": "building500030002",
+		"en|ch|tc|kr": "Şehir Atölyesi"
+	},
+	{
+		"id": "500030003",
+		"key": "building500030003",
+		"en|ch|tc|kr": "Şehir Kitapçısı"
+	},
+	{
+		"id": "500030004",
+		"key": "building500030004",
+		"en|ch|tc|kr": "Şehir Terzisi"
+	},
+	{
+		"id": "500030005",
+		"key": "building500030005",
+		"en|ch|tc|kr": "Şehir Ödülleri"
+	},
+	{
+		"id": "500030006",
+		"key": "building500030006",
+		"en|ch|tc|kr": "Tarikat Antrenman Salonu"
+	},
+	{
+		"id": "500030007",
+		"key": "building500030007",
+		"en|ch|tc|kr": "Tarikat Işınlanma"
+	},
+	{
+		"id": "500030008",
+		"key": "building500030008",
+		"en|ch|tc|kr": "Tarikat Deposu"
+	},
+	{
+		"id": "500030009",
+		"key": "building500030009",
+		"en|ch|tc|kr": "Şehir Deposu"
+	}
+]

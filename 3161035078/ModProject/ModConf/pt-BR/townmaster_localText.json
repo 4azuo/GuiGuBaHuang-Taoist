@@ -1,0 +1,57 @@
+[
+	{
+		"id": "420041111",
+		"key": "townmaster420041111",
+		"en|ch|tc|kr": "Senhor da Cidade"
+	},
+	{
+		"id": "420041110",
+		"key": "townmaster420041110desc",
+		"en|ch|tc|kr": "Um assento no conselho de uma cidade (seu senhor ou um de seus guardiões). Os membros do conselho mantêm a cidade segura e definem seus impostos; enquanto estão na cidade, são totalmente curados todo mês, e todo ano recebem um salário do orçamento da cidade."
+	},
+	{
+		"id": "420041112",
+		"key": "townmaster420041112",
+		"en|ch|tc|kr": "Guardião da Cidade"
+	},
+	{
+		"id": "420041113",
+		"key": "townmaster420041113drama",
+		"en|ch|tc|kr": "Os anciãos se curvam e apresentam o selo da cidade. A partir de hoje, as muralhas, os mercados e cada alma dentro deles são sua responsabilidade."
+	},
+	{
+		"id": "420041114",
+		"key": "townmaster420041114drama",
+		"en|ch|tc|kr": "Um mensageiro chega com uma carta lacrada: o Senhor da Cidade de {0} ouviu falar da sua força e pede que você se torne um dos guardiões da cidade."
+	},
+	{
+		"id": "420041115",
+		"key": "townmaster420041114dramaOpt1",
+		"en|ch|tc|kr": "Aceitar o posto"
+	},
+	{
+		"id": "420041116",
+		"key": "townmaster420041114dramaOpt2",
+		"en|ch|tc|kr": "Recusar educadamente"
+	},
+	{
+		"id": "420041117",
+		"key": "townmaster420041117",
+		"en|ch|tc|kr": "Cidade: {0} & Senhor: {1}"
+	},
+	{
+		"id": "420041118",
+		"key": "townmaster420041118",
+		"en|ch|tc|kr": "Orçamento: {0:#,##0} [icon:zm_lingshi]"
+	},
+	{
+		"id": "420041119",
+		"key": "townmaster420041119",
+		"en|ch|tc|kr": "Salário: {0:#,##0} [icon:zm_lingshi]/ano"
+	},
+	{
+		"id": "420041150",
+		"key": "townmaster420041120",
+		"en|ch|tc|kr": "Aceitar o selo"
+	}
+]

@@ -1,0 +1,102 @@
+[
+	{
+		"id": "-1000003007",
+		"key": "setting007",
+		"en|ch|tc|kr": "Tidak ada"
+	},
+	{
+		"id": "-1000003020",
+		"key": "setting_stories",
+		"en|ch|tc|kr": "Kisah"
+	},
+	{
+		"id": "-1000003000",
+		"key": "setting000",
+		"en|ch|tc|kr": "Pengaturan Taoist"
+	},
+	{
+		"id": "-1000003001",
+		"key": "setting001",
+		"en|ch|tc|kr": "Berlaku pada event berikutnya."
+	},
+	{
+		"id": "-1000003002",
+		"key": "setting002",
+		"en|ch|tc|kr": "Sembunyikan Pengali Kerusakan"
+	},
+	{
+		"id": "-1000003003",
+		"key": "setting003",
+		"en|ch|tc|kr": "Sembunyikan Exception"
+	},
+	{
+		"id": "-1000003004",
+		"key": "setting004",
+		"en|ch|tc|kr": "(Aktifkan jika ingin melaporkan bug)"
+	},
+	{
+		"id": "-1000003005",
+		"key": "setting005",
+		"en|ch|tc|kr": "Tombol pintas artefak dewa"
+	},
+	{
+		"id": "-1000003006",
+		"key": "setting006",
+		"en|ch|tc|kr": "Klik sebuah baris, lalu tekan tombol (Esc membatalkan, Backspace menghapus). Peta: membuka jendela artefak; pertempuran: memakai keahliannya. Tombol artefak bawaan game tetap berfungsi."
+	},
+	{
+		"id": "-1000003008",
+		"key": "setting008",
+		"en|ch|tc|kr": "{0} sudah dipakai oleh tombol bawaan game. Pilih tombol lain."
+	},
+	{
+		"id": "-1000003010",
+		"key": "setting010",
+		"en|ch|tc|kr": "Tampilan"
+	},
+	{
+		"id": "-1000003011",
+		"key": "setting011",
+		"en|ch|tc|kr": "Notifikasi dan log"
+	},
+	{
+		"id": "-1000003012",
+		"key": "setting012",
+		"en|ch|tc|kr": "Beri tahu penawaran pasar dan pesanan beli yang terpenuhi"
+	},
+	{
+		"id": "-1000003013",
+		"key": "setting013",
+		"en|ch|tc|kr": "Buka log Taoist"
+	},
+	{
+		"id": "-1000003014",
+		"key": "setting014",
+		"en|ch|tc|kr": "Pertemuan acak"
+	},
+	{
+		"id": "-1000003015",
+		"key": "setting015",
+		"en|ch|tc|kr": "Tombol pintas lain"
+	},
+	{
+		"id": "-1000003016",
+		"key": "setting016",
+		"en|ch|tc|kr": "Catatan skor"
+	},
+	{
+		"id": "-1000003017",
+		"key": "setting017",
+		"en|ch|tc|kr": "Sembunyikan tombol Hitung Kerusakan"
+	},
+	{
+		"id": "-1000003018",
+		"key": "setting_feature_keys",
+		"en|ch|tc|kr": "Tombol pintas fitur"
+	},
+	{
+		"id": "-1000003019",
+		"key": "setting_feature_keys_help",
+		"en|ch|tc|kr": "Sebuah tombol membuka jendela fitur di peta dunia (fitur yang sama dengan panel Taoist di peta). Klik sebuah baris, lalu tekan tombol (Esc membatalkan, Backspace menghapus). Tombol yang dipakai game ditolak."
+	}
+]
