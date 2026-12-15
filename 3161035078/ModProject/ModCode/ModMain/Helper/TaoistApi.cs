@@ -1,7 +1,10 @@
 using ModLib.Helper;
 using MOD_nE7UL2.Mod;
+using Newtonsoft.Json;
 using System;
+using System.Collections.Generic;
 using System.Linq;
+using System.Text.RegularExpressions;
 
 namespace MOD_nE7UL2.Helper
 {
@@ -14,8 +17,8 @@ namespace MOD_nE7UL2.Helper
     {
         /// <summary>1: the battle stats; 2: births (RegisterBirthProvider, RegisterChildCallback, PregnantUntil);
         /// 3: towns (TownMastersOf, RegisterPriceProvider); 4: races (RegisterRaceRelationProvider); 5: rebirth
-        /// (RebirthCount, RebirthLevel, RegisterRebirthCallback).</summary>
-        public const int VERSION = 5;
+        /// (RebirthCount, RebirthLevel, RegisterRebirthCallback); 6: the profile of a unit (ProfileJson).</summary>
+        public const int VERSION = 6;
 
         /// <summary>Taoist is loaded and a game is open (its events and configs ready).</summary>
         public static bool IsReady => ModMain.ModObj != null && SMLocalConfigsEvent.Instance?.Configs != null;
@@ -173,9 +176,132 @@ namespace MOD_nE7UL2.Helper
             }
         }
 
+        // ------------------------------------------------------------------ profile (VERSION 6)
+
+        /// <summary>
+        /// What Taoist adds to a unit, as JSON (VERSION 6), for a character page (Myriad Races sends it to the website):
+        /// <code>
+        /// { "Paths":  [{ Key, Name, Value, Level, Max, Exp?, Next? }],   merit (Level -3..6), heart, sense, body, qi
+        ///   "Crafts": [{ Key, Name, Value, Level, Max, Exp?, Next? }],   the artisan crafts (rank 0..5), those begun only
+        ///   "Stats":  [{ Key, Name, Value, Unit }],                      the special battle stats that are not 0
+        ///   "Rebirth": { Count, Level },
+        ///   "Family": { Spouse?, Children, Grown, Clan?, ClanMembers },
+        ///   "Assets": { Houses, Debt, Team, TownMaster } }
+        /// </code>
+        /// Names and values in the player's game language; a path turned off in the S&amp;M configs is left out. Null when
+        /// Taoist is not ready or the unit is unknown. Each part read on its own: one that fails is left out.
+        /// </summary>
+        public static string ProfileJson(string unitId)
+        {
+            var w = Unit(unitId);
+            if (!IsReady || w == null) return null;
+            var id = w.GetUnitId();
+            var profile = new Dictionary<string, object>();
+            void Part(string key, Func<object> read)
+            {
+                try { var v = read(); if (v != null) profile[key] = v; }
+                catch (Exception ex) { DebugHelper.WriteLine($"TaoistApi.ProfileJson: {key}: {ex.Message}"); }
+            }
+            Part("Paths", () =>
+            {
+                var paths = new List<object>();
+                if (MeritEvent.Enabled)
+                {
+                    var merit = MeritEvent.MeritOf(w);
+                    var lvl = MeritEvent.Level(w);
+                    paths.Add(PathOf("merit", "merit_npc", MeritEvent.LevelName(lvl), lvl, MeritEvent.MAX_LEVEL, merit, lvl >= 0 && lvl < MeritEvent.MAX_LEVEL ? MeritEvent.LEVELS[lvl] : (long?)null));
+                }
+                if (DaoHeartEvent.Enabled)
+                {
+                    var v = DaoHeartEvent.Get(w)?.Value ?? DaoHeartEvent.START;
+                    var lvl = DaoHeartEvent.Level(w);
+                    paths.Add(PathOf("heart", "heart_npc", DaoHeartEvent.LevelName(lvl), lvl, DaoHeartEvent.MAX_LEVEL, v, DaoHeartEvent.NextOf(v)));
+                }
+                if (SpiritSenseEvent.Enabled)
+                {
+                    var exp = SpiritSenseEvent.Get(w)?.Exp ?? 0;
+                    var lvl = SpiritSenseEvent.LevelOf(exp);
+                    paths.Add(PathOf("sense", "sense_npc", SpiritSenseEvent.LevelName(lvl), lvl, SpiritSenseEvent.MAX_LEVEL, exp, SpiritSenseEvent.NextOf(exp)));
+                }
+                if (BodyCulEvent.Enabled)
+                {
+                    var body = BodyCulEvent.Get(w);
+                    var lvl = body?.Level ?? 0;
+                    paths.Add(PathOf("body", "body_npc", BodyCulEvent.RealmName(lvl), lvl, BodyCulEvent.MAX_LEVEL, body?.Exp, lvl > 0 && lvl < BodyCulEvent.MAX_LEVEL ? BodyCulEvent.NeedExp(lvl) : (long?)null));
+                }
+                var qi = QiCulEvent.Instance?.Qi;
+                if (qi != null && qi.TryGetValue(id, out var q))
+                    paths.Add(new { Key = "qi", Name = Label("ui_qi"), Value = q.ToString("#,##0"), Level = 0, Max = 0 });
+                return paths.Count > 0 ? paths : null;
+            });
+            Part("Crafts", () =>
+            {
+                if (!ArtisanEvent.Enabled) return null;
+                var crafts = ArtisanEvent.CRAFTS
+                    .Select(c => new { c, d = ArtisanEvent.Get(w, c) })
+                    .Where(x => x.d != null && (x.d.Rank > 0 || x.d.Exp > 0))
+                    .Select(x => (object)new
+                    {
+                        Key = x.c.ToString().ToLowerInvariant(),
+                        Name = ArtisanEvent.CraftName(x.c),
+                        Value = ArtisanEvent.RankName(x.d.Rank),
+                        Level = x.d.Rank,
+                        Max = ArtisanEvent.MAX_RANK,
+                        Exp = x.d.Exp,
+                        Next = x.d.Rank < ArtisanEvent.MAX_RANK ? ArtisanEvent.NeedExp(x.d.Rank) : (long?)null,
+                    })
+                    .ToList();
+                return crafts.Count > 0 ? crafts : null;
+            });
+            Part("Stats", () =>
+            {
+                var stats = StatBonus.STATS
+                    .Select(st => new { st, v = GetStat(id, st), adj = StatBonus.Adj(st) })
+                    .Where(x => Math.Abs(x.v) >= 0.0005)
+                    .Select(x => (object)new { Key = x.st, Name = x.adj == null ? x.st : GameTool.LS(x.adj.Label), Value = Math.Round(x.v, 3), Unit = StatUnit(x.st) })
+                    .ToList();
+                return stats.Count > 0 ? stats : null;
+            });
+            if (w.IsPlayer()) Part("Rebirth", () => RebirthCount > 0 ? new { Count = RebirthCount, Level = RebirthLevel } : null);
+            Part("Family", () =>
+            {
+                var spouse = FamilyEvent.Unit(FamilyEvent.Spouse(w));
+                var children = FamilyEvent.Instance?.Children?.Where(c => c.FatherId == id || c.MotherId == id).ToList() ?? new List<FamilyEvent.Child>();
+                var clan = ClanEvent.Members(w);
+                var isClan = clan.Count >= ClanEvent.Conf.MinMembers;
+                return new
+                {
+                    Spouse = spouse?.GetName(),
+                    Children = children.Count,
+                    Grown = children.Count(c => c.Grown),
+                    Clan = isClan ? ClanEvent.ClanName(w) : null,
+                    ClanMembers = isClan ? clan.Count : 0,
+                };
+            });
+            Part("Assets", () => new
+            {
+                Houses = EstateEvent.HousesOf(w).Count(),
+                Debt = w.IsPlayer() ? BankLoanEvent.Instance?.Debt ?? 0 : 0,
+                Team = HirePeopleEvent.GetTeamMember(w)?.Length ?? 0,
+                TownMaster = MapBuildPropertyEvent.IsTownMaster(w),
+            });
+            return JsonConvert.SerializeObject(profile, new JsonSerializerSettings { NullValueHandling = NullValueHandling.Ignore });
+        }
+
+        //a path: the label of its line ("Merit: {0}" without the value), its level name, level and the exp to the next
+        private static object PathOf(string key, string lineKey, string value, int level, int max, long? exp, long? next) =>
+            new { Key = key, Name = Label(lineKey), Value = value, Level = level, Max = max, Exp = exp, Next = next };
+
+        private static readonly Regex ICONS = new Regex(@"\[icon:[^\]]*\]\s*", RegexOptions.Compiled);
+
+        //the label of a line of the game's texts: "Merit: {0}" -> "Merit" (its icons dropped)
+        private static string Label(string key) =>
+            ICONS.Replace(string.Format(GameTool.LS(key), ""), "").Trim().TrimEnd(':', '\uff1a').Trim();
+
         private static WorldUnitBase Unit(string unitId)
         {
             if (string.IsNullOrEmpty(unitId)) return null;
+            if (unitId == g.world?.playerUnit?.GetUnitId()) return g.world.playerUnit;
             try { return g.world?.unit?.GetUnit(unitId); } catch { return null; }
         }
     }
