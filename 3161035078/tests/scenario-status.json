@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-15T01:09:44",
+  "updatedAt": "2026-12-15T09:13:08",
   "counts": {
-    "OK": 315,
-    "NG": 0,
+    "OK": 314,
+    "NG": 1,
     "SKIP": 5,
     "NOT RUN": 6,
     "-": 4
@@ -13,13 +13,13 @@
       "kind": "auto",
       "feature": "UITitleScreenEvent",
       "title": "Title screen shows Taoist/ModLib buttons and versions are compatible",
-      "result": "OK",
-      "lastRun": "2026-12-10T15:11:12",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261210-150244",
+      "result": "NG",
+      "lastRun": "2026-12-15T09:13:08",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261215-091012",
       "tester": "autotest",
       "note": null,
       "checks": {
-        "TT-01-01": "OK",
+        "TT-01-01": "NG",
         "TT-01-02": "OK",
         "TT-01-03": "OK",
         "TT-01-04": "OK",
@@ -50,8 +50,8 @@
       "feature": "SMGlobalConfigsEvent",
       "title": "S&M configs window: 3 pages, presets and cancel",
       "result": "OK",
-      "lastRun": "2026-12-14T09:23:05",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261214-091933",
+      "lastRun": "2026-12-15T09:13:08",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261215-091012",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -422,8 +422,8 @@
       "feature": "Pre-test (new character)",
       "title": "Create a new character (trainer on, CrueltyShura, 3 artifacts, intro skipped)",
       "result": "SKIP",
-      "lastRun": "2026-12-15T01:09:44",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261215-010121",
+      "lastRun": "2026-12-15T09:13:08",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261215-091012",
       "tester": "autotest",
       "note": null,
       "checks": {}

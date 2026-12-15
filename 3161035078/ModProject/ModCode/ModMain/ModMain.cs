@@ -27,7 +27,11 @@ namespace MOD_nE7UL2
         //signed mod (ModLib ModSignatureHelper, GuiGuBaHuang-ModLib/docs/guide/10-Signing.md): the key source of Taoist,
         //and ModLib trusted by its author's key ("> ModLib OK" when the ModLib running is a release signed by it)
         public const string SIGNATURE_KEY_URL = "https://fpage.site/keys/nE7UL2.json";
-        public const string SIGNATURE_TRUSTS = "flQrxq=key:prtuJXb-f6R53OvIMtdMV_aRWw6rsaWZGfLBlhDpJCTzhbAcUGwiUvabu9HcBJyFgCtluBaJ620Hs6-g18Qdemsabxu_SiHeqHvRbuyu7dluFJaP-nPqOpZ4T5TJyY3EPiOtITfYl4MBgclNbV6UpTrhITDrWY7Q8R5xuKgKouqAaPuVSb7UHh9A5gUT6U8WGOUpdYhIr_li7_ysHSAAsxVoEZMLU9dKlgXQOi3-zuUcVAWi7YEQs88SMuNSV4ZXjim9TUmkOMy8C1fuiXIf16D0eP0suRh-kOKakXbQl4gTseSlTnQg70MVJIE_2ADjhloPbaUravbS4GoGfdB3nQ";
+        //and the other mods of the same author, each by its author's key, else (not signed yet) by the Steam publisher of its Workshop item (cross-check): Dao of Creation (rLvJjS), Myriad Races (tzPClH)
+        public const string SIGNATURE_TRUSTS =
+            "flQrxq=key:prtuJXb-f6R53OvIMtdMV_aRWw6rsaWZGfLBlhDpJCTzhbAcUGwiUvabu9HcBJyFgCtluBaJ620Hs6-g18Qdemsabxu_SiHeqHvRbuyu7dluFJaP-nPqOpZ4T5TJyY3EPiOtITfYl4MBgclNbV6UpTrhITDrWY7Q8R5xuKgKouqAaPuVSb7UHh9A5gUT6U8WGOUpdYhIr_li7_ysHSAAsxVoEZMLU9dKlgXQOi3-zuUcVAWi7YEQs88SMuNSV4ZXjim9TUmkOMy8C1fuiXIf16D0eP0suRh-kOKakXbQl4gTseSlTnQg70MVJIE_2ADjhloPbaUravbS4GoGfdB3nQ;" +
+            "rLvJjS=key:tGfupXrNXCDP7FyzAKWhDrelxnc6chROFoS2d3NSTkeRY8W9g7Iq2L7OMsVJltlRBzpdz87EJEBKQ8OinB0T9ejgeviRU4rgaT3crYGnIkBJ5ZNomPdO8rpXUwlE7hr85dffgJk88gZtiYVaCh7WYzuGQT7qQ91Bck6RG1RgLT3MioPSCQf1JzI5AO70IyxXRgZxNhEgrfzAWRQ1Lay9NuGa5-WrsARsGvQ7H2bASobD_WpOy2VHfob9ExHcHp1FnAVE8Tn2xLdgXjx3Z_GeIk7NxpOhiAQKADJrQGKUcU50q0ZbIOllRFlrZ_VhbFoWLuBLT5asPERIGoj7s19yxQ,steam:76561198246281528;" +
+            "tzPClH=key:zMeD3F61F48mEK3IU6itpZzDbC_SG-TJTQpK4tnr2ABFFrduxpn5k6IImAdlW75Rd_LIfiKEwp9VVc0de_5GF3Mq0Pj6n3KZ9DCULyn-Ct785658HR3ZKxGmj5XlS7Xh00RKbdXz8Dc9Hh_RmILHtzqC5CPRIYtpxM-MS-8RKvWA1pa8Bmoqk78i6knADGnNxzVOBCRriV3qjNFGgL34D4Cy5Oh7TqqphY7EgaO9MrF4DGiRF9mjk0LxQ8oXwoit1qTvCGbnrIT8Zs__w8E4cTNNRX0XzsiZl0w7hDIeBrA7N14fdmwEFUxh6P6weVnYr-x5ZBiG3pNskcCntNZu-Q,steam:76561198246281528;";
 
         public ModStts ModSettings { get; private set; }
         public static ModMain ModObj { get; private set; }
