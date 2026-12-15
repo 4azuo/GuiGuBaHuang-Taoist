@@ -74,11 +74,35 @@ namespace MOD_nE7UL2.Mod
                 player.SetProperty(UnitPropertyEnum.Reputation, 0);
 
                 after?.Invoke();
+                Reborn(Instance.RebirthCount, playerGradeLvl);
 
                 //add luck & open drama
                 Instance.AddLuck();
                 DramaTool.OpenDrama(REBIRTH_DRAMA);
             });
+        }
+
+        private static readonly System.Collections.Generic.Dictionary<string, System.Action<int, int>> Callbacks =
+            new System.Collections.Generic.Dictionary<string, System.Action<int, int>>();
+
+        /// <summary>Registers (again: replaces; null: removes) a callback of a source for a rebirth of the player: (rebirth
+        /// count, the grade before it). TaoistApi.RegisterRebirthCallback (VERSION 5).</summary>
+        public static bool RegisterCallback(string source, System.Action<int, int> callback)
+        {
+            if (string.IsNullOrEmpty(source)) return false;
+            if (callback == null) Callbacks.Remove(source);
+            else Callbacks[source] = callback;
+            return true;
+        }
+
+        /// <summary>Calls every rebirth callback (the errors of one are logged, the others still called).</summary>
+        public static void Reborn(int count, int grade)
+        {
+            foreach (var kv in Callbacks.ToList())
+            {
+                try { kv.Value(count, grade); }
+                catch (System.Exception ex) { DebugHelper.WriteLine($"Taoist-Rebirth: callback {kv.Key}: {ex.Message}"); }
+            }
         }
 
         /// <summary>The window of the "?" beside the rebirth button: the rebirths done, the conditions (met or not), the gains,

@@ -13,8 +13,9 @@ namespace MOD_nE7UL2.Helper
     public static class TaoistApi
     {
         /// <summary>1: the battle stats; 2: births (RegisterBirthProvider, RegisterChildCallback, PregnantUntil);
-        /// 3: towns (TownMastersOf, RegisterPriceProvider).</summary>
-        public const int VERSION = 4;
+        /// 3: towns (TownMastersOf, RegisterPriceProvider); 4: races (RegisterRaceRelationProvider); 5: rebirth
+        /// (RebirthCount, RebirthLevel, RegisterRebirthCallback).</summary>
+        public const int VERSION = 5;
 
         /// <summary>Taoist is loaded and a game is open (its events and configs ready).</summary>
         public static bool IsReady => ModMain.ModObj != null && SMLocalConfigsEvent.Instance?.Configs != null;
@@ -115,6 +116,21 @@ namespace MOD_nE7UL2.Helper
 
         /// <summary>The multiplier of every price provider for a unit in a town (VERSION 3).</summary>
         public static double PriceMultiplier(string townId, string buyerUnitId) => PriceRules.Of(townId, buyerUnitId);
+
+        // ------------------------------------------------------------------ rebirth (VERSION 5)
+
+        /// <summary>The rebirths of the player in this save (VERSION 5; 0: none, or no game open).</summary>
+        public static int RebirthCount => RebirthEvent.Instance?.RebirthCount ?? 0;
+
+        /// <summary>The grade the player had at the last rebirth (VERSION 5; 0: none): the grade is 1 again after it.</summary>
+        public static int RebirthLevel => RebirthEvent.Instance?.RebirthLevel ?? 0;
+
+        /// <summary>A callback of a source (VERSION 5): the player was reborn, (rebirth count, the grade before it), called once
+        /// the grade and the experience are reset (before the drama). Registering again replaces it; null removes it; errors
+        /// are caught. Myriad Races writes the rebirth in the journal of the character (the website then accepts the grade
+        /// going back to 1).</summary>
+        public static bool RegisterRebirthCallback(string source, Action<int, int> callback) =>
+            RebirthEvent.RegisterCallback(source, callback);
 
         // ------------------------------------------------------------------ races (VERSION 4)
 
