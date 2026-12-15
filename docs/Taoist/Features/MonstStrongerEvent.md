@@ -48,6 +48,7 @@ up to ~10 x its owner (player report, difficulty Chaos).
 | Kind | How it is found | Stats |
 |---|---|---|
 | Pet | `IsPotmon` (the player's devil demon pet) | its stats + the player's x `PlayerAffectSummon` x SummonPower |
+| (none) | `IsForeignPotmon`: a devil demon of the other side (the imps' duel of the mythical gourd quest: the ugly sage's imp) | the game's own stats, untouched (6.6.4: it took the player's stats as a pet before; the duel could not be won, player report) |
 | Inherited | `monstSummon` with `inheritAttr` (else: attack already ≥ 30 % of the owner's) | the game's copy x the owner's SummonPower, capped |
 | Minion | `monstSummon` without `inheritAttr` | the owner x `SummonBalance.Minion` x SummonPower, capped |
 | Doc | `DocApi.IsSummoning` (Dao of Creation 1.2.0, DocApi 4) | set by Dao of Creation (its shares of the caster); no traits / shields (SpecialMonsterEvent) |

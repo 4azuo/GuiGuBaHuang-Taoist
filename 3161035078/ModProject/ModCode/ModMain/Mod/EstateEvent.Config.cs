@@ -18,12 +18,11 @@ namespace MOD_nE7UL2.Mod
 
         public class _Population
         {
-            public long TownBase { get; set; } = 10000;
-            public long TownPerArea { get; set; } = 2000;
-            public long TownMax { get; set; } = 30000;
-            public long CityBase { get; set; } = 40000;
-            public long CityPerArea { get; set; } = 6000;
-            public long CityMax { get; set; } = 100000;
+            /// <summary>Base population by the town level 1..6 (TownPoliticsEvent; without it: a town 1, a city 3).</summary>
+            public List<long> LevelBase { get; set; } = new List<long> { 3000, 4500, 7000, 10500, 15500, 23000 };
+            /// <summary>The base + this share per area above 1, at most AreaMax times the base.</summary>
+            public float PerArea { get; set; } = 0.10f;
+            public float AreaMax { get; set; } = 2.0f;
             /// <summary>Residents attracted by the budget: budget / base tax x this (at most the base population).</summary>
             public long BudgetBonus { get; set; } = 5;
             /// <summary>Share of the gap to the target the population moves a month.</summary>
@@ -76,8 +75,15 @@ namespace MOD_nE7UL2.Mod
             public float RoomGrowth { get; set; } = 2.0f;
             /// <summary>Mortals bought out of a plot a bigger house takes: this share of their building.</summary>
             public float BuyOutMortals { get; set; } = 0.5f;
+            /// <summary>Moving a house or the palace (6.6.4, EstateEvent.Move.cs): a fee of this share of the building of its level.</summary>
+            public float MoveFee { get; set; } = 0.5f;
             /// <summary>Sub-buildings of the towns (BuildingArrangeEvent, paid from the town budget): x this (not the sects').</summary>
-            public float TownBuildingCost { get; set; } = 10f;
+            public float TownBuildingCost { get; set; } = 5f;
+            /// <summary>
+            /// The towns and sects of the NPCs build a sub-building (BuildingArrangeEvent) only when the budget is this many
+            /// times its cost: a reserve is kept (a third of the budget at 1.5). The player builds with the cost alone.
+            /// </summary>
+            public float NpcBuildingBudget { get; set; } = 1.5f;
             /// <summary>
             /// The most the player pays for one thing (land, building, room, upgrade). Big prices are paid with spirit
             /// notes (SpiritNoteEvent): his spirit stones are an int (at most 2,147,483,647), the notes are not limited so.
@@ -112,8 +118,9 @@ namespace MOD_nE7UL2.Mod
 
         public class _Map
         {
-            public int[] TownSize { get; set; } = { 24, 16 };
-            public int[] CitySize { get; set; } = { 30, 19 };
+            /// <summary>Size of the town map (cells w, h) by the town level 1..6 (TownPoliticsEvent; without it: a town 1, a
+            /// city 3): more and smaller plots a level. A town that rises grows its map around the old one (ExpandMap).</summary>
+            public List<int[]> LevelSizes { get; set; } = new List<int[]> { new[] { 26, 17 }, new[] { 29, 18 }, new[] { 32, 20 }, new[] { 35, 22 }, new[] { 38, 24 }, new[] { 42, 26 } };
             public int[] TownPalace { get; set; } = { 4, 3 };
             public int[] CityPalace { get; set; } = { 5, 3 };
             /// <summary>Every plot is at most this many cells from a road (alleys are cut until it is so).</summary>
@@ -145,6 +152,16 @@ namespace MOD_nE7UL2.Mod
             public float RiverChance { get; set; } = 0.4f;
             public float LakeChance { get; set; } = 0.35f;
             public float WoodsChance { get; set; } = 0.5f;
+            /// <summary>
+            /// How wild a town is by its level 1..6 (1 .. 0): the chances above x (0.4 + 1.2 x wild); woods on more sides and
+            /// deeper, a wider river, a bigger lake; Groves / Ponds x wild little groves and ponds among the houses.
+            /// </summary>
+            public List<float> Wild { get; set; } = new List<float> { 1f, 0.8f, 0.6f, 0.4f, 0.2f, 0f };
+            public int Groves { get; set; } = 6;
+            /// <summary>The share of a town map left to woods and water by the town level 1..6: woods grow in from the edge
+            /// until it is so (a young town in the wilds, a big one in open land).</summary>
+            public List<float> Nature { get; set; } = new List<float> { 0.60f, 0.55f, 0.48f, 0.40f, 0.30f, 0.15f };
+            public int Ponds { get; set; } = 3;
             /// <summary>Chance weights of the main roads: crossroads, T crossing, ring road, two streets.</summary>
             public float[] RoadWeights { get; set; } = { 1, 1, 1, 1 };
             /// <summary>Colors "#RRGGBBAA": Ground, MainRoad, Alley, Water, Woods, Mine (the player's plots), Owned (an NPC's house), Palace.</summary>
@@ -354,11 +371,11 @@ namespace MOD_nE7UL2.Mod
         /// <summary>Pictures of the town master's palace, levels 1-5.</summary>
         public List<string> Palace { get; set; } = new List<string>
         {
-            "TownCommon/Build2016",
-            "SchoolCommon/BuildUp1001_1",
-            "SchoolCommon/BuildUp1001_2",
-            "SchoolCommon/BuildUp1001_3",
-            "SchoolCommon/BuildUp1001_4",
+            "TownCommon/Build2015",
+            "SchoolCommon/BuildUp1003_3",
+            "SchoolCommon/BuildUp1003_4",
+            "CommonMapGrid/shixindian3",
+            "CommonMapGrid/shenlou",
         };
 
         /// <summary>M market, N noble quarter, R residential, C craftsmen, O outskirts.</summary>
@@ -486,8 +503,22 @@ namespace MOD_nE7UL2.Mod
                 v.MortalLevel = Math.Max(1, Math.Min(EstateEvent.MAX_LEVEL, v.MortalLevel));
                 if (v.Sprites == null || v.Sprites.Count == 0) v.Sprites = d.Districts["O"].Sprites;
             }
-            Map.TownSize = Size(Map.TownSize, d.Map.TownSize, 12, 8);
-            Map.CitySize = Size(Map.CitySize, d.Map.CitySize, 12, 8);
+            Population.LevelBase = Pad(Population.LevelBase, d.Population.LevelBase, MOD_nE7UL2.Helper.PoliticsRules.MAX_LEVEL);
+            for (var i = 0; i < Population.LevelBase.Count; i++)
+                Population.LevelBase[i] = Math.Max(i == 0 ? 100 : Population.LevelBase[i - 1], Population.LevelBase[i]);
+            Population.PerArea = Math.Max(0f, Population.PerArea);
+            Population.AreaMax = Math.Max(1f, Population.AreaMax);
+            Map.Wild = Pad(Map.Wild, d.Map.Wild, MOD_nE7UL2.Helper.PoliticsRules.MAX_LEVEL).Select(x => Math.Max(0f, Math.Min(1f, x))).ToList();
+            Map.Groves = Math.Max(0, Map.Groves);
+            Map.Nature = Pad(Map.Nature, d.Map.Nature, MOD_nE7UL2.Helper.PoliticsRules.MAX_LEVEL).Select(x => Math.Max(0f, Math.Min(0.8f, x))).ToList();
+            Map.Ponds = Math.Max(0, Map.Ponds);
+            Map.LevelSizes = Pad(Map.LevelSizes, d.Map.LevelSizes, MOD_nE7UL2.Helper.PoliticsRules.MAX_LEVEL);
+            for (var i = 0; i < Map.LevelSizes.Count; i++)
+            {
+                Map.LevelSizes[i] = Size(Map.LevelSizes[i], d.Map.LevelSizes[i], 16, 10);
+                // never smaller than the level below (a town only grows)
+                if (i > 0) Map.LevelSizes[i] = new[] { Math.Max(Map.LevelSizes[i][0], Map.LevelSizes[i - 1][0]), Math.Max(Map.LevelSizes[i][1], Map.LevelSizes[i - 1][1]) };
+            }
             Map.TownPalace = Size(Map.TownPalace, d.Map.TownPalace, 1, 1);
             Map.CityPalace = Size(Map.CityPalace, d.Map.CityPalace, 1, 1);
             Map.RoadReach = Math.Max(1, Map.RoadReach);

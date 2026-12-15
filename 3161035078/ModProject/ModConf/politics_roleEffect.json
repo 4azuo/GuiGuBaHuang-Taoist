@@ -1,0 +1,20 @@
+[
+	{
+		"__name": "Poisoned: atk -20%",
+		"id": "420313011",
+		"effectType": "1",
+		"value": "atk_0_-20"
+	},
+	{
+		"__name": "Poisoned: def -20%",
+		"id": "420313012",
+		"effectType": "1",
+		"value": "def_0_-20"
+	},
+	{
+		"__name": "Poisoned: max HP -20%",
+		"id": "420313013",
+		"effectType": "1",
+		"value": "hpMax_0_-20"
+	}
+]

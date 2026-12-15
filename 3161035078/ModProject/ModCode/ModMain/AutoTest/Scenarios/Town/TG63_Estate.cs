@@ -3,6 +3,7 @@ using ModLib.Enum;
 using ModLib.Helper;
 using MOD_nE7UL2.Mod;
 using Newtonsoft.Json;
+using System;
 using System.Linq;
 using static ModLib.AutoTest.AutoTestHelper;
 using static ModLib.AutoTest.TownTestHelper;
@@ -51,8 +52,12 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                 {
                     var e = EstateEvent.Get(town);
                     var basePop = EstateEvent.BasePopulation(town);
-                    c.Assert(EstateEvent.IsCurrent(e, town.IsCity()), $"map of the town: {EstateEvent.StyleName(e)}, {e.Plots.Count} plots");
-                    c.Assert(e.Population >= basePop * 0.3 && e.Population <= basePop * 2.4 + 6 * EstateEvent.PopPerHouseLevel, $"population {e.Population:#,##0} (base {basePop:#,##0})");
+                    c.Assert(EstateEvent.IsCurrent(e, EstateEvent.MapLevel(town)), $"map of the town: {EstateEvent.StyleName(e)}, {e.Plots.Count} plots");
+                    // 6.6.4: the base by the town level; a save of before moves to it month by month
+                    var inRange = e.Population >= basePop * 0.3 && e.Population <= basePop * 2.4 + 6 * EstateEvent.PopPerHouseLevel;
+                    var aim = EstateEvent.Target(town, e);
+                    var moving = Math.Abs(EstateEvent.NextPopulation(e.Population, aim, 1) - aim) < Math.Abs(e.Population - aim);
+                    c.Assert(inRange || moving, $"population {e.Population:#,##0} (base {basePop:#,##0}{(inRange ? "" : $", moving to {aim:#,##0}")})");
                     c.Assert(e.Plots.Any(x => x.Level > 0 && x.OwnerId == null), $"mortal houses: {e.Plots.Count(x => x.Level > 0)}");
                     c.Assert(e.Plots.Max(x => x.Prosperity) > e.Plots.Min(x => x.Prosperity), "busy and quiet plots");
                     // a high tax rate drives the mortals away; the mortal tax goes to the budget
@@ -60,9 +65,17 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     var pop = e.Population;
                     var target = EstateEvent.Target(town, e);
                     var budget = MapBuildPropertyEvent.GetBuildProperty(town);
+                    // what an NPC master may build in the month from the budget (palace, wall): taken off the check
+                    var palace0 = e.PalaceLevel; var wall0 = e.WallLevel;
+                    var palaceCost = EstateEvent.PalaceCost(town, e); var wallCost = EstateEvent.WallCost(town, e);
                     EstateEvent.MonthTown(town, 1);
+                    var built = (e.PalaceLevel > palace0 ? palaceCost : 0) + (e.WallLevel > wall0 ? wallCost : 0);
+                    if (built > 0) c.Info($"the NPC master built in the month: palace {palace0} -> {e.PalaceLevel}, wall {wall0} -> {e.WallLevel} ({built:#,##0})");
                     c.Assert(e.Population < pop || pop <= target, $"tax rate 10: population {pop:#,##0} -> {e.Population:#,##0} (target {target:#,##0})");
-                    c.AssertEqual(budget + e.LastMortalTax, MapBuildPropertyEvent.GetBuildProperty(town), $"mortal tax {e.LastMortalTax:#,##0} to the budget");
+                    // the houses of the cultivators pay their tax too (as far as they can)
+                    var houseTax = e.Plots.Where(x => x.OwnerId != null && x.Level > 0 && !EstateEvent.IsRuin(x)).Sum(x => (long)EstateEvent.HouseTax(town, x));
+                    var gained = MapBuildPropertyEvent.GetBuildProperty(town) - (budget - built);
+                    c.Assert(gained >= e.LastMortalTax && gained <= e.LastMortalTax + houseTax, $"mortal tax {e.LastMortalTax:#,##0} to the budget (+{gained - e.LastMortalTax:#,##0} of house taxes, at most {houseTax:#,##0})");
                     MapBuildPropertyEvent.Instance.TaxRate[town.buildData.id] = (float)c.Bag["rate"];
                 })
                 .Step("buy a plot", c =>
@@ -124,9 +137,11 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     EstateEvent.MonthTown(town, 1);
                     c.AssertEqual(1, plot.Unpaid, "unpaid month counted");
                     Player.SetUnitMoney((int)tax + 50);
-                    EstateEvent.MonthTown(town, 1);
+                    EstateEvent.MonthTown(town, 1, () => 0.99);   // no theft of the market this month
                     c.AssertEqual(0, plot.Unpaid, "paid");
-                    c.AssertEqual(50, Player.GetUnitMoney(), "the house tax paid from the money");
+                    // a house of the market earns its rent once its tax is paid (EstateEvent.Districts.cs)
+                    var rent = EstateEvent.DistrictOf(plot.District).Code == 'M' ? EstateEvent.MarketRent(tax, 1) : 0;
+                    c.AssertEqual(50 + rent, (long)Player.GetUnitMoney(), $"the house tax paid from the money (+{rent} of market rent)");
                 })
                 .Step("rest and enter the town", c =>
                 {

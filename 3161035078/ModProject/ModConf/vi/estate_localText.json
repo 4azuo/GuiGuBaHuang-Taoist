@@ -1313,5 +1313,95 @@
 		"id": "-1000021150",
 		"key": "log_clanarts_set",
 		"en|ch|tc|kr": "Võ học thế gia: đã đặt {0} ({1})."
+	},
+	{
+		"id": "-1000021151",
+		"key": "estate_town_cap",
+		"en|ch|tc|kr": "Đã đạt mức cao nhất thành hiện tại cho phép ({0}): hãy nâng thành lên {1} trước."
+	},
+	{
+		"id": "-1000021152",
+		"key": "estate_palace_noroom",
+		"en|ch|tc|kr": "Không đủ đất để xây {0}: cần {1} x {2} ô đất, mà quanh phủ thành chủ toàn là đường, nước hoặc nhà của tu sĩ."
+	},
+	{
+		"id": "-1000021153",
+		"key": "estate_palace_land",
+		"en|ch|tc|kr": "Đất: {0} x {1} ô (lấy thêm {2} ô quanh phủ, trong đó {3} ô là nhà phàm nhân được mua lại)."
+	},
+	{
+		"id": "-1000021154",
+		"key": "estate_move_house",
+		"en|ch|tc|kr": "Dời nhà"
+	},
+	{
+		"id": "-1000021155",
+		"key": "estate_move_palace",
+		"en|ch|tc|kr": "Dời phủ thành chủ"
+	},
+	{
+		"id": "-1000021156",
+		"key": "estate_move_hint",
+		"en|ch|tc|kr": "Đang dời {0} ({1} x {2} ô đất): bấm vào một ô đất trống hoặc nhà dân ở nơi mới."
+	},
+	{
+		"id": "-1000021157",
+		"key": "estate_move_cancel",
+		"en|ch|tc|kr": "Hủy dời"
+	},
+	{
+		"id": "-1000021158",
+		"key": "estate_move_noroom",
+		"en|ch|tc|kr": "Ở đây không đủ chỗ cho {0}: cần {1} x {2} ô đất trống hoặc nhà dân quanh ô này."
+	},
+	{
+		"id": "-1000021159",
+		"key": "estate_move_confirm",
+		"en|ch|tc|kr": "Dời {0} đến {1} ({2} x {3} ô đất)?\nĐất mới: {4:#,##0} ({5} ô, mua lại {6} nhà dân)\nBán đất cũ, trở lại thành đất trống: -{7:#,##0}\nDời và xây lại: {8:#,##0}"
+	},
+	{
+		"id": "-1000021160",
+		"key": "estate_move_budget",
+		"en|ch|tc|kr": "Trả từ ngân sách thành: {0:#,##0} (ngân sách {1:#,##0})."
+	},
+	{
+		"id": "-1000021161",
+		"key": "estate_move_notes",
+		"en|ch|tc|kr": "Giá: {0:#,##0} linh thạch, {1} linh phiếu."
+	},
+	{
+		"id": "-1000021162",
+		"key": "estate_move_done",
+		"en|ch|tc|kr": "{0} đã đứng trên đất mới; đất cũ trở lại thành đất trống."
+	},
+	{
+		"id": "-1000021163",
+		"key": "estate_move_advice",
+		"en|ch|tc|kr": "Hãy dời phủ thành chủ đến nơi rộng hơn để mở rộng."
+	},
+	{
+		"id": "-1000021164",
+		"key": "estate_palace_expand",
+		"en|ch|tc|kr": "Mở rộng thành {0} ({1:#,##0})"
+	},
+	{
+		"id": "-1000021165",
+		"key": "estate_row_palace_land",
+		"en|ch|tc|kr": "Diện tích"
+	},
+	{
+		"id": "-1000021166",
+		"key": "estate_val_palace_land",
+		"en|ch|tc|kr": "{0} x {1} ô đất"
+	},
+	{
+		"id": "-1000021167",
+		"key": "estate_row_budget",
+		"en|ch|tc|kr": "Ngân sách thành"
+	},
+	{
+		"id": "-1000021168",
+		"key": "log_estate_move",
+		"en|ch|tc|kr": "{0}: {1} đã dời đến đất mới ({2:#,##0} linh thạch)."
 	}
 ]

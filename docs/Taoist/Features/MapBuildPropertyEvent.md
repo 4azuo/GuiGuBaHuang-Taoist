@@ -36,6 +36,7 @@ Roles are also lucks: master `420041111`, guardian `420041112` (sky tip replaced
 ```
 base tax  = Calculate(CalculateInflationary(2^area x 5 x TaxRate), AddTaxRate)
             x number of sect effects (sects), x 2 (cities)
+            x the policies and the stability of a town (TownPoliticsEvent.TaxRate, x1 by default)
 unit tax  = base tax x (1 + 0.10 if Merchant role) x (1 + merchant rank x 0.003)
             x 3 for the player in the town of a bank blacklist (BankLoanEvent)
 guardian salary (year) = CalculateInflationary(3^grade x 500 x (council size + 1))
@@ -66,7 +67,11 @@ Enough money: pays the town / sect, `PayTaxTown`, log `log_tax_paid`. Otherwise 
 Buttons from [UIEvent](UIEvent.md) on the town window:
 
 - **Guardian / master**: "Manage town" -> `OpenUITownManage`: NPC search with the council; town and master, budget, monthly salaries, tax rate slider 0.4-20 (live base tax, help `town_tax_help`), tax statistics of last month (`TaxStatText`), the mortals (population -> target, mortal tax) and a "Plots" button ([EstateEvent](EstateEvent.md)); a "Build" button per missing sub-building it may rebuild ([BuildingArrangeEvent](BuildingArrangeEvent.md)); "Upgrade to city" (master, not yet a city; budget > cost), "Deposit", "Withdraw" (`UIPropSelectCount`), "Hire guardians" (NPC search with suitable units in the town within 4, grade < player + 2), "Leave".
-- **Others**: "Tax: N" -> `OpenUITownGuardians`: the council; a town master of another town gets "Declare war" -> `MapBuildBattleEvent.TownWar(town, own town, true)` ([MapBuildBattleEvent](MapBuildBattleEvent.md)).
+- **Others**: "Tax: N" -> `OpenUITownGuardians`: the council; a town master of another town gets "Declare war" -> `MapBuildBattleEvent.TownWar(town, own town, true)` ([MapBuildBattleEvent](MapBuildBattleEvent.md)); a player in no council gets "Ask for a seat" ([TownPoliticsEvent](TownPoliticsEvent.md): conditions, the council's vote) and "Seize the town" (a usurpation); everyone gets "Policies".
+
+Town politics ([TownPoliticsEvent](TownPoliticsEvent.md)): the manage window has a "Guardian Hall" button; the yearly
+salary of a guardian is x (1 + 0.2 x its rank of contribution); a dead master is succeeded by the heir of the town
+first, then by the most famous living guardian; a deposit of a council member counts as contribution.
 
 NPC info of a council member: salary (shown to the master), town; "Dismiss" in the manage window. NPC info from the hire window: salary, reputation, "Hire" (greyed while `CanHireGuardian` fails: money, reputation; paid from the town budget). Action column of the left panel
 ([NpcConcealEvent](NpcConcealEvent.md)): the button alone, its salary / reputation / town in its confirmation

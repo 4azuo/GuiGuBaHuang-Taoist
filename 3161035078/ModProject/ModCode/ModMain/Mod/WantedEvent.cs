@@ -437,6 +437,54 @@ namespace MOD_nE7UL2.Mod
                     HuntMonth(b, target);
             }
             TailsMonthly();
+            try { PublicMonthly(ModLib.Mod.ModMaster.ChanceOver((float)C.PublicPostRate, ModLib.Mod.ModMaster.MonthsPassed)); }
+            catch (Exception ex) { DebugHelper.WriteLine($"WantedEvent.PublicMonthly: {ex.Message}"); }
+        }
+
+        // ------------------------------------------------------------------ the public notices (6.6.4)
+
+        /// <summary>The bounties on the board of a town.</summary>
+        public int BoardCount(MapBuildTown town) => town == null ? 0 : Bounties.Count(x => x.TownId == town.buildData.id);
+
+        /// <summary>The most infamous evil cultivator around a town (PublicRange cells): evil (MeritEvent.Side), not the
+        /// player, not its master, not already on its board; the lowest merit first. Null: none.</summary>
+        public WorldUnitBase OutlawNear(MapBuildTown town)
+        {
+            if (town == null) return null;
+            var o = town.GetOrigiPoint();
+            var master = MapBuildPropertyEvent.GetTownMaster(town)?.GetUnitId();
+            var posted = new HashSet<string>(Bounties.Where(x => x.TownId == town.buildData.id).Select(x => x.TargetId));
+            return (ModMain.Store?.WUnits ?? new WorldUnitBase[0])
+                .Where(x => Alive(x) && !x.IsPlayer() && x.GetUnitId() != master && !posted.Contains(x.GetUnitId())
+                    && x.GetUnitPos().CalRange(o) <= C.PublicRange && MeritEvent.Side(x) < 0)
+                .OrderBy(x => MeritEvent.MeritOf(x)).ThenByDescending(x => x.GetGradeLvl()).FirstOrDefault();
+        }
+
+        /// <summary>
+        /// A public notice: a town with an NPC master posts from its budget on the outlaw around it (OutlawNear); the reward
+        /// the minimum, x2 for a famous outlaw (a merit level under -1), at most a tenth of the budget. True when posted.
+        /// </summary>
+        public bool PostPublic(MapBuildTown town)
+        {
+            var master = town == null ? null : MapBuildPropertyEvent.GetTownMaster(town);
+            if (master == null || master.IsPlayer()) return false;
+            var outlaw = OutlawNear(town);
+            if (outlaw == null) return false;
+            var min = MinReward(outlaw);
+            var reward = MeritEvent.Level(outlaw) < -1 ? min * 2 : min;
+            if (MapBuildPropertyEvent.GetBuildProperty(town) / 10 < reward) reward = min;
+            return Post(town, master, outlaw, reward) == null;
+        }
+
+        /// <summary>Each month: a town whose board holds fewer than PublicBoardMin bounties posts a public notice (chance %).</summary>
+        public void PublicMonthly(double chancePercent)
+        {
+            foreach (var town in ModMain.Store?.Towns ?? new MapBuildTown[0])
+            {
+                if (town == null || BoardCount(town) >= C.PublicBoardMin) continue;
+                if (chancePercent >= 0 && CommonTool.Random(0f, 100f) >= chancePercent) continue;
+                PostPublic(town);
+            }
         }
 
         /// <summary>
@@ -853,15 +901,22 @@ namespace MOD_nE7UL2.Mod
                 // a column on the counter of the clerk (right of the board), over "Hire People" (HirePeopleEvent); placed from
                 // the game's Submit button as that one (6.6.0, the player asked for them there)
                 var put = cover.UI.btnTaskPut.transform;
-                cover.AddButton(0, 0, () => OpenList(), GameTool.LS("wanted_list")).Size(COUNTER_W, COUNTER_H).Pos(put, COUNTER_X, COUNTER_Y0 + COUNTER_DY * 3);
-                cover.AddButton(0, 0, () => OpenPostList(), GameTool.LS("wanted_post_list")).Size(COUNTER_W, COUNTER_H).Pos(put, COUNTER_X, COUNTER_Y0 + COUNTER_DY * 2);
-                cover.AddButton(0, 0, () => OpenIntel(), GameTool.LS("wanted_intel_button")).Size(COUNTER_W, COUNTER_H).Pos(put, COUNTER_X, COUNTER_Y0 + COUNTER_DY);
-                cover.AddButton(0, 0, () => OpenHire(), GameTool.LS("wanted_hire_button")).Size(COUNTER_W, COUNTER_H).Pos(put, COUNTER_X, COUNTER_Y0 + COUNTER_DY * 4);
+                // by the town level (TownPoliticsEvent.FeatureOpen, 6.6.4)
+                var here = TownPoliticsEvent.PlayerTown();
+                if (TownPoliticsEvent.FeatureOpen(here, "wanted"))
+                {
+                    cover.AddButton(0, 0, () => OpenList(), GameTool.LS("wanted_list")).Size(COUNTER_W, COUNTER_H).Pos(put, COUNTER_X, COUNTER_Y0 + COUNTER_DY * 3);
+                    cover.AddButton(0, 0, () => OpenPostList(), GameTool.LS("wanted_post_list")).Size(COUNTER_W, COUNTER_H).Pos(put, COUNTER_X, COUNTER_Y0 + COUNTER_DY * 2);
+                }
+                if (TownPoliticsEvent.FeatureOpen(here, "intel"))
+                    cover.AddButton(0, 0, () => OpenIntel(), GameTool.LS("wanted_intel_button")).Size(COUNTER_W, COUNTER_H).Pos(put, COUNTER_X, COUNTER_Y0 + COUNTER_DY);
+                if (TownPoliticsEvent.FeatureOpen(here, "hunter_hire"))
+                    cover.AddButton(0, 0, () => OpenHire(), GameTool.LS("wanted_hire_button")).Size(COUNTER_W, COUNTER_H).Pos(put, COUNTER_X, COUNTER_Y0 + COUNTER_DY * 4);
                 // the player's hunter fame above the column
                 cover.AddText(0, 0, string.Format(GameTool.LS("hunter_board"), RankName(RankOf(Player)), FameOf(Player))).Format(new Color(0.55f, 0.35f, 0.05f), 15)
                     .Pos(put, COUNTER_X, COUNTER_Y0 + COUNTER_DY * 5);
                 // a Famed Hunter: the posters of the town where it stands may commission it (on / off)
-                if (RankOf(Player) >= JOB_FROM_RANK)
+                if (RankOf(Player) >= JOB_FROM_RANK && TownPoliticsEvent.FeatureOpen(here, "board_jobs"))
                 {
                     UIItemButton jobs = null;
                     string JobsLabel() => GameTool.LS(AcceptJobs ? "wanted_jobs_on" : "wanted_jobs_off");

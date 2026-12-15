@@ -20,7 +20,7 @@ None.
 
 Left column (`trainer001`): recover (HP, MP, SP, mood, energy, health to max), max HP +-100,000, max MP +-10,000, max SP +-1,000, bases +-, Atk +-10,000, Def +-1,000.
 
-Middle column: go to page 2, money +-1,000,000, mayor degree +-1,000, contribution +-, ability exp +-100,000, reputation +-10,000, "Become town master" (the player replaces the whole council of the town where they stand, master luck; message `townmaster420041113drama`; outside a town `other500020065`), "Divine artifacts (page 4)" (`trainer_anima_btn`: opens page 4, where each artifact has its checkbox).
+Middle column: go to page 2, money +-1,000,000, mayor degree +-1,000, contribution +-, ability exp +-100,000, reputation +-10,000, "Become town master" (the player replaces the whole council of the town where they stand, master luck; message `townmaster420041113drama`; outside a town `other500020065`). The divine artifacts: their checkboxes on page 4 (the button "Divine artifacts (page 4)" of this column was removed in 6.6.4).
 
 Right column: pause / resume (`GameHelper.ChangeGameSpeed`), game speed x1 / x2 / x3, grade +-1 phase, add exp, lifespan +-100 years (1,200 months), travel speed +-1,000, view range +-.
 

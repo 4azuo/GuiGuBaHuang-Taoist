@@ -1,0 +1,19 @@
+[
+	{
+		"__name": "Town politics: poisoned by the town master (12 months)",
+		"id": "420313001",
+		"type": "2",
+		"group": "420313000",
+		"level": "2",
+		"duration": "12",
+		"refreshType": "2",
+		"conceal": "0",
+		"name": "politics_poison_destiny",
+		"effect": "420313011|420313012|420313013",
+		"tips": "politics_poison_destiny_desc",
+		"iconAndDesc": "0",
+		"lockLuck": "0",
+		"introduceText": "0",
+		"weight": "0"
+	}
+]

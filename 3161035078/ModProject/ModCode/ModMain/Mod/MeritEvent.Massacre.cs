@@ -89,7 +89,7 @@ namespace MOD_nE7UL2.Mod
             var master = MapBuildPropertyEvent.GetTownMaster(town);
             if (master != null && master.isDie) master = null;
             var sides = TownSides(town, master);
-            var guards = GuardCount(EstateEvent.Get(town)?.PalaceLevel ?? 1);
+            var guards = TownPoliticsEvent.GuardsOf(town);
             var text = string.Format(GameTool.LS("merit_massacre_text"), town.name, master?.GetName() ?? "-", sides.defend.Count, guards, sides.flee.Count,
                 EstateEvent.Get(town)?.Population ?? 0, Math.Abs(MASSACRE_KARMA));
             DramaHelper.OpenDrama2(text, new List<string> { GameTool.LS("merit_massacre_o1"), GameTool.LS("merit_massacre_o2") }, x =>

@@ -78,10 +78,14 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     var b = WantedEvent.On(weak).First(x => x.PosterId == poster.GetUnitId());
                     c.AssertEqual(12, b.Duration, "stays 12 months");
                     b.PostedMonth = GameHelper.GetGameTotalMonth() - 11;
+                    // no public notice in these months (6.6.4: TG-59)
+                    var rate = PursuitConfig.Conf.Wanted.PublicPostRate;
+                    PursuitConfig.Conf.Wanted.PublicPostRate = 0;
                     W.OnMonthly();
                     c.Assert(W.Bounties.Contains(b), "still posted after 11 months");
                     b.PostedMonth = GameHelper.GetGameTotalMonth() - 12;
                     W.OnMonthly();
+                    PursuitConfig.Conf.Wanted.PublicPostRate = rate;
                     c.Assert(!W.Bounties.Contains(b), "expired after 12 months (refunded)");
                 })
                 .Step("takers of the town", c =>

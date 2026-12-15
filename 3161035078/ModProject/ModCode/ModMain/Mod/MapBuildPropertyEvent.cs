@@ -1,4 +1,4 @@
-﻿using MOD_nE7UL2.Helper;
+using MOD_nE7UL2.Helper;
 using EBattleTypeData;
 using EGameTypeData;
 using MOD_nE7UL2.Const;
@@ -151,7 +151,8 @@ namespace MOD_nE7UL2.Mod
             {
                 //pay town tax (a house owner pays the fixed tax of the house instead, EstateEvent)
                 var town = player.GetMapBuild<MapBuildTown>();
-                if (town != null && !PayTaxTown.Contains(town.buildData.id) && !IsTownGuardian(town, player) && !EstateEvent.HasHouse(town, player))
+                // (not when its policies refuse the player: TownPoliticsEvent closes the town window)
+                if (town != null && !PayTaxTown.Contains(town.buildData.id) && !IsTownGuardian(town, player) && !EstateEvent.HasHouse(town, player) && TownPoliticsEvent.Refused(town) == null && !TownPoliticsEvent.FreeEntry(town))
                 {
                     var guard = GetTownGuardians(town).Random();
                     CheckIn(guard, town, e.ui);
@@ -162,7 +163,7 @@ namespace MOD_nE7UL2.Mod
             {
                 //pay school tax
                 var school = player.GetMapBuild<MapBuildSchool>();
-                if (school != null && !PayTaxTown.Contains(school.buildData.id) && !MapBuildPropertyEvent.IsSchoolMember(school, player))
+                if (school != null && !PayTaxTown.Contains(school.buildData.id) && !MapBuildPropertyEvent.IsSchoolMember(school, player) && TownPoliticsEvent.Refused(school) == null)
                 {
                     var guard = g.world.unit.GetUnitExact(g.world.playerUnit.GetUnitPos(), 4).ToArray().Where(x => x.data.school?.schoolNameID == school.schoolNameID).ToArray().Random();
                     CheckIn(guard, school, e.ui);
@@ -330,6 +331,11 @@ namespace MOD_nE7UL2.Mod
                         wunit.AddProperty<int>(UnitPropertyEnum.Mp, wunit.GetDynProperty(UnitDynPropertyEnum.MpMax).value);
                         wunit.AddProperty<int>(UnitPropertyEnum.Sp, wunit.GetDynProperty(UnitDynPropertyEnum.SpMax).value);
                     }
+                    else if (TownPoliticsEvent.Amnesty(town))
+                    {
+                        //tax amnesty (TownPoliticsEvent): it stays, nothing paid
+                        RecordTax(town, tax, false);
+                    }
                     else
                     {
                         //get out
@@ -346,7 +352,8 @@ namespace MOD_nE7UL2.Mod
 
             //school tax
             var school = wunit.GetMapBuild<MapBuildSchool>();
-            if (school != null && !IsSchoolMember(school, wunit))
+            // (closed gates, TownPoliticsEvent: no visitor, no visitor tax)
+            if (school != null && !IsSchoolMember(school, wunit) && !TownPoliticsEvent.Has(school, "closed_gates"))
             {
                 //pay school tax
                 var tax = GetTax(school, wunit, MonthBaseTax(school)) * ModLib.Mod.ModMaster.MonthsPassed;
@@ -375,7 +382,8 @@ namespace MOD_nE7UL2.Mod
                 var master = GetTownMaster(town);
                 if (master == null || master.isDie)
                 {
-                    master = townCouncilWUnits.GetFamousWUnit();
+                    // the heir of the town first (TownPoliticsEvent: the most contribution, rank Heir), else the most famous guardian
+                    master = TownPoliticsEvent.Successor(town) ?? townCouncilWUnits.Where(x => x != null && !x.isDie).ToList().GetFamousWUnit();
                     //promote to town-master
                     if (master != null)
                     {
@@ -450,7 +458,8 @@ namespace MOD_nE7UL2.Mod
                             continue;
 
                         //payment
-                        var profit = GetRequiredSpiritStones(town, wunit) * years;
+                        // +20 % a rank of contribution (TownPoliticsEvent)
+                        var profit = (int)Math.Round(GetRequiredSpiritStones(town, wunit) * TownPoliticsEvent.SalaryRate(town, wunit)) * years;
                         if (Budget[town.buildData.id] > profit)
                         {
                             AddBuildProperty(town, -profit);
@@ -574,6 +583,10 @@ namespace MOD_nE7UL2.Mod
             {
                 baseTax *= 2;
             }
+            //policies and stability of a town (TownPoliticsEvent: light / heavy taxes, martial law; x1 at stability 50)
+            var politics = TownPoliticsEvent.TaxRate(buildbase);
+            if (politics != 1)
+                baseTax = Math.Max(1, (int)Math.Round(baseTax * politics));
             return baseTax;
         }
 
@@ -595,6 +608,10 @@ namespace MOD_nE7UL2.Mod
             //wanted by the bank of this town (unpaid loan, BankLoanEvent)
             if (wunit.IsPlayer() && BankLoanEvent.IsWanted(buildbase))
                 tax *= BankLoanEvent.WANTED_TAX_RATE;
+            //sheltering outcasts (TownPoliticsEvent): a righteous player pays double, an evil NPC half
+            var politics = TownPoliticsEvent.UnitTaxRate(buildbase, wunit);
+            if (politics != 1)
+                tax = (int)Math.Round(tax * politics);
             return tax;
         }
 
@@ -748,6 +765,9 @@ namespace MOD_nE7UL2.Mod
             {
                 var town = g.world.playerUnit.GetMapBuild<MapBuildTown>();
                 AddBuildProperty(town, uiPropSelectCount.curSelectCount);
+                // a gift to the budget counts as contribution (TownPoliticsEvent)
+                if (TownPoliticsEvent.Enabled && IsTownGuardian(town, g.world.playerUnit))
+                    TownPoliticsEvent.AddContribution(town, g.world.playerUnit, PoliticsRules.DonateContribution(uiPropSelectCount.curSelectCount, GetBaseTax(town)));
                 g.world.playerUnit.AddUnitMoney(-uiPropSelectCount.curSelectCount);
                 g.ui.CloseUI(uiPropSelectCount);
                 UIHelper.UpdateAllUI();
@@ -899,7 +919,14 @@ namespace MOD_nE7UL2.Mod
                 // one column of buttons, same size, evenly spaced from the "Plots" row to the "Dismiss" row
                 var buttons = new List<(Action act, string text)>();
                 if (EstateEvent.Enabled) buttons.Add((() => EstateEvent.OpenPlots(town), GameTool.LS("estate_button")));
-                if (IsTownMaster(town, g.world.playerUnit) && !town.buildTownData.isMainTown)
+                // the Guardian hall: tasks, contribution, the vote to depose (TownPoliticsEvent)
+                if (TownPoliticsEvent.Enabled) buttons.Add((() => TownPoliticsEvent.OpenHall(town), GameTool.LS("politics_hall_button")));
+                if (TownPoliticsEvent.Enabled) buttons.Add((() => TownPoliticsEvent.OpenPolicies(town), GameTool.LS("politics_policies_button")));
+                if (TownPoliticsEvent.Enabled) buttons.Add((() => TownPoliticsEvent.OpenVassals(town), GameTool.LS("politics_vassals_button")));
+                // the resources and the levels of the town (TownPoliticsEvent; the upgrade to a city is its level 3)
+                if (TownPoliticsEvent.Enabled)
+                    buttons.Add((() => TownPoliticsEvent.OpenResources(town), GameTool.LS("politics_res_button")));
+                else if (IsTownMaster(town, g.world.playerUnit) && !town.buildTownData.isMainTown)
                     buttons.Add((() => Upgrade2City(town), TextIconHelper.ToSprites(string.Format(GameTool.LS("estate_city_btn"), GetUpgrade2CityCost(town)) + " [icon:zm_lingshi]")));
                 buttons.Add((Deposit, GameTool.LS("other500020015")));
                 buttons.Add((Withdraw, GameTool.LS("other500020016")));
@@ -940,14 +967,73 @@ namespace MOD_nE7UL2.Mod
             {
                 var uiCover = new UICover<UINPCSearch>(ui);
                 {
+                    // no war between towns in area 1 and 9+ (a single town there, 6.6.4)
+                    if (MapBuildBattleEvent.ConflictsAllowed(town, GetGuardTown(g.world.playerUnit)))
                     uiCover.AddButton(uiCover.LastCol - 10, uiCover.LastRow - 8, () =>
                     {
+                        // the goal of the war first (TownPoliticsEvent): pillage, a spot, a vassal, annex, liberate
+                        if (TownPoliticsEvent.Enabled)
+                        {
+                            g.ui.CloseUI(UIType.NPCSearch);
+                            TownPoliticsEvent.AskWarGoal(town, GetGuardTown(g.world.playerUnit));
+                            return;
+                        }
                         InfoDialog.Msg(GameTool.LS("other500020011"), GameTool.LS("other500020010"), MsgBoxButtonEnum.YesNo, () =>
                         {
                             MapBuildBattleEvent.TownWar(town, GetGuardTown(g.world.playerUnit), true);
                         });
                     }, GameTool.LS("other500020014")).Format(Color.black, 17).Align(TextAnchor.MiddleCenter).Size(300, 64);
+                    // a spy in its council (TownPoliticsEvent, step 8): plant one, or read what it tells
+                    if (TownPoliticsEvent.Enabled)
+                    {
+                        var spy = TownPoliticsEvent.SpyIn(town);
+                        uiCover.AddButton(uiCover.LastCol - 10, uiCover.LastRow - 13, () =>
+                        {
+                            if (TownPoliticsEvent.SpyIn(town) != null) { TownPoliticsEvent.ShowIntel(town); return; }
+                            var err = TownPoliticsEvent.CannotSpy(town);
+                            if (err != null) { InfoDialog.Msg(town.name, string.Format(GameTool.LS(err), TownPoliticsEvent.SpyCost(town), PoliticsRules.SPY_INTIM)); return; }
+                            var cand = TownPoliticsEvent.SpyCandidate(town);
+                            InfoDialog.Msg(town.name, string.Format(GameTool.LS("politics_spy_confirm"), cand.GetName(), TownPoliticsEvent.SpyCost(town), (int)(PoliticsRules.SPY_CAUGHT * 100)), MsgBoxButtonEnum.YesNo, () =>
+                            {
+                                if (TownPoliticsEvent.PlantSpy(town)) InfoDialog.Msg(town.name, string.Format(GameTool.LS("politics_spy_planted"), cand.GetName()));
+                            });
+                        }, GameTool.LS(spy != null ? "politics_intel_button" : "politics_spy_button")).Format(Color.black, 17).Align(TextAnchor.MiddleCenter).Size(300, 48);
+                    }
                 }
+                uiCover.UpdateUI();
+            }
+            else if (TownPoliticsEvent.Enabled && !IsTownGuardian(g.world.playerUnit))
+            {
+                // ask the town for a seat in its council (TownPoliticsEvent): the conditions, then the council votes
+                var uiCover = new UICover<UINPCSearch>(ui);
+                uiCover.AddButton(uiCover.LastCol - 10, uiCover.LastRow - 8, () =>
+                {
+                    var err = TownPoliticsEvent.CannotAsk(town);
+                    if (err != null) { InfoDialog.Msg(town.name, TownPoliticsEvent.CannotAskText(town, err)); return; }
+                    InfoDialog.Msg(town.name, GameTool.LS("politics_seat_confirm"), MsgBoxButtonEnum.YesNo, () =>
+                    {
+                        g.ui.CloseUI(UIType.NPCSearch);
+                        TownPoliticsEvent.AskSeat(town, () => CommonTool.Random(0f, 1f));
+                    });
+                }, GameTool.LS("politics_seat_button")).Format(Color.black, 17).Align(TextAnchor.MiddleCenter).Size(300, 64);
+                // or take it by force: a usurpation (TownPoliticsEvent; any merit)
+                uiCover.AddButton(uiCover.LastCol - 10, uiCover.LastRow - 13, () =>
+                {
+                    g.ui.CloseUI(UIType.NPCSearch);
+                    TownPoliticsEvent.OfferSeize(town);
+                }, GameTool.LS("politics_seize_button")).Format(new Color(0.6f, 0.1f, 0.1f), 17).Align(TextAnchor.MiddleCenter).Size(300, 48);
+                uiCover.UpdateUI();
+            }
+            if (TownPoliticsEvent.Enabled)
+            {
+                // the policies of the town and its stability (TownPoliticsEvent): to read, or to propose as a member
+                var uiCover = new UICover<UINPCSearch>(ui);
+                uiCover.AddButton(uiCover.LastCol - 10, uiCover.LastRow - 3, () => TownPoliticsEvent.OpenPolicies(town), GameTool.LS("politics_policies_button"))
+                    .Format(Color.black, 17).Align(TextAnchor.MiddleCenter).Size(300, 48);
+                uiCover.AddButton(uiCover.LastCol - 10, uiCover.LastRow - 18, () => TownPoliticsEvent.OpenResources(town), GameTool.LS("politics_res_button"))
+                    .Format(Color.black, 17).Align(TextAnchor.MiddleCenter).Size(300, 48);
+                uiCover.AddButton(uiCover.LastCol - 10, uiCover.LastRow - 23, () => TownPoliticsEvent.OpenVassals(town), GameTool.LS("politics_vassals_button"))
+                    .Format(Color.black, 17).Align(TextAnchor.MiddleCenter).Size(300, 48);
                 uiCover.UpdateUI();
             }
         }

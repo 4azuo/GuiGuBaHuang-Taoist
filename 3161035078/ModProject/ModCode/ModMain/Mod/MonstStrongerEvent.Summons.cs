@@ -70,6 +70,13 @@ namespace MOD_nE7UL2.Mod
             return SummonKind.None;
         }
 
+        /// <summary>A devil demon that is not the player's: an enemy of the player (an imp of a quest's duel).</summary>
+        public static bool IsForeignPotmon(UnitCtrlBase e)
+        {
+            try { return e != null && e.IsPotmon() && !e.IsPlayer() && e.IsEnemy(UnitType.Player); }
+            catch { return false; }
+        }
+
         /// <summary>Does the summon copy its owner (inheritAttr of its BattleHaloSummon)? Without its config: when its attack
         /// is already near its owner's (the game copied it).</summary>
         public static bool Inherits(UnitCtrlBase e)

@@ -1,4 +1,4 @@
-﻿using MOD_nE7UL2.Helper;
+using MOD_nE7UL2.Helper;
 using EGameTypeData;
 using MOD_nE7UL2.Const;
 using MOD_nE7UL2.Enum;
@@ -315,6 +315,23 @@ namespace MOD_nE7UL2.Mod
 
         /// <summary>The pages of the options of the other mods (ModLib ModOptions): mod id -> the values edited.</summary>
         private readonly Dictionary<string, Func<Dictionary<string, object>>> modOptionPages = new Dictionary<string, Func<Dictionary<string, object>>>();
+        /// <summary>The pages of the other mods: mod id -> its schema and the setter of its items (the presets: Default puts
+        /// back the defaults of the mod, Level n the values of its options with levels, ModOption.Levels).</summary>
+        private readonly Dictionary<string, (ModOptions schema, Action<IDictionary<string, object>> set)> modOptionSetters = new Dictionary<string, (ModOptions, Action<IDictionary<string, object>>)>();
+
+        /// <summary>Tests: the values on the page of another mod in the open window (null without its page).</summary>
+        public static Dictionary<string, object> ModPageValues(string modId) =>
+            Instance != null && Instance.modOptionPages.TryGetValue(modId, out var f) ? f() : null;
+
+        /// <summary>The presets on the pages of the other mods: their defaults (level -1) or their values at a level.</summary>
+        private void SetModOptionsLevel(int level)
+        {
+            foreach (var kv in modOptionSetters)
+            {
+                try { kv.Value.set(level < 0 ? ModOptionsHelper.Defaults(kv.Key) : ModOptionsHelper.LevelValues(kv.Value.schema, level)); }
+                catch (Exception ex) { DebugHelper.WriteLine($"S&M Configs: level {level} of {kv.Key}: {ex.Message}"); }
+            }
+        }
 
         /// <summary>
         /// Widths of the lines of page 3, in Latin characters: a storyline (a text box wraps itself at ~150 and the
@@ -1135,6 +1152,7 @@ namespace MOD_nE7UL2.Mod
         private void AddModOptionPages()
         {
             modOptionPages.Clear();
+            modOptionSetters.Clear();
             modPageNames.Clear();
             foreach (var mod in ModOptionsHelper.LoadedOptions())
             {
@@ -1160,7 +1178,7 @@ namespace MOD_nE7UL2.Mod
                     // the descriptions of the right column end before the Level buttons; the value of a slider shown before its description
                     levelButtonsLeft = float.MaxValue;
                     var modPages = 0;
-                    modOptionPages[mod.Key] = ModOptionsPage.AddPages(uiCustom, mod.Key, schema, values, MOD_OPTION_COLUMNS, _ =>
+                    modOptionPages[mod.Key] = ModOptionsPage.AddPages(uiCustom, mod.Key, schema, values, out var setOptions, MOD_OPTION_COLUMNS, _ =>
                     {
                         // its name on the rail: the title of the mod (a number from its second page)
                         modPageNames.Add(++modPages == 1 ? title : $"{title} ({modPages})");
@@ -1176,6 +1194,7 @@ namespace MOD_nE7UL2.Mod
                         }
                         finally { UseRows(optionRows); }
                     }, () => levelButtonsLeft == float.MaxValue ? 0f : levelButtonsLeft, SLIDER_VALUE_W);
+                    modOptionSetters[mod.Key] = (schema, setOptions);
                 }
                 finally { UseRows(allRows); schema.Title = schemaTitle; schema.Note = schemaNote; }
                 ShowSliderValues(schema, uiCustom.Pages.Skip(firstPage).SelectMany(x => x.Items).OfType<UIItemSlider>().ToList());
@@ -1449,6 +1468,7 @@ namespace MOD_nE7UL2.Mod
             foreach (var s in slSkills) s.Set(0f);
             tglNoConstitution.Set(false);
             tglNoNpcConceal.Set(true);   // the hidden NPC info is off by default (the player turns it on)
+            SetModOptionsLevel(-1);
             ApplyPerformanceOptions();
         }
 
@@ -1491,7 +1511,7 @@ namespace MOD_nE7UL2.Mod
             tglNoMonsterTraits.Set(false);
             slEcoTaxRate.SetPercent(level * 0.00500f);
             slEcoInfRate.SetPercent(level * 0.05000f);
-            slEcoBuildingCost.SetPercent(level * 0.04000f);
+            slEcoBuildingCost.SetPercent(level * 0.01250f); // +10 % a level (range 0..8): level 10 = +100 %
             slEcoBankAccCost.SetPercent(level * 0.05000f);
             slEcoBankFee.SetPercent(level * 0.10000f);
             slEcoRefineCost.SetPercent(level * 0.10000f);
@@ -1560,6 +1580,7 @@ namespace MOD_nE7UL2.Mod
             foreach (var s in slSkills) s.Set(0f);   // as in mod_configs.json: the presets keep their scores
             tglNoConstitution.Set(false);
             tglNoNpcConceal.Set(true);   // the hidden NPC info is off by default (the player turns it on)
+            SetModOptionsLevel(level);   // the other mods (Dao of Creation, Myriad Races...): their options with levels
             ApplyPerformanceOptions();
         }
 

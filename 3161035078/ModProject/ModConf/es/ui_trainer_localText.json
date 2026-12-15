@@ -645,11 +645,6 @@
 		"en|ch|tc|kr": "[icon:zm_fanrongdu] Precios -10 %"
 	},
 	{
-		"id": -1000002133,
-		"key": "trainer_anima_btn",
-		"en|ch|tc|kr": "[icon:lianqi] Artefactos divinos (pág. 4)"
-	},
-	{
 		"id": -1000002134,
 		"key": "trainer_lbl_anima",
 		"en|ch|tc|kr": "[icon:lianqi] Artefactos divinos:"

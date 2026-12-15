@@ -27,11 +27,15 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
             MapBuildTown town = null;
             WorldUnitBase master = null, target = null, target2 = null, hunter = null;
             List<WorldUnitBase> others = null;
+            var publicRate = 15.0;
             return new Scenario { Id = "TG-59", Feature = "WantedEvent", Title = "Bounties: post, hunt, expire, wanted player, wanted list", Overlay = false }
                 .Step("town", c =>
                 {
                     if (!c.Assert(W != null, "WantedEvent loaded")) return;
-                    if (!TravelTo(c, FindTown(t => Has(t, MapBuildSubType.TownBounty) && MapBuildPropertyEvent.GetTownMaster(t) != null && !MapBuildPropertyEvent.GetTownMaster(t).IsPlayer()))) return;
+                    // no public notice of a month run by the test (the budgets checked)
+                    publicRate = PursuitConfig.Conf.Wanted.PublicPostRate;
+                    PursuitConfig.Conf.Wanted.PublicPostRate = 0;
+                    if (!TravelTo(c, FindTown(t => Has(t, MapBuildSubType.TownBounty) && TownPoliticsEvent.FeatureOpen(t, "wanted") && MapBuildPropertyEvent.GetTownMaster(t) != null && !MapBuildPropertyEvent.GetTownMaster(t).IsPlayer()))) return;
                     town = BagTown(c);
                     master = MapBuildPropertyEvent.GetTownMaster(town);
                     var npcs = Npcs.Where(x => x.GetUnitId() != master.GetUnitId() && !HirePeopleEvent.IsHired(x)).OrderBy(x => x.GetGradeLvl()).ToList();
@@ -197,6 +201,23 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                 {
                     var keys = TaoistLogEvent.Instance.Entries.Select(x => x.Key).ToList();
                     c.Assert(new[] { "log_wanted_post", "log_wanted_claimed", "log_wanted_failed", "log_wanted_expired", "log_wanted_ambush", "log_wanted_cleared" }.All(keys.Contains), "bounty events in the Taoist log");
+                    PursuitConfig.Conf.Wanted.PublicPostRate = publicRate;
+                })
+                // 6.6.4: the public notices (no hatred needed: an evil cultivator around the town)
+                .Step("public notice", c =>
+                {
+                    if (town == null) return;
+                    var outlaw = W.OutlawNear(town);
+                    if (outlaw == null) { c.Skip($"no evil cultivator within {PursuitConfig.Conf.Wanted.PublicRange} cells of {town.name}"); return; }
+                    c.Assert(MeritEvent.Side(outlaw) < 0, $"{outlaw.GetName()}: evil");
+                    MapBuildPropertyEvent.AddBuildProperty(town, WantedEvent.MinReward(outlaw) * 4);
+                    var count = W.BoardCount(town);
+                    c.Assert(W.PostPublic(town), $"the town posts on {outlaw.GetName()}");
+                    var b = W.Bounties.FirstOrDefault(x => x.TownId == town.buildData.id && x.TargetId == outlaw.GetUnitId());
+                    c.Assert(b != null && !b.Personal && b.PosterId == master.GetUnitId(), "a notice of the town, its master the poster");
+                    c.AssertEqual(count + 1, W.BoardCount(town), "on the board");
+                    c.Assert(W.OutlawNear(town)?.GetUnitId() != outlaw.GetUnitId(), "not posted twice");
+                    if (b != null) W.Refund(b, "log_wanted_expired");
                 });
         }
     }

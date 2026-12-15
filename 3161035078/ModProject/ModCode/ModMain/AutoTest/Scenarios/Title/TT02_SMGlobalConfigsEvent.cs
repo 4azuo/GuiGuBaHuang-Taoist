@@ -18,6 +18,22 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
 
         private static UICustomBase Window => UIHelper.GetUICustomBase(UIType.TextInfoLong).LastOrDefault();
 
+        /// <summary>The pages of the other mods after a preset: the options with levels at that level (-1: all at their defaults).</summary>
+        private static void CheckModLevels(AutoTestContext c, int level)
+        {
+            foreach (var mod in ModOptionsHelper.LoadedOptions())
+            {
+                var shown = SMGlobalConfigsEvent.ModPageValues(mod.Key);
+                if (!c.Assert(shown != null, $"{mod.Key}: its page in the window")) continue;
+                var want = level < 0 ? ModOptionsHelper.Defaults(mod.Key) : ModOptionsHelper.LevelValues(mod.Value, level);
+                if (level >= 0 && want.Count == 0) { c.Info($"{mod.Key}: no option with levels"); continue; }
+                var wrong = want.Where(kv => !shown.TryGetValue(kv.Key, out var v) || System.Convert.ToString(v, System.Globalization.CultureInfo.InvariantCulture) != System.Convert.ToString(kv.Value, System.Globalization.CultureInfo.InvariantCulture))
+                    .Select(kv => $"{kv.Key}={(shown.TryGetValue(kv.Key, out var v) ? v : "?")} (want {kv.Value})").ToList();
+                c.Assert(wrong.Count == 0, $"{mod.Key}: {want.Count} option(s) at {(level < 0 ? "their defaults" : $"level {level}")}{string.Concat(wrong.Select(w => "; " + w))}");
+                c.Info($"{mod.Key} at {(level < 0 ? "Default" : $"Level {level}")}: {string.Join(", ", want.Select(kv => $"{kv.Key}={kv.Value}"))}");
+            }
+        }
+
         /// <summary>Builds the scenario and its steps.</summary>
         public Scenario Create()
         {
@@ -194,7 +210,9 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
                     Window.NextPage();
                     c.AssertEqual(4, Window.CurrentPageIndex, "page 5: NPC storylines");
                     var lines = new[] { "smcfgs169", "smcfgs191", "smcfgs208", "smcfgs211" }.Select(k => GameTool.LS(k)).ToList();
-                    c.Assert(Window.Items.OfType<ModLib.Object.UIItemText>().Count(x => lines.Any(l => (x.GetFormat() ?? string.Empty).Contains(l.Substring(0, System.Math.Min(20, l.Length))))) >= 4,
+                    // the names of the stories in color (rich text): compared without the tags, on the first words (the lines are wrapped)
+                    string Plain(string t) => System.Text.RegularExpressions.Regex.Replace(t ?? string.Empty, "<[^>]+>", string.Empty);
+                    c.Assert(Window.Items.OfType<ModLib.Object.UIItemText>().Count(x => lines.Any(l => Plain(x.GetFormat()).Contains(Plain(l).Substring(0, System.Math.Min(10, Plain(l).Length))))) >= 4,
                         "the lines A..P described");
                 }, 1000)
                 .Step("options of the mods", c =>
@@ -230,6 +248,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
                     btn.Item.onClick.Invoke();
                     var score = SMGlobalConfigsEvent.CalSMTotalScore();
                     c.Assert(score != (int)c.Bag["score"], $"score changed by the preset: {c.Bag["score"]} -> {score}");
+                    CheckModLevels(c, 3);
                 })
                 .Step("preset default", c =>
                 {
@@ -237,6 +256,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
                     if (!c.Assert(btn != null, "button 'Default' exists")) return;
                     btn.Item.onClick.Invoke();
                     c.Info($"score after Default: {SMGlobalConfigsEvent.CalSMTotalScore()}");
+                    CheckModLevels(c, -1);
                     Window.PrevPage();
                     c.AssertEqual(0, Window.CurrentPageIndex, "previous page shows page 1");
                 })

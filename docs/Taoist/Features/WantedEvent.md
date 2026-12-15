@@ -42,7 +42,8 @@ Settings of `pursuit_configs.json`, section `Wanted` (6.5.0; the names below are
 | `TARGET_DEATH` / `HUNTER_DEATH` | 50 % / 20 % at even powers (`DeathOf`: x (2 x the winner's share)^2, 2..95 %) |
 | `REFUSE_BAD` | 50 %: an NPC poster of a bad nature refuses to pay the rest |
 | `CLEAR_NAME_RATE` | 1.5 |
-| `NPC_POST_HATE` | 200 (intimacy <= -200) |
+| `NPC_POST_HATE` | 100 (intimacy <= -100; 200 before 6.6.4) |
+| `PublicPostRate` / `PublicBoardMin` / `PublicRange` | 15 % a month / 2 / 30 cells: the public notices (6.6.4, below) |
 
 `MinReward(target) = CalculateInflationary(1,000 x grade^2)`; `PersonalCost(reward) = Deposit + Fee`.
 
@@ -51,8 +52,10 @@ Settings of `pursuit_configs.json`, section `Wanted` (6.5.0; the names below are
 Refused (LocalText key): `wanted_err_off`, `wanted_err_target` (no / dead target, or the poster itself), `wanted_err_already` (same town, same target), `wanted_err_min`, `wanted_err_budget` (from the budget), `wanted_err_money` (personal: deposit + fee). From the budget: the reward leaves it at once (`log_wanted_post`). Personal: the deposit is held in the bounty, the fee goes to the town (`log_wanted_post_personal`). A bounty on the player opens the drama `wanted_on_player`.
 
 - **The player**: NPC info -> "Post a bounty" (`wanted_post`, any NPC; greyed only when bounties are off or the target is dead: `CanClickPost`). 6.6.2: the other reasons are told by the target in a drama when the button is clicked (`PostRefusal`, option `wanted_refuse_o1`): not in a town (`wanted_refuse_town`), a bounty of this town on it already (`wanted_refuse_posted`), the minimum reward for `MIN_MONTHS` not affordable - from the budget of the player's own town (`wanted_refuse_budget`) or from its purse, the deposit and the fee (`wanted_refuse_purse`); `CanPost` = clickable and no reason. 6.5.3: only in the town the player stands in (`PostTown`), the window chooses the reward and the months (`wanted_months`), and shows the cost now (`wanted_cost_town` / `wanted_cost_purse`) and the local rule (`wanted_post_rule_local`); its master posts from the budget, anyone else from its purse (window: `wanted_post_budget` or `wanted_post_purse`, the rule `wanted_post_rule` / `wanted_post_rule_personal`). The bounty board has "Post a bounty" (`wanted_post_list`): the NPC search with the cultivators the player knows (its relations of the game, the ones it has an intimacy with, the ones it greeted) - face and name ([NpcConcealEvent](NpcConcealEvent.md) `KnowsFaceAndName`): one never met cannot be named on a poster -, the most hated first (`PostCandidates`); a portrait opens the NPC info with the button.
-- **NPC masters** (`OnYearly`): 20 % a year each, on the unit they hate most (intimacy <= -200, the player included), reward `max(min, budget / 10)`.
+- **NPC masters** (`OnYearly`): 20 % a year each, on the unit they hate most (intimacy <= -100, the player included), reward `max(min, budget / 10)`.
 - **Other NPCs** (`OnYearly`, `PostPersonal`): 1 % a year each, on the unit they hate most, in their town, a third of what their purse covers (at least the minimum).
+- **Public notices** (6.6.4, `OnMonthly` -> `PublicMonthly`, `PostPublic`): the boards stayed empty in a young world (nobody hated anyone down to -200; player report). A town with an NPC master and fewer than `PublicBoardMin` (2) bounties on its board posts, `PublicPostRate` (15 %) a month, from its budget on the most infamous evil cultivator within `PublicRange` (30) cells of it (`OutlawNear`: `MeritEvent.Side` < 0, the lowest merit first, not the player, not its master, not on its board yet); the reward the minimum, x2 for a merit level under -1 (when a tenth of the budget covers it). TG-59 "public notice".
+- **By the town level** (6.6.4, [TownPoliticsEvent](TownPoliticsEvent.md) `FeatureOpen`): levels 1-2 only the game's own board; the wanted list, "Post a bounty" and "Hire People" from level 3, the information commission, the hiring of a hunter and the "Commission" of MissionDeclareEvent from 4, the jobs of the board for a famed hunter from 6.
 
 ## Refunds and claims
 

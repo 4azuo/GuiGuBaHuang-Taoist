@@ -20,7 +20,8 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
         public Scenario Create()
         {
             return new Scenario { Id = "TG-32", Feature = "MissionDeclareEvent/HirePeopleEvent", Title = "Bounty board: commission and hire people", Overlay = false }
-                .Step("travel", c => TravelTo(c, FindTown(t => Has(t, MapBuildSubType.TownBounty))))
+                // a town where the commissions show (from level 2: a city)
+                .Step("travel", c => TravelTo(c, FindTown(t => Has(t, MapBuildSubType.TownBounty) && TownPoliticsEvent.FeatureOpen(t, "commission"))))
                 .Step("open bounty board", c =>
                 {
                     var town = CurrentTown;

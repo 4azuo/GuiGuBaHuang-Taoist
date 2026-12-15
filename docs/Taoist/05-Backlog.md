@@ -84,6 +84,75 @@ edge of the screen (the map HUD at the bottom left) stays in the box: on 21:9 / 
   - an NPC lacks the data only the player has (tasks, player log, map fog, sect contributions, school tasks...): to be checked one by one; the old player unit stays as a dead unit;
   - then apply the legacy on the heir (items, spirit stones, debts, techniques option, intimacies of the old player halved / enmities in full) instead of copying the heir's base properties.
 
+## Town politics: left (updated 2026-12-15, after 6.6.4; design [12-Town-Politics-Draft](12-Town-Politics-Draft.md), reference [TownPoliticsEvent](Features/TownPoliticsEvent.md))
+
+Done since the last list: the NPCs stopped at a sealed border (TG-124); the frame-up, the bandits of an escort, the
+outcasts beside a usurper, the usurper's submission, the just causes of a war, torn between sect and town, the pills of
+a vassal sect (6.6.4, `TownPoliticsEvent.Schemes.cs`, TG-130). Left, by priority (the user decides what goes in the
+next update):
+
+1. **The leader's powers** (draft section 13; `TownPoliticsEvent.Area.cs`, saved `AreaLeaders`):
+   - **Arbitration of the wars of the area**: when a town war starts between two members of a leader's area
+     (`MapBuildBattleEvent.TownWar` -> `OnWarDeclared`), the leader may call it off: an NPC leader with a chance by its
+     nature (kind +, proud -) and its intimacy with both masters; the player leader is asked in a drama (call it off /
+     let it be). A side that ignores the call: every other master of the area hates its master +30 (`AreaMembers`,
+     `MasterOf`); the player's town ignoring it is asked (obey: the war is cancelled, `WarGoals` removed, the
+     `LastYearEventHappen` of both towns kept; ignore: the hate). Also a just cause (`Rules.Cause`) makes ignoring it
+     cheaper (+15 only). Tests: a war between two members, the leader's call, both answers; a log `log_politics_arbitrate_*`.
+   - **The common war of the area**: the leader calls the members to a war: a monster wave on a town of the area
+     (`MapBuildBattleEvent` waves), the righteous alliance against a usurper (`AllianceHost` + members of the leader's
+     area), or a war on another area's town. Each member joins with its loyalty to the leader as the chance (a loyalty
+     value of the assembly to add: 50 at the election, +5 a year of peace, -20 a refused levy, -10 a year under Martial
+     tribute); the joined members add their councils' lives (`LivesRate`) or their strongest guardians to the real
+     battle (`Seize.Allies`). The player as a member is asked (join: contribution with the leader; refuse: loyalty -20).
+   - **Removal by the assembly**: any member may call a vote of removal (the player every 3 months, an NPC master
+     whose intimacy with the leader is under -100 once a year); weight as the election (`WeightOf`), 2/3 of the weight
+     removes the leader and a new assembly is held at once (`AreasYear` path with `LeaderValid` false). The leader hates
+     every yes voter +50. Window: a "Call a vote of removal" button in the Assembly window.
+   - **The player's campaign** for the election: before an assembly (the next one in the window), gifts to the
+     masters (spirit stones: +intimacy, `CandidateScore` uses it) and a "task for the masters" (an escort or a patrol
+     task of `Tasks.cs` given by a master: done = +100 intimacy and its vote leaning); the crown of the leader on the
+     world map (a small sprite over its town / sect, as the level markers `UpdateLevelMarkers`).
+2. **The 7 area policies not coded** (`AREA_POLICIES`, `politics_area_<key>`, `AreaFit` for the NPCs' liking):
+   - **Free trade**: the resources (`Rules.Price`) cost the same in every town of the area (the cheapest buy price of
+     the area), the towns of another area +20 % (a tariff) when trading with a member; liked by Merchants.
+   - **Area bounty on demons**: the fund pays the karma bounties of the area (`MeritEvent.PostKarmaBounties` reward
+     from `AreaLeader.Fund`, the towns' budgets spared); liked by righteous masters.
+   - **Tournament of the area**: once a year a tournament (the festival tournament of `Intrigue.cs` as the model): the
+     champions of each member fight (simulated by power, the player's town: a real fight of its champion or the
+     player); the winner's town / sect +reputation, +5 stability, a prize from the fund.
+   - **Hunt the outlaws** (truy nã liên khu): a karma bounty posted in one town of the area is posted in every town of
+     the area (`WantedEvent.Post` for each, the reward split); the hunters of the area take them (`WantedEvent.Hunters`).
+   - **Census of cultivators**: the spirit sense scan and the information commission (`intel`) cost half in the area;
+     the hidden NPC info (`NpcConcealEvent`) needs one tier more to hide (harder concealment).
+   - **Sect-town concord**: no war, siege or subjugation between a sect and a town of the area (`SubjugateYear`,
+     `SectYear`, `DemandSubmission` refused: `politics_err_concord`); protectorates pay 5 % less tribute.
+   - **Martial tribute to the leader**: the leader's own town / sect keeps 1 % more of the levy (`Levy`); an imposing
+     decree: the assembly's loyalty to the leader -10 a year (the loyalty value of point 1).
+3. **Seal the borders: the border pass** - an item "Border pass" (a new item id in the mod's item config, a year of
+   validity in its data): given by the leader to its council and its allies (a button of the Assembly window), sold by
+   the leader's town market (`family_townMarketItem.json`-like group of the politics); the guards' drama checks it
+   (`StopAtBorder`: exempt with a pass of the year), the NPCs carrying one slip through (`NpcExempt`).
+4. **Unrest and caravans**:
+   - **A riot as a battle in the street**: under 25 stability the "crush" answer of `AskRiot` starts a real battle in
+     the town (rioters: 4-8 mortal monsters of the wave table at the town's level, `MapBuildBattleEvent.WaveMonster`,
+     their leader an evil NPC of the town); won: stability +10 as now, lost: the budget looted and stability -10.
+   - **Caravans moving the resources**: under Joint caravans (or a trade of the Resources window between two towns) a
+     caravan unit walks on the world map from one town to the other (a map unit or a marker moved a cell a day, as the
+     sieges' markers); it can be raided by bandits (the bandits of `Schemes.cs`), the player may escort it (the escort
+     task) or raid it (karma, the stock taken).
+5. **The simplifications left of the steps** (each a small step):
+   - **Evil allies of a usurper in the alliance's battle**: the allied evil towns / sects (`SideOf(master) < 0` within
+     `ALLIANCE_AREAS`) send their strongest guardians to the player's side (`Seize.Allies` of `OnAlliance` case 0).
+   - **The deposed master does not come back as a guardian**; the frame-up has no "dismiss the player" vote separate
+     from the trial (the trial is the vote).
+   - **No terrain bonus** for the Azure Granite of a town (mountains: x1.5, the game's terrain of the town's cell).
+   - **The sect-town drama the other way**: the player's sect protects a town the player's town attacks (a town war
+     with a sect's protectorate): the same torn choice (`Torn`), today only the sieges of a sect ask it.
+   - **Other overlords inciting a rebellion**: an NPC overlord with a proud master sends an envoy to a vassal of another
+     overlord (loyalty -10 a year; the player's vassal: a drama telling it); a vassal pushed by a guardian player
+     (a vote of rebellion in the vassal's council).
+   - **The war on another area's town** (point 1's common war) and the "liberate" goal led by the leader.
 ## Married life (6.6.2, FamilyEvent.Intimacy / MarriedLife): left
 
 - The gift of a fertility pill through the game's gift window (Harmony postfix `UnitActionRoleGive.PlayerToNPCAction`,
@@ -126,8 +195,10 @@ Body refining, merit, Artisan Dao, Dao heart and spirit sense are done (`BodyCul
 ## Town estates, mortals and the clan (decided 2026-11-20, step by step with autotests)
 
 - **B1 town mortals and plots**: done (`EstateEvent`, TG-63): town map with districts and roads, the town master's palace
-  (5 levels, TG-64). NPCs buy houses too (`EstateEvent.NpcHouse`). To extend: selling / renting the house, the town master setting plot
-  prices, a house upgrade taking months (building time) instead of at once.
+  (5 levels, TG-64). NPCs buy houses too (`EstateEvent.NpcHouse`). Done since: the building time (6.6.0), moving a
+  house or the palace (6.6.4, TG-129), the maps by the town level (6.6.4, TG-128). To extend: selling / renting the
+  house (the town buys it back at its land price + half its building; a tenant NPC pays a rent a month), the town
+  master setting the plot prices of a district (x0.5..x2, the budget earns, the mortals' target moves).
 - **District effects**: done 2026-12-04 (6.6.0, `EstateEvent.Districts.cs`, TG-107): market rent / thieves, noble
   reputation / gifts / shame, residential upkeep -20 % / neighbours, craftsmen craft exp / fires, outskirts quiet room
   +50 % / raids. Not done of the proposal below: more NPC visitors, marriage proposals, higher NPC grades, forge /

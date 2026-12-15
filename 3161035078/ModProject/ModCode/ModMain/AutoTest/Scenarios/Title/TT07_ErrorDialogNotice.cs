@@ -10,15 +10,16 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
 {
     /// <summary>
     /// TT-07 (ModMaster.ShowException + CrashReportHelper.GetReportNotice, ModLib): the exception dialog says above the
-    /// exception whether the error was sent to BugSplat. Not allowed / mod without a database: "not sent, report it to the
-    /// author of the mod" (no link: ModLib is used by many authors). Allowed: "reported to the mod author (BugSplat)",
+    /// exception whether the error was sent to the mod author (Taoist: its endpoint, fpage.site). Not allowed / mod without
+    /// a place to send: "not sent, report it to the author of the mod" (no link: ModLib is used by many authors). Allowed: "reported to the mod author",
     /// also for the same error again (already sent this session). Uploads go to the local stand-in server of TT-06
     /// (MockBugSplatServer). The exception dialogs are on during each error step only (AutoTestEvent turns them off).
     /// Everything changed (consent, consent key, mods sending reports, debug dialogs) is restored.
     /// </summary>
     public class TT07_ErrorDialogNotice : IScenarioDefinition
     {
-        private const string MOCK_DB = "autotest-mock";
+        /// <summary>The path of the endpoint on the stand-in server (as fpage.site).</summary>
+        private const string ENDPOINT_PATH = MockBugSplatServer.ENDPOINT_PATH;
         private const string TaoistId = "nE7UL2";
         private const string ERROR_MSG = "AUTOTEST TT-07: exception dialog notice";
 
@@ -74,7 +75,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
         /// <summary>Builds the scenario and its steps.</summary>
         public Scenario Create()
         {
-            return new Scenario { Id = "TT-07", Feature = "CrashReportHelper (ModLib)", Title = "Exception dialog says whether the error was sent to BugSplat", Scope = ScenarioScope.Title }
+            return new Scenario { Id = "TT-07", Feature = "CrashReportHelper (ModLib)", Title = "Exception dialog says whether the error was sent to the mod author", Scope = ScenarioScope.Title }
                 .Step("setup", c =>
                 {
                     var title = ModTitleEvent.Instance;
@@ -82,16 +83,17 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
                     c.Bag["consentKey"] = title.CrashReportConsentKey;
                     c.Bag["mods"] = CrashReportHelper.Mods.ToList();
                     c.Bag["debugMode"] = DebugHelper.IsDebugMode;
+                    c.Bag["endpointOverride"] = CrashReportHelper.EndpointOverride;   // the runner's own (if any) is given back
                     var mock = new MockBugSplatServer();
                     c.Bag["mock"] = mock;
                     CrashReportHelper.Mods.Clear();
-                    CrashReportHelper.Mods[TaoistId] = new CrashReportHelper.ModSettings { Database = MOCK_DB, ModName = "Taoist (autotest)", LogLines = 50 };
-                    CrashReportHelper.ServerUrlOverride = mock.BaseUrl;
+                    CrashReportHelper.Mods[TaoistId] = new CrashReportHelper.ModSettings { Endpoint = "https://fpage.site/api/public/crash", ModName = "Taoist (autotest)", LogLines = 50 };
+                    CrashReportHelper.EndpointOverride = mock.EndpointUrl;   // sent to the stand-in, never to fpage.site
                     CrashReportHelper.ResetSession();
                     title.CrashReportConsent = CrashReportConsentEnum.Denied;
                     title.CrashReportConsentKey = CrashReportHelper.ConsentKey;
                     c.Assert(!CrashReportHelper.IsAllowed, "player answered No");
-                    c.Info($"stand-in BugSplat server: {mock.BaseUrl}");
+                    c.Info($"stand-in server: {mock.EndpointUrl}");
                 })
                 .Step("error, not allowed", c =>
                 {
@@ -110,8 +112,8 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
                 .Step("upload result", c =>
                 {
                     if (g.ui.HasUI(UIType.TextInfoLong)) g.ui.CloseUI(UIType.TextInfoLong);
-                    c.AssertEqual("sent", CrashReportHelper.LastResult, "the error reached the stand-in BugSplat server");
-                    c.Assert(Mock(c).Requests.Count >= 3, $"requests received: {Mock(c).Requests.Count}");
+                    c.AssertEqual("sent", CrashReportHelper.LastResult, "the error reached the stand-in server");
+                    c.Assert(Mock(c).Requests.Count(r => r.Method == "POST" && r.Path == ENDPOINT_PATH) >= 1, $"requests received: {Mock(c).Requests.Count}");
                     c.Bag["count"] = Mock(c).Requests.Count;
                 })
                 .Step("same error again", c =>
@@ -137,7 +139,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
                     CrashReportHelper.Mods.Clear();
                     foreach (var kv in (List<KeyValuePair<string, CrashReportHelper.ModSettings>>)c.Bag["mods"])
                         CrashReportHelper.Mods[kv.Key] = kv.Value;
-                    CrashReportHelper.ServerUrlOverride = null;
+                    CrashReportHelper.EndpointOverride = c.Bag.TryGetValue("endpointOverride", out var eo) ? (string)eo : null;
                     CrashReportHelper.ResetSession();
                     DebugHelper.IsDebugMode = (bool)c.Bag["debugMode"];
                     Mock(c)?.Dispose();

@@ -47,6 +47,7 @@ namespace MOD_nE7UL2.Helper
             new Feature { Id = 1011, Label = "ui_quick_team", Available = () => true, Blocked = () => HirePeopleEvent.GetTeamMember(Player).Length == 0 ? "ui_quick_no_team" : null, Open = HirePeopleEvent.OpenUIManageTeam },
             new Feature { Id = 1012, Label = "fund_button", Available = () => FamilyFundEvent.ShowButton, Open = FamilyFundEvent.OpenAccounts },
             new Feature { Id = 1013, Label = "ui_quick_settings", Available = () => UISettingScreenEvent.Instance != null, Open = () => UISettingScreenEvent.Instance?.OpenTaoistSettings() },
+            new Feature { Id = 1014, Label = "politics_map_button", Available = () => TownPoliticsEvent.Enabled, Open = TownPoliticsEvent.OpenTerritories },
         };
 
         public static Feature Get(int id) => All.FirstOrDefault(x => x.Id == id);

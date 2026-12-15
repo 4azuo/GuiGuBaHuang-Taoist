@@ -15,7 +15,7 @@ namespace MOD_nE7UL2.Mod
     public partial class EstateEvent
     {
         /// <summary>Version of the map generator: an estate of another version is made again.</summary>
-        public const int MAP_VERSION = 4;
+        public const int MAP_VERSION = 5;
         /// <summary>Every plot is at most this many cells from a road.</summary>
         public static int RoadReach => EstateEvent.Conf.Map.RoadReach;
 
@@ -39,7 +39,18 @@ namespace MOD_nE7UL2.Mod
         public const char WOODS = '^';
         public const char PALACE = 'P';
 
-        public static (int w, int h) MapSize(bool city) { var s = city ? Conf.Map.CitySize : Conf.Map.TownSize; return (s[0], s[1]); }
+        /// <summary>The map size of a town level (1..6, Map.LevelSizes).</summary>
+        public static (int w, int h) MapSize(int level) { var s = Conf.Map.LevelSizes[Math.Max(1, Math.Min(Conf.Map.LevelSizes.Count, level)) - 1]; return (s[0], s[1]); }
+        /// <summary>How wild a town of a level is (Map.Wild: 1 at level 1 .. 0 at 6): more and bigger woods, rivers, lakes,
+        /// groves and ponds in a young town.</summary>
+        public static double WildOf(int level) => Conf.Map.Wild[Math.Max(1, Math.Min(Conf.Map.Wild.Count, level)) - 1];
+
+        /// <summary>The share of a town map left to woods and water at a level (Map.Nature: 60 % at level 1 .. 15 % at 6).</summary>
+        public static double NatureOf(int level) => Conf.Map.Nature[Math.Max(1, Math.Min(Conf.Map.Nature.Count, level)) - 1];
+
+        /// <summary>The level a town map is made for: the town level (TownPoliticsEvent), else a city 3 and a town 1.</summary>
+        public static int MapLevel(MapBuildTown town) =>
+            TownPoliticsEvent.Enabled && TownPoliticsEvent.Instance != null ? TownPoliticsEvent.LevelOf(town) : MOD_nE7UL2.Helper.PoliticsRules.StartLevel(town.IsCity());
         public static (int w, int h) PalaceSize(bool city) { var s = city ? Conf.Map.CityPalace : Conf.Map.TownPalace; return (s[0], s[1]); }
 
         /// <summary>An index by the weights of the config.</summary>
@@ -75,16 +86,21 @@ namespace MOD_nE7UL2.Mod
         /// Makes the map of a town (the same map for the same seed): a terrain and a road layout of the config weights,
         /// the palace in the middle or off it, then the random details (bends of the roads, alleys, district borders).
         /// </summary>
-        public static string[] GenerateMap(bool city, int seed, out int style)
+        public static string[] GenerateMap(int level, int seed, out int style)
         {
             var rng = new Random(Mix(seed));
+            // 6.6.4: a young town is wild (the chances x1.6 at level 1 .. x0.4 at 6), a big one tamed
+            var wild = WildOf(level);
+            var nature = 0.4 + 1.2 * wild;
             var terrain = Terrain.Plain;
-            if (rng.NextDouble() < Conf.Map.RiverChance) terrain |= Terrain.River;
-            if (rng.NextDouble() < Conf.Map.LakeChance) terrain |= Terrain.Lake;
-            if (rng.NextDouble() < Conf.Map.WoodsChance) terrain |= Terrain.Woods;
+            if (rng.NextDouble() < Math.Min(0.95, Conf.Map.RiverChance * nature)) terrain |= Terrain.River;
+            if (rng.NextDouble() < Math.Min(0.95, Conf.Map.LakeChance * nature)) terrain |= Terrain.Lake;
+            if (rng.NextDouble() < Math.Min(0.95, Conf.Map.WoodsChance * nature)) terrain |= Terrain.Woods;
             var roads = (RoadLayout)Pick(rng, Conf.Map.RoadWeights);
             style = StyleOf(terrain, roads);
-            var (w, h) = MapSize(city);
+            var (w, h) = MapSize(level);
+            // a big map (from 30 cells wide): wider ring, river and lake, a second street, the bigger palace
+            var city = w >= 30;
             var m = new char[h, w];
             for (var y = 0; y < h; y++)
                 for (var x = 0; x < w; x++)
@@ -93,8 +109,8 @@ namespace MOD_nE7UL2.Mod
             var cy = h / 2 + rng.Next(-1, 2);
 
             // woods and river first: the roads cross them (bridges); the lake after the roads, around them
-            if (terrain.HasFlag(Terrain.Woods)) Woods(m, rng);
-            if (terrain.HasFlag(Terrain.River)) River(m, rng, cx, city);
+            if (terrain.HasFlag(Terrain.Woods)) Woods(m, rng, null, null, wild);
+            if (terrain.HasFlag(Terrain.River)) River(m, rng, cx, city, wild);
 
             // the palace in the middle, or off it (not inside a ring road)
             var px0 = cx;
@@ -104,7 +120,7 @@ namespace MOD_nE7UL2.Mod
             // main roads
             if (roads == RoadLayout.RingRoad)
             {
-                int rw = city ? 6 : 5, rh = city ? 4 : 3;
+                int rw = Math.Max(5, w / 5), rh = Math.Max(3, h * 2 / 9);
                 for (var x = cx - rw; x <= cx + rw; x++) { Road(m, x, cy - rh); Road(m, x, cy + rh); }
                 for (var y = cy - rh; y <= cy + rh; y++) { Road(m, cx - rw, y); Road(m, cx + rw, y); }
                 WalkH(m, rng, 0, cx - rw, cy + rng.Next(-1, 2), cy - rh + 1, cy + rh - 1);
@@ -115,7 +131,7 @@ namespace MOD_nE7UL2.Mod
             else if (roads == RoadLayout.TwoStreets)
             {
                 // two streets across the town and one road joining them
-                var gap = city ? 4 : 3;
+                var gap = Math.Max(3, (h + 1) / 5);
                 WalkH(m, rng, 0, w - 1, cy - gap, Math.Max(1, cy - gap - 1), cy - gap + 1);
                 WalkH(m, rng, 0, w - 1, cy + gap, cy + gap - 1, Math.Min(h - 2, cy + gap + 1));
                 WalkV(m, rng, 0, h - 1, cx, cx - 4, cx + 4);
@@ -133,15 +149,21 @@ namespace MOD_nE7UL2.Mod
                 if (city)
                 {
                     // a second street, away from the first (it meets the second road of a full crossroads)
-                    var y2 = cy + (rng.Next(2) == 0 ? -6 : 6);
-                    if (roads == RoadLayout.TCrossing) y2 = cy + (IsMainRoad(m[0, Math.Max(0, Math.Min(w - 1, cx))]) || IsMainRoad(m[1, Math.Max(0, Math.Min(w - 1, cx))]) ? -6 : 6);
+                    var off = Math.Max(6, h / 3);
+                    var y2 = cy + (rng.Next(2) == 0 ? -off : off);
+                    if (roads == RoadLayout.TCrossing) y2 = cy + (IsMainRoad(m[0, Math.Max(0, Math.Min(w - 1, cx))]) || IsMainRoad(m[1, Math.Max(0, Math.Min(w - 1, cx))]) ? -off : off);
                     WalkH(m, rng, 0, w - 1, y2, Math.Max(1, y2 - 2), Math.Min(h - 2, y2 + 2));
                 }
             }
 
             ThinRoads(m);
-            if (terrain.HasFlag(Terrain.Lake)) Lake(m, rng, city);
+            if (terrain.HasFlag(Terrain.Lake)) Lake(m, rng, city, wild);
             var (px, py) = PlacePalace(m, px0, cy, PalaceSize(city));
+            // groves and ponds among the houses of a young town (cleared when it grows: ExpandMap)
+            for (var i = (int)Math.Round(Conf.Map.Groves * wild); i > 0; i--) Patch(m, rng, WOODS, 2 + rng.Next(4));
+            for (var i = (int)Math.Round(Conf.Map.Ponds * wild); i > 0; i--) Patch(m, rng, WATER, 2 + rng.Next(3));
+            // the wilds around the town up to the share of its level (Map.Nature)
+            Wilderness(m, rng, NatureOf(level));
             Alleys(m, rng);
             Districts(m, rng, roads == RoadLayout.RingRoad, px + PalaceSize(city).w / 2f - 0.5f, py + PalaceSize(city).h / 2f - 0.5f);
 
@@ -156,13 +178,13 @@ namespace MOD_nE7UL2.Mod
         }
 
         /// <summary>
-        /// A town grown into a city: its map in the middle of a bigger one, unchanged; the main roads that left the old
+        /// A town risen a level (6.6.4, Map.LevelSizes): its map in the middle of a bigger one, unchanged; the main roads that left the old
         /// map run on to the new edge, so does a river; alleys and districts for the new ring only.
         /// </summary>
-        public static string[] ExpandMap(string[] old, bool city, int seed, out int ox, out int oy)
+        public static string[] ExpandMap(string[] old, int level, int seed, out int ox, out int oy)
         {
-            var rng = new Random(Mix(seed + 1));
-            var (w, h) = MapSize(city);
+            var rng = new Random(Mix(seed + 1 + level * 7919));
+            var (w, h) = MapSize(level);
             int w0 = old[0].Length, h0 = old.Length;
             w = Math.Max(w, w0); h = Math.Max(h, h0);
             ox = (w - w0) / 2; oy = (h - h0) / 2;
@@ -173,7 +195,7 @@ namespace MOD_nE7UL2.Mod
             for (var y = 0; y < h0; y++)
                 for (var x = 0; x < w0; x++)
                     m[y + oy, x + ox] = old[y][x];
-            // the woods of the old town are cleared for the city (an islet of a lake stays)
+            // the woods of the old town are cleared for the new streets (an islet of a lake stays); new woods at the new edge below
             for (var y = 0; y < h; y++)
                 for (var x = 0; x < w; x++)
                     if (m[y, x] == WOODS && !DIRS.Any(d => In(m, x + d.dx, y + d.dy) && m[y + d.dy, x + d.dx] == WATER))
@@ -189,6 +211,16 @@ namespace MOD_nE7UL2.Mod
                 Extend(m, rng, old[y][0], ox - 1, y + oy, 0, -1, true);
                 Extend(m, rng, old[y][w0 - 1], ox + w0, y + oy, w - 1, 1, true);
             }
+            // the woods outside the town move out to the new edge, on the sides the old map had them
+            var woods = new List<int>();
+            if (old[0].Contains(WOODS)) woods.Add(0);
+            if (old[h0 - 1].Contains(WOODS)) woods.Add(1);
+            if (old.Any(r => r[0] == WOODS)) woods.Add(2);
+            if (old.Any(r => r[w0 - 1] == WOODS)) woods.Add(3);
+            // (in the new ring only: the cleared old woods become plots, so a grown map always has more of them)
+            var (rx0, ry0) = (ox, oy);
+            if (woods.Count > 0) Woods(m, rng, woods, (x, y) => x < rx0 || y < ry0 || x >= rx0 + w0 || y >= ry0 + h0, WildOf(level));
+            Wilderness(m, rng, NatureOf(level));
             Alleys(m, rng);
             var pc = new List<(int x, int y)>();
             for (var y = 0; y < h; y++)
@@ -230,6 +262,8 @@ namespace MOD_nE7UL2.Mod
             e.Population = old.Population;
             e.LastMortalTax = old.LastMortalTax;
             e.PalaceLevel = old.PalaceLevel;
+            e.WallLevel = old.WallLevel;
+            e.PalaceFit = old.PalaceFit;
             var at = e.Plots.ToDictionary(p => (p.X, p.Y));
             var index = new Dictionary<int, int>();
             foreach (var o in old.Plots)
@@ -364,11 +398,12 @@ namespace MOD_nE7UL2.Mod
         }
 
         /// <summary>A winding river from the top to the bottom, on one side of the middle.</summary>
-        private static void River(char[,] m, Random rng, int cx, bool city)
+        private static void River(char[,] m, Random rng, int cx, bool city, double wild = 0.5)
         {
             int h = m.GetLength(0), w = m.GetLength(1);
             var x = cx + (rng.Next(2) == 0 ? -1 : 1) * (city ? rng.Next(7, 10) : rng.Next(6, 8));
-            var width = city ? 2 : 1;
+            // a young town: the river one cell wider
+            var width = (city ? 2 : 1) + (wild >= 0.75 ? 1 : 0);
             for (var y = 0; y < h; y++)
             {
                 for (var k = 0; k < width; k++)
@@ -384,10 +419,12 @@ namespace MOD_nE7UL2.Mod
         }
 
         /// <summary>A lake in a corner (an ellipse with ragged shores).</summary>
-        private static void Lake(char[,] m, Random rng, bool city)
+        private static void Lake(char[,] m, Random rng, bool city, double wild = 0.5)
         {
             int h = m.GetLength(0), w = m.GetLength(1);
-            double rx = city ? 7 : 6, ry = city ? 5 : 4;
+            // a young town: the lake up to 1.2 times wider (x0.8 at level 6)
+            var grow = 0.8 + 0.4 * wild;
+            double rx = (city ? 7 : 6) * grow, ry = (city ? 5 : 4) * grow;
             bool Inside(int x, int y, int cx0, int cy0) => Math.Pow((x - cx0) / rx, 2) + Math.Pow((y - cy0) / ry, 2) <= 1.25;
             // the corner with the fewest main roads (made before the lake): the lake goes around them, a bank along them
             var corners = new[] { (3, 2), (w - 4, 2), (3, h - 3), (w - 4, h - 3) }.OrderBy(_ => rng.Next()).ToList();
@@ -420,26 +457,100 @@ namespace MOD_nE7UL2.Mod
         }
 
         /// <summary>Woods along one edge of the town (1-3 cells deep).</summary>
-        private static void Woods(char[,] m, Random rng)
+        private static void Woods(char[,] m, Random rng, List<int> given = null, Func<int, int, bool> where = null, double wild = 0.5)
         {
             int h = m.GetLength(0), w = m.GetLength(1);
-            // one side, sometimes two (outside the town: the wall of a city runs along their inner edge)
-            var sides = new List<int> { rng.Next(4) };
-            if (rng.NextDouble() < 0.4) sides.Add((sides[0] + 1 + rng.Next(3)) % 4);
+            // a wild town: more sides, deeper (2-3 at levels 1-2, 1-3 at 3, 1-2 above)
+            int minDepth = wild >= 0.75 ? 2 : 1, maxDepth = 2 + (int)(1.5 * wild);
+            // one side, sometimes two (outside the town: the wall of a city runs along their inner edge); a grown map: the
+            // sides of the old one, on the free cells only (0 top, 1 bottom, 2 left, 3 right)
+            var sides = given;
+            if (sides == null)
+            {
+                sides = new List<int> { rng.Next(4) };
+                if (rng.NextDouble() < 0.2 + 0.6 * wild) sides.Add((sides[0] + 1 + rng.Next(3)) % 4);
+                if (rng.NextDouble() < 0.3 * wild) { var third = Enumerable.Range(0, 4).Where(sd => !sides.Contains(sd)).ToList(); sides.Add(third[rng.Next(third.Count)]); }
+            }
             foreach (var side in sides)
             {
                 var len = side < 2 ? w : h;
                 var depth = 2;
                 for (var i = 0; i < len; i++)
                 {
-                    depth = Math.Max(1, Math.Min(3, depth + rng.Next(-1, 2)));
+                    depth = Math.Max(minDepth, Math.Min(maxDepth, depth + rng.Next(-1, 2)));
                     for (var d = 0; d < depth; d++)
                     {
                         int x = side == 0 || side == 1 ? i : side == 2 ? d : w - 1 - d;
                         int y = side == 0 ? d : side == 1 ? h - 1 - d : i;
-                        m[y, x] = WOODS;
+                        if (given == null || (m[y, x] == FREE && (where == null || where(x, y)))) m[y, x] = WOODS;
                     }
                 }
+            }
+        }
+
+        /// <summary>
+        /// The wilds around a town: woods grow in from the edge of the map and from the woods already there (on free cells,
+        /// the farthest from the palace first, a little at random: a ragged edge) until woods and water hold the share.
+        /// </summary>
+        private static void Wilderness(char[,] m, Random rng, double share)
+        {
+            int h = m.GetLength(0), w = m.GetLength(1);
+            bool Nature(char c) => c == WOODS || c == WATER || c == BRIDGE;
+            var have = 0;
+            var pc = new List<(int x, int y)>();
+            for (var y = 0; y < h; y++)
+                for (var x = 0; x < w; x++)
+                {
+                    if (Nature(m[y, x])) have++;
+                    if (m[y, x] == PALACE) pc.Add((x, y));
+                }
+            double mx = pc.Count > 0 ? pc.Average(v => v.x) : w / 2.0, my = pc.Count > 0 ? pc.Average(v => v.y) : h / 2.0;
+            var want = (int)Math.Round(share * w * h);
+            // the distance to the palace, cells stretched to the shape of the map (a town as round as the map allows)
+            double Far(int x, int y) => Math.Pow((x - mx) / w, 2) + Math.Pow((y - my) / h, 2);
+            bool Edge(int x, int y) => x == 0 || y == 0 || x == w - 1 || y == h - 1 || DIRS.Any(d => In(m, x + d.dx, y + d.dy) && m[y + d.dy, x + d.dx] == WOODS);
+            while (have < want)
+            {
+                var cands = new List<(int x, int y)>();
+                for (var y = 0; y < h; y++)
+                    for (var x = 0; x < w; x++)
+                        if (m[y, x] == FREE && Edge(x, y) && !DIRS.Any(d => In(m, x + d.dx, y + d.dy) && m[y + d.dy, x + d.dx] == PALACE))
+                            cands.Add((x, y));
+                if (cands.Count == 0) return;
+                // a few cells a round: the farthest of 3 picks each
+                for (var k = Math.Max(1, Math.Min(cands.Count / 4, want - have)); k > 0 && cands.Count > 0; k--)
+                {
+                    var best = cands[rng.Next(cands.Count)];
+                    for (var t = 0; t < 2; t++) { var o = cands[rng.Next(cands.Count)]; if (Far(o.x, o.y) > Far(best.x, best.y)) best = o; }
+                    cands.Remove(best);
+                    if (m[best.y, best.x] != FREE) continue;
+                    m[best.y, best.x] = WOODS;
+                    have++;
+                }
+            }
+        }
+
+        /// <summary>A grove or a pond of a few cells among the houses: free cells off the roads and the palace (none when there is no room).</summary>
+        private static void Patch(char[,] m, Random rng, char kind, int size)
+        {
+            int h = m.GetLength(0), w = m.GetLength(1);
+            bool Ok(int x, int y) => In(m, x, y) && m[y, x] == FREE && x > 0 && y > 0 && x < w - 1 && y < h - 1
+                && !DIRS.Any(d => In(m, x + d.dx, y + d.dy) && (IsRoad(m[y + d.dy, x + d.dx]) || m[y + d.dy, x + d.dx] == PALACE));
+            for (var tries = 0; tries < 20; tries++)
+            {
+                int x0 = rng.Next(w), y0 = rng.Next(h);
+                if (!Ok(x0, y0)) continue;
+                var cells = new List<(int x, int y)> { (x0, y0) };
+                m[y0, x0] = kind;
+                for (var n = 1; n < size; n++)
+                {
+                    var (bx, by) = cells[rng.Next(cells.Count)];
+                    var d = DIRS[rng.Next(DIRS.Length)];
+                    if (!Ok(bx + d.dx, by + d.dy)) continue;
+                    m[by + d.dy, bx + d.dx] = kind;
+                    cells.Add((bx + d.dx, by + d.dy));
+                }
+                return;
             }
         }
 

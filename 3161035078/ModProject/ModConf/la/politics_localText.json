@@ -1,0 +1,2592 @@
+[
+	{
+		"id": "-1000025005",
+		"key": "politics_ok",
+		"en|ch|tc|kr": "..."
+	},
+	{
+		"id": "-1000025041",
+		"key": "politics_giveup",
+		"en|ch|tc|kr": "Da up"
+	},
+	{
+		"id": "-1000025056",
+		"key": "politics_handover_decline",
+		"en|ch|tc|kr": "Nondum"
+	},
+	{
+		"id": "-1000025072",
+		"key": "politics_ambush_fight",
+		"en|ch|tc|kr": "Pugnare"
+	},
+	{
+		"id": "-1000025000",
+		"key": "politics_rank_0",
+		"en|ch|tc|kr": "Custos"
+	},
+	{
+		"id": "-1000025001",
+		"key": "politics_rank_1",
+		"en|ch|tc|kr": "Custos veteranus"
+	},
+	{
+		"id": "-1000025002",
+		"key": "politics_rank_2",
+		"en|ch|tc|kr": "Dextra manus"
+	},
+	{
+		"id": "-1000025003",
+		"key": "politics_rank_3",
+		"en|ch|tc|kr": "Heres"
+	},
+	{
+		"id": "-1000025004",
+		"key": "politics_none",
+		"en|ch|tc|kr": "nullus"
+	},
+	{
+		"id": "-1000025006",
+		"key": "politics_err_off",
+		"en|ch|tc|kr": "Consilium oppidi nunc adiri non potest."
+	},
+	{
+		"id": "-1000025007",
+		"key": "politics_err_seated",
+		"en|ch|tc|kr": "Iam sedem in consilio oppidi tenes."
+	},
+	{
+		"id": "-1000025008",
+		"key": "politics_err_no_master",
+		"en|ch|tc|kr": "Hoc oppidum dominum non habet qui te audiat."
+	},
+	{
+		"id": "-1000025009",
+		"key": "politics_err_asked",
+		"en|ch|tc|kr": "Hoc anno iam hoc oppidum rogavisti."
+	},
+	{
+		"id": "-1000025010",
+		"key": "politics_err_full",
+		"en|ch|tc|kr": "Consilium plenum est ({3} sedes)."
+	},
+	{
+		"id": "-1000025011",
+		"key": "politics_err_grade",
+		"en|ch|tc|kr": "Sedes hic regnum {1} vel altius postulat."
+	},
+	{
+		"id": "-1000025012",
+		"key": "politics_err_karma",
+		"en|ch|tc|kr": "Consilium neminem karmate imbutum recipiet."
+	},
+	{
+		"id": "-1000025013",
+		"key": "politics_err_reputation",
+		"en|ch|tc|kr": "{2} famae tibi opus sunt ut audiaris."
+	},
+	{
+		"id": "-1000025014",
+		"key": "politics_err_master",
+		"en|ch|tc|kr": "Dominus oppidi tibi satis non confidit (familiaritas {0} necessaria)."
+	},
+	{
+		"id": "-1000025015",
+		"key": "politics_err_hated",
+		"en|ch|tc|kr": "Custos huius oppidi tibi infestus est (familiaritas {4} vel minus)."
+	},
+	{
+		"id": "-1000025016",
+		"key": "politics_err_not_guardian",
+		"en|ch|tc|kr": "Solus custos huius oppidi munera eius suscipere potest."
+	},
+	{
+		"id": "-1000025017",
+		"key": "politics_err_too_many",
+		"en|ch|tc|kr": "{0} munera simul suscipere potes."
+	},
+	{
+		"id": "-1000025018",
+		"key": "politics_err_taken",
+		"en|ch|tc|kr": "Hoc munus iam suscepisti."
+	},
+	{
+		"id": "-1000025019",
+		"key": "politics_seat_button",
+		"en|ch|tc|kr": "Sedem petere"
+	},
+	{
+		"id": "-1000025020",
+		"key": "politics_seat_confirm",
+		"en|ch|tc|kr": "Sedem a consilio petere? Dominus et custodes suffragium ferunt (suffragium domini duplex est). Oppidum semel in anno rogare potes."
+	},
+	{
+		"id": "-1000025021",
+		"key": "politics_seat_title",
+		"en|ch|tc|kr": "Suffragium"
+	},
+	{
+		"id": "-1000025022",
+		"key": "politics_seat_ballot",
+		"en|ch|tc|kr": "Sedes tibi in consilio {0}:"
+	},
+	{
+		"id": "-1000025023",
+		"key": "politics_ballot_master",
+		"en|ch|tc|kr": "{0} (dominus, {1} suffragia): {2}"
+	},
+	{
+		"id": "-1000025024",
+		"key": "politics_ballot_line",
+		"en|ch|tc|kr": "{0} ({1} suffragia): {2}"
+	},
+	{
+		"id": "-1000025025",
+		"key": "politics_ballot_for",
+		"en|ch|tc|kr": "pro"
+	},
+	{
+		"id": "-1000025026",
+		"key": "politics_ballot_against",
+		"en|ch|tc|kr": "contra"
+	},
+	{
+		"id": "-1000025027",
+		"key": "politics_ballot_passed",
+		"en|ch|tc|kr": "Probatum: {0} ex {1} suffragiis."
+	},
+	{
+		"id": "-1000025028",
+		"key": "politics_ballot_failed",
+		"en|ch|tc|kr": "Reiectum: {0} ex {1} suffragiis."
+	},
+	{
+		"id": "-1000025029",
+		"key": "politics_hall_button",
+		"en|ch|tc|kr": "Aula Custodum"
+	},
+	{
+		"id": "-1000025030",
+		"key": "politics_hall_title",
+		"en|ch|tc|kr": "Aula Custodum {0}"
+	},
+	{
+		"id": "-1000025031",
+		"key": "politics_hall_rules",
+		"en|ch|tc|kr": "Munera collationem oppido et praemium ex aerario afferunt; munus omissum aut neglectum dimidium collationis constat. Gradus: Custos, Custos veteranus (500), Dextra manus (1.500), Heres (3.000): stipendium +20 % per gradum; Heres bis suffragatur. Quotannis dominus heredem suum iudicat: sedem tradere potest... aut contra te insidias struere."
+	},
+	{
+		"id": "-1000025032",
+		"key": "politics_hall_me",
+		"en|ch|tc|kr": "Tu: {0}, collatio {1}{2} - stipendium +{3} %, {4} suffragia"
+	},
+	{
+		"id": "-1000025033",
+		"key": "politics_hall_next",
+		"en|ch|tc|kr": " (proximus: {1} ad {0})"
+	},
+	{
+		"id": "-1000025034",
+		"key": "politics_hall_master",
+		"en|ch|tc|kr": "Dominus: {0} - Heres: {1}"
+	},
+	{
+		"id": "-1000025035",
+		"key": "politics_hall_contrib",
+		"en|ch|tc|kr": "{0} {1} ({2})"
+	},
+	{
+		"id": "-1000025036",
+		"key": "politics_hall_board",
+		"en|ch|tc|kr": "Munera mensis (summum {0})"
+	},
+	{
+		"id": "-1000025037",
+		"key": "politics_hall_board_none",
+		"en|ch|tc|kr": "Hoc mense nulla munera."
+	},
+	{
+		"id": "-1000025038",
+		"key": "politics_hall_taken",
+		"en|ch|tc|kr": "Munera tua"
+	},
+	{
+		"id": "-1000025039",
+		"key": "politics_hall_hint",
+		"en|ch|tc|kr": "Excubiae: locum attinge. Comitatus: oppidum intra. Vectigal: fraudatorem in tabula conveni. Defensio: pro oppido in bello aut fluctu beluarum pugna."
+	},
+	{
+		"id": "-1000025040",
+		"key": "politics_take",
+		"en|ch|tc|kr": "Suscipere"
+	},
+	{
+		"id": "-1000025042",
+		"key": "politics_giveup_confirm",
+		"en|ch|tc|kr": "Hoc munus omittere? {0} collationis amittis."
+	},
+	{
+		"id": "-1000025043",
+		"key": "politics_task_patrol",
+		"en|ch|tc|kr": "Excubiae: ad ({0}, {1}) pervenire"
+	},
+	{
+		"id": "-1000025044",
+		"key": "politics_task_escort",
+		"en|ch|tc|kr": "Caravanam ad {0} comitari"
+	},
+	{
+		"id": "-1000025045",
+		"key": "politics_task_tax",
+		"en|ch|tc|kr": "Vectigal a {0} exigere (ultimo visus ad {1}, {2})"
+	},
+	{
+		"id": "-1000025046",
+		"key": "politics_task_defend",
+		"en|ch|tc|kr": "Oppidum in proximo bello aut fluctu beluarum defendere"
+	},
+	{
+		"id": "-1000025047",
+		"key": "politics_task_ambush",
+		"en|ch|tc|kr": "Mandatum domini: ({0}, {1}) inspicere"
+	},
+	{
+		"id": "-1000025048",
+		"key": "politics_task_line",
+		"en|ch|tc|kr": "{0} - +{1} collatio, {2:#,##0} [icon:zm_lingshi], {3} menses"
+	},
+	{
+		"id": "-1000025049",
+		"key": "politics_task_line_job",
+		"en|ch|tc|kr": "{0} - {1} menses"
+	},
+	{
+		"id": "-1000025050",
+		"key": "politics_task_done",
+		"en|ch|tc|kr": "Munus perfectum: {0}\nCollatio +{1}, praemium {2:#,##0} lapides spirituales."
+	},
+	{
+		"id": "-1000025051",
+		"key": "politics_tax_meet",
+		"en|ch|tc|kr": "Invenis {0}, qui {1} vectigalia debet: {2:#,##0} lapides spirituales."
+	},
+	{
+		"id": "-1000025052",
+		"key": "politics_tax_demand",
+		"en|ch|tc|kr": "Vectigal exigere (recusare et pugnare potest)"
+	},
+	{
+		"id": "-1000025053",
+		"key": "politics_tax_leave",
+		"en|ch|tc|kr": "Dimittere (munus omittitur)"
+	},
+	{
+		"id": "-1000025054",
+		"key": "politics_handover",
+		"en|ch|tc|kr": "{1}, dominus {0}, te solum in aula excipit. \"Anni me premunt, et oppido iuniores manus opus sunt. Tu ei melius quam quisquam servivisti. Sedem meam cape, et hoc ad iter ({2:#,##0} lapides spirituales).\""
+	},
+	{
+		"id": "-1000025055",
+		"key": "politics_handover_accept",
+		"en|ch|tc|kr": "Sedem accipere"
+	},
+	{
+		"id": "-1000025057",
+		"key": "politics_duel",
+		"en|ch|tc|kr": "{1}, dominus {0}, poculum deponit. \"Aiunt heredem iam domini more agere. Videat aula uter nostrum sede dignus sit: certamen, hic et nunc.\" Vultus trans mensam dicit non esse ludum."
+	},
+	{
+		"id": "-1000025058",
+		"key": "politics_duel_accept",
+		"en|ch|tc|kr": "Certamen accipere"
+	},
+	{
+		"id": "-1000025059",
+		"key": "politics_duel_refuse",
+		"en|ch|tc|kr": "Recusare (collatio -30 %)"
+	},
+	{
+		"id": "-1000025060",
+		"key": "politics_duel_won",
+		"en|ch|tc|kr": "{0} coram tota aula vincitur. Consilium {1} te dominum suum appellat."
+	},
+	{
+		"id": "-1000025061",
+		"key": "politics_duel_lost",
+		"en|ch|tc|kr": "{0} te vincit. E consilio {1} eiceris, collatione amissa."
+	},
+	{
+		"id": "-1000025062",
+		"key": "politics_banquet",
+		"en|ch|tc|kr": "In convivio {0}, {1} ipse poculum tuum implet. Levis odor amarus e vino surgit: venenum."
+	},
+	{
+		"id": "-1000025063",
+		"key": "politics_banquet_drink",
+		"en|ch|tc|kr": "Tamen bibere (veneno affectus)"
+	},
+	{
+		"id": "-1000025064",
+		"key": "politics_banquet_expose",
+		"en|ch|tc|kr": "Insidias coram convivis detegere (probatio)"
+	},
+	{
+		"id": "-1000025065",
+		"key": "politics_banquet_strike",
+		"en|ch|tc|kr": "Prior ferire (consilium te iudicabit)"
+	},
+	{
+		"id": "-1000025066",
+		"key": "politics_poisoned",
+		"en|ch|tc|kr": "In convivio {0} vinum a {1} infusum venas tuas urit. Aegrotas: VS -40 %, vita -1 annus, impetus, defensio et VS max. -20 % per annum."
+	},
+	{
+		"id": "-1000025067",
+		"key": "politics_proof",
+		"en|ch|tc|kr": "Probationem insidiarum {0} tenes. In Aula Custodum consilium ad dominum deponendum convocare potes (intra {1} menses; duae tertiae suffragiorum)."
+	},
+	{
+		"id": "-1000025068",
+		"key": "politics_job",
+		"en|ch|tc|kr": "{1}, dominus {0}, tibi mandatum signatum tradit: \"Aliquid apud ({2}, {3}) movetur. I solus et cura - tacite.\""
+	},
+	{
+		"id": "-1000025069",
+		"key": "politics_job_accept",
+		"en|ch|tc|kr": "Ire (3 menses)"
+	},
+	{
+		"id": "-1000025070",
+		"key": "politics_job_decline",
+		"en|ch|tc|kr": "Recusare (collatio -10 %)"
+	},
+	{
+		"id": "-1000025071",
+		"key": "politics_ambush",
+		"en|ch|tc|kr": "Ibi nemo nisi sicarii exspectant: {0}. Mandatum {1} insidiae erant."
+	},
+	{
+		"id": "-1000025073",
+		"key": "politics_depose",
+		"en|ch|tc|kr": "Dominum deponere"
+	},
+	{
+		"id": "-1000025074",
+		"key": "politics_depose_confirm",
+		"en|ch|tc|kr": "Probationem consilio ostendere et de {0} deponendo suffragium ferre? Duae tertiae necessariae sunt; si deficit, probatio perit et dominus te odit."
+	},
+	{
+		"id": "-1000025075",
+		"key": "politics_depose_title",
+		"en|ch|tc|kr": "Depositio"
+	},
+	{
+		"id": "-1000025076",
+		"key": "politics_depose_ballot",
+		"en|ch|tc|kr": "{1}, dominum {0}, deponere (duae tertiae necessariae):"
+	},
+	{
+		"id": "-1000025077",
+		"key": "politics_poison_destiny",
+		"en|ch|tc|kr": "Veneno affectus"
+	},
+	{
+		"id": "-1000025078",
+		"key": "politics_poison_destiny_desc",
+		"en|ch|tc|kr": "Venenum convivii domini. IMP -20%, DEF -20%, VS max. -20% per 12 menses."
+	},
+	{
+		"id": "-1000025079",
+		"key": "log_politics_rank",
+		"en|ch|tc|kr": "{0}: ad gradum {1} ascendisti (collatio {2})."
+	},
+	{
+		"id": "-1000025080",
+		"key": "log_politics_seat",
+		"en|ch|tc|kr": "Consilium {0} tibi sedem dedit."
+	},
+	{
+		"id": "-1000025081",
+		"key": "log_politics_seat_refused",
+		"en|ch|tc|kr": "Consilium {0} petitionem tuam reiecit."
+	},
+	{
+		"id": "-1000025082",
+		"key": "log_politics_master",
+		"en|ch|tc|kr": "Nunc dominus {0} es."
+	},
+	{
+		"id": "-1000025083",
+		"key": "log_politics_task_taken",
+		"en|ch|tc|kr": "{0}: munus susceptum - {1}."
+	},
+	{
+		"id": "-1000025084",
+		"key": "log_politics_task_done",
+		"en|ch|tc|kr": "{0}: munus perfectum - {1} (collatio +{2}, {3:#,##0} lapides spirituales)."
+	},
+	{
+		"id": "-1000025085",
+		"key": "log_politics_task_late",
+		"en|ch|tc|kr": "{0}: munus defecit, sero - {1} (collatio -{2})."
+	},
+	{
+		"id": "-1000025086",
+		"key": "log_politics_task_dropped",
+		"en|ch|tc|kr": "{0}: munus omissum - {1} (collatio -{2})."
+	},
+	{
+		"id": "-1000025087",
+		"key": "log_politics_task_failed",
+		"en|ch|tc|kr": "{0}: munus defecit - {1} (collatio -{2})."
+	},
+	{
+		"id": "-1000025088",
+		"key": "log_politics_handover",
+		"en|ch|tc|kr": "{1} tibi sedem domini {0} tradidit."
+	},
+	{
+		"id": "-1000025089",
+		"key": "log_politics_handover_declined",
+		"en|ch|tc|kr": "Sedem domini {0} a {1} oblatam recusavisti."
+	},
+	{
+		"id": "-1000025090",
+		"key": "log_politics_duel_refused",
+		"en|ch|tc|kr": "{0}: certamen {1} recusavisti."
+	},
+	{
+		"id": "-1000025091",
+		"key": "log_politics_duel_lost",
+		"en|ch|tc|kr": "{0}: certamine victus, e consilio eiectus es."
+	},
+	{
+		"id": "-1000025092",
+		"key": "log_politics_poisoned",
+		"en|ch|tc|kr": "{0}: veneno in convivio {1} affectus."
+	},
+	{
+		"id": "-1000025093",
+		"key": "log_politics_exposed_poison",
+		"en|ch|tc|kr": "{0}: venenum {1} detexisti."
+	},
+	{
+		"id": "-1000025094",
+		"key": "log_politics_exposed_ambush",
+		"en|ch|tc|kr": "{0}: insidias a {1} positas detexisti."
+	},
+	{
+		"id": "-1000025095",
+		"key": "log_politics_job_declined",
+		"en|ch|tc|kr": "{0}: mandatum {1} recusavisti."
+	},
+	{
+		"id": "-1000025096",
+		"key": "log_politics_ambush_lost",
+		"en|ch|tc|kr": "{0}: sicarii mandati domini te vicerunt."
+	},
+	{
+		"id": "-1000025097",
+		"key": "log_politics_deposed",
+		"en|ch|tc|kr": "{0}: consilium {1} deposuit; tu dominus es."
+	},
+	{
+		"id": "-1000025098",
+		"key": "log_politics_depose_failed",
+		"en|ch|tc|kr": "{0}: consilium {1} dominum retinuit."
+	},
+	{
+		"id": "-1000025099",
+		"key": "politics_policies_button",
+		"en|ch|tc|kr": "Decreta"
+	},
+	{
+		"id": "-1000025100",
+		"key": "politics_policies_title",
+		"en|ch|tc|kr": "Decreta {0}"
+	},
+	{
+		"id": "-1000025101",
+		"key": "politics_policies_rules",
+		"en|ch|tc|kr": "{0} decreta simul. Consilium de omni rogatione suffragium fert (dominus et heres 2 suffragia habent); socius semel in {1} mensibus rogat. Decretum manet donec abrogetur."
+	},
+	{
+		"id": "-1000025102",
+		"key": "politics_policies_rules_sect",
+		"en|ch|tc|kr": "{0} decreta simul. Magister sectae (2 suffragia) et seniores suffragantur; decreta sectae in sectam et mundum circa eam agunt. Socius consilii semel in {1} mensibus rogat."
+	},
+	{
+		"id": "-1000025103",
+		"key": "politics_policies_council",
+		"en|ch|tc|kr": "Dominus: {0} - consilium: {1} socii, {2} suffragia - {3}"
+	},
+	{
+		"id": "-1000025104",
+		"key": "politics_policies_member",
+		"en|ch|tc|kr": "socius es"
+	},
+	{
+		"id": "-1000025105",
+		"key": "politics_policies_outsider",
+		"en|ch|tc|kr": "socius non es"
+	},
+	{
+		"id": "-1000025106",
+		"key": "politics_stability",
+		"en|ch|tc|kr": "Stabilitas: {0} / 100 - vectigalia collecta {1} %"
+	},
+	{
+		"id": "-1000025107",
+		"key": "politics_policies_active",
+		"en|ch|tc|kr": "In vigore ({0} / {1})"
+	},
+	{
+		"id": "-1000025108",
+		"key": "politics_policies_others",
+		"en|ch|tc|kr": "Alia decreta"
+	},
+	{
+		"id": "-1000025109",
+		"key": "politics_repeal",
+		"en|ch|tc|kr": "Abrogare"
+	},
+	{
+		"id": "-1000025110",
+		"key": "politics_propose",
+		"en|ch|tc|kr": "Rogare"
+	},
+	{
+		"id": "-1000025111",
+		"key": "politics_policy_line",
+		"en|ch|tc|kr": "{0}: {1}"
+	},
+	{
+		"id": "-1000025112",
+		"key": "politics_policy_votes",
+		"en|ch|tc|kr": " - exspectata {0:0.#} / {1} suffragia"
+	},
+	{
+		"id": "-1000025113",
+		"key": "politics_policy_replaces",
+		"en|ch|tc|kr": " (pro {0})"
+	},
+	{
+		"id": "-1000025114",
+		"key": "politics_ballot_enact",
+		"en|ch|tc|kr": "{0}: {1} sancire?"
+	},
+	{
+		"id": "-1000025115",
+		"key": "politics_ballot_repeal",
+		"en|ch|tc|kr": "{0}: {1} abrogare?"
+	},
+	{
+		"id": "-1000025116",
+		"key": "politics_vote_ask",
+		"en|ch|tc|kr": "In consilio {0}, {1} novum decretum rogat: {2} ({3}). Quomodo suffragaris?"
+	},
+	{
+		"id": "-1000025117",
+		"key": "politics_vote_ask_repeal",
+		"en|ch|tc|kr": "In consilio {0}, {1} rogat ut {2} abrogetur ({3}). Quomodo suffragaris?"
+	},
+	{
+		"id": "-1000025118",
+		"key": "politics_vote_yes",
+		"en|ch|tc|kr": "Pro suffragari"
+	},
+	{
+		"id": "-1000025119",
+		"key": "politics_vote_no",
+		"en|ch|tc|kr": "Contra suffragari"
+	},
+	{
+		"id": "-1000025120",
+		"key": "politics_refused_martial",
+		"en|ch|tc|kr": "{0} sub lege castrensi est: nemo karmate imbutus intrare potest."
+	},
+	{
+		"id": "-1000025121",
+		"key": "politics_refused_gates",
+		"en|ch|tc|kr": "{0} portas alienis clausit."
+	},
+	{
+		"id": "-1000025122",
+		"key": "politics_err_policy_kind",
+		"en|ch|tc|kr": "Hoc decretum huic loco non convenit."
+	},
+	{
+		"id": "-1000025123",
+		"key": "politics_err_not_council",
+		"en|ch|tc|kr": "Solus socius consilii rogare potest."
+	},
+	{
+		"id": "-1000025124",
+		"key": "politics_err_proposed",
+		"en|ch|tc|kr": "Hic semel in {0} mensibus rogare potes."
+	},
+	{
+		"id": "-1000025125",
+		"key": "politics_err_not_active",
+		"en|ch|tc|kr": "Hoc decretum in vigore non est."
+	},
+	{
+		"id": "-1000025126",
+		"key": "politics_err_active",
+		"en|ch|tc|kr": "Hoc decretum iam in vigore est."
+	},
+	{
+		"id": "-1000025127",
+		"key": "politics_err_slots",
+		"en|ch|tc|kr": "Summum {1} decreta: prius unum abroga."
+	},
+	{
+		"id": "-1000025128",
+		"key": "log_politics_enacted",
+		"en|ch|tc|kr": "{0} decretum {1} sanxit."
+	},
+	{
+		"id": "-1000025129",
+		"key": "log_politics_repealed",
+		"en|ch|tc|kr": "{0} decretum {1} abrogavit."
+	},
+	{
+		"id": "-1000025130",
+		"key": "politics_policy_light_tax",
+		"en|ch|tc|kr": "Vectigalia levia"
+	},
+	{
+		"id": "-1000025131",
+		"key": "politics_policy_light_tax_desc",
+		"en|ch|tc|kr": "vectigalia x0.6, mortales +5 %, stabilitas +5 per annum"
+	},
+	{
+		"id": "-1000025132",
+		"key": "politics_policy_heavy_tax",
+		"en|ch|tc|kr": "Vectigalia gravia"
+	},
+	{
+		"id": "-1000025133",
+		"key": "politics_policy_heavy_tax_desc",
+		"en|ch|tc|kr": "vectigalia x1.6, mortales -10 %, stabilitas -10 per annum"
+	},
+	{
+		"id": "-1000025134",
+		"key": "politics_policy_open_gates",
+		"en|ch|tc|kr": "Portae apertae"
+	},
+	{
+		"id": "-1000025135",
+		"key": "politics_policy_open_gates_desc",
+		"en|ch|tc|kr": "mortales +20 %, stabilitas -5 per annum"
+	},
+	{
+		"id": "-1000025136",
+		"key": "politics_policy_martial_law",
+		"en|ch|tc|kr": "Lex castrensis"
+	},
+	{
+		"id": "-1000025137",
+		"key": "politics_policy_martial_law_desc",
+		"en|ch|tc|kr": "stabilitas +15 per annum, commercium (vectigalia) x0.8, karma exclusum"
+	},
+	{
+		"id": "-1000025138",
+		"key": "politics_policy_merchant_guild",
+		"en|ch|tc|kr": "Collegium mercatorum"
+	},
+	{
+		"id": "-1000025139",
+		"key": "politics_policy_merchant_guild_desc",
+		"en|ch|tc|kr": "aerarium +15 % reditus annui"
+	},
+	{
+		"id": "-1000025140",
+		"key": "politics_policy_conscription",
+		"en|ch|tc|kr": "Dilectus"
+	},
+	{
+		"id": "-1000025141",
+		"key": "politics_policy_conscription_desc",
+		"en|ch|tc|kr": "vitae in bello +30 %, mortales -15 %"
+	},
+	{
+		"id": "-1000025142",
+		"key": "politics_policy_hunt_demons",
+		"en|ch|tc|kr": "Venatio daemonum"
+	},
+	{
+		"id": "-1000025143",
+		"key": "politics_policy_hunt_demons_desc",
+		"en|ch|tc|kr": "cultores mali quoque mense expelluntur, stabilitas +5 per annum"
+	},
+	{
+		"id": "-1000025144",
+		"key": "politics_policy_shelter_outcasts",
+		"en|ch|tc|kr": "Perfugium exsulum"
+	},
+	{
+		"id": "-1000025145",
+		"key": "politics_policy_shelter_outcasts_desc",
+		"en|ch|tc|kr": "cultores mali dimidium solvunt, lusor iustus duplum; stabilitas -5 per annum"
+	},
+	{
+		"id": "-1000025146",
+		"key": "politics_policy_craft_patronage",
+		"en|ch|tc|kr": "Patrocinium artium"
+	},
+	{
+		"id": "-1000025147",
+		"key": "politics_policy_craft_patronage_desc",
+		"en|ch|tc|kr": "experientia artium +10 % in oppido, aerarium -5 % per annum"
+	},
+	{
+		"id": "-1000025148",
+		"key": "politics_policy_fortify",
+		"en|ch|tc|kr": "Munire"
+	},
+	{
+		"id": "-1000025149",
+		"key": "politics_policy_fortify_desc",
+		"en|ch|tc|kr": "vitae in defensione +20 %, stabilitas +5, aerarium -5 % per annum; murus -30 % sumptus, citius aedificatur"
+	},
+	{
+		"id": "-1000025150",
+		"key": "politics_policy_open_recruit",
+		"en|ch|tc|kr": "Dilectus apertus"
+	},
+	{
+		"id": "-1000025151",
+		"key": "politics_policy_open_recruit_desc",
+		"en|ch|tc|kr": "oppida regionis 5 % mortalium per annum amittunt"
+	},
+	{
+		"id": "-1000025152",
+		"key": "politics_policy_closed_gates",
+		"en|ch|tc|kr": "Portae clausae"
+	},
+	{
+		"id": "-1000025153",
+		"key": "politics_policy_closed_gates_desc",
+		"en|ch|tc|kr": "alieni excluduntur, nullum vectigal hospitum"
+	},
+	{
+		"id": "-1000025154",
+		"key": "politics_policy_crusade",
+		"en|ch|tc|kr": "Bellum sacrum contra daemones"
+	},
+	{
+		"id": "-1000025155",
+		"key": "politics_policy_crusade_desc",
+		"en|ch|tc|kr": "cultores mali prope sectam fugiunt (20 % per annum) et magistrum eius oderunt"
+	},
+	{
+		"id": "-1000025156",
+		"key": "politics_policy_blood_rituals",
+		"en|ch|tc|kr": "Ritus sanguinis"
+	},
+	{
+		"id": "-1000025157",
+		"key": "politics_policy_blood_rituals_desc",
+		"en|ch|tc|kr": "aerarium +10 % per annum; oppida regionis 10 % mortalium amittunt"
+	},
+	{
+		"id": "-1000025158",
+		"key": "politics_policy_pill_trade",
+		"en|ch|tc|kr": "Commercium pilularum"
+	},
+	{
+		"id": "-1000025159",
+		"key": "politics_policy_pill_trade_desc",
+		"en|ch|tc|kr": "aerarium +200 vectigalia basica per annum"
+	},
+	{
+		"id": "-1000025160",
+		"key": "politics_policy_missionary",
+		"en|ch|tc|kr": "Opus missionale"
+	},
+	{
+		"id": "-1000025161",
+		"key": "politics_policy_missionary_desc",
+		"en|ch|tc|kr": "cultores prope sectam ad partem eius inclinant (+5 per annum)"
+	},
+	{
+		"id": "-1000025162",
+		"key": "politics_policy_tax_amnesty",
+		"en|ch|tc|kr": "Amnestia vectigalium"
+	},
+	{
+		"id": "-1000025163",
+		"key": "politics_policy_tax_amnesty_desc",
+		"en|ch|tc|kr": "qui solvere non possunt manere possunt; vectigalia x0.9, stabilitas +5 per annum"
+	},
+	{
+		"id": "-1000025164",
+		"key": "politics_policy_open_market",
+		"en|ch|tc|kr": "Forum liberum"
+	},
+	{
+		"id": "-1000025165",
+		"key": "politics_policy_open_market_desc",
+		"en|ch|tc|kr": "nullum vectigal introitus, vectigalia x0.9, mortales +10 %"
+	},
+	{
+		"id": "-1000025166",
+		"key": "politics_policy_guard_patrols",
+		"en|ch|tc|kr": "Vigiliae"
+	},
+	{
+		"id": "-1000025167",
+		"key": "politics_policy_guard_patrols_desc",
+		"en|ch|tc|kr": "fluctus beluarum in oppidum x0.5, aerarium -3 % per annum"
+	},
+	{
+		"id": "-1000025168",
+		"key": "politics_policy_generous_stipends",
+		"en|ch|tc|kr": "Stipendia larga"
+	},
+	{
+		"id": "-1000025169",
+		"key": "politics_policy_generous_stipends_desc",
+		"en|ch|tc|kr": "stipendium custodum x1.3, dominum magis amant (+10 per annum)"
+	},
+	{
+		"id": "-1000025170",
+		"key": "politics_policy_festival",
+		"en|ch|tc|kr": "Festa"
+	},
+	{
+		"id": "-1000025171",
+		"key": "politics_policy_festival_desc",
+		"en|ch|tc|kr": "stabilitas +10 per annum, aerarium -3 % per annum"
+	},
+	{
+		"id": "-1000025172",
+		"key": "politics_policy_war_chest",
+		"en|ch|tc|kr": "Arca belli"
+	},
+	{
+		"id": "-1000025173",
+		"key": "politics_policy_war_chest_desc",
+		"en|ch|tc|kr": "vitae in impetu +20 %, stabilitas -5 per annum"
+	},
+	{
+		"id": "-1000025174",
+		"key": "politics_policy_isolation",
+		"en|ch|tc|kr": "Solitudo"
+	},
+	{
+		"id": "-1000025175",
+		"key": "politics_policy_isolation_desc",
+		"en|ch|tc|kr": "bella contra id x0.5, vectigalia x0.7, mortales -10 %, stabilitas +5 per annum"
+	},
+	{
+		"id": "-1000025176",
+		"key": "politics_policy_beast_hunts",
+		"en|ch|tc|kr": "Venatio beluarum"
+	},
+	{
+		"id": "-1000025177",
+		"key": "politics_policy_beast_hunts_desc",
+		"en|ch|tc|kr": "fluctus in sectam x0.5 et in oppida regionis x0.75; aerarium -3 % per annum"
+	},
+	{
+		"id": "-1000025178",
+		"key": "politics_policy_alliance_pact",
+		"en|ch|tc|kr": "Foedus societatis"
+	},
+	{
+		"id": "-1000025179",
+		"key": "politics_policy_alliance_pact_desc",
+		"en|ch|tc|kr": "domini regionis eiusdem partis +30 familiaritatis per annum, ceteri -30"
+	},
+	{
+		"id": "-1000025180",
+		"key": "politics_policy_wandering_disciples",
+		"en|ch|tc|kr": "Discipuli vagi"
+	},
+	{
+		"id": "-1000025181",
+		"key": "politics_policy_wandering_disciples_desc",
+		"en|ch|tc|kr": "oppida regionis: stabilitas +5 per annum (secta iusta) aut -5 (secta mala)"
+	},
+	{
+		"id": "-1000025182",
+		"key": "politics_policy_secret_arts",
+		"en|ch|tc|kr": "Artes arcanae"
+	},
+	{
+		"id": "-1000025183",
+		"key": "politics_policy_secret_arts_desc",
+		"en|ch|tc|kr": "alieni vectigal hospitum x3 solvunt"
+	},
+	{
+		"id": "-1000025184",
+		"key": "politics_policy_sect_retreat",
+		"en|ch|tc|kr": "Secessus sectae"
+	},
+	{
+		"id": "-1000025185",
+		"key": "politics_policy_sect_retreat_desc",
+		"en|ch|tc|kr": "quotannis socii eius ad sectam redeunt"
+	},
+	{
+		"id": "-1000025192",
+		"key": "politics_seize_leave",
+		"en|ch|tc|kr": "Non nunc"
+	},
+	{
+		"id": "-1000025186",
+		"key": "politics_title",
+		"en|ch|tc|kr": "Res publica oppidi"
+	},
+	{
+		"id": "-1000025187",
+		"key": "politics_seize_button",
+		"en|ch|tc|kr": "Oppidum capere"
+	},
+	{
+		"id": "-1000025188",
+		"key": "politics_err_seize",
+		"en|ch|tc|kr": "Hoc oppidum nunc capere non potes."
+	},
+	{
+		"id": "-1000025189",
+		"key": "politics_err_ruin",
+		"en|ch|tc|kr": "Hoc oppidum ruina est."
+	},
+	{
+		"id": "-1000025190",
+		"key": "politics_seize_text",
+		"en|ch|tc|kr": "{0} gladio tuum erit. Dominus eius {1} et {2} custodes ad mortem pugnabunt, cum {3} vigilibus; {4} cultores iusti oppidi auxilio venire possunt. Karma -{5}, et oppida iusta circum non ignoscent."
+	},
+	{
+		"id": "-1000025191",
+		"key": "politics_seize_go",
+		"en|ch|tc|kr": "Oppugnare"
+	},
+	{
+		"id": "-1000025193",
+		"key": "politics_seize_won",
+		"en|ch|tc|kr": "{0} tuum est. Dominus et custodes ceciderunt; dimidium aerarii in pugna arsit et multi mortales fugerunt. Oppida iusta circum conveniunt..."
+	},
+	{
+		"id": "-1000025194",
+		"key": "politics_seize_lost",
+		"en|ch|tc|kr": "Defensores {0} te repulerunt. Karma -{1}."
+	},
+	{
+		"id": "-1000025195",
+		"key": "politics_alliance_warn",
+		"en|ch|tc|kr": "Explorator nuntiat: oppida iusta foedus contra te apud {0} ineunt. Circiter {2} mensibus in {1} procedent."
+	},
+	{
+		"id": "-1000025196",
+		"key": "politics_alliance_text",
+		"en|ch|tc|kr": "Exercitus foederis iusti ante {0} stat: {1}. Legatus crimen recitat: \"Usurpator, cede aut purgaberis!\""
+	},
+	{
+		"id": "-1000025197",
+		"key": "politics_alliance_fight",
+		"en|ch|tc|kr": "Pugnare (oppidum defendere)"
+	},
+	{
+		"id": "-1000025198",
+		"key": "politics_alliance_pay",
+		"en|ch|tc|kr": "Redemptionem solvere ({0:#,##0} ex aerario)"
+	},
+	{
+		"id": "-1000025199",
+		"key": "politics_alliance_stepdown",
+		"en|ch|tc|kr": "Cedere (oppidum relinquere)"
+	},
+	{
+		"id": "-1000025200",
+		"key": "politics_alliance_flee",
+		"en|ch|tc|kr": "Fugere (ubique quaesitus)"
+	},
+	{
+		"id": "-1000025201",
+		"key": "politics_alliance_won",
+		"en|ch|tc|kr": "Foedus ad muros {0} fractum est. Circiter {1} annis validius redibit."
+	},
+	{
+		"id": "-1000025202",
+		"key": "politics_alliance_lost",
+		"en|ch|tc|kr": "Foedus tibi {0} eripuit; nunc dominus iustus id tenet."
+	},
+	{
+		"id": "-1000025203",
+		"key": "politics_alliance_paid",
+		"en|ch|tc|kr": "Foedus redemptionem accepit et {0} tibi reliquit - in praesens ({1} annos)."
+	},
+	{
+		"id": "-1000025204",
+		"key": "politics_alliance_no_money",
+		"en|ch|tc|kr": "Aerarium redemptionem solvere non potest."
+	},
+	{
+		"id": "-1000025205",
+		"key": "politics_legit",
+		"en|ch|tc|kr": "{0}: mundus oblitus est quomodo id ceperis. Nullum foedus iam veniet."
+	},
+	{
+		"id": "-1000025206",
+		"key": "merit_src_usurp",
+		"en|ch|tc|kr": "usurpatio oppidi"
+	},
+	{
+		"id": "-1000025207",
+		"key": "merit_src_usurp_fail",
+		"en|ch|tc|kr": "usurpatio irrita"
+	},
+	{
+		"id": "-1000025208",
+		"key": "log_politics_usurp_start",
+		"en|ch|tc|kr": "{0}: oppidum oppugnas ({1} defensores, {2} auxilio venire possunt)."
+	},
+	{
+		"id": "-1000025209",
+		"key": "log_politics_usurped",
+		"en|ch|tc|kr": "{0}: oppidum vi cepisti."
+	},
+	{
+		"id": "-1000025210",
+		"key": "log_politics_usurp_failed",
+		"en|ch|tc|kr": "{0}: oppugnatio tua defecit."
+	},
+	{
+		"id": "-1000025211",
+		"key": "log_politics_alliance_warn",
+		"en|ch|tc|kr": "{0}: foedus iustum apud {1} convenit."
+	},
+	{
+		"id": "-1000025212",
+		"key": "log_politics_alliance_fight",
+		"en|ch|tc|kr": "{0}: foederi iusto obsistis ({1} cultores)."
+	},
+	{
+		"id": "-1000025213",
+		"key": "log_politics_alliance_won",
+		"en|ch|tc|kr": "{0}: foedus iustum repulsum est ({1} vice)."
+	},
+	{
+		"id": "-1000025214",
+		"key": "log_politics_alliance_lost",
+		"en|ch|tc|kr": "{0}: foedus iustum oppidum recepit."
+	},
+	{
+		"id": "-1000025215",
+		"key": "log_politics_alliance_paid",
+		"en|ch|tc|kr": "{0}: foederi solutum est ({1:#,##0} lapides spirituales)."
+	},
+	{
+		"id": "-1000025216",
+		"key": "log_politics_stepped_down",
+		"en|ch|tc|kr": "{0}: ante foedus cessisti."
+	},
+	{
+		"id": "-1000025217",
+		"key": "log_politics_fled",
+		"en|ch|tc|kr": "{0}: ante foedus fugisti; quaereris."
+	},
+	{
+		"id": "-1000025218",
+		"key": "log_politics_legit",
+		"en|ch|tc|kr": "{0}: mundus usurpationis oblitus est."
+	},
+	{
+		"id": "-1000025219",
+		"key": "politics_level_1",
+		"en|ch|tc|kr": "Oppidum"
+	},
+	{
+		"id": "-1000025220",
+		"key": "politics_level_2",
+		"en|ch|tc|kr": "Oppidum magnum"
+	},
+	{
+		"id": "-1000025221",
+		"key": "politics_level_3",
+		"en|ch|tc|kr": "Urbs"
+	},
+	{
+		"id": "-1000025222",
+		"key": "politics_level_4",
+		"en|ch|tc|kr": "Urbs magna"
+	},
+	{
+		"id": "-1000025223",
+		"key": "politics_level_5",
+		"en|ch|tc|kr": "Caput"
+	},
+	{
+		"id": "-1000025224",
+		"key": "politics_level_6",
+		"en|ch|tc|kr": "Urbs immortalis"
+	},
+	{
+		"id": "-1000025225",
+		"key": "politics_res_0",
+		"en|ch|tc|kr": "Lignum spirituale"
+	},
+	{
+		"id": "-1000025226",
+		"key": "politics_res_1",
+		"en|ch|tc|kr": "Granitum caeruleum"
+	},
+	{
+		"id": "-1000025227",
+		"key": "politics_res_2",
+		"en|ch|tc|kr": "Ferrum arcanum"
+	},
+	{
+		"id": "-1000025228",
+		"key": "politics_res_3",
+		"en|ch|tc|kr": "Herba spiritualis"
+	},
+	{
+		"id": "-1000025229",
+		"key": "politics_res_4",
+		"en|ch|tc|kr": "Margarita maris stellarum"
+	},
+	{
+		"id": "-1000025230",
+		"key": "politics_res_button",
+		"en|ch|tc|kr": "Opes et gradus"
+	},
+	{
+		"id": "-1000025231",
+		"key": "politics_res_title",
+		"en|ch|tc|kr": "Opes {0}"
+	},
+	{
+		"id": "-1000025232",
+		"key": "politics_level_line",
+		"en|ch|tc|kr": "{0} (gradus {1}) - {2} sedes, {3} decreta, vindicat intra {4} cellas - aerarium {5:#,##0}"
+	},
+	{
+		"id": "-1000025233",
+		"key": "politics_level_ready",
+		"en|ch|tc|kr": "Parata ut fiat {0}."
+	},
+	{
+		"id": "-1000025234",
+		"key": "politics_level_up",
+		"en|ch|tc|kr": "Ad {0} attollere"
+	},
+	{
+		"id": "-1000025235",
+		"key": "politics_level_next",
+		"en|ch|tc|kr": "Ut fiat {0}, oppido deest:"
+	},
+	{
+		"id": "-1000025236",
+		"key": "politics_level_max",
+		"en|ch|tc|kr": "Summus gradus."
+	},
+	{
+		"id": "-1000025237",
+		"key": "politics_need_budget",
+		"en|ch|tc|kr": "aerarium {0:#,##0}"
+	},
+	{
+		"id": "-1000025238",
+		"key": "politics_need_res",
+		"en|ch|tc|kr": "{0} {1:#,##0} / {2:#,##0}"
+	},
+	{
+		"id": "-1000025239",
+		"key": "politics_need_palace",
+		"en|ch|tc|kr": "palatium gradus {0}"
+	},
+	{
+		"id": "-1000025240",
+		"key": "politics_need_master",
+		"en|ch|tc|kr": "dominus regni {0}"
+	},
+	{
+		"id": "-1000025241",
+		"key": "politics_res_stocks",
+		"en|ch|tc|kr": "Copiae (quotannis: productio)"
+	},
+	{
+		"id": "-1000025242",
+		"key": "politics_res_line",
+		"en|ch|tc|kr": "{0}: {1:#,##0} (+{2:#,##0} quotannis) - emere {5}: {3:#,##0} [icon:zm_lingshi], vendere: {4:#,##0} [icon:zm_lingshi]"
+	},
+	{
+		"id": "-1000025243",
+		"key": "politics_buy",
+		"en|ch|tc|kr": "Emere"
+	},
+	{
+		"id": "-1000025244",
+		"key": "politics_sell",
+		"en|ch|tc|kr": "Vendere"
+	},
+	{
+		"id": "-1000025245",
+		"key": "politics_spots_held",
+		"en|ch|tc|kr": "Venae et valles herbarum tentae ({0})"
+	},
+	{
+		"id": "-1000025246",
+		"key": "politics_spot_line",
+		"en|ch|tc|kr": "{0} ad ({1}, {2}), {3} cellis distans"
+	},
+	{
+		"id": "-1000025247",
+		"key": "politics_spots_free",
+		"en|ch|tc|kr": "Liberae intra {0} cellas (vindicatio: {1:#,##0} ex aerario)"
+	},
+	{
+		"id": "-1000025248",
+		"key": "politics_claim",
+		"en|ch|tc|kr": "Vindicare"
+	},
+	{
+		"id": "-1000025249",
+		"key": "politics_err_held",
+		"en|ch|tc|kr": "Aliud oppidum id tenet."
+	},
+	{
+		"id": "-1000025250",
+		"key": "politics_err_far",
+		"en|ch|tc|kr": "Nimis procul ab oppido."
+	},
+	{
+		"id": "-1000025251",
+		"key": "politics_err_budget",
+		"en|ch|tc|kr": "Aerarium non sufficit."
+	},
+	{
+		"id": "-1000025252",
+		"key": "politics_err_pearl_sell",
+		"en|ch|tc|kr": "Margaritae maris stellarum non revenduntur."
+	},
+	{
+		"id": "-1000025253",
+		"key": "politics_err_pearl_auction",
+		"en|ch|tc|kr": "Margaritas vendit solum oppidum cum atrio auctionum."
+	},
+	{
+		"id": "-1000025254",
+		"key": "politics_err_pearl_year",
+		"en|ch|tc|kr": "Atrium auctionum {0} margaritas quotannis vendit: nullae supersunt."
+	},
+	{
+		"id": "-1000025255",
+		"key": "politics_err_stock",
+		"en|ch|tc|kr": "Copiae non sufficiunt."
+	},
+	{
+		"id": "-1000025256",
+		"key": "log_politics_claimed",
+		"en|ch|tc|kr": "{0} {1} ad ({2}, {3}) vindicavit."
+	},
+	{
+		"id": "-1000025257",
+		"key": "log_politics_level",
+		"en|ch|tc|kr": "{0} facta est {1}."
+	},
+	{
+		"id": "-1000025270",
+		"key": "politics_goal_cancel",
+		"en|ch|tc|kr": "Non nunc"
+	},
+	{
+		"id": "-1000025293",
+		"key": "politics_protect_refuse",
+		"en|ch|tc|kr": "Recusare"
+	},
+	{
+		"id": "-1000025296",
+		"key": "politics_rebel_free",
+		"en|ch|tc|kr": "Omittere"
+	},
+	{
+		"id": "-1000025258",
+		"key": "politics_goal_pillage",
+		"en|ch|tc|kr": "Praedari"
+	},
+	{
+		"id": "-1000025259",
+		"key": "politics_goal_pillage_desc",
+		"en|ch|tc|kr": "dimidium aerarii victoribus"
+	},
+	{
+		"id": "-1000025260",
+		"key": "politics_goal_spot",
+		"en|ch|tc|kr": "Locum capere"
+	},
+	{
+		"id": "-1000025261",
+		"key": "politics_goal_spot_desc",
+		"en|ch|tc|kr": "vena / vallis herbarum quam tenet nostra fit"
+	},
+	{
+		"id": "-1000025262",
+		"key": "politics_goal_vassal",
+		"en|ch|tc|kr": "Vassallum facere"
+	},
+	{
+		"id": "-1000025263",
+		"key": "politics_goal_vassal_desc",
+		"en|ch|tc|kr": "consilium servat, tributum annuum solvit"
+	},
+	{
+		"id": "-1000025264",
+		"key": "politics_goal_annex",
+		"en|ch|tc|kr": "Annectere"
+	},
+	{
+		"id": "-1000025265",
+		"key": "politics_goal_annex_desc",
+		"en|ch|tc|kr": "oppidum parvum: consilium dimissum, custos noster dominus"
+	},
+	{
+		"id": "-1000025266",
+		"key": "politics_goal_liberate",
+		"en|ch|tc|kr": "Liberare"
+	},
+	{
+		"id": "-1000025267",
+		"key": "politics_goal_liberate_desc",
+		"en|ch|tc|kr": "vassalli eius liberantur"
+	},
+	{
+		"id": "-1000025268",
+		"key": "politics_goal_option",
+		"en|ch|tc|kr": "{0} ({1})"
+	},
+	{
+		"id": "-1000025269",
+		"key": "politics_goal_ask",
+		"en|ch|tc|kr": "Bellum contra {0}. Quis est finis belli?"
+	},
+	{
+		"id": "-1000025271",
+		"key": "politics_err_war_bond",
+		"en|ch|tc|kr": "Vassallus bellum non incipit, neque dominum suum neque suos vassallos oppugnat."
+	},
+	{
+		"id": "-1000025272",
+		"key": "politics_vassals_button",
+		"en|ch|tc|kr": "Vassalli"
+	},
+	{
+		"id": "-1000025273",
+		"key": "politics_vassals_title",
+		"en|ch|tc|kr": "Vincula {0}"
+	},
+	{
+		"id": "-1000025274",
+		"key": "politics_vassals_rules",
+		"en|ch|tc|kr": "Vassallus consilium suum servat, tributum annuum solvit (partem reditus et productionis), bellum non incipit et a domino suo defenditur. Fides eius potentiam, tributum, amicitiam dominorum et bella sequitur; infra 20 rebellare potest. Sectae parva oppida regionis levius tributo tuentur."
+	},
+	{
+		"id": "-1000025275",
+		"key": "politics_vassals_free",
+		"en|ch|tc|kr": "Liberum: nullus dominus."
+	},
+	{
+		"id": "-1000025276",
+		"key": "politics_vassals_overlord",
+		"en|ch|tc|kr": "Vassallus {0} - tributum {1} %, fides {2}"
+	},
+	{
+		"id": "-1000025277",
+		"key": "politics_vassals_protected",
+		"en|ch|tc|kr": "Sub tutela {0} - tributum {1} %, fides {2}"
+	},
+	{
+		"id": "-1000025278",
+		"key": "politics_vassals_list",
+		"en|ch|tc|kr": "Vassalli et tutelae ({0} / {1})"
+	},
+	{
+		"id": "-1000025279",
+		"key": "politics_vassal_line",
+		"en|ch|tc|kr": "{0} ({1}) - tributum {2} %, fides {3}, circiter {4:#,##0} [icon:zm_lingshi] quotannis"
+	},
+	{
+		"id": "-1000025280",
+		"key": "politics_kind_vassal",
+		"en|ch|tc|kr": "vassallus"
+	},
+	{
+		"id": "-1000025281",
+		"key": "politics_kind_protectorate",
+		"en|ch|tc|kr": "tutela"
+	},
+	{
+		"id": "-1000025282",
+		"key": "politics_free_vassal",
+		"en|ch|tc|kr": "Liberare"
+	},
+	{
+		"id": "-1000025283",
+		"key": "politics_demand_submission",
+		"en|ch|tc|kr": "Deditionem postulare"
+	},
+	{
+		"id": "-1000025284",
+		"key": "politics_err_not_master",
+		"en|ch|tc|kr": "Solus dominus oppidi id facere potest."
+	},
+	{
+		"id": "-1000025285",
+		"key": "politics_err_level4",
+		"en|ch|tc|kr": "Oppidum tuum Urbs magna (gradus 4) vel maius esse debet."
+	},
+	{
+		"id": "-1000025286",
+		"key": "politics_err_already_vassal",
+		"en|ch|tc|kr": "Iam domino alligatum est."
+	},
+	{
+		"id": "-1000025287",
+		"key": "politics_err_vassal_slots",
+		"en|ch|tc|kr": "Oppido tuo locus alteri vassallo non est."
+	},
+	{
+		"id": "-1000025288",
+		"key": "politics_submitted",
+		"en|ch|tc|kr": "{0} potentiae {1} cedit et vassallus fit."
+	},
+	{
+		"id": "-1000025289",
+		"key": "politics_submit_refused",
+		"en|ch|tc|kr": "{0} cedere recusat. Magister et seniores ({1}) ad pugnam parati sunt."
+	},
+	{
+		"id": "-1000025290",
+		"key": "politics_submit_lost",
+		"en|ch|tc|kr": "{0} impetum {1} repulit."
+	},
+	{
+		"id": "-1000025291",
+		"key": "politics_protect_ask",
+		"en|ch|tc|kr": "{0} offert se {1} tuturum: seniores oppidum defendent, pro {2} % reditus annui."
+	},
+	{
+		"id": "-1000025292",
+		"key": "politics_protect_accept",
+		"en|ch|tc|kr": "Tutelam accipere"
+	},
+	{
+		"id": "-1000025294",
+		"key": "politics_rebel_ask",
+		"en|ch|tc|kr": "{0} tributum solvere desiit et se liberum declarat."
+	},
+	{
+		"id": "-1000025295",
+		"key": "politics_rebel_crush",
+		"en|ch|tc|kr": "Rebellionem opprimere (bellum)"
+	},
+	{
+		"id": "-1000025297",
+		"key": "log_politics_spot_taken",
+		"en|ch|tc|kr": "{0} {2} {1} cepit."
+	},
+	{
+		"id": "-1000025298",
+		"key": "log_politics_vassal",
+		"en|ch|tc|kr": "{0} vassallus {1} factum est."
+	},
+	{
+		"id": "-1000025299",
+		"key": "log_politics_protectorate",
+		"en|ch|tc|kr": "{0} sub tutelam {1} venit."
+	},
+	{
+		"id": "-1000025300",
+		"key": "log_politics_annexed",
+		"en|ch|tc|kr": "{0} a {1} annexum est; {2} dominus eius est."
+	},
+	{
+		"id": "-1000025301",
+		"key": "log_politics_liberated",
+		"en|ch|tc|kr": "{0} a {1} liberatum est."
+	},
+	{
+		"id": "-1000025302",
+		"key": "log_politics_freed",
+		"en|ch|tc|kr": "{0} liberum est a {1}."
+	},
+	{
+		"id": "-1000025303",
+		"key": "log_politics_rebel",
+		"en|ch|tc|kr": "{0} contra {1} rebellavit."
+	},
+	{
+		"id": "-1000025304",
+		"key": "log_politics_rebel_crushed",
+		"en|ch|tc|kr": "{1} rebellionem {0} oppressit."
+	},
+	{
+		"id": "-1000025305",
+		"key": "log_politics_rebel_free",
+		"en|ch|tc|kr": "{0} libertatem a {1} vicit."
+	},
+	{
+		"id": "-1000025306",
+		"key": "politics_map_button",
+		"en|ch|tc|kr": "Territoria"
+	},
+	{
+		"id": "-1000025307",
+		"key": "politics_map_title",
+		"en|ch|tc|kr": "Territoria mundi"
+	},
+	{
+		"id": "-1000025309",
+		"key": "politics_map_owner",
+		"en|ch|tc|kr": "{0} ({1}) - {2} vassalli, {3} cellae"
+	},
+	{
+		"id": "-1000025310",
+		"key": "politics_map_sect",
+		"en|ch|tc|kr": "secta"
+	},
+	{
+		"id": "-1000025308",
+		"key": "politics_map_legend",
+		"en|ch|tc|kr": "Quodque oppidum terram intra ambitum suum, quaeque secta solum suum tenet, colore domini sui (vassallus clarior); fines valide pinguntur. Eos in tabula mundi ludi ostende."
+	},
+	{
+		"id": "-1000025311",
+		"key": "politics_map_show",
+		"en|ch|tc|kr": "In tabula mundi ostendere"
+	},
+	{
+		"id": "-1000025312",
+		"key": "politics_map_hide",
+		"en|ch|tc|kr": "E tabula mundi celare"
+	},
+	{
+		"id": "-1000025319",
+		"key": "politics_area_truce",
+		"en|ch|tc|kr": "Indutiae"
+	},
+	{
+		"id": "-1000025354",
+		"key": "politics_border_back",
+		"en|ch|tc|kr": "Reverti"
+	},
+	{
+		"id": "-1000025313",
+		"key": "politics_area_seal_borders",
+		"en|ch|tc|kr": "Fines claudere"
+	},
+	{
+		"id": "-1000025314",
+		"key": "politics_area_seal_borders_desc",
+		"en|ch|tc|kr": "custodes viatores ad regiones impares vicinas sistunt; portae regionis nullam aliam regionem attingunt"
+	},
+	{
+		"id": "-1000025315",
+		"key": "politics_area_common_defense",
+		"en|ch|tc|kr": "Defensio communis"
+	},
+	{
+		"id": "-1000025316",
+		"key": "politics_area_common_defense_desc",
+		"en|ch|tc|kr": "defensor regionis +20 % vitarum in bello"
+	},
+	{
+		"id": "-1000025317",
+		"key": "politics_area_heroes_call",
+		"en|ch|tc|kr": "Vocatio heroum"
+	},
+	{
+		"id": "-1000025318",
+		"key": "politics_area_heroes_call_desc",
+		"en|ch|tc|kr": "aerarium vagos conducit (5000 per annum): defensores +20 % vitarum amplius"
+	},
+	{
+		"id": "-1000025320",
+		"key": "politics_area_truce_desc",
+		"en|ch|tc|kr": "nullum bellum inter socios; qui rumpit, omnibus dominis regionis odio est"
+	},
+	{
+		"id": "-1000025321",
+		"key": "politics_area_vein_accord",
+		"en|ch|tc|kr": "Foedus venarum spiritalium"
+	},
+	{
+		"id": "-1000025322",
+		"key": "politics_area_vein_accord_desc",
+		"en|ch|tc|kr": "nullum bellum de fodina aut valle herbarum; loca tenta 10 % aerario solvunt"
+	},
+	{
+		"id": "-1000025323",
+		"key": "politics_area_ban_demonic_arts",
+		"en|ch|tc|kr": "Interdictio artium daemonicarum"
+	},
+	{
+		"id": "-1000025324",
+		"key": "politics_area_ban_demonic_arts_desc",
+		"en|ch|tc|kr": "Ritus sanguinis et Perfugium exulum in regione abrogata et vetita"
+	},
+	{
+		"id": "-1000025325",
+		"key": "politics_area_disaster_relief",
+		"en|ch|tc|kr": "Auxilium calamitatis"
+	},
+	{
+		"id": "-1000025326",
+		"key": "politics_area_disaster_relief_desc",
+		"en|ch|tc|kr": "aerarium dimidium damnorum belli amissi reddit"
+	},
+	{
+		"id": "-1000025327",
+		"key": "politics_area_portal_network",
+		"en|ch|tc|kr": "Rete portarum"
+	},
+	{
+		"id": "-1000025328",
+		"key": "politics_area_portal_network_desc",
+		"en|ch|tc|kr": "portae intra regionem gratuitae sunt"
+	},
+	{
+		"id": "-1000025329",
+		"key": "politics_area_joint_caravans",
+		"en|ch|tc|kr": "Commeatus communes"
+	},
+	{
+		"id": "-1000025330",
+		"key": "politics_area_joint_caravans_desc",
+		"en|ch|tc|kr": "munera comitandi regionis +50 % solvunt"
+	},
+	{
+		"id": "-1000025331",
+		"key": "politics_assembly_title",
+		"en|ch|tc|kr": "Conventus regionis"
+	},
+	{
+		"id": "-1000025332",
+		"key": "politics_assembly_window",
+		"en|ch|tc|kr": "Conventus regionis {0}"
+	},
+	{
+		"id": "-1000025333",
+		"key": "politics_assembly_button",
+		"en|ch|tc|kr": "Conventus regionis {0}"
+	},
+	{
+		"id": "-1000025334",
+		"key": "politics_assembly_rules",
+		"en|ch|tc|kr": "Domini oppidorum et sectarum regionis ducem foederis singulis {0} annis eligunt (oppidum gradu suo valet, secta 3; vassallus dominum suum sequitur). Dux aerarium tenet ({1} % cuiusque fisci per annum) et consilia regionis proponit (non plura quam {2}), quae conventus pondere suffragatur; nulli oppido nullique sectae imperare potest. Abrogatio contra ducem 2/3 eget."
+	},
+	{
+		"id": "-1000025335",
+		"key": "politics_assembly_leader",
+		"en|ch|tc|kr": "Dux: {0} ({1}), proximus conventus post {2} annos; aerarium {3}"
+	},
+	{
+		"id": "-1000025336",
+		"key": "politics_assembly_no_leader",
+		"en|ch|tc|kr": "Nondum dux: conventus anno novo convenit."
+	},
+	{
+		"id": "-1000025337",
+		"key": "politics_assembly_no_leader_short",
+		"en|ch|tc|kr": "nondum dux"
+	},
+	{
+		"id": "-1000025338",
+		"key": "politics_assembly_members",
+		"en|ch|tc|kr": "{0} socii, {1} suffragia; {2}"
+	},
+	{
+		"id": "-1000025339",
+		"key": "politics_assembly_you",
+		"en|ch|tc|kr": "tu: dominus {0} ({1} suffragia)"
+	},
+	{
+		"id": "-1000025340",
+		"key": "politics_assembly_stand",
+		"en|ch|tc|kr": "Ducem foederis petere"
+	},
+	{
+		"id": "-1000025341",
+		"key": "politics_assembly_withdraw",
+		"en|ch|tc|kr": "Ex electione discedere"
+	},
+	{
+		"id": "-1000025342",
+		"key": "politics_assembly_ask",
+		"en|ch|tc|kr": "Conventus regionis {0} convenit ut ducem foederis eligat. Cui suffragaris?"
+	},
+	{
+		"id": "-1000025343",
+		"key": "politics_assembly_option",
+		"en|ch|tc|kr": "{0} ex {1} (vis {2})"
+	},
+	{
+		"id": "-1000025344",
+		"key": "politics_assembly_head",
+		"en|ch|tc|kr": "Conventus regionis {0}:"
+	},
+	{
+		"id": "-1000025345",
+		"key": "politics_assembly_line",
+		"en|ch|tc|kr": "{0} ({1}): {2} suffragia pro {3}"
+	},
+	{
+		"id": "-1000025346",
+		"key": "politics_assembly_result",
+		"en|ch|tc|kr": "Dux foederis: {0} ({1} ex {2} suffragiis)."
+	},
+	{
+		"id": "-1000025347",
+		"key": "politics_area_vote_ask",
+		"en|ch|tc|kr": "Conventus regionis {0}: dux foederis {1} {2} proponit ({3}). Quomodo suffragaris?"
+	},
+	{
+		"id": "-1000025348",
+		"key": "politics_area_ballot_enact",
+		"en|ch|tc|kr": "Regio {0}: {1} sancire?"
+	},
+	{
+		"id": "-1000025349",
+		"key": "politics_area_ballot_repeal",
+		"en|ch|tc|kr": "Regio {0}: {1} abrogare?"
+	},
+	{
+		"id": "-1000025350",
+		"key": "politics_err_no_leader",
+		"en|ch|tc|kr": "Regio nondum ducem foederis habet."
+	},
+	{
+		"id": "-1000025351",
+		"key": "politics_err_not_assembly",
+		"en|ch|tc|kr": "Solus dominus oppidi aut sectae regionis in conventu sedet."
+	},
+	{
+		"id": "-1000025352",
+		"key": "politics_err_banned",
+		"en|ch|tc|kr": "Interdictio artium daemonicarum ducis hoc consilium hic vetat."
+	},
+	{
+		"id": "-1000025353",
+		"key": "politics_border_stop",
+		"en|ch|tc|kr": "Custodes finium viam obstruunt: \"Dux foederis regionis {0}, {1}, fines clausit. Nemo transit.\""
+	},
+	{
+		"id": "-1000025355",
+		"key": "politics_border_fight",
+		"en|ch|tc|kr": "Vi perrumpere"
+	},
+	{
+		"id": "-1000025356",
+		"key": "politics_border_portal",
+		"en|ch|tc|kr": "Fines a {0} clausi sunt."
+	},
+	{
+		"id": "-1000025357",
+		"key": "log_politics_area_leader",
+		"en|ch|tc|kr": "Regio {0}: {1} ex {2} novus dux foederis est."
+	},
+	{
+		"id": "-1000025358",
+		"key": "log_politics_area_enacted",
+		"en|ch|tc|kr": "Regio {0} {1} sanxit."
+	},
+	{
+		"id": "-1000025359",
+		"key": "log_politics_area_repealed",
+		"en|ch|tc|kr": "Regio {0} {1} abrogavit."
+	},
+	{
+		"id": "-1000025360",
+		"key": "log_politics_truce_broken",
+		"en|ch|tc|kr": "Indutias regionis {0} rupisti: domini eius te oderunt."
+	},
+	{
+		"id": "-1000025361",
+		"key": "log_politics_relief",
+		"en|ch|tc|kr": "Aerarium foederis {1} ad {0} pro damnis solvit."
+	},
+	{
+		"id": "-1000025362",
+		"key": "log_politics_border_crossed",
+		"en|ch|tc|kr": "Fines clausos regionis {0} vi perrupisti."
+	},
+	{
+		"id": "-1000025363",
+		"key": "politics_riot_ask",
+		"en|ch|tc|kr": "Seditio in {0} oritur (stabilitas {1}): mortales forum diripiunt et cum custodibus pugnant. Quid dominus iubet?"
+	},
+	{
+		"id": "-1000025364",
+		"key": "politics_riot_crush",
+		"en|ch|tc|kr": "Opprimere (mortales -{0}%, stabilitas +{1})"
+	},
+	{
+		"id": "-1000025365",
+		"key": "politics_riot_appease",
+		"en|ch|tc|kr": "Placare ({0:#,##0} ex aerario, stabilitas +{1})"
+	},
+	{
+		"id": "-1000025366",
+		"key": "politics_riot_ignore",
+		"en|ch|tc|kr": "Sinere exstingui (aerarium -{0}% direptum)"
+	},
+	{
+		"id": "-1000025367",
+		"key": "log_politics_riot_0",
+		"en|ch|tc|kr": "Seditio in {0} oppressa est."
+	},
+	{
+		"id": "-1000025368",
+		"key": "log_politics_riot_1",
+		"en|ch|tc|kr": "Seditiosi {0} placati sunt."
+	},
+	{
+		"id": "-1000025369",
+		"key": "log_politics_riot_2",
+		"en|ch|tc|kr": "Seditio in {0} aerario direpto consedit."
+	},
+	{
+		"id": "-1000025370",
+		"key": "log_politics_plague",
+		"en|ch|tc|kr": "Pestilentia {0} invadit: sine herba spirituali mortales moriuntur."
+	},
+	{
+		"id": "-1000025371",
+		"key": "politics_wall_granite",
+		"en|ch|tc|kr": "Granitum caeruleum oppidi: {0:#,##0} (in copia {1:#,##0})."
+	},
+	{
+		"id": "-1000025372",
+		"key": "politics_wall_no_granite",
+		"en|ch|tc|kr": "Oppido deest granitum caeruleum: {0:#,##0} opus, {1:#,##0} in copia (Opes et gradus: eme aut fructum exspecta)."
+	},
+	{
+		"id": "-1000025373",
+		"key": "politics_upkeep_line",
+		"en|ch|tc|kr": "Sumptus annuus: herba spiritualis {0:#,##0} (mortales; deficiens: pestilentia), ferrum arcanum {1:#,##0} pro {2} custodibus ({3})"
+	},
+	{
+		"id": "-1000025374",
+		"key": "politics_upkeep_armed",
+		"en|ch|tc|kr": "armati: custodes x1,5, defensio x1,1"
+	},
+	{
+		"id": "-1000025375",
+		"key": "politics_upkeep_unarmed",
+		"en|ch|tc|kr": "inermes: ferri parum"
+	},
+	{
+		"id": "-1000025381",
+		"key": "siege_leave",
+		"en|ch|tc|kr": "Relinquere"
+	},
+	{
+		"id": "-1000025376",
+		"key": "siege_ask_war",
+		"en|ch|tc|kr": "{0} copiis {1} obsidetur: ante portas acriter pugnatur ({2} mens. ad exitum). Cuius partes sequeris?"
+	},
+	{
+		"id": "-1000025377",
+		"key": "siege_ask_wave",
+		"en|ch|tc|kr": "Fluctus monstrorum {0} obsidet: muri adhuc stant ({2} mens. ad exitum). Auxilium feres?"
+	},
+	{
+		"id": "-1000025378",
+		"key": "siege_ask_sect",
+		"en|ch|tc|kr": "{1} sectam {0} obsidet ut clientem faciat ({2} mens. ad exitum). Cuius partes sequeris?"
+	},
+	{
+		"id": "-1000025379",
+		"key": "siege_help_def",
+		"en|ch|tc|kr": "{0} defendere"
+	},
+	{
+		"id": "-1000025380",
+		"key": "siege_help_atk",
+		"en|ch|tc|kr": "Cum {0} pugnare"
+	},
+	{
+		"id": "-1000025382",
+		"key": "siege_sect_saved",
+		"en|ch|tc|kr": "Obsidionem fregisti: {0} a {1} libera manet."
+	},
+	{
+		"id": "-1000025383",
+		"key": "siege_sect_fell",
+		"en|ch|tc|kr": "Obsidio vicit: {0} nunc cliens {1} est."
+	},
+	{
+		"id": "-1000025384",
+		"key": "log_siege_start",
+		"en|ch|tc|kr": "{1} {0} obsidet."
+	},
+	{
+		"id": "-1000025385",
+		"key": "log_siege_wave",
+		"en|ch|tc|kr": "Monstra {0} obsident."
+	},
+	{
+		"id": "-1000025386",
+		"key": "log_siege_sect_held",
+		"en|ch|tc|kr": "{0} obsidionem {1} sustinuit."
+	},
+	{
+		"id": "-1000025390",
+		"key": "politics_coup_strike",
+		"en|ch|tc|kr": "Prior feri"
+	},
+	{
+		"id": "-1000025396",
+		"key": "politics_coup_out",
+		"en|ch|tc|kr": "Abstinere"
+	},
+	{
+		"id": "-1000025406",
+		"key": "politics_embezzle_quiet",
+		"en|ch|tc|kr": "Tacere"
+	},
+	{
+		"id": "-1000025387",
+		"key": "politics_election",
+		"en|ch|tc|kr": "Dominus {0} sine herede mortuus est: concilium {1} elegit. Suffragia:"
+	},
+	{
+		"id": "-1000025388",
+		"key": "log_politics_elected",
+		"en|ch|tc|kr": "Concilium {0} {1} dominum elegit."
+	},
+	{
+		"id": "-1000025389",
+		"key": "politics_coup_master",
+		"en|ch|tc|kr": "Custodes tui {1} coniurant ut {0} tibi auferant. Servus fidus litteras eorum tibi attulit antequam feriant."
+	},
+	{
+		"id": "-1000025391",
+		"key": "politics_coup_bribe",
+		"en|ch|tc|kr": "Eos emere ({0:#,##0} ex aerario)"
+	},
+	{
+		"id": "-1000025392",
+		"key": "log_politics_coup_bribed",
+		"en|ch|tc|kr": "Coniuratos {0} emisti."
+	},
+	{
+		"id": "-1000025393",
+		"key": "politics_coup_ask",
+		"en|ch|tc|kr": "{1} contra {2}, dominum {0}, coniurant et te socium volunt."
+	},
+	{
+		"id": "-1000025394",
+		"key": "politics_coup_join",
+		"en|ch|tc|kr": "Coniuratis se iungere"
+	},
+	{
+		"id": "-1000025395",
+		"key": "politics_coup_warn",
+		"en|ch|tc|kr": "Dominum monere"
+	},
+	{
+		"id": "-1000025397",
+		"key": "log_politics_coup_expelled",
+		"en|ch|tc|kr": "Res novae in {0} defecerunt: cum coniuratis e concilio eiectus es."
+	},
+	{
+		"id": "-1000025398",
+		"key": "log_politics_coup_won",
+		"en|ch|tc|kr": "Res novae in {0}: {1} sedem {2} cepit."
+	},
+	{
+		"id": "-1000025399",
+		"key": "log_politics_coup_failed",
+		"en|ch|tc|kr": "Res novae in {0} defecerunt: {1} e concilio eiecti sunt."
+	},
+	{
+		"id": "-1000025400",
+		"key": "log_politics_coup_warned",
+		"en|ch|tc|kr": "{1} de coniuratione in {0} monuisti: coniurati eiecti sunt."
+	},
+	{
+		"id": "-1000025401",
+		"key": "log_politics_coup_crushed",
+		"en|ch|tc|kr": "Coniuratos {0} oppressisti: expulsi sunt."
+	},
+	{
+		"id": "-1000025402",
+		"key": "log_politics_coup_lost",
+		"en|ch|tc|kr": "Coniurati {0} vicerunt: {1} sedem tuam cepit."
+	},
+	{
+		"id": "-1000025403",
+		"key": "politics_embezzle",
+		"en|ch|tc|kr": "Rationes {0} non conveniunt: {1} aerarium compilavit ({2:#,##0} desunt)."
+	},
+	{
+		"id": "-1000025404",
+		"key": "politics_embezzle_accuse",
+		"en|ch|tc|kr": "Coram concilio accusare"
+	},
+	{
+		"id": "-1000025405",
+		"key": "politics_embezzle_share",
+		"en|ch|tc|kr": "Partem pro silentio capere ({0:#,##0})"
+	},
+	{
+		"id": "-1000025407",
+		"key": "merit_src_embezzle",
+		"en|ch|tc|kr": "Peculatorem tegere"
+	},
+	{
+		"id": "-1000025408",
+		"key": "log_politics_embezzle_share",
+		"en|ch|tc|kr": "{2:#,##0} a {1} cepisti ut furtum in {0} taceres."
+	},
+	{
+		"id": "-1000025409",
+		"key": "log_politics_embezzle_caught",
+		"en|ch|tc|kr": "{1} in {0} peculatus deprehensus et eiectus est."
+	},
+	{
+		"id": "-1000025410",
+		"key": "politics_trial",
+		"en|ch|tc|kr": "Iudicium de {1} coram concilio {0}:"
+	},
+	{
+		"id": "-1000025411",
+		"key": "log_politics_trial_won",
+		"en|ch|tc|kr": "{1} in {0} damnatus est: {2:#,##0} in aerarium redierunt."
+	},
+	{
+		"id": "-1000025412",
+		"key": "log_politics_trial_failed",
+		"en|ch|tc|kr": "Concilium {0} {1} absolvit: accusationis tuae non obliviscetur."
+	},
+	{
+		"id": "-1000025413",
+		"key": "log_politics_refugees",
+		"en|ch|tc|kr": "{1:#,##0} mortales ex {0} fugerunt post cladem a {2} acceptam."
+	},
+	{
+		"id": "-1000025414",
+		"key": "politics_exile_back",
+		"en|ch|tc|kr": "{1}, dominus quem ex {0} expulisti, cum {2} sicariis conductis rediit ut sedem recuperet."
+	},
+	{
+		"id": "-1000025415",
+		"key": "politics_exile_fight",
+		"en|ch|tc|kr": "Eis occurrere"
+	},
+	{
+		"id": "-1000025416",
+		"key": "log_politics_exile_beaten",
+		"en|ch|tc|kr": "{1}, veterem dominum {0}, in perpetuum repulisti."
+	},
+	{
+		"id": "-1000025417",
+		"key": "log_politics_exile_won",
+		"en|ch|tc|kr": "{1} {0} recepit: sedem amisisti."
+	},
+	{
+		"id": "-1000025418",
+		"key": "politics_assassin",
+		"en|ch|tc|kr": "Sicarius a {0} missus ex umbris ferit: {1}!"
+	},
+	{
+		"id": "-1000025419",
+		"key": "politics_assassin_fight",
+		"en|ch|tc|kr": "Repugnare"
+	},
+	{
+		"id": "-1000025420",
+		"key": "log_politics_assassin_beaten",
+		"en|ch|tc|kr": "Sicarium {0} occidisti aut fugavisti."
+	},
+	{
+		"id": "-1000025421",
+		"key": "log_politics_assassin_lost",
+		"en|ch|tc|kr": "Sicarius {0} te vulneravit et fugit."
+	},
+	{
+		"id": "-1000025446",
+		"key": "politics_marriage_refuse",
+		"en|ch|tc|kr": "Recusare"
+	},
+	{
+		"id": "-1000025422",
+		"key": "politics_task_herbs",
+		"en|ch|tc|kr": "Herbam spiritualem in valle ({0}, {1}) collige et ad {2} fer"
+	},
+	{
+		"id": "-1000025423",
+		"key": "politics_task_herbs_back",
+		"en|ch|tc|kr": "Herbam spiritualem ad {2} refer"
+	},
+	{
+		"id": "-1000025424",
+		"key": "politics_herbs_gathered",
+		"en|ch|tc|kr": "Herbam spiritualem collegisti: contra pestilentiam ad {0} refer."
+	},
+	{
+		"id": "-1000025425",
+		"key": "politics_err_spy_there",
+		"en|ch|tc|kr": "Iam speculatorem in hoc oppido habes."
+	},
+	{
+		"id": "-1000025426",
+		"key": "politics_err_no_spy",
+		"en|ch|tc|kr": "Nullus custos huius oppidi tibi satis credit (familiaritas {1} opus)."
+	},
+	{
+		"id": "-1000025427",
+		"key": "politics_err_money",
+		"en|ch|tc|kr": "{0:#,##0} lapides spirituales tibi opus sunt."
+	},
+	{
+		"id": "-1000025428",
+		"key": "politics_spy_button",
+		"en|ch|tc|kr": "Speculatorem inserere"
+	},
+	{
+		"id": "-1000025429",
+		"key": "politics_intel_button",
+		"en|ch|tc|kr": "Nuntii"
+	},
+	{
+		"id": "-1000025432",
+		"key": "politics_intel_title",
+		"en|ch|tc|kr": "Nuntii"
+	},
+	{
+		"id": "-1000025430",
+		"key": "politics_spy_confirm",
+		"en|ch|tc|kr": "{0} {1:#,##0} lapides spirituales solvere ut de concilio referat? Speculator {2}% quotannis deprehenditur."
+	},
+	{
+		"id": "-1000025431",
+		"key": "politics_spy_planted",
+		"en|ch|tc|kr": "{0} tibi nuntios concilii mittet."
+	},
+	{
+		"id": "-1000025433",
+		"key": "politics_intel_head",
+		"en|ch|tc|kr": "Quae {1} de {0} narrat:"
+	},
+	{
+		"id": "-1000025434",
+		"key": "politics_intel_master",
+		"en|ch|tc|kr": "Dominus: {0} (familiaritas tecum {1}) - aerarium {2:#,##0} - stabilitas {3}"
+	},
+	{
+		"id": "-1000025435",
+		"key": "politics_intel_stocks",
+		"en|ch|tc|kr": "Copiae: {0}"
+	},
+	{
+		"id": "-1000025436",
+		"key": "politics_intel_policies",
+		"en|ch|tc|kr": "Decreta: {0}"
+	},
+	{
+		"id": "-1000025437",
+		"key": "politics_intel_vassals",
+		"en|ch|tc|kr": "Clientes: {0} - dominus supremus: {1}"
+	},
+	{
+		"id": "-1000025438",
+		"key": "politics_intel_plot",
+		"en|ch|tc|kr": "Coniuratio contra dominum paratur: {0}."
+	},
+	{
+		"id": "-1000025439",
+		"key": "politics_intel_calm",
+		"en|ch|tc|kr": "Concilium quietum est."
+	},
+	{
+		"id": "-1000025440",
+		"key": "log_politics_spy",
+		"en|ch|tc|kr": "{1} nunc {0} tibi speculatur."
+	},
+	{
+		"id": "-1000025441",
+		"key": "log_politics_spy_warned",
+		"en|ch|tc|kr": "Speculator tuus {0} {2} de impetu {1} monuit."
+	},
+	{
+		"id": "-1000025442",
+		"key": "log_politics_spy_caught",
+		"en|ch|tc|kr": "Speculator tuus {0} in {1} deprehensus est: dominus eius non obliviscetur."
+	},
+	{
+		"id": "-1000025443",
+		"key": "log_politics_marriage",
+		"en|ch|tc|kr": "{0} ex {1} {2} ex {3} in matrimonium duxit: duo oppida iuncta sunt."
+	},
+	{
+		"id": "-1000025444",
+		"key": "politics_marriage_ask",
+		"en|ch|tc|kr": "{0}, dominus {1}, manum liberi tui {3} pro {2} petit: matrimonium quod oppida vestra iungat."
+	},
+	{
+		"id": "-1000025445",
+		"key": "politics_marriage_accept",
+		"en|ch|tc|kr": "Coniugium accipere"
+	},
+	{
+		"id": "-1000025447",
+		"key": "log_politics_marriage_refused",
+		"en|ch|tc|kr": "Coniugium a {0} ex {1} oblatum recusavisti."
+	},
+	{
+		"id": "-1000025448",
+		"key": "politics_tournament",
+		"en|ch|tc|kr": "Festum {0} certamen habet: {1} victor vincendus est (praemium {2:#,##0} lapides spirituales)."
+	},
+	{
+		"id": "-1000025449",
+		"key": "politics_tournament_enter",
+		"en|ch|tc|kr": "In certamen descendere"
+	},
+	{
+		"id": "-1000025450",
+		"key": "politics_tournament_watch",
+		"en|ch|tc|kr": "Tantum spectare"
+	},
+	{
+		"id": "-1000025451",
+		"key": "log_politics_tournament_won",
+		"en|ch|tc|kr": "Certamen {0} vicisti ({1:#,##0} lapides spirituales)."
+	},
+	{
+		"id": "-1000025452",
+		"key": "log_politics_tournament_lost",
+		"en|ch|tc|kr": "Certamen {0} amisisti."
+	},
+	{
+		"id": "-1000025453",
+		"key": "politics_err_no_conflicts",
+		"en|ch|tc|kr": "Nulla oppidorum certamina in hac regione: unum tantum oppidum habet."
+	},
+	{
+		"id": "-1000025454",
+		"key": "log_clan_goods",
+		"en|ch|tc|kr": "Bona gentis: {0} bona domuum suarum {1} dedit ({2})."
+	},
+	{
+		"id": "-1000025466",
+		"key": "politics_forger_leave",
+		"en|ch|tc|kr": "Non nunc"
+	},
+	{
+		"id": "-1000025491",
+		"key": "politics_supervisor_refuse",
+		"en|ch|tc|kr": "Recusare"
+	},
+	{
+		"id": "-1000025455",
+		"key": "politics_frame",
+		"en|ch|tc|kr": "{0}: in aula {1} te coram consilio accusat aerarium furatum esse – codicem rationum falsum manu tenens. Oppidum pretium in caput tuum statuit; consilium te post {2} menses iudicabit.\nHomo malae famae ad ({3}, {4}) latens visus est: falsarius?"
+	},
+	{
+		"id": "-1000025456",
+		"key": "politics_frame_ok",
+		"en|ch|tc|kr": "Nomen meum purgabo"
+	},
+	{
+		"id": "-1000025457",
+		"key": "log_politics_framed",
+		"en|ch|tc|kr": "{0}: {1} te coram consilio furti accusavit (fraus)."
+	},
+	{
+		"id": "-1000025458",
+		"key": "log_politics_frame_bounty_dropped",
+		"en|ch|tc|kr": "Praemium in {0} revocatum est ({1:#,##0} {2} redditum)."
+	},
+	{
+		"id": "-1000025459",
+		"key": "politics_err_no_charge",
+		"en|ch|tc|kr": "Nulla hic accusatio in te est."
+	},
+	{
+		"id": "-1000025460",
+		"key": "politics_err_bribes",
+		"en|ch|tc|kr": "Testes reliqui emi non possunt (summum {0})."
+	},
+	{
+		"id": "-1000025461",
+		"key": "merit_src_bribe",
+		"en|ch|tc|kr": "testis corruptio"
+	},
+	{
+		"id": "-1000025462",
+		"key": "log_politics_bribed",
+		"en|ch|tc|kr": "{0}: testis corruptus ({1:#,##0} lapides spiritales); probationes nunc {2}."
+	},
+	{
+		"id": "-1000025463",
+		"key": "log_politics_confessed",
+		"en|ch|tc|kr": "{0}: crimen confessus es (multa {1:#,##0}, dimidium meritorum)."
+	},
+	{
+		"id": "-1000025464",
+		"key": "politics_forger",
+		"en|ch|tc|kr": "{0} hic latet – qui codicem in te falsavit in {1}. Comprehendere eum et loqui cogere?"
+	},
+	{
+		"id": "-1000025465",
+		"key": "politics_forger_fight",
+		"en|ch|tc|kr": "Comprehendere"
+	},
+	{
+		"id": "-1000025467",
+		"key": "log_politics_forger_caught",
+		"en|ch|tc|kr": "{0}: falsarius captus et confessus – {1} fraudem iussit (probatio)."
+	},
+	{
+		"id": "-1000025468",
+		"key": "log_politics_forger_escaped",
+		"en|ch|tc|kr": "{0}: falsarius effugit; nunc ad ({1}, {2}) latet."
+	},
+	{
+		"id": "-1000025469",
+		"key": "politics_trial_guilty",
+		"en|ch|tc|kr": "Consilium {0} te nocentem iudicavit (probationes {1}): sedem et merita amittis; praemium manet.\n{2}"
+	},
+	{
+		"id": "-1000025470",
+		"key": "politics_trial_acquitted",
+		"en|ch|tc|kr": "Consilium {0} te absolvit (probationes {1}): praemium revocatur.\n{2}"
+	},
+	{
+		"id": "-1000025471",
+		"key": "politics_ballot_guilty",
+		"en|ch|tc|kr": "{0}: nocens ({1})"
+	},
+	{
+		"id": "-1000025472",
+		"key": "politics_ballot_innocent",
+		"en|ch|tc|kr": "{0}: innocens ({1})"
+	},
+	{
+		"id": "-1000025473",
+		"key": "log_politics_frame_guilty",
+		"en|ch|tc|kr": "{0}: falsi criminis damnatus, e consilio expulsus es."
+	},
+	{
+		"id": "-1000025474",
+		"key": "log_politics_frame_acquitted",
+		"en|ch|tc|kr": "{0}: falsi criminis absolutus."
+	},
+	{
+		"id": "-1000025475",
+		"key": "log_politics_frame_exposed",
+		"en|ch|tc|kr": "{0}: fraus detecta est – {1} auctor erat (probatio)."
+	},
+	{
+		"id": "-1000025476",
+		"key": "politics_bandits",
+		"en|ch|tc|kr": "In media via ad {1} latrones iter obstruunt: {0}. «Relinque onus et abi.»"
+	},
+	{
+		"id": "-1000025477",
+		"key": "politics_bandits_fight",
+		"en|ch|tc|kr": "Pro onere pugnare"
+	},
+	{
+		"id": "-1000025478",
+		"key": "politics_bandits_yield",
+		"en|ch|tc|kr": "Onus tradere"
+	},
+	{
+		"id": "-1000025479",
+		"key": "log_politics_cargo_lost",
+		"en|ch|tc|kr": "{0}: onus latronibus amissum ({1}); merita -{2}."
+	},
+	{
+		"id": "-1000025480",
+		"key": "log_politics_bandits_beaten",
+		"en|ch|tc|kr": "Latrones in via ad {0} repulsi: comitatus pluris solvet."
+	},
+	{
+		"id": "-1000025481",
+		"key": "politics_seize_outcasts",
+		"en|ch|tc|kr": "Exules oppidi tecum pugnabunt: {0}."
+	},
+	{
+		"id": "-1000025482",
+		"key": "politics_outcasts_seated",
+		"en|ch|tc|kr": "{0} exules qui tecum pugnaverunt sedes in consilio tuo accipiunt."
+	},
+	{
+		"id": "-1000025483",
+		"key": "log_politics_outcasts_seated",
+		"en|ch|tc|kr": "{0}: {1} exules qui tecum pugnaverunt in consilio sedent."
+	},
+	{
+		"id": "-1000025484",
+		"key": "politics_alliance_submit",
+		"en|ch|tc|kr": "Se submittere: fieri cliens {0} (tributum {1} %, sub custodia)"
+	},
+	{
+		"id": "-1000025485",
+		"key": "politics_alliance_submitted",
+		"en|ch|tc|kr": "{0} se {1} submittit: cliens qui {2} % reddituum solvit, consilia eius custodiuntur. Foedus recedit – dum vinculum manet."
+	},
+	{
+		"id": "-1000025486",
+		"key": "log_politics_submitted_alliance",
+		"en|ch|tc|kr": "{0} se {1} ut clientem submisit; foedus recessit."
+	},
+	{
+		"id": "-1000025487",
+		"key": "politics_submit_broken",
+		"en|ch|tc|kr": "Vinculum {0} cum domino ruptum est: foedus iustorum iterum convenit (circiter {1} menses)."
+	},
+	{
+		"id": "-1000025488",
+		"key": "log_politics_submit_broken",
+		"en|ch|tc|kr": "{0}: iam non cliens – foedus iustorum iterum convenit."
+	},
+	{
+		"id": "-1000025489",
+		"key": "politics_supervisor",
+		"en|ch|tc|kr": "Legatus {0}: «Facta domini {1} obscuriora fiunt. Dominus noster multam {2:#,##0} postulat – aut vinculum inter nos finitur.»"
+	},
+	{
+		"id": "-1000025490",
+		"key": "politics_supervisor_pay",
+		"en|ch|tc|kr": "Multam solvere"
+	},
+	{
+		"id": "-1000025492",
+		"key": "log_politics_supervisor_paid",
+		"en|ch|tc|kr": "{0}: multa {1:#,##0} domino soluta."
+	},
+	{
+		"id": "-1000025493",
+		"key": "log_politics_supervisor_refused",
+		"en|ch|tc|kr": "{0} multam {1} recusavit: vinculum ruptum est."
+	},
+	{
+		"id": "-1000025494",
+		"key": "politics_cause_none",
+		"en|ch|tc|kr": "nulla iusta causa"
+	},
+	{
+		"id": "-1000025495",
+		"key": "politics_cause_hatred",
+		"en|ch|tc|kr": "odium altum inter dominos"
+	},
+	{
+		"id": "-1000025496",
+		"key": "politics_cause_spot",
+		"en|ch|tc|kr": "vena metalli vel vallis herbarum eius in nostra dicione iacet"
+	},
+	{
+		"id": "-1000025497",
+		"key": "politics_cause_rebel",
+		"en|ch|tc|kr": "contra nos rebellavit"
+	},
+	{
+		"id": "-1000025498",
+		"key": "politics_cause_grudge",
+		"en|ch|tc|kr": "nos aggressum est"
+	},
+	{
+		"id": "-1000025499",
+		"key": "politics_cause_usurper",
+		"en|ch|tc|kr": "dominus eius vi id cepit"
+	},
+	{
+		"id": "-1000025500",
+		"key": "politics_cause_line",
+		"en|ch|tc|kr": "Iusta causa: {0}."
+	},
+	{
+		"id": "-1000025501",
+		"key": "politics_cause_none_warn",
+		"en|ch|tc|kr": "Nulla iusta causa: domini regionis tuum odio habebunt (+{0}), stabilitas oppidi tui -{1}."
+	},
+	{
+		"id": "-1000025502",
+		"key": "log_politics_no_cause",
+		"en|ch|tc|kr": "{0} {1} sine iusta causa aggressum est: regio irata est."
+	},
+	{
+		"id": "-1000025503",
+		"key": "politics_torn",
+		"en|ch|tc|kr": "{1}, cuius in consilio sedes, {0}, sectam tuam, obsidet. Utrique te vocant."
+	},
+	{
+		"id": "-1000025504",
+		"key": "politics_torn_sect",
+		"en|ch|tc|kr": "A {0} stare (consilium relinquere)"
+	},
+	{
+		"id": "-1000025505",
+		"key": "politics_torn_town",
+		"en|ch|tc|kr": "A {0} stare (sectam relinquere)"
+	},
+	{
+		"id": "-1000025506",
+		"key": "politics_torn_neither",
+		"en|ch|tc|kr": "Nullas partes sequi"
+	},
+	{
+		"id": "-1000025507",
+		"key": "log_politics_torn_sect",
+		"en|ch|tc|kr": "A {0} contra {1} stetisti: consilium eius reliquisti."
+	},
+	{
+		"id": "-1000025508",
+		"key": "log_politics_torn_town",
+		"en|ch|tc|kr": "A {1} contra {0} stetisti: sectam reliquisti."
+	},
+	{
+		"id": "-1000025509",
+		"key": "log_politics_torn_neither",
+		"en|ch|tc|kr": "Inter {0} et {1} nullas partes secutus es: utrique te minoris aestimant."
+	},
+	{
+		"id": "-1000025510",
+		"key": "log_politics_sect_pills",
+		"en|ch|tc|kr": "Secta cliens {0} pilulas misit: {1}."
+	},
+	{
+		"id": "-1000025511",
+		"key": "politics_charge_line",
+		"en|ch|tc|kr": "Accusatus a {0}: probationes {1} / 100, iudicium post {2} menses"
+	},
+	{
+		"id": "-1000025512",
+		"key": "politics_charge_forger",
+		"en|ch|tc|kr": "Falsarius ad ({0}, {1}) latet: cape eum ut nomen purges."
+	},
+	{
+		"id": "-1000025513",
+		"key": "politics_charge_forger_caught",
+		"en|ch|tc|kr": "Falsarius captus est: confessio eius in manibus tuis est."
+	},
+	{
+		"id": "-1000025514",
+		"key": "politics_bribe_confirm",
+		"en|ch|tc|kr": "Testem {0:#,##0} lapidibus spiritalibus corrumpere? Probationes -{1}; karma -{2}."
+	},
+	{
+		"id": "-1000025515",
+		"key": "politics_bribe_btn",
+		"en|ch|tc|kr": "Testem corrumpere ({0}/{1})"
+	},
+	{
+		"id": "-1000025516",
+		"key": "politics_confess_confirm",
+		"en|ch|tc|kr": "Confiteri? Multa {0} % lapidum spiritalium et {1} % meritorum; sedem retines et praemium revocatur."
+	},
+	{
+		"id": "-1000025517",
+		"key": "politics_confess_btn",
+		"en|ch|tc|kr": "Confiteri"
+	}
+]

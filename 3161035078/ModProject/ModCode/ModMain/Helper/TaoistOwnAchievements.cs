@@ -42,6 +42,9 @@ namespace MOD_nE7UL2.Helper
             ("grand_artisan", 6), ("estate_first", 2), ("estate_manor", 5), ("estate_three", 4),
             ("town_master", 3), ("town_masters3", 5), ("merit_first", 2), ("merit_max", 6),
             ("constitution", 3), ("constitutions_all", 6), ("family_gen3", 4), ("family_gen5", 6), ("team5", 3),
+            // town politics (TownPoliticsEvent, 6.6.4)
+            ("pol_seat", 2), ("pol_heir", 3), ("pol_usurper", 4), ("pol_alliance", 5), ("pol_vassals3", 4), ("pol_vassals8", 6),
+            ("pol_immortal_city", 6), ("pol_leader", 5),
         };
 
         /// <summary>Every achievement of its own: (id, group, level) (pure: unit tests).</summary>
@@ -135,9 +138,21 @@ namespace MOD_nE7UL2.Helper
                 case "family_gen3": return (FamilyEvent.Instance?.Generation ?? 1) >= 3;
                 case "family_gen5": return (FamilyEvent.Instance?.Generation ?? 1) >= 5;
                 case "team5": return HirePeopleEvent.Instance != null && HirePeopleEvent.Instance.TeamData.TryGetValue(p.GetUnitId(), out var t) && t.Count >= 5;
+                case "pol_seat": return MapBuildPropertyEvent.IsTownGuardian(p);
+                case "pol_heir": return TownPoliticsEvent.Enabled && (MapBuildPropertyEvent.IsTownMaster(p) || ModMain.Store.Towns.Any(x => TownPoliticsEvent.RankOf(x, p) >= PoliticsRules.HEIR && MapBuildPropertyEvent.IsTownGuardian(x, p)));
+                case "pol_usurper": return TownPoliticsEvent.Enabled && TownPoliticsEvent.Instance.Usurpations.Count > 0;
+                case "pol_alliance": return TownPoliticsEvent.Enabled && TownPoliticsEvent.Instance.Usurpations.Any(x => x.Defenses >= 1);
+                case "pol_vassals3": return RuledVassals(p) >= 3;
+                case "pol_vassals8": return RuledVassals(p) >= 8;
+                case "pol_immortal_city": return TownPoliticsEvent.Enabled && ModMain.Store.Towns.Any(x => MapBuildPropertyEvent.IsTownMaster(x, p) && TownPoliticsEvent.LevelOf(x) >= PoliticsRules.MAX_LEVEL);
+                case "pol_leader": return TownPoliticsEvent.Enabled && TownPoliticsEvent.Instance.AreaLeaders.Values.Any(x => x?.MasterId == p.GetUnitId());
             }
             return false;
         }
+
+        /// <summary>The vassals of the towns the player rules.</summary>
+        private static int RuledVassals(WorldUnitBase p) =>
+            !TownPoliticsEvent.Enabled ? 0 : ModMain.Store.Towns.Where(x => MapBuildPropertyEvent.IsTownMaster(x, p)).Sum(x => TownPoliticsEvent.VassalsOf(x).Count);
 
         private static int TownsRuled(WorldUnitBase p)
         {

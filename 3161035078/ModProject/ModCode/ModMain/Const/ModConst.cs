@@ -5,7 +5,7 @@
     /// </summary>
     public static class ModConst
     {
-        public const string TAOIST_VERSION = "6.6.3";
+        public const string TAOIST_VERSION = "6.6.4";
         public const string MODLIB_REQUIRED_VERSION = "2.4.9";
 
         //Events
@@ -71,6 +71,7 @@
         public const string ENCOUNTER_EVENT = "EncounterEvent";
         public const string BANK_LOAN_EVENT = "BankLoanEvent";
         public const string WANTED_EVENT = "WantedEvent";
+        public const string TOWN_POLITICS_EVENT = "TownPoliticsEvent";
         public const string SECLUSION_EVENT = "SeclusionEvent";
         public const string FAMILY_EVENT = "FamilyEvent";
         public const string FAMILY_FUND_EVENT = "FamilyFundEvent";

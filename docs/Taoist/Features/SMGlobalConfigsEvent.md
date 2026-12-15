@@ -71,7 +71,7 @@ Not split: the player side of every feature, `UnitModifyEvent` (hooks new units)
 |---|---|---|---|
 | `AddTaxRate` | -0.5 .. 5 | x 400 (6.1.01; was x 100) | [MapBuildPropertyEvent](MapBuildPropertyEvent.md) |
 | `AddInflationRate` | -0.5 .. 2 | x 1,000 | [InflationaryEvent](InflationaryEvent.md) |
-| `AddBuildingCostRate` | 0 .. 8 | x 100 | [BuildingArrangeEvent](BuildingArrangeEvent.md) |
+| `AddBuildingCostRate` | 0 .. 8 | x 100 | [BuildingArrangeEvent](BuildingArrangeEvent.md), the palace and wall of [EstateEvent](EstateEvent.md) |
 | `AddBankAccountCostRate` | 0 .. 8 | x 100 | [BankAccountEvent](BankAccountEvent.md) |
 | `AddBankFee` | 0 .. 10 (was 0 .. 100) | x 200 (top still +2,000 P) | [RealStorageEvent](RealStorageEvent.md) |
 | `AddRefineCost` | -0.5 .. 1 | x 2,000 | [CustomRefineEvent](CustomRefineEvent.md) |
@@ -170,7 +170,7 @@ a click shows the page, the row of the page shown chosen (also with the Prev / N
 
 - Total score (green >= 0, red < 0, `smcfgs043`) and the title of its tier.
 - **Base** (`SetLevelBase`): every option to its default (battle map hidden).
-- **Level 0 .. 10** (`SetLevel(n)`): sliders to a share of their range by level (e.g. monster Atk `n x 4 %`, HP `n x 5 %`, inflation `n x 5 %`, refine `n x 10 %`; GrowUpSpeed from 12 down to 2; NPC amount 800 .. 3,200), and toggles switched on by level: battle map hidden (>0), lifespan / money lost (>0), town build-up (>0), save hidden (>1), no battle exp (>2), portals only in cities (>3), monsters follow the player (>3), boss shield (>4), items lost (>4), no growth from battles (>5), reload hidden and auto-save after a loss (>6), no sect exchange (>7), no rebirth (>8), one life (>9). The additional features go back to their defaults.
+- **Level 0 .. 10** (`SetLevel(n)`): sliders to a share of their range by level (e.g. monster Atk `n x 4 %`, HP `n x 5 %`, inflation `n x 5 %`, building cost `+10 % x n`, refine `n x 10 %`; GrowUpSpeed from 12 down to 2; NPC amount 800 .. 3,200), and toggles switched on by level: battle map hidden (>0), lifespan / money lost (>0), town build-up (>0), save hidden (>1), no battle exp (>2), portals only in cities (>3), monsters follow the player (>3), boss shield (>4), items lost (>4), no growth from battles (>5), reload hidden and auto-save after a loss (>6), no sect exchange (>7), no rebirth (>8), one life (>9). The additional features go back to their defaults.
 
 ## Flow
 
@@ -232,4 +232,4 @@ are off and the options that save processing time are on (`OnlyActiveOnCurOrNear
 its score as usual); the presets keep the mode (`ApplyPerformanceOptions` after them); off changes nothing back. Checked by
 TT-02.
 
-After page 5, a page (or more) per loaded mod shipping `ModConf/*_options.json` (ModLib `ModOptionsHelper.LoadedOptions`, `ModOptionsPage`), e.g. Dao of Creation (`doc_options.json`). OK writes their values file (the mod applies it at the next world load). They do not change the score and the presets leave them alone.
+After page 5, a page (or more) per loaded mod shipping `ModConf/*_options.json` (ModLib `ModOptionsHelper.LoadedOptions`, `ModOptionsPage`), e.g. Dao of Creation (`doc_options.json`). OK writes their values file (the mod applies it at the next world load). They do not change the score. The presets (2026-12-13) set them too: Default puts back the defaults of each mod (`ModOptionsHelper.Defaults`), Level n the value of each option the mod gives levels to (`Levels` of the option, `ModOptionsHelper.LevelValues`; the others left alone): Dao of Creation the costs (manual price, fusion, extras), the most Dao Essence and its yearly return, the chance of a manual from a boss; Myriad Races "Intimacy and hatred" (Level 2 = the defaults of the mods, the standard of Taoist).

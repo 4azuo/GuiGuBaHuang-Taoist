@@ -32,7 +32,7 @@
       "steps": [
         "Open S&M Configs",
         "Look at page 1, go to page 2",
-        "Click Level 3 (score changes), then Default",
+        "Click Level 3 (score changes; the options with levels of the other mods set to level 3), then Default (their defaults)",
         "Cancel",
         "Page 3: toggle the 4 additional features"
       ],
@@ -115,24 +115,24 @@
       "kind": "auto",
       "exclusive": true,
       "feature": "CrashReportHelper (ModLib)",
-      "title": "Error reports to BugSplat only with the player's consent",
-      "description": "ModLib can send the errors of a mod to that mod's BugSplat database (its ModConf/crash_reports.json), but only after the player said yes in a dialog that lists the mods and tells what is sent; an answer given for an older consent text or other mods is not used. A local stand-in of BugSplat (127.0.0.1) records every request the game makes: nothing before the answer or after 'No'; after 'Yes' the 3 requests of the BugSplat protocol for Taoist (the mod of the error: app name and version of Taoist, modId) with a zip of Callstack.txt and log.txt (last log lines, cut, user folder and Windows account removed), commit with crash type, ETag, anonymous id, attributes; nothing private (Windows account, game data path), and the same error only once. Evidence: screenshots of the dialog, of the captured requests and of the ModCreator row, plus <run folder>/bugsplat/ (requests.json, uploaded zip, Callstack.txt, commit form). With the environment variable BUGSPLAT_TEST_DB set before the run, one real report is also sent to that BugSplat database. The player's answer and the settings are restored.",
+      "title": "Error reports to the mod's endpoint only with the player's consent",
+      "description": "ModLib can send the errors of a mod to that mod's own endpoint (its ModConf/crash_reports.json; Taoist: https://fpage.site/api/public/crash since 6.6.4, BugSplat before), but only after the player said yes in a dialog that lists the mods, where their reports go and what is sent; an answer given for an older consent text or other mods is not used. A local stand-in server (127.0.0.1) records every request the game makes: nothing before the answer or after 'No'; after 'Yes' one POST of the JSON report for Taoist (the mod of the error: app name and version of Taoist, modId, anonymous id, description, callstack, the last log lines cut with the user folder and Windows account removed, attributes, time); nothing private (Windows account, game data path), nothing else sent, and the same error only once. Evidence: screenshots of the dialog, of the captured request and of the ModCreator row, plus <run folder>/crash-reports/ (requests.json, endpoint-body.json). With the environment variable CRASH_TEST_ENDPOINT (an https address) set before the run, one real report is also sent there. The player's answer and the settings are restored.",
       "preconditions": "Title screen",
       "steps": [
-        "Set a test database and the stand-in server; log an error before any answer",
+        "Check Taoist's settings (fpage.site, no BugSplat); set the stand-in server as endpoint; log an error before any answer",
         "Open the consent dialog, answer No, log an error",
         "Open the consent dialog again, answer Yes, log an error",
         "Check the requests received; show them; log the same error again",
         "Open the ModCreator tools window",
-        "Optional: send one real report (BUGSPLAT_TEST_DB)"
+        "Optional: send one real report (CRASH_TEST_ENDPOINT)"
       ],
       "expected": [
         "No request before the answer and after No",
         "An answer for another consent key is not used (asked again)",
-        "After Yes: GET upload url (Taoist name and version), PUT zip (Callstack.txt + log.txt without private values), POST commit with crashTypeId 18, md5 = ETag, anonymous user id, attributes with modId of Taoist",
+        "After Yes: one POST application/json to the endpoint: v 1, modId of Taoist, Taoist name and version, anonymous user id, description, callstack, log without private values, attributes, time",
         "Nothing private sent; the same error sent once",
         "ModCreator window shows 'Error reports' with the answer",
-        "Real upload accepted (when BUGSPLAT_TEST_DB is set)",
+        "Real upload accepted (when CRASH_TEST_ENDPOINT is set)",
         "Answer and settings restored"
       ]
     },
@@ -141,14 +141,14 @@
       "kind": "auto",
       "exclusive": true,
       "feature": "CrashReportHelper (ModLib)",
-      "title": "Exception dialog says whether the error was sent to BugSplat",
-      "description": "When an error opens the exception dialog, a red note at the bottom of the dialog, centered above the buttons (as the note of the S&M configs), tells the player what happened to it: sent to the mod author (BugSplat) when the player allowed error reports (also for the same error again, already sent this session), otherwise 'not sent, report it with the log to the author of the mod' without any link (ModLib is used by many mod authors). Uploads go to the local stand-in BugSplat server of TT-06. The player's answer and the settings are restored.",
+      "title": "Exception dialog says whether the error was sent to the mod author",
+      "description": "When an error opens the exception dialog, a red note at the bottom of the dialog, centered above the buttons (as the note of the S&M configs), tells the player what happened to it: sent to the mod author (Taoist: its endpoint) when the player allowed error reports (also for the same error again, already sent this session), otherwise 'not sent, report it with the log to the author of the mod' without any link (ModLib is used by many mod authors). Uploads go to the local stand-in server of TT-06. The player's answer and the settings are restored.",
       "preconditions": "Title screen",
       "steps": [
         "Player answered No: log an error with the exception dialog on",
         "Player answered Yes: log an error, wait for the upload",
         "Log the same error again",
-        "No mod with a BugSplat database: log an error"
+        "No mod with a place to send: log an error"
       ],
       "expected": [
         "No: red note 'not sent' at the bottom (centered, above the buttons), no link, nothing uploaded",
@@ -2244,13 +2244,13 @@
       "id": "TG-67",
       "kind": "auto",
       "feature": "EstateEvent",
-      "title": "Town maps of every landscape, a town grown into a city",
-      "description": "Every town gets its own map, made once and different in every save: a landscape (any mix of a river, a lake with an islet when big enough, woods outside the town), main roads (crossroads, T crossing, ring road, two streets) and the palace in the middle or off it: 64 kinds, details at random. A town of each landscape is drawn (bridges with rails on straight pieces, trees, people walking elsewhere every time, district names not over each other; a city wall along the streets, none on the water). A town grown into a city keeps its map in the middle of a bigger one, the player's house and rooms with it.",
+      "title": "Town maps of every landscape, a town risen a level",
+      "description": "Every town gets its own map, made once and different in every save: a landscape (any mix of a river, a lake with an islet when big enough, woods outside the town), main roads (crossroads, T crossing, ring road, two streets) and the palace in the middle or off it: 64 kinds, details at random. A town of each landscape is drawn (bridges with rails on straight pieces, trees, people walking elsewhere every time, district names not over each other; a city wall along the streets, none on the water). A town risen a level (6.6.4: the map by the town level) keeps its map in the middle of a bigger one, the player's house and rooms with it.",
       "preconditions": "Save loaded (estates of the towns made; the grown town restored)",
       "steps": [
         "Maps of all the towns",
         "Plain, River, Lake, River+Lake, Woods, River+Woods, Lake+Woods, River+Lake+Woods town maps",
-        "A small town with a house grown into a city",
+        "A small town with a house risen a level",
         "Restore"
       ],
       "expected": [
@@ -3931,6 +3931,446 @@
         "Fee of rank 3, the button, hired and taken at once, not twice",
         "Fresh at 2 months, stale at 5; the mate queued",
         "All restored"
+      ]
+    },
+    {
+      "id": "TG-117",
+      "kind": "auto",
+      "feature": "TownPoliticsEvent",
+      "title": "Town politics: a seat by relations, the Guardian hall, the heir, the master's plots, deposing",
+      "description": "Town politics step 1 (docs/Taoist/12-Town-Politics-Draft.md section 2): the player asks a town for a seat - refused while its master's intimacy is under 150 or a guardian is hostile (-100), then the council votes (the master 2 votes: all against rejected, all for a guardian). The Guardian hall (board, Take). A patrol reached: its contribution and the reward from the budget; a task late: half of its contribution lost; a defense without the task: half of a Defend. Contribution 3,000: the Heir (2 votes, salary +60 %, the successor of a dead master, judged yearly). The master hands its seat over (drama, accepted: master, the old one a guardian). The poisoned banquet not noticed (HP -40 %, life -12 months, the destiny), noticed and exposed (a proof, the Depose button). The vote to depose (the master's 2 against, two thirds passed): master, the old one out, the proof spent.",
+      "preconditions": "Save loaded, a town of an NPC master with room in its council and a seat realm the player has",
+      "steps": [
+        "A town",
+        "The conditions of a seat",
+        "The council votes",
+        "The Guardian hall",
+        "A patrol",
+        "A task late, a defense",
+        "The heir",
+        "The master steps down",
+        "Master by succession",
+        "Poisoned",
+        "The poison noticed",
+        "A proof",
+        "Deposing",
+        "Restore"
+      ],
+      "expected": [
+        "Found, the state saved, the player out of any council",
+        "Master's trust missing, a hostile guardian: refused; then allowed",
+        "All against: rejected (master 2 votes); all for: a guardian, one seat at most, logged",
+        "Window open with the board and Take buttons",
+        "Contribution of the patrol and the reward",
+        "Late: half lost; a defense: half of a Defend",
+        "Rank Heir, the heir and successor, 2 votes, salary x1.6, judged",
+        "Drama, accept",
+        "Master; the old master a guardian",
+        "HP -40 %, life -12, the destiny",
+        "Drama, expose",
+        "A proof, the Depose button",
+        "Master votes against; passed; master, the old out, proof spent",
+        "Council, lucks, contributions, money, reputation, HP, life, intimacies restored"
+      ]
+    },
+    {
+      "id": "TG-118",
+      "kind": "auto",
+      "feature": "TownPoliticsEvent",
+      "title": "Policies: the council votes, the effects on a town, a sect's policies",
+      "description": "Town politics step 2 (docs/Taoist/12-Town-Politics-Draft.md sections 3 and 12): an outsider cannot propose, a guardian can (a sect policy refused in a town); the Policies window; light taxes passed by the council (base tax x0.6, mortals x1.05, logged), one proposal a quarter; heavy taxes replace light taxes; 2 policies fill a town; a year of martial law: stability 50 -> 65 and the tax rate x0.8 x the stability's; a war won +5, lost -15; the master's proposal asked to the player (drama, vote for, counted); a sect: its council (the master 2 votes), a town policy refused, closed gates keep the player out, its window; missionary work: a cultivator near the sect leans to its side (+5).",
+      "preconditions": "Save loaded, a town of an NPC master, a sect with a master the player is not a member of",
+      "steps": [
+        "A town",
+        "Who may propose",
+        "Light taxes",
+        "Heavy taxes replace them, the slots",
+        "A year of martial law",
+        "More town policies",
+        "The master asks the player",
+        "The vote counted",
+        "A sect",
+        "Missionary work",
+        "Restore"
+      ],
+      "expected": [
+        "Found, the state saved",
+        "Outsider refused, a sect policy refused, a guardian allowed; the window with Propose buttons",
+        "Passed; base tax x0.6, mortals x1.05; once a quarter; logged",
+        "Master 2 votes; replaced; full at 2",
+        "65; tax rate; +5 / -15; a guardian may enter",
+        "Patrols x0.5 waves, stipends x1.3 salary, isolation x0.5 wars, open market replaces isolation and frees the entry, amnesty, war chest replaces light taxes",
+        "Drama, vote for",
+        "Pending vote cleared",
+        "Master 2 votes; not a member; town policy refused; closed gates; window",
+        "Stand +5 on the sect's side",
+        "Policies, stability, council, lucks, stands restored"
+      ]
+    },
+    {
+      "id": "TG-119",
+      "kind": "auto",
+      "feature": "TownPoliticsEvent",
+      "title": "Usurpation: a town taken by force, the righteous alliance",
+      "description": "Town politics step 3 (docs/Taoist/12-Town-Politics-Draft.md section 4): the drama of a usurpation; the real battle (the town's council and its guards, nobody joins at random); every defender slain: the player is master of an empty council, stability 10, half of the budget gone, the mortals x0.7, karma -1,000, the alliance on its way (logged). The spy's warning 2 months before. The envoy of the alliance (a drama): the ransom paid (half of the budget, back in 10 years). The alliance beaten off (1 defense, back in 6 years); 20 years held with no karma: the world forgets. Stepping down: out of the council, no usurpation any more.",
+      "preconditions": "Save loaded (deaths in the battle: the save is restored by run-autotest.ps1), a small town of an NPC master",
+      "steps": [
+        "A town",
+        "The drama",
+        "Into the battle",
+        "Battle loaded / started",
+        "The defenders",
+        "Every defender slain, won, back to the map",
+        "The town taken",
+        "The spy",
+        "The envoy",
+        "The ransom",
+        "Beaten off, forgotten",
+        "Stepping down",
+        "Restore"
+      ],
+      "expected": [
+        "Found, the state saved",
+        "The player can seize it; the drama",
+        "Not now; the usurpation under way",
+        "In the battle",
+        "Council and guards fight; nobody joins",
+        "No foe left; the result shown",
+        "Master; empty council; stability 10; budget halved; mortals x0.7; karma -1,000; the alliance on its way; logged",
+        "Warned",
+        "The envoy's drama (when a righteous master is around)",
+        "Back in 10 years; paid from the budget",
+        "1 defense, back later; legit after 20 years",
+        "Out of the council; no usurpation",
+        "Council, lucks, merit, money, stability, usurpations restored"
+      ]
+    },
+    {
+      "id": "TG-120",
+      "kind": "auto",
+      "feature": "TownPoliticsEvent",
+      "title": "Town levels and resources: the pictures on the map, stocks, trade, claims, upgrade",
+      "description": "Town politics step 4 (docs/Taoist/12-Town-Politics-Draft.md sections 7 and 9): a city and a small town on the world map (the game's own pictures); the pictures of the levels 1..6 beside the small town (ModImg/map_level{n}.png; level 4: the game's city); the stocks and the yearly production; a lot of timber bought and sold for the budget, pearls not sold back; a free mine vein / herb valley claimed (it makes iron / herbs and stays when the spots move); the town raised to level 2 (the cost paid, 5 seats, logged); the Resources window.",
+      "preconditions": "Save loaded, a city and a small town of an NPC master",
+      "steps": [
+        "A city on the map (level 3 of the game)",
+        "A small town on the map (level 1)",
+        "Level 2 on the map",
+        "Level 3 on the map",
+        "Level 4 on the map",
+        "Level 5 on the map",
+        "Level 6 on the map",
+        "Stocks and production",
+        "A claim",
+        "Raising the town",
+        "Restore"
+      ],
+      "expected": [
+        "Screenshot; a city is level 3",
+        "Screenshot; level 1, no picture of ours",
+        "The picture of level 2 beside the town",
+        "The picture of level 3",
+        "The picture of level 4",
+        "The picture of level 5",
+        "The picture of level 6",
+        "Timber and granite made, no pearl; a lot bought and sold for the budget; pearls not sold back",
+        "Held; iron or herbs made; it stays when the spots move",
+        "Not yet, then ready; level 2; budget and resources paid; 5 seats; logged; the Resources window",
+        "Levels, stocks, spots, budget, council, palace restored"
+      ]
+    },
+    {
+      "id": "TG-121",
+      "kind": "auto",
+      "feature": "TownPoliticsEvent",
+      "title": "Vassals: war goals, tribute, loyalty, rebellions, protectorates",
+      "description": "Town politics step 5 (docs/Taoist/12-Town-Politics-Draft.md sections 5, 6, 10): the goals of a town war applied to its winner (a vassal, an annexed small town with a new master, a held spot taken, the loser's vassals freed); a vassal starts no war, its overlord does not attack it, it is defended (lives x1.3); a year of tribute (budget) and loyalty; a rebellion crushed (loyalty 40) or won (free); a sect's protectorate (10 %); the war goal drama of the player (cancelled); the Vassals windows.",
+      "preconditions": "Save loaded, three towns of NPC masters, a sect with a master",
+      "steps": [
+        "Three towns",
+        "A vassal by war",
+        "A year of tribute",
+        "Rebellions",
+        "Annexed",
+        "Liberated, a spot taken",
+        "A sect protects a town",
+        "The war goal drama",
+        "Not now",
+        "Restore"
+      ],
+      "expected": [
+        "Found, the state saved, levels set (A 4, B and C 1)",
+        "Goals offered; B vassal of A; no war from a vassal nor on it by its overlord; lives x1.3; goal used",
+        "B paid, A got it; loyalty moved",
+        "Crushed: loyalty 40; won: free",
+        "A's guardian master of B, a vassal at loyalty 80",
+        "C beat A: B freed; B's spot taken by A",
+        "A protectorate at 10 %; the sect's window",
+        "Drama shown",
+        "Cancelled, no war; A's window",
+        "Bonds, goals, levels, stocks, spots, budgets, councils, lucks restored"
+      ]
+    },
+    {
+      "id": "TG-122",
+      "kind": "auto",
+      "feature": "TownPoliticsEvent",
+      "title": "Territories: the map of the towns, sects and vassals",
+      "description": "Town politics step 6 (docs/Taoist/12-Town-Politics-Draft.md section 8): the Territories window opened from the Taoist panel of the world map (row 1014): a picture of the world, each town's land (its claim range, the nearest town) in its top overlord's colour, the sects' grounds, the marks; a vassal's land counted with its overlord's.",
+      "preconditions": "Save loaded, two towns with land",
+      "steps": [
+        "On the map",
+        "The Territories window",
+        "A vassal's land",
+        "Restore"
+      ],
+      "expected": [
+        "Map shown",
+        "Opened from the Taoist panel (row 1014); owners with land",
+        "The vassal's land counted with its overlord's, not listed alone",
+        "Bonds restored"
+      ]
+    },
+    {
+      "id": "TG-123",
+      "kind": "auto",
+      "feature": "TownPoliticsEvent",
+      "title": "Alliance leaders: the assembly, area policies, Seal the borders",
+      "description": "Town politics step 7 (docs/Taoist/12-Town-Politics-Draft.md section 13): the assembly of area 2 chooses its alliance leader (a town weighs its level, a sect 3; the most weight wins), its window; area policies voted by weight and enacted (truce, common defense, Seal the borders; the slots); the levy into the fund; the border guards stop the player stepping into area 3 (turn back; a lost fight moves the player back; fight through and win: a pass for the year, no guards after); the portals of the sealed area refuse another area; the portal network makes them free.",
+      "preconditions": "Save loaded, towns in areas 2 and 3",
+      "steps": [
+        "On the map",
+        "The assembly",
+        "The window of the assembly",
+        "Area policies",
+        "The levy",
+        "The border guards",
+        "Turn back",
+        "A lost fight at the border",
+        "Fight through: the battle, every guard slain, won",
+        "Through: the pass for the year",
+        "The portals",
+        "The Territories window",
+        "Restore"
+      ],
+      "expected": [
+        "Map shown",
+        "Opened from the Taoist panel (row 1014); owners with land",
+        "The vassal's land counted with its overlord's, not listed alone",
+        "Bonds restored"
+      ]
+    },
+    {
+      "id": "TG-124",
+      "kind": "auto",
+      "feature": "TownPoliticsEvent",
+      "title": "Resources at work: wall granite, armed guards, herbs and plagues, riots, vassal troops, NPCs at sealed borders",
+      "description": "After town politics step 7: the city wall takes Azure Granite of the town (refused without it); Mystic Iron arms the guards for a year (x1.5 guards, x1.1 lives defending; a year without iron: not armed); the herbs of the mortals (taken from the stock; short and poor: a plague, the mortals x0.85, stability -10; rich: bought); a riot (the master's drama: appease pays 10 % of the budget, +15; crush and let it burn; an NPC master answers by itself); the troops of the vassals (+10 % lives a vassal of loyalty 40+, loyalty -3 a war); an NPC stepping out of a sealed area is sent back, 20 % slip through; the upkeep in the Resources window.",
+      "preconditions": "Save loaded, a city and towns with NPC masters, towns in areas 2 and 3",
+      "steps": [
+        "On the map",
+        "The towns",
+        "The wall takes granite",
+        "Armed guards",
+        "Herbs and plague",
+        "A riot: the master's drama",
+        "Appease the rioters",
+        "The vassals' troops",
+        "An NPC at a sealed border",
+        "The upkeep in the Resources window",
+        "Restore"
+      ],
+      "expected": [
+        "Without the granite the wall is refused, with it built and the granite spent",
+        "Armed guards x1.5 and defense x1.1 lives; no iron: back to normal",
+        "A plague when short and poor; the herbs bought when rich",
+        "The riot answers change stability, budget and mortals as told",
+        "A loyal vassal adds 10 % lives and loses 3 loyalty",
+        "The NPC sent back across the sealed border",
+        "Towns, bonds, leaders and the NPC restored"
+      ]
+    },
+    {
+      "id": "TG-125",
+      "kind": "auto",
+      "feature": "MapBuildBattleEvent",
+      "title": "Sieges on the world map: the picture, the player steps in or leaves",
+      "description": "6.6.4: a town war away from the player is a siege of 1-2 months, its picture by the town on the world map (ModImg/map_siege_<kind>.png); the player at the town is asked: help the defenders / help the attackers / leave (leave: not asked again until it goes away); back and help the defenders: the town war battle; a monster wave on a sect run out is simulated; a town besieging a sect (TownPoliticsEvent): the player defends it in a real battle against the town's council, won: the sect stays free.",
+      "preconditions": "Save loaded, two NPC towns, a sect with a council",
+      "steps": [
+        "On the map",
+        "A siege begins",
+        "Its picture on the world map",
+        "The player arrives: leave",
+        "Not asked again while there",
+        "Back: help the defenders",
+        "The town war: loaded, won, back to the map",
+        "A wave on a sect run out",
+        "A town besieges a sect",
+        "Defend the sect: the battle, the council slain, won",
+        "The sect stays free",
+        "Restore"
+      ],
+      "expected": [
+        "One siege a town, 1-2 months, its picture shown",
+        "The drama at the town; leave keeps the siege",
+        "Helping starts the town war on the defenders' side and ends the siege",
+        "Run out: simulated",
+        "The sect defended stays free",
+        "Sieges, bonds, budgets and the player's place restored"
+      ]
+    },
+    {
+      "id": "TG-126",
+      "kind": "auto",
+      "feature": "TownPoliticsEvent",
+      "title": "Intrigue: election, coup, embezzler and trial, refugees, the exile returns, assassins, achievements",
+      "description": "Town politics step 8 (design section 11): the succession crisis (the council elects a master among the strongest guardians: every guardian votes); a coup won (the strongest plotter master, the old one out) and lost (the plotters out); an embezzler (5 % of the budget into its purse; an NPC council catches it) and its trial on the ledgers (convicted: out, the money back); the refugees of a lost war (a tenth of the loser's mortals to the winner); the exiled master comes back with killers (a real fight, won: the player keeps the seat); an assassin of the enemy town in wartime (a real fight, won: +200 reputation); the achievements of a seat and of the heir / master.",
+      "preconditions": "Save loaded, two NPC towns with councils of 3+",
+      "steps": [
+        "On the map",
+        "The towns",
+        "The succession crisis: an election",
+        "A coup",
+        "An embezzler caught",
+        "The trial",
+        "Refugees",
+        "The exile returns",
+        "Face the exile: the battle, the exile and its killers slain, won",
+        "The exile beaten",
+        "Fight the assassin: the battle, won",
+        "The assassin beaten",
+        "Restore"
+      ],
+      "expected": [
+        "Every guardian votes, a candidate elected",
+        "A coup won changes the master, a coup lost drives the plotters out",
+        "The embezzled money and the trial as told",
+        "A tenth of the loser's mortals flee to the winner",
+        "The exile and the assassin fought and beaten, logged",
+        "Councils, budgets, mortals, reputation restored"
+      ]
+    },
+    {
+      "id": "TG-127",
+      "kind": "auto",
+      "feature": "TownPoliticsEvent",
+      "title": "Town levels' buildings; spies, political marriage, the festival's tournament, the herbs task",
+      "description": "The sub-buildings by town level (1 bounty board / dress market, 2 forge / book market, 3 portal / auction, 4 storage never destroyed), x0.8 at level 5, the wall up to 4; step 8 second part: a spy planted in another town (paid), its intelligence, its warning (x1.1 defense), caught (out of the council); a political marriage (married, a vassal +20 loyalty); the festival's tournament (drama, a real fight won: +300 reputation, the prize); the herbs task of a plague (on the board, gathered at the valley, brought back: stock and stability).",
+      "preconditions": "Save loaded, two NPC towns, a herb valley",
+      "steps": [
+        "On the map",
+        "The towns",
+        "Buildings by level",
+        "A spy",
+        "Its warning, caught",
+        "A political marriage",
+        "The festival's tournament: drama, the fight, won",
+        "The prize",
+        "The herbs task",
+        "Herbs brought back",
+        "Restore"
+      ],
+      "expected": [
+        "The sub-buildings and costs by level as told",
+        "The spy planted, warning, caught",
+        "Married, the bond more loyal",
+        "The tournament won: reputation and log",
+        "The herbs task done: stock, stability",
+        "Councils, levels, bonds, money restored"
+      ]
+    },
+    {
+      "id": "TG-128",
+      "kind": "auto",
+      "feature": "EstateEvent",
+      "title": "Town maps by level and the palace at every level",
+      "description": "6.6.4: a new map for a town of level 1, 3 and 6 (Map.LevelSizes: more, smaller plots a level), a screenshot each; a town of level 1 risen to 3 keeps its map and a house in the middle of the bigger map; the palace raised from 1 to 5 in a town of level 6 (2 x 2, 3 x 2, 3 x 3, 4 x 3, 5 x 3 plots), a screenshot each.",
+      "preconditions": "Save loaded, town politics on",
+      "steps": [
+        "A town",
+        "Map of a town of level 1",
+        "Risen to level 3",
+        "Map grown to level 3",
+        "A new town of level 3",
+        "Map of a town of level 3",
+        "A new town of level 6",
+        "Map of a town of level 6",
+        "Palace level 1",
+        "Palace 1 on the map",
+        "Palace level 2",
+        "Palace 2 on the map",
+        "Palace level 3",
+        "Palace 3 on the map",
+        "Palace level 4",
+        "Palace 4 on the map",
+        "Palace level 5",
+        "Palace 5 on the map",
+        "Restore"
+      ],
+      "expected": [
+        "Map sizes by town level, more plots a level",
+        "The grown map keeps the house and its plots",
+        "The palace on the land of every level, the plots and the map agree",
+        "Estate, level, council and budget restored"
+      ]
+    },
+    {
+      "id": "TG-129",
+      "kind": "auto",
+      "feature": "EstateEvent",
+      "title": "Moving a house and the palace",
+      "description": "6.6.4: the player's courtyard house (2 plots, a quiet room) moves across the town from its window (the move mode of the town map: banner, cancel): the new land bought (mortals bought out), the old land sold and free land again, a fee of half the building, at least the fee; paid in banknotes to the town budget; level and rooms kept. The master's palace (level 3) moves to the best place with room to grow: paid from the budget (refused when short), the same level and land size, the old core and plots free plots, room for level 4 there.",
+      "preconditions": "Save loaded, town politics on",
+      "steps": [
+        "A town and a house",
+        "The move button",
+        "The move mode",
+        "The house moved",
+        "The house on the map",
+        "The palace",
+        "The palace window",
+        "The palace on the map",
+        "Restore"
+      ],
+      "expected": [
+        "The move mode shows where to click and can be cancelled",
+        "The house moved with its level and rooms; the price as told; the old land free",
+        "The palace moved, paid from the budget, the old land free, room to grow",
+        "Estate, level, council, budget, banknotes restored"
+      ]
+    },
+    {
+      "id": "TG-130",
+      "kind": "auto",
+      "feature": "TownPoliticsEvent",
+      "title": "Frame-up, bandits, outcasts, submission, just causes, torn loyalties, sect pills",
+      "description": "6.6.4, the depth of the politics: a wicked master frames its heir (the drama, a bounty of the town, the trial in 4 months; a witness bribed, the forger caught - a proof; the charge, the bribe and confess buttons in the Guardian hall; acquitted - the bounty taken back; a guilty verdict - expelled); bandits half way of an escort (beaten: the reward x1.5, the contribution x1.3; the cargo lost: the task failed, its worth lost); the outcasts who fought beside a usurper seated; the usurper submits to the alliance (the drama option, a vassal at 40 %, loyalty 30, no alliance while bound, no demonic policy; the bond broken: the alliance in 6 months); the just causes (hatred, a grudge; none: the town shaken; shown when declaring); torn between sect and town (neither: both cool); a vassal sect's pills to the player overlord.",
+      "preconditions": "Save loaded, two towns with NPC masters in an area of town conflicts",
+      "steps": [
+        "On the map",
+        "The towns",
+        "The frame-up",
+        "The frame-up drama",
+        "The charge in the hall",
+        "A guilty verdict",
+        "Bandits",
+        "Outcasts seated",
+        "The usurper submits",
+        "Just causes",
+        "The cause in the declaration",
+        "Torn between sect and town",
+        "A vassal sect's pills",
+        "Restore"
+      ],
+      "expected": [
+        "The frame-up: drama, bounty, bribe, forger, hall, both verdicts as told",
+        "The escort: bandits beaten or cargo lost as told",
+        "Outcasts seated when a seat is left",
+        "The submission holds the alliance back; broken, it comes back",
+        "Causes found; none shakes the town; shown in the declaration",
+        "Torn and pills as told",
+        "Councils, bonds, usurpations, charges, tasks, money restored"
       ]
     },
     {

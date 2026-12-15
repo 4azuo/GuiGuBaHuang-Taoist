@@ -26,5 +26,5 @@ Update **Fouru's ModLib** to **v2.4.9**, keep it at the **top of the mod list**,
 **Steam:** <https://steamcommunity.com/sharedfiles/filedetails/?id=3161035078> · **Nexus:** <https://www.nexusmods.com/taleofimmortal/mods/60>
 **Bugs & feedback:** right here on this server
 
-Free, and stays free. A 👍 on the Workshop helps a lot · [Ko-fi](<https://ko-fi.com/fouru>) · [Patreon](<https://www.patreon.com/cw/Fouru>)
+Free, and stays free. A 👍 on the Workshop helps a lot · [Ko-fi](<https://ko-fi.com/fouru>) · [Patreon](<https://www.patreon.com/Fouru>)
 **Who robbed you first?** 👇

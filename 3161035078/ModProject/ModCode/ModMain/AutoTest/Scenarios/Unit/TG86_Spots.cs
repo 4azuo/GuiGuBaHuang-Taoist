@@ -1,6 +1,7 @@
 using ModLib.AutoTest;
 using ModLib.Enum;
 using ModLib.Helper;
+using MOD_nE7UL2.Helper;
 using MOD_nE7UL2.Mod;
 using System.Linq;
 using UnityEngine;
@@ -37,10 +38,13 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                 {
                     if (!c.Assert(ArtisanEvent.Enabled, "ArtisanEvent loaded")) return;
                     var spots = ArtisanEvent.Instance.Spots;
-                    var areas = ModMain.Store.Towns.Select(x => x.gridData.areaBaseID).Distinct().ToList();
-                    c.Info($"{spots.Count} spots in {areas.Count} areas: {string.Join(", ", areas.OrderBy(x => x).Select(a => $"{a}:{spots.Count(s => s.Area == a && s.Kind == 1)}m/{spots.Count(s => s.Area == a && s.Kind == 2)}h"))}");
-                    c.Assert(spots.Count > 0 && areas.All(a => spots.Count(s => s.Area == a && s.Kind == (int)ArtisanEvent.SpotKind.Mine) <= ArtisanEvent.SPOTS_AN_AREA
-                        && spots.Count(s => s.Area == a && s.Kind == (int)ArtisanEvent.SpotKind.Herb) <= ArtisanEvent.SPOTS_AN_AREA), "at most 2 mine veins and 2 herb valleys an area (a spot whose tries all fail is not there that year)");
+                    // every area of the map, a town in it or not (6.6.4: area 1 had one spot, areas 9 / 10 none)
+                    var areas = ModMain.Store.Towns.Select(x => x.gridData.areaBaseID).Union(ArtisanEvent.AreaCells().Keys).Where(a => a > 0 && a <= ArtisanEvent.MAX_SPOT_AREA).Distinct().ToList();
+                    c.Assert(spots.All(s => s.Area >= 1 && s.Area <= ArtisanEvent.MAX_SPOT_AREA), "no spot in areas 9+");
+                    int Of(int a, ArtisanEvent.SpotKind k) => spots.Count(s => s.Area == a && s.Kind == (int)k && !TownPoliticsEvent.IsHeld(s));
+                    c.Info($"{spots.Count} spots in {areas.Count} areas: {string.Join(", ", areas.OrderBy(x => x).Select(a => $"{a}:{Of(a, ArtisanEvent.SpotKind.Mine)}m/{Of(a, ArtisanEvent.SpotKind.Herb)}h"))}");
+                    c.Assert(spots.Count > 0 && areas.All(a => Of(a, ArtisanEvent.SpotKind.Mine) == PoliticsRules.SpotsOfArea(a) && Of(a, ArtisanEvent.SpotKind.Herb) == PoliticsRules.SpotsOfArea(a)),
+                        "area 1: 1 mine vein and 1 herb valley, areas 2 / 4 / 6 / 8: 2 of each, the others none (besides the ones held by a town)");
                     c.AssertEqual(GameHelper.GetGameYear(), ArtisanEvent.Instance.SpotsYear, "the spots of this year");
                     // placed again for another year: new cells, the old cells get their own max back
                     var before = spots.Select(s => new { s.X, s.Y, s.Kind, s.OrigMax }).ToList();

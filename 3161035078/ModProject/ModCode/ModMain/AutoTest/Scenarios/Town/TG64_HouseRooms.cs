@@ -3,6 +3,7 @@ using ModLib.Enum;
 using ModLib.Helper;
 using MOD_nE7UL2.Mod;
 using Newtonsoft.Json;
+using System;
 using System.Linq;
 using static ModLib.AutoTest.AutoTestHelper;
 using static ModLib.AutoTest.TownTestHelper;
@@ -139,6 +140,17 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     var e = EstateEvent.Get(town);
                     var level = e.PalaceLevel;
                     if (level >= EstateEvent.PALACE_MAX) { c.Info("palace already at the top"); return; }
+                    // 6.6.4: the palace by the town level (the level + 1): at the town's top, the town raised first
+                    var levels = TownPoliticsEvent.Instance?.Levels;
+                    var hadLevel = levels != null && levels.ContainsKey(town.buildData.id);
+                    var oldLevel = hadLevel ? levels[town.buildData.id] : 0;
+                    if (TownPoliticsEvent.Enabled && levels != null && level >= 2 && !town.IsCity())
+                    {
+                        levels[town.buildData.id] = level - 1;
+                        c.AssertEqual(EstateEvent.BuildResult.MaxLevel, EstateEvent.UpgradePalace(town, Player), $"a town of level {level - 1}: no palace above {level}");
+                    }
+                    if (TownPoliticsEvent.Enabled && levels != null) levels[town.buildData.id] = Math.Max(TownPoliticsEvent.LevelOf(town), level);
+                    c.Assert(EstateEvent.PalaceMax(town) > level, $"the town's level allows palace {level + 1}");
                     var cost = EstateEvent.PalaceCost(town, e);
                     // the target of the mortals at the budget of the town (the budget itself attracts mortals)
                     var budget = MapBuildPropertyEvent.GetBuildProperty(town);
@@ -148,8 +160,15 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     MapBuildPropertyEvent.AddBuildProperty(town, 1000);
                     c.AssertEqual(EstateEvent.BuildResult.Ok, EstateEvent.UpgradePalace(town, Player), $"palace expanded for {cost:#,##0}");
                     c.AssertEqual(level + 1, e.PalaceLevel, "palace level");
+                    // 6.6.4: its land by its level (2 x 2 at level 1 .. 5 x 3 at 5)
+                    var (fw, fh) = EstateEvent.PalaceFootprint(e.PalaceLevel);
+                    var cells = EstateEvent.PalaceCells(e);
+                    c.AssertEqual(fw * fh, cells.Count, $"the palace on {fw} x {fh} plots");
+                    c.AssertEqual(fw * fh, (cells.Max(v => v.x) - cells.Min(v => v.x) + 1) * (cells.Max(v => v.y) - cells.Min(v => v.y) + 1), "a block");
+                    c.AssertEqual(EstateEvent.PlotCount(e.Map), e.Plots.Count, "the plots and the map agree");
                     c.AssertEqual(999L, MapBuildPropertyEvent.GetBuildProperty(town), "paid from the town budget");
                     MapBuildPropertyEvent.AddBuildProperty(town, budget - MapBuildPropertyEvent.GetBuildProperty(town));
+                    if (levels != null) { if (hadLevel) levels[town.buildData.id] = oldLevel; else levels.Remove(town.buildData.id); }
                     c.Assert(EstateEvent.Target(town, e) > target, $"more mortals at the same budget: target {target:#,##0} -> {EstateEvent.Target(town, e):#,##0}");
                     EstateEvent.OpenPlots(town);
                 }, 1500)

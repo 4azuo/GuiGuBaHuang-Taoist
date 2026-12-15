@@ -1032,14 +1032,6 @@
 		"kr": "[icon:zm_fanrongdu] 세계 물가 -10%"
 	},
 	{
-		"id": -1000002133,
-		"key": "trainer_anima_btn",
-		"en": "[icon:lianqi] Divine artifacts (page 4)",
-		"ch": "[icon:lianqi] 神器（第4页）",
-		"tc": "[icon:lianqi] 神器（第4頁）",
-		"kr": "[icon:lianqi] 신기 (4페이지)"
-	},
-	{
 		"id": -1000002134,
 		"key": "trainer_lbl_anima",
 		"en": "[icon:lianqi] Divine artifacts:",

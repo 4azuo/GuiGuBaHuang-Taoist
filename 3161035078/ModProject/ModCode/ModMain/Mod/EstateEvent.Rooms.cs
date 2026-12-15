@@ -171,7 +171,7 @@ namespace MOD_nE7UL2.Mod
                     ui.AddText(col, row, string.Format(GameTool.LS("estate_building"), HouseName(p.BuildTo), p.BuildLeft)).Format(new Color(0.55f, 0.35f, 0f), 14);
                     row += 2;
                 }
-                else if (p.Level < MAX_LEVEL)
+                else if (p.Level < HouseMax(town))
                 {
                     var (add, land, cost) = UpgradeCost(town, p);
                     if (add == null)
@@ -202,6 +202,13 @@ namespace MOD_nE7UL2.Mod
                         }
                     }
                 }
+                else if (p.Level < MAX_LEVEL)
+                {
+                    // the top the town's level allows (TownPoliticsEvent): the town raised first
+                    var tl = TownPoliticsEvent.LevelOf(town);
+                    ui.AddText(col, row, string.Format(GameTool.LS("estate_town_cap"), TownPoliticsEvent.LevelName(tl), TownPoliticsEvent.LevelName(tl + 1))).Format(Color.gray, 13);
+                    row += 2;
+                }
                 // herbs of the garden
                 if (RoomLevel(p, RoomKind.Garden) > 0)
                 {
@@ -211,6 +218,12 @@ namespace MOD_nE7UL2.Mod
                         OpenHouse(town, p);
                         InfoDialog.Msg(RoomName(RoomKind.Garden), string.Format(GameTool.LS("estate_herbs_done"), n));
                     }, string.Format(GameTool.LS("estate_herbs_btn"), p.Herbs?.Count ?? 0)).Size(480, 36);
+                    row += 2;
+                }
+                // moving the house to other land (6.6.4, EstateEvent.Move.cs): the old land sold, the new one bought
+                if (!IsBuilding(p))
+                {
+                    ui.AddButton(col, row, () => StartMove(town, p), GameTool.LS("estate_move_house")).Size(480, 36);
                     row += 2;
                 }
                 ui.AddButton(col, row, () => OpenPlots(town), GameTool.LS("estate_back_map")).Size(480, 36);

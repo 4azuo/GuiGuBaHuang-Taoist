@@ -19,10 +19,15 @@ namespace MOD_nE7UL2
     public class ModMain : ModChild
     {
         //support page of the author: the "Support" window of the title screen (ModLib SupportHelper)
-        public const string SUPPORT_URL = "https://ko-fi.com/fouru";
-        public const string SUPPORT_QR = "fouru-kofi-qr.png";
+        public static readonly string[] SUPPORT_URLS = { "https://ko-fi.com/fouru", "https://www.patreon.com/Fouru" };
+        public static readonly string[] SUPPORT_IMAGES = { "fouru-kofi-qr.png", "fouru-patreon.png" };
         public const string SUPPORT_NAME = "Taoist";
         public const string SUPPORT_INFO = "ui_support_info";
+
+        //signed mod (ModLib ModSignatureHelper, GuiGuBaHuang-ModLib/docs/guide/10-Signing.md): the key source of Taoist,
+        //and ModLib trusted by its author's key ("> ModLib OK" when the ModLib running is a release signed by it)
+        public const string SIGNATURE_KEY_URL = "https://fpage.site/keys/nE7UL2.json";
+        public const string SIGNATURE_TRUSTS = "flQrxq=key:prtuJXb-f6R53OvIMtdMV_aRWw6rsaWZGfLBlhDpJCTzhbAcUGwiUvabu9HcBJyFgCtluBaJ620Hs6-g18Qdemsabxu_SiHeqHvRbuyu7dluFJaP-nPqOpZ4T5TJyY3EPiOtITfYl4MBgclNbV6UpTrhITDrWY7Q8R5xuKgKouqAaPuVSb7UHh9A5gUT6U8WGOUpdYhIr_li7_ysHSAAsxVoEZMLU9dKlgXQOi3-zuUcVAWi7YEQs88SMuNSV4ZXjim9TUmkOMy8C1fuiXIf16D0eP0suRh-kOKakXbQl4gTseSlTnQg70MVJIE_2ADjhloPbaUravbS4GoGfdB3nQ";
 
         public ModStts ModSettings { get; private set; }
         public static ModMain ModObj { get; private set; }

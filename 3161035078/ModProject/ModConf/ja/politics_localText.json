@@ -1,0 +1,2592 @@
+[
+	{
+		"id": "-1000025005",
+		"key": "politics_ok",
+		"en|ch|tc|kr": "..."
+	},
+	{
+		"id": "-1000025041",
+		"key": "politics_giveup",
+		"en|ch|tc|kr": "諦める"
+	},
+	{
+		"id": "-1000025056",
+		"key": "politics_handover_decline",
+		"en|ch|tc|kr": "まだだ"
+	},
+	{
+		"id": "-1000025072",
+		"key": "politics_ambush_fight",
+		"en|ch|tc|kr": "戦う"
+	},
+	{
+		"id": "-1000025000",
+		"key": "politics_rank_0",
+		"en|ch|tc|kr": "護衛"
+	},
+	{
+		"id": "-1000025001",
+		"key": "politics_rank_1",
+		"en|ch|tc|kr": "古参護衛"
+	},
+	{
+		"id": "-1000025002",
+		"key": "politics_rank_2",
+		"en|ch|tc|kr": "右腕"
+	},
+	{
+		"id": "-1000025003",
+		"key": "politics_rank_3",
+		"en|ch|tc|kr": "後継者"
+	},
+	{
+		"id": "-1000025004",
+		"key": "politics_none",
+		"en|ch|tc|kr": "なし"
+	},
+	{
+		"id": "-1000025006",
+		"key": "politics_err_off",
+		"en|ch|tc|kr": "今は町の評議会に願い出ることができない。"
+	},
+	{
+		"id": "-1000025007",
+		"key": "politics_err_seated",
+		"en|ch|tc|kr": "すでにある町の評議会に席を持っている。"
+	},
+	{
+		"id": "-1000025008",
+		"key": "politics_err_no_master",
+		"en|ch|tc|kr": "この町には話を聞く城主がいない。"
+	},
+	{
+		"id": "-1000025009",
+		"key": "politics_err_asked",
+		"en|ch|tc|kr": "今年はすでにこの町に願い出た。"
+	},
+	{
+		"id": "-1000025010",
+		"key": "politics_err_full",
+		"en|ch|tc|kr": "評議会は満席だ（{3}席）。"
+	},
+	{
+		"id": "-1000025011",
+		"key": "politics_err_grade",
+		"en|ch|tc|kr": "ここの席には境界{1}以上が必要だ。"
+	},
+	{
+		"id": "-1000025012",
+		"key": "politics_err_karma",
+		"en|ch|tc|kr": "評議会は業に染まった者を迎えない。"
+	},
+	{
+		"id": "-1000025013",
+		"key": "politics_err_reputation",
+		"en|ch|tc|kr": "聞き入れてもらうには名声{2}が必要だ。"
+	},
+	{
+		"id": "-1000025014",
+		"key": "politics_err_master",
+		"en|ch|tc|kr": "城主はまだ十分に信頼していない（好感度{0}が必要）。"
+	},
+	{
+		"id": "-1000025015",
+		"key": "politics_err_hated",
+		"en|ch|tc|kr": "この町の護衛の一人が敵意を抱いている（好感度{4}以下）。"
+	},
+	{
+		"id": "-1000025016",
+		"key": "politics_err_not_guardian",
+		"en|ch|tc|kr": "この町の護衛だけが任務を受けられる。"
+	},
+	{
+		"id": "-1000025017",
+		"key": "politics_err_too_many",
+		"en|ch|tc|kr": "同時に受けられる任務は{0}件まで。"
+	},
+	{
+		"id": "-1000025018",
+		"key": "politics_err_taken",
+		"en|ch|tc|kr": "この任務はすでに受けている。"
+	},
+	{
+		"id": "-1000025019",
+		"key": "politics_seat_button",
+		"en|ch|tc|kr": "席を求める"
+	},
+	{
+		"id": "-1000025020",
+		"key": "politics_seat_confirm",
+		"en|ch|tc|kr": "評議会に席を求めるか？城主と護衛が投票する（城主の票は2票）。各町に願い出られるのは年に一度。"
+	},
+	{
+		"id": "-1000025021",
+		"key": "politics_seat_title",
+		"en|ch|tc|kr": "投票"
+	},
+	{
+		"id": "-1000025022",
+		"key": "politics_seat_ballot",
+		"en|ch|tc|kr": "{0}の評議会にあなたの席を："
+	},
+	{
+		"id": "-1000025023",
+		"key": "politics_ballot_master",
+		"en|ch|tc|kr": "{0}（城主、{1}票）：{2}"
+	},
+	{
+		"id": "-1000025024",
+		"key": "politics_ballot_line",
+		"en|ch|tc|kr": "{0}（{1}票）：{2}"
+	},
+	{
+		"id": "-1000025025",
+		"key": "politics_ballot_for",
+		"en|ch|tc|kr": "賛成"
+	},
+	{
+		"id": "-1000025026",
+		"key": "politics_ballot_against",
+		"en|ch|tc|kr": "反対"
+	},
+	{
+		"id": "-1000025027",
+		"key": "politics_ballot_passed",
+		"en|ch|tc|kr": "可決：{1}票中{0}票。"
+	},
+	{
+		"id": "-1000025028",
+		"key": "politics_ballot_failed",
+		"en|ch|tc|kr": "否決：{1}票中{0}票。"
+	},
+	{
+		"id": "-1000025029",
+		"key": "politics_hall_button",
+		"en|ch|tc|kr": "護衛堂"
+	},
+	{
+		"id": "-1000025030",
+		"key": "politics_hall_title",
+		"en|ch|tc|kr": "{0}の護衛堂"
+	},
+	{
+		"id": "-1000025031",
+		"key": "politics_hall_rules",
+		"en|ch|tc|kr": "任務は町への貢献と金庫からの報酬をもたらす。失敗や放棄は貢献の半分を失う。階級：護衛、古参護衛（500）、右腕（1,500）、後継者（3,000）：階級ごとに俸給+20%。後継者は2票を持つ。城主は毎年後継者を見定める。座を譲るか……あなたを陥れるか。"
+	},
+	{
+		"id": "-1000025032",
+		"key": "politics_hall_me",
+		"en|ch|tc|kr": "あなた：{0}、貢献{1}{2} - 俸給+{3}%、{4}票"
+	},
+	{
+		"id": "-1000025033",
+		"key": "politics_hall_next",
+		"en|ch|tc|kr": "（次：{0}で{1}）"
+	},
+	{
+		"id": "-1000025034",
+		"key": "politics_hall_master",
+		"en|ch|tc|kr": "城主：{0} - 後継者：{1}"
+	},
+	{
+		"id": "-1000025035",
+		"key": "politics_hall_contrib",
+		"en|ch|tc|kr": "{0} {1}（{2}）"
+	},
+	{
+		"id": "-1000025036",
+		"key": "politics_hall_board",
+		"en|ch|tc|kr": "今月の任務（最大{0}件）"
+	},
+	{
+		"id": "-1000025037",
+		"key": "politics_hall_board_none",
+		"en|ch|tc|kr": "今月は任務がない。"
+	},
+	{
+		"id": "-1000025038",
+		"key": "politics_hall_taken",
+		"en|ch|tc|kr": "あなたの任務"
+	},
+	{
+		"id": "-1000025039",
+		"key": "politics_hall_hint",
+		"en|ch|tc|kr": "巡回：地点に着く。護送：町に入る。徴税：地図上で脱税者に会う。防衛：戦争や獣潮で町のために戦う。"
+	},
+	{
+		"id": "-1000025040",
+		"key": "politics_take",
+		"en|ch|tc|kr": "受ける"
+	},
+	{
+		"id": "-1000025042",
+		"key": "politics_giveup_confirm",
+		"en|ch|tc|kr": "この任務を放棄するか？貢献{0}を失う。"
+	},
+	{
+		"id": "-1000025043",
+		"key": "politics_task_patrol",
+		"en|ch|tc|kr": "巡回：（{0}, {1}）へ"
+	},
+	{
+		"id": "-1000025044",
+		"key": "politics_task_escort",
+		"en|ch|tc|kr": "{0}まで隊商を護送"
+	},
+	{
+		"id": "-1000025045",
+		"key": "politics_task_tax",
+		"en|ch|tc|kr": "{0}の税を徴収（最後に見たのは{1}, {2}）"
+	},
+	{
+		"id": "-1000025046",
+		"key": "politics_task_defend",
+		"en|ch|tc|kr": "次の戦争か獣潮で町を守る"
+	},
+	{
+		"id": "-1000025047",
+		"key": "politics_task_ambush",
+		"en|ch|tc|kr": "城主の用事：（{0}, {1}）を調べる"
+	},
+	{
+		"id": "-1000025048",
+		"key": "politics_task_line",
+		"en|ch|tc|kr": "{0} - 貢献+{1}、{2:#,##0} [icon:zm_lingshi]、{3}か月"
+	},
+	{
+		"id": "-1000025049",
+		"key": "politics_task_line_job",
+		"en|ch|tc|kr": "{0} - {1}か月"
+	},
+	{
+		"id": "-1000025050",
+		"key": "politics_task_done",
+		"en|ch|tc|kr": "任務完了：{0}\n貢献+{1}、報酬 霊石{2:#,##0}。"
+	},
+	{
+		"id": "-1000025051",
+		"key": "politics_tax_meet",
+		"en|ch|tc|kr": "{1}に税を滞納している{0}を見つけた：霊石{2:#,##0}。"
+	},
+	{
+		"id": "-1000025052",
+		"key": "politics_tax_demand",
+		"en|ch|tc|kr": "税を求める（拒んで戦うかもしれない）"
+	},
+	{
+		"id": "-1000025053",
+		"key": "politics_tax_leave",
+		"en|ch|tc|kr": "見逃す（任務を放棄）"
+	},
+	{
+		"id": "-1000025054",
+		"key": "politics_handover",
+		"en|ch|tc|kr": "{0}の城主{1}が広間で一人あなたを迎える。「歳月が重くのしかかる。この町にはもっと若い手が要る。誰よりもよく尽くしてくれた。わしの座を継いでくれ――そしてこれは道中の路銀だ（霊石{2:#,##0}）。」"
+	},
+	{
+		"id": "-1000025055",
+		"key": "politics_handover_accept",
+		"en|ch|tc|kr": "座を継ぐ"
+	},
+	{
+		"id": "-1000025057",
+		"key": "politics_duel",
+		"en|ch|tc|kr": "{0}の城主{1}が杯を置く。「後継者はもう城主気取りだそうだな。どちらが座にふさわしいか、広間に見せてやろう――今ここで手合わせだ。」卓の向こうの眼差しは、手合わせではないと告げている。"
+	},
+	{
+		"id": "-1000025058",
+		"key": "politics_duel_accept",
+		"en|ch|tc|kr": "決闘を受ける"
+	},
+	{
+		"id": "-1000025059",
+		"key": "politics_duel_refuse",
+		"en|ch|tc|kr": "断る（貢献-30%）"
+	},
+	{
+		"id": "-1000025060",
+		"key": "politics_duel_won",
+		"en|ch|tc|kr": "{0}は広間の衆目の前で敗れた。{1}の評議会はあなたを城主に推した。"
+	},
+	{
+		"id": "-1000025061",
+		"key": "politics_duel_lost",
+		"en|ch|tc|kr": "{0}に敗れた。{1}の評議会から追放され、貢献を失った。"
+	},
+	{
+		"id": "-1000025062",
+		"key": "politics_banquet",
+		"en|ch|tc|kr": "{0}の宴で、{1}が自らあなたの杯を満たす。酒からかすかな苦い香りが立つ――毒だ。"
+	},
+	{
+		"id": "-1000025063",
+		"key": "politics_banquet_drink",
+		"en|ch|tc|kr": "それでも飲む（中毒）"
+	},
+	{
+		"id": "-1000025064",
+		"key": "politics_banquet_expose",
+		"en|ch|tc|kr": "客の前で陰謀を暴く（証拠）"
+	},
+	{
+		"id": "-1000025065",
+		"key": "politics_banquet_strike",
+		"en|ch|tc|kr": "先に仕掛ける（評議会があなたを裁く）"
+	},
+	{
+		"id": "-1000025066",
+		"key": "politics_poisoned",
+		"en|ch|tc|kr": "{0}の宴で{1}が注いだ酒が経脈を焼く。中毒：HP-40%、寿命-1年、1年間 攻撃・防御・最大HP-20%。"
+	},
+	{
+		"id": "-1000025067",
+		"key": "politics_proof",
+		"en|ch|tc|kr": "{0}の陰謀の証拠を握った。護衛堂で評議会を招集し城主を罷免できる（{1}か月以内、3分の2の票）。"
+	},
+	{
+		"id": "-1000025068",
+		"key": "politics_job",
+		"en|ch|tc|kr": "{0}の城主{1}が封をした命令書を渡す。「（{2}, {3}）で何かが動いている。一人で行って片をつけろ――静かにな。」"
+	},
+	{
+		"id": "-1000025069",
+		"key": "politics_job_accept",
+		"en|ch|tc|kr": "行く（3か月）"
+	},
+	{
+		"id": "-1000025070",
+		"key": "politics_job_decline",
+		"en|ch|tc|kr": "断る（貢献-10%）"
+	},
+	{
+		"id": "-1000025071",
+		"key": "politics_ambush",
+		"en|ch|tc|kr": "そこで待っていたのは刺客だけ：{0}。{1}の用事は罠だった。"
+	},
+	{
+		"id": "-1000025073",
+		"key": "politics_depose",
+		"en|ch|tc|kr": "城主を罷免"
+	},
+	{
+		"id": "-1000025074",
+		"key": "politics_depose_confirm",
+		"en|ch|tc|kr": "評議会に証拠を示し、{0}の罷免を投票にかけるか？3分の2の票が必要。失敗すれば証拠は無駄になり、城主に恨まれる。"
+	},
+	{
+		"id": "-1000025075",
+		"key": "politics_depose_title",
+		"en|ch|tc|kr": "罷免"
+	},
+	{
+		"id": "-1000025076",
+		"key": "politics_depose_ballot",
+		"en|ch|tc|kr": "{0}の城主{1}を罷免（3分の2が必要）："
+	},
+	{
+		"id": "-1000025077",
+		"key": "politics_poison_destiny",
+		"en|ch|tc|kr": "中毒"
+	},
+	{
+		"id": "-1000025078",
+		"key": "politics_poison_destiny_desc",
+		"en|ch|tc|kr": "城主の宴の毒。12か月間 攻撃-20%、防御-20%、最大HP-20%。"
+	},
+	{
+		"id": "-1000025079",
+		"key": "log_politics_rank",
+		"en|ch|tc|kr": "{0}：{1}に昇格した（貢献{2}）。"
+	},
+	{
+		"id": "-1000025080",
+		"key": "log_politics_seat",
+		"en|ch|tc|kr": "{0}の評議会があなたに席を与えた。"
+	},
+	{
+		"id": "-1000025081",
+		"key": "log_politics_seat_refused",
+		"en|ch|tc|kr": "{0}の評議会はあなたの願いを退けた。"
+	},
+	{
+		"id": "-1000025082",
+		"key": "log_politics_master",
+		"en|ch|tc|kr": "あなたは{0}の城主になった。"
+	},
+	{
+		"id": "-1000025083",
+		"key": "log_politics_task_taken",
+		"en|ch|tc|kr": "{0}：任務を受けた - {1}。"
+	},
+	{
+		"id": "-1000025084",
+		"key": "log_politics_task_done",
+		"en|ch|tc|kr": "{0}：任務完了 - {1}（貢献+{2}、霊石{3:#,##0}）。"
+	},
+	{
+		"id": "-1000025085",
+		"key": "log_politics_task_late",
+		"en|ch|tc|kr": "{0}：期限切れで失敗 - {1}（貢献-{2}）。"
+	},
+	{
+		"id": "-1000025086",
+		"key": "log_politics_task_dropped",
+		"en|ch|tc|kr": "{0}：任務を放棄 - {1}（貢献-{2}）。"
+	},
+	{
+		"id": "-1000025087",
+		"key": "log_politics_task_failed",
+		"en|ch|tc|kr": "{0}：任務失敗 - {1}（貢献-{2}）。"
+	},
+	{
+		"id": "-1000025088",
+		"key": "log_politics_handover",
+		"en|ch|tc|kr": "{1}が{0}の城主の座をあなたに譲った。"
+	},
+	{
+		"id": "-1000025089",
+		"key": "log_politics_handover_declined",
+		"en|ch|tc|kr": "{1}が差し出した{0}の城主の座を辞退した。"
+	},
+	{
+		"id": "-1000025090",
+		"key": "log_politics_duel_refused",
+		"en|ch|tc|kr": "{0}：{1}の決闘を断った。"
+	},
+	{
+		"id": "-1000025091",
+		"key": "log_politics_duel_lost",
+		"en|ch|tc|kr": "{0}：決闘に敗れ、評議会から追放された。"
+	},
+	{
+		"id": "-1000025092",
+		"key": "log_politics_poisoned",
+		"en|ch|tc|kr": "{0}：{1}の宴で毒を盛られた。"
+	},
+	{
+		"id": "-1000025093",
+		"key": "log_politics_exposed_poison",
+		"en|ch|tc|kr": "{0}：{1}の毒殺を暴いた。"
+	},
+	{
+		"id": "-1000025094",
+		"key": "log_politics_exposed_ambush",
+		"en|ch|tc|kr": "{0}：{1}の仕掛けた待ち伏せを見破った。"
+	},
+	{
+		"id": "-1000025095",
+		"key": "log_politics_job_declined",
+		"en|ch|tc|kr": "{0}：{1}の用事を断った。"
+	},
+	{
+		"id": "-1000025096",
+		"key": "log_politics_ambush_lost",
+		"en|ch|tc|kr": "{0}：城主の用事で刺客に敗れた。"
+	},
+	{
+		"id": "-1000025097",
+		"key": "log_politics_deposed",
+		"en|ch|tc|kr": "{0}：評議会は{1}を罷免し、あなたが城主となった。"
+	},
+	{
+		"id": "-1000025098",
+		"key": "log_politics_depose_failed",
+		"en|ch|tc|kr": "{0}：評議会は{1}を城主に留めた。"
+	},
+	{
+		"id": "-1000025099",
+		"key": "politics_policies_button",
+		"en|ch|tc|kr": "政策"
+	},
+	{
+		"id": "-1000025100",
+		"key": "politics_policies_title",
+		"en|ch|tc|kr": "{0}の政策"
+	},
+	{
+		"id": "-1000025101",
+		"key": "politics_policies_rules",
+		"en|ch|tc|kr": "政策は同時に{0}つまで。すべての提案は評議会が投票する（城主と後継者は2票）。議員は{1}か月に一度提案できる。政策は廃止されるまで続く。"
+	},
+	{
+		"id": "-1000025102",
+		"key": "politics_policies_rules_sect",
+		"en|ch|tc|kr": "政策は同時に{0}つまで。宗主（2票）と長老が投票する。宗門の政策は宗門と周囲の世界に影響する。評議の一員は{1}か月に一度提案できる。"
+	},
+	{
+		"id": "-1000025103",
+		"key": "politics_policies_council",
+		"en|ch|tc|kr": "主：{0} - 評議会：{1}人、{2}票 - {3}"
+	},
+	{
+		"id": "-1000025104",
+		"key": "politics_policies_member",
+		"en|ch|tc|kr": "あなたは一員"
+	},
+	{
+		"id": "-1000025105",
+		"key": "politics_policies_outsider",
+		"en|ch|tc|kr": "あなたは一員ではない"
+	},
+	{
+		"id": "-1000025106",
+		"key": "politics_stability",
+		"en|ch|tc|kr": "安定：{0} / 100 - 税収{1}%"
+	},
+	{
+		"id": "-1000025107",
+		"key": "politics_policies_active",
+		"en|ch|tc|kr": "施行中（{0} / {1}）"
+	},
+	{
+		"id": "-1000025108",
+		"key": "politics_policies_others",
+		"en|ch|tc|kr": "その他の政策"
+	},
+	{
+		"id": "-1000025109",
+		"key": "politics_repeal",
+		"en|ch|tc|kr": "廃止"
+	},
+	{
+		"id": "-1000025110",
+		"key": "politics_propose",
+		"en|ch|tc|kr": "提案"
+	},
+	{
+		"id": "-1000025111",
+		"key": "politics_policy_line",
+		"en|ch|tc|kr": "{0}：{1}"
+	},
+	{
+		"id": "-1000025112",
+		"key": "politics_policy_votes",
+		"en|ch|tc|kr": " - 見込み{0:0.#} / {1}票"
+	},
+	{
+		"id": "-1000025113",
+		"key": "politics_policy_replaces",
+		"en|ch|tc|kr": "（{0}に代わる）"
+	},
+	{
+		"id": "-1000025114",
+		"key": "politics_ballot_enact",
+		"en|ch|tc|kr": "{0}：{1}を施行？"
+	},
+	{
+		"id": "-1000025115",
+		"key": "politics_ballot_repeal",
+		"en|ch|tc|kr": "{0}：{1}を廃止？"
+	},
+	{
+		"id": "-1000025116",
+		"key": "politics_vote_ask",
+		"en|ch|tc|kr": "{0}の評議会で{1}が新たな政策を提案した：{2}（{3}）。どう投票する？"
+	},
+	{
+		"id": "-1000025117",
+		"key": "politics_vote_ask_repeal",
+		"en|ch|tc|kr": "{0}の評議会で{1}が{2}の廃止を提案した（{3}）。どう投票する？"
+	},
+	{
+		"id": "-1000025118",
+		"key": "politics_vote_yes",
+		"en|ch|tc|kr": "賛成票"
+	},
+	{
+		"id": "-1000025119",
+		"key": "politics_vote_no",
+		"en|ch|tc|kr": "反対票"
+	},
+	{
+		"id": "-1000025120",
+		"key": "politics_refused_martial",
+		"en|ch|tc|kr": "{0}は戒厳令下：業に染まった者は入れない。"
+	},
+	{
+		"id": "-1000025121",
+		"key": "politics_refused_gates",
+		"en|ch|tc|kr": "{0}は部外者に門を閉ざした。"
+	},
+	{
+		"id": "-1000025122",
+		"key": "politics_err_policy_kind",
+		"en|ch|tc|kr": "この政策はここには合わない。"
+	},
+	{
+		"id": "-1000025123",
+		"key": "politics_err_not_council",
+		"en|ch|tc|kr": "評議会の一員だけが提案できる。"
+	},
+	{
+		"id": "-1000025124",
+		"key": "politics_err_proposed",
+		"en|ch|tc|kr": "ここでは{0}か月に一度しか提案できない。"
+	},
+	{
+		"id": "-1000025125",
+		"key": "politics_err_not_active",
+		"en|ch|tc|kr": "この政策は施行されていない。"
+	},
+	{
+		"id": "-1000025126",
+		"key": "politics_err_active",
+		"en|ch|tc|kr": "この政策はすでに施行中だ。"
+	},
+	{
+		"id": "-1000025127",
+		"key": "politics_err_slots",
+		"en|ch|tc|kr": "政策は最大{1}つ：先に一つ廃止せよ。"
+	},
+	{
+		"id": "-1000025128",
+		"key": "log_politics_enacted",
+		"en|ch|tc|kr": "{0}は政策「{1}」を施行した。"
+	},
+	{
+		"id": "-1000025129",
+		"key": "log_politics_repealed",
+		"en|ch|tc|kr": "{0}は政策「{1}」を廃止した。"
+	},
+	{
+		"id": "-1000025130",
+		"key": "politics_policy_light_tax",
+		"en|ch|tc|kr": "軽税"
+	},
+	{
+		"id": "-1000025131",
+		"key": "politics_policy_light_tax_desc",
+		"en|ch|tc|kr": "税x0.6、民+5%、毎年安定+5"
+	},
+	{
+		"id": "-1000025132",
+		"key": "politics_policy_heavy_tax",
+		"en|ch|tc|kr": "重税"
+	},
+	{
+		"id": "-1000025133",
+		"key": "politics_policy_heavy_tax_desc",
+		"en|ch|tc|kr": "税x1.6、民-10%、毎年安定-10"
+	},
+	{
+		"id": "-1000025134",
+		"key": "politics_policy_open_gates",
+		"en|ch|tc|kr": "開門"
+	},
+	{
+		"id": "-1000025135",
+		"key": "politics_policy_open_gates_desc",
+		"en|ch|tc|kr": "民+20%、毎年安定-5"
+	},
+	{
+		"id": "-1000025136",
+		"key": "politics_policy_martial_law",
+		"en|ch|tc|kr": "戒厳令"
+	},
+	{
+		"id": "-1000025137",
+		"key": "politics_policy_martial_law_desc",
+		"en|ch|tc|kr": "毎年安定+15、交易（税）x0.8、業ある者は締め出し"
+	},
+	{
+		"id": "-1000025138",
+		"key": "politics_policy_merchant_guild",
+		"en|ch|tc|kr": "商会"
+	},
+	{
+		"id": "-1000025139",
+		"key": "politics_policy_merchant_guild_desc",
+		"en|ch|tc|kr": "金庫に年収入の15%を加算"
+	},
+	{
+		"id": "-1000025140",
+		"key": "politics_policy_conscription",
+		"en|ch|tc|kr": "徴兵"
+	},
+	{
+		"id": "-1000025141",
+		"key": "politics_policy_conscription_desc",
+		"en|ch|tc|kr": "戦争の兵力+30%、民-15%"
+	},
+	{
+		"id": "-1000025142",
+		"key": "politics_policy_hunt_demons",
+		"en|ch|tc|kr": "妖魔討伐"
+	},
+	{
+		"id": "-1000025143",
+		"key": "politics_policy_hunt_demons_desc",
+		"en|ch|tc|kr": "毎月邪修を追放、毎年安定+5"
+	},
+	{
+		"id": "-1000025144",
+		"key": "politics_policy_shelter_outcasts",
+		"en|ch|tc|kr": "追放者の庇護"
+	},
+	{
+		"id": "-1000025145",
+		"key": "politics_policy_shelter_outcasts_desc",
+		"en|ch|tc|kr": "邪修は税半分、正道のプレイヤーは倍；毎年安定-5"
+	},
+	{
+		"id": "-1000025146",
+		"key": "politics_policy_craft_patronage",
+		"en|ch|tc|kr": "工芸振興"
+	},
+	{
+		"id": "-1000025147",
+		"key": "politics_policy_craft_patronage_desc",
+		"en|ch|tc|kr": "町での製作経験+10%、毎年金庫-5%"
+	},
+	{
+		"id": "-1000025148",
+		"key": "politics_policy_fortify",
+		"en|ch|tc|kr": "城防強化"
+	},
+	{
+		"id": "-1000025149",
+		"key": "politics_policy_fortify_desc",
+		"en|ch|tc|kr": "防衛兵力+20%、安定+5、毎年金庫-5%；城壁の費用-30%、早く築かれる"
+	},
+	{
+		"id": "-1000025150",
+		"key": "politics_policy_open_recruit",
+		"en|ch|tc|kr": "門戸開放"
+	},
+	{
+		"id": "-1000025151",
+		"key": "politics_policy_open_recruit_desc",
+		"en|ch|tc|kr": "地域の町は毎年民の5%を失う"
+	},
+	{
+		"id": "-1000025152",
+		"key": "politics_policy_closed_gates",
+		"en|ch|tc|kr": "封山閉門"
+	},
+	{
+		"id": "-1000025153",
+		"key": "politics_policy_closed_gates_desc",
+		"en|ch|tc|kr": "部外者は立入禁止、訪問税なし"
+	},
+	{
+		"id": "-1000025154",
+		"key": "politics_policy_crusade",
+		"en|ch|tc|kr": "邪魔討伐"
+	},
+	{
+		"id": "-1000025155",
+		"key": "politics_policy_crusade_desc",
+		"en|ch|tc|kr": "宗門近くの邪修が逃げ出し（毎年20%）、宗主を恨む"
+	},
+	{
+		"id": "-1000025156",
+		"key": "politics_policy_blood_rituals",
+		"en|ch|tc|kr": "血祭"
+	},
+	{
+		"id": "-1000025157",
+		"key": "politics_policy_blood_rituals_desc",
+		"en|ch|tc|kr": "毎年金庫+10%；地域の町は民の10%を失う"
+	},
+	{
+		"id": "-1000025158",
+		"key": "politics_policy_pill_trade",
+		"en|ch|tc|kr": "丹薬交易"
+	},
+	{
+		"id": "-1000025159",
+		"key": "politics_policy_pill_trade_desc",
+		"en|ch|tc|kr": "毎年金庫に基本税200倍"
+	},
+	{
+		"id": "-1000025160",
+		"key": "politics_policy_missionary",
+		"en|ch|tc|kr": "布教"
+	},
+	{
+		"id": "-1000025161",
+		"key": "politics_policy_missionary_desc",
+		"en|ch|tc|kr": "宗門近くの修士がその立場に傾く（毎年+5）"
+	},
+	{
+		"id": "-1000025162",
+		"key": "politics_policy_tax_amnesty",
+		"en|ch|tc|kr": "税の赦免"
+	},
+	{
+		"id": "-1000025163",
+		"key": "politics_policy_tax_amnesty_desc",
+		"en|ch|tc|kr": "払えない者も留まれる；税x0.9、毎年安定+5"
+	},
+	{
+		"id": "-1000025164",
+		"key": "politics_policy_open_market",
+		"en|ch|tc|kr": "自由市場"
+	},
+	{
+		"id": "-1000025165",
+		"key": "politics_policy_open_market_desc",
+		"en|ch|tc|kr": "入城税なし、税x0.9、民+10%"
+	},
+	{
+		"id": "-1000025166",
+		"key": "politics_policy_guard_patrols",
+		"en|ch|tc|kr": "警備巡回"
+	},
+	{
+		"id": "-1000025167",
+		"key": "politics_policy_guard_patrols_desc",
+		"en|ch|tc|kr": "町への獣潮x0.5、毎年金庫-3%"
+	},
+	{
+		"id": "-1000025168",
+		"key": "politics_policy_generous_stipends",
+		"en|ch|tc|kr": "厚禄"
+	},
+	{
+		"id": "-1000025169",
+		"key": "politics_policy_generous_stipends_desc",
+		"en|ch|tc|kr": "護衛の俸給x1.3、城主への好感が増す（毎年+10）"
+	},
+	{
+		"id": "-1000025170",
+		"key": "politics_policy_festival",
+		"en|ch|tc|kr": "祭り"
+	},
+	{
+		"id": "-1000025171",
+		"key": "politics_policy_festival_desc",
+		"en|ch|tc|kr": "毎年安定+10、毎年金庫-3%"
+	},
+	{
+		"id": "-1000025172",
+		"key": "politics_policy_war_chest",
+		"en|ch|tc|kr": "軍資金"
+	},
+	{
+		"id": "-1000025173",
+		"key": "politics_policy_war_chest_desc",
+		"en|ch|tc|kr": "攻撃兵力+20%、毎年安定-5"
+	},
+	{
+		"id": "-1000025174",
+		"key": "politics_policy_isolation",
+		"en|ch|tc|kr": "鎖国"
+	},
+	{
+		"id": "-1000025175",
+		"key": "politics_policy_isolation_desc",
+		"en|ch|tc|kr": "攻め込まれる確率x0.5、税x0.7、民-10%、毎年安定+5"
+	},
+	{
+		"id": "-1000025176",
+		"key": "politics_policy_beast_hunts",
+		"en|ch|tc|kr": "妖獣狩り"
+	},
+	{
+		"id": "-1000025177",
+		"key": "politics_policy_beast_hunts_desc",
+		"en|ch|tc|kr": "宗門への獣潮x0.5、地域の町はx0.75；毎年金庫-3%"
+	},
+	{
+		"id": "-1000025178",
+		"key": "politics_policy_alliance_pact",
+		"en|ch|tc|kr": "同盟の誓い"
+	},
+	{
+		"id": "-1000025179",
+		"key": "politics_policy_alliance_pact_desc",
+		"en|ch|tc|kr": "地域の同じ陣営の主の好感が毎年+30、他は-30"
+	},
+	{
+		"id": "-1000025180",
+		"key": "politics_policy_wandering_disciples",
+		"en|ch|tc|kr": "弟子の遊歴"
+	},
+	{
+		"id": "-1000025181",
+		"key": "politics_policy_wandering_disciples_desc",
+		"en|ch|tc|kr": "地域の町：毎年安定+5（正道の宗門）または-5（邪道の宗門）"
+	},
+	{
+		"id": "-1000025182",
+		"key": "politics_policy_secret_arts",
+		"en|ch|tc|kr": "秘伝"
+	},
+	{
+		"id": "-1000025183",
+		"key": "politics_policy_secret_arts_desc",
+		"en|ch|tc|kr": "部外者の訪問税x3"
+	},
+	{
+		"id": "-1000025184",
+		"key": "politics_policy_sect_retreat",
+		"en|ch|tc|kr": "宗門閉関"
+	},
+	{
+		"id": "-1000025185",
+		"key": "politics_policy_sect_retreat_desc",
+		"en|ch|tc|kr": "毎年門弟が宗門に戻る"
+	},
+	{
+		"id": "-1000025192",
+		"key": "politics_seize_leave",
+		"en|ch|tc|kr": "今はやめておく"
+	},
+	{
+		"id": "-1000025186",
+		"key": "politics_title",
+		"en|ch|tc|kr": "城鎮の政"
+	},
+	{
+		"id": "-1000025187",
+		"key": "politics_seize_button",
+		"en|ch|tc|kr": "城を奪う"
+	},
+	{
+		"id": "-1000025188",
+		"key": "politics_err_seize",
+		"en|ch|tc|kr": "今はこの町を奪えない。"
+	},
+	{
+		"id": "-1000025189",
+		"key": "politics_err_ruin",
+		"en|ch|tc|kr": "この町は廃墟だ。"
+	},
+	{
+		"id": "-1000025190",
+		"key": "politics_seize_text",
+		"en|ch|tc|kr": "{0}を剣で奪う。城主{1}と護衛{2}人が守衛{3}人と共に死ぬまで戦い、町の正道の修士{4}人が助けに来るかもしれない。業-{5}、周囲の正道の町は決して許さない。"
+	},
+	{
+		"id": "-1000025191",
+		"key": "politics_seize_go",
+		"en|ch|tc|kr": "攻める"
+	},
+	{
+		"id": "-1000025193",
+		"key": "politics_seize_won",
+		"en|ch|tc|kr": "{0}はあなたのものだ。城主と護衛は倒れ、金庫の半分は戦火で焼け、多くの民が逃げた。周囲の正道の町が集結している……"
+	},
+	{
+		"id": "-1000025194",
+		"key": "politics_seize_lost",
+		"en|ch|tc|kr": "{0}の守備隊に撃退された。業-{1}。"
+	},
+	{
+		"id": "-1000025195",
+		"key": "politics_alliance_warn",
+		"en|ch|tc|kr": "密偵の報告：正道の町々が{0}であなたに対する同盟を結んでいる。約{2}か月後に{1}へ進軍する。"
+	},
+	{
+		"id": "-1000025196",
+		"key": "politics_alliance_text",
+		"en|ch|tc|kr": "正道同盟の軍勢が{0}の前に立つ：{1}。使者が檄文を読み上げる。「簒奪者よ、退くか、討たれるか！」"
+	},
+	{
+		"id": "-1000025197",
+		"key": "politics_alliance_fight",
+		"en|ch|tc|kr": "戦う（町を守る）"
+	},
+	{
+		"id": "-1000025198",
+		"key": "politics_alliance_pay",
+		"en|ch|tc|kr": "賠償金を払う（金庫から{0:#,##0}）"
+	},
+	{
+		"id": "-1000025199",
+		"key": "politics_alliance_stepdown",
+		"en|ch|tc|kr": "退位する（町を去る）"
+	},
+	{
+		"id": "-1000025200",
+		"key": "politics_alliance_flee",
+		"en|ch|tc|kr": "逃げる（各地で指名手配）"
+	},
+	{
+		"id": "-1000025201",
+		"key": "politics_alliance_won",
+		"en|ch|tc|kr": "同盟は{0}の城壁の前で崩れた。約{1}年後、さらに強くなって戻ってくる。"
+	},
+	{
+		"id": "-1000025202",
+		"key": "politics_alliance_lost",
+		"en|ch|tc|kr": "同盟は{0}を奪い返した。今は正道の城主が治めている。"
+	},
+	{
+		"id": "-1000025203",
+		"key": "politics_alliance_paid",
+		"en|ch|tc|kr": "同盟は賠償金を受け取り、{0}をひとまずあなたに残した（{1}年）。"
+	},
+	{
+		"id": "-1000025204",
+		"key": "politics_alliance_no_money",
+		"en|ch|tc|kr": "金庫では賠償金を払えない。"
+	},
+	{
+		"id": "-1000025205",
+		"key": "politics_legit",
+		"en|ch|tc|kr": "{0}：世の人々はあなたがいかにこの町を得たかを忘れた。もう同盟は来ない。"
+	},
+	{
+		"id": "-1000025206",
+		"key": "merit_src_usurp",
+		"en|ch|tc|kr": "町の簒奪"
+	},
+	{
+		"id": "-1000025207",
+		"key": "merit_src_usurp_fail",
+		"en|ch|tc|kr": "簒奪の失敗"
+	},
+	{
+		"id": "-1000025208",
+		"key": "log_politics_usurp_start",
+		"en|ch|tc|kr": "{0}：町を攻撃する（守備{1}人、援軍の可能性{2}人）。"
+	},
+	{
+		"id": "-1000025209",
+		"key": "log_politics_usurped",
+		"en|ch|tc|kr": "{0}：武力で町を奪った。"
+	},
+	{
+		"id": "-1000025210",
+		"key": "log_politics_usurp_failed",
+		"en|ch|tc|kr": "{0}：町への攻撃は失敗した。"
+	},
+	{
+		"id": "-1000025211",
+		"key": "log_politics_alliance_warn",
+		"en|ch|tc|kr": "{0}：正道同盟が{1}に集結する。"
+	},
+	{
+		"id": "-1000025212",
+		"key": "log_politics_alliance_fight",
+		"en|ch|tc|kr": "{0}：正道同盟（修士{1}人）と対峙する。"
+	},
+	{
+		"id": "-1000025213",
+		"key": "log_politics_alliance_won",
+		"en|ch|tc|kr": "{0}：正道同盟を撃退した（{1}回目）。"
+	},
+	{
+		"id": "-1000025214",
+		"key": "log_politics_alliance_lost",
+		"en|ch|tc|kr": "{0}：正道同盟が町を奪い返した。"
+	},
+	{
+		"id": "-1000025215",
+		"key": "log_politics_alliance_paid",
+		"en|ch|tc|kr": "{0}：同盟に賠償金を払った（霊石{1:#,##0}）。"
+	},
+	{
+		"id": "-1000025216",
+		"key": "log_politics_stepped_down",
+		"en|ch|tc|kr": "{0}：同盟の前で退位した。"
+	},
+	{
+		"id": "-1000025217",
+		"key": "log_politics_fled",
+		"en|ch|tc|kr": "{0}：同盟の前から逃げ、指名手配された。"
+	},
+	{
+		"id": "-1000025218",
+		"key": "log_politics_legit",
+		"en|ch|tc|kr": "{0}：世の人々は簒奪を忘れた。"
+	},
+	{
+		"id": "-1000025219",
+		"key": "politics_level_1",
+		"en|ch|tc|kr": "街"
+	},
+	{
+		"id": "-1000025220",
+		"key": "politics_level_2",
+		"en|ch|tc|kr": "大鎮"
+	},
+	{
+		"id": "-1000025221",
+		"key": "politics_level_3",
+		"en|ch|tc|kr": "城"
+	},
+	{
+		"id": "-1000025222",
+		"key": "politics_level_4",
+		"en|ch|tc|kr": "大城"
+	},
+	{
+		"id": "-1000025223",
+		"key": "politics_level_5",
+		"en|ch|tc|kr": "雄城"
+	},
+	{
+		"id": "-1000025224",
+		"key": "politics_level_6",
+		"en|ch|tc|kr": "仙城"
+	},
+	{
+		"id": "-1000025225",
+		"key": "politics_res_0",
+		"en|ch|tc|kr": "霊木"
+	},
+	{
+		"id": "-1000025226",
+		"key": "politics_res_1",
+		"en|ch|tc|kr": "青罡石"
+	},
+	{
+		"id": "-1000025227",
+		"key": "politics_res_2",
+		"en|ch|tc|kr": "玄鉄"
+	},
+	{
+		"id": "-1000025228",
+		"key": "politics_res_3",
+		"en|ch|tc|kr": "霊草"
+	},
+	{
+		"id": "-1000025229",
+		"key": "politics_res_4",
+		"en|ch|tc|kr": "星海珠"
+	},
+	{
+		"id": "-1000025230",
+		"key": "politics_res_button",
+		"en|ch|tc|kr": "資源と等級"
+	},
+	{
+		"id": "-1000025231",
+		"key": "politics_res_title",
+		"en|ch|tc|kr": "{0}の資源"
+	},
+	{
+		"id": "-1000025232",
+		"key": "politics_level_line",
+		"en|ch|tc|kr": "{0}（{1}級）- {2}席、政策{3}つ、{4}マス内を占拠可 - 金庫{5:#,##0}"
+	},
+	{
+		"id": "-1000025233",
+		"key": "politics_level_ready",
+		"en|ch|tc|kr": "{0}に昇格できる。"
+	},
+	{
+		"id": "-1000025234",
+		"key": "politics_level_up",
+		"en|ch|tc|kr": "{0}に昇格"
+	},
+	{
+		"id": "-1000025235",
+		"key": "politics_level_next",
+		"en|ch|tc|kr": "{0}になるには不足："
+	},
+	{
+		"id": "-1000025236",
+		"key": "politics_level_max",
+		"en|ch|tc|kr": "最高等級だ。"
+	},
+	{
+		"id": "-1000025237",
+		"key": "politics_need_budget",
+		"en|ch|tc|kr": "金庫{0:#,##0}"
+	},
+	{
+		"id": "-1000025238",
+		"key": "politics_need_res",
+		"en|ch|tc|kr": "{0} {1:#,##0} / {2:#,##0}"
+	},
+	{
+		"id": "-1000025239",
+		"key": "politics_need_palace",
+		"en|ch|tc|kr": "城主府{0}級"
+	},
+	{
+		"id": "-1000025240",
+		"key": "politics_need_master",
+		"en|ch|tc|kr": "境界{0}の城主"
+	},
+	{
+		"id": "-1000025241",
+		"key": "politics_res_stocks",
+		"en|ch|tc|kr": "在庫（毎年の産出）"
+	},
+	{
+		"id": "-1000025242",
+		"key": "politics_res_line",
+		"en|ch|tc|kr": "{0}：{1:#,##0}（毎年+{2:#,##0}）- {5}個購入：{3:#,##0} [icon:zm_lingshi]、売却：{4:#,##0} [icon:zm_lingshi]"
+	},
+	{
+		"id": "-1000025243",
+		"key": "politics_buy",
+		"en|ch|tc|kr": "購入"
+	},
+	{
+		"id": "-1000025244",
+		"key": "politics_sell",
+		"en|ch|tc|kr": "売却"
+	},
+	{
+		"id": "-1000025245",
+		"key": "politics_spots_held",
+		"en|ch|tc|kr": "占拠中の鉱脈と薬谷（{0}）"
+	},
+	{
+		"id": "-1000025246",
+		"key": "politics_spot_line",
+		"en|ch|tc|kr": "（{1}, {2}）の{0}、{3}マス先"
+	},
+	{
+		"id": "-1000025247",
+		"key": "politics_spots_free",
+		"en|ch|tc|kr": "{0}マス内の空き（占拠：金庫から{1:#,##0}）"
+	},
+	{
+		"id": "-1000025248",
+		"key": "politics_claim",
+		"en|ch|tc|kr": "占拠"
+	},
+	{
+		"id": "-1000025249",
+		"key": "politics_err_held",
+		"en|ch|tc|kr": "他の町が占拠している。"
+	},
+	{
+		"id": "-1000025250",
+		"key": "politics_err_far",
+		"en|ch|tc|kr": "町から遠すぎる。"
+	},
+	{
+		"id": "-1000025251",
+		"key": "politics_err_budget",
+		"en|ch|tc|kr": "金庫が足りない。"
+	},
+	{
+		"id": "-1000025252",
+		"key": "politics_err_pearl_sell",
+		"en|ch|tc|kr": "星海珠は売り戻せない。"
+	},
+	{
+		"id": "-1000025253",
+		"key": "politics_err_pearl_auction",
+		"en|ch|tc|kr": "星海珠を売るのは競売所のある町だけ。"
+	},
+	{
+		"id": "-1000025254",
+		"key": "politics_err_pearl_year",
+		"en|ch|tc|kr": "競売所は年に{0}個しか売らない：売り切れ。"
+	},
+	{
+		"id": "-1000025255",
+		"key": "politics_err_stock",
+		"en|ch|tc|kr": "在庫が足りない。"
+	},
+	{
+		"id": "-1000025256",
+		"key": "log_politics_claimed",
+		"en|ch|tc|kr": "{0}が（{2}, {3}）の{1}を占拠した。"
+	},
+	{
+		"id": "-1000025257",
+		"key": "log_politics_level",
+		"en|ch|tc|kr": "{0}が{1}に昇格した。"
+	},
+	{
+		"id": "-1000025270",
+		"key": "politics_goal_cancel",
+		"en|ch|tc|kr": "今はやめておく"
+	},
+	{
+		"id": "-1000025293",
+		"key": "politics_protect_refuse",
+		"en|ch|tc|kr": "断る"
+	},
+	{
+		"id": "-1000025296",
+		"key": "politics_rebel_free",
+		"en|ch|tc|kr": "水に流す"
+	},
+	{
+		"id": "-1000025258",
+		"key": "politics_goal_pillage",
+		"en|ch|tc|kr": "略奪"
+	},
+	{
+		"id": "-1000025259",
+		"key": "politics_goal_pillage_desc",
+		"en|ch|tc|kr": "金庫の半分を勝者に"
+	},
+	{
+		"id": "-1000025260",
+		"key": "politics_goal_spot",
+		"en|ch|tc|kr": "資源地を奪う"
+	},
+	{
+		"id": "-1000025261",
+		"key": "politics_goal_spot_desc",
+		"en|ch|tc|kr": "相手が占拠する鉱脈・薬谷を一つ奪う"
+	},
+	{
+		"id": "-1000025262",
+		"key": "politics_goal_vassal",
+		"en|ch|tc|kr": "属国にする"
+	},
+	{
+		"id": "-1000025263",
+		"key": "politics_goal_vassal_desc",
+		"en|ch|tc|kr": "評議会は残し、毎年貢納させる"
+	},
+	{
+		"id": "-1000025264",
+		"key": "politics_goal_annex",
+		"en|ch|tc|kr": "併合"
+	},
+	{
+		"id": "-1000025265",
+		"key": "politics_goal_annex_desc",
+		"en|ch|tc|kr": "小さな町：評議会を解散し、我らの護衛を城主に"
+	},
+	{
+		"id": "-1000025266",
+		"key": "politics_goal_liberate",
+		"en|ch|tc|kr": "解放"
+	},
+	{
+		"id": "-1000025267",
+		"key": "politics_goal_liberate_desc",
+		"en|ch|tc|kr": "その属国を自由にする"
+	},
+	{
+		"id": "-1000025268",
+		"key": "politics_goal_option",
+		"en|ch|tc|kr": "{0}（{1}）"
+	},
+	{
+		"id": "-1000025269",
+		"key": "politics_goal_ask",
+		"en|ch|tc|kr": "{0}に宣戦する。戦争の目的は？"
+	},
+	{
+		"id": "-1000025271",
+		"key": "politics_err_war_bond",
+		"en|ch|tc|kr": "属国は戦争を始められず、宗主や自らの属国とも戦えない。"
+	},
+	{
+		"id": "-1000025272",
+		"key": "politics_vassals_button",
+		"en|ch|tc|kr": "属国"
+	},
+	{
+		"id": "-1000025273",
+		"key": "politics_vassals_title",
+		"en|ch|tc|kr": "{0}の従属関係"
+	},
+	{
+		"id": "-1000025274",
+		"key": "politics_vassals_rules",
+		"en|ch|tc|kr": "属国は評議会を保ち、毎年貢納（収入と産出の一部）し、戦争を始めず、宗主に守られる。忠誠は力、貢納、主同士の交情、戦争によって変わり、20未満で反乱しうる。宗門はより軽い貢納で地域の小さな町を庇護する。"
+	},
+	{
+		"id": "-1000025275",
+		"key": "politics_vassals_free",
+		"en|ch|tc|kr": "自主：宗主なし。"
+	},
+	{
+		"id": "-1000025276",
+		"key": "politics_vassals_overlord",
+		"en|ch|tc|kr": "{0}の属国 - 貢納{1}%、忠誠{2}"
+	},
+	{
+		"id": "-1000025277",
+		"key": "politics_vassals_protected",
+		"en|ch|tc|kr": "{0}の庇護下 - 貢納{1}%、忠誠{2}"
+	},
+	{
+		"id": "-1000025278",
+		"key": "politics_vassals_list",
+		"en|ch|tc|kr": "属国と庇護地（{0} / {1}）"
+	},
+	{
+		"id": "-1000025279",
+		"key": "politics_vassal_line",
+		"en|ch|tc|kr": "{0}（{1}）- 貢納{2}%、忠誠{3}、毎年約{4:#,##0} [icon:zm_lingshi]"
+	},
+	{
+		"id": "-1000025280",
+		"key": "politics_kind_vassal",
+		"en|ch|tc|kr": "属国"
+	},
+	{
+		"id": "-1000025281",
+		"key": "politics_kind_protectorate",
+		"en|ch|tc|kr": "庇護地"
+	},
+	{
+		"id": "-1000025282",
+		"key": "politics_free_vassal",
+		"en|ch|tc|kr": "解き放つ"
+	},
+	{
+		"id": "-1000025283",
+		"key": "politics_demand_submission",
+		"en|ch|tc|kr": "服従を要求"
+	},
+	{
+		"id": "-1000025284",
+		"key": "politics_err_not_master",
+		"en|ch|tc|kr": "城主だけができる。"
+	},
+	{
+		"id": "-1000025285",
+		"key": "politics_err_level4",
+		"en|ch|tc|kr": "あなたの町は大城（4級）以上である必要がある。"
+	},
+	{
+		"id": "-1000025286",
+		"key": "politics_err_already_vassal",
+		"en|ch|tc|kr": "すでに宗主に従属している。"
+	},
+	{
+		"id": "-1000025287",
+		"key": "politics_err_vassal_slots",
+		"en|ch|tc|kr": "あなたの町にはこれ以上属国を置けない。"
+	},
+	{
+		"id": "-1000025288",
+		"key": "politics_submitted",
+		"en|ch|tc|kr": "{0}は{1}の威勢にひれ伏し、属国となった。"
+	},
+	{
+		"id": "-1000025289",
+		"key": "politics_submit_refused",
+		"en|ch|tc|kr": "{0}は服従を拒んだ。宗主と長老（{1}人）が迎え撃つ構えだ。"
+	},
+	{
+		"id": "-1000025290",
+		"key": "politics_submit_lost",
+		"en|ch|tc|kr": "{0}は{1}の攻撃を退けた。"
+	},
+	{
+		"id": "-1000025291",
+		"key": "politics_protect_ask",
+		"en|ch|tc|kr": "{0}が{1}の庇護を申し出た：長老が町を守る代わりに年収の{2}%。"
+	},
+	{
+		"id": "-1000025292",
+		"key": "politics_protect_accept",
+		"en|ch|tc|kr": "庇護を受け入れる"
+	},
+	{
+		"id": "-1000025294",
+		"key": "politics_rebel_ask",
+		"en|ch|tc|kr": "{0}は貢納をやめ、自主を宣言した。"
+	},
+	{
+		"id": "-1000025295",
+		"key": "politics_rebel_crush",
+		"en|ch|tc|kr": "反乱を鎮圧（戦争）"
+	},
+	{
+		"id": "-1000025297",
+		"key": "log_politics_spot_taken",
+		"en|ch|tc|kr": "{0}が{1}の{2}を奪った。"
+	},
+	{
+		"id": "-1000025298",
+		"key": "log_politics_vassal",
+		"en|ch|tc|kr": "{0}は{1}の属国となった。"
+	},
+	{
+		"id": "-1000025299",
+		"key": "log_politics_protectorate",
+		"en|ch|tc|kr": "{0}は{1}の庇護下に入った。"
+	},
+	{
+		"id": "-1000025300",
+		"key": "log_politics_annexed",
+		"en|ch|tc|kr": "{0}は{1}に併合され、{2}が城主となった。"
+	},
+	{
+		"id": "-1000025301",
+		"key": "log_politics_liberated",
+		"en|ch|tc|kr": "{0}は{1}から解放された。"
+	},
+	{
+		"id": "-1000025302",
+		"key": "log_politics_freed",
+		"en|ch|tc|kr": "{0}は{1}から離れた。"
+	},
+	{
+		"id": "-1000025303",
+		"key": "log_politics_rebel",
+		"en|ch|tc|kr": "{0}が{1}に反乱を起こした。"
+	},
+	{
+		"id": "-1000025304",
+		"key": "log_politics_rebel_crushed",
+		"en|ch|tc|kr": "{1}が{0}の反乱を鎮圧した。"
+	},
+	{
+		"id": "-1000025305",
+		"key": "log_politics_rebel_free",
+		"en|ch|tc|kr": "{0}は{1}から自主を勝ち取った。"
+	},
+	{
+		"id": "-1000025306",
+		"key": "politics_map_button",
+		"en|ch|tc|kr": "天下図"
+	},
+	{
+		"id": "-1000025307",
+		"key": "politics_map_title",
+		"en|ch|tc|kr": "天下勢力図"
+	},
+	{
+		"id": "-1000025309",
+		"key": "politics_map_owner",
+		"en|ch|tc|kr": "{0}（{1}）- 属国{2}、{3}マス"
+	},
+	{
+		"id": "-1000025310",
+		"key": "politics_map_sect",
+		"en|ch|tc|kr": "宗門"
+	},
+	{
+		"id": "-1000025308",
+		"key": "politics_map_legend",
+		"en|ch|tc|kr": "各町は勢力範囲の土地を、各宗門は山門の周りを宗主の色で持つ（属国は淡く）。境界は濃く描かれる。ゲームのワールドマップ上に表示できる。"
+	},
+	{
+		"id": "-1000025311",
+		"key": "politics_map_show",
+		"en|ch|tc|kr": "ワールドマップに表示"
+	},
+	{
+		"id": "-1000025312",
+		"key": "politics_map_hide",
+		"en|ch|tc|kr": "ワールドマップから隠す"
+	},
+	{
+		"id": "-1000025319",
+		"key": "politics_area_truce",
+		"en|ch|tc|kr": "休戦"
+	},
+	{
+		"id": "-1000025354",
+		"key": "politics_border_back",
+		"en|ch|tc|kr": "引き返す"
+	},
+	{
+		"id": "-1000025313",
+		"key": "politics_area_seal_borders",
+		"en|ch|tc|kr": "国境封鎖"
+	},
+	{
+		"id": "-1000025314",
+		"key": "politics_area_seal_borders_desc",
+		"en|ch|tc|kr": "隣接する奇数地域へ向かう者を守衛が止める。地域の転送陣は他地域へ通じない"
+	},
+	{
+		"id": "-1000025315",
+		"key": "politics_area_common_defense",
+		"en|ch|tc|kr": "連合防衛"
+	},
+	{
+		"id": "-1000025316",
+		"key": "politics_area_common_defense_desc",
+		"en|ch|tc|kr": "地域の防衛側は戦争で命+20%"
+	},
+	{
+		"id": "-1000025317",
+		"key": "politics_area_heroes_call",
+		"en|ch|tc|kr": "英雄召集令"
+	},
+	{
+		"id": "-1000025318",
+		"key": "politics_area_heroes_call_desc",
+		"en|ch|tc|kr": "基金が散修を雇う（年5,000）：防衛側の命さらに+20%"
+	},
+	{
+		"id": "-1000025320",
+		"key": "politics_area_truce_desc",
+		"en|ch|tc|kr": "加盟者同士の戦争禁止。破った者は地域の全ての主に憎まれる"
+	},
+	{
+		"id": "-1000025321",
+		"key": "politics_area_vein_accord",
+		"en|ch|tc|kr": "霊脈協約"
+	},
+	{
+		"id": "-1000025322",
+		"key": "politics_area_vein_accord_desc",
+		"en|ch|tc|kr": "鉱脈・薬谷を巡る戦争禁止。占有地は基金に10%を納める"
+	},
+	{
+		"id": "-1000025323",
+		"key": "politics_area_ban_demonic_arts",
+		"en|ch|tc|kr": "魔道禁絶"
+	},
+	{
+		"id": "-1000025324",
+		"key": "politics_area_ban_demonic_arts_desc",
+		"en|ch|tc|kr": "地域内で血祭と追放者庇護を廃止・禁止"
+	},
+	{
+		"id": "-1000025325",
+		"key": "politics_area_disaster_relief",
+		"en|ch|tc|kr": "災害救済"
+	},
+	{
+		"id": "-1000025326",
+		"key": "politics_area_disaster_relief_desc",
+		"en|ch|tc|kr": "基金が敗戦の損失の半分を補償"
+	},
+	{
+		"id": "-1000025327",
+		"key": "politics_area_portal_network",
+		"en|ch|tc|kr": "転送網"
+	},
+	{
+		"id": "-1000025328",
+		"key": "politics_area_portal_network_desc",
+		"en|ch|tc|kr": "地域内の転送が無料"
+	},
+	{
+		"id": "-1000025329",
+		"key": "politics_area_joint_caravans",
+		"en|ch|tc|kr": "連合商隊"
+	},
+	{
+		"id": "-1000025330",
+		"key": "politics_area_joint_caravans_desc",
+		"en|ch|tc|kr": "地域の護送任務の報酬+50%"
+	},
+	{
+		"id": "-1000025331",
+		"key": "politics_assembly_title",
+		"en|ch|tc|kr": "地域盟会"
+	},
+	{
+		"id": "-1000025332",
+		"key": "politics_assembly_window",
+		"en|ch|tc|kr": "第{0}地域盟会"
+	},
+	{
+		"id": "-1000025333",
+		"key": "politics_assembly_button",
+		"en|ch|tc|kr": "第{0}地域盟会"
+	},
+	{
+		"id": "-1000025334",
+		"key": "politics_assembly_rules",
+		"en|ch|tc|kr": "地域の町と宗門の主が{0}年ごとに盟主を選ぶ（町は等級分、宗門は3票、属国は宗主に従う）。盟主は基金（毎年各予算の{1}%）を預かり、地域政策（最大{2}）を提案し、盟会が票の重みで採決する。盟主はどの町や宗門にも命令できない。盟主が反対する廃止には2/3が必要。"
+	},
+	{
+		"id": "-1000025335",
+		"key": "politics_assembly_leader",
+		"en|ch|tc|kr": "盟主：{0}（{1}）、次の盟会まで{2}年、基金{3}"
+	},
+	{
+		"id": "-1000025336",
+		"key": "politics_assembly_no_leader",
+		"en|ch|tc|kr": "まだ盟主はいない：新年に盟会が開かれる。"
+	},
+	{
+		"id": "-1000025337",
+		"key": "politics_assembly_no_leader_short",
+		"en|ch|tc|kr": "盟主なし"
+	},
+	{
+		"id": "-1000025338",
+		"key": "politics_assembly_members",
+		"en|ch|tc|kr": "加盟{0}、{1}票；{2}"
+	},
+	{
+		"id": "-1000025339",
+		"key": "politics_assembly_you",
+		"en|ch|tc|kr": "あなた：{0}の主（{1}票）"
+	},
+	{
+		"id": "-1000025340",
+		"key": "politics_assembly_stand",
+		"en|ch|tc|kr": "盟主に立候補"
+	},
+	{
+		"id": "-1000025341",
+		"key": "politics_assembly_withdraw",
+		"en|ch|tc|kr": "選挙から降りる"
+	},
+	{
+		"id": "-1000025342",
+		"key": "politics_assembly_ask",
+		"en|ch|tc|kr": "第{0}地域の盟会が盟主を選ぶために開かれた。誰に投票する？"
+	},
+	{
+		"id": "-1000025343",
+		"key": "politics_assembly_option",
+		"en|ch|tc|kr": "{1}の{0}（戦力{2}）"
+	},
+	{
+		"id": "-1000025344",
+		"key": "politics_assembly_head",
+		"en|ch|tc|kr": "第{0}地域盟会："
+	},
+	{
+		"id": "-1000025345",
+		"key": "politics_assembly_line",
+		"en|ch|tc|kr": "{0}（{1}）：{3}に{2}票"
+	},
+	{
+		"id": "-1000025346",
+		"key": "politics_assembly_result",
+		"en|ch|tc|kr": "盟主：{0}（{2}票中{1}票）。"
+	},
+	{
+		"id": "-1000025347",
+		"key": "politics_area_vote_ask",
+		"en|ch|tc|kr": "第{0}地域盟会：盟主{1}が{2}を提案（{3}）。どう投票する？"
+	},
+	{
+		"id": "-1000025348",
+		"key": "politics_area_ballot_enact",
+		"en|ch|tc|kr": "第{0}地域：{1}を施行？"
+	},
+	{
+		"id": "-1000025349",
+		"key": "politics_area_ballot_repeal",
+		"en|ch|tc|kr": "第{0}地域：{1}を廃止？"
+	},
+	{
+		"id": "-1000025350",
+		"key": "politics_err_no_leader",
+		"en|ch|tc|kr": "この地域にはまだ盟主がいない。"
+	},
+	{
+		"id": "-1000025351",
+		"key": "politics_err_not_assembly",
+		"en|ch|tc|kr": "地域の町か宗門の主だけが盟会に列席できる。"
+	},
+	{
+		"id": "-1000025352",
+		"key": "politics_err_banned",
+		"en|ch|tc|kr": "盟主の魔道禁絶令によりこの政策は禁止されている。"
+	},
+	{
+		"id": "-1000025353",
+		"key": "politics_border_stop",
+		"en|ch|tc|kr": "国境の守衛が道を塞ぐ：「第{0}地域の盟主{1}様が国境を封鎖された。誰も通さぬ。」"
+	},
+	{
+		"id": "-1000025355",
+		"key": "politics_border_fight",
+		"en|ch|tc|kr": "斬り抜ける"
+	},
+	{
+		"id": "-1000025356",
+		"key": "politics_border_portal",
+		"en|ch|tc|kr": "{0}が国境を封鎖している。"
+	},
+	{
+		"id": "-1000025357",
+		"key": "log_politics_area_leader",
+		"en|ch|tc|kr": "第{0}地域：{2}の{1}が新たな盟主となった。"
+	},
+	{
+		"id": "-1000025358",
+		"key": "log_politics_area_enacted",
+		"en|ch|tc|kr": "第{0}地域が{1}を施行した。"
+	},
+	{
+		"id": "-1000025359",
+		"key": "log_politics_area_repealed",
+		"en|ch|tc|kr": "第{0}地域が{1}を廃止した。"
+	},
+	{
+		"id": "-1000025360",
+		"key": "log_politics_truce_broken",
+		"en|ch|tc|kr": "第{0}地域の休戦令を破った：地域の主たちがあなたを憎む。"
+	},
+	{
+		"id": "-1000025361",
+		"key": "log_politics_relief",
+		"en|ch|tc|kr": "盟会基金が{0}に損失{1}を補償した。"
+	},
+	{
+		"id": "-1000025362",
+		"key": "log_politics_border_crossed",
+		"en|ch|tc|kr": "第{0}地域の封鎖された国境を斬り抜けた。"
+	},
+	{
+		"id": "-1000025363",
+		"key": "politics_riot_ask",
+		"en|ch|tc|kr": "{0}で暴動が起きた（安定{1}）。凡人が市場を略奪し、衛兵と争っている。城主の命令は？"
+	},
+	{
+		"id": "-1000025364",
+		"key": "politics_riot_crush",
+		"en|ch|tc|kr": "鎮圧する（凡人-{0}%、安定+{1}）"
+	},
+	{
+		"id": "-1000025365",
+		"key": "politics_riot_appease",
+		"en|ch|tc|kr": "なだめる（予算から{0:#,##0}、安定+{1}）"
+	},
+	{
+		"id": "-1000025366",
+		"key": "politics_riot_ignore",
+		"en|ch|tc|kr": "収まるのを待つ（予算-{0}%略奪）"
+	},
+	{
+		"id": "-1000025367",
+		"key": "log_politics_riot_0",
+		"en|ch|tc|kr": "{0}の暴動は鎮圧された。"
+	},
+	{
+		"id": "-1000025368",
+		"key": "log_politics_riot_1",
+		"en|ch|tc|kr": "{0}の暴徒はなだめられた。"
+	},
+	{
+		"id": "-1000025369",
+		"key": "log_politics_riot_2",
+		"en|ch|tc|kr": "{0}の暴動は府庫を略奪した後に収まった。"
+	},
+	{
+		"id": "-1000025370",
+		"key": "log_politics_plague",
+		"en|ch|tc|kr": "{0}を疫病が襲う：霊草がなく、凡人が死んでいく。"
+	},
+	{
+		"id": "-1000025371",
+		"key": "politics_wall_granite",
+		"en|ch|tc|kr": "町の青罡石：{0:#,##0}（在庫{1:#,##0}）。"
+	},
+	{
+		"id": "-1000025372",
+		"key": "politics_wall_no_granite",
+		"en|ch|tc|kr": "町の青罡石が足りない：必要{0:#,##0}、在庫{1:#,##0}（資源と等級：購入するか生産を待つ）。"
+	},
+	{
+		"id": "-1000025373",
+		"key": "politics_upkeep_line",
+		"en|ch|tc|kr": "年間維持：霊草{0:#,##0}（凡人用；不足すると疫病）、玄鉄{1:#,##0}で衛兵{2}人（{3}）"
+	},
+	{
+		"id": "-1000025374",
+		"key": "politics_upkeep_armed",
+		"en|ch|tc|kr": "武装：衛兵x1.5、防衛x1.1"
+	},
+	{
+		"id": "-1000025375",
+		"key": "politics_upkeep_unarmed",
+		"en|ch|tc|kr": "非武装：玄鉄不足"
+	},
+	{
+		"id": "-1000025381",
+		"key": "siege_leave",
+		"en|ch|tc|kr": "休暇を取る"
+	},
+	{
+		"id": "-1000025376",
+		"key": "siege_ask_war",
+		"en|ch|tc|kr": "{1}の軍勢が{0}を包囲し、城門前で激戦が続いている（決着まで{2}か月）。どちらに付く？"
+	},
+	{
+		"id": "-1000025377",
+		"key": "siege_ask_wave",
+		"en|ch|tc|kr": "妖獣の群れが{0}を包囲している。城壁はまだ持ちこたえている（決着まで{2}か月）。助けるか？"
+	},
+	{
+		"id": "-1000025378",
+		"key": "siege_ask_sect",
+		"en|ch|tc|kr": "{1}が宗門{0}を包囲し、臣従させようとしている（決着まで{2}か月）。どちらに付く？"
+	},
+	{
+		"id": "-1000025379",
+		"key": "siege_help_def",
+		"en|ch|tc|kr": "{0}を守る"
+	},
+	{
+		"id": "-1000025380",
+		"key": "siege_help_atk",
+		"en|ch|tc|kr": "{0}と共に戦う"
+	},
+	{
+		"id": "-1000025382",
+		"key": "siege_sect_saved",
+		"en|ch|tc|kr": "包囲を打ち破った：{0}は{1}に屈しなかった。"
+	},
+	{
+		"id": "-1000025383",
+		"key": "siege_sect_fell",
+		"en|ch|tc|kr": "包囲は成った：{0}は{1}の属国となった。"
+	},
+	{
+		"id": "-1000025384",
+		"key": "log_siege_start",
+		"en|ch|tc|kr": "{1}が{0}を包囲した。"
+	},
+	{
+		"id": "-1000025385",
+		"key": "log_siege_wave",
+		"en|ch|tc|kr": "妖獣が{0}を包囲した。"
+	},
+	{
+		"id": "-1000025386",
+		"key": "log_siege_sect_held",
+		"en|ch|tc|kr": "{0}は{1}の包囲に耐え抜いた。"
+	},
+	{
+		"id": "-1000025390",
+		"key": "politics_coup_strike",
+		"en|ch|tc|kr": "先に仕掛ける"
+	},
+	{
+		"id": "-1000025396",
+		"key": "politics_coup_out",
+		"en|ch|tc|kr": "関わらない"
+	},
+	{
+		"id": "-1000025406",
+		"key": "politics_embezzle_quiet",
+		"en|ch|tc|kr": "黙る"
+	},
+	{
+		"id": "-1000025387",
+		"key": "politics_election",
+		"en|ch|tc|kr": "{0}の城主が後継者なく死去した。議会は{1}を選んだ。投票："
+	},
+	{
+		"id": "-1000025388",
+		"key": "log_politics_elected",
+		"en|ch|tc|kr": "{0}の議会が{1}を城主に選んだ。"
+	},
+	{
+		"id": "-1000025389",
+		"key": "politics_coup_master",
+		"en|ch|tc|kr": "護衛の{1}が{0}を奪おうと謀っている。忠実な従者が、彼らが動く前に密書を届けてくれた。"
+	},
+	{
+		"id": "-1000025391",
+		"key": "politics_coup_bribe",
+		"en|ch|tc|kr": "金で買収する（予算から{0:#,##0}）"
+	},
+	{
+		"id": "-1000025392",
+		"key": "log_politics_coup_bribed",
+		"en|ch|tc|kr": "{0}の謀反人を買収した。"
+	},
+	{
+		"id": "-1000025393",
+		"key": "politics_coup_ask",
+		"en|ch|tc|kr": "{1}が{0}の城主{2}に対して謀反を企て、あなたを仲間に誘っている。"
+	},
+	{
+		"id": "-1000025394",
+		"key": "politics_coup_join",
+		"en|ch|tc|kr": "謀反に加わる"
+	},
+	{
+		"id": "-1000025395",
+		"key": "politics_coup_warn",
+		"en|ch|tc|kr": "城主に知らせる"
+	},
+	{
+		"id": "-1000025397",
+		"key": "log_politics_coup_expelled",
+		"en|ch|tc|kr": "{0}の政変は失敗した。あなたは謀反人と共に議会を追放された。"
+	},
+	{
+		"id": "-1000025398",
+		"key": "log_politics_coup_won",
+		"en|ch|tc|kr": "{0}で政変：{1}が{2}の座を奪った。"
+	},
+	{
+		"id": "-1000025399",
+		"key": "log_politics_coup_failed",
+		"en|ch|tc|kr": "{0}の政変は失敗した：{1}は議会を追放された。"
+	},
+	{
+		"id": "-1000025400",
+		"key": "log_politics_coup_warned",
+		"en|ch|tc|kr": "{0}の陰謀を{1}に知らせた。謀反人は追放された。"
+	},
+	{
+		"id": "-1000025401",
+		"key": "log_politics_coup_crushed",
+		"en|ch|tc|kr": "{0}の謀反人を鎮圧し、追放した。"
+	},
+	{
+		"id": "-1000025402",
+		"key": "log_politics_coup_lost",
+		"en|ch|tc|kr": "{0}の謀反人が勝った：{1}があなたの座を奪った。"
+	},
+	{
+		"id": "-1000025403",
+		"key": "politics_embezzle",
+		"en|ch|tc|kr": "{0}の帳簿が合わない。{1}が府庫を横領していた（{2:#,##0}不足）。"
+	},
+	{
+		"id": "-1000025404",
+		"key": "politics_embezzle_accuse",
+		"en|ch|tc|kr": "議会で告発する"
+	},
+	{
+		"id": "-1000025405",
+		"key": "politics_embezzle_share",
+		"en|ch|tc|kr": "口止めに分け前をもらう（{0:#,##0}）"
+	},
+	{
+		"id": "-1000025407",
+		"key": "merit_src_embezzle",
+		"en|ch|tc|kr": "横領の隠蔽"
+	},
+	{
+		"id": "-1000025408",
+		"key": "log_politics_embezzle_share",
+		"en|ch|tc|kr": "{0}の横領を黙る代わりに{1}から{2:#,##0}を受け取った。"
+	},
+	{
+		"id": "-1000025409",
+		"key": "log_politics_embezzle_caught",
+		"en|ch|tc|kr": "{1}は{0}で横領が発覚し、追放された。"
+	},
+	{
+		"id": "-1000025410",
+		"key": "politics_trial",
+		"en|ch|tc|kr": "{0}の議会による{1}の裁判："
+	},
+	{
+		"id": "-1000025411",
+		"key": "log_politics_trial_won",
+		"en|ch|tc|kr": "{1}は{0}で有罪となり、{2:#,##0}が府庫に戻った。"
+	},
+	{
+		"id": "-1000025412",
+		"key": "log_politics_trial_failed",
+		"en|ch|tc|kr": "{0}の議会は{1}を無罪とした。告発したことを忘れないだろう。"
+	},
+	{
+		"id": "-1000025413",
+		"key": "log_politics_refugees",
+		"en|ch|tc|kr": "{2}に敗れた{0}から凡人{1:#,##0}人が逃げ出した。"
+	},
+	{
+		"id": "-1000025414",
+		"key": "politics_exile_back",
+		"en|ch|tc|kr": "あなたが{0}から追放した旧城主{1}が、刺客{2}人を連れて座を取り戻しに戻ってきた。"
+	},
+	{
+		"id": "-1000025415",
+		"key": "politics_exile_fight",
+		"en|ch|tc|kr": "迎え撃つ"
+	},
+	{
+		"id": "-1000025416",
+		"key": "log_politics_exile_beaten",
+		"en|ch|tc|kr": "{0}の旧城主{1}を完全に退けた。"
+	},
+	{
+		"id": "-1000025417",
+		"key": "log_politics_exile_won",
+		"en|ch|tc|kr": "{1}が{0}を取り戻した。あなたは座を失った。"
+	},
+	{
+		"id": "-1000025418",
+		"key": "politics_assassin",
+		"en|ch|tc|kr": "{0}が放った刺客が闇から襲いかかる：{1}！"
+	},
+	{
+		"id": "-1000025419",
+		"key": "politics_assassin_fight",
+		"en|ch|tc|kr": "反撃する"
+	},
+	{
+		"id": "-1000025420",
+		"key": "log_politics_assassin_beaten",
+		"en|ch|tc|kr": "{0}の刺客を討ち取るか追い払った。"
+	},
+	{
+		"id": "-1000025421",
+		"key": "log_politics_assassin_lost",
+		"en|ch|tc|kr": "{0}の刺客はあなたを傷つけて逃げた。"
+	},
+	{
+		"id": "-1000025446",
+		"key": "politics_marriage_refuse",
+		"en|ch|tc|kr": "断る"
+	},
+	{
+		"id": "-1000025422",
+		"key": "politics_task_herbs",
+		"en|ch|tc|kr": "薬谷（{0}, {1}）で霊草を採り、{2}へ届ける"
+	},
+	{
+		"id": "-1000025423",
+		"key": "politics_task_herbs_back",
+		"en|ch|tc|kr": "霊草を{2}へ持ち帰る"
+	},
+	{
+		"id": "-1000025424",
+		"key": "politics_herbs_gathered",
+		"en|ch|tc|kr": "霊草を採った。疫病に備えて{0}へ持ち帰ろう。"
+	},
+	{
+		"id": "-1000025425",
+		"key": "politics_err_spy_there",
+		"en|ch|tc|kr": "この町にはすでに密偵がいる。"
+	},
+	{
+		"id": "-1000025426",
+		"key": "politics_err_no_spy",
+		"en|ch|tc|kr": "この町にあなたを十分信頼する護衛がいない（好感{1}必要）。"
+	},
+	{
+		"id": "-1000025427",
+		"key": "politics_err_money",
+		"en|ch|tc|kr": "霊石{0:#,##0}が必要だ。"
+	},
+	{
+		"id": "-1000025428",
+		"key": "politics_spy_button",
+		"en|ch|tc|kr": "密偵を潜ませる"
+	},
+	{
+		"id": "-1000025429",
+		"key": "politics_intel_button",
+		"en|ch|tc|kr": "情報"
+	},
+	{
+		"id": "-1000025432",
+		"key": "politics_intel_title",
+		"en|ch|tc|kr": "情報"
+	},
+	{
+		"id": "-1000025430",
+		"key": "politics_spy_confirm",
+		"en|ch|tc|kr": "{0}に霊石{1:#,##0}を払い、議会の動きを知らせてもらうか？密偵は毎年{2}%で発覚する。"
+	},
+	{
+		"id": "-1000025431",
+		"key": "politics_spy_planted",
+		"en|ch|tc|kr": "{0}が議会の動きを知らせてくれる。"
+	},
+	{
+		"id": "-1000025433",
+		"key": "politics_intel_head",
+		"en|ch|tc|kr": "{1}が伝える{0}の様子："
+	},
+	{
+		"id": "-1000025434",
+		"key": "politics_intel_master",
+		"en|ch|tc|kr": "城主：{0}（あなたへの好感{1}）- 予算{2:#,##0} - 安定{3}"
+	},
+	{
+		"id": "-1000025435",
+		"key": "politics_intel_stocks",
+		"en|ch|tc|kr": "在庫：{0}"
+	},
+	{
+		"id": "-1000025436",
+		"key": "politics_intel_policies",
+		"en|ch|tc|kr": "政策：{0}"
+	},
+	{
+		"id": "-1000025437",
+		"key": "politics_intel_vassals",
+		"en|ch|tc|kr": "属国：{0} - 宗主：{1}"
+	},
+	{
+		"id": "-1000025438",
+		"key": "politics_intel_plot",
+		"en|ch|tc|kr": "城主に対する陰謀が進んでいる：{0}。"
+	},
+	{
+		"id": "-1000025439",
+		"key": "politics_intel_calm",
+		"en|ch|tc|kr": "議会は平穏だ。"
+	},
+	{
+		"id": "-1000025440",
+		"key": "log_politics_spy",
+		"en|ch|tc|kr": "{1}があなたのために{0}を探っている。"
+	},
+	{
+		"id": "-1000025441",
+		"key": "log_politics_spy_warned",
+		"en|ch|tc|kr": "密偵{0}が{1}による{2}への攻撃を知らせた。"
+	},
+	{
+		"id": "-1000025442",
+		"key": "log_politics_spy_caught",
+		"en|ch|tc|kr": "密偵{0}が{1}で発覚した。城主は忘れないだろう。"
+	},
+	{
+		"id": "-1000025443",
+		"key": "log_politics_marriage",
+		"en|ch|tc|kr": "{1}の{0}と{3}の{2}が結婚し、二つの町が結ばれた。"
+	},
+	{
+		"id": "-1000025444",
+		"key": "politics_marriage_ask",
+		"en|ch|tc|kr": "{1}の城主{0}が{2}のためにあなたの子{3}に縁談を申し込んできた。町を結ぶ婚姻だ。"
+	},
+	{
+		"id": "-1000025445",
+		"key": "politics_marriage_accept",
+		"en|ch|tc|kr": "縁談を受ける"
+	},
+	{
+		"id": "-1000025447",
+		"key": "log_politics_marriage_refused",
+		"en|ch|tc|kr": "{1}の{0}からの縁談を断った。"
+	},
+	{
+		"id": "-1000025448",
+		"key": "politics_tournament",
+		"en|ch|tc|kr": "{0}の祭りで武術大会が開かれる。倒すべき王者は{1}（賞金 霊石{2:#,##0}）。"
+	},
+	{
+		"id": "-1000025449",
+		"key": "politics_tournament_enter",
+		"en|ch|tc|kr": "大会に出る"
+	},
+	{
+		"id": "-1000025450",
+		"key": "politics_tournament_watch",
+		"en|ch|tc|kr": "見物だけする"
+	},
+	{
+		"id": "-1000025451",
+		"key": "log_politics_tournament_won",
+		"en|ch|tc|kr": "{0}の武術大会で優勝した（霊石{1:#,##0}）。"
+	},
+	{
+		"id": "-1000025452",
+		"key": "log_politics_tournament_lost",
+		"en|ch|tc|kr": "{0}の武術大会で敗れた。"
+	},
+	{
+		"id": "-1000025453",
+		"key": "politics_err_no_conflicts",
+		"en|ch|tc|kr": "この地域には町が一つしかないため、町同士の争いはありません。"
+	},
+	{
+		"id": "-1000025454",
+		"key": "log_clan_goods",
+		"en|ch|tc|kr": "家族の納物：{0}が屋敷の産物を{1}に納めた（{2}）。"
+	},
+	{
+		"id": "-1000025466",
+		"key": "politics_forger_leave",
+		"en|ch|tc|kr": "今はやめておく"
+	},
+	{
+		"id": "-1000025491",
+		"key": "politics_supervisor_refuse",
+		"en|ch|tc|kr": "断る"
+	},
+	{
+		"id": "-1000025455",
+		"key": "politics_frame",
+		"en|ch|tc|kr": "{0}：議事堂で{1}が評議会の前であなたを府庫の窃盗で告発した。手には偽造の帳簿。町はあなたに懸賞をかけ、評議会は{2}か月後にあなたを裁く。\n評判の悪い男が({3}, {4})に潜んでいるのが見られた：偽造者か？"
+	},
+	{
+		"id": "-1000025456",
+		"key": "politics_frame_ok",
+		"en|ch|tc|kr": "汚名をそそいでみせる"
+	},
+	{
+		"id": "-1000025457",
+		"key": "log_politics_framed",
+		"en|ch|tc|kr": "{0}：{1}が評議会であなたを窃盗で告発した（濡れ衣）。"
+	},
+	{
+		"id": "-1000025458",
+		"key": "log_politics_frame_bounty_dropped",
+		"en|ch|tc|kr": "{0}への懸賞は取り下げられた（{1:#,##0}が{2}に返された）。"
+	},
+	{
+		"id": "-1000025459",
+		"key": "politics_err_no_charge",
+		"en|ch|tc|kr": "ここにあなたへの告発はない。"
+	},
+	{
+		"id": "-1000025460",
+		"key": "politics_err_bribes",
+		"en|ch|tc|kr": "残る証人はもう買収できない（最大{0}人）。"
+	},
+	{
+		"id": "-1000025461",
+		"key": "merit_src_bribe",
+		"en|ch|tc|kr": "証人の買収"
+	},
+	{
+		"id": "-1000025462",
+		"key": "log_politics_bribed",
+		"en|ch|tc|kr": "{0}：証人を一人買収した（霊石{1:#,##0}）。証拠は残り{2}。"
+	},
+	{
+		"id": "-1000025463",
+		"key": "log_politics_confessed",
+		"en|ch|tc|kr": "{0}：あなたは罪を認めた（罰金{1:#,##0}、貢献の半分）。"
+	},
+	{
+		"id": "-1000025464",
+		"key": "politics_forger",
+		"en|ch|tc|kr": "{0}がここに潜んでいる。{1}であなたを陥れる帳簿を偽造した男だ。捕らえて白状させるか？"
+	},
+	{
+		"id": "-1000025465",
+		"key": "politics_forger_fight",
+		"en|ch|tc|kr": "捕らえる"
+	},
+	{
+		"id": "-1000025467",
+		"key": "log_politics_forger_caught",
+		"en|ch|tc|kr": "{0}：偽造者を捕らえ自白を得た。濡れ衣を命じたのは{1}だ（証拠）。"
+	},
+	{
+		"id": "-1000025468",
+		"key": "log_politics_forger_escaped",
+		"en|ch|tc|kr": "{0}：偽造者は逃げた。今は({1}, {2})に潜んでいる。"
+	},
+	{
+		"id": "-1000025469",
+		"key": "politics_trial_guilty",
+		"en|ch|tc|kr": "{0}の評議会はあなたを有罪とした（証拠{1}）：席と貢献を失い、懸賞は残る。\n{2}"
+	},
+	{
+		"id": "-1000025470",
+		"key": "politics_trial_acquitted",
+		"en|ch|tc|kr": "{0}の評議会はあなたを無罪とした（証拠{1}）：懸賞は取り下げられる。\n{2}"
+	},
+	{
+		"id": "-1000025471",
+		"key": "politics_ballot_guilty",
+		"en|ch|tc|kr": "{0}：有罪（{1}）"
+	},
+	{
+		"id": "-1000025472",
+		"key": "politics_ballot_innocent",
+		"en|ch|tc|kr": "{0}：無罪（{1}）"
+	},
+	{
+		"id": "-1000025473",
+		"key": "log_politics_frame_guilty",
+		"en|ch|tc|kr": "{0}：偽りの罪で有罪となり、評議会から追放された。"
+	},
+	{
+		"id": "-1000025474",
+		"key": "log_politics_frame_acquitted",
+		"en|ch|tc|kr": "{0}：偽りの罪について無罪となった。"
+	},
+	{
+		"id": "-1000025475",
+		"key": "log_politics_frame_exposed",
+		"en|ch|tc|kr": "{0}：濡れ衣は崩れた。黒幕は{1}だった（証拠）。"
+	},
+	{
+		"id": "-1000025476",
+		"key": "politics_bandits",
+		"en|ch|tc|kr": "{1}への道半ばで、盗賊が道をふさぐ：{0}。「荷を置いて失せろ。」"
+	},
+	{
+		"id": "-1000025477",
+		"key": "politics_bandits_fight",
+		"en|ch|tc|kr": "荷を守って戦う"
+	},
+	{
+		"id": "-1000025478",
+		"key": "politics_bandits_yield",
+		"en|ch|tc|kr": "荷を渡す"
+	},
+	{
+		"id": "-1000025479",
+		"key": "log_politics_cargo_lost",
+		"en|ch|tc|kr": "{0}：荷を盗賊に奪われた（{1}）。貢献-{2}。"
+	},
+	{
+		"id": "-1000025480",
+		"key": "log_politics_bandits_beaten",
+		"en|ch|tc|kr": "{0}への道の盗賊を撃退した：護送の報酬が増える。"
+	},
+	{
+		"id": "-1000025481",
+		"key": "politics_seize_outcasts",
+		"en|ch|tc|kr": "町の邪道の者たちがあなたと共に戦う：{0}。"
+	},
+	{
+		"id": "-1000025482",
+		"key": "politics_outcasts_seated",
+		"en|ch|tc|kr": "共に戦った邪道の者{0}人が、あなたの評議会に席を得る。"
+	},
+	{
+		"id": "-1000025483",
+		"key": "log_politics_outcasts_seated",
+		"en|ch|tc|kr": "{0}：共に戦った邪道の者{1}人が評議会に入った。"
+	},
+	{
+		"id": "-1000025484",
+		"key": "politics_alliance_submit",
+		"en|ch|tc|kr": "臣従：{0}の属国となる（貢納{1}%、監視あり）"
+	},
+	{
+		"id": "-1000025485",
+		"key": "politics_alliance_submitted",
+		"en|ch|tc|kr": "{0}は{1}に臣従する：収入の{2}%を納める属国となり、政策は監視される。同盟は退く――絆が続く限り。"
+	},
+	{
+		"id": "-1000025486",
+		"key": "log_politics_submitted_alliance",
+		"en|ch|tc|kr": "{0}は{1}に属国として臣従した。同盟は退いた。"
+	},
+	{
+		"id": "-1000025487",
+		"key": "politics_submit_broken",
+		"en|ch|tc|kr": "{0}と宗主の絆は断たれた：正道同盟が再び集う（約{1}か月）。"
+	},
+	{
+		"id": "-1000025488",
+		"key": "log_politics_submit_broken",
+		"en|ch|tc|kr": "{0}：もはや属国ではない――正道同盟が再び集う。"
+	},
+	{
+		"id": "-1000025489",
+		"key": "politics_supervisor",
+		"en|ch|tc|kr": "{0}の使者：「{1}の主の所業はますます黒くなる。我が城主は罰金{2:#,##0}を求める――さもなくば我らの絆は終わりだ。」"
+	},
+	{
+		"id": "-1000025490",
+		"key": "politics_supervisor_pay",
+		"en|ch|tc|kr": "罰金を払う"
+	},
+	{
+		"id": "-1000025492",
+		"key": "log_politics_supervisor_paid",
+		"en|ch|tc|kr": "{0}：宗主に罰金{1:#,##0}を払った。"
+	},
+	{
+		"id": "-1000025493",
+		"key": "log_politics_supervisor_refused",
+		"en|ch|tc|kr": "{0}は{1}の罰金を拒んだ：絆は断たれた。"
+	},
+	{
+		"id": "-1000025494",
+		"key": "politics_cause_none",
+		"en|ch|tc|kr": "正当な理由なし"
+	},
+	{
+		"id": "-1000025495",
+		"key": "politics_cause_hatred",
+		"en|ch|tc|kr": "両城主の深い恨み"
+	},
+	{
+		"id": "-1000025496",
+		"key": "politics_cause_spot",
+		"en|ch|tc|kr": "その鉱脈か薬谷が我らの勢力圏にある"
+	},
+	{
+		"id": "-1000025497",
+		"key": "politics_cause_rebel",
+		"en|ch|tc|kr": "かつて我らに背いた"
+	},
+	{
+		"id": "-1000025498",
+		"key": "politics_cause_grudge",
+		"en|ch|tc|kr": "かつて我らを攻めた"
+	},
+	{
+		"id": "-1000025499",
+		"key": "politics_cause_usurper",
+		"en|ch|tc|kr": "その城主は力ずくで町を奪った"
+	},
+	{
+		"id": "-1000025500",
+		"key": "politics_cause_line",
+		"en|ch|tc|kr": "正当な理由：{0}。"
+	},
+	{
+		"id": "-1000025501",
+		"key": "politics_cause_none_warn",
+		"en|ch|tc|kr": "正当な理由なし：この地域の城主たちがあなたの城主を憎み（+{0}）、町の安定度-{1}。"
+	},
+	{
+		"id": "-1000025502",
+		"key": "log_politics_no_cause",
+		"en|ch|tc|kr": "{0}は正当な理由なく{1}を攻めた：地域が怒っている。"
+	},
+	{
+		"id": "-1000025503",
+		"key": "politics_torn",
+		"en|ch|tc|kr": "あなたが評議会に座る{1}が、あなたの宗門{0}を包囲している。双方があなたを呼ぶ。"
+	},
+	{
+		"id": "-1000025504",
+		"key": "politics_torn_sect",
+		"en|ch|tc|kr": "{0}の側に立つ（評議会を去る）"
+	},
+	{
+		"id": "-1000025505",
+		"key": "politics_torn_town",
+		"en|ch|tc|kr": "{0}の側に立つ（宗門を去る）"
+	},
+	{
+		"id": "-1000025506",
+		"key": "politics_torn_neither",
+		"en|ch|tc|kr": "どちらにもつかない"
+	},
+	{
+		"id": "-1000025507",
+		"key": "log_politics_torn_sect",
+		"en|ch|tc|kr": "あなたは{1}に対し{0}の側に立った：その評議会を去った。"
+	},
+	{
+		"id": "-1000025508",
+		"key": "log_politics_torn_town",
+		"en|ch|tc|kr": "あなたは{0}に対し{1}の側に立った：宗門を去った。"
+	},
+	{
+		"id": "-1000025509",
+		"key": "log_politics_torn_neither",
+		"en|ch|tc|kr": "あなたは{0}と{1}のどちらにもつかなかった：双方の評価が下がった。"
+	},
+	{
+		"id": "-1000025510",
+		"key": "log_politics_sect_pills",
+		"en|ch|tc|kr": "属国の宗門{0}が丹薬を送ってきた：{1}。"
+	},
+	{
+		"id": "-1000025511",
+		"key": "politics_charge_line",
+		"en|ch|tc|kr": "{0}による告発：証拠{1}/100、{2}か月後に裁判"
+	},
+	{
+		"id": "-1000025512",
+		"key": "politics_charge_forger",
+		"en|ch|tc|kr": "偽造者は({0}, {1})に潜む：捕らえて汚名をそそげ。"
+	},
+	{
+		"id": "-1000025513",
+		"key": "politics_charge_forger_caught",
+		"en|ch|tc|kr": "偽造者は捕らえた：その自白はあなたの手にある。"
+	},
+	{
+		"id": "-1000025514",
+		"key": "politics_bribe_confirm",
+		"en|ch|tc|kr": "霊石{0:#,##0}で証人を一人買収するか？証拠-{1}、因果-{2}。"
+	},
+	{
+		"id": "-1000025515",
+		"key": "politics_bribe_btn",
+		"en|ch|tc|kr": "証人を買収（{0}/{1}）"
+	},
+	{
+		"id": "-1000025516",
+		"key": "politics_confess_confirm",
+		"en|ch|tc|kr": "罪を認めるか？霊石の{0}%と貢献の{1}%を失う。席は守られ、懸賞は取り下げられる。"
+	},
+	{
+		"id": "-1000025517",
+		"key": "politics_confess_btn",
+		"en|ch|tc|kr": "罪を認める"
+	}
+]

@@ -833,7 +833,7 @@ namespace MOD_nE7UL2.Mod
             base.OnOpenUIEnd(e);
             if (!SMLocalConfigsEvent.Instance.Configs.NoMarketItem)
             {
-                if (e.uiType.uiName == UIType.TownMarket.uiName)
+                if (e.uiType.uiName == UIType.TownMarket.uiName && TownPoliticsEvent.FeatureOpen(e.ui.TryCast<UITownMarket>()?.town ?? TownPoliticsEvent.PlayerTown(), "real_market"))
                 {
                     var ui = new UICover<UITownMarket>(e.ui);
                     {

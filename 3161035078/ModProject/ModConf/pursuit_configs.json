@@ -22,7 +22,7 @@
 		"HuntDecay": 0.95,
 		"NpcPostRate": 20.0,
 		"NpcPersonalRate": 1.0,
-		"NpcPostHate": 200,
+		"NpcPostHate": 100,
 		"ClearNameRate": 1.5,
 		"DepositRate": 0.3,
 		"FeeRate": 0.05,
@@ -38,7 +38,10 @@
 		"RichFactor": 20,
 		"MaxRealmGap": 6,
 		"MinMonths": 3,
-		"FeeMonthRate": 0.01
+		"FeeMonthRate": 0.01,
+		"PublicPostRate": 15.0,
+		"PublicBoardMin": 2,
+		"PublicRange": 30
 	},
 	"TownLaw": {
 		"Enabled": true,

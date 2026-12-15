@@ -87,6 +87,9 @@ namespace MOD_nE7UL2.Mod
                 ApplyTortoise(e, m);
                 return;
             }
+            // a devil demon of the other side (the imps' duel of the mythical gourd quest: the ugly sage's imp): the game's
+            // own stats (it took the player's as a pet of the player before: no win possible)
+            if (IsForeignPotmon(e)) return;
             var kind = LegacySummons ? SummonRules.SummonKind.None : KindOf(e);
             RecordSummon(e, kind);
             if (kind == SummonRules.SummonKind.Doc) return;

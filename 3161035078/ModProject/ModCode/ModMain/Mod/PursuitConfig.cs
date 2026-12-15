@@ -38,7 +38,7 @@ namespace MOD_nE7UL2.Mod
             public double NpcPostRate { get; set; } = 20;
             public double NpcPersonalRate { get; set; } = 1;
             /// <summary>Intimacy at or under -NpcPostHate: the NPC posts on that unit.</summary>
-            public int NpcPostHate { get; set; } = 200;
+            public int NpcPostHate { get; set; } = 100;
             /// <summary>The player clears its name by paying ClearNameRate x the reward.</summary>
             public double ClearNameRate { get; set; } = 1.5;
             /// <summary>A personal bounty: DepositRate of the reward held for the hunter, FeeRate to the town (kept); the rest owed after the kill.</summary>
@@ -67,6 +67,12 @@ namespace MOD_nE7UL2.Mod
             /// FeeRate + FeeMonthRate a month of the reward (a town's bounty: the fee leaves the budget).</summary>
             public int MinMonths { get; set; } = 3;
             public double FeeMonthRate { get; set; } = 0.01;
+            /// <summary>6.6.4: the public notices: a town with an NPC master and fewer than PublicBoardMin bounties on its board
+            /// posts, with PublicPostRate % a month, from its budget on the most infamous evil cultivator within PublicRange
+            /// cells (no hatred needed: the boards were empty in a young world).</summary>
+            public double PublicPostRate { get; set; } = 15;
+            public int PublicBoardMin { get; set; } = 2;
+            public int PublicRange { get; set; } = 30;
         }
 
         public class _TownLaw
@@ -132,6 +138,9 @@ namespace MOD_nE7UL2.Mod
             Wanted.HuntDecay = Unit(Wanted.HuntDecay);
             Wanted.NpcPostRate = Pct(Wanted.NpcPostRate);
             Wanted.NpcPersonalRate = Pct(Wanted.NpcPersonalRate);
+            Wanted.PublicPostRate = Pct(Wanted.PublicPostRate);
+            Wanted.PublicBoardMin = Math.Max(0, Wanted.PublicBoardMin);
+            Wanted.PublicRange = Math.Max(0, Wanted.PublicRange);
             Wanted.DepositRate = Unit(Wanted.DepositRate);
             Wanted.FeeRate = Unit(Wanted.FeeRate);
             Wanted.RefuseBad = Unit(Wanted.RefuseBad);

@@ -208,7 +208,8 @@ namespace MOD_nE7UL2.Mod
                         // the massacre of a town (MeritEvent) has its own defenders and guards: no town guard / sect member
                         // joins at random (a guardian of the town friendly to the player joined on his side and killed the
                         // town master: TG-82)
-                        var massacre = MeritEvent.IsMassacreBattle;
+                        // (the same for a usurpation and the righteous alliance's attack: TownPoliticsEvent)
+                        var massacre = MeritEvent.IsMassacreBattle || TownPoliticsEvent.IsSeizeBattle;
 
                         //sect member join battle (a battle fought on the sect: ModBattleEvent.School is the building at the
                         //player's position; was also gated by IsArena(), which IsJoinableBattle() excludes: never joined)

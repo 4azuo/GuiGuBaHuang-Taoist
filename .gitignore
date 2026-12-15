@@ -141,3 +141,7 @@ logs/unittests/
 
 # Setup scripts of ModLib downloaded by scripts/setup/install.ps1 before the clone
 scripts/setup/modlib-setup/
+
+# the signature of a local build (sign-mod.ps1 / copy-to-steam): made on each machine, not committed
+3161035078/debug*/*/ModSignature.json
+3161035078/debug*/*/ModSignature.sig

@@ -102,7 +102,8 @@ namespace MOD_nE7UL2.Mod
                 var built = e.Plots.Count(x => x.Level > 0 || x.OwnerId != null);
                 ui.AddText(ui.MidCol, row++, StyleName(e) + " · " + string.Format(GameTool.LS("estate_population"), e.Population, Target(town, e), e.LastMortalTax, built, e.Plots.Count)).Format(null, 14);
                 var mine = HouseOf(town, Player);
-                ui.AddText(ui.MidCol, row++, mine == null
+                if (IsMoving(town)) MoveBanner(ui, town, row++);
+                else ui.AddText(ui.MidCol, row++, mine == null
                     ? GameTool.LS("estate_hint")
                     : string.Format(GameTool.LS("estate_mine"), HouseName(mine.Level), DistrictName(mine.District), HouseTax(town, mine))).Format(mine == null ? Color.black : new Color(0.55f, 0.35f, 0f), 14);
                 // the cultivator clans of the town (ClanEvent): top left corner
@@ -115,15 +116,18 @@ namespace MOD_nE7UL2.Mod
                     var wx = ui.Columns[ui.LastCol] - 170f;
                     var wy = ui.Rows[ui.FirstRow + 1];
                     var defense = WallDefensePercent(e.WallLevel);
-                    if (MapBuildPropertyEvent.IsTownMaster(town, Player) && e.WallLevel < Conf.Map.WallMax)
+                    if (MapBuildPropertyEvent.IsTownMaster(town, Player) && e.WallLevel < WallMax(town))
                     {
                         var cost = WallCost(town, e);
+                        var granite = TownPoliticsEvent.WallGraniteOf(town, e.WallLevel + 1);
+                        var graniteLine = granite <= 0 ? "" : "\n" + string.Format(GameTool.LS("politics_wall_granite"), granite, TownPoliticsEvent.StockOf(town, MOD_nE7UL2.Helper.PoliticsRules.Res.Granite));
                         ui.AddButton(wx, wy, () => InfoDialog.Msg(PalaceName(e.PalaceLevel), string.Format(GameTool.LS("estate_wall_confirm"), e.WallLevel + 1, cost,
-                                MapBuildPropertyEvent.GetBuildProperty(town), WallDefensePercent(e.WallLevel + 1)), MsgBoxButtonEnum.YesNo, () =>
+                                MapBuildPropertyEvent.GetBuildProperty(town), WallDefensePercent(e.WallLevel + 1)) + graniteLine, MsgBoxButtonEnum.YesNo, () =>
                             {
                                 var rs = UpgradeWall(town, Player);
                                 OpenPlots(town);
-                                if (rs != BuildResult.Ok) InfoDialog.Msg(PalaceName(e.PalaceLevel), string.Format(GameTool.LS("estate_palace_budget"), cost));
+                                if (rs == BuildResult.NoResource) InfoDialog.Msg(PalaceName(e.PalaceLevel), string.Format(GameTool.LS("politics_wall_no_granite"), granite, TownPoliticsEvent.StockOf(town, MOD_nE7UL2.Helper.PoliticsRules.Res.Granite)));
+                                else if (rs != BuildResult.Ok) InfoDialog.Msg(PalaceName(e.PalaceLevel), string.Format(GameTool.LS("estate_palace_budget"), cost));
                             }), string.Format(GameTool.LS("estate_wall_btn"), e.WallLevel, defense)).Size(330, 30);
                     }
                     else
@@ -152,7 +156,22 @@ namespace MOD_nE7UL2.Mod
                 {
                     var wall = ConfColor("Wall");
                     var th = 2f + e.WallLevel;
-                    bool Outside(int x, int y) => x < 0 || y < 0 || x >= cols || y >= rows || map[y][x] == WOODS;
+                    // the woods outside: those joined to the edge of the map (a grove among the houses is inside the wall)
+                    var outer = new HashSet<(int, int)>();
+                    var st = new Stack<(int x, int y)>();
+                    for (var y = 0; y < rows; y++)
+                        for (var x = 0; x < cols; x++)
+                            if ((x == 0 || y == 0 || x == cols - 1 || y == rows - 1) && map[y][x] == WOODS && outer.Add((x, y))) st.Push((x, y));
+                    while (st.Count > 0)
+                    {
+                        var v = st.Pop();
+                        foreach (var (dx, dy) in DIRS)
+                        {
+                            int nx = v.x + dx, ny = v.y + dy;
+                            if (nx >= 0 && ny >= 0 && nx < cols && ny < rows && map[ny][nx] == WOODS && outer.Add((nx, ny))) st.Push((nx, ny));
+                        }
+                    }
+                    bool Outside(int x, int y) => x < 0 || y < 0 || x >= cols || y >= rows || outer.Contains((x, y));
                     // every street cell but the main roads (their gates) is inside the wall, the alleys too
                     bool Inner(int x, int y) => !Outside(x, y) && map[y][x] != WATER && map[y][x] != BRIDGE && !IsMainRoad(map[y][x]);
                     for (var y = 0; y < rows; y++)
@@ -238,7 +257,7 @@ namespace MOD_nE7UL2.Mod
 
                 // plots: the ground of every plot (a click), the mortals' houses, then the owners' houses over all their plots
                 var me = Player.GetUnitId();
-                foreach (var p in e.Plots)
+                foreach (var p in e.Plots.Where(x => !IsPalacePlot(x)))
                 {
                     var plot = p;
                     var isMine = p.OwnerId != null && p.OwnerId == me;
@@ -268,14 +287,24 @@ namespace MOD_nE7UL2.Mod
                 }
 
                 // the palace of the town master (one picture over its cells)
-                var pc = Cells(map, PALACE);
+                var pc = PalaceCells(e);
                 if (pc.Count > 0)
                 {
                     float px = (pc.Min(v => v.x) + pc.Max(v => v.x)) / 2f, py = (pc.Min(v => v.y) + pc.Max(v => v.y)) / 2f;
                     float pw = (pc.Max(v => v.x) - pc.Min(v => v.x) + 1) * cw, ph = (pc.Max(v => v.y) - pc.Min(v => v.y) + 1) * ch;
+                    // its land by its level (6.6.4, EstateEvent.Palace.cs: 2 x 2 cells at level 1 .. 5 x 3 at 5)
                     var ground = Rect(ui, X(px), Y(py), pw - 3f, ph - 3f, ConfColor("Palace"));
                     Clickable(ground, () => ClickPalace(town));
-                    Picture(ui, PalaceSprite(e.PalaceLevel), X(px), Y(py) + 6f, pw - 6f, ph - 18f);
+                    // the palace stands on its land and rises above it: as wide as the land, up to 1.4 times its height
+                    // (a wide block of a high level no longer shrinks the picture to the height of 3 plots)
+                    var ps = PalaceSprite(e.PalaceLevel);
+                    var sp = ps == null ? null : SpriteHelper.GameSprite(ps[0], ps[1]);
+                    if (sp != null)
+                    {
+                        var k = Math.Min((pw - 4f) / sp.rect.width, (ph * 1.4f - 14f) / sp.rect.height);
+                        float iw = sp.rect.width * k, ih = sp.rect.height * k;
+                        Picture(ui, ps, X(px), Y(py) - ph / 2f + 14f + ih / 2f, iw, ih);
+                    }
                     Label(ui, X(px), Y(py) - ph / 2f + 9f, string.Format(GameTool.LS("estate_palace_label"), e.PalaceLevel), new Color(0.45f, 0.08f, 0.05f, 0.80f));
                 }
 
@@ -440,6 +469,12 @@ namespace MOD_nE7UL2.Mod
         public static void ClickPlot(MapBuildTown town, Plot p)
         {
             var title = string.Format(GameTool.LS("estate_title"), town.name);
+            // a house or the palace being moved: the click chooses its new place
+            if (IsMoving(town))
+            {
+                ClickMove(town, p);
+                return;
+            }
             if (p.Level <= 0 && p.OwnerId == null)
             {
                 if (HasHouse(town, Player))
@@ -488,17 +523,44 @@ namespace MOD_nE7UL2.Mod
             var master = MapBuildPropertyEvent.GetTownMaster(town);
             var bonus = (int)Math.Round(PopPerPalaceLevel * (e.PalaceLevel - 1) * 100);
             int Budget(int level) => (int)Math.Round(Conf.Population.PalaceYearlyBudget * (level - 1) * 100);
-            if (master != null && master.IsPlayer() && MapBuildPropertyEvent.IsTownMaster(town, master) && e.PalaceLevel < PALACE_MAX)
+            if (master != null && master.IsPlayer() && MapBuildPropertyEvent.IsTownMaster(town, master))
             {
-                var cost = PalaceCost(town, e);
-                InfoDialog.Msg(title, string.Format(GameTool.LS("estate_palace_confirm"), e.PalaceLevel, bonus, PalaceName(e.PalaceLevel + 1), cost,
-                        MapBuildPropertyEvent.GetBuildProperty(town), (int)Math.Round(PopPerPalaceLevel * e.PalaceLevel * 100), Budget(e.PalaceLevel), Budget(e.PalaceLevel + 1)),
-                    MsgBoxButtonEnum.YesNo, () =>
-                    {
-                        var rs = UpgradePalace(town, master);
-                        if (rs == BuildResult.Ok) { OpenPlots(town); InfoDialog.Msg(title, string.Format(GameTool.LS("estate_done"), PalaceName(e.PalaceLevel))); }
-                        else InfoDialog.Msg(title, string.Format(GameTool.LS("estate_palace_budget"), cost));
-                    });
+                // the master's window: what the palace gives, expanding it (town budget) and moving it (6.6.4)
+                var info = string.Format(GameTool.LS("estate_palace_info"), master.GetName(), e.PalaceLevel, bonus, Budget(e.PalaceLevel));
+                var buttons = new List<(string, Action)>();
+                if (e.PalaceLevel < PALACE_MAX && e.PalaceLevel >= PalaceMax(town))
+                    // the palace at the top the town's level allows: the town raised first (TownPoliticsEvent)
+                    info += "\n" + string.Format(GameTool.LS("estate_town_cap"), TownPoliticsEvent.LevelName(TownPoliticsEvent.LevelOf(town)), TownPoliticsEvent.LevelName(TownPoliticsEvent.LevelOf(town) + 1));
+                else if (e.PalaceLevel < PALACE_MAX)
+                {
+                    var cost = PalaceCost(town, e);
+                    // the land of the next level (6.6.4): its size, the mortals' houses it takes; none: no room (move it)
+                    var (fw, fh) = PalaceFootprint(e.PalaceLevel + 1);
+                    var land = PalaceGrowth(e, e.PalaceLevel + 1);
+                    if (land == null)
+                        info += "\n" + string.Format(GameTool.LS("estate_palace_noroom"), PalaceName(e.PalaceLevel + 1), fw, fh) + "\n" + GameTool.LS("estate_move_advice");
+                    else
+                        buttons.Add((string.Format(GameTool.LS("estate_palace_expand"), PalaceName(e.PalaceLevel + 1), cost), () =>
+                            InfoDialog.Msg(title, string.Format(GameTool.LS("estate_palace_confirm"), e.PalaceLevel, bonus, PalaceName(e.PalaceLevel + 1), cost,
+                                    MapBuildPropertyEvent.GetBuildProperty(town), (int)Math.Round(PopPerPalaceLevel * e.PalaceLevel * 100), Budget(e.PalaceLevel), Budget(e.PalaceLevel + 1))
+                                    + "\n" + string.Format(GameTool.LS("estate_palace_land"), fw, fh, land.Count, land.Count(x => x.Level > 0)),
+                                MsgBoxButtonEnum.YesNo, () =>
+                                {
+                                    var rs = UpgradePalace(town, master);
+                                    if (rs == BuildResult.Ok) { OpenPlots(town); InfoDialog.Msg(title, string.Format(GameTool.LS("estate_done"), PalaceName(e.PalaceLevel))); }
+                                    else if (rs == BuildResult.NoRoom) InfoDialog.Msg(title, string.Format(GameTool.LS("estate_palace_noroom"), PalaceName(e.PalaceLevel + 1), fw, fh));
+                                    else InfoDialog.Msg(title, string.Format(GameTool.LS("estate_palace_budget"), cost));
+                                })));
+                }
+                buttons.Add((GameTool.LS("estate_move_palace"), () => StartMove(town, null)));
+                buttons.Add((GameTool.LS("dlg_close"), null));
+                var (pw0, ph0) = PalaceFootprint(e.PalaceLevel);
+                var rows = new List<InfoSheet.Row>
+                {
+                    new InfoSheet.Row(GameTool.LS("estate_row_palace_land"), string.Format(GameTool.LS("estate_val_palace_land"), pw0, ph0)),
+                    new InfoSheet.Row(GameTool.LS("estate_row_budget"), MapBuildPropertyEvent.GetBuildProperty(town).ToString("#,##0")),
+                };
+                InfoSheet.Show(title, town.name, PalaceSprite(e.PalaceLevel), rows, info, buttons.ToArray());
                 return;
             }
             InfoDialog.Msg(title, string.Format(GameTool.LS("estate_palace_info"), master?.GetName() ?? "-", e.PalaceLevel, bonus, Budget(e.PalaceLevel)));

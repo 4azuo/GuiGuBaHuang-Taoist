@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
   <PropertyGroup>
@@ -61,6 +61,8 @@
     <Compile Include="Helper\PregnancyRules.cs" />
     <Compile Include="Helper\MarriageRules.cs" />
     <Compile Include="Helper\HunterRules.cs" />
+    <Compile Include="Helper\PoliticsRules.cs" />
+    <Compile Include="Helper\SocialRules.cs" />
     <Compile Include="Helper\RaceBridge.cs" />
     <Compile Include="Helper\PriceRules.cs" />
     <Compile Include="Helper\FateScreenLayout.cs" />
@@ -97,6 +99,7 @@
     <Compile Include="Mod\CustomRefineEvent.cs" />
     <Compile Include="Mod\HirePeopleEvent.cs" />
     <Compile Include="Mod\MapBuildBattleEvent.cs" />
+    <Compile Include="Mod\MapBuildBattleEvent.Siege.cs" />
     <Compile Include="Mod\NpcAutoCraftArtifact.cs" />
     <Compile Include="Mod\QiCulEvent.cs" />
     <Compile Include="Mod\QiCulEvent.Transfer.cs" />
@@ -117,9 +120,25 @@
     <Compile Include="Mod\ClanElderEvent.cs" />
     <Compile Include="Mod\ClanElderEvent.Battle.cs" />
     <Compile Include="Mod\ClanElderEvent.Window.cs" />
+    <Compile Include="Mod\TownPoliticsEvent.cs" />
+    <Compile Include="Mod\TownPoliticsEvent.Tasks.cs" />
+    <Compile Include="Mod\TownPoliticsEvent.Succession.cs" />
+    <Compile Include="Mod\TownPoliticsEvent.Policy.cs" />
+    <Compile Include="Mod\TownPoliticsEvent.Usurp.cs" />
+    <Compile Include="Mod\TownPoliticsEvent.Resources.cs" />
+    <Compile Include="Mod\TownPoliticsEvent.Vassal.cs" />
+    <Compile Include="Mod\TownPoliticsEvent.Map.cs" />
+    <Compile Include="Mod\TownPoliticsEvent.Area.cs" />
+    <Compile Include="Mod\TownPoliticsEvent.Upkeep.cs" />
+    <Compile Include="Mod\TownPoliticsEvent.Intrigue.cs" />
+    <Compile Include="Mod\TownPoliticsEvent.Social.cs" />
+    <Compile Include="Mod\TownPoliticsEvent.Schemes.cs" />
+    <Compile Include="Mod\TownPoliticsEvent.Window.cs" />
     <Compile Include="Mod\EstateEvent.Config.cs" />
     <Compile Include="Mod\EstateEvent.Layout.cs" />
     <Compile Include="Mod\EstateEvent.Map.cs" />
+    <Compile Include="Mod\EstateEvent.Palace.cs" />
+    <Compile Include="Mod\EstateEvent.Move.cs" />
     <Compile Include="Mod\EstateEvent.Mortal.cs" />
     <Compile Include="Mod\EstateEvent.Rooms.cs" />
     <Compile Include="Mod\EstateEvent.Districts.cs" />
@@ -258,6 +277,20 @@
     <Compile Include="AutoTest\Scenarios\Town\TG104_WantedLocal.cs" />
     <Compile Include="AutoTest\Scenarios\Town\TG115_Hunters.cs" />
     <Compile Include="AutoTest\Scenarios\Town\TG116_HuntingParties.cs" />
+    <Compile Include="AutoTest\Scenarios\Town\TG117_TownPolitics.cs" />
+    <Compile Include="AutoTest\Scenarios\Town\TG118_Policies.cs" />
+    <Compile Include="AutoTest\Scenarios\Town\TG119_Usurpation.cs" />
+    <Compile Include="AutoTest\Scenarios\Town\TG120_TownLevels.cs" />
+    <Compile Include="AutoTest\Scenarios\Town\TG121_Vassals.cs" />
+    <Compile Include="AutoTest\Scenarios\Town\TG122_Territories.cs" />
+    <Compile Include="AutoTest\Scenarios\Town\TG123_AreaLeaders.cs" />
+    <Compile Include="AutoTest\Scenarios\Town\TG124_ResourceUpkeep.cs" />
+    <Compile Include="AutoTest\Scenarios\Town\TG125_Sieges.cs" />
+    <Compile Include="AutoTest\Scenarios\Town\TG126_Intrigue.cs" />
+    <Compile Include="AutoTest\Scenarios\Town\TG127_IntrigueMore.cs" />
+    <Compile Include="AutoTest\Scenarios\Town\TG128_PalaceLevels.cs" />
+    <Compile Include="AutoTest\Scenarios\Town\TG129_MoveEstate.cs" />
+    <Compile Include="AutoTest\Scenarios\Town\TG130_Schemes.cs" />
     <Compile Include="AutoTest\Scenarios\Town\TG105_IntelCommission.cs" />
     <Compile Include="AutoTest\Scenarios\UI\TG106_QuickPanel.cs" />
     <Compile Include="AutoTest\Scenarios\Battle\TB21_KarmaLeech.cs" />

@@ -33,7 +33,8 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
             return new Scenario { Id = "TG-108", Feature = "EstateEvent", Title = "House upgrade under construction: scaffolding, months of building", Overlay = false }
                 .Step("upgrade", c =>
                 {
-                    if (!TravelTo(c, FindTown(t => t.IsSmallTown()) ?? FindTown(t => true))) return;
+                    // a town whose level allows a mansion (6.6.4: houses up to the town level + 2; a city)
+                    if (!TravelTo(c, FindTown(t => EstateEvent.HouseMax(t) >= 4) ?? FindTown(t => true))) return;
                     town = BagTown(c);
                     var e = EstateEvent.Get(town);
                     c.Bag["estate"] = JsonConvert.SerializeObject(e);

@@ -1,6 +1,7 @@
-﻿using EBattleTypeData;
+using EBattleTypeData;
 using MOD_nE7UL2.Const;
 using MOD_nE7UL2.Enum;
+using MOD_nE7UL2.Helper;
 using ModLib.Attributes;
 using ModLib.Enum;
 using ModLib.Mod;
@@ -14,10 +15,11 @@ namespace MOD_nE7UL2.Mod
 {
     /// <summary>
     /// Town wars and monster waves on towns/sects. The player can help defend/attack, escape or ignore;
-    /// ignored battles are simulated by power comparison.
+    /// ignored battles are simulated by power comparison. Away from the player they are sieges of 1-2 months on the world
+    /// map first (MapBuildBattleEvent.Siege.cs): the player may come and step in.
     /// </summary>
     [Cache(ModConst.MAP_BUILD_BATTLE_EVENT)]
-    public class MapBuildBattleEvent : ModEvent
+    public partial class MapBuildBattleEvent : ModEvent
     {
         /// <summary>
         /// Battle kind.
@@ -142,13 +144,15 @@ namespace MOD_nE7UL2.Mod
         {
             base.OnMonthly();
             var curYear = GameHelper.GetGameYear();
+            // the sieges run out first (simulated)
+            SiegesMonth();
 
             foreach (var town in ModMain.Store.Towns)
             {
                 if (!LastYearEventHappen.ContainsKey(town.buildData.id))
                     LastYearEventHappen.Add(town.buildData.id, curYear);
 
-                if (CommonTool.Random(0.00f, 100.00f).IsBetween(0.00f, ModLib.Mod.ModMaster.ChanceOver(MONST_WAVE_RATE * (curYear - LastYearEventHappen[town.buildData.id]), ModLib.Mod.ModMaster.MonthsPassed)))
+                if (!InSiege(town) && CommonTool.Random(0.00f, 100.00f).IsBetween(0.00f, ModLib.Mod.ModMaster.ChanceOver(MONST_WAVE_RATE * (float)TownPoliticsEvent.WaveRate(town) * (curYear - LastYearEventHappen[town.buildData.id]), ModLib.Mod.ModMaster.MonthsPassed)))
                 {
                     DebugHelper.WriteLine($"{town.name}: monster wave");
                     LastYearEventHappen[town.buildData.id] = curYear;
@@ -161,7 +165,7 @@ namespace MOD_nE7UL2.Mod
                 if (!LastYearEventHappen.ContainsKey(school.buildData.id))
                     LastYearEventHappen.Add(school.buildData.id, curYear);
 
-                if (CommonTool.Random(0.00f, 100.00f).IsBetween(0.00f, ModLib.Mod.ModMaster.ChanceOver(MONST_WAVE_RATE * (curYear - LastYearEventHappen[school.buildData.id]), ModLib.Mod.ModMaster.MonthsPassed)))
+                if (!InSiege(school) && CommonTool.Random(0.00f, 100.00f).IsBetween(0.00f, ModLib.Mod.ModMaster.ChanceOver(MONST_WAVE_RATE * (float)TownPoliticsEvent.WaveRate(school) * (curYear - LastYearEventHappen[school.buildData.id]), ModLib.Mod.ModMaster.MonthsPassed)))
                 {
                     DebugHelper.WriteLine($"{school.name}: monster wave");
                     LastYearEventHappen[school.buildData.id] = curYear;
@@ -174,7 +178,7 @@ namespace MOD_nE7UL2.Mod
                 if (!LastYearEventHappen.ContainsKey(town.buildData.id))
                     LastYearEventHappen.Add(town.buildData.id, curYear);
 
-                if (CommonTool.Random(0.00f, 100.00f).IsBetween(0.00f, ModLib.Mod.ModMaster.ChanceOver(TOWN_WAR_RATE * (curYear - LastYearEventHappen[town.buildData.id]), ModLib.Mod.ModMaster.MonthsPassed)))
+                if (ConflictsAllowed(town, town) && !InSiege(town) && CommonTool.Random(0.00f, 100.00f).IsBetween(0.00f, ModLib.Mod.ModMaster.ChanceOver(TOWN_WAR_RATE * (float)TownPoliticsEvent.WarTargetRate(town) * (curYear - LastYearEventHappen[town.buildData.id]), ModLib.Mod.ModMaster.MonthsPassed)))
                 {
                     var master = MapBuildPropertyEvent.GetTownMaster(town);
                     if (master == null)
@@ -186,7 +190,7 @@ namespace MOD_nE7UL2.Mod
                         if (townAtkId == town.buildData.id)
                             return false;
                         townAtk = g.world.build.GetBuild<MapBuildTown>(townAtkId);
-                        if (townAtk == null)
+                        if (townAtk == null || InSiege(townAtk) || !ConflictsAllowed(town, townAtk))
                             return false;
                         var townAtkMaster = MapBuildPropertyEvent.GetTownMaster(townAtk);
                         if (townAtkMaster == null || townAtkMaster.IsPlayer())
@@ -200,7 +204,11 @@ namespace MOD_nE7UL2.Mod
                             ) &&
                             UnitPowerCalHelper.CalWUnitBattlePower(MapBuildPropertyEvent.GetTownGuardians(townAtk).Where(u => !u.isDie).ToList()) > 
                                 UnitPowerCalHelper.CalWUnitBattlePower(g.world.unit.GetUnitExact(town.GetOrigiPoint(), JOIN_RANGE, false, true).ToArray().Where(u => !u.isDie).ToList()) &&
-                            Math.Abs(townAtk.gridData.areaBaseID - town.gridData.areaBaseID) < 3;
+                            Math.Abs(townAtk.gridData.areaBaseID - town.gridData.areaBaseID) < 3 &&
+                            // a vassal starts no war, nor does an overlord attack its own vassal (TownPoliticsEvent)
+                            TownPoliticsEvent.CanAttack(townAtk, town) && !TownPoliticsEvent.TruceBetween(townAtk, town) &&
+                            // seldom without a just cause (6.6.4)
+                            TownPoliticsEvent.NpcWouldAttack(townAtk, town);
                     });
                     if (hasAttacker && townAtk != null)
                     {
@@ -292,6 +300,12 @@ namespace MOD_nE7UL2.Mod
             });
         }
 
+        /// <summary>Town conflicts between the two (6.6.4, PoliticsRules.TownConflicts): both in areas 2-8 - area 1 and 9+
+        /// hold a single town (no war, siege nor subjugation between towns and sects there; the sects of 9+ fight their
+        /// own wars as the game makes them).</summary>
+        public static bool ConflictsAllowed(MapBuildBase a, MapBuildBase b) =>
+            a != null && b != null && PoliticsRules.TownConflicts(a.gridData.areaBaseID) && PoliticsRules.TownConflicts(b.gridData.areaBaseID);
+
         /// <summary>
         /// Starts a war (drama for the player).
         /// </summary>
@@ -299,8 +313,10 @@ namespace MOD_nE7UL2.Mod
         {
             try
             {
-                if (townA_def == null || townB_atk == null)
+                if (townA_def == null || townB_atk == null || !ConflictsAllowed(townA_def, townB_atk))
                     return;
+                // the goal of the war (TownPoliticsEvent: an NPC attacker picks one by its nature)
+                TownPoliticsEvent.OnWarDeclared(townA_def, townB_atk);
                 if (JoinBattleFlg == GameHelper.GetGameTotalMonth() || TimeSkipEvent.Instance.IsProcessing)
                 {
                     //DebugHelper.WriteLine("1");
@@ -359,6 +375,11 @@ namespace MOD_nE7UL2.Mod
                             }
                         })
                     });
+                }
+                else
+                if (!MapBuildPropertyEvent.IsTownGuardian(townA_def, g.world.playerUnit) && StartSiege(SIEGE_WAR, townA_def, townB_atk))
+                {
+                    // away from the gates: a siege on the world map, the player may come (MapBuildBattleEvent.Siege.cs)
                 }
                 else
                 if (townA_def.gridData.areaBaseID == g.world.playerUnit.GetUnitPosAreaId() &&
@@ -493,6 +514,7 @@ namespace MOD_nE7UL2.Mod
                 //A win
                 DebugHelper.WriteLine($"Team A win!");
                 WinTeamSide = TeamSideEnum.TeamA;
+                TownPoliticsEvent.OnWar(townA_def, townB_atk);
                 //A damaged
                 if (ratioAB < 2)
                 {
@@ -520,6 +542,7 @@ namespace MOD_nE7UL2.Mod
                 //B win
                 DebugHelper.WriteLine($"Team B win!");
                 WinTeamSide = TeamSideEnum.TeamB;
+                TownPoliticsEvent.OnWar(townB_atk, townA_def);
                 //A damaged x2
                 if (SMLocalConfigsEvent.Instance.Configs.DestroyBuildingAfterTownWar)
                 {
@@ -621,6 +644,11 @@ namespace MOD_nE7UL2.Mod
                     });
                 }
                 else
+                if (StartSiege(SIEGE_WAVE, town, null))
+                {
+                    // away from the gates: a siege on the world map, the player may come (MapBuildBattleEvent.Siege.cs)
+                }
+                else
                 if (town.gridData.areaBaseID == g.world.playerUnit.GetUnitPosAreaId() &&
                     town.GetOrigiPoint().CalRange(g.world.playerUnit.GetUnitPos()) < 8)
                 {
@@ -706,6 +734,11 @@ namespace MOD_nE7UL2.Mod
                             }
                         })
                     });
+                }
+                else
+                if (StartSiege(SIEGE_WAVE, school, null))
+                {
+                    // away from the gates: a siege on the world map, the player may come (MapBuildBattleEvent.Siege.cs)
                 }
                 else
                 if (school.gridData.areaBaseID == g.world.playerUnit.GetUnitPosAreaId() &&
@@ -845,8 +878,9 @@ namespace MOD_nE7UL2.Mod
 
             var defCityR = townA_def.IsCity() ? 2 : 1;
             var atkCityR = townB_atk.IsCity() ? 2 : 1;
-            InitTeamInfo(TeamSideEnum.TeamA, 8 + (((TeamAWUnits.Count * defCityR) + (MapBuildPropertyEvent.GetBuildProperty(townA_def) / 1000000)) * 1.5).Parse<int>());
-            InitTeamInfo(TeamSideEnum.TeamB, 8 + (TeamBWUnits.Count * atkCityR) + (MapBuildPropertyEvent.GetBuildProperty(townB_atk) / 1000000).Parse<int>());
+            // the policies of the towns (TownPoliticsEvent: conscription, fortify) multiply their lives
+            InitTeamInfo(TeamSideEnum.TeamA, ((8 + (((TeamAWUnits.Count * defCityR) + (MapBuildPropertyEvent.GetBuildProperty(townA_def) / 1000000)) * 1.5)) * TownPoliticsEvent.LivesRate(townA_def, true)).Parse<int>());
+            InitTeamInfo(TeamSideEnum.TeamB, ((8 + (TeamBWUnits.Count * atkCityR) + (MapBuildPropertyEvent.GetBuildProperty(townB_atk) / 1000000)) * TownPoliticsEvent.LivesRate(townB_atk, false)).Parse<int>());
 
             DebugHelper.WriteLine($"{TeamAUnitCount} vs {TeamBUnitCount}");
         }
@@ -1045,6 +1079,18 @@ namespace MOD_nE7UL2.Mod
 
             if (ModBattleEvent.SceneBattle != null && (IsBattleTownWar() || IsBattleMonstWave()))
             {
+                // a guardian who defended its town: contribution, its Defend task done (TownPoliticsEvent)
+                if (PlayerSide == TeamSideEnum.TeamA)
+                {
+                    try { TownPoliticsEvent.OnDefended(BuildBaseA?.TryCast<MapBuildTown>(), WinTeamSide == TeamSideEnum.TeamA); }
+                    catch (Exception ex) { DebugHelper.WriteLine($"TownPoliticsEvent.OnDefended: {ex}"); }
+                }
+                // the stability of the towns of a war (TownPoliticsEvent)
+                if (IsBattleTownWar())
+                {
+                    if (WinTeamSide == TeamSideEnum.TeamA) TownPoliticsEvent.OnWar(BuildBaseA, BuildBaseB);
+                    else if (WinTeamSide == TeamSideEnum.TeamB) TownPoliticsEvent.OnWar(BuildBaseB, BuildBaseA);
+                }
                 if (WinTeamSide == TeamSideEnum.TeamA)
                 {
                     //A win
@@ -1385,13 +1431,20 @@ namespace MOD_nE7UL2.Mod
         }
 
         /// <summary>
-        /// Spawns reinforcements and checks the end condition.
+        /// Spawns reinforcements and checks the end condition; on the map, the sieges (pictures, the player stepping in).
         /// </summary>
         [ErrorIgnore]
-        [EventCondition(IsInGame = HandleEnum.Ignore, IsInBattle = HandleEnum.True)]
+        [EventCondition(IsInGame = HandleEnum.Ignore, IsInBattle = HandleEnum.Ignore)]
         public override void OnTimeUpdate1000ms()
         {
             base.OnTimeUpdate1000ms();
+            if (!GameHelper.IsInBattlle())
+            {
+                if (!GameHelper.IsInGame()) return;
+                try { UpdateSiegeMarkers(); } catch (Exception ex) { DebugHelper.WriteLine($"MapBuildBattleEvent.UpdateSiegeMarkers: {ex.Message}"); }
+                try { SiegeSecond(); } catch (Exception ex) { DebugHelper.WriteLine($"MapBuildBattleEvent.SiegeSecond: {ex.Message}"); }
+                return;
+            }
             if (BattleModifyEvent.IsShowCustomMonstCount && (IsBattleTownWar() || IsBattleMonstWave()))
             {
                 BattleModifyEvent.TextCustomMonstCount1.Set(TeamAUnitCount.ToString());

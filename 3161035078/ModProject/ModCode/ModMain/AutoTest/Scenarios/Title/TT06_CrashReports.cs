@@ -16,19 +16,20 @@ using static ModLib.AutoTest.TownTestHelper;
 namespace MOD_nE7UL2.AutoTest.Scenarios.Title
 {
     /// <summary>
-    /// TT-06 (CrashReportHelper + ModTitleEvent, ModLib): error reports to the BugSplat database of the mod of the error
-    /// (Taoist: ModConf/crash_reports.json), only with the player's consent for the current consent key.
-    /// A local stand-in of BugSplat (MockBugSplatServer, CrashReportHelper.ServerUrlOverride) records what the game
-    /// sends: nothing before the answer or after "No"; after "Yes" the 3 requests of the BugSplat protocol for Taoist
-    /// with Callstack.txt + log.txt (sanitized), and the same error only once. Evidence: screenshots (consent dialog,
-    /// captured requests, ModCreator window) and &lt;run folder&gt;\bugsplat\ (requests.json, uploaded zip,
-    /// Callstack.txt, log.txt, commit form).
-    /// Optional real upload: environment variable BUGSPLAT_TEST_DB (BugSplat database) when the game is started.
+    /// TT-06 (CrashReportHelper + ModTitleEvent, ModLib): error reports to the Endpoint of the mod of the error
+    /// (Taoist: ModConf/crash_reports.json, https://fpage.site/api/public/crash; no BugSplat since 6.6.4), only with
+    /// the player's consent for the current consent key. A local stand-in server (MockBugSplatServer, its endpoint path,
+    /// CrashReportHelper.EndpointOverride: the consent still names fpage.site) records what the game sends: nothing before the answer or after "No"; after "Yes" one
+    /// POST of the JSON report (BuildEndpointPayload: callstack, log sanitized, attributes), and the same error only
+    /// once. Evidence: screenshots (consent dialog, captured request, ModCreator window) and &lt;run folder&gt;\crash-reports\.
+    /// Optional real upload: environment variable CRASH_TEST_ENDPOINT (an https address) when the game is started.
     /// Everything changed (consent, consent key, anonymous id, mods sending reports, debug dialogs) is restored.
     /// </summary>
     public class TT06_CrashReports : IScenarioDefinition
     {
-        private const string MOCK_DB = "autotest-mock";
+        /// <summary>The path of the endpoint on the stand-in server (as fpage.site).</summary>
+        private const string ENDPOINT_PATH = MockBugSplatServer.ENDPOINT_PATH;
+        private const string REAL_ENDPOINT = "https://fpage.site/api/public/crash";
         private const string MOD_NAME = "Taoist (autotest)";
         private const string TaoistId = "nE7UL2";
         private const string ERROR_MSG = "AUTOTEST TT-06: error report test";
@@ -47,12 +48,16 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
         /// <summary>The consent window of ModLib (2.2.40: a window of its own, UITextInfoLong), null when closed.</summary>
         private static ModLib.Object.UICustom1 Window() => ModTitleEvent.ConsentWindow != null && g.ui.HasUI(UIType.TextInfoLong) ? ModTitleEvent.ConsentWindow : null;
 
-        private static string EvidenceDir => Path.Combine(AutoTestEvent.OutDir ?? Path.GetTempPath(), "bugsplat");
+        private static string EvidenceDir => Path.Combine(AutoTestEvent.OutDir ?? Path.GetTempPath(), "crash-reports");
+
+        /// <summary>The requests of the stand-in server to the endpoint.</summary>
+        private static List<MockBugSplatServer.Request> Posts(AutoTestContext c) =>
+            Mock(c)?.Requests.Where(r => r.Method == "POST" && r.Path == ENDPOINT_PATH).ToList() ?? new List<MockBugSplatServer.Request>();
 
         /// <summary>Builds the scenario and its steps.</summary>
         public Scenario Create()
         {
-            return new Scenario { Id = "TT-06", Feature = "CrashReportHelper (ModLib)", Title = "Error reports to BugSplat only with the player's consent", Scope = ScenarioScope.Title }
+            return new Scenario { Id = "TT-06", Feature = "CrashReportHelper (ModLib)", Title = "Error reports to the mod's endpoint only with the player's consent", Scope = ScenarioScope.Title }
                 .Step("setup", c =>
                 {
                     var title = ModTitleEvent.Instance;
@@ -61,18 +66,21 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
                     c.Bag["userId"] = title.CrashReportUserId;
                     c.Bag["mods"] = CrashReportHelper.Mods.ToList();
                     c.Bag["debugMode"] = DebugHelper.IsDebugMode;
+                    c.Bag["endpointOverride"] = CrashReportHelper.EndpointOverride;   // the runner's own (if any) is given back
                     CrashReportHelper.Mods.TryGetValue(TaoistId, out var real);
-                    c.Info($"Taoist {CrashReportHelper.CONF_FILE}: {(real == null ? "no database" : $"database set ({real.ModName}, {real.LogLines} log lines)")}; mods sending reports: {string.Join(", ", CrashReportHelper.Mods.Keys)}");
+                    c.Info($"Taoist {CrashReportHelper.CONF_FILE}: {(real == null ? "none" : $"endpoint {real.Endpoint}, database {real.Database ?? "-"} ({real.ModName}, {real.LogLines} log lines)")}; mods sending reports: {string.Join(", ", CrashReportHelper.Mods.Keys)}");
+                    c.AssertEqual(REAL_ENDPOINT, real?.Endpoint, "Taoist sends to fpage.site");
+                    c.Assert(real != null && string.IsNullOrEmpty(real.Database), "no BugSplat database any more");
                     // only Taoist sends, to the stand-in server
                     var mock = new MockBugSplatServer();
                     c.Bag["mock"] = mock;
                     CrashReportHelper.Mods.Clear();
-                    CrashReportHelper.Mods[TaoistId] = new CrashReportHelper.ModSettings { Database = MOCK_DB, ModName = MOD_NAME, LogLines = 100 };
-                    CrashReportHelper.ServerUrlOverride = mock.BaseUrl;
+                    CrashReportHelper.Mods[TaoistId] = new CrashReportHelper.ModSettings { Endpoint = REAL_ENDPOINT, ModName = MOD_NAME, LogLines = 100 };
+                    CrashReportHelper.EndpointOverride = mock.EndpointUrl;   // sent to the stand-in, never to fpage.site
                     CrashReportHelper.ResetSession();
                     DebugHelper.IsDebugMode = false;   // no exception dialog over the evidence
-                    c.Info($"stand-in BugSplat server: {mock.BaseUrl} (database '{MOCK_DB}')");
-                    c.Assert(CrashReportHelper.IsEnabled, "reports enabled when a mod has a database");
+                    c.Info($"stand-in server: {mock.EndpointUrl} (in place of {REAL_ENDPOINT})");
+                    c.Assert(CrashReportHelper.IsEnabled, "reports enabled when a mod has an endpoint");
 
                     // an answer given for an older consent text / other mods is not used: asked again
                     title.CrashReportConsent = CrashReportConsentEnum.Allowed;
@@ -97,7 +105,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
                 {
                     var text = ModTitleEvent.ConsentText ?? string.Empty;
                     c.Info($"dialog: {text}");
-                    c.Assert(text.Contains("BugSplat"), "the dialog names the service (BugSplat)");
+                    c.Assert(text.Contains("fpage.site"), "the dialog names where the reports go (fpage.site)");
                     c.Assert(text.Contains(GameTool.LS("libtxt999990009")), "the dialog says where to change the answer (ModCreator)");
                     c.Assert(text.Contains(MOD_NAME), $"the dialog lists the mods sending reports ({MOD_NAME})");
                 }, delayMs: 1000)
@@ -157,87 +165,76 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
                 .Step("requests", c =>
                 {
                     var mock = Mock(c);
-                    var reqs = mock.Requests;
+                    var posts = Posts(c);
                     mock.SaveEvidence(EvidenceDir);
                     c.Info($"evidence: {EvidenceDir}");
                     c.AssertEqual("sent", CrashReportHelper.LastResult, "result of the upload");
-                    c.Bag["count"] = reqs.Count;
-                    if (!c.Assert(reqs.Count >= 3, $"requests (upload url, zip, commit): {reqs.Count}")) return;
-                    if (reqs.Count > 3) c.Info($"{reqs.Count - 3} request(s) of a first try (retried): the last 3 are checked. First try: {CrashReportHelper.LastFirstTryError}");
-                    for (var i = 0; i < reqs.Count; i++)
-                        c.Info($"request {i + 1}: {reqs[i].Method} {reqs[i].Path} {reqs[i].Time} connection={(reqs[i].Headers.TryGetValue("connection", out var cn) ? cn : "-")} expect={(reqs[i].Headers.TryGetValue("expect", out var ex) ? ex : "-")} length={reqs[i].BodyLength}");
-                    reqs = reqs.Skip(reqs.Count - 3).ToList();
-
-                    var get = reqs[0]; var put = reqs[1]; var post = reqs[2];
-                    c.Assert(get.Method == "GET" && get.Path == "/api/getCrashUploadUrl", $"1. {get.Method} {get.Path}");
-                    var qp = get.QueryParams();
-                    c.AssertEqual(MOCK_DB, qp.TryGetValue("database", out var db) ? db : null, "1. database");
-                    c.AssertEqual(MOD_NAME, qp.TryGetValue("appName", out var app) ? app : null, "1. appName = name of the mod of the error (crash_reports.json ModName)");
-                    c.AssertEqual(ModConst.TAOIST_VERSION, qp.TryGetValue("appVersion", out var ver) ? ver : null, "1. appVersion = Taoist version (SetModVersion)");
-                    c.AssertEqual(put.BodyLength.ToString(), qp.TryGetValue("crashPostSize", out var size) ? size : null, "1. crashPostSize = size of the uploaded zip");
-
-                    c.Assert(put.Method == "PUT" && put.Path == MockBugSplatServer.UPLOAD_PATH, $"2. {put.Method} {put.Path} (the presigned url)");
-                    c.Assert(put.ZipEntries().SequenceEqual(new[] { CrashReportHelper.CALLSTACK_FILE, CrashReportHelper.LOG_FILE }), $"2. zip holds Callstack.txt and log.txt ({string.Join(", ", put.ZipEntries())})");
-                    var callstack = put.ZipCallstack() ?? string.Empty;
-                    c.Assert(callstack.Contains("InvalidOperationException") && callstack.Contains(ERROR_MSG), "2. Callstack.txt has the exception and its message");
-                    c.Assert(callstack.Contains(" at "), "2. Callstack.txt has the stack trace");
-                    var log = put.ZipEntryText(CrashReportHelper.LOG_FILE) ?? string.Empty;
+                    c.Bag["count"] = mock.Requests.Count;
+                    if (!c.Assert(posts.Count >= 1, $"POST {ENDPOINT_PATH}: {posts.Count}")) return;
+                    if (posts.Count > 1) c.Info($"{posts.Count - 1} request(s) of a first try (retried): the last is checked. First try: {CrashReportHelper.LastFirstTryError}");
+                    c.AssertEqual(posts.Count, mock.Requests.Count, "nothing else sent (no BugSplat)");
+                    var post = posts.Last();
+                    c.Info($"request: {post.Method} {post.Path} {post.Time} type={(post.Headers.TryGetValue("content-type", out var ct) ? ct : "-")} agent={(post.Headers.TryGetValue("user-agent", out var ua) ? ua : "-")} length={post.BodyLength}");
+                    c.Assert((ct ?? string.Empty).StartsWith("application/json"), "Content-Type: application/json");
+                    JObject body = null;
+                    try { body = JObject.Parse(Encoding.UTF8.GetString(post.Body)); } catch { }
+                    if (!c.Assert(body != null, "the body is JSON")) return;
+                    string B(string k) => body.Value<string>(k) ?? string.Empty;
+                    c.AssertEqual("1", B("v"), "v = payload version 1");
+                    c.AssertEqual(TaoistId, B("modId"), "modId = the mod of the error (MOD_nE7UL2 in the stack)");
+                    c.AssertEqual(MOD_NAME, B("appName"), "appName = name of the mod (crash_reports.json ModName)");
+                    c.AssertEqual(ModConst.TAOIST_VERSION, B("appVersion"), "appVersion = Taoist version (SetModVersion)");
+                    var user = B("user");
+                    c.Assert(user.Length == 32 && user == ModTitleEvent.Instance.CrashReportUserId, $"user = anonymous random id ({user})");
+                    c.Assert(B("description").Contains(ERROR_MSG), "description = exception type and message");
+                    var callstack = B("callstack");
+                    c.Assert(callstack.Contains("InvalidOperationException") && callstack.Contains(ERROR_MSG), "callstack has the exception and its message");
+                    c.Assert(callstack.Contains(" at "), "callstack has the stack trace");
+                    var log = B("log");
                     var logLines = log.Split('\n').Length;
-                    c.Assert(log.Contains(ERROR_MSG), $"2. log.txt has the lines of the error ({logLines} lines, {log.Length} chars)");
-                    c.Assert(logLines <= 100 && log.Length <= CrashReportHelper.MAX_LOG_CHARS, "2. log.txt cut to LogLines (100) / MAX_LOG_CHARS");
+                    c.Assert(log.Contains(ERROR_MSG), $"log has the lines of the error ({logLines} lines, {log.Length} chars)");
+                    c.Assert(logLines <= 100 && log.Length <= CrashReportHelper.MAX_LOG_CHARS, "log cut to LogLines (100) / MAX_LOG_CHARS");
                     var profile = Environment.GetFolderPath(Environment.SpecialFolder.UserProfile);
-                    c.Assert(!log.ToLower().Contains(profile.ToLower()) && !log.ToLower().Contains(profile.Replace('\\', '/').ToLower()), "2. log.txt: user folder removed");
-                    c.Assert(string.IsNullOrEmpty(Environment.UserName) || !log.ToLower().Contains(Environment.UserName.ToLower()), "2. log.txt: Windows account removed");
-
-                    c.Assert(post.Method == "POST" && post.Path == "/api/commitS3CrashUpload", $"3. {post.Method} {post.Path}");
-                    var f = post.FormFields();
-                    string F(string k) => f.TryGetValue(k, out var v) ? v : null;
-                    c.AssertEqual("18", F("crashTypeId"), "3. crashTypeId (.NET exception)");
-                    c.AssertEqual(mock.UploadUrl, F("s3Key"), "3. s3Key = upload url");
-                    c.AssertEqual(MockBugSplatServer.ETAG, F("md5"), "3. md5 = ETag of the upload");
-                    c.AssertEqual(MOCK_DB, F("database"), "3. database");
-                    c.Assert((F("description") ?? string.Empty).Contains(ERROR_MSG), "3. description = exception type and message");
-                    var user = F("user") ?? string.Empty;
-                    c.Assert(user.Length == 32 && user == ModTitleEvent.Instance.CrashReportUserId, $"3. user = anonymous random id ({user})");
-                    JObject attrs = null;
-                    try { attrs = JObject.Parse(F("attributes") ?? "{}"); } catch { }
-                    c.Assert(attrs != null && new[] { "modId", "modLibVersion", "caller", "gameVersion", "mods", "language" }.All(k => attrs[k] != null), $"3. attributes: {attrs?.ToString(Newtonsoft.Json.Formatting.None)}");
-                    c.AssertEqual(TaoistId, attrs?.Value<string>("modId"), "3. modId = the mod of the error (MOD_nE7UL2 in the stack)");
-                    c.Assert((attrs?.Value<string>("caller") ?? string.Empty).Contains("TT06_CrashReports"), "3. caller = where the error was logged");
+                    c.Assert(!log.ToLower().Contains(profile.ToLower()) && !log.ToLower().Contains(profile.Replace('\\', '/').ToLower()), "log: user folder removed");
+                    var attrs = body["attributes"] as JObject;
+                    c.Assert(attrs != null && new[] { "modId", "modLibVersion", "caller", "gameVersion", "mods", "language" }.All(k => attrs[k] != null), $"attributes: {attrs?.ToString(Newtonsoft.Json.Formatting.None)}");
+                    c.Assert((attrs?.Value<string>("caller") ?? string.Empty).Contains("TT06_CrashReports"), "caller = where the error was logged");
+                    c.Assert(body.Value<long?>("time") > 0, "time");
 
                     // privacy: neither the Windows account nor the game data folder (saves, logs) is in what is sent
-                    var all = string.Join("\n", reqs.Select(r => r.Query + "\n" + (r.ZipEntries().Count > 0
-                        ? string.Join("\n", r.ZipEntries().Select(r.ZipEntryText)) : Encoding.UTF8.GetString(r.Body)))).ToLower();
+                    var all = Encoding.UTF8.GetString(post.Body).ToLower();
                     c.Assert(string.IsNullOrEmpty(Environment.UserName) || !all.Contains(Environment.UserName.ToLower()), "nothing sent contains the Windows account name");
-                    c.Assert(!all.Contains(SaveCleanupHelper.GameDataPath.ToLower()), "nothing sent contains the game data path (saves, logs)");
-                    c.Assert(File.Exists(Path.Combine(EvidenceDir, "requests.json")), "evidence written (requests.json, zip, Callstack.txt, log.txt)");
+                    c.Assert(!all.Contains(SaveCleanupHelper.GameDataPath.ToLower()) && !all.Contains(SaveCleanupHelper.GameDataPath.Replace('\\', '/').ToLower()), "nothing sent contains the game data path (saves, logs)");
+                    c.Assert(File.Exists(Path.Combine(EvidenceDir, "requests.json")), "evidence written (requests.json)");
+                    File.WriteAllText(Path.Combine(EvidenceDir, "endpoint-body.json"), body.ToString(Newtonsoft.Json.Formatting.Indented));
                     c.Bag["callstack"] = callstack;
                     c.Bag["log"] = log;
+                    c.Bag["body"] = body;
                 })
                 .Step("captured requests", c =>
                 {
                     var mock = Mock(c);
                     var sb = new StringBuilder();
-                    sb.AppendLine("What the game sent (stand-in BugSplat server, 127.0.0.1):");
+                    sb.AppendLine("What the game sent (stand-in of fpage.site, 127.0.0.1):");
                     foreach (var r in mock.Requests)
                     {
                         sb.AppendLine();
-                        sb.AppendLine($"{r.Method} {r.Path}  ->  {r.Status}");
-                        if (r.Method == "GET")
-                            foreach (var kv in r.QueryParams()) sb.AppendLine($"    {kv.Key} = {kv.Value}");
-                        else if (r.Method == "PUT")
-                            sb.AppendLine($"    zip {r.BodyLength} bytes: {string.Join(", ", r.ZipEntries())}");
-                        else
-                            foreach (var kv in r.FormFields()) sb.AppendLine($"    {kv.Key} = {(kv.Key == "s3Key" ? "(upload url)" : kv.Value)}");
+                        sb.AppendLine($"{r.Method} {r.Path}  ->  {r.Status}  ({r.BodyLength} bytes JSON)");
                     }
+                    if (c.Bag.TryGetValue("body", out var bo) && bo is JObject body)
+                        foreach (var p in body.Properties().Where(x => x.Name != "callstack" && x.Name != "log"))
+                        {
+                            var v = p.Value.ToString(Newtonsoft.Json.Formatting.None);
+                            sb.AppendLine($"    {p.Name} = {(v.Length > 150 ? v.Substring(0, 150) + "..." : v)}");
+                        }
                     sb.AppendLine();
-                    sb.AppendLine("Callstack.txt:");
+                    sb.AppendLine("callstack:");
                     var cs = c.Bag.TryGetValue("callstack", out var o) ? (string)o : "(none)";
                     foreach (var l in cs.Split('\n').Take(4)) sb.AppendLine("    " + l.TrimEnd());
                     var lg = c.Bag.TryGetValue("log", out var lo) ? (string)lo : string.Empty;
                     var lgLines = lg.Split('\n');
                     sb.AppendLine();
-                    sb.AppendLine($"log.txt ({lgLines.Length} lines, last ones):");
+                    sb.AppendLine($"log ({lgLines.Length} lines, last ones):");
                     foreach (var l in lgLines.Skip(Math.Max(0, lgLines.Length - 8))) sb.AppendLine("    " + (l.Length > 150 ? l.Substring(0, 150) + "..." : l.TrimEnd()));
                     var ui = g.ui.OpenUISafe<UITextInfoLong>(UIType.TextInfoLong);
                     ui.InitData("TT-06: error report sent", sb.ToString().Replace("<", "‹").Replace(">", "›"), "OK", ActionHelper.TracedIl2Action(() => { }), true);
@@ -268,29 +265,27 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
                     c.Assert(FindTexts(ui, GameTool.LS("libtxt999990019")).Any(), "'Error reports' row");
                     c.Assert(FindTexts(ui, GameTool.LS("libtxt999990021")).Any(), "the row shows the answer (allowed)");
                 })
-                .Step("real BugSplat", c =>
+                .Step("real endpoint", c =>
                 {
                     if (g.ui.HasUI(UIType.TextInfo)) g.ui.CloseUI(UIType.TextInfo);
-                    var live = Environment.GetEnvironmentVariable("BUGSPLAT_TEST_DB");
-                    c.Bag["live"] = CrashReportHelper.IsValidDatabase(live) ? live : null;
+                    var live = Environment.GetEnvironmentVariable("CRASH_TEST_ENDPOINT");
+                    c.Bag["live"] = CrashReportHelper.IsValidEndpoint(live) ? live : null;
                     if (c.Bag["live"] == null)
                     {
-                        c.Skip("real upload not tried: set the environment variable BUGSPLAT_TEST_DB (BugSplat database) before run-autotest.ps1");
+                        c.Skip("real upload not tried: set the environment variable CRASH_TEST_ENDPOINT (e.g. " + REAL_ENDPOINT + ") before run-autotest.ps1");
                         return;
                     }
-                    CrashReportHelper.Mods[TaoistId].Database = live;
-                    CrashReportHelper.ServerUrlOverride = null;
+                    CrashReportHelper.EndpointOverride = live;
                     CrashReportHelper.ResetSession();
                     DebugHelper.WriteLine(MakeError($"{ERROR_MSG} (real upload {DateTime.Now:yyyyMMdd-HHmmss})"));
-                    c.Info($"sending to https://{live}.bugsplat.com");
+                    c.Info($"sending to {live}");
                 })
                 .Wait("real upload", c => c.Bag["live"] == null || CrashReportHelper.LastResult != string.Empty, timeoutMs: 40000)
                 .Step("real result", c =>
                 {
                     if (c.Bag["live"] == null) { c.Skip("no real upload"); return; }
-                    c.AssertEqual("sent", CrashReportHelper.LastResult, "accepted by BugSplat");
+                    c.AssertEqual("sent", CrashReportHelper.LastResult, "accepted by the endpoint");
                     c.Info(string.IsNullOrEmpty(CrashReportHelper.LastFirstTryError) ? "sent at the first try" : $"first try failed: {CrashReportHelper.LastFirstTryError}");
-                    c.Info($"crashes: https://app.bugsplat.com/v2/crashes?database={c.Bag["live"]}");
                 })
                 .Step("restore", c =>
                 {
@@ -302,7 +297,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
                     CrashReportHelper.Mods.Clear();
                     foreach (var kv in (List<KeyValuePair<string, CrashReportHelper.ModSettings>>)c.Bag["mods"])
                         CrashReportHelper.Mods[kv.Key] = kv.Value;
-                    CrashReportHelper.ServerUrlOverride = null;
+                    CrashReportHelper.EndpointOverride = c.Bag.TryGetValue("endpointOverride", out var eo) ? (string)eo : null;
                     CrashReportHelper.ResetSession();
                     DebugHelper.IsDebugMode = (bool)c.Bag["debugMode"];
                     Mock(c)?.Dispose();

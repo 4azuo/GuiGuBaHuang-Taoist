@@ -3463,5 +3463,85 @@
 		"id": "-1000006795",
 		"key": "log_team_betray",
 		"en|ch|tc|kr": "{0} đã trở mặt giữa trận và rời đội của ngươi"
+	},
+	{
+		"id": "-1000006796",
+		"key": "ach_own_pol_heir_n",
+		"en|ch|tc|kr": "Người thừa kế"
+	},
+	{
+		"id": "-1000006797",
+		"key": "ach_own_pol_immortal_city_n",
+		"en|ch|tc|kr": "Tiên thành"
+	},
+	{
+		"id": "-1000006798",
+		"key": "ach_own_pol_seat_n",
+		"en|ch|tc|kr": "Một ghế trong hội đồng"
+	},
+	{
+		"id": "-1000006799",
+		"key": "ach_own_pol_seat_c",
+		"en|ch|tc|kr": "Có ghế trong hội đồng một thành."
+	},
+	{
+		"id": "-1000006800",
+		"key": "ach_own_pol_heir_c",
+		"en|ch|tc|kr": "Trở thành người kế vị hoặc thành chủ."
+	},
+	{
+		"id": "-1000006801",
+		"key": "ach_own_pol_usurper_n",
+		"en|ch|tc|kr": "Kẻ soán ngôi"
+	},
+	{
+		"id": "-1000006802",
+		"key": "ach_own_pol_usurper_c",
+		"en|ch|tc|kr": "Dùng vũ lực chiếm một thành."
+	},
+	{
+		"id": "-1000006803",
+		"key": "ach_own_pol_alliance_n",
+		"en|ch|tc|kr": "Đối địch thiên hạ"
+	},
+	{
+		"id": "-1000006804",
+		"key": "ach_own_pol_alliance_c",
+		"en|ch|tc|kr": "Đánh lui liên minh chính đạo."
+	},
+	{
+		"id": "-1000006805",
+		"key": "ach_own_pol_vassals3_n",
+		"en|ch|tc|kr": "Bá chủ"
+	},
+	{
+		"id": "-1000006806",
+		"key": "ach_own_pol_vassals3_c",
+		"en|ch|tc|kr": "Cai trị các thành có 3 phụ thuộc."
+	},
+	{
+		"id": "-1000006807",
+		"key": "ach_own_pol_vassals8_n",
+		"en|ch|tc|kr": "Chủ vạn thành"
+	},
+	{
+		"id": "-1000006808",
+		"key": "ach_own_pol_vassals8_c",
+		"en|ch|tc|kr": "Cai trị các thành có 8 phụ thuộc."
+	},
+	{
+		"id": "-1000006809",
+		"key": "ach_own_pol_immortal_city_c",
+		"en|ch|tc|kr": "Cai trị một thành cấp cao nhất."
+	},
+	{
+		"id": "-1000006810",
+		"key": "ach_own_pol_leader_n",
+		"en|ch|tc|kr": "Minh chủ"
+	},
+	{
+		"id": "-1000006811",
+		"key": "ach_own_pol_leader_c",
+		"en|ch|tc|kr": "Được bầu làm minh chủ một khu."
 	}
 ]

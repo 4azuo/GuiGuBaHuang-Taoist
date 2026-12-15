@@ -49,6 +49,8 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     c.Assert(MapBuildPropertyEvent.IsTownMaster(city, Player), "the player is master of the city");
                     e.WallLevel = 1;
                     MapBuildPropertyEvent.AddBuildProperty(city, EstateEvent.WallCost(city, e) * 3);
+                    // the wall takes Azure Granite of the town too (TownPoliticsEvent): the granite of level 2 given
+                    TownPoliticsEvent.AddStock(city, MOD_nE7UL2.Helper.PoliticsRules.Res.Granite, TownPoliticsEvent.WallGraniteOf(city, 2));
                     EstateEvent.OpenPlots(city);
                 }, 1500)
                 .Step("the wall on the map", c =>
@@ -59,8 +61,11 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     c.Assert(System.Math.Abs(EstateEvent.WallDefenseRate(city) - 1.10f) < 0.0001f, $"wall level 1 (+10 %): defense x{EstateEvent.WallDefenseRate(city):0.00}");
                     var budget = MapBuildPropertyEvent.GetBuildProperty(city);
                     var cost = EstateEvent.WallCost(city, e);
+                    var granite = TownPoliticsEvent.StockOf(city, MOD_nE7UL2.Helper.PoliticsRules.Res.Granite);
+                    var need = TownPoliticsEvent.WallGraniteOf(city, 2);
                     c.AssertEqual(EstateEvent.BuildResult.Ok, EstateEvent.UpgradeWall(city, Player), $"wall level 2 for {cost:#,##0}");
                     c.AssertEqual(budget - cost, MapBuildPropertyEvent.GetBuildProperty(city), "paid from the town budget");
+                    c.AssertEqual(granite - need, TownPoliticsEvent.StockOf(city, MOD_nE7UL2.Helper.PoliticsRules.Res.Granite), $"and {need:#,##0} Azure Granite of the town");
                     c.Assert(System.Math.Abs(EstateEvent.WallDefenseRate(city) - 1.15f) < 0.0001f, $"wall level 2 (+5 %): defense x{EstateEvent.WallDefenseRate(city):0.00} (simulated battles and the defenders, the player too)");
                     c.Assert(TaoistLogEvent.Instance.Entries.Any(x => x.Key == "log_estate_wall"), "Taoist log: wall");
                     EstateEvent.OpenPlots(city);

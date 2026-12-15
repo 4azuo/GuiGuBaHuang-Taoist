@@ -1313,5 +1313,95 @@
 		"id": "-1000021150",
 		"key": "log_clanarts_set",
 		"en|ch|tc|kr": "Artes gentis: {0} posita ({1})."
+	},
+	{
+		"id": "-1000021151",
+		"key": "estate_town_cap",
+		"en|ch|tc|kr": "Summum quod oppidum nunc sinit ({0}): prius id ad {1} eleva."
+	},
+	{
+		"id": "-1000021152",
+		"key": "estate_palace_noroom",
+		"en|ch|tc|kr": "Nullus locus {0}: {1} x {2} areas poscit, sed circa regiam sunt viae, aqua aut domus cultorum."
+	},
+	{
+		"id": "-1000021153",
+		"key": "estate_palace_land",
+		"en|ch|tc|kr": "Solum eius: {0} x {1} areae ({2} plures circa regiam, quarum {3} domus mortalium emptae)."
+	},
+	{
+		"id": "-1000021154",
+		"key": "estate_move_house",
+		"en|ch|tc|kr": "Domum transferre"
+	},
+	{
+		"id": "-1000021155",
+		"key": "estate_move_palace",
+		"en|ch|tc|kr": "Regiam transferre"
+	},
+	{
+		"id": "-1000021156",
+		"key": "estate_move_hint",
+		"en|ch|tc|kr": "{0} transfertur ({1} x {2} areae): aream liberam vel domum mortalium novo loco preme."
+	},
+	{
+		"id": "-1000021157",
+		"key": "estate_move_cancel",
+		"en|ch|tc|kr": "Translationem omittere"
+	},
+	{
+		"id": "-1000021158",
+		"key": "estate_move_noroom",
+		"en|ch|tc|kr": "Hic non est locus {0}: circa hanc aream {1} x {2} areae liberae vel domus mortalium requiruntur."
+	},
+	{
+		"id": "-1000021159",
+		"key": "estate_move_confirm",
+		"en|ch|tc|kr": "{0} in {1} transferre ({2} x {3} areae)?\nNova terra: {4:#,##0} ({5} areae, {6} domus mortalium emptae)\nVetus terra vendita, rursus libera: -{7:#,##0}\nTranslatio et aedificatio nova: {8:#,##0}"
+	},
+	{
+		"id": "-1000021160",
+		"key": "estate_move_budget",
+		"en|ch|tc|kr": "Ex aerario oppidi solutum: {0:#,##0} (aerarium {1:#,##0})."
+	},
+	{
+		"id": "-1000021161",
+		"key": "estate_move_notes",
+		"en|ch|tc|kr": "Pretium: {0:#,##0} lapides spiritales, {1} schedae spiritales."
+	},
+	{
+		"id": "-1000021162",
+		"key": "estate_move_done",
+		"en|ch|tc|kr": "{0} in nova terra stat; vetus terra rursus libera est."
+	},
+	{
+		"id": "-1000021163",
+		"key": "estate_move_advice",
+		"en|ch|tc|kr": "Regiam in terram ampliorem transfer ut augeatur."
+	},
+	{
+		"id": "-1000021164",
+		"key": "estate_palace_expand",
+		"en|ch|tc|kr": "In {0} augere ({1:#,##0})"
+	},
+	{
+		"id": "-1000021165",
+		"key": "estate_row_palace_land",
+		"en|ch|tc|kr": "Terra eius"
+	},
+	{
+		"id": "-1000021166",
+		"key": "estate_val_palace_land",
+		"en|ch|tc|kr": "{0} x {1} areae"
+	},
+	{
+		"id": "-1000021167",
+		"key": "estate_row_budget",
+		"en|ch|tc|kr": "Aerarium oppidi"
+	},
+	{
+		"id": "-1000021168",
+		"key": "log_estate_move",
+		"en|ch|tc|kr": "{0}: {1} in novam terram translata est ({2:#,##0} lapides spiritales)."
 	}
 ]

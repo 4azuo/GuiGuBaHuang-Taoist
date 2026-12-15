@@ -199,7 +199,7 @@ namespace MOD_nE7UL2.Mod
         }
 
         /// <summary>
-        /// Builds a sub-building when affordable (random build rate).
+        /// Builds a sub-building when affordable with a reserve left (Prices.NpcBuildingBudget x the cost; random build rate).
         /// </summary>
         public void AddBuildSub(MapBuildBase build, BuildingCostEnum e)
         {
@@ -209,7 +209,7 @@ namespace MOD_nE7UL2.Mod
                 return; //OnlyPortalAtCityAndSect then remove small town portal
             if (IsBuildable(build, e))
             {
-                if (MapBuildPropertyEvent.GetBuildProperty(build) > GetBuildingCost(build, e) &&
+                if (MapBuildPropertyEvent.GetBuildProperty(build) > GetBuildingCost(build, e) * (double)Math.Max(1f, EstateEvent.Conf.Prices.NpcBuildingBudget) &&
                     ValueHelper.IsBetween(CommonTool.Random(0.00f, 100.00f), 0.00f, e.BuildRate))
                 {
                     Build(build, e);
@@ -260,7 +260,19 @@ namespace MOD_nE7UL2.Mod
         {
             if (build == null || e == null)
                 return false;
-            return e.IsMatchBuildConds(build) && !IsIgnored(e) && !IsBuilt(build, e) && Instance.DefaultBuilding.Contains(Instance.GetDefaultBuildingKey(build, e));
+            return e.IsMatchBuildConds(build) && !IsIgnored(e) && !IsBuilt(build, e)
+                && (Instance.DefaultBuilding.Contains(Instance.GetDefaultBuildingKey(build, e)) || LevelAllows(build, e));
+        }
+
+        /// <summary>
+        /// A town of the level of the sub-building (TownPoliticsEvent, 6.6.4) builds it even when it had none at the
+        /// world's creation: level 1 bounty board and dress market, 2 forge and book market, 3 portal and auction, 4 storage.
+        /// </summary>
+        public static bool LevelAllows(MapBuildBase build, BuildingCostEnum e)
+        {
+            if (e == null || e.IsSchool || e.MinLevel <= 0 || !TownPoliticsEvent.Enabled) return false;
+            var town = build?.TryCast<MapBuildTown>();
+            return town != null && TownPoliticsEvent.LevelOf(town) >= e.MinLevel;
         }
 
         /// <summary>
@@ -270,7 +282,8 @@ namespace MOD_nE7UL2.Mod
         {
             if (build == null || e == null)
                 return false;
-            return e.IsMatchBuildConds(build) && !IsIgnored(e) && IsBuilt(build, e) && Instance.DefaultBuilding.Contains(Instance.GetDefaultBuildingKey(build, e));
+            return !e.NoDestroy && e.IsMatchBuildConds(build) && !IsIgnored(e) && IsBuilt(build, e)
+                && (Instance.DefaultBuilding.Contains(Instance.GetDefaultBuildingKey(build, e)) || LevelAllows(build, e));
         }
 
         /// <summary>
@@ -306,8 +319,23 @@ namespace MOD_nE7UL2.Mod
                 return 0;
             var cost = InflationaryEvent.CalculateInflationary(e.BuildCosts[build.gridData.areaBaseID - 1]);
             if (!e.IsSchool)
+            {
                 cost = (long)Math.Round(cost * (double)EstateEvent.Conf.Prices.TownBuildingCost);
-            return SMLocalConfigsEvent.Instance.Calculate(cost, SMLocalConfigsEvent.Instance.Configs.AddBuildingCostRate).Parse<long>();
+                // a town of level 4+ builds cheaper (TownPoliticsEvent)
+                var town = build.TryCast<MapBuildTown>();
+                if (town != null && TownPoliticsEvent.Enabled) cost = (long)Math.Round(cost * MOD_nE7UL2.Helper.PoliticsRules.LevelBuildRate(TownPoliticsEvent.LevelOf(town)));
+            }
+            return ApplyCostRate(cost);
+        }
+
+        /// <summary>
+        /// A building cost x (1 + the S&amp;M rate Building cost): the sub-buildings here, the palace and the city wall
+        /// (EstateEvent).
+        /// </summary>
+        public static long ApplyCostRate(long cost)
+        {
+            var sm = SMLocalConfigsEvent.Instance;
+            return sm?.Configs == null ? cost : sm.Calculate(cost, sm.Configs.AddBuildingCostRate).Parse<long>();
         }
     }
 }

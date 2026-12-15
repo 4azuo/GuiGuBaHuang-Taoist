@@ -1,0 +1,2592 @@
+[
+	{
+		"id": "-1000025005",
+		"key": "politics_ok",
+		"en|ch|tc|kr": "..."
+	},
+	{
+		"id": "-1000025041",
+		"key": "politics_giveup",
+		"en|ch|tc|kr": "rendirse"
+	},
+	{
+		"id": "-1000025056",
+		"key": "politics_handover_decline",
+		"en|ch|tc|kr": "Todavía no"
+	},
+	{
+		"id": "-1000025072",
+		"key": "politics_ambush_fight",
+		"en|ch|tc|kr": "Luchar"
+	},
+	{
+		"id": "-1000025000",
+		"key": "politics_rank_0",
+		"en|ch|tc|kr": "Guardián"
+	},
+	{
+		"id": "-1000025001",
+		"key": "politics_rank_1",
+		"en|ch|tc|kr": "Guardián veterano"
+	},
+	{
+		"id": "-1000025002",
+		"key": "politics_rank_2",
+		"en|ch|tc|kr": "Mano derecha"
+	},
+	{
+		"id": "-1000025003",
+		"key": "politics_rank_3",
+		"en|ch|tc|kr": "Heredero"
+	},
+	{
+		"id": "-1000025004",
+		"key": "politics_none",
+		"en|ch|tc|kr": "ninguno"
+	},
+	{
+		"id": "-1000025006",
+		"key": "politics_err_off",
+		"en|ch|tc|kr": "Ahora no se puede acudir al consejo de la ciudad."
+	},
+	{
+		"id": "-1000025007",
+		"key": "politics_err_seated",
+		"en|ch|tc|kr": "Ya ocupas un asiento en un consejo de ciudad."
+	},
+	{
+		"id": "-1000025008",
+		"key": "politics_err_no_master",
+		"en|ch|tc|kr": "Esta ciudad no tiene señor que te escuche."
+	},
+	{
+		"id": "-1000025009",
+		"key": "politics_err_asked",
+		"en|ch|tc|kr": "Ya pediste a esta ciudad este año."
+	},
+	{
+		"id": "-1000025010",
+		"key": "politics_err_full",
+		"en|ch|tc|kr": "El consejo está lleno ({3} asientos)."
+	},
+	{
+		"id": "-1000025011",
+		"key": "politics_err_grade",
+		"en|ch|tc|kr": "Un asiento aquí requiere el reino {1} o superior."
+	},
+	{
+		"id": "-1000025012",
+		"key": "politics_err_karma",
+		"en|ch|tc|kr": "El consejo no aceptará a alguien empapado de karma."
+	},
+	{
+		"id": "-1000025013",
+		"key": "politics_err_reputation",
+		"en|ch|tc|kr": "Necesitas {2} de reputación para ser escuchado."
+	},
+	{
+		"id": "-1000025014",
+		"key": "politics_err_master",
+		"en|ch|tc|kr": "El señor de la ciudad no confía lo bastante en ti (se necesita intimidad {0})."
+	},
+	{
+		"id": "-1000025015",
+		"key": "politics_err_hated",
+		"en|ch|tc|kr": "Un guardián de esta ciudad te es hostil (intimidad {4} o menos)."
+	},
+	{
+		"id": "-1000025016",
+		"key": "politics_err_not_guardian",
+		"en|ch|tc|kr": "Solo un guardián de esta ciudad puede aceptar sus tareas."
+	},
+	{
+		"id": "-1000025017",
+		"key": "politics_err_too_many",
+		"en|ch|tc|kr": "Puedes aceptar {0} tareas a la vez."
+	},
+	{
+		"id": "-1000025018",
+		"key": "politics_err_taken",
+		"en|ch|tc|kr": "Ya aceptaste esta tarea."
+	},
+	{
+		"id": "-1000025019",
+		"key": "politics_seat_button",
+		"en|ch|tc|kr": "Pedir un asiento"
+	},
+	{
+		"id": "-1000025020",
+		"key": "politics_seat_confirm",
+		"en|ch|tc|kr": "¿Pedir un asiento al consejo? El señor y los guardianes votan (el voto del señor cuenta doble). Puedes pedir a una ciudad una vez al año."
+	},
+	{
+		"id": "-1000025021",
+		"key": "politics_seat_title",
+		"en|ch|tc|kr": "La votación"
+	},
+	{
+		"id": "-1000025022",
+		"key": "politics_seat_ballot",
+		"en|ch|tc|kr": "Un asiento para ti en el consejo de {0}:"
+	},
+	{
+		"id": "-1000025023",
+		"key": "politics_ballot_master",
+		"en|ch|tc|kr": "{0} (señor, {1} votos): {2}"
+	},
+	{
+		"id": "-1000025024",
+		"key": "politics_ballot_line",
+		"en|ch|tc|kr": "{0} ({1} voto(s)): {2}"
+	},
+	{
+		"id": "-1000025025",
+		"key": "politics_ballot_for",
+		"en|ch|tc|kr": "a favor"
+	},
+	{
+		"id": "-1000025026",
+		"key": "politics_ballot_against",
+		"en|ch|tc|kr": "en contra"
+	},
+	{
+		"id": "-1000025027",
+		"key": "politics_ballot_passed",
+		"en|ch|tc|kr": "Aprobado: {0} de {1} votos."
+	},
+	{
+		"id": "-1000025028",
+		"key": "politics_ballot_failed",
+		"en|ch|tc|kr": "Rechazado: {0} de {1} votos."
+	},
+	{
+		"id": "-1000025029",
+		"key": "politics_hall_button",
+		"en|ch|tc|kr": "Salón de Guardianes"
+	},
+	{
+		"id": "-1000025030",
+		"key": "politics_hall_title",
+		"en|ch|tc|kr": "Salón de Guardianes de {0}"
+	},
+	{
+		"id": "-1000025031",
+		"key": "politics_hall_rules",
+		"en|ch|tc|kr": "Las tareas dan contribución a la ciudad y una recompensa de su tesoro; una tarea fallida o abandonada cuesta la mitad de su contribución. Rangos: Guardián, Guardián veterano (500), Mano derecha (1.500), Heredero (3.000): salario +20 % por rango; el Heredero vota dos veces. Cada año el señor juzga a su Heredero: puede cederle el asiento... o conspirar contra ti."
+	},
+	{
+		"id": "-1000025032",
+		"key": "politics_hall_me",
+		"en|ch|tc|kr": "Tú: {0}, contribución {1}{2} - salario +{3} %, {4} voto(s)"
+	},
+	{
+		"id": "-1000025033",
+		"key": "politics_hall_next",
+		"en|ch|tc|kr": " (siguiente: {1} en {0})"
+	},
+	{
+		"id": "-1000025034",
+		"key": "politics_hall_master",
+		"en|ch|tc|kr": "Señor: {0} - Heredero: {1}"
+	},
+	{
+		"id": "-1000025035",
+		"key": "politics_hall_contrib",
+		"en|ch|tc|kr": "{0} {1} ({2})"
+	},
+	{
+		"id": "-1000025036",
+		"key": "politics_hall_board",
+		"en|ch|tc|kr": "Tareas del mes (acepta {0} como máximo)"
+	},
+	{
+		"id": "-1000025037",
+		"key": "politics_hall_board_none",
+		"en|ch|tc|kr": "No hay tareas este mes."
+	},
+	{
+		"id": "-1000025038",
+		"key": "politics_hall_taken",
+		"en|ch|tc|kr": "Tus tareas"
+	},
+	{
+		"id": "-1000025039",
+		"key": "politics_hall_hint",
+		"en|ch|tc|kr": "Patrulla: llega al punto. Escolta: entra en la ciudad. Impuesto: encuentra al evasor en el mapa. Defensa: lucha por la ciudad en una guerra o una oleada."
+	},
+	{
+		"id": "-1000025040",
+		"key": "politics_take",
+		"en|ch|tc|kr": "Aceptar"
+	},
+	{
+		"id": "-1000025042",
+		"key": "politics_giveup_confirm",
+		"en|ch|tc|kr": "¿Abandonar esta tarea? Pierdes {0} de contribución."
+	},
+	{
+		"id": "-1000025043",
+		"key": "politics_task_patrol",
+		"en|ch|tc|kr": "Patrulla: llega a ({0}, {1})"
+	},
+	{
+		"id": "-1000025044",
+		"key": "politics_task_escort",
+		"en|ch|tc|kr": "Escolta una caravana hasta {0}"
+	},
+	{
+		"id": "-1000025045",
+		"key": "politics_task_tax",
+		"en|ch|tc|kr": "Cobra el impuesto de {0} (visto por última vez en {1}, {2})"
+	},
+	{
+		"id": "-1000025046",
+		"key": "politics_task_defend",
+		"en|ch|tc|kr": "Defiende la ciudad en su próxima guerra u oleada de bestias"
+	},
+	{
+		"id": "-1000025047",
+		"key": "politics_task_ambush",
+		"en|ch|tc|kr": "Encargo del señor: inspecciona ({0}, {1})"
+	},
+	{
+		"id": "-1000025048",
+		"key": "politics_task_line",
+		"en|ch|tc|kr": "{0} - +{1} contribución, {2:#,##0} [icon:zm_lingshi], {3} mes(es)"
+	},
+	{
+		"id": "-1000025049",
+		"key": "politics_task_line_job",
+		"en|ch|tc|kr": "{0} - {1} mes(es)"
+	},
+	{
+		"id": "-1000025050",
+		"key": "politics_task_done",
+		"en|ch|tc|kr": "Tarea cumplida: {0}\nContribución +{1}, recompensa {2:#,##0} piedras espirituales."
+	},
+	{
+		"id": "-1000025051",
+		"key": "politics_tax_meet",
+		"en|ch|tc|kr": "Encuentras a {0}, que debe a {1} sus impuestos: {2:#,##0} piedras espirituales."
+	},
+	{
+		"id": "-1000025052",
+		"key": "politics_tax_demand",
+		"en|ch|tc|kr": "Exigir el impuesto (puede negarse y luchar)"
+	},
+	{
+		"id": "-1000025053",
+		"key": "politics_tax_leave",
+		"en|ch|tc|kr": "Dejarlo ir (la tarea se abandona)"
+	},
+	{
+		"id": "-1000025054",
+		"key": "politics_handover",
+		"en|ch|tc|kr": "{1}, señor de {0}, te recibe a solas en el salón. \"Los años me pesan y la ciudad necesita manos más jóvenes. La has servido mejor que nadie. Toma mi asiento, y esto para el camino ({2:#,##0} piedras espirituales).\""
+	},
+	{
+		"id": "-1000025055",
+		"key": "politics_handover_accept",
+		"en|ch|tc|kr": "Aceptar el asiento"
+	},
+	{
+		"id": "-1000025057",
+		"key": "politics_duel",
+		"en|ch|tc|kr": "{1}, señor de {0}, deja la copa. \"Dicen que el Heredero ya actúa como señor. Que el salón vea quién de nosotros es digno del asiento: un combate de práctica, aquí y ahora.\" La mirada al otro lado de la mesa dice que no es práctica."
+	},
+	{
+		"id": "-1000025058",
+		"key": "politics_duel_accept",
+		"en|ch|tc|kr": "Aceptar el duelo"
+	},
+	{
+		"id": "-1000025059",
+		"key": "politics_duel_refuse",
+		"en|ch|tc|kr": "Negarse (contribución -30 %)"
+	},
+	{
+		"id": "-1000025060",
+		"key": "politics_duel_won",
+		"en|ch|tc|kr": "{0} es derrotado ante todo el salón. El consejo de {1} te nombra su señor."
+	},
+	{
+		"id": "-1000025061",
+		"key": "politics_duel_lost",
+		"en|ch|tc|kr": "{0} te vence. Eres expulsado del consejo de {1} y pierdes tu contribución."
+	},
+	{
+		"id": "-1000025062",
+		"key": "politics_banquet",
+		"en|ch|tc|kr": "En el banquete de {0}, {1} te llena la copa en persona. Un leve aroma amargo sube del vino: veneno."
+	},
+	{
+		"id": "-1000025063",
+		"key": "politics_banquet_drink",
+		"en|ch|tc|kr": "Beberlo igualmente (envenenado)"
+	},
+	{
+		"id": "-1000025064",
+		"key": "politics_banquet_expose",
+		"en|ch|tc|kr": "Denunciar el complot ante los invitados (una prueba)"
+	},
+	{
+		"id": "-1000025065",
+		"key": "politics_banquet_strike",
+		"en|ch|tc|kr": "Atacar primero (el consejo te juzgará)"
+	},
+	{
+		"id": "-1000025066",
+		"key": "politics_poisoned",
+		"en|ch|tc|kr": "En el banquete de {0}, el vino que sirvió {1} te quema las venas. Enfermas: PV -40 %, esperanza de vida -1 año, ataque, defensa y PV máx. -20 % durante un año."
+	},
+	{
+		"id": "-1000025067",
+		"key": "politics_proof",
+		"en|ch|tc|kr": "Tienes pruebas del complot de {0}. En el Salón de Guardianes puedes convocar al consejo para deponer al señor (en {1} meses; dos tercios de los votos)."
+	},
+	{
+		"id": "-1000025068",
+		"key": "politics_job",
+		"en|ch|tc|kr": "{1}, señor de {0}, te entrega una orden sellada: \"Algo se mueve en ({2}, {3}). Ve solo y ocúpate de ello, en silencio.\""
+	},
+	{
+		"id": "-1000025069",
+		"key": "politics_job_accept",
+		"en|ch|tc|kr": "Ir (3 meses)"
+	},
+	{
+		"id": "-1000025070",
+		"key": "politics_job_decline",
+		"en|ch|tc|kr": "Rechazar (contribución -10 %)"
+	},
+	{
+		"id": "-1000025071",
+		"key": "politics_ambush",
+		"en|ch|tc|kr": "En el lugar solo esperan asesinos: {0}. El encargo de {1} era una trampa."
+	},
+	{
+		"id": "-1000025073",
+		"key": "politics_depose",
+		"en|ch|tc|kr": "Deponer al señor"
+	},
+	{
+		"id": "-1000025074",
+		"key": "politics_depose_confirm",
+		"en|ch|tc|kr": "¿Mostrar tu prueba al consejo y votar la deposición de {0}? Se necesitan dos tercios; si fracasa, la prueba se pierde y el señor te odiará."
+	},
+	{
+		"id": "-1000025075",
+		"key": "politics_depose_title",
+		"en|ch|tc|kr": "Deposición"
+	},
+	{
+		"id": "-1000025076",
+		"key": "politics_depose_ballot",
+		"en|ch|tc|kr": "Deponer a {1}, señor de {0} (se necesitan dos tercios):"
+	},
+	{
+		"id": "-1000025077",
+		"key": "politics_poison_destiny",
+		"en|ch|tc|kr": "Envenenado"
+	},
+	{
+		"id": "-1000025078",
+		"key": "politics_poison_destiny_desc",
+		"en|ch|tc|kr": "Veneno del banquete de un señor. ATQ -20%, DEF -20%, PV máx. -20% durante 12 meses."
+	},
+	{
+		"id": "-1000025079",
+		"key": "log_politics_rank",
+		"en|ch|tc|kr": "{0}: ascendiste a {1} (contribución {2})."
+	},
+	{
+		"id": "-1000025080",
+		"key": "log_politics_seat",
+		"en|ch|tc|kr": "El consejo de {0} te dio un asiento."
+	},
+	{
+		"id": "-1000025081",
+		"key": "log_politics_seat_refused",
+		"en|ch|tc|kr": "El consejo de {0} rechazó tu petición."
+	},
+	{
+		"id": "-1000025082",
+		"key": "log_politics_master",
+		"en|ch|tc|kr": "Ahora eres el señor de {0}."
+	},
+	{
+		"id": "-1000025083",
+		"key": "log_politics_task_taken",
+		"en|ch|tc|kr": "{0}: tarea aceptada - {1}."
+	},
+	{
+		"id": "-1000025084",
+		"key": "log_politics_task_done",
+		"en|ch|tc|kr": "{0}: tarea cumplida - {1} (contribución +{2}, {3:#,##0} piedras espirituales)."
+	},
+	{
+		"id": "-1000025085",
+		"key": "log_politics_task_late",
+		"en|ch|tc|kr": "{0}: tarea fallida, demasiado tarde - {1} (contribución -{2})."
+	},
+	{
+		"id": "-1000025086",
+		"key": "log_politics_task_dropped",
+		"en|ch|tc|kr": "{0}: tarea abandonada - {1} (contribución -{2})."
+	},
+	{
+		"id": "-1000025087",
+		"key": "log_politics_task_failed",
+		"en|ch|tc|kr": "{0}: tarea fallida - {1} (contribución -{2})."
+	},
+	{
+		"id": "-1000025088",
+		"key": "log_politics_handover",
+		"en|ch|tc|kr": "{1} te cedió el asiento de señor de {0}."
+	},
+	{
+		"id": "-1000025089",
+		"key": "log_politics_handover_declined",
+		"en|ch|tc|kr": "Rechazaste el asiento de señor de {0} que ofrecía {1}."
+	},
+	{
+		"id": "-1000025090",
+		"key": "log_politics_duel_refused",
+		"en|ch|tc|kr": "{0}: rechazaste el duelo de {1}."
+	},
+	{
+		"id": "-1000025091",
+		"key": "log_politics_duel_lost",
+		"en|ch|tc|kr": "{0}: vencido en el duelo, fuiste expulsado del consejo."
+	},
+	{
+		"id": "-1000025092",
+		"key": "log_politics_poisoned",
+		"en|ch|tc|kr": "{0}: envenenado en el banquete de {1}."
+	},
+	{
+		"id": "-1000025093",
+		"key": "log_politics_exposed_poison",
+		"en|ch|tc|kr": "{0}: desenmascaraste el veneno de {1}."
+	},
+	{
+		"id": "-1000025094",
+		"key": "log_politics_exposed_ambush",
+		"en|ch|tc|kr": "{0}: descubriste la emboscada de {1}."
+	},
+	{
+		"id": "-1000025095",
+		"key": "log_politics_job_declined",
+		"en|ch|tc|kr": "{0}: rechazaste el encargo de {1}."
+	},
+	{
+		"id": "-1000025096",
+		"key": "log_politics_ambush_lost",
+		"en|ch|tc|kr": "{0}: los asesinos del encargo del señor te vencieron."
+	},
+	{
+		"id": "-1000025097",
+		"key": "log_politics_deposed",
+		"en|ch|tc|kr": "{0}: el consejo depuso a {1}; eres su señor."
+	},
+	{
+		"id": "-1000025098",
+		"key": "log_politics_depose_failed",
+		"en|ch|tc|kr": "{0}: el consejo mantuvo a {1} como señor."
+	},
+	{
+		"id": "-1000025099",
+		"key": "politics_policies_button",
+		"en|ch|tc|kr": "Políticas"
+	},
+	{
+		"id": "-1000025100",
+		"key": "politics_policies_title",
+		"en|ch|tc|kr": "Políticas de {0}"
+	},
+	{
+		"id": "-1000025101",
+		"key": "politics_policies_rules",
+		"en|ch|tc|kr": "{0} políticas a la vez. El consejo vota cada propuesta (el señor y el Heredero tienen 2 votos); un miembro propone una vez cada {1} meses. Una política dura hasta que se derogue."
+	},
+	{
+		"id": "-1000025102",
+		"key": "politics_policies_rules_sect",
+		"en|ch|tc|kr": "{0} políticas a la vez. El maestro de la secta (2 votos) y los ancianos votan; las políticas de secta actúan sobre la secta y el mundo que la rodea. Un miembro del consejo propone una vez cada {1} meses."
+	},
+	{
+		"id": "-1000025103",
+		"key": "politics_policies_council",
+		"en|ch|tc|kr": "Señor: {0} - consejo: {1} miembros, {2} votos - {3}"
+	},
+	{
+		"id": "-1000025104",
+		"key": "politics_policies_member",
+		"en|ch|tc|kr": "formas parte"
+	},
+	{
+		"id": "-1000025105",
+		"key": "politics_policies_outsider",
+		"en|ch|tc|kr": "no eres miembro"
+	},
+	{
+		"id": "-1000025106",
+		"key": "politics_stability",
+		"en|ch|tc|kr": "Estabilidad: {0} / 100 - impuestos recaudados {1} %"
+	},
+	{
+		"id": "-1000025107",
+		"key": "politics_policies_active",
+		"en|ch|tc|kr": "En vigor ({0} / {1})"
+	},
+	{
+		"id": "-1000025108",
+		"key": "politics_policies_others",
+		"en|ch|tc|kr": "Otras políticas"
+	},
+	{
+		"id": "-1000025109",
+		"key": "politics_repeal",
+		"en|ch|tc|kr": "Derogar"
+	},
+	{
+		"id": "-1000025110",
+		"key": "politics_propose",
+		"en|ch|tc|kr": "Proponer"
+	},
+	{
+		"id": "-1000025111",
+		"key": "politics_policy_line",
+		"en|ch|tc|kr": "{0}: {1}"
+	},
+	{
+		"id": "-1000025112",
+		"key": "politics_policy_votes",
+		"en|ch|tc|kr": " - previsto {0:0.#} / {1} votos"
+	},
+	{
+		"id": "-1000025113",
+		"key": "politics_policy_replaces",
+		"en|ch|tc|kr": " (sustituye a {0})"
+	},
+	{
+		"id": "-1000025114",
+		"key": "politics_ballot_enact",
+		"en|ch|tc|kr": "{0}: ¿aprobar {1}?"
+	},
+	{
+		"id": "-1000025115",
+		"key": "politics_ballot_repeal",
+		"en|ch|tc|kr": "{0}: ¿derogar {1}?"
+	},
+	{
+		"id": "-1000025116",
+		"key": "politics_vote_ask",
+		"en|ch|tc|kr": "En el consejo de {0}, {1} propone una nueva política: {2} ({3}). ¿Cómo votas?"
+	},
+	{
+		"id": "-1000025117",
+		"key": "politics_vote_ask_repeal",
+		"en|ch|tc|kr": "En el consejo de {0}, {1} propone derogar {2} ({3}). ¿Cómo votas?"
+	},
+	{
+		"id": "-1000025118",
+		"key": "politics_vote_yes",
+		"en|ch|tc|kr": "Votar a favor"
+	},
+	{
+		"id": "-1000025119",
+		"key": "politics_vote_no",
+		"en|ch|tc|kr": "Votar en contra"
+	},
+	{
+		"id": "-1000025120",
+		"key": "politics_refused_martial",
+		"en|ch|tc|kr": "{0} está bajo ley marcial: nadie empapado de karma puede entrar."
+	},
+	{
+		"id": "-1000025121",
+		"key": "politics_refused_gates",
+		"en|ch|tc|kr": "{0} ha cerrado sus puertas a los forasteros."
+	},
+	{
+		"id": "-1000025122",
+		"key": "politics_err_policy_kind",
+		"en|ch|tc|kr": "Esta política no es para aquí."
+	},
+	{
+		"id": "-1000025123",
+		"key": "politics_err_not_council",
+		"en|ch|tc|kr": "Solo un miembro del consejo puede proponer."
+	},
+	{
+		"id": "-1000025124",
+		"key": "politics_err_proposed",
+		"en|ch|tc|kr": "Aquí puedes proponer una vez cada {0} meses."
+	},
+	{
+		"id": "-1000025125",
+		"key": "politics_err_not_active",
+		"en|ch|tc|kr": "Esta política no está en vigor."
+	},
+	{
+		"id": "-1000025126",
+		"key": "politics_err_active",
+		"en|ch|tc|kr": "Esta política ya está en vigor."
+	},
+	{
+		"id": "-1000025127",
+		"key": "politics_err_slots",
+		"en|ch|tc|kr": "{1} políticas como máximo: deroga una primero."
+	},
+	{
+		"id": "-1000025128",
+		"key": "log_politics_enacted",
+		"en|ch|tc|kr": "{0} aprobó la política {1}."
+	},
+	{
+		"id": "-1000025129",
+		"key": "log_politics_repealed",
+		"en|ch|tc|kr": "{0} derogó la política {1}."
+	},
+	{
+		"id": "-1000025130",
+		"key": "politics_policy_light_tax",
+		"en|ch|tc|kr": "Impuestos ligeros"
+	},
+	{
+		"id": "-1000025131",
+		"key": "politics_policy_light_tax_desc",
+		"en|ch|tc|kr": "impuestos x0.6, mortales +5 %, estabilidad +5 al año"
+	},
+	{
+		"id": "-1000025132",
+		"key": "politics_policy_heavy_tax",
+		"en|ch|tc|kr": "Impuestos duros"
+	},
+	{
+		"id": "-1000025133",
+		"key": "politics_policy_heavy_tax_desc",
+		"en|ch|tc|kr": "impuestos x1.6, mortales -10 %, estabilidad -10 al año"
+	},
+	{
+		"id": "-1000025134",
+		"key": "politics_policy_open_gates",
+		"en|ch|tc|kr": "Puertas abiertas"
+	},
+	{
+		"id": "-1000025135",
+		"key": "politics_policy_open_gates_desc",
+		"en|ch|tc|kr": "mortales +20 %, estabilidad -5 al año"
+	},
+	{
+		"id": "-1000025136",
+		"key": "politics_policy_martial_law",
+		"en|ch|tc|kr": "Ley marcial"
+	},
+	{
+		"id": "-1000025137",
+		"key": "politics_policy_martial_law_desc",
+		"en|ch|tc|kr": "estabilidad +15 al año, comercio (impuestos) x0.8, el karma queda fuera"
+	},
+	{
+		"id": "-1000025138",
+		"key": "politics_policy_merchant_guild",
+		"en|ch|tc|kr": "Gremio de mercaderes"
+	},
+	{
+		"id": "-1000025139",
+		"key": "politics_policy_merchant_guild_desc",
+		"en|ch|tc|kr": "tesoro +15 % del ingreso anual"
+	},
+	{
+		"id": "-1000025140",
+		"key": "politics_policy_conscription",
+		"en|ch|tc|kr": "Reclutamiento"
+	},
+	{
+		"id": "-1000025141",
+		"key": "politics_policy_conscription_desc",
+		"en|ch|tc|kr": "vidas en guerra +30 %, mortales -15 %"
+	},
+	{
+		"id": "-1000025142",
+		"key": "politics_policy_hunt_demons",
+		"en|ch|tc|kr": "Caza de demonios"
+	},
+	{
+		"id": "-1000025143",
+		"key": "politics_policy_hunt_demons_desc",
+		"en|ch|tc|kr": "cultivadores malvados expulsados cada mes, estabilidad +5 al año"
+	},
+	{
+		"id": "-1000025144",
+		"key": "politics_policy_shelter_outcasts",
+		"en|ch|tc|kr": "Refugio de proscritos"
+	},
+	{
+		"id": "-1000025145",
+		"key": "politics_policy_shelter_outcasts_desc",
+		"en|ch|tc|kr": "los cultivadores malvados pagan la mitad, un jugador justo el doble; estabilidad -5 al año"
+	},
+	{
+		"id": "-1000025146",
+		"key": "politics_policy_craft_patronage",
+		"en|ch|tc|kr": "Mecenazgo de oficios"
+	},
+	{
+		"id": "-1000025147",
+		"key": "politics_policy_craft_patronage_desc",
+		"en|ch|tc|kr": "exp. de oficio +10 % en la ciudad, tesoro -5 % al año"
+	},
+	{
+		"id": "-1000025148",
+		"key": "politics_policy_fortify",
+		"en|ch|tc|kr": "Fortificar"
+	},
+	{
+		"id": "-1000025149",
+		"key": "politics_policy_fortify_desc",
+		"en|ch|tc|kr": "vidas en defensa +20 %, estabilidad +5, tesoro -5 % al año; muralla -30 % de coste, se construye antes"
+	},
+	{
+		"id": "-1000025150",
+		"key": "politics_policy_open_recruit",
+		"en|ch|tc|kr": "Reclutamiento abierto"
+	},
+	{
+		"id": "-1000025151",
+		"key": "politics_policy_open_recruit_desc",
+		"en|ch|tc|kr": "las ciudades de la zona pierden el 5 % de sus mortales al año"
+	},
+	{
+		"id": "-1000025152",
+		"key": "politics_policy_closed_gates",
+		"en|ch|tc|kr": "Puertas cerradas"
+	},
+	{
+		"id": "-1000025153",
+		"key": "politics_policy_closed_gates_desc",
+		"en|ch|tc|kr": "los forasteros quedan fuera, sin impuesto de visita"
+	},
+	{
+		"id": "-1000025154",
+		"key": "politics_policy_crusade",
+		"en|ch|tc|kr": "Cruzada contra demonios"
+	},
+	{
+		"id": "-1000025155",
+		"key": "politics_policy_crusade_desc",
+		"en|ch|tc|kr": "los cultivadores malvados cerca de la secta huyen (20 % al año) y odian a su maestro"
+	},
+	{
+		"id": "-1000025156",
+		"key": "politics_policy_blood_rituals",
+		"en|ch|tc|kr": "Rituales de sangre"
+	},
+	{
+		"id": "-1000025157",
+		"key": "politics_policy_blood_rituals_desc",
+		"en|ch|tc|kr": "tesoro +10 % al año; las ciudades de la zona pierden el 10 % de sus mortales"
+	},
+	{
+		"id": "-1000025158",
+		"key": "politics_policy_pill_trade",
+		"en|ch|tc|kr": "Comercio de píldoras"
+	},
+	{
+		"id": "-1000025159",
+		"key": "politics_policy_pill_trade_desc",
+		"en|ch|tc|kr": "tesoro +200 impuestos base al año"
+	},
+	{
+		"id": "-1000025160",
+		"key": "politics_policy_missionary",
+		"en|ch|tc|kr": "Labor misionera"
+	},
+	{
+		"id": "-1000025161",
+		"key": "politics_policy_missionary_desc",
+		"en|ch|tc|kr": "los cultivadores cerca de la secta se inclinan a su bando (+5 al año)"
+	},
+	{
+		"id": "-1000025162",
+		"key": "politics_policy_tax_amnesty",
+		"en|ch|tc|kr": "Amnistía fiscal"
+	},
+	{
+		"id": "-1000025163",
+		"key": "politics_policy_tax_amnesty_desc",
+		"en|ch|tc|kr": "quien no puede pagar puede quedarse; impuestos x0.9, estabilidad +5 al año"
+	},
+	{
+		"id": "-1000025164",
+		"key": "politics_policy_open_market",
+		"en|ch|tc|kr": "Mercado libre"
+	},
+	{
+		"id": "-1000025165",
+		"key": "politics_policy_open_market_desc",
+		"en|ch|tc|kr": "sin impuesto de entrada, impuestos x0.9, mortales +10 %"
+	},
+	{
+		"id": "-1000025166",
+		"key": "politics_policy_guard_patrols",
+		"en|ch|tc|kr": "Patrullas de guardia"
+	},
+	{
+		"id": "-1000025167",
+		"key": "politics_policy_guard_patrols_desc",
+		"en|ch|tc|kr": "oleadas de bestias sobre la ciudad x0.5, tesoro -3 % al año"
+	},
+	{
+		"id": "-1000025168",
+		"key": "politics_policy_generous_stipends",
+		"en|ch|tc|kr": "Estipendios generosos"
+	},
+	{
+		"id": "-1000025169",
+		"key": "politics_policy_generous_stipends_desc",
+		"en|ch|tc|kr": "salario de los guardianes x1.3, aprecian más al señor (+10 al año)"
+	},
+	{
+		"id": "-1000025170",
+		"key": "politics_policy_festival",
+		"en|ch|tc|kr": "Festivales"
+	},
+	{
+		"id": "-1000025171",
+		"key": "politics_policy_festival_desc",
+		"en|ch|tc|kr": "estabilidad +10 al año, tesoro -3 % al año"
+	},
+	{
+		"id": "-1000025172",
+		"key": "politics_policy_war_chest",
+		"en|ch|tc|kr": "Cofre de guerra"
+	},
+	{
+		"id": "-1000025173",
+		"key": "politics_policy_war_chest_desc",
+		"en|ch|tc|kr": "vidas al atacar +20 %, estabilidad -5 al año"
+	},
+	{
+		"id": "-1000025174",
+		"key": "politics_policy_isolation",
+		"en|ch|tc|kr": "Aislamiento"
+	},
+	{
+		"id": "-1000025175",
+		"key": "politics_policy_isolation_desc",
+		"en|ch|tc|kr": "guerras contra ella x0.5, impuestos x0.7, mortales -10 %, estabilidad +5 al año"
+	},
+	{
+		"id": "-1000025176",
+		"key": "politics_policy_beast_hunts",
+		"en|ch|tc|kr": "Caza de bestias"
+	},
+	{
+		"id": "-1000025177",
+		"key": "politics_policy_beast_hunts_desc",
+		"en|ch|tc|kr": "oleadas sobre la secta x0.5 y sobre las ciudades de su zona x0.75; tesoro -3 % al año"
+	},
+	{
+		"id": "-1000025178",
+		"key": "politics_policy_alliance_pact",
+		"en|ch|tc|kr": "Pacto de alianza"
+	},
+	{
+		"id": "-1000025179",
+		"key": "politics_policy_alliance_pact_desc",
+		"en|ch|tc|kr": "señores de la zona de su bando +30 de intimidad al año, los demás -30"
+	},
+	{
+		"id": "-1000025180",
+		"key": "politics_policy_wandering_disciples",
+		"en|ch|tc|kr": "Discípulos errantes"
+	},
+	{
+		"id": "-1000025181",
+		"key": "politics_policy_wandering_disciples_desc",
+		"en|ch|tc|kr": "ciudades de la zona: estabilidad +5 al año (secta justa) o -5 (secta malvada)"
+	},
+	{
+		"id": "-1000025182",
+		"key": "politics_policy_secret_arts",
+		"en|ch|tc|kr": "Artes secretas"
+	},
+	{
+		"id": "-1000025183",
+		"key": "politics_policy_secret_arts_desc",
+		"en|ch|tc|kr": "los forasteros pagan el impuesto de visita x3"
+	},
+	{
+		"id": "-1000025184",
+		"key": "politics_policy_sect_retreat",
+		"en|ch|tc|kr": "Retiro de la secta"
+	},
+	{
+		"id": "-1000025185",
+		"key": "politics_policy_sect_retreat_desc",
+		"en|ch|tc|kr": "cada año sus miembros vuelven a la secta"
+	},
+	{
+		"id": "-1000025192",
+		"key": "politics_seize_leave",
+		"en|ch|tc|kr": "Ahora no"
+	},
+	{
+		"id": "-1000025186",
+		"key": "politics_title",
+		"en|ch|tc|kr": "Política urbana"
+	},
+	{
+		"id": "-1000025187",
+		"key": "politics_seize_button",
+		"en|ch|tc|kr": "Tomar la ciudad"
+	},
+	{
+		"id": "-1000025188",
+		"key": "politics_err_seize",
+		"en|ch|tc|kr": "Ahora no puedes tomar esta ciudad."
+	},
+	{
+		"id": "-1000025189",
+		"key": "politics_err_ruin",
+		"en|ch|tc|kr": "Esta ciudad está en ruinas."
+	},
+	{
+		"id": "-1000025190",
+		"key": "politics_seize_text",
+		"en|ch|tc|kr": "{0} sería tuya por la espada. Su señor {1} y {2} guardianes lucharán hasta la muerte, con {3} guardias; {4} cultivadores justos de la ciudad pueden acudir en su ayuda. Karma -{5}, y las ciudades justas de alrededor no lo perdonarán."
+	},
+	{
+		"id": "-1000025191",
+		"key": "politics_seize_go",
+		"en|ch|tc|kr": "Atacar"
+	},
+	{
+		"id": "-1000025193",
+		"key": "politics_seize_won",
+		"en|ch|tc|kr": "{0} es tuya. Su señor y sus guardianes cayeron; la mitad del tesoro ardió en la lucha y muchos mortales huyeron. Las ciudades justas de alrededor se están reuniendo..."
+	},
+	{
+		"id": "-1000025194",
+		"key": "politics_seize_lost",
+		"en|ch|tc|kr": "Los defensores de {0} te rechazaron. Karma -{1}."
+	},
+	{
+		"id": "-1000025195",
+		"key": "politics_alliance_warn",
+		"en|ch|tc|kr": "Un espía trae noticias: las ciudades justas forman una alianza contra ti en {0}. Marcharán sobre {1} en unos {2} mes(es)."
+	},
+	{
+		"id": "-1000025196",
+		"key": "politics_alliance_text",
+		"en|ch|tc|kr": "La hueste de la alianza justa está ante {0}: {1}. Su enviado lee la acusación: \"¡Usurpador, abdica o serás purgado!\""
+	},
+	{
+		"id": "-1000025197",
+		"key": "politics_alliance_fight",
+		"en|ch|tc|kr": "Luchar (defender la ciudad)"
+	},
+	{
+		"id": "-1000025198",
+		"key": "politics_alliance_pay",
+		"en|ch|tc|kr": "Pagar el rescate ({0:#,##0} del tesoro)"
+	},
+	{
+		"id": "-1000025199",
+		"key": "politics_alliance_stepdown",
+		"en|ch|tc|kr": "Abdicar (dejar la ciudad)"
+	},
+	{
+		"id": "-1000025200",
+		"key": "politics_alliance_flee",
+		"en|ch|tc|kr": "Huir (buscado en todas partes)"
+	},
+	{
+		"id": "-1000025201",
+		"key": "politics_alliance_won",
+		"en|ch|tc|kr": "La alianza se estrelló contra las murallas de {0}. Volverá en unos {1} años, más fuerte."
+	},
+	{
+		"id": "-1000025202",
+		"key": "politics_alliance_lost",
+		"en|ch|tc|kr": "La alianza te arrebató {0}; ahora la gobierna un señor justo."
+	},
+	{
+		"id": "-1000025203",
+		"key": "politics_alliance_paid",
+		"en|ch|tc|kr": "La alianza tomó el rescate y te dejó {0}, por ahora ({1} años)."
+	},
+	{
+		"id": "-1000025204",
+		"key": "politics_alliance_no_money",
+		"en|ch|tc|kr": "El tesoro no puede pagar el rescate."
+	},
+	{
+		"id": "-1000025205",
+		"key": "politics_legit",
+		"en|ch|tc|kr": "{0}: el mundo ha olvidado cómo la tomaste. Ninguna alianza vendrá ya por ella."
+	},
+	{
+		"id": "-1000025206",
+		"key": "merit_src_usurp",
+		"en|ch|tc|kr": "la usurpación de una ciudad"
+	},
+	{
+		"id": "-1000025207",
+		"key": "merit_src_usurp_fail",
+		"en|ch|tc|kr": "una usurpación fallida"
+	},
+	{
+		"id": "-1000025208",
+		"key": "log_politics_usurp_start",
+		"en|ch|tc|kr": "{0}: atacas la ciudad ({1} defensores, {2} pueden acudir)."
+	},
+	{
+		"id": "-1000025209",
+		"key": "log_politics_usurped",
+		"en|ch|tc|kr": "{0}: tomaste la ciudad por la fuerza."
+	},
+	{
+		"id": "-1000025210",
+		"key": "log_politics_usurp_failed",
+		"en|ch|tc|kr": "{0}: tu ataque a la ciudad fracasó."
+	},
+	{
+		"id": "-1000025211",
+		"key": "log_politics_alliance_warn",
+		"en|ch|tc|kr": "{0}: la alianza justa se reúne en {1}."
+	},
+	{
+		"id": "-1000025212",
+		"key": "log_politics_alliance_fight",
+		"en|ch|tc|kr": "{0}: te enfrentas a la alianza justa ({1} cultivadores)."
+	},
+	{
+		"id": "-1000025213",
+		"key": "log_politics_alliance_won",
+		"en|ch|tc|kr": "{0}: la alianza justa fue rechazada ({1} vez/veces)."
+	},
+	{
+		"id": "-1000025214",
+		"key": "log_politics_alliance_lost",
+		"en|ch|tc|kr": "{0}: la alianza justa recuperó la ciudad."
+	},
+	{
+		"id": "-1000025215",
+		"key": "log_politics_alliance_paid",
+		"en|ch|tc|kr": "{0}: se pagó a la alianza ({1:#,##0} piedras espirituales)."
+	},
+	{
+		"id": "-1000025216",
+		"key": "log_politics_stepped_down",
+		"en|ch|tc|kr": "{0}: abdicaste ante la alianza."
+	},
+	{
+		"id": "-1000025217",
+		"key": "log_politics_fled",
+		"en|ch|tc|kr": "{0}: huiste ante la alianza; estás buscado."
+	},
+	{
+		"id": "-1000025218",
+		"key": "log_politics_legit",
+		"en|ch|tc|kr": "{0}: el mundo olvidó la usurpación."
+	},
+	{
+		"id": "-1000025219",
+		"key": "politics_level_1",
+		"en|ch|tc|kr": "ciudad"
+	},
+	{
+		"id": "-1000025220",
+		"key": "politics_level_2",
+		"en|ch|tc|kr": "Gran pueblo"
+	},
+	{
+		"id": "-1000025221",
+		"key": "politics_level_3",
+		"en|ch|tc|kr": "Ciudad"
+	},
+	{
+		"id": "-1000025222",
+		"key": "politics_level_4",
+		"en|ch|tc|kr": "Gran ciudad"
+	},
+	{
+		"id": "-1000025223",
+		"key": "politics_level_5",
+		"en|ch|tc|kr": "Capital"
+	},
+	{
+		"id": "-1000025224",
+		"key": "politics_level_6",
+		"en|ch|tc|kr": "Ciudad inmortal"
+	},
+	{
+		"id": "-1000025225",
+		"key": "politics_res_0",
+		"en|ch|tc|kr": "Madera espiritual"
+	},
+	{
+		"id": "-1000025226",
+		"key": "politics_res_1",
+		"en|ch|tc|kr": "Granito azur"
+	},
+	{
+		"id": "-1000025227",
+		"key": "politics_res_2",
+		"en|ch|tc|kr": "Hierro místico"
+	},
+	{
+		"id": "-1000025228",
+		"key": "politics_res_3",
+		"en|ch|tc|kr": "Hierba espiritual"
+	},
+	{
+		"id": "-1000025229",
+		"key": "politics_res_4",
+		"en|ch|tc|kr": "Perla del mar estelar"
+	},
+	{
+		"id": "-1000025230",
+		"key": "politics_res_button",
+		"en|ch|tc|kr": "Recursos y nivel"
+	},
+	{
+		"id": "-1000025231",
+		"key": "politics_res_title",
+		"en|ch|tc|kr": "Recursos de {0}"
+	},
+	{
+		"id": "-1000025232",
+		"key": "politics_level_line",
+		"en|ch|tc|kr": "{0} (nivel {1}) - {2} asientos, {3} políticas, reclama a {4} casillas - tesoro {5:#,##0}"
+	},
+	{
+		"id": "-1000025233",
+		"key": "politics_level_ready",
+		"en|ch|tc|kr": "Lista para ser {0}."
+	},
+	{
+		"id": "-1000025234",
+		"key": "politics_level_up",
+		"en|ch|tc|kr": "Elevar a {0}"
+	},
+	{
+		"id": "-1000025235",
+		"key": "politics_level_next",
+		"en|ch|tc|kr": "Para ser {0}, a la ciudad le falta:"
+	},
+	{
+		"id": "-1000025236",
+		"key": "politics_level_max",
+		"en|ch|tc|kr": "El nivel más alto."
+	},
+	{
+		"id": "-1000025237",
+		"key": "politics_need_budget",
+		"en|ch|tc|kr": "tesoro {0:#,##0}"
+	},
+	{
+		"id": "-1000025238",
+		"key": "politics_need_res",
+		"en|ch|tc|kr": "{0} {1:#,##0} / {2:#,##0}"
+	},
+	{
+		"id": "-1000025239",
+		"key": "politics_need_palace",
+		"en|ch|tc|kr": "palacio de nivel {0}"
+	},
+	{
+		"id": "-1000025240",
+		"key": "politics_need_master",
+		"en|ch|tc|kr": "un señor del reino {0}"
+	},
+	{
+		"id": "-1000025241",
+		"key": "politics_res_stocks",
+		"en|ch|tc|kr": "Existencias (al año: producción)"
+	},
+	{
+		"id": "-1000025242",
+		"key": "politics_res_line",
+		"en|ch|tc|kr": "{0}: {1:#,##0} (+{2:#,##0} al año) - comprar {5}: {3:#,##0} [icon:zm_lingshi], vender: {4:#,##0} [icon:zm_lingshi]"
+	},
+	{
+		"id": "-1000025243",
+		"key": "politics_buy",
+		"en|ch|tc|kr": "Comprar"
+	},
+	{
+		"id": "-1000025244",
+		"key": "politics_sell",
+		"en|ch|tc|kr": "Vender"
+	},
+	{
+		"id": "-1000025245",
+		"key": "politics_spots_held",
+		"en|ch|tc|kr": "Vetas y valles de hierbas en posesión ({0})"
+	},
+	{
+		"id": "-1000025246",
+		"key": "politics_spot_line",
+		"en|ch|tc|kr": "{0} en ({1}, {2}), a {3} casillas"
+	},
+	{
+		"id": "-1000025247",
+		"key": "politics_spots_free",
+		"en|ch|tc|kr": "Libres a menos de {0} casillas (reclamar: {1:#,##0} del tesoro)"
+	},
+	{
+		"id": "-1000025248",
+		"key": "politics_claim",
+		"en|ch|tc|kr": "Reclamar"
+	},
+	{
+		"id": "-1000025249",
+		"key": "politics_err_held",
+		"en|ch|tc|kr": "Otra ciudad lo tiene."
+	},
+	{
+		"id": "-1000025250",
+		"key": "politics_err_far",
+		"en|ch|tc|kr": "Demasiado lejos de la ciudad."
+	},
+	{
+		"id": "-1000025251",
+		"key": "politics_err_budget",
+		"en|ch|tc|kr": "El tesoro no alcanza."
+	},
+	{
+		"id": "-1000025252",
+		"key": "politics_err_pearl_sell",
+		"en|ch|tc|kr": "Las perlas del mar estelar no se revenden."
+	},
+	{
+		"id": "-1000025253",
+		"key": "politics_err_pearl_auction",
+		"en|ch|tc|kr": "Solo una ciudad con casa de subastas vende perlas."
+	},
+	{
+		"id": "-1000025254",
+		"key": "politics_err_pearl_year",
+		"en|ch|tc|kr": "La casa de subastas vende {0} perlas al año: no quedan."
+	},
+	{
+		"id": "-1000025255",
+		"key": "politics_err_stock",
+		"en|ch|tc|kr": "No hay suficientes existencias."
+	},
+	{
+		"id": "-1000025256",
+		"key": "log_politics_claimed",
+		"en|ch|tc|kr": "{0} reclamó {1} en ({2}, {3})."
+	},
+	{
+		"id": "-1000025257",
+		"key": "log_politics_level",
+		"en|ch|tc|kr": "{0} se convirtió en {1}."
+	},
+	{
+		"id": "-1000025270",
+		"key": "politics_goal_cancel",
+		"en|ch|tc|kr": "Ahora no"
+	},
+	{
+		"id": "-1000025293",
+		"key": "politics_protect_refuse",
+		"en|ch|tc|kr": "Negarse"
+	},
+	{
+		"id": "-1000025296",
+		"key": "politics_rebel_free",
+		"en|ch|tc|kr": "Dejarlo pasar"
+	},
+	{
+		"id": "-1000025258",
+		"key": "politics_goal_pillage",
+		"en|ch|tc|kr": "Saquear"
+	},
+	{
+		"id": "-1000025259",
+		"key": "politics_goal_pillage_desc",
+		"en|ch|tc|kr": "la mitad de su tesoro para los vencedores"
+	},
+	{
+		"id": "-1000025260",
+		"key": "politics_goal_spot",
+		"en|ch|tc|kr": "Tomar un lugar"
+	},
+	{
+		"id": "-1000025261",
+		"key": "politics_goal_spot_desc",
+		"en|ch|tc|kr": "una veta / valle de hierbas que posee pasa a ser nuestro"
+	},
+	{
+		"id": "-1000025262",
+		"key": "politics_goal_vassal",
+		"en|ch|tc|kr": "Hacerla vasalla"
+	},
+	{
+		"id": "-1000025263",
+		"key": "politics_goal_vassal_desc",
+		"en|ch|tc|kr": "conserva su consejo, paga tributo anual"
+	},
+	{
+		"id": "-1000025264",
+		"key": "politics_goal_annex",
+		"en|ch|tc|kr": "Anexionar"
+	},
+	{
+		"id": "-1000025265",
+		"key": "politics_goal_annex_desc",
+		"en|ch|tc|kr": "una ciudad pequeña: su consejo disuelto, uno de nuestros guardianes su señor"
+	},
+	{
+		"id": "-1000025266",
+		"key": "politics_goal_liberate",
+		"en|ch|tc|kr": "Liberar"
+	},
+	{
+		"id": "-1000025267",
+		"key": "politics_goal_liberate_desc",
+		"en|ch|tc|kr": "sus vasallos quedan libres"
+	},
+	{
+		"id": "-1000025268",
+		"key": "politics_goal_option",
+		"en|ch|tc|kr": "{0} ({1})"
+	},
+	{
+		"id": "-1000025269",
+		"key": "politics_goal_ask",
+		"en|ch|tc|kr": "Guerra contra {0}. ¿Cuál es el objetivo de la guerra?"
+	},
+	{
+		"id": "-1000025271",
+		"key": "politics_err_war_bond",
+		"en|ch|tc|kr": "Un vasallo no inicia guerras ni lucha contra su señor o sus propios vasallos."
+	},
+	{
+		"id": "-1000025272",
+		"key": "politics_vassals_button",
+		"en|ch|tc|kr": "Vasallos"
+	},
+	{
+		"id": "-1000025273",
+		"key": "politics_vassals_title",
+		"en|ch|tc|kr": "Lazos de {0}"
+	},
+	{
+		"id": "-1000025274",
+		"key": "politics_vassals_rules",
+		"en|ch|tc|kr": "Un vasallo conserva su consejo, paga tributo anual (parte de sus ingresos y producción), no inicia guerras y su señor lo defiende. Su lealtad depende del poder, el tributo, la amistad de los señores y las guerras; por debajo de 20 puede rebelarse. Las sectas protegen ciudades pequeñas de su zona por un tributo menor."
+	},
+	{
+		"id": "-1000025275",
+		"key": "politics_vassals_free",
+		"en|ch|tc|kr": "Libre: sin señor."
+	},
+	{
+		"id": "-1000025276",
+		"key": "politics_vassals_overlord",
+		"en|ch|tc|kr": "Vasalla de {0} - tributo {1} %, lealtad {2}"
+	},
+	{
+		"id": "-1000025277",
+		"key": "politics_vassals_protected",
+		"en|ch|tc|kr": "Bajo la protección de {0} - tributo {1} %, lealtad {2}"
+	},
+	{
+		"id": "-1000025278",
+		"key": "politics_vassals_list",
+		"en|ch|tc|kr": "Vasallos y protectorados ({0} / {1})"
+	},
+	{
+		"id": "-1000025279",
+		"key": "politics_vassal_line",
+		"en|ch|tc|kr": "{0} ({1}) - tributo {2} %, lealtad {3}, unos {4:#,##0} [icon:zm_lingshi] al año"
+	},
+	{
+		"id": "-1000025280",
+		"key": "politics_kind_vassal",
+		"en|ch|tc|kr": "vasallo"
+	},
+	{
+		"id": "-1000025281",
+		"key": "politics_kind_protectorate",
+		"en|ch|tc|kr": "protectorado"
+	},
+	{
+		"id": "-1000025282",
+		"key": "politics_free_vassal",
+		"en|ch|tc|kr": "Liberar"
+	},
+	{
+		"id": "-1000025283",
+		"key": "politics_demand_submission",
+		"en|ch|tc|kr": "Exigir sumisión"
+	},
+	{
+		"id": "-1000025284",
+		"key": "politics_err_not_master",
+		"en|ch|tc|kr": "Solo un señor de ciudad puede hacerlo."
+	},
+	{
+		"id": "-1000025285",
+		"key": "politics_err_level4",
+		"en|ch|tc|kr": "Tu ciudad debe ser Gran ciudad (nivel 4) o más."
+	},
+	{
+		"id": "-1000025286",
+		"key": "politics_err_already_vassal",
+		"en|ch|tc|kr": "Ya está ligado a un señor."
+	},
+	{
+		"id": "-1000025287",
+		"key": "politics_err_vassal_slots",
+		"en|ch|tc|kr": "Tu ciudad no tiene sitio para otro vasallo."
+	},
+	{
+		"id": "-1000025288",
+		"key": "politics_submitted",
+		"en|ch|tc|kr": "{0} se inclina ante el poder de {1} y se convierte en su vasallo."
+	},
+	{
+		"id": "-1000025289",
+		"key": "politics_submit_refused",
+		"en|ch|tc|kr": "{0} se niega a inclinarse. Su maestro y ancianos ({1}) están listos para luchar."
+	},
+	{
+		"id": "-1000025290",
+		"key": "politics_submit_lost",
+		"en|ch|tc|kr": "{0} rechazó el ataque de {1}."
+	},
+	{
+		"id": "-1000025291",
+		"key": "politics_protect_ask",
+		"en|ch|tc|kr": "{0} ofrece proteger {1}: sus ancianos defenderán la ciudad, por el {2} % de sus ingresos anuales."
+	},
+	{
+		"id": "-1000025292",
+		"key": "politics_protect_accept",
+		"en|ch|tc|kr": "Aceptar la protección"
+	},
+	{
+		"id": "-1000025294",
+		"key": "politics_rebel_ask",
+		"en|ch|tc|kr": "{0} ha dejado de pagar tributo y se declara libre."
+	},
+	{
+		"id": "-1000025295",
+		"key": "politics_rebel_crush",
+		"en|ch|tc|kr": "Aplastar la rebelión (una guerra)"
+	},
+	{
+		"id": "-1000025297",
+		"key": "log_politics_spot_taken",
+		"en|ch|tc|kr": "{0} tomó {2} de {1}."
+	},
+	{
+		"id": "-1000025298",
+		"key": "log_politics_vassal",
+		"en|ch|tc|kr": "{0} se convirtió en vasallo de {1}."
+	},
+	{
+		"id": "-1000025299",
+		"key": "log_politics_protectorate",
+		"en|ch|tc|kr": "{0} quedó bajo la protección de {1}."
+	},
+	{
+		"id": "-1000025300",
+		"key": "log_politics_annexed",
+		"en|ch|tc|kr": "{0} fue anexionada por {1}; {2} es su señor."
+	},
+	{
+		"id": "-1000025301",
+		"key": "log_politics_liberated",
+		"en|ch|tc|kr": "{0} fue liberada de {1}."
+	},
+	{
+		"id": "-1000025302",
+		"key": "log_politics_freed",
+		"en|ch|tc|kr": "{0} está libre de {1}."
+	},
+	{
+		"id": "-1000025303",
+		"key": "log_politics_rebel",
+		"en|ch|tc|kr": "{0} se rebeló contra {1}."
+	},
+	{
+		"id": "-1000025304",
+		"key": "log_politics_rebel_crushed",
+		"en|ch|tc|kr": "{1} aplastó la rebelión de {0}."
+	},
+	{
+		"id": "-1000025305",
+		"key": "log_politics_rebel_free",
+		"en|ch|tc|kr": "{0} ganó su libertad frente a {1}."
+	},
+	{
+		"id": "-1000025306",
+		"key": "politics_map_button",
+		"en|ch|tc|kr": "Territorios"
+	},
+	{
+		"id": "-1000025307",
+		"key": "politics_map_title",
+		"en|ch|tc|kr": "Territorios del mundo"
+	},
+	{
+		"id": "-1000025309",
+		"key": "politics_map_owner",
+		"en|ch|tc|kr": "{0} ({1}) - {2} vasallo(s), {3} casillas"
+	},
+	{
+		"id": "-1000025310",
+		"key": "politics_map_sect",
+		"en|ch|tc|kr": "secta"
+	},
+	{
+		"id": "-1000025308",
+		"key": "politics_map_legend",
+		"en|ch|tc|kr": "Cada ciudad posee la tierra a su alcance y cada secta sus terrenos, del color de su señor (un vasallo más claro); las fronteras se dibujan marcadas. Muéstralas sobre el mapa del mundo del juego."
+	},
+	{
+		"id": "-1000025311",
+		"key": "politics_map_show",
+		"en|ch|tc|kr": "Mostrar en el mapa del mundo"
+	},
+	{
+		"id": "-1000025312",
+		"key": "politics_map_hide",
+		"en|ch|tc|kr": "Ocultar del mapa del mundo"
+	},
+	{
+		"id": "-1000025319",
+		"key": "politics_area_truce",
+		"en|ch|tc|kr": "Tregua"
+	},
+	{
+		"id": "-1000025354",
+		"key": "politics_border_back",
+		"en|ch|tc|kr": "Dar media vuelta"
+	},
+	{
+		"id": "-1000025313",
+		"key": "politics_area_seal_borders",
+		"en|ch|tc|kr": "Sellar las fronteras"
+	},
+	{
+		"id": "-1000025314",
+		"key": "politics_area_seal_borders_desc",
+		"en|ch|tc|kr": "los guardias detienen a quien vaya a las áreas impares vecinas; los portales del área no llegan a otra área"
+	},
+	{
+		"id": "-1000025315",
+		"key": "politics_area_common_defense",
+		"en|ch|tc|kr": "Defensa común"
+	},
+	{
+		"id": "-1000025316",
+		"key": "politics_area_common_defense_desc",
+		"en|ch|tc|kr": "un defensor del área +20 % de vidas en una guerra"
+	},
+	{
+		"id": "-1000025317",
+		"key": "politics_area_heroes_call",
+		"en|ch|tc|kr": "Llamada de los héroes"
+	},
+	{
+		"id": "-1000025318",
+		"key": "politics_area_heroes_call_desc",
+		"en|ch|tc|kr": "el fondo contrata errantes (5.000 al año): defensores +20 % de vidas más"
+	},
+	{
+		"id": "-1000025320",
+		"key": "politics_area_truce_desc",
+		"en|ch|tc|kr": "sin guerra entre miembros; quien la rompa es odiado por todos los maestros del área"
+	},
+	{
+		"id": "-1000025321",
+		"key": "politics_area_vein_accord",
+		"en|ch|tc|kr": "Pacto de las venas espirituales"
+	},
+	{
+		"id": "-1000025322",
+		"key": "politics_area_vein_accord_desc",
+		"en|ch|tc|kr": "sin guerra por una mina o un valle de hierbas; los lugares poseídos pagan un 10 % al fondo"
+	},
+	{
+		"id": "-1000025323",
+		"key": "politics_area_ban_demonic_arts",
+		"en|ch|tc|kr": "Prohibición de artes demoníacas"
+	},
+	{
+		"id": "-1000025324",
+		"key": "politics_area_ban_demonic_arts_desc",
+		"en|ch|tc|kr": "Rituales de sangre y Amparo a los proscritos derogados y prohibidos en el área"
+	},
+	{
+		"id": "-1000025325",
+		"key": "politics_area_disaster_relief",
+		"en|ch|tc|kr": "Socorro en desastres"
+	},
+	{
+		"id": "-1000025326",
+		"key": "politics_area_disaster_relief_desc",
+		"en|ch|tc|kr": "el fondo devuelve la mitad de las pérdidas de una guerra perdida"
+	},
+	{
+		"id": "-1000025327",
+		"key": "politics_area_portal_network",
+		"en|ch|tc|kr": "Red de portales"
+	},
+	{
+		"id": "-1000025328",
+		"key": "politics_area_portal_network_desc",
+		"en|ch|tc|kr": "los portales dentro del área son gratuitos"
+	},
+	{
+		"id": "-1000025329",
+		"key": "politics_area_joint_caravans",
+		"en|ch|tc|kr": "Caravanas conjuntas"
+	},
+	{
+		"id": "-1000025330",
+		"key": "politics_area_joint_caravans_desc",
+		"en|ch|tc|kr": "las misiones de escolta del área pagan +50 %"
+	},
+	{
+		"id": "-1000025331",
+		"key": "politics_assembly_title",
+		"en|ch|tc|kr": "Asamblea del área"
+	},
+	{
+		"id": "-1000025332",
+		"key": "politics_assembly_window",
+		"en|ch|tc|kr": "Asamblea del área {0}"
+	},
+	{
+		"id": "-1000025333",
+		"key": "politics_assembly_button",
+		"en|ch|tc|kr": "Asamblea del área {0}"
+	},
+	{
+		"id": "-1000025334",
+		"key": "politics_assembly_rules",
+		"en|ch|tc|kr": "Los maestros de las ciudades y sectas del área eligen un líder de la alianza cada {0} años (una ciudad pesa su nivel, una secta 3; un vasallo sigue a su señor). El líder guarda un fondo ({1} % de cada presupuesto al año) y propone políticas del área (como mucho {2}), votadas por la asamblea según su peso; no puede dar órdenes a ninguna ciudad ni secta. Derogar contra el líder requiere 2/3."
+	},
+	{
+		"id": "-1000025335",
+		"key": "politics_assembly_leader",
+		"en|ch|tc|kr": "Líder: {0} ({1}), próxima asamblea en {2} año(s); fondo {3}"
+	},
+	{
+		"id": "-1000025336",
+		"key": "politics_assembly_no_leader",
+		"en|ch|tc|kr": "Aún sin líder: la asamblea se reúne en el año nuevo."
+	},
+	{
+		"id": "-1000025337",
+		"key": "politics_assembly_no_leader_short",
+		"en|ch|tc|kr": "aún sin líder"
+	},
+	{
+		"id": "-1000025338",
+		"key": "politics_assembly_members",
+		"en|ch|tc|kr": "{0} miembros, {1} votos; {2}"
+	},
+	{
+		"id": "-1000025339",
+		"key": "politics_assembly_you",
+		"en|ch|tc|kr": "tú: maestro de {0} ({1} votos)"
+	},
+	{
+		"id": "-1000025340",
+		"key": "politics_assembly_stand",
+		"en|ch|tc|kr": "Presentarse como líder de la alianza"
+	},
+	{
+		"id": "-1000025341",
+		"key": "politics_assembly_withdraw",
+		"en|ch|tc|kr": "Retirarse de la elección"
+	},
+	{
+		"id": "-1000025342",
+		"key": "politics_assembly_ask",
+		"en|ch|tc|kr": "La asamblea del área {0} se reúne para elegir a su líder de la alianza. ¿A quién votas?"
+	},
+	{
+		"id": "-1000025343",
+		"key": "politics_assembly_option",
+		"en|ch|tc|kr": "{0} de {1} (poder {2})"
+	},
+	{
+		"id": "-1000025344",
+		"key": "politics_assembly_head",
+		"en|ch|tc|kr": "Asamblea del área {0}:"
+	},
+	{
+		"id": "-1000025345",
+		"key": "politics_assembly_line",
+		"en|ch|tc|kr": "{0} ({1}): {2} voto(s) por {3}"
+	},
+	{
+		"id": "-1000025346",
+		"key": "politics_assembly_result",
+		"en|ch|tc|kr": "Líder de la alianza: {0} ({1} de {2} votos)."
+	},
+	{
+		"id": "-1000025347",
+		"key": "politics_area_vote_ask",
+		"en|ch|tc|kr": "La asamblea del área {0}: el líder de la alianza {1} propone {2} ({3}). ¿Cómo votas?"
+	},
+	{
+		"id": "-1000025348",
+		"key": "politics_area_ballot_enact",
+		"en|ch|tc|kr": "Área {0}: ¿promulgar {1}?"
+	},
+	{
+		"id": "-1000025349",
+		"key": "politics_area_ballot_repeal",
+		"en|ch|tc|kr": "Área {0}: ¿derogar {1}?"
+	},
+	{
+		"id": "-1000025350",
+		"key": "politics_err_no_leader",
+		"en|ch|tc|kr": "El área aún no tiene líder de la alianza."
+	},
+	{
+		"id": "-1000025351",
+		"key": "politics_err_not_assembly",
+		"en|ch|tc|kr": "Solo un maestro de una ciudad o secta del área se sienta en la asamblea."
+	},
+	{
+		"id": "-1000025352",
+		"key": "politics_err_banned",
+		"en|ch|tc|kr": "La Prohibición de artes demoníacas del líder prohíbe esta política aquí."
+	},
+	{
+		"id": "-1000025353",
+		"key": "politics_border_stop",
+		"en|ch|tc|kr": "Los guardias de la frontera cierran el paso: \"El líder de la alianza del área {0}, {1}, ha sellado las fronteras. Nadie pasa.\""
+	},
+	{
+		"id": "-1000025355",
+		"key": "politics_border_fight",
+		"en|ch|tc|kr": "Abrirse paso luchando"
+	},
+	{
+		"id": "-1000025356",
+		"key": "politics_border_portal",
+		"en|ch|tc|kr": "{0} ha sellado la frontera."
+	},
+	{
+		"id": "-1000025357",
+		"key": "log_politics_area_leader",
+		"en|ch|tc|kr": "Área {0}: {1} de {2} es el nuevo líder de la alianza."
+	},
+	{
+		"id": "-1000025358",
+		"key": "log_politics_area_enacted",
+		"en|ch|tc|kr": "El área {0} promulgó {1}."
+	},
+	{
+		"id": "-1000025359",
+		"key": "log_politics_area_repealed",
+		"en|ch|tc|kr": "El área {0} derogó {1}."
+	},
+	{
+		"id": "-1000025360",
+		"key": "log_politics_truce_broken",
+		"en|ch|tc|kr": "Rompiste la tregua del área {0}: sus maestros te odian."
+	},
+	{
+		"id": "-1000025361",
+		"key": "log_politics_relief",
+		"en|ch|tc|kr": "El fondo de la alianza pagó {1} a {0} por sus pérdidas."
+	},
+	{
+		"id": "-1000025362",
+		"key": "log_politics_border_crossed",
+		"en|ch|tc|kr": "Te abriste paso luchando por la frontera sellada del área {0}."
+	},
+	{
+		"id": "-1000025363",
+		"key": "politics_riot_ask",
+		"en|ch|tc|kr": "Estallan disturbios en {0} (estabilidad {1}): los mortales saquean el mercado y luchan con los guardias. ¿Qué ordena el señor?"
+	},
+	{
+		"id": "-1000025364",
+		"key": "politics_riot_crush",
+		"en|ch|tc|kr": "Aplastarlos (mortales -{0}%, estabilidad +{1})"
+	},
+	{
+		"id": "-1000025365",
+		"key": "politics_riot_appease",
+		"en|ch|tc|kr": "Apaciguarlos ({0:#,##0} del presupuesto, estabilidad +{1})"
+	},
+	{
+		"id": "-1000025366",
+		"key": "politics_riot_ignore",
+		"en|ch|tc|kr": "Dejar que se apague (presupuesto -{0}% saqueado)"
+	},
+	{
+		"id": "-1000025367",
+		"key": "log_politics_riot_0",
+		"en|ch|tc|kr": "Los disturbios de {0} fueron aplastados."
+	},
+	{
+		"id": "-1000025368",
+		"key": "log_politics_riot_1",
+		"en|ch|tc|kr": "Los alborotadores de {0} fueron apaciguados."
+	},
+	{
+		"id": "-1000025369",
+		"key": "log_politics_riot_2",
+		"en|ch|tc|kr": "Los disturbios de {0} se apagaron tras saquear el tesoro."
+	},
+	{
+		"id": "-1000025370",
+		"key": "log_politics_plague",
+		"en|ch|tc|kr": "Una plaga azota {0}: sin hierba espiritual, los mortales mueren."
+	},
+	{
+		"id": "-1000025371",
+		"key": "politics_wall_granite",
+		"en|ch|tc|kr": "Granito azur del pueblo: {0:#,##0} (en reserva {1:#,##0})."
+	},
+	{
+		"id": "-1000025372",
+		"key": "politics_wall_no_granite",
+		"en|ch|tc|kr": "Al pueblo le falta granito azur: se necesitan {0:#,##0}, hay {1:#,##0} (Recursos y nivel: cómpralo o espera la producción)."
+	},
+	{
+		"id": "-1000025373",
+		"key": "politics_upkeep_line",
+		"en|ch|tc|kr": "Mantenimiento al año: hierba espiritual {0:#,##0} (los mortales; si falta: plaga), hierro místico {1:#,##0} para {2} guardias ({3})"
+	},
+	{
+		"id": "-1000025374",
+		"key": "politics_upkeep_armed",
+		"en|ch|tc|kr": "armados: guardias x1,5, defensa x1,1"
+	},
+	{
+		"id": "-1000025375",
+		"key": "politics_upkeep_unarmed",
+		"en|ch|tc|kr": "sin armar: falta hierro"
+	},
+	{
+		"id": "-1000025381",
+		"key": "siege_leave",
+		"en|ch|tc|kr": "salir"
+	},
+	{
+		"id": "-1000025376",
+		"key": "siege_ask_war",
+		"en|ch|tc|kr": "{0} está sitiado por las fuerzas de {1}: la lucha arde a sus puertas ({2} mes(es) hasta que se decida). ¿De qué lado estás?"
+	},
+	{
+		"id": "-1000025377",
+		"key": "siege_ask_wave",
+		"en|ch|tc|kr": "Una marea de monstruos asedia {0}: sus murallas aún resisten ({2} mes(es) hasta que se decida). ¿Ayudarás?"
+	},
+	{
+		"id": "-1000025378",
+		"key": "siege_ask_sect",
+		"en|ch|tc|kr": "{1} asedia la secta {0} para hacerla su vasalla ({2} mes(es) hasta que se decida). ¿De qué lado estás?"
+	},
+	{
+		"id": "-1000025379",
+		"key": "siege_help_def",
+		"en|ch|tc|kr": "Defender {0}"
+	},
+	{
+		"id": "-1000025380",
+		"key": "siege_help_atk",
+		"en|ch|tc|kr": "Luchar con {0}"
+	},
+	{
+		"id": "-1000025382",
+		"key": "siege_sect_saved",
+		"en|ch|tc|kr": "Rompiste el asedio: {0} sigue libre de {1}."
+	},
+	{
+		"id": "-1000025383",
+		"key": "siege_sect_fell",
+		"en|ch|tc|kr": "El asedio triunfó: {0} es ahora vasalla de {1}."
+	},
+	{
+		"id": "-1000025384",
+		"key": "log_siege_start",
+		"en|ch|tc|kr": "{1} asedia {0}."
+	},
+	{
+		"id": "-1000025385",
+		"key": "log_siege_wave",
+		"en|ch|tc|kr": "Los monstruos asedian {0}."
+	},
+	{
+		"id": "-1000025386",
+		"key": "log_siege_sect_held",
+		"en|ch|tc|kr": "{0} resistió el asedio de {1}."
+	},
+	{
+		"id": "-1000025390",
+		"key": "politics_coup_strike",
+		"en|ch|tc|kr": "Atacar primero"
+	},
+	{
+		"id": "-1000025396",
+		"key": "politics_coup_out",
+		"en|ch|tc|kr": "Mantenerse al margen"
+	},
+	{
+		"id": "-1000025406",
+		"key": "politics_embezzle_quiet",
+		"en|ch|tc|kr": "Callar"
+	},
+	{
+		"id": "-1000025387",
+		"key": "politics_election",
+		"en|ch|tc|kr": "El señor de {0} murió sin heredero: el consejo eligió a {1}. Los votos:"
+	},
+	{
+		"id": "-1000025388",
+		"key": "log_politics_elected",
+		"en|ch|tc|kr": "El consejo de {0} eligió a {1} como su señor."
+	},
+	{
+		"id": "-1000025389",
+		"key": "politics_coup_master",
+		"en|ch|tc|kr": "Tus guardianes {1} conspiran para quitarte {0}. Un sirviente leal te trajo sus cartas antes de que actúen."
+	},
+	{
+		"id": "-1000025391",
+		"key": "politics_coup_bribe",
+		"en|ch|tc|kr": "Sobornarlos ({0:#,##0} del presupuesto)"
+	},
+	{
+		"id": "-1000025392",
+		"key": "log_politics_coup_bribed",
+		"en|ch|tc|kr": "Sobornaste a los conspiradores de {0}."
+	},
+	{
+		"id": "-1000025393",
+		"key": "politics_coup_ask",
+		"en|ch|tc|kr": "{1} conspiran contra {2}, señor de {0}, y te quieren con ellos."
+	},
+	{
+		"id": "-1000025394",
+		"key": "politics_coup_join",
+		"en|ch|tc|kr": "Unirse a los conspiradores"
+	},
+	{
+		"id": "-1000025395",
+		"key": "politics_coup_warn",
+		"en|ch|tc|kr": "Advertir al señor"
+	},
+	{
+		"id": "-1000025397",
+		"key": "log_politics_coup_expelled",
+		"en|ch|tc|kr": "El golpe en {0} fracasó: te expulsaron del consejo junto a los conspiradores."
+	},
+	{
+		"id": "-1000025398",
+		"key": "log_politics_coup_won",
+		"en|ch|tc|kr": "Golpe en {0}: {1} tomó el puesto de {2}."
+	},
+	{
+		"id": "-1000025399",
+		"key": "log_politics_coup_failed",
+		"en|ch|tc|kr": "Un golpe en {0} fracasó: {1} fueron expulsados del consejo."
+	},
+	{
+		"id": "-1000025400",
+		"key": "log_politics_coup_warned",
+		"en|ch|tc|kr": "Advertiste a {1} del complot en {0}: los conspiradores fueron expulsados."
+	},
+	{
+		"id": "-1000025401",
+		"key": "log_politics_coup_crushed",
+		"en|ch|tc|kr": "Aplastaste a los conspiradores de {0}: fueron desterrados."
+	},
+	{
+		"id": "-1000025402",
+		"key": "log_politics_coup_lost",
+		"en|ch|tc|kr": "Los conspiradores de {0} ganaron: {1} tomó tu puesto."
+	},
+	{
+		"id": "-1000025403",
+		"key": "politics_embezzle",
+		"en|ch|tc|kr": "Las cuentas de {0} no cuadran: {1} ha estado desviando el tesoro (faltan {2:#,##0})."
+	},
+	{
+		"id": "-1000025404",
+		"key": "politics_embezzle_accuse",
+		"en|ch|tc|kr": "Acusarlo ante el consejo"
+	},
+	{
+		"id": "-1000025405",
+		"key": "politics_embezzle_share",
+		"en|ch|tc|kr": "Tomar una parte por callar ({0:#,##0})"
+	},
+	{
+		"id": "-1000025407",
+		"key": "merit_src_embezzle",
+		"en|ch|tc|kr": "Encubrir a un malversador"
+	},
+	{
+		"id": "-1000025408",
+		"key": "log_politics_embezzle_share",
+		"en|ch|tc|kr": "Tomaste {2:#,##0} de {1} para callar el robo en {0}."
+	},
+	{
+		"id": "-1000025409",
+		"key": "log_politics_embezzle_caught",
+		"en|ch|tc|kr": "{1} fue sorprendido malversando en {0} y expulsado."
+	},
+	{
+		"id": "-1000025410",
+		"key": "politics_trial",
+		"en|ch|tc|kr": "El juicio de {1} ante el consejo de {0}:"
+	},
+	{
+		"id": "-1000025411",
+		"key": "log_politics_trial_won",
+		"en|ch|tc|kr": "{1} fue condenado en {0}: {2:#,##0} volvieron al tesoro."
+	},
+	{
+		"id": "-1000025412",
+		"key": "log_politics_trial_failed",
+		"en|ch|tc|kr": "El consejo de {0} absolvió a {1}: no olvidará que lo acusaste."
+	},
+	{
+		"id": "-1000025413",
+		"key": "log_politics_refugees",
+		"en|ch|tc|kr": "{1:#,##0} mortales huyeron de {0} tras su derrota ante {2}."
+	},
+	{
+		"id": "-1000025414",
+		"key": "politics_exile_back",
+		"en|ch|tc|kr": "{1}, el señor que expulsaste de {0}, ha vuelto con {2} asesinos a sueldo para recuperar su puesto."
+	},
+	{
+		"id": "-1000025415",
+		"key": "politics_exile_fight",
+		"en|ch|tc|kr": "Hacerles frente"
+	},
+	{
+		"id": "-1000025416",
+		"key": "log_politics_exile_beaten",
+		"en|ch|tc|kr": "Rechazaste para siempre a {1}, el antiguo señor de {0}."
+	},
+	{
+		"id": "-1000025417",
+		"key": "log_politics_exile_won",
+		"en|ch|tc|kr": "{1} recuperó {0}: perdiste tu puesto."
+	},
+	{
+		"id": "-1000025418",
+		"key": "politics_assassin",
+		"en|ch|tc|kr": "Un asesino enviado por {0} ataca desde las sombras: ¡{1}!"
+	},
+	{
+		"id": "-1000025419",
+		"key": "politics_assassin_fight",
+		"en|ch|tc|kr": "Contraatacar"
+	},
+	{
+		"id": "-1000025420",
+		"key": "log_politics_assassin_beaten",
+		"en|ch|tc|kr": "Mataste o ahuyentaste al asesino de {0}."
+	},
+	{
+		"id": "-1000025421",
+		"key": "log_politics_assassin_lost",
+		"en|ch|tc|kr": "El asesino de {0} te hirió y huyó."
+	},
+	{
+		"id": "-1000025446",
+		"key": "politics_marriage_refuse",
+		"en|ch|tc|kr": "Negarse"
+	},
+	{
+		"id": "-1000025422",
+		"key": "politics_task_herbs",
+		"en|ch|tc|kr": "Recoge hierba espiritual en el valle ({0}, {1}) y llévala a {2}"
+	},
+	{
+		"id": "-1000025423",
+		"key": "politics_task_herbs_back",
+		"en|ch|tc|kr": "Lleva la hierba espiritual de vuelta a {2}"
+	},
+	{
+		"id": "-1000025424",
+		"key": "politics_herbs_gathered",
+		"en|ch|tc|kr": "Recogiste la hierba espiritual: llévala a {0} contra la plaga."
+	},
+	{
+		"id": "-1000025425",
+		"key": "politics_err_spy_there",
+		"en|ch|tc|kr": "Ya tienes un espía en este pueblo."
+	},
+	{
+		"id": "-1000025426",
+		"key": "politics_err_no_spy",
+		"en|ch|tc|kr": "Ningún guardián de este pueblo confía lo bastante en ti (intimidad {1})."
+	},
+	{
+		"id": "-1000025427",
+		"key": "politics_err_money",
+		"en|ch|tc|kr": "Necesitas {0:#,##0} piedras espirituales."
+	},
+	{
+		"id": "-1000025428",
+		"key": "politics_spy_button",
+		"en|ch|tc|kr": "Infiltrar un espía"
+	},
+	{
+		"id": "-1000025429",
+		"key": "politics_intel_button",
+		"en|ch|tc|kr": "Informes"
+	},
+	{
+		"id": "-1000025432",
+		"key": "politics_intel_title",
+		"en|ch|tc|kr": "Informes"
+	},
+	{
+		"id": "-1000025430",
+		"key": "politics_spy_confirm",
+		"en|ch|tc|kr": "¿Pagar a {0} {1:#,##0} piedras espirituales para que informe del consejo? Un espía es descubierto con un {2}% al año."
+	},
+	{
+		"id": "-1000025431",
+		"key": "politics_spy_planted",
+		"en|ch|tc|kr": "{0} te enviará noticias del consejo."
+	},
+	{
+		"id": "-1000025433",
+		"key": "politics_intel_head",
+		"en|ch|tc|kr": "Lo que {1} cuenta de {0}:"
+	},
+	{
+		"id": "-1000025434",
+		"key": "politics_intel_master",
+		"en|ch|tc|kr": "Señor: {0} (intimidad contigo {1}) - presupuesto {2:#,##0} - estabilidad {3}"
+	},
+	{
+		"id": "-1000025435",
+		"key": "politics_intel_stocks",
+		"en|ch|tc|kr": "Reservas: {0}"
+	},
+	{
+		"id": "-1000025436",
+		"key": "politics_intel_policies",
+		"en|ch|tc|kr": "Políticas: {0}"
+	},
+	{
+		"id": "-1000025437",
+		"key": "politics_intel_vassals",
+		"en|ch|tc|kr": "Vasallos: {0} - soberano: {1}"
+	},
+	{
+		"id": "-1000025438",
+		"key": "politics_intel_plot",
+		"en|ch|tc|kr": "Se trama un complot contra el señor: {0}."
+	},
+	{
+		"id": "-1000025439",
+		"key": "politics_intel_calm",
+		"en|ch|tc|kr": "El consejo está tranquilo."
+	},
+	{
+		"id": "-1000025440",
+		"key": "log_politics_spy",
+		"en|ch|tc|kr": "{1} espía ahora {0} para ti."
+	},
+	{
+		"id": "-1000025441",
+		"key": "log_politics_spy_warned",
+		"en|ch|tc|kr": "Tu espía {0} advirtió a {2} del ataque de {1}."
+	},
+	{
+		"id": "-1000025442",
+		"key": "log_politics_spy_caught",
+		"en|ch|tc|kr": "Tu espía {0} fue descubierto en {1}: su señor no lo olvidará."
+	},
+	{
+		"id": "-1000025443",
+		"key": "log_politics_marriage",
+		"en|ch|tc|kr": "{0} de {1} se casó con {2} de {3}: los dos pueblos quedan unidos."
+	},
+	{
+		"id": "-1000025444",
+		"key": "politics_marriage_ask",
+		"en|ch|tc|kr": "{0}, señor de {1}, pide la mano de tu hijo {3} para {2}: un matrimonio que una vuestros pueblos."
+	},
+	{
+		"id": "-1000025445",
+		"key": "politics_marriage_accept",
+		"en|ch|tc|kr": "Aceptar el enlace"
+	},
+	{
+		"id": "-1000025447",
+		"key": "log_politics_marriage_refused",
+		"en|ch|tc|kr": "Rechazaste el enlace que ofreció {0} de {1}."
+	},
+	{
+		"id": "-1000025448",
+		"key": "politics_tournament",
+		"en|ch|tc|kr": "La fiesta de {0} celebra su torneo: {1} es el campeón a vencer (premio {2:#,##0} piedras espirituales)."
+	},
+	{
+		"id": "-1000025449",
+		"key": "politics_tournament_enter",
+		"en|ch|tc|kr": "Entrar en el torneo"
+	},
+	{
+		"id": "-1000025450",
+		"key": "politics_tournament_watch",
+		"en|ch|tc|kr": "Solo mirar"
+	},
+	{
+		"id": "-1000025451",
+		"key": "log_politics_tournament_won",
+		"en|ch|tc|kr": "Ganaste el torneo de {0} ({1:#,##0} piedras espirituales)."
+	},
+	{
+		"id": "-1000025452",
+		"key": "log_politics_tournament_lost",
+		"en|ch|tc|kr": "Perdiste el torneo de {0}."
+	},
+	{
+		"id": "-1000025453",
+		"key": "politics_err_no_conflicts",
+		"en|ch|tc|kr": "No hay conflictos entre ciudades en esta zona: solo tiene una ciudad."
+	},
+	{
+		"id": "-1000025454",
+		"key": "log_clan_goods",
+		"en|ch|tc|kr": "Bienes del clan: {0} entregó a {1} los bienes de sus casas ({2})."
+	},
+	{
+		"id": "-1000025466",
+		"key": "politics_forger_leave",
+		"en|ch|tc|kr": "Ahora no"
+	},
+	{
+		"id": "-1000025491",
+		"key": "politics_supervisor_refuse",
+		"en|ch|tc|kr": "Negarse"
+	},
+	{
+		"id": "-1000025455",
+		"key": "politics_frame",
+		"en|ch|tc|kr": "{0}: en la sala, {1} te acusa ante el consejo de robar el tesoro, con un libro de cuentas falsificado en la mano. La ciudad pone precio a tu cabeza; el consejo te juzgará dentro de {2} meses.\nSe ha visto a un hombre de mala fama escondido en ({3}, {4}): ¿el falsificador?"
+	},
+	{
+		"id": "-1000025456",
+		"key": "politics_frame_ok",
+		"en|ch|tc|kr": "Limpiaré mi nombre"
+	},
+	{
+		"id": "-1000025457",
+		"key": "log_politics_framed",
+		"en|ch|tc|kr": "{0}: {1} te acusó de robo ante el consejo (una trampa)."
+	},
+	{
+		"id": "-1000025458",
+		"key": "log_politics_frame_bounty_dropped",
+		"en|ch|tc|kr": "La recompensa por {0} fue retirada ({1:#,##0} devueltos a {2})."
+	},
+	{
+		"id": "-1000025459",
+		"key": "politics_err_no_charge",
+		"en|ch|tc|kr": "Aquí no hay ninguna acusación contra ti."
+	},
+	{
+		"id": "-1000025460",
+		"key": "politics_err_bribes",
+		"en|ch|tc|kr": "Los testigos que quedan no se dejarán comprar ({0} como máximo)."
+	},
+	{
+		"id": "-1000025461",
+		"key": "merit_src_bribe",
+		"en|ch|tc|kr": "sobornar a un testigo"
+	},
+	{
+		"id": "-1000025462",
+		"key": "log_politics_bribed",
+		"en|ch|tc|kr": "{0}: un testigo sobornado ({1:#,##0} piedras espirituales); las pruebas ahora en {2}."
+	},
+	{
+		"id": "-1000025463",
+		"key": "log_politics_confessed",
+		"en|ch|tc|kr": "{0}: confesaste (una multa de {1:#,##0}, la mitad de tu contribución)."
+	},
+	{
+		"id": "-1000025464",
+		"key": "politics_forger",
+		"en|ch|tc|kr": "{0} se esconde aquí: el hombre que falsificó el libro contra ti en {1}. ¿Atraparlo y hacerlo hablar?"
+	},
+	{
+		"id": "-1000025465",
+		"key": "politics_forger_fight",
+		"en|ch|tc|kr": "Atraparlo"
+	},
+	{
+		"id": "-1000025467",
+		"key": "log_politics_forger_caught",
+		"en|ch|tc|kr": "{0}: el falsificador atrapado y su confesión obtenida: {1} ordenó la trampa (una prueba)."
+	},
+	{
+		"id": "-1000025468",
+		"key": "log_politics_forger_escaped",
+		"en|ch|tc|kr": "{0}: el falsificador escapó; ahora se esconde en ({1}, {2})."
+	},
+	{
+		"id": "-1000025469",
+		"key": "politics_trial_guilty",
+		"en|ch|tc|kr": "El consejo de {0} te declaró culpable (pruebas {1}): pierdes tu asiento y tu contribución; la recompensa sigue en pie.\n{2}"
+	},
+	{
+		"id": "-1000025470",
+		"key": "politics_trial_acquitted",
+		"en|ch|tc|kr": "El consejo de {0} te absolvió (pruebas {1}): la recompensa se retira.\n{2}"
+	},
+	{
+		"id": "-1000025471",
+		"key": "politics_ballot_guilty",
+		"en|ch|tc|kr": "{0}: culpable ({1})"
+	},
+	{
+		"id": "-1000025472",
+		"key": "politics_ballot_innocent",
+		"en|ch|tc|kr": "{0}: inocente ({1})"
+	},
+	{
+		"id": "-1000025473",
+		"key": "log_politics_frame_guilty",
+		"en|ch|tc|kr": "{0}: declarado culpable del cargo falso, fuiste expulsado del consejo."
+	},
+	{
+		"id": "-1000025474",
+		"key": "log_politics_frame_acquitted",
+		"en|ch|tc|kr": "{0}: absuelto del cargo falso."
+	},
+	{
+		"id": "-1000025475",
+		"key": "log_politics_frame_exposed",
+		"en|ch|tc|kr": "{0}: la trampa se vino abajo: {1} estaba detrás (una prueba)."
+	},
+	{
+		"id": "-1000025476",
+		"key": "politics_bandits",
+		"en|ch|tc|kr": "A medio camino de {1}, unos bandidos cortan el paso: {0}. «Deja la carga y lárgate.»"
+	},
+	{
+		"id": "-1000025477",
+		"key": "politics_bandits_fight",
+		"en|ch|tc|kr": "Luchar por la carga"
+	},
+	{
+		"id": "-1000025478",
+		"key": "politics_bandits_yield",
+		"en|ch|tc|kr": "Entregar la carga"
+	},
+	{
+		"id": "-1000025479",
+		"key": "log_politics_cargo_lost",
+		"en|ch|tc|kr": "{0}: la carga se perdió ante los bandidos ({1}); contribución -{2}."
+	},
+	{
+		"id": "-1000025480",
+		"key": "log_politics_bandits_beaten",
+		"en|ch|tc|kr": "Los bandidos del camino a {0} rechazados: la escolta pagará más."
+	},
+	{
+		"id": "-1000025481",
+		"key": "politics_seize_outcasts",
+		"en|ch|tc|kr": "Los proscritos de la ciudad lucharán a tu lado: {0}."
+	},
+	{
+		"id": "-1000025482",
+		"key": "politics_outcasts_seated",
+		"en|ch|tc|kr": "{0} proscritos que lucharon a tu lado ocupan asientos en tu consejo."
+	},
+	{
+		"id": "-1000025483",
+		"key": "log_politics_outcasts_seated",
+		"en|ch|tc|kr": "{0}: {1} proscritos que lucharon a tu lado se sientan en el consejo."
+	},
+	{
+		"id": "-1000025484",
+		"key": "politics_alliance_submit",
+		"en|ch|tc|kr": "Someterse: ser vasallo de {0} (tributo {1} %, vigilado)"
+	},
+	{
+		"id": "-1000025485",
+		"key": "politics_alliance_submitted",
+		"en|ch|tc|kr": "{0} se somete a {1}: un vasallo que paga el {2} % de sus ingresos, con sus políticas vigiladas. La alianza se retira, mientras el vínculo se mantenga."
+	},
+	{
+		"id": "-1000025486",
+		"key": "log_politics_submitted_alliance",
+		"en|ch|tc|kr": "{0} se sometió a {1} como vasallo; la alianza se retiró."
+	},
+	{
+		"id": "-1000025487",
+		"key": "politics_submit_broken",
+		"en|ch|tc|kr": "El vínculo de {0} con su señor se ha roto: la alianza de los justos se reúne de nuevo (unos {1} meses)."
+	},
+	{
+		"id": "-1000025488",
+		"key": "log_politics_submit_broken",
+		"en|ch|tc|kr": "{0}: ya no es vasallo; la alianza de los justos se reúne de nuevo."
+	},
+	{
+		"id": "-1000025489",
+		"key": "politics_supervisor",
+		"en|ch|tc|kr": "Un enviado de {0}: «Los actos del señor de {1} se vuelven cada vez más oscuros. Nuestro señor exige una multa de {2:#,##0}, o el vínculo entre nosotros termina.»"
+	},
+	{
+		"id": "-1000025490",
+		"key": "politics_supervisor_pay",
+		"en|ch|tc|kr": "Pagar la multa"
+	},
+	{
+		"id": "-1000025492",
+		"key": "log_politics_supervisor_paid",
+		"en|ch|tc|kr": "{0}: una multa de {1:#,##0} pagada al señor."
+	},
+	{
+		"id": "-1000025493",
+		"key": "log_politics_supervisor_refused",
+		"en|ch|tc|kr": "{0} rechazó la multa de {1}: el vínculo se ha roto."
+	},
+	{
+		"id": "-1000025494",
+		"key": "politics_cause_none",
+		"en|ch|tc|kr": "sin causa justa"
+	},
+	{
+		"id": "-1000025495",
+		"key": "politics_cause_hatred",
+		"en|ch|tc|kr": "un odio profundo entre los señores"
+	},
+	{
+		"id": "-1000025496",
+		"key": "politics_cause_spot",
+		"en|ch|tc|kr": "su veta de mineral o su valle de hierbas está en nuestro dominio"
+	},
+	{
+		"id": "-1000025497",
+		"key": "politics_cause_rebel",
+		"en|ch|tc|kr": "se rebeló contra nosotros"
+	},
+	{
+		"id": "-1000025498",
+		"key": "politics_cause_grudge",
+		"en|ch|tc|kr": "nos atacó"
+	},
+	{
+		"id": "-1000025499",
+		"key": "politics_cause_usurper",
+		"en|ch|tc|kr": "su señor la tomó por la fuerza"
+	},
+	{
+		"id": "-1000025500",
+		"key": "politics_cause_line",
+		"en|ch|tc|kr": "Causa justa: {0}."
+	},
+	{
+		"id": "-1000025501",
+		"key": "politics_cause_none_warn",
+		"en|ch|tc|kr": "Sin causa justa: los señores de la zona odiarán al tuyo (+{0}), estabilidad de tu ciudad -{1}."
+	},
+	{
+		"id": "-1000025502",
+		"key": "log_politics_no_cause",
+		"en|ch|tc|kr": "{0} atacó a {1} sin causa justa: la zona está furiosa."
+	},
+	{
+		"id": "-1000025503",
+		"key": "politics_torn",
+		"en|ch|tc|kr": "{1}, en cuyo consejo te sientas, asedia {0}, tu secta. Ambos te llaman."
+	},
+	{
+		"id": "-1000025504",
+		"key": "politics_torn_sect",
+		"en|ch|tc|kr": "Ponerse del lado de {0} (dejar el consejo)"
+	},
+	{
+		"id": "-1000025505",
+		"key": "politics_torn_town",
+		"en|ch|tc|kr": "Ponerse del lado de {0} (dejar la secta)"
+	},
+	{
+		"id": "-1000025506",
+		"key": "politics_torn_neither",
+		"en|ch|tc|kr": "No tomar partido"
+	},
+	{
+		"id": "-1000025507",
+		"key": "log_politics_torn_sect",
+		"en|ch|tc|kr": "Te pusiste del lado de {0} contra {1}: dejaste su consejo."
+	},
+	{
+		"id": "-1000025508",
+		"key": "log_politics_torn_town",
+		"en|ch|tc|kr": "Te pusiste del lado de {1} contra {0}: dejaste la secta."
+	},
+	{
+		"id": "-1000025509",
+		"key": "log_politics_torn_neither",
+		"en|ch|tc|kr": "No tomaste partido entre {0} y {1}: ambos te tienen en menos."
+	},
+	{
+		"id": "-1000025510",
+		"key": "log_politics_sect_pills",
+		"en|ch|tc|kr": "La secta vasalla {0} envió sus píldoras: {1}."
+	},
+	{
+		"id": "-1000025511",
+		"key": "politics_charge_line",
+		"en|ch|tc|kr": "Acusado por {0}: pruebas {1} / 100, el juicio dentro de {2} meses"
+	},
+	{
+		"id": "-1000025512",
+		"key": "politics_charge_forger",
+		"en|ch|tc|kr": "El falsificador se esconde en ({0}, {1}): atrápalo para limpiar tu nombre."
+	},
+	{
+		"id": "-1000025513",
+		"key": "politics_charge_forger_caught",
+		"en|ch|tc|kr": "El falsificador fue atrapado: su confesión está en tus manos."
+	},
+	{
+		"id": "-1000025514",
+		"key": "politics_bribe_confirm",
+		"en|ch|tc|kr": "¿Sobornar a un testigo por {0:#,##0} piedras espirituales? Pruebas -{1}; karma -{2}."
+	},
+	{
+		"id": "-1000025515",
+		"key": "politics_bribe_btn",
+		"en|ch|tc|kr": "Sobornar a un testigo ({0}/{1})"
+	},
+	{
+		"id": "-1000025516",
+		"key": "politics_confess_confirm",
+		"en|ch|tc|kr": "¿Confesar? Una multa del {0} % de tus piedras espirituales y del {1} % de tu contribución; conservas tu asiento y la recompensa se retira."
+	},
+	{
+		"id": "-1000025517",
+		"key": "politics_confess_btn",
+		"en|ch|tc|kr": "Confesar"
+	}
+]

@@ -681,6 +681,8 @@ namespace MOD_nE7UL2.Mod
             //     the clan of the next head (before the swap: the family of the old player is still its own)
             var clanMsgs = new List<string>();
             try { clanMsgs = ClanEvent.OnPlayerInherit(heir); } catch (Exception ex) { DebugHelper.WriteLine($"ClanEvent.OnPlayerInherit: {ex}"); }
+            // 0b. the contributions to the towns (TownPoliticsEvent): the old player's end, the child's are the player's
+            try { TownPoliticsEvent.OnPlayerInherit(g.world.playerUnit.GetUnitId(), heir.GetUnitId()); } catch (Exception ex) { DebugHelper.WriteLine($"TownPoliticsEvent.OnPlayerInherit: {ex}"); }
 
             // 0. bounties (before the name changes): the ones on the old player end (refunded), the ones on the heir follow the player
             var wanted = WantedEvent.Instance;

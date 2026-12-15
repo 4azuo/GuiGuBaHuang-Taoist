@@ -1313,5 +1313,95 @@
 		"id": "-1000021150",
 		"key": "log_clanarts_set",
 		"en|ch|tc|kr": "Artes del clan: {0} puesta ({1})."
+	},
+	{
+		"id": "-1000021151",
+		"key": "estate_town_cap",
+		"en|ch|tc|kr": "Lo máximo que permite el pueblo ahora ({0}): primero elévalo a {1}."
+	},
+	{
+		"id": "-1000021152",
+		"key": "estate_palace_noroom",
+		"en|ch|tc|kr": "No hay espacio para {0}: necesita {1} x {2} parcelas, y alrededor del palacio hay calles, agua o casas de cultivadores."
+	},
+	{
+		"id": "-1000021153",
+		"key": "estate_palace_land",
+		"en|ch|tc|kr": "Su terreno: {0} x {1} parcelas ({2} más alrededor del palacio, {3} de ellas casas de mortales compradas)."
+	},
+	{
+		"id": "-1000021154",
+		"key": "estate_move_house",
+		"en|ch|tc|kr": "Trasladar la casa"
+	},
+	{
+		"id": "-1000021155",
+		"key": "estate_move_palace",
+		"en|ch|tc|kr": "Trasladar el palacio"
+	},
+	{
+		"id": "-1000021156",
+		"key": "estate_move_hint",
+		"en|ch|tc|kr": "Trasladando {0} ({1} x {2} parcelas): haz clic en una parcela libre o una casa de mortales donde deba ir."
+	},
+	{
+		"id": "-1000021157",
+		"key": "estate_move_cancel",
+		"en|ch|tc|kr": "Cancelar el traslado"
+	},
+	{
+		"id": "-1000021158",
+		"key": "estate_move_noroom",
+		"en|ch|tc|kr": "Aquí no cabe {0}: necesita {1} x {2} parcelas de terreno libre o casas de mortales alrededor de esta parcela."
+	},
+	{
+		"id": "-1000021159",
+		"key": "estate_move_confirm",
+		"en|ch|tc|kr": "¿Trasladar {0} al {1} ({2} x {3} parcelas)?\nTerreno nuevo: {4:#,##0} ({5} parcelas, {6} casas de mortales compradas)\nTerreno viejo vendido, libre de nuevo: -{7:#,##0}\nTraslado y reconstrucción: {8:#,##0}"
+	},
+	{
+		"id": "-1000021160",
+		"key": "estate_move_budget",
+		"en|ch|tc|kr": "Pagado del presupuesto de la ciudad: {0:#,##0} (presupuesto {1:#,##0})."
+	},
+	{
+		"id": "-1000021161",
+		"key": "estate_move_notes",
+		"en|ch|tc|kr": "Precio: {0:#,##0} piedras espirituales, {1} billetes espirituales."
+	},
+	{
+		"id": "-1000021162",
+		"key": "estate_move_done",
+		"en|ch|tc|kr": "{0} se alza en su nuevo terreno; el viejo vuelve a ser terreno libre."
+	},
+	{
+		"id": "-1000021163",
+		"key": "estate_move_advice",
+		"en|ch|tc|kr": "Traslada el palacio a un terreno con más espacio para ampliarlo."
+	},
+	{
+		"id": "-1000021164",
+		"key": "estate_palace_expand",
+		"en|ch|tc|kr": "Ampliar a {0} ({1:#,##0})"
+	},
+	{
+		"id": "-1000021165",
+		"key": "estate_row_palace_land",
+		"en|ch|tc|kr": "Su terreno"
+	},
+	{
+		"id": "-1000021166",
+		"key": "estate_val_palace_land",
+		"en|ch|tc|kr": "{0} x {1} parcelas"
+	},
+	{
+		"id": "-1000021167",
+		"key": "estate_row_budget",
+		"en|ch|tc|kr": "Presupuesto de la ciudad"
+	},
+	{
+		"id": "-1000021168",
+		"key": "log_estate_move",
+		"en|ch|tc|kr": "{0}: {1} se trasladó a un terreno nuevo ({2:#,##0} piedras espirituales)."
 	}
 ]

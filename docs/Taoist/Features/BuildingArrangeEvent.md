@@ -16,22 +16,22 @@ Towns and sects build their sub-buildings (portal, auction, forge, shops, bounty
 
 - `AllowTownBuildupOverTime`: at new game, every managed sub-building is removed (from all towns except area 1, unless `AllowTownBuildupOverTime_IncludeFirstTown`).
 - `OnlyPortalAtCityAndSect`: small-town portals removed at new game and never rebuilt.
-- `AddBuildingCostRate`: cost multiplier.
+- `AddBuildingCostRate`: cost multiplier (x (1 + rate); also the palace and the city wall of [EstateEvent](EstateEvent.md)). Presets: Level n = +10 % x n.
 
 ## Managed sub-buildings (`BuildingCostEnum`)
 
 | Sub-building | Where | Chance / month | Cost by area 1..10 |
 |---|---|---|---|
-| Training hall | sects | 5 % | 10k, 20k, 50k, 50k, 200k, 200k, 500k, 500k, 1M, 3M |
-| Sect portal | sects | 4 % | 15k, 30k, 100k, 100k, 320k, 320k, 1M, 1M, 3M, 10M |
-| Town portal | towns | 4 % | 20k, 40k, 150k, 150k, 400k, 400k, 2M, 2M, 8M, 25M |
-| Auction | cities, towns | 2 % | 10k, 20k, 60k, 60k, 250k, 250k, 1M, 1M, 3M, 10M |
-| Forge | towns | 3 % | 10k, 20k, 50k, 50k, 100k, 100k, 500k, 500k, 2M, 3M |
-| Book market | towns | 1 % | 0, 30k, 80k, 80k, 300k, 300k, 1.5M, 1.5M, 6M, 8M |
-| Dress market | towns | 3 % | 4k, 8k, 20k, 20k, 80k, 80k, 250k, 250k, 800k, 1M |
-| Bounty board | towns | 8 % | 0, 4k, 12k, 12k, 25k, 25k, 70k, 70k, 150k, 200k |
+| Training hall | sects | 10 % | 8k, 16k, 40k, 40k, 160k, 160k, 400k, 400k, 800k, 2.4M |
+| Sect portal | sects | 5 % | 12k, 24k, 80k, 80k, 256k, 256k, 800k, 800k, 2.4M, 8M |
+| Town portal | towns | 5 % | 16k, 32k, 120k, 120k, 320k, 320k, 1.6M, 1.6M, 6.4M, 20M |
+| Auction | cities, towns | 6 % | 8k, 16k, 48k, 48k, 200k, 200k, 800k, 800k, 2.4M, 8M |
+| Forge | towns | 8 % | 8k, 16k, 40k, 40k, 80k, 80k, 400k, 400k, 1.6M, 2.4M |
+| Book market | towns | 6 % | 0, 24k, 64k, 64k, 240k, 240k, 1.2M, 1.2M, 4.8M, 6.4M |
+| Dress market | towns | 8 % | 3.2k, 6.4k, 16k, 16k, 64k, 64k, 200k, 200k, 640k, 800k |
+| Bounty board | towns | 10 % | 0, 3.2k, 9.6k, 9.6k, 20k, 20k, 56k, 56k, 120k, 160k |
 
-Storage buildings are commented out (not managed). `IsMatchBuildConds`: any town matches; sects only for the sect entries; cities for the auction.
+**By town level** (TownPoliticsEvent, 6.6.4; `MinLevel`, `LevelAllows`): a town builds a sub-building of its level even when it had none at creation - level 1 bounty board and dress market, 2 forge and book market, 3 portal and auction, 4 storage; the sub-buildings of a town of level 4+ cost x0.9 / 0.8 / 0.7 (`LevelBuildRate`). The town storage (`TownStorageBuildCost`: 5 %, 0 .. 240k) holds the player's items: never destroyed (`NoDestroy`: not by the build-up option, a war, a wave). The sect storage is commented out (not managed). `IsMatchBuildConds`: any town matches; sects only for the sect entries; the auction is marked for cities, but every town matches anyway (only the sub-buildings a town had at creation are built, `DefaultBuilding`).
 
 ## Flow
 
@@ -39,10 +39,10 @@ Storage buildings are commented out (not managed). `IsMatchBuildConds`: any town
 |---|---|
 | `OnLoadNewGame` | Records `DefaultBuilding`; then applies the switches above. |
 | `OnOpenUIEnd` (Town) | First town of a save with `AllowTownBuildupOverTime` ON (6.1.04, also older saves): a Yes/No popup (`ui_town_buildup_notice`) explains the option; Yes = `TurnOffBuildup`: both switches OFF for this save, S&M `Score` - 1,000 (- 1,000 more with Include First Town), every missing original sub-building built free (small-town portals stay out with `OnlyPortalAtCityAndSect`). Then the same for `OnlyPortalAtCityAndSect` (`ui_town_portal_notice`, one popup after the other): Yes = `TurnOffOnlyPortal`: OFF, `Score` - 1,000, small towns get their original portal free (except where the buildup option removed it: rebuilt over time). Both switches are per save (`SMLocalConfigsEvent`): turning them OFF on the title screen only changes new saves. |
-| `OnMonthly` | Every building except towns where the player is town master: for each managed sub-building that existed at creation and is missing, if `budget > cost` and `Random(0,100) < rate` -> built, budget - cost. |
+| `OnMonthly` | Every building except towns where the player is town master: for each managed sub-building that existed at creation and is missing, if `budget > cost x NpcBuildingBudget` (1.5, Prices of ModConf/estate_configs.json: a reserve kept) and `Random(0,100) < rate` -> built, budget - cost. The player (town master) builds from the town window with `budget > cost`. |
 
 ```
-cost = Calculate(CalculateInflationary(BuildCosts[area - 1]) x TownBuildingCost (towns only, 10: Prices of ModConf/estate_configs.json), AddBuildingCostRate)
+cost = Calculate(CalculateInflationary(BuildCosts[area - 1]) x TownBuildingCost (towns only, 5: Prices of ModConf/estate_configs.json), AddBuildingCostRate)
 ```
 
 ## Notes

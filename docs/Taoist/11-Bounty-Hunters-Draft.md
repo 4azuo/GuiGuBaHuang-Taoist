@@ -1,4 +1,9 @@
-# Bounty hunters — design (approved 2026-12-11, in progress)
+# Bounty hunters — design (approved 2026-12-11, coded in 6.6.2)
+
+**Coded (6.6.2)**: every step of section 7. The reference is now [WantedEvent](Features/WantedEvent.md) (sections "Bounty
+hunters" and "Parties, striking first, the hire, anonymous, intelligence"), [SpiritSenseEvent](Features/SpiritSenseEvent.md)
+(the scan marks), `Helper/HunterRules.cs` and the lines HA-HH in `Storylines/`; where this design and those pages differ (e.g.
+the hire fee: a quarter of the reward x (rank + 1)), the pages are right. Kept as the record of the design.
 
 Asked on 2026-12-10/11: extend the bounties of [WantedEvent](Features/WantedEvent.md) (hunting parties, a fame of the
 hunters, anonymous bounties, the target striking first, the intelligence on the bounties against the player, stale
@@ -6,7 +11,7 @@ information) with: (a) hunters closing in on the world map, seen by the spirit s
 and the NPCs; (c) storylines around the hunter's life; (d) the spirit sense scan marking the suspicious ones, the stronger ones concealing themselves; (e) the troubles of a
 hunter fame grown too high.
 
-## 1. Today (6.6.1)
+## 1. Before (6.6.1)
 
 - One taker a bounty (`TryAccept` among the cultivators of its town); only the taker tracks (`Helper/Pursuit.cs`): each
   month 40 % to move 8 cells toward where the target was the month before; a spotted target is tailed where it is.
@@ -99,7 +104,7 @@ the bounties and the scan.
 | 7 | **The Hunter's Apprentice** | rank Tracker, an NPC of grade 1-2 near | a young cultivator begs to learn; take them on hunts (the apprentice grows, fame shared); they go too far one day | Proud Master (a hunter NPC friend), Fallen Apprentice (a rival), Apprentice Buried |
 | 8 | **Ghost on the Board** | the scan marks the same unknown hunter 3 times | a hunter nobody has seen takes every bounty on the player and never strikes - until the reason comes out (an old debt, a promise to someone dead, a test from a sect) | Guardian Shadow (an ally in ambushes), Debt Paid, The Last Hunt |
 
-## 7. Order of the work (proposed)
+## 7. Order of the work (all done 2026-12-11, released in 6.6.2)
 
 1. Fame (b) and the faster trail (a), the takers ranked - small, the base of the rest. **Done 2026-12-11** (with the troubles of 5b).
 2. The scan marks (d) and "the target strikes first" - the two use the same "who hunts me" query. **Done 2026-12-11**.

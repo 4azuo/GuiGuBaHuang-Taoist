@@ -1,0 +1,4146 @@
+[
+	{
+		"id": "-1000025000",
+		"key": "politics_rank_0",
+		"en": "Guardian",
+		"ch": "护卫",
+		"tc": "護衛",
+		"kr": "수호자"
+	},
+	{
+		"id": "-1000025001",
+		"key": "politics_rank_1",
+		"en": "Senior Guardian",
+		"ch": "资深护卫",
+		"tc": "資深護衛",
+		"kr": "고참 수호자"
+	},
+	{
+		"id": "-1000025002",
+		"key": "politics_rank_2",
+		"en": "Right Hand",
+		"ch": "左膀右臂",
+		"tc": "左膀右臂",
+		"kr": "오른팔"
+	},
+	{
+		"id": "-1000025003",
+		"key": "politics_rank_3",
+		"en": "Heir",
+		"ch": "继承人",
+		"tc": "繼承人",
+		"kr": "후계자"
+	},
+	{
+		"id": "-1000025004",
+		"key": "politics_none",
+		"en": "none",
+		"ch": "无",
+		"tc": "無",
+		"kr": "없음"
+	},
+	{
+		"id": "-1000025005",
+		"key": "politics_ok",
+		"en": "...",
+		"ch": "……",
+		"tc": "……",
+		"kr": "……"
+	},
+	{
+		"id": "-1000025006",
+		"key": "politics_err_off",
+		"en": "The town council cannot be asked now.",
+		"ch": "现在无法向城镇议会请求。",
+		"tc": "現在無法向城鎮議會請求。",
+		"kr": "지금은 마을 의회에 요청할 수 없습니다."
+	},
+	{
+		"id": "-1000025007",
+		"key": "politics_err_seated",
+		"en": "You already hold a seat in a town council.",
+		"ch": "你已在某城镇议会中有一席之地。",
+		"tc": "你已在某城鎮議會中有一席之地。",
+		"kr": "이미 마을 의회에 자리가 있습니다."
+	},
+	{
+		"id": "-1000025008",
+		"key": "politics_err_no_master",
+		"en": "This town has no master to hear you.",
+		"ch": "此城没有城主可以听你陈情。",
+		"tc": "此城沒有城主可以聽你陳情。",
+		"kr": "이 마을에는 당신의 청을 들을 성주가 없습니다."
+	},
+	{
+		"id": "-1000025009",
+		"key": "politics_err_asked",
+		"en": "You already asked this town this year.",
+		"ch": "你今年已向此城请求过。",
+		"tc": "你今年已向此城請求過。",
+		"kr": "올해 이미 이 마을에 요청했습니다."
+	},
+	{
+		"id": "-1000025010",
+		"key": "politics_err_full",
+		"en": "The council is full ({3} seats).",
+		"ch": "议会已满（{3}席）。",
+		"tc": "議會已滿（{3}席）。",
+		"kr": "의회가 가득 찼습니다 ({3}석)."
+	},
+	{
+		"id": "-1000025011",
+		"key": "politics_err_grade",
+		"en": "A seat here needs realm {1} or higher.",
+		"ch": "此城的席位需要境界{1}以上。",
+		"tc": "此城的席位需要境界{1}以上。",
+		"kr": "이곳의 자리는 경지 {1} 이상이 필요합니다."
+	},
+	{
+		"id": "-1000025012",
+		"key": "politics_err_karma",
+		"en": "The council will not seat someone steeped in karma.",
+		"ch": "议会不会接纳满身业障之人。",
+		"tc": "議會不會接納滿身業障之人。",
+		"kr": "의회는 업보에 물든 자를 받지 않습니다."
+	},
+	{
+		"id": "-1000025013",
+		"key": "politics_err_reputation",
+		"en": "You need {2} reputation to be heard.",
+		"ch": "你需要{2}声望才能被接见。",
+		"tc": "你需要{2}聲望才能被接見。",
+		"kr": "청을 올리려면 명성 {2}이(가) 필요합니다."
+	},
+	{
+		"id": "-1000025014",
+		"key": "politics_err_master",
+		"en": "The town master does not trust you enough (intimacy {0} needed).",
+		"ch": "城主还不够信任你（需要好感{0}）。",
+		"tc": "城主還不夠信任你（需要好感{0}）。",
+		"kr": "성주가 당신을 충분히 신뢰하지 않습니다 (친밀도 {0} 필요)."
+	},
+	{
+		"id": "-1000025015",
+		"key": "politics_err_hated",
+		"en": "A guardian of this town is hostile to you (intimacy {4} or less).",
+		"ch": "此城有护卫对你怀有敌意（好感{4}以下）。",
+		"tc": "此城有護衛對你懷有敵意（好感{4}以下）。",
+		"kr": "이 마을의 수호자 중 하나가 당신에게 적대적입니다 (친밀도 {4} 이하)."
+	},
+	{
+		"id": "-1000025016",
+		"key": "politics_err_not_guardian",
+		"en": "Only a guardian of this town can take its tasks.",
+		"ch": "只有此城的护卫才能接取任务。",
+		"tc": "只有此城的護衛才能接取任務。",
+		"kr": "이 마을의 수호자만 임무를 맡을 수 있습니다."
+	},
+	{
+		"id": "-1000025017",
+		"key": "politics_err_too_many",
+		"en": "You can take {0} tasks at once.",
+		"ch": "你最多同时接取{0}个任务。",
+		"tc": "你最多同時接取{0}個任務。",
+		"kr": "임무는 동시에 {0}개까지 맡을 수 있습니다."
+	},
+	{
+		"id": "-1000025018",
+		"key": "politics_err_taken",
+		"en": "You already took this task.",
+		"ch": "你已接取此任务。",
+		"tc": "你已接取此任務。",
+		"kr": "이미 맡은 임무입니다."
+	},
+	{
+		"id": "-1000025019",
+		"key": "politics_seat_button",
+		"en": "Ask for a seat",
+		"ch": "请求席位",
+		"tc": "請求席位",
+		"kr": "자리 요청"
+	},
+	{
+		"id": "-1000025020",
+		"key": "politics_seat_confirm",
+		"en": "Ask the council for a seat? Its master and guardians vote (the master's vote counts twice). You can ask a town once a year.",
+		"ch": "向议会请求一个席位？城主和护卫将投票（城主一票算两票）。每城每年只能请求一次。",
+		"tc": "向議會請求一個席位？城主和護衛將投票（城主一票算兩票）。每城每年只能請求一次。",
+		"kr": "의회에 자리를 요청하시겠습니까? 성주와 수호자들이 투표합니다 (성주의 표는 두 표). 마을마다 1년에 한 번만 요청할 수 있습니다."
+	},
+	{
+		"id": "-1000025021",
+		"key": "politics_seat_title",
+		"en": "The vote",
+		"ch": "议会投票",
+		"tc": "議會投票",
+		"kr": "의회 투표"
+	},
+	{
+		"id": "-1000025022",
+		"key": "politics_seat_ballot",
+		"en": "A seat for you in the council of {0}:",
+		"ch": "为你在{0}议会中设立席位：",
+		"tc": "為你在{0}議會中設立席位：",
+		"kr": "{0} 의회에 당신의 자리:"
+	},
+	{
+		"id": "-1000025023",
+		"key": "politics_ballot_master",
+		"en": "{0} (master, {1} votes): {2}",
+		"ch": "{0}（城主，{1}票）：{2}",
+		"tc": "{0}（城主，{1}票）：{2}",
+		"kr": "{0} (성주, {1}표): {2}"
+	},
+	{
+		"id": "-1000025024",
+		"key": "politics_ballot_line",
+		"en": "{0} ({1} vote(s)): {2}",
+		"ch": "{0}（{1}票）：{2}",
+		"tc": "{0}（{1}票）：{2}",
+		"kr": "{0} ({1}표): {2}"
+	},
+	{
+		"id": "-1000025025",
+		"key": "politics_ballot_for",
+		"en": "for",
+		"ch": "赞成",
+		"tc": "贊成",
+		"kr": "찬성"
+	},
+	{
+		"id": "-1000025026",
+		"key": "politics_ballot_against",
+		"en": "against",
+		"ch": "反对",
+		"tc": "反對",
+		"kr": "반대"
+	},
+	{
+		"id": "-1000025027",
+		"key": "politics_ballot_passed",
+		"en": "Passed: {0} of {1} votes.",
+		"ch": "通过：{1}票中{0}票赞成。",
+		"tc": "通過：{1}票中{0}票贊成。",
+		"kr": "통과: {1}표 중 {0}표."
+	},
+	{
+		"id": "-1000025028",
+		"key": "politics_ballot_failed",
+		"en": "Rejected: {0} of {1} votes.",
+		"ch": "否决：{1}票中仅{0}票赞成。",
+		"tc": "否決：{1}票中僅{0}票贊成。",
+		"kr": "부결: {1}표 중 {0}표."
+	},
+	{
+		"id": "-1000025029",
+		"key": "politics_hall_button",
+		"en": "Guardian Hall",
+		"ch": "护卫堂",
+		"tc": "護衛堂",
+		"kr": "수호전"
+	},
+	{
+		"id": "-1000025030",
+		"key": "politics_hall_title",
+		"en": "Guardian Hall of {0}",
+		"ch": "{0}护卫堂",
+		"tc": "{0}護衛堂",
+		"kr": "{0} 수호전"
+	},
+	{
+		"id": "-1000025031",
+		"key": "politics_hall_rules",
+		"en": "Tasks earn contribution to the town and a reward from its budget; a task failed or given up costs half of its contribution. Ranks: Guardian, Senior Guardian (500), Right Hand (1,500), Heir (3,000): salary +20 % a rank; the Heir votes twice. Each year the master judges its Heir: it may hand over the seat... or plot against you.",
+		"ch": "完成任务可获得对城镇的贡献和城库的报酬；任务失败或放弃会失去其一半贡献。阶级：护卫、资深护卫（500）、左膀右臂（1500）、继承人（3000）：每阶俸禄+20%；继承人有两票。城主每年会审视其继承人：可能让位……也可能加害于你。",
+		"tc": "完成任務可獲得對城鎮的貢獻和城庫的報酬；任務失敗或放棄會失去其一半貢獻。階級：護衛、資深護衛（500）、左膀右臂（1500）、繼承人（3000）：每階俸祿+20%；繼承人有兩票。城主每年會審視其繼承人：可能讓位……也可能加害於你。",
+		"kr": "임무를 마치면 마을에 대한 공헌과 금고의 보수를 얻습니다. 임무를 실패하거나 포기하면 공헌의 절반을 잃습니다. 계급: 수호자, 고참 수호자 (500), 오른팔 (1,500), 후계자 (3,000): 계급마다 봉급 +20%, 후계자는 두 표. 성주는 매년 후계자를 살핍니다: 자리를 물려줄 수도... 당신을 해칠 수도 있습니다."
+	},
+	{
+		"id": "-1000025032",
+		"key": "politics_hall_me",
+		"en": "You: {0}, contribution {1}{2} - salary +{3} %, {4} vote(s)",
+		"ch": "你：{0}，贡献{1}{2} - 俸禄+{3}%，{4}票",
+		"tc": "你：{0}，貢獻{1}{2} - 俸祿+{3}%，{4}票",
+		"kr": "당신: {0}, 공헌 {1}{2} - 봉급 +{3}%, {4}표"
+	},
+	{
+		"id": "-1000025033",
+		"key": "politics_hall_next",
+		"en": " (next: {1} at {0})",
+		"ch": "（下一阶：{1}，需{0}）",
+		"tc": "（下一階：{1}，需{0}）",
+		"kr": " (다음: {0}에 {1})"
+	},
+	{
+		"id": "-1000025034",
+		"key": "politics_hall_master",
+		"en": "Master: {0} - Heir: {1}",
+		"ch": "城主：{0} - 继承人：{1}",
+		"tc": "城主：{0} - 繼承人：{1}",
+		"kr": "성주: {0} - 후계자: {1}"
+	},
+	{
+		"id": "-1000025035",
+		"key": "politics_hall_contrib",
+		"en": "{0} {1} ({2})",
+		"ch": "{0} {1}（{2}）",
+		"tc": "{0} {1}（{2}）",
+		"kr": "{0} {1} ({2})"
+	},
+	{
+		"id": "-1000025036",
+		"key": "politics_hall_board",
+		"en": "Tasks of the month (take {0} at most)",
+		"ch": "本月任务（最多接取{0}个）",
+		"tc": "本月任務（最多接取{0}個）",
+		"kr": "이달의 임무 (최대 {0}개)"
+	},
+	{
+		"id": "-1000025037",
+		"key": "politics_hall_board_none",
+		"en": "No task this month.",
+		"ch": "本月没有任务。",
+		"tc": "本月沒有任務。",
+		"kr": "이달에는 임무가 없습니다."
+	},
+	{
+		"id": "-1000025038",
+		"key": "politics_hall_taken",
+		"en": "Your tasks",
+		"ch": "你的任务",
+		"tc": "你的任務",
+		"kr": "맡은 임무"
+	},
+	{
+		"id": "-1000025039",
+		"key": "politics_hall_hint",
+		"en": "Patrol: reach the point. Escort: enter the town. Tax: meet the evader on the map. Defend: fight for the town in a war or a wave.",
+		"ch": "巡逻：到达地点。护送：进入目标城镇。收税：在地图上找到逃税者。守城：在城战或兽潮中为此城而战。",
+		"tc": "巡邏：到達地點。護送：進入目標城鎮。收稅：在地圖上找到逃稅者。守城：在城戰或獸潮中為此城而戰。",
+		"kr": "순찰: 지점에 도달. 호송: 목표 마을에 입장. 세금: 지도에서 탈세자를 만나기. 방어: 전쟁이나 수조에서 마을을 위해 싸우기."
+	},
+	{
+		"id": "-1000025040",
+		"key": "politics_take",
+		"en": "Take",
+		"ch": "接取",
+		"tc": "接取",
+		"kr": "맡기"
+	},
+	{
+		"id": "-1000025041",
+		"key": "politics_giveup",
+		"en": "Give up",
+		"ch": "放弃",
+		"tc": "放棄",
+		"kr": "포기"
+	},
+	{
+		"id": "-1000025042",
+		"key": "politics_giveup_confirm",
+		"en": "Give up this task? You lose {0} contribution.",
+		"ch": "放弃此任务？你将失去{0}贡献。",
+		"tc": "放棄此任務？你將失去{0}貢獻。",
+		"kr": "이 임무를 포기하시겠습니까? 공헌 {0}을(를) 잃습니다."
+	},
+	{
+		"id": "-1000025043",
+		"key": "politics_task_patrol",
+		"en": "Patrol: reach ({0}, {1})",
+		"ch": "巡逻：前往（{0}，{1}）",
+		"tc": "巡邏：前往（{0}，{1}）",
+		"kr": "순찰: ({0}, {1})에 도달"
+	},
+	{
+		"id": "-1000025044",
+		"key": "politics_task_escort",
+		"en": "Escort a caravan to {0}",
+		"ch": "护送商队至{0}",
+		"tc": "護送商隊至{0}",
+		"kr": "{0}까지 상단 호송"
+	},
+	{
+		"id": "-1000025045",
+		"key": "politics_task_tax",
+		"en": "Collect the tax of {0} (last seen at {1}, {2})",
+		"ch": "向{0}收税（最后出现在{1}，{2}）",
+		"tc": "向{0}收稅（最後出現在{1}，{2}）",
+		"kr": "{0}의 세금 징수 (마지막 위치 {1}, {2})"
+	},
+	{
+		"id": "-1000025046",
+		"key": "politics_task_defend",
+		"en": "Defend the town in its next war or monster wave",
+		"ch": "在下次城战或兽潮中守卫城镇",
+		"tc": "在下次城戰或獸潮中守衛城鎮",
+		"kr": "다음 전쟁이나 수조에서 마을을 방어"
+	},
+	{
+		"id": "-1000025047",
+		"key": "politics_task_ambush",
+		"en": "The master's errand: inspect ({0}, {1})",
+		"ch": "城主的差事：前往（{0}，{1}）查看",
+		"tc": "城主的差事：前往（{0}，{1}）查看",
+		"kr": "성주의 심부름: ({0}, {1}) 조사"
+	},
+	{
+		"id": "-1000025048",
+		"key": "politics_task_line",
+		"en": "{0} - +{1} contribution, {2:#,##0} [icon:zm_lingshi], {3} month(s)",
+		"ch": "{0} - 贡献+{1}，{2:#,##0} [icon:zm_lingshi]，{3}个月",
+		"tc": "{0} - 貢獻+{1}，{2:#,##0} [icon:zm_lingshi]，{3}個月",
+		"kr": "{0} - 공헌 +{1}, {2:#,##0} [icon:zm_lingshi], {3}개월"
+	},
+	{
+		"id": "-1000025049",
+		"key": "politics_task_line_job",
+		"en": "{0} - {1} month(s)",
+		"ch": "{0} - {1}个月",
+		"tc": "{0} - {1}個月",
+		"kr": "{0} - {1}개월"
+	},
+	{
+		"id": "-1000025050",
+		"key": "politics_task_done",
+		"en": "Task done: {0}\nContribution +{1}, reward {2:#,##0} spirit stones.",
+		"ch": "任务完成：{0}\n贡献+{1}，报酬{2:#,##0}灵石。",
+		"tc": "任務完成：{0}\n貢獻+{1}，報酬{2:#,##0}靈石。",
+		"kr": "임무 완료: {0}\n공헌 +{1}, 보수 영석 {2:#,##0}."
+	},
+	{
+		"id": "-1000025051",
+		"key": "politics_tax_meet",
+		"en": "You find {0}, who owes {1} its taxes: {2:#,##0} spirit stones.",
+		"ch": "你找到了{0}，此人欠{1}的税款：{2:#,##0}灵石。",
+		"tc": "你找到了{0}，此人欠{1}的稅款：{2:#,##0}靈石。",
+		"kr": "{1}에 세금을 빚진 {0}을(를) 찾았습니다: 영석 {2:#,##0}."
+	},
+	{
+		"id": "-1000025052",
+		"key": "politics_tax_demand",
+		"en": "Demand the tax (it may refuse and fight)",
+		"ch": "索要税款（对方可能拒绝并动手）",
+		"tc": "索要稅款（對方可能拒絕並動手）",
+		"kr": "세금을 요구한다 (거절하고 싸울 수도 있다)"
+	},
+	{
+		"id": "-1000025053",
+		"key": "politics_tax_leave",
+		"en": "Let it go (the task is given up)",
+		"ch": "放过此人（放弃任务）",
+		"tc": "放過此人（放棄任務）",
+		"kr": "보내준다 (임무 포기)"
+	},
+	{
+		"id": "-1000025054",
+		"key": "politics_handover",
+		"en": "{1}, master of {0}, receives you alone in the hall. \"My years weigh on me, and the town needs younger hands. You have served it better than anyone. Take my seat - and this, for the road ahead ({2:#,##0} spirit stones).\"",
+		"ch": "{0}城主{1}在大堂中单独接见你。“老夫年事已高，此城需要更年轻的人来守护。你比任何人都尽心尽力。接下我的位子吧——还有这些，作为前路的盘缠（{2:#,##0}灵石）。”",
+		"tc": "{0}城主{1}在大堂中單獨接見你。「老夫年事已高，此城需要更年輕的人來守護。你比任何人都盡心盡力。接下我的位子吧——還有這些，作為前路的盤纏（{2:#,##0}靈石）。」",
+		"kr": "{0}의 성주 {1}이(가) 대전에서 당신을 홀로 맞이합니다. \"세월이 무겁구나. 이 마을엔 젊은 손이 필요하다. 너만큼 마을을 위해 애쓴 자는 없다. 내 자리를 맡아다오. 그리고 이것은 앞길의 노자다 (영석 {2:#,##0}).\""
+	},
+	{
+		"id": "-1000025055",
+		"key": "politics_handover_accept",
+		"en": "Accept the seat",
+		"ch": "接受城主之位",
+		"tc": "接受城主之位",
+		"kr": "성주 자리를 받는다"
+	},
+	{
+		"id": "-1000025056",
+		"key": "politics_handover_decline",
+		"en": "Not yet",
+		"ch": "时候未到",
+		"tc": "時候未到",
+		"kr": "아직은 아니다"
+	},
+	{
+		"id": "-1000025057",
+		"key": "politics_duel",
+		"en": "{1}, master of {0}, sets down the cup. \"They say the Heir already acts as master. Let the hall see which of us is fit for the seat - a spar, here and now.\" The look across the table says it is no spar.",
+		"ch": "{0}城主{1}放下酒杯。“听说继承人已经摆起城主的架子了。让大堂上下看看谁配得上这个位子——就在此处切磋一番。”他的眼神告诉你，这绝非切磋。",
+		"tc": "{0}城主{1}放下酒杯。「聽說繼承人已經擺起城主的架子了。讓大堂上下看看誰配得上這個位子——就在此處切磋一番。」他的眼神告訴你，這絕非切磋。",
+		"kr": "{0}의 성주 {1}이(가) 잔을 내려놓습니다. \"후계자가 벌써 성주 행세를 한다더군. 누가 이 자리에 어울리는지 대전 앞에서 보자. 지금 여기서 겨뤄보자.\" 그의 눈빛은 겨루기가 아니라고 말합니다."
+	},
+	{
+		"id": "-1000025058",
+		"key": "politics_duel_accept",
+		"en": "Accept the duel",
+		"ch": "应战",
+		"tc": "應戰",
+		"kr": "결투를 받아들인다"
+	},
+	{
+		"id": "-1000025059",
+		"key": "politics_duel_refuse",
+		"en": "Refuse (contribution -30 %)",
+		"ch": "拒绝（贡献-30%）",
+		"tc": "拒絕（貢獻-30%）",
+		"kr": "거절한다 (공헌 -30%)"
+	},
+	{
+		"id": "-1000025060",
+		"key": "politics_duel_won",
+		"en": "{0} is beaten before the whole hall. The council of {1} names you its master.",
+		"ch": "{0}在满堂众人面前落败。{1}议会推举你为城主。",
+		"tc": "{0}在滿堂眾人面前落敗。{1}議會推舉你為城主。",
+		"kr": "{0}이(가) 대전 모두가 보는 앞에서 패했습니다. {1} 의회가 당신을 성주로 세웁니다."
+	},
+	{
+		"id": "-1000025061",
+		"key": "politics_duel_lost",
+		"en": "{0} beats you. You are cast out of the council of {1}, your contribution lost.",
+		"ch": "你败给了{0}。你被逐出{1}议会，贡献尽失。",
+		"tc": "你敗給了{0}。你被逐出{1}議會，貢獻盡失。",
+		"kr": "{0}에게 패했습니다. {1} 의회에서 쫓겨나고 공헌을 모두 잃었습니다."
+	},
+	{
+		"id": "-1000025062",
+		"key": "politics_banquet",
+		"en": "At the banquet of {0}, {1} fills your cup in person. A faint bitter scent rises from the wine - poison.",
+		"ch": "{0}的宴席上，{1}亲自为你斟酒。酒中隐隐飘出一丝苦味——是毒。",
+		"tc": "{0}的宴席上，{1}親自為你斟酒。酒中隱隱飄出一絲苦味——是毒。",
+		"kr": "{0}의 연회에서 {1}이(가) 몸소 잔을 채웁니다. 술에서 희미한 쓴 향이 올라옵니다. 독입니다."
+	},
+	{
+		"id": "-1000025063",
+		"key": "politics_banquet_drink",
+		"en": "Drink it anyway (poisoned)",
+		"ch": "照饮不误（中毒）",
+		"tc": "照飲不誤（中毒）",
+		"kr": "그래도 마신다 (중독)"
+	},
+	{
+		"id": "-1000025064",
+		"key": "politics_banquet_expose",
+		"en": "Expose the plot before the guests (a proof)",
+		"ch": "当众揭穿（获得证据）",
+		"tc": "當眾揭穿（獲得證據）",
+		"kr": "손님들 앞에서 폭로한다 (증거)"
+	},
+	{
+		"id": "-1000025065",
+		"key": "politics_banquet_strike",
+		"en": "Strike first (the council will judge you)",
+		"ch": "先下手为强（议会将评判你）",
+		"tc": "先下手為強（議會將評判你）",
+		"kr": "먼저 친다 (의회가 당신을 판단한다)"
+	},
+	{
+		"id": "-1000025066",
+		"key": "politics_poisoned",
+		"en": "At the banquet of {0} the wine {1} poured burns your veins. You fall ill: HP -40 %, lifespan -1 year, attack, defense and max HP -20 % for a year.",
+		"ch": "在{0}的宴席上，{1}所斟之酒灼烧你的经脉。你身中剧毒：生命-40%，寿元-1年，一年内攻击、防御、生命上限-20%。",
+		"tc": "在{0}的宴席上，{1}所斟之酒灼燒你的經脈。你身中劇毒：生命-40%，壽元-1年，一年內攻擊、防禦、生命上限-20%。",
+		"kr": "{0}의 연회에서 {1}이(가) 따른 술이 경맥을 태웁니다. 중독되었습니다: 체력 -40%, 수명 -1년, 1년 동안 공격력, 방어력, 최대 체력 -20%."
+	},
+	{
+		"id": "-1000025067",
+		"key": "politics_proof",
+		"en": "You hold proof of the plot of {0}. In the Guardian Hall you may call the council to depose the master (within {1} months; two thirds of the votes).",
+		"ch": "你掌握了{0}的阴谋证据。可在护卫堂召集议会罢免城主（{1}个月内；需三分之二票）。",
+		"tc": "你掌握了{0}的陰謀證據。可在護衛堂召集議會罷免城主（{1}個月內；需三分之二票）。",
+		"kr": "{0}의 음모에 대한 증거를 손에 넣었습니다. 수호전에서 의회를 소집해 성주를 폐위할 수 있습니다 ({1}개월 이내, 3분의 2 찬성)."
+	},
+	{
+		"id": "-1000025068",
+		"key": "politics_job",
+		"en": "{1}, master of {0}, hands you a sealed order: \"Something stirs at ({2}, {3}). Go alone and see to it - quietly.\"",
+		"ch": "{0}城主{1}递给你一封密令：“（{2}，{3}）一带有异动。你独自去看看——别声张。”",
+		"tc": "{0}城主{1}遞給你一封密令：「（{2}，{3}）一帶有異動。你獨自去看看——別聲張。」",
+		"kr": "{0}의 성주 {1}이(가) 봉인된 명령서를 건넵니다: \"({2}, {3})에 수상한 기척이 있다. 혼자 조용히 가서 살펴보거라.\""
+	},
+	{
+		"id": "-1000025069",
+		"key": "politics_job_accept",
+		"en": "Go (3 months)",
+		"ch": "前往（3个月内）",
+		"tc": "前往（3個月內）",
+		"kr": "간다 (3개월)"
+	},
+	{
+		"id": "-1000025070",
+		"key": "politics_job_decline",
+		"en": "Decline (contribution -10 %)",
+		"ch": "推辞（贡献-10%）",
+		"tc": "推辭（貢獻-10%）",
+		"kr": "거절한다 (공헌 -10%)"
+	},
+	{
+		"id": "-1000025071",
+		"key": "politics_ambush",
+		"en": "No one waits at the place but killers: {0}. The errand from {1} was a trap.",
+		"ch": "此处等着你的只有杀手：{0}。{1}的差事原来是个陷阱。",
+		"tc": "此處等著你的只有殺手：{0}。{1}的差事原來是個陷阱。",
+		"kr": "그곳에서 기다리는 것은 자객들뿐: {0}. {1}의 심부름은 함정이었습니다."
+	},
+	{
+		"id": "-1000025072",
+		"key": "politics_ambush_fight",
+		"en": "Fight",
+		"ch": "迎战",
+		"tc": "迎戰",
+		"kr": "싸운다"
+	},
+	{
+		"id": "-1000025073",
+		"key": "politics_depose",
+		"en": "Depose the master",
+		"ch": "罢免城主",
+		"tc": "罷免城主",
+		"kr": "성주 폐위"
+	},
+	{
+		"id": "-1000025074",
+		"key": "politics_depose_confirm",
+		"en": "Show your proof to the council and call the vote to depose {0}? Two thirds of the votes are needed; if it fails the proof is spent and the master hates you.",
+		"ch": "向议会出示证据并发起罢免{0}的投票？需要三分之二票；若失败，证据作废且城主会恨你。",
+		"tc": "向議會出示證據並發起罷免{0}的投票？需要三分之二票；若失敗，證據作廢且城主會恨你。",
+		"kr": "의회에 증거를 보이고 {0}의 폐위 투표를 하시겠습니까? 3분의 2가 필요하며, 실패하면 증거는 소용없어지고 성주가 당신을 증오합니다."
+	},
+	{
+		"id": "-1000025075",
+		"key": "politics_depose_title",
+		"en": "Deposing",
+		"ch": "罢免城主",
+		"tc": "罷免城主",
+		"kr": "성주 폐위"
+	},
+	{
+		"id": "-1000025076",
+		"key": "politics_depose_ballot",
+		"en": "Depose {1}, master of {0} (two thirds needed):",
+		"ch": "罢免{0}城主{1}（需三分之二）：",
+		"tc": "罷免{0}城主{1}（需三分之二）：",
+		"kr": "{0}의 성주 {1} 폐위 (3분의 2 필요):"
+	},
+	{
+		"id": "-1000025077",
+		"key": "politics_poison_destiny",
+		"en": "Poisoned",
+		"ch": "身中剧毒",
+		"tc": "身中劇毒",
+		"kr": "중독"
+	},
+	{
+		"id": "-1000025078",
+		"key": "politics_poison_destiny_desc",
+		"en": "Poison of a town master's banquet. ATK -20%, DEF -20%, max HP -20% for 12 months.",
+		"ch": "城主宴席上的剧毒。攻击-20%，防御-20%，生命上限-20%，持续12个月。",
+		"tc": "城主宴席上的劇毒。攻擊-20%，防禦-20%，生命上限-20%，持續12個月。",
+		"kr": "성주의 연회에서 받은 독. 12개월 동안 공격력 -20%, 방어력 -20%, 최대 체력 -20%."
+	},
+	{
+		"id": "-1000025079",
+		"key": "log_politics_rank",
+		"en": "{0}: you rose to {1} (contribution {2}).",
+		"ch": "{0}：你晋升为{1}（贡献{2}）。",
+		"tc": "{0}：你晉升為{1}（貢獻{2}）。",
+		"kr": "{0}: {1}(으)로 올랐습니다 (공헌 {2})."
+	},
+	{
+		"id": "-1000025080",
+		"key": "log_politics_seat",
+		"en": "The council of {0} gave you a seat.",
+		"ch": "{0}议会给了你一个席位。",
+		"tc": "{0}議會給了你一個席位。",
+		"kr": "{0} 의회가 당신에게 자리를 주었습니다."
+	},
+	{
+		"id": "-1000025081",
+		"key": "log_politics_seat_refused",
+		"en": "The council of {0} turned down your request.",
+		"ch": "{0}议会拒绝了你的请求。",
+		"tc": "{0}議會拒絕了你的請求。",
+		"kr": "{0} 의회가 당신의 요청을 거절했습니다."
+	},
+	{
+		"id": "-1000025082",
+		"key": "log_politics_master",
+		"en": "You are now the master of {0}.",
+		"ch": "你成为了{0}的城主。",
+		"tc": "你成為了{0}的城主。",
+		"kr": "이제 {0}의 성주입니다."
+	},
+	{
+		"id": "-1000025083",
+		"key": "log_politics_task_taken",
+		"en": "{0}: task taken - {1}.",
+		"ch": "{0}：接取任务——{1}。",
+		"tc": "{0}：接取任務——{1}。",
+		"kr": "{0}: 임무 수락 - {1}."
+	},
+	{
+		"id": "-1000025084",
+		"key": "log_politics_task_done",
+		"en": "{0}: task done - {1} (contribution +{2}, {3:#,##0} spirit stones).",
+		"ch": "{0}：任务完成——{1}（贡献+{2}，{3:#,##0}灵石）。",
+		"tc": "{0}：任務完成——{1}（貢獻+{2}，{3:#,##0}靈石）。",
+		"kr": "{0}: 임무 완료 - {1} (공헌 +{2}, 영석 {3:#,##0})."
+	},
+	{
+		"id": "-1000025085",
+		"key": "log_politics_task_late",
+		"en": "{0}: task failed, too late - {1} (contribution -{2}).",
+		"ch": "{0}：任务逾期失败——{1}（贡献-{2}）。",
+		"tc": "{0}：任務逾期失敗——{1}（貢獻-{2}）。",
+		"kr": "{0}: 기한 초과로 임무 실패 - {1} (공헌 -{2})."
+	},
+	{
+		"id": "-1000025086",
+		"key": "log_politics_task_dropped",
+		"en": "{0}: task given up - {1} (contribution -{2}).",
+		"ch": "{0}：放弃任务——{1}（贡献-{2}）。",
+		"tc": "{0}：放棄任務——{1}（貢獻-{2}）。",
+		"kr": "{0}: 임무 포기 - {1} (공헌 -{2})."
+	},
+	{
+		"id": "-1000025087",
+		"key": "log_politics_task_failed",
+		"en": "{0}: task failed - {1} (contribution -{2}).",
+		"ch": "{0}：任务失败——{1}（贡献-{2}）。",
+		"tc": "{0}：任務失敗——{1}（貢獻-{2}）。",
+		"kr": "{0}: 임무 실패 - {1} (공헌 -{2})."
+	},
+	{
+		"id": "-1000025088",
+		"key": "log_politics_handover",
+		"en": "{1} handed you the seat of master of {0}.",
+		"ch": "{1}将{0}城主之位让给了你。",
+		"tc": "{1}將{0}城主之位讓給了你。",
+		"kr": "{1}이(가) {0}의 성주 자리를 당신에게 넘겼습니다."
+	},
+	{
+		"id": "-1000025089",
+		"key": "log_politics_handover_declined",
+		"en": "You declined the seat of master of {0} offered by {1}.",
+		"ch": "你婉拒了{1}让出的{0}城主之位。",
+		"tc": "你婉拒了{1}讓出的{0}城主之位。",
+		"kr": "{1}이(가) 내민 {0}의 성주 자리를 사양했습니다."
+	},
+	{
+		"id": "-1000025090",
+		"key": "log_politics_duel_refused",
+		"en": "{0}: you refused the duel of {1}.",
+		"ch": "{0}：你拒绝了{1}的决斗。",
+		"tc": "{0}：你拒絕了{1}的決鬥。",
+		"kr": "{0}: {1}의 결투를 거절했습니다."
+	},
+	{
+		"id": "-1000025091",
+		"key": "log_politics_duel_lost",
+		"en": "{0}: beaten in the duel, you were cast out of the council.",
+		"ch": "{0}：你决斗落败，被逐出议会。",
+		"tc": "{0}：你決鬥落敗，被逐出議會。",
+		"kr": "{0}: 결투에서 패해 의회에서 쫓겨났습니다."
+	},
+	{
+		"id": "-1000025092",
+		"key": "log_politics_poisoned",
+		"en": "{0}: poisoned at the banquet of {1}.",
+		"ch": "{0}：你在{1}的宴席上中毒。",
+		"tc": "{0}：你在{1}的宴席上中毒。",
+		"kr": "{0}: {1}의 연회에서 중독되었습니다."
+	},
+	{
+		"id": "-1000025093",
+		"key": "log_politics_exposed_poison",
+		"en": "{0}: you exposed the poison of {1}.",
+		"ch": "{0}：你揭穿了{1}的下毒阴谋。",
+		"tc": "{0}：你揭穿了{1}的下毒陰謀。",
+		"kr": "{0}: {1}의 독살 음모를 폭로했습니다."
+	},
+	{
+		"id": "-1000025094",
+		"key": "log_politics_exposed_ambush",
+		"en": "{0}: you uncovered the ambush set by {1}.",
+		"ch": "{0}：你识破了{1}设下的埋伏。",
+		"tc": "{0}：你識破了{1}設下的埋伏。",
+		"kr": "{0}: {1}이(가) 꾸민 매복을 간파했습니다."
+	},
+	{
+		"id": "-1000025095",
+		"key": "log_politics_job_declined",
+		"en": "{0}: you declined the errand of {1}.",
+		"ch": "{0}：你推辞了{1}的差事。",
+		"tc": "{0}：你推辭了{1}的差事。",
+		"kr": "{0}: {1}의 심부름을 거절했습니다."
+	},
+	{
+		"id": "-1000025096",
+		"key": "log_politics_ambush_lost",
+		"en": "{0}: the killers of the master's errand beat you.",
+		"ch": "{0}：你被城主差事中的杀手击败。",
+		"tc": "{0}：你被城主差事中的殺手擊敗。",
+		"kr": "{0}: 성주의 심부름에서 만난 자객들에게 패했습니다."
+	},
+	{
+		"id": "-1000025097",
+		"key": "log_politics_deposed",
+		"en": "{0}: the council deposed {1}; you are its master.",
+		"ch": "{0}：议会罢免了{1}，由你出任城主。",
+		"tc": "{0}：議會罷免了{1}，由你出任城主。",
+		"kr": "{0}: 의회가 {1}을(를) 폐위했고 당신이 성주가 되었습니다."
+	},
+	{
+		"id": "-1000025098",
+		"key": "log_politics_depose_failed",
+		"en": "{0}: the council kept {1} as its master.",
+		"ch": "{0}：议会仍保留{1}为城主。",
+		"tc": "{0}：議會仍保留{1}為城主。",
+		"kr": "{0}: 의회는 {1}을(를) 성주로 유지했습니다."
+	},
+	{
+		"id": "-1000025099",
+		"key": "politics_policies_button",
+		"en": "Policies",
+		"ch": "政策",
+		"tc": "政策",
+		"kr": "정책"
+	},
+	{
+		"id": "-1000025100",
+		"key": "politics_policies_title",
+		"en": "Policies of {0}",
+		"ch": "{0}的政策",
+		"tc": "{0}的政策",
+		"kr": "{0}의 정책"
+	},
+	{
+		"id": "-1000025101",
+		"key": "politics_policies_rules",
+		"en": "{0} policies at once. The council votes on every proposal (the master and the Heir have 2 votes); a member proposes once every {1} months. A policy stays until it is repealed.",
+		"ch": "同时最多{0}项政策。每项提案由议会投票（城主和继承人各2票）；议员每{1}个月可提案一次。政策持续到被废除为止。",
+		"tc": "同時最多{0}項政策。每項提案由議會投票（城主和繼承人各2票）；議員每{1}個月可提案一次。政策持續到被廢除為止。",
+		"kr": "정책은 동시에 {0}개까지. 모든 제안은 의회가 투표합니다 (성주와 후계자는 2표). 의원은 {1}개월마다 한 번 제안할 수 있습니다. 정책은 폐지될 때까지 유지됩니다."
+	},
+	{
+		"id": "-1000025102",
+		"key": "politics_policies_rules_sect",
+		"en": "{0} policies at once. The sect master (2 votes) and the elders vote; sect policies act on the sect and on the world around it. A member of the council proposes once every {1} months.",
+		"ch": "同时最多{0}项政策。由宗主（2票）和长老投票；宗门政策影响宗门及周边世界。议事成员每{1}个月可提案一次。",
+		"tc": "同時最多{0}項政策。由宗主（2票）和長老投票；宗門政策影響宗門及周邊世界。議事成員每{1}個月可提案一次。",
+		"kr": "정책은 동시에 {0}개까지. 종주 (2표)와 장로들이 투표하며, 종문 정책은 종문과 그 주변 세계에 영향을 줍니다. 의회 구성원은 {1}개월마다 한 번 제안할 수 있습니다."
+	},
+	{
+		"id": "-1000025103",
+		"key": "politics_policies_council",
+		"en": "Master: {0} - council: {1} members, {2} votes - {3}",
+		"ch": "主事：{0} - 议会：{1}人，共{2}票 - {3}",
+		"tc": "主事：{0} - 議會：{1}人，共{2}票 - {3}",
+		"kr": "수장: {0} - 의회: {1}명, {2}표 - {3}"
+	},
+	{
+		"id": "-1000025104",
+		"key": "politics_policies_member",
+		"en": "you sit on it",
+		"ch": "你是成员",
+		"tc": "你是成員",
+		"kr": "당신은 구성원입니다"
+	},
+	{
+		"id": "-1000025105",
+		"key": "politics_policies_outsider",
+		"en": "you are not a member",
+		"ch": "你不是成员",
+		"tc": "你不是成員",
+		"kr": "당신은 구성원이 아닙니다"
+	},
+	{
+		"id": "-1000025106",
+		"key": "politics_stability",
+		"en": "Stability: {0} / 100 - taxes collected {1} %",
+		"ch": "安定：{0} / 100 - 税收{1}%",
+		"tc": "安定：{0} / 100 - 稅收{1}%",
+		"kr": "안정: {0} / 100 - 세수 {1}%"
+	},
+	{
+		"id": "-1000025107",
+		"key": "politics_policies_active",
+		"en": "In force ({0} / {1})",
+		"ch": "施行中（{0} / {1}）",
+		"tc": "施行中（{0} / {1}）",
+		"kr": "시행 중 ({0} / {1})"
+	},
+	{
+		"id": "-1000025108",
+		"key": "politics_policies_others",
+		"en": "Other policies",
+		"ch": "其他政策",
+		"tc": "其他政策",
+		"kr": "다른 정책"
+	},
+	{
+		"id": "-1000025109",
+		"key": "politics_repeal",
+		"en": "Repeal",
+		"ch": "废除",
+		"tc": "廢除",
+		"kr": "폐지"
+	},
+	{
+		"id": "-1000025110",
+		"key": "politics_propose",
+		"en": "Propose",
+		"ch": "提案",
+		"tc": "提案",
+		"kr": "제안"
+	},
+	{
+		"id": "-1000025111",
+		"key": "politics_policy_line",
+		"en": "{0}: {1}",
+		"ch": "{0}：{1}",
+		"tc": "{0}：{1}",
+		"kr": "{0}: {1}"
+	},
+	{
+		"id": "-1000025112",
+		"key": "politics_policy_votes",
+		"en": " - expected {0:0.#} / {1} votes",
+		"ch": " - 预计{0:0.#} / {1}票",
+		"tc": " - 預計{0:0.#} / {1}票",
+		"kr": " - 예상 {0:0.#} / {1}표"
+	},
+	{
+		"id": "-1000025113",
+		"key": "politics_policy_replaces",
+		"en": " (replaces {0})",
+		"ch": "（取代{0}）",
+		"tc": "（取代{0}）",
+		"kr": " ({0} 대체)"
+	},
+	{
+		"id": "-1000025114",
+		"key": "politics_ballot_enact",
+		"en": "{0}: enact {1}?",
+		"ch": "{0}：施行{1}？",
+		"tc": "{0}：施行{1}？",
+		"kr": "{0}: {1} 시행?"
+	},
+	{
+		"id": "-1000025115",
+		"key": "politics_ballot_repeal",
+		"en": "{0}: repeal {1}?",
+		"ch": "{0}：废除{1}？",
+		"tc": "{0}：廢除{1}？",
+		"kr": "{0}: {1} 폐지?"
+	},
+	{
+		"id": "-1000025116",
+		"key": "politics_vote_ask",
+		"en": "In the council of {0}, {1} proposes a new policy: {2} ({3}). How do you vote?",
+		"ch": "{0}议会上，{1}提议施行新政：{2}（{3}）。你如何投票？",
+		"tc": "{0}議會上，{1}提議施行新政：{2}（{3}）。你如何投票？",
+		"kr": "{0}의 의회에서 {1}이(가) 새 정책을 제안합니다: {2} ({3}). 어떻게 투표하시겠습니까?"
+	},
+	{
+		"id": "-1000025117",
+		"key": "politics_vote_ask_repeal",
+		"en": "In the council of {0}, {1} proposes to repeal {2} ({3}). How do you vote?",
+		"ch": "{0}议会上，{1}提议废除{2}（{3}）。你如何投票？",
+		"tc": "{0}議會上，{1}提議廢除{2}（{3}）。你如何投票？",
+		"kr": "{0}의 의회에서 {1}이(가) {2} 폐지를 제안합니다 ({3}). 어떻게 투표하시겠습니까?"
+	},
+	{
+		"id": "-1000025118",
+		"key": "politics_vote_yes",
+		"en": "Vote for",
+		"ch": "投赞成票",
+		"tc": "投贊成票",
+		"kr": "찬성한다"
+	},
+	{
+		"id": "-1000025119",
+		"key": "politics_vote_no",
+		"en": "Vote against",
+		"ch": "投反对票",
+		"tc": "投反對票",
+		"kr": "반대한다"
+	},
+	{
+		"id": "-1000025120",
+		"key": "politics_refused_martial",
+		"en": "{0} is under martial law: no one steeped in karma may enter.",
+		"ch": "{0}正值戒严：满身业障者不得入内。",
+		"tc": "{0}正值戒嚴：滿身業障者不得入內。",
+		"kr": "{0}은(는) 계엄 중입니다: 업보에 물든 자는 들어올 수 없습니다."
+	},
+	{
+		"id": "-1000025121",
+		"key": "politics_refused_gates",
+		"en": "{0} has closed its gates to outsiders.",
+		"ch": "{0}已对外人封闭山门。",
+		"tc": "{0}已對外人封閉山門。",
+		"kr": "{0}은(는) 외부인에게 산문을 닫았습니다."
+	},
+	{
+		"id": "-1000025122",
+		"key": "politics_err_policy_kind",
+		"en": "This policy is not for here.",
+		"ch": "此政策不适用于此处。",
+		"tc": "此政策不適用於此處。",
+		"kr": "이곳에는 맞지 않는 정책입니다."
+	},
+	{
+		"id": "-1000025123",
+		"key": "politics_err_not_council",
+		"en": "Only a member of the council can propose.",
+		"ch": "只有议会成员才能提案。",
+		"tc": "只有議會成員才能提案。",
+		"kr": "의회 구성원만 제안할 수 있습니다."
+	},
+	{
+		"id": "-1000025124",
+		"key": "politics_err_proposed",
+		"en": "You can propose here once every {0} months.",
+		"ch": "你在此每{0}个月只能提案一次。",
+		"tc": "你在此每{0}個月只能提案一次。",
+		"kr": "이곳에서는 {0}개월마다 한 번만 제안할 수 있습니다."
+	},
+	{
+		"id": "-1000025125",
+		"key": "politics_err_not_active",
+		"en": "This policy is not in force.",
+		"ch": "此政策并未施行。",
+		"tc": "此政策並未施行。",
+		"kr": "시행 중인 정책이 아닙니다."
+	},
+	{
+		"id": "-1000025126",
+		"key": "politics_err_active",
+		"en": "This policy is already in force.",
+		"ch": "此政策已在施行。",
+		"tc": "此政策已在施行。",
+		"kr": "이미 시행 중인 정책입니다."
+	},
+	{
+		"id": "-1000025127",
+		"key": "politics_err_slots",
+		"en": "{1} policies at most: repeal one first.",
+		"ch": "最多{1}项政策：请先废除一项。",
+		"tc": "最多{1}項政策：請先廢除一項。",
+		"kr": "정책은 최대 {1}개: 먼저 하나를 폐지하세요."
+	},
+	{
+		"id": "-1000025128",
+		"key": "log_politics_enacted",
+		"en": "{0} enacted the policy {1}.",
+		"ch": "{0}施行了政策：{1}。",
+		"tc": "{0}施行了政策：{1}。",
+		"kr": "{0}이(가) 정책 {1}을(를) 시행했습니다."
+	},
+	{
+		"id": "-1000025129",
+		"key": "log_politics_repealed",
+		"en": "{0} repealed the policy {1}.",
+		"ch": "{0}废除了政策：{1}。",
+		"tc": "{0}廢除了政策：{1}。",
+		"kr": "{0}이(가) 정책 {1}을(를) 폐지했습니다."
+	},
+	{
+		"id": "-1000025130",
+		"key": "politics_policy_light_tax",
+		"en": "Light Taxes",
+		"ch": "轻徭薄赋",
+		"tc": "輕徭薄賦",
+		"kr": "경감세"
+	},
+	{
+		"id": "-1000025131",
+		"key": "politics_policy_light_tax_desc",
+		"en": "taxes x0.6, mortals +5 %, stability +5 a year",
+		"ch": "税收x0.6，凡人+5%，每年安定+5",
+		"tc": "稅收x0.6，凡人+5%，每年安定+5",
+		"kr": "세금 x0.6, 주민 +5%, 매년 안정 +5"
+	},
+	{
+		"id": "-1000025132",
+		"key": "politics_policy_heavy_tax",
+		"en": "Heavy Taxes",
+		"ch": "横征暴敛",
+		"tc": "橫征暴斂",
+		"kr": "중과세"
+	},
+	{
+		"id": "-1000025133",
+		"key": "politics_policy_heavy_tax_desc",
+		"en": "taxes x1.6, mortals -10 %, stability -10 a year",
+		"ch": "税收x1.6，凡人-10%，每年安定-10",
+		"tc": "稅收x1.6，凡人-10%，每年安定-10",
+		"kr": "세금 x1.6, 주민 -10%, 매년 안정 -10"
+	},
+	{
+		"id": "-1000025134",
+		"key": "politics_policy_open_gates",
+		"en": "Open Gates",
+		"ch": "广开城门",
+		"tc": "廣開城門",
+		"kr": "개방 성문"
+	},
+	{
+		"id": "-1000025135",
+		"key": "politics_policy_open_gates_desc",
+		"en": "mortals +20 %, stability -5 a year",
+		"ch": "凡人+20%，每年安定-5",
+		"tc": "凡人+20%，每年安定-5",
+		"kr": "주민 +20%, 매년 안정 -5"
+	},
+	{
+		"id": "-1000025136",
+		"key": "politics_policy_martial_law",
+		"en": "Martial Law",
+		"ch": "戒严令",
+		"tc": "戒嚴令",
+		"kr": "계엄령"
+	},
+	{
+		"id": "-1000025137",
+		"key": "politics_policy_martial_law_desc",
+		"en": "stability +15 a year, trade (taxes) x0.8, karma kept out",
+		"ch": "每年安定+15，商贸（税收）x0.8，业障者禁入",
+		"tc": "每年安定+15，商貿（稅收）x0.8，業障者禁入",
+		"kr": "매년 안정 +15, 교역(세금) x0.8, 업보자 출입 금지"
+	},
+	{
+		"id": "-1000025138",
+		"key": "politics_policy_merchant_guild",
+		"en": "Merchant Guild",
+		"ch": "商会",
+		"tc": "商會",
+		"kr": "상인 조합"
+	},
+	{
+		"id": "-1000025139",
+		"key": "politics_policy_merchant_guild_desc",
+		"en": "budget +15 % of the yearly income",
+		"ch": "城库每年额外获得岁入的15%",
+		"tc": "城庫每年額外獲得歲入的15%",
+		"kr": "매년 금고 +연 수입의 15%"
+	},
+	{
+		"id": "-1000025140",
+		"key": "politics_policy_conscription",
+		"en": "Conscription",
+		"ch": "征兵令",
+		"tc": "徵兵令",
+		"kr": "징병령"
+	},
+	{
+		"id": "-1000025141",
+		"key": "politics_policy_conscription_desc",
+		"en": "war lives +30 %, mortals -15 %",
+		"ch": "城战兵力+30%，凡人-15%",
+		"tc": "城戰兵力+30%，凡人-15%",
+		"kr": "전쟁 병력 +30%, 주민 -15%"
+	},
+	{
+		"id": "-1000025142",
+		"key": "politics_policy_hunt_demons",
+		"en": "Hunt the Demons",
+		"ch": "斩妖除魔",
+		"tc": "斬妖除魔",
+		"kr": "요마 토벌"
+	},
+	{
+		"id": "-1000025143",
+		"key": "politics_policy_hunt_demons_desc",
+		"en": "evil cultivators driven out every month, stability +5 a year",
+		"ch": "每月驱逐邪修，每年安定+5",
+		"tc": "每月驅逐邪修，每年安定+5",
+		"kr": "매달 사악한 수사 추방, 매년 안정 +5"
+	},
+	{
+		"id": "-1000025144",
+		"key": "politics_policy_shelter_outcasts",
+		"en": "Shelter the Outcasts",
+		"ch": "收容流亡",
+		"tc": "收容流亡",
+		"kr": "추방자 수용"
+	},
+	{
+		"id": "-1000025145",
+		"key": "politics_policy_shelter_outcasts_desc",
+		"en": "evil cultivators pay half, a righteous player double; stability -5 a year",
+		"ch": "邪修税减半，正道玩家税加倍；每年安定-5",
+		"tc": "邪修稅減半，正道玩家稅加倍；每年安定-5",
+		"kr": "사악한 수사는 세금 절반, 정도의 플레이어는 두 배; 매년 안정 -5"
+	},
+	{
+		"id": "-1000025146",
+		"key": "politics_policy_craft_patronage",
+		"en": "Craft Patronage",
+		"ch": "百工扶持",
+		"tc": "百工扶持",
+		"kr": "장인 후원"
+	},
+	{
+		"id": "-1000025147",
+		"key": "politics_policy_craft_patronage_desc",
+		"en": "craft exp +10 % in the town, budget -5 % a year",
+		"ch": "城内百艺经验+10%，每年城库-5%",
+		"tc": "城內百藝經驗+10%，每年城庫-5%",
+		"kr": "마을 안 제작 경험 +10%, 매년 금고 -5%"
+	},
+	{
+		"id": "-1000025148",
+		"key": "politics_policy_fortify",
+		"en": "Fortify",
+		"ch": "加固城防",
+		"tc": "加固城防",
+		"kr": "방비 강화"
+	},
+	{
+		"id": "-1000025149",
+		"key": "politics_policy_fortify_desc",
+		"en": "defense lives +20 %, stability +5, budget -5 % a year; city wall -30 % cost, raised sooner",
+		"ch": "守城兵力+20%，每年安定+5，城库-5%；城墙造价-30%，修筑更快",
+		"tc": "守城兵力+20%，每年安定+5，城庫-5%；城牆造價-30%，修築更快",
+		"kr": "방어 병력 +20%, 매년 안정 +5, 금고 -5%; 성벽 비용 -30%, 더 빨리 건설"
+	},
+	{
+		"id": "-1000025150",
+		"key": "politics_policy_open_recruit",
+		"en": "Open Recruitment",
+		"ch": "广纳门徒",
+		"tc": "廣納門徒",
+		"kr": "문호 개방"
+	},
+	{
+		"id": "-1000025151",
+		"key": "politics_policy_open_recruit_desc",
+		"en": "the towns of the area lose 5 % of their mortals a year",
+		"ch": "本区城镇每年流失5%凡人",
+		"tc": "本區城鎮每年流失5%凡人",
+		"kr": "지역 마을의 주민이 매년 5% 감소"
+	},
+	{
+		"id": "-1000025152",
+		"key": "politics_policy_closed_gates",
+		"en": "Closed Gates",
+		"ch": "封山闭门",
+		"tc": "封山閉門",
+		"kr": "산문 폐쇄"
+	},
+	{
+		"id": "-1000025153",
+		"key": "politics_policy_closed_gates_desc",
+		"en": "outsiders kept out, no visitor tax",
+		"ch": "外人不得入内，不收访客税",
+		"tc": "外人不得入內，不收訪客稅",
+		"kr": "외부인 출입 금지, 방문세 없음"
+	},
+	{
+		"id": "-1000025154",
+		"key": "politics_policy_crusade",
+		"en": "Crusade Against Demons",
+		"ch": "讨伐邪魔",
+		"tc": "討伐邪魔",
+		"kr": "마도 토벌"
+	},
+	{
+		"id": "-1000025155",
+		"key": "politics_policy_crusade_desc",
+		"en": "evil cultivators near the sect flee (20 % a year) and hate its master",
+		"ch": "宗门附近的邪修每年20%逃离并仇恨宗主",
+		"tc": "宗門附近的邪修每年20%逃離並仇恨宗主",
+		"kr": "종문 근처의 사악한 수사가 매년 20% 도망치고 종주를 증오"
+	},
+	{
+		"id": "-1000025156",
+		"key": "politics_policy_blood_rituals",
+		"en": "Blood Rituals",
+		"ch": "血祭",
+		"tc": "血祭",
+		"kr": "혈제"
+	},
+	{
+		"id": "-1000025157",
+		"key": "politics_policy_blood_rituals_desc",
+		"en": "budget +10 % a year; the towns of the area lose 10 % of their mortals",
+		"ch": "每年宗库+10%；本区城镇流失10%凡人",
+		"tc": "每年宗庫+10%；本區城鎮流失10%凡人",
+		"kr": "매년 금고 +10%, 지역 마을 주민 10% 감소"
+	},
+	{
+		"id": "-1000025158",
+		"key": "politics_policy_pill_trade",
+		"en": "Pill Trade",
+		"ch": "丹药贸易",
+		"tc": "丹藥貿易",
+		"kr": "단약 교역"
+	},
+	{
+		"id": "-1000025159",
+		"key": "politics_policy_pill_trade_desc",
+		"en": "budget +200 base taxes a year",
+		"ch": "宗库每年+200倍基础税",
+		"tc": "宗庫每年+200倍基礎稅",
+		"kr": "매년 금고 +기본세 200배"
+	},
+	{
+		"id": "-1000025160",
+		"key": "politics_policy_missionary",
+		"en": "Missionary Work",
+		"ch": "传道四方",
+		"tc": "傳道四方",
+		"kr": "전도"
+	},
+	{
+		"id": "-1000025161",
+		"key": "politics_policy_missionary_desc",
+		"en": "the cultivators near the sect lean to its side (+5 a year)",
+		"ch": "宗门附近的修士倾向其立场（每年+5）",
+		"tc": "宗門附近的修士傾向其立場（每年+5）",
+		"kr": "종문 근처 수사들이 그 입장으로 기욺 (매년 +5)"
+	},
+	{
+		"id": "-1000025162",
+		"key": "politics_policy_tax_amnesty",
+		"en": "Tax Amnesty",
+		"ch": "宽免税赋",
+		"tc": "寬免稅賦",
+		"kr": "세금 사면"
+	},
+	{
+		"id": "-1000025163",
+		"key": "politics_policy_tax_amnesty_desc",
+		"en": "those who cannot pay may stay; taxes x0.9, stability +5 a year",
+		"ch": "无力缴税者可留下；税收x0.9，每年安定+5",
+		"tc": "無力繳稅者可留下；稅收x0.9，每年安定+5",
+		"kr": "세금을 못 내는 자도 머물 수 있음; 세금 x0.9, 매년 안정 +5"
+	},
+	{
+		"id": "-1000025164",
+		"key": "politics_policy_open_market",
+		"en": "Open Market",
+		"ch": "自由集市",
+		"tc": "自由集市",
+		"kr": "자유 시장"
+	},
+	{
+		"id": "-1000025165",
+		"key": "politics_policy_open_market_desc",
+		"en": "no entry tax, taxes x0.9, mortals +10 %",
+		"ch": "免入城税，税收x0.9，凡人+10%",
+		"tc": "免入城稅，稅收x0.9，凡人+10%",
+		"kr": "입성세 없음, 세금 x0.9, 주민 +10%"
+	},
+	{
+		"id": "-1000025166",
+		"key": "politics_policy_guard_patrols",
+		"en": "Guard Patrols",
+		"ch": "巡城卫队",
+		"tc": "巡城衛隊",
+		"kr": "경비 순찰"
+	},
+	{
+		"id": "-1000025167",
+		"key": "politics_policy_guard_patrols_desc",
+		"en": "monster waves on the town x0.5, budget -3 % a year",
+		"ch": "兽潮来袭几率x0.5，每年城库-3%",
+		"tc": "獸潮來襲幾率x0.5，每年城庫-3%",
+		"kr": "마을 수조 확률 x0.5, 매년 금고 -3%"
+	},
+	{
+		"id": "-1000025168",
+		"key": "politics_policy_generous_stipends",
+		"en": "Generous Stipends",
+		"ch": "厚禄养士",
+		"tc": "厚祿養士",
+		"kr": "후한 봉록"
+	},
+	{
+		"id": "-1000025169",
+		"key": "politics_policy_generous_stipends_desc",
+		"en": "guardians' salary x1.3, they like the master more (+10 a year)",
+		"ch": "护卫俸禄x1.3，护卫更敬重城主（每年+10）",
+		"tc": "護衛俸祿x1.3，護衛更敬重城主（每年+10）",
+		"kr": "수호자 봉급 x1.3, 성주에 대한 호감 매년 +10"
+	},
+	{
+		"id": "-1000025170",
+		"key": "politics_policy_festival",
+		"en": "Festivals",
+		"ch": "节庆盛会",
+		"tc": "節慶盛會",
+		"kr": "축제"
+	},
+	{
+		"id": "-1000025171",
+		"key": "politics_policy_festival_desc",
+		"en": "stability +10 a year, budget -3 % a year",
+		"ch": "每年安定+10，城库-3%",
+		"tc": "每年安定+10，城庫-3%",
+		"kr": "매년 안정 +10, 금고 -3%"
+	},
+	{
+		"id": "-1000025172",
+		"key": "politics_policy_war_chest",
+		"en": "War Chest",
+		"ch": "战争储备",
+		"tc": "戰爭儲備",
+		"kr": "전쟁 자금"
+	},
+	{
+		"id": "-1000025173",
+		"key": "politics_policy_war_chest_desc",
+		"en": "lives attacking +20 %, stability -5 a year",
+		"ch": "进攻兵力+20%，每年安定-5",
+		"tc": "進攻兵力+20%，每年安定-5",
+		"kr": "공격 병력 +20%, 매년 안정 -5"
+	},
+	{
+		"id": "-1000025174",
+		"key": "politics_policy_isolation",
+		"en": "Isolation",
+		"ch": "闭关锁城",
+		"tc": "閉關鎖城",
+		"kr": "고립 정책"
+	},
+	{
+		"id": "-1000025175",
+		"key": "politics_policy_isolation_desc",
+		"en": "town wars against it x0.5, taxes x0.7, mortals -10 %, stability +5 a year",
+		"ch": "遭受城战几率x0.5，税收x0.7，凡人-10%，每年安定+5",
+		"tc": "遭受城戰幾率x0.5，稅收x0.7，凡人-10%，每年安定+5",
+		"kr": "침공받을 확률 x0.5, 세금 x0.7, 주민 -10%, 매년 안정 +5"
+	},
+	{
+		"id": "-1000025176",
+		"key": "politics_policy_beast_hunts",
+		"en": "Beast Hunts",
+		"ch": "猎杀妖兽",
+		"tc": "獵殺妖獸",
+		"kr": "요수 사냥"
+	},
+	{
+		"id": "-1000025177",
+		"key": "politics_policy_beast_hunts_desc",
+		"en": "monster waves on the sect x0.5 and on the towns of its area x0.75; budget -3 % a year",
+		"ch": "宗门兽潮几率x0.5，本区城镇x0.75；每年宗库-3%",
+		"tc": "宗門獸潮幾率x0.5，本區城鎮x0.75；每年宗庫-3%",
+		"kr": "종문 수조 x0.5, 지역 마을 x0.75; 매년 금고 -3%"
+	},
+	{
+		"id": "-1000025178",
+		"key": "politics_policy_alliance_pact",
+		"en": "Alliance Pact",
+		"ch": "缔结盟约",
+		"tc": "締結盟約",
+		"kr": "동맹 서약"
+	},
+	{
+		"id": "-1000025179",
+		"key": "politics_policy_alliance_pact_desc",
+		"en": "masters of the area on its side +30 intimacy a year, the others -30",
+		"ch": "本区同道的城主、宗主好感每年+30，异道者-30",
+		"tc": "本區同道的城主、宗主好感每年+30，異道者-30",
+		"kr": "지역의 같은 편 성주·종주 호감 매년 +30, 다른 편 -30"
+	},
+	{
+		"id": "-1000025180",
+		"key": "politics_policy_wandering_disciples",
+		"en": "Wandering Disciples",
+		"ch": "弟子游历",
+		"tc": "弟子遊歷",
+		"kr": "제자 유력"
+	},
+	{
+		"id": "-1000025181",
+		"key": "politics_policy_wandering_disciples_desc",
+		"en": "the towns of the area: stability +5 a year (righteous sect) or -5 (evil sect)",
+		"ch": "本区城镇每年安定+5（正道宗门）或-5（魔道宗门）",
+		"tc": "本區城鎮每年安定+5（正道宗門）或-5（魔道宗門）",
+		"kr": "지역 마을 안정 매년 +5 (정도 종문) 또는 -5 (마도 종문)"
+	},
+	{
+		"id": "-1000025182",
+		"key": "politics_policy_secret_arts",
+		"en": "Secret Arts",
+		"ch": "秘传不外",
+		"tc": "秘傳不外",
+		"kr": "비전 독점"
+	},
+	{
+		"id": "-1000025183",
+		"key": "politics_policy_secret_arts_desc",
+		"en": "outsiders pay the visitor tax x3",
+		"ch": "外人访客税x3",
+		"tc": "外人訪客稅x3",
+		"kr": "외부인 방문세 x3"
+	},
+	{
+		"id": "-1000025184",
+		"key": "politics_policy_sect_retreat",
+		"en": "Sect Retreat",
+		"ch": "宗门闭关",
+		"tc": "宗門閉關",
+		"kr": "종문 폐관"
+	},
+	{
+		"id": "-1000025185",
+		"key": "politics_policy_sect_retreat_desc",
+		"en": "every year its members come back to the sect",
+		"ch": "每年门人回归宗门",
+		"tc": "每年門人回歸宗門",
+		"kr": "매년 문도들이 종문으로 돌아옴"
+	},
+	{
+		"id": "-1000025186",
+		"key": "politics_title",
+		"en": "Town politics",
+		"ch": "城镇政局",
+		"tc": "城鎮政局",
+		"kr": "마을 정치"
+	},
+	{
+		"id": "-1000025187",
+		"key": "politics_seize_button",
+		"en": "Seize the town",
+		"ch": "夺城",
+		"tc": "奪城",
+		"kr": "마을 탈취"
+	},
+	{
+		"id": "-1000025188",
+		"key": "politics_err_seize",
+		"en": "You cannot seize this town now.",
+		"ch": "现在无法夺取此城。",
+		"tc": "現在無法奪取此城。",
+		"kr": "지금은 이 마을을 탈취할 수 없습니다."
+	},
+	{
+		"id": "-1000025189",
+		"key": "politics_err_ruin",
+		"en": "This town is a ruin.",
+		"ch": "此城已成废墟。",
+		"tc": "此城已成廢墟。",
+		"kr": "이 마을은 폐허입니다."
+	},
+	{
+		"id": "-1000025190",
+		"key": "politics_seize_text",
+		"en": "{0} would be yours by the sword. Its master {1} and {2} guardians will fight to the death, with {3} town guards; {4} righteous cultivators of the town may come to their help. Karma -{5}, and the righteous towns around will not forgive it.",
+		"ch": "以剑夺取{0}。城主{1}与{2}名护卫将死战到底，另有{3}名守卫；城中{4}名正道修士可能前来相助。业障-{5}，周边正道城镇绝不会善罢甘休。",
+		"tc": "以劍奪取{0}。城主{1}與{2}名護衛將死戰到底，另有{3}名守衛；城中{4}名正道修士可能前來相助。業障-{5}，周邊正道城鎮絕不會善罷甘休。",
+		"kr": "검으로 {0}을(를) 빼앗는다. 성주 {1}와(과) 수호자 {2}명이 경비 {3}명과 함께 죽을 때까지 싸우고, 마을의 정도 수사 {4}명이 도우러 올 수 있다. 업보 -{5}, 주변의 정도 마을들은 용서하지 않을 것이다."
+	},
+	{
+		"id": "-1000025191",
+		"key": "politics_seize_go",
+		"en": "Attack",
+		"ch": "进攻",
+		"tc": "進攻",
+		"kr": "공격한다"
+	},
+	{
+		"id": "-1000025192",
+		"key": "politics_seize_leave",
+		"en": "Not now",
+		"ch": "暂且作罢",
+		"tc": "暫且作罷",
+		"kr": "지금은 아니다"
+	},
+	{
+		"id": "-1000025193",
+		"key": "politics_seize_won",
+		"en": "{0} is yours. Its master and guardians fell; half of the budget burned in the fighting and many mortals fled. The righteous towns around are gathering...",
+		"ch": "{0}已归你所有。城主与护卫尽数倒下；一半城库毁于战火，许多凡人逃离。周边正道城镇正在集结……",
+		"tc": "{0}已歸你所有。城主與護衛盡數倒下；一半城庫毀於戰火，許多凡人逃離。周邊正道城鎮正在集結……",
+		"kr": "{0}은(는) 이제 당신의 것이다. 성주와 수호자들이 쓰러졌고, 금고의 절반이 전화에 타고 많은 주민이 달아났다. 주변의 정도 마을들이 모이고 있다..."
+	},
+	{
+		"id": "-1000025194",
+		"key": "politics_seize_lost",
+		"en": "The defenders of {0} drove you off. Karma -{1}.",
+		"ch": "{0}的守军击退了你。业障-{1}。",
+		"tc": "{0}的守軍擊退了你。業障-{1}。",
+		"kr": "{0}의 수비대가 당신을 물리쳤다. 업보 -{1}."
+	},
+	{
+		"id": "-1000025195",
+		"key": "politics_alliance_warn",
+		"en": "A spy brings word: the righteous towns are gathering an alliance against you at {0}. They will march on {1} in about {2} month(s).",
+		"ch": "探子来报：正道城镇正在{0}集结联盟讨伐你，约{2}个月后将进军{1}。",
+		"tc": "探子來報：正道城鎮正在{0}集結聯盟討伐你，約{2}個月後將進軍{1}。",
+		"kr": "첩자의 보고: 정도 마을들이 {0}에서 당신을 칠 동맹을 모으고 있다. 약 {2}개월 뒤 {1}(으)로 진군할 것이다."
+	},
+	{
+		"id": "-1000025196",
+		"key": "politics_alliance_text",
+		"en": "The host of the righteous alliance stands before {0}: {1}. Its envoy reads the charge: \"Usurper, step down or be purged!\"",
+		"ch": "正道联盟大军兵临{0}城下：{1}。使者宣读檄文：“篡位者，退位或受诛！”",
+		"tc": "正道聯盟大軍兵臨{0}城下：{1}。使者宣讀檄文：「篡位者，退位或受誅！」",
+		"kr": "정도 동맹의 군세가 {0} 앞에 섰다: {1}. 사자가 격문을 읽는다: \"찬탈자여, 물러나거나 토벌당하라!\""
+	},
+	{
+		"id": "-1000025197",
+		"key": "politics_alliance_fight",
+		"en": "Fight (defend the town)",
+		"ch": "迎战（守城）",
+		"tc": "迎戰（守城）",
+		"kr": "싸운다 (마을 방어)"
+	},
+	{
+		"id": "-1000025198",
+		"key": "politics_alliance_pay",
+		"en": "Pay the ransom ({0:#,##0} from the budget)",
+		"ch": "缴纳赎金（城库{0:#,##0}）",
+		"tc": "繳納贖金（城庫{0:#,##0}）",
+		"kr": "배상금을 낸다 (금고에서 {0:#,##0})"
+	},
+	{
+		"id": "-1000025199",
+		"key": "politics_alliance_stepdown",
+		"en": "Step down (leave the town)",
+		"ch": "退位（离开此城）",
+		"tc": "退位（離開此城）",
+		"kr": "물러난다 (마을을 떠남)"
+	},
+	{
+		"id": "-1000025200",
+		"key": "politics_alliance_flee",
+		"en": "Flee (wanted everywhere)",
+		"ch": "逃走（被四处通缉）",
+		"tc": "逃走（被四處通緝）",
+		"kr": "도망친다 (곳곳에 수배)"
+	},
+	{
+		"id": "-1000025201",
+		"key": "politics_alliance_won",
+		"en": "The alliance broke against the walls of {0}. It will come back in about {1} years, stronger.",
+		"ch": "联盟在{0}城墙下溃败。约{1}年后它将卷土重来，更加强大。",
+		"tc": "聯盟在{0}城牆下潰敗。約{1}年後它將捲土重來，更加強大。",
+		"kr": "동맹이 {0}의 성벽 앞에서 무너졌다. 약 {1}년 뒤 더 강해져 돌아올 것이다."
+	},
+	{
+		"id": "-1000025202",
+		"key": "politics_alliance_lost",
+		"en": "The alliance took {0} from you; a righteous master holds it now.",
+		"ch": "联盟从你手中夺回了{0}，如今由正道城主掌管。",
+		"tc": "聯盟從你手中奪回了{0}，如今由正道城主掌管。",
+		"kr": "동맹이 {0}을(를) 되찾았다. 이제 정도의 성주가 다스린다."
+	},
+	{
+		"id": "-1000025203",
+		"key": "politics_alliance_paid",
+		"en": "The alliance took the ransom and left {0} to you - for now ({1} years).",
+		"ch": "联盟收下赎金，暂且把{0}留给你（{1}年）。",
+		"tc": "聯盟收下贖金，暫且把{0}留給你（{1}年）。",
+		"kr": "동맹은 배상금을 받고 {0}을(를) 당신에게 남겼다 - 당분간은 ({1}년)."
+	},
+	{
+		"id": "-1000025204",
+		"key": "politics_alliance_no_money",
+		"en": "The budget cannot pay the ransom.",
+		"ch": "城库不足以支付赎金。",
+		"tc": "城庫不足以支付贖金。",
+		"kr": "금고로는 배상금을 낼 수 없다."
+	},
+	{
+		"id": "-1000025205",
+		"key": "politics_legit",
+		"en": "{0}: the world has forgotten how you took it. No alliance will come for it again.",
+		"ch": "{0}：世人已忘却你是如何夺得此城。再不会有联盟来讨伐。",
+		"tc": "{0}：世人已忘卻你是如何奪得此城。再不會有聯盟來討伐。",
+		"kr": "{0}: 세상은 당신이 이 마을을 어떻게 얻었는지 잊었다. 더는 동맹이 오지 않는다."
+	},
+	{
+		"id": "-1000025206",
+		"key": "merit_src_usurp",
+		"en": "the usurpation of a town",
+		"ch": "篡夺城池",
+		"tc": "篡奪城池",
+		"kr": "마을 찬탈"
+	},
+	{
+		"id": "-1000025207",
+		"key": "merit_src_usurp_fail",
+		"en": "a failed usurpation",
+		"ch": "篡位未遂",
+		"tc": "篡位未遂",
+		"kr": "실패한 찬탈"
+	},
+	{
+		"id": "-1000025208",
+		"key": "log_politics_usurp_start",
+		"en": "{0}: you attack the town ({1} defenders, {2} may come to help).",
+		"ch": "{0}：你进攻此城（{1}名守军，{2}人可能来援）。",
+		"tc": "{0}：你進攻此城（{1}名守軍，{2}人可能來援）。",
+		"kr": "{0}: 마을을 공격한다 (수비 {1}명, 지원 가능 {2}명)."
+	},
+	{
+		"id": "-1000025209",
+		"key": "log_politics_usurped",
+		"en": "{0}: you took the town by force.",
+		"ch": "{0}：你以武力夺取了此城。",
+		"tc": "{0}：你以武力奪取了此城。",
+		"kr": "{0}: 무력으로 마을을 빼앗았다."
+	},
+	{
+		"id": "-1000025210",
+		"key": "log_politics_usurp_failed",
+		"en": "{0}: your attack on the town failed.",
+		"ch": "{0}：你夺城失败。",
+		"tc": "{0}：你奪城失敗。",
+		"kr": "{0}: 마을 공격에 실패했다."
+	},
+	{
+		"id": "-1000025211",
+		"key": "log_politics_alliance_warn",
+		"en": "{0}: the righteous alliance gathers at {1}.",
+		"ch": "{0}：正道联盟在{1}集结。",
+		"tc": "{0}：正道聯盟在{1}集結。",
+		"kr": "{0}: 정도 동맹이 {1}에 모인다."
+	},
+	{
+		"id": "-1000025212",
+		"key": "log_politics_alliance_fight",
+		"en": "{0}: you face the righteous alliance ({1} cultivators).",
+		"ch": "{0}：你迎战正道联盟（{1}名修士）。",
+		"tc": "{0}：你迎戰正道聯盟（{1}名修士）。",
+		"kr": "{0}: 정도 동맹 (수사 {1}명)에 맞선다."
+	},
+	{
+		"id": "-1000025213",
+		"key": "log_politics_alliance_won",
+		"en": "{0}: the righteous alliance was beaten off ({1} time(s)).",
+		"ch": "{0}：击退正道联盟（第{1}次）。",
+		"tc": "{0}：擊退正道聯盟（第{1}次）。",
+		"kr": "{0}: 정도 동맹을 물리쳤다 ({1}번째)."
+	},
+	{
+		"id": "-1000025214",
+		"key": "log_politics_alliance_lost",
+		"en": "{0}: the righteous alliance took the town back.",
+		"ch": "{0}：正道联盟夺回了此城。",
+		"tc": "{0}：正道聯盟奪回了此城。",
+		"kr": "{0}: 정도 동맹이 마을을 되찾았다."
+	},
+	{
+		"id": "-1000025215",
+		"key": "log_politics_alliance_paid",
+		"en": "{0}: the alliance was paid off ({1:#,##0} spirit stones).",
+		"ch": "{0}：以{1:#,##0}灵石打发了联盟。",
+		"tc": "{0}：以{1:#,##0}靈石打發了聯盟。",
+		"kr": "{0}: 영석 {1:#,##0}으로 동맹을 돌려보냈다."
+	},
+	{
+		"id": "-1000025216",
+		"key": "log_politics_stepped_down",
+		"en": "{0}: you stepped down before the alliance.",
+		"ch": "{0}：你在联盟面前退位。",
+		"tc": "{0}：你在聯盟面前退位。",
+		"kr": "{0}: 동맹 앞에서 물러났다."
+	},
+	{
+		"id": "-1000025217",
+		"key": "log_politics_fled",
+		"en": "{0}: you fled before the alliance; you are wanted.",
+		"ch": "{0}：你在联盟面前逃走，遭到通缉。",
+		"tc": "{0}：你在聯盟面前逃走，遭到通緝。",
+		"kr": "{0}: 동맹 앞에서 도망쳤다. 수배되었다."
+	},
+	{
+		"id": "-1000025218",
+		"key": "log_politics_legit",
+		"en": "{0}: the world forgot the usurpation.",
+		"ch": "{0}：世人已忘却篡位之事。",
+		"tc": "{0}：世人已忘卻篡位之事。",
+		"kr": "{0}: 세상이 찬탈을 잊었다."
+	},
+	{
+		"id": "-1000025219",
+		"key": "politics_level_1",
+		"en": "Town",
+		"ch": "镇",
+		"tc": "鎮",
+		"kr": "진"
+	},
+	{
+		"id": "-1000025220",
+		"key": "politics_level_2",
+		"en": "Great Town",
+		"ch": "大镇",
+		"tc": "大鎮",
+		"kr": "대진"
+	},
+	{
+		"id": "-1000025221",
+		"key": "politics_level_3",
+		"en": "City",
+		"ch": "城",
+		"tc": "城",
+		"kr": "성"
+	},
+	{
+		"id": "-1000025222",
+		"key": "politics_level_4",
+		"en": "Great City",
+		"ch": "大城",
+		"tc": "大城",
+		"kr": "대성"
+	},
+	{
+		"id": "-1000025223",
+		"key": "politics_level_5",
+		"en": "Capital",
+		"ch": "雄城",
+		"tc": "雄城",
+		"kr": "웅성"
+	},
+	{
+		"id": "-1000025224",
+		"key": "politics_level_6",
+		"en": "Immortal City",
+		"ch": "仙城",
+		"tc": "仙城",
+		"kr": "선성"
+	},
+	{
+		"id": "-1000025225",
+		"key": "politics_res_0",
+		"en": "Spirit Timber",
+		"ch": "灵木",
+		"tc": "靈木",
+		"kr": "영목"
+	},
+	{
+		"id": "-1000025226",
+		"key": "politics_res_1",
+		"en": "Azure Granite",
+		"ch": "青罡石",
+		"tc": "青罡石",
+		"kr": "청강석"
+	},
+	{
+		"id": "-1000025227",
+		"key": "politics_res_2",
+		"en": "Mystic Iron",
+		"ch": "玄铁",
+		"tc": "玄鐵",
+		"kr": "현철"
+	},
+	{
+		"id": "-1000025228",
+		"key": "politics_res_3",
+		"en": "Spirit Herb",
+		"ch": "灵草",
+		"tc": "靈草",
+		"kr": "영초"
+	},
+	{
+		"id": "-1000025229",
+		"key": "politics_res_4",
+		"en": "Star Sea Pearl",
+		"ch": "星海珠",
+		"tc": "星海珠",
+		"kr": "성해주"
+	},
+	{
+		"id": "-1000025230",
+		"key": "politics_res_button",
+		"en": "Resources & level",
+		"ch": "资源与等级",
+		"tc": "資源與等級",
+		"kr": "자원과 등급"
+	},
+	{
+		"id": "-1000025231",
+		"key": "politics_res_title",
+		"en": "Resources of {0}",
+		"ch": "{0}的资源",
+		"tc": "{0}的資源",
+		"kr": "{0}의 자원"
+	},
+	{
+		"id": "-1000025232",
+		"key": "politics_level_line",
+		"en": "{0} (level {1}) - {2} seats, {3} policies, claims within {4} cells - budget {5:#,##0}",
+		"ch": "{0}（{1}级）- {2}席，{3}项政策，可占{4}格内资源点 - 城库{5:#,##0}",
+		"tc": "{0}（{1}級）- {2}席，{3}項政策，可佔{4}格內資源點 - 城庫{5:#,##0}",
+		"kr": "{0} ({1}등급) - {2}석, 정책 {3}개, {4}칸 내 점령 - 금고 {5:#,##0}"
+	},
+	{
+		"id": "-1000025233",
+		"key": "politics_level_ready",
+		"en": "Ready to become a {0}.",
+		"ch": "已可升为{0}。",
+		"tc": "已可升為{0}。",
+		"kr": "{0}(으)로 올릴 수 있습니다."
+	},
+	{
+		"id": "-1000025234",
+		"key": "politics_level_up",
+		"en": "Raise to {0}",
+		"ch": "升为{0}",
+		"tc": "升為{0}",
+		"kr": "{0}(으)로 승격"
+	},
+	{
+		"id": "-1000025235",
+		"key": "politics_level_next",
+		"en": "To become a {0}, the town lacks:",
+		"ch": "升为{0}还缺：",
+		"tc": "升為{0}還缺：",
+		"kr": "{0}이(가) 되려면 부족한 것:"
+	},
+	{
+		"id": "-1000025236",
+		"key": "politics_level_max",
+		"en": "The highest level.",
+		"ch": "已是最高等级。",
+		"tc": "已是最高等級。",
+		"kr": "최고 등급입니다."
+	},
+	{
+		"id": "-1000025237",
+		"key": "politics_need_budget",
+		"en": "budget {0:#,##0}",
+		"ch": "城库{0:#,##0}",
+		"tc": "城庫{0:#,##0}",
+		"kr": "금고 {0:#,##0}"
+	},
+	{
+		"id": "-1000025238",
+		"key": "politics_need_res",
+		"en": "{0} {1:#,##0} / {2:#,##0}",
+		"ch": "{0} {1:#,##0} / {2:#,##0}",
+		"tc": "{0} {1:#,##0} / {2:#,##0}",
+		"kr": "{0} {1:#,##0} / {2:#,##0}"
+	},
+	{
+		"id": "-1000025239",
+		"key": "politics_need_palace",
+		"en": "palace level {0}",
+		"ch": "城主府{0}级",
+		"tc": "城主府{0}級",
+		"kr": "성주부 {0}등급"
+	},
+	{
+		"id": "-1000025240",
+		"key": "politics_need_master",
+		"en": "a master of realm {0}",
+		"ch": "城主境界{0}",
+		"tc": "城主境界{0}",
+		"kr": "성주 경지 {0}"
+	},
+	{
+		"id": "-1000025241",
+		"key": "politics_res_stocks",
+		"en": "Stocks (a year: production)",
+		"ch": "库存（每年产出）",
+		"tc": "庫存（每年產出）",
+		"kr": "재고 (연간 생산)"
+	},
+	{
+		"id": "-1000025242",
+		"key": "politics_res_line",
+		"en": "{0}: {1:#,##0} (+{2:#,##0} a year) - buy {5}: {3:#,##0} [icon:zm_lingshi], sell: {4:#,##0} [icon:zm_lingshi]",
+		"ch": "{0}：{1:#,##0}（每年+{2:#,##0}）- 买{5}：{3:#,##0} [icon:zm_lingshi]，卖：{4:#,##0} [icon:zm_lingshi]",
+		"tc": "{0}：{1:#,##0}（每年+{2:#,##0}）- 買{5}：{3:#,##0} [icon:zm_lingshi]，賣：{4:#,##0} [icon:zm_lingshi]",
+		"kr": "{0}: {1:#,##0} (매년 +{2:#,##0}) - {5}개 구매: {3:#,##0} [icon:zm_lingshi], 판매: {4:#,##0} [icon:zm_lingshi]"
+	},
+	{
+		"id": "-1000025243",
+		"key": "politics_buy",
+		"en": "Buy",
+		"ch": "买入",
+		"tc": "買入",
+		"kr": "구매"
+	},
+	{
+		"id": "-1000025244",
+		"key": "politics_sell",
+		"en": "Sell",
+		"ch": "卖出",
+		"tc": "賣出",
+		"kr": "판매"
+	},
+	{
+		"id": "-1000025245",
+		"key": "politics_spots_held",
+		"en": "Mine veins and herb valleys held ({0})",
+		"ch": "占据的矿脉与药谷（{0}）",
+		"tc": "佔據的礦脈與藥谷（{0}）",
+		"kr": "점령한 광맥과 약곡 ({0})"
+	},
+	{
+		"id": "-1000025246",
+		"key": "politics_spot_line",
+		"en": "{0} at ({1}, {2}), {3} cells away",
+		"ch": "{0}，位于（{1}，{2}），相距{3}格",
+		"tc": "{0}，位於（{1}，{2}），相距{3}格",
+		"kr": "{0} ({1}, {2}), {3}칸 거리"
+	},
+	{
+		"id": "-1000025247",
+		"key": "politics_spots_free",
+		"en": "Free ones within {0} cells (a claim: {1:#,##0} from the budget)",
+		"ch": "{0}格内的无主资源点（占领：城库{1:#,##0}）",
+		"tc": "{0}格內的無主資源點（佔領：城庫{1:#,##0}）",
+		"kr": "{0}칸 내 주인 없는 곳 (점령: 금고 {1:#,##0})"
+	},
+	{
+		"id": "-1000025248",
+		"key": "politics_claim",
+		"en": "Claim",
+		"ch": "占领",
+		"tc": "佔領",
+		"kr": "점령"
+	},
+	{
+		"id": "-1000025249",
+		"key": "politics_err_held",
+		"en": "Another town holds it.",
+		"ch": "已被其他城镇占据。",
+		"tc": "已被其他城鎮佔據。",
+		"kr": "다른 마을이 차지하고 있습니다."
+	},
+	{
+		"id": "-1000025250",
+		"key": "politics_err_far",
+		"en": "Too far from the town.",
+		"ch": "离城太远。",
+		"tc": "離城太遠。",
+		"kr": "마을에서 너무 멉니다."
+	},
+	{
+		"id": "-1000025251",
+		"key": "politics_err_budget",
+		"en": "The budget is not enough.",
+		"ch": "城库不足。",
+		"tc": "城庫不足。",
+		"kr": "금고가 부족합니다."
+	},
+	{
+		"id": "-1000025252",
+		"key": "politics_err_pearl_sell",
+		"en": "Star sea pearls are not sold back.",
+		"ch": "星海珠不可卖出。",
+		"tc": "星海珠不可賣出。",
+		"kr": "성해주는 되팔 수 없습니다."
+	},
+	{
+		"id": "-1000025253",
+		"key": "politics_err_pearl_auction",
+		"en": "Pearls are sold only by a town with an auction house.",
+		"ch": "只有设有拍卖行的城镇出售星海珠。",
+		"tc": "只有設有拍賣行的城鎮出售星海珠。",
+		"kr": "경매장이 있는 마을에서만 성해주를 팝니다."
+	},
+	{
+		"id": "-1000025254",
+		"key": "politics_err_pearl_year",
+		"en": "The auction house sells {0} pearls a year: none left.",
+		"ch": "拍卖行每年只售{0}颗，已售罄。",
+		"tc": "拍賣行每年只售{0}顆，已售罄。",
+		"kr": "경매장은 1년에 {0}개만 팝니다: 남은 것이 없습니다."
+	},
+	{
+		"id": "-1000025255",
+		"key": "politics_err_stock",
+		"en": "Not enough in stock.",
+		"ch": "库存不足。",
+		"tc": "庫存不足。",
+		"kr": "재고가 부족합니다."
+	},
+	{
+		"id": "-1000025256",
+		"key": "log_politics_claimed",
+		"en": "{0} claimed the {1} at ({2}, {3}).",
+		"ch": "{0}占据了位于（{2}，{3}）的{1}。",
+		"tc": "{0}佔據了位於（{2}，{3}）的{1}。",
+		"kr": "{0}이(가) ({2}, {3})의 {1}을(를) 차지했습니다."
+	},
+	{
+		"id": "-1000025257",
+		"key": "log_politics_level",
+		"en": "{0} became a {1}.",
+		"ch": "{0}升为{1}。",
+		"tc": "{0}升為{1}。",
+		"kr": "{0}이(가) {1}(으)로 승격했습니다."
+	},
+	{
+		"id": "-1000025258",
+		"key": "politics_goal_pillage",
+		"en": "Pillage",
+		"ch": "劫掠",
+		"tc": "劫掠",
+		"kr": "약탈"
+	},
+	{
+		"id": "-1000025259",
+		"key": "politics_goal_pillage_desc",
+		"en": "half of its budget for the winners",
+		"ch": "胜者分走其一半城库",
+		"tc": "勝者分走其一半城庫",
+		"kr": "승자가 금고의 절반을 가져감"
+	},
+	{
+		"id": "-1000025260",
+		"key": "politics_goal_spot",
+		"en": "Take a spot",
+		"ch": "夺取资源点",
+		"tc": "奪取資源點",
+		"kr": "자원지 탈취"
+	},
+	{
+		"id": "-1000025261",
+		"key": "politics_goal_spot_desc",
+		"en": "a mine vein / herb valley it holds becomes ours",
+		"ch": "其占据的一处矿脉或药谷归我方",
+		"tc": "其佔據的一處礦脈或藥谷歸我方",
+		"kr": "그곳이 차지한 광맥/약곡 하나를 빼앗음"
+	},
+	{
+		"id": "-1000025262",
+		"key": "politics_goal_vassal",
+		"en": "Make it a vassal",
+		"ch": "使其臣服",
+		"tc": "使其臣服",
+		"kr": "속국으로 삼기"
+	},
+	{
+		"id": "-1000025263",
+		"key": "politics_goal_vassal_desc",
+		"en": "it keeps its council, pays a yearly tribute",
+		"ch": "保留其议会，每年纳贡",
+		"tc": "保留其議會，每年納貢",
+		"kr": "의회는 유지하고 매년 조공"
+	},
+	{
+		"id": "-1000025264",
+		"key": "politics_goal_annex",
+		"en": "Annex",
+		"ch": "吞并",
+		"tc": "吞併",
+		"kr": "병합"
+	},
+	{
+		"id": "-1000025265",
+		"key": "politics_goal_annex_desc",
+		"en": "a small town: its council dismissed, one of our guardians its master",
+		"ch": "小镇：解散其议会，由我方护卫出任城主",
+		"tc": "小鎮：解散其議會，由我方護衛出任城主",
+		"kr": "작은 마을: 의회를 해산하고 우리 수호자를 성주로"
+	},
+	{
+		"id": "-1000025266",
+		"key": "politics_goal_liberate",
+		"en": "Liberate",
+		"ch": "解放",
+		"tc": "解放",
+		"kr": "해방"
+	},
+	{
+		"id": "-1000025267",
+		"key": "politics_goal_liberate_desc",
+		"en": "its vassals are set free",
+		"ch": "使其附庸获得自由",
+		"tc": "使其附庸獲得自由",
+		"kr": "그 속국들을 해방"
+	},
+	{
+		"id": "-1000025268",
+		"key": "politics_goal_option",
+		"en": "{0} ({1})",
+		"ch": "{0}（{1}）",
+		"tc": "{0}（{1}）",
+		"kr": "{0} ({1})"
+	},
+	{
+		"id": "-1000025269",
+		"key": "politics_goal_ask",
+		"en": "War on {0}. What is the goal of the war?",
+		"ch": "向{0}宣战。此战的目的是什么？",
+		"tc": "向{0}宣戰。此戰的目的是什麼？",
+		"kr": "{0}에 선전포고. 전쟁의 목적은?"
+	},
+	{
+		"id": "-1000025270",
+		"key": "politics_goal_cancel",
+		"en": "Not now",
+		"ch": "暂且作罢",
+		"tc": "暫且作罷",
+		"kr": "지금은 아니다"
+	},
+	{
+		"id": "-1000025271",
+		"key": "politics_err_war_bond",
+		"en": "A vassal cannot start a war, nor fight its overlord or its own vassal.",
+		"ch": "附庸不能发动战争，也不能攻打其宗主或自己的附庸。",
+		"tc": "附庸不能發動戰爭，也不能攻打其宗主或自己的附庸。",
+		"kr": "속국은 전쟁을 시작할 수 없고, 종주나 자신의 속국과도 싸울 수 없습니다."
+	},
+	{
+		"id": "-1000025272",
+		"key": "politics_vassals_button",
+		"en": "Vassals",
+		"ch": "附庸",
+		"tc": "附庸",
+		"kr": "속국"
+	},
+	{
+		"id": "-1000025273",
+		"key": "politics_vassals_title",
+		"en": "Bonds of {0}",
+		"ch": "{0}的从属关系",
+		"tc": "{0}的從屬關係",
+		"kr": "{0}의 종속 관계"
+	},
+	{
+		"id": "-1000025274",
+		"key": "politics_vassals_rules",
+		"en": "A vassal keeps its council, pays a yearly tribute (a share of its income and of its production), starts no war and is defended by its overlord. Its loyalty follows the power, the tribute, the friendship of the masters and the wars; under 20 it may rebel. Sects protect small towns of their area for a lighter tribute.",
+		"ch": "附庸保留其议会，每年纳贡（收入与产出的一部分），不得发动战争，并受宗主保护。忠诚度取决于实力、贡赋、双方城主的交情与战事；低于20时可能叛乱。宗门以较轻的贡赋庇护本区小镇。",
+		"tc": "附庸保留其議會，每年納貢（收入與產出的一部分），不得發動戰爭，並受宗主保護。忠誠度取決於實力、貢賦、雙方城主的交情與戰事；低於20時可能叛亂。宗門以較輕的貢賦庇護本區小鎮。",
+		"kr": "속국은 의회를 유지하고 매년 조공(수입과 생산의 일부)을 바치며, 전쟁을 시작할 수 없고 종주의 보호를 받습니다. 충성도는 힘, 조공, 두 주인의 친분, 전쟁에 따라 변하며 20 미만이면 반란할 수 있습니다. 종문은 더 가벼운 조공으로 지역의 작은 마을을 보호합니다."
+	},
+	{
+		"id": "-1000025275",
+		"key": "politics_vassals_free",
+		"en": "Free: no overlord.",
+		"ch": "自主：无宗主。",
+		"tc": "自主：無宗主。",
+		"kr": "자주: 종주 없음."
+	},
+	{
+		"id": "-1000025276",
+		"key": "politics_vassals_overlord",
+		"en": "Vassal of {0} - tribute {1} %, loyalty {2}",
+		"ch": "{0}的附庸 - 贡赋{1}%，忠诚{2}",
+		"tc": "{0}的附庸 - 貢賦{1}%，忠誠{2}",
+		"kr": "{0}의 속국 - 조공 {1}%, 충성 {2}"
+	},
+	{
+		"id": "-1000025277",
+		"key": "politics_vassals_protected",
+		"en": "Under the protection of {0} - tribute {1} %, loyalty {2}",
+		"ch": "受{0}庇护 - 贡赋{1}%，忠诚{2}",
+		"tc": "受{0}庇護 - 貢賦{1}%，忠誠{2}",
+		"kr": "{0}의 보호 아래 - 조공 {1}%, 충성 {2}"
+	},
+	{
+		"id": "-1000025278",
+		"key": "politics_vassals_list",
+		"en": "Vassals and protectorates ({0} / {1})",
+		"ch": "附庸与庇护地（{0} / {1}）",
+		"tc": "附庸與庇護地（{0} / {1}）",
+		"kr": "속국과 보호령 ({0} / {1})"
+	},
+	{
+		"id": "-1000025279",
+		"key": "politics_vassal_line",
+		"en": "{0} ({1}) - tribute {2} %, loyalty {3}, about {4:#,##0} [icon:zm_lingshi] a year",
+		"ch": "{0}（{1}）- 贡赋{2}%，忠诚{3}，每年约{4:#,##0} [icon:zm_lingshi]",
+		"tc": "{0}（{1}）- 貢賦{2}%，忠誠{3}，每年約{4:#,##0} [icon:zm_lingshi]",
+		"kr": "{0} ({1}) - 조공 {2}%, 충성 {3}, 매년 약 {4:#,##0} [icon:zm_lingshi]"
+	},
+	{
+		"id": "-1000025280",
+		"key": "politics_kind_vassal",
+		"en": "vassal",
+		"ch": "附庸",
+		"tc": "附庸",
+		"kr": "속국"
+	},
+	{
+		"id": "-1000025281",
+		"key": "politics_kind_protectorate",
+		"en": "protectorate",
+		"ch": "庇护地",
+		"tc": "庇護地",
+		"kr": "보호령"
+	},
+	{
+		"id": "-1000025282",
+		"key": "politics_free_vassal",
+		"en": "Set free",
+		"ch": "放其自主",
+		"tc": "放其自主",
+		"kr": "해방"
+	},
+	{
+		"id": "-1000025283",
+		"key": "politics_demand_submission",
+		"en": "Demand submission",
+		"ch": "要求臣服",
+		"tc": "要求臣服",
+		"kr": "복종 요구"
+	},
+	{
+		"id": "-1000025284",
+		"key": "politics_err_not_master",
+		"en": "Only a town master can do that.",
+		"ch": "只有城主才能这样做。",
+		"tc": "只有城主才能這樣做。",
+		"kr": "성주만 할 수 있습니다."
+	},
+	{
+		"id": "-1000025285",
+		"key": "politics_err_level4",
+		"en": "Your town must be a Great City (level 4) or more.",
+		"ch": "你的城镇须为大城（4级）以上。",
+		"tc": "你的城鎮須為大城（4級）以上。",
+		"kr": "당신의 마을이 대성(4등급) 이상이어야 합니다."
+	},
+	{
+		"id": "-1000025286",
+		"key": "politics_err_already_vassal",
+		"en": "It is already bound to an overlord.",
+		"ch": "它已从属于某个宗主。",
+		"tc": "它已從屬於某個宗主。",
+		"kr": "이미 종주에 속해 있습니다."
+	},
+	{
+		"id": "-1000025287",
+		"key": "politics_err_vassal_slots",
+		"en": "Your town has no room for another vassal.",
+		"ch": "你的城镇已无法再收附庸。",
+		"tc": "你的城鎮已無法再收附庸。",
+		"kr": "당신의 마을은 속국을 더 둘 수 없습니다."
+	},
+	{
+		"id": "-1000025288",
+		"key": "politics_submitted",
+		"en": "{0} bows before the might of {1} and becomes its vassal.",
+		"ch": "{0}慑于{1}之威，俯首称臣。",
+		"tc": "{0}懾於{1}之威，俯首稱臣。",
+		"kr": "{0}이(가) {1}의 위세 앞에 고개 숙이고 속국이 되었다."
+	},
+	{
+		"id": "-1000025289",
+		"key": "politics_submit_refused",
+		"en": "{0} refuses to bow. Its master and elders ({1}) stand ready to fight.",
+		"ch": "{0}拒不臣服。宗主与长老（{1}人）严阵以待。",
+		"tc": "{0}拒不臣服。宗主與長老（{1}人）嚴陣以待。",
+		"kr": "{0}이(가) 복종을 거부했다. 종주와 장로들({1}명)이 싸울 태세다."
+	},
+	{
+		"id": "-1000025290",
+		"key": "politics_submit_lost",
+		"en": "{0} beat off the attack of {1}.",
+		"ch": "{0}击退了{1}的进攻。",
+		"tc": "{0}擊退了{1}的進攻。",
+		"kr": "{0}이(가) {1}의 공격을 물리쳤다."
+	},
+	{
+		"id": "-1000025291",
+		"key": "politics_protect_ask",
+		"en": "{0} offers to take {1} under its protection: its elders will defend the town, for {2} % of its yearly income.",
+		"ch": "{0}提出庇护{1}：其长老将守卫此城，代价是每年收入的{2}%。",
+		"tc": "{0}提出庇護{1}：其長老將守衛此城，代價是每年收入的{2}%。",
+		"kr": "{0}이(가) {1}을(를) 보호하겠다고 제안한다: 장로들이 마을을 지키는 대가로 연 수입의 {2}%."
+	},
+	{
+		"id": "-1000025292",
+		"key": "politics_protect_accept",
+		"en": "Accept the protection",
+		"ch": "接受庇护",
+		"tc": "接受庇護",
+		"kr": "보호를 받아들인다"
+	},
+	{
+		"id": "-1000025293",
+		"key": "politics_protect_refuse",
+		"en": "Refuse",
+		"ch": "拒绝",
+		"tc": "拒絕",
+		"kr": "거절한다"
+	},
+	{
+		"id": "-1000025294",
+		"key": "politics_rebel_ask",
+		"en": "{0} has stopped paying its tribute and declares itself free.",
+		"ch": "{0}停止纳贡，宣布自主。",
+		"tc": "{0}停止納貢，宣布自主。",
+		"kr": "{0}이(가) 조공을 끊고 자주를 선언했다."
+	},
+	{
+		"id": "-1000025295",
+		"key": "politics_rebel_crush",
+		"en": "Crush the rebellion (a war)",
+		"ch": "镇压叛乱（开战）",
+		"tc": "鎮壓叛亂（開戰）",
+		"kr": "반란 진압 (전쟁)"
+	},
+	{
+		"id": "-1000025296",
+		"key": "politics_rebel_free",
+		"en": "Let it go",
+		"ch": "随它去吧",
+		"tc": "隨它去吧",
+		"kr": "놓아준다"
+	},
+	{
+		"id": "-1000025297",
+		"key": "log_politics_spot_taken",
+		"en": "{0} took the {2} of {1}.",
+		"ch": "{0}夺取了{1}的{2}。",
+		"tc": "{0}奪取了{1}的{2}。",
+		"kr": "{0}이(가) {1}의 {2}을(를) 빼앗았다."
+	},
+	{
+		"id": "-1000025298",
+		"key": "log_politics_vassal",
+		"en": "{0} became a vassal of {1}.",
+		"ch": "{0}成为{1}的附庸。",
+		"tc": "{0}成為{1}的附庸。",
+		"kr": "{0}이(가) {1}의 속국이 되었다."
+	},
+	{
+		"id": "-1000025299",
+		"key": "log_politics_protectorate",
+		"en": "{0} came under the protection of {1}.",
+		"ch": "{0}受到{1}的庇护。",
+		"tc": "{0}受到{1}的庇護。",
+		"kr": "{0}이(가) {1}의 보호를 받게 되었다."
+	},
+	{
+		"id": "-1000025300",
+		"key": "log_politics_annexed",
+		"en": "{0} was annexed by {1}; {2} is its master.",
+		"ch": "{0}被{1}吞并，由{2}出任城主。",
+		"tc": "{0}被{1}吞併，由{2}出任城主。",
+		"kr": "{0}이(가) {1}에 병합되었다. {2}이(가) 성주가 되었다."
+	},
+	{
+		"id": "-1000025301",
+		"key": "log_politics_liberated",
+		"en": "{0} was freed from {1}.",
+		"ch": "{0}脱离了{1}。",
+		"tc": "{0}脫離了{1}。",
+		"kr": "{0}이(가) {1}에서 해방되었다."
+	},
+	{
+		"id": "-1000025302",
+		"key": "log_politics_freed",
+		"en": "{0} is free of {1}.",
+		"ch": "{0}已脱离{1}。",
+		"tc": "{0}已脫離{1}。",
+		"kr": "{0}이(가) {1}에서 벗어났다."
+	},
+	{
+		"id": "-1000025303",
+		"key": "log_politics_rebel",
+		"en": "{0} rebelled against {1}.",
+		"ch": "{0}背叛了{1}。",
+		"tc": "{0}背叛了{1}。",
+		"kr": "{0}이(가) {1}에 반란을 일으켰다."
+	},
+	{
+		"id": "-1000025304",
+		"key": "log_politics_rebel_crushed",
+		"en": "{1} crushed the rebellion of {0}.",
+		"ch": "{1}镇压了{0}的叛乱。",
+		"tc": "{1}鎮壓了{0}的叛亂。",
+		"kr": "{1}이(가) {0}의 반란을 진압했다."
+	},
+	{
+		"id": "-1000025305",
+		"key": "log_politics_rebel_free",
+		"en": "{0} won its freedom from {1}.",
+		"ch": "{0}从{1}手中赢得了自主。",
+		"tc": "{0}從{1}手中贏得了自主。",
+		"kr": "{0}이(가) {1}에게서 자주를 쟁취했다."
+	},
+	{
+		"id": "-1000025306",
+		"key": "politics_map_button",
+		"en": "Territories",
+		"ch": "天下图",
+		"tc": "天下圖",
+		"kr": "천하도"
+	},
+	{
+		"id": "-1000025307",
+		"key": "politics_map_title",
+		"en": "Territories of the world",
+		"ch": "天下势力图",
+		"tc": "天下勢力圖",
+		"kr": "천하 세력도"
+	},
+	{
+		"id": "-1000025308",
+		"key": "politics_map_legend",
+		"en": "Each town holds the land within its reach, each sect its grounds, in the colour of its overlord (a vassal lighter); the borders are drawn strong. Show them over the world map of the game.",
+		"ch": "各城镇占据其势力范围内的土地，宗门占据其山门周围，以宗主的颜色表示（附庸色浅），边界以深色勾勒。可在游戏的大地图上显示。",
+		"tc": "各城鎮佔據其勢力範圍內的土地，宗門佔據其山門周圍，以宗主的顏色表示（附庸色淺），邊界以深色勾勒。可在遊戲的大地圖上顯示。",
+		"kr": "각 마을은 세력 범위의 땅을, 종문은 산문 주변을 종주의 색으로 차지하며 (속국은 옅게) 경계는 진하게 그려집니다. 게임의 월드맵 위에 표시할 수 있습니다."
+	},
+	{
+		"id": "-1000025309",
+		"key": "politics_map_owner",
+		"en": "{0} ({1}) - {2} vassal(s), {3} cells",
+		"ch": "{0}（{1}）- 附庸{2}，{3}格",
+		"tc": "{0}（{1}）- 附庸{2}，{3}格",
+		"kr": "{0} ({1}) - 속국 {2}, {3}칸"
+	},
+	{
+		"id": "-1000025310",
+		"key": "politics_map_sect",
+		"en": "sect",
+		"ch": "宗门",
+		"tc": "宗門",
+		"kr": "종문"
+	},
+	{
+		"id": "-1000025311",
+		"key": "politics_map_show",
+		"en": "Show on the world map",
+		"ch": "在大地图上显示",
+		"tc": "在大地圖上顯示",
+		"kr": "월드맵에 표시"
+	},
+	{
+		"id": "-1000025312",
+		"key": "politics_map_hide",
+		"en": "Hide from the world map",
+		"ch": "从大地图上隐藏",
+		"tc": "從大地圖上隱藏",
+		"kr": "월드맵에서 숨기기"
+	},
+	{
+		"id": "-1000025313",
+		"key": "politics_area_seal_borders",
+		"en": "Seal the borders",
+		"ch": "封锁边境",
+		"tc": "封鎖邊境",
+		"kr": "국경 봉쇄"
+	},
+	{
+		"id": "-1000025314",
+		"key": "politics_area_seal_borders_desc",
+		"en": "guards stop travellers to the odd areas next to it; the portals of the area reach no other area",
+		"ch": "守卫拦下前往相邻奇数区域的旅人；本区传送阵不可通往他区",
+		"tc": "守衛攔下前往相鄰奇數區域的旅人；本區傳送陣不可通往他區",
+		"kr": "인접한 홀수 지역으로 가는 여행자를 경비가 막고, 지역의 전송진은 다른 지역으로 가지 않음"
+	},
+	{
+		"id": "-1000025315",
+		"key": "politics_area_common_defense",
+		"en": "Common defense",
+		"ch": "联防",
+		"tc": "聯防",
+		"kr": "공동 방위"
+	},
+	{
+		"id": "-1000025316",
+		"key": "politics_area_common_defense_desc",
+		"en": "a defender of the area +20 % lives in a war",
+		"ch": "本区守城方战争中性命+20%",
+		"tc": "本區守城方戰爭中性命+20%",
+		"kr": "지역의 방어자 전쟁 시 목숨 +20%"
+	},
+	{
+		"id": "-1000025317",
+		"key": "politics_area_heroes_call",
+		"en": "Heroes' call",
+		"ch": "英雄召集令",
+		"tc": "英雄召集令",
+		"kr": "영웅 소집령"
+	},
+	{
+		"id": "-1000025318",
+		"key": "politics_area_heroes_call_desc",
+		"en": "the fund hires wanderers (5,000 a year): defenders +20 % lives more",
+		"ch": "基金雇佣散修（每年5000）：守城方性命再+20%",
+		"tc": "基金僱傭散修（每年5000）：守城方性命再+20%",
+		"kr": "기금으로 산수 고용 (연 5,000): 방어자 목숨 추가 +20%"
+	},
+	{
+		"id": "-1000025319",
+		"key": "politics_area_truce",
+		"en": "Truce",
+		"ch": "休战令",
+		"tc": "休戰令",
+		"kr": "휴전령"
+	},
+	{
+		"id": "-1000025320",
+		"key": "politics_area_truce_desc",
+		"en": "no war between members; a breaker is hated by every master of the area",
+		"ch": "成员之间不得开战；违者遭全区之主仇恨",
+		"tc": "成員之間不得開戰；違者遭全區之主仇恨",
+		"kr": "회원끼리 전쟁 금지, 어긴 자는 지역 모든 주인의 원한을 삼"
+	},
+	{
+		"id": "-1000025321",
+		"key": "politics_area_vein_accord",
+		"en": "Spirit vein accord",
+		"ch": "灵脉协约",
+		"tc": "靈脈協約",
+		"kr": "영맥 협약"
+	},
+	{
+		"id": "-1000025322",
+		"key": "politics_area_vein_accord_desc",
+		"en": "no war over a mine or a herb valley; the held spots pay 10 % to the fund",
+		"ch": "不得为矿脉或药谷开战；占有之地向基金缴纳10%",
+		"tc": "不得為礦脈或藥谷開戰；佔有之地向基金繳納10%",
+		"kr": "광맥·약초 계곡을 두고 전쟁 금지, 점유지는 기금에 10% 납부"
+	},
+	{
+		"id": "-1000025323",
+		"key": "politics_area_ban_demonic_arts",
+		"en": "Ban on demonic arts",
+		"ch": "禁绝魔道",
+		"tc": "禁絕魔道",
+		"kr": "마도 금지"
+	},
+	{
+		"id": "-1000025324",
+		"key": "politics_area_ban_demonic_arts_desc",
+		"en": "Blood rituals and Shelter the outcasts repealed and forbidden in the area",
+		"ch": "全区废除并禁止血祭与庇护逐客",
+		"tc": "全區廢除並禁止血祭與庇護逐客",
+		"kr": "지역 내 혈제와 추방자 비호를 폐지하고 금지"
+	},
+	{
+		"id": "-1000025325",
+		"key": "politics_area_disaster_relief",
+		"en": "Disaster relief",
+		"ch": "赈灾",
+		"tc": "賑災",
+		"kr": "재난 구호"
+	},
+	{
+		"id": "-1000025326",
+		"key": "politics_area_disaster_relief_desc",
+		"en": "the fund pays back half of a lost war's losses",
+		"ch": "基金补偿战败损失的一半",
+		"tc": "基金補償戰敗損失的一半",
+		"kr": "패전 손실의 절반을 기금이 보상"
+	},
+	{
+		"id": "-1000025327",
+		"key": "politics_area_portal_network",
+		"en": "Portal network",
+		"ch": "传送网络",
+		"tc": "傳送網絡",
+		"kr": "전송망"
+	},
+	{
+		"id": "-1000025328",
+		"key": "politics_area_portal_network_desc",
+		"en": "the portals inside the area are free",
+		"ch": "区内传送免费",
+		"tc": "區內傳送免費",
+		"kr": "지역 내 전송 무료"
+	},
+	{
+		"id": "-1000025329",
+		"key": "politics_area_joint_caravans",
+		"en": "Joint caravans",
+		"ch": "联合商队",
+		"tc": "聯合商隊",
+		"kr": "연합 상단"
+	},
+	{
+		"id": "-1000025330",
+		"key": "politics_area_joint_caravans_desc",
+		"en": "escort tasks of the area pay +50 %",
+		"ch": "本区护送任务报酬+50%",
+		"tc": "本區護送任務報酬+50%",
+		"kr": "지역 호송 임무 보수 +50%"
+	},
+	{
+		"id": "-1000025331",
+		"key": "politics_assembly_title",
+		"en": "Assembly of the area",
+		"ch": "区域盟会",
+		"tc": "區域盟會",
+		"kr": "지역 맹회"
+	},
+	{
+		"id": "-1000025332",
+		"key": "politics_assembly_window",
+		"en": "Assembly of area {0}",
+		"ch": "第{0}区盟会",
+		"tc": "第{0}區盟會",
+		"kr": "{0} 지역 맹회"
+	},
+	{
+		"id": "-1000025333",
+		"key": "politics_assembly_button",
+		"en": "Assembly of area {0}",
+		"ch": "第{0}区盟会",
+		"tc": "第{0}區盟會",
+		"kr": "{0} 지역 맹회"
+	},
+	{
+		"id": "-1000025334",
+		"key": "politics_assembly_rules",
+		"en": "The masters of the towns and sects of the area choose an alliance leader every {0} years (a town weighs its level, a sect 3; a vassal follows its overlord). The leader keeps a fund ({1} % of every budget a year) and proposes area policies ({2} at most), voted by the assembly by weight; it cannot order a town or a sect. A repeal against the leader needs 2/3.",
+		"ch": "本区城镇与宗门之主每{0}年推举一位盟主（城镇按等级计票，宗门3票；附庸随宗主）。盟主掌管基金（每年各预算的{1}%），并提出区域政策（最多{2}项），由盟会按票数表决；盟主不能命令任何城镇或宗门。盟主反对时，废除需三分之二。",
+		"tc": "本區城鎮與宗門之主每{0}年推舉一位盟主（城鎮按等級計票，宗門3票；附庸隨宗主）。盟主掌管基金（每年各預算的{1}%），並提出區域政策（最多{2}項），由盟會按票數表決；盟主不能命令任何城鎮或宗門。盟主反對時，廢除需三分之二。",
+		"kr": "지역 마을과 종문의 주인들이 {0}년마다 맹주를 뽑음 (마을은 등급만큼, 종문은 3표, 속국은 종주를 따름). 맹주는 기금(매년 각 예산의 {1}%)을 관리하고 지역 정책(최대 {2}개)을 제안하며 맹회가 가중치로 표결함. 맹주는 어떤 마을이나 종문에도 명령할 수 없음. 맹주가 반대하면 폐지에 2/3 필요."
+	},
+	{
+		"id": "-1000025335",
+		"key": "politics_assembly_leader",
+		"en": "Leader: {0} ({1}), next assembly in {2} year(s); fund {3}",
+		"ch": "盟主：{0}（{1}），{2}年后再选；基金{3}",
+		"tc": "盟主：{0}（{1}），{2}年後再選；基金{3}",
+		"kr": "맹주: {0} ({1}), {2}년 뒤 재선거, 기금 {3}"
+	},
+	{
+		"id": "-1000025336",
+		"key": "politics_assembly_no_leader",
+		"en": "No leader yet: the assembly meets at the new year.",
+		"ch": "尚无盟主：新年时召开盟会。",
+		"tc": "尚無盟主：新年時召開盟會。",
+		"kr": "아직 맹주 없음: 새해에 맹회가 열림."
+	},
+	{
+		"id": "-1000025337",
+		"key": "politics_assembly_no_leader_short",
+		"en": "no leader yet",
+		"ch": "尚无盟主",
+		"tc": "尚無盟主",
+		"kr": "맹주 없음"
+	},
+	{
+		"id": "-1000025338",
+		"key": "politics_assembly_members",
+		"en": "{0} members, {1} votes; {2}",
+		"ch": "{0}名成员，共{1}票；{2}",
+		"tc": "{0}名成員，共{1}票；{2}",
+		"kr": "회원 {0}, 총 {1}표; {2}"
+	},
+	{
+		"id": "-1000025339",
+		"key": "politics_assembly_you",
+		"en": "you: master of {0} ({1} votes)",
+		"ch": "你：{0}之主（{1}票）",
+		"tc": "你：{0}之主（{1}票）",
+		"kr": "당신: {0}의 주인 ({1}표)"
+	},
+	{
+		"id": "-1000025340",
+		"key": "politics_assembly_stand",
+		"en": "Stand for alliance leader",
+		"ch": "参选盟主",
+		"tc": "參選盟主",
+		"kr": "맹주 출마"
+	},
+	{
+		"id": "-1000025341",
+		"key": "politics_assembly_withdraw",
+		"en": "Withdraw from the election",
+		"ch": "退出盟主选举",
+		"tc": "退出盟主選舉",
+		"kr": "맹주 선거 사퇴"
+	},
+	{
+		"id": "-1000025342",
+		"key": "politics_assembly_ask",
+		"en": "The assembly of area {0} meets to choose its alliance leader. Whom do you vote for?",
+		"ch": "第{0}区盟会召开，推举盟主。你投票给谁？",
+		"tc": "第{0}區盟會召開，推舉盟主。你投票給誰？",
+		"kr": "{0} 지역 맹회가 열려 맹주를 뽑습니다. 누구에게 투표합니까?"
+	},
+	{
+		"id": "-1000025343",
+		"key": "politics_assembly_option",
+		"en": "{0} of {1} (power {2})",
+		"ch": "{1}的{0}（战力{2}）",
+		"tc": "{1}的{0}（戰力{2}）",
+		"kr": "{1}의 {0} (전투력 {2})"
+	},
+	{
+		"id": "-1000025344",
+		"key": "politics_assembly_head",
+		"en": "Assembly of area {0}:",
+		"ch": "第{0}区盟会：",
+		"tc": "第{0}區盟會：",
+		"kr": "{0} 지역 맹회:"
+	},
+	{
+		"id": "-1000025345",
+		"key": "politics_assembly_line",
+		"en": "{0} ({1}): {2} vote(s) for {3}",
+		"ch": "{0}（{1}）：{2}票投给{3}",
+		"tc": "{0}（{1}）：{2}票投給{3}",
+		"kr": "{0} ({1}): {2}표 → {3}"
+	},
+	{
+		"id": "-1000025346",
+		"key": "politics_assembly_result",
+		"en": "Alliance leader: {0} ({1} of {2} votes).",
+		"ch": "盟主：{0}（{2}票中得{1}票）。",
+		"tc": "盟主：{0}（{2}票中得{1}票）。",
+		"kr": "맹주: {0} ({2}표 중 {1}표)."
+	},
+	{
+		"id": "-1000025347",
+		"key": "politics_area_vote_ask",
+		"en": "The assembly of area {0}: the alliance leader {1} proposes {2} ({3}). How do you vote?",
+		"ch": "第{0}区盟会：盟主{1}提议{2}（{3}）。你如何投票？",
+		"tc": "第{0}區盟會：盟主{1}提議{2}（{3}）。你如何投票？",
+		"kr": "{0} 지역 맹회: 맹주 {1}이(가) {2}을(를) 제안 ({3}). 어떻게 투표합니까?"
+	},
+	{
+		"id": "-1000025348",
+		"key": "politics_area_ballot_enact",
+		"en": "Area {0}: enact {1}?",
+		"ch": "第{0}区：施行{1}？",
+		"tc": "第{0}區：施行{1}？",
+		"kr": "{0} 지역: {1} 시행?"
+	},
+	{
+		"id": "-1000025349",
+		"key": "politics_area_ballot_repeal",
+		"en": "Area {0}: repeal {1}?",
+		"ch": "第{0}区：废除{1}？",
+		"tc": "第{0}區：廢除{1}？",
+		"kr": "{0} 지역: {1} 폐지?"
+	},
+	{
+		"id": "-1000025350",
+		"key": "politics_err_no_leader",
+		"en": "The area has no alliance leader yet.",
+		"ch": "本区尚无盟主。",
+		"tc": "本區尚無盟主。",
+		"kr": "이 지역에는 아직 맹주가 없습니다."
+	},
+	{
+		"id": "-1000025351",
+		"key": "politics_err_not_assembly",
+		"en": "Only a master of a town or a sect of the area sits in the assembly.",
+		"ch": "只有本区城镇或宗门之主可列席盟会。",
+		"tc": "只有本區城鎮或宗門之主可列席盟會。",
+		"kr": "지역 마을이나 종문의 주인만 맹회에 참석할 수 있습니다."
+	},
+	{
+		"id": "-1000025352",
+		"key": "politics_err_banned",
+		"en": "The alliance leader's Ban on demonic arts forbids this policy here.",
+		"ch": "盟主的禁绝魔道令禁止此政策。",
+		"tc": "盟主的禁絕魔道令禁止此政策。",
+		"kr": "맹주의 마도 금지령으로 이 정책은 금지됩니다."
+	},
+	{
+		"id": "-1000025353",
+		"key": "politics_border_stop",
+		"en": "Border guards bar the way: \"The alliance leader of area {0}, {1}, has sealed the borders. Nobody passes.\"",
+		"ch": "边境守卫拦住去路：\"第{0}区盟主{1}已封锁边境，任何人不得通过。\"",
+		"tc": "邊境守衛攔住去路：\"第{0}區盟主{1}已封鎖邊境，任何人不得通過。\"",
+		"kr": "국경 경비가 길을 막습니다: \"{0} 지역 맹주 {1}께서 국경을 봉쇄했다. 아무도 지나갈 수 없다.\""
+	},
+	{
+		"id": "-1000025354",
+		"key": "politics_border_back",
+		"en": "Turn back",
+		"ch": "掉头离开",
+		"tc": "掉頭離開",
+		"kr": "돌아간다"
+	},
+	{
+		"id": "-1000025355",
+		"key": "politics_border_fight",
+		"en": "Fight through",
+		"ch": "杀出一条路",
+		"tc": "殺出一條路",
+		"kr": "싸워서 돌파한다"
+	},
+	{
+		"id": "-1000025356",
+		"key": "politics_border_portal",
+		"en": "The border is sealed by {0}.",
+		"ch": "边境已被{0}封锁。",
+		"tc": "邊境已被{0}封鎖。",
+		"kr": "{0}이(가) 국경을 봉쇄했습니다."
+	},
+	{
+		"id": "-1000025357",
+		"key": "log_politics_area_leader",
+		"en": "Area {0}: {1} of {2} is the new alliance leader.",
+		"ch": "第{0}区：{2}的{1}成为新盟主。",
+		"tc": "第{0}區：{2}的{1}成為新盟主。",
+		"kr": "{0} 지역: {2}의 {1}이(가) 새 맹주가 됨."
+	},
+	{
+		"id": "-1000025358",
+		"key": "log_politics_area_enacted",
+		"en": "Area {0} enacted {1}.",
+		"ch": "第{0}区施行了{1}。",
+		"tc": "第{0}區施行了{1}。",
+		"kr": "{0} 지역이 {1}을(를) 시행함."
+	},
+	{
+		"id": "-1000025359",
+		"key": "log_politics_area_repealed",
+		"en": "Area {0} repealed {1}.",
+		"ch": "第{0}区废除了{1}。",
+		"tc": "第{0}區廢除了{1}。",
+		"kr": "{0} 지역이 {1}을(를) 폐지함."
+	},
+	{
+		"id": "-1000025360",
+		"key": "log_politics_truce_broken",
+		"en": "You broke the truce of area {0}: its masters hate you.",
+		"ch": "你破坏了第{0}区的休战令：区内诸主仇视你。",
+		"tc": "你破壞了第{0}區的休戰令：區內諸主仇視你。",
+		"kr": "{0} 지역의 휴전령을 어겼습니다: 지역 주인들이 당신을 증오합니다."
+	},
+	{
+		"id": "-1000025361",
+		"key": "log_politics_relief",
+		"en": "The alliance fund paid {1} to {0} for its losses.",
+		"ch": "盟会基金向{0}赔付损失{1}。",
+		"tc": "盟會基金向{0}賠付損失{1}。",
+		"kr": "맹회 기금이 {0}에 손실 {1}을 보상함."
+	},
+	{
+		"id": "-1000025362",
+		"key": "log_politics_border_crossed",
+		"en": "You fought through the sealed border of area {0}.",
+		"ch": "你杀穿了第{0}区封锁的边境。",
+		"tc": "你殺穿了第{0}區封鎖的邊境。",
+		"kr": "{0} 지역의 봉쇄된 국경을 싸워서 돌파함."
+	},
+	{
+		"id": "-1000025363",
+		"key": "politics_riot_ask",
+		"en": "Riots break out in {0} (stability {1}): the mortals loot the market and fight the guards. What does the master order?",
+		"ch": "{0}爆发暴乱（安定{1}）：凡人哄抢集市，与守卫厮打。城主如何下令？",
+		"tc": "{0}爆發暴亂（安定{1}）：凡人哄搶集市，與守衛廝打。城主如何下令？",
+		"kr": "{0}에서 폭동이 일어남 (안정 {1}): 범인들이 시장을 약탈하고 경비와 싸움. 성주의 명령은?"
+	},
+	{
+		"id": "-1000025364",
+		"key": "politics_riot_crush",
+		"en": "Crush it (mortals -{0}%, stability +{1})",
+		"ch": "镇压（凡人-{0}%，安定+{1}）",
+		"tc": "鎮壓（凡人-{0}%，安定+{1}）",
+		"kr": "진압 (범인 -{0}%, 안정 +{1})"
+	},
+	{
+		"id": "-1000025365",
+		"key": "politics_riot_appease",
+		"en": "Appease them ({0:#,##0} from the budget, stability +{1})",
+		"ch": "安抚（预算支出{0:#,##0}，安定+{1}）",
+		"tc": "安撫（預算支出{0:#,##0}，安定+{1}）",
+		"kr": "달래기 (예산 {0:#,##0}, 안정 +{1})"
+	},
+	{
+		"id": "-1000025366",
+		"key": "politics_riot_ignore",
+		"en": "Let it burn out (the budget -{0}% looted)",
+		"ch": "任其平息（预算被抢{0}%）",
+		"tc": "任其平息（預算被搶{0}%）",
+		"kr": "내버려 두기 (예산 -{0}% 약탈)"
+	},
+	{
+		"id": "-1000025367",
+		"key": "log_politics_riot_0",
+		"en": "The riot in {0} was crushed.",
+		"ch": "{0}的暴乱被镇压。",
+		"tc": "{0}的暴亂被鎮壓。",
+		"kr": "{0}의 폭동이 진압됨."
+	},
+	{
+		"id": "-1000025368",
+		"key": "log_politics_riot_1",
+		"en": "The rioters of {0} were appeased.",
+		"ch": "{0}的暴民得到安抚。",
+		"tc": "{0}的暴民得到安撫。",
+		"kr": "{0}의 폭도들이 진정됨."
+	},
+	{
+		"id": "-1000025369",
+		"key": "log_politics_riot_2",
+		"en": "The riot in {0} burned out after looting the treasury.",
+		"ch": "{0}的暴乱在洗劫府库后平息。",
+		"tc": "{0}的暴亂在洗劫府庫後平息。",
+		"kr": "{0}의 폭동이 금고를 약탈한 뒤 잦아듦."
+	},
+	{
+		"id": "-1000025370",
+		"key": "log_politics_plague",
+		"en": "A plague strikes {0}: without Spirit Herbs the mortals die.",
+		"ch": "瘟疫袭击{0}：缺少灵草，凡人病亡。",
+		"tc": "瘟疫襲擊{0}：缺少靈草，凡人病亡。",
+		"kr": "{0}에 역병이 돎: 영초가 없어 범인들이 죽어감."
+	},
+	{
+		"id": "-1000025371",
+		"key": "politics_wall_granite",
+		"en": "Azure Granite of the town: {0:#,##0} (in stock {1:#,##0}).",
+		"ch": "需城镇青罡石：{0:#,##0}（库存{1:#,##0}）。",
+		"tc": "需城鎮青罡石：{0:#,##0}（庫存{1:#,##0}）。",
+		"kr": "마을의 청강석: {0:#,##0} (재고 {1:#,##0})."
+	},
+	{
+		"id": "-1000025372",
+		"key": "politics_wall_no_granite",
+		"en": "The town lacks Azure Granite: {0:#,##0} needed, {1:#,##0} in stock (Resources & level: buy it or wait for the production).",
+		"ch": "城镇青罡石不足：需{0:#,##0}，库存{1:#,##0}（资源与等级：购买或等待产出）。",
+		"tc": "城鎮青罡石不足：需{0:#,##0}，庫存{1:#,##0}（資源與等級：購買或等待產出）。",
+		"kr": "마을의 청강석 부족: {0:#,##0} 필요, 재고 {1:#,##0} (자원과 등급: 구매하거나 생산을 기다림)."
+	},
+	{
+		"id": "-1000025373",
+		"key": "politics_upkeep_line",
+		"en": "Upkeep a year: Spirit Herb {0:#,##0} (the mortals; short: plague), Mystic Iron {1:#,##0} for {2} guards ({3})",
+		"ch": "每年消耗：灵草{0:#,##0}（凡人所需；不足则瘟疫），玄铁{1:#,##0}供{2}名守卫（{3}）",
+		"tc": "每年消耗：靈草{0:#,##0}（凡人所需；不足則瘟疫），玄鐵{1:#,##0}供{2}名守衛（{3}）",
+		"kr": "연간 소모: 영초 {0:#,##0} (범인; 부족하면 역병), 현철 {1:#,##0} 경비 {2}명 ({3})"
+	},
+	{
+		"id": "-1000025374",
+		"key": "politics_upkeep_armed",
+		"en": "armed: guards x1.5, defense x1.1",
+		"ch": "已武装：守卫x1.5，防守x1.1",
+		"tc": "已武裝：守衛x1.5，防守x1.1",
+		"kr": "무장: 경비 x1.5, 방어 x1.1"
+	},
+	{
+		"id": "-1000025375",
+		"key": "politics_upkeep_unarmed",
+		"en": "not armed: not enough iron",
+		"ch": "未武装：玄铁不足",
+		"tc": "未武裝：玄鐵不足",
+		"kr": "비무장: 현철 부족"
+	},
+	{
+		"id": "-1000025376",
+		"key": "siege_ask_war",
+		"en": "{0} is besieged by the forces of {1}: the fighting rages at its gates ({2} month(s) before it is decided). Whose side do you take?",
+		"ch": "{1}的人马围攻{0}，城下杀声震天（{2}个月内见分晓）。你站在哪一边？",
+		"tc": "{1}的人馬圍攻{0}，城下殺聲震天（{2}個月內見分曉）。你站在哪一邊？",
+		"kr": "{1}의 세력이 {0}을(를) 포위함: 성문 앞에서 격전이 벌어짐 ({2}개월 안에 결판). 어느 편에 서겠는가?"
+	},
+	{
+		"id": "-1000025377",
+		"key": "siege_ask_wave",
+		"en": "A tide of monsters besieges {0}: its walls still hold ({2} month(s) before it is decided). Will you help?",
+		"ch": "妖兽潮围困{0}，城墙尚在苦撑（{2}个月内见分晓）。你要出手相助吗？",
+		"tc": "妖獸潮圍困{0}，城牆尚在苦撐（{2}個月內見分曉）。你要出手相助嗎？",
+		"kr": "요수의 물결이 {0}을(를) 포위함: 성벽이 아직 버팀 ({2}개월 안에 결판). 도와주겠는가?"
+	},
+	{
+		"id": "-1000025378",
+		"key": "siege_ask_sect",
+		"en": "{1} besieges the sect {0} to make it a vassal ({2} month(s) before it is decided). Whose side do you take?",
+		"ch": "{1}围攻宗门{0}，欲迫其臣服（{2}个月内见分晓）。你站在哪一边？",
+		"tc": "{1}圍攻宗門{0}，欲迫其臣服（{2}個月內見分曉）。你站在哪一邊？",
+		"kr": "{1}이(가) 종문 {0}을(를) 포위해 신하로 삼으려 함 ({2}개월 안에 결판). 어느 편에 서겠는가?"
+	},
+	{
+		"id": "-1000025379",
+		"key": "siege_help_def",
+		"en": "Defend {0}",
+		"ch": "助{0}防守",
+		"tc": "助{0}防守",
+		"kr": "{0}을(를) 지킨다"
+	},
+	{
+		"id": "-1000025380",
+		"key": "siege_help_atk",
+		"en": "Fight with {0}",
+		"ch": "随{0}攻城",
+		"tc": "隨{0}攻城",
+		"kr": "{0}와(과) 함께 공격한다"
+	},
+	{
+		"id": "-1000025381",
+		"key": "siege_leave",
+		"en": "Leave",
+		"ch": "离开",
+		"tc": "離開",
+		"kr": "떠난다"
+	},
+	{
+		"id": "-1000025382",
+		"key": "siege_sect_saved",
+		"en": "You broke the siege: {0} stays free of {1}.",
+		"ch": "你击破了围攻：{0}未向{1}臣服。",
+		"tc": "你擊破了圍攻：{0}未向{1}臣服。",
+		"kr": "포위를 깨뜨림: {0}은(는) {1}에게 굴복하지 않음."
+	},
+	{
+		"id": "-1000025383",
+		"key": "siege_sect_fell",
+		"en": "The siege prevailed: {0} is now a vassal of {1}.",
+		"ch": "围攻得逞：{0}沦为{1}的附庸。",
+		"tc": "圍攻得逞：{0}淪為{1}的附庸。",
+		"kr": "포위가 성공함: {0}은(는) 이제 {1}의 속국."
+	},
+	{
+		"id": "-1000025384",
+		"key": "log_siege_start",
+		"en": "{1} besieges {0}.",
+		"ch": "{1}围攻{0}。",
+		"tc": "{1}圍攻{0}。",
+		"kr": "{1}이(가) {0}을(를) 포위함."
+	},
+	{
+		"id": "-1000025385",
+		"key": "log_siege_wave",
+		"en": "Monsters besiege {0}.",
+		"ch": "妖兽围困{0}。",
+		"tc": "妖獸圍困{0}。",
+		"kr": "요수가 {0}을(를) 포위함."
+	},
+	{
+		"id": "-1000025386",
+		"key": "log_siege_sect_held",
+		"en": "{0} held out against the siege of {1}.",
+		"ch": "{0}顶住了{1}的围攻。",
+		"tc": "{0}頂住了{1}的圍攻。",
+		"kr": "{0}이(가) {1}의 포위를 버텨냄."
+	},
+	{
+		"id": "-1000025387",
+		"key": "politics_election",
+		"en": "The master of {0} died without an heir: the council elected {1}. The ballots:",
+		"ch": "{0}城主身故且无继承人：议会推举{1}继位。投票如下：",
+		"tc": "{0}城主身故且無繼承人：議會推舉{1}繼位。投票如下：",
+		"kr": "{0}의 성주가 후계자 없이 죽음: 의회가 {1}을(를) 선출함. 투표:"
+	},
+	{
+		"id": "-1000025388",
+		"key": "log_politics_elected",
+		"en": "The council of {0} elected {1} as its master.",
+		"ch": "{0}议会推举{1}为城主。",
+		"tc": "{0}議會推舉{1}為城主。",
+		"kr": "{0} 의회가 {1}을(를) 성주로 선출함."
+	},
+	{
+		"id": "-1000025389",
+		"key": "politics_coup_master",
+		"en": "Your guardians {1} conspire to take {0} from you. A loyal servant brought you their letters before they strike.",
+		"ch": "你的护卫{1}密谋夺取{0}。一名忠仆在他们动手前把密信交给了你。",
+		"tc": "你的護衛{1}密謀奪取{0}。一名忠僕在他們動手前把密信交給了你。",
+		"kr": "당신의 수호자 {1}이(가) {0}을(를) 빼앗으려 모의함. 충복이 그들이 움직이기 전에 밀서를 가져옴."
+	},
+	{
+		"id": "-1000025390",
+		"key": "politics_coup_strike",
+		"en": "Strike first",
+		"ch": "先下手为强",
+		"tc": "先下手為強",
+		"kr": "먼저 친다"
+	},
+	{
+		"id": "-1000025391",
+		"key": "politics_coup_bribe",
+		"en": "Buy them off ({0:#,##0} from the budget)",
+		"ch": "花钱收买（预算支出{0:#,##0}）",
+		"tc": "花錢收買（預算支出{0:#,##0}）",
+		"kr": "돈으로 매수 (예산 {0:#,##0})"
+	},
+	{
+		"id": "-1000025392",
+		"key": "log_politics_coup_bribed",
+		"en": "You bought off the plotters of {0}.",
+		"ch": "你收买了{0}的密谋者。",
+		"tc": "你收買了{0}的密謀者。",
+		"kr": "{0}의 모반자들을 매수함."
+	},
+	{
+		"id": "-1000025393",
+		"key": "politics_coup_ask",
+		"en": "{1} plot against {2}, the master of {0}, and want you with them.",
+		"ch": "{1}密谋推翻{0}城主{2}，想拉你入伙。",
+		"tc": "{1}密謀推翻{0}城主{2}，想拉你入夥。",
+		"kr": "{1}이(가) {0}의 성주 {2}을(를) 몰아내려 모의하며 당신을 끌어들이려 함."
+	},
+	{
+		"id": "-1000025394",
+		"key": "politics_coup_join",
+		"en": "Join the plotters",
+		"ch": "加入密谋",
+		"tc": "加入密謀",
+		"kr": "모반에 가담한다"
+	},
+	{
+		"id": "-1000025395",
+		"key": "politics_coup_warn",
+		"en": "Warn the master",
+		"ch": "向城主告密",
+		"tc": "向城主告密",
+		"kr": "성주에게 알린다"
+	},
+	{
+		"id": "-1000025396",
+		"key": "politics_coup_out",
+		"en": "Stay out of it",
+		"ch": "置身事外",
+		"tc": "置身事外",
+		"kr": "관여하지 않는다"
+	},
+	{
+		"id": "-1000025397",
+		"key": "log_politics_coup_expelled",
+		"en": "The coup in {0} failed: you were thrown out of the council with the plotters.",
+		"ch": "{0}的政变失败：你与密谋者一同被逐出议会。",
+		"tc": "{0}的政變失敗：你與密謀者一同被逐出議會。",
+		"kr": "{0}의 쿠데타 실패: 모반자들과 함께 의회에서 쫓겨남."
+	},
+	{
+		"id": "-1000025398",
+		"key": "log_politics_coup_won",
+		"en": "A coup in {0}: {1} took the seat of {2}.",
+		"ch": "{0}发生政变：{1}夺取了{2}的城主之位。",
+		"tc": "{0}發生政變：{1}奪取了{2}的城主之位。",
+		"kr": "{0}에서 쿠데타: {1}이(가) {2}의 자리를 차지함."
+	},
+	{
+		"id": "-1000025399",
+		"key": "log_politics_coup_failed",
+		"en": "A coup in {0} failed: {1} were thrown out of the council.",
+		"ch": "{0}的政变失败：{1}被逐出议会。",
+		"tc": "{0}的政變失敗：{1}被逐出議會。",
+		"kr": "{0}의 쿠데타 실패: {1}이(가) 의회에서 쫓겨남."
+	},
+	{
+		"id": "-1000025400",
+		"key": "log_politics_coup_warned",
+		"en": "You warned {1} of the plot in {0}: the plotters were thrown out.",
+		"ch": "你向{1}揭发了{0}的密谋：密谋者被逐出。",
+		"tc": "你向{1}揭發了{0}的密謀：密謀者被逐出。",
+		"kr": "{0}의 모반을 {1}에게 알림: 모반자들이 쫓겨남."
+	},
+	{
+		"id": "-1000025401",
+		"key": "log_politics_coup_crushed",
+		"en": "You crushed the plotters of {0}: they were driven out.",
+		"ch": "你镇压了{0}的密谋者，将其驱逐。",
+		"tc": "你鎮壓了{0}的密謀者，將其驅逐。",
+		"kr": "{0}의 모반자들을 진압해 쫓아냄."
+	},
+	{
+		"id": "-1000025402",
+		"key": "log_politics_coup_lost",
+		"en": "The plotters of {0} won: {1} took your seat.",
+		"ch": "{0}的密谋者得逞：{1}夺走了你的城主之位。",
+		"tc": "{0}的密謀者得逞：{1}奪走了你的城主之位。",
+		"kr": "{0}의 모반자들이 승리함: {1}이(가) 당신의 자리를 차지함."
+	},
+	{
+		"id": "-1000025403",
+		"key": "politics_embezzle",
+		"en": "The ledgers of {0} do not add up: {1} has been skimming the treasury ({2:#,##0} missing).",
+		"ch": "{0}的账目对不上：{1}一直在侵吞府库（短缺{2:#,##0}）。",
+		"tc": "{0}的帳目對不上：{1}一直在侵吞府庫（短缺{2:#,##0}）。",
+		"kr": "{0}의 장부가 맞지 않음: {1}이(가) 금고를 횡령해 옴 ({2:#,##0} 부족)."
+	},
+	{
+		"id": "-1000025404",
+		"key": "politics_embezzle_accuse",
+		"en": "Accuse them before the council",
+		"ch": "在议会上揭发",
+		"tc": "在議會上揭發",
+		"kr": "의회 앞에서 고발한다"
+	},
+	{
+		"id": "-1000025405",
+		"key": "politics_embezzle_share",
+		"en": "Take a share to keep quiet ({0:#,##0})",
+		"ch": "分一杯羹封口（{0:#,##0}）",
+		"tc": "分一杯羹封口（{0:#,##0}）",
+		"kr": "입막음으로 몫을 챙긴다 ({0:#,##0})"
+	},
+	{
+		"id": "-1000025406",
+		"key": "politics_embezzle_quiet",
+		"en": "Say nothing",
+		"ch": "装作不知",
+		"tc": "裝作不知",
+		"kr": "모른 척한다"
+	},
+	{
+		"id": "-1000025407",
+		"key": "merit_src_embezzle",
+		"en": "Covering an embezzler",
+		"ch": "包庇贪官",
+		"tc": "包庇貪官",
+		"kr": "횡령 은폐"
+	},
+	{
+		"id": "-1000025408",
+		"key": "log_politics_embezzle_share",
+		"en": "You took {2:#,##0} from {1} to keep the theft in {0} quiet.",
+		"ch": "你从{1}处拿了{2:#,##0}，替{0}的贪墨之事遮掩。",
+		"tc": "你從{1}處拿了{2:#,##0}，替{0}的貪墨之事遮掩。",
+		"kr": "{0}의 횡령을 덮어주고 {1}에게서 {2:#,##0}을 받음."
+	},
+	{
+		"id": "-1000025409",
+		"key": "log_politics_embezzle_caught",
+		"en": "{1} was caught embezzling in {0} and thrown out.",
+		"ch": "{1}在{0}贪墨被抓，逐出议会。",
+		"tc": "{1}在{0}貪墨被抓，逐出議會。",
+		"kr": "{1}이(가) {0}에서 횡령하다 잡혀 쫓겨남."
+	},
+	{
+		"id": "-1000025410",
+		"key": "politics_trial",
+		"en": "The trial of {1} before the council of {0}:",
+		"ch": "{0}议会审判{1}：",
+		"tc": "{0}議會審判{1}：",
+		"kr": "{0} 의회의 {1} 재판:"
+	},
+	{
+		"id": "-1000025411",
+		"key": "log_politics_trial_won",
+		"en": "{1} was convicted in {0}: {2:#,##0} went back to the treasury.",
+		"ch": "{1}在{0}被定罪：{2:#,##0}归还府库。",
+		"tc": "{1}在{0}被定罪：{2:#,##0}歸還府庫。",
+		"kr": "{1}이(가) {0}에서 유죄 판결: {2:#,##0}이 금고로 돌아감."
+	},
+	{
+		"id": "-1000025412",
+		"key": "log_politics_trial_failed",
+		"en": "The council of {0} acquitted {1}: they will not forget you accused them.",
+		"ch": "{0}议会判{1}无罪，他记恨你的指控。",
+		"tc": "{0}議會判{1}無罪，他記恨你的指控。",
+		"kr": "{0} 의회가 {1}을(를) 무죄 방면함: 고발한 당신을 잊지 않을 것."
+	},
+	{
+		"id": "-1000025413",
+		"key": "log_politics_refugees",
+		"en": "{1:#,##0} mortals fled {0} after its defeat by {2}.",
+		"ch": "{0}战败于{2}，{1:#,##0}名凡人出逃。",
+		"tc": "{0}戰敗於{2}，{1:#,##0}名凡人出逃。",
+		"kr": "{0}이(가) {2}에게 패한 뒤 범인 {1:#,##0}명이 피난함."
+	},
+	{
+		"id": "-1000025414",
+		"key": "politics_exile_back",
+		"en": "{1}, the master you drove out of {0}, has come back with {2} hired killers to take the seat back.",
+		"ch": "被你逐出{0}的旧城主{1}带着{2}名杀手回来夺位了。",
+		"tc": "被你逐出{0}的舊城主{1}帶著{2}名殺手回來奪位了。",
+		"kr": "{0}에서 쫓겨난 옛 성주 {1}이(가) 자객 {2}명을 데리고 자리를 되찾으러 돌아옴."
+	},
+	{
+		"id": "-1000025415",
+		"key": "politics_exile_fight",
+		"en": "Face them",
+		"ch": "迎战",
+		"tc": "迎戰",
+		"kr": "맞서 싸운다"
+	},
+	{
+		"id": "-1000025416",
+		"key": "log_politics_exile_beaten",
+		"en": "You beat off {1}, the old master of {0}, for good.",
+		"ch": "你彻底击退了{0}的旧城主{1}。",
+		"tc": "你徹底擊退了{0}的舊城主{1}。",
+		"kr": "{0}의 옛 성주 {1}을(를) 완전히 물리침."
+	},
+	{
+		"id": "-1000025417",
+		"key": "log_politics_exile_won",
+		"en": "{1} took {0} back: you lost your seat.",
+		"ch": "{1}夺回了{0}，你失去了城主之位。",
+		"tc": "{1}奪回了{0}，你失去了城主之位。",
+		"kr": "{1}이(가) {0}을(를) 되찾음: 자리를 잃음."
+	},
+	{
+		"id": "-1000025418",
+		"key": "politics_assassin",
+		"en": "An assassin sent by {0} strikes from the shadows: {1}!",
+		"ch": "{0}派来的刺客自暗处杀出：{1}！",
+		"tc": "{0}派來的刺客自暗處殺出：{1}！",
+		"kr": "{0}이(가) 보낸 자객이 어둠 속에서 덮침: {1}!"
+	},
+	{
+		"id": "-1000025419",
+		"key": "politics_assassin_fight",
+		"en": "Fight back",
+		"ch": "反击",
+		"tc": "反擊",
+		"kr": "반격한다"
+	},
+	{
+		"id": "-1000025420",
+		"key": "log_politics_assassin_beaten",
+		"en": "You killed or drove off the assassin of {0}.",
+		"ch": "你击退了{0}派来的刺客。",
+		"tc": "你擊退了{0}派來的刺客。",
+		"kr": "{0}의 자객을 물리침."
+	},
+	{
+		"id": "-1000025421",
+		"key": "log_politics_assassin_lost",
+		"en": "The assassin of {0} wounded you and fled.",
+		"ch": "{0}的刺客重伤了你后逃走。",
+		"tc": "{0}的刺客重傷了你後逃走。",
+		"kr": "{0}의 자객이 당신에게 부상을 입히고 달아남."
+	},
+	{
+		"id": "-1000025422",
+		"key": "politics_task_herbs",
+		"en": "Gather Spirit Herbs at the herb valley ({0}, {1}) and bring them to {2}",
+		"ch": "前往药谷（{0}, {1}）采集灵草，带回{2}",
+		"tc": "前往藥谷（{0}, {1}）採集靈草，帶回{2}",
+		"kr": "약초 골짜기({0}, {1})에서 영초를 캐서 {2}에 가져간다"
+	},
+	{
+		"id": "-1000025423",
+		"key": "politics_task_herbs_back",
+		"en": "Bring the Spirit Herbs back to {2}",
+		"ch": "把灵草带回{2}",
+		"tc": "把靈草帶回{2}",
+		"kr": "영초를 {2}에 가져간다"
+	},
+	{
+		"id": "-1000025424",
+		"key": "politics_herbs_gathered",
+		"en": "You gathered the Spirit Herbs: bring them back to {0} against the plague.",
+		"ch": "你采到了灵草：带回{0}抵御瘟疫。",
+		"tc": "你採到了靈草：帶回{0}抵禦瘟疫。",
+		"kr": "영초를 캤다: 역병에 맞서 {0}에 가져간다."
+	},
+	{
+		"id": "-1000025425",
+		"key": "politics_err_spy_there",
+		"en": "You already have a spy in this town.",
+		"ch": "你在此城已有眼线。",
+		"tc": "你在此城已有眼線。",
+		"kr": "이 마을에 이미 첩자가 있다."
+	},
+	{
+		"id": "-1000025426",
+		"key": "politics_err_no_spy",
+		"en": "No guardian of this town trusts you enough (intimacy {1} needed).",
+		"ch": "此城无护卫足够信任你（需好感{1}）。",
+		"tc": "此城無護衛足夠信任你（需好感{1}）。",
+		"kr": "이 마을에 당신을 충분히 믿는 수호자가 없다 (호감 {1} 필요)."
+	},
+	{
+		"id": "-1000025427",
+		"key": "politics_err_money",
+		"en": "You need {0:#,##0} spirit stones.",
+		"ch": "你需要{0:#,##0}灵石。",
+		"tc": "你需要{0:#,##0}靈石。",
+		"kr": "영석 {0:#,##0}이 필요하다."
+	},
+	{
+		"id": "-1000025428",
+		"key": "politics_spy_button",
+		"en": "Plant a spy",
+		"ch": "安插眼线",
+		"tc": "安插眼線",
+		"kr": "첩자를 심는다"
+	},
+	{
+		"id": "-1000025429",
+		"key": "politics_intel_button",
+		"en": "Intelligence",
+		"ch": "情报",
+		"tc": "情報",
+		"kr": "첩보"
+	},
+	{
+		"id": "-1000025430",
+		"key": "politics_spy_confirm",
+		"en": "Pay {0} {1:#,##0} spirit stones to report on the council? A spy is caught with {2}% a year.",
+		"ch": "付给{0} {1:#,##0}灵石，让其通报议会动向？眼线每年有{2}%的几率暴露。",
+		"tc": "付給{0} {1:#,##0}靈石，讓其通報議會動向？眼線每年有{2}%的機率暴露。",
+		"kr": "{0}에게 영석 {1:#,##0}을 주고 의회 소식을 전해 받겠는가? 첩자는 매년 {2}% 확률로 발각된다."
+	},
+	{
+		"id": "-1000025431",
+		"key": "politics_spy_planted",
+		"en": "{0} will send you word of the council.",
+		"ch": "{0}会把议会的消息传给你。",
+		"tc": "{0}會把議會的消息傳給你。",
+		"kr": "{0}이(가) 의회 소식을 전해 줄 것이다."
+	},
+	{
+		"id": "-1000025432",
+		"key": "politics_intel_title",
+		"en": "Intelligence",
+		"ch": "情报",
+		"tc": "情報",
+		"kr": "첩보"
+	},
+	{
+		"id": "-1000025433",
+		"key": "politics_intel_head",
+		"en": "What {1} tells of {0}:",
+		"ch": "{1}传来{0}的消息：",
+		"tc": "{1}傳來{0}的消息：",
+		"kr": "{1}이(가) 전하는 {0}의 소식:"
+	},
+	{
+		"id": "-1000025434",
+		"key": "politics_intel_master",
+		"en": "Master: {0} (intimacy with you {1}) - budget {2:#,##0} - stability {3}",
+		"ch": "城主：{0}（对你好感{1}）- 预算{2:#,##0} - 安定{3}",
+		"tc": "城主：{0}（對你好感{1}）- 預算{2:#,##0} - 安定{3}",
+		"kr": "성주: {0} (당신에 대한 호감 {1}) - 예산 {2:#,##0} - 안정 {3}"
+	},
+	{
+		"id": "-1000025435",
+		"key": "politics_intel_stocks",
+		"en": "Stocks: {0}",
+		"ch": "库存：{0}",
+		"tc": "庫存：{0}",
+		"kr": "재고: {0}"
+	},
+	{
+		"id": "-1000025436",
+		"key": "politics_intel_policies",
+		"en": "Policies: {0}",
+		"ch": "政令：{0}",
+		"tc": "政令：{0}",
+		"kr": "정책: {0}"
+	},
+	{
+		"id": "-1000025437",
+		"key": "politics_intel_vassals",
+		"en": "Vassals: {0} - overlord: {1}",
+		"ch": "附庸：{0} - 宗主：{1}",
+		"tc": "附庸：{0} - 宗主：{1}",
+		"kr": "속국: {0} - 종주: {1}"
+	},
+	{
+		"id": "-1000025438",
+		"key": "politics_intel_plot",
+		"en": "A plot brews against the master: {0}.",
+		"ch": "有人密谋反对城主：{0}。",
+		"tc": "有人密謀反對城主：{0}。",
+		"kr": "성주에 대한 모반이 꾸며지고 있다: {0}."
+	},
+	{
+		"id": "-1000025439",
+		"key": "politics_intel_calm",
+		"en": "The council is quiet.",
+		"ch": "议会风平浪静。",
+		"tc": "議會風平浪靜。",
+		"kr": "의회는 조용하다."
+	},
+	{
+		"id": "-1000025440",
+		"key": "log_politics_spy",
+		"en": "{1} now spies on {0} for you.",
+		"ch": "{1}成了你在{0}的眼线。",
+		"tc": "{1}成了你在{0}的眼線。",
+		"kr": "{1}이(가) 당신을 위해 {0}을(를) 염탐한다."
+	},
+	{
+		"id": "-1000025441",
+		"key": "log_politics_spy_warned",
+		"en": "Your spy {0} warned {2} of the attack of {1}.",
+		"ch": "你的眼线{0}提前通报{1}将进攻{2}。",
+		"tc": "你的眼線{0}提前通報{1}將進攻{2}。",
+		"kr": "첩자 {0}이(가) {1}의 {2} 공격을 미리 알렸다."
+	},
+	{
+		"id": "-1000025442",
+		"key": "log_politics_spy_caught",
+		"en": "Your spy {0} was caught in {1}: its master will not forget.",
+		"ch": "你的眼线{0}在{1}暴露，城主记恨于你。",
+		"tc": "你的眼線{0}在{1}暴露，城主記恨於你。",
+		"kr": "첩자 {0}이(가) {1}에서 발각됨: 성주가 잊지 않을 것이다."
+	},
+	{
+		"id": "-1000025443",
+		"key": "log_politics_marriage",
+		"en": "{0} of {1} married {2} of {3}: the two towns are bound.",
+		"ch": "{1}的{0}与{3}的{2}联姻，两城结为姻亲。",
+		"tc": "{1}的{0}與{3}的{2}聯姻，兩城結為姻親。",
+		"kr": "{1}의 {0}과(와) {3}의 {2}이(가) 혼인함: 두 마을이 맺어짐."
+	},
+	{
+		"id": "-1000025444",
+		"key": "politics_marriage_ask",
+		"en": "{0}, the master of {1}, asks for the hand of your child {3} for {2}: a marriage to bind your towns.",
+		"ch": "{1}城主{0}为{2}向你的孩子{3}提亲，欲以联姻结好两城。",
+		"tc": "{1}城主{0}為{2}向你的孩子{3}提親，欲以聯姻結好兩城。",
+		"kr": "{1}의 성주 {0}이(가) {2}을(를) 위해 당신의 자녀 {3}에게 청혼함: 두 마을을 맺는 혼인."
+	},
+	{
+		"id": "-1000025445",
+		"key": "politics_marriage_accept",
+		"en": "Accept the match",
+		"ch": "应允婚事",
+		"tc": "應允婚事",
+		"kr": "혼사를 받아들인다"
+	},
+	{
+		"id": "-1000025446",
+		"key": "politics_marriage_refuse",
+		"en": "Refuse",
+		"ch": "婉拒",
+		"tc": "婉拒",
+		"kr": "거절한다"
+	},
+	{
+		"id": "-1000025447",
+		"key": "log_politics_marriage_refused",
+		"en": "You refused the match {0} of {1} offered.",
+		"ch": "你拒绝了{1}城主{0}的提亲。",
+		"tc": "你拒絕了{1}城主{0}的提親。",
+		"kr": "{1}의 {0}이(가) 제안한 혼사를 거절함."
+	},
+	{
+		"id": "-1000025448",
+		"key": "politics_tournament",
+		"en": "The festival of {0} holds its tournament: {1} is the champion to beat (prize {2:#,##0} spirit stones).",
+		"ch": "{0}的庆典举办比武大会：擂主是{1}（奖金{2:#,##0}灵石）。",
+		"tc": "{0}的慶典舉辦比武大會：擂主是{1}（獎金{2:#,##0}靈石）。",
+		"kr": "{0}의 축제에서 무술 대회가 열림: 꺾어야 할 챔피언은 {1} (상금 영석 {2:#,##0})."
+	},
+	{
+		"id": "-1000025449",
+		"key": "politics_tournament_enter",
+		"en": "Enter the tournament",
+		"ch": "上台比武",
+		"tc": "上台比武",
+		"kr": "대회에 나간다"
+	},
+	{
+		"id": "-1000025450",
+		"key": "politics_tournament_watch",
+		"en": "Just watch",
+		"ch": "只观战",
+		"tc": "只觀戰",
+		"kr": "구경만 한다"
+	},
+	{
+		"id": "-1000025451",
+		"key": "log_politics_tournament_won",
+		"en": "You won the tournament of {0} ({1:#,##0} spirit stones).",
+		"ch": "你赢得了{0}的比武大会（{1:#,##0}灵石）。",
+		"tc": "你贏得了{0}的比武大會（{1:#,##0}靈石）。",
+		"kr": "{0}의 무술 대회에서 우승함 (영석 {1:#,##0})."
+	},
+	{
+		"id": "-1000025452",
+		"key": "log_politics_tournament_lost",
+		"en": "You lost the tournament of {0}.",
+		"ch": "你在{0}的比武大会中落败。",
+		"tc": "你在{0}的比武大會中落敗。",
+		"kr": "{0}의 무술 대회에서 짐."
+	},
+	{
+		"id": "-1000025453",
+		"key": "politics_err_no_conflicts",
+		"en": "No town conflicts in this area: it holds a single town.",
+		"ch": "此区域只有一座城镇，不存在城镇之间的冲突。",
+		"tc": "此區域只有一座城鎮，不存在城鎮之間的衝突。",
+		"kr": "이 지역에는 마을이 하나뿐이라 마을 간 분쟁이 없습니다."
+	},
+	{
+		"id": "-1000025454",
+		"key": "log_clan_goods",
+		"en": "Clan goods: {0} gave {1} the goods of its houses ({2}).",
+		"ch": "{0}向{1}缴纳了宅邸所产的物资：{2}。",
+		"tc": "{0}向{1}繳納了宅邸所產的物資：{2}。",
+		"kr": "{0}이(가) {1}에 저택에서 나온 물자를 바쳤습니다: {2}."
+	},
+	{
+		"id": "-1000025455",
+		"key": "politics_frame",
+		"en": "{0}: in the hall, {1} accuses you before the council of stealing from the treasury - a forged ledger in your hand. The town posts a bounty on you; the council will judge you in {2} months.\nA man of ill fame was seen hiding at ({3}, {4}): the forger?",
+		"ch": "{0}：议事堂上，{1}当众指控你盗取府库，拿出一本伪造的账簿。城镇已悬赏于你，议会将在{2}个月后审判你。\n有个声名狼藉之人藏身于({3}, {4})：莫非是伪造者？",
+		"tc": "{0}：議事堂上，{1}當眾指控你盜取府庫，拿出一本偽造的帳簿。城鎮已懸賞於你，議會將在{2}個月後審判你。\n有個聲名狼藉之人藏身於({3}, {4})：莫非是偽造者？",
+		"kr": "{0}: 회의장에서 {1}이(가) 의회 앞에서 당신이 금고를 훔쳤다고 고발하며 위조된 장부를 내민다. 마을이 당신에게 현상금을 걸었고, 의회는 {2}개월 뒤 당신을 심판한다.\n악명 높은 자가 ({3}, {4})에 숨어 있다: 위조범일까?"
+	},
+	{
+		"id": "-1000025456",
+		"key": "politics_frame_ok",
+		"en": "I will clear my name",
+		"ch": "我会洗清冤屈",
+		"tc": "我會洗清冤屈",
+		"kr": "내 누명을 벗기겠다"
+	},
+	{
+		"id": "-1000025457",
+		"key": "log_politics_framed",
+		"en": "{0}: {1} accused you of theft before the council (a frame-up).",
+		"ch": "{0}：{1}在议会上指控你盗窃（栽赃）。",
+		"tc": "{0}：{1}在議會上指控你盜竊（栽贓）。",
+		"kr": "{0}: {1}이(가) 의회에서 당신을 절도로 고발했다 (모함)."
+	},
+	{
+		"id": "-1000025458",
+		"key": "log_politics_frame_bounty_dropped",
+		"en": "The bounty on {0} was taken back ({1:#,##0} returned to {2}).",
+		"ch": "{0}的悬赏已撤回（{1:#,##0}退还给{2}）。",
+		"tc": "{0}的懸賞已撤回（{1:#,##0}退還給{2}）。",
+		"kr": "{0}에 대한 현상금이 철회되었다 ({1:#,##0}이(가) {2}에 반환됨)."
+	},
+	{
+		"id": "-1000025459",
+		"key": "politics_err_no_charge",
+		"en": "There is no charge against you here.",
+		"ch": "这里没有针对你的指控。",
+		"tc": "這裡沒有針對你的指控。",
+		"kr": "이곳에는 당신에 대한 고발이 없다."
+	},
+	{
+		"id": "-1000025460",
+		"key": "politics_err_bribes",
+		"en": "The witnesses left will not be bought (at most {0}).",
+		"ch": "剩下的证人收买不了了（最多{0}人）。",
+		"tc": "剩下的證人收買不了了（最多{0}人）。",
+		"kr": "남은 증인은 매수할 수 없다 (최대 {0}명)."
+	},
+	{
+		"id": "-1000025461",
+		"key": "merit_src_bribe",
+		"en": "bribing a witness",
+		"ch": "收买证人",
+		"tc": "收買證人",
+		"kr": "증인 매수"
+	},
+	{
+		"id": "-1000025462",
+		"key": "log_politics_bribed",
+		"en": "{0}: a witness bribed ({1:#,##0} spirit stones); the evidence now {2}.",
+		"ch": "{0}：收买了一名证人（{1:#,##0}灵石），证据余{2}。",
+		"tc": "{0}：收買了一名證人（{1:#,##0}靈石），證據餘{2}。",
+		"kr": "{0}: 증인 한 명을 매수했다 (영석 {1:#,##0}). 증거는 이제 {2}."
+	},
+	{
+		"id": "-1000025463",
+		"key": "log_politics_confessed",
+		"en": "{0}: you confessed to the charge (a fine of {1:#,##0}, half of your contribution).",
+		"ch": "{0}：你认罪了（罚款{1:#,##0}，贡献减半）。",
+		"tc": "{0}：你認罪了（罰款{1:#,##0}，貢獻減半）。",
+		"kr": "{0}: 당신은 죄를 인정했다 (벌금 {1:#,##0}, 공헌 절반)."
+	},
+	{
+		"id": "-1000025464",
+		"key": "politics_forger",
+		"en": "{0} is hiding here - the man who forged the ledger against you in {1}. Seize him and make him talk?",
+		"ch": "{0}藏在这里——就是他在{1}伪造了指控你的账簿。抓住他，让他招供？",
+		"tc": "{0}藏在這裡——就是他在{1}偽造了指控你的帳簿。抓住他，讓他招供？",
+		"kr": "{0}이(가) 여기 숨어 있다 - {1}에서 당신을 모함한 장부를 위조한 자다. 붙잡아 자백시킬까?"
+	},
+	{
+		"id": "-1000025465",
+		"key": "politics_forger_fight",
+		"en": "Seize him",
+		"ch": "抓住他",
+		"tc": "抓住他",
+		"kr": "붙잡는다"
+	},
+	{
+		"id": "-1000025466",
+		"key": "politics_forger_leave",
+		"en": "Not now",
+		"ch": "暂且不管",
+		"tc": "暫且不管",
+		"kr": "지금은 아니다"
+	},
+	{
+		"id": "-1000025467",
+		"key": "log_politics_forger_caught",
+		"en": "{0}: the forger caught and his confession taken - {1} ordered the frame-up (a proof).",
+		"ch": "{0}：抓住了伪造者并取得口供——栽赃是{1}指使的（证据）。",
+		"tc": "{0}：抓住了偽造者並取得口供——栽贓是{1}指使的（證據）。",
+		"kr": "{0}: 위조범을 잡아 자백을 받았다 - 모함은 {1}의 지시였다 (증거)."
+	},
+	{
+		"id": "-1000025468",
+		"key": "log_politics_forger_escaped",
+		"en": "{0}: the forger escaped; he hides now at ({1}, {2}).",
+		"ch": "{0}：伪造者逃走了，现藏身于({1}, {2})。",
+		"tc": "{0}：偽造者逃走了，現藏身於({1}, {2})。",
+		"kr": "{0}: 위조범이 달아났다. 이제 ({1}, {2})에 숨어 있다."
+	},
+	{
+		"id": "-1000025469",
+		"key": "politics_trial_guilty",
+		"en": "The council of {0} found you guilty (evidence {1}): you lose your seat and your contribution; the bounty stands.\n{2}",
+		"ch": "{0}的议会判你有罪（证据{1}）：你失去席位和贡献，悬赏仍在。\n{2}",
+		"tc": "{0}的議會判你有罪（證據{1}）：你失去席位和貢獻，懸賞仍在。\n{2}",
+		"kr": "{0}의 의회가 당신에게 유죄를 선고했다 (증거 {1}): 자리와 공헌을 잃고 현상금은 그대로다.\n{2}"
+	},
+	{
+		"id": "-1000025470",
+		"key": "politics_trial_acquitted",
+		"en": "The council of {0} acquitted you (evidence {1}): the bounty is taken back.\n{2}",
+		"ch": "{0}的议会判你无罪（证据{1}）：悬赏撤回。\n{2}",
+		"tc": "{0}的議會判你無罪（證據{1}）：懸賞撤回。\n{2}",
+		"kr": "{0}의 의회가 당신을 무죄로 판결했다 (증거 {1}): 현상금이 철회된다.\n{2}"
+	},
+	{
+		"id": "-1000025471",
+		"key": "politics_ballot_guilty",
+		"en": "{0}: guilty ({1})",
+		"ch": "{0}：有罪（{1}）",
+		"tc": "{0}：有罪（{1}）",
+		"kr": "{0}: 유죄 ({1})"
+	},
+	{
+		"id": "-1000025472",
+		"key": "politics_ballot_innocent",
+		"en": "{0}: not guilty ({1})",
+		"ch": "{0}：无罪（{1}）",
+		"tc": "{0}：無罪（{1}）",
+		"kr": "{0}: 무죄 ({1})"
+	},
+	{
+		"id": "-1000025473",
+		"key": "log_politics_frame_guilty",
+		"en": "{0}: found guilty of the forged charge, you were expelled from the council.",
+		"ch": "{0}：伪造的罪名成立，你被逐出议会。",
+		"tc": "{0}：偽造的罪名成立，你被逐出議會。",
+		"kr": "{0}: 위조된 죄목이 유죄로 판결되어 의회에서 쫓겨났다."
+	},
+	{
+		"id": "-1000025474",
+		"key": "log_politics_frame_acquitted",
+		"en": "{0}: acquitted of the forged charge.",
+		"ch": "{0}：伪造的罪名不成立，无罪释放。",
+		"tc": "{0}：偽造的罪名不成立，無罪釋放。",
+		"kr": "{0}: 위조된 죄목에서 무죄를 받았다."
+	},
+	{
+		"id": "-1000025475",
+		"key": "log_politics_frame_exposed",
+		"en": "{0}: the frame-up fell apart - {1} was behind it (a proof).",
+		"ch": "{0}：栽赃败露——幕后是{1}（证据）。",
+		"tc": "{0}：栽贓敗露——幕後是{1}（證據）。",
+		"kr": "{0}: 모함이 드러났다 - 배후는 {1}였다 (증거)."
+	},
+	{
+		"id": "-1000025476",
+		"key": "politics_bandits",
+		"en": "Half way to {1}, bandits block the road: {0}. \"Leave the cargo and walk away.\"",
+		"ch": "前往{1}的半路上，强盗拦住去路：{0}。「留下货物，滚吧。」",
+		"tc": "前往{1}的半路上，強盜攔住去路：{0}。「留下貨物，滾吧。」",
+		"kr": "{1}(으)로 가는 길 중간에 도적이 길을 막는다: {0}. \"짐을 두고 꺼져라.\""
+	},
+	{
+		"id": "-1000025477",
+		"key": "politics_bandits_fight",
+		"en": "Fight for the cargo",
+		"ch": "为货物而战",
+		"tc": "為貨物而戰",
+		"kr": "짐을 지키려 싸운다"
+	},
+	{
+		"id": "-1000025478",
+		"key": "politics_bandits_yield",
+		"en": "Hand the cargo over",
+		"ch": "交出货物",
+		"tc": "交出貨物",
+		"kr": "짐을 넘긴다"
+	},
+	{
+		"id": "-1000025479",
+		"key": "log_politics_cargo_lost",
+		"en": "{0}: the cargo was lost to bandits ({1}); -{2} contribution.",
+		"ch": "{0}：货物被强盗夺走（{1}）；贡献-{2}。",
+		"tc": "{0}：貨物被強盜奪走（{1}）；貢獻-{2}。",
+		"kr": "{0}: 짐을 도적에게 빼앗겼다 ({1}). 공헌 -{2}."
+	},
+	{
+		"id": "-1000025480",
+		"key": "log_politics_bandits_beaten",
+		"en": "The bandits on the road to {0} beaten off: the escort will pay more.",
+		"ch": "击退了前往{0}路上的强盗：护送报酬增加。",
+		"tc": "擊退了前往{0}路上的強盜：護送報酬增加。",
+		"kr": "{0}(으)로 가는 길의 도적을 물리쳤다: 호송 보수가 늘어난다."
+	},
+	{
+		"id": "-1000025481",
+		"key": "politics_seize_outcasts",
+		"en": "Outcasts of the town will fight beside you: {0}.",
+		"ch": "城中的邪道之人愿与你并肩作战：{0}。",
+		"tc": "城中的邪道之人願與你並肩作戰：{0}。",
+		"kr": "마을의 사도 무리가 당신 곁에서 싸우겠다고 한다: {0}."
+	},
+	{
+		"id": "-1000025482",
+		"key": "politics_outcasts_seated",
+		"en": "{0} outcasts who fought beside you take seats in your council.",
+		"ch": "{0}名与你并肩作战的邪道之人进入了你的议会。",
+		"tc": "{0}名與你並肩作戰的邪道之人進入了你的議會。",
+		"kr": "당신과 함께 싸운 사도 {0}명이 당신의 의회에 자리를 얻었다."
+	},
+	{
+		"id": "-1000025483",
+		"key": "log_politics_outcasts_seated",
+		"en": "{0}: {1} outcasts who fought beside you sit in the council.",
+		"ch": "{0}：{1}名并肩作战的邪道之人入席议会。",
+		"tc": "{0}：{1}名並肩作戰的邪道之人入席議會。",
+		"kr": "{0}: 함께 싸운 사도 {1}명이 의회에 앉았다."
+	},
+	{
+		"id": "-1000025484",
+		"key": "politics_alliance_submit",
+		"en": "Submit: become a vassal of {0} (tribute {1} %, supervised)",
+		"ch": "臣服：成为{0}的附庸（贡赋{1}%，受监督）",
+		"tc": "臣服：成為{0}的附庸（貢賦{1}%，受監督）",
+		"kr": "복종: {0}의 속국이 된다 (공물 {1}%, 감시받음)"
+	},
+	{
+		"id": "-1000025485",
+		"key": "politics_alliance_submitted",
+		"en": "{0} submits to {1}: a vassal paying {2} % of its income, its policies watched. The alliance withdraws - while the bond holds.",
+		"ch": "{0}臣服于{1}：成为附庸，缴纳收入的{2}%，政策受其监督。联盟撤军——只要从属关系不破。",
+		"tc": "{0}臣服於{1}：成為附庸，繳納收入的{2}%，政策受其監督。聯盟撤軍——只要從屬關係不破。",
+		"kr": "{0}이(가) {1}에 복종한다: 수입의 {2}%를 바치는 속국이 되고 정책은 감시받는다. 연합군은 물러난다 - 관계가 유지되는 동안만."
+	},
+	{
+		"id": "-1000025486",
+		"key": "log_politics_submitted_alliance",
+		"en": "{0} submitted to {1} as its vassal; the alliance withdrew.",
+		"ch": "{0}臣服于{1}，成为其附庸；联盟撤军。",
+		"tc": "{0}臣服於{1}，成為其附庸；聯盟撤軍。",
+		"kr": "{0}이(가) {1}의 속국으로 복종했다. 연합군이 물러났다."
+	},
+	{
+		"id": "-1000025487",
+		"key": "politics_submit_broken",
+		"en": "The bond of {0} with its overlord is broken: the righteous alliance gathers again (about {1} months).",
+		"ch": "{0}与宗主的从属关系已断：正道联盟再度集结（约{1}个月）。",
+		"tc": "{0}與宗主的從屬關係已斷：正道聯盟再度集結（約{1}個月）。",
+		"kr": "{0}과(와) 종주의 관계가 끊어졌다: 정도 연합이 다시 모인다 (약 {1}개월)."
+	},
+	{
+		"id": "-1000025488",
+		"key": "log_politics_submit_broken",
+		"en": "{0}: no longer a vassal - the righteous alliance gathers again.",
+		"ch": "{0}：不再是附庸——正道联盟再度集结。",
+		"tc": "{0}：不再是附庸——正道聯盟再度集結。",
+		"kr": "{0}: 더 이상 속국이 아니다 - 정도 연합이 다시 모인다."
+	},
+	{
+		"id": "-1000025489",
+		"key": "politics_supervisor",
+		"en": "An envoy of {0}: \"The deeds of the lord of {1} grow darker. Our master demands a fine of {2:#,##0} - or the bond between us ends.\"",
+		"ch": "{0}的使者：「{1}之主所为愈发黑暗。我家城主要求罚款{2:#,##0}——否则你我之约就此作罢。」",
+		"tc": "{0}的使者：「{1}之主所為愈發黑暗。我家城主要求罰款{2:#,##0}——否則你我之約就此作罷。」",
+		"kr": "{0}의 사자: \"{1}의 주인의 행실이 점점 어두워진다. 우리 성주께서 벌금 {2:#,##0}을(를) 요구하신다 - 아니면 우리의 관계는 끝이다.\""
+	},
+	{
+		"id": "-1000025490",
+		"key": "politics_supervisor_pay",
+		"en": "Pay the fine",
+		"ch": "缴纳罚款",
+		"tc": "繳納罰款",
+		"kr": "벌금을 낸다"
+	},
+	{
+		"id": "-1000025491",
+		"key": "politics_supervisor_refuse",
+		"en": "Refuse",
+		"ch": "拒绝",
+		"tc": "拒絕",
+		"kr": "거절한다"
+	},
+	{
+		"id": "-1000025492",
+		"key": "log_politics_supervisor_paid",
+		"en": "{0}: a fine of {1:#,##0} paid to the overlord.",
+		"ch": "{0}：向宗主缴纳罚款{1:#,##0}。",
+		"tc": "{0}：向宗主繳納罰款{1:#,##0}。",
+		"kr": "{0}: 종주에게 벌금 {1:#,##0}을(를) 냈다."
+	},
+	{
+		"id": "-1000025493",
+		"key": "log_politics_supervisor_refused",
+		"en": "{0} refused the fine of {1}: the bond is broken.",
+		"ch": "{0}拒绝了{1}的罚款：从属关系破裂。",
+		"tc": "{0}拒絕了{1}的罰款：從屬關係破裂。",
+		"kr": "{0}이(가) {1}의 벌금을 거부했다: 관계가 깨졌다."
+	},
+	{
+		"id": "-1000025494",
+		"key": "politics_cause_none",
+		"en": "no just cause",
+		"ch": "无正当理由",
+		"tc": "無正當理由",
+		"kr": "정당한 명분 없음"
+	},
+	{
+		"id": "-1000025495",
+		"key": "politics_cause_hatred",
+		"en": "a deep hatred between the masters",
+		"ch": "两位城主积怨已深",
+		"tc": "兩位城主積怨已深",
+		"kr": "두 성주 사이의 깊은 원한"
+	},
+	{
+		"id": "-1000025496",
+		"key": "politics_cause_spot",
+		"en": "its mine vein or herb valley lies in our claim",
+		"ch": "其矿脉或药谷在我方势力范围内",
+		"tc": "其礦脈或藥谷在我方勢力範圍內",
+		"kr": "그들의 광맥이나 약초 골짜기가 우리 영역 안에 있다"
+	},
+	{
+		"id": "-1000025497",
+		"key": "politics_cause_rebel",
+		"en": "it rebelled against us",
+		"ch": "它曾背叛我们",
+		"tc": "它曾背叛我們",
+		"kr": "그들은 우리에게 반란을 일으켰다"
+	},
+	{
+		"id": "-1000025498",
+		"key": "politics_cause_grudge",
+		"en": "it attacked us",
+		"ch": "它曾攻打我们",
+		"tc": "它曾攻打我們",
+		"kr": "그들은 우리를 공격했다"
+	},
+	{
+		"id": "-1000025499",
+		"key": "politics_cause_usurper",
+		"en": "its master took it by force",
+		"ch": "其城主以武力篡夺",
+		"tc": "其城主以武力篡奪",
+		"kr": "그 성주는 무력으로 마을을 빼앗았다"
+	},
+	{
+		"id": "-1000025500",
+		"key": "politics_cause_line",
+		"en": "Just cause: {0}.",
+		"ch": "正当理由：{0}。",
+		"tc": "正當理由：{0}。",
+		"kr": "정당한 명분: {0}."
+	},
+	{
+		"id": "-1000025501",
+		"key": "politics_cause_none_warn",
+		"en": "No just cause: the masters of the area will hate yours (+{0}), your town's stability -{1}.",
+		"ch": "无正当理由：本区域的城主将憎恨你方城主（+{0}），你方城镇稳定度-{1}。",
+		"tc": "無正當理由：本區域的城主將憎恨你方城主（+{0}），你方城鎮穩定度-{1}。",
+		"kr": "정당한 명분 없음: 이 지역의 성주들이 당신의 성주를 미워하고 (+{0}), 당신 마을의 안정도 -{1}."
+	},
+	{
+		"id": "-1000025502",
+		"key": "log_politics_no_cause",
+		"en": "{0} attacked {1} without a just cause: the area is angry.",
+		"ch": "{0}无正当理由攻打{1}：本区域众怒。",
+		"tc": "{0}無正當理由攻打{1}：本區域眾怒。",
+		"kr": "{0}이(가) 정당한 명분 없이 {1}을(를) 공격했다: 지역이 분노한다."
+	},
+	{
+		"id": "-1000025503",
+		"key": "politics_torn",
+		"en": "{1}, whose council you sit in, besieges {0}, your sect. Both call on you.",
+		"ch": "你所在议会的{1}围攻你的宗门{0}。双方都在召唤你。",
+		"tc": "你所在議會的{1}圍攻你的宗門{0}。雙方都在召喚你。",
+		"kr": "당신이 의회에 있는 {1}이(가) 당신의 종문 {0}을(를) 포위했다. 양쪽 모두 당신을 부른다."
+	},
+	{
+		"id": "-1000025504",
+		"key": "politics_torn_sect",
+		"en": "Stand with {0} (leave the council)",
+		"ch": "站在{0}一边（退出议会）",
+		"tc": "站在{0}一邊（退出議會）",
+		"kr": "{0} 편에 선다 (의회를 떠난다)"
+	},
+	{
+		"id": "-1000025505",
+		"key": "politics_torn_town",
+		"en": "Stand with {0} (leave the sect)",
+		"ch": "站在{0}一边（脱离宗门）",
+		"tc": "站在{0}一邊（脫離宗門）",
+		"kr": "{0} 편에 선다 (종문을 떠난다)"
+	},
+	{
+		"id": "-1000025506",
+		"key": "politics_torn_neither",
+		"en": "Take no side",
+		"ch": "两不相帮",
+		"tc": "兩不相幫",
+		"kr": "어느 편도 들지 않는다"
+	},
+	{
+		"id": "-1000025507",
+		"key": "log_politics_torn_sect",
+		"en": "You stood with {0} against {1}: you left its council.",
+		"ch": "你站在{0}一边对抗{1}：你退出了其议会。",
+		"tc": "你站在{0}一邊對抗{1}：你退出了其議會。",
+		"kr": "당신은 {1}에 맞서 {0} 편에 섰다: 그 의회를 떠났다."
+	},
+	{
+		"id": "-1000025508",
+		"key": "log_politics_torn_town",
+		"en": "You stood with {1} against {0}: you left the sect.",
+		"ch": "你站在{1}一边对抗{0}：你脱离了宗门。",
+		"tc": "你站在{1}一邊對抗{0}：你脫離了宗門。",
+		"kr": "당신은 {0}에 맞서 {1} 편에 섰다: 종문을 떠났다."
+	},
+	{
+		"id": "-1000025509",
+		"key": "log_politics_torn_neither",
+		"en": "You took no side between {0} and {1}: both think less of you.",
+		"ch": "你在{0}与{1}之间两不相帮：双方都对你心生不满。",
+		"tc": "你在{0}與{1}之間兩不相幫：雙方都對你心生不滿。",
+		"kr": "당신은 {0}과(와) {1} 사이에서 어느 편도 들지 않았다: 양쪽 모두 당신을 낮게 본다."
+	},
+	{
+		"id": "-1000025510",
+		"key": "log_politics_sect_pills",
+		"en": "The vassal sect {0} sent its pills: {1}.",
+		"ch": "附庸宗门{0}送来丹药：{1}。",
+		"tc": "附庸宗門{0}送來丹藥：{1}。",
+		"kr": "속국 종문 {0}이(가) 단약을 보냈다: {1}."
+	},
+	{
+		"id": "-1000025511",
+		"key": "politics_charge_line",
+		"en": "Charged by {0}: evidence {1} / 100, the trial in {2} months",
+		"ch": "被{0}指控：证据{1}/100，{2}个月后审判",
+		"tc": "被{0}指控：證據{1}/100，{2}個月後審判",
+		"kr": "{0}의 고발: 증거 {1}/100, {2}개월 뒤 재판"
+	},
+	{
+		"id": "-1000025512",
+		"key": "politics_charge_forger",
+		"en": "The forger hides at ({0}, {1}): catch him to clear your name.",
+		"ch": "伪造者藏身于({0}, {1})：抓住他以洗清冤屈。",
+		"tc": "偽造者藏身於({0}, {1})：抓住他以洗清冤屈。",
+		"kr": "위조범이 ({0}, {1})에 숨어 있다: 잡아서 누명을 벗어라."
+	},
+	{
+		"id": "-1000025513",
+		"key": "politics_charge_forger_caught",
+		"en": "The forger was caught: his confession is in your hands.",
+		"ch": "伪造者已被抓获：他的口供在你手中。",
+		"tc": "偽造者已被抓獲：他的口供在你手中。",
+		"kr": "위조범을 잡았다: 그의 자백이 당신 손에 있다."
+	},
+	{
+		"id": "-1000025514",
+		"key": "politics_bribe_confirm",
+		"en": "Bribe a witness for {0:#,##0} spirit stones? The evidence -{1}; karma -{2}.",
+		"ch": "花{0:#,##0}灵石收买一名证人？证据-{1}；因果-{2}。",
+		"tc": "花{0:#,##0}靈石收買一名證人？證據-{1}；因果-{2}。",
+		"kr": "영석 {0:#,##0}(으)로 증인을 매수할까? 증거 -{1}, 업보 -{2}."
+	},
+	{
+		"id": "-1000025515",
+		"key": "politics_bribe_btn",
+		"en": "Bribe a witness ({0}/{1})",
+		"ch": "收买证人（{0}/{1}）",
+		"tc": "收買證人（{0}/{1}）",
+		"kr": "증인 매수 ({0}/{1})"
+	},
+	{
+		"id": "-1000025516",
+		"key": "politics_confess_confirm",
+		"en": "Confess? A fine of {0} % of your spirit stones and {1} % of your contribution; you keep your seat and the bounty is taken back.",
+		"ch": "认罪？罚没你{0}%的灵石和{1}%的贡献；你保住席位，悬赏撤回。",
+		"tc": "認罪？罰沒你{0}%的靈石和{1}%的貢獻；你保住席位，懸賞撤回。",
+		"kr": "죄를 인정할까? 영석의 {0}%와 공헌의 {1}%를 잃는다. 자리는 지키고 현상금은 철회된다."
+	},
+	{
+		"id": "-1000025517",
+		"key": "politics_confess_btn",
+		"en": "Confess",
+		"ch": "认罪",
+		"tc": "認罪",
+		"kr": "죄를 인정한다"
+	}
+]

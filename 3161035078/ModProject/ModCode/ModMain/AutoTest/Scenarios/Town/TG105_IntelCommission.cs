@@ -37,7 +37,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                 .Step("town", c =>
                 {
                     if (!c.Assert(W != null && !WantedEvent.Disabled, "WantedEvent on")) return;
-                    if (!TravelTo(c, FindTown(t => Has(t, MapBuildSubType.TownBounty)))) return;
+                    if (!TravelTo(c, FindTown(t => Has(t, MapBuildSubType.TownBounty) && TownPoliticsEvent.FeatureOpen(t, "intel")))) return;
                     town = BagTown(c);
                     intel = new Dictionary<string, int>(W.Intel);
                     money = Player.GetUnitMoney();

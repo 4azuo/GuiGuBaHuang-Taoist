@@ -38,9 +38,9 @@ namespace MOD_nE7UL2.Mod
         /// <summary>The game year of the spots (-1: none placed yet).</summary>
         public int SpotsYear { get; set; } = -1;
 
-        public const int SPOTS_AN_AREA = 2;           // of each kind
+        public const int SPOTS_AN_AREA = 2;           // of each kind, at most (6.6.4: by the area, PoliticsRules.SpotsOfArea: area 1 one, 2-8 two, 9+ none)
         public const int SPOT_MIN_RANGE = 4, SPOT_MAX_RANGE = 12;   // cells from a town of the area
-        public const int SPOT_TRIES = 3;              // cells tried for a spot; none that year when they all fail
+        public const int SPOT_TRIES = 3;              // cells tried near the towns for a spot; when they all fail (or no town: areas 9 / 10), one of the open cells of the area (6.6.4)
         public const int SPOT_RICHNESS = 9;           // least max of herbs / ores of a spot cell (the game's cells hold 0..9); kept full every month
         public const int SPOT_COOLDOWN = 12;          // months before a spot offers again
         public static readonly int[] SPOT_YEARS = { 1, 3, 5, 10 };
@@ -276,8 +276,51 @@ namespace MOD_nE7UL2.Mod
             if (!Enabled || ModMain.Store?.Towns == null)
                 return;
             var year = GameHelper.GetGameYear();
-            if (Instance.SpotsYear != year)
+            // a new year; or an area without its spots (a save of before 6.6.4: area 1 had one, areas 9 / 10 none): the same
+            // placement of the year again (deterministic), now in every area
+            if (Instance.SpotsYear != year || SpotsYearWrong())
                 PlaceSpots(year);
+        }
+
+        /// <summary>The areas of the map with spots: 1..8 (PoliticsRules.SpotsOfArea: area 1 one of each kind, 2 / 4 / 6 / 8
+        /// two, the others none - the grid holds special areas 11-13 too).</summary>
+        public const int MAX_SPOT_AREA = 8;
+
+        /// <summary>The spots of a save made before 6.6.4 (a spot in area 9+, area 1 with 2, an area 2-8 missing its spots):
+        /// the year's placement again.</summary>
+        private static bool SpotsYearWrong() =>
+            Instance.Spots.Where(s => !TownPoliticsEvent.IsHeld(s)).GroupBy(s => new { s.Area, s.Kind }).Any(x => x.Count() > MOD_nE7UL2.Helper.PoliticsRules.SpotsOfArea(x.Key.Area))
+            || AreaCells().Keys.Any(a => MOD_nE7UL2.Helper.PoliticsRules.SpotsOfArea(a) > 0 && !Instance.Spots.Any(s => s.Area == a));
+
+        private static Dictionary<int, List<Vector2Int>> _areaCells;
+        private static int _areaCellsKey;
+
+        /// <summary>The open cells of each area (every second cell of the map, not a building nor blocked): looked for once a
+        /// world (the spots of an area without a town, or when the cells near its towns are taken).</summary>
+        public static Dictionary<int, List<Vector2Int>> AreaCells()
+        {
+            int w = 0, h = 0;
+            try { w = g.data.grid.mapWidth; h = g.data.grid.mapHeight; } catch { }
+            var key = unchecked(w * 100003 + h + (g.world?.playerUnit?.GetUnitId()?.GetHashCode() ?? 0));
+            if (_areaCells != null && _areaCellsKey == key) return _areaCells;
+            var rs = new Dictionary<int, List<Vector2Int>>();
+            for (var y = 0; y < h; y += 2)
+                for (var x = 0; x < w; x += 2)
+                {
+                    var p = new Vector2Int(x, y);
+                    try
+                    {
+                        var gd = g.data.grid.GetGridData(p);
+                        if (gd == null || gd.areaBaseID <= 0 || gd.areaBaseID > MAX_SPOT_AREA || gd.IsBuild() || gd.isBlock) continue;
+                        if (!rs.TryGetValue(gd.areaBaseID, out var l)) rs[gd.areaBaseID] = l = new List<Vector2Int>();
+                        l.Add(p);
+                    }
+                    catch { }
+                }
+            _areaCells = rs;
+            _areaCellsKey = key;
+            DebugHelper.WriteLine($"ArtisanEvent: open cells by area: {string.Join(", ", rs.OrderBy(x => x.Key).Select(x => $"{x.Key}:{x.Value.Count}"))}");
+            return rs;
         }
 
         /// <summary>Places the spots of a year (the old ones removed, their cells given back).</summary>
@@ -285,30 +328,50 @@ namespace MOD_nE7UL2.Mod
         {
             if (!Enabled || ModMain.Store?.Towns == null)
                 return;
-            RestoreSpotCells();
+            // the spots held by a town (TownPoliticsEvent) stay where they are, still rich; the others move
+            var held = Instance.Spots.Where(TownPoliticsEvent.IsHeld).ToList();
+            RestoreSpotCells(held);
             Instance.Spots.Clear();
-            var used = new HashSet<string>();
-            foreach (var area in ModMain.Store.Towns.Where(x => x != null).GroupBy(x => x.gridData.areaBaseID).OrderBy(x => x.Key))
+            Instance.Spots.AddRange(held);
+            var used = new HashSet<string>(held.Select(s => $"{s.X},{s.Y}"));
+            var townsOf = ModMain.Store.Towns.Where(x => x != null).GroupBy(x => x.gridData.areaBaseID).ToDictionary(x => x.Key, x => x.OrderBy(t => t.buildData.id, StringComparer.Ordinal).ToList());
+            var cellsOf = AreaCells();
+            foreach (var areaId in townsOf.Keys.Union(cellsOf.Keys).Where(a => a > 0 && a <= MAX_SPOT_AREA).OrderBy(a => a))
             {
-                var towns = area.OrderBy(x => x.buildData.id, StringComparer.Ordinal).ToList();
-                var rnd = new System.Random(unchecked(StableSeed(towns[0].buildData.id) + area.Key + year * 7919));
+                townsOf.TryGetValue(areaId, out var towns);
+                towns = towns ?? new List<MapBuildTown>();
+                cellsOf.TryGetValue(areaId, out var cells);
+                cells = cells ?? new List<Vector2Int>();
+                var rnd = new System.Random(unchecked((towns.Count > 0 ? StableSeed(towns[0].buildData.id) : 0) + areaId + year * 7919));
+                bool Free(Vector2Int p)
+                {
+                    if (!WUnitHelper.IsValidPoint(p) || used.Contains($"{p.x},{p.y}")) return false;
+                    var gd = g.data.grid.GetGridData(p);
+                    return gd != null && !gd.IsBuild() && !gd.isBlock && gd.areaBaseID == areaId && g.world.build.GetBuild(p) == null;
+                }
                 foreach (var kind in new[] { SpotKind.Mine, SpotKind.Herb })
                 {
-                    for (var i = 0; i < SPOTS_AN_AREA; i++)
+                    for (var i = 0; i < MOD_nE7UL2.Helper.PoliticsRules.SpotsOfArea(areaId); i++)
                     {
-                        for (var tries = 0; tries < SPOT_TRIES; tries++)
+                        Vector2Int? found = null;
+                        // near a town of the area first
+                        for (var tries = 0; towns.Count > 0 && tries < SPOT_TRIES && found == null; tries++)
                         {
                             var t = towns[rnd.Next(towns.Count)].GetOrigiPoint();
                             var r = rnd.Next(SPOT_MIN_RANGE, SPOT_MAX_RANGE + 1);
                             var p = new Vector2Int(t.x + rnd.Next(-r, r + 1), t.y + rnd.Next(-r, r + 1));
                             if (Math.Abs(p.x - t.x) < SPOT_MIN_RANGE && Math.Abs(p.y - t.y) < SPOT_MIN_RANGE) continue;
-                            if (!WUnitHelper.IsValidPoint(p) || used.Contains($"{p.x},{p.y}")) continue;
-                            var gd = g.data.grid.GetGridData(p);
-                            if (gd == null || gd.IsBuild() || gd.isBlock || gd.areaBaseID != area.Key || g.world.build.GetBuild(p) != null) continue;
-                            used.Add($"{p.x},{p.y}");
-                            Instance.Spots.Add(new Spot { X = p.x, Y = p.y, Area = area.Key, Kind = (int)kind });
-                            break;
+                            if (Free(p)) found = p;
                         }
+                        // else one of the open cells of the area, not taken
+                        if (found == null)
+                        {
+                            var open = cells.Where(Free).ToList();
+                            if (open.Count > 0) found = open[rnd.Next(open.Count)];
+                        }
+                        if (found == null) continue;
+                        used.Add($"{found.Value.x},{found.Value.y}");
+                        Instance.Spots.Add(new Spot { X = found.Value.x, Y = found.Value.y, Area = areaId, Kind = (int)kind });
                     }
                 }
             }
@@ -318,11 +381,12 @@ namespace MOD_nE7UL2.Mod
             Enrich();
         }
 
-        /// <summary>The cells of the spots get the max they had before the spot (the value kept under it).</summary>
-        private static void RestoreSpotCells()
+        /// <summary>The cells of the spots get the max they had before the spot (the value kept under it); the spots kept (held) stay rich.</summary>
+        private static void RestoreSpotCells(ICollection<Spot> kept = null)
         {
             foreach (var s in Instance.Spots)
             {
+                if (kept != null && kept.Contains(s)) continue;
                 if (s.OrigMax < 0) continue;
                 DataGrid.GridData gd = null;
                 try { gd = g.data.grid.GetGridData(s.Point()); } catch { }

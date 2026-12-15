@@ -82,7 +82,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     }
                     var next = System.Math.Min(EstateEvent.MAX_LEVEL, house.Level + 1);
                     var (add, _, price) = EstateEvent.UpgradeCost(town, house);
-                    var why = house.Level >= EstateEvent.MAX_LEVEL ? "the highest level" : npc.GetGradeLvl() < EstateEvent.RequiredGrade(next) ? $"grade {npc.GetGradeLvl()} < {EstateEvent.RequiredGrade(next)}"
+                    var why = house.Level >= EstateEvent.MAX_LEVEL ? "the highest level" : house.Level >= EstateEvent.HouseMax(town) ? $"the top of a town of level {TownPoliticsEvent.LevelOf(town)}" : npc.GetGradeLvl() < EstateEvent.RequiredGrade(next) ? $"grade {npc.GetGradeLvl()} < {EstateEvent.RequiredGrade(next)}"
                         : add == null ? "no room around" : price > npc.GetUnitMoney() / 2 ? "more than half of its stones" : null;
                     c.Assert(why != null, $"stops at a {EstateEvent.HouseName(house.Level)} (level {house.Level}): {why ?? "no reason"}");
                     c.AssertEqual(EstateEvent.FootprintSize(house.Level), EstateEvent.PartsOf(e, house).Count, "on the plots of its level");
@@ -110,7 +110,8 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     e.PalaceLevel = EstateEvent.PALACE_MAX; e.WallLevel = EstateEvent.Conf.Map.WallMax;
                     EstateEvent.MonthTown(town, 1, () => 0.99);
                     e.PalaceLevel = palace; e.WallLevel = wall;
-                    c.AssertEqual(money - tax, (long)npc.GetUnitMoney(), $"{npc.GetName()} paid the house tax {tax}");
+                    var rent = EstateEvent.DistrictOf(house.District).Code == 'M' ? EstateEvent.MarketRent(tax, 1) : 0;
+                    c.AssertEqual(money - tax + rent, (long)npc.GetUnitMoney(), $"{npc.GetName()} paid the house tax {tax} (+{rent} of market rent)");
                     c.AssertEqual(budget + taxes + e.LastMortalTax, MapBuildPropertyEvent.GetBuildProperty(town), $"to the town budget (house taxes {taxes} + the mortal tax {e.LastMortalTax})");
                     // no money: unpaid months, then the house taken back (the mortals move in)
                     npc.SetUnitMoney(0);

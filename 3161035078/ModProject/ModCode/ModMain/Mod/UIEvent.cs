@@ -1,4 +1,4 @@
-﻿using System.Collections.Generic;
+using System.Collections.Generic;
 using System.Linq;
 using MOD_nE7UL2.Const;
 using ModLib.Mod;
@@ -97,7 +97,8 @@ namespace MOD_nE7UL2.Mod
                             else
                             {
                                 // a house in the town: its fixed tax replaces the entry tax (EstateEvent)
-                                var taxLabel = EstateEvent.HasHouse(ui.UI.town, g.world.playerUnit)
+                                // (an open market, TownPoliticsEvent: no entry tax either)
+                                var taxLabel = EstateEvent.HasHouse(ui.UI.town, g.world.playerUnit) || TownPoliticsEvent.FreeEntry(ui.UI.town)
                                     ? GameTool.LS("estate_tax_free")
                                     : LocalTextHelper.LSF("ui_tax_town", MapBuildPropertyEvent.GetTax(ui.UI.town, g.world.playerUnit));
                                 ui.AddButton(ui.LastCol - 5, ui.FirstRow + 3, () => MapBuildPropertyEvent.OpenUITownGuardians(ui.UI.town), taxLabel).Size(300, 80);
@@ -123,6 +124,12 @@ namespace MOD_nE7UL2.Mod
                             if (!MapBuildPropertyEvent.IsSchoolMember(ui.UI.school, g.world.playerUnit))
                             {
                                 ui.AddButton(ui.LastCol - 5, ui.FirstRow + 3, null, LocalTextHelper.LSF("ui_tax", MapBuildPropertyEvent.GetTax(ui.UI.school, g.world.playerUnit))).Size(300, 80).Enable = false;
+                            }
+                            // the policies of the sect (TownPoliticsEvent): to read, or to propose as its master / an elder
+                            if (TownPoliticsEvent.Enabled)
+                            {
+                                ui.AddButton(ui.LastCol - 5, ui.FirstRow + 5, () => TownPoliticsEvent.OpenPolicies(ui.UI.school), GameTool.LS("politics_policies_button")).Size(300, 36);
+                                ui.AddButton(ui.LastCol - 5, ui.FirstRow + 7, () => TownPoliticsEvent.OpenVassals(ui.UI.school), GameTool.LS("politics_vassals_button")).Size(300, 36);
                             }
                         }
                     }

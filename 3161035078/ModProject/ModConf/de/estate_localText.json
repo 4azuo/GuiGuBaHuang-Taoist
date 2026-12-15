@@ -1313,5 +1313,95 @@
 		"id": "-1000021150",
 		"key": "log_clanarts_set",
 		"en|ch|tc|kr": "Clan-Künste: {0} gesetzt ({1})."
+	},
+	{
+		"id": "-1000021151",
+		"key": "estate_town_cap",
+		"en|ch|tc|kr": "Das Höchste, was die Stadt jetzt erlaubt ({0}): erst zur {1} ausbauen."
+	},
+	{
+		"id": "-1000021152",
+		"key": "estate_palace_noroom",
+		"en|ch|tc|kr": "Kein Platz für {0}: Er braucht {1} x {2} Parzellen, doch um den Palast liegen Straßen, Wasser oder Häuser von Kultivierenden."
+	},
+	{
+		"id": "-1000021153",
+		"key": "estate_palace_land",
+		"en|ch|tc|kr": "Grundstück: {0} x {1} Parzellen ({2} weitere um den Palast, davon {3} aufgekaufte Häuser von Sterblichen)."
+	},
+	{
+		"id": "-1000021154",
+		"key": "estate_move_house",
+		"en|ch|tc|kr": "Haus verlegen"
+	},
+	{
+		"id": "-1000021155",
+		"key": "estate_move_palace",
+		"en|ch|tc|kr": "Palast verlegen"
+	},
+	{
+		"id": "-1000021156",
+		"key": "estate_move_hint",
+		"en|ch|tc|kr": "Verlegung: {0} ({1} x {2} Parzellen): Klicke auf eine freie Parzelle oder ein Sterblichenhaus am neuen Ort."
+	},
+	{
+		"id": "-1000021157",
+		"key": "estate_move_cancel",
+		"en|ch|tc|kr": "Verlegung abbrechen"
+	},
+	{
+		"id": "-1000021158",
+		"key": "estate_move_noroom",
+		"en|ch|tc|kr": "Hier ist kein Platz für {0}: Rund um diese Parzelle braucht es {1} x {2} Parzellen freies Land oder Sterblichenhäuser."
+	},
+	{
+		"id": "-1000021159",
+		"key": "estate_move_confirm",
+		"en|ch|tc|kr": "{0} in das Viertel {1} verlegen ({2} x {3} Parzellen)?\nNeues Land: {4:#,##0} ({5} Parzellen, {6} Sterblichenhäuser aufgekauft)\nAltes Land verkauft, wieder frei: -{7:#,##0}\nUmzug und Neubau: {8:#,##0}"
+	},
+	{
+		"id": "-1000021160",
+		"key": "estate_move_budget",
+		"en|ch|tc|kr": "Aus dem Stadthaushalt bezahlt: {0:#,##0} (Haushalt {1:#,##0})."
+	},
+	{
+		"id": "-1000021161",
+		"key": "estate_move_notes",
+		"en|ch|tc|kr": "Preis: {0:#,##0} Geistersteine, {1} Geistbanknoten."
+	},
+	{
+		"id": "-1000021162",
+		"key": "estate_move_done",
+		"en|ch|tc|kr": "{0} steht auf dem neuen Land; das alte Land ist wieder frei."
+	},
+	{
+		"id": "-1000021163",
+		"key": "estate_move_advice",
+		"en|ch|tc|kr": "Verlege den Palast auf Land mit mehr Platz, um ihn auszubauen."
+	},
+	{
+		"id": "-1000021164",
+		"key": "estate_palace_expand",
+		"en|ch|tc|kr": "Ausbau zu {0} ({1:#,##0})"
+	},
+	{
+		"id": "-1000021165",
+		"key": "estate_row_palace_land",
+		"en|ch|tc|kr": "Grundstück"
+	},
+	{
+		"id": "-1000021166",
+		"key": "estate_val_palace_land",
+		"en|ch|tc|kr": "{0} x {1} Parzellen"
+	},
+	{
+		"id": "-1000021167",
+		"key": "estate_row_budget",
+		"en|ch|tc|kr": "Stadthaushalt"
+	},
+	{
+		"id": "-1000021168",
+		"key": "log_estate_move",
+		"en|ch|tc|kr": "{0}: {1} wurde auf neues Land verlegt ({2:#,##0} Geistersteine)."
 	}
 ]

@@ -327,10 +327,11 @@ namespace UnitTests.Taoist
         [TestMethod, Description("EstateEvent: base population, budget / tax effects, population move, mortal tax, plots, prices, house tax")]
         public void Estate_Formulas()
         {
-            Check.Eq(10000L, EstateEvent.BasePopulation(false, 1), "town of area 1");
-            Check.Eq(30000L, EstateEvent.BasePopulation(false, 20), "town: at most 30,000");
-            Check.Eq(40000L, EstateEvent.BasePopulation(true, 1), "city of area 1");
-            Check.Eq(100000L, EstateEvent.BasePopulation(true, 20), "city: at most 100,000");
+            Check.Eq(3000L, EstateEvent.BasePopulation(1, 1), "a town of level 1 in area 1");
+            Check.Eq(7000L, EstateEvent.BasePopulation(3, 1), "level 3");
+            Check.Eq(23000L * 3 / 2, EstateEvent.BasePopulation(6, 6), "level 6 in area 6: +50 %");
+            Check.Eq(46000L, EstateEvent.BasePopulation(6, 20), "at most x2");
+            for (var l = 2; l <= 6; l++) Check.True(EstateEvent.BasePopulation(l, 4) > EstateEvent.BasePopulation(l - 1, 4), $"more people at level {l}", null);
             Check.Eq(5000L, EstateEvent.BudgetBonus(10000, 10, 10000), "budget 10,000 / base tax 10 x 5");
             Check.Eq(10000L, EstateEvent.BudgetBonus(10000000, 10, 10000), "budget bonus at most the base");
             // the coma after a defeat (BattleRewardEventV2, 6.6.0): 2 + grade months, never to the end of the lifespan
@@ -406,10 +407,12 @@ namespace UnitTests.Taoist
             var file = EstateConfig.Parse(File.ReadAllText(path));
             Check.True(Newtonsoft.Json.JsonConvert.SerializeObject(file) == Newtonsoft.Json.JsonConvert.SerializeObject(EstateConfig.Parse(null)),
                 "the file holds the defaults of the code (change both)", null);
-            var broken = EstateConfig.Parse("{ \"Houses\": [ { \"Sprite\": \"X/Y\", \"Width\": 9 } ], \"Map\": { \"TownSize\": [ 3 ] }, \"Districts\": { \"M\": { \"Price\": 3 } } }");
+            var broken = EstateConfig.Parse("{ \"Houses\": [ { \"Sprite\": \"X/Y\", \"Width\": 9 } ], \"Map\": { \"LevelSizes\": [ [ 3 ], [ 50, 40 ], [ 20, 12 ] ] }, \"Districts\": { \"M\": { \"Price\": 3 } } }");
             Check.Eq(EstateEvent.MAX_LEVEL, broken.Houses.Count, "missing house levels: the defaults");
             Check.Eq(4, broken.Houses[0].Width, "a house at most 4 plots wide");
-            Check.Eq(24, broken.Map.TownSize[0], "a wrong size: the default");
+            Check.Eq(26, broken.Map.LevelSizes[0][0], "a wrong size: the default");
+            Check.Eq(6, broken.Map.LevelSizes.Count, "a size a town level");
+            Check.Eq(50, broken.Map.LevelSizes[2][0], "never smaller than the level below");
             Check.Eq(5, broken.Districts.Count, "missing districts: the defaults");
             Check.True(broken.Districts["M"].Sprites.Count > 0, "a district without pictures gets some", null);
             Check.True(EstateConfig.ParseColor("#FF000080")[3] > 0.49f && EstateConfig.ParseColor("zz") == null, "colors", null);
@@ -698,24 +701,34 @@ namespace UnitTests.Taoist
             {
                 var dump = new StringBuilder();
                 for (var seed = 0; seed < 10; seed++)
-                    foreach (var city in new[] { false, true })
-                        dump.AppendLine($"{(city ? "city" : "town")} {seed}").AppendLine(string.Join("\n", EstateEvent.GenerateMap(city, seed, out var st))).AppendLine(st.ToString()).AppendLine();
+                    for (var level = 1; level <= 6; level++)
+                        dump.AppendLine($"level {level} {seed}").AppendLine(string.Join("\n", EstateEvent.GenerateMap(level, seed + level * 1000, out var st))).AppendLine(st.ToString()).AppendLine();
                 File.WriteAllText(path, dump.ToString());
             }
-            for (var seed = 0; seed < 60; seed++)
-                foreach (var city in new[] { false, true })
+            var lastPlots = 0;
+            var lastWild = 1.0;
+            for (var level = 1; level <= 6; level++)
+            {
+                var least = int.MaxValue;
+                var wildCells = 0.0;
+                for (var seed = 0; seed < 30; seed++)
                 {
-                    var name = $"{(city ? "city" : "town")} {seed}";
-                    var map = EstateEvent.GenerateMap(city, seed, out var style);
+                    var name = $"level {level} {seed}";
+                    var city = EstateEvent.MapSize(level).w >= 30;
+                    var map = EstateEvent.GenerateMap(level, seed + level * 1000, out var style);
                     styles.Add(style);
-                    Check.True(string.Join("\n", map) == string.Join("\n", EstateEvent.GenerateMap(city, seed, out _)), $"{name}: the same map for the same seed", null);
-                    var (w, h) = EstateEvent.MapSize(city);
+                    Check.True(string.Join("\n", map) == string.Join("\n", EstateEvent.GenerateMap(level, seed + level * 1000, out _)), $"{name}: the same map for the same seed", null);
+                    var (w, h) = EstateEvent.MapSize(level);
                     Check.True(map.Length == h && map.All(r => r.Length == w), $"{name}: {w} x {h}", null);
                     Check.Eq(EstateEvent.PalaceSize(city).w * EstateEvent.PalaceSize(city).h, map.Sum(r => r.Count(c => c == EstateEvent.PALACE)), $"{name}: the palace");
                     var missing = new string("MNRCO".Where(c => !map.Any(r => r.Contains(c))).ToArray());
                     Check.True(missing.Length == 0, $"{name}: every district", missing);
                     var plots = EstateEvent.PlotCount(map);
-                    Check.True(plots >= (city ? 220 : 140), $"{name}: plots", plots);
+                    least = Math.Min(least, plots);
+                    Check.True(plots >= w * h * (1 - EstateEvent.NatureOf(level)) * 0.4, $"{name}: plots (the wilds: fewer)", plots);
+                    var natureShare = map.Sum(r => r.Count(ch => ch == EstateEvent.WOODS || ch == EstateEvent.WATER || ch == EstateEvent.BRIDGE)) / (double)(w * h);
+                    Check.True(natureShare >= EstateEvent.NatureOf(level) - 0.01 && natureShare <= EstateEvent.NatureOf(level) + 0.12, $"{name}: woods and water {natureShare:P0} (wanted {EstateEvent.NatureOf(level):P0})", natureShare);
+                    wildCells += map.Sum(r => r.Count(ch => ch == EstateEvent.WOODS || ch == EstateEvent.WATER)) / (double)(w * h);
                     // every plot near a road (breadth search over the plots from the roads)
                     Check.True(FarPlots(map) == 0, $"{name}: every plot at most {EstateEvent.RoadReach} cells from a road", FarPlots(map));
                     // the roads are one network
@@ -723,11 +736,21 @@ namespace UnitTests.Taoist
                     // no little square of main road (bends at crossings; over a river a bridge may need one)
                     var squares = Enumerable.Range(0, map.Length - 1).Sum(y => Enumerable.Range(0, map[0].Length - 1).Count(x => new[] { map[y][x], map[y][x + 1], map[y + 1][x], map[y + 1][x + 1] }.All(c => c == EstateEvent.MAIN_ROAD)));
                     Check.True(squares == 0, $"{name}: no 2 x 2 square of main road", squares == 0 ? (object)0 : "\n" + string.Join("\n", map));
-                    Check.True(EstateEvent.Blocks(map).Count(b => b.Count >= EstateEvent.LabelBlock) >= 5, $"{name}: named blocks", EstateEvent.Blocks(map).Count(b => b.Count >= EstateEvent.LabelBlock));
+                    // big blocks for more names (a wild village of levels 1-2: small blocks among the woods, every district still
+                    // named once on its biggest block, EstateEvent.Map.cs)
+                    if (level >= 3)
+                        Check.True(EstateEvent.Blocks(map).Count(b => b.Count >= EstateEvent.LabelBlock) >= (level <= 4 ? 3 : 5), $"{name}: named blocks", EstateEvent.Blocks(map).Count(b => b.Count >= EstateEvent.LabelBlock));
                 }
+                Check.True(least > lastPlots, $"level {level}: more plots than the level below (at least {least})", least);
+                // 6.6.4: a young town is wild, a big one tamed (woods and water: a smaller share of the map a level)
+                wildCells /= 30;
+                Check.True(wildCells < lastWild, $"level {level}: less wild than the level below ({wildCells:P0})", wildCells);
+                lastWild = wildCells;
+                lastPlots = least;
+            }
             Check.True(styles.Select(x => EstateEvent.TerrainOf(x)).Distinct().Count() == EstateEvent.TERRAIN_COUNT, "every landscape is made", string.Join(",", styles.Select(x => EstateEvent.TerrainOf(x)).Distinct()));
             Check.Eq(EstateEvent.ROAD_COUNT, styles.Select(x => EstateEvent.RoadsOf(x)).Distinct().Count(), "every road layout is made");
-            Check.True(styles.Count >= 18, "most of the 24 terrain x road styles in 120 maps", styles.Count);
+            Check.True(styles.Count >= 18, "most of the 32 terrain x road styles in 180 maps", styles.Count);
         }
 
         [TestMethod]
@@ -757,31 +780,39 @@ namespace UnitTests.Taoist
             // a house moved to a new map keeps its level when it has room
             var old = EstateEvent.MakeEstate(map, 0, 1, null);
             var h = old.Plots[0]; h.OwnerId = "me"; h.Level = 5; h.Rooms[1] = 2;
-            var moved = EstateEvent.MakeEstate(EstateEvent.GenerateMap(false, 7, out var style), style, 7, old);
+            var moved = EstateEvent.MakeEstate(EstateEvent.GenerateMap(1, 7, out var style), style, 7, old);
             var main = moved.Plots.Single(x => x.OwnerId == "me" && x.Level > 0);
             Check.Eq(5, main.Level, "moved with its level");
             Check.Eq(4, EstateEvent.PartsOf(moved, main).Count, "and its 4 plots");
             Check.Eq(2, main.Rooms[1], "and its rooms");
         }
 
-        [TestMethod, Description("EstateEvent.ExpandMap / ExpandEstate: a town grown into a city keeps its map and its plots")]
+        [TestMethod, Description("EstateEvent.ExpandMap / ExpandEstate: a town risen a level keeps its map and its plots")]
         public void Estate_TownToCity()
         {
             for (var seed = 0; seed < 20; seed++)
             {
-                var town = EstateEvent.GenerateMap(false, seed, out var style);
+                var from = 1 + seed % 5;
+                var to = from + 1 + seed % (6 - from);
+                var town = EstateEvent.GenerateMap(from, seed, out var style);
                 var e = EstateEvent.MakeEstate(town, style, seed, null);
                 var house = e.Plots.First(x => EstateEvent.MaxLevelAt(e, x) >= 5);
                 house.OwnerId = "me"; house.Level = 5; house.Rooms[1] = 3;
                 foreach (var a in EstateEvent.Expansion(e, house, 5, _ => 0)) EstateEvent.Take(a, house);
                 var mortal = e.Plots.First(x => x.OwnerId == null); mortal.Level = 2;
-                var city = EstateEvent.ExpandMap(town, true, seed, out var ox, out var oy);
-                var (w, h) = EstateEvent.MapSize(true);
-                Check.True(city.Length == h && city.All(r => r.Length == w), $"seed {seed}: city size", null);
+                var city = EstateEvent.ExpandMap(town, to, seed, out var ox, out var oy);
+                var (w, h) = EstateEvent.MapSize(to);
+                Check.True(city.Length == h && city.All(r => r.Length == w), $"seed {seed}: level {from} -> {to}: {w} x {h}", null);
                 // the town unchanged in the middle, its woods cleared (the city grows over them)
                 var same = Enumerable.Range(0, town.Length).All(y => Enumerable.Range(0, town[0].Length).All(x => town[y][x] == EstateEvent.WOODS || city[y + oy][x + ox] == town[y][x]));
                 Check.True(same, $"seed {seed}: the town map unchanged in the middle", null);
-                Check.True(Enumerable.Range(0, town.Length).All(y => Enumerable.Range(0, town[0].Length).All(x => town[y][x] != EstateEvent.WOODS || city[y + oy][x + ox] != EstateEvent.WOODS || HasWaterNear(town, x, y))), $"seed {seed}: the old woods cleared", null);
+                // the woods outside the town move out to the new edge (the old ones cleared for the streets)
+                if (town[0].Contains(EstateEvent.WOODS) || town[town.Length - 1].Contains(EstateEvent.WOODS) || town.Any(r => r[0] == EstateEvent.WOODS || r[r.Length - 1] == EstateEvent.WOODS))
+                {
+                    var edge = Enumerable.Range(0, city.Length).Sum(y => Enumerable.Range(0, city[0].Length).Count(x => city[y][x] == EstateEvent.WOODS
+                        && (y < 3 || x < 3 || y >= city.Length - 3 || x >= city[0].Length - 3)));
+                    Check.True(edge > 0, $"seed {seed}: woods at the new edge", edge);
+                }
                 Check.True(FarPlots(city) == 0, $"seed {seed}: every new plot near a road", FarPlots(city));
                 Check.True(RoadParts(city) == 1, $"seed {seed}: one road network", RoadParts(city));
                 var c = EstateEvent.ExpandEstate(e, city, style, seed, ox, oy);
@@ -789,7 +820,7 @@ namespace UnitTests.Taoist
                 Check.True(moved.X == house.X + ox && moved.Y == house.Y + oy && moved.Level == 5 && moved.Rooms[1] == 3, $"seed {seed}: the house kept (moved by {ox},{oy})", null);
                 Check.Eq(4, EstateEvent.PartsOf(c, moved).Count, $"seed {seed}: its 4 plots kept");
                 Check.Eq(2, c.Plots.Single(x => x.X == mortal.X + ox && x.Y == mortal.Y + oy).Level, $"seed {seed}: the mortals' house kept");
-                Check.True(c.Plots.Count > e.Plots.Count + 80, $"seed {seed}: more plots", c.Plots.Count);
+                Check.True(c.Plots.Count > e.Plots.Count, $"seed {seed}: more plots ({e.Plots.Count} ->)", c.Plots.Count);
             }
         }
 

@@ -39,7 +39,11 @@ jobs:
           NEXUS_TAOIST_URL: ${{ vars.NEXUS_TAOIST_URL }}
           # every repository variable: NEXUS_<NAME>_ML_<ver>_FILE_ID (Nexus link of the -ml- zips in the release notes)
           VARS_JSON: ${{ toJSON(vars) }}
-        run: ./GuiGuBaHuang-ModLib/scripts/release/package-release.ps1 -Tag "${{ github.ref_name }}" -RepoRoot . -PrepareResources -OutDir dist -GitHubOutput
+          # signed (GuiGuBaHuang-ModLib/docs/guide/10-Signing.md) when the secrets are set (task Release: Set Signing
+          # Secrets); without them the release is made unsigned (a warning)
+          MOD_SIGNING_KEY: ${{ secrets.MOD_SIGNING_KEY }}
+          MOD_SIGNING_KEY_ID: ${{ secrets.MOD_SIGNING_KEY_ID }}
+        run: ./GuiGuBaHuang-ModLib/scripts/release/package-release.ps1 -Tag "${{ github.ref_name }}" -RepoRoot . -PrepareResources -Sign -OutDir dist -GitHubOutput
 
       - name: GitHub Release
         env:
@@ -47,10 +51,12 @@ jobs:
           TAG: ${{ github.ref_name }}
           TITLE: ${{ steps.pkg.outputs.title }}
         run: |
+          files=(dist/*.zip)
+          if [ -f dist/ModSignatures.json ]; then files+=(dist/ModSignatures.json); fi
           if gh release view "$TAG" > /dev/null 2>&1; then
-            gh release upload "$TAG" dist/*.zip --clobber
+            gh release upload "$TAG" "${files[@]}" --clobber
           else
-            gh release create "$TAG" dist/*.zip --verify-tag --title "$TITLE" --notes-file dist/release-notes.md
+            gh release create "$TAG" "${files[@]}" --verify-tag --title "$TITLE" --notes-file dist/release-notes.md
           fi
 
       - name: Nexus Mods - Taoist

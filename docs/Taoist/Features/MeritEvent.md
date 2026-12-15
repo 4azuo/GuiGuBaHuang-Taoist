@@ -98,7 +98,7 @@ Taoist log: `log_merit_gain`, `log_merit_loss` (with the deed), `log_merit_level
 master as the opponent; the player can die):
 
 - **Defenders**: the town master, the cultivators of the town (6 cells) who are not evil, not the player's family or
-  hired, of grade at least the player's - 1 (`Defends`, the strongest 8), and the town guards (2 + 2 a palace level,
+  hired, of grade at least the player's - 1 (`Defends`, the strongest 8), and the town guards (2 + 2 a palace level, x1.5 armed by TownPoliticsEvent,
   monsters of the area). The others **flee** (righteous ones hate the player more after a massacre, evil ones like it).
   No town guardian or sect member joins it at random ([BattleEvent](BattleEvent.md), `IsMassacreBattle`).
 - **Won** (the player stands, the town master fell; no master: every defender fell): the town master and the fallen

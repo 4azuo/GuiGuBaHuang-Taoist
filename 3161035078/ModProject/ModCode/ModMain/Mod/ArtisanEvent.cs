@@ -259,7 +259,8 @@ namespace MOD_nE7UL2.Mod
             var d = Get(w, c, true);
             var lvl = Math.Max(1, conf.level);
             var grade = Math.Max(1, w.GetGradeLvl());
-            var exp = CraftExp(lvl, count);
+            // +10 % in a town of craft patronage (TownPoliticsEvent)
+            var exp = (long)Math.Round(CraftExp(lvl, count) * TownPoliticsEvent.CraftExpRate(w));
             if (!d.CraftedIds.Contains(propsId))
             {
                 d.CraftedIds.Add(propsId);

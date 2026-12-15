@@ -3,7 +3,7 @@
 [![Steam Workshop](https://img.shields.io/badge/Steam%20Workshop-Taoist-1b2838?logo=steam)](https://steamcommunity.com/sharedfiles/filedetails/?id=3161035078)
 [![Nexus Mods](https://img.shields.io/badge/Nexus%20Mods-Taoist-d98f40)](https://www.nexusmods.com/taleofimmortal/mods/60)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-support-ff5e5b?logo=ko-fi)](https://ko-fi.com/fouru)
-[![Patreon](https://img.shields.io/badge/Patreon-support-f96854?logo=patreon)](https://www.patreon.com/cw/Fouru)
+[![Patreon](https://img.shields.io/badge/Patreon-support-f96854?logo=patreon)](https://www.patreon.com/Fouru)
 
 A living world, a harsh economy, towns you can rule, families, lifelong storylines, tougher battles, new paths of
 cultivation, houses of your own and cultivator clans with their elders.
@@ -12,7 +12,7 @@ Most features can be tuned or turned off in **S&M Configs** (title screen). The 
 S&M score and the better your rewards. If it gets too hard, combine it with other mods.
 
 ※ Give it a like to let me know it is useful, thanks! The mod is free and stays free; if you enjoy it, you can buy me a
-coffee on [Ko-fi](https://ko-fi.com/fouru) or support me on [Patreon](https://www.patreon.com/cw/Fouru).
+coffee on [Ko-fi](https://ko-fi.com/fouru) or support me on [Patreon](https://www.patreon.com/Fouru).
 
 ## Install
 
@@ -99,7 +99,7 @@ Japanese, Vietnamese, Thai, Russian, German, French, Spanish and Latin, plus a c
 
 ## Error reports
 
-ModLib can send the errors of the mod to its author (BugSplat) **only if you allow it** on the title screen (change it
+ModLib can send the errors of the mod to its author (fpage.site, the author's website) **only if you allow it** on the title screen (change it
 later on the title screen: ModCreator → Error reports). Sent: the error and its stack trace, the last lines of the mod log (your user
 folder, Windows account and player id removed), versions, loaded mod ids, language, an anonymous id. Never your saves
 or your Steam account.
@@ -110,10 +110,16 @@ Bugs and feedback: on the [Discord server](https://discord.gg/42Qw4jH8Ru).
 
 ## Make your own mod
 
-Taoist is built on [Fouru's ModLib](https://github.com/4azuo/GuiGuBaHuang-ModLib) (open source, MIT): how to create a
+Taoist is built on [Fouru's ModLib](https://github.com/4azuo/GuiGuBaHuang-ModLib) (source available, Fouru Mod License): how to create a
 mod with it is in the [ModLib README](https://github.com/4azuo/GuiGuBaHuang-ModLib#readme). This repository is the
 complete example: the ModLib mod project (`GuiGuBaHuang-ModLib/3385996759/`), the Taoist mod (`3161035078/`), the build / deploy / test
 scripts and the guide in [docs/](docs/README.md).
+
+## License
+
+Fouru Mod License 1.0, see [LICENSE](LICENSE): study the code and reuse it in a mod of your own (with credit); no
+re-release of Taoist as it is or with small changes, no malware or scam (versions released before it stay MIT).
+The same license covers every mod of Fouru (ModLib, Dao of Creation, Myriad Races); the third-party libraries keep their own licenses.
 
 ## Development
 

@@ -170,8 +170,7 @@ namespace MOD_nE7UL2.Mod
                     FormatButton1(uiTrainer.AddButton(col, row += 2, AddReputation, GameTool.LS("trainer042")));
                     FormatButton1(uiTrainer.AddButton(col, row += 2, ReduceReputation, GameTool.LS("trainer043")));
                     FormatButton1(uiTrainer.AddButton(col, row += 2, BecomeTownMaster, GameTool.LS("trainer047")));
-                    // the divine artifacts: checkboxes on page 4 (any of the three, as a new character)
-                    FormatButton1(uiTrainer.AddButton(col, row += 2, () => uiTrainer.Pages[3].Active(), GameTool.LS("trainer_anima_btn")));
+                    // (the divine artifacts: checkboxes on page 4, reached by the page buttons)
 
                     col = 14; row = 2;
                     FormatButton1((UIItemButton)uiTrainer.AddButton(col, row, GameHelper.ChangeGameSpeed, "{0}").SetWork(new UIItemWork

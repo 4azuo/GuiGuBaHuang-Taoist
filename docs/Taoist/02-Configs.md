@@ -20,7 +20,7 @@ One file per feature in `ModProject/ModConf/`, read once in `ModMain.OnLoadClass
 | `battle_configs.json` | `BattleConfig` | BattleEvent, HirePeopleEvent | join range and rates, intimacy thresholds, betray rate, righteousness difference |
 | `market_item_configs.json` | `MarketItemConfig` | RealMarketEvent3 | join/deal/cancel rates, hidden/stalked rates, range |
 | `map_build_battle_configs.json` | `MapBuildBattleConfig` | MapBuildBattleEvent | `EscapeChance` |
-| `pursuit_configs.json` | `PursuitConfig` | Helper/Pursuit (ClanElderEvent, WantedEvent), WantedEvent, BattleEvent.TownLaw, QiCulEvent.Transfer | `Trail` (trackers, attack rates in / out of a town, spotted, daring), `Wanted` (bounties: rates, deposit and fee, ranges, deaths), `TownLaw` (the town stepping into the player's fights), `Qi` (outcomes of a transfer) |
+| `pursuit_configs.json` | `PursuitConfig` | Helper/Pursuit (ClanElderEvent, WantedEvent), WantedEvent, BattleEvent.TownLaw, QiCulEvent.Transfer | `Trail` (trackers, attack rates in / out of a town, spotted, daring), `Wanted` (bounties: rates, deposit and fee, ranges, deaths, the public notices `PublicPostRate` / `PublicBoardMin` / `PublicRange`), `TownLaw` (the town stepping into the player's fights), `Qi` (outcomes of a transfer) |
 | `inflationary_configs.json` | `InflationaryConfig` | InflationaryEvent | `InflationaryRate` |
 | `bank_account_configs.json` | `BankAccountConfig` | BankAccountEvent | `OpenFee` per area (an area left out: its default) |
 | `custom_refine_configs.json` | `CustomRefineConfig` | CustomRefine | `LevelRates` (adjustment quality chances) |
@@ -41,7 +41,7 @@ One file per feature in `ModProject/ModConf/`, read once in `ModMain.OnLoadClass
 
 | File | Read by | Settings |
 |---|---|---|
-| `crash_reports.json` | `CrashReportHelper` | error reports of Taoist: `Database` (BugSplat), `ModName`, `LogLines` |
+| `crash_reports.json` | `CrashReportHelper` | error reports of Taoist: `Endpoint` (`https://fpage.site/api/public/crash`; BugSplat `Database` until 6.6.3), `ModName`, `LogLines` |
 | `taoist_1_wallpaper.json`, `taoist_2_wallpaper.json` | `WallpaperHelper` (one file per wallpaper, `*_wallpaper.json`) | `image` (`ModImg/taoist_1_wallpaper.png`, `taoist_2_wallpaper.png`, 2560x1440), `order` (1, 2), `hideGameTitle` (true), `startupRate` (0.25 each: half of the starts on one of them), `startupWhenChosen` (false) |
 
 The wallpapers are listed in the game's Change Theme window and shown on the title screen; format and behavior:
@@ -94,7 +94,8 @@ One `<feature>_localText.json` per feature, key prefix = feature, one block of i
 | Taoist | `qicul_localText.json` | `qi_`, `log_qi_` (Qi transfer outcomes, 6.5.0; the older rows keep their positive ids) | `-1000020000`… |
 | Taoist | `hunter_localText.json` | `hunter_`, `log_hunter_`, `sense_mark…` / `sense_presence…` (bounty hunters: fame, troubles, the scan marks), `wanted_ambush_o3` / `_marked`; the hunter destinies `hunter_destiny1..4` (`hunter_roleCreateFeature.json` 420311001..420311004, `hunter_roleEffect.json` 420311011..420311044); the battle effects `effect_name/desc903151130..133` (`hunt_battleEffect.json`) | `-1000023000`… |
 | Taoist | `story_localText.json` | `story_` of the lines HA-HH (the bounty hunter's life, `scripts/content/storylines-hunters.py`) | `-1000024000`… |
+| Taoist | `politics_localText.json` | `politics_`, `log_politics_` (town politics: the seat, the Guardian hall, the heir, the master's plots, deposing); `siege_`, `log_siege_` (the sieges of MapBuildBattleEvent); the poison destiny `politics_poison_destiny` (`politics_roleCreateFeature.json` 420313001, `politics_roleEffect.json` 420313011..420313013) | `-1000025000`… |
 | Taoist | older files (`other_`, `team_`, `townmaster_`…) | their prefix | positive ids of the game's style |
 
-A new feature with many texts gets a new file and the next free block (`-1000025000`…); the ids of a block go down
+A new feature with many texts gets a new file and the next free block (`-1000026000`…); the ids of a block go down
 (-1000008000, -1000008001…).

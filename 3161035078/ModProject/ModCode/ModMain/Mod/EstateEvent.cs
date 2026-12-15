@@ -1,4 +1,5 @@
 ﻿using MOD_nE7UL2.Const;
+using MOD_nE7UL2.Helper;
 using ModLib.Attributes;
 using ModLib.Enum;
 using ModLib.Helper;
@@ -101,12 +102,14 @@ namespace MOD_nE7UL2.Mod
 
         // ------------------------------------------------------------------ formulas (pure, unit tests)
 
-        /// <summary>Base population: town 10,000 + 2,000 per area above 1 (max 30,000), city 40,000 + 6,000 (max 100,000) (config).</summary>
-        public static long BasePopulation(bool city, int area)
+        /// <summary>Base population by the town level (6.6.4, about 32 a plot of the level's map): 3,000, 4,500, 7,000, 10,500,
+        /// 15,500, 23,000, + 10 % per area
+        /// above 1 (at most x2) (config Population.LevelBase, PerArea, AreaMax).</summary>
+        public static long BasePopulation(int level, int area)
         {
-            var a = Math.Max(0, area - 1);
             var p = Conf.Population;
-            return city ? Math.Min(p.CityMax, p.CityBase + p.CityPerArea * a) : Math.Min(p.TownMax, p.TownBase + p.TownPerArea * a);
+            var b = p.LevelBase[Math.Max(1, Math.Min(p.LevelBase.Count, level)) - 1];
+            return (long)Math.Round(b * Math.Min(p.AreaMax, 1 + p.PerArea * Math.Max(0, area - 1)));
         }
 
         /// <summary>Residents attracted by the budget: budget / base tax x 5, at most the base population.</summary>
@@ -211,6 +214,8 @@ namespace MOD_nE7UL2.Mod
             public string[] Map { get; set; }
             public int Style { get; set; }
             public int MapVersion { get; set; }
+            /// <summary>The palace on the land of its level (EstateEvent.Palace.cs, PALACE_FIT; 0: a map of before 6.6.4).</summary>
+            public int PalaceFit { get; set; }
         }
 
         /// <summary>The plots of a house: its own plot and the plots it took.</summary>
@@ -322,7 +327,7 @@ namespace MOD_nE7UL2.Mod
             }
         }
 
-        public static long BasePopulation(MapBuildTown town) => BasePopulation(town.IsCity(), town.gridData.areaBaseID);
+        public static long BasePopulation(MapBuildTown town) => BasePopulation(MapLevel(town), town.gridData.areaBaseID);
 
         public static float TaxRateOf(MapBuildTown town) =>
             MapBuildPropertyEvent.Instance.TaxRate.TryGetValue(town.buildData.id, out var r) ? r : 1f;
@@ -334,13 +339,16 @@ namespace MOD_nE7UL2.Mod
             var target = TargetPopulation(basePop, BudgetBonus(MapBuildPropertyEvent.GetBuildProperty(town), PlainBaseTax(town), basePop), TaxRateOf(town), houses, e.PalaceLevel, TownBuildings(town))
                 + (long)GrownLevels(e) * Conf.Growth.PerMortalLevel;
             // merit (MeritEvent): a ruin stays small; the town of a merit cultivator's house grows more
+            // the policies of the town (TownPoliticsEvent: open gates, conscription, taxes)
             return (long)Math.Round(target * (double)MeritEvent.PopulationRate(town)
-                * MeritEvent.TownPopRate(MeritEvent.Level(g.world.playerUnit), HasHouse(town, g.world.playerUnit)));
+                * MeritEvent.TownPopRate(MeritEvent.Level(g.world.playerUnit), HasHouse(town, g.world.playerUnit))
+                * TownPoliticsEvent.PopulationRate(town));
         }
 
-        /// <summary>True when an estate has a map of this generator and of the size of the town.</summary>
-        public static bool IsCurrent(TownEstate e, bool city) =>
-            e != null && e.MapVersion == MAP_VERSION && e.Map != null && e.Map.Length == MapSize(city).h && e.Plots.Count == PlotCount(e.Map);
+        /// <summary>True when an estate has a map of this generator, at least of the size of the town level (a town fallen
+        /// a level keeps its bigger map).</summary>
+        public static bool IsCurrent(TownEstate e, int level) =>
+            e != null && e.MapVersion == MAP_VERSION && e.Map != null && e.Map.Length >= MapSize(level).h && e.Map[0].Length >= MapSize(level).w && e.Plots.Count == PlotCount(e.Map);
 
         /// <summary>
         /// An estate on a map: its plots (prosperity by district and main roads), the houses of an older estate moved to a
@@ -351,6 +359,7 @@ namespace MOD_nE7UL2.Mod
             var e = new TownEstate
             {
                 PalaceLevel = old?.PalaceLevel ?? 1,
+                WallLevel = old?.WallLevel ?? 1,
                 Population = old?.Population ?? 0,
                 LastMortalTax = old?.LastMortalTax ?? 0,
                 Map = map,
@@ -406,20 +415,23 @@ namespace MOD_nE7UL2.Mod
             if (town == null || Instance == null)
                 return null;
             var id = town.buildData.id;
-            var city = town.IsCity();
-            if (Instance.Towns.TryGetValue(id, out var e) && IsCurrent(e, city))
-                return e;
-            var seed = StableSeed(id + "|" + SaveSalt());
-            if (e != null && e.MapVersion == MAP_VERSION && e.Map != null && city && e.Map.Length < MapSize(true).h)
+            var level = MapLevel(town);
+            if (Instance.Towns.TryGetValue(id, out var e) && IsCurrent(e, level))
             {
-                // a town grown into a city: its map in the middle of a bigger one, every plot kept
-                var bigger = ExpandMap(e.Map, true, seed, out var ox, out var oy);
+                FitPalace(e);
+                return e;
+            }
+            var seed = StableSeed(id + "|" + SaveSalt());
+            if (e != null && e.MapVersion == MAP_VERSION && e.Map != null && e.Plots.Count == PlotCount(e.Map))
+            {
+                // a town risen a level (6.6.4): its map in the middle of a bigger one, every plot kept
+                var bigger = ExpandMap(e.Map, level, seed, out var ox, out var oy);
                 e = ExpandEstate(e, bigger, e.Style, seed, ox, oy);
             }
             else
             {
                 // first time, or a map of an older version: a new map, the houses moved
-                var map = GenerateMap(city, seed, out var style);
+                var map = GenerateMap(level, seed, out var style);
                 e = MakeEstate(map, style, seed, e);
             }
             Instance.Towns[id] = e;
@@ -431,6 +443,7 @@ namespace MOD_nE7UL2.Mod
             var want = MortalPlotsTarget(e.Plots.Count, e.Population, BasePopulation(town));
             foreach (var p in e.Plots.Where(x => x.OwnerId == null).OrderByDescending(x => x.Prosperity).Take(want))
                 p.Level = DistrictOf(p.District).MortalLevel;
+            FitPalace(e);
             return e;
         }
 
@@ -474,7 +487,7 @@ namespace MOD_nE7UL2.Mod
             return 1f + Conf.Population.PalaceYearlyBudget * Math.Max(0, (e?.PalaceLevel ?? 1) - 1);
         }
 
-        public static long PalaceCost(MapBuildTown town, TownEstate e) => BasePalaceCost(PlainBaseTax(town), e.PalaceLevel + 1);
+        public static long PalaceCost(MapBuildTown town, TownEstate e) => BuildingArrangeEvent.ApplyCostRate(BasePalaceCost(PlainBaseTax(town), e.PalaceLevel + 1));
         /// <summary>A plot bought for a bigger house: its land, and half the building of the mortals living on it.</summary>
         public static long AcquirePrice(MapBuildTown town, Plot p) =>
             Payable(LandPrice(town, p) + (p.Level > 0 && p.OwnerId == null ? (long)Math.Round(BuildCost(town, p.Level) * Conf.Prices.BuyOutMortals) : 0));
@@ -504,7 +517,7 @@ namespace MOD_nE7UL2.Mod
             return Math.Max(1, price);
         }
 
-        public enum BuildResult { Ok, NotFree, HasHouse, NoMoney, GradeTooLow, MaxLevel, NotOwner, NoSlot, NoRoom, Building }
+        public enum BuildResult { Ok, NotFree, HasHouse, NoMoney, GradeTooLow, MaxLevel, NotOwner, NoSlot, NoRoom, Building, NoResource }
 
         /// <summary>Months of building of a level (config BuildMonths).</summary>
         public static int BuildMonths(int level) => Conf.BuildMonths[Math.Max(0, Math.Min(Conf.BuildMonths.Length - 1, level))];
@@ -582,7 +595,7 @@ namespace MOD_nE7UL2.Mod
         {
             if (p.OwnerId != wunit.GetUnitId())
                 return BuildResult.NotOwner;
-            if (p.Level >= MAX_LEVEL)
+            if (p.Level >= HouseMax(town))
                 return BuildResult.MaxLevel;
             if (IsBuilding(p))
                 return BuildResult.Building;
@@ -609,7 +622,9 @@ namespace MOD_nE7UL2.Mod
 
         /// <summary>City wall, next level: plain base tax x 3,000 x 1.5^(level - 2), from the town budget.</summary>
         public static long BaseWallCost(int plainBaseTax, int nextLevel) => (long)Math.Round(plainBaseTax * Conf.Prices.Wall * Math.Pow(Conf.Prices.WallGrowth, Math.Max(0, nextLevel - 2)));
-        public static long WallCost(MapBuildTown town, TownEstate e) => BaseWallCost(PlainBaseTax(town), e.WallLevel + 1);
+        /// <summary>The cost of the next wall level of a city: the base cost x the policy Fortify (x0.7, TownPoliticsEvent).</summary>
+        public static long WallCost(MapBuildTown town, TownEstate e) =>
+            BuildingArrangeEvent.ApplyCostRate((long)Math.Round(BaseWallCost(PlainBaseTax(town), e.WallLevel + 1) * PoliticsRules.WallCostRate(TownPoliticsEvent.Has(town, "fortify"))));
 
         /// <summary>Defense of a city attacked (MapBuildBattleEvent): x this, +10 % at wall level 1, +5 % a level above (a town has no wall).</summary>
         public static float WallDefenseRate(int wallLevel) =>
@@ -624,18 +639,33 @@ namespace MOD_nE7UL2.Mod
             return WallDefenseRate(Get(town)?.WallLevel ?? 0);
         }
 
-        /// <summary>The master of a city strengthens its wall one level (paid from the town budget).</summary>
+        /// <summary>The highest palace of the town: PALACE_MAX, and by the town level (TownPoliticsEvent: the level + 1).</summary>
+        public static int PalaceMax(MapBuildTown town) =>
+            TownPoliticsEvent.Enabled ? PoliticsRules.PalaceMaxOf(TownPoliticsEvent.LevelOf(town), PALACE_MAX) : PALACE_MAX;
+
+        /// <summary>The highest house of the town (a clan's mansion too): MAX_LEVEL, and by the town level (TownPoliticsEvent: the level + 2).</summary>
+        public static int HouseMax(MapBuildTown town) =>
+            TownPoliticsEvent.Enabled ? PoliticsRules.HouseMaxOf(TownPoliticsEvent.LevelOf(town), MAX_LEVEL) : MAX_LEVEL;
+
+        /// <summary>The highest wall of the city: Map.WallMax, and by the town level (TownPoliticsEvent: the level - 1).</summary>
+        public static int WallMax(MapBuildTown town) =>
+            TownPoliticsEvent.Enabled ? PoliticsRules.WallMaxOf(TownPoliticsEvent.LevelOf(town), Conf.Map.WallMax) : Conf.Map.WallMax;
+
+        /// <summary>The master of a city strengthens its wall one level (paid from the town budget and its Azure Granite, TownPoliticsEvent).</summary>
         public static BuildResult UpgradeWall(MapBuildTown town, WorldUnitBase master)
         {
             var e = Get(town);
             if (!town.IsCity() || !MapBuildPropertyEvent.IsTownMaster(town, master))
                 return BuildResult.NotOwner;
-            if (e.WallLevel >= Conf.Map.WallMax)
+            if (e.WallLevel >= WallMax(town))
                 return BuildResult.MaxLevel;
             var cost = WallCost(town, e);
             if (MapBuildPropertyEvent.GetBuildProperty(town) < cost)
                 return BuildResult.NoMoney;
+            if (!TownPoliticsEvent.HasWallGranite(town, e.WallLevel + 1))
+                return BuildResult.NoResource;
             MapBuildPropertyEvent.AddBuildProperty(town, -cost);
+            TownPoliticsEvent.PayWallGranite(town, e.WallLevel + 1);
             e.WallLevel++;
             if (master.IsPlayer())
                 TaoistLogEvent.Log("log_estate_wall", town.name, e.WallLevel, cost);
@@ -648,12 +678,17 @@ namespace MOD_nE7UL2.Mod
             var e = Get(town);
             if (!MapBuildPropertyEvent.IsTownMaster(town, master))
                 return BuildResult.NotOwner;
-            if (e.PalaceLevel >= PALACE_MAX)
+            if (e.PalaceLevel >= PalaceMax(town))
                 return BuildResult.MaxLevel;
+            // the land of the next level (6.6.4): the plots around it, free or of mortals
+            var land = PalaceGrowth(e, e.PalaceLevel + 1);
+            if (land == null)
+                return BuildResult.NoRoom;
             var cost = PalaceCost(town, e);
             if (MapBuildPropertyEvent.GetBuildProperty(town) < cost)
                 return BuildResult.NoMoney;
             MapBuildPropertyEvent.AddBuildProperty(town, -cost);
+            TakeForPalace(land);
             e.PalaceLevel++;
             if (master.IsPlayer())
                 TaoistLogEvent.Log("log_estate_palace", town.name, PalaceName(e.PalaceLevel), cost);
@@ -709,10 +744,22 @@ namespace MOD_nE7UL2.Mod
 
             // an NPC master expands the palace when the budget is far above its cost
             var master = MapBuildPropertyEvent.GetTownMaster(town);
-            if (master != null && !master.IsPlayer() && e.PalaceLevel < PALACE_MAX && MapBuildPropertyEvent.GetBuildProperty(town) > PalaceCost(town, e) * Conf.Prices.NpcPalaceBudget)
+            if (master != null && !master.IsPlayer() && e.PalaceLevel < PalaceMax(town) &&MapBuildPropertyEvent.GetBuildProperty(town) > PalaceCost(town, e) * Conf.Prices.NpcPalaceBudget)
+            {
+                // no room to grow (6.6.4): the palace moved first to land with room, when the budget also holds the move
+                if (PalaceGrowth(e, e.PalaceLevel + 1) == null)
+                {
+                    var site = BestPalaceSite(town);
+                    var offer = site == null ? null : PalaceMoveOffer(town, site);
+                    if (offer != null && MapBuildPropertyEvent.GetBuildProperty(town) > (PalaceCost(town, e) + offer.Total) * Conf.Prices.NpcPalaceBudget)
+                        MovePalace(town, master, site);
+                }
                 UpgradePalace(town, master);
-            // ... and the wall of a city
-            if (master != null && !master.IsPlayer() && town.IsCity() && e.WallLevel < Conf.Map.WallMax && MapBuildPropertyEvent.GetBuildProperty(town) > WallCost(town, e) * Conf.Prices.NpcPalaceBudget)
+            }
+            // ... and the wall of a city (sooner under the policy Fortify)
+            if (master != null && !master.IsPlayer() && town.IsCity() && e.WallLevel < WallMax(town)
+                && MapBuildPropertyEvent.GetBuildProperty(town) > WallCost(town, e) * PoliticsRules.NpcWallBudget(TownPoliticsEvent.Has(town, "fortify"), Conf.Prices.NpcPalaceBudget)
+                && TownPoliticsEvent.HasWallGranite(town, e.WallLevel + 1))
                 UpgradeWall(town, master);
 
             // houses: taxes and gardens
@@ -925,7 +972,7 @@ namespace MOD_nE7UL2.Mod
                 }
                 return null;
             }
-            if (house.Level >= MAX_LEVEL || wunit.GetGradeLvl() < RequiredGrade(house.Level + 1) || r >= gr.NpcUpgradeChance * months)
+            if (house.Level >= HouseMax(homeTown) || wunit.GetGradeLvl() < RequiredGrade(house.Level + 1) || r >= gr.NpcUpgradeChance * months)
                 return null;
             var (add, _, price) = UpgradeCost(homeTown, house);
             if (add == null || price > budget)

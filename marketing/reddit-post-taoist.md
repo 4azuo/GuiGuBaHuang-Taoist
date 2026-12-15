@@ -48,4 +48,4 @@ Hi everyone! Taoist is a hardcore overhaul for Tale of Immortal that I have been
 - Make your own mod: [Fouru's ModLib on GitHub](https://github.com/4azuo/GuiGuBaHuang-ModLib/) (source, docs, how to create a mod)
 - Community: [Discord server](https://discord.gg/42Qw4jH8Ru) (news, questions, bugs and feedback)
 
-The mod is free and stays free. If you enjoy it, you can support me on [Ko-fi](https://ko-fi.com/fouru) or [Patreon](https://www.patreon.com/cw/Fouru). Feedback is very welcome — and sorry for my English!
+The mod is free and stays free. If you enjoy it, you can support me on [Ko-fi](https://ko-fi.com/fouru) or [Patreon](https://www.patreon.com/Fouru). Feedback is very welcome — and sorry for my English!

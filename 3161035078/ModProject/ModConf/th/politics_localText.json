@@ -1,0 +1,2592 @@
+[
+	{
+		"id": "-1000025005",
+		"key": "politics_ok",
+		"en|ch|tc|kr": "..."
+	},
+	{
+		"id": "-1000025041",
+		"key": "politics_giveup",
+		"en|ch|tc|kr": "ยอมแพ้"
+	},
+	{
+		"id": "-1000025056",
+		"key": "politics_handover_decline",
+		"en|ch|tc|kr": "ยังไม่ใช่ตอนนี้"
+	},
+	{
+		"id": "-1000025072",
+		"key": "politics_ambush_fight",
+		"en|ch|tc|kr": "สู้"
+	},
+	{
+		"id": "-1000025000",
+		"key": "politics_rank_0",
+		"en|ch|tc|kr": "องครักษ์"
+	},
+	{
+		"id": "-1000025001",
+		"key": "politics_rank_1",
+		"en|ch|tc|kr": "องครักษ์อาวุโส"
+	},
+	{
+		"id": "-1000025002",
+		"key": "politics_rank_2",
+		"en|ch|tc|kr": "มือขวา"
+	},
+	{
+		"id": "-1000025003",
+		"key": "politics_rank_3",
+		"en|ch|tc|kr": "ผู้สืบทอด"
+	},
+	{
+		"id": "-1000025004",
+		"key": "politics_none",
+		"en|ch|tc|kr": "ไม่มี"
+	},
+	{
+		"id": "-1000025006",
+		"key": "politics_err_off",
+		"en|ch|tc|kr": "ตอนนี้ไม่สามารถร้องขอต่อสภาเมืองได้"
+	},
+	{
+		"id": "-1000025007",
+		"key": "politics_err_seated",
+		"en|ch|tc|kr": "เจ้ามีที่นั่งในสภาเมืองอยู่แล้ว"
+	},
+	{
+		"id": "-1000025008",
+		"key": "politics_err_no_master",
+		"en|ch|tc|kr": "เมืองนี้ไม่มีเจ้าเมืองที่จะรับฟังเจ้า"
+	},
+	{
+		"id": "-1000025009",
+		"key": "politics_err_asked",
+		"en|ch|tc|kr": "ปีนี้เจ้าร้องขอเมืองนี้ไปแล้ว"
+	},
+	{
+		"id": "-1000025010",
+		"key": "politics_err_full",
+		"en|ch|tc|kr": "สภาเต็มแล้ว ({3} ที่นั่ง)"
+	},
+	{
+		"id": "-1000025011",
+		"key": "politics_err_grade",
+		"en|ch|tc|kr": "ที่นั่งที่นี่ต้องมีขอบเขต {1} ขึ้นไป"
+	},
+	{
+		"id": "-1000025012",
+		"key": "politics_err_karma",
+		"en|ch|tc|kr": "สภาจะไม่รับผู้ที่จมอยู่ในกรรม"
+	},
+	{
+		"id": "-1000025013",
+		"key": "politics_err_reputation",
+		"en|ch|tc|kr": "เจ้าต้องมีชื่อเสียง {2} จึงจะได้รับฟัง"
+	},
+	{
+		"id": "-1000025014",
+		"key": "politics_err_master",
+		"en|ch|tc|kr": "เจ้าเมืองยังไม่ไว้ใจเจ้าพอ (ต้องการความสนิท {0})"
+	},
+	{
+		"id": "-1000025015",
+		"key": "politics_err_hated",
+		"en|ch|tc|kr": "องครักษ์คนหนึ่งของเมืองนี้เป็นศัตรูกับเจ้า (ความสนิท {4} หรือต่ำกว่า)"
+	},
+	{
+		"id": "-1000025016",
+		"key": "politics_err_not_guardian",
+		"en|ch|tc|kr": "มีเพียงองครักษ์ของเมืองนี้ที่รับภารกิจได้"
+	},
+	{
+		"id": "-1000025017",
+		"key": "politics_err_too_many",
+		"en|ch|tc|kr": "เจ้ารับภารกิจได้พร้อมกัน {0} อย่าง"
+	},
+	{
+		"id": "-1000025018",
+		"key": "politics_err_taken",
+		"en|ch|tc|kr": "เจ้ารับภารกิจนี้แล้ว"
+	},
+	{
+		"id": "-1000025019",
+		"key": "politics_seat_button",
+		"en|ch|tc|kr": "ขอที่นั่ง"
+	},
+	{
+		"id": "-1000025020",
+		"key": "politics_seat_confirm",
+		"en|ch|tc|kr": "ขอที่นั่งจากสภา? เจ้าเมืองและองครักษ์จะลงคะแนน (เสียงเจ้าเมืองนับสองเท่า) ขอได้เมืองละครั้งต่อปี"
+	},
+	{
+		"id": "-1000025021",
+		"key": "politics_seat_title",
+		"en|ch|tc|kr": "การลงคะแนน"
+	},
+	{
+		"id": "-1000025022",
+		"key": "politics_seat_ballot",
+		"en|ch|tc|kr": "ที่นั่งสำหรับเจ้าในสภา {0}:"
+	},
+	{
+		"id": "-1000025023",
+		"key": "politics_ballot_master",
+		"en|ch|tc|kr": "{0} (เจ้าเมือง, {1} เสียง): {2}"
+	},
+	{
+		"id": "-1000025024",
+		"key": "politics_ballot_line",
+		"en|ch|tc|kr": "{0} ({1} เสียง): {2}"
+	},
+	{
+		"id": "-1000025025",
+		"key": "politics_ballot_for",
+		"en|ch|tc|kr": "เห็นด้วย"
+	},
+	{
+		"id": "-1000025026",
+		"key": "politics_ballot_against",
+		"en|ch|tc|kr": "คัดค้าน"
+	},
+	{
+		"id": "-1000025027",
+		"key": "politics_ballot_passed",
+		"en|ch|tc|kr": "ผ่าน: {0} จาก {1} เสียง"
+	},
+	{
+		"id": "-1000025028",
+		"key": "politics_ballot_failed",
+		"en|ch|tc|kr": "ไม่ผ่าน: {0} จาก {1} เสียง"
+	},
+	{
+		"id": "-1000025029",
+		"key": "politics_hall_button",
+		"en|ch|tc|kr": "หอองครักษ์"
+	},
+	{
+		"id": "-1000025030",
+		"key": "politics_hall_title",
+		"en|ch|tc|kr": "หอองครักษ์แห่ง {0}"
+	},
+	{
+		"id": "-1000025031",
+		"key": "politics_hall_rules",
+		"en|ch|tc|kr": "ภารกิจให้การอุทิศแก่เมืองและรางวัลจากคลัง ภารกิจที่ล้มเหลวหรือทิ้งเสียการอุทิศครึ่งหนึ่ง ยศ: องครักษ์, องครักษ์อาวุโส (500), มือขวา (1,500), ผู้สืบทอด (3,000): เงินเดือน +20 % ต่อยศ ผู้สืบทอดมีสองเสียง ทุกปีเจ้าเมืองจะตัดสินผู้สืบทอด: อาจมอบตำแหน่ง... หรือวางแผนร้ายต่อเจ้า"
+	},
+	{
+		"id": "-1000025032",
+		"key": "politics_hall_me",
+		"en|ch|tc|kr": "เจ้า: {0}, การอุทิศ {1}{2} - เงินเดือน +{3} %, {4} เสียง"
+	},
+	{
+		"id": "-1000025033",
+		"key": "politics_hall_next",
+		"en|ch|tc|kr": " (ถัดไป: {1} ที่ {0})"
+	},
+	{
+		"id": "-1000025034",
+		"key": "politics_hall_master",
+		"en|ch|tc|kr": "เจ้าเมือง: {0} - ผู้สืบทอด: {1}"
+	},
+	{
+		"id": "-1000025035",
+		"key": "politics_hall_contrib",
+		"en|ch|tc|kr": "{0} {1} ({2})"
+	},
+	{
+		"id": "-1000025036",
+		"key": "politics_hall_board",
+		"en|ch|tc|kr": "ภารกิจประจำเดือน (รับได้สูงสุด {0})"
+	},
+	{
+		"id": "-1000025037",
+		"key": "politics_hall_board_none",
+		"en|ch|tc|kr": "เดือนนี้ไม่มีภารกิจ"
+	},
+	{
+		"id": "-1000025038",
+		"key": "politics_hall_taken",
+		"en|ch|tc|kr": "ภารกิจของเจ้า"
+	},
+	{
+		"id": "-1000025039",
+		"key": "politics_hall_hint",
+		"en|ch|tc|kr": "ลาดตระเวน: ไปถึงจุด คุ้มกัน: เข้าเมือง เก็บภาษี: พบผู้หนีภาษีบนแผนที่ ป้องกัน: สู้เพื่อเมืองในสงครามหรือคลื่นสัตว์อสูร"
+	},
+	{
+		"id": "-1000025040",
+		"key": "politics_take",
+		"en|ch|tc|kr": "รับ"
+	},
+	{
+		"id": "-1000025042",
+		"key": "politics_giveup_confirm",
+		"en|ch|tc|kr": "ทิ้งภารกิจนี้? เจ้าจะเสียการอุทิศ {0}"
+	},
+	{
+		"id": "-1000025043",
+		"key": "politics_task_patrol",
+		"en|ch|tc|kr": "ลาดตระเวน: ไปที่ ({0}, {1})"
+	},
+	{
+		"id": "-1000025044",
+		"key": "politics_task_escort",
+		"en|ch|tc|kr": "คุ้มกันกองคาราวานไป {0}"
+	},
+	{
+		"id": "-1000025045",
+		"key": "politics_task_tax",
+		"en|ch|tc|kr": "เก็บภาษีจาก {0} (พบล่าสุดที่ {1}, {2})"
+	},
+	{
+		"id": "-1000025046",
+		"key": "politics_task_defend",
+		"en|ch|tc|kr": "ป้องกันเมืองในสงครามหรือคลื่นสัตว์อสูรครั้งหน้า"
+	},
+	{
+		"id": "-1000025047",
+		"key": "politics_task_ambush",
+		"en|ch|tc|kr": "งานของเจ้าเมือง: ตรวจ ({0}, {1})"
+	},
+	{
+		"id": "-1000025048",
+		"key": "politics_task_line",
+		"en|ch|tc|kr": "{0} - +{1} การอุทิศ, {2:#,##0} [icon:zm_lingshi], {3} เดือน"
+	},
+	{
+		"id": "-1000025049",
+		"key": "politics_task_line_job",
+		"en|ch|tc|kr": "{0} - {1} เดือน"
+	},
+	{
+		"id": "-1000025050",
+		"key": "politics_task_done",
+		"en|ch|tc|kr": "ภารกิจสำเร็จ: {0}\nการอุทิศ +{1}, รางวัล {2:#,##0} หินวิญญาณ"
+	},
+	{
+		"id": "-1000025051",
+		"key": "politics_tax_meet",
+		"en|ch|tc|kr": "เจ้าพบ {0} ผู้ค้างภาษีของ {1}: {2:#,##0} หินวิญญาณ"
+	},
+	{
+		"id": "-1000025052",
+		"key": "politics_tax_demand",
+		"en|ch|tc|kr": "ทวงภาษี (อาจปฏิเสธและสู้)"
+	},
+	{
+		"id": "-1000025053",
+		"key": "politics_tax_leave",
+		"en|ch|tc|kr": "ปล่อยไป (ทิ้งภารกิจ)"
+	},
+	{
+		"id": "-1000025054",
+		"key": "politics_handover",
+		"en|ch|tc|kr": "{1} เจ้าเมือง {0} รับเจ้าเพียงลำพังในโถง \"วัยของข้าหนักอึ้ง เมืองนี้ต้องการมือที่หนุ่มกว่า เจ้ารับใช้มันดีกว่าใคร รับที่นั่งของข้าไป - และนี่เป็นเสบียงเดินทาง ({2:#,##0} หินวิญญาณ)\""
+	},
+	{
+		"id": "-1000025055",
+		"key": "politics_handover_accept",
+		"en|ch|tc|kr": "รับตำแหน่ง"
+	},
+	{
+		"id": "-1000025057",
+		"key": "politics_duel",
+		"en|ch|tc|kr": "{1} เจ้าเมือง {0} วางจอกลง \"ได้ยินว่าผู้สืบทอดทำตัวเป็นเจ้าเมืองแล้ว ให้ทั้งโถงได้เห็นว่าใครคู่ควรกับที่นั่ง - ประลองกัน ที่นี่ ตอนนี้\" แววตาฝั่งตรงข้ามบอกว่านี่ไม่ใช่การประลอง"
+	},
+	{
+		"id": "-1000025058",
+		"key": "politics_duel_accept",
+		"en|ch|tc|kr": "รับการดวล"
+	},
+	{
+		"id": "-1000025059",
+		"key": "politics_duel_refuse",
+		"en|ch|tc|kr": "ปฏิเสธ (การอุทิศ -30 %)"
+	},
+	{
+		"id": "-1000025060",
+		"key": "politics_duel_won",
+		"en|ch|tc|kr": "{0} พ่ายต่อหน้าคนทั้งโถง สภา {1} ยกเจ้าเป็นเจ้าเมือง"
+	},
+	{
+		"id": "-1000025061",
+		"key": "politics_duel_lost",
+		"en|ch|tc|kr": "{0} เอาชนะเจ้า เจ้าถูกขับออกจากสภา {1} และเสียการอุทิศทั้งหมด"
+	},
+	{
+		"id": "-1000025062",
+		"key": "politics_banquet",
+		"en|ch|tc|kr": "ในงานเลี้ยงที่ {0} {1} รินสุราให้เจ้าด้วยตนเอง กลิ่นขมจางๆ ลอยขึ้นจากสุรา - ยาพิษ"
+	},
+	{
+		"id": "-1000025063",
+		"key": "politics_banquet_drink",
+		"en|ch|tc|kr": "ดื่มอยู่ดี (ถูกพิษ)"
+	},
+	{
+		"id": "-1000025064",
+		"key": "politics_banquet_expose",
+		"en|ch|tc|kr": "เปิดโปงแผนต่อหน้าแขก (มีหลักฐาน)"
+	},
+	{
+		"id": "-1000025065",
+		"key": "politics_banquet_strike",
+		"en|ch|tc|kr": "ลงมือก่อน (สภาจะตัดสินเจ้า)"
+	},
+	{
+		"id": "-1000025066",
+		"key": "politics_poisoned",
+		"en|ch|tc|kr": "ในงานเลี้ยงที่ {0} สุราที่ {1} รินแผดเผาเส้นลมปราณ เจ้าป่วย: HP -40 %, อายุขัย -1 ปี, โจมตี ป้องกัน และ HP สูงสุด -20 % เป็นเวลาหนึ่งปี"
+	},
+	{
+		"id": "-1000025067",
+		"key": "politics_proof",
+		"en|ch|tc|kr": "เจ้ามีหลักฐานแผนร้ายของ {0} ในหอองครักษ์เจ้าเรียกสภาปลดเจ้าเมืองได้ (ภายใน {1} เดือน; สองในสามของเสียง)"
+	},
+	{
+		"id": "-1000025068",
+		"key": "politics_job",
+		"en|ch|tc|kr": "{1} เจ้าเมือง {0} ยื่นคำสั่งปิดผนึกให้ \"มีบางอย่างเคลื่อนไหวที่ ({2}, {3}) ไปคนเดียวแล้วจัดการ - เงียบๆ\""
+	},
+	{
+		"id": "-1000025069",
+		"key": "politics_job_accept",
+		"en|ch|tc|kr": "ไป (3 เดือน)"
+	},
+	{
+		"id": "-1000025070",
+		"key": "politics_job_decline",
+		"en|ch|tc|kr": "ปฏิเสธ (การอุทิศ -10 %)"
+	},
+	{
+		"id": "-1000025071",
+		"key": "politics_ambush",
+		"en|ch|tc|kr": "ที่นั่นมีเพียงนักฆ่ารออยู่: {0} งานของ {1} คือกับดัก"
+	},
+	{
+		"id": "-1000025073",
+		"key": "politics_depose",
+		"en|ch|tc|kr": "ปลดเจ้าเมือง"
+	},
+	{
+		"id": "-1000025074",
+		"key": "politics_depose_confirm",
+		"en|ch|tc|kr": "แสดงหลักฐานต่อสภาและลงคะแนนปลด {0}? ต้องได้สองในสามของเสียง หากล้มเหลวหลักฐานจะสูญเปล่าและเจ้าเมืองจะเกลียดเจ้า"
+	},
+	{
+		"id": "-1000025075",
+		"key": "politics_depose_title",
+		"en|ch|tc|kr": "การปลด"
+	},
+	{
+		"id": "-1000025076",
+		"key": "politics_depose_ballot",
+		"en|ch|tc|kr": "ปลด {1} เจ้าเมือง {0} (ต้องได้สองในสาม):"
+	},
+	{
+		"id": "-1000025077",
+		"key": "politics_poison_destiny",
+		"en|ch|tc|kr": "ถูกพิษ"
+	},
+	{
+		"id": "-1000025078",
+		"key": "politics_poison_destiny_desc",
+		"en|ch|tc|kr": "พิษจากงานเลี้ยงของเจ้าเมือง ATK -20%, DEF -20%, HP สูงสุด -20% เป็นเวลา 12 เดือน"
+	},
+	{
+		"id": "-1000025079",
+		"key": "log_politics_rank",
+		"en|ch|tc|kr": "{0}: เจ้าเลื่อนเป็น {1} (การอุทิศ {2})"
+	},
+	{
+		"id": "-1000025080",
+		"key": "log_politics_seat",
+		"en|ch|tc|kr": "สภา {0} มอบที่นั่งให้เจ้า"
+	},
+	{
+		"id": "-1000025081",
+		"key": "log_politics_seat_refused",
+		"en|ch|tc|kr": "สภา {0} ปฏิเสธคำขอของเจ้า"
+	},
+	{
+		"id": "-1000025082",
+		"key": "log_politics_master",
+		"en|ch|tc|kr": "บัดนี้เจ้าเป็นเจ้าเมือง {0}"
+	},
+	{
+		"id": "-1000025083",
+		"key": "log_politics_task_taken",
+		"en|ch|tc|kr": "{0}: รับภารกิจ - {1}"
+	},
+	{
+		"id": "-1000025084",
+		"key": "log_politics_task_done",
+		"en|ch|tc|kr": "{0}: ภารกิจสำเร็จ - {1} (การอุทิศ +{2}, {3:#,##0} หินวิญญาณ)"
+	},
+	{
+		"id": "-1000025085",
+		"key": "log_politics_task_late",
+		"en|ch|tc|kr": "{0}: ภารกิจล้มเหลว เกินกำหนด - {1} (การอุทิศ -{2})"
+	},
+	{
+		"id": "-1000025086",
+		"key": "log_politics_task_dropped",
+		"en|ch|tc|kr": "{0}: ทิ้งภารกิจ - {1} (การอุทิศ -{2})"
+	},
+	{
+		"id": "-1000025087",
+		"key": "log_politics_task_failed",
+		"en|ch|tc|kr": "{0}: ภารกิจล้มเหลว - {1} (การอุทิศ -{2})"
+	},
+	{
+		"id": "-1000025088",
+		"key": "log_politics_handover",
+		"en|ch|tc|kr": "{1} มอบตำแหน่งเจ้าเมือง {0} ให้เจ้า"
+	},
+	{
+		"id": "-1000025089",
+		"key": "log_politics_handover_declined",
+		"en|ch|tc|kr": "เจ้าปฏิเสธตำแหน่งเจ้าเมือง {0} ที่ {1} มอบให้"
+	},
+	{
+		"id": "-1000025090",
+		"key": "log_politics_duel_refused",
+		"en|ch|tc|kr": "{0}: เจ้าปฏิเสธการดวลของ {1}"
+	},
+	{
+		"id": "-1000025091",
+		"key": "log_politics_duel_lost",
+		"en|ch|tc|kr": "{0}: แพ้การดวล เจ้าถูกขับออกจากสภา"
+	},
+	{
+		"id": "-1000025092",
+		"key": "log_politics_poisoned",
+		"en|ch|tc|kr": "{0}: ถูกพิษในงานเลี้ยงของ {1}"
+	},
+	{
+		"id": "-1000025093",
+		"key": "log_politics_exposed_poison",
+		"en|ch|tc|kr": "{0}: เจ้าเปิดโปงยาพิษของ {1}"
+	},
+	{
+		"id": "-1000025094",
+		"key": "log_politics_exposed_ambush",
+		"en|ch|tc|kr": "{0}: เจ้าจับได้ถึงการซุ่มโจมตีที่ {1} วางไว้"
+	},
+	{
+		"id": "-1000025095",
+		"key": "log_politics_job_declined",
+		"en|ch|tc|kr": "{0}: เจ้าปฏิเสธงานของ {1}"
+	},
+	{
+		"id": "-1000025096",
+		"key": "log_politics_ambush_lost",
+		"en|ch|tc|kr": "{0}: นักฆ่าในงานของเจ้าเมืองเอาชนะเจ้า"
+	},
+	{
+		"id": "-1000025097",
+		"key": "log_politics_deposed",
+		"en|ch|tc|kr": "{0}: สภาปลด {1}; เจ้าเป็นเจ้าเมือง"
+	},
+	{
+		"id": "-1000025098",
+		"key": "log_politics_depose_failed",
+		"en|ch|tc|kr": "{0}: สภายังคง {1} เป็นเจ้าเมือง"
+	},
+	{
+		"id": "-1000025099",
+		"key": "politics_policies_button",
+		"en|ch|tc|kr": "นโยบาย"
+	},
+	{
+		"id": "-1000025100",
+		"key": "politics_policies_title",
+		"en|ch|tc|kr": "นโยบายของ {0}"
+	},
+	{
+		"id": "-1000025101",
+		"key": "politics_policies_rules",
+		"en|ch|tc|kr": "นโยบายพร้อมกันได้ {0} อย่าง สภาลงคะแนนทุกข้อเสนอ (เจ้าเมืองและผู้สืบทอดมี 2 เสียง) สมาชิกเสนอได้ทุก {1} เดือน นโยบายคงอยู่จนกว่าจะถูกยกเลิก"
+	},
+	{
+		"id": "-1000025102",
+		"key": "politics_policies_rules_sect",
+		"en|ch|tc|kr": "นโยบายพร้อมกันได้ {0} อย่าง เจ้าสำนัก (2 เสียง) และผู้อาวุโสลงคะแนน นโยบายสำนักมีผลต่อสำนักและโลกรอบๆ สมาชิกสภาเสนอได้ทุก {1} เดือน"
+	},
+	{
+		"id": "-1000025103",
+		"key": "politics_policies_council",
+		"en|ch|tc|kr": "ผู้นำ: {0} - สภา: {1} คน, {2} เสียง - {3}"
+	},
+	{
+		"id": "-1000025104",
+		"key": "politics_policies_member",
+		"en|ch|tc|kr": "เจ้าเป็นสมาชิก"
+	},
+	{
+		"id": "-1000025105",
+		"key": "politics_policies_outsider",
+		"en|ch|tc|kr": "เจ้าไม่ใช่สมาชิก"
+	},
+	{
+		"id": "-1000025106",
+		"key": "politics_stability",
+		"en|ch|tc|kr": "เสถียรภาพ: {0} / 100 - ภาษีที่เก็บได้ {1} %"
+	},
+	{
+		"id": "-1000025107",
+		"key": "politics_policies_active",
+		"en|ch|tc|kr": "บังคับใช้ ({0} / {1})"
+	},
+	{
+		"id": "-1000025108",
+		"key": "politics_policies_others",
+		"en|ch|tc|kr": "นโยบายอื่น"
+	},
+	{
+		"id": "-1000025109",
+		"key": "politics_repeal",
+		"en|ch|tc|kr": "ยกเลิก"
+	},
+	{
+		"id": "-1000025110",
+		"key": "politics_propose",
+		"en|ch|tc|kr": "เสนอ"
+	},
+	{
+		"id": "-1000025111",
+		"key": "politics_policy_line",
+		"en|ch|tc|kr": "{0}: {1}"
+	},
+	{
+		"id": "-1000025112",
+		"key": "politics_policy_votes",
+		"en|ch|tc|kr": " - คาดว่า {0:0.#} / {1} เสียง"
+	},
+	{
+		"id": "-1000025113",
+		"key": "politics_policy_replaces",
+		"en|ch|tc|kr": " (แทน {0})"
+	},
+	{
+		"id": "-1000025114",
+		"key": "politics_ballot_enact",
+		"en|ch|tc|kr": "{0}: ประกาศใช้ {1}?"
+	},
+	{
+		"id": "-1000025115",
+		"key": "politics_ballot_repeal",
+		"en|ch|tc|kr": "{0}: ยกเลิก {1}?"
+	},
+	{
+		"id": "-1000025116",
+		"key": "politics_vote_ask",
+		"en|ch|tc|kr": "ในสภา {0} {1} เสนอนโยบายใหม่: {2} ({3}) เจ้าจะลงคะแนนอย่างไร?"
+	},
+	{
+		"id": "-1000025117",
+		"key": "politics_vote_ask_repeal",
+		"en|ch|tc|kr": "ในสภา {0} {1} เสนอให้ยกเลิก {2} ({3}) เจ้าจะลงคะแนนอย่างไร?"
+	},
+	{
+		"id": "-1000025118",
+		"key": "politics_vote_yes",
+		"en|ch|tc|kr": "ลงคะแนนเห็นด้วย"
+	},
+	{
+		"id": "-1000025119",
+		"key": "politics_vote_no",
+		"en|ch|tc|kr": "ลงคะแนนคัดค้าน"
+	},
+	{
+		"id": "-1000025120",
+		"key": "politics_refused_martial",
+		"en|ch|tc|kr": "{0} อยู่ใต้กฎอัยการศึก: ผู้จมอยู่ในกรรมห้ามเข้า"
+	},
+	{
+		"id": "-1000025121",
+		"key": "politics_refused_gates",
+		"en|ch|tc|kr": "{0} ปิดประตูต่อคนนอก"
+	},
+	{
+		"id": "-1000025122",
+		"key": "politics_err_policy_kind",
+		"en|ch|tc|kr": "นโยบายนี้ไม่เหมาะกับที่นี่"
+	},
+	{
+		"id": "-1000025123",
+		"key": "politics_err_not_council",
+		"en|ch|tc|kr": "มีเพียงสมาชิกสภาที่เสนอได้"
+	},
+	{
+		"id": "-1000025124",
+		"key": "politics_err_proposed",
+		"en|ch|tc|kr": "ที่นี่เจ้าเสนอได้ทุก {0} เดือน"
+	},
+	{
+		"id": "-1000025125",
+		"key": "politics_err_not_active",
+		"en|ch|tc|kr": "นโยบายนี้ยังไม่บังคับใช้"
+	},
+	{
+		"id": "-1000025126",
+		"key": "politics_err_active",
+		"en|ch|tc|kr": "นโยบายนี้บังคับใช้อยู่แล้ว"
+	},
+	{
+		"id": "-1000025127",
+		"key": "politics_err_slots",
+		"en|ch|tc|kr": "สูงสุด {1} นโยบาย: ยกเลิกอันหนึ่งก่อน"
+	},
+	{
+		"id": "-1000025128",
+		"key": "log_politics_enacted",
+		"en|ch|tc|kr": "{0} ประกาศใช้นโยบาย {1}"
+	},
+	{
+		"id": "-1000025129",
+		"key": "log_politics_repealed",
+		"en|ch|tc|kr": "{0} ยกเลิกนโยบาย {1}"
+	},
+	{
+		"id": "-1000025130",
+		"key": "politics_policy_light_tax",
+		"en|ch|tc|kr": "ภาษีเบา"
+	},
+	{
+		"id": "-1000025131",
+		"key": "politics_policy_light_tax_desc",
+		"en|ch|tc|kr": "ภาษี x0.6, ชาวเมือง +5 %, เสถียรภาพ +5 ต่อปี"
+	},
+	{
+		"id": "-1000025132",
+		"key": "politics_policy_heavy_tax",
+		"en|ch|tc|kr": "ภาษีหนัก"
+	},
+	{
+		"id": "-1000025133",
+		"key": "politics_policy_heavy_tax_desc",
+		"en|ch|tc|kr": "ภาษี x1.6, ชาวเมือง -10 %, เสถียรภาพ -10 ต่อปี"
+	},
+	{
+		"id": "-1000025134",
+		"key": "politics_policy_open_gates",
+		"en|ch|tc|kr": "เปิดประตูเมือง"
+	},
+	{
+		"id": "-1000025135",
+		"key": "politics_policy_open_gates_desc",
+		"en|ch|tc|kr": "ชาวเมือง +20 %, เสถียรภาพ -5 ต่อปี"
+	},
+	{
+		"id": "-1000025136",
+		"key": "politics_policy_martial_law",
+		"en|ch|tc|kr": "กฎอัยการศึก"
+	},
+	{
+		"id": "-1000025137",
+		"key": "politics_policy_martial_law_desc",
+		"en|ch|tc|kr": "เสถียรภาพ +15 ต่อปี, การค้า (ภาษี) x0.8, ผู้มีกรรมห้ามเข้า"
+	},
+	{
+		"id": "-1000025138",
+		"key": "politics_policy_merchant_guild",
+		"en|ch|tc|kr": "สมาคมพ่อค้า"
+	},
+	{
+		"id": "-1000025139",
+		"key": "politics_policy_merchant_guild_desc",
+		"en|ch|tc|kr": "คลัง +15 % ของรายได้ต่อปี"
+	},
+	{
+		"id": "-1000025140",
+		"key": "politics_policy_conscription",
+		"en|ch|tc|kr": "เกณฑ์ทหาร"
+	},
+	{
+		"id": "-1000025141",
+		"key": "politics_policy_conscription_desc",
+		"en|ch|tc|kr": "กำลังพลในสงคราม +30 %, ชาวเมือง -15 %"
+	},
+	{
+		"id": "-1000025142",
+		"key": "politics_policy_hunt_demons",
+		"en|ch|tc|kr": "ปราบมาร"
+	},
+	{
+		"id": "-1000025143",
+		"key": "politics_policy_hunt_demons_desc",
+		"en|ch|tc|kr": "ขับไล่ผู้ฝึกตนฝ่ายมารทุกเดือน, เสถียรภาพ +5 ต่อปี"
+	},
+	{
+		"id": "-1000025144",
+		"key": "politics_policy_shelter_outcasts",
+		"en|ch|tc|kr": "ให้ที่พักผู้ถูกขับไล่"
+	},
+	{
+		"id": "-1000025145",
+		"key": "politics_policy_shelter_outcasts_desc",
+		"en|ch|tc|kr": "ผู้ฝึกตนฝ่ายมารจ่ายครึ่งเดียว ผู้เล่นฝ่ายธรรมะจ่ายสองเท่า; เสถียรภาพ -5 ต่อปี"
+	},
+	{
+		"id": "-1000025146",
+		"key": "politics_policy_craft_patronage",
+		"en|ch|tc|kr": "อุปถัมภ์งานช่าง"
+	},
+	{
+		"id": "-1000025147",
+		"key": "politics_policy_craft_patronage_desc",
+		"en|ch|tc|kr": "ค่าประสบการณ์งานช่าง +10 % ในเมือง, คลัง -5 % ต่อปี"
+	},
+	{
+		"id": "-1000025148",
+		"key": "politics_policy_fortify",
+		"en|ch|tc|kr": "เสริมป้อม"
+	},
+	{
+		"id": "-1000025149",
+		"key": "politics_policy_fortify_desc",
+		"en|ch|tc|kr": "กำลังพลป้องกัน +20 %, เสถียรภาพ +5, คลัง -5 % ต่อปี; กำแพงเมืองราคา -30 % สร้างได้เร็วขึ้น"
+	},
+	{
+		"id": "-1000025150",
+		"key": "politics_policy_open_recruit",
+		"en|ch|tc|kr": "เปิดรับศิษย์"
+	},
+	{
+		"id": "-1000025151",
+		"key": "politics_policy_open_recruit_desc",
+		"en|ch|tc|kr": "เมืองในเขตเสียชาวเมือง 5 % ต่อปี"
+	},
+	{
+		"id": "-1000025152",
+		"key": "politics_policy_closed_gates",
+		"en|ch|tc|kr": "ปิดประตูสำนัก"
+	},
+	{
+		"id": "-1000025153",
+		"key": "politics_policy_closed_gates_desc",
+		"en|ch|tc|kr": "คนนอกห้ามเข้า ไม่เก็บภาษีผู้มาเยือน"
+	},
+	{
+		"id": "-1000025154",
+		"key": "politics_policy_crusade",
+		"en|ch|tc|kr": "ปราบมารทั่วหล้า"
+	},
+	{
+		"id": "-1000025155",
+		"key": "politics_policy_crusade_desc",
+		"en|ch|tc|kr": "ผู้ฝึกตนฝ่ายมารใกล้สำนักหนี (20 % ต่อปี) และเกลียดเจ้าสำนัก"
+	},
+	{
+		"id": "-1000025156",
+		"key": "politics_policy_blood_rituals",
+		"en|ch|tc|kr": "พิธีเลือด"
+	},
+	{
+		"id": "-1000025157",
+		"key": "politics_policy_blood_rituals_desc",
+		"en|ch|tc|kr": "คลัง +10 % ต่อปี; เมืองในเขตเสียชาวเมือง 10 %"
+	},
+	{
+		"id": "-1000025158",
+		"key": "politics_policy_pill_trade",
+		"en|ch|tc|kr": "ค้ายาลูกกลอน"
+	},
+	{
+		"id": "-1000025159",
+		"key": "politics_policy_pill_trade_desc",
+		"en|ch|tc|kr": "คลัง +ภาษีพื้นฐาน 200 เท่าต่อปี"
+	},
+	{
+		"id": "-1000025160",
+		"key": "politics_policy_missionary",
+		"en|ch|tc|kr": "เผยแผ่ธรรม"
+	},
+	{
+		"id": "-1000025161",
+		"key": "politics_policy_missionary_desc",
+		"en|ch|tc|kr": "ผู้ฝึกตนใกล้สำนักเอนเอียงไปทางฝ่ายเดียวกัน (+5 ต่อปี)"
+	},
+	{
+		"id": "-1000025162",
+		"key": "politics_policy_tax_amnesty",
+		"en|ch|tc|kr": "นิรโทษภาษี"
+	},
+	{
+		"id": "-1000025163",
+		"key": "politics_policy_tax_amnesty_desc",
+		"en|ch|tc|kr": "ผู้ที่จ่ายไม่ไหวอยู่ต่อได้; ภาษี x0.9, เสถียรภาพ +5 ต่อปี"
+	},
+	{
+		"id": "-1000025164",
+		"key": "politics_policy_open_market",
+		"en|ch|tc|kr": "ตลาดเสรี"
+	},
+	{
+		"id": "-1000025165",
+		"key": "politics_policy_open_market_desc",
+		"en|ch|tc|kr": "ไม่มีภาษีเข้าเมือง, ภาษี x0.9, ชาวเมือง +10 %"
+	},
+	{
+		"id": "-1000025166",
+		"key": "politics_policy_guard_patrols",
+		"en|ch|tc|kr": "ยามลาดตระเวน"
+	},
+	{
+		"id": "-1000025167",
+		"key": "politics_policy_guard_patrols_desc",
+		"en|ch|tc|kr": "คลื่นสัตว์อสูรต่อเมือง x0.5, คลัง -3 % ต่อปี"
+	},
+	{
+		"id": "-1000025168",
+		"key": "politics_policy_generous_stipends",
+		"en|ch|tc|kr": "เบี้ยหวัดใจกว้าง"
+	},
+	{
+		"id": "-1000025169",
+		"key": "politics_policy_generous_stipends_desc",
+		"en|ch|tc|kr": "เงินเดือนองครักษ์ x1.3, ชอบเจ้าเมืองมากขึ้น (+10 ต่อปี)"
+	},
+	{
+		"id": "-1000025170",
+		"key": "politics_policy_festival",
+		"en|ch|tc|kr": "งานเทศกาล"
+	},
+	{
+		"id": "-1000025171",
+		"key": "politics_policy_festival_desc",
+		"en|ch|tc|kr": "เสถียรภาพ +10 ต่อปี, คลัง -3 % ต่อปี"
+	},
+	{
+		"id": "-1000025172",
+		"key": "politics_policy_war_chest",
+		"en|ch|tc|kr": "กองทุนสงคราม"
+	},
+	{
+		"id": "-1000025173",
+		"key": "politics_policy_war_chest_desc",
+		"en|ch|tc|kr": "กำลังพลโจมตี +20 %, เสถียรภาพ -5 ต่อปี"
+	},
+	{
+		"id": "-1000025174",
+		"key": "politics_policy_isolation",
+		"en|ch|tc|kr": "ปิดเมือง"
+	},
+	{
+		"id": "-1000025175",
+		"key": "politics_policy_isolation_desc",
+		"en|ch|tc|kr": "ถูกรุกราน x0.5, ภาษี x0.7, ชาวเมือง -10 %, เสถียรภาพ +5 ต่อปี"
+	},
+	{
+		"id": "-1000025176",
+		"key": "politics_policy_beast_hunts",
+		"en|ch|tc|kr": "ล่าสัตว์อสูร"
+	},
+	{
+		"id": "-1000025177",
+		"key": "politics_policy_beast_hunts_desc",
+		"en|ch|tc|kr": "คลื่นสัตว์อสูรต่อสำนัก x0.5 และต่อเมืองในเขต x0.75; คลัง -3 % ต่อปี"
+	},
+	{
+		"id": "-1000025178",
+		"key": "politics_policy_alliance_pact",
+		"en|ch|tc|kr": "สัญญาพันธมิตร"
+	},
+	{
+		"id": "-1000025179",
+		"key": "politics_policy_alliance_pact_desc",
+		"en|ch|tc|kr": "ผู้นำในเขตฝ่ายเดียวกันความสนิท +30 ต่อปี ฝ่ายอื่น -30"
+	},
+	{
+		"id": "-1000025180",
+		"key": "politics_policy_wandering_disciples",
+		"en|ch|tc|kr": "ศิษย์ท่องยุทธภพ"
+	},
+	{
+		"id": "-1000025181",
+		"key": "politics_policy_wandering_disciples_desc",
+		"en|ch|tc|kr": "เมืองในเขต: เสถียรภาพ +5 ต่อปี (สำนักธรรมะ) หรือ -5 (สำนักมาร)"
+	},
+	{
+		"id": "-1000025182",
+		"key": "politics_policy_secret_arts",
+		"en|ch|tc|kr": "วิชาลับ"
+	},
+	{
+		"id": "-1000025183",
+		"key": "politics_policy_secret_arts_desc",
+		"en|ch|tc|kr": "คนนอกจ่ายภาษีผู้มาเยือน x3"
+	},
+	{
+		"id": "-1000025184",
+		"key": "politics_policy_sect_retreat",
+		"en|ch|tc|kr": "สำนักเก็บตัว"
+	},
+	{
+		"id": "-1000025185",
+		"key": "politics_policy_sect_retreat_desc",
+		"en|ch|tc|kr": "ทุกปีศิษย์กลับสู่สำนัก"
+	},
+	{
+		"id": "-1000025192",
+		"key": "politics_seize_leave",
+		"en|ch|tc|kr": "ไม่ใช่ตอนนี้"
+	},
+	{
+		"id": "-1000025186",
+		"key": "politics_title",
+		"en|ch|tc|kr": "การเมืองของเมือง"
+	},
+	{
+		"id": "-1000025187",
+		"key": "politics_seize_button",
+		"en|ch|tc|kr": "ยึดเมือง"
+	},
+	{
+		"id": "-1000025188",
+		"key": "politics_err_seize",
+		"en|ch|tc|kr": "ตอนนี้ยึดเมืองนี้ไม่ได้"
+	},
+	{
+		"id": "-1000025189",
+		"key": "politics_err_ruin",
+		"en|ch|tc|kr": "เมืองนี้กลายเป็นซากปรักหักพัง"
+	},
+	{
+		"id": "-1000025190",
+		"key": "politics_seize_text",
+		"en|ch|tc|kr": "{0} จะเป็นของเจ้าด้วยคมดาบ เจ้าเมือง {1} และองครักษ์ {2} คนจะสู้จนตายพร้อมทหารยาม {3} นาย ผู้ฝึกตนฝ่ายธรรมะในเมือง {4} คนอาจมาช่วย กรรม -{5} และเมืองฝ่ายธรรมะรอบข้างจะไม่ให้อภัย"
+	},
+	{
+		"id": "-1000025191",
+		"key": "politics_seize_go",
+		"en|ch|tc|kr": "บุก"
+	},
+	{
+		"id": "-1000025193",
+		"key": "politics_seize_won",
+		"en|ch|tc|kr": "{0} เป็นของเจ้าแล้ว เจ้าเมืองและองครักษ์ล้มลง คลังครึ่งหนึ่งมอดไหม้ในการรบ ชาวเมืองมากมายหนีไป เมืองฝ่ายธรรมะรอบข้างกำลังรวมตัว..."
+	},
+	{
+		"id": "-1000025194",
+		"key": "politics_seize_lost",
+		"en|ch|tc|kr": "ผู้ป้องกัน {0} ขับไล่เจ้าออกไป กรรม -{1}"
+	},
+	{
+		"id": "-1000025195",
+		"key": "politics_alliance_warn",
+		"en|ch|tc|kr": "สายลับรายงาน: เมืองฝ่ายธรรมะกำลังรวมพันธมิตรต่อต้านเจ้าที่ {0} อีกราว {2} เดือนจะยกทัพมาที่ {1}"
+	},
+	{
+		"id": "-1000025196",
+		"key": "politics_alliance_text",
+		"en|ch|tc|kr": "กองทัพพันธมิตรฝ่ายธรรมะยืนอยู่หน้า {0}: {1} ทูตอ่านคำประกาศ: \"ผู้แย่งชิง จงสละตำแหน่งหรือถูกกวาดล้าง!\""
+	},
+	{
+		"id": "-1000025197",
+		"key": "politics_alliance_fight",
+		"en|ch|tc|kr": "สู้ (ป้องกันเมือง)"
+	},
+	{
+		"id": "-1000025198",
+		"key": "politics_alliance_pay",
+		"en|ch|tc|kr": "จ่ายค่าไถ่ ({0:#,##0} จากคลัง)"
+	},
+	{
+		"id": "-1000025199",
+		"key": "politics_alliance_stepdown",
+		"en|ch|tc|kr": "สละตำแหน่ง (ออกจากเมือง)"
+	},
+	{
+		"id": "-1000025200",
+		"key": "politics_alliance_flee",
+		"en|ch|tc|kr": "หนี (ถูกหมายหัวทุกที่)"
+	},
+	{
+		"id": "-1000025201",
+		"key": "politics_alliance_won",
+		"en|ch|tc|kr": "พันธมิตรแตกพ่ายหน้ากำแพง {0} อีกราว {1} ปีจะกลับมาแข็งแกร่งกว่าเดิม"
+	},
+	{
+		"id": "-1000025202",
+		"key": "politics_alliance_lost",
+		"en|ch|tc|kr": "พันธมิตรยึด {0} ไปจากเจ้า บัดนี้เจ้าเมืองฝ่ายธรรมะปกครอง"
+	},
+	{
+		"id": "-1000025203",
+		"key": "politics_alliance_paid",
+		"en|ch|tc|kr": "พันธมิตรรับค่าไถ่และทิ้ง {0} ไว้ให้เจ้า - ชั่วคราว ({1} ปี)"
+	},
+	{
+		"id": "-1000025204",
+		"key": "politics_alliance_no_money",
+		"en|ch|tc|kr": "คลังไม่พอจ่ายค่าไถ่"
+	},
+	{
+		"id": "-1000025205",
+		"key": "politics_legit",
+		"en|ch|tc|kr": "{0}: โลกลืมไปแล้วว่าเจ้าได้มันมาอย่างไร จะไม่มีพันธมิตรมาอีก"
+	},
+	{
+		"id": "-1000025206",
+		"key": "merit_src_usurp",
+		"en|ch|tc|kr": "การแย่งชิงเมือง"
+	},
+	{
+		"id": "-1000025207",
+		"key": "merit_src_usurp_fail",
+		"en|ch|tc|kr": "การแย่งชิงที่ล้มเหลว"
+	},
+	{
+		"id": "-1000025208",
+		"key": "log_politics_usurp_start",
+		"en|ch|tc|kr": "{0}: เจ้าบุกเมือง (ผู้ป้องกัน {1} คน อาจมาช่วย {2} คน)"
+	},
+	{
+		"id": "-1000025209",
+		"key": "log_politics_usurped",
+		"en|ch|tc|kr": "{0}: เจ้ายึดเมืองด้วยกำลัง"
+	},
+	{
+		"id": "-1000025210",
+		"key": "log_politics_usurp_failed",
+		"en|ch|tc|kr": "{0}: การบุกเมืองของเจ้าล้มเหลว"
+	},
+	{
+		"id": "-1000025211",
+		"key": "log_politics_alliance_warn",
+		"en|ch|tc|kr": "{0}: พันธมิตรฝ่ายธรรมะรวมตัวที่ {1}"
+	},
+	{
+		"id": "-1000025212",
+		"key": "log_politics_alliance_fight",
+		"en|ch|tc|kr": "{0}: เจ้าเผชิญหน้าพันธมิตรฝ่ายธรรมะ ({1} คน)"
+	},
+	{
+		"id": "-1000025213",
+		"key": "log_politics_alliance_won",
+		"en|ch|tc|kr": "{0}: ขับไล่พันธมิตรฝ่ายธรรมะได้ (ครั้งที่ {1})"
+	},
+	{
+		"id": "-1000025214",
+		"key": "log_politics_alliance_lost",
+		"en|ch|tc|kr": "{0}: พันธมิตรฝ่ายธรรมะยึดเมืองคืน"
+	},
+	{
+		"id": "-1000025215",
+		"key": "log_politics_alliance_paid",
+		"en|ch|tc|kr": "{0}: จ่ายเงินให้พันธมิตรแล้ว ({1:#,##0} หินวิญญาณ)"
+	},
+	{
+		"id": "-1000025216",
+		"key": "log_politics_stepped_down",
+		"en|ch|tc|kr": "{0}: เจ้าสละตำแหน่งต่อหน้าพันธมิตร"
+	},
+	{
+		"id": "-1000025217",
+		"key": "log_politics_fled",
+		"en|ch|tc|kr": "{0}: เจ้าหนีพันธมิตร ถูกหมายหัว"
+	},
+	{
+		"id": "-1000025218",
+		"key": "log_politics_legit",
+		"en|ch|tc|kr": "{0}: โลกลืมการแย่งชิงไปแล้ว"
+	},
+	{
+		"id": "-1000025219",
+		"key": "politics_level_1",
+		"en|ch|tc|kr": "เมือง"
+	},
+	{
+		"id": "-1000025220",
+		"key": "politics_level_2",
+		"en|ch|tc|kr": "เมืองใหญ่"
+	},
+	{
+		"id": "-1000025221",
+		"key": "politics_level_3",
+		"en|ch|tc|kr": "นคร"
+	},
+	{
+		"id": "-1000025222",
+		"key": "politics_level_4",
+		"en|ch|tc|kr": "มหานคร"
+	},
+	{
+		"id": "-1000025223",
+		"key": "politics_level_5",
+		"en|ch|tc|kr": "เมืองหลวง"
+	},
+	{
+		"id": "-1000025224",
+		"key": "politics_level_6",
+		"en|ch|tc|kr": "นครอมตะ"
+	},
+	{
+		"id": "-1000025225",
+		"key": "politics_res_0",
+		"en|ch|tc|kr": "ไม้วิญญาณ"
+	},
+	{
+		"id": "-1000025226",
+		"key": "politics_res_1",
+		"en|ch|tc|kr": "หินแกรนิตคราม"
+	},
+	{
+		"id": "-1000025227",
+		"key": "politics_res_2",
+		"en|ch|tc|kr": "เหล็กลึกลับ"
+	},
+	{
+		"id": "-1000025228",
+		"key": "politics_res_3",
+		"en|ch|tc|kr": "สมุนไพรวิญญาณ"
+	},
+	{
+		"id": "-1000025229",
+		"key": "politics_res_4",
+		"en|ch|tc|kr": "ไข่มุกทะเลดารา"
+	},
+	{
+		"id": "-1000025230",
+		"key": "politics_res_button",
+		"en|ch|tc|kr": "ทรัพยากรและระดับ"
+	},
+	{
+		"id": "-1000025231",
+		"key": "politics_res_title",
+		"en|ch|tc|kr": "ทรัพยากรของ {0}"
+	},
+	{
+		"id": "-1000025232",
+		"key": "politics_level_line",
+		"en|ch|tc|kr": "{0} (ระดับ {1}) - {2} ที่นั่ง, {3} นโยบาย, ยึดได้ภายใน {4} ช่อง - คลัง {5:#,##0}"
+	},
+	{
+		"id": "-1000025233",
+		"key": "politics_level_ready",
+		"en|ch|tc|kr": "พร้อมเป็น {0}"
+	},
+	{
+		"id": "-1000025234",
+		"key": "politics_level_up",
+		"en|ch|tc|kr": "ยกเป็น {0}"
+	},
+	{
+		"id": "-1000025235",
+		"key": "politics_level_next",
+		"en|ch|tc|kr": "การจะเป็น {0} เมืองยังขาด:"
+	},
+	{
+		"id": "-1000025236",
+		"key": "politics_level_max",
+		"en|ch|tc|kr": "ระดับสูงสุดแล้ว"
+	},
+	{
+		"id": "-1000025237",
+		"key": "politics_need_budget",
+		"en|ch|tc|kr": "คลัง {0:#,##0}"
+	},
+	{
+		"id": "-1000025238",
+		"key": "politics_need_res",
+		"en|ch|tc|kr": "{0} {1:#,##0} / {2:#,##0}"
+	},
+	{
+		"id": "-1000025239",
+		"key": "politics_need_palace",
+		"en|ch|tc|kr": "จวนเจ้าเมืองระดับ {0}"
+	},
+	{
+		"id": "-1000025240",
+		"key": "politics_need_master",
+		"en|ch|tc|kr": "เจ้าเมืองขอบเขต {0}"
+	},
+	{
+		"id": "-1000025241",
+		"key": "politics_res_stocks",
+		"en|ch|tc|kr": "คลังสินค้า (ผลผลิตต่อปี)"
+	},
+	{
+		"id": "-1000025242",
+		"key": "politics_res_line",
+		"en|ch|tc|kr": "{0}: {1:#,##0} (+{2:#,##0} ต่อปี) - ซื้อ {5}: {3:#,##0} [icon:zm_lingshi], ขาย: {4:#,##0} [icon:zm_lingshi]"
+	},
+	{
+		"id": "-1000025243",
+		"key": "politics_buy",
+		"en|ch|tc|kr": "ซื้อ"
+	},
+	{
+		"id": "-1000025244",
+		"key": "politics_sell",
+		"en|ch|tc|kr": "ขาย"
+	},
+	{
+		"id": "-1000025245",
+		"key": "politics_spots_held",
+		"en|ch|tc|kr": "สายแร่และหุบสมุนไพรที่ยึดไว้ ({0})"
+	},
+	{
+		"id": "-1000025246",
+		"key": "politics_spot_line",
+		"en|ch|tc|kr": "{0} ที่ ({1}, {2}) ห่าง {3} ช่อง"
+	},
+	{
+		"id": "-1000025247",
+		"key": "politics_spots_free",
+		"en|ch|tc|kr": "ที่ว่างภายใน {0} ช่อง (ยึด: {1:#,##0} จากคลัง)"
+	},
+	{
+		"id": "-1000025248",
+		"key": "politics_claim",
+		"en|ch|tc|kr": "ยึด"
+	},
+	{
+		"id": "-1000025249",
+		"key": "politics_err_held",
+		"en|ch|tc|kr": "เมืองอื่นยึดอยู่"
+	},
+	{
+		"id": "-1000025250",
+		"key": "politics_err_far",
+		"en|ch|tc|kr": "ไกลจากเมืองเกินไป"
+	},
+	{
+		"id": "-1000025251",
+		"key": "politics_err_budget",
+		"en|ch|tc|kr": "คลังไม่พอ"
+	},
+	{
+		"id": "-1000025252",
+		"key": "politics_err_pearl_sell",
+		"en|ch|tc|kr": "ไข่มุกทะเลดาราขายคืนไม่ได้"
+	},
+	{
+		"id": "-1000025253",
+		"key": "politics_err_pearl_auction",
+		"en|ch|tc|kr": "มีเพียงเมืองที่มีโรงประมูลที่ขายไข่มุก"
+	},
+	{
+		"id": "-1000025254",
+		"key": "politics_err_pearl_year",
+		"en|ch|tc|kr": "โรงประมูลขาย {0} เม็ดต่อปี: หมดแล้ว"
+	},
+	{
+		"id": "-1000025255",
+		"key": "politics_err_stock",
+		"en|ch|tc|kr": "ของในคลังไม่พอ"
+	},
+	{
+		"id": "-1000025256",
+		"key": "log_politics_claimed",
+		"en|ch|tc|kr": "{0} ยึด {1} ที่ ({2}, {3})"
+	},
+	{
+		"id": "-1000025257",
+		"key": "log_politics_level",
+		"en|ch|tc|kr": "{0} กลายเป็น {1}"
+	},
+	{
+		"id": "-1000025270",
+		"key": "politics_goal_cancel",
+		"en|ch|tc|kr": "ไม่ใช่ตอนนี้"
+	},
+	{
+		"id": "-1000025293",
+		"key": "politics_protect_refuse",
+		"en|ch|tc|kr": "ปฏิเสธ"
+	},
+	{
+		"id": "-1000025296",
+		"key": "politics_rebel_free",
+		"en|ch|tc|kr": "ช่างมันเถอะ"
+	},
+	{
+		"id": "-1000025258",
+		"key": "politics_goal_pillage",
+		"en|ch|tc|kr": "ปล้นสะดม"
+	},
+	{
+		"id": "-1000025259",
+		"key": "politics_goal_pillage_desc",
+		"en|ch|tc|kr": "ครึ่งหนึ่งของคลังเป็นของผู้ชนะ"
+	},
+	{
+		"id": "-1000025260",
+		"key": "politics_goal_spot",
+		"en|ch|tc|kr": "ยึดแหล่งทรัพยากร"
+	},
+	{
+		"id": "-1000025261",
+		"key": "politics_goal_spot_desc",
+		"en|ch|tc|kr": "สายแร่ / หุบสมุนไพรที่มันยึดไว้กลายเป็นของเรา"
+	},
+	{
+		"id": "-1000025262",
+		"key": "politics_goal_vassal",
+		"en|ch|tc|kr": "ทำให้เป็นเมืองขึ้น"
+	},
+	{
+		"id": "-1000025263",
+		"key": "politics_goal_vassal_desc",
+		"en|ch|tc|kr": "คงสภาไว้ จ่ายบรรณาการทุกปี"
+	},
+	{
+		"id": "-1000025264",
+		"key": "politics_goal_annex",
+		"en|ch|tc|kr": "ผนวก"
+	},
+	{
+		"id": "-1000025265",
+		"key": "politics_goal_annex_desc",
+		"en|ch|tc|kr": "เมืองเล็ก: ยุบสภา ให้องครักษ์ของเราเป็นเจ้าเมือง"
+	},
+	{
+		"id": "-1000025266",
+		"key": "politics_goal_liberate",
+		"en|ch|tc|kr": "ปลดปล่อย"
+	},
+	{
+		"id": "-1000025267",
+		"key": "politics_goal_liberate_desc",
+		"en|ch|tc|kr": "เมืองขึ้นของมันเป็นอิสระ"
+	},
+	{
+		"id": "-1000025268",
+		"key": "politics_goal_option",
+		"en|ch|tc|kr": "{0} ({1})"
+	},
+	{
+		"id": "-1000025269",
+		"key": "politics_goal_ask",
+		"en|ch|tc|kr": "ประกาศสงครามกับ {0} เป้าหมายของสงครามคืออะไร?"
+	},
+	{
+		"id": "-1000025271",
+		"key": "politics_err_war_bond",
+		"en|ch|tc|kr": "เมืองขึ้นเริ่มสงครามไม่ได้ และสู้กับเจ้าครองหรือเมืองขึ้นของตนไม่ได้"
+	},
+	{
+		"id": "-1000025272",
+		"key": "politics_vassals_button",
+		"en|ch|tc|kr": "เมืองขึ้น"
+	},
+	{
+		"id": "-1000025273",
+		"key": "politics_vassals_title",
+		"en|ch|tc|kr": "พันธะของ {0}"
+	},
+	{
+		"id": "-1000025274",
+		"key": "politics_vassals_rules",
+		"en|ch|tc|kr": "เมืองขึ้นคงสภาของตนไว้ จ่ายบรรณาการทุกปี (ส่วนหนึ่งของรายได้และผลผลิต) เริ่มสงครามไม่ได้ และได้รับการปกป้องจากเจ้าครอง ความภักดีขึ้นกับกำลัง บรรณาการ มิตรภาพของผู้นำ และสงคราม ต่ำกว่า 20 อาจกบฏ สำนักปกป้องเมืองเล็กในเขตด้วยบรรณาการที่เบากว่า"
+	},
+	{
+		"id": "-1000025275",
+		"key": "politics_vassals_free",
+		"en|ch|tc|kr": "อิสระ: ไม่มีเจ้าครอง"
+	},
+	{
+		"id": "-1000025276",
+		"key": "politics_vassals_overlord",
+		"en|ch|tc|kr": "เมืองขึ้นของ {0} - บรรณาการ {1} %, ความภักดี {2}"
+	},
+	{
+		"id": "-1000025277",
+		"key": "politics_vassals_protected",
+		"en|ch|tc|kr": "อยู่ใต้การคุ้มครองของ {0} - บรรณาการ {1} %, ความภักดี {2}"
+	},
+	{
+		"id": "-1000025278",
+		"key": "politics_vassals_list",
+		"en|ch|tc|kr": "เมืองขึ้นและเขตคุ้มครอง ({0} / {1})"
+	},
+	{
+		"id": "-1000025279",
+		"key": "politics_vassal_line",
+		"en|ch|tc|kr": "{0} ({1}) - บรรณาการ {2} %, ความภักดี {3}, ราว {4:#,##0} [icon:zm_lingshi] ต่อปี"
+	},
+	{
+		"id": "-1000025280",
+		"key": "politics_kind_vassal",
+		"en|ch|tc|kr": "เมืองขึ้น"
+	},
+	{
+		"id": "-1000025281",
+		"key": "politics_kind_protectorate",
+		"en|ch|tc|kr": "เขตคุ้มครอง"
+	},
+	{
+		"id": "-1000025282",
+		"key": "politics_free_vassal",
+		"en|ch|tc|kr": "ปล่อยเป็นอิสระ"
+	},
+	{
+		"id": "-1000025283",
+		"key": "politics_demand_submission",
+		"en|ch|tc|kr": "เรียกร้องให้ยอมจำนน"
+	},
+	{
+		"id": "-1000025284",
+		"key": "politics_err_not_master",
+		"en|ch|tc|kr": "มีเพียงเจ้าเมืองที่ทำได้"
+	},
+	{
+		"id": "-1000025285",
+		"key": "politics_err_level4",
+		"en|ch|tc|kr": "เมืองของเจ้าต้องเป็นมหานคร (ระดับ 4) ขึ้นไป"
+	},
+	{
+		"id": "-1000025286",
+		"key": "politics_err_already_vassal",
+		"en|ch|tc|kr": "ผูกกับเจ้าครองอยู่แล้ว"
+	},
+	{
+		"id": "-1000025287",
+		"key": "politics_err_vassal_slots",
+		"en|ch|tc|kr": "เมืองของเจ้ารับเมืองขึ้นเพิ่มไม่ได้แล้ว"
+	},
+	{
+		"id": "-1000025288",
+		"key": "politics_submitted",
+		"en|ch|tc|kr": "{0} ก้มหัวให้อำนาจของ {1} และกลายเป็นเมืองขึ้น"
+	},
+	{
+		"id": "-1000025289",
+		"key": "politics_submit_refused",
+		"en|ch|tc|kr": "{0} ไม่ยอมก้มหัว เจ้าสำนักและผู้อาวุโส ({1}) พร้อมสู้"
+	},
+	{
+		"id": "-1000025290",
+		"key": "politics_submit_lost",
+		"en|ch|tc|kr": "{0} ต้านการโจมตีของ {1} ได้"
+	},
+	{
+		"id": "-1000025291",
+		"key": "politics_protect_ask",
+		"en|ch|tc|kr": "{0} เสนอคุ้มครอง {1}: ผู้อาวุโสจะปกป้องเมือง แลกกับ {2} % ของรายได้ต่อปี"
+	},
+	{
+		"id": "-1000025292",
+		"key": "politics_protect_accept",
+		"en|ch|tc|kr": "รับการคุ้มครอง"
+	},
+	{
+		"id": "-1000025294",
+		"key": "politics_rebel_ask",
+		"en|ch|tc|kr": "{0} หยุดจ่ายบรรณาการและประกาศอิสรภาพ"
+	},
+	{
+		"id": "-1000025295",
+		"key": "politics_rebel_crush",
+		"en|ch|tc|kr": "ปราบกบฏ (สงคราม)"
+	},
+	{
+		"id": "-1000025297",
+		"key": "log_politics_spot_taken",
+		"en|ch|tc|kr": "{0} ยึด {2} ของ {1}"
+	},
+	{
+		"id": "-1000025298",
+		"key": "log_politics_vassal",
+		"en|ch|tc|kr": "{0} กลายเป็นเมืองขึ้นของ {1}"
+	},
+	{
+		"id": "-1000025299",
+		"key": "log_politics_protectorate",
+		"en|ch|tc|kr": "{0} อยู่ใต้การคุ้มครองของ {1}"
+	},
+	{
+		"id": "-1000025300",
+		"key": "log_politics_annexed",
+		"en|ch|tc|kr": "{0} ถูก {1} ผนวก; {2} เป็นเจ้าเมือง"
+	},
+	{
+		"id": "-1000025301",
+		"key": "log_politics_liberated",
+		"en|ch|tc|kr": "{0} ได้รับการปลดปล่อยจาก {1}"
+	},
+	{
+		"id": "-1000025302",
+		"key": "log_politics_freed",
+		"en|ch|tc|kr": "{0} เป็นอิสระจาก {1}"
+	},
+	{
+		"id": "-1000025303",
+		"key": "log_politics_rebel",
+		"en|ch|tc|kr": "{0} กบฏต่อ {1}"
+	},
+	{
+		"id": "-1000025304",
+		"key": "log_politics_rebel_crushed",
+		"en|ch|tc|kr": "{1} ปราบกบฏของ {0}"
+	},
+	{
+		"id": "-1000025305",
+		"key": "log_politics_rebel_free",
+		"en|ch|tc|kr": "{0} ได้อิสรภาพจาก {1}"
+	},
+	{
+		"id": "-1000025306",
+		"key": "politics_map_button",
+		"en|ch|tc|kr": "แผนที่อาณาเขต"
+	},
+	{
+		"id": "-1000025307",
+		"key": "politics_map_title",
+		"en|ch|tc|kr": "อาณาเขตใต้หล้า"
+	},
+	{
+		"id": "-1000025309",
+		"key": "politics_map_owner",
+		"en|ch|tc|kr": "{0} ({1}) - เมืองขึ้น {2}, {3} ช่อง"
+	},
+	{
+		"id": "-1000025310",
+		"key": "politics_map_sect",
+		"en|ch|tc|kr": "สำนัก"
+	},
+	{
+		"id": "-1000025308",
+		"key": "politics_map_legend",
+		"en|ch|tc|kr": "แต่ละเมืองครองดินแดนในรัศมีของตน แต่ละสำนักครองบริเวณรอบประตูสำนัก ด้วยสีของเจ้าครอง (เมืองขึ้นสีอ่อนกว่า) เส้นเขตแดนวาดเข้ม แสดงบนแผนที่โลกของเกมได้"
+	},
+	{
+		"id": "-1000025311",
+		"key": "politics_map_show",
+		"en|ch|tc|kr": "แสดงบนแผนที่โลก"
+	},
+	{
+		"id": "-1000025312",
+		"key": "politics_map_hide",
+		"en|ch|tc|kr": "ซ่อนจากแผนที่โลก"
+	},
+	{
+		"id": "-1000025319",
+		"key": "politics_area_truce",
+		"en|ch|tc|kr": "สงบศึก"
+	},
+	{
+		"id": "-1000025354",
+		"key": "politics_border_back",
+		"en|ch|tc|kr": "หันหลังกลับ"
+	},
+	{
+		"id": "-1000025313",
+		"key": "politics_area_seal_borders",
+		"en|ch|tc|kr": "ปิดพรมแดน"
+	},
+	{
+		"id": "-1000025314",
+		"key": "politics_area_seal_borders_desc",
+		"en|ch|tc|kr": "ทหารยามหยุดผู้เดินทางไปยังเขตเลขคี่ที่ติดกัน ค่ายกลเคลื่อนย้ายของเขตไปเขตอื่นไม่ได้"
+	},
+	{
+		"id": "-1000025315",
+		"key": "politics_area_common_defense",
+		"en|ch|tc|kr": "ป้องกันร่วม"
+	},
+	{
+		"id": "-1000025316",
+		"key": "politics_area_common_defense_desc",
+		"en|ch|tc|kr": "ฝ่ายป้องกันของเขต +20 % ชีวิตในสงคราม"
+	},
+	{
+		"id": "-1000025317",
+		"key": "politics_area_heroes_call",
+		"en|ch|tc|kr": "เรียกพลวีรชน"
+	},
+	{
+		"id": "-1000025318",
+		"key": "politics_area_heroes_call_desc",
+		"en|ch|tc|kr": "กองทุนจ้างผู้บำเพ็ญพเนจร (ปีละ 5,000): ฝ่ายป้องกัน +20 % ชีวิตเพิ่ม"
+	},
+	{
+		"id": "-1000025320",
+		"key": "politics_area_truce_desc",
+		"en|ch|tc|kr": "สมาชิกห้ามทำสงครามกันเอง ผู้ละเมิดถูกเจ้าครองทุกคนในเขตเกลียดชัง"
+	},
+	{
+		"id": "-1000025321",
+		"key": "politics_area_vein_accord",
+		"en|ch|tc|kr": "สนธิสัญญาเส้นชีพจรวิญญาณ"
+	},
+	{
+		"id": "-1000025322",
+		"key": "politics_area_vein_accord_desc",
+		"en|ch|tc|kr": "ห้ามทำสงครามแย่งเหมืองหรือหุบสมุนไพร จุดที่ครองจ่าย 10 % เข้ากองทุน"
+	},
+	{
+		"id": "-1000025323",
+		"key": "politics_area_ban_demonic_arts",
+		"en|ch|tc|kr": "ห้ามวิชามาร"
+	},
+	{
+		"id": "-1000025324",
+		"key": "politics_area_ban_demonic_arts_desc",
+		"en|ch|tc|kr": "ยกเลิกและห้ามพิธีบูชายัญเลือดและการให้ที่พักผู้ถูกเนรเทศในเขต"
+	},
+	{
+		"id": "-1000025325",
+		"key": "politics_area_disaster_relief",
+		"en|ch|tc|kr": "บรรเทาภัย"
+	},
+	{
+		"id": "-1000025326",
+		"key": "politics_area_disaster_relief_desc",
+		"en|ch|tc|kr": "กองทุนชดใช้ครึ่งหนึ่งของความสูญเสียจากสงครามที่แพ้"
+	},
+	{
+		"id": "-1000025327",
+		"key": "politics_area_portal_network",
+		"en|ch|tc|kr": "เครือข่ายเคลื่อนย้าย"
+	},
+	{
+		"id": "-1000025328",
+		"key": "politics_area_portal_network_desc",
+		"en|ch|tc|kr": "การเคลื่อนย้ายภายในเขตไม่เสียค่าใช้จ่าย"
+	},
+	{
+		"id": "-1000025329",
+		"key": "politics_area_joint_caravans",
+		"en|ch|tc|kr": "กองคาราวานร่วม"
+	},
+	{
+		"id": "-1000025330",
+		"key": "politics_area_joint_caravans_desc",
+		"en|ch|tc|kr": "ภารกิจคุ้มกันในเขตได้ค่าตอบแทน +50 %"
+	},
+	{
+		"id": "-1000025331",
+		"key": "politics_assembly_title",
+		"en|ch|tc|kr": "สภาเขต"
+	},
+	{
+		"id": "-1000025332",
+		"key": "politics_assembly_window",
+		"en|ch|tc|kr": "สภาเขต {0}"
+	},
+	{
+		"id": "-1000025333",
+		"key": "politics_assembly_button",
+		"en|ch|tc|kr": "สภาเขต {0}"
+	},
+	{
+		"id": "-1000025334",
+		"key": "politics_assembly_rules",
+		"en|ch|tc|kr": "เจ้าครองเมืองและสำนักในเขตเลือกเจ้าพันธมิตรทุก {0} ปี (เมืองมีเสียงตามระดับ สำนัก 3 เสียง เมืองขึ้นตามเจ้าครอง) เจ้าพันธมิตรดูแลกองทุน ({1} % ของทุกงบประมาณต่อปี) และเสนอนโยบายเขต (ไม่เกิน {2}) ให้สภาลงมติตามน้ำหนักเสียง สั่งเมืองหรือสำนักใดไม่ได้ การยกเลิกที่เจ้าพันธมิตรค้านต้องได้ 2/3"
+	},
+	{
+		"id": "-1000025335",
+		"key": "politics_assembly_leader",
+		"en|ch|tc|kr": "เจ้าพันธมิตร: {0} ({1}) เลือกใหม่ในอีก {2} ปี กองทุน {3}"
+	},
+	{
+		"id": "-1000025336",
+		"key": "politics_assembly_no_leader",
+		"en|ch|tc|kr": "ยังไม่มีเจ้าพันธมิตร: สภาจะประชุมเมื่อขึ้นปีใหม่"
+	},
+	{
+		"id": "-1000025337",
+		"key": "politics_assembly_no_leader_short",
+		"en|ch|tc|kr": "ยังไม่มีเจ้าพันธมิตร"
+	},
+	{
+		"id": "-1000025338",
+		"key": "politics_assembly_members",
+		"en|ch|tc|kr": "สมาชิก {0}, {1} เสียง; {2}"
+	},
+	{
+		"id": "-1000025339",
+		"key": "politics_assembly_you",
+		"en|ch|tc|kr": "เจ้า: เจ้าครอง {0} ({1} เสียง)"
+	},
+	{
+		"id": "-1000025340",
+		"key": "politics_assembly_stand",
+		"en|ch|tc|kr": "ลงสมัครเจ้าพันธมิตร"
+	},
+	{
+		"id": "-1000025341",
+		"key": "politics_assembly_withdraw",
+		"en|ch|tc|kr": "ถอนตัวจากการเลือกตั้ง"
+	},
+	{
+		"id": "-1000025342",
+		"key": "politics_assembly_ask",
+		"en|ch|tc|kr": "สภาเขต {0} ประชุมเพื่อเลือกเจ้าพันธมิตร เจ้าจะลงคะแนนให้ใคร?"
+	},
+	{
+		"id": "-1000025343",
+		"key": "politics_assembly_option",
+		"en|ch|tc|kr": "{0} แห่ง {1} (พลัง {2})"
+	},
+	{
+		"id": "-1000025344",
+		"key": "politics_assembly_head",
+		"en|ch|tc|kr": "สภาเขต {0}:"
+	},
+	{
+		"id": "-1000025345",
+		"key": "politics_assembly_line",
+		"en|ch|tc|kr": "{0} ({1}): {2} เสียงให้ {3}"
+	},
+	{
+		"id": "-1000025346",
+		"key": "politics_assembly_result",
+		"en|ch|tc|kr": "เจ้าพันธมิตร: {0} ({1} จาก {2} เสียง)"
+	},
+	{
+		"id": "-1000025347",
+		"key": "politics_area_vote_ask",
+		"en|ch|tc|kr": "สภาเขต {0}: เจ้าพันธมิตร {1} เสนอ {2} ({3}) เจ้าจะลงคะแนนอย่างไร?"
+	},
+	{
+		"id": "-1000025348",
+		"key": "politics_area_ballot_enact",
+		"en|ch|tc|kr": "เขต {0}: ประกาศใช้ {1}?"
+	},
+	{
+		"id": "-1000025349",
+		"key": "politics_area_ballot_repeal",
+		"en|ch|tc|kr": "เขต {0}: ยกเลิก {1}?"
+	},
+	{
+		"id": "-1000025350",
+		"key": "politics_err_no_leader",
+		"en|ch|tc|kr": "เขตนี้ยังไม่มีเจ้าพันธมิตร"
+	},
+	{
+		"id": "-1000025351",
+		"key": "politics_err_not_assembly",
+		"en|ch|tc|kr": "เฉพาะเจ้าครองเมืองหรือสำนักในเขตเท่านั้นที่นั่งในสภา"
+	},
+	{
+		"id": "-1000025352",
+		"key": "politics_err_banned",
+		"en|ch|tc|kr": "คำสั่งห้ามวิชามารของเจ้าพันธมิตรห้ามนโยบายนี้ที่นี่"
+	},
+	{
+		"id": "-1000025353",
+		"key": "politics_border_stop",
+		"en|ch|tc|kr": "ทหารชายแดนขวางทาง: \"เจ้าพันธมิตรเขต {0} คือ {1} ได้ปิดพรมแดนแล้ว ห้ามผู้ใดผ่าน\""
+	},
+	{
+		"id": "-1000025355",
+		"key": "politics_border_fight",
+		"en|ch|tc|kr": "ฝ่าออกไป"
+	},
+	{
+		"id": "-1000025356",
+		"key": "politics_border_portal",
+		"en|ch|tc|kr": "{0} ได้ปิดพรมแดนแล้ว"
+	},
+	{
+		"id": "-1000025357",
+		"key": "log_politics_area_leader",
+		"en|ch|tc|kr": "เขต {0}: {1} แห่ง {2} เป็นเจ้าพันธมิตรคนใหม่"
+	},
+	{
+		"id": "-1000025358",
+		"key": "log_politics_area_enacted",
+		"en|ch|tc|kr": "เขต {0} ประกาศใช้ {1}"
+	},
+	{
+		"id": "-1000025359",
+		"key": "log_politics_area_repealed",
+		"en|ch|tc|kr": "เขต {0} ยกเลิก {1}"
+	},
+	{
+		"id": "-1000025360",
+		"key": "log_politics_truce_broken",
+		"en|ch|tc|kr": "เจ้าละเมิดการพักรบของเขต {0}: เจ้าครองในเขตเกลียดชังเจ้า"
+	},
+	{
+		"id": "-1000025361",
+		"key": "log_politics_relief",
+		"en|ch|tc|kr": "กองทุนพันธมิตรจ่าย {1} ให้ {0} ชดเชยความสูญเสีย"
+	},
+	{
+		"id": "-1000025362",
+		"key": "log_politics_border_crossed",
+		"en|ch|tc|kr": "เจ้าฝ่าพรมแดนที่ถูกปิดของเขต {0} ออกไปได้"
+	},
+	{
+		"id": "-1000025363",
+		"key": "politics_riot_ask",
+		"en|ch|tc|kr": "เกิดจลาจลใน {0} (เสถียรภาพ {1}): สามัญชนปล้นตลาดและต่อสู้กับทหารยาม เจ้าเมืองจะสั่งการอย่างไร?"
+	},
+	{
+		"id": "-1000025364",
+		"key": "politics_riot_crush",
+		"en|ch|tc|kr": "ปราบปราม (สามัญชน -{0}%, เสถียรภาพ +{1})"
+	},
+	{
+		"id": "-1000025365",
+		"key": "politics_riot_appease",
+		"en|ch|tc|kr": "ปลอบโยน ({0:#,##0} จากงบ, เสถียรภาพ +{1})"
+	},
+	{
+		"id": "-1000025366",
+		"key": "politics_riot_ignore",
+		"en|ch|tc|kr": "ปล่อยให้สงบเอง (งบถูกปล้น -{0}%)"
+	},
+	{
+		"id": "-1000025367",
+		"key": "log_politics_riot_0",
+		"en|ch|tc|kr": "จลาจลใน {0} ถูกปราบปรามแล้ว"
+	},
+	{
+		"id": "-1000025368",
+		"key": "log_politics_riot_1",
+		"en|ch|tc|kr": "ผู้ก่อจลาจลใน {0} ถูกปลอบโยนแล้ว"
+	},
+	{
+		"id": "-1000025369",
+		"key": "log_politics_riot_2",
+		"en|ch|tc|kr": "จลาจลใน {0} สงบลงหลังปล้นคลังเมือง"
+	},
+	{
+		"id": "-1000025370",
+		"key": "log_politics_plague",
+		"en|ch|tc|kr": "โรคระบาดโจมตี {0}: ขาดสมุนไพรวิญญาณ สามัญชนล้มตาย"
+	},
+	{
+		"id": "-1000025371",
+		"key": "politics_wall_granite",
+		"en|ch|tc|kr": "หินแกรนิตครามของเมือง: {0:#,##0} (ในคลัง {1:#,##0})"
+	},
+	{
+		"id": "-1000025372",
+		"key": "politics_wall_no_granite",
+		"en|ch|tc|kr": "เมืองขาดหินแกรนิตคราม: ต้องการ {0:#,##0} มีในคลัง {1:#,##0} (ทรัพยากรและระดับ: ซื้อหรือรอการผลิต)"
+	},
+	{
+		"id": "-1000025373",
+		"key": "politics_upkeep_line",
+		"en|ch|tc|kr": "ค่าบำรุงต่อปี: สมุนไพรวิญญาณ {0:#,##0} (สามัญชน; ขาด: โรคระบาด), เหล็กลึกลับ {1:#,##0} สำหรับทหารยาม {2} นาย ({3})"
+	},
+	{
+		"id": "-1000025374",
+		"key": "politics_upkeep_armed",
+		"en|ch|tc|kr": "ติดอาวุธ: ทหารยาม x1.5, ป้องกัน x1.1"
+	},
+	{
+		"id": "-1000025375",
+		"key": "politics_upkeep_unarmed",
+		"en|ch|tc|kr": "ไม่ได้ติดอาวุธ: เหล็กไม่พอ"
+	},
+	{
+		"id": "-1000025381",
+		"key": "siege_leave",
+		"en|ch|tc|kr": "ลาออก"
+	},
+	{
+		"id": "-1000025376",
+		"key": "siege_ask_war",
+		"en|ch|tc|kr": "{0} ถูกกองกำลังของ {1} ปิดล้อม การรบดุเดือดที่หน้าประตูเมือง (อีก {2} เดือนจะรู้ผล) เจ้าจะเข้าข้างใคร?"
+	},
+	{
+		"id": "-1000025377",
+		"key": "siege_ask_wave",
+		"en|ch|tc|kr": "ฝูงสัตว์อสูรปิดล้อม {0} กำแพงยังต้านไว้ได้ (อีก {2} เดือนจะรู้ผล) เจ้าจะช่วยหรือไม่?"
+	},
+	{
+		"id": "-1000025378",
+		"key": "siege_ask_sect",
+		"en|ch|tc|kr": "{1} ปิดล้อมสำนัก {0} เพื่อบีบให้เป็นเมืองขึ้น (อีก {2} เดือนจะรู้ผล) เจ้าจะเข้าข้างใคร?"
+	},
+	{
+		"id": "-1000025379",
+		"key": "siege_help_def",
+		"en|ch|tc|kr": "ปกป้อง {0}"
+	},
+	{
+		"id": "-1000025380",
+		"key": "siege_help_atk",
+		"en|ch|tc|kr": "ร่วมรบกับ {0}"
+	},
+	{
+		"id": "-1000025382",
+		"key": "siege_sect_saved",
+		"en|ch|tc|kr": "เจ้าทำลายการปิดล้อม: {0} ยังเป็นอิสระจาก {1}"
+	},
+	{
+		"id": "-1000025383",
+		"key": "siege_sect_fell",
+		"en|ch|tc|kr": "การปิดล้อมสำเร็จ: {0} กลายเป็นเมืองขึ้นของ {1}"
+	},
+	{
+		"id": "-1000025384",
+		"key": "log_siege_start",
+		"en|ch|tc|kr": "{1} ปิดล้อม {0}"
+	},
+	{
+		"id": "-1000025385",
+		"key": "log_siege_wave",
+		"en|ch|tc|kr": "สัตว์อสูรปิดล้อม {0}"
+	},
+	{
+		"id": "-1000025386",
+		"key": "log_siege_sect_held",
+		"en|ch|tc|kr": "{0} ต้านการปิดล้อมของ {1} ได้"
+	},
+	{
+		"id": "-1000025390",
+		"key": "politics_coup_strike",
+		"en|ch|tc|kr": "ลงมือก่อน"
+	},
+	{
+		"id": "-1000025396",
+		"key": "politics_coup_out",
+		"en|ch|tc|kr": "อยู่เฉย ๆ"
+	},
+	{
+		"id": "-1000025406",
+		"key": "politics_embezzle_quiet",
+		"en|ch|tc|kr": "เงียบ"
+	},
+	{
+		"id": "-1000025387",
+		"key": "politics_election",
+		"en|ch|tc|kr": "เจ้าเมือง {0} สิ้นชีพโดยไร้ทายาท สภาเลือก {1} คะแนนเสียง:"
+	},
+	{
+		"id": "-1000025388",
+		"key": "log_politics_elected",
+		"en|ch|tc|kr": "สภาของ {0} เลือก {1} เป็นเจ้าเมือง"
+	},
+	{
+		"id": "-1000025389",
+		"key": "politics_coup_master",
+		"en|ch|tc|kr": "องครักษ์ของเจ้า {1} สมคบคิดยึด {0} จากเจ้า บ่าวผู้ภักดีนำจดหมายลับมาให้ก่อนพวกมันจะลงมือ"
+	},
+	{
+		"id": "-1000025391",
+		"key": "politics_coup_bribe",
+		"en|ch|tc|kr": "ติดสินบนพวกมัน ({0:#,##0} จากงบ)"
+	},
+	{
+		"id": "-1000025392",
+		"key": "log_politics_coup_bribed",
+		"en|ch|tc|kr": "เจ้าติดสินบนผู้สมคบคิดแห่ง {0}"
+	},
+	{
+		"id": "-1000025393",
+		"key": "politics_coup_ask",
+		"en|ch|tc|kr": "{1} สมคบคิดต่อต้าน {2} เจ้าเมือง {0} และอยากให้เจ้าร่วมด้วย"
+	},
+	{
+		"id": "-1000025394",
+		"key": "politics_coup_join",
+		"en|ch|tc|kr": "ร่วมกับผู้สมคบคิด"
+	},
+	{
+		"id": "-1000025395",
+		"key": "politics_coup_warn",
+		"en|ch|tc|kr": "เตือนเจ้าเมือง"
+	},
+	{
+		"id": "-1000025397",
+		"key": "log_politics_coup_expelled",
+		"en|ch|tc|kr": "รัฐประหารใน {0} ล้มเหลว เจ้าถูกขับออกจากสภาพร้อมผู้สมคบคิด"
+	},
+	{
+		"id": "-1000025398",
+		"key": "log_politics_coup_won",
+		"en|ch|tc|kr": "รัฐประหารใน {0}: {1} ยึดตำแหน่งของ {2}"
+	},
+	{
+		"id": "-1000025399",
+		"key": "log_politics_coup_failed",
+		"en|ch|tc|kr": "รัฐประหารใน {0} ล้มเหลว: {1} ถูกขับออกจากสภา"
+	},
+	{
+		"id": "-1000025400",
+		"key": "log_politics_coup_warned",
+		"en|ch|tc|kr": "เจ้าเตือน {1} เรื่องแผนร้ายใน {0} ผู้สมคบคิดถูกขับออก"
+	},
+	{
+		"id": "-1000025401",
+		"key": "log_politics_coup_crushed",
+		"en|ch|tc|kr": "เจ้าปราบผู้สมคบคิดแห่ง {0} และขับไล่พวกมัน"
+	},
+	{
+		"id": "-1000025402",
+		"key": "log_politics_coup_lost",
+		"en|ch|tc|kr": "ผู้สมคบคิดแห่ง {0} ชนะ: {1} ยึดตำแหน่งของเจ้า"
+	},
+	{
+		"id": "-1000025403",
+		"key": "politics_embezzle",
+		"en|ch|tc|kr": "บัญชีของ {0} ไม่ลงตัว: {1} ยักยอกคลังเมือง (ขาด {2:#,##0})"
+	},
+	{
+		"id": "-1000025404",
+		"key": "politics_embezzle_accuse",
+		"en|ch|tc|kr": "กล่าวโทษต่อหน้าสภา"
+	},
+	{
+		"id": "-1000025405",
+		"key": "politics_embezzle_share",
+		"en|ch|tc|kr": "รับส่วนแบ่งปิดปาก ({0:#,##0})"
+	},
+	{
+		"id": "-1000025407",
+		"key": "merit_src_embezzle",
+		"en|ch|tc|kr": "ปกปิดผู้ยักยอก"
+	},
+	{
+		"id": "-1000025408",
+		"key": "log_politics_embezzle_share",
+		"en|ch|tc|kr": "เจ้ารับ {2:#,##0} จาก {1} เพื่อปิดเรื่องขโมยใน {0}"
+	},
+	{
+		"id": "-1000025409",
+		"key": "log_politics_embezzle_caught",
+		"en|ch|tc|kr": "{1} ถูกจับได้ว่ายักยอกใน {0} และถูกขับออก"
+	},
+	{
+		"id": "-1000025410",
+		"key": "politics_trial",
+		"en|ch|tc|kr": "การไต่สวน {1} ต่อหน้าสภาของ {0}:"
+	},
+	{
+		"id": "-1000025411",
+		"key": "log_politics_trial_won",
+		"en|ch|tc|kr": "{1} ถูกตัดสินว่าผิดใน {0}: {2:#,##0} คืนสู่คลัง"
+	},
+	{
+		"id": "-1000025412",
+		"key": "log_politics_trial_failed",
+		"en|ch|tc|kr": "สภาของ {0} ปล่อยตัว {1}: มันจะไม่ลืมที่เจ้ากล่าวโทษ"
+	},
+	{
+		"id": "-1000025413",
+		"key": "log_politics_refugees",
+		"en|ch|tc|kr": "สามัญชน {1:#,##0} คนหนีจาก {0} หลังพ่ายแพ้ต่อ {2}"
+	},
+	{
+		"id": "-1000025414",
+		"key": "politics_exile_back",
+		"en|ch|tc|kr": "{1} เจ้าเมืองที่เจ้าขับไล่จาก {0} กลับมาพร้อมนักฆ่ารับจ้าง {2} คนเพื่อทวงตำแหน่งคืน"
+	},
+	{
+		"id": "-1000025415",
+		"key": "politics_exile_fight",
+		"en|ch|tc|kr": "เผชิญหน้า"
+	},
+	{
+		"id": "-1000025416",
+		"key": "log_politics_exile_beaten",
+		"en|ch|tc|kr": "เจ้าขับไล่ {1} อดีตเจ้าเมือง {0} ได้อย่างเด็ดขาด"
+	},
+	{
+		"id": "-1000025417",
+		"key": "log_politics_exile_won",
+		"en|ch|tc|kr": "{1} ยึด {0} คืน เจ้าเสียตำแหน่ง"
+	},
+	{
+		"id": "-1000025418",
+		"key": "politics_assassin",
+		"en|ch|tc|kr": "นักฆ่าที่ {0} ส่งมาจู่โจมจากเงามืด: {1}!"
+	},
+	{
+		"id": "-1000025419",
+		"key": "politics_assassin_fight",
+		"en|ch|tc|kr": "โต้กลับ"
+	},
+	{
+		"id": "-1000025420",
+		"key": "log_politics_assassin_beaten",
+		"en|ch|tc|kr": "เจ้าสังหารหรือขับไล่นักฆ่าของ {0}"
+	},
+	{
+		"id": "-1000025421",
+		"key": "log_politics_assassin_lost",
+		"en|ch|tc|kr": "นักฆ่าของ {0} ทำให้เจ้าบาดเจ็บแล้วหนีไป"
+	},
+	{
+		"id": "-1000025446",
+		"key": "politics_marriage_refuse",
+		"en|ch|tc|kr": "ปฏิเสธ"
+	},
+	{
+		"id": "-1000025422",
+		"key": "politics_task_herbs",
+		"en|ch|tc|kr": "เก็บสมุนไพรวิญญาณที่หุบเขาสมุนไพร ({0}, {1}) แล้วนำไปยัง {2}"
+	},
+	{
+		"id": "-1000025423",
+		"key": "politics_task_herbs_back",
+		"en|ch|tc|kr": "นำสมุนไพรวิญญาณกลับไปยัง {2}"
+	},
+	{
+		"id": "-1000025424",
+		"key": "politics_herbs_gathered",
+		"en|ch|tc|kr": "เจ้าเก็บสมุนไพรวิญญาณได้แล้ว: นำกลับไป {0} เพื่อต้านโรคระบาด"
+	},
+	{
+		"id": "-1000025425",
+		"key": "politics_err_spy_there",
+		"en|ch|tc|kr": "เจ้ามีสายลับในเมืองนี้อยู่แล้ว"
+	},
+	{
+		"id": "-1000025426",
+		"key": "politics_err_no_spy",
+		"en|ch|tc|kr": "ไม่มีองครักษ์ในเมืองนี้ที่ไว้ใจเจ้ามากพอ (ต้องการความสนิท {1})"
+	},
+	{
+		"id": "-1000025427",
+		"key": "politics_err_money",
+		"en|ch|tc|kr": "เจ้าต้องการหินวิญญาณ {0:#,##0}"
+	},
+	{
+		"id": "-1000025428",
+		"key": "politics_spy_button",
+		"en|ch|tc|kr": "ส่งสายลับ"
+	},
+	{
+		"id": "-1000025429",
+		"key": "politics_intel_button",
+		"en|ch|tc|kr": "ข่าวกรอง"
+	},
+	{
+		"id": "-1000025432",
+		"key": "politics_intel_title",
+		"en|ch|tc|kr": "ข่าวกรอง"
+	},
+	{
+		"id": "-1000025430",
+		"key": "politics_spy_confirm",
+		"en|ch|tc|kr": "จ่าย {0} หินวิญญาณ {1:#,##0} เพื่อรายงานเรื่องสภา? สายลับถูกจับได้ {2}% ต่อปี"
+	},
+	{
+		"id": "-1000025431",
+		"key": "politics_spy_planted",
+		"en|ch|tc|kr": "{0} จะส่งข่าวสภามาให้เจ้า"
+	},
+	{
+		"id": "-1000025433",
+		"key": "politics_intel_head",
+		"en|ch|tc|kr": "สิ่งที่ {1} รายงานเกี่ยวกับ {0}:"
+	},
+	{
+		"id": "-1000025434",
+		"key": "politics_intel_master",
+		"en|ch|tc|kr": "เจ้าเมือง: {0} (ความสนิทกับเจ้า {1}) - งบ {2:#,##0} - เสถียรภาพ {3}"
+	},
+	{
+		"id": "-1000025435",
+		"key": "politics_intel_stocks",
+		"en|ch|tc|kr": "คลัง: {0}"
+	},
+	{
+		"id": "-1000025436",
+		"key": "politics_intel_policies",
+		"en|ch|tc|kr": "นโยบาย: {0}"
+	},
+	{
+		"id": "-1000025437",
+		"key": "politics_intel_vassals",
+		"en|ch|tc|kr": "เมืองขึ้น: {0} - เจ้าผู้ครอง: {1}"
+	},
+	{
+		"id": "-1000025438",
+		"key": "politics_intel_plot",
+		"en|ch|tc|kr": "มีการสมคบคิดต่อต้านเจ้าเมือง: {0}"
+	},
+	{
+		"id": "-1000025439",
+		"key": "politics_intel_calm",
+		"en|ch|tc|kr": "สภาสงบเงียบ"
+	},
+	{
+		"id": "-1000025440",
+		"key": "log_politics_spy",
+		"en|ch|tc|kr": "{1} เป็นสายลับให้เจ้าใน {0} แล้ว"
+	},
+	{
+		"id": "-1000025441",
+		"key": "log_politics_spy_warned",
+		"en|ch|tc|kr": "สายลับ {0} ของเจ้าเตือน {2} ถึงการโจมตีของ {1}"
+	},
+	{
+		"id": "-1000025442",
+		"key": "log_politics_spy_caught",
+		"en|ch|tc|kr": "สายลับ {0} ของเจ้าถูกจับได้ใน {1}: เจ้าเมืองจะไม่ลืม"
+	},
+	{
+		"id": "-1000025443",
+		"key": "log_politics_marriage",
+		"en|ch|tc|kr": "{0} แห่ง {1} แต่งงานกับ {2} แห่ง {3}: สองเมืองผูกพันกัน"
+	},
+	{
+		"id": "-1000025444",
+		"key": "politics_marriage_ask",
+		"en|ch|tc|kr": "{0} เจ้าเมือง {1} ขอลูกของเจ้า {3} ให้แต่งกับ {2}: การแต่งงานเพื่อผูกสองเมือง"
+	},
+	{
+		"id": "-1000025445",
+		"key": "politics_marriage_accept",
+		"en|ch|tc|kr": "ตอบรับการสู่ขอ"
+	},
+	{
+		"id": "-1000025447",
+		"key": "log_politics_marriage_refused",
+		"en|ch|tc|kr": "เจ้าปฏิเสธการสู่ขอของ {0} แห่ง {1}"
+	},
+	{
+		"id": "-1000025448",
+		"key": "politics_tournament",
+		"en|ch|tc|kr": "งานเทศกาลของ {0} จัดการประลอง: {1} คือแชมป์ที่ต้องเอาชนะ (รางวัลหินวิญญาณ {2:#,##0})"
+	},
+	{
+		"id": "-1000025449",
+		"key": "politics_tournament_enter",
+		"en|ch|tc|kr": "ลงประลอง"
+	},
+	{
+		"id": "-1000025450",
+		"key": "politics_tournament_watch",
+		"en|ch|tc|kr": "ดูอย่างเดียว"
+	},
+	{
+		"id": "-1000025451",
+		"key": "log_politics_tournament_won",
+		"en|ch|tc|kr": "เจ้าชนะการประลองของ {0} (หินวิญญาณ {1:#,##0})"
+	},
+	{
+		"id": "-1000025452",
+		"key": "log_politics_tournament_lost",
+		"en|ch|tc|kr": "เจ้าแพ้การประลองของ {0}"
+	},
+	{
+		"id": "-1000025453",
+		"key": "politics_err_no_conflicts",
+		"en|ch|tc|kr": "ไม่มีความขัดแย้งระหว่างเมืองในเขตนี้ เพราะมีเมืองเพียงเมืองเดียว"
+	},
+	{
+		"id": "-1000025454",
+		"key": "log_clan_goods",
+		"en|ch|tc|kr": "สิ่งของจากตระกูล: {0} มอบผลผลิตจากเรือนของตนให้แก่ {1} ({2})"
+	},
+	{
+		"id": "-1000025466",
+		"key": "politics_forger_leave",
+		"en|ch|tc|kr": "ไม่ใช่ตอนนี้"
+	},
+	{
+		"id": "-1000025491",
+		"key": "politics_supervisor_refuse",
+		"en|ch|tc|kr": "ปฏิเสธ"
+	},
+	{
+		"id": "-1000025455",
+		"key": "politics_frame",
+		"en|ch|tc|kr": "{0}: ในหอประชุม {1} กล่าวหาท่านต่อหน้าสภาว่าขโมยท้องพระคลัง พร้อมบัญชีปลอมในมือ เมืองตั้งค่าหัวท่าน สภาจะพิจารณาคดีท่านใน {2} เดือน\nมีคนชื่อเสียงไม่ดีถูกพบซ่อนตัวที่ ({3}, {4}): ผู้ปลอมแปลงหรือไม่?"
+	},
+	{
+		"id": "-1000025456",
+		"key": "politics_frame_ok",
+		"en|ch|tc|kr": "ข้าจะล้างมลทินให้ได้"
+	},
+	{
+		"id": "-1000025457",
+		"key": "log_politics_framed",
+		"en|ch|tc|kr": "{0}: {1} กล่าวหาท่านว่าลักขโมยต่อหน้าสภา (ใส่ร้าย)"
+	},
+	{
+		"id": "-1000025458",
+		"key": "log_politics_frame_bounty_dropped",
+		"en|ch|tc|kr": "ค่าหัวของ {0} ถูกถอนแล้ว (คืน {1:#,##0} ให้ {2})"
+	},
+	{
+		"id": "-1000025459",
+		"key": "politics_err_no_charge",
+		"en|ch|tc|kr": "ที่นี่ไม่มีข้อกล่าวหาต่อท่าน"
+	},
+	{
+		"id": "-1000025460",
+		"key": "politics_err_bribes",
+		"en|ch|tc|kr": "พยานที่เหลือซื้อตัวไม่ได้แล้ว (สูงสุด {0} คน)"
+	},
+	{
+		"id": "-1000025461",
+		"key": "merit_src_bribe",
+		"en|ch|tc|kr": "การติดสินบนพยาน"
+	},
+	{
+		"id": "-1000025462",
+		"key": "log_politics_bribed",
+		"en|ch|tc|kr": "{0}: ติดสินบนพยานหนึ่งคน (หินวิญญาณ {1:#,##0}) หลักฐานเหลือ {2}"
+	},
+	{
+		"id": "-1000025463",
+		"key": "log_politics_confessed",
+		"en|ch|tc|kr": "{0}: ท่านรับสารภาพ (ค่าปรับ {1:#,##0} ผลงานครึ่งหนึ่ง)"
+	},
+	{
+		"id": "-1000025464",
+		"key": "politics_forger",
+		"en|ch|tc|kr": "{0} ซ่อนอยู่ที่นี่ – คนที่ปลอมบัญชีใส่ร้ายท่านใน {1} จับตัวมาให้สารภาพหรือไม่?"
+	},
+	{
+		"id": "-1000025465",
+		"key": "politics_forger_fight",
+		"en|ch|tc|kr": "จับตัว"
+	},
+	{
+		"id": "-1000025467",
+		"key": "log_politics_forger_caught",
+		"en|ch|tc|kr": "{0}: จับผู้ปลอมแปลงได้และได้คำสารภาพ – {1} เป็นผู้สั่งใส่ร้าย (หลักฐาน)"
+	},
+	{
+		"id": "-1000025468",
+		"key": "log_politics_forger_escaped",
+		"en|ch|tc|kr": "{0}: ผู้ปลอมแปลงหนีไปได้ ตอนนี้ซ่อนอยู่ที่ ({1}, {2})"
+	},
+	{
+		"id": "-1000025469",
+		"key": "politics_trial_guilty",
+		"en|ch|tc|kr": "สภาของ {0} ตัดสินว่าท่านมีความผิด (หลักฐาน {1}): ท่านเสียที่นั่งและผลงาน ค่าหัวยังคงอยู่\n{2}"
+	},
+	{
+		"id": "-1000025470",
+		"key": "politics_trial_acquitted",
+		"en|ch|tc|kr": "สภาของ {0} ตัดสินว่าท่านพ้นผิด (หลักฐาน {1}): ค่าหัวถูกถอน\n{2}"
+	},
+	{
+		"id": "-1000025471",
+		"key": "politics_ballot_guilty",
+		"en|ch|tc|kr": "{0}: มีความผิด ({1})"
+	},
+	{
+		"id": "-1000025472",
+		"key": "politics_ballot_innocent",
+		"en|ch|tc|kr": "{0}: ไม่มีความผิด ({1})"
+	},
+	{
+		"id": "-1000025473",
+		"key": "log_politics_frame_guilty",
+		"en|ch|tc|kr": "{0}: ถูกตัดสินว่าผิดตามข้อหาปลอม ท่านถูกขับออกจากสภา"
+	},
+	{
+		"id": "-1000025474",
+		"key": "log_politics_frame_acquitted",
+		"en|ch|tc|kr": "{0}: พ้นผิดจากข้อหาปลอม"
+	},
+	{
+		"id": "-1000025475",
+		"key": "log_politics_frame_exposed",
+		"en|ch|tc|kr": "{0}: การใส่ร้ายถูกเปิดโปง – {1} อยู่เบื้องหลัง (หลักฐาน)"
+	},
+	{
+		"id": "-1000025476",
+		"key": "politics_bandits",
+		"en|ch|tc|kr": "กลางทางไป {1} โจรขวางทาง: {0} \"ทิ้งสินค้าไว้แล้วไสหัวไป\""
+	},
+	{
+		"id": "-1000025477",
+		"key": "politics_bandits_fight",
+		"en|ch|tc|kr": "สู้เพื่อสินค้า"
+	},
+	{
+		"id": "-1000025478",
+		"key": "politics_bandits_yield",
+		"en|ch|tc|kr": "ส่งมอบสินค้า"
+	},
+	{
+		"id": "-1000025479",
+		"key": "log_politics_cargo_lost",
+		"en|ch|tc|kr": "{0}: สินค้าถูกโจรปล้นไป ({1}) ผลงาน -{2}"
+	},
+	{
+		"id": "-1000025480",
+		"key": "log_politics_bandits_beaten",
+		"en|ch|tc|kr": "ขับไล่โจรบนเส้นทางไป {0} ได้แล้ว: ค่าคุ้มกันจะเพิ่มขึ้น"
+	},
+	{
+		"id": "-1000025481",
+		"key": "politics_seize_outcasts",
+		"en|ch|tc|kr": "พวกนอกรีตในเมืองจะสู้เคียงข้างท่าน: {0}"
+	},
+	{
+		"id": "-1000025482",
+		"key": "politics_outcasts_seated",
+		"en|ch|tc|kr": "พวกนอกรีต {0} คนที่สู้เคียงข้างท่านได้ที่นั่งในสภาของท่าน"
+	},
+	{
+		"id": "-1000025483",
+		"key": "log_politics_outcasts_seated",
+		"en|ch|tc|kr": "{0}: พวกนอกรีต {1} คนที่สู้เคียงข้างท่านเข้านั่งในสภา"
+	},
+	{
+		"id": "-1000025484",
+		"key": "politics_alliance_submit",
+		"en|ch|tc|kr": "ยอมสวามิภักดิ์: เป็นเมืองขึ้นของ {0} (บรรณาการ {1} % ถูกกำกับดูแล)"
+	},
+	{
+		"id": "-1000025485",
+		"key": "politics_alliance_submitted",
+		"en|ch|tc|kr": "{0} ยอมสวามิภักดิ์ต่อ {1}: เป็นเมืองขึ้นที่จ่าย {2} % ของรายได้ นโยบายถูกจับตา พันธมิตรถอยทัพ – ตราบที่สายสัมพันธ์ยังอยู่"
+	},
+	{
+		"id": "-1000025486",
+		"key": "log_politics_submitted_alliance",
+		"en|ch|tc|kr": "{0} ยอมเป็นเมืองขึ้นของ {1} พันธมิตรถอยทัพแล้ว"
+	},
+	{
+		"id": "-1000025487",
+		"key": "politics_submit_broken",
+		"en|ch|tc|kr": "สายสัมพันธ์ของ {0} กับเจ้าเหนือหัวขาดสะบั้น: พันธมิตรฝ่ายธรรมะรวมตัวอีกครั้ง (ราว {1} เดือน)"
+	},
+	{
+		"id": "-1000025488",
+		"key": "log_politics_submit_broken",
+		"en|ch|tc|kr": "{0}: ไม่ใช่เมืองขึ้นอีกต่อไป – พันธมิตรฝ่ายธรรมะรวมตัวอีกครั้ง"
+	},
+	{
+		"id": "-1000025489",
+		"key": "politics_supervisor",
+		"en|ch|tc|kr": "ทูตของ {0}: \"การกระทำของเจ้าเมือง {1} ยิ่งมืดมนขึ้นทุกที นายของเราเรียกค่าปรับ {2:#,##0} – มิฉะนั้นสายสัมพันธ์ของเราจะสิ้นสุด\""
+	},
+	{
+		"id": "-1000025490",
+		"key": "politics_supervisor_pay",
+		"en|ch|tc|kr": "จ่ายค่าปรับ"
+	},
+	{
+		"id": "-1000025492",
+		"key": "log_politics_supervisor_paid",
+		"en|ch|tc|kr": "{0}: จ่ายค่าปรับ {1:#,##0} ให้เจ้าเหนือหัวแล้ว"
+	},
+	{
+		"id": "-1000025493",
+		"key": "log_politics_supervisor_refused",
+		"en|ch|tc|kr": "{0} ปฏิเสธค่าปรับของ {1}: สายสัมพันธ์ขาดสะบั้น"
+	},
+	{
+		"id": "-1000025494",
+		"key": "politics_cause_none",
+		"en|ch|tc|kr": "ไม่มีเหตุอันชอบธรรม"
+	},
+	{
+		"id": "-1000025495",
+		"key": "politics_cause_hatred",
+		"en|ch|tc|kr": "ความแค้นลึกซึ้งระหว่างเจ้าเมือง"
+	},
+	{
+		"id": "-1000025496",
+		"key": "politics_cause_spot",
+		"en|ch|tc|kr": "สายแร่หรือหุบเขาสมุนไพรของเขาอยู่ในเขตของเรา"
+	},
+	{
+		"id": "-1000025497",
+		"key": "politics_cause_rebel",
+		"en|ch|tc|kr": "เขาเคยก่อกบฏต่อเรา"
+	},
+	{
+		"id": "-1000025498",
+		"key": "politics_cause_grudge",
+		"en|ch|tc|kr": "เขาเคยโจมตีเรา"
+	},
+	{
+		"id": "-1000025499",
+		"key": "politics_cause_usurper",
+		"en|ch|tc|kr": "เจ้าเมืองของเขายึดเมืองด้วยกำลัง"
+	},
+	{
+		"id": "-1000025500",
+		"key": "politics_cause_line",
+		"en|ch|tc|kr": "เหตุอันชอบธรรม: {0}"
+	},
+	{
+		"id": "-1000025501",
+		"key": "politics_cause_none_warn",
+		"en|ch|tc|kr": "ไม่มีเหตุอันชอบธรรม: เจ้าเมืองในเขตจะเกลียดเจ้าเมืองของท่าน (+{0}) ความมั่นคงของเมืองท่าน -{1}"
+	},
+	{
+		"id": "-1000025502",
+		"key": "log_politics_no_cause",
+		"en|ch|tc|kr": "{0} โจมตี {1} โดยไม่มีเหตุอันชอบธรรม: ทั้งเขตโกรธเคือง"
+	},
+	{
+		"id": "-1000025503",
+		"key": "politics_torn",
+		"en|ch|tc|kr": "{1} ที่ท่านนั่งอยู่ในสภา กำลังล้อม {0} สำนักของท่าน ทั้งสองฝ่ายเรียกหาท่าน"
+	},
+	{
+		"id": "-1000025504",
+		"key": "politics_torn_sect",
+		"en|ch|tc|kr": "อยู่ข้าง {0} (ออกจากสภา)"
+	},
+	{
+		"id": "-1000025505",
+		"key": "politics_torn_town",
+		"en|ch|tc|kr": "อยู่ข้าง {0} (ออกจากสำนัก)"
+	},
+	{
+		"id": "-1000025506",
+		"key": "politics_torn_neither",
+		"en|ch|tc|kr": "ไม่เข้าข้างใคร"
+	},
+	{
+		"id": "-1000025507",
+		"key": "log_politics_torn_sect",
+		"en|ch|tc|kr": "ท่านอยู่ข้าง {0} ต่อต้าน {1}: ท่านออกจากสภาของเขาแล้ว"
+	},
+	{
+		"id": "-1000025508",
+		"key": "log_politics_torn_town",
+		"en|ch|tc|kr": "ท่านอยู่ข้าง {1} ต่อต้าน {0}: ท่านออกจากสำนักแล้ว"
+	},
+	{
+		"id": "-1000025509",
+		"key": "log_politics_torn_neither",
+		"en|ch|tc|kr": "ท่านไม่เข้าข้าง {0} หรือ {1}: ทั้งสองฝ่ายมองท่านต่ำลง"
+	},
+	{
+		"id": "-1000025510",
+		"key": "log_politics_sect_pills",
+		"en|ch|tc|kr": "สำนักเมืองขึ้น {0} ส่งยาเม็ดมาให้: {1}"
+	},
+	{
+		"id": "-1000025511",
+		"key": "politics_charge_line",
+		"en|ch|tc|kr": "ถูก {0} กล่าวหา: หลักฐาน {1} / 100 พิจารณาคดีใน {2} เดือน"
+	},
+	{
+		"id": "-1000025512",
+		"key": "politics_charge_forger",
+		"en|ch|tc|kr": "ผู้ปลอมแปลงซ่อนอยู่ที่ ({0}, {1}): จับตัวเพื่อล้างมลทิน"
+	},
+	{
+		"id": "-1000025513",
+		"key": "politics_charge_forger_caught",
+		"en|ch|tc|kr": "จับผู้ปลอมแปลงได้แล้ว: คำสารภาพอยู่ในมือท่าน"
+	},
+	{
+		"id": "-1000025514",
+		"key": "politics_bribe_confirm",
+		"en|ch|tc|kr": "ติดสินบนพยานด้วยหินวิญญาณ {0:#,##0} หรือไม่? หลักฐาน -{1} กรรม -{2}"
+	},
+	{
+		"id": "-1000025515",
+		"key": "politics_bribe_btn",
+		"en|ch|tc|kr": "ติดสินบนพยาน ({0}/{1})"
+	},
+	{
+		"id": "-1000025516",
+		"key": "politics_confess_confirm",
+		"en|ch|tc|kr": "รับสารภาพหรือไม่? ปรับ {0} % ของหินวิญญาณ และ {1} % ของผลงาน ท่านยังคงที่นั่ง และค่าหัวถูกถอน"
+	},
+	{
+		"id": "-1000025517",
+		"key": "politics_confess_btn",
+		"en|ch|tc|kr": "รับสารภาพ"
+	}
+]
