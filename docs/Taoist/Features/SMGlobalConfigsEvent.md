@@ -168,7 +168,12 @@ a click shows the page, the row of the page shown chosen (also with the Prev / N
 
 ## Presets (right column)
 
-- Total score (green >= 0, red < 0, `smcfgs043`) and the title of its tier.
+- Total score (green >= 0, red < 0, `smcfgs043`) and the title of its tier; under them the preset of the settings
+  (`smcfgs261`, `PresetShown`): the one last chosen while no scored option changed after it, else "Custom" (`smcfgs260`); its
+  button is in bold, in the colour of the section titles. OK saves it in `PresetLevel` (-1 Default, 0..10, -2 Custom; settings
+  saved before 6.6.7: Custom), copied into each new save (TaoistApi 7 `SMPreset`, the `SM` part of `ProfileJson`). The
+  options of the pages of the other mods and the performance button are not compared (the performance options are: turning
+  it on after a preset shows Custom).
 - **Base** (`SetLevelBase`): every option to its default (battle map hidden).
 - **Level 0 .. 10** (`SetLevel(n)`): sliders to a share of their range by level (e.g. monster Atk `n x 4 %`, HP `n x 5 %`, inflation `n x 5 %`, building cost `+10 % x n`, refine `n x 10 %`; GrowUpSpeed from 12 down to 2; NPC amount 800 .. 3,200), and toggles switched on by level: battle map hidden (>0), lifespan / money lost (>0), town build-up (>0), save hidden (>1), no battle exp (>2), portals only in cities (>3), monsters follow the player (>3), boss shield (>4), items lost (>4), no growth from battles (>5), reload hidden and auto-save after a loss (>6), no sect exchange (>7), no rebirth (>8), one life (>9). The additional features go back to their defaults.
 

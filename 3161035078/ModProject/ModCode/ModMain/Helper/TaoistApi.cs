@@ -17,8 +17,9 @@ namespace MOD_nE7UL2.Helper
     {
         /// <summary>1: the battle stats; 2: births (RegisterBirthProvider, RegisterChildCallback, PregnantUntil);
         /// 3: towns (TownMastersOf, RegisterPriceProvider); 4: races (RegisterRaceRelationProvider); 5: rebirth
-        /// (RebirthCount, RebirthLevel, RegisterRebirthCallback); 6: the profile of a unit (ProfileJson).</summary>
-        public const int VERSION = 6;
+        /// (RebirthCount, RebirthLevel, RegisterRebirthCallback); 6: the profile of a unit (ProfileJson); 7: the S&amp;M
+        /// configs of the save (SMPreset, SMScore; the part "SM" of the ProfileJson of the player).</summary>
+        public const int VERSION = 7;
 
         /// <summary>Taoist is loaded and a game is open (its events and configs ready).</summary>
         public static bool IsReady => ModMain.ModObj != null && SMLocalConfigsEvent.Instance?.Configs != null;
@@ -176,6 +177,15 @@ namespace MOD_nE7UL2.Helper
             }
         }
 
+        // ------------------------------------------------------------------ S&M configs (VERSION 7)
+
+        /// <summary>The preset of the S&amp;M configs of this save (VERSION 7): -1 Default, 0..10 Level n, -2 Custom (an option
+        /// changed after the preset, or a save made before Taoist 6.6.7); -2 when no game is open.</summary>
+        public static int SMPreset => SMLocalConfigsEvent.Instance?.Configs?.PresetLevel ?? SMGlobalConfigsEvent.CUSTOM_PRESET;
+
+        /// <summary>The S&amp;M score (P) of this save (VERSION 7; 0 when no game is open).</summary>
+        public static int SMScore => SMLocalConfigsEvent.Instance?.Configs?.Score ?? 0;
+
         // ------------------------------------------------------------------ profile (VERSION 6)
 
         /// <summary>
@@ -186,8 +196,11 @@ namespace MOD_nE7UL2.Helper
         ///   "Stats":  [{ Key, Name, Value, Unit }],                      the special battle stats that are not 0
         ///   "Rebirth": { Count, Level },
         ///   "Family": { Spouse?, Children, Grown, Clan?, ClanMembers },
-        ///   "Assets": { Houses, Debt, Team, TownMaster } }
+        ///   "Assets": { Houses, Debt, Team, TownMaster },
+        ///   "SM": { Preset, Name, Score, Tier, Title } }                 the player only (VERSION 7): the S&amp;M configs
         /// </code>
+        /// SM: Preset -1 Default, 0..10 Level n, -2 Custom; Name the name of the preset ("Level 3", "Custom"); Score the P of
+        /// the save, Tier its tier 0..5 and Title the title of the tier.
         /// Names and values in the player's game language; a path turned off in the S&amp;M configs is left out. Null when
         /// Taoist is not ready or the unit is unknown. Each part read on its own: one that fails is left out.
         /// </summary>
@@ -261,6 +274,14 @@ namespace MOD_nE7UL2.Helper
                     .Select(x => (object)new { Key = x.st, Name = x.adj == null ? x.st : GameTool.LS(x.adj.Label), Value = Math.Round(x.v, 3), Unit = StatUnit(x.st) })
                     .ToList();
                 return stats.Count > 0 ? stats : null;
+            });
+            if (w.IsPlayer()) Part("SM", () => new
+            {
+                Preset = SMPreset,
+                Name = SMGlobalConfigsEvent.PresetName(SMPreset),
+                Score = SMScore,
+                Tier = SMScoreEvent.Tier(SMScore),
+                Title = SMScoreEvent.TitleText(SMScore),
             });
             if (w.IsPlayer()) Part("Rebirth", () => RebirthCount > 0 ? new { Count = RebirthCount, Level = RebirthLevel } : null);
             Part("Family", () =>

@@ -137,6 +137,58 @@ namespace MOD_nE7UL2.Mod
         public float EncounterRate { get; set; } = DEFAULT_ENCOUNTER_RATE;
         /// <summary>Total score (P) of these settings, worked out when the window is confirmed (SMScoreEvent: what P does).</summary>
         public int Score { get; set; } = 0;
+        /// <summary>The preset these settings were made with (PresetName): BASE_PRESET (Default), 0..10 (Level n), or
+        /// CUSTOM_PRESET (an option changed after the preset, no preset chosen, or settings saved before 6.6.7). Set when the
+        /// window is confirmed (PresetShown).</summary>
+        public int PresetLevel { get; set; } = CUSTOM_PRESET;
+        public const int BASE_PRESET = -1, CUSTOM_PRESET = -2, MAX_PRESET = 10;
+
+        /// <summary>The name of a preset: "Default", "Level n", else "Custom".</summary>
+        public static string PresetName(int level) =>
+            level == BASE_PRESET ? GameTool.LS("smcfgs044")
+            : level >= 0 && level <= MAX_PRESET ? $"{GameTool.LS("smcfgs045")} {level}"
+            : GameTool.LS("smcfgs260");
+
+        //the preset last chosen in the open window and the values of the options right after it
+        private int presetUI = CUSTOM_PRESET;
+        private string[] presetValues;
+        private int presetFrame = -1, presetShown = CUSTOM_PRESET;
+
+        /// <summary>The values of the scored options of the open window.</summary>
+        private string[] OptionValues() => ScoreCalculator.Select(k =>
+        {
+            try { return k.Comp.Invoke()?.Get()?.ToString(); }
+            catch { return null; }
+        }).ToArray();
+
+        /// <summary>The preset of the open window: the one last chosen while no option changed after it, else CUSTOM_PRESET
+        /// (worked out once a frame: the buttons and the text ask it each frame).</summary>
+        public int PresetShown
+        {
+            get
+            {
+                if (presetFrame == Time.frameCount) return presetShown;
+                presetFrame = Time.frameCount;
+                return presetShown = presetValues != null && OptionValues().SequenceEqual(presetValues) ? presetUI : CUSTOM_PRESET;
+            }
+        }
+
+        /// <summary>A preset button: the preset applied, then remembered with the values it gave.</summary>
+        private void ApplyPreset(int level)
+        {
+            if (level == BASE_PRESET) SetLevelBase(); else SetLevel(level);
+            presetUI = level;
+            presetValues = OptionValues();
+            presetFrame = -1;
+        }
+
+        /// <summary>The open window starts at the saved preset (Custom stays Custom).</summary>
+        private void StartPreset()
+        {
+            presetUI = PresetLevel;
+            presetValues = OptionValues();
+            presetFrame = -1;
+        }
         /// <summary>Chance of a seclusion offer each month (%); forced ones scale with it.</summary>
         public float SeclusionRate { get; set; } = 0.5f;
         public bool LostLifespanWhenDie { get; set; } = false;
@@ -1048,6 +1100,7 @@ namespace MOD_nE7UL2.Mod
                 AddModOptionPages();
 
                 SetWork();
+                StartPreset();
                 uiCustom.Pages[0].Active();
                 AddRail();
             });
@@ -1351,17 +1404,30 @@ namespace MOD_nE7UL2.Mod
                     return new object[] { TextIconHelper.ToSprites($"[icon:{SMScoreEvent.TIER_ICONS[SMScoreEvent.Tier(score)]}]") + " " + SMScoreEvent.TitleText(score) };
                 }),
             });
+            // the preset of the settings under the title of the tier: "Preset: Level 3", or "Custom" once an option changed
+            var presetText = uiCustom.AddText(col, row, "{0}").Format(SECTION_COLOR, 15, FontStyle.Bold).Align(TextAnchor.MiddleRight);
+            presetText.Pos(uiCustom.Columns[col], header - UIHelper.GetUIDeltaY() * 1.5f);
+            presetText.SetWork(new UIItemWork
+            {
+                Formatter = ActionHelper.WTracedFunc<UIItemBase, object[]>((x) => new object[] { string.Format(GameTool.LS("smcfgs261"), PresetName(PresetShown)) }),
+            });
             // the preset buttons and the performance button: 13 buttons spread from row 2 to row 24 (the rows of the 12
-            // presets before: the page button of the bottom right stays free)
+            // presets before: the page button of the bottom right stays free); the button of the preset shown in bold, coloured
             var bx = uiCustom.Columns[col];
             var top = uiCustom.Rows[Math.Min(2, uiCustom.LastRow)];
             var step = (top - uiCustom.Rows[Math.Min(24, uiCustom.LastRow)]) / 12f;
-            var presets = new List<(string label, Action act)> { (GameTool.LS("smcfgs044"), () => SetLevelBase()) };
-            for (var lv = 0; lv <= 10; lv++) { var l = lv; presets.Add(($"{GameTool.LS("smcfgs045")} {l}", () => SetLevel(l))); }
+            var presets = new List<int> { BASE_PRESET };
+            for (var lv = 0; lv <= MAX_PRESET; lv++) presets.Add(lv);
             for (var i = 0; i < presets.Count; i++)
             {
-                var p = presets[i];
-                var btn = uiCustom.AddButton(bx, top - step * i, () => p.act(), p.label);
+                var level = presets[i];
+                var label = PresetName(level);
+                var btn = uiCustom.AddButton(bx, top - step * i, () => ApplyPreset(level), "{0}");
+                btn.SetWork(new UIItemWork
+                {
+                    Formatter = ActionHelper.WTracedFunc<UIItemBase, object[]>((x) =>
+                        new object[] { PresetShown == level ? $"<color=#{ColorUtility.ToHtmlStringRGB(SECTION_COLOR)}><b>{label}</b></color>" : label }),
+                });
                 var rt = btn.Item.GetComponent<RectTransform>();
                 levelButtonsLeft = Math.Min(levelButtonsLeft, rt.anchoredPosition.x - rt.rect.width * rt.pivot.x);
             }
@@ -1591,6 +1657,7 @@ namespace MOD_nE7UL2.Mod
         {
             SaveModOptions();
             Score = CalSMTotalScore();
+            PresetLevel = PresetShown;
             AddAtkRate = slMonstAtk.Get().Parse<float>();
             AddDefRate = slMonstDef.Get().Parse<float>();
             AddHpRate = slMonstHp.Get().Parse<float>();

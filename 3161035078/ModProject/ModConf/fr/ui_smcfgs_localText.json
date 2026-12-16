@@ -1033,5 +1033,15 @@
 		"id": "-1000001257",
 		"key": "smcfgs259",
 		"en|ch|tc|kr": "Recoudre le lien : quand un compagnon négligé te quitte, une quête pour le reconquérir."
+	},
+	{
+		"id": "-1000001258",
+		"key": "smcfgs260",
+		"en|ch|tc|kr": "Personnalisé"
+	},
+	{
+		"id": "-1000001259",
+		"key": "smcfgs261",
+		"en|ch|tc|kr": "Préréglage : {0}"
 	}
 ]

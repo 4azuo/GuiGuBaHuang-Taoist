@@ -1033,5 +1033,15 @@
 		"id": "-1000001257",
 		"key": "smcfgs259",
 		"en|ch|tc|kr": "Reparando o Laço: quando um companheiro negligenciado o deixa, uma missão para reconquistá-lo."
+	},
+	{
+		"id": "-1000001258",
+		"key": "smcfgs260",
+		"en|ch|tc|kr": "Personalizado"
+	},
+	{
+		"id": "-1000001259",
+		"key": "smcfgs261",
+		"en|ch|tc|kr": "Predefinição: {0}"
 	}
 ]
