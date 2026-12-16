@@ -126,6 +126,7 @@
     <Compile Include="Mod\TownPoliticsEvent.Policy.cs" />
     <Compile Include="Mod\TownPoliticsEvent.Usurp.cs" />
     <Compile Include="Mod\TownPoliticsEvent.Resources.cs" />
+    <Compile Include="Mod\TownPoliticsEvent.Ring.cs" />
     <Compile Include="Mod\TownPoliticsEvent.Vassal.cs" />
     <Compile Include="Mod\TownPoliticsEvent.Map.cs" />
     <Compile Include="Mod\TownPoliticsEvent.Area.cs" />

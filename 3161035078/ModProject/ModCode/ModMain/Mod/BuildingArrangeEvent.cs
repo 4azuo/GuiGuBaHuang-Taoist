@@ -26,6 +26,8 @@ namespace MOD_nE7UL2.Mod
         public bool BuildupNoticeShown { get; set; } = false;
         /// <summary>True once the notice about "Only Portal at City and Sect" was shown in this save.</summary>
         public bool PortalNoticeShown { get; set; } = false;
+        /// <summary>True once every town and sect of this save got its full set of sub-buildings (FillAll, 6.6.6).</summary>
+        public bool FullTownsFilled { get; set; } = false;
 
         /// <summary>
         /// Key "&lt;buildId&gt;_&lt;subBuilding&gt;".
@@ -66,16 +68,82 @@ namespace MOD_nE7UL2.Mod
                 }
             }
             else
-            if (SMLocalConfigsEvent.Instance.Configs.OnlyPortalAtCityAndSect)
             {
-                foreach (var build in ModMain.Store.Buildings)
+                FillAll();
+                if (SMLocalConfigsEvent.Instance.Configs.OnlyPortalAtCityAndSect)
                 {
-                    if (build.IsSmallTown())
+                    foreach (var build in ModMain.Store.Buildings)
                     {
-                        Destroy(build, BuildingCostEnum.TownPortalBuildCost);
+                        if (build.IsSmallTown())
+                        {
+                            Destroy(build, BuildingCostEnum.TownPortalBuildCost);
+                        }
                     }
                 }
             }
+            BuildFree();
+        }
+
+        /// <summary>
+        /// A save of before 6.6.6 with "Allow Town Buildup Over Time" OFF: its towns get the sub-buildings their level
+        /// did not allow yet, once (FillAll).
+        /// </summary>
+        public override void OnLoadGame()
+        {
+            base.OnLoadGame();
+            if (FullTowns && !FullTownsFilled)
+                FillAll();
+            BuildFree();
+        }
+
+        /// <summary>
+        /// A sub-building that costs nothing here (0 in its area: the storage, the book market, the bounty board of the
+        /// first areas) is there by default (6.6.6): built as soon as the town may hold it (IsBuildable: at creation, by
+        /// its level, FullTowns), also with the build-up option and in a town of the player.
+        /// </summary>
+        public static void BuildFree()
+        {
+            var cfg = SMLocalConfigsEvent.Instance?.Configs;
+            if (cfg == null || Instance == null) return;
+            foreach (var build in ModMain.Store.Buildings)
+            {
+                foreach (var e in BuildingCostEnum.GetAllEnums<BuildingCostEnum>())
+                {
+                    if (cfg.OnlyPortalAtCityAndSect && e == BuildingCostEnum.TownPortalBuildCost && build.IsSmallTown())
+                        continue;
+                    if (IsBuildable(build, e) && GetBuildingCost(build, e) <= 0)
+                        e.Build(build);
+                }
+            }
+        }
+
+        /// <summary>
+        /// "Allow Town Buildup Over Time" OFF (6.6.6): a town of any level (1..6) holds every sub-building of a town, a sect
+        /// every one of a sect; only the war (DestroyBuildingAfterTownWar) takes them down, rebuilt over time with the budget.
+        /// </summary>
+        public static bool FullTowns => SMLocalConfigsEvent.Instance?.Configs != null && !SMLocalConfigsEvent.Instance.Configs.AllowTownBuildupOverTime;
+
+        /// <summary>A sub-building of the kind of the building (a town's in a town, a sect's in a sect).</summary>
+        public static bool OfKind(MapBuildBase build, BuildingCostEnum e) => build != null && e != null && e.IsSchool == build.IsSchool();
+
+        /// <summary>
+        /// Every missing sub-building of every town and sect, free (FullTowns); the portal of a small town stays out with
+        /// "Only Portal at City and Sect".
+        /// </summary>
+        public void FillAll()
+        {
+            var cfg = SMLocalConfigsEvent.Instance.Configs;
+            foreach (var build in ModMain.Store.Buildings)
+            {
+                foreach (var e in BuildingCostEnum.GetAllEnums<BuildingCostEnum>())
+                {
+                    if (cfg.OnlyPortalAtCityAndSect && e == BuildingCostEnum.TownPortalBuildCost && build.IsSmallTown())
+                        continue;
+                    if (IsBuildable(build, e))
+                        e.Build(build);
+                }
+            }
+            FullTownsFilled = true;
         }
 
         /// <summary>
@@ -137,8 +205,8 @@ namespace MOD_nE7UL2.Mod
         }
 
         /// <summary>
-        /// Turns "Allow Town Buildup Over Time" OFF in this save: every removed original sub-building comes back (free)
-        /// and the S&amp;M score loses the points of the option(s).
+        /// Turns "Allow Town Buildup Over Time" OFF in this save: every town and sect gets its full set of sub-buildings
+        /// (free, whatever the town's level: FillAll) and the S&amp;M score loses the points of the option(s).
         /// </summary>
         public void TurnOffBuildup()
         {
@@ -148,16 +216,7 @@ namespace MOD_nE7UL2.Mod
             cfg.Score -= BUILDUP_SCORE + (cfg.AllowTownBuildupOverTime_IncludeFirstTown ? BUILDUP_FIRST_TOWN_SCORE : 0);
             cfg.AllowTownBuildupOverTime = false;
             cfg.AllowTownBuildupOverTime_IncludeFirstTown = false;
-            foreach (var build in ModMain.Store.Buildings)
-            {
-                foreach (var e in BuildingCostEnum.GetAllEnums<BuildingCostEnum>())
-                {
-                    if (cfg.OnlyPortalAtCityAndSect && e == BuildingCostEnum.TownPortalBuildCost && build.IsSmallTown())
-                        continue;
-                    if (IsBuildable(build, e))
-                        e.Build(build);
-                }
-            }
+            FillAll();
         }
 
         /// <summary>Points of the options in the S&amp;M window (SMGlobalConfigsEvent.Register).</summary>
@@ -172,6 +231,7 @@ namespace MOD_nE7UL2.Mod
         {
             base.OnMonthly();
 
+            BuildFree();
             foreach (var build in ModMain.Store.Buildings)
             {
                 if (build.IsTown() && MapBuildPropertyEvent.IsTownMaster(build.TryCast<MapBuildTown>(), g.world.playerUnit))
@@ -261,7 +321,7 @@ namespace MOD_nE7UL2.Mod
             if (build == null || e == null)
                 return false;
             return e.IsMatchBuildConds(build) && !IsIgnored(e) && !IsBuilt(build, e)
-                && (Instance.DefaultBuilding.Contains(Instance.GetDefaultBuildingKey(build, e)) || LevelAllows(build, e));
+                && (Instance.DefaultBuilding.Contains(Instance.GetDefaultBuildingKey(build, e)) || LevelAllows(build, e) || (FullTowns && OfKind(build, e)));
         }
 
         /// <summary>
@@ -283,7 +343,7 @@ namespace MOD_nE7UL2.Mod
             if (build == null || e == null)
                 return false;
             return !e.NoDestroy && e.IsMatchBuildConds(build) && !IsIgnored(e) && IsBuilt(build, e)
-                && (Instance.DefaultBuilding.Contains(Instance.GetDefaultBuildingKey(build, e)) || LevelAllows(build, e));
+                && (Instance.DefaultBuilding.Contains(Instance.GetDefaultBuildingKey(build, e)) || LevelAllows(build, e) || (FullTowns && OfKind(build, e)));
         }
 
         /// <summary>

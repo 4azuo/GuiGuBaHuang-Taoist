@@ -4142,5 +4142,117 @@
 		"ch": "认罪",
 		"tc": "認罪",
 		"kr": "죄를 인정한다"
+	},
+	{
+		"id": "-1000025518",
+		"key": "politics_ring_vote",
+		"en": "{0} vote(s): {1}",
+		"ch": "{0}票：{1}",
+		"tc": "{0}票：{1}",
+		"kr": "{0}표: {1}"
+	},
+	{
+		"id": "-1000025519",
+		"key": "politics_ring_votes",
+		"en": "{0} vote(s)",
+		"ch": "{0}票",
+		"tc": "{0}票",
+		"kr": "{0}표"
+	},
+	{
+		"id": "-1000025520",
+		"key": "politics_ring_master",
+		"en": "Master",
+		"ch": "主事",
+		"tc": "主事",
+		"kr": "수장"
+	},
+	{
+		"id": "-1000025521",
+		"key": "politics_ring_tally",
+		"en": "For: {0}   Against: {1}",
+		"ch": "赞成：{0}   反对：{1}",
+		"tc": "贊成：{0}   反對：{1}",
+		"kr": "찬성: {0}   반대: {1}"
+	},
+	{
+		"id": "-1000025522",
+		"key": "politics_ring_wants",
+		"en": "Wants: {0}",
+		"ch": "主张：{0}",
+		"tc": "主張：{0}",
+		"kr": "주장: {0}"
+	},
+	{
+		"id": "-1000025523",
+		"key": "politics_ring_repeal",
+		"en": "Would repeal: {0}",
+		"ch": "欲废除：{0}",
+		"tc": "欲廢除：{0}",
+		"kr": "폐지 원함: {0}"
+	},
+	{
+		"id": "-1000025524",
+		"key": "politics_ring_content",
+		"en": "Content as it is",
+		"ch": "安于现状",
+		"tc": "安於現狀",
+		"kr": "현상 유지"
+	},
+	{
+		"id": "-1000025525",
+		"key": "politics_ring_you",
+		"en": "You",
+		"ch": "你",
+		"tc": "你",
+		"kr": "당신"
+	},
+	{
+		"id": "-1000025526",
+		"key": "politics_ring_title",
+		"en": "Council of {0}",
+		"ch": "{0}议事会",
+		"tc": "{0}議事會",
+		"kr": "{0} 의회"
+	},
+	{
+		"id": "-1000025527",
+		"key": "politics_ring_back",
+		"en": "Back",
+		"ch": "返回",
+		"tc": "返回",
+		"kr": "돌아가기"
+	},
+	{
+		"id": "-1000025528",
+		"key": "politics_ring_button",
+		"en": "The council",
+		"ch": "议事会",
+		"tc": "議事會",
+		"kr": "의회"
+	},
+	{
+		"id": "-1000025529",
+		"key": "politics_ring_assembly_button",
+		"en": "The members",
+		"ch": "成员",
+		"tc": "成員",
+		"kr": "구성원"
+	},
+	{
+		"id": "-1000025530",
+		"key": "politics_ring_leader",
+		"en": "Alliance leader: {0} ({1})",
+		"ch": "盟主：{0}（{1}）",
+		"tc": "盟主：{0}（{1}）",
+		"kr": "맹주: {0} ({1})"
+	},
+	{
+		"id": "-1000025531",
+		"key": "politics_ring_count",
+		"en": "{0} members, {1} votes",
+		"ch": "{0}名成员，{1}票",
+		"tc": "{0}名成員，{1}票",
+		"kr": "구성원 {0}명, {1}표"
 	}
 ]

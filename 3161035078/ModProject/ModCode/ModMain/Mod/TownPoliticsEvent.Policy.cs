@@ -148,7 +148,7 @@ namespace MOD_nE7UL2.Mod
                 else if (m.Unit.IsPlayer() && playerYes.HasValue) yes = playerYes.Value;
                 else yes = roll() < Rules.PolicyYesChance(FitOf(m.Unit, key), repeal, Intim(m.Unit, proposer), masterProposes);
                 if (m.IsMaster) masterYes = yes;
-                rs.Add(new Ballot { Name = m.Unit.GetName(), Votes = m.Votes, Yes = yes, IsMaster = m.IsMaster });
+                rs.Add(new Ballot { Name = m.Unit.GetName(), Votes = m.Votes, Yes = yes, IsMaster = m.IsMaster, UnitId = m.Unit.GetUnitId() });
             }
             passed = Rules.Passes(rs.Where(x => x.Yes).Sum(x => x.Votes), rs.Sum(x => x.Votes), masterYes);
             return rs;

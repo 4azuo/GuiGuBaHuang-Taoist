@@ -2588,5 +2588,75 @@
 		"id": "-1000025517",
 		"key": "politics_confess_btn",
 		"en|ch|tc|kr": "Nhận tội"
+	},
+	{
+		"id": "-1000025527",
+		"key": "politics_ring_back",
+		"en|ch|tc|kr": "Quay lại"
+	},
+	{
+		"id": "-1000025518",
+		"key": "politics_ring_vote",
+		"en|ch|tc|kr": "{0} phiếu: {1}"
+	},
+	{
+		"id": "-1000025519",
+		"key": "politics_ring_votes",
+		"en|ch|tc|kr": "{0} phiếu"
+	},
+	{
+		"id": "-1000025520",
+		"key": "politics_ring_master",
+		"en|ch|tc|kr": "Chủ"
+	},
+	{
+		"id": "-1000025521",
+		"key": "politics_ring_tally",
+		"en|ch|tc|kr": "Thuận: {0}   Chống: {1}"
+	},
+	{
+		"id": "-1000025522",
+		"key": "politics_ring_wants",
+		"en|ch|tc|kr": "Muốn: {0}"
+	},
+	{
+		"id": "-1000025523",
+		"key": "politics_ring_repeal",
+		"en|ch|tc|kr": "Muốn bãi bỏ: {0}"
+	},
+	{
+		"id": "-1000025524",
+		"key": "politics_ring_content",
+		"en|ch|tc|kr": "Hài lòng như hiện tại"
+	},
+	{
+		"id": "-1000025525",
+		"key": "politics_ring_you",
+		"en|ch|tc|kr": "Ngươi"
+	},
+	{
+		"id": "-1000025526",
+		"key": "politics_ring_title",
+		"en|ch|tc|kr": "Hội đồng {0}"
+	},
+	{
+		"id": "-1000025528",
+		"key": "politics_ring_button",
+		"en|ch|tc|kr": "Hội đồng"
+	},
+	{
+		"id": "-1000025529",
+		"key": "politics_ring_assembly_button",
+		"en|ch|tc|kr": "Thành viên"
+	},
+	{
+		"id": "-1000025530",
+		"key": "politics_ring_leader",
+		"en|ch|tc|kr": "Minh chủ liên minh: {0} ({1})"
+	},
+	{
+		"id": "-1000025531",
+		"key": "politics_ring_count",
+		"en|ch|tc|kr": "{0} thành viên, {1} phiếu"
 	}
 ]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T09:13:08",
+  "updatedAt": "2026-12-16T11:46:40",
   "counts": {
     "OK": 314,
     "NG": 1,
@@ -422,8 +422,8 @@
       "feature": "Pre-test (new character)",
       "title": "Create a new character (trainer on, CrueltyShura, 3 artifacts, intro skipped)",
       "result": "SKIP",
-      "lastRun": "2026-12-15T09:13:08",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261215-091012",
+      "lastRun": "2026-12-16T11:46:40",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261216-114404",
       "tester": "autotest",
       "note": null,
       "checks": {}
@@ -1221,8 +1221,8 @@
       "feature": "MapBuildPropertyEvent/RealMarketEvent2",
       "title": "Become town master (trainer) and manage the town",
       "result": "OK",
-      "lastRun": "2026-12-10T07:12:31",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261210-010426",
+      "lastRun": "2026-12-16T11:46:40",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261216-114404",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -1232,7 +1232,9 @@
         "TG-40-04": "OK",
         "TG-40-05": "OK",
         "TG-40-06": "OK",
-        "TG-40-07": "OK"
+        "TG-40-07": "OK",
+        "TG-40-08": "OK",
+        "TG-40-09": "OK"
       }
     },
     {
@@ -1241,8 +1243,8 @@
       "feature": "BuildingArrangeEvent",
       "title": "Town rebuilds a destroyed building with its budget",
       "result": "OK",
-      "lastRun": "2026-12-14T18:10:34",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261214-175936",
+      "lastRun": "2026-12-16T11:46:40",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261216-114404",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5655,8 +5657,8 @@
       "feature": "TownPoliticsEvent",
       "title": "Town politics: a seat by relations, the Guardian hall, the heir, the master's plots, deposing",
       "result": "OK",
-      "lastRun": "2026-12-15T00:48:39",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261215-004325",
+      "lastRun": "2026-12-16T11:21:07",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261216-111630",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5719,8 +5721,8 @@
       "feature": "TownPoliticsEvent",
       "title": "Policies: the council votes, the effects on a town, a sect's policies",
       "result": "OK",
-      "lastRun": "2026-12-15T00:59:41",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261215-005525",
+      "lastRun": "2026-12-16T11:21:07",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261216-111630",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5767,7 +5769,9 @@
         "TG-118-41": "OK",
         "TG-118-42": "OK",
         "TG-118-43": "OK",
-        "TG-118-44": "OK"
+        "TG-118-44": "OK",
+        "TG-118-45": "OK",
+        "TG-118-46": "OK"
       }
     },
     {
@@ -5935,8 +5939,8 @@
       "feature": "TownPoliticsEvent",
       "title": "Alliance leaders: the assembly, area policies, Seal the borders",
       "result": "OK",
-      "lastRun": "2026-12-15T01:09:44",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261215-010121",
+      "lastRun": "2026-12-16T11:21:07",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261216-111630",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5979,7 +5983,8 @@
         "TG-123-37": "OK",
         "TG-123-38": "OK",
         "TG-123-39": "OK",
-        "TG-123-40": "OK"
+        "TG-123-40": "OK",
+        "TG-123-41": "OK"
       }
     },
     {

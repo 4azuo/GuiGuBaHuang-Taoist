@@ -2588,5 +2588,75 @@
 		"id": "-1000025517",
 		"key": "politics_confess_btn",
 		"en|ch|tc|kr": "Confessar"
+	},
+	{
+		"id": "-1000025520",
+		"key": "politics_ring_master",
+		"en|ch|tc|kr": "Mestre"
+	},
+	{
+		"id": "-1000025527",
+		"key": "politics_ring_back",
+		"en|ch|tc|kr": "Voltar"
+	},
+	{
+		"id": "-1000025518",
+		"key": "politics_ring_vote",
+		"en|ch|tc|kr": "{0} voto(s): {1}"
+	},
+	{
+		"id": "-1000025519",
+		"key": "politics_ring_votes",
+		"en|ch|tc|kr": "{0} voto(s)"
+	},
+	{
+		"id": "-1000025521",
+		"key": "politics_ring_tally",
+		"en|ch|tc|kr": "A favor: {0}   Contra: {1}"
+	},
+	{
+		"id": "-1000025522",
+		"key": "politics_ring_wants",
+		"en|ch|tc|kr": "Quer: {0}"
+	},
+	{
+		"id": "-1000025523",
+		"key": "politics_ring_repeal",
+		"en|ch|tc|kr": "Revogaria: {0}"
+	},
+	{
+		"id": "-1000025524",
+		"key": "politics_ring_content",
+		"en|ch|tc|kr": "Satisfeito como está"
+	},
+	{
+		"id": "-1000025525",
+		"key": "politics_ring_you",
+		"en|ch|tc|kr": "Você"
+	},
+	{
+		"id": "-1000025526",
+		"key": "politics_ring_title",
+		"en|ch|tc|kr": "Conselho de {0}"
+	},
+	{
+		"id": "-1000025528",
+		"key": "politics_ring_button",
+		"en|ch|tc|kr": "O conselho"
+	},
+	{
+		"id": "-1000025529",
+		"key": "politics_ring_assembly_button",
+		"en|ch|tc|kr": "Os membros"
+	},
+	{
+		"id": "-1000025530",
+		"key": "politics_ring_leader",
+		"en|ch|tc|kr": "Líder da aliança: {0} ({1})"
+	},
+	{
+		"id": "-1000025531",
+		"key": "politics_ring_count",
+		"en|ch|tc|kr": "{0} membros, {1} votos"
 	}
 ]

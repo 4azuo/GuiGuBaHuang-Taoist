@@ -144,6 +144,12 @@ namespace MOD_nE7UL2.Mod
             public int Votes { get; set; }
             public bool Yes { get; set; }
             public bool IsMaster { get; set; }
+            /// <summary>The voter (its portrait in the ring of the ballots).</summary>
+            public string UnitId { get; set; }
+            /// <summary>Its seat (the town or sect of a member of an assembly), else null.</summary>
+            public string Seat { get; set; }
+            /// <summary>Its choice in an election (shown in place of for / against), else null.</summary>
+            public string Note { get; set; }
         }
 
         /// <summary>
@@ -161,7 +167,7 @@ namespace MOD_nE7UL2.Mod
                 var chance = Rules.YesChance(Intim(u, Player), Righteous(u) == Righteous(Player), IsProud(u) && pp > Power(u));
                 var yes = roll() < chance;
                 if (master) masterYes = yes;
-                rs.Add(new Ballot { Name = u.GetName(), Votes = VotesOf(town, u), Yes = yes, IsMaster = master });
+                rs.Add(new Ballot { Name = u.GetName(), Votes = VotesOf(town, u), Yes = yes, IsMaster = master, UnitId = u.GetUnitId() });
             }
             passed = Rules.Passes(rs.Where(x => x.Yes).Sum(x => x.Votes), rs.Sum(x => x.Votes), masterYes);
             return rs;
@@ -186,18 +192,6 @@ namespace MOD_nE7UL2.Mod
             else TaoistLogEvent.Log("log_politics_seat_refused", town.name);
             ShowBallots(GameTool.LS("politics_seat_title"), string.Format(GameTool.LS("politics_seat_ballot"), town.name), ballots, passed);
             return passed;
-        }
-
-        /// <summary>The ballots of a vote.</summary>
-        public static UICustomBase ShowBallots(string title, string head, List<Ballot> ballots, bool passed)
-        {
-            var yes = ballots.Where(x => x.Yes).Sum(x => x.Votes);
-            var all = ballots.Sum(x => x.Votes);
-            var lines = new List<string> { head };
-            lines.AddRange(ballots.Select(b => string.Format(GameTool.LS(b.IsMaster ? "politics_ballot_master" : "politics_ballot_line"), b.Name, b.Votes,
-                GameTool.LS(b.Yes ? "politics_ballot_for" : "politics_ballot_against"))));
-            lines.Add(string.Format(GameTool.LS(passed ? "politics_ballot_passed" : "politics_ballot_failed"), yes, all));
-            return InfoDialog.Show(title, string.Join("\n", lines), (GameTool.LS("dlg_close"), null));
         }
 
         // ------------------------------------------------------------------ succession

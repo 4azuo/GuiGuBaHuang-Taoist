@@ -11,10 +11,19 @@ Towns and sects build their sub-buildings (portal, auction, forge, shops, bounty
 | `DefaultBuilding` | `"{buildId}_{name}"` of every sub-building the world had at creation: only these can be (re)built |
 | `BuildupNoticeShown` | The notice about `AllowTownBuildupOverTime` was shown in this save (6.1.04) |
 | `PortalNoticeShown` | The notice about `OnlyPortalAtCityAndSect` was shown in this save (6.1.04) |
+| `FullTownsFilled` | Every town and sect of this save got its full set of sub-buildings once (`FillAll`, 6.6.6) |
 
 ## Switches (S&M)
 
 - `AllowTownBuildupOverTime`: at new game, every managed sub-building is removed (from all towns except area 1, unless `AllowTownBuildupOverTime_IncludeFirstTown`).
+  **OFF** (6.6.6, `FullTowns`): every town of any level (1..6) holds every town sub-building and every sect every sect
+  one (`FillAll`: built free at new game, once in an older save at its load, and by `TurnOffBuildup`; `OfKind` in
+  `IsBuildable` / `IsDestroyable` beside `DefaultBuilding` and `LevelAllows`). Only a war (`DestroyBuildingAfterTownWar`)
+  takes them down; they are rebuilt over time with the budget. The small-town portal stays out with
+  `OnlyPortalAtCityAndSect`.
+- **Free sub-buildings** (6.6.6, `BuildFree`): one that costs 0 in its area (the storage, the book market and the bounty
+  board of area 1, `BuildCosts`) is there by default: built free as soon as the town may hold it (`IsBuildable`), at new
+  game (also after the build-up option stripped the towns), at every load and every month, also in a town of the player.
 - `OnlyPortalAtCityAndSect`: small-town portals removed at new game and never rebuilt.
 - `AddBuildingCostRate`: cost multiplier (x (1 + rate); also the palace and the city wall of [EstateEvent](EstateEvent.md)). Presets: Level n = +10 % x n.
 
@@ -37,7 +46,8 @@ Towns and sects build their sub-buildings (portal, auction, forge, shops, bounty
 
 | Hook | What happens |
 |---|---|
-| `OnLoadNewGame` | Records `DefaultBuilding`; then applies the switches above. |
+| `OnLoadNewGame` | Records `DefaultBuilding`; then applies the switches above (`FillAll` with the build-up option OFF). |
+| `OnLoadGame` | Build-up option OFF and `FullTownsFilled` false (a save of before 6.6.6): `FillAll`. |
 | `OnOpenUIEnd` (Town) | First town of a save with `AllowTownBuildupOverTime` ON (6.1.04, also older saves): a Yes/No popup (`ui_town_buildup_notice`) explains the option; Yes = `TurnOffBuildup`: both switches OFF for this save, S&M `Score` - 1,000 (- 1,000 more with Include First Town), every missing original sub-building built free (small-town portals stay out with `OnlyPortalAtCityAndSect`). Then the same for `OnlyPortalAtCityAndSect` (`ui_town_portal_notice`, one popup after the other): Yes = `TurnOffOnlyPortal`: OFF, `Score` - 1,000, small towns get their original portal free (except where the buildup option removed it: rebuilt over time). Both switches are per save (`SMLocalConfigsEvent`): turning them OFF on the title screen only changes new saves. |
 | `OnMonthly` | Every building except towns where the player is town master: for each managed sub-building that existed at creation and is missing, if `budget > cost x NpcBuildingBudget` (1.5, Prices of ModConf/estate_configs.json: a reserve kept) and `Random(0,100) < rate` -> built, budget - cost. The player (town master) builds from the town window with `budget > cost`. |
 

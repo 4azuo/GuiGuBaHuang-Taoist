@@ -67,7 +67,7 @@ namespace MOD_nE7UL2.Mod
                 }
                 var v = VotesOf(town, u);
                 votes[best] += v;
-                ballots.Add(new Ballot { Name = $"{u.GetName()} -> {cands[best].GetName()}", Votes = v, Yes = true });
+                ballots.Add(new Ballot { Name = $"{u.GetName()} -> {cands[best].GetName()}", Votes = v, Yes = true, UnitId = u.GetUnitId(), Note = cands[best].GetName() });
             }
             return cands[Rules.ElectionWinner(votes, cands.Select(Power).ToArray())];
         }
@@ -265,7 +265,7 @@ namespace MOD_nE7UL2.Mod
                 var yes = u.IsPlayer() || roll() < Rules.TrialChance(Intim(u, Player), Intim(u, thief));
                 var m = MapBuildPropertyEvent.IsTownMaster(u);
                 if (m) masterYes = yes;
-                rs.Add(new Ballot { Name = u.GetName(), Votes = VotesOf(town, u), Yes = yes, IsMaster = m });
+                rs.Add(new Ballot { Name = u.GetName(), Votes = VotesOf(town, u), Yes = yes, IsMaster = m, UnitId = u.GetUnitId() });
             }
             passed = Rules.Passes(rs.Where(x => x.Yes).Sum(x => x.Votes), rs.Sum(x => x.Votes), masterYes);
             if (passed)

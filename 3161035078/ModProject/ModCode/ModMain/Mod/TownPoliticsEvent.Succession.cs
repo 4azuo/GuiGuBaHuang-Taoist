@@ -247,9 +247,9 @@ namespace MOD_nE7UL2.Mod
             foreach (var u in MapBuildPropertyEvent.GetTownGuardians(town).Where(Alive))
             {
                 var votes = VotesOf(town, u);
-                if (u.GetUnitId() == master.GetUnitId()) rs.Add(new Ballot { Name = u.GetName(), Votes = votes, Yes = false, IsMaster = true });
-                else if (u.IsPlayer()) rs.Add(new Ballot { Name = u.GetName(), Votes = votes, Yes = true });
-                else rs.Add(new Ballot { Name = u.GetName(), Votes = votes, Yes = roll() < Rules.DeposeChance(Intim(u, Player), Intim(u, master), proof) });
+                if (u.GetUnitId() == master.GetUnitId()) rs.Add(new Ballot { Name = u.GetName(), Votes = votes, Yes = false, IsMaster = true, UnitId = u.GetUnitId() });
+                else if (u.IsPlayer()) rs.Add(new Ballot { Name = u.GetName(), Votes = votes, Yes = true, UnitId = u.GetUnitId() });
+                else rs.Add(new Ballot { Name = u.GetName(), Votes = votes, Yes = roll() < Rules.DeposeChance(Intim(u, Player), Intim(u, master), proof), UnitId = u.GetUnitId() });
             }
             passed = Rules.DeposePasses(rs.Where(x => x.Yes).Sum(x => x.Votes), rs.Sum(x => x.Votes));
             Instance.Proof.Remove(town.buildData.id);

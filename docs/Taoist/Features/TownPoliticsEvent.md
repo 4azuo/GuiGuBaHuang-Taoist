@@ -385,6 +385,22 @@ The Resources window shows the upkeep of the year (herbs, iron, the guards, arme
 | Torn between sect and town | a siege of a sect by a town (`SubjugateYear`) where the player is of the sect and of the town's council: a drama (kept until no drama is open, `PendingTorn`) - the sect (out of the council; the town's council hates +100, the sect's +50 intimacy), the town (out of the sect: `UnitActionSchoolExit`; the reverse), neither (both -30) |
 | A vassal sect's pills | every year with the tribute: 1 + rate x 10 pills of the sect's area grade to the player overlord's bag (`EncounterEvent.GiveItem`), herbs (50 x area x that) to an NPC overlord's stock |
 
+## The council in session (6.6.6, `TownPoliticsEvent.Ring.cs`)
+
+The votes and councils are shown as a ring of seats, not as a list (`DrawRing`): each member's portrait (a click opens
+its information; the hidden NPC info of `NpcConcealEvent` applies to the portrait and the name), its name, its seat
+and its lines; the matter and the result in the middle.
+
+| Window | Seats | Middle |
+|---|---|---|
+| The ballots of a vote (`ShowBallots`: a seat, a policy, an area policy, deposing, a trial, a succession election) | the voters: votes and for (green) / against (red), or the one chosen in an election; the master / leader framed | the matter, for / against, passed or failed |
+| The result of an assembly (`ShowAssembly`) | the masters of the area: their town or sect, their weight, the candidate they chose (a colour a candidate); the winner framed | the new leader's portrait, the result, the votes of each candidate |
+| The council (`OpenCouncilRing`, button "The council" of the Policies window) | the members: master, votes, the policy each one wants (its best fit not in force) and the one it would repeal (its worst fit in force), else content | the policies in force, members and votes |
+| The members (`OpenAssemblyRing`, button "The members" of the Assembly window) | the masters of the area: their town or sect, weight, the area policy each one wants / would repeal | the leader, the area policies in force, members and votes |
+
+The policy lines of the Policies window (and the vassals of the Vassals window) are centered when the player has no
+buttons there, left aligned in one column beside the buttons when it has.
+
 ## Other
 
 - The player who goes on as its child (`FamilyEvent.Inherit`): the contributions of the child are the player's, the

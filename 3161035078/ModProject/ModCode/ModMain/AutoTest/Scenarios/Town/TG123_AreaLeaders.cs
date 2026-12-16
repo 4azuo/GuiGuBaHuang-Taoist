@@ -77,6 +77,12 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     TownPoliticsEvent.OpenAssembly(area);
                     c.Assert(g.ui.HasUI(UIType.TextInfoLong) || g.ui.HasUI(UIType.TextInfo), "the window shown");
                 }, 1500)
+                .Step("the members in session", c =>
+                {
+                    CloseAll(UIType.TextInfoLong, UIType.TextInfo);
+                    TownPoliticsEvent.OpenAssemblyRing(area);
+                    c.Assert(g.ui.HasUI(UIType.TextInfoLong), $"the masters of area {area} in a ring: their weights and opinions");
+                }, 1500)
                 .Step("area policies", c =>
                 {
                     CloseAll(UIType.TextInfoLong, UIType.TextInfo);

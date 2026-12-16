@@ -121,6 +121,8 @@ namespace MOD_nE7UL2.Mod
             public string Voter { get; set; }
             public int Weight { get; set; }
             public string Choice { get; set; }
+            /// <summary>The voter (its portrait in the ring of the result).</summary>
+            public string VoterId { get; set; }
         }
 
         /// <summary>
@@ -157,7 +159,7 @@ namespace MOD_nE7UL2.Mod
                 if (!voter.IsPlayer() && over != null && choices.TryGetValue(over.buildData.id, out var oc) && roll() < Rules.FollowsOverlord(BondOf(b).Loyalty)) choice = oc;
                 else choice = Best(voter);
                 choices[b.buildData.id] = choice;
-                list.Add(new AssemblyBallot { Member = b.name, Voter = voter.GetName(), Weight = WeightOf(b), Choice = choice });
+                list.Add(new AssemblyBallot { Member = b.name, Voter = voter.GetName(), Weight = WeightOf(b), Choice = choice, VoterId = voter.GetUnitId() });
             }
             var tally = cands.Select(c => (c, w: list.Where(x => x.Choice == c.GetUnitId()).Sum(x => x.Weight))).OrderByDescending(x => x.w).ThenByDescending(x => Power(x.c)).ToList();
             return tally.First().c;
@@ -176,15 +178,6 @@ namespace MOD_nE7UL2.Mod
             Instance.AreaLeaders[area] = l;
             TerritoriesChanged();
             if (changed) TaoistLogEvent.LogIf(Related(b) || MasterIn(area, Player) != null, "log_politics_area_leader", area, u.GetName(), b.name);
-        }
-
-        /// <summary>The result of an assembly in a dialog (the player in it).</summary>
-        public static void ShowAssembly(int area, WorldUnitBase winner, List<AssemblyBallot> ballots)
-        {
-            var lines = new List<string> { string.Format(GameTool.LS("politics_assembly_head"), area) };
-            lines.AddRange(ballots.Select(x => string.Format(GameTool.LS("politics_assembly_line"), x.Member, x.Voter, x.Weight, Unit(x.Choice)?.GetName() ?? "-")));
-            lines.Add(string.Format(GameTool.LS("politics_assembly_result"), winner?.GetName() ?? "-", ballots.Where(x => x.Choice == winner?.GetUnitId()).Sum(x => x.Weight), ballots.Sum(x => x.Weight)));
-            InfoDialog.Show(GameTool.LS("politics_assembly_title"), string.Join("\n", lines), (GameTool.LS("dlg_close"), null));
         }
 
         /// <summary>An assembly is due: no leader, a leader that lost its seat, or ASSEMBLY_YEARS passed.</summary>
@@ -259,7 +252,7 @@ namespace MOD_nE7UL2.Mod
                 else yes = roll() < Rules.AreaYesChance(AreaFitOf(voter, key), repeal, Intim(voter, leader));
                 var isLeader = leader != null && voter.GetUnitId() == leader.GetUnitId();
                 if (isLeader) leaderYes = yes;
-                rs.Add(new Ballot { Name = $"{b.name} ({voter.GetName()})", Votes = WeightOf(b), Yes = yes, IsMaster = isLeader });
+                rs.Add(new Ballot { Name = $"{b.name} ({voter.GetName()})", Votes = WeightOf(b), Yes = yes, IsMaster = isLeader, UnitId = voter.GetUnitId(), Seat = b.name });
             }
             passed = Rules.AreaPasses(rs.Where(x => x.Yes).Sum(x => x.Votes), rs.Sum(x => x.Votes), repeal, leaderYes);
             return rs;
@@ -566,6 +559,8 @@ namespace MOD_nE7UL2.Mod
                         OpenAssembly(area);
                     }, GameTool.LS(standing ? "politics_assembly_withdraw" : "politics_assembly_stand")).Size(300, 28);
                 }
+                // the members in session: their weights and opinions (6.6.6)
+                ui.AddButton(ui.Columns[ui.LastCol] - 110f, ui.Rows[ui.FirstRow], () => OpenAssemblyRing(area), GameTool.LS("politics_ring_assembly_button")).Size(230, 30);
                 var textX = ui.Columns[ui.MidCol] - 90f;
                 var btnX = ui.Columns[ui.LastCol] - 130f;
                 var active = l?.Policies.ToList() ?? new List<string>();

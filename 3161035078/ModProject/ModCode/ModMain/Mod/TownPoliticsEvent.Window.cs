@@ -149,14 +149,22 @@ namespace MOD_nE7UL2.Mod
                     var s = StabilityOf(b);
                     ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("politics_stability"), s, (int)Math.Round(Rules.StabilityTaxRate(s) * 100))).Format(s < 25 ? RED : s >= 75 ? GREEN : GOLD, 14, FontStyle.Bold);
                 }
-                var textX = ui.Columns[ui.MidCol] - 90f;
                 var btnX = ui.Columns[ui.LastCol] - 130f;
+                // the council in session: its members, their votes and opinions (6.6.6)
+                ui.AddButton(btnX + 20f, ui.Rows[ui.FirstRow], () => OpenCouncilRing(b), GameTool.LS("politics_ring_button")).Size(200, 30);
+                // a policy line: centered without buttons; left aligned in one column beside the buttons (a member)
+                var lineX = ui.Columns[ui.FirstCol] + 60f;
+                void PolicyRow(int r, string text, Color color)
+                {
+                    if (member) InfoSheet.LeftText(ui, lineX, ui.Rows[r], text, color, 13);
+                    else ui.AddText(ui.MidCol, r, text).Format(color, 13);
+                }
                 var active = PoliciesOf(b.buildData.id).ToList();
                 ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("politics_policies_active"), active.Count, slots)).Format(GOLD, 15, FontStyle.Bold);
                 if (active.Count == 0) ui.AddText(ui.MidCol, row++, GameTool.LS("politics_none")).Format(Color.gray, 13);
                 foreach (var k in active)
                 {
-                    ui.AddText(textX, ui.Rows[row], PolicyLine(b, k, true)).Format(GREEN, 13);
+                    PolicyRow(row, PolicyLine(b, k, true), GREEN);
                     var key = k;
                     if (member) ui.AddButton(btnX, ui.Rows[row], () => { Propose(b, key, true, Roll); TaoistWindows.CloseMine(true); }, GameTool.LS("politics_repeal")).Size(130, 26);
                     row++;
@@ -165,7 +173,7 @@ namespace MOD_nE7UL2.Mod
                 foreach (var k in (sect ? Rules.SECT_POLICIES : Rules.TOWN_POLICIES).Where(x => !active.Contains(x)))
                 {
                     if (row >= ui.LastRow) break;
-                    ui.AddText(textX, ui.Rows[row], PolicyLine(b, k, false)).Format(Color.black, 13);
+                    PolicyRow(row, PolicyLine(b, k, false), Color.black);
                     var key = k;
                     if (member) ui.AddButton(btnX, ui.Rows[row], () => { Propose(b, key, false, Roll); TaoistWindows.CloseMine(true); }, GameTool.LS("politics_propose")).Size(130, 26);
                     row++;
@@ -315,13 +323,16 @@ namespace MOD_nE7UL2.Mod
                 ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("politics_vassals_list"), vassals.Count, VassalSlotsOf(b))).Format(GOLD, 15, FontStyle.Bold);
                 if (vassals.Count == 0) ui.AddText(ui.MidCol, row++, GameTool.LS("politics_none")).Format(Color.gray, 13);
                 var member = InCouncil(b, Player);
-                var textX = ui.Columns[ui.MidCol] - 160f;
                 foreach (var v in vassals)
                 {
                     if (row >= ui.LastRow) break;
                     var vb = BondOf(v);
-                    ui.AddText(textX, ui.Rows[row], string.Format(GameTool.LS("politics_vassal_line"), v.name, GameTool.LS(vb.Protectorate ? "politics_kind_protectorate" : "politics_kind_vassal"),
-                        (int)Math.Round(vb.Rate * 100), vb.Loyalty, Rules.Tribute(vb.Rate, YearlyIncome(v), MapBuildPropertyEvent.GetBuildProperty(v)))).Format(vb.Loyalty < Rules.LOYALTY_REBEL ? RED : Color.black, 13);
+                    var vText = string.Format(GameTool.LS("politics_vassal_line"), v.name, GameTool.LS(vb.Protectorate ? "politics_kind_protectorate" : "politics_kind_vassal"),
+                        (int)Math.Round(vb.Rate * 100), vb.Loyalty, Rules.Tribute(vb.Rate, YearlyIncome(v), MapBuildPropertyEvent.GetBuildProperty(v)));
+                    var vColor = vb.Loyalty < Rules.LOYALTY_REBEL ? RED : Color.black;
+                    // centered without buttons; left aligned beside the buttons (a member)
+                    if (member) InfoSheet.LeftText(ui, ui.Columns[ui.FirstCol] + 60f, ui.Rows[row], vText, vColor, 13);
+                    else ui.AddText(ui.MidCol, row, vText).Format(vColor, 13);
                     if (member)
                     {
                         var vv = v;

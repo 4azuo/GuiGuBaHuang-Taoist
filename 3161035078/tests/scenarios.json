@@ -3983,6 +3983,7 @@
       "steps": [
         "A town",
         "Who may propose",
+        "The council in session",
         "Light taxes",
         "Heavy taxes replace them, the slots",
         "A year of martial law",
@@ -3990,12 +3991,14 @@
         "The master asks the player",
         "The vote counted",
         "A sect",
+        "The sect council in session",
         "Missionary work",
         "Restore"
       ],
       "expected": [
         "Found, the state saved",
         "Outsider refused, a sect policy refused, a guardian allowed; the window with Propose buttons",
+        "The members in a ring (portraits), their votes and opinions: the policy each wants / would repeal",
         "Passed; base tax x0.6, mortals x1.05; once a quarter; logged",
         "Master 2 votes; replaced; full at 2",
         "65; tax rate; +5 / -15; a guardian may enter",
@@ -4003,6 +4006,7 @@
         "Drama, vote for",
         "Pending vote cleared",
         "Master 2 votes; not a member; town policy refused; closed gates; window",
+        "The sect master (2 votes) and the elders in a ring with their opinions",
         "Stand +5 on the sect's side",
         "Policies, stability, council, lucks, stands restored"
       ]
@@ -4142,6 +4146,7 @@
         "On the map",
         "The assembly",
         "The window of the assembly",
+        "The members in session",
         "Area policies",
         "The levy",
         "The border guards",

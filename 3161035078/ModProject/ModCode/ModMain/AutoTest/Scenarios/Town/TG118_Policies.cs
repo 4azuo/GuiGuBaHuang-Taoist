@@ -71,6 +71,13 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     c.Assert(g.ui.HasUI(UIType.TextInfoLong), "the Policies window");
                     c.Assert(FindButtons(UIType.TextInfoLong, GameTool.LS("politics_propose")).Any(), "Propose buttons for a member");
                 }, 1500)
+                .Step("the council in session", c =>
+                {
+                    if (town == null) return;
+                    CloseAll(UIType.TextInfoLong);
+                    TownPoliticsEvent.OpenCouncilRing(town);
+                    c.Assert(g.ui.HasUI(UIType.TextInfoLong), $"the council of {town.name} in a ring: {TownPoliticsEvent.CouncilOf(town).Count} members, their opinions");
+                }, 1500)
                 .Step("light taxes", c =>
                 {
                     if (town == null) return;
@@ -165,6 +172,13 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     c.AssertEqual("politics_refused_gates", TownPoliticsEvent.Refused(sect), "closed gates: the player kept out");
                     TownPoliticsEvent.OpenPolicies(sect);
                     c.Assert(g.ui.HasUI(UIType.TextInfoLong), "the sect's Policies window");
+                }, 1500)
+                .Step("the sect council in session", c =>
+                {
+                    if (sect == null) return;
+                    CloseAll(UIType.TextInfoLong);
+                    TownPoliticsEvent.OpenCouncilRing(sect);
+                    c.Assert(g.ui.HasUI(UIType.TextInfoLong), $"the council of {sect.name} in a ring: {TownPoliticsEvent.CouncilOf(sect).Count} members, their opinions");
                 }, 1500)
                 .Step("missionary work", c =>
                 {

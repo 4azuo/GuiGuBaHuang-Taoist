@@ -2588,5 +2588,75 @@
 		"id": "-1000025517",
 		"key": "politics_confess_btn",
 		"en|ch|tc|kr": "İtiraf et"
+	},
+	{
+		"id": "-1000025520",
+		"key": "politics_ring_master",
+		"en|ch|tc|kr": "Usta"
+	},
+	{
+		"id": "-1000025527",
+		"key": "politics_ring_back",
+		"en|ch|tc|kr": "Geri"
+	},
+	{
+		"id": "-1000025518",
+		"key": "politics_ring_vote",
+		"en|ch|tc|kr": "{0} oy: {1}"
+	},
+	{
+		"id": "-1000025519",
+		"key": "politics_ring_votes",
+		"en|ch|tc|kr": "{0} oy"
+	},
+	{
+		"id": "-1000025521",
+		"key": "politics_ring_tally",
+		"en|ch|tc|kr": "Lehte: {0}   Aleyhte: {1}"
+	},
+	{
+		"id": "-1000025522",
+		"key": "politics_ring_wants",
+		"en|ch|tc|kr": "İstiyor: {0}"
+	},
+	{
+		"id": "-1000025523",
+		"key": "politics_ring_repeal",
+		"en|ch|tc|kr": "Kaldırmak istiyor: {0}"
+	},
+	{
+		"id": "-1000025524",
+		"key": "politics_ring_content",
+		"en|ch|tc|kr": "Mevcut durumdan memnun"
+	},
+	{
+		"id": "-1000025525",
+		"key": "politics_ring_you",
+		"en|ch|tc|kr": "Sen"
+	},
+	{
+		"id": "-1000025526",
+		"key": "politics_ring_title",
+		"en|ch|tc|kr": "{0} Konseyi"
+	},
+	{
+		"id": "-1000025528",
+		"key": "politics_ring_button",
+		"en|ch|tc|kr": "Konsey"
+	},
+	{
+		"id": "-1000025529",
+		"key": "politics_ring_assembly_button",
+		"en|ch|tc|kr": "Üyeler"
+	},
+	{
+		"id": "-1000025530",
+		"key": "politics_ring_leader",
+		"en|ch|tc|kr": "İttifak lideri: {0} ({1})"
+	},
+	{
+		"id": "-1000025531",
+		"key": "politics_ring_count",
+		"en|ch|tc|kr": "{0} üye, {1} oy"
 	}
 ]

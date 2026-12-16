@@ -2588,5 +2588,75 @@
 		"id": "-1000025517",
 		"key": "politics_confess_btn",
 		"en|ch|tc|kr": "Gestehen"
+	},
+	{
+		"id": "-1000025527",
+		"key": "politics_ring_back",
+		"en|ch|tc|kr": "Zurück"
+	},
+	{
+		"id": "-1000025518",
+		"key": "politics_ring_vote",
+		"en|ch|tc|kr": "{0} Stimme(n): {1}"
+	},
+	{
+		"id": "-1000025519",
+		"key": "politics_ring_votes",
+		"en|ch|tc|kr": "{0} Stimme(n)"
+	},
+	{
+		"id": "-1000025520",
+		"key": "politics_ring_master",
+		"en|ch|tc|kr": "Meister"
+	},
+	{
+		"id": "-1000025521",
+		"key": "politics_ring_tally",
+		"en|ch|tc|kr": "Dafür: {0}   Dagegen: {1}"
+	},
+	{
+		"id": "-1000025522",
+		"key": "politics_ring_wants",
+		"en|ch|tc|kr": "Will: {0}"
+	},
+	{
+		"id": "-1000025523",
+		"key": "politics_ring_repeal",
+		"en|ch|tc|kr": "Will abschaffen: {0}"
+	},
+	{
+		"id": "-1000025524",
+		"key": "politics_ring_content",
+		"en|ch|tc|kr": "Zufrieden, wie es ist"
+	},
+	{
+		"id": "-1000025525",
+		"key": "politics_ring_you",
+		"en|ch|tc|kr": "Du"
+	},
+	{
+		"id": "-1000025526",
+		"key": "politics_ring_title",
+		"en|ch|tc|kr": "Rat von {0}"
+	},
+	{
+		"id": "-1000025528",
+		"key": "politics_ring_button",
+		"en|ch|tc|kr": "Der Rat"
+	},
+	{
+		"id": "-1000025529",
+		"key": "politics_ring_assembly_button",
+		"en|ch|tc|kr": "Die Mitglieder"
+	},
+	{
+		"id": "-1000025530",
+		"key": "politics_ring_leader",
+		"en|ch|tc|kr": "Bündnisführer: {0} ({1})"
+	},
+	{
+		"id": "-1000025531",
+		"key": "politics_ring_count",
+		"en|ch|tc|kr": "{0} Mitglieder, {1} Stimmen"
 	}
 ]

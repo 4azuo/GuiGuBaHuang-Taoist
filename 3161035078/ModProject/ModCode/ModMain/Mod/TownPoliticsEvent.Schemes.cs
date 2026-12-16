@@ -209,7 +209,7 @@ namespace MOD_nE7UL2.Mod
                 if (u.IsPlayer()) yes = false;
                 else if (u.GetUnitId() == c.AccuserId) yes = true;
                 else yes = roll() < Rules.GuiltyChance(c.Evidence, accuser == null ? 0 : Intim(u, accuser), Intim(u, Player));
-                rs.Add(new Ballot { Name = u.GetName(), Votes = votes, Yes = yes, IsMaster = master != null && u.GetUnitId() == master.GetUnitId() });
+                rs.Add(new Ballot { Name = u.GetName(), Votes = votes, Yes = yes, IsMaster = master != null && u.GetUnitId() == master.GetUnitId(), UnitId = u.GetUnitId() });
             }
             guilty = Rules.Guilty(rs.Where(x => x.Yes).Sum(x => x.Votes), rs.Sum(x => x.Votes));
             if (guilty)
