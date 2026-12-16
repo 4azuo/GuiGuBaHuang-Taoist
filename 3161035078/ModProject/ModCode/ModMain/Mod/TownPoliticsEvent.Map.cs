@@ -73,15 +73,17 @@ namespace MOD_nE7UL2.Mod
         /// The picture of the territories laid over the world map: a pixel a cell, the colour of the top owner; inside a light
         /// veil (a vassal lighter), the borders between owners strong. Transparent where nobody holds the land.
         /// </summary>
-        public static Texture2D TerritoryTexture(MapBuildBase[] owner, int w, int h)
+        public static Texture2D TerritoryTexture(MapBuildBase[] owner, int w, int h, bool window = false)
         {
+            // the map of the window: stronger colours on the parchment, the land of nobody a pale grey
+            var empty = window ? new Color(0.62f, 0.60f, 0.55f, 0.35f) : new Color(0, 0, 0, 0);
             var px = new Color[w * h];
             for (var y = 0; y < h; y++)
                 for (var x = 0; x < w; x++)
                 {
                     var i = y * w + x;
                     var b = owner[i];
-                    if (b == null) { px[i] = new Color(0, 0, 0, 0); continue; }
+                    if (b == null) { px[i] = empty; continue; }
                     var top = TopOwner(b);
                     var c = OwnerColor(top.buildData.id);
                     // a border: a neighbour held by another top owner (or by nobody)
@@ -94,8 +96,8 @@ namespace MOD_nE7UL2.Mod
                         var nb = owner[ny * w + nx];
                         border = nb == null || TopOwner(nb).buildData.id != top.buildData.id;
                     }
-                    var inner = top == b ? 0.22f : 0.12f;
-                    px[i] = border ? new Color(c.r * 0.8f, c.g * 0.8f, c.b * 0.8f, 0.7f) : new Color(c.r, c.g, c.b, inner);
+                    var inner = window ? (top == b ? 0.62f : 0.38f) : (top == b ? 0.22f : 0.12f);
+                    px[i] = border ? new Color(c.r * 0.7f, c.g * 0.7f, c.b * 0.7f, window ? 0.95f : 0.7f) : new Color(c.r, c.g, c.b, inner);
                 }
             var tex = new Texture2D(w, h, TextureFormat.RGBA32, false) { filterMode = FilterMode.Bilinear, wrapMode = TextureWrapMode.Clamp };
             tex.SetPixels(px);
@@ -185,45 +187,116 @@ namespace MOD_nE7UL2.Mod
         /// <summary>Owners listed in the window.</summary>
         public const int LEGEND = 14;
 
-        /// <summary>The Territories window: show / hide them on the world map; the owners with the most land.</summary>
+        /// <summary>Domains labelled on the map of the window.</summary>
+        public const int MAP_LABELS = 8;
+
+        /// <summary>
+        /// The Territories window: on the left the map of the territories (the picture of the world map overlay, the
+        /// largest domains named on it, the player a star) and the button showing them on the world map; on the right a
+        /// summary, the assemblies of the areas 2 / 4 / 6 / 8 (a card each: its button, its leader, its towns and sects) and
+        /// the largest domains (land, vassals, share of the land held).
+        /// </summary>
         public static void OpenTerritories()
         {
             if (!Enabled) return;
-            LastLand = LandOf(Claims().owner);
+            var (owner, mw, mh) = Claims();
+            LastLand = LandOf(owner);
             TaoistWindows.CloseMine(true);
             TaoistWindows.Open1(() =>
             {
                 var ui = new UICustom1(GameTool.LS("politics_map_title"));
-                var row = ui.FirstRow;
-                foreach (var line in TextWrapHelper.WrapChars(GameTool.LS("politics_map_legend"), InfoDialog.WRAP_CHARS_LONG))
-                    ui.AddText(ui.MidCol, row++, line).Format(new Color(0.3f, 0.3f, 0.3f), 13);
-                ui.AddButton(ui.Columns[ui.MidCol], ui.Rows[row++], () =>
+                var dy = InfoPanel.Dy(ui);
+                var left = InfoPanel.Left(ui) + 10f;
+                var right = InfoPanel.Right(ui) - 10f;
+                var top = InfoPanel.Top(ui);
+                var bottom = InfoPanel.Bottom(ui);
+                var width = right - left;
+
+                // ------------------------------------------------ the map (left)
+                var mapW = width * 0.47f;
+                var mapMaxH = top - bottom - dy * 3.2f;  // the legend and the button under it
+                var mapH = mapW * mh / Math.Max(1f, mw);
+                if (mapH > mapMaxH) { mapH = mapMaxH; mapW = mapH * mw / Math.Max(1f, mh); }
+                var mapLeft = left + (width * 0.47f - mapW) / 2f;
+                InfoPanel.Box(ui, mapLeft - 4f, top + 4f - dy * 0.2f, mapW + 8f, mapH + 8f, new Color(0.25f, 0.18f, 0.10f, 0.75f));
+                InfoPanel.Box(ui, mapLeft, top - dy * 0.2f, mapW, mapH, new Color(0.90f, 0.86f, 0.76f, 1f));
+                var tex = TerritoryTexture(owner, mw, mh, true);
+                var img = ui.AddImage(mapLeft + mapW / 2f, top - dy * 0.2f - mapH / 2f, Sprite.Create(tex, new Rect(0, 0, mw, mh), new Vector2(0.5f, 0.5f)));
+                img.Size(mapW, mapH);
+                img.Item.raycastTarget = false;
+                Vector2 At(Vector2Int p) => new Vector2(mapLeft + (p.x + 0.5f) / mw * mapW, top - dy * 0.2f - mapH + (p.y + 0.5f) / mh * mapH);
+                foreach (var t in ModMain.Store.Towns)
+                {
+                    var q = At(t.GetOrigiPoint());
+                    InfoPanel.Box(ui, q.x - 2f, q.y + 2f, 4f, 4f, new Color(0.15f, 0.1f, 0.05f, 0.8f));
+                }
+                foreach (var b in LastLand.OrderByDescending(x => x.Value).Take(MAP_LABELS).Select(x => Build(x.Key)).Where(x => x != null))
+                {
+                    var q = At(b.GetOrigiPoint());
+                    InfoPanel.Center(ui, q.x, q.y + 9f, b.name, Mix(OwnerColor(b.buildData.id), Color.black, 0.55f), 11, FontStyle.Bold);
+                }
+                try
+                {
+                    var q = At(g.world.playerUnit.GetUnitPos());
+                    InfoPanel.Center(ui, q.x, q.y, "★", new Color(0.85f, 0.1f, 0.05f), 18, FontStyle.Bold);
+                }
+                catch { }
+                var underMap = top - dy * 0.2f - mapH - 8f;
+                foreach (var line in TextWrapHelper.WrapPixels(GameTool.LS("politics_map_legend"), width * 0.47f - 10f, 11).Take(3))
+                {
+                    InfoPanel.Center(ui, left + width * 0.235f, underMap - dy * 0.4f, line, InfoPanel.NOTE, 11);
+                    underMap -= dy * 0.62f;
+                }
+                ui.AddButton(left + width * 0.235f, Math.Max(bottom + 20f, underMap - dy * 0.7f), () =>
                 {
                     ShowTerritories = !ShowTerritories;
                     OverlayDirty = true;
                     UpdateTerritoryOverlay();
                     TaoistWindows.CloseMine(true);
-                }, GameTool.LS(ShowTerritories ? "politics_map_hide" : "politics_map_show")).Size(320, 34);
-                // the assemblies of the areas 2 / 4 / 6 / 8: a button each, its leader under it
+                }, GameTool.LS(ShowTerritories ? "politics_map_hide" : "politics_map_show")).Format(Color.black, 14).Size(300f, 34f);
+
+                // ------------------------------------------------ the summary, the assemblies, the domains (right)
+                var rx = left + width * 0.47f + 24f;
+                var rw = right - rx;
+                var held = owner.Count(x => x != null);
+                var land = owner.Length;
+                var y = InfoPanel.Section(ui, rx, top, rw, "zm_lingdi", GameTool.LS("politics_map_world"));
+                InfoPanel.Text(ui, rx + 8f, y - dy * 0.45f, string.Format(GameTool.LS("politics_map_summary"), ModMain.Store.Towns.Length, ModMain.Store.Schools.Length,
+                    LastLand.Count, land == 0 ? 0 : held * 100 / land), InfoPanel.TEXT, 13);
+                y -= dy * 1.1f;
+                y = InfoPanel.Section(ui, rx, y, rw, "shengwang", GameTool.LS("politics_map_assemblies"));
+                const float gap = 14f;
+                var cardH = dy * 2.7f;
+                var cards = UIPanelHelper.Grid(Rules.LEADER_AREAS.Length, 2, rx, y - 4f, rw, cardH, gap, out var cw);
                 for (var i = 0; i < Rules.LEADER_AREAS.Length; i++)
                 {
                     var area = Rules.LEADER_AREAS[i];
-                    var x = ui.Columns[ui.MidCol] + (i - 1.5f) * 260f;
-                    ui.AddButton(x, ui.Rows[row], () => OpenAssembly(area), string.Format(GameTool.LS("politics_assembly_button"), area)).Size(240, 30);
+                    var c = cards[i];
                     var leader = LeaderUnit(area);
-                    ui.AddText(x, ui.Rows[row + 1], leader == null ? GameTool.LS("politics_assembly_no_leader_short") : $"♛ {leader.GetName()} - {LeaderBuild(area)?.name}").Format(GOLD, 12);
+                    InfoPanel.Box(ui, c.x, c.y, cw, cardH, leader == null ? InfoPanel.CARD : InfoPanel.CARD_ON);
+                    ui.AddButton(c.x + cw / 2f, c.y - dy * 0.75f, () => OpenAssembly(area), string.Format(GameTool.LS("politics_assembly_button"), area))
+                        .Format(Color.black, 13).Size(cw - 30f, 30f);
+                    InfoPanel.Center(ui, c.x + cw / 2f, c.y - dy * 1.65f, leader == null ? GameTool.LS("politics_assembly_no_leader_short") : $"♛ {leader.GetName()} - {LeaderBuild(area)?.name}",
+                        leader == null ? InfoPanel.GREY : GOLD, 12, FontStyle.Bold);
+                    var ms = AreaMembers(area);
+                    InfoPanel.Center(ui, c.x + cw / 2f, c.y - dy * 2.25f, string.Format(GameTool.LS("politics_map_area_members"), ms.Count(x => !IsSect(x)), ms.Count(IsSect)), InfoPanel.NOTE, 12);
                 }
-                row += 3;
-                var owners = LastLand.OrderByDescending(x => x.Value).Take(LEGEND).Select(x => Build(x.Key)).Where(x => x != null).ToList();
-                for (var i = 0; i < owners.Count; i++)
+                y = UIPanelHelper.GridBottom(Rules.LEADER_AREAS.Length, 2, y - 4f, cardH, gap) - dy * 0.2f;
+                y = InfoPanel.Section(ui, rx, y, rw, "zm_renshu", GameTool.LS("politics_map_domains"));
+                var rowStep = 0.82f;
+                var fit = Math.Max(1, (int)((y - bottom) / (dy * rowStep)) - 1);
+                var owners = LastLand.OrderByDescending(x => x.Value).Take(Math.Min(LEGEND, fit)).Select(x => Build(x.Key)).Where(x => x != null).ToList();
+                var rows = owners.Select(b => new[]
                 {
-                    var b = owners[i];
-                    var col = i % 2 == 0 ? ui.Columns[ui.MidCol] - 270f : ui.Columns[ui.MidCol] + 270f;
-                    var vass = string.Join(", ", VassalsOf(b).Select(v => v.name).Take(3));
-                    var line = string.Format(GameTool.LS("politics_map_owner"), b.name, IsSect(b) ? GameTool.LS("politics_map_sect") : LevelName(LevelOf(b.TryCast<MapBuildTown>())), VassalsOf(b).Count, LastLand[b.buildData.id]);
-                    if (vass.Length > 0) line += $" ({vass})";
-                    ui.AddText(col, ui.Rows[row + i / 2], "■ " + line).Format(Mix(OwnerColor(b.buildData.id), Color.black, 0.35f), 13, FontStyle.Bold);
-                }
+                    new UIPanelHelper.Cell($"■ {b.name}", Mix(OwnerColor(b.buildData.id), Color.black, 0.4f), FontStyle.Bold),
+                    new UIPanelHelper.Cell(IsSect(b) ? GameTool.LS("politics_map_sect") : LevelName(LevelOf(b.TryCast<MapBuildTown>()))),
+                    new UIPanelHelper.Cell(VassalsOf(b).Count.ToString()),
+                    new UIPanelHelper.Cell(LastLand[b.buildData.id].ToString()),
+                    new UIPanelHelper.Cell(held == 0 ? "-" : $"{LastLand[b.buildData.id] * 100f / held:0.0}%"),
+                }).ToList();
+                UIPanelHelper.Table(ui, rx, y, rw, new[] { 0f, 0.46f, 0.68f, 0.80f, 0.90f },
+                    new[] { GameTool.LS("politics_map_col_domain"), GameTool.LS("politics_map_col_rank"), GameTool.LS("politics_map_col_vassals"), GameTool.LS("politics_map_col_land"), GameTool.LS("politics_map_col_share") },
+                    rows.Cast<UIPanelHelper.Cell[]>().ToList(), -1, null, 12, rowStep);
             });
         }
     }

@@ -1403,5 +1403,125 @@
 		"id": "-1000021168",
 		"key": "log_estate_move",
 		"en|ch|tc|kr": "{0}: {1} перенесён на новую землю ({2:#,##0} духовных камней)."
+	},
+	{
+		"id": "-1000021171",
+		"key": "clanarts_ui_town",
+		"en|ch|tc|kr": "Город"
+	},
+	{
+		"id": "-1000021169",
+		"key": "clanarts_ui_clan",
+		"en|ch|tc|kr": "Клан"
+	},
+	{
+		"id": "-1000021170",
+		"key": "clanarts_ui_head",
+		"en|ch|tc|kr": "Глава"
+	},
+	{
+		"id": "-1000021172",
+		"key": "clanarts_ui_elders",
+		"en|ch|tc|kr": "Старейшины"
+	},
+	{
+		"id": "-1000021173",
+		"key": "clanarts_ui_members",
+		"en|ch|tc|kr": "Члены"
+	},
+	{
+		"id": "-1000021174",
+		"key": "clanarts_ui_you",
+		"en|ch|tc|kr": "Вы"
+	},
+	{
+		"id": "-1000021175",
+		"key": "clanarts_ui_you_head",
+		"en|ch|tc|kr": "глава"
+	},
+	{
+		"id": "-1000021176",
+		"key": "clanarts_ui_you_elder",
+		"en|ch|tc|kr": "старейшина"
+	},
+	{
+		"id": "-1000021177",
+		"key": "clanarts_ui_you_member",
+		"en|ch|tc|kr": "член клана"
+	},
+	{
+		"id": "-1000021178",
+		"key": "clanarts_ui_outsider",
+		"en|ch|tc|kr": "не из клана"
+	},
+	{
+		"id": "-1000021179",
+		"key": "clanarts_ui_arts",
+		"en|ch|tc|kr": "Искусства"
+	},
+	{
+		"id": "-1000021180",
+		"key": "clanarts_ui_set",
+		"en|ch|tc|kr": "Занято мест"
+	},
+	{
+		"id": "-1000021181",
+		"key": "clanarts_ui_best",
+		"en|ch|tc|kr": "Сильнейшее"
+	},
+	{
+		"id": "-1000021182",
+		"key": "clanarts_ui_mine",
+		"en|ch|tc|kr": "Известно вам"
+	},
+	{
+		"id": "-1000021183",
+		"key": "clanarts_ui_rules",
+		"en|ch|tc|kr": "Как передаются"
+	},
+	{
+		"id": "-1000021184",
+		"key": "clanarts_ui_rules_text",
+		"en|ch|tc|kr": "Каждый год NPC клана с шансом {0}% изучает искусство своих рядов сильнее своего и использует его. Повзрослевший ребёнок клана перенимает искусства последнего ряда. Глава-NPC каждый год ставит свои сильнейшие техники; искусства переходят к наследнику."
+	},
+	{
+		"id": "-1000021185",
+		"key": "clanarts_ui_who",
+		"en|ch|tc|kr": "Могут изучить: {0}"
+	},
+	{
+		"id": "-1000021186",
+		"key": "clanarts_ui_yours",
+		"en|ch|tc|kr": "Ваш ряд"
+	},
+	{
+		"id": "-1000021187",
+		"key": "clanarts_ui_click_set",
+		"en|ch|tc|kr": "Нажмите, чтобы поставить искусство"
+	},
+	{
+		"id": "-1000021188",
+		"key": "clanarts_ui_click_change",
+		"en|ch|tc|kr": "Нажмите, чтобы сменить"
+	},
+	{
+		"id": "-1000021189",
+		"key": "clanarts_ui_known",
+		"en|ch|tc|kr": "Изучено"
+	},
+	{
+		"id": "-1000021190",
+		"key": "clanarts_ui_can_learn",
+		"en|ch|tc|kr": "Нажмите, чтобы изучить"
+	},
+	{
+		"id": "-1000021191",
+		"key": "clanarts_ui_locked",
+		"en|ch|tc|kr": "Закрыто"
+	},
+	{
+		"id": "-1000021192",
+		"key": "clanarts_ui_known_by",
+		"en|ch|tc|kr": "знают {0}/{1}"
 	}
 ]

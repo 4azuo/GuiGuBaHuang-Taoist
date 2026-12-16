@@ -2575,6 +2575,146 @@
       ]
     },
     {
+      "id": "TR-05",
+      "kind": "tool",
+      "feature": "Promo",
+      "title": "Promotion pictures: Taoist 6.6.6",
+      "description": "Tool, not a test (run by GuiGuBaHuang-ModLib/scripts/game/run-promo.ps1 -Scenario TR-05, only when confirmed): the pictures of the features new since 6.0, for Taoist 6.6.6. Town politics (a seat asked and the council's vote, the Guardian hall, the council in session, the policies, the resources of the town, the poisoned banquet, the territories, the assembly of an area, a usurpation offered, a siege on the world map and its call), married life (a pregnancy, a scene of married life), the arts of a clan, the achievements, the constitutions, the special stats and their sources, the player's concealment, the Taoist panel of the world map, the estate map of a small town. The save is restored after the run.",
+      "preconditions": "An existing save",
+      "steps": [
+        "Travel to a town of an NPC master, a seat asked, the windows of town politics",
+        "A siege between two NPC towns, the player at its gates",
+        "Married: a pregnancy, a scene of married life; the arts of a clan",
+        "The windows of the cultivator: achievements, constitutions, special stats, concealment, the Taoist panel; the estates of a small town"
+      ],
+      "expected": [
+        "SteamImg/promo-6.6.6/promo_TR-05_<name>.jpg for every picture"
+      ],
+      "promoVersion": "6.6.6",
+      "promo": [
+        {
+          "step": "promo-politics-seat",
+          "nth": 1,
+          "name": "politics-seat",
+          "caption": "Town politics: ask for a seat on the council, every guardian votes"
+        },
+        {
+          "step": "promo-politics-hall",
+          "nth": 1,
+          "name": "politics-hall",
+          "caption": "The Guardian hall: patrols, escorts and defenses for the town, your rank and salary"
+        },
+        {
+          "step": "promo-politics-council",
+          "nth": 1,
+          "name": "politics-council",
+          "caption": "The council in session: each member's stand and opinion around the table"
+        },
+        {
+          "step": "promo-politics-policies",
+          "nth": 1,
+          "name": "politics-policies",
+          "caption": "Propose policies: light taxes, martial law, open gates... the council decides"
+        },
+        {
+          "step": "promo-politics-resources",
+          "nth": 1,
+          "name": "politics-resources",
+          "caption": "The town's resources: stocks, production and upkeep as the town grows"
+        },
+        {
+          "step": "promo-politics-banquet",
+          "nth": 1,
+          "name": "politics-banquet",
+          "caption": "A cup at the master's banquet: notice the poison, or pay for it"
+        },
+        {
+          "step": "promo-politics-territories",
+          "nth": 1,
+          "name": "politics-territories",
+          "caption": "Territories: who holds each town and sect, vassals and alliances"
+        },
+        {
+          "step": "promo-politics-assembly",
+          "nth": 1,
+          "name": "politics-assembly",
+          "caption": "The assembly of the region: the masters elect a leader and vote area policies"
+        },
+        {
+          "step": "promo-politics-usurp",
+          "nth": 1,
+          "name": "politics-usurp",
+          "caption": "Or take a town by force: challenge its master and defenders"
+        },
+        {
+          "step": "promo-siege-map",
+          "nth": 1,
+          "name": "siege-map",
+          "caption": "Towns at war: sieges are fought on the world map"
+        },
+        {
+          "step": "promo-siege-call",
+          "nth": 1,
+          "name": "siege-call",
+          "caption": "Arrive at a besieged town: help the defenders, join the attackers or leave"
+        },
+        {
+          "step": "promo-pregnancy",
+          "nth": 1,
+          "name": "pregnancy",
+          "caption": "A child on the way: pregnancy, sometimes twins"
+        },
+        {
+          "step": "promo-married-life",
+          "nth": 1,
+          "name": "married-life",
+          "caption": "Married life: evenings, quarrels and anniversaries with your companion"
+        },
+        {
+          "step": "promo-clan-arts",
+          "nth": 1,
+          "name": "clan-arts",
+          "caption": "Clan arts: the head sets six techniques in a pyramid for the elders and members"
+        },
+        {
+          "step": "promo-achievements",
+          "nth": 1,
+          "name": "achievements",
+          "caption": "Achievements: the game's own, harder tiers and Taoist's, each a bonus for the next life"
+        },
+        {
+          "step": "promo-constitutions",
+          "nth": 1,
+          "name": "constitutions",
+          "caption": "Constitutions: awaken and grow seven special bodies"
+        },
+        {
+          "step": "promo-special-stats",
+          "nth": 1,
+          "name": "special-stats",
+          "caption": "Special stats: evasion, block, super crit, life steal... and where each comes from"
+        },
+        {
+          "step": "promo-concealment",
+          "nth": 1,
+          "name": "concealment",
+          "caption": "Hide your realm: concealment arts and talismans against prying eyes"
+        },
+        {
+          "step": "promo-quick-panel",
+          "nth": 1,
+          "name": "quick-panel",
+          "caption": "The Taoist panel on the world map: every feature a click or a hotkey away"
+        },
+        {
+          "step": "promo-estate-small-town",
+          "nth": 1,
+          "name": "estate-small-town",
+          "caption": "Estates in every town: each town level with its own map of houses"
+        }
+      ]
+    },
+    {
       "id": "TG-73",
       "kind": "auto",
       "feature": "EstateEvent",

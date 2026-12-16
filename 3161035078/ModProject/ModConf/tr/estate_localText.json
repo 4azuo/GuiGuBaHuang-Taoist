@@ -1403,5 +1403,125 @@
 		"id": "-1000021168",
 		"key": "log_estate_move",
 		"en|ch|tc|kr": "{0}: {1} yeni araziye taşındı ({2:#,##0} ruh taşı)."
+	},
+	{
+		"id": "-1000021171",
+		"key": "clanarts_ui_town",
+		"en|ch|tc|kr": "Şehir"
+	},
+	{
+		"id": "-1000021169",
+		"key": "clanarts_ui_clan",
+		"en|ch|tc|kr": "Klan"
+	},
+	{
+		"id": "-1000021170",
+		"key": "clanarts_ui_head",
+		"en|ch|tc|kr": "Reis"
+	},
+	{
+		"id": "-1000021172",
+		"key": "clanarts_ui_elders",
+		"en|ch|tc|kr": "İhtiyarlar"
+	},
+	{
+		"id": "-1000021173",
+		"key": "clanarts_ui_members",
+		"en|ch|tc|kr": "Üyeler"
+	},
+	{
+		"id": "-1000021174",
+		"key": "clanarts_ui_you",
+		"en|ch|tc|kr": "Sen"
+	},
+	{
+		"id": "-1000021175",
+		"key": "clanarts_ui_you_head",
+		"en|ch|tc|kr": "reis"
+	},
+	{
+		"id": "-1000021176",
+		"key": "clanarts_ui_you_elder",
+		"en|ch|tc|kr": "bir ihtiyar"
+	},
+	{
+		"id": "-1000021177",
+		"key": "clanarts_ui_you_member",
+		"en|ch|tc|kr": "bir üye"
+	},
+	{
+		"id": "-1000021178",
+		"key": "clanarts_ui_outsider",
+		"en|ch|tc|kr": "klandan değil"
+	},
+	{
+		"id": "-1000021179",
+		"key": "clanarts_ui_arts",
+		"en|ch|tc|kr": "Sanatlar"
+	},
+	{
+		"id": "-1000021180",
+		"key": "clanarts_ui_set",
+		"en|ch|tc|kr": "Dolu yerler"
+	},
+	{
+		"id": "-1000021181",
+		"key": "clanarts_ui_best",
+		"en|ch|tc|kr": "En güçlü"
+	},
+	{
+		"id": "-1000021182",
+		"key": "clanarts_ui_mine",
+		"en|ch|tc|kr": "Bildiklerin"
+	},
+	{
+		"id": "-1000021183",
+		"key": "clanarts_ui_rules",
+		"en|ch|tc|kr": "Nasıl yayılır"
+	},
+	{
+		"id": "-1000021184",
+		"key": "clanarts_ui_rules_text",
+		"en|ch|tc|kr": "Her yıl klanın bir NPC'si %{0} ihtimalle kendi sıralarından kendisininkinden güçlü bir sanatı öğrenir ve kullanır. Büyüyen bir klan çocuğu son sıranın sanatlarını alır. NPC reis her yıl en güçlü tekniklerini koyar; sanatlar varise geçer."
+	},
+	{
+		"id": "-1000021185",
+		"key": "clanarts_ui_who",
+		"en|ch|tc|kr": "{0} öğrenebilir"
+	},
+	{
+		"id": "-1000021186",
+		"key": "clanarts_ui_yours",
+		"en|ch|tc|kr": "Senin sıran"
+	},
+	{
+		"id": "-1000021187",
+		"key": "clanarts_ui_click_set",
+		"en|ch|tc|kr": "Sanat koymak için tıkla"
+	},
+	{
+		"id": "-1000021188",
+		"key": "clanarts_ui_click_change",
+		"en|ch|tc|kr": "Değiştirmek için tıkla"
+	},
+	{
+		"id": "-1000021189",
+		"key": "clanarts_ui_known",
+		"en|ch|tc|kr": "Biliniyor"
+	},
+	{
+		"id": "-1000021190",
+		"key": "clanarts_ui_can_learn",
+		"en|ch|tc|kr": "Öğrenmek için tıkla"
+	},
+	{
+		"id": "-1000021191",
+		"key": "clanarts_ui_locked",
+		"en|ch|tc|kr": "Kilitli"
+	},
+	{
+		"id": "-1000021192",
+		"key": "clanarts_ui_known_by",
+		"en|ch|tc|kr": "bilen {0}/{1}"
 	}
 ]

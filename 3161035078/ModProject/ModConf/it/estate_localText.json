@@ -1403,5 +1403,125 @@
 		"id": "-1000021168",
 		"key": "log_estate_move",
 		"en|ch|tc|kr": "{0}: {1} è stato spostato su un nuovo terreno ({2:#,##0} pietre spirituali)."
+	},
+	{
+		"id": "-1000021171",
+		"key": "clanarts_ui_town",
+		"en|ch|tc|kr": "Città"
+	},
+	{
+		"id": "-1000021169",
+		"key": "clanarts_ui_clan",
+		"en|ch|tc|kr": "Il clan"
+	},
+	{
+		"id": "-1000021170",
+		"key": "clanarts_ui_head",
+		"en|ch|tc|kr": "Capo"
+	},
+	{
+		"id": "-1000021172",
+		"key": "clanarts_ui_elders",
+		"en|ch|tc|kr": "Anziani"
+	},
+	{
+		"id": "-1000021173",
+		"key": "clanarts_ui_members",
+		"en|ch|tc|kr": "Membri"
+	},
+	{
+		"id": "-1000021174",
+		"key": "clanarts_ui_you",
+		"en|ch|tc|kr": "Tu"
+	},
+	{
+		"id": "-1000021175",
+		"key": "clanarts_ui_you_head",
+		"en|ch|tc|kr": "il capo"
+	},
+	{
+		"id": "-1000021176",
+		"key": "clanarts_ui_you_elder",
+		"en|ch|tc|kr": "un anziano"
+	},
+	{
+		"id": "-1000021177",
+		"key": "clanarts_ui_you_member",
+		"en|ch|tc|kr": "un membro"
+	},
+	{
+		"id": "-1000021178",
+		"key": "clanarts_ui_outsider",
+		"en|ch|tc|kr": "estraneo al clan"
+	},
+	{
+		"id": "-1000021179",
+		"key": "clanarts_ui_arts",
+		"en|ch|tc|kr": "Le arti"
+	},
+	{
+		"id": "-1000021180",
+		"key": "clanarts_ui_set",
+		"en|ch|tc|kr": "Posti occupati"
+	},
+	{
+		"id": "-1000021181",
+		"key": "clanarts_ui_best",
+		"en|ch|tc|kr": "La più forte"
+	},
+	{
+		"id": "-1000021182",
+		"key": "clanarts_ui_mine",
+		"en|ch|tc|kr": "Conosciute da te"
+	},
+	{
+		"id": "-1000021183",
+		"key": "clanarts_ui_rules",
+		"en|ch|tc|kr": "Come si tramandano"
+	},
+	{
+		"id": "-1000021184",
+		"key": "clanarts_ui_rules_text",
+		"en|ch|tc|kr": "Ogni anno un PNG del clan impara, con il {0}% di probabilità, un'arte delle sue file più forte della propria e la usa. Un figlio del clan divenuto adulto prende le arti dell'ultima fila. Un capo PNG mette ogni anno le sue tecniche più forti; le arti passano all'erede."
+	},
+	{
+		"id": "-1000021185",
+		"key": "clanarts_ui_who",
+		"en|ch|tc|kr": "{0} possono imparare"
+	},
+	{
+		"id": "-1000021186",
+		"key": "clanarts_ui_yours",
+		"en|ch|tc|kr": "La tua fila"
+	},
+	{
+		"id": "-1000021187",
+		"key": "clanarts_ui_click_set",
+		"en|ch|tc|kr": "Clic per porre un'arte"
+	},
+	{
+		"id": "-1000021188",
+		"key": "clanarts_ui_click_change",
+		"en|ch|tc|kr": "Clic per cambiare"
+	},
+	{
+		"id": "-1000021189",
+		"key": "clanarts_ui_known",
+		"en|ch|tc|kr": "Conosciuta"
+	},
+	{
+		"id": "-1000021190",
+		"key": "clanarts_ui_can_learn",
+		"en|ch|tc|kr": "Clic per imparare"
+	},
+	{
+		"id": "-1000021191",
+		"key": "clanarts_ui_locked",
+		"en|ch|tc|kr": "Bloccata"
+	},
+	{
+		"id": "-1000021192",
+		"key": "clanarts_ui_known_by",
+		"en|ch|tc|kr": "conosciuta da {0}/{1}"
 	}
 ]

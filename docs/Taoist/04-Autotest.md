@@ -304,7 +304,11 @@ powershell -NoProfile -ExecutionPolicy Bypass -File scripts\perf\run-perf.ps1 [-
   mortal house bought; a child born and the family tree; the player's clan among the clans of the city; a clan war -
   the call, the battle stepped in, the victory, the enemy clan wiped out (WarDeath 1 for that war, set back after) in the
   Taoist log; body refining, spirit sense and its scan, Dao heart, merit, the Artisan Dao; karma and the massacre of a
-  small town offered; `TR04_Promo60.cs`); `AutoTest/Scenarios/Tool/TR_PromoShots.cs`: `Shot(name, open)` opens a window and
+  small town offered; `TR04_Promo60.cs`), **TR-05** (the features new since 6.0, for 6.6.6: town politics - a seat
+  voted, the Guardian hall, the council in session, policies, resources, the poisoned banquet, territories, the assembly
+  of an area, a usurpation, a siege on the world map and its call -; a pregnancy, a scene of married life, clan arts;
+  achievements, constitutions, special stats and their sources, concealment, the Taoist panel, the estates of a
+  small town; `TR05_Promo666.cs`); `AutoTest/Scenarios/Tool/TR_PromoShots.cs`: `Shot(name, open)` opens a window and
   captures `promo-<name>`, the mouse first moved out of the game window so that no hover tooltip shows; a feature
   missing in the save only skips its picture; trainer pages, town guardians to hire and the town with its guardians
   too), and the steps of test scenarios with a promo entry: TP-01 `destinies-and-artifacts` (character creation, the 3
@@ -317,7 +321,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File scripts\perf\run-perf.ps1 [-
   `3161035078/ModProject/SteamImg/promo-<version>/promo_<scenario>_<name>.jpg`: one folder per version of the mod the
   pictures promote, the `"promoVersion"` of the scenario in scenarios.json (`promo-5.5.45`: TR-01..03, TP-01, TB-17,
   TG-55, TG-57, TS-01..07 - the 5.5.45 video; `promo-6.0.00`: TR-04 and the pictures of the 6.0 features TG-62,
-  TG-80..87, TS-13..16), the files of a folder are uploaded together; a scenario moved to another version has its
+  TG-80..87, TS-13..16; `promo-6.6.6`: TR-05), the files of a folder are uploaded together; a scenario moved to another version has its
   pictures removed from the former folder; names need only be unique, the videos copy every folder flat; JPEG under 2 MB, the Steam Workshop limit: the quality lowered
   until it fits; Steam Workshop / Ko-fi; not from a test reported SKIP: its step
   screenshots show whatever is on the screen); only pictures go there (SteamImg is

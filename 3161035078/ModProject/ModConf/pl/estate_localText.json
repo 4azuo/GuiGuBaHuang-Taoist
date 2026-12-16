@@ -1403,5 +1403,125 @@
 		"id": "-1000021168",
 		"key": "log_estate_move",
 		"en|ch|tc|kr": "{0}: {1} przeniesiono na nowy teren ({2:#,##0} duchowych kamieni)."
+	},
+	{
+		"id": "-1000021171",
+		"key": "clanarts_ui_town",
+		"en|ch|tc|kr": "Miasto"
+	},
+	{
+		"id": "-1000021169",
+		"key": "clanarts_ui_clan",
+		"en|ch|tc|kr": "Klan"
+	},
+	{
+		"id": "-1000021170",
+		"key": "clanarts_ui_head",
+		"en|ch|tc|kr": "Głowa"
+	},
+	{
+		"id": "-1000021172",
+		"key": "clanarts_ui_elders",
+		"en|ch|tc|kr": "Starszyzna"
+	},
+	{
+		"id": "-1000021173",
+		"key": "clanarts_ui_members",
+		"en|ch|tc|kr": "Członkowie"
+	},
+	{
+		"id": "-1000021174",
+		"key": "clanarts_ui_you",
+		"en|ch|tc|kr": "Ty"
+	},
+	{
+		"id": "-1000021175",
+		"key": "clanarts_ui_you_head",
+		"en|ch|tc|kr": "głowa"
+	},
+	{
+		"id": "-1000021176",
+		"key": "clanarts_ui_you_elder",
+		"en|ch|tc|kr": "starszy"
+	},
+	{
+		"id": "-1000021177",
+		"key": "clanarts_ui_you_member",
+		"en|ch|tc|kr": "członek"
+	},
+	{
+		"id": "-1000021178",
+		"key": "clanarts_ui_outsider",
+		"en|ch|tc|kr": "spoza klanu"
+	},
+	{
+		"id": "-1000021179",
+		"key": "clanarts_ui_arts",
+		"en|ch|tc|kr": "Sztuki"
+	},
+	{
+		"id": "-1000021180",
+		"key": "clanarts_ui_set",
+		"en|ch|tc|kr": "Zajęte miejsca"
+	},
+	{
+		"id": "-1000021181",
+		"key": "clanarts_ui_best",
+		"en|ch|tc|kr": "Najsilniejsza"
+	},
+	{
+		"id": "-1000021182",
+		"key": "clanarts_ui_mine",
+		"en|ch|tc|kr": "Znane tobie"
+	},
+	{
+		"id": "-1000021183",
+		"key": "clanarts_ui_rules",
+		"en|ch|tc|kr": "Jak się szerzą"
+	},
+	{
+		"id": "-1000021184",
+		"key": "clanarts_ui_rules_text",
+		"en|ch|tc|kr": "Co roku NPC klanu uczy się, z szansą {0}%, sztuki ze swoich rzędów silniejszej od własnej i jej używa. Dorosłe dziecko klanu przejmuje sztuki ostatniego rzędu. Głowa NPC co roku ustawia swoje najsilniejsze techniki; sztuki przechodzą na dziedzica."
+	},
+	{
+		"id": "-1000021185",
+		"key": "clanarts_ui_who",
+		"en|ch|tc|kr": "{0} może się uczyć"
+	},
+	{
+		"id": "-1000021186",
+		"key": "clanarts_ui_yours",
+		"en|ch|tc|kr": "Twój rząd"
+	},
+	{
+		"id": "-1000021187",
+		"key": "clanarts_ui_click_set",
+		"en|ch|tc|kr": "Kliknij, by ustawić sztukę"
+	},
+	{
+		"id": "-1000021188",
+		"key": "clanarts_ui_click_change",
+		"en|ch|tc|kr": "Kliknij, by zmienić"
+	},
+	{
+		"id": "-1000021189",
+		"key": "clanarts_ui_known",
+		"en|ch|tc|kr": "Znana"
+	},
+	{
+		"id": "-1000021190",
+		"key": "clanarts_ui_can_learn",
+		"en|ch|tc|kr": "Kliknij, by się nauczyć"
+	},
+	{
+		"id": "-1000021191",
+		"key": "clanarts_ui_locked",
+		"en|ch|tc|kr": "Zablokowana"
+	},
+	{
+		"id": "-1000021192",
+		"key": "clanarts_ui_known_by",
+		"en|ch|tc|kr": "zna {0}/{1}"
 	}
 ]

@@ -2658,5 +2658,55 @@
 		"id": "-1000025531",
 		"key": "politics_ring_count",
 		"en|ch|tc|kr": "สมาชิก {0} คน, {1} เสียง"
+	},
+	{
+		"id": "-1000025539",
+		"key": "politics_map_col_vassals",
+		"en|ch|tc|kr": "เมืองขึ้น"
+	},
+	{
+		"id": "-1000025532",
+		"key": "politics_map_world",
+		"en|ch|tc|kr": "ใต้หล้า"
+	},
+	{
+		"id": "-1000025533",
+		"key": "politics_map_summary",
+		"en|ch|tc|kr": "{0} เมือง, {1} สำนัก; {2} อาณาเขตครอง {3}% ของแผ่นดิน"
+	},
+	{
+		"id": "-1000025534",
+		"key": "politics_map_assemblies",
+		"en|ch|tc|kr": "สภาของภูมิภาค"
+	},
+	{
+		"id": "-1000025535",
+		"key": "politics_map_area_members",
+		"en|ch|tc|kr": "{0} เมือง, {1} สำนัก"
+	},
+	{
+		"id": "-1000025536",
+		"key": "politics_map_domains",
+		"en|ch|tc|kr": "อาณาเขตใหญ่ที่สุด"
+	},
+	{
+		"id": "-1000025537",
+		"key": "politics_map_col_domain",
+		"en|ch|tc|kr": "อาณาเขต"
+	},
+	{
+		"id": "-1000025538",
+		"key": "politics_map_col_rank",
+		"en|ch|tc|kr": "ระดับ"
+	},
+	{
+		"id": "-1000025540",
+		"key": "politics_map_col_land",
+		"en|ch|tc|kr": "แผ่นดิน"
+	},
+	{
+		"id": "-1000025541",
+		"key": "politics_map_col_share",
+		"en|ch|tc|kr": "สัดส่วน"
 	}
 ]

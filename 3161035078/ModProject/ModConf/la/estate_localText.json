@@ -1403,5 +1403,125 @@
 		"id": "-1000021168",
 		"key": "log_estate_move",
 		"en|ch|tc|kr": "{0}: {1} in novam terram translata est ({2:#,##0} lapides spiritales)."
+	},
+	{
+		"id": "-1000021171",
+		"key": "clanarts_ui_town",
+		"en|ch|tc|kr": "Oppidum"
+	},
+	{
+		"id": "-1000021169",
+		"key": "clanarts_ui_clan",
+		"en|ch|tc|kr": "Gens"
+	},
+	{
+		"id": "-1000021170",
+		"key": "clanarts_ui_head",
+		"en|ch|tc|kr": "Caput"
+	},
+	{
+		"id": "-1000021172",
+		"key": "clanarts_ui_elders",
+		"en|ch|tc|kr": "Seniores"
+	},
+	{
+		"id": "-1000021173",
+		"key": "clanarts_ui_members",
+		"en|ch|tc|kr": "Sodales"
+	},
+	{
+		"id": "-1000021174",
+		"key": "clanarts_ui_you",
+		"en|ch|tc|kr": "Tu"
+	},
+	{
+		"id": "-1000021175",
+		"key": "clanarts_ui_you_head",
+		"en|ch|tc|kr": "caput"
+	},
+	{
+		"id": "-1000021176",
+		"key": "clanarts_ui_you_elder",
+		"en|ch|tc|kr": "senior"
+	},
+	{
+		"id": "-1000021177",
+		"key": "clanarts_ui_you_member",
+		"en|ch|tc|kr": "sodalis"
+	},
+	{
+		"id": "-1000021178",
+		"key": "clanarts_ui_outsider",
+		"en|ch|tc|kr": "extra gentem"
+	},
+	{
+		"id": "-1000021179",
+		"key": "clanarts_ui_arts",
+		"en|ch|tc|kr": "Artes"
+	},
+	{
+		"id": "-1000021180",
+		"key": "clanarts_ui_set",
+		"en|ch|tc|kr": "Loca posita"
+	},
+	{
+		"id": "-1000021181",
+		"key": "clanarts_ui_best",
+		"en|ch|tc|kr": "Fortissima"
+	},
+	{
+		"id": "-1000021182",
+		"key": "clanarts_ui_mine",
+		"en|ch|tc|kr": "Tibi notae"
+	},
+	{
+		"id": "-1000021183",
+		"key": "clanarts_ui_rules",
+		"en|ch|tc|kr": "Quomodo traduntur"
+	},
+	{
+		"id": "-1000021184",
+		"key": "clanarts_ui_rules_text",
+		"en|ch|tc|kr": "Quotannis persona gentis, casu {0}%, artem ordinum suorum sua fortiorem discit eaque utitur. Proles gentis adulta artes ordinis ultimi capit. Caput gentis artes suas fortissimas quotannis ponit; artes ad heredem transeunt."
+	},
+	{
+		"id": "-1000021185",
+		"key": "clanarts_ui_who",
+		"en|ch|tc|kr": "{0} discere possunt"
+	},
+	{
+		"id": "-1000021186",
+		"key": "clanarts_ui_yours",
+		"en|ch|tc|kr": "Ordo tuus"
+	},
+	{
+		"id": "-1000021187",
+		"key": "clanarts_ui_click_set",
+		"en|ch|tc|kr": "Preme ut artem ponas"
+	},
+	{
+		"id": "-1000021188",
+		"key": "clanarts_ui_click_change",
+		"en|ch|tc|kr": "Preme ut mutes"
+	},
+	{
+		"id": "-1000021189",
+		"key": "clanarts_ui_known",
+		"en|ch|tc|kr": "Nota"
+	},
+	{
+		"id": "-1000021190",
+		"key": "clanarts_ui_can_learn",
+		"en|ch|tc|kr": "Preme ut discas"
+	},
+	{
+		"id": "-1000021191",
+		"key": "clanarts_ui_locked",
+		"en|ch|tc|kr": "Clausa"
+	},
+	{
+		"id": "-1000021192",
+		"key": "clanarts_ui_known_by",
+		"en|ch|tc|kr": "nota {0}/{1}"
 	}
 ]

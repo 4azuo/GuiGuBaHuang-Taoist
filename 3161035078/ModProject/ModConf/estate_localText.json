@@ -2246,5 +2246,197 @@
 		"ch": "{0}：{1}迁到了新址（{2:#,##0}灵石）。",
 		"tc": "{0}：{1}遷到了新址（{2:#,##0}靈石）。",
 		"kr": "{0}: {1}이(가) 새 땅으로 옮겨졌다 (영석 {2:#,##0})."
+	},
+	{
+		"id": "-1000021169",
+		"key": "clanarts_ui_clan",
+		"en": "The clan",
+		"ch": "家族",
+		"tc": "家族",
+		"kr": "가문"
+	},
+	{
+		"id": "-1000021170",
+		"key": "clanarts_ui_head",
+		"en": "Head",
+		"ch": "家主",
+		"tc": "家主",
+		"kr": "가주"
+	},
+	{
+		"id": "-1000021171",
+		"key": "clanarts_ui_town",
+		"en": "Town",
+		"ch": "所在城镇",
+		"tc": "所在城鎮",
+		"kr": "마을"
+	},
+	{
+		"id": "-1000021172",
+		"key": "clanarts_ui_elders",
+		"en": "Elders",
+		"ch": "长老",
+		"tc": "長老",
+		"kr": "장로"
+	},
+	{
+		"id": "-1000021173",
+		"key": "clanarts_ui_members",
+		"en": "Members",
+		"ch": "成员",
+		"tc": "成員",
+		"kr": "구성원"
+	},
+	{
+		"id": "-1000021174",
+		"key": "clanarts_ui_you",
+		"en": "You",
+		"ch": "你",
+		"tc": "你",
+		"kr": "그대"
+	},
+	{
+		"id": "-1000021175",
+		"key": "clanarts_ui_you_head",
+		"en": "the head",
+		"ch": "家主",
+		"tc": "家主",
+		"kr": "가주"
+	},
+	{
+		"id": "-1000021176",
+		"key": "clanarts_ui_you_elder",
+		"en": "an elder",
+		"ch": "长老",
+		"tc": "長老",
+		"kr": "장로"
+	},
+	{
+		"id": "-1000021177",
+		"key": "clanarts_ui_you_member",
+		"en": "a member",
+		"ch": "成员",
+		"tc": "成員",
+		"kr": "구성원"
+	},
+	{
+		"id": "-1000021178",
+		"key": "clanarts_ui_outsider",
+		"en": "not of the clan",
+		"ch": "非本族",
+		"tc": "非本族",
+		"kr": "가문 외부인"
+	},
+	{
+		"id": "-1000021179",
+		"key": "clanarts_ui_arts",
+		"en": "The arts",
+		"ch": "武学",
+		"tc": "武學",
+		"kr": "무학"
+	},
+	{
+		"id": "-1000021180",
+		"key": "clanarts_ui_set",
+		"en": "Places set",
+		"ch": "已放入",
+		"tc": "已放入",
+		"kr": "지정된 자리"
+	},
+	{
+		"id": "-1000021181",
+		"key": "clanarts_ui_best",
+		"en": "Strongest",
+		"ch": "最高",
+		"tc": "最高",
+		"kr": "최고"
+	},
+	{
+		"id": "-1000021182",
+		"key": "clanarts_ui_mine",
+		"en": "Known by you",
+		"ch": "你已学会",
+		"tc": "你已學會",
+		"kr": "그대가 아는 것"
+	},
+	{
+		"id": "-1000021183",
+		"key": "clanarts_ui_rules",
+		"en": "How they spread",
+		"ch": "传承方式",
+		"tc": "傳承方式",
+		"kr": "전수 방식"
+	},
+	{
+		"id": "-1000021184",
+		"key": "clanarts_ui_rules_text",
+		"en": "Every year an NPC of the clan learns, at {0}%, an art of its rows stronger than its own and uses it. A child of the clan grown up takes the arts of the last row. An NPC head sets its strongest techniques every year; the arts go to the heir.",
+		"ch": "每年族中NPC有{0}%几率学习其层级中比自身更强的武学并使用。族中孩子成年后会继承最后一层的武学。NPC家主每年放入其最强的功法；武学随家主之位传给继承人。",
+		"tc": "每年族中NPC有{0}%機率學習其層級中比自身更強的武學並使用。族中孩子成年後會繼承最後一層的武學。NPC家主每年放入其最強的功法；武學隨家主之位傳給繼承人。",
+		"kr": "매년 가문의 NPC는 {0}% 확률로 자기 줄에서 자신보다 강한 무학을 배워 쓴다. 성인이 된 가문의 아이는 마지막 줄의 무학을 이어받는다. NPC 가주는 매년 가장 강한 무공을 두며, 무학은 후계자에게 넘어간다."
+	},
+	{
+		"id": "-1000021185",
+		"key": "clanarts_ui_who",
+		"en": "{0} may learn",
+		"ch": "{0}人可学",
+		"tc": "{0}人可學",
+		"kr": "{0}명 배울 수 있음"
+	},
+	{
+		"id": "-1000021186",
+		"key": "clanarts_ui_yours",
+		"en": "Your row",
+		"ch": "你的层级",
+		"tc": "你的層級",
+		"kr": "그대의 줄"
+	},
+	{
+		"id": "-1000021187",
+		"key": "clanarts_ui_click_set",
+		"en": "Click to set an art",
+		"ch": "点击放入武学",
+		"tc": "點擊放入武學",
+		"kr": "클릭해 무학 지정"
+	},
+	{
+		"id": "-1000021188",
+		"key": "clanarts_ui_click_change",
+		"en": "Click to change",
+		"ch": "点击更换",
+		"tc": "點擊更換",
+		"kr": "클릭해 변경"
+	},
+	{
+		"id": "-1000021189",
+		"key": "clanarts_ui_known",
+		"en": "Known",
+		"ch": "已学会",
+		"tc": "已學會",
+		"kr": "습득함"
+	},
+	{
+		"id": "-1000021190",
+		"key": "clanarts_ui_can_learn",
+		"en": "Click to learn",
+		"ch": "点击学习",
+		"tc": "點擊學習",
+		"kr": "클릭해 배우기"
+	},
+	{
+		"id": "-1000021191",
+		"key": "clanarts_ui_locked",
+		"en": "Locked",
+		"ch": "未开放",
+		"tc": "未開放",
+		"kr": "잠김"
+	},
+	{
+		"id": "-1000021192",
+		"key": "clanarts_ui_known_by",
+		"en": "known by {0}/{1}",
+		"ch": "{0}/{1}人已学",
+		"tc": "{0}/{1}人已學",
+		"kr": "{0}/{1}명 습득"
 	}
 ]

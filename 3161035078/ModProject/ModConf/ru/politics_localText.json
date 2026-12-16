@@ -2658,5 +2658,55 @@
 		"id": "-1000025531",
 		"key": "politics_ring_count",
 		"en|ch|tc|kr": "Участников: {0}, голосов: {1}"
+	},
+	{
+		"id": "-1000025539",
+		"key": "politics_map_col_vassals",
+		"en|ch|tc|kr": "Вассалы"
+	},
+	{
+		"id": "-1000025532",
+		"key": "politics_map_world",
+		"en|ch|tc|kr": "Мир"
+	},
+	{
+		"id": "-1000025533",
+		"key": "politics_map_summary",
+		"en|ch|tc|kr": "Городов: {0}, сект: {1}; {2} владений держат {3}% земли."
+	},
+	{
+		"id": "-1000025534",
+		"key": "politics_map_assemblies",
+		"en|ch|tc|kr": "Собрания областей"
+	},
+	{
+		"id": "-1000025535",
+		"key": "politics_map_area_members",
+		"en|ch|tc|kr": "Городов: {0}, сект: {1}"
+	},
+	{
+		"id": "-1000025536",
+		"key": "politics_map_domains",
+		"en|ch|tc|kr": "Крупнейшие владения"
+	},
+	{
+		"id": "-1000025537",
+		"key": "politics_map_col_domain",
+		"en|ch|tc|kr": "Владение"
+	},
+	{
+		"id": "-1000025538",
+		"key": "politics_map_col_rank",
+		"en|ch|tc|kr": "Ранг"
+	},
+	{
+		"id": "-1000025540",
+		"key": "politics_map_col_land",
+		"en|ch|tc|kr": "Земля"
+	},
+	{
+		"id": "-1000025541",
+		"key": "politics_map_col_share",
+		"en|ch|tc|kr": "Доля"
 	}
 ]

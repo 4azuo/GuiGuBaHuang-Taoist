@@ -4,7 +4,11 @@
 
 ## Rules
 
-- Six places in a pyramid 1 / 2 / 3 (the window: hollow circles, the art's name and grade, the ring coloured by grade):
+- Six places in a pyramid 1 / 2 / 3 (the window: a band a row, who may learn it, the player's rows in gold; a place is the
+  ring of the game of its grade, `Common/juezhaokuang_1..6`, with the battle icon of its art, `CommonSkillIcon`, else
+  the icon of its book; an empty place the empty slot of the game, `Common/xinfakuang`; under it the name, kind and
+  grade, the player's state and how many of the clan know it; on the left the clan: head, town, elders, members, the
+  player's place, the arts set, how they spread):
   - row 1 (one place): learnt by the head only;
   - row 2 (two places): by the elders of the clan (ClanElderEvent) and the head;
   - row 3 (three places): by every member (ClanEvent.Members: the head's family, the kin of former heads) and the elders.

@@ -2658,5 +2658,55 @@
 		"id": "-1000025531",
 		"key": "politics_ring_count",
 		"en|ch|tc|kr": "{0} Mitglieder, {1} Stimmen"
+	},
+	{
+		"id": "-1000025539",
+		"key": "politics_map_col_vassals",
+		"en|ch|tc|kr": "Vasallen"
+	},
+	{
+		"id": "-1000025532",
+		"key": "politics_map_world",
+		"en|ch|tc|kr": "Die Welt"
+	},
+	{
+		"id": "-1000025533",
+		"key": "politics_map_summary",
+		"en|ch|tc|kr": "{0} Städte, {1} Sekten; {2} Herrschaften halten {3}% des Landes."
+	},
+	{
+		"id": "-1000025534",
+		"key": "politics_map_assemblies",
+		"en|ch|tc|kr": "Versammlungen der Gebiete"
+	},
+	{
+		"id": "-1000025535",
+		"key": "politics_map_area_members",
+		"en|ch|tc|kr": "{0} Städte, {1} Sekten"
+	},
+	{
+		"id": "-1000025536",
+		"key": "politics_map_domains",
+		"en|ch|tc|kr": "Größte Herrschaften"
+	},
+	{
+		"id": "-1000025537",
+		"key": "politics_map_col_domain",
+		"en|ch|tc|kr": "Herrschaft"
+	},
+	{
+		"id": "-1000025538",
+		"key": "politics_map_col_rank",
+		"en|ch|tc|kr": "Rang"
+	},
+	{
+		"id": "-1000025540",
+		"key": "politics_map_col_land",
+		"en|ch|tc|kr": "Land"
+	},
+	{
+		"id": "-1000025541",
+		"key": "politics_map_col_share",
+		"en|ch|tc|kr": "Anteil"
 	}
 ]

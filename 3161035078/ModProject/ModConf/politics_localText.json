@@ -4254,5 +4254,85 @@
 		"ch": "{0}名成员，{1}票",
 		"tc": "{0}名成員，{1}票",
 		"kr": "구성원 {0}명, {1}표"
+	},
+	{
+		"id": "-1000025532",
+		"key": "politics_map_world",
+		"en": "The world",
+		"ch": "天下",
+		"tc": "天下",
+		"kr": "천하"
+	},
+	{
+		"id": "-1000025533",
+		"key": "politics_map_summary",
+		"en": "{0} towns, {1} sects; {2} domains hold {3}% of the land.",
+		"ch": "{0}座城镇，{1}个宗门；{2}方势力占据{3}%的土地。",
+		"tc": "{0}座城鎮，{1}個宗門；{2}方勢力佔據{3}%的土地。",
+		"kr": "마을 {0}, 종문 {1}; 세력 {2}곳이 땅의 {3}%를 차지한다."
+	},
+	{
+		"id": "-1000025534",
+		"key": "politics_map_assemblies",
+		"en": "Assemblies of the areas",
+		"ch": "各区域议会",
+		"tc": "各區域議會",
+		"kr": "지역 의회"
+	},
+	{
+		"id": "-1000025535",
+		"key": "politics_map_area_members",
+		"en": "{0} towns, {1} sects",
+		"ch": "{0}座城镇，{1}个宗门",
+		"tc": "{0}座城鎮，{1}個宗門",
+		"kr": "마을 {0}, 종문 {1}"
+	},
+	{
+		"id": "-1000025536",
+		"key": "politics_map_domains",
+		"en": "Largest domains",
+		"ch": "最大势力",
+		"tc": "最大勢力",
+		"kr": "최대 세력"
+	},
+	{
+		"id": "-1000025537",
+		"key": "politics_map_col_domain",
+		"en": "Domain",
+		"ch": "势力",
+		"tc": "勢力",
+		"kr": "세력"
+	},
+	{
+		"id": "-1000025538",
+		"key": "politics_map_col_rank",
+		"en": "Rank",
+		"ch": "等级",
+		"tc": "等級",
+		"kr": "등급"
+	},
+	{
+		"id": "-1000025539",
+		"key": "politics_map_col_vassals",
+		"en": "Vassals",
+		"ch": "附庸",
+		"tc": "附庸",
+		"kr": "속국"
+	},
+	{
+		"id": "-1000025540",
+		"key": "politics_map_col_land",
+		"en": "Land",
+		"ch": "土地",
+		"tc": "土地",
+		"kr": "땅"
+	},
+	{
+		"id": "-1000025541",
+		"key": "politics_map_col_share",
+		"en": "Share",
+		"ch": "占比",
+		"tc": "佔比",
+		"kr": "비율"
 	}
 ]

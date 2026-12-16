@@ -298,9 +298,12 @@ grounds (4 cells) (`Claims`), in the colour of its top overlord (`OwnerColor`: i
   month, when the map scene is new, a bond or a level changed: `TerritoriesChanged`), a pixel a cell, bilinear: a light
   veil inside (a vassal / protectorate lighter), the borders between owners strong; the game's own map, towns and units
   show through. On / off from the window (`ShowTerritories`, not saved: off at every load).
-- **The Territories window** (row 1014 of the Taoist panel of the world map, `QuickPanelEvent`; a hotkey too): the rules,
-  "Show on the world map" / "Hide from the world map", the 14 owners with the most land (level or sect, vassals and the
-  first three of them, cells).
+- **The Territories window** (row 1014 of the Taoist panel of the world map, `QuickPanelEvent`; a hotkey too): on the
+  left the map of the territories (the overlay's picture, stronger colours, the towns dotted, the 8 largest domains
+  named, the player a red star), the rules and "Show on the world map" / "Hide from the world map"; on the right the
+  world (towns, sects, domains, share of the land held), the assemblies of the areas 2 / 4 / 6 / 8 (a card each: its
+  button, its leader, its towns and sects) and the largest domains as many as fit, 14 at most (rank, vassals, land,
+  share of the land held).
 ## Alliance leaders of the areas (step 7, `TownPoliticsEvent.Area.cs`)
 
 Saved: `AreaLeaders` (area -> `AreaLeader`: BuildId, MasterId, Since, Fund, Policies, HeroesPaid), `Standing` (the areas

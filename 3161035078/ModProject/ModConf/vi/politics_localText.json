@@ -2658,5 +2658,55 @@
 		"id": "-1000025531",
 		"key": "politics_ring_count",
 		"en|ch|tc|kr": "{0} thành viên, {1} phiếu"
+	},
+	{
+		"id": "-1000025539",
+		"key": "politics_map_col_vassals",
+		"en|ch|tc|kr": "Chư hầu"
+	},
+	{
+		"id": "-1000025532",
+		"key": "politics_map_world",
+		"en|ch|tc|kr": "Thiên hạ"
+	},
+	{
+		"id": "-1000025533",
+		"key": "politics_map_summary",
+		"en|ch|tc|kr": "{0} thị trấn, {1} tông môn; {2} thế lực nắm {3}% đất đai."
+	},
+	{
+		"id": "-1000025534",
+		"key": "politics_map_assemblies",
+		"en|ch|tc|kr": "Hội nghị các vùng"
+	},
+	{
+		"id": "-1000025535",
+		"key": "politics_map_area_members",
+		"en|ch|tc|kr": "{0} thị trấn, {1} tông môn"
+	},
+	{
+		"id": "-1000025536",
+		"key": "politics_map_domains",
+		"en|ch|tc|kr": "Thế lực lớn nhất"
+	},
+	{
+		"id": "-1000025537",
+		"key": "politics_map_col_domain",
+		"en|ch|tc|kr": "Thế lực"
+	},
+	{
+		"id": "-1000025538",
+		"key": "politics_map_col_rank",
+		"en|ch|tc|kr": "Cấp"
+	},
+	{
+		"id": "-1000025540",
+		"key": "politics_map_col_land",
+		"en|ch|tc|kr": "Đất"
+	},
+	{
+		"id": "-1000025541",
+		"key": "politics_map_col_share",
+		"en|ch|tc|kr": "Tỉ lệ"
 	}
 ]

@@ -2658,5 +2658,55 @@
 		"id": "-1000025531",
 		"key": "politics_ring_count",
 		"en|ch|tc|kr": "{0} üye, {1} oy"
+	},
+	{
+		"id": "-1000025538",
+		"key": "politics_map_col_rank",
+		"en|ch|tc|kr": "Rütbe"
+	},
+	{
+		"id": "-1000025539",
+		"key": "politics_map_col_vassals",
+		"en|ch|tc|kr": "Vasallar"
+	},
+	{
+		"id": "-1000025532",
+		"key": "politics_map_world",
+		"en|ch|tc|kr": "Dünya"
+	},
+	{
+		"id": "-1000025533",
+		"key": "politics_map_summary",
+		"en|ch|tc|kr": "{0} kasaba, {1} tarikat; {2} toprak sahibi arazinin %{3}'ini tutuyor."
+	},
+	{
+		"id": "-1000025534",
+		"key": "politics_map_assemblies",
+		"en|ch|tc|kr": "Bölge meclisleri"
+	},
+	{
+		"id": "-1000025535",
+		"key": "politics_map_area_members",
+		"en|ch|tc|kr": "{0} kasaba, {1} tarikat"
+	},
+	{
+		"id": "-1000025536",
+		"key": "politics_map_domains",
+		"en|ch|tc|kr": "En büyük topraklar"
+	},
+	{
+		"id": "-1000025537",
+		"key": "politics_map_col_domain",
+		"en|ch|tc|kr": "Toprak"
+	},
+	{
+		"id": "-1000025540",
+		"key": "politics_map_col_land",
+		"en|ch|tc|kr": "Arazi"
+	},
+	{
+		"id": "-1000025541",
+		"key": "politics_map_col_share",
+		"en|ch|tc|kr": "Pay"
 	}
 ]

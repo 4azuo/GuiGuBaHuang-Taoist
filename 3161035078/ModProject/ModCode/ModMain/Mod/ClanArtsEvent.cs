@@ -225,27 +225,54 @@ namespace MOD_nE7UL2.Mod
         private static class W
         {
             public static readonly Color GOLD = new Color(0.55f, 0.35f, 0f);
-            public static Sprite Circle;
             public static readonly List<UIItemButton> SlotButtons = new List<UIItemButton>();
         }
 
-        /// <summary>A ring (a hollow circle) drawn once (white: coloured by the image).</summary>
-        public static Sprite Circle()
+        /// <summary>The ring of a place (game sprites of the martial slots): its grade's ring (Common juezhaokuang_1..6:
+        /// grey, green, blue, purple, orange, red), the empty slot of the game (xinfakuang) for an empty place.</summary>
+        public static Sprite Ring(ArtSlot a) => a == null ? SpriteHelper.GameSprite("Common", "xinfakuang")
+            : SpriteHelper.GameSprite("Common", "juezhaokuang_" + Math.Max(1, Math.Min(6, a.Grade)));
+
+        /// <summary>The icon of an art: the battle icon of its config (atlas CommonSkillIcon), else the icon of its book.</summary>
+        public static Sprite Icon(ArtSlot a)
         {
-            if (W.Circle != null) return W.Circle;
-            const int S = 96;
-            var tex = new Texture2D(S, S, TextureFormat.RGBA32, false);
-            var c = (S - 1) / 2f;
-            for (var y = 0; y < S; y++)
-                for (var x = 0; x < S; x++)
+            if (a == null) return null;
+            try
+            {
+                var type = (MartialType)a.Type;
+                string name = null;
+                if (type == MartialType.Step) name = g.conf.battleStepBase.GetItem(a.BaseId)?.icon;
+                else if (type != MartialType.Ability) name = g.conf.battleSkillAttack.GetItem(a.BaseId)?.icon;
+                if (!string.IsNullOrEmpty(name) && name != "0")
                 {
-                    var d = Mathf.Sqrt((x - c) * (x - c) + (y - c) * (y - c));
-                    var a = d > c ? 0f : d > c - 6f ? 1f : d > c - 8f ? 0.5f : 0.08f;
-                    tex.SetPixel(x, y, new Color(1f, 1f, 1f, a));
+                    var sp = SpriteHelper.GameSprite("CommonSkillIcon", name);
+                    if (sp != null) return sp;
                 }
-            tex.Apply();
-            return W.Circle = Sprite.Create(tex, new Rect(0, 0, S, S), new Vector2(0.5f, 0.5f));
+                return SpriteTool.GetMartialPropIcon(a.BaseId, type, Math.Max(1, a.Level));
+            }
+            catch (Exception ex) { DebugHelper.WriteLine($"ClanArtsEvent.Icon {a.Name} ({a.BaseId}): {ex.Message}"); return null; }
         }
+
+        /// <summary>The name of the kind of an art (attack, step, spell, ultimate, heart art) as the game names it.</summary>
+        public static string KindName(ArtSlot a)
+        {
+            try { return ((MartialType)a.Type).GetMartialTypeName(); } catch { return string.Empty; }
+        }
+
+        /// <summary>The people of a clan: its head, its members, its elders (alive, once each).</summary>
+        public static List<WorldUnitBase> People(string head)
+        {
+            var h = FamilyEvent.Unit(head);
+            var rs = new List<WorldUnitBase>();
+            if (Alive(h)) rs.Add(h);
+            if (h != null) rs.AddRange(ClanEvent.Members(h));
+            rs.AddRange(Elders(head));
+            return rs.Where(Alive).GroupBy(x => x.GetUnitId()).Select(x => x.First()).ToList();
+        }
+
+        /// <summary>The elders of a clan (alive).</summary>
+        public static List<WorldUnitBase> Elders(string head) => ClanElderEvent.Instance == null ? new List<WorldUnitBase>()
+            : ClanElderEvent.Instance.Elders.Where(x => x.Head == head).Select(x => FamilyEvent.Unit(x.UnitId)).Where(Alive).ToList();
 
         /// <summary>The window of the arts of a clan (head): the pyramid; the head sets a place (a click: its techniques),
         /// a member learns an art of its rows (a click).</summary>
@@ -258,42 +285,131 @@ namespace MOD_nE7UL2.Mod
         /// <summary>The places of the open window (tests): their buttons.</summary>
         public static List<UIItemButton> SlotButtons => W.SlotButtons;
 
+        private static Color Dark(Color c, float t) => new Color(c.r * (1f - t), c.g * (1f - t), c.b * (1f - t), 1f);
+
+        /// <summary>
+        /// The window: on the left the clan (head, town, elders, members, the player's place, how the arts spread); on the
+        /// right the three rows of the pyramid, a band each (who may learn it, how many), each place a ring of its grade
+        /// with the icon of its art, its name, its kind and grade, who of the clan knows it and what the player may do.
+        /// </summary>
         private static void Build(string head)
         {
             var h = FamilyEvent.Unit(head);
             var arts = Of(head);
             var ui = new UICustom1(string.Format(GameTool.LS("clanarts_title"), ClanEvent.ClanName(h)));
             SlotButtons.Clear();
-            var mid = ui.Columns[ui.MidCol];
-            var dy = UIHelper.GetUIDeltaY();
-            const float R = 110f;
-            var rows = new[] { ui.Rows[ui.FirstRow + 2], ui.Rows[ui.FirstRow + 2] - R * 1.25f, ui.Rows[ui.FirstRow + 2] - R * 2.5f };
             var me = Player;
             var isHead = me != null && me.GetUnitId() == head;
+            var people = People(head);
+            var elders = Elders(head);
+            var members = people.Count(x => x.GetUnitId() != head && !elders.Any(e => e.GetUnitId() == x.GetUnitId()));
+            var known = people.ToDictionary(x => x.GetUnitId(), x => Known(x));
+            int KnownBy(ArtSlot a) => a == null ? 0 : known.Values.Count(k => k.Any(x => x.Type == a.Type && x.BaseId == a.BaseId));
+
+            var dy = InfoPanel.Dy(ui);
+            var left = InfoPanel.Left(ui) + 10f;
+            var right = InfoPanel.Right(ui) - 10f;
+            var top = InfoPanel.Top(ui);
+            var bottom = InfoPanel.Bottom(ui) + dy * 0.9f;  // the hint under the rows
+            var width = right - left;
+
+            // ------------------------------------------------ the clan (left)
+            var lw = width * 0.29f;
+            var y = InfoPanel.Section(ui, left, top, lw, "zm_renshu", GameTool.LS("clanarts_ui_clan"));
+            var step = dy * 0.82f;
+            void Line(string label, string value, Color? color = null)
+            {
+                InfoPanel.Text(ui, left + 8f, y - step * 0.5f, label, InfoPanel.NOTE, 13);
+                InfoPanel.RightText(ui, left + lw - 6f, y - step * 0.5f, value, color ?? InfoPanel.TEXT, 13, FontStyle.Bold);
+                y -= step;
+            }
+            var town = (ModMain.Store?.Towns ?? new MapBuildTown[0]).FirstOrDefault(t => ClanEvent.Heads(t).Contains(head));
+            Line(GameTool.LS("clanarts_ui_head"), h?.GetName() ?? "-", InfoPanel.TITLE);
+            if (town != null) Line(GameTool.LS("clanarts_ui_town"), town.name);
+            Line(GameTool.LS("clanarts_ui_elders"), elders.Count.ToString());
+            foreach (var e in elders.Take(3))
+            {
+                InfoPanel.Text(ui, left + 22f, y - step * 0.45f, "· " + e.GetName(), InfoPanel.NOTE, 12);
+                y -= step * 0.85f;
+            }
+            Line(GameTool.LS("clanarts_ui_members"), members.ToString());
+            var place = me == null ? "clanarts_ui_outsider" : isHead ? "clanarts_ui_you_head" : IsElderOf(me, head) ? "clanarts_ui_you_elder"
+                : MayLearn(me, head, SLOTS - 1) ? "clanarts_ui_you_member" : "clanarts_ui_outsider";
+            Line(GameTool.LS("clanarts_ui_you"), GameTool.LS(place), place == "clanarts_ui_outsider" ? InfoPanel.GREY : InfoPanel.GOLD);
+            y -= dy * 0.3f;
+            y = InfoPanel.Section(ui, left, y, lw, "jineng", GameTool.LS("clanarts_ui_arts"));
+            var set = arts.Where(x => x != null).ToList();
+            Line(GameTool.LS("clanarts_ui_set"), $"{set.Count} / {SLOTS}");
+            if (set.Count > 0) Line(GameTool.LS("clanarts_ui_best"), string.Format(GameTool.LS("clanarts_grade"), set.Max(x => x.Grade)), AchievementWindow.LevelColor(set.Max(x => x.Grade)));
+            if (me != null && !isHead)
+                Line(GameTool.LS("clanarts_ui_mine"), $"{set.Count(x => Knows(me, x))} / {set.Count}");
+            y -= dy * 0.3f;
+            y = InfoPanel.Section(ui, left, y, lw, "daoli", GameTool.LS("clanarts_ui_rules"));
+            foreach (var line in TextWrapHelper.WrapPixels(string.Format(GameTool.LS("clanarts_ui_rules_text"), LEARN_CHANCE), lw - 16f, 12))
+            {
+                if (y - step < bottom) break;
+                InfoPanel.Text(ui, left + 8f, y - step * 0.45f, line, InfoPanel.NOTE, 12);
+                y -= step * 0.85f;
+            }
+
+            // ------------------------------------------------ the pyramid (right): a band a row
+            var px = left + lw + 24f;
+            var pw = right - px;
+            const float gap = 10f;
+            var bandH = (top - bottom - gap * 2f) / 3f;
+            const float labelW = 150f;
+            var sx = px + labelW;
+            var sw = pw - labelW;
+            var slotW = Math.Min(sw / 3f, 230f);
+            var ring = Math.Min(bandH * 0.5f, 86f);
+            var who = new[] { 1, 1 + elders.Count, people.Count };
+            for (var t = 1; t <= 3; t++)
+            {
+                var bt = top - (t - 1) * (bandH + gap);
+                var mine = me != null && Enumerable.Range(0, SLOTS).Any(i => TierOf(i) == t && MayLearn(me, head, i));
+                InfoPanel.Box(ui, px, bt, pw, bandH, mine ? InfoPanel.CARD_ON : InfoPanel.CARD);
+                InfoPanel.Box(ui, px, bt, 4f, bandH, mine ? InfoPanel.GOLD : InfoPanel.LINE);
+                InfoPanel.Text(ui, px + 14f, bt - bandH * 0.38f, GameTool.LS("clanarts_tier" + t), InfoPanel.TITLE, 15, FontStyle.Bold);
+                InfoPanel.Text(ui, px + 14f, bt - bandH * 0.38f - dy * 0.8f, string.Format(GameTool.LS("clanarts_ui_who"), who[t - 1]), InfoPanel.NOTE, 12);
+                if (mine) InfoPanel.Text(ui, px + 14f, bt - bandH * 0.38f - dy * 1.5f, GameTool.LS("clanarts_ui_yours"), InfoPanel.GOLD, 12, FontStyle.Bold);
+            }
             for (var i = 0; i < SLOTS; i++)
             {
                 var k = i;
                 var tier = TierOf(i);
                 var inRow = tier == 1 ? 0 : tier == 2 ? i - 1 : i - 3;
-                var count = tier;
-                var x = mid + (inRow - (count - 1) / 2f) * R * 1.35f;
-                var y = rows[tier - 1];
+                var x = sx + sw / 2f + (inRow - (tier - 1) / 2f) * slotW;
+                var bt = top - (tier - 1) * (bandH + gap);
+                var cy = bt - 8f - ring / 2f;
                 var a = arts[i];
-                var color = a == null ? new Color(0.55f, 0.55f, 0.55f) : AchievementWindow.LevelColor(a.Grade);
-                var img = ui.AddImage(x, y, Circle());
-                img.Item.rectTransform.sizeDelta = new Vector2(R, R);
-                img.Item.color = color;
-                var label = a == null ? GameTool.LS("clanarts_empty") : $"{a.Name}\n{string.Format(GameTool.LS("clanarts_grade"), a.Grade)}";
-                ui.AddText(x, y, label).Format(a == null ? Color.gray : color, a == null ? 13 : 12, a == null ? FontStyle.Italic : FontStyle.Bold).Item.rectTransform.sizeDelta = new Vector2(R - 16f, R - 20f);
-                var btn = ui.AddButton(x, y, () => Click(head, k), string.Empty);
-                btn.Size(R, R);
+                var rs = Ring(a);
+                if (rs != null) ui.AddImage(x, cy, rs).Size(ring, ring).Item.raycastTarget = false;
+                var icon = Icon(a);
+                if (icon != null) ui.AddImage(x, cy, icon).Size(ring * 0.72f, ring * 0.72f).Item.raycastTarget = false;
+                var btn = ui.AddButton(x, cy, () => Click(head, k), string.Empty);
+                btn.Size(ring, ring);
                 foreach (var im in btn.Item.GetComponentsInChildren<UnityEngine.UI.Image>(true)) im.color = new Color(1f, 1f, 1f, 0f);
                 SlotButtons.Add(btn);
+                var ty = cy - ring / 2f - dy * 0.45f;
+                if (a == null)
+                {
+                    InfoPanel.Center(ui, x, ty, GameTool.LS("clanarts_empty"), InfoPanel.GREY, 13, FontStyle.Italic);
+                    if (isHead) InfoPanel.Center(ui, x, ty - dy * 0.75f, GameTool.LS("clanarts_ui_click_set"), InfoPanel.GOLD, 12);
+                    continue;
+                }
+                var color = AchievementWindow.LevelColor(a.Grade);
+                var name = a.Name ?? "?";
+                var nameText = InfoPanel.Center(ui, x, ty, name, Dark(color, 0.3f), name.Length > 26 ? 11 : name.Length > 20 ? 12 : 14, FontStyle.Bold);
+                nameText.Item.rectTransform.sizeDelta = new Vector2(slotW - 8f, dy);
+                InfoPanel.Center(ui, x, ty - dy * 0.72f, $"{KindName(a)} · {string.Format(GameTool.LS("clanarts_grade"), a.Grade)}", InfoPanel.NOTE, 12);
+                string state; Color sc;
+                if (me != null && Knows(me, a)) { state = GameTool.LS("clanarts_ui_known"); sc = InfoPanel.GOOD; }
+                else if (isHead) { state = GameTool.LS("clanarts_ui_click_change"); sc = InfoPanel.GOLD; }
+                else if (me != null && MayLearn(me, head, i)) { state = GameTool.LS("clanarts_ui_can_learn"); sc = InfoPanel.GOLD; }
+                else { state = GameTool.LS("clanarts_ui_locked"); sc = InfoPanel.GREY; }
+                InfoPanel.Center(ui, x, ty - dy * 1.4f, $"{state}  ·  {string.Format(GameTool.LS("clanarts_ui_known_by"), KnownBy(a), people.Count)}", sc, 12, FontStyle.Bold);
             }
-            // the rows: who may learn them
-            for (var t = 1; t <= 3; t++)
-                ui.AddText(mid - R * 2.6f, rows[t - 1], GameTool.LS("clanarts_tier" + t)).Format(W.GOLD, 14, FontStyle.Bold).Align(TextAnchor.MiddleRight);
-            ui.AddText(ui.MidCol, ui.LastRow - 1, GameTool.LS(isHead ? "clanarts_hint_head" : "clanarts_hint_member")).Format(Color.gray, 13);
+            InfoPanel.Center(ui, px + pw / 2f, bottom - dy * 0.45f, GameTool.LS(isHead ? "clanarts_hint_head" : "clanarts_hint_member"), InfoPanel.NOTE, 12, FontStyle.Italic);
         }
 
         /// <summary>A click on a place: the player head chooses an art (its techniques) or learns it; a member learns it.</summary>
