@@ -20,7 +20,7 @@ From cultivator to sovereign: rule a town, lead your clan, raise a family.
 - **Rank windows** for Spirit Sense, Dao Heart and Merit; karma levels down to **Boundless Wicked** (-40,000)
 - Karma drain halved (too strong late in the game)
 - **10 new achievements** of building and conquest
-- Texts in **13 languages** (Portuguese (Brazil), Indonesian, Polish, Turkish and Italian added)
+- **5 new languages**: Portuguese (Brazil), Indonesian, Polish, Turkish and Italian
 - Fix: Taoist's stat bonuses kept in a battle that starts right after loading
 
 ## ⚠️ Before you play

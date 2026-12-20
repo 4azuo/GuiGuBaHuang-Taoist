@@ -36,7 +36,7 @@ Hi everyone! Taoist is a hardcore overhaul for Tale of Immortal that I have been
 - **Rank windows** for Spirit Sense, Dao Heart and Merit.
 - Karma goes down to **Boundless Wicked** (-40,000), and the karma drain is halved (it was too strong late in the game).
 - **10 new achievements** of building and conquest.
-- Texts in **13 languages** (Portuguese (Brazil), Indonesian, Polish, Turkish and Italian added).
+- **5 new languages**: Portuguese (Brazil), Indonesian, Polish, Turkish and Italian.
 - Fixes: Taoist's stat bonuses are kept in a battle that starts right after loading, and the battle map stays hidden.
 
 ## Links

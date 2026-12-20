@@ -15,7 +15,7 @@ What's new since 6.6.2:
 • A Commissions window for every order of the bounty board and the artisan, running and past.
 • Rank windows for Spirit Sense, Dao Heart and Merit. Karma now goes down to Boundless Wicked (-40,000), and the karma drain is halved.
 • 10 new achievements of building and conquest.
-• Texts in 13 languages: Portuguese (Brazil), Indonesian, Polish, Turkish and Italian added.
+• 5 new languages: Portuguese (Brazil), Indonesian, Polish, Turkish and Italian.
 • Fixes: Taoist's stat bonuses are kept in a battle that starts right after loading, and the battle map stays hidden.
 
 Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3161035078
