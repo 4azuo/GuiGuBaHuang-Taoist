@@ -415,6 +415,7 @@
     <Compile Include="AutoTest\Scenarios\Tool\TR_PromoShots.cs" />
     <Compile Include="AutoTest\Scenarios\Tool\TR04_Promo60.cs" />
     <Compile Include="AutoTest\Scenarios\Tool\TR05_Promo666.cs" />
+    <Compile Include="AutoTest\Scenarios\Tool\TR06_Promo667.cs" />
     <Compile Include="AutoTest\Scenarios\Title\TT02_SMGlobalConfigsEvent.cs" />
     <Compile Include="AutoTest\Scenarios\UI\TG24_TimeSkipEvent.cs" />
     <Compile Include="AutoTest\Scenarios\UI\TG25_QiCulEvent.cs" />

@@ -2715,6 +2715,80 @@
       ]
     },
     {
+      "id": "TR-06",
+      "kind": "tool",
+      "feature": "Promo",
+      "title": "Promotion pictures: Taoist 6.6.7",
+      "description": "Tool, not a test (run by GuiGuBaHuang-ModLib/scripts/game/run-promo.ps1 -Scenario TR-06, only when confirmed): the pictures of the windows new in 6.6.6 / 6.6.7 that TR-05 does not show, for Taoist 6.6.7. The commissions, the family (the companion expecting, a child growing up), the player's clan (its elders, the war council, the ballots of a war), the vassals of a town, the rank windows of Spirit Sense, Dao Heart and Merit. The save is restored after the run.",
+      "preconditions": "An existing save",
+      "steps": [
+        "Travel to a city; the commissions with orders and a history",
+        "Married, the companion expecting, a child: the Family window",
+        "A house in the city, elders, a hostile clan: the Elders, the war council, the ballots; the vassals",
+        "The rank windows: Spirit Sense, Dao Heart, Merit"
+      ],
+      "expected": [
+        "SteamImg/promo-6.6.7/promo_TR-06_<name>.jpg for every picture"
+      ],
+      "promoVersion": "6.6.7",
+      "promo": [
+        {
+          "step": "promo-commissions",
+          "nth": 1,
+          "name": "commissions",
+          "caption": "Commissions: every order of the bounty board and the artisan, running and past, with the totals"
+        },
+        {
+          "step": "promo-family",
+          "nth": 1,
+          "name": "family",
+          "caption": "The Family window: who is expecting and when, the children growing up, the news of the family"
+        },
+        {
+          "step": "promo-clan-elders",
+          "nth": 1,
+          "name": "clan-elders",
+          "caption": "Clan elders: appoint the strongest to your clan, watch their loyalty"
+        },
+        {
+          "step": "promo-clan-war-council",
+          "nth": 1,
+          "name": "clan-war-council",
+          "caption": "The war council: weigh each hostile clan and your chance before declaring war"
+        },
+        {
+          "step": "promo-clan-ballots",
+          "nth": 1,
+          "name": "clan-ballots",
+          "caption": "The elders vote on war: every ballot cast in the ring"
+        },
+        {
+          "step": "promo-vassals",
+          "nth": 1,
+          "name": "vassals",
+          "caption": "Vassals: towns sworn to yours, their tribute and their loyalty"
+        },
+        {
+          "step": "promo-spirit-sense",
+          "nth": 1,
+          "name": "spirit-sense",
+          "caption": "Spirit Sense ranks: how it grows and what the next rank brings"
+        },
+        {
+          "step": "promo-dao-heart",
+          "nth": 1,
+          "name": "dao-heart",
+          "caption": "Dao Heart ranks: the trials that temper your heart"
+        },
+        {
+          "step": "promo-merit",
+          "nth": 1,
+          "name": "merit",
+          "caption": "Merit: the scale of good deeds and the next step of essence"
+        }
+      ]
+    },
+    {
       "id": "TG-73",
       "kind": "auto",
       "feature": "EstateEvent",

@@ -263,6 +263,7 @@ Not in a full run (only by id, `-Scenario`, or by their own script): probes, per
 | TR-03 | Promo | Promotion pictures: houses and the city | An existing save | 1. SteamImg/promo-5.5.45/promo_TR-03_&lt;name&gt;.jpg for every picture | `Tool/TR_PromoShots.cs` |
 | TR-04 | Promo | Promotion pictures: Taoist 6.0 | An existing save | 1. SteamImg/promo-6.0.00/promo_TR-04_&lt;name&gt;.jpg for every picture | `Tool/TR04_Promo60.cs` |
 | TR-05 | Promo | Promotion pictures: Taoist 6.6.6 | An existing save | 1. SteamImg/promo-6.6.6/promo_TR-05_&lt;name&gt;.jpg for every picture | `Tool/TR05_Promo666.cs` |
+| TR-06 | Promo | Promotion pictures: Taoist 6.6.7 | An existing save | 1. SteamImg/promo-6.6.7/promo_TR-06_&lt;name&gt;.jpg for every picture | `Tool/TR06_Promo667.cs` |
 | TE-01 | Effects | Effect gallery: skill effects | A save with an NPC to fight | 1. One screenshot per effect | `ModLib: AutoTest/Scenarios/EffectGallery.cs` |
 | TE-02 | Effects | Effect gallery: unit effects | A save with an NPC to fight | 1. One screenshot per effect | `ModLib: AutoTest/Scenarios/EffectGallery.cs` |
 | TE-03 | Effects | Effect gallery: scene effects | A save with an NPC to fight | 1. One screenshot per effect | `ModLib: AutoTest/Scenarios/EffectGallery.cs` |

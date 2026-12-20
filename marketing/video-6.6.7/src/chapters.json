@@ -1,0 +1,215 @@
+{
+  "$comment": "Timing, music and chapters of the 6.6.7 video, read by src/data.ts, scripts/prepare-assets.mjs (music cut to the same timeline) and scripts/render-recap.mjs. Lengths in beats of the song (every cut lands on the nearest frame of a beat). glyph: the brush character of a chapter card (simplified Chinese: the brush font has no traditional forms). pictures: a name is a scene of one picture, a list of names a scene of several pictures of one feature. backdrop: the game's ink painting behind a chapter (ink.source, copied to public/ink/bg by scripts/prepare-assets.mjs). The order: the most striking feature first, then striking and plain pictures in turn. recap: after the intro, the earlier videos remembered (clips of each, rendered from their own projects), then the new chapters.",
+  "fps": 30,
+  "chapterBeats": 4,
+  "slideBeats": 4,
+  "scenarios": [
+    "TR-05",
+    "TR-06"
+  ],
+  "extras": false,
+  "tagline": [
+    "From cultivator",
+    "to sovereign."
+  ],
+  "endline": "A WORLD TO RULE",
+  "ink": {
+    "$comment": "The ink-wash theme: paintings of the game (drama backgrounds extracted to the ModLib docs) behind the intro, the recap, the new era and the end card; the textures and the transitions: scripts/make-ink.py.",
+    "source": "GuiGuBaHuang-ModLib/docs/GameAssets/DramaBackgrounds",
+    "intro": "Jinhua-Xuenv-xuezhihua44",
+    "recap": "fengshentianti_4",
+    "era": "chudaoxianmeng",
+    "outro": "juqingbao202_1"
+  },
+  "recap": {
+    "$comment": "beats: each earlier video (its clips share them, clipBeats each), then the title of the new era (eraBeats). seconds: length of a rendered clip (longer than clipBeats at any tempo). scenes: the picture scenes of the earlier video a clip is taken from (index in its plan, the most striking ones).",
+    "clipBeats": 2,
+    "eraBeats": 4,
+    "videos": [
+      {
+        "dir": "video-5.5.45",
+        "label": "TAOIST 5.5",
+        "title": "Where the path began",
+        "glyph": "始",
+        "clips": 4,
+        "seconds": 3,
+        "scenes": [
+          0,
+          7,
+          12,
+          24
+        ]
+      },
+      {
+        "dir": "video-6.0.0",
+        "label": "TAOIST 6.0",
+        "title": "Cities, houses and clans",
+        "glyph": "城",
+        "clips": 4,
+        "seconds": 3,
+        "scenes": [
+          0,
+          2,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  "music": {
+    "$comment": "\"Fantasy\" by atlasaudio (Pixabay, licence certificate public/orchestral-fantasy-636094-license.txt): 70 BPM, 150 beats (129 s), beat 0 at firstBeat seconds (onset analysis). Sections by the loudness of each bar: a soft opening 0-16, a build 16-32, the main theme 32-96, the climax 96-128, a soft tail 128-150 (silent from 148). The video: intro on the opening, the two earlier videos remembered on the build, A NEW ERA on the entry of the main theme (beat 32), the climax from the card of chapter IV (Rule the town), the end card on the tail. long.pieces: the song pieces end to end ([first beat, beats]): the second half of the main theme played twice (96 -> 64), the last bars of the climax twice (128 -> 112), cuts on 16-beat phrases. accents: the big hits (a sword stroke of light and a splash of ink each).",
+    "file": "atlasaudio-fantasy-636094.mp3",
+    "credit": "Music: \"Fantasy\" by atlasaudio (Pixabay)",
+    "bpm": 70.0,
+    "firstBeat": 0.058,
+    "sections": {
+      "intro": [
+        0,
+        16
+      ],
+      "build": [
+        16,
+        32
+      ],
+      "main": [
+        32,
+        96
+      ],
+      "climax": [
+        96,
+        128
+      ],
+      "end": [
+        128,
+        150
+      ]
+    },
+    "long": {
+      "intro": [
+        0,
+        16
+      ],
+      "body": [
+        "build",
+        "main",
+        "climax"
+      ],
+      "outro": [
+        128,
+        140
+      ],
+      "pieces": [
+        [
+          0,
+          96
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          112,
+          16
+        ],
+        [
+          128,
+          12
+        ]
+      ]
+    },
+    "accents": [
+      32,
+      46,
+      64,
+      96,
+      110
+    ]
+  },
+  "chapters": [
+    {
+      "title": "Conquer the land",
+      "subtitle": "Sieges, usurpers, vassals and assemblies",
+      "glyph": "征",
+      "backdrop": "choudaorenqiyu9",
+      "pictures": [
+        [
+          "siege-map",
+          "siege-call"
+        ],
+        "politics-usurp",
+        "politics-territories",
+        "vassals",
+        "politics-assembly"
+      ]
+    },
+    {
+      "title": "Hearth and home",
+      "subtitle": "A child on the way, a family that grows",
+      "glyph": "家",
+      "backdrop": "taohuayuanji7",
+      "pictures": [
+        "pregnancy",
+        "family",
+        "married-life"
+      ]
+    },
+    {
+      "title": "The cultivator's path",
+      "subtitle": "Ranks of the sense, the heart and merit",
+      "glyph": "修",
+      "backdrop": "daoyuantianyan_1",
+      "pictures": [
+        "constitutions",
+        [
+          "spirit-sense",
+          "dao-heart",
+          "merit"
+        ],
+        "achievements",
+        "special-stats",
+        "concealment"
+      ]
+    },
+    {
+      "title": "Rule the town",
+      "subtitle": "Take a seat on the council, sway its votes",
+      "glyph": "政",
+      "backdrop": "qunxingfumie1",
+      "pictures": [
+        "politics-banquet",
+        "politics-policies",
+        "politics-council",
+        "politics-resources",
+        [
+          "politics-hall",
+          "politics-seat"
+        ]
+      ]
+    },
+    {
+      "title": "Your clan, your elders",
+      "subtitle": "A war council, its ballots, the arts of the clan",
+      "glyph": "族",
+      "backdrop": "huyaohuanshu9",
+      "pictures": [
+        "clan-elders",
+        "clan-arts",
+        [
+          "clan-war-council",
+          "clan-ballots"
+        ]
+      ]
+    },
+    {
+      "title": "All in your hands",
+      "subtitle": "Every order, every estate, one panel",
+      "glyph": "掌",
+      "backdrop": "juqingbao201_3",
+      "pictures": [
+        "quick-panel",
+        "commissions",
+        "estate-small-town"
+      ]
+    }
+  ]
+}

@@ -308,7 +308,9 @@ powershell -NoProfile -ExecutionPolicy Bypass -File scripts\perf\run-perf.ps1 [-
   voted, the Guardian hall, the council in session, policies, resources, the poisoned banquet, territories, the assembly
   of an area, a usurpation, a siege on the world map and its call -; a pregnancy, a scene of married life, clan arts;
   achievements, constitutions, special stats and their sources, concealment, the Taoist panel, the estates of a
-  small town; `TR05_Promo666.cs`); `AutoTest/Scenarios/Tool/TR_PromoShots.cs`: `Shot(name, open)` opens a window and
+  small town; `TR05_Promo666.cs`), **TR-06** (the windows of 6.6.6 / 6.6.7 that TR-05 does not show, for 6.6.7: the
+  commissions, the Family window, the player's clan - its elders, the war council, the ballots of a war -, the vassals of
+  a town, the rank windows of Spirit Sense, Dao Heart and Merit; `TR06_Promo667.cs`); `AutoTest/Scenarios/Tool/TR_PromoShots.cs`: `Shot(name, open)` opens a window and
   captures `promo-<name>`, the mouse first moved out of the game window so that no hover tooltip shows; a feature
   missing in the save only skips its picture; trainer pages, town guardians to hire and the town with its guardians
   too), and the steps of test scenarios with a promo entry: TP-01 `destinies-and-artifacts` (character creation, the 3
@@ -321,7 +323,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File scripts\perf\run-perf.ps1 [-
   `3161035078/ModProject/SteamImg/promo-<version>/promo_<scenario>_<name>.jpg`: one folder per version of the mod the
   pictures promote, the `"promoVersion"` of the scenario in scenarios.json (`promo-5.5.45`: TR-01..03, TP-01, TB-17,
   TG-55, TG-57, TS-01..07 - the 5.5.45 video; `promo-6.0.00`: TR-04 and the pictures of the 6.0 features TG-62,
-  TG-80..87, TS-13..16; `promo-6.6.6`: TR-05), the files of a folder are uploaded together; a scenario moved to another version has its
+  TG-80..87, TS-13..16; `promo-6.6.6`: TR-05; `promo-6.6.7`: TR-06), the files of a folder are uploaded together; a scenario moved to another version has its
   pictures removed from the former folder; names need only be unique, the videos copy every folder flat; JPEG under 2 MB, the Steam Workshop limit: the quality lowered
   until it fits; Steam Workshop / Ko-fi; not from a test reported SKIP: its step
   screenshots show whatever is on the screen); only pictures go there (SteamImg is
@@ -331,7 +333,29 @@ powershell -NoProfile -ExecutionPolicy Bypass -File scripts\perf\run-perf.ps1 [-
   a version list shows one promo-<version> folder, "taken / defined" per version),
   the takes of every promotion run still in logs/autotest (to compare and pick), and the videos of marketing/video-6.0.0/out. The test runs never write SteamImg; the
   other pictures there (1.jpg...) are kept.
-- **Marketing videos by version**: `marketing/video-6.0.0` is the video of the current version (6.0: only the features new
+- **Marketing video 6.6.7** (`marketing/video-6.6.7`, the current version; copied from video-6.0.0, `node_modules` a
+  junction to `../video-6.0.0/node_modules`): the features new since 6.0, from the pictures of TR-05 and TR-06
+  (`chapters.json` `"scenarios": ["TR-05", "TR-06"]`, `"extras": false`); the chapters open on the most striking
+  feature (the siege on the world map), striking and plain pictures in turn: Conquer the land, Hearth and home, The
+  cultivator's path, Rule the town (on the climax of the song), Your clan your elders, All in your hands. An **ink-wash
+  theme of the immortals** (`src/Ink.tsx`): every scene a painting of the game (drama backgrounds of
+  `GuiGuBaHuang-ModLib/docs/GameAssets/DramaBackgrounds`, chosen in `chapters.json`: `"ink"` for the intro, the recap,
+  the new era and the end card, `"backdrop"` per chapter; copied to `public/ink/bg` by prepare-assets) brushed onto rice
+  paper, mist drifting, cranes, motes of spirit light; titles written with the brush, vermilion seals, TAOIST in a great
+  stroke of ink; the pictures with brushed edges, the camera closing in on the window; the textures and the
+  transitions made once by `scripts/make-ink.py` (numpy: periodic FFT noise; `public/ink`, delete it to make them
+  again). 6 transitions: drops of ink spreading, great brush strokes painting across, mist rolling over, ink smoke
+  (masks and rims of 48 frames each), a blade of sword light cutting the old scene in two, a hanging scroll let down; a
+  stroke of sword light on each big drum hit. After the intro a **recap** (`"recap"` of chapters.json): the two earlier
+  videos remembered in a hanging scroll, faded to ink (4 clips each from the scenes listed in `"scenes"`, the most
+  striking ones, rendered from their own projects by `scripts/render-recap.mjs` to `public/recap/`, only the frames
+  needed: `npm run recap`, run by `render`/`studio`; delete `public/recap` to render them again), then "A NEW ERA" and
+  the version written in ink, cut in by the sword. Music: "Fantasy" by atlasaudio (Pixabay, licence certificate in
+  `public/`), 70 BPM, 150 beats: the intro on its soft opening (0-16), the recap on the build (16-32), A NEW ERA on the
+  entry of the main theme (beat 32), the climax (96-128) from the card of chapter IV, the end card on the soft tail; the
+  pieces of the song chosen by hand (`music.long.pieces`: prepare-assets checks that they fill the video), the accents
+  on the big hits (`music.accents`). `youtube-description.md`: title, description, chapter times.
+- **Marketing videos by version**: `marketing/video-6.0.0` is the video of 6.0 (6.0: only the features new
   in 6.0, from the pictures of its own promotion scenario TR-04 only - `chapters.json` `"scenarios": ["TR-04"]` -
   with `"extras": false` - the promo pictures of no chapter are not added -, its own `tagline` of the intro and
   `endline` of the end card; chapters: Build your city, A home among mortals, Children of the Dao, Found a clan, Clan elders, Clan

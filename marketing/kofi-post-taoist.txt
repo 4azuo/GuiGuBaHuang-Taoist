@@ -1,20 +1,25 @@
-Taoist 6.5 is out! (v6.5.0, ModLib v2.3.11)
+Taoist 6.6.7 is out! (ModLib v2.4.14)
 
-Thank you so much to everyone who supports the mod — your coffees keep it going, and the mod stays free for everyone.
+Thank you so much to everyone who supports the mod. Your coffees keep it going, and the mod stays free for everyone.
 
-For newcomers: Taoist is a hardcore overhaul of Tale of Immortal. A living world where NPCs grow, marry and fight beside you; a harsh economy with inflation, loans and a player market; towns with taxes, bounties and cultivator clans; families that carry your legacy after you die; long storylines with real battles; and tougher battles with a Damage Calc window. Almost everything can be tuned in S&M Configs.
+New video, every feature since 6.0 in 2 minutes and a half: <YOUTUBE_LINK>
 
-What's new in 6.5:
+For newcomers: Taoist is a hardcore overhaul of Tale of Immortal. It has a living world where NPCs grow, marry and fight beside you, and a harsh economy with inflation, loans and a player market. There are towns with taxes, bounties and cultivator clans, families that carry your legacy after you die, long storylines with real battles, and tougher battles with a Damage Calc window. Almost everything can be tuned in S&M Configs.
 
-• The law of the towns — attack someone in a town or a sect and its guards and town master step in, unless your side is far stronger. The master holds it against you, and hunters wait outside the walls.
-• Your own bounties — put a price on anyone you know, from the town budget as its master or from your purse. NPCs post bounties on the ones they hate.
-• Clan traitors are hunted — deserters and turncoats are followed on their trail: fight the hunters or pay the compensation.
-• Qi transfer has outcomes — empowered, strained, injured or backfire; a scheming master may siphon or taint you, and your spirit sense may notice.
-• Hidden NPC info (from 6.4) now in every list, the bounty board and the spirit sense scan. In the market, the open market shows who you trade with (a precious sale may draw stalkers), while the merchant guild keeps everyone anonymous for a fee. It is off by default now: turn it on in S&M Configs for +2,000 S&M score.
-• Mine veins and herb valleys move every year, and fixes for town wars and monster waves.
+What's new since 6.6.2:
+
+• Town politics: ask for a seat on a town's council and every guardian votes. The councils sit in a ring of portraits and argue in speech bubbles. Propose policies (light taxes, martial law, open gates...), keep the town's resources and raise its level.
+• Lords of the land: territories, vassals and alliances. The assembly of a region elects its leader. Seize a town by force, or answer the call of a besieged town on the world map. Watch out for the master's poisoned banquet, frame-ups and bandits on your escorts.
+• Your clan: appoint elders, weigh every enemy in the war council and let the elders vote on war.
+• Your family: a Family window (who is expecting and when, the children growing up), and the family news as tips on the map.
+• A Commissions window for every order of the bounty board and the artisan, running and past.
+• Rank windows for Spirit Sense, Dao Heart and Merit. Karma now goes down to Boundless Wicked (-40,000), and the karma drain is halved.
+• 10 new achievements of building and conquest.
+• Texts in 13 languages: Portuguese (Brazil), Indonesian, Polish, Turkish and Italian added.
+• Fixes: Taoist's stat bonuses are kept in a battle that starts right after loading, and the battle map stays hidden.
 
 Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3161035078
-(Requires Fouru's ModLib v2.3.11: https://steamcommunity.com/sharedfiles/filedetails/?id=3385996759 — put it at the top of the mod list and restart.)
+(Requires Fouru's ModLib v2.4.14: https://steamcommunity.com/sharedfiles/filedetails/?id=3385996759. Put it at the top of the mod list and restart.)
 Nexus Mods: https://www.nexusmods.com/taleofimmortal/mods/60
 Discord (news, questions, bugs and feedback): https://discord.gg/42Qw4jH8Ru
 
