@@ -112,7 +112,7 @@
 	{
 		"id": "-1000013019",
 		"key": "merit_bounty_warn",
-		"en|ch|tc|kr": "[icon:zhandouxiaoguo] Seu carma é pesado: todo ano os senhores justos das cidades ao seu redor põem uma recompensa por você (2 cidades em Perverso, 4 em Condenado)."
+		"en|ch|tc|kr": "[icon:zhandouxiaoguo] Seu carma é pesado: todo ano os senhores justos das cidades ao seu redor põem uma recompensa por você."
 	},
 	{
 		"id": "-1000013020",
@@ -438,5 +438,55 @@
 		"id": "-1000013087",
 		"key": "merit_stand_down",
 		"en|ch|tc|kr": "[icon:xingyun] Destino do carma: posição demoníaca +{0}"
+	},
+	{
+		"id": "-1000013088",
+		"key": "merit_lvl_m4",
+		"en|ch|tc|kr": "Dívida de sangue"
+	},
+	{
+		"id": "-1000013089",
+		"key": "merit_lvl_m5",
+		"en|ch|tc|kr": "Senhor demônio"
+	},
+	{
+		"id": "-1000013090",
+		"key": "merit_lvl_m6",
+		"en|ch|tc|kr": "Maldade sem limites"
+	},
+	{
+		"id": "-1000013091",
+		"key": "merit_destiny_descm4",
+		"en|ch|tc|kr": "O carma reunido por más ações o arrasta para o caminho demoníaco: posição demoníaca +40. O carma também dá ataque +16 %, defesa -8 %, seus golpes drenam 8 % do dano, raios +60 % (veja a janela de Mérito)."
+	},
+	{
+		"id": "-1000013092",
+		"key": "merit_destiny_descm5",
+		"en|ch|tc|kr": "O carma reunido por más ações o arrasta para o caminho demoníaco: posição demoníaca +50. O carma também dá ataque +20 %, defesa -10 %, seus golpes drenam 10 % do dano, raios +75 % (veja a janela de Mérito)."
+	},
+	{
+		"id": "-1000013093",
+		"key": "merit_destiny_descm6",
+		"en|ch|tc|kr": "O carma reunido por más ações o arrasta para o caminho demoníaco: posição demoníaca +60. O carma também dá ataque +24 %, defesa -12 %, seus golpes drenam 12 % do dano, raios +90 % (veja a janela de Mérito)."
+	},
+	{
+		"id": "-1000013094",
+		"key": "merit_karma_points",
+		"en|ch|tc|kr": "[icon:zm_mingyu] Carma {0:#,##0} / {1:#,##0}"
+	},
+	{
+		"id": "-1000013095",
+		"key": "merit_karma_points_bottom",
+		"en|ch|tc|kr": "[icon:zm_mingyu] Carma {0:#,##0} (o mais fundo: mais carma vira sua essência)"
+	},
+	{
+		"id": "-1000013096",
+		"key": "merit_karma_essence",
+		"en|ch|tc|kr": "[icon:daodian] Essência do carma {0:#,##0} ({1} passos): [icon:gongji] ataque +{2} %, dreno +{3} %"
+	},
+	{
+		"id": "-1000013097",
+		"key": "merit_scale_title",
+		"en|ch|tc|kr": "Do carma mais fundo ao mérito sem limites"
 	}
 ]

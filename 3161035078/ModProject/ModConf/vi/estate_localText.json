@@ -1523,5 +1523,25 @@
 		"id": "-1000021192",
 		"key": "clanarts_ui_known_by",
 		"en|ch|tc|kr": "{0}/{1} người đã học"
+	},
+	{
+		"id": "-1000021193",
+		"key": "elder_ring_head",
+		"en|ch|tc|kr": "Tộc trưởng"
+	},
+	{
+		"id": "-1000021194",
+		"key": "elder_ring_elder",
+		"en|ch|tc|kr": "Trưởng lão"
+	},
+	{
+		"id": "-1000021195",
+		"key": "elder_council_card",
+		"en|ch|tc|kr": "Quan hệ {0} ({1}) - {2} thành viên, {3} trưởng lão"
+	},
+	{
+		"id": "-1000021196",
+		"key": "elder_council_win",
+		"en|ch|tc|kr": "Cơ hội thắng {0} %"
 	}
 ]

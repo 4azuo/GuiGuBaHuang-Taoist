@@ -79,6 +79,16 @@ namespace MOD_nE7UL2.Mod
         /// <summary>An image without sprite (a colored rectangle) that does not catch the clicks.</summary>
         private static UIItemImage Rect(UICustom1 ui, float x, float y, float w, float h, Color c) => ui.AddRect(x, y, w, h, c);
 
+        /// <summary>A rounded tile (a plot, the palace's land): a colored rectangle with round corners.</summary>
+        private static UIItemImage Tile(UICustom1 ui, float x, float y, float w, float h, Color c)
+        {
+            var img = Rect(ui, x, y, w, h, c);
+            img.Item.sprite = RoundTile();
+            img.Item.type = Image.Type.Sliced;
+            img.Item.pixelsPerUnitMultiplier = 3.5f;
+            return img;
+        }
+
         /// <summary>A game picture fitted into a box (keeps its ratio); also for other windows (town management).</summary>
         public static UIItemImage Picture(UICustomBase ui, string[] sprite, float x, float y, float w, float h) => UIPanelHelper.Picture(ui, sprite, x, y, w, h);
 
@@ -147,8 +157,13 @@ namespace MOD_nE7UL2.Mod
                 float X(float cx) => x0 + (cx + 0.5f) * cw;
                 float Y(float cy) => top - (cy + 0.5f) * ch;
 
-                // the ground of the town, then water and woods (a cell a little bigger: no seams between them)
+                // the ground of the town, then the land drawn smooth in one picture (6.6.7: water, woods and roads were a
+                // square a cell): EstateEvent.Terrain.cs
                 Rect(ui, ui.Columns[ui.MidCol], top - rows * ch / 2f, cols * cw + 8f, rows * ch + 8f, ConfColor("Ground"));
+                var land = TerrainTexture(map, cw / ch, OnGround("Ground"), OnGround("Water"), OnGround("Woods"), OnGround("Alley"), OnGround("MainRoad"), Conf.Map.MainRoadWidth, Conf.Map.AlleyWidth);
+                var landImg = ui.AddImage(ui.Columns[ui.MidCol], top - rows * ch / 2f, Sprite.Create(land, new UnityEngine.Rect(0, 0, land.width, land.height), new Vector2(0.5f, 0.5f)));
+                landImg.Size(cols * cw, rows * ch);
+                landImg.Item.raycastTarget = false;
                 // the wall of the town (the gates: the main roads drawn over it, see below)
                 // the wall of a city (a town has none): along the border of the streets, outside them the woods; none on water
                 var walled = Conf.Map.Wall && town.IsCity() && e.WallLevel > 0;
@@ -188,45 +203,17 @@ namespace MOD_nE7UL2.Mod
                     for (var x = 0; x < cols; x++)
                     {
                         var c = map[y][x];
-                        if (c == WATER || c == BRIDGE)
+                        if (c == WATER)
                         {
-                            Rect(ui, X(x), Y(y), cw + 1f, ch + 1f, OnGround("Water"));
-                            // two short ripples a cell, moved by the cell
+                            // two short ripples a cell, moved by the cell (the water: the land picture)
                             var k = Hash(x, y);
                             Rect(ui, X(x) - cw * 0.15f + (k % 5) - 2f, Y(y) + ch * 0.18f, cw * 0.35f, 1.5f, wave);
                             Rect(ui, X(x) + cw * 0.18f - (k % 3), Y(y) - ch * 0.2f, cw * 0.3f, 1.5f, wave);
                         }
-                        if (c == WOODS) Rect(ui, X(x), Y(y), cw + 1f, ch + 1f, OnGround("Woods"));
                     }
-                // roads: a band through the middle of the cell and an arm to every road next to it (main roads run on to the
-                // edge of the map); an arm between a main road and an alley has the width of the alley. Two layers: the alley
-                // pieces first, the main road pieces over them (an alley meets the main road at its side, never across it)
+                // roads: in the land picture (bands between the centres of the road cells, round where they meet)
                 float RoadWidth(char c) => ch * (IsMainRoad(c) ? Conf.Map.MainRoadWidth : Conf.Map.AlleyWidth);
-                var alleys = new List<(float x, float y, float w, float h)>();
-                var mains = new List<(float x, float y, float w, float h)>();
-                for (var y = 0; y < rows; y++)
-                    for (var x = 0; x < cols; x++)
-                    {
-                        var c = map[y][x];
-                        if (!IsRoad(c)) continue;
-                        var w = RoadWidth(c);
-                        (IsMainRoad(c) ? mains : alleys).Add((X(x), Y(y), w, w));
-                        foreach (var (dx, dy) in DIRS)
-                        {
-                            int nx = x + dx, ny = y + dy;
-                            var outside = ny < 0 || ny >= rows || nx < 0 || nx >= cols;
-                            var n = outside ? c : map[ny][nx];
-                            if (!(outside ? IsMainRoad(c) : IsRoad(n))) continue;
-                            var aw = Math.Min(w, RoadWidth(n));
-                            var layer = IsMainRoad(c) && IsMainRoad(n) ? mains : alleys;
-                            if (dx != 0) layer.Add((X(x) + dx * cw / 4f, Y(y), cw / 2f + 1f, aw));
-                            else layer.Add((X(x), Y(y) - dy * ch / 4f, aw, ch / 2f + 1f));
-                        }
-                    }
-                var alleyColor = OnGround("Alley");
                 var mainColor = OnGround("MainRoad");
-                foreach (var r in alleys) Rect(ui, r.x, r.y, r.w, r.h, alleyColor);
-                foreach (var r in mains) Rect(ui, r.x, r.y, r.w, r.h, mainColor);
 
                 // decoration: rails of the bridges, gates of the wall, trees of the woods, people on the main roads
                 var rail = ConfColor("Rail");
@@ -261,7 +248,7 @@ namespace MOD_nE7UL2.Mod
                 {
                     var plot = p;
                     var isMine = p.OwnerId != null && p.OwnerId == me;
-                    var ground = Rect(ui, X(p.X), Y(p.Y), cw - 2f, ch - 2f, isMine ? ConfColor("Mine") : IsRuin(p) ? ConfColor("Ruin") : p.OwnerId != null ? ConfColor("Owned") : DistrictColor(p.District));
+                    var ground = Tile(ui, X(p.X), Y(p.Y), cw - 2f, ch - 2f, isMine ? ConfColor("Mine") : IsRuin(p) ? ConfColor("Ruin") : p.OwnerId != null ? ConfColor("Owned") : DistrictColor(p.District));
                     Clickable(ground, () => ClickPlot(town, MainOf(e, plot)));
                     if (p.OwnerId == null)
                         Picture(ui, SpriteOf(p), X(p.X), Y(p.Y), cw - 3f, ch - 3f);
@@ -293,7 +280,7 @@ namespace MOD_nE7UL2.Mod
                     float px = (pc.Min(v => v.x) + pc.Max(v => v.x)) / 2f, py = (pc.Min(v => v.y) + pc.Max(v => v.y)) / 2f;
                     float pw = (pc.Max(v => v.x) - pc.Min(v => v.x) + 1) * cw, ph = (pc.Max(v => v.y) - pc.Min(v => v.y) + 1) * ch;
                     // its land by its level (6.6.4, EstateEvent.Palace.cs: 2 x 2 cells at level 1 .. 5 x 3 at 5)
-                    var ground = Rect(ui, X(px), Y(py), pw - 3f, ph - 3f, ConfColor("Palace"));
+                    var ground = Tile(ui, X(px), Y(py), pw - 3f, ph - 3f, ConfColor("Palace"));
                     Clickable(ground, () => ClickPalace(town));
                     // the palace stands on its land and rises above it: as wide as the land, up to 1.4 times its height
                     // (a wide block of a high level no longer shrinks the picture to the height of 3 plots)

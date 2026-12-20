@@ -90,5 +90,12 @@ TG-10, TM-11, TG-40, TG-58.
 The management window lists the buildings of the town (`BuildingCostEnum`, not the sects'): the game's picture of each
 (`BuildingArrangeEvent.Sprite`: TownCommon `Build<sub type id>`, e.g. Build2003 the portal, Build2008 the factory), its
 cost from the budget (spirit stones: the budget is a long), then "Built", a "Build" button, or "Not in this town" (no
-such building at the start of the world). The buttons on the right are one column of the same size.
+such building at the start of the world).
+
+Layout (6.6.6): the game's list of the guardians stays at the top; under it the town (its level picture, budget, pay,
+the tax slider with "?" and the last collection, a bar of the mortals to their target, a bar of the stability), then the
+buildings as cards three a row (built: highlighted; "Build"; not here: greyed). The buttons on the right in groups:
+Politics (Guardian Hall, Policies, Vassals, Resources & level), The town (Plots, Upgrade to city without the politics,
+Hire People), Treasury (Deposit, Withdraw); "Dismiss" apart at the bottom. The cover's grid is the 16:9 box of the
+screen: the window is placed from two anchors of that grid.
 Test: TG-40 (screenshot of the window, a building taken down for its "Build" button).

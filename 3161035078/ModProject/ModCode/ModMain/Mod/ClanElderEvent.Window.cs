@@ -100,6 +100,9 @@ namespace MOD_nE7UL2.Mod
         private static void Card(UICustom1 ui, WorldUnitBase u, float cx, float top, float picW, float picH, float dy,
             string line1, Color color1, string line2, Color color2, string button, Action act, float btnW)
         {
+            // the card: a box from above the portrait to under its button
+            var bw = Math.Max(picW, btnW) + 14f;
+            InfoPanel.Box(ui, cx - bw / 2f, top + 6f, bw, picH + dy * (button != null ? 4.0f : 3.0f) + 6f, InfoPanel.CARD);
             // hidden NPC info (NpcConcealEvent): the portrait and the name as the player sees them
             var v = NpcConcealEvent.ViewOf(u);
             InfoSheet.Portrait(ui, u, cx, top - picH / 2f, picW, picH, true, NpcConcealEvent.PortraitColor(u, v));
@@ -178,50 +181,96 @@ namespace MOD_nE7UL2.Mod
             });
         }
 
-        /// <summary>The war council of the player's clan: the clans of the town hostile to it, war declared on one by a vote.</summary>
+        /// <summary>
+        /// The war council of the player's clan: on the left our side (the head and the elders, their loyalty; the rules);
+        /// on the right the clans of the town hostile to it as cards (its head, relation, members, elders, a bar of the
+        /// chance to win), war declared on one by a vote ("Declare war").
+        /// </summary>
         public static void OpenWarCouncil(MapBuildTown town)
         {
             TaoistWindows.CloseMine(true);
             TaoistWindows.Open1(() =>
             {
                 var ui = new UICustom1(string.Format(GameTool.LS("elder_council_title"), ClanEvent.ClanName(Player), town.name));
-                var row = ui.FirstRow;
-                var elders = Of(town, Player).Count;
-                foreach (var line in TextWrapHelper.WrapChars(string.Format(GameTool.LS("elder_council_rules"), Conf.HeadVotes, elders, Conf.HeadVotes + elders), InfoDialog.WRAP_CHARS_LONG))
-                    ui.AddText(ui.MidCol, row++, line).Format(null, 14);
-                row++;
+                var dy = InfoPanel.Dy(ui);
+                var left = InfoPanel.Left(ui) + 10f;
+                var right = InfoPanel.Right(ui) - 10f;
+                var top = InfoPanel.Top(ui);
+                var bottom = InfoPanel.Bottom(ui);
+                var width = right - left;
+                var lw = width * 0.32f;
+                var rx = left + lw + 24f;
+                var rw = right - rx;
+                var elders = Of(town, Player).Where(x => Alive(Unit(x.UnitId))).ToList();
+
+                // ------------------------------------------------ our side (left)
+                var y = InfoPanel.Section(ui, left, top, lw, "shengwang", ClanEvent.ClanName(Player));
+                InfoPanel.Text(ui, left + 8f, y - dy * 0.45f, string.Format(GameTool.LS("elder_current"), elders.Count, MaxElders(town, Player)), InfoPanel.TEXT, 13, FontStyle.Bold);
+                y -= dy;
+                var picH = dy * 1.8f;
+                var picW = picH * 0.85f;
+                var perRow = Math.Max(1, (int)((lw - 8f) / (picW + 10f)));
+                var faces = new List<WorldUnitBase> { Player };
+                faces.AddRange(elders.Select(x => Unit(x.UnitId)));
+                for (var i = 0; i < faces.Count; i++)
+                {
+                    var cx = left + 4f + (picW + 10f) * (i % perRow) + picW / 2f;
+                    var cy = y - (picH + dy * 0.8f) * (i / perRow) - picH / 2f;
+                    var v = NpcConcealEvent.ViewOf(faces[i]);
+                    InfoSheet.Portrait(ui, faces[i], cx, cy, picW, picH, true, NpcConcealEvent.PortraitColor(faces[i], v));
+                    var label = i == 0 ? GameTool.LS("elder_ring_head") : string.Format(GameTool.LS("elder_card_loyalty"), elders[i - 1].Loyalty);
+                    InfoPanel.Center(ui, cx, cy - picH / 2f - dy * 0.35f, label, i == 0 ? GOLD : InfoPanel.NOTE, 10);
+                }
+                y -= ((faces.Count + perRow - 1) / perRow) * (picH + dy * 0.8f) + dy * 0.2f;
+                var ours = ClanEvent.SidePower(town, Player, null, true);
+                foreach (var line in TextWrapHelper.WrapPixels(string.Format(GameTool.LS("elder_council_rules"), Conf.HeadVotes, elders.Count, Conf.HeadVotes + elders.Count), lw - 12f, 11))
+                {
+                    if (y < bottom + dy) break;
+                    InfoPanel.Text(ui, left + 6f, y - dy * 0.3f, line, InfoPanel.NOTE, 11);
+                    y -= dy * 0.6f;
+                }
+
+                // ------------------------------------------------ the hostile clans (right): cards
+                y = InfoPanel.Section(ui, rx, top, rw, "shanghaiweili", GameTool.LS("elder_council_button"));
                 var foes = ClanEvent.Heads(town).Where(x => !ClanEvent.IsPlayerClan(x)).Select(Unit)
                     .Select(h => (h, rel: ClanEvent.Relation(town, Player, h))).Where(x => x.rel <= ClanEvent.Conf.HostileAt).OrderBy(x => x.rel).ToList();
-                if (foes.Count == 0) ui.AddText(ui.MidCol, row++, GameTool.LS("elder_council_none")).Format(Color.gray, 14);
-                var textX = ui.Columns[ui.MidCol] - 90f;
-                var btnX = ui.Columns[ui.LastCol] - 130f;
-                var ours = ClanEvent.SidePower(town, Player, null, true);
+                if (foes.Count == 0) InfoPanel.Text(ui, rx + 8f, y - dy * 0.45f, GameTool.LS("elder_council_none"), InfoPanel.GREY, 13);
+                var cardH = dy * 2.4f;
                 foreach (var (h, rel) in foes.Take(8))
                 {
+                    if (y - cardH < bottom) break;
                     var theirs = ClanEvent.SidePower(town, h, null, true);
-                    ui.AddText(textX, ui.Rows[row], string.Format(GameTool.LS("elder_council_line"), ClanEvent.ClanName(h), rel, ClanEvent.Members(h).Count, Of(town, h).Count,
-                        (int)Math.Round(ClanEvent.WinChance(ours, theirs) * 100))).Format(RED, 14);
+                    var win = ClanEvent.WinChance(ours, theirs);
+                    InfoPanel.Box(ui, rx, y, rw, cardH, new Color(0.7f, 0.15f, 0.1f, 0.10f));
+                    var ph = cardH - 8f;
+                    var v = NpcConcealEvent.ViewOf(h);
+                    InfoSheet.Portrait(ui, h, rx + 4f + ph * 0.425f, y - cardH / 2f, ph * 0.85f, ph, true, NpcConcealEvent.PortraitColor(h, v));
+                    var tx = rx + ph * 0.85f + 14f;
+                    InfoPanel.Text(ui, tx, y - dy * 0.55f, ClanEvent.ClanName(h), RED, 14, FontStyle.Bold);
+                    InfoPanel.Text(ui, tx, y - dy * 1.25f, string.Format(GameTool.LS("elder_council_card"), rel, GameTool.LS(ClanEvent.RelationKey(rel)), ClanEvent.Members(h).Count, Of(town, h).Count), InfoPanel.TEXT, 12);
+                    UIPanelHelper.Bar(ui, tx, y - dy * 1.6f, rw * 0.38f, dy * 0.6f, win, string.Format(GameTool.LS("elder_council_win"), (int)Math.Round(win * 100)),
+                        win >= 0.5 ? new Color(0.25f, 0.6f, 0.25f, 0.85f) : new Color(0.75f, 0.3f, 0.15f, 0.8f), 11);
                     var foe = h;
-                    ui.AddButton(btnX, ui.Rows[row], () => DeclareWar(town, foe), GameTool.LS("elder_declare")).Size(130, 28);
-                    row++;
+                    ui.AddButton(rx + rw - 80f, y - cardH / 2f, () => DeclareWar(town, foe), GameTool.LS("elder_declare")).Format(RED, 13).Size(140, 30);
+                    y -= cardH + 4f;
                 }
             });
         }
 
-        /// <summary>The ballots of a war council (onPassed: the button that starts the war).</summary>
+        /// <summary>
+        /// The ballots of a war council: the head and the elders in a ring (TownPoliticsEvent.ShowBallots: their votes, what
+        /// they say), the result in the middle; passed: the button starts the war (onPassed).
+        /// </summary>
         public static UICustomBase ShowBallots(MapBuildTown town, WorldUnitBase head, WorldUnitBase enemy, List<Ballot> ballots, bool passed, Action onPassed)
         {
-            var yes = ballots.Where(x => x.Yes).Sum(x => x.Votes);
-            var all = ballots.Sum(x => x.Votes);
-            var lines = new List<string> { string.Format(GameTool.LS("elder_ballot_head"), ClanEvent.ClanName(head), ClanEvent.ClanName(enemy)) };
-            lines.AddRange(ballots.Select(b => string.Format(GameTool.LS(b.IsHead ? "elder_ballot_line_head" : "elder_ballot_line"), b.Name, b.Votes,
-                GameTool.LS(b.Yes ? "elder_ballot_for" : "elder_ballot_against"))));
-            lines.Add(string.Format(GameTool.LS(passed ? "elder_ballot_passed" : "elder_ballot_failed"), yes, all));
+            var list = ballots.Select(b => new TownPoliticsEvent.Ballot
+            {
+                Name = b.Name, Votes = b.Votes, Yes = b.Yes, IsMaster = b.IsHead, UnitId = b.UnitId,
+                Seat = GameTool.LS(b.IsHead ? "elder_ring_head" : "elder_ring_elder"),
+            }).ToList();
             // a short title: the small window cuts a long one
-            var title = GameTool.LS("elder_council_button");
-            return passed && onPassed != null
-                ? InfoDialog.Show(title, string.Join("\n", lines), (GameTool.LS("elder_to_war"), onPassed))
-                : InfoDialog.Show(title, string.Join("\n", lines), (GameTool.LS("dlg_close"), null));
+            return TownPoliticsEvent.ShowBallots(GameTool.LS("elder_council_button"), string.Format(GameTool.LS("elder_ballot_head"), ClanEvent.ClanName(head), ClanEvent.ClanName(enemy)),
+                list, passed, TownPoliticsEvent.ChatKind.War, passed && onPassed != null ? GameTool.LS("elder_to_war") : null, passed ? onPassed : null);
         }
 
         /// <summary>The player's post in the town (Clans window): the clan it guards, the salary, resign.</summary>

@@ -284,7 +284,7 @@ namespace MOD_nE7UL2.Mod
                 TaoistLogEvent.Log("log_politics_trial_failed", town.name, thief.GetName());
             }
             if (CanAsk() || g.ui.HasUI(UIType.MapMain))
-                ShowBallots(GameTool.LS("politics_title"), string.Format(GameTool.LS("politics_trial"), town.name, thief.GetName()), rs, passed);
+                ShowBallots(GameTool.LS("politics_title"), string.Format(GameTool.LS("politics_trial"), town.name, thief.GetName()), rs, passed, ChatKind.Trial);
             return rs;
         }
 

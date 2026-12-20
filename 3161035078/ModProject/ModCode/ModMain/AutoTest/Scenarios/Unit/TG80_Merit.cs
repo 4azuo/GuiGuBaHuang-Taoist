@@ -127,11 +127,24 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                     c.Assert(texts.Any(x => x.Contains(leech.Substring(leech.IndexOf(']') + 1, 8).Trim())), "the life drain line in the merit window");
                     TaoistWindows.CloseMine(true);
                 }, 500)
+                .Step("the deepest karma", c =>
+                {
+                    // 6.6.6: karma -4 to -6; below -40,000 the karma becomes its essence
+                    var d = MeritEvent.Get(Player);
+                    MeritEvent.Add(Player, -50000 - d.Merit, "merit_src_kill_good");
+                    c.AssertEqual(-6, MeritEvent.Level(Player), "-50,000: Boundless Wicked (karma -6)");
+                    c.AssertEqual(MeritEvent.MinMerit, d.Merit, "the merit stays at the deepest karma");
+                    c.AssertEqual(10000L, d.KarmaEssence, "10,000 points of karma essence");
+                    c.Assert(Player.GetLuck(MeritEvent.DestinyOf(-6)) != null, "the destiny of karma -6");
+                    c.AssertEqual(1.9, System.Math.Round(MeritEvent.LightningRate(Player), 4), "lightning +90 %");
+                    MeritEvent.OpenWindow();
+                }, 2000)
+                .Step("the deepest karma shown", c => c.Assert(g.ui.HasUI(UIType.TextInfoLong), "the merit window at karma -6"), 500)
                 .Step("restore", c =>
                 {
                     var id = Player.GetUnitId();
                     var d = MeritEvent.Get(Player);
-                    if (d != null) { d.Merit = 0; d.Essence = 0; MeritEvent.Sync(Player); }
+                    if (d != null) { d.Merit = 0; d.Essence = 0; d.KarmaEssence = 0; MeritEvent.Sync(Player); }
                     MeritEvent.Instance.Merits.Remove(id);
                     MeritEvent.SyncDestiny(Player);     // no merit data: no destiny
                     if (c.Bag["merit"] != null)

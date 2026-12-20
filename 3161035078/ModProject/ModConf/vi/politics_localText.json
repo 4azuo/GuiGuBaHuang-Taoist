@@ -2708,5 +2708,565 @@
 		"id": "-1000025541",
 		"key": "politics_map_col_share",
 		"en|ch|tc|kr": "Tỉ lệ"
+	},
+	{
+		"id": "-1000025542",
+		"key": "politics_land_of",
+		"en|ch|tc|kr": "Đất của {0}"
+	},
+	{
+		"id": "-1000025543",
+		"key": "politics_land_vassal",
+		"en|ch|tc|kr": "{0}, chư hầu của {1}"
+	},
+	{
+		"id": "-1000025544",
+		"key": "politics_land_none",
+		"en|ch|tc|kr": "Đất vô chủ"
+	},
+	{
+		"id": "-1000025600",
+		"key": "politics_hall_you",
+		"en|ch|tc|kr": "Vị thế của bạn"
+	},
+	{
+		"id": "-1000025601",
+		"key": "politics_hall_perks",
+		"en|ch|tc|kr": "Bổng lộc +{0} % - {1} phiếu"
+	},
+	{
+		"id": "-1000025602",
+		"key": "politics_hall_progress",
+		"en|ch|tc|kr": "Cống hiến {0} / {1} - bậc sau: {2}"
+	},
+	{
+		"id": "-1000025603",
+		"key": "politics_hall_progress_max",
+		"en|ch|tc|kr": "Cống hiến {0} - bậc cao nhất"
+	},
+	{
+		"id": "-1000025604",
+		"key": "politics_hall_council",
+		"en|ch|tc|kr": "Hội đồng"
+	},
+	{
+		"id": "-1000025605",
+		"key": "politics_hall_master_favour",
+		"en|ch|tc|kr": "Thành chủ - thiện cảm với bạn: {0}"
+	},
+	{
+		"id": "-1000025606",
+		"key": "politics_hall_heir",
+		"en|ch|tc|kr": "Người kế vị: {0}"
+	},
+	{
+		"id": "-1000025607",
+		"key": "politics_hall_col_name",
+		"en|ch|tc|kr": "Hộ vệ"
+	},
+	{
+		"id": "-1000025608",
+		"key": "politics_hall_col_rank",
+		"en|ch|tc|kr": "Bậc"
+	},
+	{
+		"id": "-1000025609",
+		"key": "politics_hall_col_contrib",
+		"en|ch|tc|kr": "Cống hiến"
+	},
+	{
+		"id": "-1000025610",
+		"key": "politics_hall_col_votes",
+		"en|ch|tc|kr": "Phiếu"
+	},
+	{
+		"id": "-1000025611",
+		"key": "politics_hall_gossip",
+		"en|ch|tc|kr": "Nghe lỏm trong sảnh"
+	},
+	{
+		"id": "-1000025612",
+		"key": "politics_pol_more",
+		"en|ch|tc|kr": "... và {0} người nữa"
+	},
+	{
+		"id": "-1000025613",
+		"key": "politics_pol_state",
+		"en|ch|tc|kr": "Tình hình {0}"
+	},
+	{
+		"id": "-1000025614",
+		"key": "politics_pol_slots",
+		"en|ch|tc|kr": "Chính sách đang áp dụng: {0} / {1}"
+	},
+	{
+		"id": "-1000025615",
+		"key": "politics_pol_bonds_free",
+		"en|ch|tc|kr": "Lãnh địa độc lập - chư hầu: {0}"
+	},
+	{
+		"id": "-1000025616",
+		"key": "politics_pol_bonds_over",
+		"en|ch|tc|kr": "Chư hầu của {0} - chư hầu riêng: {1}"
+	},
+	{
+		"id": "-1000025617",
+		"key": "politics_pol_next_in",
+		"en|ch|tc|kr": "Đề xuất kế tiếp: sau {0} tháng"
+	},
+	{
+		"id": "-1000025618",
+		"key": "politics_pol_can_propose",
+		"en|ch|tc|kr": "Bạn có thể đề xuất ngay"
+	},
+	{
+		"id": "-1000025619",
+		"key": "politics_pol_col_policy",
+		"en|ch|tc|kr": "Chính sách"
+	},
+	{
+		"id": "-1000025620",
+		"key": "politics_pol_col_effect",
+		"en|ch|tc|kr": "Hiệu quả"
+	},
+	{
+		"id": "-1000025621",
+		"key": "politics_pol_col_support",
+		"en|ch|tc|kr": "Ủng hộ / phản đối"
+	},
+	{
+		"id": "-1000025622",
+		"key": "politics_pol_col_votes",
+		"en|ch|tc|kr": "Ủng hộ / phản đối, dự kiến"
+	},
+	{
+		"id": "-1000025623",
+		"key": "politics_chat_vote_yes_0",
+		"en|ch|tc|kr": "Hợp lý. Chẳng có gì phải cãi."
+	},
+	{
+		"id": "-1000025624",
+		"key": "politics_chat_vote_yes_1",
+		"en|ch|tc|kr": "Có lợi cho tất cả, ta ủng hộ."
+	},
+	{
+		"id": "-1000025625",
+		"key": "politics_chat_vote_yes_2",
+		"en|ch|tc|kr": "Cuối cùng cũng có người nói ra."
+	},
+	{
+		"id": "-1000025626",
+		"key": "politics_chat_vote_yes_3",
+		"en|ch|tc|kr": "Được rồi, được rồi - xong rồi đi ăn nhé?"
+	},
+	{
+		"id": "-1000025627",
+		"key": "politics_chat_vote_yes_4",
+		"en|ch|tc|kr": "Sư phụ ta còn sống cũng sẽ bỏ phiếu như vậy."
+	},
+	{
+		"id": "-1000025628",
+		"key": "politics_chat_vote_no_0",
+		"en|ch|tc|kr": "Bước qua xác ta đã. Hoặc xác ngươi."
+	},
+	{
+		"id": "-1000025629",
+		"key": "politics_chat_vote_no_1",
+		"en|ch|tc|kr": "Ai viết ra cái đề xuất này vậy?"
+	},
+	{
+		"id": "-1000025630",
+		"key": "politics_chat_vote_no_2",
+		"en|ch|tc|kr": "Dân chúng sẽ không chịu đâu."
+	},
+	{
+		"id": "-1000025631",
+		"key": "politics_chat_vote_no_3",
+		"en|ch|tc|kr": "Năm nay không. Có lẽ chẳng bao giờ."
+	},
+	{
+		"id": "-1000025632",
+		"key": "politics_chat_vote_no_4",
+		"en|ch|tc|kr": "Ta từng thấy chuyện này kết thúc tệ lắm."
+	},
+	{
+		"id": "-1000025633",
+		"key": "politics_chat_master_yes_0",
+		"en|ch|tc|kr": "Với tư cách thành chủ, ta chuẩn. Việc tiếp theo."
+	},
+	{
+		"id": "-1000025634",
+		"key": "politics_chat_master_yes_1",
+		"en|ch|tc|kr": "Ghi vào sử sách đi."
+	},
+	{
+		"id": "-1000025635",
+		"key": "politics_chat_master_no_0",
+		"en|ch|tc|kr": "Chừng nào ta còn ngồi ghế này thì không."
+	},
+	{
+		"id": "-1000025636",
+		"key": "politics_chat_master_no_1",
+		"en|ch|tc|kr": "Nghe đủ rồi. Không."
+	},
+	{
+		"id": "-1000025637",
+		"key": "politics_chat_proud_yes_0",
+		"en|ch|tc|kr": "Đương nhiên - vốn là ý của ta mà."
+	},
+	{
+		"id": "-1000025638",
+		"key": "politics_chat_proud_yes_1",
+		"en|ch|tc|kr": "Đến kẻ ngốc cũng thấy là đúng."
+	},
+	{
+		"id": "-1000025639",
+		"key": "politics_chat_proud_no_0",
+		"en|ch|tc|kr": "Không đáng để ta bận tâm. Không."
+	},
+	{
+		"id": "-1000025640",
+		"key": "politics_chat_proud_no_1",
+		"en|ch|tc|kr": "Các ngươi làm phí thời gian tu luyện của ta."
+	},
+	{
+		"id": "-1000025641",
+		"key": "politics_chat_seat_yes_0",
+		"en|ch|tc|kr": "Thêm một thanh kiếm giữ thành - hoan nghênh."
+	},
+	{
+		"id": "-1000025642",
+		"key": "politics_chat_seat_yes_1",
+		"en|ch|tc|kr": "Nghe danh đã lâu."
+	},
+	{
+		"id": "-1000025643",
+		"key": "politics_chat_seat_yes_2",
+		"en|ch|tc|kr": "Được, nhưng rượu thì ngươi mời."
+	},
+	{
+		"id": "-1000025644",
+		"key": "politics_chat_seat_no_0",
+		"en|ch|tc|kr": "Ai cho kẻ lang bạt này vào đây?"
+	},
+	{
+		"id": "-1000025645",
+		"key": "politics_chat_seat_no_1",
+		"en|ch|tc|kr": "Chứng minh bản thân trước rồi hãy xin."
+	},
+	{
+		"id": "-1000025646",
+		"key": "politics_chat_seat_no_2",
+		"en|ch|tc|kr": "Thêm một miệng ăn nữa à? Không."
+	},
+	{
+		"id": "-1000025647",
+		"key": "politics_chat_depose_yes_0",
+		"en|ch|tc|kr": "Thành chủ béo lên nhờ thuế của chúng ta."
+	},
+	{
+		"id": "-1000025648",
+		"key": "politics_chat_depose_yes_1",
+		"en|ch|tc|kr": "Đến lúc cái ghế đó đổi người rồi."
+	},
+	{
+		"id": "-1000025649",
+		"key": "politics_chat_depose_yes_2",
+		"en|ch|tc|kr": "Ta chưa bao giờ ưa ánh mắt thành chủ nhìn ta."
+	},
+	{
+		"id": "-1000025650",
+		"key": "politics_chat_depose_no_0",
+		"en|ch|tc|kr": "Đây rõ ràng là phản nghịch."
+	},
+	{
+		"id": "-1000025651",
+		"key": "politics_chat_depose_no_1",
+		"en|ch|tc|kr": "Ghế này là thành chủ ban cho. Ta còn nhớ."
+	},
+	{
+		"id": "-1000025652",
+		"key": "politics_chat_depose_no_2",
+		"en|ch|tc|kr": "Ổn định quan trọng hơn tham vọng."
+	},
+	{
+		"id": "-1000025653",
+		"key": "politics_chat_trial_yes_0",
+		"en|ch|tc|kr": "Sổ sách không biết nói dối."
+	},
+	{
+		"id": "-1000025654",
+		"key": "politics_chat_trial_yes_1",
+		"en|ch|tc|kr": "Giao linh thạch ra đây, đồ trộm."
+	},
+	{
+		"id": "-1000025655",
+		"key": "politics_chat_trial_yes_2",
+		"en|ch|tc|kr": "Thật đáng hổ thẹn. Tước ghế đi."
+	},
+	{
+		"id": "-1000025656",
+		"key": "politics_chat_trial_no_0",
+		"en|ch|tc|kr": "Toàn lời đồn với vết mực nhòe."
+	},
+	{
+		"id": "-1000025657",
+		"key": "politics_chat_trial_no_1",
+		"en|ch|tc|kr": "Ai mà chẳng có lúc mượn tạm chút ít."
+	},
+	{
+		"id": "-1000025658",
+		"key": "politics_chat_trial_no_2",
+		"en|ch|tc|kr": "Bằng chứng thật đâu?"
+	},
+	{
+		"id": "-1000025659",
+		"key": "politics_chat_elect_0",
+		"en|ch|tc|kr": "Người đó vững vàng."
+	},
+	{
+		"id": "-1000025660",
+		"key": "politics_chat_elect_1",
+		"en|ch|tc|kr": "Còn hơn mấy người kia."
+	},
+	{
+		"id": "-1000025661",
+		"key": "politics_chat_elect_2",
+		"en|ch|tc|kr": "Đừng nhìn ta như thế."
+	},
+	{
+		"id": "-1000025662",
+		"key": "politics_chat_idle_0",
+		"en|ch|tc|kr": "Lại mưa à? Đầu gối ta bảo thế."
+	},
+	{
+		"id": "-1000025663",
+		"key": "politics_chat_idle_1",
+		"en|ch|tc|kr": "Ai uống hết linh trà rồi?"
+	},
+	{
+		"id": "-1000025664",
+		"key": "politics_chat_idle_2",
+		"en|ch|tc|kr": "Cổng đông kêu cót két. Ai đó tra dầu đi."
+	},
+	{
+		"id": "-1000025665",
+		"key": "politics_chat_idle_3",
+		"en|ch|tc|kr": "Đồ đệ ta đột phá đêm qua. Ầm ĩ lắm."
+	},
+	{
+		"id": "-1000025666",
+		"key": "politics_chat_idle_4",
+		"en|ch|tc|kr": "Bọn thương nhân lại tăng giá rồi."
+	},
+	{
+		"id": "-1000025667",
+		"key": "politics_chat_idle_5",
+		"en|ch|tc|kr": "Cuộc họp này còn kéo dài bao lâu?"
+	},
+	{
+		"id": "-1000025668",
+		"key": "politics_chat_idle_6",
+		"en|ch|tc|kr": "Có ai thấy chấn động lúc rạng sáng không?"
+	},
+	{
+		"id": "-1000025669",
+		"key": "politics_chat_idle_7",
+		"en|ch|tc|kr": "Lần sau họp ở trà lâu đi."
+	},
+	{
+		"id": "-1000025670",
+		"key": "politics_chat_want_0",
+		"en|ch|tc|kr": "Giá mà có {0}..."
+	},
+	{
+		"id": "-1000025671",
+		"key": "politics_chat_want_1",
+		"en|ch|tc|kr": "{0} - nhớ lời ta, chúng ta cần nó."
+	},
+	{
+		"id": "-1000025672",
+		"key": "politics_chat_want_2",
+		"en|ch|tc|kr": "Ta sẽ lại đề xuất {0}, cứ chờ xem."
+	},
+	{
+		"id": "-1000025673",
+		"key": "politics_chat_hate_0",
+		"en|ch|tc|kr": "{0} kéo dài đủ lâu rồi."
+	},
+	{
+		"id": "-1000025674",
+		"key": "politics_chat_hate_1",
+		"en|ch|tc|kr": "Mỗi tháng {0} đều khiến ta thiệt."
+	},
+	{
+		"id": "-1000025675",
+		"key": "politics_chat_hate_2",
+		"en|ch|tc|kr": "Ai đó làm ơn bãi bỏ {0} đi."
+	},
+	{
+		"id": "-1000025676",
+		"key": "politics_hall_town",
+		"en|ch|tc|kr": "Ngân khố {0:#,##0} - đang áp dụng: {1}"
+	},
+	{
+		"id": "-1000025677",
+		"key": "politics_manage_buildings",
+		"en|ch|tc|kr": "Công trình trong thành"
+	},
+	{
+		"id": "-1000025678",
+		"key": "politics_manage_politics",
+		"en|ch|tc|kr": "Chính sự"
+	},
+	{
+		"id": "-1000025679",
+		"key": "politics_manage_town",
+		"en|ch|tc|kr": "Thành trấn"
+	},
+	{
+		"id": "-1000025680",
+		"key": "politics_manage_treasury",
+		"en|ch|tc|kr": "Ngân khố"
+	},
+	{
+		"id": "-1000025681",
+		"key": "politics_lv_title",
+		"en|ch|tc|kr": "{0} (cấp {1})"
+	},
+	{
+		"id": "-1000025682",
+		"key": "politics_lv_seats",
+		"en|ch|tc|kr": "Ghế hội đồng"
+	},
+	{
+		"id": "-1000025683",
+		"key": "politics_lv_slots",
+		"en|ch|tc|kr": "Số chính sách"
+	},
+	{
+		"id": "-1000025684",
+		"key": "politics_lv_range",
+		"en|ch|tc|kr": "Phạm vi chiếm giữ"
+	},
+	{
+		"id": "-1000025685",
+		"key": "politics_lv_cells",
+		"en|ch|tc|kr": "{0} ô"
+	},
+	{
+		"id": "-1000025686",
+		"key": "politics_lv_budget",
+		"en|ch|tc|kr": "Ngân khố"
+	},
+	{
+		"id": "-1000025687",
+		"key": "politics_lv_next",
+		"en|ch|tc|kr": "Lên {0}"
+	},
+	{
+		"id": "-1000025688",
+		"key": "politics_lv_palace",
+		"en|ch|tc|kr": "Cấp cung điện"
+	},
+	{
+		"id": "-1000025689",
+		"key": "politics_lv_master",
+		"en|ch|tc|kr": "Cảnh giới thành chủ"
+	},
+	{
+		"id": "-1000025690",
+		"key": "politics_res_col_res",
+		"en|ch|tc|kr": "Tài nguyên"
+	},
+	{
+		"id": "-1000025691",
+		"key": "politics_res_col_stock",
+		"en|ch|tc|kr": "Tồn kho"
+	},
+	{
+		"id": "-1000025692",
+		"key": "politics_res_col_year",
+		"en|ch|tc|kr": "Mỗi năm"
+	},
+	{
+		"id": "-1000025693",
+		"key": "politics_res_col_buy",
+		"en|ch|tc|kr": "Mua"
+	},
+	{
+		"id": "-1000025694",
+		"key": "politics_res_col_sell",
+		"en|ch|tc|kr": "Bán"
+	},
+	{
+		"id": "-1000025695",
+		"key": "politics_vb_own",
+		"en|ch|tc|kr": "Quan hệ của nó"
+	},
+	{
+		"id": "-1000025696",
+		"key": "politics_vb_overlord",
+		"en|ch|tc|kr": "Chư hầu của {0}"
+	},
+	{
+		"id": "-1000025697",
+		"key": "politics_vb_protected",
+		"en|ch|tc|kr": "Được {0} bảo hộ"
+	},
+	{
+		"id": "-1000025698",
+		"key": "politics_vb_tribute",
+		"en|ch|tc|kr": "Cống nạp {0} % thu nhập và sản lượng"
+	},
+	{
+		"id": "-1000025699",
+		"key": "politics_vb_loyalty",
+		"en|ch|tc|kr": "Trung thành {0}"
+	},
+	{
+		"id": "-1000025700",
+		"key": "politics_vb_vassal_tribute",
+		"en|ch|tc|kr": "Cống nạp {0} % - khoảng {1:#,##0} [icon:zm_lingshi] mỗi năm"
+	},
+	{
+		"id": "-1000025701",
+		"key": "politics_asm_leader",
+		"en|ch|tc|kr": "Minh chủ"
+	},
+	{
+		"id": "-1000025702",
+		"key": "politics_asm_term",
+		"en|ch|tc|kr": "Hội nghị sau {0} năm - quỹ {1:#,##0}"
+	},
+	{
+		"id": "-1000025703",
+		"key": "politics_chat_war_yes_0",
+		"en|ch|tc|kr": "Cầm vũ khí lên! Bọn chúng tự chuốc lấy."
+	},
+	{
+		"id": "-1000025704",
+		"key": "politics_chat_war_yes_1",
+		"en|ch|tc|kr": "Đao kiếm của ta đã sẵn sàng."
+	},
+	{
+		"id": "-1000025705",
+		"key": "politics_chat_war_yes_2",
+		"en|ch|tc|kr": "Cuối cùng cũng có dịp thanh toán món nợ này."
+	},
+	{
+		"id": "-1000025706",
+		"key": "politics_chat_war_no_0",
+		"en|ch|tc|kr": "Đánh trận không thắng nổi là ngu xuẩn."
+	},
+	{
+		"id": "-1000025707",
+		"key": "politics_chat_war_no_1",
+		"en|ch|tc|kr": "Hãy nghĩ cho gia quyến."
+	},
+	{
+		"id": "-1000025708",
+		"key": "politics_chat_war_no_2",
+		"en|ch|tc|kr": "Nói chuyện trước, đánh sau."
 	}
 ]

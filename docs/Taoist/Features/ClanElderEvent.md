@@ -107,8 +107,10 @@ in its affairs but vote on its wars and fight in them; one who flees a war is hu
   candidate is listed, known or not: portrait, name and realm as the player perceives them ([NpcConcealEvent](NpcConcealEvent.md):
   silhouette / "Unknown cultivator" / "?" for an unfathomable realm); an invitation (asked in person) and an elder serving the
   clan make the name known.
-- War council (`OpenWarCouncil`): the hostile clans (relation, members, elders, chance to win; Declare war); the ballots
-  (`ShowBallots`).
+- War council (`OpenWarCouncil`, 6.6.6): on the left our side (the head and the elders with their loyalty, the rules);
+  on the right the hostile clans as cards (head, relation, members, elders, a bar of the chance to win; Declare war). The
+  ballots (`ShowBallots`): the head and the elders in the ring of `TownPoliticsEvent.ShowBallots` (their votes, war
+  chatter popping up: `politics_chat_war_*`), "To war" when passed.
 
 ## Settings (`estate_configs.json`, `Elders`)
 

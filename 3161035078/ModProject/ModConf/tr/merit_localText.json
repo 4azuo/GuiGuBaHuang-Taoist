@@ -112,7 +112,7 @@
 	{
 		"id": "-1000013019",
 		"key": "merit_bounty_warn",
-		"en|ch|tc|kr": "[icon:zhandouxiaoguo] Karman ağır: her yıl çevrendeki şehirlerin doğru yoldaki efendileri başına ödül koyar (Habis'te 2 şehir, Lanetli'de 4)."
+		"en|ch|tc|kr": "[icon:zhandouxiaoguo] Karman ağır: her yıl çevrendeki şehirlerin doğru yoldaki efendileri başına ödül koyar."
 	},
 	{
 		"id": "-1000013020",
@@ -438,5 +438,55 @@
 		"id": "-1000013087",
 		"key": "merit_stand_down",
 		"en|ch|tc|kr": "[icon:xingyun] Karma kaderi: şeytani yönelim +{0}"
+	},
+	{
+		"id": "-1000013088",
+		"key": "merit_lvl_m4",
+		"en|ch|tc|kr": "Kan Borcu"
+	},
+	{
+		"id": "-1000013089",
+		"key": "merit_lvl_m5",
+		"en|ch|tc|kr": "İblis Efendisi"
+	},
+	{
+		"id": "-1000013090",
+		"key": "merit_lvl_m6",
+		"en|ch|tc|kr": "Sınırsız Kötülük"
+	},
+	{
+		"id": "-1000013091",
+		"key": "merit_destiny_descm4",
+		"en|ch|tc|kr": "Kötü işlerle biriken karma seni şeytani yola sürüklüyor: şeytani yönelim +40. Karma ayrıca saldırı +%16, savunma -%8 verir, darbelerin hasarın %8'sını emer, yıldırım +%60 (Erdem penceresine bak)."
+	},
+	{
+		"id": "-1000013092",
+		"key": "merit_destiny_descm5",
+		"en|ch|tc|kr": "Kötü işlerle biriken karma seni şeytani yola sürüklüyor: şeytani yönelim +50. Karma ayrıca saldırı +%20, savunma -%10 verir, darbelerin hasarın %10'sını emer, yıldırım +%75 (Erdem penceresine bak)."
+	},
+	{
+		"id": "-1000013093",
+		"key": "merit_destiny_descm6",
+		"en|ch|tc|kr": "Kötü işlerle biriken karma seni şeytani yola sürüklüyor: şeytani yönelim +60. Karma ayrıca saldırı +%24, savunma -%12 verir, darbelerin hasarın %12'sını emer, yıldırım +%90 (Erdem penceresine bak)."
+	},
+	{
+		"id": "-1000013094",
+		"key": "merit_karma_points",
+		"en|ch|tc|kr": "[icon:zm_mingyu] Karma {0:#,##0} / {1:#,##0}"
+	},
+	{
+		"id": "-1000013095",
+		"key": "merit_karma_points_bottom",
+		"en|ch|tc|kr": "[icon:zm_mingyu] Karma {0:#,##0} (en dip: fazla karma özüne dönüşür)"
+	},
+	{
+		"id": "-1000013096",
+		"key": "merit_karma_essence",
+		"en|ch|tc|kr": "[icon:daodian] Karma özü {0:#,##0} ({1} adım): [icon:gongji] saldırı +%{2}, emme +%{3}"
+	},
+	{
+		"id": "-1000013097",
+		"key": "merit_scale_title",
+		"en|ch|tc|kr": "En derin karmadan sınırsız erdeme"
 	}
 ]

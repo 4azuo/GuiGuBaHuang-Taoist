@@ -4334,5 +4334,901 @@
 		"ch": "占比",
 		"tc": "佔比",
 		"kr": "비율"
+	},
+	{
+		"id": "-1000025542",
+		"key": "politics_land_of",
+		"en": "Land of {0}",
+		"ch": "{0}之地",
+		"tc": "{0}之地",
+		"kr": "{0}의 땅"
+	},
+	{
+		"id": "-1000025543",
+		"key": "politics_land_vassal",
+		"en": "{0}, vassal of {1}",
+		"ch": "{0}（{1}的附庸）",
+		"tc": "{0}（{1}的附庸）",
+		"kr": "{0} ({1}의 속국)"
+	},
+	{
+		"id": "-1000025544",
+		"key": "politics_land_none",
+		"en": "No one's land",
+		"ch": "无主之地",
+		"tc": "無主之地",
+		"kr": "주인 없는 땅"
+	},
+	{
+		"id": "-1000025600",
+		"key": "politics_hall_you",
+		"en": "Your standing",
+		"ch": "你的地位",
+		"tc": "你的地位",
+		"kr": "당신의 지위"
+	},
+	{
+		"id": "-1000025601",
+		"key": "politics_hall_perks",
+		"en": "Salary +{0} % - {1} vote(s)",
+		"ch": "俸禄 +{0}% - {1} 票",
+		"tc": "俸祿 +{0}% - {1} 票",
+		"kr": "녹봉 +{0}% - {1}표"
+	},
+	{
+		"id": "-1000025602",
+		"key": "politics_hall_progress",
+		"en": "Contribution {0} / {1} - next: {2}",
+		"ch": "贡献 {0} / {1} - 下一阶：{2}",
+		"tc": "貢獻 {0} / {1} - 下一階：{2}",
+		"kr": "공헌 {0} / {1} - 다음: {2}"
+	},
+	{
+		"id": "-1000025603",
+		"key": "politics_hall_progress_max",
+		"en": "Contribution {0} - the highest rank",
+		"ch": "贡献 {0} - 已达最高阶",
+		"tc": "貢獻 {0} - 已達最高階",
+		"kr": "공헌 {0} - 최고 등급"
+	},
+	{
+		"id": "-1000025604",
+		"key": "politics_hall_council",
+		"en": "The council",
+		"ch": "议会",
+		"tc": "議會",
+		"kr": "의회"
+	},
+	{
+		"id": "-1000025605",
+		"key": "politics_hall_master_favour",
+		"en": "Master - its favour toward you: {0}",
+		"ch": "城主 - 对你的好感：{0}",
+		"tc": "城主 - 對你的好感：{0}",
+		"kr": "성주 - 당신에 대한 호감: {0}"
+	},
+	{
+		"id": "-1000025606",
+		"key": "politics_hall_heir",
+		"en": "Heir: {0}",
+		"ch": "继承人：{0}",
+		"tc": "繼承人：{0}",
+		"kr": "후계자: {0}"
+	},
+	{
+		"id": "-1000025607",
+		"key": "politics_hall_col_name",
+		"en": "Guardian",
+		"ch": "护卫",
+		"tc": "護衛",
+		"kr": "수호자"
+	},
+	{
+		"id": "-1000025608",
+		"key": "politics_hall_col_rank",
+		"en": "Rank",
+		"ch": "阶位",
+		"tc": "階位",
+		"kr": "등급"
+	},
+	{
+		"id": "-1000025609",
+		"key": "politics_hall_col_contrib",
+		"en": "Contribution",
+		"ch": "贡献",
+		"tc": "貢獻",
+		"kr": "공헌"
+	},
+	{
+		"id": "-1000025610",
+		"key": "politics_hall_col_votes",
+		"en": "Votes",
+		"ch": "票数",
+		"tc": "票數",
+		"kr": "표"
+	},
+	{
+		"id": "-1000025611",
+		"key": "politics_hall_gossip",
+		"en": "Overheard in the hall",
+		"ch": "堂中闲谈",
+		"tc": "堂中閒談",
+		"kr": "전당에서 들은 말"
+	},
+	{
+		"id": "-1000025612",
+		"key": "politics_pol_more",
+		"en": "... and {0} more",
+		"ch": "……另有 {0} 人",
+		"tc": "……另有 {0} 人",
+		"kr": "... 외 {0}명"
+	},
+	{
+		"id": "-1000025613",
+		"key": "politics_pol_state",
+		"en": "The state of {0}",
+		"ch": "{0}的局势",
+		"tc": "{0}的局勢",
+		"kr": "{0}의 형세"
+	},
+	{
+		"id": "-1000025614",
+		"key": "politics_pol_slots",
+		"en": "Policies in force: {0} / {1}",
+		"ch": "施行中的政策：{0} / {1}",
+		"tc": "施行中的政策：{0} / {1}",
+		"kr": "시행 중인 정책: {0} / {1}"
+	},
+	{
+		"id": "-1000025615",
+		"key": "politics_pol_bonds_free",
+		"en": "Free domain - vassals: {0}",
+		"ch": "独立之地 - 附庸：{0}",
+		"tc": "獨立之地 - 附庸：{0}",
+		"kr": "독립 영지 - 속국: {0}"
+	},
+	{
+		"id": "-1000025616",
+		"key": "politics_pol_bonds_over",
+		"en": "Vassal of {0} - its own vassals: {1}",
+		"ch": "{0}的附庸 - 自身附庸：{1}",
+		"tc": "{0}的附庸 - 自身附庸：{1}",
+		"kr": "{0}의 속국 - 자체 속국: {1}"
+	},
+	{
+		"id": "-1000025617",
+		"key": "politics_pol_next_in",
+		"en": "Your next proposal: in {0} month(s)",
+		"ch": "下次提议：{0} 个月后",
+		"tc": "下次提議：{0} 個月後",
+		"kr": "다음 제안: {0}개월 후"
+	},
+	{
+		"id": "-1000025618",
+		"key": "politics_pol_can_propose",
+		"en": "You may propose now",
+		"ch": "现在可以提议",
+		"tc": "現在可以提議",
+		"kr": "지금 제안할 수 있음"
+	},
+	{
+		"id": "-1000025619",
+		"key": "politics_pol_col_policy",
+		"en": "Policy",
+		"ch": "政策",
+		"tc": "政策",
+		"kr": "정책"
+	},
+	{
+		"id": "-1000025620",
+		"key": "politics_pol_col_effect",
+		"en": "Effect",
+		"ch": "效果",
+		"tc": "效果",
+		"kr": "효과"
+	},
+	{
+		"id": "-1000025621",
+		"key": "politics_pol_col_support",
+		"en": "For / against",
+		"ch": "赞成 / 反对",
+		"tc": "贊成 / 反對",
+		"kr": "찬성 / 반대"
+	},
+	{
+		"id": "-1000025622",
+		"key": "politics_pol_col_votes",
+		"en": "For / against, expected",
+		"ch": "赞成 / 反对，预计",
+		"tc": "贊成 / 反對，預計",
+		"kr": "찬성 / 반대, 예상"
+	},
+	{
+		"id": "-1000025623",
+		"key": "politics_chat_vote_yes_0",
+		"en": "Sensible. I see no reason to argue.",
+		"ch": "合情合理，没什么好争的。",
+		"tc": "合情合理，沒什麼好爭的。",
+		"kr": "합당하군. 다툴 이유가 없어."
+	},
+	{
+		"id": "-1000025624",
+		"key": "politics_chat_vote_yes_1",
+		"en": "It serves us all; I'll back it.",
+		"ch": "于众人有利，我支持。",
+		"tc": "於眾人有利，我支持。",
+		"kr": "모두에게 이로우니 지지하지."
+	},
+	{
+		"id": "-1000025625",
+		"key": "politics_chat_vote_yes_2",
+		"en": "Finally, someone says it aloud.",
+		"ch": "总算有人说出口了。",
+		"tc": "總算有人說出口了。",
+		"kr": "드디어 누군가 말을 꺼냈군."
+	},
+	{
+		"id": "-1000025626",
+		"key": "politics_chat_vote_yes_3",
+		"en": "Fine, fine - can we eat after this?",
+		"ch": "行行行，散会后能吃饭了吗？",
+		"tc": "行行行，散會後能吃飯了嗎？",
+		"kr": "그래, 그래 - 끝나면 밥 먹어도 되지?"
+	},
+	{
+		"id": "-1000025627",
+		"key": "politics_chat_vote_yes_4",
+		"en": "My old master would have voted the same.",
+		"ch": "家师在世也会这么投。",
+		"tc": "家師在世也會這麼投。",
+		"kr": "내 스승님도 그렇게 투표하셨을 거야."
+	},
+	{
+		"id": "-1000025628",
+		"key": "politics_chat_vote_no_0",
+		"en": "Over my dead body. Or yours.",
+		"ch": "除非我死了。或者你死了。",
+		"tc": "除非我死了。或者你死了。",
+		"kr": "내 시체를 밟고 가라. 아니면 네 시체를."
+	},
+	{
+		"id": "-1000025629",
+		"key": "politics_chat_vote_no_1",
+		"en": "Who even wrote this proposal?",
+		"ch": "这提议到底是谁写的？",
+		"tc": "這提議到底是誰寫的？",
+		"kr": "이 안건은 대체 누가 쓴 거야?"
+	},
+	{
+		"id": "-1000025630",
+		"key": "politics_chat_vote_no_2",
+		"en": "The people won't stand for it.",
+		"ch": "百姓不会答应的。",
+		"tc": "百姓不會答應的。",
+		"kr": "백성들이 가만있지 않을 거다."
+	},
+	{
+		"id": "-1000025631",
+		"key": "politics_chat_vote_no_3",
+		"en": "Not this year. Maybe not ever.",
+		"ch": "今年不行，也许永远不行。",
+		"tc": "今年不行，也許永遠不行。",
+		"kr": "올해는 안 돼. 아마 영원히."
+	},
+	{
+		"id": "-1000025632",
+		"key": "politics_chat_vote_no_4",
+		"en": "I've seen this end badly before.",
+		"ch": "这种事我见过，下场都不好。",
+		"tc": "這種事我見過，下場都不好。",
+		"kr": "이런 일이 나쁘게 끝나는 걸 본 적 있어."
+	},
+	{
+		"id": "-1000025633",
+		"key": "politics_chat_master_yes_0",
+		"en": "As master, I approve. Next matter.",
+		"ch": "本座准了。下一件。",
+		"tc": "本座准了。下一件。",
+		"kr": "성주로서 승인한다. 다음 안건."
+	},
+	{
+		"id": "-1000025634",
+		"key": "politics_chat_master_yes_1",
+		"en": "Let it be written in the annals.",
+		"ch": "载入史册吧。",
+		"tc": "載入史冊吧。",
+		"kr": "연대기에 기록하라."
+	},
+	{
+		"id": "-1000025635",
+		"key": "politics_chat_master_no_0",
+		"en": "Not while I hold this seat.",
+		"ch": "只要我还坐在这个位子上，就不行。",
+		"tc": "只要我還坐在這個位子上，就不行。",
+		"kr": "내가 이 자리에 있는 한 안 된다."
+	},
+	{
+		"id": "-1000025636",
+		"key": "politics_chat_master_no_1",
+		"en": "I have heard enough. No.",
+		"ch": "听够了。不准。",
+		"tc": "聽夠了。不准。",
+		"kr": "들을 만큼 들었다. 안 된다."
+	},
+	{
+		"id": "-1000025637",
+		"key": "politics_chat_proud_yes_0",
+		"en": "Of course - it was my idea all along.",
+		"ch": "当然，这本来就是我的主意。",
+		"tc": "當然，這本來就是我的主意。",
+		"kr": "당연하지 - 원래 내 생각이었으니."
+	},
+	{
+		"id": "-1000025638",
+		"key": "politics_chat_proud_yes_1",
+		"en": "Even a fool can see this is right.",
+		"ch": "连傻子都看得出这是对的。",
+		"tc": "連傻子都看得出這是對的。",
+		"kr": "바보라도 이게 옳다는 건 알지."
+	},
+	{
+		"id": "-1000025639",
+		"key": "politics_chat_proud_no_0",
+		"en": "Beneath my notice. No.",
+		"ch": "不值一顾。不行。",
+		"tc": "不值一顧。不行。",
+		"kr": "신경 쓸 가치도 없다. 반대."
+	},
+	{
+		"id": "-1000025640",
+		"key": "politics_chat_proud_no_1",
+		"en": "You waste my cultivation time with this.",
+		"ch": "你们在浪费我修炼的时间。",
+		"tc": "你們在浪費我修煉的時間。",
+		"kr": "내 수련 시간을 낭비하는군."
+	},
+	{
+		"id": "-1000025641",
+		"key": "politics_chat_seat_yes_0",
+		"en": "A fresh sword for the walls - welcome.",
+		"ch": "城墙又添一把剑，欢迎。",
+		"tc": "城牆又添一把劍，歡迎。",
+		"kr": "성벽에 새 검이 늘었군 - 환영하네."
+	},
+	{
+		"id": "-1000025642",
+		"key": "politics_chat_seat_yes_1",
+		"en": "I've heard good things about you.",
+		"ch": "久闻大名。",
+		"tc": "久聞大名。",
+		"kr": "좋은 소문 많이 들었네."
+	},
+	{
+		"id": "-1000025643",
+		"key": "politics_chat_seat_yes_2",
+		"en": "Fine, but you're buying the wine.",
+		"ch": "行，不过酒钱你出。",
+		"tc": "行，不過酒錢你出。",
+		"kr": "좋아, 대신 술은 네가 사라."
+	},
+	{
+		"id": "-1000025644",
+		"key": "politics_chat_seat_no_0",
+		"en": "Who let this wanderer in?",
+		"ch": "谁放这个散修进来的？",
+		"tc": "誰放這個散修進來的？",
+		"kr": "누가 이 떠돌이를 들였나?"
+	},
+	{
+		"id": "-1000025645",
+		"key": "politics_chat_seat_no_1",
+		"en": "Prove yourself first, then ask.",
+		"ch": "先证明自己，再来开口。",
+		"tc": "先證明自己，再來開口。",
+		"kr": "먼저 실력을 증명하고 말하게."
+	},
+	{
+		"id": "-1000025646",
+		"key": "politics_chat_seat_no_2",
+		"en": "One more mouth at the table? No.",
+		"ch": "桌上再多一张嘴？不要。",
+		"tc": "桌上再多一張嘴？不要。",
+		"kr": "밥상에 입 하나 더? 사양하지."
+	},
+	{
+		"id": "-1000025647",
+		"key": "politics_chat_depose_yes_0",
+		"en": "The master has grown fat on our taxes.",
+		"ch": "城主靠我们的税养得脑满肠肥。",
+		"tc": "城主靠我們的稅養得腦滿腸肥。",
+		"kr": "성주는 우리 세금으로 배를 불렸지."
+	},
+	{
+		"id": "-1000025648",
+		"key": "politics_chat_depose_yes_1",
+		"en": "Time for new blood on that seat.",
+		"ch": "那个位子该换人了。",
+		"tc": "那個位子該換人了。",
+		"kr": "그 자리에 새 피가 필요해."
+	},
+	{
+		"id": "-1000025649",
+		"key": "politics_chat_depose_yes_2",
+		"en": "I never liked how the master looked at me.",
+		"ch": "我一直不喜欢城主看我的眼神。",
+		"tc": "我一直不喜歡城主看我的眼神。",
+		"kr": "성주가 날 보는 눈빛이 늘 싫었어."
+	},
+	{
+		"id": "-1000025650",
+		"key": "politics_chat_depose_no_0",
+		"en": "Treason, plain and simple.",
+		"ch": "这就是谋逆。",
+		"tc": "這就是謀逆。",
+		"kr": "이건 명백한 반역이다."
+	},
+	{
+		"id": "-1000025651",
+		"key": "politics_chat_depose_no_1",
+		"en": "The master gave me this seat. I remember.",
+		"ch": "这位子是城主给的，我记得。",
+		"tc": "這位子是城主給的，我記得。",
+		"kr": "이 자리는 성주께서 주신 거다. 잊지 않았어."
+	},
+	{
+		"id": "-1000025652",
+		"key": "politics_chat_depose_no_2",
+		"en": "Stability matters more than ambition.",
+		"ch": "安定比野心重要。",
+		"tc": "安定比野心重要。",
+		"kr": "야망보다 안정이 중요하다."
+	},
+	{
+		"id": "-1000025653",
+		"key": "politics_chat_trial_yes_0",
+		"en": "The ledgers don't lie.",
+		"ch": "账本不会说谎。",
+		"tc": "帳本不會說謊。",
+		"kr": "장부는 거짓말을 하지 않아."
+	},
+	{
+		"id": "-1000025654",
+		"key": "politics_chat_trial_yes_1",
+		"en": "Hand over the spirit stones, thief.",
+		"ch": "把灵石交出来，小贼。",
+		"tc": "把靈石交出來，小賊。",
+		"kr": "영석을 내놔라, 도둑놈."
+	},
+	{
+		"id": "-1000025655",
+		"key": "politics_chat_trial_yes_2",
+		"en": "Shameful. Strip the seat.",
+		"ch": "可耻。夺了他的位子。",
+		"tc": "可恥。奪了他的位子。",
+		"kr": "수치스럽군. 자리를 박탈하라."
+	},
+	{
+		"id": "-1000025656",
+		"key": "politics_chat_trial_no_0",
+		"en": "Hearsay and ink smudges.",
+		"ch": "道听途说加几块墨渍罢了。",
+		"tc": "道聽塗說加幾塊墨漬罷了。",
+		"kr": "뜬소문과 먹물 얼룩뿐이군."
+	},
+	{
+		"id": "-1000025657",
+		"key": "politics_chat_trial_no_1",
+		"en": "We all borrow a little now and then.",
+		"ch": "谁还没挪用过一点。",
+		"tc": "誰還沒挪用過一點。",
+		"kr": "다들 가끔 조금씩은 빌려 쓰잖아."
+	},
+	{
+		"id": "-1000025658",
+		"key": "politics_chat_trial_no_2",
+		"en": "Where is the real proof?",
+		"ch": "真凭实据在哪？",
+		"tc": "真憑實據在哪？",
+		"kr": "진짜 증거는 어디 있나?"
+	},
+	{
+		"id": "-1000025659",
+		"key": "politics_chat_elect_0",
+		"en": "A steady hand, that one.",
+		"ch": "那人稳重可靠。",
+		"tc": "那人穩重可靠。",
+		"kr": "저 사람은 듬직하지."
+	},
+	{
+		"id": "-1000025660",
+		"key": "politics_chat_elect_1",
+		"en": "Better than the alternatives.",
+		"ch": "总比其他人强。",
+		"tc": "總比其他人強。",
+		"kr": "다른 후보들보단 낫지."
+	},
+	{
+		"id": "-1000025661",
+		"key": "politics_chat_elect_2",
+		"en": "Don't look at me like that.",
+		"ch": "别那样看着我。",
+		"tc": "別那樣看著我。",
+		"kr": "그런 눈으로 보지 마."
+	},
+	{
+		"id": "-1000025662",
+		"key": "politics_chat_idle_0",
+		"en": "Rain again? My knees say yes.",
+		"ch": "又要下雨了？我的膝盖说是。",
+		"tc": "又要下雨了？我的膝蓋說是。",
+		"kr": "또 비가 오나? 무릎이 그렇다는군."
+	},
+	{
+		"id": "-1000025663",
+		"key": "politics_chat_idle_1",
+		"en": "Who finished the spirit tea?",
+		"ch": "谁把灵茶喝光了？",
+		"tc": "誰把靈茶喝光了？",
+		"kr": "누가 영차를 다 마셨지?"
+	},
+	{
+		"id": "-1000025664",
+		"key": "politics_chat_idle_2",
+		"en": "The east gate creaks. Someone should oil it.",
+		"ch": "东门吱呀作响，该上油了。",
+		"tc": "東門吱呀作響，該上油了。",
+		"kr": "동문이 삐걱거려. 누가 기름 좀 쳐야겠어."
+	},
+	{
+		"id": "-1000025665",
+		"key": "politics_chat_idle_3",
+		"en": "My disciple broke through last night. Loudly.",
+		"ch": "我徒弟昨晚突破了，动静可真大。",
+		"tc": "我徒弟昨晚突破了，動靜可真大。",
+		"kr": "내 제자가 어젯밤 돌파했지. 아주 시끄럽게."
+	},
+	{
+		"id": "-1000025666",
+		"key": "politics_chat_idle_4",
+		"en": "The merchants raised their prices again.",
+		"ch": "商贾们又涨价了。",
+		"tc": "商賈們又漲價了。",
+		"kr": "상인들이 또 값을 올렸어."
+	},
+	{
+		"id": "-1000025667",
+		"key": "politics_chat_idle_5",
+		"en": "How long is this meeting going to run?",
+		"ch": "这会还要开多久？",
+		"tc": "這會還要開多久？",
+		"kr": "이 회의 언제 끝나?"
+	},
+	{
+		"id": "-1000025668",
+		"key": "politics_chat_idle_6",
+		"en": "Did anyone else feel that tremor at dawn?",
+		"ch": "还有谁感觉到黎明时的震动？",
+		"tc": "還有誰感覺到黎明時的震動？",
+		"kr": "새벽의 진동 느낀 사람 또 있나?"
+	},
+	{
+		"id": "-1000025669",
+		"key": "politics_chat_idle_7",
+		"en": "Next time we meet in the teahouse.",
+		"ch": "下次去茶楼开会吧。",
+		"tc": "下次去茶樓開會吧。",
+		"kr": "다음엔 찻집에서 모이세."
+	},
+	{
+		"id": "-1000025670",
+		"key": "politics_chat_want_0",
+		"en": "If only we had {0}...",
+		"ch": "要是有{0}就好了……",
+		"tc": "要是有{0}就好了……",
+		"kr": "{0}만 있었더라면..."
+	},
+	{
+		"id": "-1000025671",
+		"key": "politics_chat_want_1",
+		"en": "{0} - mark my words, we need it.",
+		"ch": "{0}——记住我的话，我们需要它。",
+		"tc": "{0}——記住我的話，我們需要它。",
+		"kr": "{0} - 내 말 명심해, 꼭 필요해."
+	},
+	{
+		"id": "-1000025672",
+		"key": "politics_chat_want_2",
+		"en": "I will raise {0} again, you'll see.",
+		"ch": "我还会再提{0}的，等着瞧。",
+		"tc": "我還會再提{0}的，等著瞧。",
+		"kr": "{0}을(를) 다시 꺼낼 거야, 두고 봐."
+	},
+	{
+		"id": "-1000025673",
+		"key": "politics_chat_hate_0",
+		"en": "{0} has gone on long enough.",
+		"ch": "{0}已经够久了。",
+		"tc": "{0}已經夠久了。",
+		"kr": "{0}은(는) 이제 충분하다."
+	},
+	{
+		"id": "-1000025674",
+		"key": "politics_chat_hate_1",
+		"en": "Every month of {0} costs us.",
+		"ch": "{0}每多一个月都是损失。",
+		"tc": "{0}每多一個月都是損失。",
+		"kr": "{0}이(가) 한 달 갈 때마다 손해야."
+	},
+	{
+		"id": "-1000025675",
+		"key": "politics_chat_hate_2",
+		"en": "Someone, please, repeal {0}.",
+		"ch": "谁来废了{0}吧。",
+		"tc": "誰來廢了{0}吧。",
+		"kr": "누가 제발 {0} 좀 폐지해."
+	},
+	{
+		"id": "-1000025676",
+		"key": "politics_hall_town",
+		"en": "Budget {0:#,##0} - in force: {1}",
+		"ch": "城库 {0:#,##0} - 施行中：{1}",
+		"tc": "城庫 {0:#,##0} - 施行中：{1}",
+		"kr": "금고 {0:#,##0} - 시행 중: {1}"
+	},
+	{
+		"id": "-1000025677",
+		"key": "politics_manage_buildings",
+		"en": "Buildings of the town",
+		"ch": "城中建筑",
+		"tc": "城中建築",
+		"kr": "성의 건물"
+	},
+	{
+		"id": "-1000025678",
+		"key": "politics_manage_politics",
+		"en": "Politics",
+		"ch": "政务",
+		"tc": "政務",
+		"kr": "정무"
+	},
+	{
+		"id": "-1000025679",
+		"key": "politics_manage_town",
+		"en": "The town",
+		"ch": "城镇",
+		"tc": "城鎮",
+		"kr": "성"
+	},
+	{
+		"id": "-1000025680",
+		"key": "politics_manage_treasury",
+		"en": "Treasury",
+		"ch": "城库",
+		"tc": "城庫",
+		"kr": "금고"
+	},
+	{
+		"id": "-1000025681",
+		"key": "politics_lv_title",
+		"en": "{0} (level {1})",
+		"ch": "{0}（{1}级）",
+		"tc": "{0}（{1}級）",
+		"kr": "{0} ({1}단계)"
+	},
+	{
+		"id": "-1000025682",
+		"key": "politics_lv_seats",
+		"en": "Council seats",
+		"ch": "议席",
+		"tc": "議席",
+		"kr": "의석"
+	},
+	{
+		"id": "-1000025683",
+		"key": "politics_lv_slots",
+		"en": "Policy slots",
+		"ch": "政策数",
+		"tc": "政策數",
+		"kr": "정책 수"
+	},
+	{
+		"id": "-1000025684",
+		"key": "politics_lv_range",
+		"en": "Claim range",
+		"ch": "占领范围",
+		"tc": "佔領範圍",
+		"kr": "점유 범위"
+	},
+	{
+		"id": "-1000025685",
+		"key": "politics_lv_cells",
+		"en": "{0} cells",
+		"ch": "{0} 格",
+		"tc": "{0} 格",
+		"kr": "{0}칸"
+	},
+	{
+		"id": "-1000025686",
+		"key": "politics_lv_budget",
+		"en": "Budget",
+		"ch": "城库",
+		"tc": "城庫",
+		"kr": "금고"
+	},
+	{
+		"id": "-1000025687",
+		"key": "politics_lv_next",
+		"en": "Toward {0}",
+		"ch": "升为{0}",
+		"tc": "升為{0}",
+		"kr": "{0}(으)로"
+	},
+	{
+		"id": "-1000025688",
+		"key": "politics_lv_palace",
+		"en": "Palace level",
+		"ch": "宫殿等级",
+		"tc": "宮殿等級",
+		"kr": "궁전 단계"
+	},
+	{
+		"id": "-1000025689",
+		"key": "politics_lv_master",
+		"en": "Master's realm",
+		"ch": "城主境界",
+		"tc": "城主境界",
+		"kr": "성주의 경지"
+	},
+	{
+		"id": "-1000025690",
+		"key": "politics_res_col_res",
+		"en": "Resource",
+		"ch": "资源",
+		"tc": "資源",
+		"kr": "자원"
+	},
+	{
+		"id": "-1000025691",
+		"key": "politics_res_col_stock",
+		"en": "Stock",
+		"ch": "库存",
+		"tc": "庫存",
+		"kr": "재고"
+	},
+	{
+		"id": "-1000025692",
+		"key": "politics_res_col_year",
+		"en": "A year",
+		"ch": "每年",
+		"tc": "每年",
+		"kr": "연간"
+	},
+	{
+		"id": "-1000025693",
+		"key": "politics_res_col_buy",
+		"en": "Buy",
+		"ch": "买入",
+		"tc": "買入",
+		"kr": "구매"
+	},
+	{
+		"id": "-1000025694",
+		"key": "politics_res_col_sell",
+		"en": "Sell",
+		"ch": "卖出",
+		"tc": "賣出",
+		"kr": "판매"
+	},
+	{
+		"id": "-1000025695",
+		"key": "politics_vb_own",
+		"en": "Its bond",
+		"ch": "自身归属",
+		"tc": "自身歸屬",
+		"kr": "자체 관계"
+	},
+	{
+		"id": "-1000025696",
+		"key": "politics_vb_overlord",
+		"en": "Vassal of {0}",
+		"ch": "{0}的附庸",
+		"tc": "{0}的附庸",
+		"kr": "{0}의 속국"
+	},
+	{
+		"id": "-1000025697",
+		"key": "politics_vb_protected",
+		"en": "Protected by {0}",
+		"ch": "受{0}庇护",
+		"tc": "受{0}庇護",
+		"kr": "{0}의 보호령"
+	},
+	{
+		"id": "-1000025698",
+		"key": "politics_vb_tribute",
+		"en": "Tribute {0} % of its income and production",
+		"ch": "贡赋为收入与产出的{0}%",
+		"tc": "貢賦為收入與產出的{0}%",
+		"kr": "수입과 생산의 {0}%를 조공"
+	},
+	{
+		"id": "-1000025699",
+		"key": "politics_vb_loyalty",
+		"en": "Loyalty {0}",
+		"ch": "忠诚 {0}",
+		"tc": "忠誠 {0}",
+		"kr": "충성 {0}"
+	},
+	{
+		"id": "-1000025700",
+		"key": "politics_vb_vassal_tribute",
+		"en": "Tribute {0} % - about {1:#,##0} [icon:zm_lingshi] a year",
+		"ch": "贡赋 {0}% - 每年约 {1:#,##0} [icon:zm_lingshi]",
+		"tc": "貢賦 {0}% - 每年約 {1:#,##0} [icon:zm_lingshi]",
+		"kr": "조공 {0}% - 연간 약 {1:#,##0} [icon:zm_lingshi]"
+	},
+	{
+		"id": "-1000025701",
+		"key": "politics_asm_leader",
+		"en": "The alliance leader",
+		"ch": "盟主",
+		"tc": "盟主",
+		"kr": "맹주"
+	},
+	{
+		"id": "-1000025702",
+		"key": "politics_asm_term",
+		"en": "Next assembly in {0} year(s) - fund {1:#,##0}",
+		"ch": "{0} 年后再议 - 盟库 {1:#,##0}",
+		"tc": "{0} 年後再議 - 盟庫 {1:#,##0}",
+		"kr": "다음 회합 {0}년 후 - 기금 {1:#,##0}"
+	},
+	{
+		"id": "-1000025703",
+		"key": "politics_chat_war_yes_0",
+		"en": "To arms! They had it coming.",
+		"ch": "拿起兵器！他们自找的。",
+		"tc": "拿起兵器！他們自找的。",
+		"kr": "무기를 들어라! 자업자득이다."
+	},
+	{
+		"id": "-1000025704",
+		"key": "politics_chat_war_yes_1",
+		"en": "Our blades are ready.",
+		"ch": "我们的刀早已磨好。",
+		"tc": "我們的刀早已磨好。",
+		"kr": "우리 칼은 준비됐다."
+	},
+	{
+		"id": "-1000025705",
+		"key": "politics_chat_war_yes_2",
+		"en": "Finally, a chance to settle this.",
+		"ch": "总算能了结这笔账了。",
+		"tc": "總算能了結這筆賬了。",
+		"kr": "드디어 결판을 낼 기회군."
+	},
+	{
+		"id": "-1000025706",
+		"key": "politics_chat_war_no_0",
+		"en": "A war we cannot win is folly.",
+		"ch": "打不赢的仗是愚行。",
+		"tc": "打不贏的仗是愚行。",
+		"kr": "이길 수 없는 전쟁은 어리석다."
+	},
+	{
+		"id": "-1000025707",
+		"key": "politics_chat_war_no_1",
+		"en": "Think of the families.",
+		"ch": "想想那些家眷吧。",
+		"tc": "想想那些家眷吧。",
+		"kr": "가족들을 생각해라."
+	},
+	{
+		"id": "-1000025708",
+		"key": "politics_chat_war_no_2",
+		"en": "Talk first, fight later.",
+		"ch": "先谈，再打。",
+		"tc": "先談，再打。",
+		"kr": "먼저 말로, 싸움은 나중에."
 	}
 ]

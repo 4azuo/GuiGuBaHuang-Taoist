@@ -1523,5 +1523,25 @@
 		"id": "-1000021192",
 		"key": "clanarts_ui_known_by",
 		"en|ch|tc|kr": "conhecida por {0}/{1}"
+	},
+	{
+		"id": "-1000021193",
+		"key": "elder_ring_head",
+		"en|ch|tc|kr": "Chefe do clã"
+	},
+	{
+		"id": "-1000021194",
+		"key": "elder_ring_elder",
+		"en|ch|tc|kr": "Ancião"
+	},
+	{
+		"id": "-1000021195",
+		"key": "elder_council_card",
+		"en|ch|tc|kr": "Relação {0} ({1}) - {2} membro(s), {3} ancião(s)"
+	},
+	{
+		"id": "-1000021196",
+		"key": "elder_council_win",
+		"en|ch|tc|kr": "Chance de vencer {0} %"
 	}
 ]

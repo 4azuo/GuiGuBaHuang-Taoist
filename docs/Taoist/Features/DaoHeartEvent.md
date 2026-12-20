@@ -44,8 +44,9 @@ Taoist log: `log_heart_up`, `log_heart_down` (with the deed), `log_heart_level`.
 
 ## UI
 
-"Dao Heart" button on the cultivation screen (left of the figure, under "Artisan Dao") -> window: level, value / next,
-essence, effects, the table of the levels. NPC info: "Dao heart: Firm" (Paths block of the Stats tab, seen at D >= +6: [NpcConcealEvent](NpcConcealEvent.md)).
+"Dao Heart" button on the cultivation screen (left of the figure, under "Artisan Dao") -> window (`RankSheet`, 6.6.6: two
+columns): the rank now (a bar of the value to the next one, essence), the effects a line each, the battle stats; the
+ranks on the right. Under the ranks: how it grows (the help, a line a sentence) and the last entries of its Taoist log; on the left the next rank (its line under the line of the rank now) and a bar to the next step of the essence. NPC info: "Dao heart: Firm" (Paths block of the Stats tab, seen at D >= +6: [NpcConcealEvent](NpcConcealEvent.md)).
 
 ## Tests
 

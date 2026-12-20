@@ -1523,5 +1523,25 @@
 		"id": "-1000021192",
 		"key": "clanarts_ui_known_by",
 		"en|ch|tc|kr": "dikuasai {0}/{1}"
+	},
+	{
+		"id": "-1000021193",
+		"key": "elder_ring_head",
+		"en|ch|tc|kr": "Kepala klan"
+	},
+	{
+		"id": "-1000021194",
+		"key": "elder_ring_elder",
+		"en|ch|tc|kr": "Tetua"
+	},
+	{
+		"id": "-1000021195",
+		"key": "elder_council_card",
+		"en|ch|tc|kr": "Hubungan {0} ({1}) - {2} anggota, {3} tetua"
+	},
+	{
+		"id": "-1000021196",
+		"key": "elder_council_win",
+		"en|ch|tc|kr": "Peluang menang {0} %"
 	}
 ]

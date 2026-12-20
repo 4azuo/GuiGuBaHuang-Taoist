@@ -112,7 +112,7 @@
 	{
 		"id": "-1000013019",
 		"key": "merit_bounty_warn",
-		"en|ch|tc|kr": "[icon:zhandouxiaoguo] Il tuo karma è pesante: ogni anno i signori retti delle città intorno a te mettono una taglia su di te (2 città a Malvagio, 4 a Dannato)."
+		"en|ch|tc|kr": "[icon:zhandouxiaoguo] Il tuo karma è pesante: ogni anno i signori retti delle città intorno a te mettono una taglia su di te."
 	},
 	{
 		"id": "-1000013020",
@@ -438,5 +438,55 @@
 		"id": "-1000013087",
 		"key": "merit_stand_down",
 		"en|ch|tc|kr": "[icon:xingyun] Destino del karma: allineamento demoniaco +{0}"
+	},
+	{
+		"id": "-1000013088",
+		"key": "merit_lvl_m4",
+		"en|ch|tc|kr": "Debito di sangue"
+	},
+	{
+		"id": "-1000013089",
+		"key": "merit_lvl_m5",
+		"en|ch|tc|kr": "Signore dei demoni"
+	},
+	{
+		"id": "-1000013090",
+		"key": "merit_lvl_m6",
+		"en|ch|tc|kr": "Malvagità sconfinata"
+	},
+	{
+		"id": "-1000013091",
+		"key": "merit_destiny_descm4",
+		"en|ch|tc|kr": "Il karma accumulato con le cattive azioni ti trascina sulla via demoniaca: allineamento demoniaco +40. Il karma dà anche attacco +16 %, difesa -8 %, i tuoi colpi risucchiano il 8 % dei danni, fulmini +60 % (vedi la finestra del Merito)."
+	},
+	{
+		"id": "-1000013092",
+		"key": "merit_destiny_descm5",
+		"en|ch|tc|kr": "Il karma accumulato con le cattive azioni ti trascina sulla via demoniaca: allineamento demoniaco +50. Il karma dà anche attacco +20 %, difesa -10 %, i tuoi colpi risucchiano il 10 % dei danni, fulmini +75 % (vedi la finestra del Merito)."
+	},
+	{
+		"id": "-1000013093",
+		"key": "merit_destiny_descm6",
+		"en|ch|tc|kr": "Il karma accumulato con le cattive azioni ti trascina sulla via demoniaca: allineamento demoniaco +60. Il karma dà anche attacco +24 %, difesa -12 %, i tuoi colpi risucchiano il 12 % dei danni, fulmini +90 % (vedi la finestra del Merito)."
+	},
+	{
+		"id": "-1000013094",
+		"key": "merit_karma_points",
+		"en|ch|tc|kr": "[icon:zm_mingyu] Karma {0:#,##0} / {1:#,##0}"
+	},
+	{
+		"id": "-1000013095",
+		"key": "merit_karma_points_bottom",
+		"en|ch|tc|kr": "[icon:zm_mingyu] Karma {0:#,##0} (il più profondo: altro karma diventa la sua essenza)"
+	},
+	{
+		"id": "-1000013096",
+		"key": "merit_karma_essence",
+		"en|ch|tc|kr": "[icon:daodian] Essenza del karma {0:#,##0} ({1} passi): [icon:gongji] attacco +{2} %, risucchio +{3} %"
+	},
+	{
+		"id": "-1000013097",
+		"key": "merit_scale_title",
+		"en|ch|tc|kr": "Dal karma più profondo al merito sconfinato"
 	}
 ]

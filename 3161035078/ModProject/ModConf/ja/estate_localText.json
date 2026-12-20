@@ -1523,5 +1523,25 @@
 		"id": "-1000021192",
 		"key": "clanarts_ui_known_by",
 		"en|ch|tc|kr": "{0}/{1}人が習得"
+	},
+	{
+		"id": "-1000021193",
+		"key": "elder_ring_head",
+		"en|ch|tc|kr": "族長"
+	},
+	{
+		"id": "-1000021194",
+		"key": "elder_ring_elder",
+		"en|ch|tc|kr": "長老"
+	},
+	{
+		"id": "-1000021195",
+		"key": "elder_council_card",
+		"en|ch|tc|kr": "関係 {0}（{1}）- 一族{2}人、長老{3}人"
+	},
+	{
+		"id": "-1000021196",
+		"key": "elder_council_win",
+		"en|ch|tc|kr": "勝算 {0}%"
 	}
 ]

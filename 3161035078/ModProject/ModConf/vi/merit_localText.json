@@ -367,7 +367,7 @@
 	{
 		"id": "-1000013019",
 		"key": "merit_bounty_warn",
-		"en|ch|tc|kr": "[icon:zhandouxiaoguo] Nghiệp chướng nặng nề: mỗi năm các thành chủ chính đạo quanh ngươi đều treo thưởng truy nã ngươi (2 thành ở Ác nghiệp, 4 thành ở Nghiệp chướng)."
+		"en|ch|tc|kr": "[icon:zhandouxiaoguo] Nghiệp chướng nặng nề: mỗi năm các thành chủ chính đạo quanh ngươi đều treo thưởng truy nã ngươi."
 	},
 	{
 		"id": "-1000013023",
@@ -438,5 +438,55 @@
 		"id": "-1000013087",
 		"key": "merit_stand_down",
 		"en|ch|tc|kr": "[icon:xingyun] Khí vận nghiệp chướng: điểm tà +{0}"
+	},
+	{
+		"id": "-1000013088",
+		"key": "merit_lvl_m4",
+		"en|ch|tc|kr": "Huyết trái"
+	},
+	{
+		"id": "-1000013089",
+		"key": "merit_lvl_m5",
+		"en|ch|tc|kr": "Ma tôn"
+	},
+	{
+		"id": "-1000013090",
+		"key": "merit_lvl_m6",
+		"en|ch|tc|kr": "Vô biên ác nghiệp"
+	},
+	{
+		"id": "-1000013091",
+		"key": "merit_destiny_descm4",
+		"en|ch|tc|kr": "Nghiệp chướng tích từ việc ác kéo ngươi về tà đạo: điểm tà +40. Nghiệp còn cho công +16 %, thủ -8 %, đòn đánh hút 8 % sát thương, sét thiên kiếp +60 % (xem cửa sổ Công đức)."
+	},
+	{
+		"id": "-1000013092",
+		"key": "merit_destiny_descm5",
+		"en|ch|tc|kr": "Nghiệp chướng tích từ việc ác kéo ngươi về tà đạo: điểm tà +50. Nghiệp còn cho công +20 %, thủ -10 %, đòn đánh hút 10 % sát thương, sét thiên kiếp +75 % (xem cửa sổ Công đức)."
+	},
+	{
+		"id": "-1000013093",
+		"key": "merit_destiny_descm6",
+		"en|ch|tc|kr": "Nghiệp chướng tích từ việc ác kéo ngươi về tà đạo: điểm tà +60. Nghiệp còn cho công +24 %, thủ -12 %, đòn đánh hút 12 % sát thương, sét thiên kiếp +90 % (xem cửa sổ Công đức)."
+	},
+	{
+		"id": "-1000013094",
+		"key": "merit_karma_points",
+		"en|ch|tc|kr": "[icon:zm_mingyu] Ác nghiệp {0:#,##0} / {1:#,##0}"
+	},
+	{
+		"id": "-1000013095",
+		"key": "merit_karma_points_bottom",
+		"en|ch|tc|kr": "[icon:zm_mingyu] Ác nghiệp {0:#,##0} (sâu nhất: ác nghiệp thêm hóa thành tinh hoa)"
+	},
+	{
+		"id": "-1000013096",
+		"key": "merit_karma_essence",
+		"en|ch|tc|kr": "[icon:daodian] Tinh hoa ác nghiệp {0:#,##0} ({1} bước): [icon:gongji] công +{2} %, hút máu +{3} %"
+	},
+	{
+		"id": "-1000013097",
+		"key": "merit_scale_title",
+		"en|ch|tc|kr": "Từ ác nghiệp sâu nhất đến công đức vô lượng"
 	}
 ]

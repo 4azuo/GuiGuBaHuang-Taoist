@@ -22,6 +22,9 @@ namespace MOD_nE7UL2.Mod
     [Cache(ModConst.BATTLE_MODIFY_EVENT)]
     public class BattleModifyEvent : ModEvent
     {
+        /// <summary>The battle map hidden (S&M option).</summary>
+        public static bool HideBattleMap => SMLocalConfigsEvent.Instance?.Configs?.HideBattleMap ?? false;
+
         public static BattleModifyEvent Instance { get; set; }
 
         public const int BASIS_ON_DMG = 1000;
@@ -76,8 +79,8 @@ namespace MOD_nE7UL2.Mod
                         });
                     }
 
-                    //monster count
-                    ui.UI.uiMap.goGroupRoot.SetActive(!SMLocalConfigsEvent.Instance.Configs.HideBattleMap);
+                    //the battle map hidden (S&M option): here and on every update (UIWork)
+                    ui.UI.uiMap.goGroupRoot.SetActive(!HideBattleMap);
                     if (IsShowCustomMonstCount)
                     {
                         TextCustomMonstCount1 = ui.UI.uiInfo.textMonstCount1.Replace();
@@ -89,6 +92,20 @@ namespace MOD_nE7UL2.Mod
                         ui.UI.uiInfo.goMonstCount2.SetActive(false);
                     }
                 }
+                // the game shows its map again once the battle starts (Group:Map, the icons of the units in it): kept hidden
+                ui.UIWork = new UICustomWork
+                {
+                    UpdateAct = x =>
+                    {
+                        if (!HideBattleMap) return;
+                        try
+                        {
+                            var root = ui.UI?.uiMap?.goGroupRoot;
+                            if (root != null && root.activeSelf) root.SetActive(false);
+                        }
+                        catch { }
+                    },
+                };
                 ui.IsAutoUpdate = true;
             }
         }

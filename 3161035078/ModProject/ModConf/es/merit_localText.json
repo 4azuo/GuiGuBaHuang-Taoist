@@ -367,7 +367,7 @@
 	{
 		"id": "-1000013019",
 		"key": "merit_bounty_warn",
-		"en|ch|tc|kr": "[icon:zhandouxiaoguo] Tu karma es pesado: cada año los maestros justos de las ciudades a tu alrededor ponen precio a tu cabeza (2 ciudades en Malvado, 4 en Condenado)."
+		"en|ch|tc|kr": "[icon:zhandouxiaoguo] Tu karma es pesado: cada año los maestros justos de las ciudades a tu alrededor ponen precio a tu cabeza."
 	},
 	{
 		"id": "-1000013023",
@@ -438,5 +438,55 @@
 		"id": "-1000013087",
 		"key": "merit_stand_down",
 		"en|ch|tc|kr": "[icon:xingyun] Destino del karma: postura demoníaca +{0}"
+	},
+	{
+		"id": "-1000013088",
+		"key": "merit_lvl_m4",
+		"en|ch|tc|kr": "Deuda de sangre"
+	},
+	{
+		"id": "-1000013089",
+		"key": "merit_lvl_m5",
+		"en|ch|tc|kr": "Señor demonio"
+	},
+	{
+		"id": "-1000013090",
+		"key": "merit_lvl_m6",
+		"en|ch|tc|kr": "Maldad sin límites"
+	},
+	{
+		"id": "-1000013091",
+		"key": "merit_destiny_descm4",
+		"en|ch|tc|kr": "El karma reunido con malas obras te arrastra al camino demoníaco: postura demoníaca +40. El karma también da ataque +16 %, defensa -8 %, tus golpes absorben el 8 % del daño, rayos +60 % (ver la ventana de Mérito)."
+	},
+	{
+		"id": "-1000013092",
+		"key": "merit_destiny_descm5",
+		"en|ch|tc|kr": "El karma reunido con malas obras te arrastra al camino demoníaco: postura demoníaca +50. El karma también da ataque +20 %, defensa -10 %, tus golpes absorben el 10 % del daño, rayos +75 % (ver la ventana de Mérito)."
+	},
+	{
+		"id": "-1000013093",
+		"key": "merit_destiny_descm6",
+		"en|ch|tc|kr": "El karma reunido con malas obras te arrastra al camino demoníaco: postura demoníaca +60. El karma también da ataque +24 %, defensa -12 %, tus golpes absorben el 12 % del daño, rayos +90 % (ver la ventana de Mérito)."
+	},
+	{
+		"id": "-1000013094",
+		"key": "merit_karma_points",
+		"en|ch|tc|kr": "[icon:zm_mingyu] Karma {0:#,##0} / {1:#,##0}"
+	},
+	{
+		"id": "-1000013095",
+		"key": "merit_karma_points_bottom",
+		"en|ch|tc|kr": "[icon:zm_mingyu] Karma {0:#,##0} (lo más hondo: más karma se vuelve su esencia)"
+	},
+	{
+		"id": "-1000013096",
+		"key": "merit_karma_essence",
+		"en|ch|tc|kr": "[icon:daodian] Esencia del karma {0:#,##0} ({1} pasos): [icon:gongji] ataque +{2} %, drenaje +{3} %"
+	},
+	{
+		"id": "-1000013097",
+		"key": "merit_scale_title",
+		"en|ch|tc|kr": "Del karma más hondo al mérito sin límites"
 	}
 ]

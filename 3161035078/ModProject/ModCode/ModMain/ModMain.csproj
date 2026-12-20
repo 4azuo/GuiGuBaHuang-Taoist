@@ -48,6 +48,7 @@
     <Compile Include="Helper\InfoSheet.cs" />
     <Compile Include="Helper\Pursuit.cs" />
     <Compile Include="Helper\InfoPanel.cs" />
+    <Compile Include="Helper\RankSheet.cs" />
     <Compile Include="Helper\QuickFeatures.cs" />
     <Compile Include="Helper\StatBonus.cs" />
     <Compile Include="Helper\TaoistApi.cs" />
@@ -135,9 +136,11 @@
     <Compile Include="Mod\TownPoliticsEvent.Social.cs" />
     <Compile Include="Mod\TownPoliticsEvent.Schemes.cs" />
     <Compile Include="Mod\TownPoliticsEvent.Window.cs" />
+    <Compile Include="Mod\TownPoliticsEvent.Chatter.cs" />
     <Compile Include="Mod\EstateEvent.Config.cs" />
     <Compile Include="Mod\EstateEvent.Layout.cs" />
     <Compile Include="Mod\EstateEvent.Map.cs" />
+    <Compile Include="Mod\EstateEvent.Terrain.cs" />
     <Compile Include="Mod\EstateEvent.Palace.cs" />
     <Compile Include="Mod\EstateEvent.Move.cs" />
     <Compile Include="Mod\EstateEvent.Mortal.cs" />
@@ -383,6 +386,9 @@
     <Compile Include="AutoTest\Scenarios\Tool\TI11_SaveEvents.cs" />
     <Compile Include="AutoTest\Scenarios\Tool\TI12_BugsplatProbe.cs" />
     <Compile Include="AutoTest\Scenarios\Tool\TI13_AchievementsProbe.cs" />
+    <Compile Include="AutoTest\Scenarios\Tool\TI14_MinMapProbe.cs" />
+    <Compile Include="AutoTest\Scenarios\Tool\TI15_WindowThemes.cs" />
+    <Compile Include="AutoTest\Scenarios\Tool\TI16_WindowGallery.cs" />
     <Compile Include="AutoTest\Scenarios\Tool\TI06_MonthlyBench.cs" />
     <Compile Include="AutoTest\Scenarios\Core\TG101_PerfEquivalence.cs" />
     <Compile Include="AutoTest\Scenarios\Core\TG109_TaoistApi.cs" />

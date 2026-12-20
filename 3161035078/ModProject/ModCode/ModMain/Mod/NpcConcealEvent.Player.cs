@@ -324,6 +324,11 @@ namespace MOD_nE7UL2.Mod
                 var ui = new UICustom1(GameTool.LS("conceal_title"));
                 var row = ui.FirstRow + 1;
                 var p = Player;
+                // 6.6.6: the state on a card, a band a talisman (striped)
+                var dy = MOD_nE7UL2.Helper.InfoPanel.Dy(ui);
+                var bx = ui.Columns[ui.FirstCol] + 20f;
+                var bw = ui.Columns[ui.LastCol] - ui.Columns[ui.FirstCol] - 40f;
+                MOD_nE7UL2.Helper.InfoPanel.Box(ui, bx, ui.Rows[row] + dy * 0.6f, bw, dy * (IsSenseWounded ? 2.2f : 1.2f) + (ArtisanEvent.Rank(p, ArtisanEvent.Craft.Talisman) > 0 ? dy : 0f), MOD_nE7UL2.Helper.InfoPanel.CARD_ON);
                 ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("conceal_state"), SpiritSenseEvent.LevelName(SpiritSenseEvent.Level(p)), DaoHeartEvent.Level(p),
                     ActiveTalisman == TalismanKind.None ? GameTool.LS("conceal_tal_none") : string.Format(GameTool.LS("conceal_tal_active"), GameTool.LS("conceal_tal_kind" + (int)ActiveTalisman), TalismanMonthsLeft)))
                     .Format(null, 15);
@@ -333,9 +338,11 @@ namespace MOD_nE7UL2.Mod
                 if (rank > 0)
                     ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("conceal_draw_state"), DrawnThisMonth, NpcConceal.DrawLimit(rank))).Format(null, 13);
                 row++;
+                var band = 0;
                 foreach (var t in TALISMANS)
                 {
                     var tt = t;
+                    MOD_nE7UL2.Helper.InfoPanel.Box(ui, bx, ui.Rows[row] + dy * 0.85f, bw, dy * 1.7f, band++ % 2 == 0 ? MOD_nE7UL2.Helper.InfoPanel.CARD : new Color(0f, 0f, 0f, 0f));
                     var have = p.GetUnitPropCount(t.Id);
                     // the item's icon of the game (frame of its grade; its info with the use of the talisman, as in the bag)
                     ui.AddPropIcon(ui.Columns[ui.FirstCol + 2] + 14f, ui.Rows[row], t.Id, ICON_PX);

@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-16T11:46:40",
+  "updatedAt": "2026-12-20T09:36:08",
   "counts": {
-    "OK": 314,
+    "OK": 317,
     "NG": 1,
-    "SKIP": 5,
+    "SKIP": 6,
     "NOT RUN": 6,
     "-": 4
   },
@@ -422,8 +422,8 @@
       "feature": "Pre-test (new character)",
       "title": "Create a new character (trainer on, CrueltyShura, 3 artifacts, intro skipped)",
       "result": "SKIP",
-      "lastRun": "2026-12-16T11:46:40",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261216-114404",
+      "lastRun": "2026-12-20T09:36:08",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261220-093336",
       "tester": "autotest",
       "note": null,
       "checks": {}
@@ -1221,8 +1221,8 @@
       "feature": "MapBuildPropertyEvent/RealMarketEvent2",
       "title": "Become town master (trainer) and manage the town",
       "result": "OK",
-      "lastRun": "2026-12-16T11:46:40",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261216-114404",
+      "lastRun": "2026-12-17T17:06:44",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261217-170148",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -1445,8 +1445,8 @@
       "feature": "ContributionExchangeEvent",
       "title": "Exchange items for sect contribution",
       "result": "OK",
-      "lastRun": "2026-12-10T07:12:31",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261210-010426",
+      "lastRun": "2026-12-17T10:19:31",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261217-101630",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -1459,7 +1459,16 @@
         "TG-47-07": "OK",
         "TG-47-08": "OK",
         "TG-47-09": "OK",
-        "TG-47-10": "OK"
+        "TG-47-10": "OK",
+        "TG-47-11": "OK",
+        "TG-47-12": "OK",
+        "TG-47-13": "OK",
+        "TG-47-14": "OK",
+        "TG-47-15": "OK",
+        "TG-47-16": "OK",
+        "TG-47-17": "OK",
+        "TG-47-18": "OK",
+        "TG-47-19": "OK"
       }
     },
     {
@@ -1468,8 +1477,8 @@
       "feature": "CustomRefineEvent",
       "title": "Custom refine of an artifact: exp, level, adjustment quality, bonuses, progress, reroll",
       "result": "OK",
-      "lastRun": "2026-12-10T07:12:31",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261210-010426",
+      "lastRun": "2026-12-20T09:27:56",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261220-092136",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -2678,8 +2687,8 @@
       "feature": "MapBuildPropertyEvent/MapBuildBattleEvent",
       "title": "Town master: tax statistics, called back to defend the town",
       "result": "OK",
-      "lastRun": "2026-12-10T07:12:31",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261210-010426",
+      "lastRun": "2026-12-17T17:06:44",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261217-170148",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -2762,8 +2771,8 @@
       "feature": "SMScoreEvent",
       "title": "S&M score (P): rewards, titles and records, rare encounter, start bonus, inheritance",
       "result": "OK",
-      "lastRun": "2026-12-09T20:33:46",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261209-183148",
+      "lastRun": "2026-12-20T08:30:32",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261220-082607",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -2840,8 +2849,8 @@
       "feature": "BodyCulEvent",
       "title": "Body refining: realms, breakthrough, bath, bonuses",
       "result": "OK",
-      "lastRun": "2026-12-10T10:19:06",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261210-095930",
+      "lastRun": "2026-12-20T08:30:32",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261220-082607",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -2961,8 +2970,8 @@
       "feature": "EstateEvent",
       "title": "House rooms and the town master's palace",
       "result": "OK",
-      "lastRun": "2026-12-15T00:20:19",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261215-001630",
+      "lastRun": "2026-12-20T09:27:56",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261220-092136",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -3079,8 +3088,8 @@
       "feature": "EstateEvent",
       "title": "Town maps of every landscape, a town risen a level",
       "result": "OK",
-      "lastRun": "2026-12-14T23:27:38",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261214-232228",
+      "lastRun": "2026-12-17T09:09:07",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261217-090553",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -3258,8 +3267,8 @@
       "feature": "ClanEvent",
       "title": "Cultivator clans: relations, brawls, clan war",
       "result": "OK",
-      "lastRun": "2026-12-09T20:33:46",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261209-183148",
+      "lastRun": "2026-12-17T17:14:47",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261217-171006",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -3311,6 +3320,25 @@
       "tester": null,
       "note": null,
       "checks": {}
+    },
+    {
+      "id": "TR-05",
+      "kind": "tool",
+      "feature": "Promo",
+      "title": "Promotion pictures: Taoist 6.6.6",
+      "result": "OK",
+      "lastRun": "2026-12-20T08:09:54",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261220-080128",
+      "tester": "autotest",
+      "note": null,
+      "checks": {
+        "TR-05-01": "OK",
+        "TR-05-02": "OK",
+        "TR-05-03": "OK",
+        "TR-05-04": "OK",
+        "TR-05-05": "OK",
+        "TR-05-06": "OK"
+      }
     },
     {
       "id": "TG-73",
@@ -3397,8 +3425,8 @@
       "feature": "MeritEvent",
       "title": "Merit: levels, bonuses, encounters, karma",
       "result": "OK",
-      "lastRun": "2026-12-12T10:39:42",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261212-103548",
+      "lastRun": "2026-12-20T09:36:08",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261220-093336",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -3437,7 +3465,13 @@
         "TG-80-33": "OK",
         "TG-80-34": "OK",
         "TG-80-35": "OK",
-        "TG-80-36": "OK"
+        "TG-80-36": "OK",
+        "TG-80-37": "OK",
+        "TG-80-38": "OK",
+        "TG-80-39": "OK",
+        "TG-80-40": "OK",
+        "TG-80-41": "OK",
+        "TG-80-42": "OK"
       }
     },
     {
@@ -3475,8 +3509,8 @@
       "feature": "MeritEvent",
       "title": "Merit: the massacre of a town (the evil way)",
       "result": "OK",
-      "lastRun": "2026-12-10T07:12:31",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261210-010426",
+      "lastRun": "2026-12-20T08:30:32",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261220-082607",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -3509,7 +3543,8 @@
         "TG-82-27": "OK",
         "TG-82-28": "OK",
         "TG-82-29": "OK",
-        "TG-82-30": "OK"
+        "TG-82-30": "OK",
+        "TG-82-31": "OK"
       }
     },
     {
@@ -3662,8 +3697,8 @@
       "feature": "DaoHeartEvent",
       "title": "Dao heart and spirit sense: max SP / MP, heart demon, betrayal, ambush, scan",
       "result": "OK",
-      "lastRun": "2026-12-11T12:58:26",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261211-125352",
+      "lastRun": "2026-12-20T09:19:27",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261220-091603",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -3778,8 +3813,8 @@
       "feature": "ClanElderEvent",
       "title": "Clan elders: invite, pay, war council, desertion, the player as an elder",
       "result": "OK",
-      "lastRun": "2026-12-09T20:33:46",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261209-183148",
+      "lastRun": "2026-12-17T20:18:34",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261217-201515",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4485,8 +4520,8 @@
       "feature": "NpcConcealEvent",
       "title": "Hidden NPC info: the player's concealment, talismans",
       "result": "OK",
-      "lastRun": "2026-12-10T07:12:31",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261210-010426",
+      "lastRun": "2026-12-20T08:17:27",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261220-081234",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4734,8 +4769,8 @@
       "feature": "WantedEvent",
       "title": "Bounties of a town: months and fee, takers of the town, dropped",
       "result": "OK",
-      "lastRun": "2026-12-14T16:58:02",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261214-164933-s2",
+      "lastRun": "2026-12-20T09:27:56",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261220-092136",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5559,8 +5594,8 @@
       "feature": "WantedEvent",
       "title": "Hunting parties, striking first, the hire, anonymous bounties, who hunts me",
       "result": "OK",
-      "lastRun": "2026-12-11T21:47:34",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261211-213703",
+      "lastRun": "2026-12-20T09:27:56",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261220-092136",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5657,8 +5692,8 @@
       "feature": "TownPoliticsEvent",
       "title": "Town politics: a seat by relations, the Guardian hall, the heir, the master's plots, deposing",
       "result": "OK",
-      "lastRun": "2026-12-16T11:21:07",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261216-111630",
+      "lastRun": "2026-12-17T16:55:19",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261217-165135",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5721,8 +5756,8 @@
       "feature": "TownPoliticsEvent",
       "title": "Policies: the council votes, the effects on a town, a sect's policies",
       "result": "OK",
-      "lastRun": "2026-12-16T11:21:07",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261216-111630",
+      "lastRun": "2026-12-17T16:55:19",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261217-165135",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5824,8 +5859,8 @@
       "feature": "TownPoliticsEvent",
       "title": "Town levels and resources: the pictures on the map, stocks, trade, claims, upgrade",
       "result": "OK",
-      "lastRun": "2026-12-15T01:09:44",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261215-010121",
+      "lastRun": "2026-12-17T17:06:43",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261217-170148",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5877,8 +5912,8 @@
       "feature": "TownPoliticsEvent",
       "title": "Vassals: war goals, tribute, loyalty, rebellions, protectorates",
       "result": "OK",
-      "lastRun": "2026-12-15T00:48:39",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261215-004325",
+      "lastRun": "2026-12-17T17:06:44",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261217-170148",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5917,8 +5952,8 @@
       "feature": "TownPoliticsEvent",
       "title": "Territories: the map of the towns, sects and vassals",
       "result": "OK",
-      "lastRun": "2026-12-15T01:09:44",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261215-010121",
+      "lastRun": "2026-12-17T11:18:49",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261217-111608",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5930,7 +5965,11 @@
         "TG-122-06": "OK",
         "TG-122-07": "OK",
         "TG-122-08": "OK",
-        "TG-122-09": "OK"
+        "TG-122-09": "OK",
+        "TG-122-10": "OK",
+        "TG-122-11": "OK",
+        "TG-122-12": "OK",
+        "TG-122-13": "OK"
       }
     },
     {
@@ -5939,8 +5978,8 @@
       "feature": "TownPoliticsEvent",
       "title": "Alliance leaders: the assembly, area policies, Seal the borders",
       "result": "OK",
-      "lastRun": "2026-12-16T11:21:07",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261216-111630",
+      "lastRun": "2026-12-20T08:09:54",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261220-080128",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -7844,6 +7883,67 @@
       "checks": {
         "TI-13-01": "OK",
         "TI-13-02": "OK"
+      }
+    },
+    {
+      "id": "TI-14",
+      "kind": "tool",
+      "feature": "Autotest",
+      "title": "Investigation: the background of the world map window",
+      "result": "SKIP",
+      "lastRun": "2026-12-17T09:09:07",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261217-090553",
+      "tester": "autotest",
+      "note": null,
+      "checks": {}
+    },
+    {
+      "id": "TI-15",
+      "kind": "tool",
+      "feature": "Autotest",
+      "title": "Investigation: the themes of the windows",
+      "result": "OK",
+      "lastRun": "2026-12-17T10:11:32",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261217-100856",
+      "tester": "autotest",
+      "note": null,
+      "checks": {
+        "TI-15-01": "OK",
+        "TI-15-02": "OK",
+        "TI-15-03": "OK",
+        "TI-15-04": "OK",
+        "TI-15-05": "OK",
+        "TI-15-06": "OK",
+        "TI-15-07": "OK",
+        "TI-15-08": "OK"
+      }
+    },
+    {
+      "id": "TI-16",
+      "kind": "tool",
+      "feature": "Autotest",
+      "title": "Investigation: the windows no test shows",
+      "result": "OK",
+      "lastRun": "2026-12-20T09:27:56",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261220-092136",
+      "tester": "autotest",
+      "note": null,
+      "checks": {
+        "TI-16-01": "OK",
+        "TI-16-02": "OK",
+        "TI-16-03": "OK",
+        "TI-16-04": "OK",
+        "TI-16-05": "OK",
+        "TI-16-06": "OK",
+        "TI-16-07": "OK",
+        "TI-16-08": "OK",
+        "TI-16-09": "OK",
+        "TI-16-10": "OK",
+        "TI-16-11": "OK",
+        "TI-16-12": "OK",
+        "TI-16-13": "OK",
+        "TI-16-14": "OK",
+        "TI-16-15": "OK"
       }
     },
     {

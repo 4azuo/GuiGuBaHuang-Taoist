@@ -290,6 +290,8 @@ namespace MOD_nE7UL2.Mod
             public int Votes { get; set; }
             public bool Yes { get; set; }
             public bool IsHead { get; set; }
+            /// <summary>The voter (its portrait in the ring of the ballots).</summary>
+            public string UnitId { get; set; }
         }
 
         /// <summary>
@@ -300,13 +302,13 @@ namespace MOD_nE7UL2.Mod
         {
             var ours = ClanEvent.SidePower(town, head, null, true);
             var theirs = ClanEvent.SidePower(town, enemy, null, true);
-            var rs = new List<Ballot> { new Ballot { Name = head.GetName(), Votes = Conf.HeadVotes, Yes = headYes, IsHead = true } };
+            var rs = new List<Ballot> { new Ballot { Name = head.GetName(), Votes = Conf.HeadVotes, Yes = headYes, IsHead = true, UnitId = head.GetUnitId() } };
             foreach (var e in Of(town, head))
             {
                 var u = Unit(e.UnitId);
                 if (!Alive(u)) continue;
                 var yes = u.IsPlayer() && playerYes.HasValue ? playerYes.Value : roll() < VoteYesChance(e.Loyalty, ours, theirs);
-                rs.Add(new Ballot { Name = u.GetName(), Votes = 1, Yes = yes });
+                rs.Add(new Ballot { Name = u.GetName(), Votes = 1, Yes = yes, UnitId = u.GetUnitId() });
             }
             passed = Passes(headYes, rs.Count(x => !x.IsHead && x.Yes), rs.Count - 1);
             return rs;

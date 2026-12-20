@@ -1043,5 +1043,40 @@
 		"id": "-1000001259",
 		"key": "smcfgs261",
 		"en|ch|tc|kr": "Ön ayar: {0}"
+	},
+	{
+		"id": "-1000001260",
+		"key": "sm_rec_col_name",
+		"en|ch|tc|kr": "Karakter"
+	},
+	{
+		"id": "-1000001261",
+		"key": "sm_rec_col_title",
+		"en|ch|tc|kr": "Unvan"
+	},
+	{
+		"id": "-1000001262",
+		"key": "sm_rec_col_p",
+		"en|ch|tc|kr": "Puan"
+	},
+	{
+		"id": "-1000001263",
+		"key": "sm_rec_col_grade",
+		"en|ch|tc|kr": "En iyi âlem"
+	},
+	{
+		"id": "-1000001264",
+		"key": "sm_rec_col_year",
+		"en|ch|tc|kr": "Yıl"
+	},
+	{
+		"id": "-1000001265",
+		"key": "sm_rec_col_gen",
+		"en|ch|tc|kr": "Nesil"
+	},
+	{
+		"id": "-1000001266",
+		"key": "sm_rec_col_date",
+		"en|ch|tc|kr": "Son oynama"
 	}
 ]

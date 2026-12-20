@@ -190,7 +190,10 @@ The plot window and the house window show one line of the district (`DistrictFxT
 ## Windows
 
 - "Plots" button of the town window and of the town management window (which also shows "Mortals: n -> target, mortal
-  tax"). `OpenPlots(town)`: population, target, mortal tax, built plots; the player's house; the map (ground, roads,
+  tax"). `OpenPlots(town)`: population, target, mortal tax, built plots; the player's house; the map (the land drawn smooth
+  in one picture since 6.6.7, `EstateEvent.Terrain.cs`: water and woods follow a smooth field of their cells - rounded
+  shores, no steps -, the roads are bands of their width between the centres of the road cells, round where they meet;
+  the plots and the palace's land on rounded tiles `RoundTile`; ground, roads,
   plots tinted by district, gold for the player's house, the pictures, the palace with its level, the name of every
   district block); the price legend. A click (a `Button` added to the ground image): free plot -> buy (district,
   prosperity, land + hut, tax); the player's house -> `OpenHouse`; the palace -> expand (the player master: cost, budget,
@@ -315,3 +318,7 @@ palace. The palace and the wall (town budget) still use the plain base tax of th
 
 Test: TG-75.
 
+## House and room windows (6.6.6)
+
+The facts of the house on a card; the rooms under a section, a band each, their levels as pips (gold: built); the empty
+slots greyed. The room to build: a band a room, its effect at the levels 1 to 3 under it. Pictures: TI-16.

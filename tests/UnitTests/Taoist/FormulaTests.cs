@@ -260,6 +260,21 @@ namespace UnitTests.Taoist
             Check.Eq(0, MeritEvent.LevelOf(-99), "-99: no karma yet");
             Check.Eq(-1, MeritEvent.LevelOf(-100), "-100: Sinful");
             Check.Eq(-3, MeritEvent.LevelOf(-5000), "-5,000: Damned");
+            // 6.6.6: karma -4 to -6, the mirror of merit 4 to 6; below -40,000 its essence
+            Check.Eq(-4, MeritEvent.LevelOf(-6000), "-6,000: Blood Debt");
+            Check.Eq(-5, MeritEvent.LevelOf(-15000), "-15,000: Demon Lord");
+            Check.Eq(-6, MeritEvent.LevelOf(-40000), "-40,000: Boundless Wicked");
+            Check.Eq(-6, MeritEvent.MIN_LEVEL, "six karma levels");
+            Check.Eq(-40000L, MeritEvent.MinMerit, "the deepest karma (more becomes its essence)");
+            Check.Eq(-15000L, MeritEvent.NextOf(-40000), "karma -6: back to -5 at -15,000");
+            Check.Eq(0.24, Math.Round(MeritEvent.AtkRate(-6, 0), 4), "karma -6: attack +24 %");
+            Check.Eq(0.25, Math.Round(MeritEvent.AtkRate(-6, 2), 4), "karma essence 2 steps: +1 %");
+            Check.Eq(0.20, Math.Round(MeritEvent.AtkRate(-5, 2), 4), "no essence above the deepest karma");
+            Check.Eq(130L, MeritEvent.LeechOf(-6, 1000, 1000000, 2), "drain 12 % + 1 % (essence 2 steps)");
+            Check.Eq(1.9, Math.Round(MeritEvent.LightningRateOf(-6), 4), "lightning +90 % at karma -6");
+            Check.Eq(12, MeritEvent.KarmaBountyTowns(-6), "bounties in 12 towns at karma -6");
+            Check.Eq(6, MeritEvent.KarmaBountyTowns(-4), "6 towns at karma -4");
+            Check.Eq(420312016, MeritEvent.DestinyOf(-6), "the destiny of karma -6");
             Check.Eq(500L, MeritEvent.NextOf(100), "next of level 1");
             Check.Eq(-100L, MeritEvent.NextOf(-600), "karma -2: back to -1 at -100");
             Check.Eq(0.06, Math.Round(MeritEvent.AtkRate(6, 0), 4), "attack +6 % at the top");

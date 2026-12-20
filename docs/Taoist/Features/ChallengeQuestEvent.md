@@ -2,7 +2,7 @@
 
 `3161035078/ModProject/ModCode/ModMain/Mod/ChallengeQuestEvent.cs` - cache key `ModConst.CHALLENGE_QUEST_EVENT` - group: World and NPCs
 
-"Challenge Master" quest chain: kill distinct cultivators of a higher grade than the player. Each level gives a permanent Attack luck.
+"Challenge Master" quest chain: kill distinct cultivators of a higher grade than the player. Each level gives a permanent Attack luck. No year gate (unlike Slice of Life): each level opens once the one before it is done.
 
 ## Saved data
 
@@ -15,7 +15,7 @@
 
 ## Configs
 
-`challenge_taskBase.json`, `challenge_task104.json` (quests `444446001..010`), `challenge_roleCreateFeature.json` (lucks `444445001..010`), `challenge_localText.json`.
+`challenge_taskBase.json`, `challenge_task104.json` (quests `444446001..010`; `requireNumber` = the wins of the level, the count shown in the quest list: was 3, 5, 8... before 6.6.7, the quest showed "0/8" for 2 wins), `challenge_roleCreateFeature.json` (lucks `444445001..010`), `challenge_localText.json`.
 
 ## Levels
 

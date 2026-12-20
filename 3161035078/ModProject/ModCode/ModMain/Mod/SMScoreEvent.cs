@@ -164,25 +164,51 @@ namespace MOD_nE7UL2.Mod
             }
         }
 
-        /// <summary>Records window (Taoist Settings): every character, best P first.</summary>
+        /// <summary>
+        /// Records window (Taoist Settings, 6.6.6): the character now on a card (its title, P, rewards); every character as a
+        /// table, best P first (the tier icon, name, title, P, best realm, years, generation, last played; the character now
+        /// highlighted).
+        /// </summary>
         public static void OpenRecords()
         {
             TaoistWindows.Open1(() =>
             {
                 var ui = new UICustom1(GameTool.LS("sm_records_title"));
-                var row = ui.FirstRow + 1;
+                var dy = InfoPanel.Dy(ui);
+                var left = InfoPanel.Left(ui) + 20f;
+                var width = InfoPanel.Right(ui) - 20f - left;
+                var y = InfoPanel.Top(ui);
                 if (g.world?.playerUnit != null)
-                    ui.AddText(ui.MidCol, row++, TitleLine(P)).Format(new Color(0.45f, 0.12f, 0.08f), 17, FontStyle.Bold);
-                ui.AddText(ui.MidCol, row++, GameTool.LS("sm_records_desc")).Format(null, 13);
-                row++;
+                {
+                    InfoPanel.Box(ui, left, y, width, dy * 1.5f, InfoPanel.CARD_ON);
+                    InfoPanel.Center(ui, left + width / 2f, y - dy * 0.75f, TitleLine(P), new Color(0.45f, 0.12f, 0.08f), 17, FontStyle.Bold);
+                    y -= dy * 1.7f;
+                }
+                InfoPanel.Center(ui, left + width / 2f, y - dy * 0.4f, GameTool.LS("sm_records_desc"), InfoPanel.NOTE, 12, FontStyle.Italic);
+                y -= dy * 0.9f;
                 var records = SMScoreRecordsEvent.Instance?.Records.OrderByDescending(x => x.P).ThenByDescending(x => x.BestGrade).Take(SMScoreRecordsEvent.SHOWN).ToList()
                     ?? new List<SMScoreRecordsEvent.Record>();
                 if (records.Count == 0)
-                    ui.AddText(ui.MidCol, row++, GameTool.LS("sm_records_none")).Format(null, 14);
-                var rank = 1;
-                foreach (var r in records)
-                    ui.AddText(ui.MidCol, row++, TextIconHelper.ToSprites($"[icon:{TIER_ICONS[Tier(r.P)]}]") + " " +
-                        string.Format(GameTool.LS("sm_records_line"), rank++, r.Name, TitleText(r.P), r.P, r.BestGrade, r.Years, r.Generation, r.Updated)).Format(null, 14);
+                {
+                    InfoPanel.Center(ui, left + width / 2f, y - dy * 0.6f, GameTool.LS("sm_records_none"), InfoPanel.GREY, 14);
+                    return;
+                }
+                var me = g.world?.playerUnit?.GetUnitId();
+                var rows = records.Select((r, i) => new[]
+                {
+                    new UIPanelHelper.Cell(TextIconHelper.ToSprites($"[icon:{TIER_ICONS[Tier(r.P)]}]") + $" {i + 1}"),
+                    new UIPanelHelper.Cell(r.Name, null, FontStyle.Bold),
+                    new UIPanelHelper.Cell(TitleText(r.P)),
+                    new UIPanelHelper.Cell(r.P.ToString("#,##0")),
+                    new UIPanelHelper.Cell(r.BestGrade.ToString()),
+                    new UIPanelHelper.Cell(r.Years.ToString()),
+                    new UIPanelHelper.Cell(r.Generation.ToString()),
+                    new UIPanelHelper.Cell(r.Updated, InfoPanel.NOTE),
+                }).ToList();
+                UIPanelHelper.Table(ui, left, y, width, new[] { 0f, 0.07f, 0.30f, 0.50f, 0.60f, 0.70f, 0.78f, 0.88f },
+                    new[] { "#", GameTool.LS("sm_rec_col_name"), GameTool.LS("sm_rec_col_title"), GameTool.LS("sm_rec_col_p"), GameTool.LS("sm_rec_col_grade"),
+                        GameTool.LS("sm_rec_col_year"), GameTool.LS("sm_rec_col_gen"), GameTool.LS("sm_rec_col_date") },
+                    rows, records.FindIndex(r => r.UnitId == me), null, 13, Math.Min(1f, (y - InfoPanel.Bottom(ui)) / (dy * (records.Count + 1))));
             });
         }
     }

@@ -153,3 +153,9 @@ Spirit sense marks: [SpiritSenseEvent](SpiritSenseEvent.md#suspicious-ones-662).
 ## Tests
 
 TG-59; TG-104 (local bounties), TG-105 (information commission), TG-115 (bounty hunters), TG-116 (parties, striking first, the hire, anonymous, who hunts me); `HunterRulesTests`; `FormulaTests.Wanted_Formulas`, `FormulaTests.Wanted_TakersAndIntel`.
+
+## Windows (6.6.6)
+
+Posting a bounty: the target on a card (its portrait), the choices on another, the rules in the note colour. Who hunts
+me: a card a bounty on the player (the empty list on a card). The intel commission: each column of the form on a card.
+Pictures: TI-16.

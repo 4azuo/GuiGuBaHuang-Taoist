@@ -2708,5 +2708,565 @@
 		"id": "-1000025541",
 		"key": "politics_map_col_share",
 		"en|ch|tc|kr": "Part"
+	},
+	{
+		"id": "-1000025542",
+		"key": "politics_land_of",
+		"en|ch|tc|kr": "Terres de {0}"
+	},
+	{
+		"id": "-1000025543",
+		"key": "politics_land_vassal",
+		"en|ch|tc|kr": "{0}, vassal de {1}"
+	},
+	{
+		"id": "-1000025544",
+		"key": "politics_land_none",
+		"en|ch|tc|kr": "Terre sans maître"
+	},
+	{
+		"id": "-1000025600",
+		"key": "politics_hall_you",
+		"en|ch|tc|kr": "Votre rang"
+	},
+	{
+		"id": "-1000025601",
+		"key": "politics_hall_perks",
+		"en|ch|tc|kr": "Solde +{0} % - {1} voix"
+	},
+	{
+		"id": "-1000025602",
+		"key": "politics_hall_progress",
+		"en|ch|tc|kr": "Contribution {0} / {1} - suivant : {2}"
+	},
+	{
+		"id": "-1000025603",
+		"key": "politics_hall_progress_max",
+		"en|ch|tc|kr": "Contribution {0} - le rang le plus haut"
+	},
+	{
+		"id": "-1000025604",
+		"key": "politics_hall_council",
+		"en|ch|tc|kr": "Le conseil"
+	},
+	{
+		"id": "-1000025605",
+		"key": "politics_hall_master_favour",
+		"en|ch|tc|kr": "Maître - sa faveur envers vous : {0}"
+	},
+	{
+		"id": "-1000025606",
+		"key": "politics_hall_heir",
+		"en|ch|tc|kr": "Héritier : {0}"
+	},
+	{
+		"id": "-1000025607",
+		"key": "politics_hall_col_name",
+		"en|ch|tc|kr": "Gardien"
+	},
+	{
+		"id": "-1000025608",
+		"key": "politics_hall_col_rank",
+		"en|ch|tc|kr": "Rang"
+	},
+	{
+		"id": "-1000025609",
+		"key": "politics_hall_col_contrib",
+		"en|ch|tc|kr": "Contribution"
+	},
+	{
+		"id": "-1000025610",
+		"key": "politics_hall_col_votes",
+		"en|ch|tc|kr": "Voix"
+	},
+	{
+		"id": "-1000025611",
+		"key": "politics_hall_gossip",
+		"en|ch|tc|kr": "Entendu dans la salle"
+	},
+	{
+		"id": "-1000025612",
+		"key": "politics_pol_more",
+		"en|ch|tc|kr": "... et {0} de plus"
+	},
+	{
+		"id": "-1000025613",
+		"key": "politics_pol_state",
+		"en|ch|tc|kr": "La situation de {0}"
+	},
+	{
+		"id": "-1000025614",
+		"key": "politics_pol_slots",
+		"en|ch|tc|kr": "Politiques en vigueur : {0} / {1}"
+	},
+	{
+		"id": "-1000025615",
+		"key": "politics_pol_bonds_free",
+		"en|ch|tc|kr": "Domaine libre - vassaux : {0}"
+	},
+	{
+		"id": "-1000025616",
+		"key": "politics_pol_bonds_over",
+		"en|ch|tc|kr": "Vassal de {0} - ses propres vassaux : {1}"
+	},
+	{
+		"id": "-1000025617",
+		"key": "politics_pol_next_in",
+		"en|ch|tc|kr": "Votre prochaine proposition : dans {0} mois"
+	},
+	{
+		"id": "-1000025618",
+		"key": "politics_pol_can_propose",
+		"en|ch|tc|kr": "Vous pouvez proposer maintenant"
+	},
+	{
+		"id": "-1000025619",
+		"key": "politics_pol_col_policy",
+		"en|ch|tc|kr": "Politique"
+	},
+	{
+		"id": "-1000025620",
+		"key": "politics_pol_col_effect",
+		"en|ch|tc|kr": "Effet"
+	},
+	{
+		"id": "-1000025621",
+		"key": "politics_pol_col_support",
+		"en|ch|tc|kr": "Pour / contre"
+	},
+	{
+		"id": "-1000025622",
+		"key": "politics_pol_col_votes",
+		"en|ch|tc|kr": "Pour / contre, attendu"
+	},
+	{
+		"id": "-1000025623",
+		"key": "politics_chat_vote_yes_0",
+		"en|ch|tc|kr": "Raisonnable. Rien à redire."
+	},
+	{
+		"id": "-1000025624",
+		"key": "politics_chat_vote_yes_1",
+		"en|ch|tc|kr": "Cela nous sert tous ; je soutiens."
+	},
+	{
+		"id": "-1000025625",
+		"key": "politics_chat_vote_yes_2",
+		"en|ch|tc|kr": "Enfin quelqu'un le dit tout haut."
+	},
+	{
+		"id": "-1000025626",
+		"key": "politics_chat_vote_yes_3",
+		"en|ch|tc|kr": "Bon, bon... on pourra manger après ?"
+	},
+	{
+		"id": "-1000025627",
+		"key": "politics_chat_vote_yes_4",
+		"en|ch|tc|kr": "Mon vieux maître aurait voté pareil."
+	},
+	{
+		"id": "-1000025628",
+		"key": "politics_chat_vote_no_0",
+		"en|ch|tc|kr": "Plutôt mourir. Ou te voir mourir."
+	},
+	{
+		"id": "-1000025629",
+		"key": "politics_chat_vote_no_1",
+		"en|ch|tc|kr": "Qui a bien pu rédiger cette proposition ?"
+	},
+	{
+		"id": "-1000025630",
+		"key": "politics_chat_vote_no_2",
+		"en|ch|tc|kr": "Le peuple ne l'acceptera pas."
+	},
+	{
+		"id": "-1000025631",
+		"key": "politics_chat_vote_no_3",
+		"en|ch|tc|kr": "Pas cette année. Peut-être jamais."
+	},
+	{
+		"id": "-1000025632",
+		"key": "politics_chat_vote_no_4",
+		"en|ch|tc|kr": "J'ai déjà vu ça mal finir."
+	},
+	{
+		"id": "-1000025633",
+		"key": "politics_chat_master_yes_0",
+		"en|ch|tc|kr": "En tant que maître, j'approuve. Affaire suivante."
+	},
+	{
+		"id": "-1000025634",
+		"key": "politics_chat_master_yes_1",
+		"en|ch|tc|kr": "Qu'on l'inscrive dans les annales."
+	},
+	{
+		"id": "-1000025635",
+		"key": "politics_chat_master_no_0",
+		"en|ch|tc|kr": "Pas tant que j'occupe ce siège."
+	},
+	{
+		"id": "-1000025636",
+		"key": "politics_chat_master_no_1",
+		"en|ch|tc|kr": "J'en ai assez entendu. Non."
+	},
+	{
+		"id": "-1000025637",
+		"key": "politics_chat_proud_yes_0",
+		"en|ch|tc|kr": "Bien sûr, c'était mon idée depuis le début."
+	},
+	{
+		"id": "-1000025638",
+		"key": "politics_chat_proud_yes_1",
+		"en|ch|tc|kr": "Même un sot voit que c'est juste."
+	},
+	{
+		"id": "-1000025639",
+		"key": "politics_chat_proud_no_0",
+		"en|ch|tc|kr": "Indigne de mon attention. Non."
+	},
+	{
+		"id": "-1000025640",
+		"key": "politics_chat_proud_no_1",
+		"en|ch|tc|kr": "Vous gaspillez mon temps de cultivation."
+	},
+	{
+		"id": "-1000025641",
+		"key": "politics_chat_seat_yes_0",
+		"en|ch|tc|kr": "Une nouvelle épée pour les remparts : bienvenue."
+	},
+	{
+		"id": "-1000025642",
+		"key": "politics_chat_seat_yes_1",
+		"en|ch|tc|kr": "J'ai entendu du bien de vous."
+	},
+	{
+		"id": "-1000025643",
+		"key": "politics_chat_seat_yes_2",
+		"en|ch|tc|kr": "D'accord, mais c'est vous qui payez le vin."
+	},
+	{
+		"id": "-1000025644",
+		"key": "politics_chat_seat_no_0",
+		"en|ch|tc|kr": "Qui a laissé entrer ce vagabond ?"
+	},
+	{
+		"id": "-1000025645",
+		"key": "politics_chat_seat_no_1",
+		"en|ch|tc|kr": "Faites vos preuves d'abord, puis demandez."
+	},
+	{
+		"id": "-1000025646",
+		"key": "politics_chat_seat_no_2",
+		"en|ch|tc|kr": "Une bouche de plus à table ? Non."
+	},
+	{
+		"id": "-1000025647",
+		"key": "politics_chat_depose_yes_0",
+		"en|ch|tc|kr": "Le maître s'est engraissé avec nos impôts."
+	},
+	{
+		"id": "-1000025648",
+		"key": "politics_chat_depose_yes_1",
+		"en|ch|tc|kr": "Il faut du sang neuf sur ce siège."
+	},
+	{
+		"id": "-1000025649",
+		"key": "politics_chat_depose_yes_2",
+		"en|ch|tc|kr": "Je n'ai jamais aimé la façon dont le maître me regardait."
+	},
+	{
+		"id": "-1000025650",
+		"key": "politics_chat_depose_no_0",
+		"en|ch|tc|kr": "Trahison, purement et simplement."
+	},
+	{
+		"id": "-1000025651",
+		"key": "politics_chat_depose_no_1",
+		"en|ch|tc|kr": "Le maître m'a donné ce siège. Je m'en souviens."
+	},
+	{
+		"id": "-1000025652",
+		"key": "politics_chat_depose_no_2",
+		"en|ch|tc|kr": "La stabilité compte plus que l'ambition."
+	},
+	{
+		"id": "-1000025653",
+		"key": "politics_chat_trial_yes_0",
+		"en|ch|tc|kr": "Les registres ne mentent pas."
+	},
+	{
+		"id": "-1000025654",
+		"key": "politics_chat_trial_yes_1",
+		"en|ch|tc|kr": "Rends les pierres spirituelles, voleur."
+	},
+	{
+		"id": "-1000025655",
+		"key": "politics_chat_trial_yes_2",
+		"en|ch|tc|kr": "Honteux. Qu'on lui retire son siège."
+	},
+	{
+		"id": "-1000025656",
+		"key": "politics_chat_trial_no_0",
+		"en|ch|tc|kr": "Des ragots et des taches d'encre."
+	},
+	{
+		"id": "-1000025657",
+		"key": "politics_chat_trial_no_1",
+		"en|ch|tc|kr": "On emprunte tous un peu de temps en temps."
+	},
+	{
+		"id": "-1000025658",
+		"key": "politics_chat_trial_no_2",
+		"en|ch|tc|kr": "Où est la vraie preuve ?"
+	},
+	{
+		"id": "-1000025659",
+		"key": "politics_chat_elect_0",
+		"en|ch|tc|kr": "Une main sûre, celui-là."
+	},
+	{
+		"id": "-1000025660",
+		"key": "politics_chat_elect_1",
+		"en|ch|tc|kr": "Mieux que les autres."
+	},
+	{
+		"id": "-1000025661",
+		"key": "politics_chat_elect_2",
+		"en|ch|tc|kr": "Ne me regarde pas comme ça."
+	},
+	{
+		"id": "-1000025662",
+		"key": "politics_chat_idle_0",
+		"en|ch|tc|kr": "Encore la pluie ? Mes genoux disent oui."
+	},
+	{
+		"id": "-1000025663",
+		"key": "politics_chat_idle_1",
+		"en|ch|tc|kr": "Qui a fini le thé spirituel ?"
+	},
+	{
+		"id": "-1000025664",
+		"key": "politics_chat_idle_2",
+		"en|ch|tc|kr": "La porte de l'est grince. Il faudrait la huiler."
+	},
+	{
+		"id": "-1000025665",
+		"key": "politics_chat_idle_3",
+		"en|ch|tc|kr": "Mon disciple a percé cette nuit. Bruyamment."
+	},
+	{
+		"id": "-1000025666",
+		"key": "politics_chat_idle_4",
+		"en|ch|tc|kr": "Les marchands ont encore augmenté leurs prix."
+	},
+	{
+		"id": "-1000025667",
+		"key": "politics_chat_idle_5",
+		"en|ch|tc|kr": "Combien de temps va durer cette réunion ?"
+	},
+	{
+		"id": "-1000025668",
+		"key": "politics_chat_idle_6",
+		"en|ch|tc|kr": "Quelqu'un d'autre a senti la secousse à l'aube ?"
+	},
+	{
+		"id": "-1000025669",
+		"key": "politics_chat_idle_7",
+		"en|ch|tc|kr": "La prochaine fois, on se réunit à la maison de thé."
+	},
+	{
+		"id": "-1000025670",
+		"key": "politics_chat_want_0",
+		"en|ch|tc|kr": "Si seulement nous avions {0}..."
+	},
+	{
+		"id": "-1000025671",
+		"key": "politics_chat_want_1",
+		"en|ch|tc|kr": "{0} : retenez mes paroles, il nous le faut."
+	},
+	{
+		"id": "-1000025672",
+		"key": "politics_chat_want_2",
+		"en|ch|tc|kr": "Je proposerai {0} à nouveau, vous verrez."
+	},
+	{
+		"id": "-1000025673",
+		"key": "politics_chat_hate_0",
+		"en|ch|tc|kr": "{0} n'a que trop duré."
+	},
+	{
+		"id": "-1000025674",
+		"key": "politics_chat_hate_1",
+		"en|ch|tc|kr": "Chaque mois de {0} nous coûte."
+	},
+	{
+		"id": "-1000025675",
+		"key": "politics_chat_hate_2",
+		"en|ch|tc|kr": "Que quelqu'un abroge {0}, de grâce."
+	},
+	{
+		"id": "-1000025676",
+		"key": "politics_hall_town",
+		"en|ch|tc|kr": "Trésor {0:#,##0} - en vigueur : {1}"
+	},
+	{
+		"id": "-1000025677",
+		"key": "politics_manage_buildings",
+		"en|ch|tc|kr": "Bâtiments de la ville"
+	},
+	{
+		"id": "-1000025678",
+		"key": "politics_manage_politics",
+		"en|ch|tc|kr": "Politique"
+	},
+	{
+		"id": "-1000025679",
+		"key": "politics_manage_town",
+		"en|ch|tc|kr": "La ville"
+	},
+	{
+		"id": "-1000025680",
+		"key": "politics_manage_treasury",
+		"en|ch|tc|kr": "Trésor"
+	},
+	{
+		"id": "-1000025681",
+		"key": "politics_lv_title",
+		"en|ch|tc|kr": "{0} (niveau {1})"
+	},
+	{
+		"id": "-1000025682",
+		"key": "politics_lv_seats",
+		"en|ch|tc|kr": "Sièges du conseil"
+	},
+	{
+		"id": "-1000025683",
+		"key": "politics_lv_slots",
+		"en|ch|tc|kr": "Emplacements de politiques"
+	},
+	{
+		"id": "-1000025684",
+		"key": "politics_lv_range",
+		"en|ch|tc|kr": "Portée de revendication"
+	},
+	{
+		"id": "-1000025685",
+		"key": "politics_lv_cells",
+		"en|ch|tc|kr": "{0} cases"
+	},
+	{
+		"id": "-1000025686",
+		"key": "politics_lv_budget",
+		"en|ch|tc|kr": "Trésor"
+	},
+	{
+		"id": "-1000025687",
+		"key": "politics_lv_next",
+		"en|ch|tc|kr": "Vers {0}"
+	},
+	{
+		"id": "-1000025688",
+		"key": "politics_lv_palace",
+		"en|ch|tc|kr": "Niveau du palais"
+	},
+	{
+		"id": "-1000025689",
+		"key": "politics_lv_master",
+		"en|ch|tc|kr": "Royaume du maître"
+	},
+	{
+		"id": "-1000025690",
+		"key": "politics_res_col_res",
+		"en|ch|tc|kr": "Ressource"
+	},
+	{
+		"id": "-1000025691",
+		"key": "politics_res_col_stock",
+		"en|ch|tc|kr": "Stock"
+	},
+	{
+		"id": "-1000025692",
+		"key": "politics_res_col_year",
+		"en|ch|tc|kr": "Par an"
+	},
+	{
+		"id": "-1000025693",
+		"key": "politics_res_col_buy",
+		"en|ch|tc|kr": "Achat"
+	},
+	{
+		"id": "-1000025694",
+		"key": "politics_res_col_sell",
+		"en|ch|tc|kr": "Vente"
+	},
+	{
+		"id": "-1000025695",
+		"key": "politics_vb_own",
+		"en|ch|tc|kr": "Son lien"
+	},
+	{
+		"id": "-1000025696",
+		"key": "politics_vb_overlord",
+		"en|ch|tc|kr": "Vassal de {0}"
+	},
+	{
+		"id": "-1000025697",
+		"key": "politics_vb_protected",
+		"en|ch|tc|kr": "Protégé par {0}"
+	},
+	{
+		"id": "-1000025698",
+		"key": "politics_vb_tribute",
+		"en|ch|tc|kr": "Tribut de {0} % des revenus et de la production"
+	},
+	{
+		"id": "-1000025699",
+		"key": "politics_vb_loyalty",
+		"en|ch|tc|kr": "Loyauté {0}"
+	},
+	{
+		"id": "-1000025700",
+		"key": "politics_vb_vassal_tribute",
+		"en|ch|tc|kr": "Tribut {0} % - environ {1:#,##0} [icon:zm_lingshi] par an"
+	},
+	{
+		"id": "-1000025701",
+		"key": "politics_asm_leader",
+		"en|ch|tc|kr": "Le chef de l'alliance"
+	},
+	{
+		"id": "-1000025702",
+		"key": "politics_asm_term",
+		"en|ch|tc|kr": "Prochaine assemblée dans {0} an(s) - fonds {1:#,##0}"
+	},
+	{
+		"id": "-1000025703",
+		"key": "politics_chat_war_yes_0",
+		"en|ch|tc|kr": "Aux armes ! Ils l'ont bien cherché."
+	},
+	{
+		"id": "-1000025704",
+		"key": "politics_chat_war_yes_1",
+		"en|ch|tc|kr": "Nos lames sont prêtes."
+	},
+	{
+		"id": "-1000025705",
+		"key": "politics_chat_war_yes_2",
+		"en|ch|tc|kr": "Enfin l'occasion de régler ça."
+	},
+	{
+		"id": "-1000025706",
+		"key": "politics_chat_war_no_0",
+		"en|ch|tc|kr": "Une guerre perdue d'avance est une folie."
+	},
+	{
+		"id": "-1000025707",
+		"key": "politics_chat_war_no_1",
+		"en|ch|tc|kr": "Pensez aux familles."
+	},
+	{
+		"id": "-1000025708",
+		"key": "politics_chat_war_no_2",
+		"en|ch|tc|kr": "Parlons d'abord, battons-nous ensuite."
 	}
 ]

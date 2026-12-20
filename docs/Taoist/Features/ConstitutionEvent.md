@@ -64,6 +64,9 @@ the martial constitution of their best weapon basis: sword -> Sword Bone, fist /
 
 ## Window
 
+The texts of a card stay inside it (6.6.6): the effect of the tier on up to 2 lines when the card has the room, the
+battle stats above it, both fitted (a smaller font, then cut).
+
 Button "Constitutions" (`const_title`) on the top edge of the player info (where the pill body button was; the pill body
 button again when the constitutions are off), drawn with `Helper/InfoPanel` (ModLib `UIPanelHelper`): the realm cap on
 top, the group "Awakened" (gold cards, 2 columns: icon, name, tier and the destiny of the tier, points / next tier, how it

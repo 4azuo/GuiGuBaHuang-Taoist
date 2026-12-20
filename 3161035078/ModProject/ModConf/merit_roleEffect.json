@@ -52,5 +52,23 @@
 		"id": "420312113",
 		"effectType": "1",
 		"value": "standDown_1_30"
+	},
+	{
+		"__name": "Karma -4: standDown +40",
+		"id": "420312114",
+		"effectType": "1",
+		"value": "standDown_1_40"
+	},
+	{
+		"__name": "Karma -5: standDown +50",
+		"id": "420312115",
+		"effectType": "1",
+		"value": "standDown_1_50"
+	},
+	{
+		"__name": "Karma -6: standDown +60",
+		"id": "420312116",
+		"effectType": "1",
+		"value": "standDown_1_60"
 	}
 ]

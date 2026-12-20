@@ -59,9 +59,22 @@ guardian, as before).
 
 ## Guardian hall (`OpenHall`)
 
-"Guardian Hall" in the town management window (every council member). The player's rank, contribution, next rank,
-salary bonus and votes; the master and the heir; the 5 first contributors; the board of the month (3 tasks, 2 taken at
-most, "Take"); the tasks taken ("Give up": half of the contribution lost); "Depose the master" with a proof.
+"Guardian Hall" in the town management window (every council member), in two columns. Left: the player's standing (rank,
+a bar of the contribution to the next rank, salary bonus and votes), the council (the master's portrait, its favour
+toward the player, the heir; a table of the 5 first guardians by contribution: rank, contribution, votes - the player
+highlighted) and "Overheard in the hall": a row of the other guardians' portraits; what they (and the master) say pops up
+over them. Right: the board of the month as
+cards (3 tasks, 2 taken at most, "Take"); the tasks taken ("Give up": half of the contribution lost); a charge on the
+player; "Depose the master" with a proof; the rules at the bottom.
+
+## Policies window (`OpenPolicies`)
+
+"Policies" of a town or a sect, the council beside them. Left: a card a member (portrait, master, votes, the policy it
+wants or would repeal; what it says pops up over it; as many as fit) and "The council" (the ring). Right: the state (master, member or
+not, "?" the rules; a town's stability bar and the bar of the policies in force of the slots; its overlord / vassals;
+for a member when it may propose again), the policies in force as cards ("Repeal"), the other policies as a table:
+effect (what it replaces), the members for / against it by their nature (+n / -n), for a member the votes it may
+expect as a bar (green: a majority) and "Propose".
 
 | Task | Done when | Contribution (x (1 + area / 5)) | Reward (base taxes) | Months |
 |---|---|---|---|---|
@@ -244,8 +257,10 @@ as the game makes them.
   `log_clan_goods`). Their spirit stones go to the town through the house tax only (EstateEvent).
 
 **The Resources window** ("Resources & level": the manage window replaces "Upgrade to city"; the guardians window for
-anyone): the level, seats, policies, claim range, budget; what the next level lacks (or "Raise to ..."); the stocks with
-their production and prices (Buy / Sell); the held spots; the free spots in range (Claim). Pictures (6.6.4): the level's picture top left, an icon
+anyone), in two columns (6.6.6). Left: the level (its picture, seats, policy slots, claim range, budget) and what the next
+level needs, a bar each (budget, every resource, the palace, the master's realm: green when enough; "Raise to ..."). Right:
+the stocks as a table (icon, stock, a year, the buy / sell price of a lot; Buy / Sell), the upkeep, the held spots, the
+free spots in range (Claim). Pictures (6.6.4): the level's picture top left, an icon
 a resource (`ResIcon`: `ModImg/res_0..4.png`, the game's item pictures kunlunshenmu, zhenshanqingshi, kuang3,
 jiutianlingzhi, donghaimingzhu) and a spot (iron / herb) before its line.
 
@@ -284,9 +299,10 @@ level 4+ with a proud master makes a weak sect of its area its vassal (5 % a yea
 of level 4+, demands a sect of its area submit ("Vassals" window of the sect): it submits when the town is 1.5 x
 stronger, else a real battle against its council (a seize battle with `SectId`; won: its vassal).
 
-**The Vassals window** (manage window, guardians window, sect window): the overlord (tribute, loyalty) or free; the
-vassals and protectorates (tribute a year, loyalty; a council member of the overlord: -5 / +5 % between 10 and 40 %,
-set free).
+**The Vassals window** (manage window, guardians window, sect window), in two columns (6.6.6). Left: its own bond (free,
+or the overlord: tribute, a bar of the loyalty), a bar of the vassal slots used, the rules, "Demand submission". Right:
+the vassals and protectorates as cards (kind and rank, tribute and its stones a year, a bar of the loyalty - red under
+the rebel line; a council member of the overlord: -5 / +5 % between 10 and 40 %, set free).
 
 ## Territories (step 6, `TownPoliticsEvent.Map.cs`)
 
@@ -295,11 +311,19 @@ grounds (4 cells) (`Claims`), in the colour of its top overlord (`OwnerColor`: i
 
 - **On the game's world map** (2026-12-13, after the player found a drawn picture in a window ugly next to the game's
   map): one picture laid over the map under `mapRoot` (`UpdateTerritoryOverlay`, every second on the map; made again a
-  month, when the map scene is new, a bond or a level changed: `TerritoriesChanged`), a pixel a cell, bilinear: a light
-  veil inside (a vassal / protectorate lighter), the borders between owners strong; the game's own map, towns and units
-  show through. On / off from the window (`ShowTerritories`, not saved: off at every load).
+  month, when the map scene is new, a bond or a level changed: `TerritoriesChanged`), `OverlayTexture`: `OVERLAY_PX` (6)
+  pixels a cell, not smoothed (6.6.7: a pixel a cell smoothed, the borders ran into a haze): a faint veil inside (a
+  vassal / protectorate fainter), along each side of a cell held by another top owner (or nobody) a line of a pixel in a
+  strong shade; the game's own map, towns and units show through. On / off from the window (`ShowTerritories`, not
+  saved: off at every load). While on, the Taoist panel (`QuickPanelEvent`) shows under its title the land the player
+  stands on (`LandHere`, by the holders of the last overlay `OwnerAt`): "Land of X (rank)" (`politics_land_of`), a vassal
+  "X (rank), vassal of Y" (`politics_land_vassal`), nobody's land (`politics_land_none`); autotest TG-122 (steps "the land
+  here", "at a border").
 - **The Territories window** (row 1014 of the Taoist panel of the world map, `QuickPanelEvent`; a hotkey too): on the
-  left the map of the territories (the overlay's picture, stronger colours, the towns dotted, the 8 largest domains
+  left the map of the territories over the picture of the world of the game's map window (hotkey M: `Texture/BG/ditu`,
+  `WorldMapSprite`; the grid 200 x 200 on it measured by autotest TI-14: the centres of the cells (0, 0) .. (199, 199) at
+  9.9 .. 966.9 px across and 9.9 .. 956.9 px up of its 984 x 966; 6.6.7) - the overlay's picture, lighter there and the
+  land of nobody clear, the towns dotted, the 8 largest domains
   named, the player a red star), the rules and "Show on the world map" / "Hide from the world map"; on the right the
   world (towns, sects, domains, share of the land held), the assemblies of the areas 2 / 4 / 6 / 8 (a card each: its
   button, its leader, its towns and sects) and the largest domains as many as fit, 14 at most (rank, vassals, land,
@@ -342,9 +366,11 @@ where the player stands), `AreaProposed`, `BorderPass` (area -> the year the pla
   a pass for the year, the leader hates the player +50; lost: moved back). Exempt: the leader, its council, a pass of the
   year. The portals (`MapBuildTownTransfer.OpenTransfer`, Harmony prefixes `PortalSealPatch`): the check of a destination
   in another area is false, its tip "The border is sealed by <leader>". The NPCs too: below.
-- **Window**: "Assembly of area N" (4 buttons of the Territories window, the leader of each under it): the rules, the
-  leader, the next assembly, the fund, the members and their votes, stand / withdraw, the policies in force (repeal) and
-  the others (propose).
+- **Window**: "Assembly of area N" (4 buttons of the Territories window, the leader of each under it), in two columns
+  (6.6.6). Left: the leader (portrait - its chatter pops up -, its town or sect, the next assembly, the fund), stand /
+  withdraw, the members as a table (domain, master, weight; the player's highlighted), "The members" (the ring). Right:
+  the summary ("?": the rules), a bar of the area policies in force, those in force as cards (repeal) and the others as
+  a table (effect, the masters for / against by their nature; propose).
 ## The resources at work and the unrest (after step 7, `TownPoliticsEvent.Upkeep.cs`)
 
 Every year after the production (`UpkeepYear`, rules in `PoliticsRules`):
@@ -392,17 +418,23 @@ The Resources window shows the upkeep of the year (herbs, iron, the guards, arme
 
 The votes and councils are shown as a ring of seats, not as a list (`DrawRing`): each member's portrait (a click opens
 its information; the hidden NPC info of `NpcConcealEvent` applies to the portrait and the name), its name, its seat
-and its lines; the matter and the result in the middle.
+and its lines; the matter and the result in the middle, on a table (a framed parchment). What the members say pops up
+over them in speech bubbles (`TownPoliticsEvent.Chatter.cs`, `UIChatterHelper` of ModLib): by turns (2 at once in a
+council of 4+), above the portrait to its right or left, the tail down to it; each fades in, stays about 3.6 s and fades
+away, taking no room in the layout.
+
+Chatter (`politics_chat_*`): a voter's line by the matter (`ChatKind`: a policy, a seat, deposing, a trial, an
+election, a war council of a clan) and its ballot, a master or a proud member (`IsProud`) often its own lines; a sitting member (the council,
+the Policies window, the Guardian hall) speaks of the policy it wants or would repeal, else small talk (`IdleChatter`).
+The player says nothing.
 
 | Window | Seats | Middle |
 |---|---|---|
-| The ballots of a vote (`ShowBallots`: a seat, a policy, an area policy, deposing, a trial, a succession election) | the voters: votes and for (green) / against (red), or the one chosen in an election; the master / leader framed | the matter, for / against, passed or failed |
+| The ballots of a vote (`ShowBallots`: a seat, a policy, an area policy, deposing, a trial, a succession election) | the voters: votes and for (green) / against (red), or the one chosen in an election; the master / leader framed | the matter, a bar of for / against, passed or failed |
 | The result of an assembly (`ShowAssembly`) | the masters of the area: their town or sect, their weight, the candidate they chose (a colour a candidate); the winner framed | the new leader's portrait, the result, the votes of each candidate |
-| The council (`OpenCouncilRing`, button "The council" of the Policies window) | the members: master, votes, the policy each one wants (its best fit not in force) and the one it would repeal (its worst fit in force), else content | the policies in force, members and votes |
+| The council (`OpenCouncilRing`, button "The council" of the Policies window) | the members: master, votes, the policy each one wants (its best fit not in force) and the one it would repeal (its worst fit in force), else content | the policies in force, members and votes, a town's stability |
 | The members (`OpenAssemblyRing`, button "The members" of the Assembly window) | the masters of the area: their town or sect, weight, the area policy each one wants / would repeal | the leader, the area policies in force, members and votes |
 
-The policy lines of the Policies window (and the vassals of the Vassals window) are centered when the player has no
-buttons there, left aligned in one column beside the buttons when it has.
 
 ## Other
 

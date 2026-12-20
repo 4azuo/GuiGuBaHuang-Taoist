@@ -68,7 +68,8 @@ namespace MOD_nE7UL2.Mod
                     {
                         var ui = new UICover<UISchool>(uiSchool);
                         {
-                            ui.AddButton(5, 5, OpenSelector, GameTool.LS("other500020000")).Size(240, 40);
+                            // the first of the column of the sect buttons (UIEvent: the tax of an outsider takes it)
+                            ui.AddButton(UIEvent.SectButton(ui, 0).x, UIEvent.SectButton(ui, 0).y, OpenSelector, GameTool.LS("other500020000")).Size(UIEvent.SECT_W, UIEvent.SECT_H);
                         }
                         ui.UpdateUI();
                     }

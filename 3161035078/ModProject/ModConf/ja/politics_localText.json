@@ -2708,5 +2708,565 @@
 		"id": "-1000025541",
 		"key": "politics_map_col_share",
 		"en|ch|tc|kr": "割合"
+	},
+	{
+		"id": "-1000025542",
+		"key": "politics_land_of",
+		"en|ch|tc|kr": "{0}の領地"
+	},
+	{
+		"id": "-1000025543",
+		"key": "politics_land_vassal",
+		"en|ch|tc|kr": "{0}（{1}の属領）"
+	},
+	{
+		"id": "-1000025544",
+		"key": "politics_land_none",
+		"en|ch|tc|kr": "無主の地"
+	},
+	{
+		"id": "-1000025600",
+		"key": "politics_hall_you",
+		"en|ch|tc|kr": "あなたの立場"
+	},
+	{
+		"id": "-1000025601",
+		"key": "politics_hall_perks",
+		"en|ch|tc|kr": "俸禄 +{0} % - {1}票"
+	},
+	{
+		"id": "-1000025602",
+		"key": "politics_hall_progress",
+		"en|ch|tc|kr": "貢献 {0} / {1} - 次: {2}"
+	},
+	{
+		"id": "-1000025603",
+		"key": "politics_hall_progress_max",
+		"en|ch|tc|kr": "貢献 {0} - 最高位"
+	},
+	{
+		"id": "-1000025604",
+		"key": "politics_hall_council",
+		"en|ch|tc|kr": "評議会"
+	},
+	{
+		"id": "-1000025605",
+		"key": "politics_hall_master_favour",
+		"en|ch|tc|kr": "城主 - あなたへの好感: {0}"
+	},
+	{
+		"id": "-1000025606",
+		"key": "politics_hall_heir",
+		"en|ch|tc|kr": "後継者: {0}"
+	},
+	{
+		"id": "-1000025607",
+		"key": "politics_hall_col_name",
+		"en|ch|tc|kr": "護衛"
+	},
+	{
+		"id": "-1000025608",
+		"key": "politics_hall_col_rank",
+		"en|ch|tc|kr": "位"
+	},
+	{
+		"id": "-1000025609",
+		"key": "politics_hall_col_contrib",
+		"en|ch|tc|kr": "貢献"
+	},
+	{
+		"id": "-1000025610",
+		"key": "politics_hall_col_votes",
+		"en|ch|tc|kr": "票"
+	},
+	{
+		"id": "-1000025611",
+		"key": "politics_hall_gossip",
+		"en|ch|tc|kr": "広間で聞こえた話"
+	},
+	{
+		"id": "-1000025612",
+		"key": "politics_pol_more",
+		"en|ch|tc|kr": "……ほか{0}人"
+	},
+	{
+		"id": "-1000025613",
+		"key": "politics_pol_state",
+		"en|ch|tc|kr": "{0}の情勢"
+	},
+	{
+		"id": "-1000025614",
+		"key": "politics_pol_slots",
+		"en|ch|tc|kr": "施行中の政策: {0} / {1}"
+	},
+	{
+		"id": "-1000025615",
+		"key": "politics_pol_bonds_free",
+		"en|ch|tc|kr": "独立領 - 属国: {0}"
+	},
+	{
+		"id": "-1000025616",
+		"key": "politics_pol_bonds_over",
+		"en|ch|tc|kr": "{0}の属国 - 自身の属国: {1}"
+	},
+	{
+		"id": "-1000025617",
+		"key": "politics_pol_next_in",
+		"en|ch|tc|kr": "次の提案: {0}か月後"
+	},
+	{
+		"id": "-1000025618",
+		"key": "politics_pol_can_propose",
+		"en|ch|tc|kr": "今すぐ提案できる"
+	},
+	{
+		"id": "-1000025619",
+		"key": "politics_pol_col_policy",
+		"en|ch|tc|kr": "政策"
+	},
+	{
+		"id": "-1000025620",
+		"key": "politics_pol_col_effect",
+		"en|ch|tc|kr": "効果"
+	},
+	{
+		"id": "-1000025621",
+		"key": "politics_pol_col_support",
+		"en|ch|tc|kr": "賛成 / 反対"
+	},
+	{
+		"id": "-1000025622",
+		"key": "politics_pol_col_votes",
+		"en|ch|tc|kr": "賛成 / 反対、見込み"
+	},
+	{
+		"id": "-1000025623",
+		"key": "politics_chat_vote_yes_0",
+		"en|ch|tc|kr": "もっともだ。争う理由はない。"
+	},
+	{
+		"id": "-1000025624",
+		"key": "politics_chat_vote_yes_1",
+		"en|ch|tc|kr": "皆のためになる。支持しよう。"
+	},
+	{
+		"id": "-1000025625",
+		"key": "politics_chat_vote_yes_2",
+		"en|ch|tc|kr": "ようやく誰かが口にしたか。"
+	},
+	{
+		"id": "-1000025626",
+		"key": "politics_chat_vote_yes_3",
+		"en|ch|tc|kr": "はいはい、終わったら飯にしようか？"
+	},
+	{
+		"id": "-1000025627",
+		"key": "politics_chat_vote_yes_4",
+		"en|ch|tc|kr": "亡き師匠も同じ票を投じただろう。"
+	},
+	{
+		"id": "-1000025628",
+		"key": "politics_chat_vote_no_0",
+		"en|ch|tc|kr": "私の屍を越えてゆけ。あるいはお前の屍を。"
+	},
+	{
+		"id": "-1000025629",
+		"key": "politics_chat_vote_no_1",
+		"en|ch|tc|kr": "この提案、一体誰が書いたんだ？"
+	},
+	{
+		"id": "-1000025630",
+		"key": "politics_chat_vote_no_2",
+		"en|ch|tc|kr": "民が黙っていないぞ。"
+	},
+	{
+		"id": "-1000025631",
+		"key": "politics_chat_vote_no_3",
+		"en|ch|tc|kr": "今年は駄目だ。永遠に駄目かもな。"
+	},
+	{
+		"id": "-1000025632",
+		"key": "politics_chat_vote_no_4",
+		"en|ch|tc|kr": "こういうのが悪い結末を迎えるのを見てきた。"
+	},
+	{
+		"id": "-1000025633",
+		"key": "politics_chat_master_yes_0",
+		"en|ch|tc|kr": "城主として承認する。次の議題だ。"
+	},
+	{
+		"id": "-1000025634",
+		"key": "politics_chat_master_yes_1",
+		"en|ch|tc|kr": "史書に記しておけ。"
+	},
+	{
+		"id": "-1000025635",
+		"key": "politics_chat_master_no_0",
+		"en|ch|tc|kr": "私がこの座にある限り、許さん。"
+	},
+	{
+		"id": "-1000025636",
+		"key": "politics_chat_master_no_1",
+		"en|ch|tc|kr": "もう十分聞いた。却下だ。"
+	},
+	{
+		"id": "-1000025637",
+		"key": "politics_chat_proud_yes_0",
+		"en|ch|tc|kr": "当然だ、最初から私の案だからな。"
+	},
+	{
+		"id": "-1000025638",
+		"key": "politics_chat_proud_yes_1",
+		"en|ch|tc|kr": "愚か者でもこれが正しいと分かる。"
+	},
+	{
+		"id": "-1000025639",
+		"key": "politics_chat_proud_no_0",
+		"en|ch|tc|kr": "取るに足らん。反対だ。"
+	},
+	{
+		"id": "-1000025640",
+		"key": "politics_chat_proud_no_1",
+		"en|ch|tc|kr": "私の修行の時間を無駄にするな。"
+	},
+	{
+		"id": "-1000025641",
+		"key": "politics_chat_seat_yes_0",
+		"en|ch|tc|kr": "城壁に新たな剣が加わった。歓迎しよう。"
+	},
+	{
+		"id": "-1000025642",
+		"key": "politics_chat_seat_yes_1",
+		"en|ch|tc|kr": "噂はかねがね聞いている。"
+	},
+	{
+		"id": "-1000025643",
+		"key": "politics_chat_seat_yes_2",
+		"en|ch|tc|kr": "いいだろう、ただし酒はお前の奢りだ。"
+	},
+	{
+		"id": "-1000025644",
+		"key": "politics_chat_seat_no_0",
+		"en|ch|tc|kr": "誰だ、この流れ者を入れたのは？"
+	},
+	{
+		"id": "-1000025645",
+		"key": "politics_chat_seat_no_1",
+		"en|ch|tc|kr": "まず実力を示してから頼め。"
+	},
+	{
+		"id": "-1000025646",
+		"key": "politics_chat_seat_no_2",
+		"en|ch|tc|kr": "食卓の口が一つ増える？断る。"
+	},
+	{
+		"id": "-1000025647",
+		"key": "politics_chat_depose_yes_0",
+		"en|ch|tc|kr": "城主は我らの税で肥え太った。"
+	},
+	{
+		"id": "-1000025648",
+		"key": "politics_chat_depose_yes_1",
+		"en|ch|tc|kr": "あの座には新しい血が必要だ。"
+	},
+	{
+		"id": "-1000025649",
+		"key": "politics_chat_depose_yes_2",
+		"en|ch|tc|kr": "城主の私を見る目がずっと気に入らなかった。"
+	},
+	{
+		"id": "-1000025650",
+		"key": "politics_chat_depose_no_0",
+		"en|ch|tc|kr": "明白な謀反だ。"
+	},
+	{
+		"id": "-1000025651",
+		"key": "politics_chat_depose_no_1",
+		"en|ch|tc|kr": "この座は城主に頂いたもの。恩は忘れん。"
+	},
+	{
+		"id": "-1000025652",
+		"key": "politics_chat_depose_no_2",
+		"en|ch|tc|kr": "野心より安定のほうが大事だ。"
+	},
+	{
+		"id": "-1000025653",
+		"key": "politics_chat_trial_yes_0",
+		"en|ch|tc|kr": "帳簿は嘘をつかない。"
+	},
+	{
+		"id": "-1000025654",
+		"key": "politics_chat_trial_yes_1",
+		"en|ch|tc|kr": "霊石を返せ、盗人め。"
+	},
+	{
+		"id": "-1000025655",
+		"key": "politics_chat_trial_yes_2",
+		"en|ch|tc|kr": "恥を知れ。席を剥奪しろ。"
+	},
+	{
+		"id": "-1000025656",
+		"key": "politics_chat_trial_no_0",
+		"en|ch|tc|kr": "噂話とインクの染みだけだ。"
+	},
+	{
+		"id": "-1000025657",
+		"key": "politics_chat_trial_no_1",
+		"en|ch|tc|kr": "誰だって時々少しは借りるものさ。"
+	},
+	{
+		"id": "-1000025658",
+		"key": "politics_chat_trial_no_2",
+		"en|ch|tc|kr": "本当の証拠はどこだ？"
+	},
+	{
+		"id": "-1000025659",
+		"key": "politics_chat_elect_0",
+		"en|ch|tc|kr": "あの者は手堅い。"
+	},
+	{
+		"id": "-1000025660",
+		"key": "politics_chat_elect_1",
+		"en|ch|tc|kr": "他よりはましだ。"
+	},
+	{
+		"id": "-1000025661",
+		"key": "politics_chat_elect_2",
+		"en|ch|tc|kr": "そんな目で見るな。"
+	},
+	{
+		"id": "-1000025662",
+		"key": "politics_chat_idle_0",
+		"en|ch|tc|kr": "また雨か？膝がそう言っている。"
+	},
+	{
+		"id": "-1000025663",
+		"key": "politics_chat_idle_1",
+		"en|ch|tc|kr": "霊茶を飲み干したのは誰だ？"
+	},
+	{
+		"id": "-1000025664",
+		"key": "politics_chat_idle_2",
+		"en|ch|tc|kr": "東門がきしむ。誰か油を差してくれ。"
+	},
+	{
+		"id": "-1000025665",
+		"key": "politics_chat_idle_3",
+		"en|ch|tc|kr": "弟子が昨夜突破した。騒がしかったよ。"
+	},
+	{
+		"id": "-1000025666",
+		"key": "politics_chat_idle_4",
+		"en|ch|tc|kr": "商人どもがまた値上げしたそうだ。"
+	},
+	{
+		"id": "-1000025667",
+		"key": "politics_chat_idle_5",
+		"en|ch|tc|kr": "この会議はいつまで続くんだ？"
+	},
+	{
+		"id": "-1000025668",
+		"key": "politics_chat_idle_6",
+		"en|ch|tc|kr": "夜明けの揺れを感じた者は他にいるか？"
+	},
+	{
+		"id": "-1000025669",
+		"key": "politics_chat_idle_7",
+		"en|ch|tc|kr": "次は茶楼で集まろう。"
+	},
+	{
+		"id": "-1000025670",
+		"key": "politics_chat_want_0",
+		"en|ch|tc|kr": "{0}さえあればなあ……"
+	},
+	{
+		"id": "-1000025671",
+		"key": "politics_chat_want_1",
+		"en|ch|tc|kr": "{0}——覚えておけ、我らには必要だ。"
+	},
+	{
+		"id": "-1000025672",
+		"key": "politics_chat_want_2",
+		"en|ch|tc|kr": "{0}はまた提案するぞ、見ていろ。"
+	},
+	{
+		"id": "-1000025673",
+		"key": "politics_chat_hate_0",
+		"en|ch|tc|kr": "{0}はもう十分続いた。"
+	},
+	{
+		"id": "-1000025674",
+		"key": "politics_chat_hate_1",
+		"en|ch|tc|kr": "{0}が続く一月ごとに損をしている。"
+	},
+	{
+		"id": "-1000025675",
+		"key": "politics_chat_hate_2",
+		"en|ch|tc|kr": "誰か、頼むから{0}を廃止してくれ。"
+	},
+	{
+		"id": "-1000025676",
+		"key": "politics_hall_town",
+		"en|ch|tc|kr": "金庫 {0:#,##0} - 施行中: {1}"
+	},
+	{
+		"id": "-1000025677",
+		"key": "politics_manage_buildings",
+		"en|ch|tc|kr": "町の建物"
+	},
+	{
+		"id": "-1000025678",
+		"key": "politics_manage_politics",
+		"en|ch|tc|kr": "政務"
+	},
+	{
+		"id": "-1000025679",
+		"key": "politics_manage_town",
+		"en|ch|tc|kr": "町"
+	},
+	{
+		"id": "-1000025680",
+		"key": "politics_manage_treasury",
+		"en|ch|tc|kr": "金庫"
+	},
+	{
+		"id": "-1000025681",
+		"key": "politics_lv_title",
+		"en|ch|tc|kr": "{0}（レベル{1}）"
+	},
+	{
+		"id": "-1000025682",
+		"key": "politics_lv_seats",
+		"en|ch|tc|kr": "議席"
+	},
+	{
+		"id": "-1000025683",
+		"key": "politics_lv_slots",
+		"en|ch|tc|kr": "政策枠"
+	},
+	{
+		"id": "-1000025684",
+		"key": "politics_lv_range",
+		"en|ch|tc|kr": "占有範囲"
+	},
+	{
+		"id": "-1000025685",
+		"key": "politics_lv_cells",
+		"en|ch|tc|kr": "{0}マス"
+	},
+	{
+		"id": "-1000025686",
+		"key": "politics_lv_budget",
+		"en|ch|tc|kr": "金庫"
+	},
+	{
+		"id": "-1000025687",
+		"key": "politics_lv_next",
+		"en|ch|tc|kr": "{0}へ"
+	},
+	{
+		"id": "-1000025688",
+		"key": "politics_lv_palace",
+		"en|ch|tc|kr": "宮殿レベル"
+	},
+	{
+		"id": "-1000025689",
+		"key": "politics_lv_master",
+		"en|ch|tc|kr": "城主の境地"
+	},
+	{
+		"id": "-1000025690",
+		"key": "politics_res_col_res",
+		"en|ch|tc|kr": "資源"
+	},
+	{
+		"id": "-1000025691",
+		"key": "politics_res_col_stock",
+		"en|ch|tc|kr": "在庫"
+	},
+	{
+		"id": "-1000025692",
+		"key": "politics_res_col_year",
+		"en|ch|tc|kr": "毎年"
+	},
+	{
+		"id": "-1000025693",
+		"key": "politics_res_col_buy",
+		"en|ch|tc|kr": "購入"
+	},
+	{
+		"id": "-1000025694",
+		"key": "politics_res_col_sell",
+		"en|ch|tc|kr": "売却"
+	},
+	{
+		"id": "-1000025695",
+		"key": "politics_vb_own",
+		"en|ch|tc|kr": "自らの関係"
+	},
+	{
+		"id": "-1000025696",
+		"key": "politics_vb_overlord",
+		"en|ch|tc|kr": "{0}の属国"
+	},
+	{
+		"id": "-1000025697",
+		"key": "politics_vb_protected",
+		"en|ch|tc|kr": "{0}の保護下"
+	},
+	{
+		"id": "-1000025698",
+		"key": "politics_vb_tribute",
+		"en|ch|tc|kr": "収入と生産の{0}%を貢納"
+	},
+	{
+		"id": "-1000025699",
+		"key": "politics_vb_loyalty",
+		"en|ch|tc|kr": "忠誠 {0}"
+	},
+	{
+		"id": "-1000025700",
+		"key": "politics_vb_vassal_tribute",
+		"en|ch|tc|kr": "貢納 {0}% - 年に約 {1:#,##0} [icon:zm_lingshi]"
+	},
+	{
+		"id": "-1000025701",
+		"key": "politics_asm_leader",
+		"en|ch|tc|kr": "盟主"
+	},
+	{
+		"id": "-1000025702",
+		"key": "politics_asm_term",
+		"en|ch|tc|kr": "次の会合まで{0}年 - 基金 {1:#,##0}"
+	},
+	{
+		"id": "-1000025703",
+		"key": "politics_chat_war_yes_0",
+		"en|ch|tc|kr": "武器を取れ！奴らの自業自得だ。"
+	},
+	{
+		"id": "-1000025704",
+		"key": "politics_chat_war_yes_1",
+		"en|ch|tc|kr": "我らの刃は研いである。"
+	},
+	{
+		"id": "-1000025705",
+		"key": "politics_chat_war_yes_2",
+		"en|ch|tc|kr": "ようやく決着をつける時だ。"
+	},
+	{
+		"id": "-1000025706",
+		"key": "politics_chat_war_no_0",
+		"en|ch|tc|kr": "勝てぬ戦は愚かだ。"
+	},
+	{
+		"id": "-1000025707",
+		"key": "politics_chat_war_no_1",
+		"en|ch|tc|kr": "家族のことを考えろ。"
+	},
+	{
+		"id": "-1000025708",
+		"key": "politics_chat_war_no_2",
+		"en|ch|tc|kr": "まずは話し合い、戦はその後だ。"
 	}
 ]

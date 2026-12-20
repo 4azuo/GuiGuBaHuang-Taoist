@@ -161,6 +161,9 @@ namespace MOD_nE7UL2.Mod
                 var row = ui.FirstRow;
                 var col = ui.MidCol + 4;
                 var used = p.Rooms?.Count(x => x.Value > 0) ?? 0;
+                // 6.6.6: the facts on a card
+                var dy = MOD_nE7UL2.Helper.InfoPanel.Dy(ui);
+                MOD_nE7UL2.Helper.InfoPanel.Box(ui, ui.Columns[col] - 280f, ui.Rows[row] + dy * 0.55f, 560f, dy * 3.1f, MOD_nE7UL2.Helper.InfoPanel.CARD_ON);
                 ui.AddText(col, row++, string.Format(GameTool.LS("estate_house_facts"), DistrictName(p.District), p.Prosperity, p.Level, HouseTax(town, p))).Format(null, 14);
                 ui.AddText(col, row++, string.Format(GameTool.LS("estate_house_rooms"), used, RoomSlots(p.Level))).Format(null, 14);
                 ui.AddText(col, row++, DistrictFxText(p.District)).Format(new Color(0.35f, 0.3f, 0.2f), 12);
@@ -230,15 +233,21 @@ namespace MOD_nE7UL2.Mod
 
                 // rooms: built ones, then the empty slots (a line every 2 rows: the buttons are taller than a row)
                 row = Math.Max(row + 2, ui.FirstRow + 8);
-                ui.AddText(ui.MidCol, row++, GameTool.LS("estate_rooms_title")).Format(null, 16);
-                row++;
                 var textX = ui.Columns[ui.FirstCol + 3];
                 var btnCol = ui.LastCol - 6;
+                // 6.6.6: a section, a band a room (its levels as pips), the empty slots greyed
+                var bandL = textX - 12f;
+                var bandW = ui.Columns[btnCol] + 130f - bandL;
+                MOD_nE7UL2.Helper.InfoPanel.Section(ui, bandL, ui.Rows[row] + dy * 0.5f, bandW, "zm_lingdi", string.Format(GameTool.LS("estate_house_rooms"), used, RoomSlots(p.Level)));
+                row += 2;
                 foreach (var kind in ROOM_KINDS.Where(k => RoomLevel(p, k) > 0))
                 {
                     var k = kind;
                     var lvl = RoomLevel(p, k);
-                    LeftText(ui, textX, row, $"{RoomName(k)} {lvl}/{RoomMax}:  {RoomEffect(k, lvl)}", Color.black);
+                    MOD_nE7UL2.Helper.InfoPanel.Box(ui, bandL, ui.Rows[row] + dy * 0.8f, bandW, dy * 1.6f, MOD_nE7UL2.Helper.InfoPanel.CARD);
+                    for (var pip = 0; pip < RoomMax; pip++)
+                        MOD_nE7UL2.Helper.InfoPanel.Box(ui, textX + pip * 16f, ui.Rows[row] + 6f, 12f, 12f, pip < lvl ? new Color(0.85f, 0.6f, 0.15f, 0.9f) : new Color(0f, 0f, 0f, 0.15f));
+                    LeftText(ui, textX + RoomMax * 16f + 8f, row, $"{RoomName(k)} {lvl}/{RoomMax}:  {RoomEffect(k, lvl)}", Color.black);
                     if (lvl < RoomMax)
                     {
                         var cost = RoomCost(town, lvl + 1);
@@ -249,6 +258,7 @@ namespace MOD_nE7UL2.Mod
                 }
                 for (var i = used; i < RoomSlots(p.Level); i++)
                 {
+                    MOD_nE7UL2.Helper.InfoPanel.Box(ui, bandL, ui.Rows[row] + dy * 0.8f, bandW, dy * 1.6f, MOD_nE7UL2.Helper.InfoPanel.CARD_OFF);
                     LeftText(ui, textX, row, GameTool.LS("estate_room_empty"), Color.gray);
                     ui.AddButton(btnCol, row, () => OpenRoomChoice(town, p), GameTool.LS("estate_room_build")).Size(220, 30);
                     row += 2;
@@ -267,10 +277,16 @@ namespace MOD_nE7UL2.Mod
                 var row = ui.FirstRow + 1;
                 var cost = RoomCost(town, 1);
                 var textX = ui.Columns[ui.FirstCol + 3];
+                // 6.6.6: a band a room, its effect at the levels 1 to 3 under its name
+                var dy = MOD_nE7UL2.Helper.InfoPanel.Dy(ui);
+                var bandL = textX - 12f;
+                var bandW = ui.Columns[ui.LastCol - 6] + 130f - bandL;
                 foreach (var kind in ROOM_KINDS.Where(k => RoomLevel(p, k) == 0))
                 {
                     var k = kind;
+                    MOD_nE7UL2.Helper.InfoPanel.Box(ui, bandL, ui.Rows[row] + dy * 0.8f, bandW, dy * 1.6f, MOD_nE7UL2.Helper.InfoPanel.CARD);
                     LeftText(ui, textX, row, $"{RoomName(k)}:  {RoomEffect(k, 1)}", Color.black);
+                    MOD_nE7UL2.Helper.InfoPanel.Text(ui, textX + 12f, ui.Rows[row] - dy * 0.55f, string.Join("   ", Enumerable.Range(1, RoomMax).Select(l => $"{l}: {RoomEffect(k, l)}")), MOD_nE7UL2.Helper.InfoPanel.NOTE, 11);
                     SpiritNoteEvent.WithIcon(ui, ui.AddButton(ui.LastCol - 6, row, () => RoomResult(town, p, k, BuildRoom(town, p, k, Player), cost),
                         string.Format(GameTool.LS("estate_room_new"), SpiritNoteEvent.NotesFor(cost))).Size(220, 30), ui.Columns[ui.LastCol - 6], ui.Rows[row], 22f);
                     row += 2;

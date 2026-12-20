@@ -197,6 +197,13 @@ namespace MOD_nE7UL2.Mod
                 var ui = new UICustom1(GameTool.LS("note_title"));
                 var row = ui.FirstRow + 1;
                 var fee = FeeRate();
+                // 6.6.6: the banknote and what the player holds on a card, the buy and the sell rows on bands
+                var dy = InfoPanel.Dy(ui);
+                var bw = 920f;
+                var bx = ui.Columns[ui.MidCol] - bw / 2f;
+                InfoPanel.Box(ui, bx, ui.Rows[row] + dy * 1.4f, bw, ui.Rows[row] - ui.Rows[row + 6] + dy * 1.8f, InfoPanel.CARD_ON);
+                InfoPanel.Box(ui, bx, ui.Rows[row + 8] + dy * 0.9f, bw, dy * 1.8f, InfoPanel.CARD);
+                InfoPanel.Box(ui, bx, ui.Rows[row + 11] + dy * 0.9f, bw, dy * 1.8f, InfoPanel.CARD);
                 // the banknote item, as in the bag
                 ui.AddPropIcon(ui.Columns[ui.MidCol], ui.Rows[row] + 10f, NOTE_ID, 64f);
                 row += 3;

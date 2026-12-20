@@ -68,7 +68,8 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Progression
                 {
                     var texts = UIHelper.GetUICustomBase(UIType.TextInfoLong).SelectMany(x => x.Items).OfType<ModLib.Object.UIItemText>()
                         .Select(x => TextIconHelper.GetShownText(x.Item)).ToList();
-                    c.Assert(texts.Any(x => x.Contains(Player.GetName()) && x.Contains("65,000")), "the records window lists the character");
+                    // a table (6.6.6): the name and the P in cells of the row
+                    c.Assert(texts.Any(x => x.Contains(Player.GetName())) && texts.Any(x => x.Contains("65,000")), "the records window lists the character");
                     c.Snap("records");
                     CloseAll(UIType.TextInfoLong);
                 }, 1000)

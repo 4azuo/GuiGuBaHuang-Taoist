@@ -7,7 +7,8 @@ Creation): its title "Taoist ▾ / ◂" folds or unfolds it; one compact row per
 is usable only while the condition of its feature holds: its state is "Ready" (with its hotkey, e.g. `[F7]`) or, greyed,
 the reason (`ui_quick_need_town`, `ui_quick_done_month`, `ui_quick_wounded`, `ui_quick_no_team`). The hotkey of a feature
 follows the same condition (`QuickFeatures.Open` refuses). The panel is a child of the map window (a window opened
-over the map covers it), states read every 500 ms.
+over the map covers it), states read every 500 ms. While the territories are shown on the world map (TownPoliticsEvent `ShowTerritories`), a gold line under the
+title tells whose land the player stands on (`TownPoliticsEvent.LandHere`, two lines at most; the rows moved down, 6.6.7). Hidden while the sect window of the game (`UIType.School`) is open (6.6.7): that window does not cover the map's children and its info panel stands at the right edge, the rows ran over it.
 
 ## Saved data
 

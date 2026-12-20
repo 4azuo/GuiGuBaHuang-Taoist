@@ -112,7 +112,7 @@
 	{
 		"id": "-1000013019",
 		"key": "merit_bounty_warn",
-		"en|ch|tc|kr": "[icon:zhandouxiaoguo] Twoja karma jest ciężka: co roku prawi władcy okolicznych miast wyznaczają za ciebie nagrodę (2 miasta przy Niegodziwym, 4 przy Potępionym)."
+		"en|ch|tc|kr": "[icon:zhandouxiaoguo] Twoja karma jest ciężka: co roku prawi władcy okolicznych miast wyznaczają za ciebie nagrodę."
 	},
 	{
 		"id": "-1000013020",
@@ -438,5 +438,55 @@
 		"id": "-1000013087",
 		"key": "merit_stand_down",
 		"en|ch|tc|kr": "[icon:xingyun] Przeznaczenie karmy: postawa demoniczna +{0}"
+	},
+	{
+		"id": "-1000013088",
+		"key": "merit_lvl_m4",
+		"en|ch|tc|kr": "Dług krwi"
+	},
+	{
+		"id": "-1000013089",
+		"key": "merit_lvl_m5",
+		"en|ch|tc|kr": "Władca demonów"
+	},
+	{
+		"id": "-1000013090",
+		"key": "merit_lvl_m6",
+		"en|ch|tc|kr": "Bezgraniczne zło"
+	},
+	{
+		"id": "-1000013091",
+		"key": "merit_destiny_descm4",
+		"en|ch|tc|kr": "Karma zebrana złymi uczynkami ciągnie cię na drogę demoniczną: postawa demoniczna +40. Karma daje też atak +16 %, obronę -8 %, twoje ciosy wysysają 8 % obrażeń, błyskawice +60 % (zob. okno Zasług)."
+	},
+	{
+		"id": "-1000013092",
+		"key": "merit_destiny_descm5",
+		"en|ch|tc|kr": "Karma zebrana złymi uczynkami ciągnie cię na drogę demoniczną: postawa demoniczna +50. Karma daje też atak +20 %, obronę -10 %, twoje ciosy wysysają 10 % obrażeń, błyskawice +75 % (zob. okno Zasług)."
+	},
+	{
+		"id": "-1000013093",
+		"key": "merit_destiny_descm6",
+		"en|ch|tc|kr": "Karma zebrana złymi uczynkami ciągnie cię na drogę demoniczną: postawa demoniczna +60. Karma daje też atak +24 %, obronę -12 %, twoje ciosy wysysają 12 % obrażeń, błyskawice +90 % (zob. okno Zasług)."
+	},
+	{
+		"id": "-1000013094",
+		"key": "merit_karma_points",
+		"en|ch|tc|kr": "[icon:zm_mingyu] Karma {0:#,##0} / {1:#,##0}"
+	},
+	{
+		"id": "-1000013095",
+		"key": "merit_karma_points_bottom",
+		"en|ch|tc|kr": "[icon:zm_mingyu] Karma {0:#,##0} (najgłębiej: więcej karmy staje się jej esencją)"
+	},
+	{
+		"id": "-1000013096",
+		"key": "merit_karma_essence",
+		"en|ch|tc|kr": "[icon:daodian] Esencja karmy {0:#,##0} ({1} stopni): [icon:gongji] atak +{2} %, wysysanie +{3} %"
+	},
+	{
+		"id": "-1000013097",
+		"key": "merit_scale_title",
+		"en|ch|tc|kr": "Od najgłębszej karmy po bezgraniczną zasługę"
 	}
 ]

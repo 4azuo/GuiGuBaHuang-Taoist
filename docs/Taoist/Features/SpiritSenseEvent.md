@@ -47,8 +47,9 @@ Every month 2 + Talent / 20 (the player every month, NPCs on their [growth turn]
 
 ## UI
 
-"Spirit Sense" button on the cultivation screen (under "Dao Heart") -> window: level, exp / next, essence, effects, the
-scan button, the table of the levels. NPC info: "Spirit sense: Divine Thought" (Paths block of the Stats tab, seen at D >= +6: [NpcConcealEvent](NpcConcealEvent.md)).
+"Spirit Sense" button on the cultivation screen (under "Dao Heart") -> window (`RankSheet`, 6.6.6: two columns): the rank
+now (a bar of the exp to the next one, essence), the effects a line each, the battle stats, the scan button; the ranks
+on the right (the rank now highlighted). Under the ranks: how it grows (the help, a line a sentence) and the last entries of its Taoist log; on the left the next rank (its line under the line of the rank now) and a bar to the next step of the essence. NPC info: "Spirit sense: Divine Thought" (Paths block of the Stats tab, seen at D >= +6: [NpcConcealEvent](NpcConcealEvent.md)).
 
 ## Suspicious ones (6.6.2)
 

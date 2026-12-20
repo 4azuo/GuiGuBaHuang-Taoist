@@ -250,8 +250,15 @@ namespace MOD_nE7UL2.Mod
                 ui.AddButton(ui.MidCol, row + 1, () => SelectOrderItem(town), GameTool.LS("market_buyorder_new")).Size(220, 40);
                 row += 4;
                 var orders = BuyOrders.ToArray();
+                // 6.6.6: the table on bands (the empty list on a card)
+                var dy = MOD_nE7UL2.Helper.InfoPanel.Dy(ui);
+                var bandL = ui.Columns[ui.FirstCol + 3] - 80f;
+                var bandW = ui.Columns[ui.MidCol + 12] + 110f - bandL;
                 if (orders.Length == 0)
+                {
+                    MOD_nE7UL2.Helper.InfoPanel.Box(ui, bandL, ui.Rows[row] + dy * 1.2f, bandW, dy * 2.4f, MOD_nE7UL2.Helper.InfoPanel.CARD);
                     ui.AddText(ui.MidCol, row++, GameTool.LS("market_buyorders_none")).Format(null, 15);
+                }
                 // a page of orders (MAX_BUY_ORDERS fit on one page; pages when there are more, e.g. a bigger limit later)
                 // orders that fit between the header of the table and the pager (the rows depend on the size of the game window)
                 var perPage = Math.Max(1, Math.Min(BUY_ORDERS_PER_PAGE, (ui.LastRow - 3 - (row + 2)) / 2 + 1));
@@ -277,6 +284,7 @@ namespace MOD_nE7UL2.Mod
                 foreach (var order in orders.Skip(page * perPage).Take(perPage))
                 {
                     var o = order;
+                    MOD_nE7UL2.Helper.InfoPanel.Box(ui, bandL, ui.Rows[row] + dy * 0.9f, bandW, dy * 1.8f, MOD_nE7UL2.Helper.InfoPanel.CARD);
                     // left to right: cancel, the item's icon (as in the bag), the columns; one order every 2 rows (icon height)
                     ui.AddButton(ui.FirstCol + 3, row, () =>
                     {

@@ -125,3 +125,8 @@ Paid to the budget of the town / sect where the player stands; the slot gets a n
 ## Tests
 
 TG-08, TG-48.
+
+## Reroll window (6.6.6)
+
+The artifact on a card (its icon, name, a bar of the refine exp to the next level); a card a slot (unlocked: its value in
+its colour and the reroll button; locked: greyed). Picture: TI-16.

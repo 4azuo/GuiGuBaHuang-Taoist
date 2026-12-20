@@ -455,10 +455,22 @@ namespace MOD_nE7UL2.Mod
                         }
                         // the special stats of the battle and the resistances (TaoistSources): now, or what tier 1 gives
                         var battle = Helper.TaoistSources.ConstitutionText(w, d.Kind, on ? Math.Max(1, tier) : 1);
-                        if (!string.IsNullOrEmpty(battle))
-                            Helper.InfoPanel.Text(ui, cx + 10f, cy - ch + step * 1.55f, battle, on ? new Color(0.1f, 0.4f, 0.18f) : Helper.InfoPanel.GREY, 12);
-                        Helper.InfoPanel.Text(ui, cx + 10f, cy - ch + step * 0.55f,
-                            on ? GameTool.LS("constluck" + LuckId(d.Kind, tier) + "desc") : GameTool.LS(d.Key + "_gain"), on ? Helper.InfoPanel.GOOD : Helper.InfoPanel.GREY, 12, FontStyle.Bold);
+                        // from the bottom of the card up, inside its width: the effect (2 lines when the card has the
+                        // room, its last line fitted: a smaller font, then cut), the battle stats above it (fitted)
+                        var textW = cw - 20f;
+                        var effect = on ? GameTool.LS("constluck" + LuckId(d.Kind, tier) + "desc") : GameTool.LS(d.Key + "_gain");
+                        var effLines = TextWrapHelper.WrapPixels(effect, textW, 12);
+                        var bottomY = cy - ch + step * 0.55f;
+                        var battleRows = string.IsNullOrEmpty(battle) ? 0 : 1;
+                        var rows = (int)Math.Floor((ly - bottomY) / step + 0.01f) + 1;
+                        var effRows = Math.Max(1, Math.Min(effLines.Count, Math.Min(2, rows - battleRows)));
+                        for (var e = 0; e < effRows; e++)
+                        {
+                            var text = e == effRows - 1 ? string.Join(" ", effLines.Skip(e)) : effLines[e];
+                            TownPoliticsEvent.FitText(Helper.InfoPanel.Text(ui, cx + 10f, bottomY + (effRows - 1 - e) * step, text, on ? Helper.InfoPanel.GOOD : Helper.InfoPanel.GREY, 12, FontStyle.Bold), textW);
+                        }
+                        if (battleRows > 0)
+                            TownPoliticsEvent.FitText(Helper.InfoPanel.Text(ui, cx + 10f, bottomY + effRows * step, battle, on ? new Color(0.1f, 0.4f, 0.18f) : Helper.InfoPanel.GREY, 12), textW);
                     }
                     return ModLib.Helper.UIPanelHelper.GridBottom(list.Count, 2, top, ch, gap * 0.6f);
                 }

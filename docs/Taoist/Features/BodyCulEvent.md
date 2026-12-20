@@ -62,6 +62,10 @@ Layers inside a realm go up by themselves; at the last layer of a realm (and at 
 
 Window (`OpenWindow`, `UICustom1`): not started -> intro and "Take up body refining" (confirm: Qi -20 %); else realm,
 exp or bottleneck, injury, bonuses, "Medicinal bath" button (treasures, exp) with the icon of the treasure it uses and the count in the bag, "Break through (chance)" at a bottleneck.
+Layout (6.6.6): two cards on top - the realm (its name, a bar of the tempering to the next layer or the bottleneck / the
+top, essence, tempered body, injury, lifespan, the body sect) and what the body gives (HP, defense, basis, the
+breakthrough bonuses and rates, the exp rate, the Qi) -, the battle stats under them, then the sections "Medicinal bath"
+and "Break through" (their dose columns); the hints wrapped to the width of the window.
 
 Bonuses are added by [UnitModifyEvent](UnitModifyEvent.md) (`GetAdjustMaxHp`, `GetAdjustDef`, `GetAdjustFist/Palm/Finger`).
 Taoist log: `log_body_start`, `log_body_layer`, `log_body_realm`, `log_body_fail`. Texts: `body_localText.json`.

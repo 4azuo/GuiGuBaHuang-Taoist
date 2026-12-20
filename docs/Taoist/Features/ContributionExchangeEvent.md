@@ -21,7 +21,7 @@ A sect member can give items to the sect in exchange for sect contribution, at a
 | Hook | What happens |
 |---|---|
 | `OnMonthly` | `CurMonthRatio = GetExchangeRatio() x Random(0.8, 1.3)`. |
-| `OnOpenUIEnd(School)` | Only in the player's own sect: button "Exchange" (`other500020000`) -> opens the item selector (`UIPropSelect`, tag `CONTRIBUTION_EXCHANGE_EVENT`) with the ratio (`other500020057`). |
+| `OnOpenUIEnd(School)` | Only in the player's own sect: button "Exchange" (`other500020000`; the first of the column of the sect buttons at the top left corner, `UIEvent.SectButton(ui, 0)`, 6.6.7) -> opens the item selector (`UIPropSelect`, tag `CONTRIBUTION_EXCHANGE_EVENT`) with the ratio (`other500020057`). |
 | `OnTimeUpdate200ms` | While the selector is open: preview `other500020056` (value, contribution). |
 | Selector OK (`Exchange`) | The sect gets the value as money (`school.buildData.AddMoney`), the player gets the contribution item. |
 

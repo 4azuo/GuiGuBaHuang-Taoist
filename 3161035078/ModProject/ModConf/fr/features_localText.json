@@ -3543,5 +3543,45 @@
 		"id": "-1000006811",
 		"key": "ach_own_pol_leader_c",
 		"en|ch|tc|kr": "Être élu chef de l'alliance d'une zone."
+	},
+	{
+		"id": "-1000006812",
+		"key": "rank_next",
+		"en|ch|tc|kr": "Rang suivant"
+	},
+	{
+		"id": "-1000006813",
+		"key": "rank_next_none",
+		"en|ch|tc|kr": "Le dernier rang : ce qui vient devient son essence"
+	},
+	{
+		"id": "-1000006814",
+		"key": "rank_now_line",
+		"en|ch|tc|kr": "Maintenant : {0}"
+	},
+	{
+		"id": "-1000006815",
+		"key": "rank_next_line",
+		"en|ch|tc|kr": "Suivant : {0}"
+	},
+	{
+		"id": "-1000006816",
+		"key": "rank_sources",
+		"en|ch|tc|kr": "Comment il croît"
+	},
+	{
+		"id": "-1000006817",
+		"key": "rank_recent",
+		"en|ch|tc|kr": "Récemment"
+	},
+	{
+		"id": "-1000006818",
+		"key": "rank_recent_none",
+		"en|ch|tc|kr": "Rien encore"
+	},
+	{
+		"id": "-1000006819",
+		"key": "rank_essence_next",
+		"en|ch|tc|kr": "Prochain palier de l'essence : {0:#,##0} / {1:#,##0}"
 	}
 ]

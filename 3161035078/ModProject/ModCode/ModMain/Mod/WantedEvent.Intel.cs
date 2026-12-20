@@ -242,6 +242,11 @@ namespace MOD_nE7UL2.Mod
                 // two columns: who the cultivator is (left), where it is and its standing (right); a field every 2 rows
                 var left = ui.MidCol - FORM_COL;
                 var right = ui.MidCol + FORM_COL;
+                // 6.6.6: each column of the form on a card (its title, its fields: 4 left, 5 right)
+                var dy = MOD_nE7UL2.Helper.InfoPanel.Dy(ui);
+                var colW = (ui.Columns[right] - ui.Columns[left]) - 30f;
+                foreach (var (c, fields) in new[] { (left, 4), (right, 5) })
+                    MOD_nE7UL2.Helper.InfoPanel.Box(ui, ui.Columns[c] - colW / 2f, ui.Rows[row] + dy * 0.8f, colW, ui.Rows[row] - ui.Rows[row + 2 + fields * 2 - 1] + dy * 1.6f, MOD_nE7UL2.Helper.InfoPanel.CARD);
                 ui.AddText(left, row, GameTool.LS("wanted_intel_who")).Format(FormHead, 17, FontStyle.Bold);
                 ui.AddText(right, row, GameTool.LS("wanted_intel_where")).Format(FormHead, 17, FontStyle.Bold);
                 row += 2;

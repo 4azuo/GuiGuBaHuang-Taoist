@@ -190,7 +190,7 @@ namespace MOD_nE7UL2.Mod
                 TaoistLogEvent.Log("log_politics_seat", town.name);
             }
             else TaoistLogEvent.Log("log_politics_seat_refused", town.name);
-            ShowBallots(GameTool.LS("politics_seat_title"), string.Format(GameTool.LS("politics_seat_ballot"), town.name), ballots, passed);
+            ShowBallots(GameTool.LS("politics_seat_title"), string.Format(GameTool.LS("politics_seat_ballot"), town.name), ballots, passed, ChatKind.Seat);
             return passed;
         }
 

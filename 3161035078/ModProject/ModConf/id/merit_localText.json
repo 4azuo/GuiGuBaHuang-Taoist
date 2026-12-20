@@ -112,7 +112,7 @@
 	{
 		"id": "-1000013019",
 		"key": "merit_bounty_warn",
-		"en|ch|tc|kr": "[icon:zhandouxiaoguo] Karmamu berat: setiap tahun para penguasa lurus kota-kota di sekitarmu memasang hadiah atas dirimu (2 kota di Keji, 4 di Terkutuk)."
+		"en|ch|tc|kr": "[icon:zhandouxiaoguo] Karmamu berat: setiap tahun para penguasa lurus kota-kota di sekitarmu memasang hadiah atas dirimu."
 	},
 	{
 		"id": "-1000013020",
@@ -438,5 +438,55 @@
 		"id": "-1000013087",
 		"key": "merit_stand_down",
 		"en|ch|tc|kr": "[icon:xingyun] Takdir karma: haluan iblis +{0}"
+	},
+	{
+		"id": "-1000013088",
+		"key": "merit_lvl_m4",
+		"en|ch|tc|kr": "Utang Darah"
+	},
+	{
+		"id": "-1000013089",
+		"key": "merit_lvl_m5",
+		"en|ch|tc|kr": "Raja Iblis"
+	},
+	{
+		"id": "-1000013090",
+		"key": "merit_lvl_m6",
+		"en|ch|tc|kr": "Kejahatan Tak Terbatas"
+	},
+	{
+		"id": "-1000013091",
+		"key": "merit_destiny_descm4",
+		"en|ch|tc|kr": "Karma yang terkumpul dari perbuatan jahat menyeretmu ke jalan iblis: haluan iblis +40. Karma juga memberi serangan +16 %, pertahanan -8 %, seranganmu menyerap 8 % kerusakan, petir +60 % (lihat jendela Jasa)."
+	},
+	{
+		"id": "-1000013092",
+		"key": "merit_destiny_descm5",
+		"en|ch|tc|kr": "Karma yang terkumpul dari perbuatan jahat menyeretmu ke jalan iblis: haluan iblis +50. Karma juga memberi serangan +20 %, pertahanan -10 %, seranganmu menyerap 10 % kerusakan, petir +75 % (lihat jendela Jasa)."
+	},
+	{
+		"id": "-1000013093",
+		"key": "merit_destiny_descm6",
+		"en|ch|tc|kr": "Karma yang terkumpul dari perbuatan jahat menyeretmu ke jalan iblis: haluan iblis +60. Karma juga memberi serangan +24 %, pertahanan -12 %, seranganmu menyerap 12 % kerusakan, petir +90 % (lihat jendela Jasa)."
+	},
+	{
+		"id": "-1000013094",
+		"key": "merit_karma_points",
+		"en|ch|tc|kr": "[icon:zm_mingyu] Karma {0:#,##0} / {1:#,##0}"
+	},
+	{
+		"id": "-1000013095",
+		"key": "merit_karma_points_bottom",
+		"en|ch|tc|kr": "[icon:zm_mingyu] Karma {0:#,##0} (terdalam: karma lebih menjadi esensinya)"
+	},
+	{
+		"id": "-1000013096",
+		"key": "merit_karma_essence",
+		"en|ch|tc|kr": "[icon:daodian] Esensi karma {0:#,##0} ({1} tahap): [icon:gongji] serangan +{2} %, serap +{3} %"
+	},
+	{
+		"id": "-1000013097",
+		"key": "merit_scale_title",
+		"en|ch|tc|kr": "Dari karma terdalam ke jasa tak terbatas"
 	}
 ]

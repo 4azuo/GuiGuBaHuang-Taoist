@@ -9,7 +9,7 @@ Merit (công đức): a path of cultivation by good deeds, for the player and th
 
 | Property | Type | Meaning |
 |---|---|---|
-| `Merits` | `Dictionary<unitId, MeritData>` | `Merit` (points, below zero = karma, from -10,000 to 40,000), `Essence` (points above the top), `LuckGiven` (the Luck the merit gave, kept in step), `LastDonateMonth` |
+| `Merits` | `Dictionary<unitId, MeritData>` | `Merit` (points, below zero = karma, from -40,000 to 40,000), `Essence` (points above the top), `KarmaEssence` (points below the deepest karma, 6.6.6), `LuckGiven` (the Luck the merit gave, kept in step), `LastDonateMonth` |
 | `LastBountyYear` | int | last year a karma bounty was put on the player |
 
 ## Levels
@@ -26,6 +26,16 @@ Merit (công đức): a path of cultivation by good deeds, for the player and th
 | -1 | Sinful (Tội nghiệp) | -100 | +4 % | -2 % | 0 |
 | -2 | Wicked (Ác nghiệp) | -500 | +8 % | -4 % | 0 |
 | -3 | Damned (Nghiệp chướng) | -2,000 | +12 % | -6 % | 0 |
+| -4 | Blood Debt (Huyết trái) | -6,000 | +16 % | -8 % | 0 |
+| -5 | Demon Lord (Ma tôn) | -15,000 | +20 % | -10 % | 0 |
+| -6 | Boundless Wicked (Vô biên ác nghiệp) | -40,000 | +24 % | -12 % | 0 |
+
+6.6.6 (the mirror of merit 4 to 6): the karma levels -4 to -6 at -6,000 / -15,000 / -40,000, the drain, the lightning
+and the flat parts going on by level (drain 2 % a level - 12 % at -6, at most 1 % of the max HP a level; lightning +15 % a
+level - +90 % at -6); the karma bounties in 6 / 8 / 12 towns at -4 / -5 / -6 (`KarmaBountyTowns`). Below -40,000 the
+karma becomes its **essence** (`KarmaEssence`, no floor any more; was -10,000): a step every 10,000 points, attack +0.5 %
+and the drain +0.5 % of the damage a step (`KARMA_ESSENCE_LEECH`), at the deepest level only. Destinies 420312014..016
+(StandDown +40 / +50 / +60).
 
 6.5.3 (karma rework, after a player's report): karma no longer costs Luck (`LuckOf` = 0); its attack is +4 % a level
 (was +2 %) and +3 flat a level (was +2); its hits drain HP (`LeechOf`: 2 % of the damage a level, at most 1 % of the max
@@ -42,6 +52,11 @@ level is a destiny the player sees (`merit_roleCreateFeature.json`, group 420312
 420312010 + L, **StandDown +10 x L** (`STAND_PER_LEVEL`, `merit_roleEffect.json`). A level lost takes its destiny and its
 stand away. `SyncDestiny` (by `Sync`, monthly for every unit with merit, back on the map for the player; never in a
 battle: a luck cannot be added there). The merit window shows the line `merit_stand_up` / `merit_stand_down`.
+
+The merit window (`RankSheet`, 6.6.6: two columns): the rank now (a bar of the merit to the next one; on the karma way to the next,
+deeper level; the essence and a bar to its next step), the scale from the deepest karma to boundless merit (a part a
+level, the value marked), the effects a line each, the battle stats, the notes (stand, leech, lightning, friendship, bounty), the
+donation / massacre buttons; the ranks on the right (karma, then merit; the rank now highlighted).
 
 **Essence**: at the top the points above 40,000 become essence, without a limit: each 10,000 is a step of +0.5 % attack,
 +0.5 % defense, and every 5 steps +1 Luck (as the essence of the body, [BodyCulEvent](BodyCulEvent.md)).

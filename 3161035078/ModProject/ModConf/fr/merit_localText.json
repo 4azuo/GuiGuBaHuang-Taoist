@@ -367,7 +367,7 @@
 	{
 		"id": "-1000013019",
 		"key": "merit_bounty_warn",
-		"en|ch|tc|kr": "[icon:zhandouxiaoguo] Votre karma est lourd : chaque année, les maîtres justes des villes alentour mettent votre tête à prix (2 villes à Mauvais, 4 à Damné)."
+		"en|ch|tc|kr": "[icon:zhandouxiaoguo] Votre karma est lourd : chaque année, les maîtres justes des villes alentour mettent votre tête à prix."
 	},
 	{
 		"id": "-1000013023",
@@ -438,5 +438,55 @@
 		"id": "-1000013087",
 		"key": "merit_stand_down",
 		"en|ch|tc|kr": "[icon:xingyun] Destinée du karma : position démoniaque +{0}"
+	},
+	{
+		"id": "-1000013088",
+		"key": "merit_lvl_m4",
+		"en|ch|tc|kr": "Dette de sang"
+	},
+	{
+		"id": "-1000013089",
+		"key": "merit_lvl_m5",
+		"en|ch|tc|kr": "Seigneur démon"
+	},
+	{
+		"id": "-1000013090",
+		"key": "merit_lvl_m6",
+		"en|ch|tc|kr": "Méchanceté sans bornes"
+	},
+	{
+		"id": "-1000013091",
+		"key": "merit_destiny_descm4",
+		"en|ch|tc|kr": "Le karma amassé par les mauvaises actions t'entraîne vers la voie démoniaque : position démoniaque +40. Le karma donne aussi attaque +16 %, défense -8 %, tes coups drainent 8 % des dégâts, foudre +60 % (voir la fenêtre Mérite)."
+	},
+	{
+		"id": "-1000013092",
+		"key": "merit_destiny_descm5",
+		"en|ch|tc|kr": "Le karma amassé par les mauvaises actions t'entraîne vers la voie démoniaque : position démoniaque +50. Le karma donne aussi attaque +20 %, défense -10 %, tes coups drainent 10 % des dégâts, foudre +75 % (voir la fenêtre Mérite)."
+	},
+	{
+		"id": "-1000013093",
+		"key": "merit_destiny_descm6",
+		"en|ch|tc|kr": "Le karma amassé par les mauvaises actions t'entraîne vers la voie démoniaque : position démoniaque +60. Le karma donne aussi attaque +24 %, défense -12 %, tes coups drainent 12 % des dégâts, foudre +90 % (voir la fenêtre Mérite)."
+	},
+	{
+		"id": "-1000013094",
+		"key": "merit_karma_points",
+		"en|ch|tc|kr": "[icon:zm_mingyu] Karma {0:#,##0} / {1:#,##0}"
+	},
+	{
+		"id": "-1000013095",
+		"key": "merit_karma_points_bottom",
+		"en|ch|tc|kr": "[icon:zm_mingyu] Karma {0:#,##0} (le plus profond : davantage de karma devient son essence)"
+	},
+	{
+		"id": "-1000013096",
+		"key": "merit_karma_essence",
+		"en|ch|tc|kr": "[icon:daodian] Essence du karma {0:#,##0} ({1} paliers) : [icon:gongji] attaque +{2} %, drain +{3} %"
+	},
+	{
+		"id": "-1000013097",
+		"key": "merit_scale_title",
+		"en|ch|tc|kr": "Du karma le plus profond au mérite sans bornes"
 	}
 ]

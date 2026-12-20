@@ -162,6 +162,9 @@ namespace MOD_nE7UL2.Helper
             return parts.Count == 0 ? string.Empty : string.Format(GameTool.LS("statsrc_battle"), string.Join(", ", parts));
         }
 
+        /// <summary>The battle line of a path at its top level (the window of ranks: RankSheet), null when it gives nothing.</summary>
+        public static string TopText(string top, int topLevelShown) => string.IsNullOrEmpty(top) ? null : string.Format(GameTool.LS("statsrc_top"), topLevelShown, top);
+
         /// <summary>The battle lines of a path in its window: now (when it gives something) and at its top level.</summary>
         public static void AddLines(UICustom1 ui, ref int row, string now, string top, int topLevelShown)
         {

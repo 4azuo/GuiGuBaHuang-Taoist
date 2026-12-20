@@ -1670,5 +1670,61 @@
 		"ch": "预设：{0}",
 		"tc": "預設：{0}",
 		"kr": "프리셋: {0}"
+	},
+	{
+		"id": -1000001260,
+		"key": "sm_rec_col_name",
+		"en": "Character",
+		"ch": "角色",
+		"tc": "角色",
+		"kr": "캐릭터"
+	},
+	{
+		"id": -1000001261,
+		"key": "sm_rec_col_title",
+		"en": "Title",
+		"ch": "称号",
+		"tc": "稱號",
+		"kr": "칭호"
+	},
+	{
+		"id": -1000001262,
+		"key": "sm_rec_col_p",
+		"en": "Score",
+		"ch": "分数",
+		"tc": "分數",
+		"kr": "점수"
+	},
+	{
+		"id": -1000001263,
+		"key": "sm_rec_col_grade",
+		"en": "Best realm",
+		"ch": "最高境界",
+		"tc": "最高境界",
+		"kr": "최고 경지"
+	},
+	{
+		"id": -1000001264,
+		"key": "sm_rec_col_year",
+		"en": "Years",
+		"ch": "年数",
+		"tc": "年數",
+		"kr": "연수"
+	},
+	{
+		"id": -1000001265,
+		"key": "sm_rec_col_gen",
+		"en": "Generation",
+		"ch": "代数",
+		"tc": "代數",
+		"kr": "세대"
+	},
+	{
+		"id": -1000001266,
+		"key": "sm_rec_col_date",
+		"en": "Last played",
+		"ch": "最后游玩",
+		"tc": "最後遊玩",
+		"kr": "마지막 플레이"
 	}
 ]

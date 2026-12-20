@@ -664,6 +664,8 @@ namespace MOD_nE7UL2.Mod
                     var cardTop = top - cardH * (k / perRow);
                     var level = EstateEvent.HouseOf(town, h)?.Level ?? 1;
                     var mine = IsPlayerClan(h.GetUnitId());
+                    // the card: a box (the player's clan highlighted)
+                    InfoPanel.Box(ui, cx - cardW / 2f + 6f, cardTop + 2f, cardW - 12f, cardH - 8f, mine ? InfoPanel.CARD_ON : InfoPanel.CARD);
                     EstateEvent.Picture(ui, EstateEvent.HouseSprite(level), cx, cardTop - picH / 2f, cardW - 24f, picH);
                     var y = cardTop - picH - dy * 0.6f;
                     ui.AddText(cx, y, ClanName(h)).Format(mine ? new Color(0.55f, 0.35f, 0f) : Color.black, 15, FontStyle.Bold);

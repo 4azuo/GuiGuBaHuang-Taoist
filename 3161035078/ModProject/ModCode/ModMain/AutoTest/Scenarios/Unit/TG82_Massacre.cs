@@ -76,12 +76,23 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                     c.Bag["sectRate"] = BattleEvent.Configs.SectNpcJoinRate;
                     BattleEvent.Configs.TownGuardNpcJoinRate = 100;
                     BattleEvent.Configs.SectNpcJoinRate = 100;
+                    // the S&M option "Hide Battle Map" on for this battle (checked once it started)
+                    c.Bag["hideMap"] = SMLocalConfigsEvent.Instance.Configs.HideBattleMap;
+                    SMLocalConfigsEvent.Instance.Configs.HideBattleMap = true;
                     DramaHelper.DismissDramas();
                     CloseAll(UIType.TextInfoLong);
                     Start(c);
                 })
                 .Wait("battle 1 loaded", c => { StartBattle(); ProtectPlayer(); return InBattle; }, 90000, 1000)
                 .Wait("battle 1 started", c => { ProtectPlayer(); return StartBattle(); }, 60000, 1000)
+                .Step("the battle map hidden", c =>
+                {
+                    // the game shows its map (and the icons of the units in it) again once the battle started
+                    var ui = g.ui.GetUI<UIBattleInfo>(UIType.BattleInfo);
+                    c.Assert(ui != null && !ui.uiMap.goGroupRoot.activeSelf, "Hide Battle Map: the map and the icons of the units stay hidden after the start");
+                    SMLocalConfigsEvent.Instance.Configs.HideBattleMap = (bool)c.Bag["hideMap"];
+                    if (ui != null && !SMLocalConfigsEvent.Instance.Configs.HideBattleMap) ui.uiMap.goGroupRoot.SetActive(true);
+                }, 3000)
                 .Step("defenders and guards", c =>
                 {
                     if (!InBattle) return;

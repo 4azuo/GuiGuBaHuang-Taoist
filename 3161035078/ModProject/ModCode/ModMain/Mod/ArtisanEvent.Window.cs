@@ -103,15 +103,22 @@ namespace MOD_nE7UL2.Mod
             var craft = c;
             var d = Get(Player, c, true);
             Sync(Player, c);
+            // the card (6.6.6): a box around its 4 lines, highlighted once the craft has a rank
+            var dy = InfoPanel.Dy(ui);
+            var cardW = (ui.Columns[ui.LastCol] - ui.Columns[ui.FirstCol]) * 0.45f;
+            InfoPanel.Box(ui, cx - cardW / 2f, ui.Rows[row] + dy * 0.6f, cardW, ui.Rows[row] - ui.Rows[row + 3] + dy * 1.2f, d.Rank > 0 ? InfoPanel.CARD_ON : InfoPanel.CARD);
             // the title: icon and name, big
             ui.AddText(cx, ui.Rows[row], CraftIcon(c) + CraftName(c)).Format(d.Rank > 0 ? TITLE_ON : TITLE_OFF, (int)CARD_TITLE_SIZE, FontStyle.Bold);
             // rank, value, masterpieces
             ui.AddText(cx, ui.Rows[row + 1], string.Format(GameTool.LS("artisan_card_rank"), RankName(d.Rank), CraftValue(Player, c), d.Given, d.Masterpieces)).Format(null, 14);
-            // the progress: the essence of a Saint, the exam, the exp to the next rank
-            ui.AddText(cx, ui.Rows[row + 2], d.Rank >= MAX_RANK
-                ? string.Format(GameTool.LS("artisan_essence"), d.Essence, EssenceSteps(d.Essence), RETURN_STEPS)
-                : ExamReady(d) ? string.Format(GameTool.LS("artisan_exam_ready"), RankName(d.Rank + 1), ExamChance(CraftValue(Player, c), d.Rank, d.Masterpieces > 0))
-                : string.Format(GameTool.LS("artisan_exp"), d.Exp, NeedExp(d.Rank))).Format(null, 13);
+            // the progress: the essence of a Saint, the exam, the exp to the next rank (a bar)
+            if (d.Rank < MAX_RANK && !ExamReady(d))
+                UIPanelHelper.Bar(ui, cx - cardW * 0.4f, ui.Rows[row + 2] + dy * 0.35f, cardW * 0.8f, dy * 0.7f, d.Exp / (double)Math.Max(1, NeedExp(d.Rank)),
+                    TextIconHelper.ToSprites(string.Format(GameTool.LS("artisan_exp"), d.Exp, NeedExp(d.Rank))), null, 12);
+            else
+                ui.AddText(cx, ui.Rows[row + 2], d.Rank >= MAX_RANK
+                    ? string.Format(GameTool.LS("artisan_essence"), d.Essence, EssenceSteps(d.Essence), RETURN_STEPS)
+                    : string.Format(GameTool.LS("artisan_exam_ready"), RankName(d.Rank + 1), ExamChance(CraftValue(Player, c), d.Rank, d.Masterpieces > 0))).Format(null, 13);
             // the action, or why there is none yet
             if (ExamReady(d))
                 ui.AddButton(cx, ui.Rows[row + 3], () =>

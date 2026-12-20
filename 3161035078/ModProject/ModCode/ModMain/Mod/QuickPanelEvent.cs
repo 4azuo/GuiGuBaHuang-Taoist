@@ -19,7 +19,8 @@ namespace MOD_nE7UL2.Mod
     /// spirit sense, scan, constitutions...): its name and its state - ready (with its hotkey), or greyed with the reason it
     /// cannot be used now (Donate: in a town only, once a month; Scan: once a month...). A click on a usable row opens it.
     /// Only the features on have a row. A child of the map window (the windows opened over the map cover it); the states
-    /// read every 500 ms. Folded or not is kept with the save. The same features have hotkeys in Taoist Settings (the
+    /// read every 500 ms. Hidden while a sect is open (the game's sect panel stands at the right edge: the rows ran over it).
+    /// Folded or not is kept with the save. The same features have hotkeys in Taoist Settings (the
     /// same conditions).
     /// </summary>
     [Cache(ModConst.QUICK_PANEL_EVENT)]
@@ -31,6 +32,8 @@ namespace MOD_nE7UL2.Mod
         public bool Expanded { get; set; } = true;
 
         private const float ROW = 34f, TITLE = 24f, WIDTH = 158f, OPEN = 20f;
+        /// <summary>The line of the land the player stands on (two lines at most), under the title while the territories are on the world map.</summary>
+        private const float LAND = 30f;
         /// <summary>Top of the panel (share of the map window height from its bottom): below the quest tracker of the game.</summary>
         private const float TOP = 0.68f;
         private const string GOOD = "#8fe08f", BAD = "#ff8a80", KEY = "#f0c070";
@@ -50,6 +53,10 @@ namespace MOD_nE7UL2.Mod
         private static GameObject _root;
         private static RectTransform _panel;
         private static Text _title;
+        private static Text _land;
+
+        /// <summary>The land line shown (tests): null when hidden.</summary>
+        public static string LandText => _land != null && _land.gameObject.activeSelf ? _land.text : null;
         private static readonly List<Row> _rows = new List<Row>();
 
         /// <summary>Rows shown now (tests).</summary>
@@ -78,11 +85,27 @@ namespace MOD_nE7UL2.Mod
         public override void OnOpenUIEnd(OpenUIEnd e)
         {
             base.OnOpenUIEnd(e);
+            if (e.uiType.uiName == UIType.School.uiName)
+            {
+                Refresh();
+                return;
+            }
             if (e.uiType.uiName != UIType.MapMain.uiName)
                 return;
             try { Build(e.ui.transform); }
             catch (Exception ex) { DebugHelper.WriteIgnoredError("QuickPanelEvent.Build", ex); }
         }
+
+        [EventCondition(IsInGame = HandleEnum.True, IsInBattle = HandleEnum.False)]
+        public override void OnCloseUIEnd(CloseUIEnd e)
+        {
+            base.OnCloseUIEnd(e);
+            if (e.uiType.uiName == UIType.School.uiName)
+                Refresh();
+        }
+
+        /// <summary>The game's sect window is open: its panel takes the right edge of the screen.</summary>
+        public static bool Covered => g.ui.HasUI(UIType.School);
 
         private void Build(Transform map)
         {
@@ -103,6 +126,14 @@ namespace MOD_nE7UL2.Mod
             Place(title, 0f, WIDTH, TITLE);
             MakeButton(title, Toggle);
             _title = Label(title, "Taoist_QuickPanelTitleText", 0f, TITLE, 15, FontStyle.Bold);
+            // the land the player stands on (TownPoliticsEvent.LandHere): only while the territories are on the world map
+            _land = Label(_panel, "Taoist_QuickPanelLand", TITLE, LAND, 11, FontStyle.Bold);
+            _land.horizontalOverflow = HorizontalWrapMode.Wrap;
+            _land.color = new Color(0.95f, 0.8f, 0.45f);
+            var lr = _land.rectTransform;
+            lr.sizeDelta = new Vector2(WIDTH - 10f, LAND);
+            lr.anchoredPosition = new Vector2(4f, -TITLE);
+            _land.gameObject.SetActive(false);
             var i = 0;
             foreach (var f in QuickFeatures.All)
             {
@@ -142,6 +173,7 @@ namespace MOD_nE7UL2.Mod
             _root = null;
             _panel = null;
             _title = null;
+            _land = null;
             _rows.Clear();
             ShownCount = 0;
         }
@@ -158,6 +190,13 @@ namespace MOD_nE7UL2.Mod
             if (_root == null) return;
             try
             {
+                var visible = !Covered;
+                if (_panel.gameObject.activeSelf != visible) _panel.gameObject.SetActive(visible);
+                var land = TownPoliticsEvent.LandHere();
+                var landOn = land != null;
+                if (_land.gameObject.activeSelf != landOn) _land.gameObject.SetActive(landOn);
+                if (landOn && _land.text != land) _land.text = land;
+                var head = TITLE + (landOn ? LAND : 0f);
                 var shown = 0;
                 foreach (var r in _rows)
                 {
@@ -167,7 +206,7 @@ namespace MOD_nE7UL2.Mod
                     if (r.Rect.gameObject.activeSelf != on) r.Rect.gameObject.SetActive(on);
                     r.Blocked = why;
                     if (!on) continue;
-                    Place(r.Rect, TITLE + ROW * shown, WIDTH, ROW);
+                    Place(r.Rect, head + ROW * shown, WIDTH, ROW);
                     shown++;
                     var usable = why == null;
                     if (r.Button.interactable != usable) r.Button.interactable = usable;
@@ -178,7 +217,7 @@ namespace MOD_nE7UL2.Mod
                     if (r.State.text != state) r.State.text = state;
                 }
                 ShownCount = shown;
-                _panel.sizeDelta = new Vector2(WIDTH, TITLE + ROW * shown + (shown > 0 ? 4f : 0f));
+                _panel.sizeDelta = new Vector2(WIDTH, head + ROW * shown + (shown > 0 || landOn ? 4f : 0f));
                 _title.text = $"{GameTool.LS("ui_quick_title")} {(Expanded ? "▾" : "◂")}";
             }
             catch (Exception ex)

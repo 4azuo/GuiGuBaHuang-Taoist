@@ -73,10 +73,11 @@ namespace MOD_nE7UL2.Mod
         /// The picture of the territories laid over the world map: a pixel a cell, the colour of the top owner; inside a light
         /// veil (a vassal lighter), the borders between owners strong. Transparent where nobody holds the land.
         /// </summary>
-        public static Texture2D TerritoryTexture(MapBuildBase[] owner, int w, int h, bool window = false)
+        public static Texture2D TerritoryTexture(MapBuildBase[] owner, int w, int h, bool window = false, bool overWorld = false)
         {
-            // the map of the window: stronger colours on the parchment, the land of nobody a pale grey
-            var empty = window ? new Color(0.62f, 0.60f, 0.55f, 0.35f) : new Color(0, 0, 0, 0);
+            // the map of the window: stronger colours on the parchment, the land of nobody a pale grey; over the picture of
+            // the world: lighter, the land of nobody clear (the mountains and the plains show through)
+            var empty = window && !overWorld ? new Color(0.62f, 0.60f, 0.55f, 0.35f) : new Color(0, 0, 0, 0);
             var px = new Color[w * h];
             for (var y = 0; y < h; y++)
                 for (var x = 0; x < w; x++)
@@ -96,13 +97,45 @@ namespace MOD_nE7UL2.Mod
                         var nb = owner[ny * w + nx];
                         border = nb == null || TopOwner(nb).buildData.id != top.buildData.id;
                     }
-                    var inner = window ? (top == b ? 0.62f : 0.38f) : (top == b ? 0.22f : 0.12f);
+                    var inner = overWorld ? (top == b ? 0.42f : 0.24f) : window ? (top == b ? 0.62f : 0.38f) : (top == b ? 0.22f : 0.12f);
                     px[i] = border ? new Color(c.r * 0.7f, c.g * 0.7f, c.b * 0.7f, window ? 0.95f : 0.7f) : new Color(c.r, c.g, c.b, inner);
                 }
             var tex = new Texture2D(w, h, TextureFormat.RGBA32, false) { filterMode = FilterMode.Bilinear, wrapMode = TextureWrapMode.Clamp };
             tex.SetPixels(px);
             tex.Apply();
             return tex;
+        }
+
+        /// <summary>
+        /// The part of the game's world picture (Texture/BG/ditu, the background of the map window, hotkey M) that the grid
+        /// covers, measured in the game (autotest TI-14): the centres of the cells (0, 0) .. (199, 199) at 9.9 .. 966.9 px
+        /// across and 9.9 .. 956.9 px up of its 984 x 966; the grid of another size spread the same way. Null when not
+        /// found.
+        /// </summary>
+        public static Sprite WorldMapSprite(int w, int h)
+        {
+            try
+            {
+                // a sprite in the resources (Load<Texture2D> throws: InvalidCastException, autotest TI-14)
+                var full = g.res.Load<Sprite>("Texture/BG/ditu");
+                var tex = full?.texture;
+                if (tex == null) return null;
+                // the edges of the grid: half a cell outside the centres of its first and last cells
+                // in the texture: the sprite's own rect (the texture of a packed sprite is bigger than the picture)
+                var r0 = full.textureRect;
+                float sx = r0.width / 984f, sy = r0.height / 966f;
+                float cx0 = 9.9f * sx, cx1 = 966.9f * sx, cy0 = 9.9f * sy, cy1 = 956.9f * sy;
+                float stepX = (cx1 - cx0) / 199f, stepY = (cy1 - cy0) / 199f;
+                float x0 = r0.x + cx0 - stepX / 2f, y0 = r0.y + cy0 - stepY / 2f;
+                float width = stepX * w, height = stepY * h;
+                width = Math.Min(width, r0.xMax - x0); height = Math.Min(height, r0.yMax - y0);
+                return Sprite.Create(tex, new Rect(x0, y0, width, height), new Vector2(0.5f, 0.5f));
+            }
+            catch (Exception ex)
+            {
+                DebugHelper.WriteLine($"TownPoliticsEvent: world map picture: {ex.Message}");
+                return null;
+            }
         }
 
         // ------------------------------------------------------------------ the overlay on the world map
@@ -146,8 +179,10 @@ namespace MOD_nE7UL2.Mod
             {
                 var (owner, w, h) = Claims();
                 LastLand = LandOf(owner);
-                var tex = TerritoryTexture(owner, w, h);
-                var sprite = Sprite.Create(tex, new Rect(0, 0, w, h), Vector2.zero, 1f);
+                LastOwner = owner; LastW = w; LastH = h;
+                var tex = OverlayTexture(owner, w, h);
+                // OVERLAY_PX pixels a cell: the picture still a unit a cell
+                var sprite = Sprite.Create(tex, new Rect(0, 0, tex.width, tex.height), Vector2.zero, OVERLAY_PX);
                 var p00 = world.PointToWorld(new Vector2Int(0, 0));
                 var cx = world.PointToWorld(new Vector2Int(1, 0)) - p00;
                 var cy = world.PointToWorld(new Vector2Int(0, 1)) - p00;
@@ -176,6 +211,67 @@ namespace MOD_nE7UL2.Mod
             {
                 DebugHelper.WriteLine($"TownPoliticsEvent: territories overlay: {ex.Message}");
             }
+        }
+
+        /// <summary>Pixels of the overlay a cell (a crisp border of one pixel: a sixth of a cell).</summary>
+        public const int OVERLAY_PX = 6;
+
+        /// <summary>
+        /// The picture of the territories on the world map (6.6.7: a pixel a cell, smoothed, the borders ran into a haze):
+        /// OVERLAY_PX pixels a cell, not smoothed; inside a faint veil of the colour of the top owner (a vassal fainter), along
+        /// each side of a cell held by another top owner (or by nobody) a line of a pixel in a strong shade.
+        /// </summary>
+        public static Texture2D OverlayTexture(MapBuildBase[] owner, int w, int h)
+        {
+            const int S = OVERLAY_PX;
+            int tw = w * S, th = h * S;
+            var px = new Color32[tw * th];
+            string TopId(int x, int y) => x < 0 || y < 0 || x >= w || y >= h || owner[y * w + x] == null ? null : TopOwner(owner[y * w + x]).buildData.id;
+            for (var y = 0; y < h; y++)
+                for (var x = 0; x < w; x++)
+                {
+                    var b = owner[y * w + x];
+                    if (b == null) continue;
+                    var top = TopOwner(b);
+                    var id = top.buildData.id;
+                    var c = OwnerColor(id);
+                    var fill = new Color32((byte)(c.r * 255), (byte)(c.g * 255), (byte)(c.b * 255), (byte)(top == b ? 36 : 22));
+                    var line = new Color32((byte)(c.r * 150), (byte)(c.g * 150), (byte)(c.b * 150), 230);
+                    bool left = TopId(x - 1, y) != id, right = TopId(x + 1, y) != id, down = TopId(x, y - 1) != id, up = TopId(x, y + 1) != id;
+                    for (var j = 0; j < S; j++)
+                        for (var i = 0; i < S; i++)
+                        {
+                            var edge = (left && i == 0) || (right && i == S - 1) || (down && j == 0) || (up && j == S - 1);
+                            px[(y * S + j) * tw + x * S + i] = edge ? line : fill;
+                        }
+                }
+            var tex = new Texture2D(tw, th, TextureFormat.RGBA32, false) { filterMode = FilterMode.Point, wrapMode = TextureWrapMode.Clamp };
+            tex.SetPixels32(px);
+            tex.Apply();
+            return tex;
+        }
+
+        /// <summary>The holders of the cells of the last overlay (null: none made yet) and the map size.</summary>
+        public static MapBuildBase[] LastOwner { get; private set; }
+        private static int LastW, LastH;
+
+        /// <summary>The holder of a cell by the last overlay (null: nobody, or no overlay).</summary>
+        public static MapBuildBase OwnerAt(Vector2Int p) =>
+            LastOwner == null || p.x < 0 || p.y < 0 || p.x >= LastW || p.y >= LastH ? null : LastOwner[p.y * LastW + p.x];
+
+        /// <summary>
+        /// The land the player stands on while the territories are shown on the world map (the Taoist panel): "Land of X
+        /// (rank)", a vassal "X (rank), vassal of Y", nobody's land; null when the territories are not shown.
+        /// </summary>
+        public static string LandHere()
+        {
+            if (!Enabled || !ShowTerritories || LastOwner == null) return null;
+            var b = OwnerAt(g.world.playerUnit.GetUnitPos());
+            if (b == null) return GameTool.LS("politics_land_none");
+            string Named(MapBuildBase x) => $"{x.name} ({(IsSect(x) ? GameTool.LS("politics_map_sect") : LevelName(LevelOf(x.TryCast<MapBuildTown>())))})";
+            var top = TopOwner(b);
+            var who = top == b ? Named(b) : string.Format(GameTool.LS("politics_land_vassal"), Named(b), top.name);
+            return string.Format(GameTool.LS("politics_land_of"), who);
         }
 
         /// <summary>The bonds or the levels changed: the overlay is made again.</summary>
@@ -220,7 +316,15 @@ namespace MOD_nE7UL2.Mod
                 var mapLeft = left + (width * 0.47f - mapW) / 2f;
                 InfoPanel.Box(ui, mapLeft - 4f, top + 4f - dy * 0.2f, mapW + 8f, mapH + 8f, new Color(0.25f, 0.18f, 0.10f, 0.75f));
                 InfoPanel.Box(ui, mapLeft, top - dy * 0.2f, mapW, mapH, new Color(0.90f, 0.86f, 0.76f, 1f));
-                var tex = TerritoryTexture(owner, mw, mh, true);
+                // the picture of the world of the game's map window (hotkey M) under the territories (6.6.7)
+                var world = WorldMapSprite(mw, mh);
+                if (world != null)
+                {
+                    var wi = ui.AddImage(mapLeft + mapW / 2f, top - dy * 0.2f - mapH / 2f, world);
+                    wi.Size(mapW, mapH);
+                    wi.Item.raycastTarget = false;
+                }
+                var tex = TerritoryTexture(owner, mw, mh, true, world != null);
                 var img = ui.AddImage(mapLeft + mapW / 2f, top - dy * 0.2f - mapH / 2f, Sprite.Create(tex, new Rect(0, 0, mw, mh), new Vector2(0.5f, 0.5f)));
                 img.Size(mapW, mapH);
                 img.Item.raycastTarget = false;

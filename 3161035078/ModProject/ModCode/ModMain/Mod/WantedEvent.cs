@@ -988,6 +988,13 @@ namespace MOD_nE7UL2.Mod
                 var min = MinReward(target);
                 var cap = funded ? MapBuildPropertyEvent.GetBuildProperty(town) : (long)(Player.GetUnitMoney() / (DEPOSIT_RATE + FEE_RATE + FEE_MONTH_RATE * MIN_MONTHS));
                 var max = (int)Math.Min(int.MaxValue / 2, Math.Max(min, cap));
+                // 6.6.6: the target on a card (its portrait), the choices on another, the rules in the note colour
+                var dy = MOD_nE7UL2.Helper.InfoPanel.Dy(ui);
+                var cw = 980f;
+                var cl = ui.Columns[ui.MidCol] - cw / 2f;
+                MOD_nE7UL2.Helper.InfoPanel.Box(ui, cl, ui.Rows[row] + dy * 1.1f, cw, ui.Rows[row] - ui.Rows[row + 1] + dy * 2.2f, MOD_nE7UL2.Helper.InfoPanel.CARD_ON);
+                MOD_nE7UL2.Helper.InfoSheet.Portrait(ui, target, cl + 40f, (ui.Rows[row] + ui.Rows[row + 1]) / 2f, dy * 2.0f * 0.85f, dy * 2.0f, true, NpcConcealEvent.PortraitColor(target, NpcConcealEvent.ViewOf(target)));
+                MOD_nE7UL2.Helper.InfoPanel.Box(ui, cl, ui.Rows[row + 3] + dy * 0.6f, cw, ui.Rows[row + 3] - ui.Rows[row + 6] + dy * 1.2f, MOD_nE7UL2.Helper.InfoPanel.CARD);
                 ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("wanted_post_desc"), NpcConcealEvent.NameOf(target), target.GetGradeLvl(), town.name)).Format(null, 16);
                 ui.AddText(ui.MidCol, row++, funded
                     ? string.Format(GameTool.LS("wanted_post_budget"), MapBuildPropertyEvent.GetBuildProperty(town), min)
@@ -1012,10 +1019,10 @@ namespace MOD_nE7UL2.Mod
                         : string.Format(GameTool.LS("wanted_cost_purse"), PersonalCost(R(), M()), Deposit(R()), Fee(R(), M())) }),
                 });
                 foreach (var line in TextWrapHelper.WrapChars(string.Format(GameTool.LS("wanted_post_rule_local"), town.name, FEE_RATE * 100, FEE_MONTH_RATE * 100), InfoDialog.WRAP_CHARS_LONG))
-                    ui.AddText(ui.MidCol, row++, line).Format(null, 13);
+                    ui.AddText(ui.MidCol, row++, line).Format(MOD_nE7UL2.Helper.InfoPanel.NOTE, 13);
                 foreach (var line in TextWrapHelper.WrapChars(funded ? GameTool.LS("wanted_post_rule")
                     : string.Format(GameTool.LS("wanted_post_rule_personal"), DEPOSIT_RATE * 100, FEE_RATE * 100), InfoDialog.WRAP_CHARS_LONG))
-                    ui.AddText(ui.MidCol, row++, line).Format(null, 13);
+                    ui.AddText(ui.MidCol, row++, line).Format(MOD_nE7UL2.Helper.InfoPanel.NOTE, 13);
                 ui.IsAutoUpdate = true;
                 row++;
                 ui.AddButton(ui.MidCol, row, () =>

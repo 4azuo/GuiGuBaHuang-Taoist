@@ -1096,7 +1096,7 @@
       "kind": "auto",
       "feature": "ContributionExchangeEvent",
       "title": "Exchange items for sect contribution",
-      "description": "In the player's own sect an 'Exchange' button opens an item selector showing the monthly ratio; confirming gives contribution = item value / ratio, adds the value to the sect money and takes the items. A player without sect joins the nearest sect for the test and leaves it afterwards.",
+      "description": "In the player's own sect an 'Exchange' button opens an item selector showing the monthly ratio; confirming gives contribution = item value / ratio, adds the value to the sect money and takes the items. A player without sect joins the nearest sect for the test and leaves it afterwards. The buttons of Taoist in the sect window (exchange, policies, vassals) are not covered by the game's sect panel (no text or image of the window over them; 6.6.7) and the Taoist quick panel is hidden there; first, a sect opened as an outsider: the tax button first in the column, not covered, no exchange button.",
       "preconditions": "Save loaded (sect joined temporarily when the player has none)",
       "steps": [
         "Join a sect if needed (SectNoExchange off for the test)",
@@ -2824,13 +2824,14 @@
       "kind": "auto",
       "feature": "MeritEvent",
       "title": "Merit: the massacre of a town (the evil way)",
-      "description": "With karma (-1 or below) the merit window offers the massacre of the town the player stands in; two real battles. The defenders: the town master, the cultivators of the town who stand (not evil, not family, grade at least the player's - 1, at most 8) and the town guards (2 + 2 a palace level); the others flee. Battle 1 ends with the town master alive: a failed massacre (karma -300). Battle 2: the player kills the town master and every defender and wins: the mod's battle end handler kills the town master and the fallen, leaves 1 % of the mortals, makes the town a ruin for 10 years (population target x0.2), loots half of the town budget, karma -3,000 and a bounty; the result shows on the map. In battle 1 the random joins of a battle in a town (town guards, sect members) are forced to 100 %: none may come into the massacre (a guardian of the town friendly to the player joined on his side and killed the town master).",
+      "description": "With karma (-1 or below) the merit window offers the massacre of the town the player stands in; two real battles. The defenders: the town master, the cultivators of the town who stand (not evil, not family, grade at least the player's - 1, at most 8) and the town guards (2 + 2 a palace level); the others flee. Battle 1 ends with the town master alive: a failed massacre (karma -300). Battle 2: the player kills the town master and every defender and wins: the mod's battle end handler kills the town master and the fallen, leaves 1 % of the mortals, makes the town a ruin for 10 years (population target x0.2), loots half of the town budget, karma -3,000 and a bounty; the result shows on the map. In battle 1 the random joins of a battle in a town (town guards, sect members) are forced to 100 %: none may come into the massacre (a guardian of the town friendly to the player joined on his side and killed the town master). Battle 1 also checks the S&M option Hide Battle Map: the map stays hidden once the battle started (the game shows it again then).",
       "preconditions": "Save loaded, the player in a town (the save is restored after the run: the town master's death stays in the run only)",
       "steps": [
         "Karma -600 in a small town; the merit window",
         "Click 'Massacre': the drama; who defends, who flees",
         "Battle 1: start",
         "Battle 1 loads and starts",
+        "Battle 1 started with the S&M option Hide Battle Map on: the battle map and the icons of the units stay hidden",
         "Count the foes",
         "End battle 1 with the town master alive, back to the map",
         "A failed massacre",
@@ -4260,7 +4261,7 @@
       "kind": "auto",
       "feature": "TownPoliticsEvent",
       "title": "Territories: the map of the towns, sects and vassals",
-      "description": "Town politics step 6 (docs/Taoist/12-Town-Politics-Draft.md section 8): the Territories window opened from the Taoist panel of the world map (row 1014): a picture of the world, each town's land (its claim range, the nearest town) in its top overlord's colour, the sects' grounds, the marks; a vassal's land counted with its overlord's.",
+      "description": "Town politics step 6 (docs/Taoist/12-Town-Politics-Draft.md section 8): the Territories window opened from the Taoist panel of the world map (row 1014): a picture of the world, each town's land (its claim range, the nearest town) in its top overlord's colour, the sects' grounds, the marks; a vassal's land counted with its overlord's. Shown on the world map: the Taoist panel tells whose land the player stands on (also at the nearest border cell, the lines of the overlay), gone once hidden (6.6.7).",
       "preconditions": "Save loaded, two towns with land",
       "steps": [
         "On the map",
@@ -5425,6 +5426,51 @@
       ],
       "expected": [
         "The table read (count, fields), the achieved state of each row"
+      ]
+    },
+    {
+      "id": "TI-14",
+      "kind": "tool",
+      "feature": "Autotest",
+      "title": "Investigation: the background of the world map window",
+      "description": "Tool, not a test (runs only with -Scenario TI-14): the game's world map window (hotkey M, UIMinMap) is opened; its background (sprite, texture, readable or not, image rect) and where the cells of the grid fall on it are written to the results, to draw the territories of TownPoliticsEvent over the picture of the game.",
+      "preconditions": "Save loaded",
+      "steps": [
+        "Open the world map window",
+        "Dump its background and the position of the corner cells"
+      ],
+      "expected": [
+        "The background and the cell positions in the results"
+      ]
+    },
+    {
+      "id": "TI-15",
+      "kind": "tool",
+      "feature": "Autotest",
+      "title": "Investigation: the themes of the windows",
+      "description": "Tool, not a test (runs only with -Scenario TI-15): a big window of Taoist in every theme of TaoistWindows (a picture of the game over the parchment), a picture each, then the territories window in its theme (world).",
+      "preconditions": "Save loaded",
+      "steps": [
+        "Open a sample window in each theme",
+        "Open the territories window"
+      ],
+      "expected": [
+        "Each theme shown (ThemeShown), the pictures to check"
+      ]
+    },
+    {
+      "id": "TI-16",
+      "kind": "tool",
+      "feature": "Autotest",
+      "title": "Investigation: the windows no test shows",
+      "description": "Tool, not a test (runs only with -Scenario TI-16): the windows of Taoist that no test shows, a picture each, to check their layout: the constitutions with two awakened, the Artisan Dao, the banknotes, the vassals of a town with one vassal, the clans and the hunts, the intel commission, the hunters, posting a bounty, the buy orders of the market, the reroll of an artifact, the player's house and a room to build. The save is restored after the run.",
+      "preconditions": "Save loaded",
+      "steps": [
+        "Travel to a city",
+        "Open each window (a picture each)"
+      ],
+      "expected": [
+        "Each window shown, the pictures to check"
       ]
     },
     {

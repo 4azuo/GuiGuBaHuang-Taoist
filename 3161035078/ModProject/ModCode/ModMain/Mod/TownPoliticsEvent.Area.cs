@@ -531,7 +531,13 @@ namespace MOD_nE7UL2.Mod
 
         // ------------------------------------------------------------------ the window
 
-        /// <summary>The assembly of an area: its leader, fund, members, policies; stand / propose / repeal.</summary>
+        /// <summary>
+        /// The assembly of an area, in two columns. Left: the alliance leader (portrait, its town or sect, the years to the
+        /// next assembly, the fund; the player a member: stand / withdraw), the members as a table (domain, master, weight -
+        /// the player's highlighted) and the members in session (the ring). Right: the summary ("?": the rules), the area
+        /// policies in force as cards (Repeal) and the others as a table (effect, the masters for / against by their nature;
+        /// a member with a leader: Propose).
+        /// </summary>
         public static void OpenAssembly(int area)
         {
             if (!Enabled || !Rules.IsLeaderArea(area)) return;
@@ -539,50 +545,140 @@ namespace MOD_nE7UL2.Mod
             TaoistWindows.Open1(() =>
             {
                 var ui = new UICustom1(string.Format(GameTool.LS("politics_assembly_window"), area));
-                var row = ui.FirstRow;
-                foreach (var line in TextWrapHelper.WrapChars(string.Format(GameTool.LS("politics_assembly_rules"), Rules.ASSEMBLY_YEARS, (int)(Rules.LEVY * 100), AreaSlotsOf(area)), InfoDialog.WRAP_CHARS_LONG))
-                    ui.AddText(ui.MidCol, row++, line).Format(GREY, 13);
+                var dy = InfoPanel.Dy(ui);
+                var left = InfoPanel.Left(ui) + 10f;
+                var right = InfoPanel.Right(ui) - 10f;
+                var top = InfoPanel.Top(ui);
+                var bottom = InfoPanel.Bottom(ui);
+                var width = right - left;
+                var lw = width * 0.34f;
+                var rx = left + lw + 24f;
+                var rw = right - rx;
                 var l = LeaderOf(area);
                 var leader = LeaderUnit(area);
-                ui.AddText(ui.MidCol, row++, l == null ? GameTool.LS("politics_assembly_no_leader")
-                    : string.Format(GameTool.LS("politics_assembly_leader"), leader?.GetName() ?? "-", LeaderBuild(area)?.name ?? "-", l.Since + Rules.ASSEMBLY_YEARS - Year, l.Fund)).Format(GOLD, 15, FontStyle.Bold);
                 var members = AreaMembers(area);
                 var mine = MasterIn(area, Player);
-                ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("politics_assembly_members"), members.Count, members.Sum(WeightOf),
-                    mine == null ? GameTool.LS("politics_policies_outsider") : string.Format(GameTool.LS("politics_assembly_you"), mine.name, WeightOf(mine)))).Format(Color.black, 14);
+                var active = l?.Policies.ToList() ?? new List<string>();
+                var others = Rules.AREA_POLICIES.Where(x => !active.Contains(x)).ToList();
+                var masters = members.Select(MasterOf).Where(x => Alive(x) && !x.IsPlayer()).ToList();
+
+                // ------------------------------------------------ the leader (left)
+                var y = InfoPanel.Section(ui, left, top, lw, "shengwang", GameTool.LS("politics_asm_leader"));
+                var picH = dy * 2.4f;
+                var picW = picH * 0.85f;
+                InfoPanel.Box(ui, left, y, lw, picH + 8f, l == null ? InfoPanel.CARD : InfoPanel.CARD_ON);
+                var speakers = new List<UIChatterHelper.Speaker>();
+                if (leader != null)
+                {
+                    Face(ui, leader, left + 4f + picW / 2f, y - 4f - picH / 2f, picW, picH);
+                    if (!leader.IsPlayer()) speakers.Add(new UIChatterHelper.Speaker(left + 4f + picW / 2f, y - 2f, () => AreaTalk(area, leader)));
+                }
+                var tx = left + picW + 14f;
+                if (l == null)
+                    foreach (var line in TextWrapHelper.WrapPixels(GameTool.LS("politics_assembly_no_leader"), lw - 20f, 12).Take(3))
+                    {
+                        InfoPanel.Text(ui, left + 10f, y - dy * 0.55f, line, InfoPanel.GREY, 12);
+                        y -= dy * 0.65f;
+                    }
+                else
+                {
+                    FitText(InfoPanel.Text(ui, tx, y - dy * 0.5f, $"♛ {SeenName(leader)}", GOLD, 14, FontStyle.Bold), lw - picW - 20f);
+                    FitText(InfoPanel.Text(ui, tx, y - dy * 1.15f, LeaderBuild(area)?.name ?? "-", InfoPanel.TEXT, 12), lw - picW - 20f);
+                    FitText(InfoPanel.Text(ui, tx, y - dy * 1.8f, string.Format(GameTool.LS("politics_asm_term"), Math.Max(0, l.Since + Rules.ASSEMBLY_YEARS - Year), l.Fund), InfoPanel.NOTE, 11), lw - picW - 20f);
+                }
+                y = Math.Min(y, InfoPanel.Top(ui) - dy * 1.25f - picH - 8f) - dy * 0.3f;
                 if (mine != null)
                 {
                     var standing = Instance.Standing.Contains(area);
-                    ui.AddButton(ui.Columns[ui.MidCol], ui.Rows[row++], () =>
+                    ui.AddButton(left + lw / 2f, y - dy * 0.55f, () =>
                     {
                         if (standing) Instance.Standing.Remove(area); else Instance.Standing.Add(area);
                         OpenAssembly(area);
-                    }, GameTool.LS(standing ? "politics_assembly_withdraw" : "politics_assembly_stand")).Size(300, 28);
+                    }, GameTool.LS(standing ? "politics_assembly_withdraw" : "politics_assembly_stand")).Format(Color.black, 13).Size(lw - 40f, 28f);
+                    y -= dy * 1.2f;
                 }
-                // the members in session: their weights and opinions (6.6.6)
-                ui.AddButton(ui.Columns[ui.LastCol] - 110f, ui.Rows[ui.FirstRow], () => OpenAssemblyRing(area), GameTool.LS("politics_ring_assembly_button")).Size(230, 30);
-                var textX = ui.Columns[ui.MidCol] - 90f;
-                var btnX = ui.Columns[ui.LastCol] - 130f;
-                var active = l?.Policies.ToList() ?? new List<string>();
-                ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("politics_policies_active"), active.Count, AreaSlotsOf(area))).Format(GOLD, 15, FontStyle.Bold);
-                if (active.Count == 0) ui.AddText(ui.MidCol, row++, GameTool.LS("politics_none")).Format(Color.gray, 13);
+
+                // the members: a table
+                y = InfoPanel.Section(ui, left, y, lw, "zm_renshu", string.Format(GameTool.LS("politics_ring_count"), members.Count, members.Sum(WeightOf)));
+                var btnY = bottom + dy * 0.6f;
+                var fit = Math.Max(1, (int)((y - btnY - dy * 1.6f) / (dy * 0.8f)));
+                var rows = members.OrderByDescending(WeightOf).Take(fit).ToList();
+                UIPanelHelper.Table(ui, left, y, lw, new[] { 0f, 0.50f, 0.86f },
+                    new[] { GameTool.LS("politics_map_col_domain"), GameTool.LS("politics_ring_master"), GameTool.LS("politics_hall_col_votes") },
+                    rows.Select(m => new[] { new UIPanelHelper.Cell(m.name), new UIPanelHelper.Cell(SeenName(MasterOf(m))), new UIPanelHelper.Cell(WeightOf(m).ToString()) }).ToList(),
+                    mine == null ? -1 : rows.FindIndex(m => m.buildData.id == mine.buildData.id), null, 11, 0.8f);
+                ui.AddButton(left + lw / 2f, btnY, () => OpenAssemblyRing(area), GameTool.LS("politics_ring_assembly_button")).Format(Color.black, 14).Size(lw - 40f, 32f);
+
+                // ------------------------------------------------ the summary (right)
+                y = InfoPanel.Section(ui, rx, top, rw, "zm_lingdi", string.Format(GameTool.LS("politics_assembly_window"), area));
+                FitText(InfoPanel.Text(ui, rx + 8f, y - dy * 0.45f, string.Format(GameTool.LS("politics_assembly_members"), members.Count, members.Sum(WeightOf),
+                    mine == null ? GameTool.LS("politics_policies_outsider") : string.Format(GameTool.LS("politics_assembly_you"), mine.name, WeightOf(mine))), mine == null ? InfoPanel.TEXT : GOLD, 13), rw - 50f);
+                InfoPanel.Help(ui, rx + rw - 16f, y - dy * 0.45f, () => InfoDialog.Msg(string.Format(GameTool.LS("politics_assembly_window"), area),
+                    string.Format(GameTool.LS("politics_assembly_rules"), Rules.ASSEMBLY_YEARS, (int)(Rules.LEVY * 100), AreaSlotsOf(area))));
+                y -= dy * 1.0f;
+                var slots = AreaSlotsOf(area);
+                UIPanelHelper.Bar(ui, rx + 8f, y, rw - 16f, dy * 0.75f, slots == 0 ? 0 : active.Count / (double)slots, string.Format(GameTool.LS("politics_pol_slots"), active.Count, slots), null, 12);
+                y -= dy * 1.2f;
+
+                // the area policies in force: cards
+                const float btnW = 100f;
+                y = InfoPanel.Section(ui, rx, y, rw, "daodian", string.Format(GameTool.LS("politics_policies_active"), active.Count, slots));
+                if (active.Count == 0) { InfoPanel.Text(ui, rx + 8f, y - dy * 0.45f, GameTool.LS("politics_none"), InfoPanel.GREY, 13); y -= dy; }
+                var cardH = dy * 1.45f;
                 foreach (var k in active)
                 {
-                    ui.AddText(textX, ui.Rows[row], $"{AreaPolicyName(k)}: {AreaPolicyDesc(k)}").Format(GREEN, 13);
+                    InfoPanel.Box(ui, rx, y, rw, cardH, InfoPanel.CARD_ON);
+                    InfoPanel.Text(ui, rx + 8f, y - cardH * 0.3f, AreaPolicyName(k), GREEN, 13, FontStyle.Bold);
+                    FitText(InfoPanel.Text(ui, rx + 8f, y - cardH * 0.72f, AreaPolicyDesc(k), InfoPanel.TEXT, 11), rw - btnW - 110f);
+                    AreaSupport(ui, masters, k, true, rx + rw - (mine != null ? btnW + 12f : 0f) - 60f, y - cardH / 2f);
                     var key = k;
-                    if (mine != null) ui.AddButton(btnX, ui.Rows[row], () => { ProposeArea(area, key, true, Roll); TaoistWindows.CloseMine(true); }, GameTool.LS("politics_repeal")).Size(130, 26);
-                    row++;
+                    if (mine != null) ui.AddButton(rx + rw - btnW / 2f - 6f, y - cardH / 2f, () => { ProposeArea(area, key, true, Roll); TaoistWindows.CloseMine(true); }, GameTool.LS("politics_repeal"))
+                        .Format(Color.black, 13).Size(btnW, 26);
+                    y -= cardH + 3f;
                 }
-                ui.AddText(ui.MidCol, row++, GameTool.LS("politics_policies_others")).Format(GOLD, 15, FontStyle.Bold);
-                foreach (var k in Rules.AREA_POLICIES.Where(x => !active.Contains(x)))
+                y -= dy * 0.2f;
+
+                // the other area policies: a table
+                y = InfoPanel.Section(ui, rx, y, rw, "jineng", GameTool.LS("politics_policies_others"));
+                var nameW = rw * 0.25f;
+                var supX = rx + rw - (mine != null && l != null ? btnW + 12f : 0f) - 60f;
+                var rowH = dy * 0.9f;
+                InfoPanel.Text(ui, rx + 6f, y - rowH * 0.5f, GameTool.LS("politics_pol_col_policy"), InfoPanel.NOTE, 11, FontStyle.Bold);
+                InfoPanel.Text(ui, rx + nameW + 6f, y - rowH * 0.5f, GameTool.LS("politics_pol_col_effect"), InfoPanel.NOTE, 11, FontStyle.Bold);
+                InfoPanel.Text(ui, supX, y - rowH * 0.5f, GameTool.LS("politics_pol_col_support"), InfoPanel.NOTE, 11, FontStyle.Bold);
+                y -= rowH;
+                for (var i = 0; i < others.Count && y - rowH >= bottom; i++)
                 {
-                    if (row >= ui.LastRow) break;
-                    ui.AddText(textX, ui.Rows[row], $"{AreaPolicyName(k)}: {AreaPolicyDesc(k)}").Format(Color.black, 13);
+                    var k = others[i];
+                    InfoPanel.Box(ui, rx, y, rw, rowH * 0.96f, i % 2 == 0 ? InfoPanel.CARD : new Color(0f, 0f, 0f, 0f));
+                    FitText(InfoPanel.Text(ui, rx + 6f, y - rowH * 0.48f, AreaPolicyName(k), InfoPanel.TEXT, 12, FontStyle.Bold), nameW - 8f);
+                    FitText(InfoPanel.Text(ui, rx + nameW + 6f, y - rowH * 0.48f, AreaPolicyDesc(k), InfoPanel.TEXT, 11), supX - (rx + nameW) - 14f);
+                    AreaSupport(ui, masters, k, false, supX, y - rowH * 0.48f);
                     var key = k;
-                    if (mine != null && l != null) ui.AddButton(btnX, ui.Rows[row], () => { ProposeArea(area, key, false, Roll); TaoistWindows.CloseMine(true); }, GameTool.LS("politics_propose")).Size(130, 26);
-                    row++;
+                    if (mine != null && l != null) ui.AddButton(rx + rw - btnW / 2f - 6f, y - rowH * 0.48f, () => { ProposeArea(area, key, false, Roll); TaoistWindows.CloseMine(true); }, GameTool.LS("politics_propose"))
+                        .Format(Color.black, 12).Size(btnW, rowH * 0.9f);
+                    y -= rowH;
                 }
+                Chatter(ui, speakers);
             });
+        }
+
+        /// <summary>The masters for / against an area policy (in force: its repeal) by their nature: +n / -n at x.</summary>
+        private static void AreaSupport(UICustom1 ui, List<WorldUnitBase> masters, string key, bool repeal, float x, float y)
+        {
+            var pro = masters.Count(m => repeal ? AreaFitOf(m, key) < -0.1 : AreaFitOf(m, key) > 0.1);
+            var con = masters.Count(m => repeal ? AreaFitOf(m, key) > 0.1 : AreaFitOf(m, key) < -0.1);
+            InfoPanel.Text(ui, x, y, $"+{pro}", GREEN, 12, FontStyle.Bold);
+            InfoPanel.Text(ui, x + 28f, y, $"-{con}", RED, 12, FontStyle.Bold);
+        }
+
+        /// <summary>What a master of the area says while it sits: the area policy it wants or would repeal, else small talk.</summary>
+        private static string AreaTalk(int area, WorldUnitBase u)
+        {
+            var active = LeaderOf(area)?.Policies.ToList() ?? new List<string>();
+            var want = Rules.AREA_POLICIES.Where(x => !active.Contains(x)).Select(k => (k, f: AreaFitOf(u, k))).OrderByDescending(x => x.f).FirstOrDefault();
+            var hate = active.Select(k => (k, f: AreaFitOf(u, k))).OrderBy(x => x.f).FirstOrDefault();
+            return IdleChatter(u, want.k != null && want.f > 0.1 ? AreaPolicyName(want.k) : null, hate.k != null && hate.f < -0.1 ? AreaPolicyName(hate.k) : null);
         }
     }
 

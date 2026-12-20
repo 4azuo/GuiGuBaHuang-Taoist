@@ -36,14 +36,18 @@ namespace MOD_nE7UL2.Mod
 
         /// <summary>Merit points needed for the levels 1-6.</summary>
         public static readonly long[] LEVELS = { 100, 500, 2000, 6000, 15000, 40000 };
-        /// <summary>Karma: merit points at or below which the levels -1, -2, -3 begin.</summary>
-        public static readonly long[] KARMA = { -100, -500, -2000 };
+        /// <summary>Karma: merit points at or below which the levels -1 to -6 begin (6.6.6: -4 to -6 added, the mirror of
+        /// the merit levels 4 to 6).</summary>
+        public static readonly long[] KARMA = { -100, -500, -2000, -6000, -15000, -40000 };
         public static int MAX_LEVEL => LEVELS.Length;
         public static int MIN_LEVEL => -KARMA.Length;
         public static long MaxMerit => LEVELS[LEVELS.Length - 1];
-        public static long MinMerit => KARMA[KARMA.Length - 1] * 5;
-        /// <summary>Essence of merit: a step every ESSENCE_STEP points above the top.</summary>
+        /// <summary>The deepest karma: below it the karma becomes its essence (6.6.6; was -10,000, a floor).</summary>
+        public static long MinMerit => KARMA[KARMA.Length - 1];
+        /// <summary>Essence of merit: a step every ESSENCE_STEP points above the top (of karma: below the bottom).</summary>
         public const long ESSENCE_STEP = 10000;
+        /// <summary>Essence of karma, a step: attack +0.5 % (ESSENCE_ATK), the drain +0.5 % of the damage.</summary>
+        public const float KARMA_ESSENCE_LEECH = 0.005f;
 
         // bonuses (share of the base value)
         public const float ATK_PER_LEVEL = 0.01f;
@@ -61,7 +65,7 @@ namespace MOD_nE7UL2.Mod
         /// <summary>Karma: the HP drawn from a hit (2 % of the damage a level), at most 1 % of the max HP a level a hit.</summary>
         public const float KARMA_LEECH = 0.02f, KARMA_LEECH_CAP = 0.01f;
         /// <summary>Karma -2 and below: the towns whose righteous master posts a bounty on the player every year.</summary>
-        public static int KarmaBountyTowns(int level) => level <= -3 ? 4 : level <= -2 ? 2 : 0;
+        public static int KarmaBountyTowns(int level) => level <= -6 ? 12 : level <= -5 ? 8 : level <= -4 ? 6 : level <= -3 ? 4 : level <= -2 ? 2 : 0;
 
         // sources
         public const int MONSTER_MERIT = 2;        // x the beast grade
@@ -83,6 +87,8 @@ namespace MOD_nE7UL2.Mod
             public long Merit { get; set; }
             /// <summary>Points above the top level.</summary>
             public long Essence { get; set; }
+            /// <summary>Karma below the deepest level (its essence, 6.6.6).</summary>
+            public long KarmaEssence { get; set; }
             /// <summary>Luck given by the merit (kept in sync with the level).</summary>
             public int LuckGiven { get; set; }
             public int LastDonateMonth { get; set; } = -1;
@@ -119,14 +125,15 @@ namespace MOD_nE7UL2.Mod
         }
         public static double EssenceSteps(long essence) => Math.Max(0, essence) / (double)ESSENCE_STEP;
         /// <summary>Attack share: +1 % a level and +0.5 % an essence step; karma +2 % a level.</summary>
-        public static float AtkRate(int level, double steps) => level >= 0 ? ATK_PER_LEVEL * level + ESSENCE_ATK * (float)steps : KARMA_ATK_PER_LEVEL * -level;
+        public static float AtkRate(int level, double steps) => level >= 0 ? ATK_PER_LEVEL * level + ESSENCE_ATK * (float)steps : KARMA_ATK_PER_LEVEL * -level + (level <= MIN_LEVEL ? ESSENCE_ATK * (float)steps : 0f);
         /// <summary>Defense share: +1.5 % a level and +0.5 % an essence step; karma -2 % a level.</summary>
         public static float DefRate(int level, double steps) => level >= 0 ? DEF_PER_LEVEL * level + ESSENCE_DEF * (float)steps : -KARMA_DEF_PER_LEVEL * -level;
         /// <summary>Luck: +1 every 2 levels, +1 every 5 essence steps; karma: none (6.5.3: its price is the lightning and the bounties).</summary>
         public static int LuckOf(int level, double steps) => level >= 0 ? level / 2 + (int)(steps / ESSENCE_LUCK_STEPS) : 0;
         /// <summary>HP drawn from a hit of <paramref name="damage"/> by a unit of this level (karma only).</summary>
-        public static long LeechOf(int level, long damage, long maxHp) =>
-            level >= 0 || damage <= 0 ? 0 : Math.Min((long)Math.Round(damage * (double)(decimal)KARMA_LEECH * -level, 6), (long)Math.Round(maxHp * (double)(decimal)KARMA_LEECH_CAP * -level, 6));
+        public static long LeechOf(int level, long damage, long maxHp, double steps = 0) =>
+            level >= 0 || damage <= 0 ? 0 : Math.Min((long)Math.Round(damage * ((double)(decimal)KARMA_LEECH * -level + (level <= MIN_LEVEL ? (double)(decimal)KARMA_ESSENCE_LEECH * steps : 0)), 6),
+                (long)Math.Round(maxHp * (double)(decimal)KARMA_LEECH_CAP * -level, 6));
         /// <summary>Lightning damage rate (trials, body tribulations).</summary>
         public static float LightningRateOf(int level) => level >= 0 ? Math.Max(0.5f, 1f - LIGHTNING_MERIT * level) : 1f + LIGHTNING_KARMA * -level;
         /// <summary>Intimacy a month of an NPC near a unit of this level: same side (merit / righteous, karma / evil) up, other side down.</summary>
@@ -172,7 +179,13 @@ namespace MOD_nE7UL2.Mod
 
         public static long MeritOf(WorldUnitBase wunit) => Get(wunit)?.Merit ?? 0;
         public static int Level(WorldUnitBase wunit) => LevelOf(MeritOf(wunit));
-        public static double Steps(WorldUnitBase wunit) => EssenceSteps(Get(wunit)?.Essence ?? 0);
+        /// <summary>The essence steps of the unit's way: of merit, or of karma at the deepest karma (6.6.6).</summary>
+        public static double Steps(WorldUnitBase wunit)
+        {
+            var d = Get(wunit);
+            if (d == null) return 0;
+            return LevelOf(d.Merit) < 0 ? EssenceSteps(d.KarmaEssence) : EssenceSteps(d.Essence);
+        }
         public static string LevelName(int level) => GameTool.LS(level < 0 ? $"merit_lvl_m{-level}" : $"merit_lvl_{level}");
         /// <summary>1 = righteous (StandUp above StandDown), -1 = evil, 0 = between.</summary>
         public static int Side(WorldUnitBase wunit)
@@ -196,7 +209,12 @@ namespace MOD_nE7UL2.Mod
                 d.Essence += m - MaxMerit;
                 m = MaxMerit;
             }
-            d.Merit = Math.Max(MinMerit, m);
+            if (m < MinMerit)
+            {
+                d.KarmaEssence += MinMerit - m;
+                m = MinMerit;
+            }
+            d.Merit = m;
             var after = LevelOf(d.Merit);
             Sync(wunit);
             if (wunit.IsPlayer())
@@ -323,7 +341,7 @@ namespace MOD_nE7UL2.Mod
             var level = Level(w);
             if (level >= 0) return;
             var data = attacker.data;
-            var heal = LeechOf(level, damage, data.maxHP.value);
+            var heal = LeechOf(level, damage, data.maxHP.value, Steps(w));
             LastLeech = $"level {level}, hit {damage}, hp {data.hp}/{data.maxHP.value}, heal {heal}";
             heal = Math.Min(heal, Math.Max(0L, (long)data.maxHP.value - data.hp));
             if (heal <= 0) return;
@@ -535,68 +553,103 @@ namespace MOD_nE7UL2.Mod
             }
         }
 
-        /// <summary>Merit window of the player.</summary>
+        /// <summary>
+        /// Merit window of the player (RankSheet, 6.6.6): the rank now (merit to the next one, its essence), what it gives
+        /// (attack, defense, luck, flat, the stand), the battle stats, the karma's leech and lightning, the friendship of the
+        /// cultivators, a bounty warned; donate / massacre in a town; the ranks (karma, then merit) on the right.
+        /// </summary>
         public static void OpenWindow()
         {
             TaoistWindows.Open1(() =>
             {
                 var ui = new UICustom1(GameTool.LS("merit_title"));
-                var row = ui.FirstRow + 1;
                 var d = Get(Player, true);
                 var level = LevelOf(d.Merit);
-                var steps = EssenceSteps(d.Essence);
-                ui.AddText(ui.MidCol, row++, LevelName(level)).Format(level >= 0 ? new Color(0.55f, 0.4f, 0f) : new Color(0.6f, 0.1f, 0.1f), 20);
-                ui.AddText(ui.MidCol, row++, level >= MAX_LEVEL
-                    ? string.Format(GameTool.LS("merit_points_top"), d.Merit)
-                    : string.Format(GameTool.LS("merit_points"), d.Merit, NextOf(d.Merit))).Format(null, 15);
-                if (d.Essence > 0 || level >= MAX_LEVEL)
-                    ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("merit_essence"), d.Essence, (int)steps,
-                        Math.Round(ESSENCE_ATK * steps * 100, 1), Math.Round(ESSENCE_DEF * steps * 100, 1))).Format(new Color(0.45f, 0.2f, 0.55f), 15);
-                row++;
-                ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("merit_bonus"),
-                    Math.Round(AtkRate(level, steps) * 100, 1), Math.Round(DefRate(level, steps) * 100, 1), LuckOf(level, steps))).Format(null, 15);
-                ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("merit_flat"), FlatAtk(level), FlatDef(level))).Format(null, 14);
-                if (level != 0)
-                    ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS(level > 0 ? "merit_stand_up" : "merit_stand_down"), StandOf(level))).Format(null, 14);
-                TaoistSources.AddLines(ui, ref row, TaoistSources.MeritText(Player), TaoistSources.EffectsText(Player, TaoistSources.MERIT_STATS, TaoistSources.MERIT_RESISTS, 6), 6);
-                if (level < 0)
-                    ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("merit_leech"), Math.Round(KARMA_LEECH * -level * 100, 1), Math.Round(KARMA_LEECH_CAP * -level * 100, 1))).Format(new Color(0.6f, 0.1f, 0.1f), 14);
-                ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("merit_lightning"), (int)Math.Round((LightningRateOf(level) - 1) * 100))).Format(null, 15);
-                ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("merit_intim"), IntimOf(level, true), IntimOf(level, false))).Format(null, 15);
-                if (level <= -2)
-                    ui.AddText(ui.MidCol, row++, GameTool.LS("merit_bounty_warn")).Format(Color.red, 14);
-                row++;
-                // levels
-                for (var l = MIN_LEVEL; l <= MAX_LEVEL; l++)
+                // the steps of the essence of its way: merit, or karma at the deepest karma (6.6.6)
+                var steps = Steps(Player);
+                var prev = level <= 0 ? 0 : LEVELS[level - 1];
+                var ranks = Enumerable.Range(MIN_LEVEL, MAX_LEVEL - MIN_LEVEL + 1).Where(l => l != 0).ToList();
+                // karma: the value toward the next, deeper level
+                string karmaText = null;
+                var karmaShare = 0d;
+                if (d.Merit < 0)
                 {
-                    if (l == 0) continue;
-                    var at = l > 0 ? LEVELS[l - 1] : KARMA[-l - 1];
-                    ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("merit_level_line"), LevelName(l), at,
-                        Math.Round(AtkRate(l, 0) * 100, 1), Math.Round(DefRate(l, 0) * 100, 1), LuckOf(l, 0)))
-                        .Format(l == level ? new Color(0.1f, 0.4f, 0.1f) : new Color(0.35f, 0.35f, 0.35f), 13);
+                    if (level <= MIN_LEVEL) { karmaText = string.Format(GameTool.LS("merit_karma_points_bottom"), d.Merit); karmaShare = 1d; }
+                    else
+                    {
+                        var from = level == 0 ? 0 : KARMA[-level - 1];
+                        var to = KARMA[-level];
+                        karmaText = string.Format(GameTool.LS("merit_karma_points"), d.Merit, to);
+                        karmaShare = (from - d.Merit) / (double)Math.Max(1, from - to);
+                    }
                 }
-                row++;
+                var sheet = new RankSheet
+                {
+                    Title = GameTool.LS("merit_title"),
+                    Icon = "zm_mingyu",
+                    RankName = LevelName(level),
+                    RankColor = level >= 0 ? new Color(0.55f, 0.4f, 0f) : new Color(0.6f, 0.1f, 0.1f),
+                    ValueText = karmaText ?? (level >= MAX_LEVEL ? string.Format(GameTool.LS("merit_points_top"), d.Merit) : string.Format(GameTool.LS("merit_points"), d.Merit, NextOf(d.Merit))),
+                    // karma: the bar toward the next, deeper level
+                    Progress = karmaText != null ? karmaShare : level >= MAX_LEVEL ? 1d : (d.Merit - prev) / (double)Math.Max(1, NextOf(d.Merit) - prev),
+                    EssenceText = level <= MIN_LEVEL
+                        ? string.Format(GameTool.LS("merit_karma_essence"), d.KarmaEssence, (int)steps, Math.Round(ESSENCE_ATK * steps * 100, 1), Math.Round(KARMA_ESSENCE_LEECH * steps * 100, 1))
+                        : level >= 0 && (d.Essence > 0 || level >= MAX_LEVEL) ? string.Format(GameTool.LS("merit_essence"), d.Essence, (int)EssenceSteps(d.Essence),
+                            Math.Round(ESSENCE_ATK * EssenceSteps(d.Essence) * 100, 1), Math.Round(ESSENCE_DEF * EssenceSteps(d.Essence) * 100, 1)) : null,
+                    BattleNow = TaoistSources.MeritText(Player),
+                    BattleTop = TaoistSources.TopText(TaoistSources.EffectsText(Player, TaoistSources.MERIT_STATS, TaoistSources.MERIT_RESISTS, 6), 6),
+                    Current = ranks.IndexOf(level),
+                    Help = GameTool.LS("merit_help"),
+                    RecentKeys = new[] { "log_merit_" },
+                    ScaleTitle = GameTool.LS("merit_scale_title"),
+                };
+                // the next rank: higher merit, or deeper karma (none past the deepest)
+                if (level < 0) sheet.Next = sheet.Current > 0 ? sheet.Current - 1 : int.MaxValue;
+                else if (level == 0) sheet.Next = d.Merit < 0 ? ranks.IndexOf(-1) : ranks.IndexOf(1);
+                if (level <= MIN_LEVEL) sheet.SetEssence(d.KarmaEssence, ESSENCE_STEP);
+                else if (sheet.EssenceText != null) sheet.SetEssence(d.Essence, ESSENCE_STEP);
+                // (d) the scale: a part a level (karma red, merit gold, deeper / higher darker), the value between its thresholds
+                var stops = KARMA.Reverse().Concat(new[] { 0L }).Concat(LEVELS).ToList();
+                var at = 0d;
+                for (var i = 0; i + 1 < stops.Count; i++)
+                    if (d.Merit >= stops[i] && d.Merit <= stops[i + 1]) { at = i + (d.Merit - stops[i]) / (double)Math.Max(1, stops[i + 1] - stops[i]); break; }
+                if (d.Merit > stops[stops.Count - 1]) at = stops.Count - 1;
+                sheet.ScaleMin = 0; sheet.ScaleMax = stops.Count - 1; sheet.ScaleValue = at;
+                sheet.ScaleParts = new List<(double, Color)>();
+                for (var i = 0; i + 1 < stops.Count; i++)
+                {
+                    var k = KARMA.Length - i; // the karma levels first (deepest first)
+                    sheet.ScaleParts.Add((i, stops[i + 1] <= 0
+                        ? new Color(0.45f + 0.05f * Math.Min(6, k), 0.12f, 0.1f, 0.35f + 0.08f * Math.Min(6, k))
+                        : new Color(0.85f, 0.6f, 0.15f, 0.25f + 0.1f * (i - KARMA.Length))));
+                }
+                sheet.Effects.Add(string.Format(GameTool.LS("merit_bonus"), Math.Round(AtkRate(level, steps) * 100, 1), Math.Round(DefRate(level, steps) * 100, 1), LuckOf(level, level < 0 ? 0 : steps)));
+                sheet.Effects.Add(string.Format(GameTool.LS("merit_flat"), FlatAtk(level), FlatDef(level)));
+                if (level != 0) sheet.Notes.Add((string.Format(GameTool.LS(level > 0 ? "merit_stand_up" : "merit_stand_down"), StandOf(level)), new Color(0.12f, 0.10f, 0.08f)));
+                if (level < 0)
+                    sheet.Notes.Add((string.Format(GameTool.LS("merit_leech"), Math.Round(KARMA_LEECH * -level * 100, 1), Math.Round(KARMA_LEECH_CAP * -level * 100, 1)), new Color(0.6f, 0.1f, 0.1f)));
+                sheet.Notes.Add((string.Format(GameTool.LS("merit_lightning"), (int)Math.Round((LightningRateOf(level) - 1) * 100)), new Color(0.12f, 0.10f, 0.08f)));
+                sheet.Notes.Add((string.Format(GameTool.LS("merit_intim"), IntimOf(level, true), IntimOf(level, false)), new Color(0.12f, 0.10f, 0.08f)));
+                if (level <= -2) sheet.Notes.Add((GameTool.LS("merit_bounty_warn"), Color.red));
+                foreach (var l in ranks)
+                    sheet.Ranks.Add(string.Format(GameTool.LS("merit_level_line"), LevelName(l), l > 0 ? LEVELS[l - 1] : KARMA[-l - 1], Math.Round(AtkRate(l, 0) * 100, 1), Math.Round(DefRate(l, 0) * 100, 1), LuckOf(l, 0)));
                 var town = Player.GetMapBuild<MapBuildTown>();
                 if (town != null)
                 {
-                    ui.AddButton(ui.MidCol, row, () =>
+                    sheet.Buttons.Add((string.Format(GameTool.LS("merit_donate"), town.name, EncounterEvent.Cost(DONATE_COST), DONATE_MERIT * Math.Max(1, Player.GetGradeLvl())), () =>
                     {
                         if (!Donate(Player))
                             InfoDialog.Msg(GameTool.LS("merit_title"), GameTool.LS(Get(Player)?.LastDonateMonth == GameHelper.GetGameTotalMonth() ? "merit_donate_done" : "enc_nomoney"));
                         else
                             OpenWindow();
-                    }, string.Format(GameTool.LS("merit_donate"), town.name, EncounterEvent.Cost(DONATE_COST), DONATE_MERIT * Math.Max(1, Player.GetGradeLvl()))).Format(Color.black, 13).Size(760, 36);
-                    row += 2;
+                    }, Color.black));
                     // the evil way: the massacre of the town
                     if (CanMassacre(Player, town))
-                    {
-                        ui.AddButton(ui.MidCol, row, () => OfferMassacre(town), string.Format(GameTool.LS("merit_massacre_button"), town.name)).Format(Color.black, 13).Size(760, 36);
-                        row += 2;
-                    }
+                        sheet.Buttons.Add((string.Format(GameTool.LS("merit_massacre_button"), town.name), () => OfferMassacre(town), new Color(0.6f, 0.1f, 0.1f)));
                     else if (IsRuin(town))
-                        ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("merit_ruin"), town.name)).Format(new Color(0.6f, 0.1f, 0.1f), 14);
+                        sheet.Notes.Add((string.Format(GameTool.LS("merit_ruin"), town.name), new Color(0.6f, 0.1f, 0.1f)));
                 }
-                ui.AddText(ui.MidCol, ui.LastRow - 1, GameTool.LS("merit_help")).Format(null, 13);
+                sheet.Fill(ui);
             });
         }
     }

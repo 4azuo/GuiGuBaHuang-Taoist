@@ -835,7 +835,11 @@ namespace MOD_nE7UL2.Mod
         }
 
         /// <summary>
-        /// Town management window.
+        /// Town management window: over the game's list of the guardians (the top of the window, left free), the town (its
+        /// level picture, master, budget, pay, the tax and its slider, the mortals, the stability), the buildings as cards
+        /// (picture, name, cost, built / "Build" / not here) and the buttons in groups on the right (politics, the town,
+        /// the treasury; "Dismiss" apart). The cover's grid is the 16:9 box of the screen: the window is placed from two
+        /// anchors of that grid (the column / row the texts used before 6.6.6).
         /// </summary>
         public static void OpenUITownManage(MapBuildTown town)
         {
@@ -845,61 +849,87 @@ namespace MOD_nE7UL2.Mod
             ui.UpdateUI();
             isShowManageTeamUI1 = true;
 
-            var i = -1;
             var uiCover = new UICover<UINPCSearch>(ui);
             {
-                var col = uiCover.MidCol - 11;
-                var row = uiCover.MidRow;
-                uiCover.AddText(col, row + i++, string.Format(GameTool.LS("townmaster420041117"), town.name, GetTownMaster(town).GetName())).Format().Align();
-                uiCover.AddText(col, row + i++, GameTool.LS("townmaster420041118")).Format().Align().SetWork(new UIItemWork
+                // the inner area of the window, from the anchors (canvas units of the cover)
+                var ax = uiCover.Columns[uiCover.MidCol - 15];
+                var ay = uiCover.Rows[uiCover.MidRow - 1];
+                var dy = Math.Abs(uiCover.Rows[1] - uiCover.Rows[0]);
+                var left = ax - 30f;
+                var right = uiCover.Columns[uiCover.LastCol - 7] - 190f;   // the buttons on the right of it
+                var top = ay + 190f;                                       // under the list of the guardians
+                var width = right - left;
+                var textX = left + 150f;
+
+                // ------------------------------------------------ the town
+                var y = InfoPanel.Section(uiCover, left, top, width, "zm_lingdi", string.Format(GameTool.LS("townmaster420041117"), town.name, GetTownMaster(town)?.GetName() ?? "-"));
+                var level = TownPoliticsEvent.Enabled ? TownPoliticsEvent.LevelOf(town) : 0;
+                var lp = TownPoliticsEvent.Enabled ? TownPoliticsEvent.LevelPicture(level) : null;
+                if (lp != null)
                 {
-                    Formatter = ActionHelper.WTracedFunc<UIItemBase, object[]>((ibase) => new object[] { GetBuildProperty(town) }),
-                });
-                uiCover.AddText(col, row + i++, GameTool.LS("townmaster420041119")).Format().Align().SetWork(new UIItemWork
-                {
-                    Formatter = ActionHelper.WTracedFunc<UIItemBase, object[]>((ibase) => new object[] { GetTotalMonthlyPayment(town) }),
-                });
-                uiCover.AddCompositeSlider(col, row + i++, GameTool.LS("ui_base_tax"), 0.40f, 20.00f, Instance.TaxRate[town.buildData.id], GameTool.LS("ui_per_month")).SetWork(new UIItemWork
+                    var k = Math.Min(130f / lp.rect.width, 96f / lp.rect.height);
+                    var img = uiCover.AddImage(left + 70f, y - 52f, lp);
+                    img.Size(lp.rect.width * k, lp.rect.height * k);
+                    img.Item.raycastTarget = false;
+                    InfoPanel.Center(uiCover, left + 70f, y - 112f, TownPoliticsEvent.LevelName(level), InfoPanel.GOLD, 13, FontStyle.Bold);
+                }
+                var half = (width - 150f) / 2f;
+                var lineY = y - dy * 0.5f;
+                Formatted(InfoPanel.Text(uiCover, textX, lineY, TextIconHelper.ToSprites(GameTool.LS("townmaster420041118")), InfoPanel.TEXT, 14, FontStyle.Bold), () => new object[] { GetBuildProperty(town) });
+                Formatted(InfoPanel.Text(uiCover, textX + half, lineY, TextIconHelper.ToSprites(GameTool.LS("townmaster420041119")), InfoPanel.TEXT, 14), () => new object[] { GetTotalMonthlyPayment(town) });
+                lineY -= dy * 1.1f;
+                // the tax: its slider, the "?" before it, the last collection beside it
+                uiCover.AddToolTipButton(textX + 12f, lineY, GameTool.LS("town_tax_help"));
+                uiCover.AddCompositeSlider(textX + 200f, lineY, GameTool.LS("ui_base_tax"), 0.40f, 20.00f, Instance.TaxRate[town.buildData.id], GameTool.LS("ui_per_month")).SetWork(new UIItemWork
                 {
                     Formatter = ActionHelper.WTracedFunc<UIItemBase, object[]>((ibase) => new object[] { GetBaseTax(town) }),
                     ChangeAct = ActionHelper.WTracedAction<UIItemBase, object>((ibase, value) => Instance.TaxRate[town.buildData.id] = value.Parse<float>()),
                 });
-                uiCover.AddToolTipButton(col - 2, row + i, GameTool.LS("town_tax_help"));
-                uiCover.AddText(col, row + i++, "{0}").Format().Align().SetWork(new UIItemWork
+                Formatted(InfoPanel.Text(uiCover, textX + half + 90f, lineY, "{0}", InfoPanel.NOTE, 13), () => new object[] { TaxStatText(town) });
+                lineY -= dy * 1.1f;
+                // the mortals (EstateEvent): a bar of the population to its target; the stability (TownPoliticsEvent)
+                var e = EstateEvent.Get(town);
+                if (e != null)
                 {
-                    Formatter = ActionHelper.WTracedFunc<UIItemBase, object[]>((ibase) => new object[] { TaxStatText(town) }),
-                });
-                //mortals of the town (EstateEvent)
-                uiCover.AddText(col, row + i++, "{0}").Format().Align().SetWork(new UIItemWork
+                    var target = EstateEvent.Target(town, e);
+                    UIPanelHelper.Bar(uiCover, textX, lineY + dy * 0.35f, half - 16f, dy * 0.75f, target <= 0 ? 1d : e.Population / (double)target,
+                        string.Format(GameTool.LS("estate_manage_line"), e.Population, target, e.LastMortalTax), new Color(0.35f, 0.55f, 0.75f, 0.85f), 12);
+                }
+                if (TownPoliticsEvent.Enabled)
                 {
-                    Formatter = ActionHelper.WTracedFunc<UIItemBase, object[]>((ibase) =>
-                    {
-                        var e = EstateEvent.Get(town);
-                        return new object[] { e == null ? string.Empty : string.Format(GameTool.LS("estate_manage_line"), e.Population, EstateEvent.Target(town, e), e.LastMortalTax) };
-                    }),
-                });
+                    var st = TownPoliticsEvent.StabilityOf(town);
+                    UIPanelHelper.Bar(uiCover, textX + half, lineY + dy * 0.35f, half - 16f, dy * 0.75f, st / 100d,
+                        string.Format(GameTool.LS("politics_stability"), st, (int)Math.Round(PoliticsRules.StabilityTaxRate(st) * 100)),
+                        st < 25 ? new Color(0.75f, 0.2f, 0.15f, 0.85f) : st >= 75 ? new Color(0.25f, 0.6f, 0.25f, 0.85f) : (Color?)null, 12);
+                }
+                y = Math.Min(lineY - dy * 0.8f, y - 130f);
 
-                i++;
-                // the buildings of the town: picture, name and cost, then built / a "build" button / not in this town
-                var c = 0;
-                foreach (var em in BuildingCostEnum.GetAllEnums<BuildingCostEnum>().Where(x => !x.IsSchool && x.IsMatchBuildConds(town) && !BuildingArrangeEvent.IsIgnored(x)))
+                // ------------------------------------------------ the buildings: cards, 3 a row
+                y = InfoPanel.Section(uiCover, left, y, width, "mubiaogeshu", GameTool.LS("politics_manage_buildings"));
+                var list = BuildingCostEnum.GetAllEnums<BuildingCostEnum>().Where(x => !x.IsSchool && x.IsMatchBuildConds(town) && !BuildingArrangeEvent.IsIgnored(x)).ToList();
+                const float gap = 10f;
+                var cardH = 56f;
+                var cells = UIPanelHelper.Grid(list.Count, 3, left, y - 2f, width, cardH, gap, out var cw);
+                for (var c = 0; c < list.Count; c++)
                 {
-                    // a cell: the picture, the state (or the "build" button), the name, the cost from the budget (own column)
-                    var ex = uiCover.Columns[col - 4] + (c % 2) * 480f;
-                    var ey = uiCover.Rows[uiCover.MidRow + i + (c / 2 * 3)];
+                    var em = list[c];
+                    var (cx, cy) = (cells[c].x, cells[c].y);
                     var cost = BuildingArrangeEvent.GetBuildingCost(town, em);
-                    EstateEvent.Picture(uiCover, BuildingArrangeEvent.Sprite(em.BuildType), ex, ey, 60f, 48f);
-                    var label = uiCover.AddText(ex + 125f, ey, GameTool.LS(em.BuildingName)).Format().Align(TextAnchor.MiddleLeft);
-                    label.Pos(ex + 125f + label.Item.rectTransform.rect.width / 2f, ey);
-                    var price = uiCover.AddText(ex + 390f, ey, TextIconHelper.ToSprites($"{cost:#,##0} [icon:zm_lingshi]")).Format().Align(TextAnchor.MiddleRight);
-                    price.Pos(ex + 390f - price.Item.rectTransform.rect.width / 2f, ey);
-                    if (BuildingArrangeEvent.IsBuilt(town, em))
-                        uiCover.AddText(ex + 75f, ey, GameTool.LS("estate_building_built")).Format(new Color(0.1f, 0.45f, 0.1f), 15).Align(TextAnchor.MiddleCenter);
-                    else if (!BuildingArrangeEvent.IsBuildable(town, em))
-                        uiCover.AddText(ex + 75f, ey, GameTool.LS("estate_building_none")).Format(Color.gray, 12).Align(TextAnchor.MiddleCenter);
+                    var built = BuildingArrangeEvent.IsBuilt(town, em);
+                    var buildable = !built && BuildingArrangeEvent.IsBuildable(town, em);
+                    InfoPanel.Box(uiCover, cx, cy, cw, cardH, built ? InfoPanel.CARD_ON : buildable ? InfoPanel.CARD : InfoPanel.CARD_OFF);
+                    EstateEvent.Picture(uiCover, BuildingArrangeEvent.Sprite(em.BuildType), cx + 36f, cy - cardH / 2f, 60f, 48f);
+                    var nameT = InfoPanel.Text(uiCover, cx + 74f, cy - cardH * 0.3f, GameTool.LS(em.BuildingName), built || buildable ? InfoPanel.TEXT : InfoPanel.GREY, 14, FontStyle.Bold);
+                    TownPoliticsEvent.FitText(nameT, cw - 84f);
+                    InfoPanel.Text(uiCover, cx + 74f, cy - cardH * 0.72f, TextIconHelper.ToSprites($"{cost:#,##0} [icon:zm_lingshi]"), InfoPanel.NOTE, 12);
+                    var sx = cx + cw - 52f;
+                    if (built)
+                        InfoPanel.Center(uiCover, sx, cy - cardH * 0.72f, GameTool.LS("estate_building_built"), new Color(0.1f, 0.45f, 0.1f), 14, FontStyle.Bold);
+                    else if (!buildable)
+                        InfoPanel.Center(uiCover, sx, cy - cardH * 0.72f, GameTool.LS("estate_building_none"), Color.gray, 12);
                     else
                     {
-                        uiCover.AddButton(ex + 75f, ey, () =>
+                        uiCover.AddButton(sx, cy - cardH * 0.68f, () =>
                         {
                             if (GetBuildProperty(town) > cost)
                             {
@@ -911,27 +941,46 @@ namespace MOD_nE7UL2.Mod
                             {
                                 InfoDialog.Msg(GameTool.LS("other500020011"), LocalTextHelper.LSF("ui_building_no_budget", GetBuildProperty(town)));
                             }
-                        }, GameTool.LS("other500020017")).Format().Align(TextAnchor.MiddleCenter);
+                        }, GameTool.LS("other500020017")).Format(Color.black, 13).Align(TextAnchor.MiddleCenter).Size(90, 26);
                     }
-                    c++;
                 }
 
-                // one column of buttons, same size, evenly spaced from the "Plots" row to the "Dismiss" row
-                var buttons = new List<(Action act, string text)>();
-                if (EstateEvent.Enabled) buttons.Add((() => EstateEvent.OpenPlots(town), GameTool.LS("estate_button")));
-                // the Guardian hall: tasks, contribution, the vote to depose (TownPoliticsEvent)
-                if (TownPoliticsEvent.Enabled) buttons.Add((() => TownPoliticsEvent.OpenHall(town), GameTool.LS("politics_hall_button")));
-                if (TownPoliticsEvent.Enabled) buttons.Add((() => TownPoliticsEvent.OpenPolicies(town), GameTool.LS("politics_policies_button")));
-                if (TownPoliticsEvent.Enabled) buttons.Add((() => TownPoliticsEvent.OpenVassals(town), GameTool.LS("politics_vassals_button")));
-                // the resources and the levels of the town (TownPoliticsEvent; the upgrade to a city is its level 3)
+                // ------------------------------------------------ the buttons: in groups, from the top of the town to the bottom
+                var groups = new List<(string title, List<(Action act, string text, Color color)> items)>();
+                var politics = new List<(Action, string, Color)>();
+                // the Guardian hall: tasks, contribution, the vote to depose; the policies; the vassals; the resources and the levels (TownPoliticsEvent)
                 if (TownPoliticsEvent.Enabled)
-                    buttons.Add((() => TownPoliticsEvent.OpenResources(town), GameTool.LS("politics_res_button")));
-                else if (IsTownMaster(town, g.world.playerUnit) && !town.buildTownData.isMainTown)
-                    buttons.Add((() => Upgrade2City(town), TextIconHelper.ToSprites(string.Format(GameTool.LS("estate_city_btn"), GetUpgrade2CityCost(town)) + " [icon:zm_lingshi]")));
-                buttons.Add((Deposit, GameTool.LS("other500020015")));
-                buttons.Add((Withdraw, GameTool.LS("other500020016")));
-                buttons.Add((OpenUIHirePeople, GameTool.LS("other500020054")));
-                buttons.Add((() =>
+                {
+                    politics.Add((() => TownPoliticsEvent.OpenHall(town), GameTool.LS("politics_hall_button"), Color.black));
+                    politics.Add((() => TownPoliticsEvent.OpenPolicies(town), GameTool.LS("politics_policies_button"), Color.black));
+                    politics.Add((() => TownPoliticsEvent.OpenVassals(town), GameTool.LS("politics_vassals_button"), Color.black));
+                    politics.Add((() => TownPoliticsEvent.OpenResources(town), GameTool.LS("politics_res_button"), Color.black));
+                }
+                if (politics.Count > 0) groups.Add((GameTool.LS("politics_manage_politics"), politics));
+                var townGroup = new List<(Action, string, Color)>();
+                if (EstateEvent.Enabled) townGroup.Add((() => EstateEvent.OpenPlots(town), GameTool.LS("estate_button"), Color.black));
+                if (!TownPoliticsEvent.Enabled && IsTownMaster(town, g.world.playerUnit) && !town.buildTownData.isMainTown)
+                    townGroup.Add((() => Upgrade2City(town), TextIconHelper.ToSprites(string.Format(GameTool.LS("estate_city_btn"), GetUpgrade2CityCost(town)) + " [icon:zm_lingshi]"), Color.black));
+                townGroup.Add((OpenUIHirePeople, GameTool.LS("other500020054"), Color.black));
+                groups.Add((GameTool.LS("politics_manage_town"), townGroup));
+                groups.Add((GameTool.LS("politics_manage_treasury"), new List<(Action, string, Color)> { (Deposit, GameTool.LS("other500020015"), Color.black), (Withdraw, GameTool.LS("other500020016"), Color.black) }));
+                var bx = uiCover.Columns[uiCover.LastCol - 7];
+                const float bw = 280f, bh = 38f;
+                var by = top;
+                foreach (var (title, items) in groups)
+                {
+                    InfoPanel.Center(uiCover, bx, by - dy * 0.4f, title, InfoPanel.TITLE, 14, FontStyle.Bold);
+                    InfoPanel.Box(uiCover, bx - bw / 2f, by - dy * 0.85f, bw, 2f, InfoPanel.LINE);
+                    by -= dy * 0.95f;
+                    foreach (var (act, text, color) in items)
+                    {
+                        uiCover.AddButton(bx, by - bh / 2f, act, text).Format(color, 15).Align(TextAnchor.MiddleCenter).Size(bw, bh);
+                        by -= bh + 6f;
+                    }
+                    by -= dy * 0.35f;
+                }
+                // leave the town: apart, at the bottom
+                uiCover.AddButton(bx, Math.Min(by - bh, ay - 320f), () =>
                 {
                     InfoDialog.Msg(GameTool.LS("other500020011"), GameTool.LS("other500020009"), MsgBoxButtonEnum.YesNo, () =>
                     {
@@ -939,17 +988,16 @@ namespace MOD_nE7UL2.Mod
                         g.ui.CloseUI(UIType.NPCSearch);
                         g.ui.CloseUI(UIType.Town);
                     });
-                }, GameTool.LS("other500020012")));
-                var bx0 = uiCover.Columns[uiCover.LastCol - 7];
-                var top = uiCover.Rows[uiCover.LastRow - 23];
-                var step = (uiCover.Rows[uiCover.LastRow - 8] - top) / (buttons.Count - 1);
-                for (var k = 0; k < buttons.Count; k++)
-                {
-                    var (act, text) = buttons[k];
-                    uiCover.AddButton(bx0, top + k * step, act, text).Format(Color.black, 15).Align(TextAnchor.MiddleCenter).Size(300, 48);
-                }
+                }, GameTool.LS("other500020012")).Format(new Color(0.6f, 0.1f, 0.1f), 15).Align(TextAnchor.MiddleCenter).Size(bw, bh);
             }
             uiCover.UpdateUI();
+        }
+
+        /// <summary>A text formatted by the window's updates (UpdateUI): its "{n}" filled by args.</summary>
+        private static UIItemText Formatted(UIItemText t, Func<object[]> args)
+        {
+            t.SetWork(new UIItemWork { Formatter = ActionHelper.WTracedFunc<UIItemBase, object[]>((ibase) => args()) });
+            return t;
         }
 
         /// <summary>

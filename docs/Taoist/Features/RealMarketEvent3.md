@@ -99,3 +99,7 @@ The tooltip of the market (`other500020041` + `conceal_market_desc`) tells the t
 ## Tests
 
 TG-14, TG-46.
+
+## Buy orders window (6.6.6)
+
+The orders on bands (the empty list on a card). Picture: TI-16.

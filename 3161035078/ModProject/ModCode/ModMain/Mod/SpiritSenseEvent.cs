@@ -235,35 +235,46 @@ namespace MOD_nE7UL2.Mod
             return true;
         }
 
+        /// <summary>
+        /// The window of the spirit sense (RankSheet, 6.6.6): the rank now (the sense to the next one, its essence), what it
+        /// gives, the battle stats, the scan; the ranks on the right.
+        /// </summary>
         public static void OpenWindow()
         {
             TaoistWindows.Open1(() =>
             {
                 var ui = new UICustom1(GameTool.LS("sense_title"));
-                var row = ui.FirstRow + 1;
                 var d = Get(Player, true);
                 var level = LevelOf(d.Exp);
                 var steps = EssenceSteps(d.Essence);
-                ui.AddText(ui.MidCol, row++, LevelName(level)).Format(new Color(0.1f, 0.45f, 0.4f), 20);
-                ui.AddText(ui.MidCol, row++, level >= MAX_LEVEL ? string.Format(GameTool.LS("sense_exp_top"), d.Exp) : string.Format(GameTool.LS("sense_exp"), d.Exp, NextOf(d.Exp))).Format(null, 15);
-                if (d.Essence > 0 || level >= MAX_LEVEL)
-                    ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("sense_essence"), d.Essence, steps, steps)).Format(new Color(0.45f, 0.2f, 0.55f), 14);
-                row++;
-                ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("sense_effects"), Math.Round(SpRateOf(level, steps) * 100, 1), Math.Round(MpRateOf(level) * 100, 1), AmbushChanceOf(level),
-                    Math.Round((1 - HeartDemonRateOf(level)) * 100), ScanRange(level), d.Avoided)).Format(null, 15);
-                TaoistSources.AddLines(ui, ref row, TaoistSources.SenseText(Player), TaoistSources.EffectsText(Player, TaoistSources.SENSE_STATS, TaoistSources.SENSE_RESISTS, MAX_LEVEL), MAX_LEVEL);
-                row++;
+                var prev = level <= 0 ? 0 : LEVELS[level - 1];
+                var sheet = new RankSheet
+                {
+                    Title = GameTool.LS("sense_title"),
+                    Icon = "nianli",
+                    RankName = LevelName(level),
+                    RankColor = new Color(0.1f, 0.45f, 0.4f),
+                    ValueText = level >= MAX_LEVEL ? string.Format(GameTool.LS("sense_exp_top"), d.Exp) : string.Format(GameTool.LS("sense_exp"), d.Exp, NextOf(d.Exp)),
+                    Progress = level >= MAX_LEVEL ? 1d : (d.Exp - prev) / (double)Math.Max(1, NextOf(d.Exp) - prev),
+                    EssenceText = d.Essence > 0 || level >= MAX_LEVEL ? string.Format(GameTool.LS("sense_essence"), d.Essence, steps, steps) : null,
+                    BattleNow = TaoistSources.SenseText(Player),
+                    BattleTop = TaoistSources.TopText(TaoistSources.EffectsText(Player, TaoistSources.SENSE_STATS, TaoistSources.SENSE_RESISTS, MAX_LEVEL), MAX_LEVEL),
+                    Current = level - 1,
+                    Help = GameTool.LS("sense_help"),
+                };
+                if (sheet.EssenceText != null) sheet.SetEssence(d.Essence, ESSENCE_STEP);
+                sheet.RecentKeys = new[] { "log_sense_" };
+                sheet.Effects.Add(string.Format(GameTool.LS("sense_effects"), Math.Round(SpRateOf(level, steps) * 100, 1), Math.Round(MpRateOf(level) * 100, 1), AmbushChanceOf(level),
+                    Math.Round((1 - HeartDemonRateOf(level)) * 100), ScanRange(level), d.Avoided));
                 if (NpcConcealEvent.IsSenseWounded)
-                    ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("conceal_sense_wounded"), NpcConcealEvent.WoundedMonthsLeft)).Format(new Color(0.6f, 0.1f, 0.1f), 13);
+                    sheet.Notes.Add((string.Format(GameTool.LS("conceal_sense_wounded"), NpcConcealEvent.WoundedMonthsLeft), new Color(0.6f, 0.1f, 0.1f)));
                 else if (d.LastScanMonth == GameHelper.GetGameTotalMonth())
-                    ui.AddText(ui.MidCol, row++, GameTool.LS("sense_scan_done")).Format(Color.gray, 13);
+                    sheet.Notes.Add((GameTool.LS("sense_scan_done"), Color.gray));
                 else
-                    ui.AddButton(ui.MidCol, ui.Rows[row++], () => TryScan(), string.Format(GameTool.LS("sense_scan_button"), ScanRange(level), SCAN_EXP)).Format(Color.black, 14).Size(420, 34);
-                row++;
+                    sheet.Buttons.Add((string.Format(GameTool.LS("sense_scan_button"), ScanRange(level), SCAN_EXP), () => TryScan(), Color.black));
                 for (var l = 1; l <= MAX_LEVEL; l++)
-                    ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("sense_level_line"), LevelName(l), LEVELS[l - 1], Math.Round(SpRateOf(l, 0) * 100), Math.Round(MpRateOf(l) * 100), AmbushChanceOf(l)))
-                        .Format(l == level ? new Color(0.1f, 0.4f, 0.1f) : new Color(0.35f, 0.35f, 0.35f), 13);
-                ui.AddText(ui.MidCol, ui.LastRow - 1, GameTool.LS("sense_help")).Format(null, 13);
+                    sheet.Ranks.Add(string.Format(GameTool.LS("sense_level_line"), LevelName(l), LEVELS[l - 1], Math.Round(SpRateOf(l, 0) * 100), Math.Round(MpRateOf(l) * 100), AmbushChanceOf(l)));
+                sheet.Fill(ui);
             });
         }
         /// <summary>A fixed roll for the ambush (tests), null: random.</summary>

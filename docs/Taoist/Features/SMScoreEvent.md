@@ -38,6 +38,9 @@ What the S&M score **P** of a save does. P = total score of the S&M settings whe
 
 ## Records window (`OpenRecords`, Taoist Settings > Score records)
 
+Layout (6.6.6): the character now on a card (title, P, rewards); every character as a table (tier icon and rank,
+name, title, P, best realm, years, generation, last played; the character now highlighted).
+
 `UICustom1` `sm_records_title`: the current save's title line (if in game), description, then up to 18 records ranked by P then best grade (`sm_records_line`: rank, name, title, P, best realm, years, generation, date), or `sm_records_none`.
 
 ## Tests

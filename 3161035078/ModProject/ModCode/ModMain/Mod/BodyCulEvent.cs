@@ -1006,33 +1006,69 @@ namespace MOD_nE7UL2.Mod
                 }
 
                 var lvl = d.Level;
-                ui.AddText(ui.MidCol, row++, RealmName(lvl)).Format(null, 20);
-                var left = LifeLeft(Player);
-                ui.AddText(ui.Columns[ui.LastCol] - 150f, ui.Rows[ui.FirstRow], string.Format(GameTool.LS("body_life_left"), left / 12, left % 12)).Format(left < 120 ? Color.red : new Color(0.3f, 0.3f, 0.3f), 13);
-                ui.AddText(ui.MidCol, row++, IsBottleneck(d)
-                    ? (lvl >= MAX_LEVEL ? GameTool.LS("body_top") : GameTool.LS("body_bottleneck"))
-                    : string.Format(GameTool.LS("body_exp"), d.Exp, NeedExp(lvl))).Format(null, 15);
+                // ------------------------------------------------ the body now (6.6.6): two cards, the battle stats under them
+                var dy = InfoPanel.Dy(ui);
+                var left = InfoPanel.Left(ui) + 10f;
+                var width = InfoPanel.Right(ui) - 10f - left;
+                var top = InfoPanel.Top(ui);
+                var cw = (width - 16f) / 2f;
+                var purple = new Color(0.45f, 0.2f, 0.55f);
+                var dark = new Color(0.5f, 0.15f, 0.1f);
+                // the realm: its name, the tempering to the next layer (or the bottleneck / the top), essence, injury, lifespan
+                var lines = new List<(string text, Color color)>();
                 if (d.Essence > 0 || IsBottleneck(d))
-                    ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("body_essence"), d.Essence, Math.Round(ESSENCE_HP * EssenceSteps(d.Essence) * 100, 1), Math.Round(ESSENCE_DEF * EssenceSteps(d.Essence) * 100, 1), (int)EssenceSteps(d.Essence))).Format(new Color(0.45f, 0.2f, 0.55f), 15);
-                if (d.InjuryMonths > 0)
-                    ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("body_injured"), d.InjuryMonths)).Format(Color.red, 15);
-                row++;
-                // the bonuses on one line (the window is full with the breakthrough rows)
-                ui.AddText(ui.MidCol, row++, string.Join(",   ",
-                    string.Format(GameTool.LS("body_bonus_hp"), AdjHp(Player, Player.GetDynProperty(UnitDynPropertyEnum.HpMax).baseValue)),
-                    string.Format(GameTool.LS("body_bonus_def"), AdjDef(Player, Player.GetDynProperty(UnitDynPropertyEnum.Defense).baseValue)),
-                    string.Format(GameTool.LS("body_bonus_basis"), AdjBasis(Player)))).Format(null, 15);
-                ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("body_bonus_break"), d.BonusHp, d.BonusDef, d.BonusAtk)).Format(null, 15);
-                ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("body_break_rates"),
-                    Math.Round(BREAK_HP_PER_REALM * Realm(lvl) * 100), Math.Round(BREAK_DEF_PER_REALM * Realm(lvl) * 100), Math.Round(BREAK_ATK_PER_REALM * Realm(lvl) * 100))).Format(null, 14);
-                ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("body_exp_rate"), ExpRate(lvl), d.Absorbed)).Format(new Color(0.5f, 0.15f, 0.1f), 14);
-                ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("body_bonus_qi"), (int)Math.Round((1 - QiRateOf(lvl)) * 100))).Format(new Color(0.5f, 0.15f, 0.1f), 14);
-                // the special stats of the battle (6.6.0, TaoistSources)
-                TaoistSources.AddLines(ui, ref row, TaoistSources.BodyText(Player), TaoistSources.EffectsText(Player, TaoistSources.BODY_STATS, TaoistSources.BODY_RESISTS, REALMS), REALMS);
-                row++;
-
+                    lines.Add((string.Format(GameTool.LS("body_essence"), d.Essence, Math.Round(ESSENCE_HP * EssenceSteps(d.Essence) * 100, 1), Math.Round(ESSENCE_DEF * EssenceSteps(d.Essence) * 100, 1), (int)EssenceSteps(d.Essence)), purple));
                 if (d.Temper > 0)
-                    ui.AddText(ui.MidCol, row - 1, string.Format(GameTool.LS("body_temper"), Math.Round(HP_PER_LEVEL * LAYERS * d.Temper * 100, 1), Math.Round(DEF_PER_LEVEL * LAYERS * d.Temper * 100, 1))).Format(new Color(0.45f, 0.2f, 0.55f), 14);
+                    lines.Add((string.Format(GameTool.LS("body_temper"), Math.Round(HP_PER_LEVEL * LAYERS * d.Temper * 100, 1), Math.Round(DEF_PER_LEVEL * LAYERS * d.Temper * 100, 1)), purple));
+                if (d.InjuryMonths > 0)
+                    lines.Add((string.Format(GameTool.LS("body_injured"), d.InjuryMonths), Color.red));
+                var life = LifeLeft(Player);
+                lines.Add((string.Format(GameTool.LS("body_life_left"), life / 12, life % 12), life < 120 ? Color.red : InfoPanel.NOTE));
+                if (InBodySect(Player))
+                    lines.Add((string.Format(GameTool.LS("body_sect"), Player.data.school?.name, SECT_TRAIN_RATE), new Color(0.1f, 0.4f, 0.1f)));
+                // what the body gives
+                var gives = new List<(string text, Color color)>
+                {
+                    (string.Format(GameTool.LS("body_bonus_hp"), AdjHp(Player, Player.GetDynProperty(UnitDynPropertyEnum.HpMax).baseValue)), InfoPanel.TEXT),
+                    (string.Format(GameTool.LS("body_bonus_def"), AdjDef(Player, Player.GetDynProperty(UnitDynPropertyEnum.Defense).baseValue)), InfoPanel.TEXT),
+                    (string.Format(GameTool.LS("body_bonus_basis"), AdjBasis(Player)), InfoPanel.TEXT),
+                    (string.Format(GameTool.LS("body_bonus_break"), d.BonusHp, d.BonusDef, d.BonusAtk), InfoPanel.TEXT),
+                    (string.Format(GameTool.LS("body_break_rates"), Math.Round(BREAK_HP_PER_REALM * Realm(lvl) * 100), Math.Round(BREAK_DEF_PER_REALM * Realm(lvl) * 100), Math.Round(BREAK_ATK_PER_REALM * Realm(lvl) * 100)), InfoPanel.NOTE),
+                    (string.Format(GameTool.LS("body_exp_rate"), ExpRate(lvl), d.Absorbed), dark),
+                    (string.Format(GameTool.LS("body_bonus_qi"), (int)Math.Round((1 - QiRateOf(lvl)) * 100)), dark),
+                };
+                var lineH = dy * 0.75f;
+                var cardH = Math.Max(dy * 2.4f + lines.Count * lineH, gives.Count * lineH + dy * 0.4f) + 8f;
+                InfoPanel.Box(ui, left, top, cw, cardH, InfoPanel.CARD_ON);
+                InfoPanel.Center(ui, left + cw / 2f, top - dy * 0.6f, RealmName(lvl), new Color(0.55f, 0.3f, 0.1f), 20, FontStyle.Bold);
+                var bottleneck = IsBottleneck(d);
+                UIPanelHelper.Bar(ui, left + 12f, top - dy * 1.2f, cw - 24f, dy * 0.75f, bottleneck ? 1d : d.Exp / (double)Math.Max(1, NeedExp(lvl)),
+                    TextIconHelper.ToSprites(bottleneck ? GameTool.LS(lvl >= MAX_LEVEL ? "body_top" : "body_bottleneck") : string.Format(GameTool.LS("body_exp"), d.Exp, NeedExp(lvl))),
+                    bottleneck ? new Color(0.6f, 0.35f, 0.75f, 0.85f) : (Color?)null, 12);
+                var ly = top - dy * 2.4f;
+                foreach (var (text, color) in lines)
+                {
+                    TownPoliticsEvent.FitText(InfoPanel.Text(ui, left + 10f, ly, TextIconHelper.ToSprites(text), color, 12), cw - 20f);
+                    ly -= lineH;
+                }
+                var gx = left + cw + 16f;
+                InfoPanel.Box(ui, gx, top, cw, cardH, InfoPanel.CARD);
+                ly = top - dy * 0.55f;
+                foreach (var (text, color) in gives)
+                {
+                    TownPoliticsEvent.FitText(InfoPanel.Text(ui, gx + 10f, ly, TextIconHelper.ToSprites(text), color, 12), cw - 20f);
+                    ly -= lineH;
+                }
+                var y = top - cardH - dy * 0.2f;
+                // the special stats of the battle (6.6.0, TaoistSources): now, and at the top realm
+                var now = TaoistSources.BodyText(Player);
+                var best = TaoistSources.TopText(TaoistSources.EffectsText(Player, TaoistSources.BODY_STATS, TaoistSources.BODY_RESISTS, REALMS), REALMS);
+                if (!string.IsNullOrEmpty(now)) { InfoPanel.Center(ui, left + width / 2f, y - dy * 0.4f, now, new Color(0.1f, 0.4f, 0.18f), 13, FontStyle.Bold); y -= dy * 0.75f; }
+                if (!string.IsNullOrEmpty(best)) { InfoPanel.Center(ui, left + width / 2f, y - dy * 0.4f, best, InfoPanel.GREY, 11); y -= dy * 0.7f; }
+                // the doses below: a section, then their columns from the first row under it
+                int RowAt(float yy) { var r = ui.FirstRow; while (r < ui.LastRow && ui.Rows[r] > yy) r++; return r; }
+                y = InfoPanel.Section(ui, left, y, width, "jiankang", string.Format(GameTool.LS("body_bath"), BathExp(lvl, 1)));
+                row = RowAt(y - dy * 0.3f);
                 var tough = Toughness(Player);
 
                 // medicinal bath: a column a dose (button, risk, its materials)
@@ -1064,6 +1100,8 @@ namespace MOD_nE7UL2.Mod
                 // breakthrough: a column a dose too (the materials are used, kept or not)
                 if (IsBottleneck(d) && lvl < MAX_LEVEL)
                 {
+                    InfoPanel.Section(ui, left, ui.Rows[row] + dy * 0.9f, width, "jingli", string.Format(GameTool.LS("body_break"), BreakChance(lvl, 1)));
+                    row++;
                     var grade = RealmGrade(lvl + 1);
                     used = 0;
                     for (var k = 1; k <= DOSE_MAX; k++)
@@ -1115,11 +1153,14 @@ namespace MOD_nE7UL2.Mod
                     row++;
                 }
 
-                if (InBodySect(Player))
-                    ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("body_sect"), Player.data.school?.name, SECT_TRAIN_RATE)).Format(new Color(0.1f, 0.4f, 0.1f), 13);
-                ui.AddText(ui.MidCol, row++, string.Format(GameTool.LS("body_materials_hint"), HerbFloor(Player.GetGradeLvl()))).Format(Color.gray, 12);
-                ui.AddText(ui.MidCol, row++, GameTool.LS("body_dose_hint")).Format(new Color(0.55f, 0.1f, 0.1f), 12);
-                ui.AddText(ui.MidCol, row, GameTool.LS("body_help")).Format(null, 13);
+                // the hints wrapped to the width of the window (the materials hint ran out of it)
+                foreach (var (text, color, size) in new[] { (string.Format(GameTool.LS("body_materials_hint"), HerbFloor(Player.GetGradeLvl())), Color.gray, 12),
+                    (GameTool.LS("body_dose_hint"), new Color(0.55f, 0.1f, 0.1f), 12), (GameTool.LS("body_help"), new Color(0.12f, 0.10f, 0.08f), 13) })
+                    foreach (var line in TextWrapHelper.WrapPixels(text, width - 20f, size))
+                    {
+                        if (row > ui.LastRow) break;
+                        ui.AddText(ui.MidCol, row++, line).Format(color, size);
+                    }
             });
         }
     }

@@ -36,6 +36,18 @@ namespace MOD_nE7UL2.Mod
         /// <summary>The "?" of the merchant ranks, right of the search button of the bag (autotest TG-93).</summary>
         public static ModLib.Object.UIItemBase MerchantHelpButton { get; private set; }
         public const float MERCHANT_HELP_DX = 50f;
+        /// <summary>
+        /// The sect buttons in one tight column at the top left corner, right of the book of the game (its column from the
+        /// first, the row of the first button): the exchange of a member (ContributionExchangeEvent) or the tax of an
+        /// outsider, then the policies and the vassals (6.6.7: the game's sect panel at the right covered them).
+        /// </summary>
+        public const int SECT_COL = 5, SECT_ROW = 2;
+        /// <summary>The size of a sect button and the space between two.</summary>
+        public const float SECT_W = 220f, SECT_H = 30f, SECT_GAP = 4f;
+
+        /// <summary>The centre of the sect button n (0: exchange / tax, 1: policies, 2: vassals).</summary>
+        public static Vector2 SectButton(UICustomBase ui, int n) =>
+            new Vector2(ui.Columns[ui.FirstCol + SECT_COL], ui.Rows[ui.FirstRow + SECT_ROW] - n * (SECT_H + SECT_GAP));
 
         public const float DMG_BUTTON_DX = -190f, SCORE_DX = -1150f, REBIRTH_BUTTON_DX = -185f, PILL_BUTTON_DX = -620f;
 
@@ -121,15 +133,16 @@ namespace MOD_nE7UL2.Mod
                     {
                         var ui = new UICover<UISchool>(e.ui);
                         {
+                            // the column of the buttons: the top left corner (the game's sect panel at the right covered them)
                             if (!MapBuildPropertyEvent.IsSchoolMember(ui.UI.school, g.world.playerUnit))
                             {
-                                ui.AddButton(ui.LastCol - 5, ui.FirstRow + 3, null, LocalTextHelper.LSF("ui_tax", MapBuildPropertyEvent.GetTax(ui.UI.school, g.world.playerUnit))).Size(300, 80).Enable = false;
+                                ui.AddButton(SectButton(ui, 0).x, SectButton(ui, 0).y, null, LocalTextHelper.LSF("ui_tax", MapBuildPropertyEvent.GetTax(ui.UI.school, g.world.playerUnit))).Size(SECT_W, SECT_H).Enable = false;
                             }
                             // the policies of the sect (TownPoliticsEvent): to read, or to propose as its master / an elder
                             if (TownPoliticsEvent.Enabled)
                             {
-                                ui.AddButton(ui.LastCol - 5, ui.FirstRow + 5, () => TownPoliticsEvent.OpenPolicies(ui.UI.school), GameTool.LS("politics_policies_button")).Size(300, 36);
-                                ui.AddButton(ui.LastCol - 5, ui.FirstRow + 7, () => TownPoliticsEvent.OpenVassals(ui.UI.school), GameTool.LS("politics_vassals_button")).Size(300, 36);
+                                ui.AddButton(SectButton(ui, 1).x, SectButton(ui, 1).y, () => TownPoliticsEvent.OpenPolicies(ui.UI.school), GameTool.LS("politics_policies_button")).Size(SECT_W, SECT_H);
+                                ui.AddButton(SectButton(ui, 2).x, SectButton(ui, 2).y, () => TownPoliticsEvent.OpenVassals(ui.UI.school), GameTool.LS("politics_vassals_button")).Size(SECT_W, SECT_H);
                             }
                         }
                     }

@@ -199,7 +199,10 @@ namespace MOD_nE7UL2.Mod
             return true;
         }
 
-        /// <summary>Reroll window: every slot with its value, a reroll button on the unlocked ones.</summary>
+        /// <summary>
+        /// Reroll window (6.6.6): the artifact on a card (its icon, name, a bar of the refine exp to the next level); a card a
+        /// slot (unlocked: its value in its colour and the reroll button; locked: greyed, the level it unlocks at).
+        /// </summary>
         public void OpenReroll(DataProps.PropsData props)
         {
             TaoistWindows.CloseMine(true);
@@ -208,27 +211,44 @@ namespace MOD_nE7UL2.Mod
             TaoistWindows.Open1(() =>
             {
                 var ui = new UICustom1(GameTool.LS("refine_reroll"));
-                var row = ui.FirstRow + 1;
-                ui.AddText(ui.MidCol, row++, props.propsInfoBase.name).Format(null, 18);
-                ui.AddText(ui.MidCol, row++, ProgressText(props)).Format(null, 14);
-                row++;
+                var dy = InfoPanel.Dy(ui);
+                var w = 900f;
+                var left = ui.Columns[ui.MidCol] - w / 2f;
+                var y = InfoPanel.Top(ui);
+                // the artifact
+                var cardH = dy * 3.2f;
+                InfoPanel.Box(ui, left, y, w, cardH, InfoPanel.CARD_ON);
+                ui.AddPropIcon(left + 50f, y - cardH / 2f, props.propsID, 64f);
+                InfoPanel.Text(ui, left + 100f, y - dy * 0.75f, props.propsInfoBase.name, InfoPanel.TITLE, 18, FontStyle.Bold);
+                var exp = GetRefineExp(props);
+                var from = ExpForLevel(props, lvl);
+                var to = ExpForLevel(props, lvl + 1);
+                UIPanelHelper.Bar(ui, left + 100f, y - dy * 1.5f, w - 130f, dy * 0.75f, to <= from ? 1d : (exp - from) / (double)(to - from), ProgressText(props), null, 12);
+                y -= cardH + dy * 0.4f;
+                // the slots
+                var slotH = dy * 1.7f;
                 for (var i = 1; i <= MAX_ADJ_PER_PROP; i++)
                 {
                     var index = i;
                     var slot = GetCustomAdjType(props, index);
-                    ui.AddText(ui.MidCol - 3, row, $"#{index}  {slot.GetText(player, props, lvl)}").Format(slot.GetColor(lvl), 15);
-                    if (slot.IsEnable(lvl))
-                    {
-                        ui.AddButton(ui.MidCol + 8, row, () =>
+                    var on = slot.IsEnable(lvl);
+                    InfoPanel.Box(ui, left, y, w, slotH, on ? InfoPanel.CARD : InfoPanel.CARD_OFF);
+                    InfoPanel.Center(ui, left + 30f, y - slotH / 2f, $"#{index}", on ? InfoPanel.GOLD : InfoPanel.GREY, 16, FontStyle.Bold);
+                    TownPoliticsEvent.FitText(InfoPanel.Text(ui, left + 60f, y - slotH / 2f, slot.GetText(player, props, lvl), on ? slot.GetColor(lvl) : InfoPanel.GREY, 15, on ? FontStyle.Bold : FontStyle.Normal), w - 300f);
+                    if (on)
+                        ui.AddButton(left + w - 110f, y - slotH / 2f, () =>
                         {
                             if (!Reroll(props, index))
                                 InfoDialog.Msg(GameTool.LS("refine_reroll"), GameTool.LS("other500020087"));
                             OpenReroll(props);
-                        }, string.Format(GameTool.LS("refine_reroll_btn"), RerollCost(props, index))).Size(200, 32);
-                    }
-                    row++;
+                        }, string.Format(GameTool.LS("refine_reroll_btn"), RerollCost(props, index))).Format(Color.black, 13).Size(200, 32);
+                    y -= slotH + 4f;
                 }
-                ui.AddText(ui.MidCol, ui.LastRow - 1, GameTool.LS("refine_reroll_desc")).Format(null, 13);
+                foreach (var line in TextWrapHelper.WrapPixels(GameTool.LS("refine_reroll_desc"), w, 13))
+                {
+                    InfoPanel.Center(ui, left + w / 2f, y - dy * 0.5f, line, InfoPanel.NOTE, 13, FontStyle.Italic);
+                    y -= dy * 0.7f;
+                }
             });
         }
 

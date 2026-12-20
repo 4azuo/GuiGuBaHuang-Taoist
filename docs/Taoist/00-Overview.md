@@ -47,6 +47,19 @@ page); a window of another mod or of the game (the error reports consent of ModL
 the window of Taoist waits (ModLib `UICustom1.WhenFree` / `UICustom2.WhenFree`). `CloseMine(big)` closes the UI only when
 it shows a window of Taoist. A game window opened directly (`OpenUISafe<UITextInfoLong>`) also goes through `WhenFree`.
 
+**Themes** (6.6.7): a big window (`Open1`) gets a picture of the game (`Texture/BG/<name>`, a sprite: `Load<Texture2D>`
+throws) laid over the parchment (`Root/Image` of `UITextInfoLong`, as its first child: under the title, the buttons and
+the items), so a window is told at a glance. The theme comes from the file of the caller (`[CallerFilePath]`, the start of
+the file name: `Themes`), or is given (`Open1(open, theme)`): politics (TownPolitics, MapBuild, HirePeople, Estate, Clan,
+BuildingArrange: the carved wooden frame `zhiweijinshengkuang`, its top above the parchment), world (the territories and
+the areas: `xianfakuang_1`), cultivation (BodyCul, DaoHeart, QiCul, SpiritSense, Constitution, Artisan, CustomRefine,
+CustomDestiny, Rebirth, PillBody, Expert, NpcConceal, AnimaWeapon: `huodebg_better`), family (Family, SpiritNote, Story:
+the ink mountain `huodeyifu_bg`, alpha 0.45), trade (RealMarket, Bank, Inflationary, Contribution: `fabaobg_1`), martial
+(Wanted, Merit, Battle, DamageInfo, Challenge: `huodexianfa`), common (the rest: `ronghejinengbg`). Each theme names the
+part of its picture (`Fit`, px of the picture: its opaque area or the opening of the frame) and where it lies in the
+parchment (`Inset`): the parchment is nearly as high as the screen, a picture stays inside it. `InfoDialog` / `InfoSheet`
+(through `Mine`) have none. Pictures of every theme: autotest TI-15.
+
 ## Helper: `InfoDialog` (`3161035078/.../Helper/InfoDialog.cs`)
 
 Message windows of the Taoist mod; every `g.ui.MsgBox` of `Mod/` goes through it. `InfoDialog.Msg(title, text)` and

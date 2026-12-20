@@ -733,12 +733,32 @@ namespace MOD_nE7UL2.Mod
             TaoistWindows.Open1(() =>
             {
                 var ui = new UICustom1(GameTool.LS("wanted_hunters_title"));
-                var row = ui.FirstRow + 2;
+                // 6.6.6: a card a bounty on the player (its lines wrapped in it), the empty list on a card
+                var dy = MOD_nE7UL2.Helper.InfoPanel.Dy(ui);
+                var cw = 1000f;
+                var cl = ui.Columns[ui.MidCol] - cw / 2f;
+                var y = MOD_nE7UL2.Helper.InfoPanel.Top(ui) - dy * 0.5f;
+                var bottom = MOD_nE7UL2.Helper.InfoPanel.Bottom(ui) + dy * 1.2f;
                 var lines = HuntersLines();
-                if (lines.Count == 0) ui.AddText(ui.MidCol, row++, GameTool.LS("wanted_hunters_none")).Format(Color.gray, 16);
+                if (lines.Count == 0)
+                {
+                    MOD_nE7UL2.Helper.InfoPanel.Box(ui, cl, y, cw, dy * 2.2f, MOD_nE7UL2.Helper.InfoPanel.CARD);
+                    MOD_nE7UL2.Helper.InfoPanel.Center(ui, cl + cw / 2f, y - dy * 1.1f, GameTool.LS("wanted_hunters_none"), MOD_nE7UL2.Helper.InfoPanel.GREY, 16, FontStyle.Italic);
+                }
                 foreach (var l in lines)
-                    foreach (var w in TextWrapHelper.WrapChars(l, InfoDialog.WRAP_CHARS_LONG))
-                        ui.AddText(ui.MidCol, row++, w).Format(null, 14);
+                {
+                    var wrapped = TextWrapHelper.WrapPixels(l, cw - 30f, 14);
+                    var h = wrapped.Count * dy * 0.75f + dy * 0.5f;
+                    if (y - h < bottom) break;
+                    MOD_nE7UL2.Helper.InfoPanel.Box(ui, cl, y, cw, h, new Color(0.7f, 0.15f, 0.1f, 0.10f));
+                    var ly = y - dy * 0.6f;
+                    foreach (var w in wrapped)
+                    {
+                        MOD_nE7UL2.Helper.InfoPanel.Text(ui, cl + 14f, ly, TextIconHelper.ToSprites(w), MOD_nE7UL2.Helper.InfoPanel.TEXT, 14);
+                        ly -= dy * 0.75f;
+                    }
+                    y -= h + 6f;
+                }
                 ui.AddText(ui.MidCol, ui.LastRow, string.Format(GameTool.LS("wanted_hunters_rule"), HunterRules.HUNTERS_INTEL_MONTHS)).Format(Color.gray, 13);
             });
         }

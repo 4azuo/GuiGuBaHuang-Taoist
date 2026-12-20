@@ -12,7 +12,8 @@ None. Runtime: `_nullify` (nullify charges left per unit) and `_regenLeft` (frac
 
 ## Switches
 
-- `HideBattleMap` (S&M): hides the battle minimap.
+- `HideBattleMap` (S&M): hides the battle minimap (`Group:Map` of `UIBattleInfo`, the icons of the units in it); kept
+  hidden on every update of the window (the game shows it again once the battle starts). TG-82 checks it.
 - `UISettingScreenEvent.HideDamageMultiplier` (Taoist Settings): hides the multiplier text.
 - All "Plus" values come from the refine adjustment slots ([CustomRefineEvent](CustomRefineEvent.md)).
 
