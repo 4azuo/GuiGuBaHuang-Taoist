@@ -33,6 +33,8 @@ title tells whose land the player stands on (`TownPoliticsEvent.LandHere`, two l
 | 1011 | `ui_quick_team` | always | a team member | `HirePeopleEvent.OpenUIManageTeam` |
 | 1012 | `fund_button` | `FamilyFundEvent.ShowButton` | always | the family accounts |
 | 1013 | `ui_quick_settings` | always | always | Taoist Settings |
+| 1015 | `commission_title` | always | always | the commissions window (6.6.7, [MissionDeclareEvent](MissionDeclareEvent.md)) |
+| 1016 | `family_watch_title` | families on (not `NoFamily`) | always | the family window (6.6.7, [FamilyEvent](FamilyEvent.md)) |
 
 `QuickFeatures.BlockedBy(f)`: `ui_quick_off` (no row), the LocalText key of the reason, or null (usable). `QuickFeatures.Open(id)`: never in a battle; only when `BlockedBy` is null.
 

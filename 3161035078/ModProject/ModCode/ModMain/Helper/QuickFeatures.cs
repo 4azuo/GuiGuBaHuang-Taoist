@@ -48,6 +48,8 @@ namespace MOD_nE7UL2.Helper
             new Feature { Id = 1012, Label = "fund_button", Available = () => FamilyFundEvent.ShowButton, Open = FamilyFundEvent.OpenAccounts },
             new Feature { Id = 1013, Label = "ui_quick_settings", Available = () => UISettingScreenEvent.Instance != null, Open = () => UISettingScreenEvent.Instance?.OpenTaoistSettings() },
             new Feature { Id = 1014, Label = "politics_map_button", Available = () => TownPoliticsEvent.Enabled, Open = TownPoliticsEvent.OpenTerritories },
+            new Feature { Id = 1015, Label = "commission_title", Available = () => MissionDeclareEvent.Instance != null, Open = MissionDeclareEvent.OpenWindow },
+            new Feature { Id = 1016, Label = "family_watch_title", Available = () => FamilyEvent.Instance != null && !FamilyEvent.Disabled, Open = FamilyEvent.OpenWindow },
         };
 
         public static Feature Get(int id) => All.FirstOrDefault(x => x.Id == id);

@@ -3583,5 +3583,340 @@
 		"id": "-1000006819",
 		"key": "rank_essence_next",
 		"en|ch|tc|kr": "Następny stopień esencji: {0:#,##0} / {1:#,##0}"
+	},
+	{
+		"id": "-1000006820",
+		"key": "commission_title",
+		"en|ch|tc|kr": "Zamówienia"
+	},
+	{
+		"id": "-1000006828",
+		"key": "commission_st_failed",
+		"en|ch|tc|kr": "Strata"
+	},
+	{
+		"id": "-1000006844",
+		"key": "family_watch_title",
+		"en|ch|tc|kr": "Rodzina"
+	},
+	{
+		"id": "-1000006855",
+		"key": "family_watch_members",
+		"en|ch|tc|kr": "Członkowie"
+	},
+	{
+		"id": "-1000006859",
+		"key": "family_watch_rel_self",
+		"en|ch|tc|kr": "Ty"
+	},
+	{
+		"id": "-1000006860",
+		"key": "family_watch_rel_spouse",
+		"en|ch|tc|kr": "Towarzyszka"
+	},
+	{
+		"id": "-1000006821",
+		"key": "commission_running",
+		"en|ch|tc|kr": "W toku"
+	},
+	{
+		"id": "-1000006829",
+		"key": "commission_st_running",
+		"en|ch|tc|kr": "W toku"
+	},
+	{
+		"id": "-1000006822",
+		"key": "commission_history",
+		"en|ch|tc|kr": "Historia"
+	},
+	{
+		"id": "-1000006823",
+		"key": "commission_none",
+		"en|ch|tc|kr": "Brak zleceń w toku."
+	},
+	{
+		"id": "-1000006824",
+		"key": "commission_history_none",
+		"en|ch|tc|kr": "Żadne zlecenie jeszcze się nie zakończyło."
+	},
+	{
+		"id": "-1000006825",
+		"key": "commission_yours",
+		"en|ch|tc|kr": "Twoje zlecenia:"
+	},
+	{
+		"id": "-1000006826",
+		"key": "commission_months_left",
+		"en|ch|tc|kr": "{0} mies."
+	},
+	{
+		"id": "-1000006827",
+		"key": "commission_st_success",
+		"en|ch|tc|kr": "Otrzymano"
+	},
+	{
+		"id": "-1000006830",
+		"key": "commission_line",
+		"en|ch|tc|kr": "{0}: zostało {1} mies., {2} % na miesiąc, {3} % na całość"
+	},
+	{
+		"id": "-1000006831",
+		"key": "commission_ready",
+		"en|ch|tc|kr": "Dotarło: odbierz w dowolnym mieście (zamówione w {0})"
+	},
+	{
+		"id": "-1000006832",
+		"key": "commission_lost",
+		"en|ch|tc|kr": "Zgubione w drodze (zamówione w {0})"
+	},
+	{
+		"id": "-1000006833",
+		"key": "commission_art_head",
+		"en|ch|tc|kr": "Zamówienie: {0}"
+	},
+	{
+		"id": "-1000006834",
+		"key": "commission_art_line",
+		"en|ch|tc|kr": "{0} poziom {1}, nagroda {2:#,##0} [icon:zm_lingshi], zostało {3} mies."
+	},
+	{
+		"id": "-1000006835",
+		"key": "commission_h_placed",
+		"en|ch|tc|kr": "(zamówione {0})"
+	},
+	{
+		"id": "-1000006836",
+		"key": "commission_h_success",
+		"en|ch|tc|kr": "Otrzymano {0} (w {1}, zapłacono {2:#,##0})"
+	},
+	{
+		"id": "-1000006837",
+		"key": "commission_h_failed",
+		"en|ch|tc|kr": "Zgubiono {0} (w {1}, zapłacono {2:#,##0})"
+	},
+	{
+		"id": "-1000006838",
+		"key": "commission_h_delivered",
+		"en|ch|tc|kr": "Dostarczono dla {0}: {1} poziom {2} (+{3:#,##0})"
+	},
+	{
+		"id": "-1000006839",
+		"key": "commission_h_late",
+		"en|ch|tc|kr": "Za późno dla {0}: {1} poziom {2}"
+	},
+	{
+		"id": "-1000006840",
+		"key": "commission_totals",
+		"en|ch|tc|kr": "Zamówienia: {0} otrzymane, {1} zgubione, {2:#,##0} zapłacone. Rzemiosło: {3} dostarczone, {4} spóźnione, {5:#,##0} zarobione."
+	},
+	{
+		"id": "-1000006841",
+		"key": "commission_help",
+		"en|ch|tc|kr": "Zamówienia: przycisk Zlecenie na tablicy nagród. Zamówienia rzemieślnika: okno Drogi rzemiosła."
+	},
+	{
+		"id": "-1000006842",
+		"key": "log_commission_done",
+		"en|ch|tc|kr": "Twoje zlecenie ({0}, zamówione w {1}) dotarło: odbierz je w mieście."
+	},
+	{
+		"id": "-1000006843",
+		"key": "log_commission_failed",
+		"en|ch|tc|kr": "Twoje zlecenie ({0}, zamówione w {1}) zginęło w drodze."
+	},
+	{
+		"id": "-1000006845",
+		"key": "family_watch_summary",
+		"en|ch|tc|kr": "Rodzina"
+	},
+	{
+		"id": "-1000006846",
+		"key": "family_watch_line",
+		"en|ch|tc|kr": "Pokolenie {0}, żyjący potomkowie: {1}, dzieci niedorosłe: {2}, domy: {3}"
+	},
+	{
+		"id": "-1000006847",
+		"key": "family_watch_clan",
+		"en|ch|tc|kr": "{0}: członkowie: {1}"
+	},
+	{
+		"id": "-1000006848",
+		"key": "family_watch_pregnant",
+		"en|ch|tc|kr": "W ciąży"
+	},
+	{
+		"id": "-1000006849",
+		"key": "family_watch_pregnant_none",
+		"en|ch|tc|kr": "Nikt w rodzinie nie spodziewa się dziecka."
+	},
+	{
+		"id": "-1000006850",
+		"key": "family_watch_preg_head",
+		"en|ch|tc|kr": "{0} nosi dziecko {1}"
+	},
+	{
+		"id": "-1000006851",
+		"key": "family_watch_preg_due",
+		"en|ch|tc|kr": "Poród za {0} mies. (Rok {1}, Miesiąc {2})"
+	},
+	{
+		"id": "-1000006852",
+		"key": "family_watch_young",
+		"en|ch|tc|kr": "Dorastające"
+	},
+	{
+		"id": "-1000006853",
+		"key": "family_watch_young_none",
+		"en|ch|tc|kr": "Żadne dziecko rodziny nie dorasta."
+	},
+	{
+		"id": "-1000006854",
+		"key": "family_watch_young_line",
+		"en|ch|tc|kr": "{0} (dziecko {1} i {2}), lat {3}: dorosłe za {4} lat"
+	},
+	{
+		"id": "-1000006856",
+		"key": "family_watch_member",
+		"en|ch|tc|kr": "{0}: {1}, lat {2}, {3}"
+	},
+	{
+		"id": "-1000006857",
+		"key": "family_watch_member_dead",
+		"en|ch|tc|kr": "{0}: {1} (nie żyje)"
+	},
+	{
+		"id": "-1000006858",
+		"key": "family_watch_member_preg",
+		"en|ch|tc|kr": "[w ciąży]"
+	},
+	{
+		"id": "-1000006861",
+		"key": "family_watch_rel_child",
+		"en|ch|tc|kr": "Dziecko"
+	},
+	{
+		"id": "-1000006862",
+		"key": "family_watch_rel_grandchild",
+		"en|ch|tc|kr": "Wnuk"
+	},
+	{
+		"id": "-1000006863",
+		"key": "family_watch_rel_gen",
+		"en|ch|tc|kr": "Pokolenie +{0}"
+	},
+	{
+		"id": "-1000006864",
+		"key": "family_watch_news",
+		"en|ch|tc|kr": "Najnowsze wieści"
+	},
+	{
+		"id": "-1000006865",
+		"key": "family_watch_news_none",
+		"en|ch|tc|kr": "Brak wieści."
+	},
+	{
+		"id": "-1000006866",
+		"key": "log_family_due_soon",
+		"en|ch|tc|kr": "{0} w przyszłym miesiącu urodzi dziecko {1}."
+	},
+	{
+		"id": "-1000006867",
+		"key": "ach_own_build_town4_n",
+		"en|ch|tc|kr": "Kwitnące miasto"
+	},
+	{
+		"id": "-1000006868",
+		"key": "ach_own_build_town4_c",
+		"en|ch|tc|kr": "Rządź miastem poziomu 4 lub wyższego."
+	},
+	{
+		"id": "-1000006869",
+		"key": "ach_own_build_towns5x3_n",
+		"en|ch|tc|kr": "Budowniczy miast"
+	},
+	{
+		"id": "-1000006870",
+		"key": "ach_own_build_towns5x3_c",
+		"en|ch|tc|kr": "Rządź 3 miastami poziomu 5 lub wyższego."
+	},
+	{
+		"id": "-1000006871",
+		"key": "ach_own_clan10_n",
+		"en|ch|tc|kr": "Wielki ród"
+	},
+	{
+		"id": "-1000006872",
+		"key": "ach_own_clan10_c",
+		"en|ch|tc|kr": "Przewódź klanowi liczącemu 10 członków."
+	},
+	{
+		"id": "-1000006873",
+		"key": "ach_own_clan25_n",
+		"en|ch|tc|kr": "Dynastia"
+	},
+	{
+		"id": "-1000006874",
+		"key": "ach_own_clan25_c",
+		"en|ch|tc|kr": "Przewódź klanowi liczącemu 25 członków."
+	},
+	{
+		"id": "-1000006875",
+		"key": "ach_own_clan_elders3_n",
+		"en|ch|tc|kr": "Strzeżony ród"
+	},
+	{
+		"id": "-1000006876",
+		"key": "ach_own_clan_elders3_c",
+		"en|ch|tc|kr": "Niech 3 starszych strzeże twojego klanu w jednym mieście."
+	},
+	{
+		"id": "-1000006877",
+		"key": "ach_own_conquer_sect_n",
+		"en|ch|tc|kr": "Sekta podporządkowana"
+	},
+	{
+		"id": "-1000006878",
+		"key": "ach_own_conquer_sect_c",
+		"en|ch|tc|kr": "Uczyń sektę wasalem miasta, którym rządzisz."
+	},
+	{
+		"id": "-1000006879",
+		"key": "ach_own_conquer_sects3_n",
+		"en|ch|tc|kr": "Plaga sekt"
+	},
+	{
+		"id": "-1000006880",
+		"key": "ach_own_conquer_sects3_c",
+		"en|ch|tc|kr": "Miej 3 sekty jako wasali swoich miast."
+	},
+	{
+		"id": "-1000006881",
+		"key": "ach_own_conquer_towns10_n",
+		"en|ch|tc|kr": "Pan dziesięciu miast"
+	},
+	{
+		"id": "-1000006882",
+		"key": "ach_own_conquer_towns10_c",
+		"en|ch|tc|kr": "Miej 10 miast w swojej domenie (rządzone lub wasale)."
+	},
+	{
+		"id": "-1000006883",
+		"key": "ach_own_conquer_area_n",
+		"en|ch|tc|kr": "Pan regionu"
+	},
+	{
+		"id": "-1000006884",
+		"key": "ach_own_conquer_area_c",
+		"en|ch|tc|kr": "Miej w domenie każde miasto i sektę jednego obszaru."
+	},
+	{
+		"id": "-1000006885",
+		"key": "ach_own_conquer_world_n",
+		"en|ch|tc|kr": "Władca świata"
+	},
+	{
+		"id": "-1000006886",
+		"key": "ach_own_conquer_world_c",
+		"en|ch|tc|kr": "Miej w domenie każde miasto i sektę świata."
 	}
 ]

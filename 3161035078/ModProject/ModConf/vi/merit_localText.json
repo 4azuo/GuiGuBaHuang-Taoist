@@ -415,21 +415,6 @@
 		"en|ch|tc|kr": "Công đức tích từ việc thiện dẫn ngươi về chính đạo: điểm chính +60. Công đức còn cho công +6 %, thủ +9 %, Vận khí +3, sét thiên kiếp -30 % (xem cửa sổ Công đức)."
 	},
 	{
-		"id": "-1000013083",
-		"key": "merit_destiny_descm1",
-		"en|ch|tc|kr": "Nghiệp chướng tích từ việc ác kéo ngươi về tà đạo: điểm tà +10. Nghiệp còn cho công +4 %, thủ -2 %, đòn đánh hút 2 % sát thương, sét thiên kiếp +15 % (xem cửa sổ Công đức)."
-	},
-	{
-		"id": "-1000013084",
-		"key": "merit_destiny_descm2",
-		"en|ch|tc|kr": "Nghiệp chướng tích từ việc ác kéo ngươi về tà đạo: điểm tà +20. Nghiệp còn cho công +8 %, thủ -4 %, đòn đánh hút 4 % sát thương, sét thiên kiếp +30 % (xem cửa sổ Công đức)."
-	},
-	{
-		"id": "-1000013085",
-		"key": "merit_destiny_descm3",
-		"en|ch|tc|kr": "Nghiệp chướng tích từ việc ác kéo ngươi về tà đạo: điểm tà +30. Nghiệp còn cho công +12 %, thủ -6 %, đòn đánh hút 6 % sát thương, sét thiên kiếp +45 % (xem cửa sổ Công đức)."
-	},
-	{
 		"id": "-1000013086",
 		"key": "merit_stand_up",
 		"en|ch|tc|kr": "[icon:xingyun] Khí vận công đức: điểm chính +{0}"
@@ -455,21 +440,6 @@
 		"en|ch|tc|kr": "Vô biên ác nghiệp"
 	},
 	{
-		"id": "-1000013091",
-		"key": "merit_destiny_descm4",
-		"en|ch|tc|kr": "Nghiệp chướng tích từ việc ác kéo ngươi về tà đạo: điểm tà +40. Nghiệp còn cho công +16 %, thủ -8 %, đòn đánh hút 8 % sát thương, sét thiên kiếp +60 % (xem cửa sổ Công đức)."
-	},
-	{
-		"id": "-1000013092",
-		"key": "merit_destiny_descm5",
-		"en|ch|tc|kr": "Nghiệp chướng tích từ việc ác kéo ngươi về tà đạo: điểm tà +50. Nghiệp còn cho công +20 %, thủ -10 %, đòn đánh hút 10 % sát thương, sét thiên kiếp +75 % (xem cửa sổ Công đức)."
-	},
-	{
-		"id": "-1000013093",
-		"key": "merit_destiny_descm6",
-		"en|ch|tc|kr": "Nghiệp chướng tích từ việc ác kéo ngươi về tà đạo: điểm tà +60. Nghiệp còn cho công +24 %, thủ -12 %, đòn đánh hút 12 % sát thương, sét thiên kiếp +90 % (xem cửa sổ Công đức)."
-	},
-	{
 		"id": "-1000013094",
 		"key": "merit_karma_points",
 		"en|ch|tc|kr": "[icon:zm_mingyu] Ác nghiệp {0:#,##0} / {1:#,##0}"
@@ -488,5 +458,35 @@
 		"id": "-1000013097",
 		"key": "merit_scale_title",
 		"en|ch|tc|kr": "Từ ác nghiệp sâu nhất đến công đức vô lượng"
+	},
+	{
+		"id": "-1000013083",
+		"key": "merit_destiny_descm1",
+		"en|ch|tc|kr": "Nghiệp chướng tích từ việc ác kéo ngươi về tà đạo: điểm tà +10. Nghiệp còn cho công +4 %, thủ -2 %, đòn đánh hút 1 % sát thương, sét thiên kiếp +15 % (xem cửa sổ Công đức)."
+	},
+	{
+		"id": "-1000013084",
+		"key": "merit_destiny_descm2",
+		"en|ch|tc|kr": "Nghiệp chướng tích từ việc ác kéo ngươi về tà đạo: điểm tà +20. Nghiệp còn cho công +8 %, thủ -4 %, đòn đánh hút 2 % sát thương, sét thiên kiếp +30 % (xem cửa sổ Công đức)."
+	},
+	{
+		"id": "-1000013085",
+		"key": "merit_destiny_descm3",
+		"en|ch|tc|kr": "Nghiệp chướng tích từ việc ác kéo ngươi về tà đạo: điểm tà +30. Nghiệp còn cho công +12 %, thủ -6 %, đòn đánh hút 3 % sát thương, sét thiên kiếp +45 % (xem cửa sổ Công đức)."
+	},
+	{
+		"id": "-1000013091",
+		"key": "merit_destiny_descm4",
+		"en|ch|tc|kr": "Nghiệp chướng tích từ việc ác kéo ngươi về tà đạo: điểm tà +40. Nghiệp còn cho công +16 %, thủ -8 %, đòn đánh hút 4 % sát thương, sét thiên kiếp +60 % (xem cửa sổ Công đức)."
+	},
+	{
+		"id": "-1000013092",
+		"key": "merit_destiny_descm5",
+		"en|ch|tc|kr": "Nghiệp chướng tích từ việc ác kéo ngươi về tà đạo: điểm tà +50. Nghiệp còn cho công +20 %, thủ -10 %, đòn đánh hút 5 % sát thương, sét thiên kiếp +75 % (xem cửa sổ Công đức)."
+	},
+	{
+		"id": "-1000013093",
+		"key": "merit_destiny_descm6",
+		"en|ch|tc|kr": "Nghiệp chướng tích từ việc ác kéo ngươi về tà đạo: điểm tà +60. Nghiệp còn cho công +24 %, thủ -12 %, đòn đánh hút 6 % sát thương, sét thiên kiếp +90 % (xem cửa sổ Công đức)."
 	}
 ]

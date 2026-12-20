@@ -31,15 +31,15 @@ Merit (công đức): a path of cultivation by good deeds, for the player and th
 | -6 | Boundless Wicked (Vô biên ác nghiệp) | -40,000 | +24 % | -12 % | 0 |
 
 6.6.6 (the mirror of merit 4 to 6): the karma levels -4 to -6 at -6,000 / -15,000 / -40,000, the drain, the lightning
-and the flat parts going on by level (drain 2 % a level - 12 % at -6, at most 1 % of the max HP a level; lightning +15 % a
+and the flat parts going on by level (drain 1 % a level - 6 % at -6, at most 0.3 % of the max HP a level; lightning +15 % a
 level - +90 % at -6); the karma bounties in 6 / 8 / 12 towns at -4 / -5 / -6 (`KarmaBountyTowns`). Below -40,000 the
 karma becomes its **essence** (`KarmaEssence`, no floor any more; was -10,000): a step every 10,000 points, attack +0.5 %
-and the drain +0.5 % of the damage a step (`KARMA_ESSENCE_LEECH`), at the deepest level only. Destinies 420312014..016
+and the drain +0.25 % of the damage a step (`KARMA_ESSENCE_LEECH`), at the deepest level only. Destinies 420312014..016
 (StandDown +40 / +50 / +60).
 
 6.5.3 (karma rework, after a player's report): karma no longer costs Luck (`LuckOf` = 0); its attack is +4 % a level
-(was +2 %) and +3 flat a level (was +2); its hits drain HP (`LeechOf`: 2 % of the damage a level, at most 1 % of the max
-HP a level a hit; `MeritEvent.Leech`, called by the damage pipeline with the damage of the hit, every world unit with karma; merit window: `merit_leech`). The price: beasts give
+(was +2 %) and +3 flat a level (was +2); its hits drain HP (`LeechOf`: 1 % of the damage a level, at most 0.3 % of the max
+HP a level a hit - 6.6.7, too strong late in the game: was 2 % and 1 %, the essence +0.5 % a step -; `MeritEvent.Leech`, called by the damage pipeline with the damage of the hit, every world unit with karma; merit window: `merit_leech`). The price: beasts give
 no merit on the karma way, lightning +15 % a level (was +10 %), and the bounties of the righteous towns (below).
 
 Attack and defense are shares of the base value (`UnitModifyEvent.GetAdjustAtk / GetAdjustDef`) **plus a flat part** for

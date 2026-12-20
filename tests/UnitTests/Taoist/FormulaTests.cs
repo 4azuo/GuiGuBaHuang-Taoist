@@ -270,7 +270,7 @@ namespace UnitTests.Taoist
             Check.Eq(0.24, Math.Round(MeritEvent.AtkRate(-6, 0), 4), "karma -6: attack +24 %");
             Check.Eq(0.25, Math.Round(MeritEvent.AtkRate(-6, 2), 4), "karma essence 2 steps: +1 %");
             Check.Eq(0.20, Math.Round(MeritEvent.AtkRate(-5, 2), 4), "no essence above the deepest karma");
-            Check.Eq(130L, MeritEvent.LeechOf(-6, 1000, 1000000, 2), "drain 12 % + 1 % (essence 2 steps)");
+            Check.Eq(65L, MeritEvent.LeechOf(-6, 1000, 1000000, 2), "drain 6 % + 0.5 % (essence 2 steps)");
             Check.Eq(1.9, Math.Round(MeritEvent.LightningRateOf(-6), 4), "lightning +90 % at karma -6");
             Check.Eq(12, MeritEvent.KarmaBountyTowns(-6), "bounties in 12 towns at karma -6");
             Check.Eq(6, MeritEvent.KarmaBountyTowns(-4), "6 towns at karma -4");
@@ -301,8 +301,8 @@ namespace UnitTests.Taoist
             Check.Eq(-63, MeritEvent.DefBonus(1000, -3, 0), "karma -3, defense 1,000: -60 -3");
             Check.Eq(129, MeritEvent.AtkBonus(1000, -3, 0), "karma -3, attack 1,000: +120 +9");
             // karma leech: 2 % of the damage a level, at most 1 % of the max HP a level a hit; none on the merit way
-            Check.Eq(60L, MeritEvent.LeechOf(-3, 1000, 100000), "karma -3: 6 % of a hit of 1,000");
-            Check.Eq(300L, MeritEvent.LeechOf(-3, 100000, 10000), "karma -3: at most 3 % of the max HP");
+            Check.Eq(30L, MeritEvent.LeechOf(-3, 1000, 100000), "karma -3: 3 % of a hit of 1,000");
+            Check.Eq(90L, MeritEvent.LeechOf(-3, 100000, 10000), "karma -3: at most 0.9 % of the max HP");
             Check.Eq(0L, MeritEvent.LeechOf(2, 1000, 100000), "merit: no leech");
             Check.Eq(4, MeritEvent.KarmaBountyTowns(-3), "karma -3: wanted in 4 towns");
             Check.Eq(0, MeritEvent.KarmaBountyTowns(-1), "karma -1: no bounty");

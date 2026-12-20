@@ -163,6 +163,22 @@ The player kills a world unit (bounties on): every town whose NPC master is a pa
 
 The player unit keeps its id, items, spirit stones, acquired destinies and Taoist loans ([BankLoanEvent](BankLoanEvent.md)).
 
+## The family window and the notices (6.6.7)
+
+`FamilyEvent.Watch.cs`, `OpenWindow()`: the quick panel feature 1016 "Family". `Lineage()` = the player and its grown
+descendants of every generation (the children records), `Household()` = the lineage and the companions of its members.
+Left: the summary (generation, living descendants, children not grown up, houses; the clan and its members when the
+player has a house), who of the household is expecting (mother, father, a bar of the months carried, due in N months
+and its date; gold when 2 months or less), the children not grown up (name, parents, age, years to come of age).
+Right: the members (relation: you / companion / child / grandchild / generation +n, name, age, realm, "[expecting]"; the
+dead greyed), then the latest 6 news of the family and the clans of the Taoist log.
+
+Notices: `Tell(family, mine, key, args)` replaces the log lines of the marriages, pregnancies, births and grown children:
+the Taoist log line when it concerns the player's family (`IsFamilyOfPlayer` or the household: the grandchildren too
+since 6.6.7), and a tip on the map for the family's news that is not the player's own (that one has its drama), not in
+a battle or a time skip, unless Taoist Settings `NotifyFamily` is off. `WatchMonthly`: a birth of the household due next
+month, log `log_family_due_soon` and a tip.
+
 ## Tests
 
 TX-08, TX-10, TX-15 (pregnancy), TX-16 (married life). Unit tests `FamilyFormulaTests`, `PregnancyTests`, `MarriageRulesTests`.

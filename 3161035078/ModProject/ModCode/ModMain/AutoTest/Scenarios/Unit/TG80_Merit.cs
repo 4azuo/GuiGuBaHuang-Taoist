@@ -104,7 +104,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                     c.AssertEqual(luck0, Player.GetProperty<int>(UnitPropertyEnum.Luck), "no Luck lost on the karma way (6.5.3)");
                     c.AssertEqual(1.3f, MeritEvent.LightningRate(Player), "lightning +30 % (15 % a level)");
                     c.AssertEqual(0.08, System.Math.Round(MeritEvent.AtkRate(-2, 0), 4), "attack +8 % (4 % a level)");
-                    c.AssertEqual(40L, MeritEvent.LeechOf(-2, 1000, 1000000), "life drain: 4 % of a hit");
+                    c.AssertEqual(20L, MeritEvent.LeechOf(-2, 1000, 1000000), "life drain: 2 % of a hit");
                     if (WantedEvent.Disabled)
                         c.Info("bounties off (S&M): no karma bounty");
                     else

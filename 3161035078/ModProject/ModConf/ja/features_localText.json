@@ -3583,5 +3583,340 @@
 		"id": "-1000006819",
 		"key": "rank_essence_next",
 		"en|ch|tc|kr": "精華の次の段：{0:#,##0} / {1:#,##0}"
+	},
+	{
+		"id": "-1000006820",
+		"key": "commission_title",
+		"en|ch|tc|kr": "依頼"
+	},
+	{
+		"id": "-1000006828",
+		"key": "commission_st_failed",
+		"en|ch|tc|kr": "喪失"
+	},
+	{
+		"id": "-1000006844",
+		"key": "family_watch_title",
+		"en|ch|tc|kr": "一族"
+	},
+	{
+		"id": "-1000006855",
+		"key": "family_watch_members",
+		"en|ch|tc|kr": "一族の者"
+	},
+	{
+		"id": "-1000006859",
+		"key": "family_watch_rel_self",
+		"en|ch|tc|kr": "あなた"
+	},
+	{
+		"id": "-1000006860",
+		"key": "family_watch_rel_spouse",
+		"en|ch|tc|kr": "道侶"
+	},
+	{
+		"id": "-1000006821",
+		"key": "commission_running",
+		"en|ch|tc|kr": "進行中"
+	},
+	{
+		"id": "-1000006829",
+		"key": "commission_st_running",
+		"en|ch|tc|kr": "進行中"
+	},
+	{
+		"id": "-1000006822",
+		"key": "commission_history",
+		"en|ch|tc|kr": "履歴"
+	},
+	{
+		"id": "-1000006823",
+		"key": "commission_none",
+		"en|ch|tc|kr": "進行中の依頼はない。"
+	},
+	{
+		"id": "-1000006824",
+		"key": "commission_history_none",
+		"en|ch|tc|kr": "完了した依頼はまだない。"
+	},
+	{
+		"id": "-1000006825",
+		"key": "commission_yours",
+		"en|ch|tc|kr": "あなたの依頼："
+	},
+	{
+		"id": "-1000006826",
+		"key": "commission_months_left",
+		"en|ch|tc|kr": "{0}か月"
+	},
+	{
+		"id": "-1000006827",
+		"key": "commission_st_success",
+		"en|ch|tc|kr": "受領"
+	},
+	{
+		"id": "-1000006830",
+		"key": "commission_line",
+		"en|ch|tc|kr": "{0}：残り{1}か月、月{2}%、全部届く確率{3}%"
+	},
+	{
+		"id": "-1000006831",
+		"key": "commission_ready",
+		"en|ch|tc|kr": "到着：どの町でも受け取れる（{0}で注文）"
+	},
+	{
+		"id": "-1000006832",
+		"key": "commission_lost",
+		"en|ch|tc|kr": "途中で紛失（{0}で注文）"
+	},
+	{
+		"id": "-1000006833",
+		"key": "commission_art_head",
+		"en|ch|tc|kr": "{0}の注文"
+	},
+	{
+		"id": "-1000006834",
+		"key": "commission_art_line",
+		"en|ch|tc|kr": "{0} レベル{1}、報酬{2:#,##0} [icon:zm_lingshi]、残り{3}か月"
+	},
+	{
+		"id": "-1000006835",
+		"key": "commission_h_placed",
+		"en|ch|tc|kr": "（{0}注文）"
+	},
+	{
+		"id": "-1000006836",
+		"key": "commission_h_success",
+		"en|ch|tc|kr": "{0}を受領（{1}、支払{2:#,##0}）"
+	},
+	{
+		"id": "-1000006837",
+		"key": "commission_h_failed",
+		"en|ch|tc|kr": "{0}を紛失（{1}、支払{2:#,##0}）"
+	},
+	{
+		"id": "-1000006838",
+		"key": "commission_h_delivered",
+		"en|ch|tc|kr": "{0}に納品：{1} レベル{2}（+{3:#,##0}）"
+	},
+	{
+		"id": "-1000006839",
+		"key": "commission_h_late",
+		"en|ch|tc|kr": "{0}への納品に遅れた：{1} レベル{2}"
+	},
+	{
+		"id": "-1000006840",
+		"key": "commission_totals",
+		"en|ch|tc|kr": "注文：受領{0}、紛失{1}、支払{2:#,##0}。職人：納品{3}、遅延{4}、収入{5:#,##0}。"
+	},
+	{
+		"id": "-1000006841",
+		"key": "commission_help",
+		"en|ch|tc|kr": "注文：懸賞掲示板の依頼ボタン。職人の注文：職人の道ウィンドウ。"
+	},
+	{
+		"id": "-1000006842",
+		"key": "log_commission_done",
+		"en|ch|tc|kr": "依頼（{0}、{1}で注文）が届いた：町で受け取ろう。"
+	},
+	{
+		"id": "-1000006843",
+		"key": "log_commission_failed",
+		"en|ch|tc|kr": "依頼（{0}、{1}で注文）は途中で紛失した。"
+	},
+	{
+		"id": "-1000006845",
+		"key": "family_watch_summary",
+		"en|ch|tc|kr": "一族の概要"
+	},
+	{
+		"id": "-1000006846",
+		"key": "family_watch_line",
+		"en|ch|tc|kr": "第{0}世代、存命の子孫{1}人、未成年の子{2}人、屋敷{3}軒"
+	},
+	{
+		"id": "-1000006847",
+		"key": "family_watch_clan",
+		"en|ch|tc|kr": "{0}：{1}人"
+	},
+	{
+		"id": "-1000006848",
+		"key": "family_watch_pregnant",
+		"en|ch|tc|kr": "懐妊中"
+	},
+	{
+		"id": "-1000006849",
+		"key": "family_watch_pregnant_none",
+		"en|ch|tc|kr": "一族に懐妊している者はいない。"
+	},
+	{
+		"id": "-1000006850",
+		"key": "family_watch_preg_head",
+		"en|ch|tc|kr": "{0}が{1}の子を身ごもっている"
+	},
+	{
+		"id": "-1000006851",
+		"key": "family_watch_preg_due",
+		"en|ch|tc|kr": "あと{0}か月で出産（{1}年{2}月）"
+	},
+	{
+		"id": "-1000006852",
+		"key": "family_watch_young",
+		"en|ch|tc|kr": "成長中"
+	},
+	{
+		"id": "-1000006853",
+		"key": "family_watch_young_none",
+		"en|ch|tc|kr": "一族に成長中の子はいない。"
+	},
+	{
+		"id": "-1000006854",
+		"key": "family_watch_young_line",
+		"en|ch|tc|kr": "{0}（{1}と{2}の子）、{3}歳：あと{4}年で成人"
+	},
+	{
+		"id": "-1000006856",
+		"key": "family_watch_member",
+		"en|ch|tc|kr": "{0}：{1}、{2}歳、{3}"
+	},
+	{
+		"id": "-1000006857",
+		"key": "family_watch_member_dead",
+		"en|ch|tc|kr": "{0}：{1}（故人）"
+	},
+	{
+		"id": "-1000006858",
+		"key": "family_watch_member_preg",
+		"en|ch|tc|kr": "[懐妊中]"
+	},
+	{
+		"id": "-1000006861",
+		"key": "family_watch_rel_child",
+		"en|ch|tc|kr": "子"
+	},
+	{
+		"id": "-1000006862",
+		"key": "family_watch_rel_grandchild",
+		"en|ch|tc|kr": "孫"
+	},
+	{
+		"id": "-1000006863",
+		"key": "family_watch_rel_gen",
+		"en|ch|tc|kr": "第{0}代"
+	},
+	{
+		"id": "-1000006864",
+		"key": "family_watch_news",
+		"en|ch|tc|kr": "最近の出来事"
+	},
+	{
+		"id": "-1000006865",
+		"key": "family_watch_news_none",
+		"en|ch|tc|kr": "まだ知らせはない。"
+	},
+	{
+		"id": "-1000006866",
+		"key": "log_family_due_soon",
+		"en|ch|tc|kr": "{0}は来月{1}の子を産む。"
+	},
+	{
+		"id": "-1000006867",
+		"key": "ach_own_build_town4_n",
+		"en|ch|tc|kr": "繁栄の町"
+	},
+	{
+		"id": "-1000006868",
+		"key": "ach_own_build_town4_c",
+		"en|ch|tc|kr": "レベル4以上の町を治める。"
+	},
+	{
+		"id": "-1000006869",
+		"key": "ach_own_build_towns5x3_n",
+		"en|ch|tc|kr": "築城者"
+	},
+	{
+		"id": "-1000006870",
+		"key": "ach_own_build_towns5x3_c",
+		"en|ch|tc|kr": "レベル5以上の町を3つ治める。"
+	},
+	{
+		"id": "-1000006871",
+		"key": "ach_own_clan10_n",
+		"en|ch|tc|kr": "名門"
+	},
+	{
+		"id": "-1000006872",
+		"key": "ach_own_clan10_c",
+		"en|ch|tc|kr": "10人の一族を率いる。"
+	},
+	{
+		"id": "-1000006873",
+		"key": "ach_own_clan25_n",
+		"en|ch|tc|kr": "王朝"
+	},
+	{
+		"id": "-1000006874",
+		"key": "ach_own_clan25_c",
+		"en|ch|tc|kr": "25人の一族を率いる。"
+	},
+	{
+		"id": "-1000006875",
+		"key": "ach_own_clan_elders3_n",
+		"en|ch|tc|kr": "長老に守られし家"
+	},
+	{
+		"id": "-1000006876",
+		"key": "ach_own_clan_elders3_c",
+		"en|ch|tc|kr": "一つの町で3人の長老に一族を守らせる。"
+	},
+	{
+		"id": "-1000006877",
+		"key": "ach_own_conquer_sect_n",
+		"en|ch|tc|kr": "宗門降伏"
+	},
+	{
+		"id": "-1000006878",
+		"key": "ach_own_conquer_sect_c",
+		"en|ch|tc|kr": "宗門を自らが治める町の属国にする。"
+	},
+	{
+		"id": "-1000006879",
+		"key": "ach_own_conquer_sects3_n",
+		"en|ch|tc|kr": "宗門の災い"
+	},
+	{
+		"id": "-1000006880",
+		"key": "ach_own_conquer_sects3_c",
+		"en|ch|tc|kr": "3つの宗門を自分の町の属国にする。"
+	},
+	{
+		"id": "-1000006881",
+		"key": "ach_own_conquer_towns10_n",
+		"en|ch|tc|kr": "十城の主"
+	},
+	{
+		"id": "-1000006882",
+		"key": "ach_own_conquer_towns10_c",
+		"en|ch|tc|kr": "領地に10の町を持つ（統治または属国）。"
+	},
+	{
+		"id": "-1000006883",
+		"key": "ach_own_conquer_area_n",
+		"en|ch|tc|kr": "一方の覇者"
+	},
+	{
+		"id": "-1000006884",
+		"key": "ach_own_conquer_area_c",
+		"en|ch|tc|kr": "ある地域のすべての町と宗門を領地に収める。"
+	},
+	{
+		"id": "-1000006885",
+		"key": "ach_own_conquer_world_n",
+		"en|ch|tc|kr": "天下の主"
+	},
+	{
+		"id": "-1000006886",
+		"key": "ach_own_conquer_world_c",
+		"en|ch|tc|kr": "天下のすべての町と宗門を領地に収める。"
 	}
 ]

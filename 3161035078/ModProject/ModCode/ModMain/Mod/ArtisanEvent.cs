@@ -100,6 +100,8 @@ namespace MOD_nE7UL2.Mod
             public int Level { get; set; }
             public int Reward { get; set; }
             public int Deadline { get; set; }
+            /// <summary>Game month the client asked (6.6.7; 0 in an older save).</summary>
+            public int Placed { get; set; }
         }
 
         public class Apprentice
@@ -562,6 +564,7 @@ namespace MOD_nE7UL2.Mod
             foreach (var cm in Instance.Commissions.Where(x => x.Deadline < GameHelper.GetGameTotalMonth()).ToList())
             {
                 Instance.Commissions.Remove(cm);
+                MissionDeclareEvent.AddHistory(MissionDeclareEvent.RecordOf(cm, "late"));
                 Unit(cm.ClientId)?.data.unitData.relationData.AddHate(p.GetUnitId(), COMMISSION_INTIM / 2);
                 TaoistLogEvent.Log("log_artisan_commission_late", Unit(cm.ClientId)?.GetName() ?? "?");
                 DaoHeartEvent.Add(p, DaoHeartEvent.PROMISE_BROKEN, "heart_src_promise_broken");
@@ -597,6 +600,7 @@ namespace MOD_nE7UL2.Mod
                 ClientId = client.GetUnitId(), Craft = (int)c, Level = level,
                 Reward = CommissionReward(level, EncounterEvent.Cost()),
                 Deadline = GameHelper.GetGameTotalMonth() + COMMISSION_MONTHS,
+                Placed = GameHelper.GetGameTotalMonth(),
             };
             Instance.Commissions.Add(cm);
             TaoistLogEvent.Log("log_artisan_commission", client.GetName(), CraftName(c), level, cm.Reward);
@@ -625,6 +629,7 @@ namespace MOD_nE7UL2.Mod
             AddExp(Get(p, (Craft)cm.Craft, true), CraftExp(cm.Level, 1) * 2);
             Sync(p, (Craft)cm.Craft);
             Instance.Commissions.Remove(cm);
+            MissionDeclareEvent.AddHistory(MissionDeclareEvent.RecordOf(cm, "delivered"));
             TaoistLogEvent.Log("log_artisan_delivered", client?.GetName() ?? "?", cm.Reward);
             DaoHeartEvent.Add(p, DaoHeartEvent.PROMISE_KEPT, "heart_src_promise_kept");
             return true;

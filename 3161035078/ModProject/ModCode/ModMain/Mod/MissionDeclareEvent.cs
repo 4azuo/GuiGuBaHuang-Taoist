@@ -18,7 +18,7 @@ namespace MOD_nE7UL2.Mod
     /// Commissions: order herbs/minerals/breakthrough items at the bounty board; delivered after some months if not failed.
     /// </summary>
     [Cache(ModConst.MISSION_DECLARE_EVENT)]
-    public class MissionDeclareEvent : ModEvent
+    public partial class MissionDeclareEvent : ModEvent
     {
         public static MissionDeclareEvent Instance { get; set; }
 
@@ -28,6 +28,9 @@ namespace MOD_nE7UL2.Mod
         public List<CommissionTask> CommissionTasks { get; set; } = new List<CommissionTask>();
 
         public int LastMonthCommission { get; set; }
+
+        /// <summary>The commissions finished (bounty board orders and the artisan's orders), oldest first; MAX_HISTORY at most (6.6.7).</summary>
+        public List<CommissionRecord> History { get; set; } = new List<CommissionRecord>();
 
         /// <summary>
         /// Builds the list of commissionable items.
@@ -87,11 +90,11 @@ namespace MOD_nE7UL2.Mod
                             {
                                 if (task.Status == CommissionTask.CommissionTaskStatus.Progressing)
                                 {
-                                    msg.AppendLine($"　{string.Join(Environment.NewLine, task.CommisionItems.Select((y, i) => $"{i + 1}. {GameTool.LS(g.conf.itemProps.GetItem(y.Key).name)} x{y.Value}: {(task.CostTime - task.PassTime) + 1} month"))}");
+                                    msg.AppendLine($"　{string.Join(Environment.NewLine, task.CommisionItems.Select((y, i) => $"{i + 1}. {ItemName(y.Key)} x{y.Value}: {string.Format(GameTool.LS("commission_months_left"), MonthsLeft(task))}"))}");
                                 }
                             }
                             x.Set($@"
-Your commissions:
+{GameTool.LS("commission_yours")}
 {msg}
 ");
                             x.Active(!ui.UI.goTaskInfo.active);
@@ -208,6 +211,8 @@ Your commissions:
                     g.world.playerUnit.AddUnitMoney(-(commissionTask.Total + commissionTask.Fee));
                     g.world.playerUnit.AddUnitMayorDegree(-commissionTask.CostDegree);
                 }
+                commissionTask.Placed = GameHelper.GetGameTotalMonth();
+                commissionTask.Town = g.world.playerUnit.GetMapBuild<MapBuildTown>()?.name;
                 CommissionTasks.Add(commissionTask);
                 LastMonthCommission = g.world.run.roundMonth;
             }
@@ -237,6 +242,11 @@ Your commissions:
                             task.Status = CommissionTask.CommissionTaskStatus.Failed;
                         }
                     }
+                    if (task.Status != CommissionTask.CommissionTaskStatus.Progressing)
+                    {
+                        task.Ended = GameHelper.GetGameTotalMonth() - (ModLib.Mod.ModMaster.MonthsPassed - 1 - m);
+                        Notify(task);
+                    }
                 }
             }
 
@@ -251,8 +261,9 @@ Your commissions:
                     x.Status != CommissionTask.CommissionTaskStatus.Progressing
                 ).ToList())
                 {
-                    msg.AppendLine($"　{string.Join(Environment.NewLine, task.CommisionItems.Select((x, i) => $"{i + 1}. {GameTool.LS(g.conf.itemProps.GetItem(x.Key).name)} x{x.Value}: {task.Status}"))}");
+                    msg.AppendLine($"　{string.Join(Environment.NewLine, task.CommisionItems.Select((x, i) => $"{i + 1}. {ItemName(x.Key)} x{x.Value}: {StatusText(task.Status)}"))}");
                     CommissionTasks.Remove(task);
+                    AddHistory(RecordOf(task));
 
                     if (task.Status == CommissionTask.CommissionTaskStatus.Success)
                     {
@@ -264,7 +275,7 @@ Your commissions:
                     }
                 }
                 uiRewardText.text = $@"
-Your commissions:
+{GameTool.LS("commission_yours")}
 {msg}
 ";
             }

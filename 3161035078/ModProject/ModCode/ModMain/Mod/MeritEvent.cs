@@ -46,8 +46,8 @@ namespace MOD_nE7UL2.Mod
         public static long MinMerit => KARMA[KARMA.Length - 1];
         /// <summary>Essence of merit: a step every ESSENCE_STEP points above the top (of karma: below the bottom).</summary>
         public const long ESSENCE_STEP = 10000;
-        /// <summary>Essence of karma, a step: attack +0.5 % (ESSENCE_ATK), the drain +0.5 % of the damage.</summary>
-        public const float KARMA_ESSENCE_LEECH = 0.005f;
+        /// <summary>Essence of karma, a step: attack +0.5 % (ESSENCE_ATK), the drain +0.25 % of the damage (6.6.7; was 0.5 %).</summary>
+        public const float KARMA_ESSENCE_LEECH = 0.0025f;
 
         // bonuses (share of the base value)
         public const float ATK_PER_LEVEL = 0.01f;
@@ -62,8 +62,9 @@ namespace MOD_nE7UL2.Mod
         /// <summary>Lightning damage: -5 % a merit level, +15 % a karma level (the price of the karma instead of its Luck).</summary>
         public const float LIGHTNING_MERIT = 0.05f;
         public const float LIGHTNING_KARMA = 0.15f;
-        /// <summary>Karma: the HP drawn from a hit (2 % of the damage a level), at most 1 % of the max HP a level a hit.</summary>
-        public const float KARMA_LEECH = 0.02f, KARMA_LEECH_CAP = 0.01f;
+        /// <summary>Karma: the HP drawn from a hit (1 % of the damage a level), at most 0.3 % of the max HP a level a hit
+        /// (6.6.7, too strong late in the game: was 2 % and 1 %, at -6 a hit healed 6 % of the max HP).</summary>
+        public const float KARMA_LEECH = 0.01f, KARMA_LEECH_CAP = 0.003f;
         /// <summary>Karma -2 and below: the towns whose righteous master posts a bounty on the player every year.</summary>
         public static int KarmaBountyTowns(int level) => level <= -6 ? 12 : level <= -5 ? 8 : level <= -4 ? 6 : level <= -3 ? 4 : level <= -2 ? 2 : 0;
 

@@ -477,6 +477,8 @@
     <Compile Include="Mod\CustomRefineEvent.Config.cs" />
     <Compile Include="Mod\ContributionExchangeEvent.Config.cs" />
     <Compile Include="Mod\MissionDeclareEvent.Config.cs" />
+    <Compile Include="Mod\MissionDeclareEvent.Window.cs" />
+    <Compile Include="Mod\FamilyEvent.Watch.cs" />
     <Compile Include="Mod\BattleManashieldEvent.Config.cs" />
     <Compile Include="Mod\UnitTypeEvent.Config.cs" />
     <Compile Include="Mod\RealTrialEvent.Config.cs" />

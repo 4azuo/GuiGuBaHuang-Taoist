@@ -3583,5 +3583,340 @@
 		"id": "-1000006819",
 		"key": "rank_essence_next",
 		"en|ch|tc|kr": "ขั้นแก่นถัดไป: {0:#,##0} / {1:#,##0}"
+	},
+	{
+		"id": "-1000006820",
+		"key": "commission_title",
+		"en|ch|tc|kr": "งานว่าจ้าง"
+	},
+	{
+		"id": "-1000006828",
+		"key": "commission_st_failed",
+		"en|ch|tc|kr": "สูญเสีย"
+	},
+	{
+		"id": "-1000006844",
+		"key": "family_watch_title",
+		"en|ch|tc|kr": "ครอบครัว"
+	},
+	{
+		"id": "-1000006855",
+		"key": "family_watch_members",
+		"en|ch|tc|kr": "สมาชิก"
+	},
+	{
+		"id": "-1000006859",
+		"key": "family_watch_rel_self",
+		"en|ch|tc|kr": "ท่าน"
+	},
+	{
+		"id": "-1000006860",
+		"key": "family_watch_rel_spouse",
+		"en|ch|tc|kr": "คู่บำเพ็ญ"
+	},
+	{
+		"id": "-1000006821",
+		"key": "commission_running",
+		"en|ch|tc|kr": "กำลังดำเนินการ"
+	},
+	{
+		"id": "-1000006829",
+		"key": "commission_st_running",
+		"en|ch|tc|kr": "กำลังดำเนินการ"
+	},
+	{
+		"id": "-1000006822",
+		"key": "commission_history",
+		"en|ch|tc|kr": "ประวัติ"
+	},
+	{
+		"id": "-1000006823",
+		"key": "commission_none",
+		"en|ch|tc|kr": "ไม่มีการว่าจ้างที่กำลังดำเนินการ"
+	},
+	{
+		"id": "-1000006824",
+		"key": "commission_history_none",
+		"en|ch|tc|kr": "ยังไม่มีการว่าจ้างที่เสร็จสิ้น"
+	},
+	{
+		"id": "-1000006825",
+		"key": "commission_yours",
+		"en|ch|tc|kr": "การว่าจ้างของเจ้า:"
+	},
+	{
+		"id": "-1000006826",
+		"key": "commission_months_left",
+		"en|ch|tc|kr": "{0} เดือน"
+	},
+	{
+		"id": "-1000006827",
+		"key": "commission_st_success",
+		"en|ch|tc|kr": "ได้รับแล้ว"
+	},
+	{
+		"id": "-1000006830",
+		"key": "commission_line",
+		"en|ch|tc|kr": "{0}: เหลือ {1} เดือน, เดือนละ {2} %, โอกาสได้ครบ {3} %"
+	},
+	{
+		"id": "-1000006831",
+		"key": "commission_ready",
+		"en|ch|tc|kr": "มาถึงแล้ว: รับได้ที่เมืองใดก็ได้ (สั่งที่ {0})"
+	},
+	{
+		"id": "-1000006832",
+		"key": "commission_lost",
+		"en|ch|tc|kr": "สูญหายระหว่างทาง (สั่งที่ {0})"
+	},
+	{
+		"id": "-1000006833",
+		"key": "commission_art_head",
+		"en|ch|tc|kr": "คำสั่งของ {0}"
+	},
+	{
+		"id": "-1000006834",
+		"key": "commission_art_line",
+		"en|ch|tc|kr": "{0} ระดับ {1}, ค่าตอบแทน {2:#,##0} [icon:zm_lingshi], เหลือ {3} เดือน"
+	},
+	{
+		"id": "-1000006835",
+		"key": "commission_h_placed",
+		"en|ch|tc|kr": "(สั่ง {0})"
+	},
+	{
+		"id": "-1000006836",
+		"key": "commission_h_success",
+		"en|ch|tc|kr": "ได้รับ {0} (ที่ {1}, จ่าย {2:#,##0})"
+	},
+	{
+		"id": "-1000006837",
+		"key": "commission_h_failed",
+		"en|ch|tc|kr": "สูญเสีย {0} (ที่ {1}, จ่าย {2:#,##0})"
+	},
+	{
+		"id": "-1000006838",
+		"key": "commission_h_delivered",
+		"en|ch|tc|kr": "ส่งให้ {0}: {1} ระดับ {2} (+{3:#,##0})"
+	},
+	{
+		"id": "-1000006839",
+		"key": "commission_h_late",
+		"en|ch|tc|kr": "ส่งไม่ทันให้ {0}: {1} ระดับ {2}"
+	},
+	{
+		"id": "-1000006840",
+		"key": "commission_totals",
+		"en|ch|tc|kr": "คำสั่ง: ได้รับ {0}, สูญหาย {1}, จ่าย {2:#,##0}. ช่างฝีมือ: ส่ง {3}, ล่าช้า {4}, ได้รับ {5:#,##0}."
+	},
+	{
+		"id": "-1000006841",
+		"key": "commission_help",
+		"en|ch|tc|kr": "คำสั่ง: ปุ่มว่าจ้างที่กระดานค่าหัว. คำสั่งช่างฝีมือ: หน้าต่างวิถีช่างฝีมือ"
+	},
+	{
+		"id": "-1000006842",
+		"key": "log_commission_done",
+		"en|ch|tc|kr": "การว่าจ้างของเจ้า ({0}, สั่งที่ {1}) มาถึงแล้ว: ไปรับที่เมือง"
+	},
+	{
+		"id": "-1000006843",
+		"key": "log_commission_failed",
+		"en|ch|tc|kr": "การว่าจ้างของเจ้า ({0}, สั่งที่ {1}) สูญหายระหว่างทาง"
+	},
+	{
+		"id": "-1000006845",
+		"key": "family_watch_summary",
+		"en|ch|tc|kr": "ภาพรวมตระกูล"
+	},
+	{
+		"id": "-1000006846",
+		"key": "family_watch_line",
+		"en|ch|tc|kr": "รุ่นที่ {0}, ลูกหลานที่ยังมีชีวิต {1} คน, เด็กที่ยังไม่โต {2} คน, บ้าน {3} หลัง"
+	},
+	{
+		"id": "-1000006847",
+		"key": "family_watch_clan",
+		"en|ch|tc|kr": "{0}: สมาชิก {1} คน"
+	},
+	{
+		"id": "-1000006848",
+		"key": "family_watch_pregnant",
+		"en|ch|tc|kr": "ตั้งครรภ์"
+	},
+	{
+		"id": "-1000006849",
+		"key": "family_watch_pregnant_none",
+		"en|ch|tc|kr": "ไม่มีใครในตระกูลตั้งครรภ์"
+	},
+	{
+		"id": "-1000006850",
+		"key": "family_watch_preg_head",
+		"en|ch|tc|kr": "{0} ตั้งครรภ์ลูกของ {1}"
+	},
+	{
+		"id": "-1000006851",
+		"key": "family_watch_preg_due",
+		"en|ch|tc|kr": "คลอดในอีก {0} เดือน (ปี {1} เดือน {2})"
+	},
+	{
+		"id": "-1000006852",
+		"key": "family_watch_young",
+		"en|ch|tc|kr": "กำลังเติบโต"
+	},
+	{
+		"id": "-1000006853",
+		"key": "family_watch_young_none",
+		"en|ch|tc|kr": "ไม่มีเด็กในตระกูลที่กำลังเติบโต"
+	},
+	{
+		"id": "-1000006854",
+		"key": "family_watch_young_line",
+		"en|ch|tc|kr": "{0} (ลูกของ {1} และ {2}) อายุ {3} ปี: โตเป็นผู้ใหญ่ในอีก {4} ปี"
+	},
+	{
+		"id": "-1000006856",
+		"key": "family_watch_member",
+		"en|ch|tc|kr": "{0}: {1}, {2} ปี, {3}"
+	},
+	{
+		"id": "-1000006857",
+		"key": "family_watch_member_dead",
+		"en|ch|tc|kr": "{0}: {1} (เสียชีวิต)"
+	},
+	{
+		"id": "-1000006858",
+		"key": "family_watch_member_preg",
+		"en|ch|tc|kr": "[ตั้งครรภ์]"
+	},
+	{
+		"id": "-1000006861",
+		"key": "family_watch_rel_child",
+		"en|ch|tc|kr": "ลูก"
+	},
+	{
+		"id": "-1000006862",
+		"key": "family_watch_rel_grandchild",
+		"en|ch|tc|kr": "หลาน"
+	},
+	{
+		"id": "-1000006863",
+		"key": "family_watch_rel_gen",
+		"en|ch|tc|kr": "รุ่น +{0}"
+	},
+	{
+		"id": "-1000006864",
+		"key": "family_watch_news",
+		"en|ch|tc|kr": "ข่าวล่าสุด"
+	},
+	{
+		"id": "-1000006865",
+		"key": "family_watch_news_none",
+		"en|ch|tc|kr": "ยังไม่มีข่าว"
+	},
+	{
+		"id": "-1000006866",
+		"key": "log_family_due_soon",
+		"en|ch|tc|kr": "{0} จะคลอดลูกของ {1} ในเดือนหน้า"
+	},
+	{
+		"id": "-1000006867",
+		"key": "ach_own_build_town4_n",
+		"en|ch|tc|kr": "เมืองรุ่งเรือง"
+	},
+	{
+		"id": "-1000006868",
+		"key": "ach_own_build_town4_c",
+		"en|ch|tc|kr": "ปกครองเมืองระดับ 4 ขึ้นไป"
+	},
+	{
+		"id": "-1000006869",
+		"key": "ach_own_build_towns5x3_n",
+		"en|ch|tc|kr": "ผู้สร้างนคร"
+	},
+	{
+		"id": "-1000006870",
+		"key": "ach_own_build_towns5x3_c",
+		"en|ch|tc|kr": "ปกครอง 3 เมืองระดับ 5 ขึ้นไป"
+	},
+	{
+		"id": "-1000006871",
+		"key": "ach_own_clan10_n",
+		"en|ch|tc|kr": "ตระกูลใหญ่"
+	},
+	{
+		"id": "-1000006872",
+		"key": "ach_own_clan10_c",
+		"en|ch|tc|kr": "นำตระกูลที่มีสมาชิก 10 คน"
+	},
+	{
+		"id": "-1000006873",
+		"key": "ach_own_clan25_n",
+		"en|ch|tc|kr": "ราชวงศ์"
+	},
+	{
+		"id": "-1000006874",
+		"key": "ach_own_clan25_c",
+		"en|ch|tc|kr": "นำตระกูลที่มีสมาชิก 25 คน"
+	},
+	{
+		"id": "-1000006875",
+		"key": "ach_own_clan_elders3_n",
+		"en|ch|tc|kr": "ตระกูลที่มีผู้คุ้มครอง"
+	},
+	{
+		"id": "-1000006876",
+		"key": "ach_own_clan_elders3_c",
+		"en|ch|tc|kr": "มีผู้อาวุโส 3 คนคุ้มครองตระกูลในเมืองเดียว"
+	},
+	{
+		"id": "-1000006877",
+		"key": "ach_own_conquer_sect_n",
+		"en|ch|tc|kr": "สำนักยอมสยบ"
+	},
+	{
+		"id": "-1000006878",
+		"key": "ach_own_conquer_sect_c",
+		"en|ch|tc|kr": "ทำให้สำนักหนึ่งเป็นเมืองขึ้นของเมืองที่เจ้าปกครอง"
+	},
+	{
+		"id": "-1000006879",
+		"key": "ach_own_conquer_sects3_n",
+		"en|ch|tc|kr": "หายนะของสำนัก"
+	},
+	{
+		"id": "-1000006880",
+		"key": "ach_own_conquer_sects3_c",
+		"en|ch|tc|kr": "มี 3 สำนักเป็นเมืองขึ้นของเมืองเจ้า"
+	},
+	{
+		"id": "-1000006881",
+		"key": "ach_own_conquer_towns10_n",
+		"en|ch|tc|kr": "เจ้าแห่งสิบเมือง"
+	},
+	{
+		"id": "-1000006882",
+		"key": "ach_own_conquer_towns10_c",
+		"en|ch|tc|kr": "มี 10 เมืองในอาณาเขต (ปกครองหรือเมืองขึ้น)"
+	},
+	{
+		"id": "-1000006883",
+		"key": "ach_own_conquer_area_n",
+		"en|ch|tc|kr": "เจ้าแห่งแคว้น"
+	},
+	{
+		"id": "-1000006884",
+		"key": "ach_own_conquer_area_c",
+		"en|ch|tc|kr": "ทุกเมืองและสำนักของพื้นที่หนึ่งอยู่ในอาณาเขตของเจ้า"
+	},
+	{
+		"id": "-1000006885",
+		"key": "ach_own_conquer_world_n",
+		"en|ch|tc|kr": "จอมราชันแห่งใต้หล้า"
+	},
+	{
+		"id": "-1000006886",
+		"key": "ach_own_conquer_world_c",
+		"en|ch|tc|kr": "ทุกเมืองและสำนักในใต้หล้าอยู่ในอาณาเขตของเจ้า"
 	}
 ]

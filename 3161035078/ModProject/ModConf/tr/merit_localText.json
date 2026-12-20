@@ -415,21 +415,6 @@
 		"en|ch|tc|kr": "İyi işlerle biriken erdem seni doğru yola itiyor: doğru yol yönelimi +60. Erdem ayrıca saldırı +%6, savunma +%9, Şans +3, yıldırım -%30 verir (Erdem penceresine bak)."
 	},
 	{
-		"id": "-1000013083",
-		"key": "merit_destiny_descm1",
-		"en|ch|tc|kr": "Kötü işlerle biriken karma seni şeytani yola sürüklüyor: şeytani yönelim +10. Karma ayrıca saldırı +%4, savunma -%2 verir, darbelerin hasarın %2'sini emer, yıldırım +%15 (Erdem penceresine bak)."
-	},
-	{
-		"id": "-1000013084",
-		"key": "merit_destiny_descm2",
-		"en|ch|tc|kr": "Kötü işlerle biriken karma seni şeytani yola sürüklüyor: şeytani yönelim +20. Karma ayrıca saldırı +%8, savunma -%4 verir, darbelerin hasarın %4'ünü emer, yıldırım +%30 (Erdem penceresine bak)."
-	},
-	{
-		"id": "-1000013085",
-		"key": "merit_destiny_descm3",
-		"en|ch|tc|kr": "Kötü işlerle biriken karma seni şeytani yola sürüklüyor: şeytani yönelim +30. Karma ayrıca saldırı +%12, savunma -%6 verir, darbelerin hasarın %6'sını emer, yıldırım +%45 (Erdem penceresine bak)."
-	},
-	{
 		"id": "-1000013086",
 		"key": "merit_stand_up",
 		"en|ch|tc|kr": "[icon:xingyun] Erdem kaderi: doğru yol yönelimi +{0}"
@@ -455,21 +440,6 @@
 		"en|ch|tc|kr": "Sınırsız Kötülük"
 	},
 	{
-		"id": "-1000013091",
-		"key": "merit_destiny_descm4",
-		"en|ch|tc|kr": "Kötü işlerle biriken karma seni şeytani yola sürüklüyor: şeytani yönelim +40. Karma ayrıca saldırı +%16, savunma -%8 verir, darbelerin hasarın %8'sını emer, yıldırım +%60 (Erdem penceresine bak)."
-	},
-	{
-		"id": "-1000013092",
-		"key": "merit_destiny_descm5",
-		"en|ch|tc|kr": "Kötü işlerle biriken karma seni şeytani yola sürüklüyor: şeytani yönelim +50. Karma ayrıca saldırı +%20, savunma -%10 verir, darbelerin hasarın %10'sını emer, yıldırım +%75 (Erdem penceresine bak)."
-	},
-	{
-		"id": "-1000013093",
-		"key": "merit_destiny_descm6",
-		"en|ch|tc|kr": "Kötü işlerle biriken karma seni şeytani yola sürüklüyor: şeytani yönelim +60. Karma ayrıca saldırı +%24, savunma -%12 verir, darbelerin hasarın %12'sını emer, yıldırım +%90 (Erdem penceresine bak)."
-	},
-	{
 		"id": "-1000013094",
 		"key": "merit_karma_points",
 		"en|ch|tc|kr": "[icon:zm_mingyu] Karma {0:#,##0} / {1:#,##0}"
@@ -488,5 +458,35 @@
 		"id": "-1000013097",
 		"key": "merit_scale_title",
 		"en|ch|tc|kr": "En derin karmadan sınırsız erdeme"
+	},
+	{
+		"id": "-1000013083",
+		"key": "merit_destiny_descm1",
+		"en|ch|tc|kr": "Kötü işlerle biriken karma seni şeytani yola sürüklüyor: şeytani yönelim +10. Karma ayrıca saldırı +%4, savunma -%2 verir, darbelerin hasarın %1'ini emer, yıldırım +%15 (Erdem penceresine bak)."
+	},
+	{
+		"id": "-1000013084",
+		"key": "merit_destiny_descm2",
+		"en|ch|tc|kr": "Kötü işlerle biriken karma seni şeytani yola sürüklüyor: şeytani yönelim +20. Karma ayrıca saldırı +%8, savunma -%4 verir, darbelerin hasarın %2'sini emer, yıldırım +%30 (Erdem penceresine bak)."
+	},
+	{
+		"id": "-1000013085",
+		"key": "merit_destiny_descm3",
+		"en|ch|tc|kr": "Kötü işlerle biriken karma seni şeytani yola sürüklüyor: şeytani yönelim +30. Karma ayrıca saldırı +%12, savunma -%6 verir, darbelerin hasarın %3'ünü emer, yıldırım +%45 (Erdem penceresine bak)."
+	},
+	{
+		"id": "-1000013091",
+		"key": "merit_destiny_descm4",
+		"en|ch|tc|kr": "Kötü işlerle biriken karma seni şeytani yola sürüklüyor: şeytani yönelim +40. Karma ayrıca saldırı +%16, savunma -%8 verir, darbelerin hasarın %4'ünü emer, yıldırım +%60 (Erdem penceresine bak)."
+	},
+	{
+		"id": "-1000013092",
+		"key": "merit_destiny_descm5",
+		"en|ch|tc|kr": "Kötü işlerle biriken karma seni şeytani yola sürüklüyor: şeytani yönelim +50. Karma ayrıca saldırı +%20, savunma -%10 verir, darbelerin hasarın %5'ini emer, yıldırım +%75 (Erdem penceresine bak)."
+	},
+	{
+		"id": "-1000013093",
+		"key": "merit_destiny_descm6",
+		"en|ch|tc|kr": "Kötü işlerle biriken karma seni şeytani yola sürüklüyor: şeytani yönelim +60. Karma ayrıca saldırı +%24, savunma -%12 verir, darbelerin hasarın %6'sını emer, yıldırım +%90 (Erdem penceresine bak)."
 	}
 ]

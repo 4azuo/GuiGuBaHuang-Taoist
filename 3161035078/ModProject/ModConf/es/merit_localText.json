@@ -415,21 +415,6 @@
 		"en|ch|tc|kr": "El mérito reunido con buenas obras te lleva al camino recto: postura recta +60. El mérito también da ataque +6 %, defensa +9 %, Suerte +3, rayos -30 % (ver la ventana de Mérito)."
 	},
 	{
-		"id": "-1000013083",
-		"key": "merit_destiny_descm1",
-		"en|ch|tc|kr": "El karma reunido con malas obras te arrastra al camino demoníaco: postura demoníaca +10. El karma también da ataque +4 %, defensa -2 %, tus golpes absorben el 2 % del daño, rayos +15 % (ver la ventana de Mérito)."
-	},
-	{
-		"id": "-1000013084",
-		"key": "merit_destiny_descm2",
-		"en|ch|tc|kr": "El karma reunido con malas obras te arrastra al camino demoníaco: postura demoníaca +20. El karma también da ataque +8 %, defensa -4 %, tus golpes absorben el 4 % del daño, rayos +30 % (ver la ventana de Mérito)."
-	},
-	{
-		"id": "-1000013085",
-		"key": "merit_destiny_descm3",
-		"en|ch|tc|kr": "El karma reunido con malas obras te arrastra al camino demoníaco: postura demoníaca +30. El karma también da ataque +12 %, defensa -6 %, tus golpes absorben el 6 % del daño, rayos +45 % (ver la ventana de Mérito)."
-	},
-	{
 		"id": "-1000013086",
 		"key": "merit_stand_up",
 		"en|ch|tc|kr": "[icon:xingyun] Destino del mérito: postura recta +{0}"
@@ -455,21 +440,6 @@
 		"en|ch|tc|kr": "Maldad sin límites"
 	},
 	{
-		"id": "-1000013091",
-		"key": "merit_destiny_descm4",
-		"en|ch|tc|kr": "El karma reunido con malas obras te arrastra al camino demoníaco: postura demoníaca +40. El karma también da ataque +16 %, defensa -8 %, tus golpes absorben el 8 % del daño, rayos +60 % (ver la ventana de Mérito)."
-	},
-	{
-		"id": "-1000013092",
-		"key": "merit_destiny_descm5",
-		"en|ch|tc|kr": "El karma reunido con malas obras te arrastra al camino demoníaco: postura demoníaca +50. El karma también da ataque +20 %, defensa -10 %, tus golpes absorben el 10 % del daño, rayos +75 % (ver la ventana de Mérito)."
-	},
-	{
-		"id": "-1000013093",
-		"key": "merit_destiny_descm6",
-		"en|ch|tc|kr": "El karma reunido con malas obras te arrastra al camino demoníaco: postura demoníaca +60. El karma también da ataque +24 %, defensa -12 %, tus golpes absorben el 12 % del daño, rayos +90 % (ver la ventana de Mérito)."
-	},
-	{
 		"id": "-1000013094",
 		"key": "merit_karma_points",
 		"en|ch|tc|kr": "[icon:zm_mingyu] Karma {0:#,##0} / {1:#,##0}"
@@ -488,5 +458,35 @@
 		"id": "-1000013097",
 		"key": "merit_scale_title",
 		"en|ch|tc|kr": "Del karma más hondo al mérito sin límites"
+	},
+	{
+		"id": "-1000013083",
+		"key": "merit_destiny_descm1",
+		"en|ch|tc|kr": "El karma reunido con malas obras te arrastra al camino demoníaco: postura demoníaca +10. El karma también da ataque +4 %, defensa -2 %, tus golpes absorben el 1 % del daño, rayos +15 % (ver la ventana de Mérito)."
+	},
+	{
+		"id": "-1000013084",
+		"key": "merit_destiny_descm2",
+		"en|ch|tc|kr": "El karma reunido con malas obras te arrastra al camino demoníaco: postura demoníaca +20. El karma también da ataque +8 %, defensa -4 %, tus golpes absorben el 2 % del daño, rayos +30 % (ver la ventana de Mérito)."
+	},
+	{
+		"id": "-1000013085",
+		"key": "merit_destiny_descm3",
+		"en|ch|tc|kr": "El karma reunido con malas obras te arrastra al camino demoníaco: postura demoníaca +30. El karma también da ataque +12 %, defensa -6 %, tus golpes absorben el 3 % del daño, rayos +45 % (ver la ventana de Mérito)."
+	},
+	{
+		"id": "-1000013091",
+		"key": "merit_destiny_descm4",
+		"en|ch|tc|kr": "El karma reunido con malas obras te arrastra al camino demoníaco: postura demoníaca +40. El karma también da ataque +16 %, defensa -8 %, tus golpes absorben el 4 % del daño, rayos +60 % (ver la ventana de Mérito)."
+	},
+	{
+		"id": "-1000013092",
+		"key": "merit_destiny_descm5",
+		"en|ch|tc|kr": "El karma reunido con malas obras te arrastra al camino demoníaco: postura demoníaca +50. El karma también da ataque +20 %, defensa -10 %, tus golpes absorben el 5 % del daño, rayos +75 % (ver la ventana de Mérito)."
+	},
+	{
+		"id": "-1000013093",
+		"key": "merit_destiny_descm6",
+		"en|ch|tc|kr": "El karma reunido con malas obras te arrastra al camino demoníaco: postura demoníaca +60. El karma también da ataque +24 %, defensa -12 %, tus golpes absorben el 6 % del daño, rayos +90 % (ver la ventana de Mérito)."
 	}
 ]

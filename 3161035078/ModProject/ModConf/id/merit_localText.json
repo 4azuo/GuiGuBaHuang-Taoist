@@ -415,21 +415,6 @@
 		"en|ch|tc|kr": "Jasa yang terkumpul dari perbuatan baik mendorongmu ke jalan lurus: haluan lurus +60. Jasa juga memberi serangan +6 %, pertahanan +9 %, Keberuntungan +3, petir -30 % (lihat jendela Jasa)."
 	},
 	{
-		"id": "-1000013083",
-		"key": "merit_destiny_descm1",
-		"en|ch|tc|kr": "Karma yang terkumpul dari perbuatan jahat menyeretmu ke jalan iblis: haluan iblis +10. Karma juga memberi serangan +4 %, pertahanan -2 %, seranganmu menyerap 2 % kerusakan, petir +15 % (lihat jendela Jasa)."
-	},
-	{
-		"id": "-1000013084",
-		"key": "merit_destiny_descm2",
-		"en|ch|tc|kr": "Karma yang terkumpul dari perbuatan jahat menyeretmu ke jalan iblis: haluan iblis +20. Karma juga memberi serangan +8 %, pertahanan -4 %, seranganmu menyerap 4 % kerusakan, petir +30 % (lihat jendela Jasa)."
-	},
-	{
-		"id": "-1000013085",
-		"key": "merit_destiny_descm3",
-		"en|ch|tc|kr": "Karma yang terkumpul dari perbuatan jahat menyeretmu ke jalan iblis: haluan iblis +30. Karma juga memberi serangan +12 %, pertahanan -6 %, seranganmu menyerap 6 % kerusakan, petir +45 % (lihat jendela Jasa)."
-	},
-	{
 		"id": "-1000013086",
 		"key": "merit_stand_up",
 		"en|ch|tc|kr": "[icon:xingyun] Takdir jasa: haluan lurus +{0}"
@@ -455,21 +440,6 @@
 		"en|ch|tc|kr": "Kejahatan Tak Terbatas"
 	},
 	{
-		"id": "-1000013091",
-		"key": "merit_destiny_descm4",
-		"en|ch|tc|kr": "Karma yang terkumpul dari perbuatan jahat menyeretmu ke jalan iblis: haluan iblis +40. Karma juga memberi serangan +16 %, pertahanan -8 %, seranganmu menyerap 8 % kerusakan, petir +60 % (lihat jendela Jasa)."
-	},
-	{
-		"id": "-1000013092",
-		"key": "merit_destiny_descm5",
-		"en|ch|tc|kr": "Karma yang terkumpul dari perbuatan jahat menyeretmu ke jalan iblis: haluan iblis +50. Karma juga memberi serangan +20 %, pertahanan -10 %, seranganmu menyerap 10 % kerusakan, petir +75 % (lihat jendela Jasa)."
-	},
-	{
-		"id": "-1000013093",
-		"key": "merit_destiny_descm6",
-		"en|ch|tc|kr": "Karma yang terkumpul dari perbuatan jahat menyeretmu ke jalan iblis: haluan iblis +60. Karma juga memberi serangan +24 %, pertahanan -12 %, seranganmu menyerap 12 % kerusakan, petir +90 % (lihat jendela Jasa)."
-	},
-	{
 		"id": "-1000013094",
 		"key": "merit_karma_points",
 		"en|ch|tc|kr": "[icon:zm_mingyu] Karma {0:#,##0} / {1:#,##0}"
@@ -488,5 +458,35 @@
 		"id": "-1000013097",
 		"key": "merit_scale_title",
 		"en|ch|tc|kr": "Dari karma terdalam ke jasa tak terbatas"
+	},
+	{
+		"id": "-1000013083",
+		"key": "merit_destiny_descm1",
+		"en|ch|tc|kr": "Karma yang terkumpul dari perbuatan jahat menyeretmu ke jalan iblis: haluan iblis +10. Karma juga memberi serangan +4 %, pertahanan -2 %, seranganmu menyerap 1 % kerusakan, petir +15 % (lihat jendela Jasa)."
+	},
+	{
+		"id": "-1000013084",
+		"key": "merit_destiny_descm2",
+		"en|ch|tc|kr": "Karma yang terkumpul dari perbuatan jahat menyeretmu ke jalan iblis: haluan iblis +20. Karma juga memberi serangan +8 %, pertahanan -4 %, seranganmu menyerap 2 % kerusakan, petir +30 % (lihat jendela Jasa)."
+	},
+	{
+		"id": "-1000013085",
+		"key": "merit_destiny_descm3",
+		"en|ch|tc|kr": "Karma yang terkumpul dari perbuatan jahat menyeretmu ke jalan iblis: haluan iblis +30. Karma juga memberi serangan +12 %, pertahanan -6 %, seranganmu menyerap 3 % kerusakan, petir +45 % (lihat jendela Jasa)."
+	},
+	{
+		"id": "-1000013091",
+		"key": "merit_destiny_descm4",
+		"en|ch|tc|kr": "Karma yang terkumpul dari perbuatan jahat menyeretmu ke jalan iblis: haluan iblis +40. Karma juga memberi serangan +16 %, pertahanan -8 %, seranganmu menyerap 4 % kerusakan, petir +60 % (lihat jendela Jasa)."
+	},
+	{
+		"id": "-1000013092",
+		"key": "merit_destiny_descm5",
+		"en|ch|tc|kr": "Karma yang terkumpul dari perbuatan jahat menyeretmu ke jalan iblis: haluan iblis +50. Karma juga memberi serangan +20 %, pertahanan -10 %, seranganmu menyerap 5 % kerusakan, petir +75 % (lihat jendela Jasa)."
+	},
+	{
+		"id": "-1000013093",
+		"key": "merit_destiny_descm6",
+		"en|ch|tc|kr": "Karma yang terkumpul dari perbuatan jahat menyeretmu ke jalan iblis: haluan iblis +60. Karma juga memberi serangan +24 %, pertahanan -12 %, seranganmu menyerap 6 % kerusakan, petir +90 % (lihat jendela Jasa)."
 	}
 ]

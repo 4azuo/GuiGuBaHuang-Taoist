@@ -45,6 +45,9 @@ namespace MOD_nE7UL2.Helper
             // town politics (TownPoliticsEvent, 6.6.4)
             ("pol_seat", 2), ("pol_heir", 3), ("pol_usurper", 4), ("pol_alliance", 5), ("pol_vassals3", 4), ("pol_vassals8", 6),
             ("pol_immortal_city", 6), ("pol_leader", 5),
+            // building the towns and the clan, the conquests (6.6.7)
+            ("build_town4", 4), ("build_towns5x3", 5), ("clan10", 3), ("clan25", 5), ("clan_elders3", 4),
+            ("conquer_sect", 4), ("conquer_sects3", 5), ("conquer_towns10", 5), ("conquer_area", 5), ("conquer_world", 6),
         };
 
         /// <summary>Every achievement of its own: (id, group, level) (pure: unit tests).</summary>
@@ -146,9 +149,55 @@ namespace MOD_nE7UL2.Helper
                 case "pol_vassals8": return RuledVassals(p) >= 8;
                 case "pol_immortal_city": return TownPoliticsEvent.Enabled && ModMain.Store.Towns.Any(x => MapBuildPropertyEvent.IsTownMaster(x, p) && TownPoliticsEvent.LevelOf(x) >= PoliticsRules.MAX_LEVEL);
                 case "pol_leader": return TownPoliticsEvent.Enabled && TownPoliticsEvent.Instance.AreaLeaders.Values.Any(x => x?.MasterId == p.GetUnitId());
+                case "build_town4": return RuledTowns(p).Count(x => TownPoliticsEvent.LevelOf(x) >= 4) >= 1;
+                case "build_towns5x3": return RuledTowns(p).Count(x => TownPoliticsEvent.LevelOf(x) >= 5) >= 3;
+                case "clan10": return ClanEvent.Instance != null && EstateEvent.HousesOf(p).Any() && ClanEvent.Members(p).Count >= 10;
+                case "clan25": return ClanEvent.Instance != null && EstateEvent.HousesOf(p).Any() && ClanEvent.Members(p).Count >= 25;
+                case "clan_elders3": return ClanElderEvent.Instance != null && ClanElderEvent.Instance.Elders.Where(x => x.Head == p.GetUnitId()).GroupBy(x => x.TownId).Any(x => x.Count() >= 3);
+                case "conquer_sect": return Dominion(p).Count(TownPoliticsEvent.IsSect) >= 1;
+                case "conquer_sects3": return Dominion(p).Count(TownPoliticsEvent.IsSect) >= 3;
+                case "conquer_towns10": return Dominion(p).Count(x => !TownPoliticsEvent.IsSect(x)) >= 10;
+                case "conquer_area": return AreaConquered(p);
+                case "conquer_world": return WorldConquered(p);
             }
             return false;
         }
+
+        /// <summary>The towns the player is the master of.</summary>
+        private static List<MapBuildTown> RuledTowns(WorldUnitBase p) =>
+            !TownPoliticsEvent.Enabled || ModMain.Store?.Towns == null ? new List<MapBuildTown>() : ModMain.Store.Towns.Where(x => MapBuildPropertyEvent.IsTownMaster(x, p)).ToList();
+
+        /// <summary>The domain of the player: the towns it rules and their vassals (towns and sects).</summary>
+        private static List<MapBuildBase> Dominion(WorldUnitBase p)
+        {
+            var rs = new List<MapBuildBase>();
+            foreach (var t in RuledTowns(p))
+            {
+                rs.Add(t);
+                rs.AddRange(TownPoliticsEvent.VassalsOf(t));
+            }
+            return rs.GroupBy(x => x.buildData.id).Select(x => x.First()).ToList();
+        }
+
+        /// <summary>Every town and sect of an area in the domain of the player (an area of 2 places at least).</summary>
+        private static bool AreaConquered(WorldUnitBase p)
+        {
+            var mine = new HashSet<string>(Dominion(p).Select(x => x.buildData.id));
+            if (mine.Count == 0) return false;
+            return Places().GroupBy(x => x.gridData.areaBaseID).Any(a => a.Count() >= 2 && a.All(x => mine.Contains(x.buildData.id)));
+        }
+
+        /// <summary>Every town and sect of the world in the domain of the player.</summary>
+        private static bool WorldConquered(WorldUnitBase p)
+        {
+            var mine = new HashSet<string>(Dominion(p).Select(x => x.buildData.id));
+            var all = Places();
+            return all.Count > 0 && all.All(x => mine.Contains(x.buildData.id));
+        }
+
+        private static List<MapBuildBase> Places() =>
+            (ModMain.Store?.Towns ?? Enumerable.Empty<MapBuildTown>()).Select(x => (MapBuildBase)x)
+                .Concat((ModMain.Store?.Schools ?? Enumerable.Empty<MapBuildSchool>()).Select(x => (MapBuildBase)x)).ToList();
 
         /// <summary>The vassals of the towns the player rules.</summary>
         private static int RuledVassals(WorldUnitBase p) =>

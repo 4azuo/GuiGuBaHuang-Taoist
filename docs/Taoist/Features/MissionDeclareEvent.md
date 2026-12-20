@@ -12,6 +12,9 @@ Related object: `Object/CommissionTask.cs`.
 |---|---|
 | `CommissionTasks` | `List<CommissionTask>` running (items, total, fee, degree cost, months, success rate, months passed, status) |
 | `LastMonthCommission` | `roundMonth` of the last commission |
+| `History` | `List<CommissionRecord>` (6.6.7): the commissions finished, oldest first, `MAX_HISTORY` (100) at most: `Kind` (0 an order of the bounty board, 1 an order of a client of the Artisan Dao), `Placed` / `Ended` (game months; -1 unknown), `Status` (`success` / `failed`, `delivered` / `late`), the items, the stones paid and the town (orders), the client, craft, level and reward (artisan) |
+
+A `CommissionTask` keeps (6.6.7) `Placed`, `Ended` (-1 running) and `Town` (older saves: -1 / null).
 
 ## Switch
 
@@ -51,10 +54,22 @@ SuccessRate = min over items of SuccessRate[item level] + player Luck / 100     
 
 Chance to receive everything = `SuccessRate^CostTime` (e.g. 3 level-4 items: 15 months at 96 % -> about 54 %).
 
+## The commissions window (6.6.7)
+
+`MissionDeclareEvent.Window.cs`, `OpenWindow(page)`: the quick panel feature 1015 "Commissions" (and its hotkey). Left:
+the commissions running, a card each - the orders of the bounty board (items, town, months left, the chance a month,
+`ChanceLeft` = chance^(months left - 1) to get it all; an order arrived and waiting for a town in gold, a lost one
+grey) and the open orders of the artisan's clients (client, craft, level, reward, months left). Right: the history,
+newest first, `HISTORY_PER_PAGE` (10) a page with `<` / `>`, the date it ended and was placed, then the totals
+(`commission_totals`: orders received / lost and the stones paid, the artisan's orders delivered / late and the rewards).
+An order that succeeds or fails: Taoist log `log_commission_done` / `log_commission_failed` and a tip on the map (not in
+a battle, a time skip); its record is added when it leaves the list (received in a town, or lost). The artisan's orders
+are added on `Deliver` (`delivered`) and when they expire (`late`, ArtisanEvent).
+
 ## Notes
 
 - Finished commissions wait until the player is in a town at month end.
-- The list text "Your commissions:" is hard-coded English.
+- The list text "Your commissions:" and the statuses are LocalText since 6.6.7 (`commission_yours`, `commission_st_*`).
 
 ## Tests
 

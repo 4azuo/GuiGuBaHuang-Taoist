@@ -12,7 +12,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
     /// <summary>
     /// TB-21 (MeritEvent, 6.5.3, started by code): on the karma way the hits of the player drain HP. With karma -3
     /// (Damned) and half of its HP, the player hits its opponent in a duel: its HP rise by the drain (6 % of the damage,
-    /// at most 3 % of its max HP a hit), the drain is counted. The merit of the player restored.
+    /// at most 0.9 % of its max HP a hit), the drain is counted. The merit of the player restored.
     /// </summary>
     public class TB21_KarmaLeech : IScenarioDefinition
     {
@@ -71,7 +71,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
                     c.Info($"hit {dmg:#,##0}: opponent {ehp0:#,##0} -> {enemy.data.hp:#,##0}, player {hp0:#,##0} -> {me.data.hp:#,##0} / {me.data.maxHP.value:#,##0}");
                     c.Assert(drained > 0, $"HP drained: {drained:#,##0}");
                     c.Assert(me.data.hp > hp0, "the HP of the player rose");
-                    c.Assert(drained <= (long)System.Math.Ceiling(me.data.maxHP.value * 0.03) * System.Math.Max(1, recs.Count), $"at most 3 % of the max HP a hit ({drained:#,##0} in {recs.Count} hits)");
+                    c.Assert(drained <= (long)System.Math.Ceiling(me.data.maxHP.value * 0.009) * System.Math.Max(1, recs.Count), $"at most 0.9 % of the max HP a hit ({drained:#,##0} in {recs.Count} hits)");
                     c.Bag["hp"] = me.data.hp;
                 }, 1500)
                 .Step("drain kept", c =>

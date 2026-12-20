@@ -415,21 +415,6 @@
 		"en|ch|tc|kr": "Zasługi zebrane dobrymi uczynkami pchają cię na prawą drogę: postawa prawa +60. Zasługi dają też atak +6 %, obronę +9 %, Szczęście +3, błyskawice -30 % (zob. okno Zasług)."
 	},
 	{
-		"id": "-1000013083",
-		"key": "merit_destiny_descm1",
-		"en|ch|tc|kr": "Karma zebrana złymi uczynkami ciągnie cię na drogę demoniczną: postawa demoniczna +10. Karma daje też atak +4 %, obronę -2 %, twoje ciosy wysysają 2 % obrażeń, błyskawice +15 % (zob. okno Zasług)."
-	},
-	{
-		"id": "-1000013084",
-		"key": "merit_destiny_descm2",
-		"en|ch|tc|kr": "Karma zebrana złymi uczynkami ciągnie cię na drogę demoniczną: postawa demoniczna +20. Karma daje też atak +8 %, obronę -4 %, twoje ciosy wysysają 4 % obrażeń, błyskawice +30 % (zob. okno Zasług)."
-	},
-	{
-		"id": "-1000013085",
-		"key": "merit_destiny_descm3",
-		"en|ch|tc|kr": "Karma zebrana złymi uczynkami ciągnie cię na drogę demoniczną: postawa demoniczna +30. Karma daje też atak +12 %, obronę -6 %, twoje ciosy wysysają 6 % obrażeń, błyskawice +45 % (zob. okno Zasług)."
-	},
-	{
 		"id": "-1000013086",
 		"key": "merit_stand_up",
 		"en|ch|tc|kr": "[icon:xingyun] Przeznaczenie zasług: postawa prawa +{0}"
@@ -455,21 +440,6 @@
 		"en|ch|tc|kr": "Bezgraniczne zło"
 	},
 	{
-		"id": "-1000013091",
-		"key": "merit_destiny_descm4",
-		"en|ch|tc|kr": "Karma zebrana złymi uczynkami ciągnie cię na drogę demoniczną: postawa demoniczna +40. Karma daje też atak +16 %, obronę -8 %, twoje ciosy wysysają 8 % obrażeń, błyskawice +60 % (zob. okno Zasług)."
-	},
-	{
-		"id": "-1000013092",
-		"key": "merit_destiny_descm5",
-		"en|ch|tc|kr": "Karma zebrana złymi uczynkami ciągnie cię na drogę demoniczną: postawa demoniczna +50. Karma daje też atak +20 %, obronę -10 %, twoje ciosy wysysają 10 % obrażeń, błyskawice +75 % (zob. okno Zasług)."
-	},
-	{
-		"id": "-1000013093",
-		"key": "merit_destiny_descm6",
-		"en|ch|tc|kr": "Karma zebrana złymi uczynkami ciągnie cię na drogę demoniczną: postawa demoniczna +60. Karma daje też atak +24 %, obronę -12 %, twoje ciosy wysysają 12 % obrażeń, błyskawice +90 % (zob. okno Zasług)."
-	},
-	{
 		"id": "-1000013094",
 		"key": "merit_karma_points",
 		"en|ch|tc|kr": "[icon:zm_mingyu] Karma {0:#,##0} / {1:#,##0}"
@@ -488,5 +458,35 @@
 		"id": "-1000013097",
 		"key": "merit_scale_title",
 		"en|ch|tc|kr": "Od najgłębszej karmy po bezgraniczną zasługę"
+	},
+	{
+		"id": "-1000013083",
+		"key": "merit_destiny_descm1",
+		"en|ch|tc|kr": "Karma zebrana złymi uczynkami ciągnie cię na drogę demoniczną: postawa demoniczna +10. Karma daje też atak +4 %, obronę -2 %, twoje ciosy wysysają 1 % obrażeń, błyskawice +15 % (zob. okno Zasług)."
+	},
+	{
+		"id": "-1000013084",
+		"key": "merit_destiny_descm2",
+		"en|ch|tc|kr": "Karma zebrana złymi uczynkami ciągnie cię na drogę demoniczną: postawa demoniczna +20. Karma daje też atak +8 %, obronę -4 %, twoje ciosy wysysają 2 % obrażeń, błyskawice +30 % (zob. okno Zasług)."
+	},
+	{
+		"id": "-1000013085",
+		"key": "merit_destiny_descm3",
+		"en|ch|tc|kr": "Karma zebrana złymi uczynkami ciągnie cię na drogę demoniczną: postawa demoniczna +30. Karma daje też atak +12 %, obronę -6 %, twoje ciosy wysysają 3 % obrażeń, błyskawice +45 % (zob. okno Zasług)."
+	},
+	{
+		"id": "-1000013091",
+		"key": "merit_destiny_descm4",
+		"en|ch|tc|kr": "Karma zebrana złymi uczynkami ciągnie cię na drogę demoniczną: postawa demoniczna +40. Karma daje też atak +16 %, obronę -8 %, twoje ciosy wysysają 4 % obrażeń, błyskawice +60 % (zob. okno Zasług)."
+	},
+	{
+		"id": "-1000013092",
+		"key": "merit_destiny_descm5",
+		"en|ch|tc|kr": "Karma zebrana złymi uczynkami ciągnie cię na drogę demoniczną: postawa demoniczna +50. Karma daje też atak +20 %, obronę -10 %, twoje ciosy wysysają 5 % obrażeń, błyskawice +75 % (zob. okno Zasług)."
+	},
+	{
+		"id": "-1000013093",
+		"key": "merit_destiny_descm6",
+		"en|ch|tc|kr": "Karma zebrana złymi uczynkami ciągnie cię na drogę demoniczną: postawa demoniczna +60. Karma daje też atak +24 %, obronę -12 %, twoje ciosy wysysają 6 % obrażeń, błyskawice +90 % (zob. okno Zasług)."
 	}
 ]

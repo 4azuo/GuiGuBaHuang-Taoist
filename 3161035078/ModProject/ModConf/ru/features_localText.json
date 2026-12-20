@@ -3583,5 +3583,340 @@
 		"id": "-1000006819",
 		"key": "rank_essence_next",
 		"en|ch|tc|kr": "Следующая ступень сути: {0:#,##0} / {1:#,##0}"
+	},
+	{
+		"id": "-1000006820",
+		"key": "commission_title",
+		"en|ch|tc|kr": "Заказы"
+	},
+	{
+		"id": "-1000006828",
+		"key": "commission_st_failed",
+		"en|ch|tc|kr": "Утрата"
+	},
+	{
+		"id": "-1000006844",
+		"key": "family_watch_title",
+		"en|ch|tc|kr": "Семья"
+	},
+	{
+		"id": "-1000006855",
+		"key": "family_watch_members",
+		"en|ch|tc|kr": "Члены"
+	},
+	{
+		"id": "-1000006859",
+		"key": "family_watch_rel_self",
+		"en|ch|tc|kr": "Вы"
+	},
+	{
+		"id": "-1000006860",
+		"key": "family_watch_rel_spouse",
+		"en|ch|tc|kr": "Спутница"
+	},
+	{
+		"id": "-1000006821",
+		"key": "commission_running",
+		"en|ch|tc|kr": "В процессе"
+	},
+	{
+		"id": "-1000006829",
+		"key": "commission_st_running",
+		"en|ch|tc|kr": "В процессе"
+	},
+	{
+		"id": "-1000006822",
+		"key": "commission_history",
+		"en|ch|tc|kr": "История"
+	},
+	{
+		"id": "-1000006823",
+		"key": "commission_none",
+		"en|ch|tc|kr": "Нет активных заказов."
+	},
+	{
+		"id": "-1000006824",
+		"key": "commission_history_none",
+		"en|ch|tc|kr": "Ни один заказ ещё не завершён."
+	},
+	{
+		"id": "-1000006825",
+		"key": "commission_yours",
+		"en|ch|tc|kr": "Ваши заказы:"
+	},
+	{
+		"id": "-1000006826",
+		"key": "commission_months_left",
+		"en|ch|tc|kr": "{0} мес."
+	},
+	{
+		"id": "-1000006827",
+		"key": "commission_st_success",
+		"en|ch|tc|kr": "Получено"
+	},
+	{
+		"id": "-1000006830",
+		"key": "commission_line",
+		"en|ch|tc|kr": "{0}: осталось {1} мес., {2} % в месяц, {3} % получить всё"
+	},
+	{
+		"id": "-1000006831",
+		"key": "commission_ready",
+		"en|ch|tc|kr": "Прибыл: заберите в любом городе (заказан в {0})"
+	},
+	{
+		"id": "-1000006832",
+		"key": "commission_lost",
+		"en|ch|tc|kr": "Потерян в пути (заказан в {0})"
+	},
+	{
+		"id": "-1000006833",
+		"key": "commission_art_head",
+		"en|ch|tc|kr": "Заказ: {0}"
+	},
+	{
+		"id": "-1000006834",
+		"key": "commission_art_line",
+		"en|ch|tc|kr": "{0} уровень {1}, награда {2:#,##0} [icon:zm_lingshi], осталось {3} мес."
+	},
+	{
+		"id": "-1000006835",
+		"key": "commission_h_placed",
+		"en|ch|tc|kr": "(заказан {0})"
+	},
+	{
+		"id": "-1000006836",
+		"key": "commission_h_success",
+		"en|ch|tc|kr": "Получено: {0} ({1}, уплачено {2:#,##0})"
+	},
+	{
+		"id": "-1000006837",
+		"key": "commission_h_failed",
+		"en|ch|tc|kr": "Потеряно: {0} ({1}, уплачено {2:#,##0})"
+	},
+	{
+		"id": "-1000006838",
+		"key": "commission_h_delivered",
+		"en|ch|tc|kr": "Доставлено {0}: {1} уровень {2} (+{3:#,##0})"
+	},
+	{
+		"id": "-1000006839",
+		"key": "commission_h_late",
+		"en|ch|tc|kr": "Опоздание для {0}: {1} уровень {2}"
+	},
+	{
+		"id": "-1000006840",
+		"key": "commission_totals",
+		"en|ch|tc|kr": "Заказы: получено {0}, потеряно {1}, уплачено {2:#,##0}. Ремесло: доставлено {3}, просрочено {4}, заработано {5:#,##0}."
+	},
+	{
+		"id": "-1000006841",
+		"key": "commission_help",
+		"en|ch|tc|kr": "Заказы: кнопка «Заказ» на доске наград. Заказы ремесленника: окно Пути ремесла."
+	},
+	{
+		"id": "-1000006842",
+		"key": "log_commission_done",
+		"en|ch|tc|kr": "Ваш заказ ({0}, заказан в {1}) прибыл: заберите его в городе."
+	},
+	{
+		"id": "-1000006843",
+		"key": "log_commission_failed",
+		"en|ch|tc|kr": "Ваш заказ ({0}, заказан в {1}) потерян в пути."
+	},
+	{
+		"id": "-1000006845",
+		"key": "family_watch_summary",
+		"en|ch|tc|kr": "Семья"
+	},
+	{
+		"id": "-1000006846",
+		"key": "family_watch_line",
+		"en|ch|tc|kr": "Поколение {0}, живых потомков: {1}, детей не выросло: {2}, домов: {3}"
+	},
+	{
+		"id": "-1000006847",
+		"key": "family_watch_clan",
+		"en|ch|tc|kr": "{0}: членов: {1}"
+	},
+	{
+		"id": "-1000006848",
+		"key": "family_watch_pregnant",
+		"en|ch|tc|kr": "Ждут ребёнка"
+	},
+	{
+		"id": "-1000006849",
+		"key": "family_watch_pregnant_none",
+		"en|ch|tc|kr": "Никто в семье не ждёт ребёнка."
+	},
+	{
+		"id": "-1000006850",
+		"key": "family_watch_preg_head",
+		"en|ch|tc|kr": "{0} носит ребёнка от {1}"
+	},
+	{
+		"id": "-1000006851",
+		"key": "family_watch_preg_due",
+		"en|ch|tc|kr": "Роды через {0} мес. (Год {1}, Месяц {2})"
+	},
+	{
+		"id": "-1000006852",
+		"key": "family_watch_young",
+		"en|ch|tc|kr": "Растут"
+	},
+	{
+		"id": "-1000006853",
+		"key": "family_watch_young_none",
+		"en|ch|tc|kr": "Ни один ребёнок семьи не растёт."
+	},
+	{
+		"id": "-1000006854",
+		"key": "family_watch_young_line",
+		"en|ch|tc|kr": "{0} (дитя {1} и {2}), {3} лет: взрослый через {4} лет"
+	},
+	{
+		"id": "-1000006856",
+		"key": "family_watch_member",
+		"en|ch|tc|kr": "{0}: {1}, {2} лет, {3}"
+	},
+	{
+		"id": "-1000006857",
+		"key": "family_watch_member_dead",
+		"en|ch|tc|kr": "{0}: {1} (мёртв)"
+	},
+	{
+		"id": "-1000006858",
+		"key": "family_watch_member_preg",
+		"en|ch|tc|kr": "[ждёт ребёнка]"
+	},
+	{
+		"id": "-1000006861",
+		"key": "family_watch_rel_child",
+		"en|ch|tc|kr": "Ребёнок"
+	},
+	{
+		"id": "-1000006862",
+		"key": "family_watch_rel_grandchild",
+		"en|ch|tc|kr": "Внук"
+	},
+	{
+		"id": "-1000006863",
+		"key": "family_watch_rel_gen",
+		"en|ch|tc|kr": "Поколение +{0}"
+	},
+	{
+		"id": "-1000006864",
+		"key": "family_watch_news",
+		"en|ch|tc|kr": "Последние новости"
+	},
+	{
+		"id": "-1000006865",
+		"key": "family_watch_news_none",
+		"en|ch|tc|kr": "Пока нет новостей."
+	},
+	{
+		"id": "-1000006866",
+		"key": "log_family_due_soon",
+		"en|ch|tc|kr": "{0} в следующем месяце родит ребёнка от {1}."
+	},
+	{
+		"id": "-1000006867",
+		"key": "ach_own_build_town4_n",
+		"en|ch|tc|kr": "Процветающий город"
+	},
+	{
+		"id": "-1000006868",
+		"key": "ach_own_build_town4_c",
+		"en|ch|tc|kr": "Правьте городом 4-го уровня или выше."
+	},
+	{
+		"id": "-1000006869",
+		"key": "ach_own_build_towns5x3_n",
+		"en|ch|tc|kr": "Строитель городов"
+	},
+	{
+		"id": "-1000006870",
+		"key": "ach_own_build_towns5x3_c",
+		"en|ch|tc|kr": "Правьте 3 городами 5-го уровня или выше."
+	},
+	{
+		"id": "-1000006871",
+		"key": "ach_own_clan10_n",
+		"en|ch|tc|kr": "Великий дом"
+	},
+	{
+		"id": "-1000006872",
+		"key": "ach_own_clan10_c",
+		"en|ch|tc|kr": "Возглавьте клан из 10 членов."
+	},
+	{
+		"id": "-1000006873",
+		"key": "ach_own_clan25_n",
+		"en|ch|tc|kr": "Династия"
+	},
+	{
+		"id": "-1000006874",
+		"key": "ach_own_clan25_c",
+		"en|ch|tc|kr": "Возглавьте клан из 25 членов."
+	},
+	{
+		"id": "-1000006875",
+		"key": "ach_own_clan_elders3_n",
+		"en|ch|tc|kr": "Охраняемый дом"
+	},
+	{
+		"id": "-1000006876",
+		"key": "ach_own_clan_elders3_c",
+		"en|ch|tc|kr": "Пусть 3 старейшины охраняют ваш клан в одном городе."
+	},
+	{
+		"id": "-1000006877",
+		"key": "ach_own_conquer_sect_n",
+		"en|ch|tc|kr": "Покорённая секта"
+	},
+	{
+		"id": "-1000006878",
+		"key": "ach_own_conquer_sect_c",
+		"en|ch|tc|kr": "Сделайте секту вассалом города, которым правите."
+	},
+	{
+		"id": "-1000006879",
+		"key": "ach_own_conquer_sects3_n",
+		"en|ch|tc|kr": "Бич сект"
+	},
+	{
+		"id": "-1000006880",
+		"key": "ach_own_conquer_sects3_c",
+		"en|ch|tc|kr": "Имейте 3 секты вассалами своих городов."
+	},
+	{
+		"id": "-1000006881",
+		"key": "ach_own_conquer_towns10_n",
+		"en|ch|tc|kr": "Владыка десяти городов"
+	},
+	{
+		"id": "-1000006882",
+		"key": "ach_own_conquer_towns10_c",
+		"en|ch|tc|kr": "Имейте 10 городов во владениях (правление или вассалы)."
+	},
+	{
+		"id": "-1000006883",
+		"key": "ach_own_conquer_area_n",
+		"en|ch|tc|kr": "Владыка края"
+	},
+	{
+		"id": "-1000006884",
+		"key": "ach_own_conquer_area_c",
+		"en|ch|tc|kr": "Все города и секты одной области в ваших владениях."
+	},
+	{
+		"id": "-1000006885",
+		"key": "ach_own_conquer_world_n",
+		"en|ch|tc|kr": "Владыка мира"
+	},
+	{
+		"id": "-1000006886",
+		"key": "ach_own_conquer_world_c",
+		"en|ch|tc|kr": "Все города и секты мира в ваших владениях."
 	}
 ]

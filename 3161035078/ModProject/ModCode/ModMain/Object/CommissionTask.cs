@@ -30,6 +30,12 @@ namespace MOD_nE7UL2.Object
         public float SuccessRate { get; set; }
         public int PassTime { get; set; } = 0;
         public CommissionTaskStatus Status { get; set; } = CommissionTaskStatus.Progressing;
+        /// <summary>Game month it was placed (-1: a commission of a save before 6.6.7).</summary>
+        public int Placed { get; set; } = -1;
+        /// <summary>Game month it succeeded or failed (-1: still running).</summary>
+        public int Ended { get; set; } = -1;
+        /// <summary>The town of the bounty board.</summary>
+        public string Town { get; set; }
 
         /// <summary>
         /// Computes total, fee, cost, duration and success rate from the selected items.

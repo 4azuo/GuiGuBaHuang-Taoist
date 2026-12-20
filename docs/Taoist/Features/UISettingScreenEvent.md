@@ -12,6 +12,7 @@ The "Taoist Settings" window, opened from a button of the game settings.
 | `HideDamageCalcButton` | false | hide the "Damage Calc" button of the battle screen (6.1.02; the hotkey still opens the window, [DamageInfo](DamageInfo.md)) |
 | `HideExceptionLogs` | false | `DebugHelper.IsDebugMode = !HideExceptionLogs` (no exception log lines) |
 | `NotifyMarketOffers` | true | message for new offers / filled buy orders ([RealMarketEvent3](RealMarketEvent3.md)) |
+| `NotifyFamily` | true | the news of the player's family as a tip on the map too (6.6.7, `setting018`; [FamilyEvent](FamilyEvent.md)) |
 
 ## Flow
 

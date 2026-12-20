@@ -3583,5 +3583,340 @@
 		"id": "-1000006819",
 		"key": "rank_essence_next",
 		"en|ch|tc|kr": "Prochain palier de l'essence : {0:#,##0} / {1:#,##0}"
+	},
+	{
+		"id": "-1000006820",
+		"key": "commission_title",
+		"en|ch|tc|kr": "Commandes"
+	},
+	{
+		"id": "-1000006828",
+		"key": "commission_st_failed",
+		"en|ch|tc|kr": "Perdu"
+	},
+	{
+		"id": "-1000006844",
+		"key": "family_watch_title",
+		"en|ch|tc|kr": "Famille"
+	},
+	{
+		"id": "-1000006855",
+		"key": "family_watch_members",
+		"en|ch|tc|kr": "Membres"
+	},
+	{
+		"id": "-1000006859",
+		"key": "family_watch_rel_self",
+		"en|ch|tc|kr": "Vous"
+	},
+	{
+		"id": "-1000006860",
+		"key": "family_watch_rel_spouse",
+		"en|ch|tc|kr": "Compagne"
+	},
+	{
+		"id": "-1000006821",
+		"key": "commission_running",
+		"en|ch|tc|kr": "En cours"
+	},
+	{
+		"id": "-1000006829",
+		"key": "commission_st_running",
+		"en|ch|tc|kr": "En cours"
+	},
+	{
+		"id": "-1000006822",
+		"key": "commission_history",
+		"en|ch|tc|kr": "Historique"
+	},
+	{
+		"id": "-1000006823",
+		"key": "commission_none",
+		"en|ch|tc|kr": "Aucune commande en cours."
+	},
+	{
+		"id": "-1000006824",
+		"key": "commission_history_none",
+		"en|ch|tc|kr": "Aucune commande terminée pour l'instant."
+	},
+	{
+		"id": "-1000006825",
+		"key": "commission_yours",
+		"en|ch|tc|kr": "Tes commandes :"
+	},
+	{
+		"id": "-1000006826",
+		"key": "commission_months_left",
+		"en|ch|tc|kr": "{0} mois"
+	},
+	{
+		"id": "-1000006827",
+		"key": "commission_st_success",
+		"en|ch|tc|kr": "Reçu"
+	},
+	{
+		"id": "-1000006830",
+		"key": "commission_line",
+		"en|ch|tc|kr": "{0} : encore {1} mois, {2} % par mois, {3} % de tout recevoir"
+	},
+	{
+		"id": "-1000006831",
+		"key": "commission_ready",
+		"en|ch|tc|kr": "Arrivée : à retirer dans n'importe quelle ville (commandée à {0})"
+	},
+	{
+		"id": "-1000006832",
+		"key": "commission_lost",
+		"en|ch|tc|kr": "Perdue en route (commandée à {0})"
+	},
+	{
+		"id": "-1000006833",
+		"key": "commission_art_head",
+		"en|ch|tc|kr": "Commande de {0}"
+	},
+	{
+		"id": "-1000006834",
+		"key": "commission_art_line",
+		"en|ch|tc|kr": "{0} niveau {1}, récompense {2:#,##0} [icon:zm_lingshi], encore {3} mois"
+	},
+	{
+		"id": "-1000006835",
+		"key": "commission_h_placed",
+		"en|ch|tc|kr": "(commandée {0})"
+	},
+	{
+		"id": "-1000006836",
+		"key": "commission_h_success",
+		"en|ch|tc|kr": "Reçu {0} (à {1}, payé {2:#,##0})"
+	},
+	{
+		"id": "-1000006837",
+		"key": "commission_h_failed",
+		"en|ch|tc|kr": "Perdu {0} (à {1}, payé {2:#,##0})"
+	},
+	{
+		"id": "-1000006838",
+		"key": "commission_h_delivered",
+		"en|ch|tc|kr": "Livré à {0} : {1} niveau {2} (+{3:#,##0})"
+	},
+	{
+		"id": "-1000006839",
+		"key": "commission_h_late",
+		"en|ch|tc|kr": "Trop tard pour {0} : {1} niveau {2}"
+	},
+	{
+		"id": "-1000006840",
+		"key": "commission_totals",
+		"en|ch|tc|kr": "Commandes : {0} reçues, {1} perdues, {2:#,##0} payés. Artisan : {3} livrées, {4} en retard, {5:#,##0} gagnés."
+	},
+	{
+		"id": "-1000006841",
+		"key": "commission_help",
+		"en|ch|tc|kr": "Commandes : le bouton Commande du tableau des primes. Commandes d'artisan : la fenêtre de la Voie de l'artisan."
+	},
+	{
+		"id": "-1000006842",
+		"key": "log_commission_done",
+		"en|ch|tc|kr": "Ta commande ({0}, commandée à {1}) est arrivée : retire-la dans une ville."
+	},
+	{
+		"id": "-1000006843",
+		"key": "log_commission_failed",
+		"en|ch|tc|kr": "Ta commande ({0}, commandée à {1}) a été perdue en route."
+	},
+	{
+		"id": "-1000006845",
+		"key": "family_watch_summary",
+		"en|ch|tc|kr": "La famille"
+	},
+	{
+		"id": "-1000006846",
+		"key": "family_watch_line",
+		"en|ch|tc|kr": "Génération {0}, {1} descendant(s) en vie, {2} enfant(s) pas encore adulte(s), {3} maison(s)"
+	},
+	{
+		"id": "-1000006847",
+		"key": "family_watch_clan",
+		"en|ch|tc|kr": "{0} : {1} membre(s)"
+	},
+	{
+		"id": "-1000006848",
+		"key": "family_watch_pregnant",
+		"en|ch|tc|kr": "Enceinte"
+	},
+	{
+		"id": "-1000006849",
+		"key": "family_watch_pregnant_none",
+		"en|ch|tc|kr": "Personne dans la famille n'attend d'enfant."
+	},
+	{
+		"id": "-1000006850",
+		"key": "family_watch_preg_head",
+		"en|ch|tc|kr": "{0} porte l'enfant de {1}"
+	},
+	{
+		"id": "-1000006851",
+		"key": "family_watch_preg_due",
+		"en|ch|tc|kr": "Naissance dans {0} mois (Année {1}, Mois {2})"
+	},
+	{
+		"id": "-1000006852",
+		"key": "family_watch_young",
+		"en|ch|tc|kr": "En train de grandir"
+	},
+	{
+		"id": "-1000006853",
+		"key": "family_watch_young_none",
+		"en|ch|tc|kr": "Aucun enfant de la famille ne grandit."
+	},
+	{
+		"id": "-1000006854",
+		"key": "family_watch_young_line",
+		"en|ch|tc|kr": "{0} (de {1} et {2}), {3} an(s) : adulte dans {4} an(s)"
+	},
+	{
+		"id": "-1000006856",
+		"key": "family_watch_member",
+		"en|ch|tc|kr": "{0} : {1}, {2} ans, {3}"
+	},
+	{
+		"id": "-1000006857",
+		"key": "family_watch_member_dead",
+		"en|ch|tc|kr": "{0} : {1} (mort)"
+	},
+	{
+		"id": "-1000006858",
+		"key": "family_watch_member_preg",
+		"en|ch|tc|kr": "[enceinte]"
+	},
+	{
+		"id": "-1000006861",
+		"key": "family_watch_rel_child",
+		"en|ch|tc|kr": "Enfant"
+	},
+	{
+		"id": "-1000006862",
+		"key": "family_watch_rel_grandchild",
+		"en|ch|tc|kr": "Petit-enfant"
+	},
+	{
+		"id": "-1000006863",
+		"key": "family_watch_rel_gen",
+		"en|ch|tc|kr": "Génération +{0}"
+	},
+	{
+		"id": "-1000006864",
+		"key": "family_watch_news",
+		"en|ch|tc|kr": "Dernières nouvelles"
+	},
+	{
+		"id": "-1000006865",
+		"key": "family_watch_news_none",
+		"en|ch|tc|kr": "Pas encore de nouvelles."
+	},
+	{
+		"id": "-1000006866",
+		"key": "log_family_due_soon",
+		"en|ch|tc|kr": "{0} mettra au monde l'enfant de {1} le mois prochain."
+	},
+	{
+		"id": "-1000006867",
+		"key": "ach_own_build_town4_n",
+		"en|ch|tc|kr": "Ville florissante"
+	},
+	{
+		"id": "-1000006868",
+		"key": "ach_own_build_town4_c",
+		"en|ch|tc|kr": "Gouverne une ville de niveau 4 ou plus."
+	},
+	{
+		"id": "-1000006869",
+		"key": "ach_own_build_towns5x3_n",
+		"en|ch|tc|kr": "Bâtisseur de cités"
+	},
+	{
+		"id": "-1000006870",
+		"key": "ach_own_build_towns5x3_c",
+		"en|ch|tc|kr": "Gouverne 3 villes de niveau 5 ou plus."
+	},
+	{
+		"id": "-1000006871",
+		"key": "ach_own_clan10_n",
+		"en|ch|tc|kr": "Une grande maison"
+	},
+	{
+		"id": "-1000006872",
+		"key": "ach_own_clan10_c",
+		"en|ch|tc|kr": "Dirige un clan de 10 membres."
+	},
+	{
+		"id": "-1000006873",
+		"key": "ach_own_clan25_n",
+		"en|ch|tc|kr": "Une dynastie"
+	},
+	{
+		"id": "-1000006874",
+		"key": "ach_own_clan25_c",
+		"en|ch|tc|kr": "Dirige un clan de 25 membres."
+	},
+	{
+		"id": "-1000006875",
+		"key": "ach_own_clan_elders3_n",
+		"en|ch|tc|kr": "Maison gardée"
+	},
+	{
+		"id": "-1000006876",
+		"key": "ach_own_clan_elders3_c",
+		"en|ch|tc|kr": "Fais garder ton clan par 3 anciens dans une ville."
+	},
+	{
+		"id": "-1000006877",
+		"key": "ach_own_conquer_sect_n",
+		"en|ch|tc|kr": "Secte soumise"
+	},
+	{
+		"id": "-1000006878",
+		"key": "ach_own_conquer_sect_c",
+		"en|ch|tc|kr": "Fais d'une secte la vassale d'une ville que tu gouvernes."
+	},
+	{
+		"id": "-1000006879",
+		"key": "ach_own_conquer_sects3_n",
+		"en|ch|tc|kr": "Fléau des sectes"
+	},
+	{
+		"id": "-1000006880",
+		"key": "ach_own_conquer_sects3_c",
+		"en|ch|tc|kr": "Aie 3 sectes vassales de tes villes."
+	},
+	{
+		"id": "-1000006881",
+		"key": "ach_own_conquer_towns10_n",
+		"en|ch|tc|kr": "Seigneur des dix villes"
+	},
+	{
+		"id": "-1000006882",
+		"key": "ach_own_conquer_towns10_c",
+		"en|ch|tc|kr": "Aie 10 villes dans ton domaine (gouvernées ou vassales)."
+	},
+	{
+		"id": "-1000006883",
+		"key": "ach_own_conquer_area_n",
+		"en|ch|tc|kr": "Maître d'une région"
+	},
+	{
+		"id": "-1000006884",
+		"key": "ach_own_conquer_area_c",
+		"en|ch|tc|kr": "Aie dans ton domaine chaque ville et secte d'une zone."
+	},
+	{
+		"id": "-1000006885",
+		"key": "ach_own_conquer_world_n",
+		"en|ch|tc|kr": "Souverain du monde"
+	},
+	{
+		"id": "-1000006886",
+		"key": "ach_own_conquer_world_c",
+		"en|ch|tc|kr": "Aie dans ton domaine chaque ville et secte du monde."
 	}
 ]

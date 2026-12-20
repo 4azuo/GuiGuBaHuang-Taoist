@@ -415,21 +415,6 @@
 		"en|ch|tc|kr": "Il merito accumulato con le buone azioni ti spinge sulla via dei retti: allineamento retto +60. Il merito dà anche attacco +6 %, difesa +9 %, Fortuna +3, fulmini -30 % (vedi la finestra del Merito)."
 	},
 	{
-		"id": "-1000013083",
-		"key": "merit_destiny_descm1",
-		"en|ch|tc|kr": "Il karma accumulato con le cattive azioni ti trascina sulla via demoniaca: allineamento demoniaco +10. Il karma dà anche attacco +4 %, difesa -2 %, i tuoi colpi risucchiano il 2 % dei danni, fulmini +15 % (vedi la finestra del Merito)."
-	},
-	{
-		"id": "-1000013084",
-		"key": "merit_destiny_descm2",
-		"en|ch|tc|kr": "Il karma accumulato con le cattive azioni ti trascina sulla via demoniaca: allineamento demoniaco +20. Il karma dà anche attacco +8 %, difesa -4 %, i tuoi colpi risucchiano il 4 % dei danni, fulmini +30 % (vedi la finestra del Merito)."
-	},
-	{
-		"id": "-1000013085",
-		"key": "merit_destiny_descm3",
-		"en|ch|tc|kr": "Il karma accumulato con le cattive azioni ti trascina sulla via demoniaca: allineamento demoniaco +30. Il karma dà anche attacco +12 %, difesa -6 %, i tuoi colpi risucchiano il 6 % dei danni, fulmini +45 % (vedi la finestra del Merito)."
-	},
-	{
 		"id": "-1000013086",
 		"key": "merit_stand_up",
 		"en|ch|tc|kr": "[icon:xingyun] Destino del merito: allineamento retto +{0}"
@@ -455,21 +440,6 @@
 		"en|ch|tc|kr": "Malvagità sconfinata"
 	},
 	{
-		"id": "-1000013091",
-		"key": "merit_destiny_descm4",
-		"en|ch|tc|kr": "Il karma accumulato con le cattive azioni ti trascina sulla via demoniaca: allineamento demoniaco +40. Il karma dà anche attacco +16 %, difesa -8 %, i tuoi colpi risucchiano il 8 % dei danni, fulmini +60 % (vedi la finestra del Merito)."
-	},
-	{
-		"id": "-1000013092",
-		"key": "merit_destiny_descm5",
-		"en|ch|tc|kr": "Il karma accumulato con le cattive azioni ti trascina sulla via demoniaca: allineamento demoniaco +50. Il karma dà anche attacco +20 %, difesa -10 %, i tuoi colpi risucchiano il 10 % dei danni, fulmini +75 % (vedi la finestra del Merito)."
-	},
-	{
-		"id": "-1000013093",
-		"key": "merit_destiny_descm6",
-		"en|ch|tc|kr": "Il karma accumulato con le cattive azioni ti trascina sulla via demoniaca: allineamento demoniaco +60. Il karma dà anche attacco +24 %, difesa -12 %, i tuoi colpi risucchiano il 12 % dei danni, fulmini +90 % (vedi la finestra del Merito)."
-	},
-	{
 		"id": "-1000013094",
 		"key": "merit_karma_points",
 		"en|ch|tc|kr": "[icon:zm_mingyu] Karma {0:#,##0} / {1:#,##0}"
@@ -488,5 +458,35 @@
 		"id": "-1000013097",
 		"key": "merit_scale_title",
 		"en|ch|tc|kr": "Dal karma più profondo al merito sconfinato"
+	},
+	{
+		"id": "-1000013083",
+		"key": "merit_destiny_descm1",
+		"en|ch|tc|kr": "Il karma accumulato con le cattive azioni ti trascina sulla via demoniaca: allineamento demoniaco +10. Il karma dà anche attacco +4 %, difesa -2 %, i tuoi colpi risucchiano il 1 % dei danni, fulmini +15 % (vedi la finestra del Merito)."
+	},
+	{
+		"id": "-1000013084",
+		"key": "merit_destiny_descm2",
+		"en|ch|tc|kr": "Il karma accumulato con le cattive azioni ti trascina sulla via demoniaca: allineamento demoniaco +20. Il karma dà anche attacco +8 %, difesa -4 %, i tuoi colpi risucchiano il 2 % dei danni, fulmini +30 % (vedi la finestra del Merito)."
+	},
+	{
+		"id": "-1000013085",
+		"key": "merit_destiny_descm3",
+		"en|ch|tc|kr": "Il karma accumulato con le cattive azioni ti trascina sulla via demoniaca: allineamento demoniaco +30. Il karma dà anche attacco +12 %, difesa -6 %, i tuoi colpi risucchiano il 3 % dei danni, fulmini +45 % (vedi la finestra del Merito)."
+	},
+	{
+		"id": "-1000013091",
+		"key": "merit_destiny_descm4",
+		"en|ch|tc|kr": "Il karma accumulato con le cattive azioni ti trascina sulla via demoniaca: allineamento demoniaco +40. Il karma dà anche attacco +16 %, difesa -8 %, i tuoi colpi risucchiano il 4 % dei danni, fulmini +60 % (vedi la finestra del Merito)."
+	},
+	{
+		"id": "-1000013092",
+		"key": "merit_destiny_descm5",
+		"en|ch|tc|kr": "Il karma accumulato con le cattive azioni ti trascina sulla via demoniaca: allineamento demoniaco +50. Il karma dà anche attacco +20 %, difesa -10 %, i tuoi colpi risucchiano il 5 % dei danni, fulmini +75 % (vedi la finestra del Merito)."
+	},
+	{
+		"id": "-1000013093",
+		"key": "merit_destiny_descm6",
+		"en|ch|tc|kr": "Il karma accumulato con le cattive azioni ti trascina sulla via demoniaca: allineamento demoniaco +60. Il karma dà anche attacco +24 %, difesa -12 %, i tuoi colpi risucchiano il 6 % dei danni, fulmini +90 % (vedi la finestra del Merito)."
 	}
 ]

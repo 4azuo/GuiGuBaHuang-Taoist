@@ -188,6 +188,7 @@ namespace MOD_nE7UL2.Mod
                 NameChild(c);
             var cur = GameHelper.GetGameTotalMonth();
             DeliverDue(cur);
+            try { WatchMonthly(cur); } catch (Exception ex) { DebugHelper.WriteLine($"FamilyEvent.Watch: {ex}"); }
             foreach (var c in Children.Where(x => !x.Grown && cur - x.BirthMonth >= ADULT_YEARS * 12).ToList())
             {
                 try { GrowUp(c); } catch (Exception ex) { DebugHelper.WriteLine($"FamilyEvent.GrowUp: {ex}"); c.UnitId = "-"; }
@@ -284,7 +285,7 @@ namespace MOD_nE7UL2.Mod
             // leave a collected string in the save: "Fail to save the game")
             if (Spouse(a) != b.GetUnitId()) Il2CppWriteHelper.SetField(Rel(a), "married", b.GetUnitId());
             if (Spouse(b) != a.GetUnitId()) Il2CppWriteHelper.SetField(Rel(b), "married", a.GetUnitId());
-            TaoistLogEvent.LogIf(a.IsPlayer() || b.IsPlayer() || IsFamilyOfPlayer(a) || IsFamilyOfPlayer(b), "log_family_married", a.GetName(), b.GetName());
+            Tell(IsFamilyOfPlayer(a) || IsFamilyOfPlayer(b) || InHousehold(a) || InHousehold(b), a.IsPlayer() || b.IsPlayer(), "log_family_married", a.GetName(), b.GetName());
         }
 
         /// <summary>The pregnancies due by the month: born.</summary>
@@ -342,7 +343,7 @@ namespace MOD_nE7UL2.Mod
             Pregnancies.Add(p);
             SetPregnant(mother, true);
             var mine = father.IsPlayer() || mother.IsPlayer();
-            TaoistLogEvent.LogIf(mine || IsFamilyOfPlayer(father) || IsFamilyOfPlayer(mother), "log_family_pregnant", mother.GetName(), father.GetName());
+            Tell(IsFamilyOfPlayer(father) || IsFamilyOfPlayer(mother) || InHousehold(father) || InHousehold(mother), mine, "log_family_pregnant", mother.GetName(), father.GetName());
             if (mine && !Quiet)
                 DramaHelper.OpenDrama2(mother.IsPlayer()
                         ? string.Format(GameTool.LS("family_pregnant_self"), father.GetName(), Math.Max(1, p.Due - GameHelper.GetGameTotalMonth()))
@@ -377,7 +378,7 @@ namespace MOD_nE7UL2.Mod
                 rs.Add(Record(p.FatherId, p.FatherName, p.MotherId, p.MotherName, p.Due));
             if (p.Twins) TwinBirths++;
             var mine = (father?.IsPlayer() ?? false) || mother.IsPlayer();
-            TaoistLogEvent.LogIf(mine || IsFamilyOfPlayer(father) || IsFamilyOfPlayer(mother), p.Twins ? "log_family_twins" : "log_family_birth", p.FatherName, p.MotherName);
+            Tell(IsFamilyOfPlayer(father) || IsFamilyOfPlayer(mother) || InHousehold(father) || InHousehold(mother), mine, p.Twins ? "log_family_twins" : "log_family_birth", p.FatherName, p.MotherName);
             if (mine) BirthDrama(mother.IsPlayer(), mother.IsPlayer() ? p.FatherName : p.MotherName, rs);
             return rs;
         }
@@ -387,7 +388,7 @@ namespace MOD_nE7UL2.Mod
         {
             var c = Record(father.GetUnitId(), father.GetName(), mother.GetUnitId(), mother.GetName(), month);
             var mine = father.IsPlayer() || mother.IsPlayer();
-            TaoistLogEvent.LogIf(mine || IsFamilyOfPlayer(father) || IsFamilyOfPlayer(mother), "log_family_birth", father.GetName(), mother.GetName());
+            Tell(IsFamilyOfPlayer(father) || IsFamilyOfPlayer(mother) || InHousehold(father) || InHousehold(mother), mine, "log_family_birth", father.GetName(), mother.GetName());
             if (mine) BirthDrama(mother.IsPlayer(), (father.IsPlayer() ? mother : father).GetName(), new List<Child> { c });
             return c;
         }
@@ -446,7 +447,7 @@ namespace MOD_nE7UL2.Mod
             try { ClanArtsEvent.OnGrown(u); } catch (Exception ex) { DebugHelper.WriteLine($"ClanArtsEvent.OnGrown: {ex.Message}"); }
             var mine = (father?.IsPlayer() ?? false) || (mother?.IsPlayer() ?? false);
             if (mine) ChangeIntim(Rel(u), Player.GetUnitId(), 200f);
-            TaoistLogEvent.LogIf(mine || IsFamilyOfPlayer(u), "log_family_grown", u.GetName(), c.FatherName, c.MotherName);
+            Tell(IsFamilyOfPlayer(u) || InHousehold(u), mine, "log_family_grown", u.GetName(), c.FatherName, c.MotherName);
             if (mine && !(TimeSkipEvent.Instance?.IsProcessing ?? false) && !GameHelper.IsInBattlle())
                 DramaHelper.OpenDrama1(string.Format(GameTool.LS("family_grown"), u.GetName()), new List<string> { GameTool.LS("family_grown_o1") }, null, u, Player);
             DebugHelper.WriteLine($"FamilyEvent: {u.GetName()} ({u.GetUnitId()}) grown up, parents {c.FatherName} / {c.MotherName}");

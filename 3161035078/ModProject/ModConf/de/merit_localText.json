@@ -415,21 +415,6 @@
 		"en|ch|tc|kr": "Verdienst aus guten Taten führt dich auf den rechtschaffenen Weg: rechtschaffene Gesinnung +60. Der Verdienst gibt außerdem Angriff +6 %, Verteidigung +9 %, Glück +3, Blitz -30 % (siehe Fenster Verdienst)."
 	},
 	{
-		"id": "-1000013083",
-		"key": "merit_destiny_descm1",
-		"en|ch|tc|kr": "Karma aus bösen Taten zieht dich auf den dämonischen Weg: dämonische Gesinnung +10. Das Karma gibt außerdem Angriff +4 %, Verteidigung -2 %, deine Treffer entziehen 2 % des Schadens, Blitz +15 % (siehe Fenster Verdienst)."
-	},
-	{
-		"id": "-1000013084",
-		"key": "merit_destiny_descm2",
-		"en|ch|tc|kr": "Karma aus bösen Taten zieht dich auf den dämonischen Weg: dämonische Gesinnung +20. Das Karma gibt außerdem Angriff +8 %, Verteidigung -4 %, deine Treffer entziehen 4 % des Schadens, Blitz +30 % (siehe Fenster Verdienst)."
-	},
-	{
-		"id": "-1000013085",
-		"key": "merit_destiny_descm3",
-		"en|ch|tc|kr": "Karma aus bösen Taten zieht dich auf den dämonischen Weg: dämonische Gesinnung +30. Das Karma gibt außerdem Angriff +12 %, Verteidigung -6 %, deine Treffer entziehen 6 % des Schadens, Blitz +45 % (siehe Fenster Verdienst)."
-	},
-	{
 		"id": "-1000013086",
 		"key": "merit_stand_up",
 		"en|ch|tc|kr": "[icon:xingyun] Schicksal des Verdienstes: rechtschaffene Gesinnung +{0}"
@@ -455,21 +440,6 @@
 		"en|ch|tc|kr": "Grenzenlose Bosheit"
 	},
 	{
-		"id": "-1000013091",
-		"key": "merit_destiny_descm4",
-		"en|ch|tc|kr": "Karma aus bösen Taten zieht dich auf den dämonischen Weg: dämonische Gesinnung +40. Das Karma gibt außerdem Angriff +16 %, Verteidigung -8 %, deine Treffer entziehen 8 % des Schadens, Blitz +60 % (siehe Fenster Verdienst)."
-	},
-	{
-		"id": "-1000013092",
-		"key": "merit_destiny_descm5",
-		"en|ch|tc|kr": "Karma aus bösen Taten zieht dich auf den dämonischen Weg: dämonische Gesinnung +50. Das Karma gibt außerdem Angriff +20 %, Verteidigung -10 %, deine Treffer entziehen 10 % des Schadens, Blitz +75 % (siehe Fenster Verdienst)."
-	},
-	{
-		"id": "-1000013093",
-		"key": "merit_destiny_descm6",
-		"en|ch|tc|kr": "Karma aus bösen Taten zieht dich auf den dämonischen Weg: dämonische Gesinnung +60. Das Karma gibt außerdem Angriff +24 %, Verteidigung -12 %, deine Treffer entziehen 12 % des Schadens, Blitz +90 % (siehe Fenster Verdienst)."
-	},
-	{
 		"id": "-1000013094",
 		"key": "merit_karma_points",
 		"en|ch|tc|kr": "[icon:zm_mingyu] Karma {0:#,##0} / {1:#,##0}"
@@ -488,5 +458,35 @@
 		"id": "-1000013097",
 		"key": "merit_scale_title",
 		"en|ch|tc|kr": "Vom tiefsten Karma zum grenzenlosen Verdienst"
+	},
+	{
+		"id": "-1000013083",
+		"key": "merit_destiny_descm1",
+		"en|ch|tc|kr": "Karma aus bösen Taten zieht dich auf den dämonischen Weg: dämonische Gesinnung +10. Das Karma gibt außerdem Angriff +4 %, Verteidigung -2 %, deine Treffer entziehen 1 % des Schadens, Blitz +15 % (siehe Fenster Verdienst)."
+	},
+	{
+		"id": "-1000013084",
+		"key": "merit_destiny_descm2",
+		"en|ch|tc|kr": "Karma aus bösen Taten zieht dich auf den dämonischen Weg: dämonische Gesinnung +20. Das Karma gibt außerdem Angriff +8 %, Verteidigung -4 %, deine Treffer entziehen 2 % des Schadens, Blitz +30 % (siehe Fenster Verdienst)."
+	},
+	{
+		"id": "-1000013085",
+		"key": "merit_destiny_descm3",
+		"en|ch|tc|kr": "Karma aus bösen Taten zieht dich auf den dämonischen Weg: dämonische Gesinnung +30. Das Karma gibt außerdem Angriff +12 %, Verteidigung -6 %, deine Treffer entziehen 3 % des Schadens, Blitz +45 % (siehe Fenster Verdienst)."
+	},
+	{
+		"id": "-1000013091",
+		"key": "merit_destiny_descm4",
+		"en|ch|tc|kr": "Karma aus bösen Taten zieht dich auf den dämonischen Weg: dämonische Gesinnung +40. Das Karma gibt außerdem Angriff +16 %, Verteidigung -8 %, deine Treffer entziehen 4 % des Schadens, Blitz +60 % (siehe Fenster Verdienst)."
+	},
+	{
+		"id": "-1000013092",
+		"key": "merit_destiny_descm5",
+		"en|ch|tc|kr": "Karma aus bösen Taten zieht dich auf den dämonischen Weg: dämonische Gesinnung +50. Das Karma gibt außerdem Angriff +20 %, Verteidigung -10 %, deine Treffer entziehen 5 % des Schadens, Blitz +75 % (siehe Fenster Verdienst)."
+	},
+	{
+		"id": "-1000013093",
+		"key": "merit_destiny_descm6",
+		"en|ch|tc|kr": "Karma aus bösen Taten zieht dich auf den dämonischen Weg: dämonische Gesinnung +60. Das Karma gibt außerdem Angriff +24 %, Verteidigung -12 %, deine Treffer entziehen 6 % des Schadens, Blitz +90 % (siehe Fenster Verdienst)."
 	}
 ]

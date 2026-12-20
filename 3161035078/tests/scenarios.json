@@ -1808,7 +1808,7 @@
       "kind": "auto",
       "feature": "MeritEvent",
       "title": "Karma: the hits of the player drain HP in a battle",
-      "description": "6.5.3: on the karma way the hits drain HP (2 % of the damage a karma level, at most 1 % of the max HP a level a hit). With karma -3 and half its HP, the player hits its opponent in a duel: its HP rise, the drain is counted.",
+      "description": "6.5.3: on the karma way the hits drain HP (1 % of the damage a karma level, at most 0.3 % of the max HP a level a hit; 6.6.7, was 2 % and 1 %). With karma -3 and half its HP, the player hits its opponent in a duel: its HP rise, the drain is counted.",
       "preconditions": "Save loaded, an NPC",
       "steps": [
         "Karma -3, start a duel",
@@ -1817,7 +1817,7 @@
       ],
       "expected": [
         "Damned",
-        "HP rose by the drain (at most 3 % of the max HP a hit)",
+        "HP rose by the drain (at most 0.9 % of the max HP a hit)",
         "Merit restored"
       ]
     },
@@ -2786,7 +2786,7 @@
         "Level 3: Luck +1, attack +3 %, defense +4.5 %, reaching the unit; Taoist log; top: essence 2,000, Luck +3, lightning -30 %",
         "The window",
         "Merit +20 x grade, +15 x grade, -5 x grade; the encounter possible where the player is",
-        "Karma -2: Luck unchanged, lightning +30 %, attack +8 %, drain 4 %; bounties on the player in the towns around, Taoist log; the merit window shows the drain",
+        "Karma -2: Luck unchanged, lightning +30 %, attack +8 %, drain 2 %; bounties on the player in the towns around, Taoist log; the merit window shows the drain",
         "Merit, Luck, money, bounties restored"
       ],
       "promoVersion": "6.0.00",
@@ -5463,7 +5463,7 @@
       "kind": "tool",
       "feature": "Autotest",
       "title": "Investigation: the windows no test shows",
-      "description": "Tool, not a test (runs only with -Scenario TI-16): the windows of Taoist that no test shows, a picture each, to check their layout: the constitutions with two awakened, the Artisan Dao, the banknotes, the vassals of a town with one vassal, the clans and the hunts, the intel commission, the hunters, posting a bounty, the buy orders of the market, the reroll of an artifact, the player's house and a room to build. The save is restored after the run.",
+      "description": "Tool, not a test (runs only with -Scenario TI-16): the windows of Taoist that no test shows, a picture each, to check their layout: the constitutions with two awakened, the Artisan Dao, the banknotes, the vassals of a town with one vassal, the clans and the hunts, the intel commission, the hunters, posting a bounty, the buy orders of the market, the reroll of an artifact, the player's house and a room to build, the clan of the player (a spouse, two elders, a hostile clan): the Elders window, the war council and the ballots of a war in the ring, the commissions (running and history), the family and clan window. The save is restored after the run.",
       "preconditions": "Save loaded",
       "steps": [
         "Travel to a city",

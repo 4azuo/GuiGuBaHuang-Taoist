@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T09:36:08",
+  "updatedAt": "2026-12-20T13:54:45",
   "counts": {
     "OK": 317,
     "NG": 1,
@@ -422,8 +422,8 @@
       "feature": "Pre-test (new character)",
       "title": "Create a new character (trainer on, CrueltyShura, 3 artifacts, intro skipped)",
       "result": "SKIP",
-      "lastRun": "2026-12-20T09:36:08",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261220-093336",
+      "lastRun": "2026-12-20T13:54:45",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261220-135053",
       "tester": "autotest",
       "note": null,
       "checks": {}
@@ -2339,8 +2339,8 @@
       "feature": "MeritEvent",
       "title": "Karma: the hits of the player drain HP in a battle",
       "result": "OK",
-      "lastRun": "2026-12-10T07:12:31",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261210-010426",
+      "lastRun": "2026-12-20T13:22:41",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261220-131744",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -3425,8 +3425,8 @@
       "feature": "MeritEvent",
       "title": "Merit: levels, bonuses, encounters, karma",
       "result": "OK",
-      "lastRun": "2026-12-20T09:36:08",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261220-093336",
+      "lastRun": "2026-12-20T13:22:41",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261220-131744",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -7924,8 +7924,8 @@
       "feature": "Autotest",
       "title": "Investigation: the windows no test shows",
       "result": "OK",
-      "lastRun": "2026-12-20T09:27:56",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261220-092136",
+      "lastRun": "2026-12-20T13:54:45",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261220-135053",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -7943,7 +7943,12 @@
         "TI-16-12": "OK",
         "TI-16-13": "OK",
         "TI-16-14": "OK",
-        "TI-16-15": "OK"
+        "TI-16-15": "OK",
+        "TI-16-16": "OK",
+        "TI-16-17": "OK",
+        "TI-16-18": "OK",
+        "TI-16-19": "OK",
+        "TI-16-20": "OK"
       }
     },
     {

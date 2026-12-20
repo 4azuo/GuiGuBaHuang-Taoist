@@ -98,5 +98,10 @@
 		"id": "-1000003020",
 		"key": "setting_stories",
 		"en|ch|tc|kr": "Câu chuyện"
+	},
+	{
+		"id": "-1000003021",
+		"key": "setting018",
+		"en|ch|tc|kr": "Tin gia tộc hiện thông báo trên bản đồ"
 	}
 ]

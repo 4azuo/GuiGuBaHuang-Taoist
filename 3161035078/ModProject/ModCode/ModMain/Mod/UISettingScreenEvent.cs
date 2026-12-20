@@ -26,6 +26,8 @@ namespace MOD_nE7UL2.Mod
         public bool HideDamageCalcButton { get; set; } = false;
         /// <summary>A message when an NPC makes or raises an offer on a player listing (RealMarketEvent3).</summary>
         public bool NotifyMarketOffers { get; set; } = true;
+        /// <summary>The news of the player's family (pregnant, born, grown up, married, a birth next month) as a tip on the map too (6.6.7).</summary>
+        public bool NotifyFamily { get; set; } = true;
 
         /// <summary>
         /// Applies the exception log setting.
@@ -78,6 +80,7 @@ namespace MOD_nE7UL2.Mod
                     row++;
                     ui.AddText(col, row++, GameTool.LS("setting011")).Format(null, 17, FontStyle.Italic);
                     AddToggle(ui, col, row++, "setting012", NotifyMarketOffers, v => NotifyMarketOffers = v);
+                    AddToggle(ui, col, row++, "setting018", NotifyFamily, v => NotifyFamily = v);
                     AddToggle(ui, col, row++, "setting014", EncounterEvent.Instance?.Enabled ?? true, v => { if (EncounterEvent.Instance != null) EncounterEvent.Instance.Enabled = v; });
                     row++;
                     // the buttons as high as a row at most: two rows of them ran over each other in a small window

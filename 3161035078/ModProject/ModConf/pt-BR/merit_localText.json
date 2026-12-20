@@ -415,21 +415,6 @@
 		"en|ch|tc|kr": "O mérito reunido por boas ações o empurra para o caminho justo: posição justa +60. O mérito também dá ataque +6 %, defesa +9 %, Sorte +3, raios -30 % (veja a janela de Mérito)."
 	},
 	{
-		"id": "-1000013083",
-		"key": "merit_destiny_descm1",
-		"en|ch|tc|kr": "O carma reunido por más ações o arrasta para o caminho demoníaco: posição demoníaca +10. O carma também dá ataque +4 %, defesa -2 %, seus golpes drenam 2 % do dano, raios +15 % (veja a janela de Mérito)."
-	},
-	{
-		"id": "-1000013084",
-		"key": "merit_destiny_descm2",
-		"en|ch|tc|kr": "O carma reunido por más ações o arrasta para o caminho demoníaco: posição demoníaca +20. O carma também dá ataque +8 %, defesa -4 %, seus golpes drenam 4 % do dano, raios +30 % (veja a janela de Mérito)."
-	},
-	{
-		"id": "-1000013085",
-		"key": "merit_destiny_descm3",
-		"en|ch|tc|kr": "O carma reunido por más ações o arrasta para o caminho demoníaco: posição demoníaca +30. O carma também dá ataque +12 %, defesa -6 %, seus golpes drenam 6 % do dano, raios +45 % (veja a janela de Mérito)."
-	},
-	{
 		"id": "-1000013086",
 		"key": "merit_stand_up",
 		"en|ch|tc|kr": "[icon:xingyun] Destino do mérito: posição justa +{0}"
@@ -455,21 +440,6 @@
 		"en|ch|tc|kr": "Maldade sem limites"
 	},
 	{
-		"id": "-1000013091",
-		"key": "merit_destiny_descm4",
-		"en|ch|tc|kr": "O carma reunido por más ações o arrasta para o caminho demoníaco: posição demoníaca +40. O carma também dá ataque +16 %, defesa -8 %, seus golpes drenam 8 % do dano, raios +60 % (veja a janela de Mérito)."
-	},
-	{
-		"id": "-1000013092",
-		"key": "merit_destiny_descm5",
-		"en|ch|tc|kr": "O carma reunido por más ações o arrasta para o caminho demoníaco: posição demoníaca +50. O carma também dá ataque +20 %, defesa -10 %, seus golpes drenam 10 % do dano, raios +75 % (veja a janela de Mérito)."
-	},
-	{
-		"id": "-1000013093",
-		"key": "merit_destiny_descm6",
-		"en|ch|tc|kr": "O carma reunido por más ações o arrasta para o caminho demoníaco: posição demoníaca +60. O carma também dá ataque +24 %, defesa -12 %, seus golpes drenam 12 % do dano, raios +90 % (veja a janela de Mérito)."
-	},
-	{
 		"id": "-1000013094",
 		"key": "merit_karma_points",
 		"en|ch|tc|kr": "[icon:zm_mingyu] Carma {0:#,##0} / {1:#,##0}"
@@ -488,5 +458,35 @@
 		"id": "-1000013097",
 		"key": "merit_scale_title",
 		"en|ch|tc|kr": "Do carma mais fundo ao mérito sem limites"
+	},
+	{
+		"id": "-1000013083",
+		"key": "merit_destiny_descm1",
+		"en|ch|tc|kr": "O carma reunido por más ações o arrasta para o caminho demoníaco: posição demoníaca +10. O carma também dá ataque +4 %, defesa -2 %, seus golpes drenam 1 % do dano, raios +15 % (veja a janela de Mérito)."
+	},
+	{
+		"id": "-1000013084",
+		"key": "merit_destiny_descm2",
+		"en|ch|tc|kr": "O carma reunido por más ações o arrasta para o caminho demoníaco: posição demoníaca +20. O carma também dá ataque +8 %, defesa -4 %, seus golpes drenam 2 % do dano, raios +30 % (veja a janela de Mérito)."
+	},
+	{
+		"id": "-1000013085",
+		"key": "merit_destiny_descm3",
+		"en|ch|tc|kr": "O carma reunido por más ações o arrasta para o caminho demoníaco: posição demoníaca +30. O carma também dá ataque +12 %, defesa -6 %, seus golpes drenam 3 % do dano, raios +45 % (veja a janela de Mérito)."
+	},
+	{
+		"id": "-1000013091",
+		"key": "merit_destiny_descm4",
+		"en|ch|tc|kr": "O carma reunido por más ações o arrasta para o caminho demoníaco: posição demoníaca +40. O carma também dá ataque +16 %, defesa -8 %, seus golpes drenam 4 % do dano, raios +60 % (veja a janela de Mérito)."
+	},
+	{
+		"id": "-1000013092",
+		"key": "merit_destiny_descm5",
+		"en|ch|tc|kr": "O carma reunido por más ações o arrasta para o caminho demoníaco: posição demoníaca +50. O carma também dá ataque +20 %, defesa -10 %, seus golpes drenam 5 % do dano, raios +75 % (veja a janela de Mérito)."
+	},
+	{
+		"id": "-1000013093",
+		"key": "merit_destiny_descm6",
+		"en|ch|tc|kr": "O carma reunido por más ações o arrasta para o caminho demoníaco: posição demoníaca +60. O carma também dá ataque +24 %, defesa -12 %, seus golpes drenam 6 % do dano, raios +90 % (veja a janela de Mérito)."
 	}
 ]

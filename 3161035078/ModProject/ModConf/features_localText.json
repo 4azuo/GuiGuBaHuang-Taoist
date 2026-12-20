@@ -5734,5 +5734,541 @@
     "ch": "下一重精华：{0:#,##0} / {1:#,##0}",
     "tc": "下一重精華：{0:#,##0} / {1:#,##0}",
     "kr": "정화 다음 단계: {0:#,##0} / {1:#,##0}"
+  },
+  {
+    "id": -1000006820,
+    "key": "commission_title",
+    "en": "Commissions",
+    "ch": "委托",
+    "tc": "委託",
+    "kr": "의뢰"
+  },
+  {
+    "id": -1000006821,
+    "key": "commission_running",
+    "en": "Running",
+    "ch": "进行中",
+    "tc": "進行中",
+    "kr": "진행 중"
+  },
+  {
+    "id": -1000006822,
+    "key": "commission_history",
+    "en": "History",
+    "ch": "历史",
+    "tc": "歷史",
+    "kr": "기록"
+  },
+  {
+    "id": -1000006823,
+    "key": "commission_none",
+    "en": "No commission running.",
+    "ch": "没有进行中的委托。",
+    "tc": "沒有進行中的委託。",
+    "kr": "진행 중인 의뢰가 없습니다."
+  },
+  {
+    "id": -1000006824,
+    "key": "commission_history_none",
+    "en": "No commission finished yet.",
+    "ch": "尚无已完成的委托。",
+    "tc": "尚無已完成的委託。",
+    "kr": "완료된 의뢰가 아직 없습니다."
+  },
+  {
+    "id": -1000006825,
+    "key": "commission_yours",
+    "en": "Your commissions:",
+    "ch": "你的委托：",
+    "tc": "你的委託：",
+    "kr": "당신의 의뢰:"
+  },
+  {
+    "id": -1000006826,
+    "key": "commission_months_left",
+    "en": "{0} month(s)",
+    "ch": "{0}个月",
+    "tc": "{0}個月",
+    "kr": "{0}개월"
+  },
+  {
+    "id": -1000006827,
+    "key": "commission_st_success",
+    "en": "Received",
+    "ch": "已收到",
+    "tc": "已收到",
+    "kr": "수령"
+  },
+  {
+    "id": -1000006828,
+    "key": "commission_st_failed",
+    "en": "Lost",
+    "ch": "已失败",
+    "tc": "已失敗",
+    "kr": "실패"
+  },
+  {
+    "id": -1000006829,
+    "key": "commission_st_running",
+    "en": "Running",
+    "ch": "进行中",
+    "tc": "進行中",
+    "kr": "진행 중"
+  },
+  {
+    "id": -1000006830,
+    "key": "commission_line",
+    "en": "{0}: {1} month(s) left, {2} % a month, {3} % to get it all",
+    "ch": "{0}：剩余{1}个月，每月{2}%，全部到手{3}%",
+    "tc": "{0}：剩餘{1}個月，每月{2}%，全部到手{3}%",
+    "kr": "{0}: {1}개월 남음, 월 {2}%, 전부 받을 확률 {3}%"
+  },
+  {
+    "id": -1000006831,
+    "key": "commission_ready",
+    "en": "Arrived: collect it in any town (ordered in {0})",
+    "ch": "已到货：在任意城镇领取（于{0}下单）",
+    "tc": "已到貨：在任意城鎮領取（於{0}下單）",
+    "kr": "도착: 아무 마을에서 수령 ({0}에서 주문)"
+  },
+  {
+    "id": -1000006832,
+    "key": "commission_lost",
+    "en": "Lost on the way (ordered in {0})",
+    "ch": "途中遗失（于{0}下单）",
+    "tc": "途中遺失（於{0}下單）",
+    "kr": "도중에 분실 ({0}에서 주문)"
+  },
+  {
+    "id": -1000006833,
+    "key": "commission_art_head",
+    "en": "Order of {0}",
+    "ch": "{0}的订单",
+    "tc": "{0}的訂單",
+    "kr": "{0}의 주문"
+  },
+  {
+    "id": -1000006834,
+    "key": "commission_art_line",
+    "en": "{0} level {1}, reward {2:#,##0} [icon:zm_lingshi], {3} month(s) left",
+    "ch": "{0} {1}级，报酬{2:#,##0} [icon:zm_lingshi]，剩余{3}个月",
+    "tc": "{0} {1}級，報酬{2:#,##0} [icon:zm_lingshi]，剩餘{3}個月",
+    "kr": "{0} {1}레벨, 보수 {2:#,##0} [icon:zm_lingshi], {3}개월 남음"
+  },
+  {
+    "id": -1000006835,
+    "key": "commission_h_placed",
+    "en": "(ordered {0})",
+    "ch": "（{0}下单）",
+    "tc": "（{0}下單）",
+    "kr": "({0} 주문)"
+  },
+  {
+    "id": -1000006836,
+    "key": "commission_h_success",
+    "en": "Received {0} (in {1}, paid {2:#,##0})",
+    "ch": "收到{0}（{1}，付{2:#,##0}）",
+    "tc": "收到{0}（{1}，付{2:#,##0}）",
+    "kr": "{0} 수령 ({1}, 지불 {2:#,##0})"
+  },
+  {
+    "id": -1000006837,
+    "key": "commission_h_failed",
+    "en": "Lost {0} (in {1}, paid {2:#,##0})",
+    "ch": "遗失{0}（{1}，付{2:#,##0}）",
+    "tc": "遺失{0}（{1}，付{2:#,##0}）",
+    "kr": "{0} 분실 ({1}, 지불 {2:#,##0})"
+  },
+  {
+    "id": -1000006838,
+    "key": "commission_h_delivered",
+    "en": "Delivered to {0}: {1} level {2} (+{3:#,##0})",
+    "ch": "交付给{0}：{1} {2}级（+{3:#,##0}）",
+    "tc": "交付給{0}：{1} {2}級（+{3:#,##0}）",
+    "kr": "{0}에게 납품: {1} {2}레벨 (+{3:#,##0})"
+  },
+  {
+    "id": -1000006839,
+    "key": "commission_h_late",
+    "en": "Too late for {0}: {1} level {2}",
+    "ch": "未及时交付给{0}：{1} {2}级",
+    "tc": "未及時交付給{0}：{1} {2}級",
+    "kr": "{0}의 주문 기한 초과: {1} {2}레벨"
+  },
+  {
+    "id": -1000006840,
+    "key": "commission_totals",
+    "en": "Orders: {0} received, {1} lost, {2:#,##0} paid. Artisan: {3} delivered, {4} late, {5:#,##0} earned.",
+    "ch": "订单：收到{0}，遗失{1}，付出{2:#,##0}。工匠：交付{3}，逾期{4}，赚得{5:#,##0}。",
+    "tc": "訂單：收到{0}，遺失{1}，付出{2:#,##0}。工匠：交付{3}，逾期{4}，賺得{5:#,##0}。",
+    "kr": "주문: 수령 {0}, 분실 {1}, 지불 {2:#,##0}. 장인: 납품 {3}, 기한 초과 {4}, 수입 {5:#,##0}."
+  },
+  {
+    "id": -1000006841,
+    "key": "commission_help",
+    "en": "Orders: the Commission button of a bounty board. Artisan orders: the Artisan Dao window.",
+    "ch": "订单：悬赏榜的委托按钮。工匠订单：工匠之道窗口。",
+    "tc": "訂單：懸賞榜的委託按鈕。工匠訂單：工匠之道視窗。",
+    "kr": "주문: 현상금 게시판의 의뢰 버튼. 장인 주문: 장인의 도 창."
+  },
+  {
+    "id": -1000006842,
+    "key": "log_commission_done",
+    "en": "Your commission ({0}, ordered in {1}) has arrived: collect it in a town.",
+    "ch": "你的委托（{0}，于{1}下单）已到货：请在城镇领取。",
+    "tc": "你的委託（{0}，於{1}下單）已到貨：請在城鎮領取。",
+    "kr": "의뢰({0}, {1}에서 주문)가 도착했습니다: 마을에서 수령하세요."
+  },
+  {
+    "id": -1000006843,
+    "key": "log_commission_failed",
+    "en": "Your commission ({0}, ordered in {1}) was lost on the way.",
+    "ch": "你的委托（{0}，于{1}下单）在途中遗失。",
+    "tc": "你的委託（{0}，於{1}下單）在途中遺失。",
+    "kr": "의뢰({0}, {1}에서 주문)가 도중에 분실되었습니다."
+  },
+  {
+    "id": -1000006844,
+    "key": "family_watch_title",
+    "en": "Family",
+    "ch": "家族",
+    "tc": "家族",
+    "kr": "가문"
+  },
+  {
+    "id": -1000006845,
+    "key": "family_watch_summary",
+    "en": "The family",
+    "ch": "家族概况",
+    "tc": "家族概況",
+    "kr": "가문 개요"
+  },
+  {
+    "id": -1000006846,
+    "key": "family_watch_line",
+    "en": "Generation {0}, {1} living descendant(s), {2} child(ren) not grown up, {3} house(s)",
+    "ch": "第{0}代，在世后代{1}人，未成年子女{2}人，宅邸{3}座",
+    "tc": "第{0}代，在世後代{1}人，未成年子女{2}人，宅邸{3}座",
+    "kr": "{0}대, 생존 후손 {1}명, 미성년 자녀 {2}명, 저택 {3}채"
+  },
+  {
+    "id": -1000006847,
+    "key": "family_watch_clan",
+    "en": "{0}: {1} member(s)",
+    "ch": "{0}：{1}名成员",
+    "tc": "{0}：{1}名成員",
+    "kr": "{0}: 구성원 {1}명"
+  },
+  {
+    "id": -1000006848,
+    "key": "family_watch_pregnant",
+    "en": "Expecting",
+    "ch": "有孕",
+    "tc": "有孕",
+    "kr": "임신 중"
+  },
+  {
+    "id": -1000006849,
+    "key": "family_watch_pregnant_none",
+    "en": "Nobody of the family is expecting a child.",
+    "ch": "家中无人有孕。",
+    "tc": "家中無人有孕。",
+    "kr": "가문에 임신한 사람이 없습니다."
+  },
+  {
+    "id": -1000006850,
+    "key": "family_watch_preg_head",
+    "en": "{0} carries the child of {1}",
+    "ch": "{0}怀着{1}的孩子",
+    "tc": "{0}懷著{1}的孩子",
+    "kr": "{0}이(가) {1}의 아이를 가졌다"
+  },
+  {
+    "id": -1000006851,
+    "key": "family_watch_preg_due",
+    "en": "Due in {0} month(s) (Year {1}, Month {2})",
+    "ch": "{0}个月后临盆（第{1}年{2}月）",
+    "tc": "{0}個月後臨盆（第{1}年{2}月）",
+    "kr": "{0}개월 후 출산 ({1}년 {2}월)"
+  },
+  {
+    "id": -1000006852,
+    "key": "family_watch_young",
+    "en": "Growing up",
+    "ch": "成长中",
+    "tc": "成長中",
+    "kr": "성장 중"
+  },
+  {
+    "id": -1000006853,
+    "key": "family_watch_young_none",
+    "en": "No child of the family is growing up.",
+    "ch": "家中没有成长中的孩子。",
+    "tc": "家中沒有成長中的孩子。",
+    "kr": "가문에 성장 중인 아이가 없습니다."
+  },
+  {
+    "id": -1000006854,
+    "key": "family_watch_young_line",
+    "en": "{0} (of {1} and {2}), {3} year(s) old: grown up in {4} year(s)",
+    "ch": "{0}（{1}与{2}之子女），{3}岁：{4}年后成年",
+    "tc": "{0}（{1}與{2}之子女），{3}歲：{4}年後成年",
+    "kr": "{0} ({1}와(과) {2}의 자녀), {3}세: {4}년 후 성인"
+  },
+  {
+    "id": -1000006855,
+    "key": "family_watch_members",
+    "en": "Members",
+    "ch": "成员",
+    "tc": "成員",
+    "kr": "구성원"
+  },
+  {
+    "id": -1000006856,
+    "key": "family_watch_member",
+    "en": "{0}: {1}, {2} years, {3}",
+    "ch": "{0}：{1}，{2}岁，{3}",
+    "tc": "{0}：{1}，{2}歲，{3}",
+    "kr": "{0}: {1}, {2}세, {3}"
+  },
+  {
+    "id": -1000006857,
+    "key": "family_watch_member_dead",
+    "en": "{0}: {1} (dead)",
+    "ch": "{0}：{1}（已故）",
+    "tc": "{0}：{1}（已故）",
+    "kr": "{0}: {1} (사망)"
+  },
+  {
+    "id": -1000006858,
+    "key": "family_watch_member_preg",
+    "en": "[expecting]",
+    "ch": "[有孕]",
+    "tc": "[有孕]",
+    "kr": "[임신 중]"
+  },
+  {
+    "id": -1000006859,
+    "key": "family_watch_rel_self",
+    "en": "You",
+    "ch": "你",
+    "tc": "你",
+    "kr": "당신"
+  },
+  {
+    "id": -1000006860,
+    "key": "family_watch_rel_spouse",
+    "en": "Companion",
+    "ch": "道侣",
+    "tc": "道侶",
+    "kr": "도반"
+  },
+  {
+    "id": -1000006861,
+    "key": "family_watch_rel_child",
+    "en": "Child",
+    "ch": "子女",
+    "tc": "子女",
+    "kr": "자녀"
+  },
+  {
+    "id": -1000006862,
+    "key": "family_watch_rel_grandchild",
+    "en": "Grandchild",
+    "ch": "孙辈",
+    "tc": "孫輩",
+    "kr": "손주"
+  },
+  {
+    "id": -1000006863,
+    "key": "family_watch_rel_gen",
+    "en": "Generation +{0}",
+    "ch": "第{0}代孙",
+    "tc": "第{0}代孫",
+    "kr": "{0}대손"
+  },
+  {
+    "id": -1000006864,
+    "key": "family_watch_news",
+    "en": "Latest news",
+    "ch": "近况",
+    "tc": "近況",
+    "kr": "최근 소식"
+  },
+  {
+    "id": -1000006865,
+    "key": "family_watch_news_none",
+    "en": "No news yet.",
+    "ch": "暂无消息。",
+    "tc": "暫無消息。",
+    "kr": "아직 소식이 없습니다."
+  },
+  {
+    "id": -1000006866,
+    "key": "log_family_due_soon",
+    "en": "{0} will give birth to the child of {1} next month.",
+    "ch": "{0}下个月将为{1}诞下孩子。",
+    "tc": "{0}下個月將為{1}誕下孩子。",
+    "kr": "{0}이(가) 다음 달 {1}의 아이를 낳는다."
+  },
+  {
+    "id": -1000006867,
+    "key": "ach_own_build_town4_n",
+    "en": "Thriving Town",
+    "ch": "繁荣之城",
+    "tc": "繁榮之城",
+    "kr": "번영하는 마을"
+  },
+  {
+    "id": -1000006868,
+    "key": "ach_own_build_town4_c",
+    "en": "Rule a town of level 4 or more.",
+    "ch": "统治一座4级或以上的城镇。",
+    "tc": "統治一座4級或以上的城鎮。",
+    "kr": "4레벨 이상의 마을을 다스린다."
+  },
+  {
+    "id": -1000006869,
+    "key": "ach_own_build_towns5x3_n",
+    "en": "Builder of Cities",
+    "ch": "筑城者",
+    "tc": "築城者",
+    "kr": "도시의 건설자"
+  },
+  {
+    "id": -1000006870,
+    "key": "ach_own_build_towns5x3_c",
+    "en": "Rule 3 towns of level 5 or more.",
+    "ch": "统治3座5级或以上的城镇。",
+    "tc": "統治3座5級或以上的城鎮。",
+    "kr": "5레벨 이상의 마을 3곳을 다스린다."
+  },
+  {
+    "id": -1000006871,
+    "key": "ach_own_clan10_n",
+    "en": "A Great House",
+    "ch": "名门望族",
+    "tc": "名門望族",
+    "kr": "명문가"
+  },
+  {
+    "id": -1000006872,
+    "key": "ach_own_clan10_c",
+    "en": "Head a clan of 10 members.",
+    "ch": "执掌一个有10名成员的世家。",
+    "tc": "執掌一個有10名成員的世家。",
+    "kr": "구성원 10명의 가문을 이끈다."
+  },
+  {
+    "id": -1000006873,
+    "key": "ach_own_clan25_n",
+    "en": "A Dynasty",
+    "ch": "世家王朝",
+    "tc": "世家王朝",
+    "kr": "왕조"
+  },
+  {
+    "id": -1000006874,
+    "key": "ach_own_clan25_c",
+    "en": "Head a clan of 25 members.",
+    "ch": "执掌一个有25名成员的世家。",
+    "tc": "執掌一個有25名成員的世家。",
+    "kr": "구성원 25명의 가문을 이끈다."
+  },
+  {
+    "id": -1000006875,
+    "key": "ach_own_clan_elders3_n",
+    "en": "Guarded House",
+    "ch": "长老护族",
+    "tc": "長老護族",
+    "kr": "장로가 지키는 가문"
+  },
+  {
+    "id": -1000006876,
+    "key": "ach_own_clan_elders3_c",
+    "en": "Have 3 elders guard your clan in one town.",
+    "ch": "在一座城镇中有3名长老守护你的世家。",
+    "tc": "在一座城鎮中有3名長老守護你的世家。",
+    "kr": "한 마을에서 장로 3명이 가문을 지킨다."
+  },
+  {
+    "id": -1000006877,
+    "key": "ach_own_conquer_sect_n",
+    "en": "Sect Subdued",
+    "ch": "降服宗门",
+    "tc": "降服宗門",
+    "kr": "굴복한 종문"
+  },
+  {
+    "id": -1000006878,
+    "key": "ach_own_conquer_sect_c",
+    "en": "Make a sect the vassal of a town you rule.",
+    "ch": "使一个宗门成为你所统治城镇的附庸。",
+    "tc": "使一個宗門成為你所統治城鎮的附庸。",
+    "kr": "다스리는 마을의 속국으로 종문을 삼는다."
+  },
+  {
+    "id": -1000006879,
+    "key": "ach_own_conquer_sects3_n",
+    "en": "Bane of the Sects",
+    "ch": "宗门克星",
+    "tc": "宗門剋星",
+    "kr": "종문의 재앙"
+  },
+  {
+    "id": -1000006880,
+    "key": "ach_own_conquer_sects3_c",
+    "en": "Have 3 sects as vassals of your towns.",
+    "ch": "让3个宗门成为你城镇的附庸。",
+    "tc": "讓3個宗門成為你城鎮的附庸。",
+    "kr": "종문 3곳을 마을의 속국으로 둔다."
+  },
+  {
+    "id": -1000006881,
+    "key": "ach_own_conquer_towns10_n",
+    "en": "Lord of Ten Towns",
+    "ch": "十城之主",
+    "tc": "十城之主",
+    "kr": "열 마을의 주인"
+  },
+  {
+    "id": -1000006882,
+    "key": "ach_own_conquer_towns10_c",
+    "en": "Have 10 towns in your domain (ruled or vassals).",
+    "ch": "你的领地中有10座城镇（统治或附庸）。",
+    "tc": "你的領地中有10座城鎮（統治或附庸）。",
+    "kr": "영지에 마을 10곳을 둔다 (통치 또는 속국)."
+  },
+  {
+    "id": -1000006883,
+    "key": "ach_own_conquer_area_n",
+    "en": "Master of a Region",
+    "ch": "一方霸主",
+    "tc": "一方霸主",
+    "kr": "한 지역의 패자"
+  },
+  {
+    "id": -1000006884,
+    "key": "ach_own_conquer_area_c",
+    "en": "Have every town and sect of an area in your domain.",
+    "ch": "一个区域的所有城镇和宗门都在你的领地中。",
+    "tc": "一個區域的所有城鎮和宗門都在你的領地中。",
+    "kr": "한 지역의 모든 마을과 종문을 영지에 둔다."
+  },
+  {
+    "id": -1000006885,
+    "key": "ach_own_conquer_world_n",
+    "en": "Sovereign of the World",
+    "ch": "天下共主",
+    "tc": "天下共主",
+    "kr": "천하의 주인"
+  },
+  {
+    "id": -1000006886,
+    "key": "ach_own_conquer_world_c",
+    "en": "Have every town and sect of the world in your domain.",
+    "ch": "天下所有城镇和宗门都在你的领地中。",
+    "tc": "天下所有城鎮和宗門都在你的領地中。",
+    "kr": "천하의 모든 마을과 종문을 영지에 둔다."
   }
 ]

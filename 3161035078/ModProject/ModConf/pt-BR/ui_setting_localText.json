@@ -98,5 +98,10 @@
 		"id": "-1000003019",
 		"key": "setting_feature_keys_help",
 		"en|ch|tc|kr": "Uma tecla abre a janela de uma função no mapa-múndi (as mesmas funções do painel Taoist do mapa). Clique numa linha e pressione uma tecla (Esc cancela, Backspace limpa). Teclas usadas pelo jogo são recusadas."
+	},
+	{
+		"id": "-1000003021",
+		"key": "setting018",
+		"en|ch|tc|kr": "Notícias da família como aviso no mapa"
 	}
 ]

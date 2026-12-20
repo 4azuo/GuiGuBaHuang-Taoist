@@ -415,21 +415,6 @@
 		"en|ch|tc|kr": "Meritum bonis factis collectum te ad viam iustam ducit: sententia iusta +60. Meritum etiam dat impetum +6 %, defensionem +9 %, Fortunam +3, fulmen -30 % (vide fenestram Meriti)."
 	},
 	{
-		"id": "-1000013083",
-		"key": "merit_destiny_descm1",
-		"en|ch|tc|kr": "Karma malis factis collectum te ad viam daemonicam trahit: sententia daemonica +10. Karma etiam dat impetum +4 %, defensionem -2 %, ictus tui 2 % damni hauriunt, fulmen +15 % (vide fenestram Meriti)."
-	},
-	{
-		"id": "-1000013084",
-		"key": "merit_destiny_descm2",
-		"en|ch|tc|kr": "Karma malis factis collectum te ad viam daemonicam trahit: sententia daemonica +20. Karma etiam dat impetum +8 %, defensionem -4 %, ictus tui 4 % damni hauriunt, fulmen +30 % (vide fenestram Meriti)."
-	},
-	{
-		"id": "-1000013085",
-		"key": "merit_destiny_descm3",
-		"en|ch|tc|kr": "Karma malis factis collectum te ad viam daemonicam trahit: sententia daemonica +30. Karma etiam dat impetum +12 %, defensionem -6 %, ictus tui 6 % damni hauriunt, fulmen +45 % (vide fenestram Meriti)."
-	},
-	{
 		"id": "-1000013086",
 		"key": "merit_stand_up",
 		"en|ch|tc|kr": "[icon:xingyun] Fatum meriti: sententia iusta +{0}"
@@ -455,21 +440,6 @@
 		"en|ch|tc|kr": "Nequitia infinita"
 	},
 	{
-		"id": "-1000013091",
-		"key": "merit_destiny_descm4",
-		"en|ch|tc|kr": "Karma malis factis collectum te ad viam daemonicam trahit: sententia daemonica +40. Karma etiam dat impetum +16 %, defensionem -8 %, ictus tui 8 % damni hauriunt, fulmen +60 % (vide fenestram Meriti)."
-	},
-	{
-		"id": "-1000013092",
-		"key": "merit_destiny_descm5",
-		"en|ch|tc|kr": "Karma malis factis collectum te ad viam daemonicam trahit: sententia daemonica +50. Karma etiam dat impetum +20 %, defensionem -10 %, ictus tui 10 % damni hauriunt, fulmen +75 % (vide fenestram Meriti)."
-	},
-	{
-		"id": "-1000013093",
-		"key": "merit_destiny_descm6",
-		"en|ch|tc|kr": "Karma malis factis collectum te ad viam daemonicam trahit: sententia daemonica +60. Karma etiam dat impetum +24 %, defensionem -12 %, ictus tui 12 % damni hauriunt, fulmen +90 % (vide fenestram Meriti)."
-	},
-	{
 		"id": "-1000013094",
 		"key": "merit_karma_points",
 		"en|ch|tc|kr": "[icon:zm_mingyu] Karma {0:#,##0} / {1:#,##0}"
@@ -488,5 +458,35 @@
 		"id": "-1000013097",
 		"key": "merit_scale_title",
 		"en|ch|tc|kr": "Ab imo karmate ad meritum infinitum"
+	},
+	{
+		"id": "-1000013083",
+		"key": "merit_destiny_descm1",
+		"en|ch|tc|kr": "Karma malis factis collectum te ad viam daemonicam trahit: sententia daemonica +10. Karma etiam dat impetum +4 %, defensionem -2 %, ictus tui 1 % damni hauriunt, fulmen +15 % (vide fenestram Meriti)."
+	},
+	{
+		"id": "-1000013084",
+		"key": "merit_destiny_descm2",
+		"en|ch|tc|kr": "Karma malis factis collectum te ad viam daemonicam trahit: sententia daemonica +20. Karma etiam dat impetum +8 %, defensionem -4 %, ictus tui 2 % damni hauriunt, fulmen +30 % (vide fenestram Meriti)."
+	},
+	{
+		"id": "-1000013085",
+		"key": "merit_destiny_descm3",
+		"en|ch|tc|kr": "Karma malis factis collectum te ad viam daemonicam trahit: sententia daemonica +30. Karma etiam dat impetum +12 %, defensionem -6 %, ictus tui 3 % damni hauriunt, fulmen +45 % (vide fenestram Meriti)."
+	},
+	{
+		"id": "-1000013091",
+		"key": "merit_destiny_descm4",
+		"en|ch|tc|kr": "Karma malis factis collectum te ad viam daemonicam trahit: sententia daemonica +40. Karma etiam dat impetum +16 %, defensionem -8 %, ictus tui 4 % damni hauriunt, fulmen +60 % (vide fenestram Meriti)."
+	},
+	{
+		"id": "-1000013092",
+		"key": "merit_destiny_descm5",
+		"en|ch|tc|kr": "Karma malis factis collectum te ad viam daemonicam trahit: sententia daemonica +50. Karma etiam dat impetum +20 %, defensionem -10 %, ictus tui 5 % damni hauriunt, fulmen +75 % (vide fenestram Meriti)."
+	},
+	{
+		"id": "-1000013093",
+		"key": "merit_destiny_descm6",
+		"en|ch|tc|kr": "Karma malis factis collectum te ad viam daemonicam trahit: sententia daemonica +60. Karma etiam dat impetum +24 %, defensionem -12 %, ictus tui 6 % damni hauriunt, fulmen +90 % (vide fenestram Meriti)."
 	}
 ]
