@@ -610,7 +610,8 @@ namespace MOD_nE7UL2.Mod
                 if (level <= MIN_LEVEL) sheet.SetEssence(d.KarmaEssence, ESSENCE_STEP);
                 else if (sheet.EssenceText != null) sheet.SetEssence(d.Essence, ESSENCE_STEP);
                 // (d) the scale: a part a level (karma red, merit gold, deeper / higher darker), the value between its thresholds
-                var stops = KARMA.Reverse().Concat(new[] { 0L }).Concat(LEVELS).ToList();
+                // Enumerable.Reverse: on an array the MelonLoader 0.7 build (net6) takes the in-place Span Reverse (void)
+                var stops = Enumerable.Reverse(KARMA).Concat(new[] { 0L }).Concat(LEVELS).ToList();
                 var at = 0d;
                 for (var i = 0; i + 1 < stops.Count; i++)
                     if (d.Merit >= stops[i] && d.Merit <= stops[i + 1]) { at = i + (d.Merit - stops[i]) / (double)Math.Max(1, stops[i + 1] - stops[i]); break; }
