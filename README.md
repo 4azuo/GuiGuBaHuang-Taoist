@@ -117,8 +117,8 @@ scripts and the guide in [docs/](docs/README.md).
 
 ## License
 
-Fouru Mod License 1.0, see [LICENSE](LICENSE): study the code and reuse it in a mod of your own (with credit); no
-re-release of Taoist as it is or with small changes, no malware or scam (versions released before it stay MIT).
+Fouru Mod License 1.1, see [LICENSE](LICENSE): study the code and reuse it in a mod of your own (with credit); no
+re-release of Taoist as it is or with small changes, no malware or scam, no commercial use without a written agreement (versions released before it stay MIT).
 The same license covers every mod of Fouru (ModLib, Dao of Creation, Myriad Races); the third-party libraries keep their own licenses.
 
 ## Development
