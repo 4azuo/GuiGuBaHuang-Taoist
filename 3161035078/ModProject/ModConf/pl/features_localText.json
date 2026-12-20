@@ -3918,5 +3918,30 @@
 		"id": "-1000006886",
 		"key": "ach_own_conquer_world_c",
 		"en|ch|tc|kr": "Miej w domenie każde miasto i sektę świata."
+	},
+	{
+		"id": "-1000006887",
+		"key": "skip_interrupted_title",
+		"en|ch|tc|kr": "Przeskok czasu przerwany"
+	},
+	{
+		"id": "-1000006888",
+		"key": "skip_interrupted",
+		"en|ch|tc|kr": "Przeskok czasu zatrzymał się po {0} / {1} mies.: {2}.\nNie pominięto {3} mies."
+	},
+	{
+		"id": "-1000006889",
+		"key": "skip_why_drama",
+		"en|ch|tc|kr": "coś ci się przytrafiło (spotkanie, gość...)"
+	},
+	{
+		"id": "-1000006890",
+		"key": "skip_why_battle",
+		"en|ch|tc|kr": "rozpoczęła się walka"
+	},
+	{
+		"id": "-1000006891",
+		"key": "skip_why_error",
+		"en|ch|tc|kr": "miesiąc gry się nie zakończył lub nie udało się go zapisać"
 	}
 ]

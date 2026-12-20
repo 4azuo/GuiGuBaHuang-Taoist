@@ -6,7 +6,7 @@ Skip 1 or 10 years from the map; also the engine of seclusions ([SeclusionEvent]
 
 ## Saved data
 
-None (all `[JsonIgnore]`): `IsProcessing`, `Total`, `Done`, `Interrupted`, `LastTiming`. Static test switches: `FullSimulation`, `NoInterrupt`, `HidePlayer`.
+None (all `[JsonIgnore]`): `IsProcessing`, `Total`, `Done`, `Interrupted`, `InterruptReason`, `LastTiming`. Static test switches: `FullSimulation`, `NoInterrupt`, `HidePlayer`.
 
 ## Switches
 
@@ -48,6 +48,8 @@ Example: 10 years = 120 months, stride 10: 12 steps, 4 of them (months 30, 60, 9
 A drama (`DramaDialogue`, `DramaFortuitous`, `DramaDialogueBigTexture`, `DramaBigTexture`) opening or a battle starting during the skip sets `Interrupted`: the skip stops after the month in progress so the player can answer; a seclusion ends early. `NoInterrupt` (tests) disables it.
 
 End (done or interrupted): `LastTiming` filled (months, total ms, game runs and their time, mod months and their time; logged), `IsProcessing = false`, progress hidden, `done` callback.
+
+A skip of the map (no `done` callback: the Skip buttons, the coma) stopped by an event, not by the player, tells why: once the drama / battle and the loading windows are closed, a message `skip_interrupted_title` / `skip_interrupted` (months passed / asked, the reason, the months left) with the reason `InterruptReason`: `skip_why_drama` (a drama of the game: an encounter, a visitor...), `skip_why_battle`, `skip_why_error` (a month run that did not end, a save that failed). Before it the skip only ended: the player took the date reached for the end of a full skip. A seclusion says it in its own summary (`secl_interrupted`); not shown with `NoInterrupt`.
 
 ## Other features read it
 

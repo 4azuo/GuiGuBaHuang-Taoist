@@ -88,7 +88,7 @@ namespace MOD_nE7UL2.Mod
         {
             base.OnOpenUIEnd(e);
             if (IsProcessing && DRAMAS.Any(t => t.uiName == e.uiType.uiName))
-                Interrupt($"drama {e.uiType.uiName}");
+                Interrupt($"drama {e.uiType.uiName}", reasonKey: "skip_why_drama");
             if (e.uiType.uiName == UIType.MapMain.uiName)
             {
                 var uiMain = new UICover<UIMapMain>(e.ui);
@@ -123,6 +123,7 @@ namespace MOD_nE7UL2.Mod
             }
             IsProcessing = true;
             Interrupted = false;
+            InterruptReason = null;
             StoppedByPlayer = false;
             if (HidePlayer) Hide(true);
             Total = months;
@@ -145,6 +146,10 @@ namespace MOD_nE7UL2.Mod
         [JsonIgnore]
         public bool Interrupted { get; private set; }
 
+        /// <summary>The text key of why the skip stopped (skip_why_drama / battle / error); null when it was not interrupted.</summary>
+        [JsonIgnore]
+        public string InterruptReason { get; private set; }
+
         /// <summary>Tests only: dramas / battles do not stop the skip (closed by the test runner): a full length.</summary>
         [JsonIgnore]
         public static bool NoInterrupt { get; set; }
@@ -153,19 +158,36 @@ namespace MOD_nE7UL2.Mod
         /// Stops the skip after the month in progress. <paramref name="always"/>: a failed save point or a month run of
         /// the game that does not end stop it even with NoInterrupt (only the dramas / battles of the tests go on).
         /// </summary>
-        private void Interrupt(string why, bool always = false)
+        private void Interrupt(string why, bool always = false, string reasonKey = "skip_why_error")
         {
             if (Interrupted || (NoInterrupt && !always)) return;
             Interrupted = true;
+            InterruptReason = reasonKey;
             DebugHelper.WriteLine($"TimeSkipEvent: interrupted at month {Done}/{Total} ({why})");
             HideProgress();
+        }
+
+        /// <summary>The text of a skip stopped by an event: months passed, months asked, why (tests).</summary>
+        public static string InterruptedText(int done, int total, string reasonKey) =>
+            string.Format(GameTool.LS("skip_interrupted"), done, total, GameTool.LS(reasonKey ?? "skip_why_error"), Math.Max(0, total - done));
+
+        /// <summary>The notice of a skip stopped by an event, once the drama / battle that stopped it is over.</summary>
+        private void ShowInterrupted(int done, int total, string reasonKey)
+        {
+            if (PlayerBusy() || g.ui.HasUI(UIType.Loading) || g.ui.HasUI(UIType.LoadingBar) || IsProcessing)
+            {
+                if (IsProcessing) return;   // a new skip started meanwhile: the notice is stale
+                ModDelayEvent.Instance.DelayEvent(this, () => ShowInterrupted(done, total, reasonKey), 1000);
+                return;
+            }
+            InfoDialog.Msg(GameTool.LS("skip_interrupted_title"), InterruptedText(done, total, reasonKey));
         }
 
         /// <summary>A battle starts during the skip: interrupted.</summary>
         public override void OnBattleStart(ETypeData e)
         {
             base.OnBattleStart(e);
-            if (IsProcessing) Interrupt("battle");
+            if (IsProcessing) Interrupt("battle", reasonKey: "skip_why_battle");
         }
 
         /// <summary>A drama or a battle waits for the player: the month run of the game waits too (no timeout).</summary>
@@ -241,7 +263,11 @@ namespace MOD_nE7UL2.Mod
                             LastTiming.Months = Done;
                             LastTiming.TotalMs = _watch.ElapsedMilliseconds;
                             DebugHelper.WriteLine($"TimeSkipEvent: {(Interrupted ? "interrupted" : "done")}, {LastTiming}");
-                            IsProcessing = false; if (HidePlayer) Hide(false); HideProgress(); done?.Invoke();
+                            IsProcessing = false; if (HidePlayer) Hide(false); HideProgress();
+                            // a skip of the map stopped by an event: told why (a seclusion says it in its summary)
+                            if (Interrupted && !StoppedByPlayer && done == null && !NoInterrupt)
+                                ShowInterrupted(Done, Total, InterruptReason);
+                            done?.Invoke();
                         }
                         else
                             NextMonth(done);

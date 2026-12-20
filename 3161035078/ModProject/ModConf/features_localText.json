@@ -6270,5 +6270,45 @@
     "ch": "天下所有城镇和宗门都在你的领地中。",
     "tc": "天下所有城鎮和宗門都在你的領地中。",
     "kr": "천하의 모든 마을과 종문을 영지에 둔다."
+  },
+  {
+    "id": -1000006887,
+    "key": "skip_interrupted_title",
+    "en": "Time skip interrupted",
+    "ch": "时光流逝中断",
+    "tc": "時光流逝中斷",
+    "kr": "시간 건너뛰기 중단"
+  },
+  {
+    "id": -1000006888,
+    "key": "skip_interrupted",
+    "en": "The time skip stopped after {0} / {1} months: {2}.\n{3} months were not skipped.",
+    "ch": "时光流逝在 {0} / {1} 个月后停止：{2}。\n还有 {3} 个月未跳过。",
+    "tc": "時光流逝在 {0} / {1} 個月後停止：{2}。\n還有 {3} 個月未跳過。",
+    "kr": "시간 건너뛰기가 {0} / {1}개월 후에 멈췄습니다: {2}.\n{3}개월은 건너뛰지 않았습니다."
+  },
+  {
+    "id": -1000006889,
+    "key": "skip_why_drama",
+    "en": "something happened to you (an encounter, a visitor...)",
+    "ch": "你遇到了事情（奇遇、来访者……）",
+    "tc": "你遇到了事情（奇遇、來訪者……）",
+    "kr": "당신에게 일이 생겼습니다 (기연, 방문자...)"
+  },
+  {
+    "id": -1000006890,
+    "key": "skip_why_battle",
+    "en": "a battle started",
+    "ch": "发生了战斗",
+    "tc": "發生了戰鬥",
+    "kr": "전투가 시작되었습니다"
+  },
+  {
+    "id": -1000006891,
+    "key": "skip_why_error",
+    "en": "a month of the game did not end or could not be saved",
+    "ch": "游戏的某个月未能结束或无法存档",
+    "tc": "遊戲的某個月未能結束或無法存檔",
+    "kr": "게임의 한 달이 끝나지 않았거나 저장할 수 없었습니다"
   }
 ]

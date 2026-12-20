@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-20T13:54:45",
+  "updatedAt": "2026-12-20T23:39:11",
   "counts": {
     "OK": 317,
     "NG": 1,
     "SKIP": 6,
     "NOT RUN": 6,
-    "-": 4
+    "-": 5
   },
   "scenarios": [
     {
@@ -50,8 +50,8 @@
       "feature": "SMGlobalConfigsEvent",
       "title": "S&M configs window: 3 pages, presets and cancel",
       "result": "OK",
-      "lastRun": "2026-12-15T09:13:08",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261215-091012",
+      "lastRun": "2026-12-20T23:39:11",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261220-233631",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -422,8 +422,8 @@
       "feature": "Pre-test (new character)",
       "title": "Create a new character (trainer on, CrueltyShura, 3 artifacts, intro skipped)",
       "result": "SKIP",
-      "lastRun": "2026-12-20T13:54:45",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261220-135053",
+      "lastRun": "2026-12-20T23:39:11",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261220-233631",
       "tester": "autotest",
       "note": null,
       "checks": {}
@@ -3339,6 +3339,18 @@
         "TR-05-05": "OK",
         "TR-05-06": "OK"
       }
+    },
+    {
+      "id": "TR-06",
+      "kind": "tool",
+      "feature": "Promo",
+      "title": "Promotion pictures: Taoist 6.6.7",
+      "result": "-",
+      "lastRun": null,
+      "evidence": null,
+      "tester": null,
+      "note": null,
+      "checks": {}
     },
     {
       "id": "TG-73",

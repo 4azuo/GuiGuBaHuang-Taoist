@@ -3918,5 +3918,30 @@
 		"id": "-1000006886",
 		"key": "ach_own_conquer_world_c",
 		"en|ch|tc|kr": "Habe omnia oppida et sectas mundi in dicione tua."
+	},
+	{
+		"id": "-1000006887",
+		"key": "skip_interrupted_title",
+		"en|ch|tc|kr": "Saltus temporis interruptus"
+	},
+	{
+		"id": "-1000006888",
+		"key": "skip_interrupted",
+		"en|ch|tc|kr": "Saltus temporis post {0} / {1} menses constitit: {2}.\n{3} menses non transiliti sunt."
+	},
+	{
+		"id": "-1000006889",
+		"key": "skip_why_drama",
+		"en|ch|tc|kr": "aliquid tibi accidit (occursus, hospes…)"
+	},
+	{
+		"id": "-1000006890",
+		"key": "skip_why_battle",
+		"en|ch|tc|kr": "proelium coepit"
+	},
+	{
+		"id": "-1000006891",
+		"key": "skip_why_error",
+		"en|ch|tc|kr": "mensis ludi non finitus est aut servari non potuit"
 	}
 ]

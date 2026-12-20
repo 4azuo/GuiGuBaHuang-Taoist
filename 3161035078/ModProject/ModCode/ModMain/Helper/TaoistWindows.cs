@@ -63,7 +63,10 @@ namespace MOD_nE7UL2.Helper
         public static readonly WindowTheme Family = new WindowTheme { Name = "family", Picture = "huodeyifu_bg", Fit = new[] { 1f, 1f, 816f, 602f }, Alpha = 0.45f };
         public static readonly WindowTheme Trade = new WindowTheme { Name = "trade", Picture = "fabaobg_1", Fit = new[] { 65f, 19f, 1803f, 984f } };
         public static readonly WindowTheme Martial = new WindowTheme { Name = "martial", Picture = "huodexianfa", Fit = new[] { 124f, 91f, 918f, 563f } };
-        public static readonly WindowTheme Common = new WindowTheme { Name = "common", Picture = "ronghejinengbg", Fit = new[] { 68f, 0f, 1451f, 824f } };
+        // wider than the parchment at the right (over its shadow) and left: the windows of Common (S&M configs: the Level
+        // buttons, the total score, Performance) put items up to the right edge of the parchment; lower top and longer bottom:
+        // the red rule of the picture (11 % of its paper from the top) under the section titles of S&M configs, not through them
+        public static readonly WindowTheme Common = new WindowTheme { Name = "common", Picture = "ronghejinengbg", Fit = new[] { 68f, 0f, 1451f, 824f }, Inset = new[] { 0f, 16f, -70f, -10f } };
 
         public static readonly WindowTheme[] All = { Politics, World, Cultivation, Family, Trade, Martial, Common };
 

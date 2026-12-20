@@ -1,4 +1,4 @@
-using MOD_nE7UL2.Helper;
+﻿using MOD_nE7UL2.Helper;
 using EGameTypeData;
 using MOD_nE7UL2.Const;
 using MOD_nE7UL2.Enum;
@@ -828,6 +828,9 @@ namespace MOD_nE7UL2.Mod
 
         // look of the window: section titles in the colour of the seal with an icon, the total score in colour
         public static Color SECTION_COLOR => new Color(0.45f, 0.12f, 0.08f);
+        /// <summary>SECTION_COLOR for a rich text tag (ColorUtility.ToHtmlStringRGB throws under Il2Cpp: "type incompatible with the array").</summary>
+        public static string SECTION_HEX => HexOf(SECTION_COLOR);
+        private static string HexOf(Color c) => $"{(int)System.Math.Round(c.r * 255):X2}{(int)System.Math.Round(c.g * 255):X2}{(int)System.Math.Round(c.b * 255):X2}";
         public static Color SCORE_POSITIVE => new Color(0.10f, 0.45f, 0.20f);
         public static Color SCORE_NEGATIVE => new Color(0.75f, 0.10f, 0.08f);
         private static readonly Dictionary<string, string> SECTION_ICONS = new Dictionary<string, string>
@@ -1426,7 +1429,7 @@ namespace MOD_nE7UL2.Mod
                 btn.SetWork(new UIItemWork
                 {
                     Formatter = ActionHelper.WTracedFunc<UIItemBase, object[]>((x) =>
-                        new object[] { PresetShown == level ? $"<color=#{ColorUtility.ToHtmlStringRGB(SECTION_COLOR)}><b>{label}</b></color>" : label }),
+                        new object[] { PresetShown == level ? $"<color=#{SECTION_HEX}><b>{label}</b></color>" : label }),
                 });
                 var rt = btn.Item.GetComponent<RectTransform>();
                 levelButtonsLeft = Math.Min(levelButtonsLeft, rt.anchoredPosition.x - rt.rect.width * rt.pivot.x);

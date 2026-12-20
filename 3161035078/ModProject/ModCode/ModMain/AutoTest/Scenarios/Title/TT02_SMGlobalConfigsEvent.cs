@@ -18,6 +18,10 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
 
         private static UICustomBase Window => UIHelper.GetUICustomBase(UIType.TextInfoLong).LastOrDefault();
 
+        /// <summary>A preset button by its label as shown: their format is "{0}" (the preset shown is in bold, a color tag).</summary>
+        private static UIItemButton PresetButton(string label) =>
+            FindButtons(UIType.TextInfoLong, "{0}").FirstOrDefault(x => System.Text.RegularExpressions.Regex.Replace(x.Item.GetComponentInChildren<UnityEngine.UI.Text>()?.text ?? string.Empty, "<[^>]+>", string.Empty) == label);
+
         /// <summary>The pages of the other mods after a preset: the options with levels at that level (-1: all at their defaults).</summary>
         private static void CheckModLevels(AutoTestContext c, int level)
         {
@@ -243,7 +247,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
                 .Step("back to page 2", c => Window.PrevPage())
                 .Step("preset level 3", c =>
                 {
-                    var btn = FindButtons(UIType.TextInfoLong, $"{GameTool.LS("smcfgs045")} 3").FirstOrDefault(x => x.GetFormat() == $"{GameTool.LS("smcfgs045")} 3");
+                    var btn = PresetButton($"{GameTool.LS("smcfgs045")} 3");
                     if (!c.Assert(btn != null, "button 'Level 3' exists")) return;
                     btn.Item.onClick.Invoke();
                     var score = SMGlobalConfigsEvent.CalSMTotalScore();
@@ -252,7 +256,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
                 })
                 .Step("preset default", c =>
                 {
-                    var btn = FindButtons(UIType.TextInfoLong, GameTool.LS("smcfgs044")).FirstOrDefault(x => x.GetFormat() == GameTool.LS("smcfgs044"));
+                    var btn = PresetButton(GameTool.LS("smcfgs044"));
                     if (!c.Assert(btn != null, "button 'Default' exists")) return;
                     btn.Item.onClick.Invoke();
                     c.Info($"score after Default: {SMGlobalConfigsEvent.CalSMTotalScore()}");

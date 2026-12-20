@@ -3918,5 +3918,30 @@
 		"id": "-1000006886",
 		"key": "ach_own_conquer_world_c",
 		"en|ch|tc|kr": "Aie dans ton domaine chaque ville et secte du monde."
+	},
+	{
+		"id": "-1000006887",
+		"key": "skip_interrupted_title",
+		"en|ch|tc|kr": "Saut dans le temps interrompu"
+	},
+	{
+		"id": "-1000006888",
+		"key": "skip_interrupted",
+		"en|ch|tc|kr": "Le saut dans le temps s'est arrêté après {0} / {1} mois : {2}.\n{3} mois n'ont pas été sautés."
+	},
+	{
+		"id": "-1000006889",
+		"key": "skip_why_drama",
+		"en|ch|tc|kr": "il vous est arrivé quelque chose (une rencontre, un visiteur…)"
+	},
+	{
+		"id": "-1000006890",
+		"key": "skip_why_battle",
+		"en|ch|tc|kr": "un combat a commencé"
+	},
+	{
+		"id": "-1000006891",
+		"key": "skip_why_error",
+		"en|ch|tc|kr": "un mois du jeu ne s'est pas terminé ou n'a pas pu être sauvegardé"
 	}
 ]
