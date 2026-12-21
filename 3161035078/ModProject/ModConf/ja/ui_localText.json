@@ -538,5 +538,65 @@
 		"id": "-1000008109",
 		"key": "ui_rail_stories",
 		"en|ch|tc|kr": "ストーリー"
+	},
+	{
+		"id": "-1000008110",
+		"key": "ui_imp_sec_battle",
+		"en|ch|tc|kr": "戦闘時"
+	},
+	{
+		"id": "-1000008111",
+		"key": "ui_imp_hp",
+		"en|ch|tc|kr": "体力"
+	},
+	{
+		"id": "-1000008112",
+		"key": "ui_imp_atk",
+		"en|ch|tc|kr": "攻撃"
+	},
+	{
+		"id": "-1000008113",
+		"key": "ui_imp_def",
+		"en|ch|tc|kr": "防御"
+	},
+	{
+		"id": "-1000008114",
+		"key": "ui_imp_sec_share",
+		"en|ch|tc|kr": "あなたから"
+	},
+	{
+		"id": "-1000008115",
+		"key": "ui_imp_bas",
+		"en|ch|tc|kr": "資質"
+	},
+	{
+		"id": "-1000008116",
+		"key": "ui_imp_pct",
+		"en|ch|tc|kr": "あなたの{0:0.#}%"
+	},
+	{
+		"id": "-1000008117",
+		"key": "ui_imp_sec_hits",
+		"en|ch|tc|kr": "攻撃"
+	},
+	{
+		"id": "-1000008118",
+		"key": "ui_imp_hits",
+		"en|ch|tc|kr": "各攻撃：この戦闘でのあなたの平均ダメージの{0:0}%～{1:0}%。"
+	},
+	{
+		"id": "-1000008119",
+		"key": "ui_imp_sec_growth",
+		"en|ch|tc|kr": "成長"
+	},
+	{
+		"id": "-1000008120",
+		"key": "ui_imp_growth",
+		"en|ch|tc|kr": "{0}か月ごとに体力・攻撃・防御+1%。"
+	},
+	{
+		"id": "-1000008121",
+		"key": "ui_imp_note",
+		"en|ch|tc|kr": "現在の能力値に基づく値です。戦闘中はバフにより多少異なる場合があります。"
 	}
 ]

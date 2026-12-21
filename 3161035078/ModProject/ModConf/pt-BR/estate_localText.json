@@ -1543,5 +1543,30 @@
 		"id": "-1000021196",
 		"key": "elder_council_win",
 		"en|ch|tc|kr": "Chance de vencer {0} %"
+	},
+	{
+		"id": "-1000021197",
+		"key": "race_cause_clan_brawl",
+		"en|ch|tc|kr": "uma briga de clãs"
+	},
+	{
+		"id": "-1000021198",
+		"key": "race_cause_clan_war",
+		"en|ch|tc|kr": "uma guerra de clãs"
+	},
+	{
+		"id": "-1000021199",
+		"key": "race_cause_clan_traitor",
+		"en|ch|tc|kr": "um traidor do clã"
+	},
+	{
+		"id": "-1000021200",
+		"key": "race_cause_clan_hunt",
+		"en|ch|tc|kr": "um clã caçando seu traidor"
+	},
+	{
+		"id": "-1000021201",
+		"key": "race_cause_bounty",
+		"en|ch|tc|kr": "uma caçada por recompensa"
 	}
 ]

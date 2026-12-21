@@ -96,6 +96,32 @@ namespace UnitTests.Taoist
             Check.Eq("devil", MOD_nE7UL2.Helper.RaceBridge.MostHostile("human"), "the most hostile to humans");
         }
 
+        [TestMethod, Description("Cohesion of the races (TaoistApi VERSION 8): 0 without a provider; the provider read (cut to -100..100) and told of a change with its cause; a provider that throws: 0; null removes it")]
+        public void Races_Cohesion()
+        {
+            Check.Eq(8, MOD_nE7UL2.Helper.TaoistApi.VERSION, "VERSION 8");
+            try
+            {
+                Check.Eq(0, MOD_nE7UL2.Helper.RaceBridge.Cohesion("human"), "no provider: 0");
+                string got = null;
+                MOD_nE7UL2.Helper.TaoistApi.RegisterRaceCohesionProvider("test", r => r == "human" ? 250 : -20, (r, d, c) => got = $"{r}|{d}|{c}", null);
+                Check.Eq(100, MOD_nE7UL2.Helper.TaoistApi.RaceCohesion("human"), "cut to 100");
+                Check.Eq(-20, MOD_nE7UL2.Helper.RaceBridge.Cohesion("devil"), "the provider's value");
+                MOD_nE7UL2.Helper.RaceBridge.AddCohesion("human", -5, "race_cause_clan_brawl");
+                Check.Eq("human|-5|race_cause_clan_brawl", got, "the change and its cause told");
+                got = null;
+                MOD_nE7UL2.Helper.RaceBridge.AddCohesion("human", 0, "x");
+                Check.True(got == null, "a delta of 0 not told");
+                MOD_nE7UL2.Helper.TaoistApi.RegisterRaceCohesionProvider("test", r => throw new System.Exception("boom"), null, null);
+                Check.Eq(0, MOD_nE7UL2.Helper.RaceBridge.Cohesion("human"), "a provider that throws: 0");
+            }
+            finally
+            {
+                MOD_nE7UL2.Helper.TaoistApi.RegisterRaceCohesionProvider("test", null, null, null);
+            }
+            Check.Eq(0, MOD_nE7UL2.Helper.RaceBridge.Cohesion("human"), "null removes it");
+        }
+
         [TestMethod, Description("Story T: the trial of the verdict harder by the witnesses against, easier by those for and a good audit; Story X: the answer by the points and the intimacy")]
         public void Late_Storylines()
         {

@@ -538,5 +538,65 @@
 		"id": "-1000008108",
 		"key": "ui_rail_pages",
 		"en|ch|tc|kr": "Sayfalar"
+	},
+	{
+		"id": "-1000008110",
+		"key": "ui_imp_sec_battle",
+		"en|ch|tc|kr": "Savaşta"
+	},
+	{
+		"id": "-1000008111",
+		"key": "ui_imp_hp",
+		"en|ch|tc|kr": "Canlılık"
+	},
+	{
+		"id": "-1000008112",
+		"key": "ui_imp_atk",
+		"en|ch|tc|kr": "SAL"
+	},
+	{
+		"id": "-1000008113",
+		"key": "ui_imp_def",
+		"en|ch|tc|kr": "SAV"
+	},
+	{
+		"id": "-1000008114",
+		"key": "ui_imp_sec_share",
+		"en|ch|tc|kr": "Senden"
+	},
+	{
+		"id": "-1000008115",
+		"key": "ui_imp_bas",
+		"en|ch|tc|kr": "Yetenekler"
+	},
+	{
+		"id": "-1000008116",
+		"key": "ui_imp_pct",
+		"en|ch|tc|kr": "Seninkinin %{0:0.#}"
+	},
+	{
+		"id": "-1000008117",
+		"key": "ui_imp_sec_hits",
+		"en|ch|tc|kr": "Vuruşlar"
+	},
+	{
+		"id": "-1000008118",
+		"key": "ui_imp_hits",
+		"en|ch|tc|kr": "Her vuruş: savaştaki ortalama vuruşunun %{0:0} ile %{1:0} arası."
+	},
+	{
+		"id": "-1000008119",
+		"key": "ui_imp_sec_growth",
+		"en|ch|tc|kr": "Gelişim"
+	},
+	{
+		"id": "-1000008120",
+		"key": "ui_imp_growth",
+		"en|ch|tc|kr": "Canlılık, SAL ve SAV her {0} ayda bir +%1."
+	},
+	{
+		"id": "-1000008121",
+		"key": "ui_imp_note",
+		"en|ch|tc|kr": "Şu anki istatistiklerine göre; savaşta biraz farklı olabilir (güçlendirmeler)."
 	}
 ]

@@ -73,6 +73,7 @@
     <Compile Include="Helper\TaoistStats.cs" />
     <Compile Include="Helper\DocBridge.cs" />
     <Compile Include="Helper\TaoistWindows.cs" />
+    <Compile Include="Mod\PotmonStatePatches.cs" />
     <Compile Include="Helper\UnitPowerCalHelper.cs" />
     <Compile Include="Helper\UnitModifyHelper.cs" />
     <Compile Include="Helper\PriceHelper.cs" />
@@ -395,6 +396,7 @@
     <Compile Include="AutoTest\Scenarios\Core\TG110_SpecialStats.cs" />
     <Compile Include="AutoTest\Scenarios\Core\TG112_Achievements.cs" />
     <Compile Include="AutoTest\Scenarios\Core\TG114_Standalone.cs" />
+    <Compile Include="AutoTest\Scenarios\Core\TG131_RewardLuck.cs" />
     <Compile Include="AutoTest\Scenarios\Town\TG102_TownLaw.cs" />
     <Compile Include="AutoTest\Scenarios\Unit\TG95_NpcConceal.cs" />
     <Compile Include="AutoTest\Scenarios\Unit\TG96_NpcConcealTiers.cs" />
@@ -416,6 +418,7 @@
     <Compile Include="AutoTest\Scenarios\Tool\TR04_Promo60.cs" />
     <Compile Include="AutoTest\Scenarios\Tool\TR05_Promo666.cs" />
     <Compile Include="AutoTest\Scenarios\Tool\TR06_Promo667.cs" />
+    <Compile Include="AutoTest\Scenarios\Tool\TI17_DevilDemonWindow.cs" />
     <Compile Include="AutoTest\Scenarios\Title\TT02_SMGlobalConfigsEvent.cs" />
     <Compile Include="AutoTest\Scenarios\UI\TG24_TimeSkipEvent.cs" />
     <Compile Include="AutoTest\Scenarios\UI\TG25_QiCulEvent.cs" />

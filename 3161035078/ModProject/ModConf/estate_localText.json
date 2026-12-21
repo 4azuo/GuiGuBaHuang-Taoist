@@ -2470,5 +2470,45 @@
 		"ch": "胜算 {0}%",
 		"tc": "勝算 {0}%",
 		"kr": "승산 {0}%"
+	},
+	{
+		"id": "-1000021197",
+		"key": "race_cause_clan_brawl",
+		"en": "a clan brawl",
+		"ch": "家族斗殴",
+		"tc": "家族鬥毆",
+		"kr": "가문 간 싸움"
+	},
+	{
+		"id": "-1000021198",
+		"key": "race_cause_clan_war",
+		"en": "a clan war",
+		"ch": "家族之战",
+		"tc": "家族之戰",
+		"kr": "가문 전쟁"
+	},
+	{
+		"id": "-1000021199",
+		"key": "race_cause_clan_traitor",
+		"en": "a clan traitor",
+		"ch": "家族叛徒",
+		"tc": "家族叛徒",
+		"kr": "가문의 배신자"
+	},
+	{
+		"id": "-1000021200",
+		"key": "race_cause_clan_hunt",
+		"en": "a clan hunting its traitor",
+		"ch": "家族追杀叛徒",
+		"tc": "家族追殺叛徒",
+		"kr": "가문의 배신자 추살"
+	},
+	{
+		"id": "-1000021201",
+		"key": "race_cause_bounty",
+		"en": "a bounty hunt",
+		"ch": "悬赏追杀",
+		"tc": "懸賞追殺",
+		"kr": "현상금 사냥"
 	}
 ]

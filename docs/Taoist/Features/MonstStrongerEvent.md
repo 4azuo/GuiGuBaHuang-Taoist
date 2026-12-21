@@ -53,6 +53,15 @@ up to ~10 x its owner (player report, difficulty Chaos).
 | Minion | `monstSummon` without `inheritAttr` | the owner x `SummonBalance.Minion` x SummonPower, capped |
 | Doc | `DocApi.IsSummoning` (Dao of Creation 1.2.0, DocApi 4) | set by Dao of Creation (its shares of the caster); no traits / shields (SpecialMonsterEvent) |
 
+The window of the imps (All Imps, `UIPotmonList`) gets a panel right of its frame (6.6.8, `PotmonStatePatches`, ModLib
+`UISidePanel`, as high as the frame; only on the tab Imp Info with an imp shown, hidden on Teaming): **In battle** -
+Vitality, ATK, DEF of the imp shown + what it gets from the player ("5,132 +47": the value of the game's text +
+`PetBonusOf(player)` = the rule Pet on a pet of no stats, with the stats of the player on the map); **From you** - the
+shares (`PlayerAffectSummon` x (1 + Summon Power)) and the Summon Power; **Hits** - between `SummonBalance.Damage.Pet`
+and twice it of the player's average hit; **Growth** - +1 % every `GrowUpSpeed` months; a note (a battle may differ a
+little by its buffs). Made again after the game's `UIPotmonListPotmonState.UpdateUI` / `UIPotmonList.UpdateRight` and
+when a tab is chosen. Texts `ui_imp_*` (`ui_localText.json`). Tool TI-17.
+
 Cap: no Inherited / Minion above `SummonBalance.Cap` x its owner. Player and NPC owners alike (SummonPower of any
 cultivator). Texts: the difficulty cards (`smcfgs222`), the monster rates of the S&M configs (help `smcfgs253`), the
 growth turn (`smcfgs220`), Monster Depend On Player (`smcfgs219`). Measured by TB-24 (summon-balance.csv: old and new

@@ -60,6 +60,18 @@ namespace MOD_nE7UL2.Mod
         public static Power Scale(SummonKind kind, Power self, Power owner, double summonPower) =>
             SummonRules.Scale(kind, self, owner, summonPower, Configs.SummonBalance, Configs.PlayerAffectSummon);
 
+        /// <summary>
+        /// What a pet (devil demon) of the player gets from the player when it enters a battle (the rule Pet of Scale on a
+        /// pet of no stats): the player's attack, defense and max HP x PlayerAffectSummon x (1 + SummonPower). Shown in the
+        /// window of the imps (PotmonStatePatches); the stats of the battle may differ a little (its buffs).
+        /// </summary>
+        public static Power PetBonusOf(WorldUnitBase player)
+        {
+            if (player == null) return new Power(0, 0, 0);
+            var owner = new Power(player.GetDynProperty(UnitDynPropertyEnum.Attack).value, player.GetDynProperty(UnitDynPropertyEnum.Defense).value, player.GetDynProperty(UnitDynPropertyEnum.HpMax).value);
+            return Scale(SummonKind.Pet, new Power(0, 0, 0), owner, StatBonus.Plus(player, AdjTypeEnum.SummonPower) / 100d);
+        }
+
         /// <summary>What kind of summon a unit entering the battle is (None: a plain monster).</summary>
         public static SummonKind KindOf(UnitCtrlBase e)
         {

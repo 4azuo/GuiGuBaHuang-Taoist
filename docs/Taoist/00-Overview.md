@@ -47,7 +47,9 @@ page); a window of another mod or of the game (the error reports consent of ModL
 the window of Taoist waits (ModLib `UICustom1.WhenFree` / `UICustom2.WhenFree`). `CloseMine(big)` closes the UI only when
 it shows a window of Taoist. A game window opened directly (`OpenUISafe<UITextInfoLong>`) also goes through `WhenFree`.
 
-**Themes** (6.6.7): a big window (`Open1`) gets a picture of the game (`Texture/BG/<name>`, a sprite: `Load<Texture2D>`
+**Themes** (6.6.7; since 6.6.8 the themes and their drawing are in ModLib 2.4.16: `WindowTheme`,
+`WindowThemeHelper`, `ModWindows.Open1(open, theme)`; Taoist keeps the choice by file, `TaoistWindows.ThemeOf`): a
+big window (`Open1`) gets a picture of the game (`Texture/BG/<name>`, a sprite: `Load<Texture2D>`
 throws) laid over the parchment (`Root/Image` of `UITextInfoLong`, as its first child: under the title, the buttons and
 the items), so a window is told at a glance. The theme comes from the file of the caller (`[CallerFilePath]`, the start of
 the file name: `Themes`), or is given (`Open1(open, theme)`): politics (TownPolitics, MapBuild, HirePeople, Estate, Clan,
@@ -57,8 +59,12 @@ CustomDestiny, Rebirth, PillBody, Expert, NpcConceal, AnimaWeapon: `huodebg_bett
 the ink mountain `huodeyifu_bg`, alpha 0.45), trade (RealMarket, Bank, Inflationary, Contribution: `fabaobg_1`), martial
 (Wanted, Merit, Battle, DamageInfo, Challenge: `huodexianfa`), common (the rest: `ronghejinengbg`). Each theme names the
 part of its picture (`Fit`, px of the picture: its opaque area or the opening of the frame) and where it lies in the
-parchment (`Inset`): the parchment is nearly as high as the screen, a picture stays inside it. `InfoDialog` / `InfoSheet`
-(through `Mine`) have none. Pictures of every theme: autotest TI-15.
+parchment (`Inset`): the parchment is nearly as high as the screen, a picture stays inside it. Under a theme the
+parchment of the game is hidden (its `Image` only: the title, the buttons and the items stay), so its grey paper and
+edges no longer show around the picture; a see-through picture (family, alpha 0.45) gets the paper of common under it
+(`Base`), not the map. A window without a theme (or whose picture cannot be loaded) shows the parchment again.
+`InfoDialog` / `InfoSheet` (through `Mine`) have none. Pictures of every theme (and the images of the window left
+around them): autotest TI-15.
 
 ## Helper: `InfoDialog` (`3161035078/.../Helper/InfoDialog.cs`)
 

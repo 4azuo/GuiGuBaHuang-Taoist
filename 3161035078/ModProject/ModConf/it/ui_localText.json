@@ -538,5 +538,65 @@
 		"id": "-1000008108",
 		"key": "ui_rail_pages",
 		"en|ch|tc|kr": "Pagine"
+	},
+	{
+		"id": "-1000008110",
+		"key": "ui_imp_sec_battle",
+		"en|ch|tc|kr": "In battaglia"
+	},
+	{
+		"id": "-1000008111",
+		"key": "ui_imp_hp",
+		"en|ch|tc|kr": "Vitalità"
+	},
+	{
+		"id": "-1000008112",
+		"key": "ui_imp_atk",
+		"en|ch|tc|kr": "ATT"
+	},
+	{
+		"id": "-1000008113",
+		"key": "ui_imp_def",
+		"en|ch|tc|kr": "DIF"
+	},
+	{
+		"id": "-1000008114",
+		"key": "ui_imp_sec_share",
+		"en|ch|tc|kr": "Da te"
+	},
+	{
+		"id": "-1000008115",
+		"key": "ui_imp_bas",
+		"en|ch|tc|kr": "Attitudini"
+	},
+	{
+		"id": "-1000008116",
+		"key": "ui_imp_pct",
+		"en|ch|tc|kr": "{0:0.#}% dei tuoi"
+	},
+	{
+		"id": "-1000008117",
+		"key": "ui_imp_sec_hits",
+		"en|ch|tc|kr": "Colpi"
+	},
+	{
+		"id": "-1000008118",
+		"key": "ui_imp_hits",
+		"en|ch|tc|kr": "Ogni colpo: dal {0:0}% al {1:0}% del tuo colpo medio nella battaglia."
+	},
+	{
+		"id": "-1000008119",
+		"key": "ui_imp_sec_growth",
+		"en|ch|tc|kr": "Crescita"
+	},
+	{
+		"id": "-1000008120",
+		"key": "ui_imp_growth",
+		"en|ch|tc|kr": "Vitalità, ATT e DIF +1% ogni {0} mese/i."
+	},
+	{
+		"id": "-1000008121",
+		"key": "ui_imp_note",
+		"en|ch|tc|kr": "In base alle tue statistiche attuali; in battaglia può variare un po’ (potenziamenti)."
 	}
 ]

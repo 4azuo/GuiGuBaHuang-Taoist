@@ -252,6 +252,7 @@ namespace MOD_nE7UL2.Mod
             Instance.Hunts.Add(new Hunt { TownId = e.TownId, Head = e.Head, TargetId = e.UnitId, Since = Month, Salary = Salary(u) });
             foreach (var m in ClanEvent.Members(head).Where(x => !x.IsPlayer()))
                 if (u != null) FamilyEvent.ChangeIntim(m.data.unitData.relationData, e.UnitId, -100);
+            Helper.RaceBridge.Strife(u, head, -3, "race_cause_clan_traitor");
         }
 
         /// <summary>The head of the clan died and its heir took over: the elders and the hunts follow; the elders lose SuccessionLoyalty.</summary>
@@ -374,7 +375,7 @@ namespace MOD_nE7UL2.Mod
                 var u = Unit(e.UnitId);
                 e.Loyalty = Math.Max(0, e.Loyalty - Conf.WarLoyalty);
                 if (!Alive(u) || u.IsPlayer()) continue;
-                if (roll() < ClanEvent.Conf.WarDeath * Conf.ElderDeath) { u.Die(); fallen++; }
+                if (roll() < ClanEvent.Conf.WarDeath * Conf.ElderDeath) { u.Die(); fallen++; Helper.RaceBridge.Killed(winner, u, "race_cause_clan_war"); }
                 else ClanEvent.Hurt(u);
             }
             foreach (var e in Of(town, winner))
@@ -729,6 +730,7 @@ namespace MOD_nE7UL2.Mod
                 if (!target.IsPlayer() && roll() < HuntDeathOf(pp, tp))
                 {
                     target.Die();
+                    Helper.RaceBridge.Killed(party[0], target, "race_cause_clan_hunt");
                     Instance.Hunts.Remove(h);
                     TaoistLogEvent.Log("log_clan_elder_hunted_down", town?.name ?? "-", target.GetName(), clan, party[0].GetName());
                 }
@@ -739,6 +741,7 @@ namespace MOD_nE7UL2.Mod
             if (roll() < HuntDeathOf(tp, pp))
             {
                 party[0].Die();
+                Helper.RaceBridge.Killed(target, party[0], "race_cause_clan_hunt");
                 HunterFell(h, party[0]);
             }
         }

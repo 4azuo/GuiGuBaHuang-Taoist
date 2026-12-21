@@ -538,5 +538,65 @@
 		"id": "-1000008109",
 		"key": "ui_rail_stories",
 		"en|ch|tc|kr": "Cốt truyện"
+	},
+	{
+		"id": "-1000008110",
+		"key": "ui_imp_sec_battle",
+		"en|ch|tc|kr": "Khi chiến đấu"
+	},
+	{
+		"id": "-1000008111",
+		"key": "ui_imp_hp",
+		"en|ch|tc|kr": "Sinh lực"
+	},
+	{
+		"id": "-1000008112",
+		"key": "ui_imp_atk",
+		"en|ch|tc|kr": "Công"
+	},
+	{
+		"id": "-1000008113",
+		"key": "ui_imp_def",
+		"en|ch|tc|kr": "Thủ"
+	},
+	{
+		"id": "-1000008114",
+		"key": "ui_imp_sec_share",
+		"en|ch|tc|kr": "Từ bạn"
+	},
+	{
+		"id": "-1000008115",
+		"key": "ui_imp_bas",
+		"en|ch|tc|kr": "Tư chất"
+	},
+	{
+		"id": "-1000008116",
+		"key": "ui_imp_pct",
+		"en|ch|tc|kr": "{0:0.#}% của bạn"
+	},
+	{
+		"id": "-1000008117",
+		"key": "ui_imp_sec_hits",
+		"en|ch|tc|kr": "Đòn đánh"
+	},
+	{
+		"id": "-1000008118",
+		"key": "ui_imp_hits",
+		"en|ch|tc|kr": "Mỗi đòn: {0:0}% đến {1:0}% đòn trung bình của bạn trong trận."
+	},
+	{
+		"id": "-1000008119",
+		"key": "ui_imp_sec_growth",
+		"en|ch|tc|kr": "Phát triển"
+	},
+	{
+		"id": "-1000008120",
+		"key": "ui_imp_growth",
+		"en|ch|tc|kr": "Sinh lực, Công và Thủ +1% mỗi {0} tháng."
+	},
+	{
+		"id": "-1000008121",
+		"key": "ui_imp_note",
+		"en|ch|tc|kr": "Tính theo chỉ số hiện tại của bạn; trong trận có thể chênh lệch một chút (do buff)."
 	}
 ]

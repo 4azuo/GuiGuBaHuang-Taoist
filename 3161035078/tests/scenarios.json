@@ -4561,6 +4561,22 @@
       ]
     },
     {
+        "id": "TG-131",
+        "kind": "auto",
+        "feature": "Core",
+        "title": "The luck of the rewards capped (ModLib)",
+        "description": "ModLib 2.4.16 RewardLuckHelper: RewardTool.GetReward(int luck, items) patched, the luck it reads cut to 200 (at a high luck the game's rewards drop nothing). Four rewards of the game rolled 300 times at the lucks 0..1000 without the cap (logged: the game's own behaviour, nothing from about 350), then at 1000 with the cap: every roll cut, the drops as at 200; the game's own path GetReward(player, rewardID) with the player's luck set to 200, 300, 400: cut, the reward drops; the luck of the player restored.",
+        "preconditions": "Save loaded",
+        "steps": [
+          "The patch in place, the cap 200",
+          "Rewards rolled by luck, without and with the cap",
+          "The player's luck set to 200, 300, 400: rewards of the game's own path"
+        ],
+        "expected": [
+          "A luck of 1000 drops as a luck of 200 with the cap"
+        ]
+      },
+      {
       "id": "TG-130",
       "kind": "auto",
       "feature": "TownPoliticsEvent",
@@ -5530,6 +5546,22 @@
       ],
       "expected": [
         "Each theme shown (ThemeShown), the pictures to check"
+      ]
+    },
+    {
+      "id": "TI-17",
+      "kind": "tool",
+      "feature": "Autotest",
+      "title": "Investigation: the window of the devil demon",
+      "description": "Tool, not a test (runs only with -Scenario TI-17): the window of the devil demon (UIDevilDemon) opened, every text of it logged (path = text); an imp (added when none), the All Imps window: the Taoist panel right of its frame (PotmonStatePatches, ModLib UISidePanel: the imp in battle, the shares of the player, hits, growth), hidden on the Teaming tab, shown again on Imp Info.",
+      "preconditions": "Save loaded",
+      "steps": [
+        "Open the window of the devil demon",
+        "Log its texts",
+        "Open All Imps, check the panel, the Teaming tab, Imp Info again"
+      ],
+      "expected": [
+        "The panel shown with the imp in battle, hidden on Teaming; the texts of the game unchanged"
       ]
     },
     {

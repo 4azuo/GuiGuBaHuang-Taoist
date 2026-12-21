@@ -1,4 +1,5 @@
 using ModLib.AutoTest;
+using ModLib.Helper;
 using ModLib.Object;
 using MOD_nE7UL2.Helper;
 using UnityEngine;
@@ -8,8 +9,8 @@ using static ModLib.AutoTest.TownTestHelper;
 namespace MOD_nE7UL2.AutoTest.Scenarios.Tool
 {
     /// <summary>
-    /// TI-15 (a tool: run only with -Scenario TI-15): a big window of Taoist in every theme of TaoistWindows (the picture
-    /// of the game over the parchment), a picture each, to choose and check the themes; then the territories window and
+    /// TI-15 (a tool: run only with -Scenario TI-15): a big window of Taoist in every theme of ModLib (WindowTheme: the picture
+    /// of the game in place of the parchment), a picture each, to choose and check the themes; then the territories window and
     /// the map of a town in their own themes.
     /// </summary>
     public class TI15_WindowThemes : IScenarioDefinition
@@ -19,7 +20,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Tool
         public Scenario Create()
         {
             var s = new Scenario { Id = Id, Feature = "Autotest", Title = "Investigation: the themes of the windows", Kind = ScenarioKind.Tool, Overlay = false };
-            foreach (var theme in TaoistWindows.All)
+            foreach (var theme in WindowTheme.All)
             {
                 var t = theme;
                 s = s.Step("theme " + t.Name, c =>
@@ -33,8 +34,8 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Tool
                         ui.AddButton(ui.MidCol - 6, row + 14, null, "A button").Size(220, 36);
                         ui.AddButton(ui.MidCol + 6, row + 14, null, "Another button").Size(220, 36);
                     }, t);
-                    c.AssertEqual(t.Name, TaoistWindows.ThemeShown, $"theme {t.Name} shown");
-                    c.Info(TaoistWindows.LastLayout);
+                    c.AssertEqual(t.Name, WindowThemeHelper.ThemeShown, $"theme {t.Name} shown");
+                    c.Info(WindowThemeHelper.LastLayout);
                 }, 1200);
             }
             return s
@@ -42,7 +43,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Tool
                 .Step("territories", c =>
                 {
                     MOD_nE7UL2.Mod.TownPoliticsEvent.OpenTerritories();
-                    c.AssertEqual(TaoistWindows.World.Name, TaoistWindows.ThemeShown, "territories: theme world");
+                    c.AssertEqual(WindowTheme.World.Name, WindowThemeHelper.ThemeShown, "territories: theme world");
                 }, 1500)
                 .Step("close territories", c => CloseAll(UIType.TextInfoLong));
         }

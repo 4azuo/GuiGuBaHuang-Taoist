@@ -262,6 +262,7 @@ namespace MOD_nE7UL2.Mod
             else if (b != null && Alive(mate))
             {
                 mate.Die();
+                Helper.RaceBridge.Killed(hunter, mate, "race_cause_bounty");
                 TaoistLogEvent.Log("log_hunter_mate_taken", mate.GetName(), hunter?.GetName() ?? "?");
                 Claim(b, hunter);
             }

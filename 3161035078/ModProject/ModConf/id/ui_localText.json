@@ -538,5 +538,65 @@
 		"id": "-1000008108",
 		"key": "ui_rail_pages",
 		"en|ch|tc|kr": "Halaman"
+	},
+	{
+		"id": "-1000008110",
+		"key": "ui_imp_sec_battle",
+		"en|ch|tc|kr": "Dalam pertempuran"
+	},
+	{
+		"id": "-1000008111",
+		"key": "ui_imp_hp",
+		"en|ch|tc|kr": "Vitalitas"
+	},
+	{
+		"id": "-1000008112",
+		"key": "ui_imp_atk",
+		"en|ch|tc|kr": "SRG"
+	},
+	{
+		"id": "-1000008113",
+		"key": "ui_imp_def",
+		"en|ch|tc|kr": "PRT"
+	},
+	{
+		"id": "-1000008114",
+		"key": "ui_imp_sec_share",
+		"en|ch|tc|kr": "Darimu"
+	},
+	{
+		"id": "-1000008115",
+		"key": "ui_imp_bas",
+		"en|ch|tc|kr": "Bakat"
+	},
+	{
+		"id": "-1000008116",
+		"key": "ui_imp_pct",
+		"en|ch|tc|kr": "{0:0.#}% milikmu"
+	},
+	{
+		"id": "-1000008117",
+		"key": "ui_imp_sec_hits",
+		"en|ch|tc|kr": "Serangan"
+	},
+	{
+		"id": "-1000008118",
+		"key": "ui_imp_hits",
+		"en|ch|tc|kr": "Setiap serangan: {0:0}% sampai {1:0}% dari rata-rata seranganmu dalam pertempuran."
+	},
+	{
+		"id": "-1000008119",
+		"key": "ui_imp_sec_growth",
+		"en|ch|tc|kr": "Pertumbuhan"
+	},
+	{
+		"id": "-1000008120",
+		"key": "ui_imp_growth",
+		"en|ch|tc|kr": "Vitalitas, SRG, dan PRT +1% setiap {0} bulan."
+	},
+	{
+		"id": "-1000008121",
+		"key": "ui_imp_note",
+		"en|ch|tc|kr": "Dari statistikmu saat ini; dalam pertempuran bisa sedikit berbeda (buff)."
 	}
 ]

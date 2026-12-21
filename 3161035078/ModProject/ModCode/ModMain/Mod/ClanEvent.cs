@@ -358,7 +358,8 @@ namespace MOD_nE7UL2.Mod
                     FamilyEvent.ChangeIntim(wf.data.unitData.relationData, lf.GetUnitId(), -30);
                 }
                 var died = Alive(lf) && !lf.IsPlayer() && roll() < Conf.BrawlDeath;
-                if (died) lf.Die();
+                if (died) { lf.Die(); Helper.RaceBridge.Killed(wf, lf, "race_cause_clan_brawl"); }
+                Helper.RaceBridge.Strife(wf, lf, died ? -5 : -3, "race_cause_clan_brawl");
                 died = died || lf.isDie;   // or killed in the player's battle
                 AddBase(tid, a.GetUnitId(), b.GetUnitId(), died ? Conf.DeathRelation : Conf.BrawlRelation);
                 TaoistLogEvent.LogIf(related || died, died ? "log_clan_brawl_death" : "log_clan_brawl", town.name, wf.GetName(), winnerName, lf.GetName(), loserName);
@@ -367,11 +368,12 @@ namespace MOD_nE7UL2.Mod
             {
                 var fallen = 0;
                 foreach (var m in Members(loser).Where(x => !x.IsPlayer()))
-                    if (roll() < Conf.WarDeath) { m.Die(); fallen++; }
+                    if (roll() < Conf.WarDeath) { m.Die(); fallen++; Helper.RaceBridge.Killed(winner, m, "race_cause_clan_war"); }
                     else Hurt(m);
                 foreach (var m in Members(winner).Where(x => !x.IsPlayer()))
-                    if (roll() < Conf.WarDeath / 4) { m.Die(); fallen++; }
+                    if (roll() < Conf.WarDeath / 4) { m.Die(); fallen++; Helper.RaceBridge.Killed(loser, m, "race_cause_clan_war"); }
                 fallen += ClanElderEvent.AfterWar(town, winner, loser, roll);
+                Helper.RaceBridge.Strife(winner, loser, -8, "race_cause_clan_war");
                 // the losers lose their house; a clan wiped out (no one left to carry it on) leaves its mansion in ruins
                 var wiped = Members(loser).Count == 0;
                 if (EstateEvent.Instance != null && EstateEvent.Instance.Towns.TryGetValue(tid, out var e))

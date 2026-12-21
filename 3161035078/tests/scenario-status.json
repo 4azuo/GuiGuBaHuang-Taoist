@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-20T23:39:11",
+  "updatedAt": "2026-12-21T18:37:13",
   "counts": {
-    "OK": 317,
+    "OK": 319,
     "NG": 1,
     "SKIP": 6,
     "NOT RUN": 6,
@@ -422,8 +422,8 @@
       "feature": "Pre-test (new character)",
       "title": "Create a new character (trainer on, CrueltyShura, 3 artifacts, intro skipped)",
       "result": "SKIP",
-      "lastRun": "2026-12-20T23:39:11",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261220-233631",
+      "lastRun": "2026-12-21T18:37:13",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261221-183336",
       "tester": "autotest",
       "note": null,
       "checks": {}
@@ -6364,6 +6364,36 @@
       }
     },
     {
+      "id": "TG-131",
+      "kind": "auto",
+      "feature": "Core",
+      "title": "The luck of the rewards capped (ModLib)",
+      "result": "OK",
+      "lastRun": "2026-12-21T18:37:13",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261221-183336",
+      "tester": "autotest",
+      "note": null,
+      "checks": {
+        "TG-131-01": "OK",
+        "TG-131-02": "OK",
+        "TG-131-03": "OK",
+        "TG-131-04": "OK",
+        "TG-131-05": "OK",
+        "TG-131-06": "OK",
+        "TG-131-07": "OK",
+        "TG-131-08": "OK",
+        "TG-131-09": "OK",
+        "TG-131-10": "OK",
+        "TG-131-11": "OK",
+        "TG-131-12": "OK",
+        "TG-131-13": "OK",
+        "TG-131-14": "OK",
+        "TG-131-15": "OK",
+        "TG-131-16": "OK",
+        "TG-131-17": "OK"
+      }
+    },
+    {
       "id": "TG-130",
       "kind": "auto",
       "feature": "TownPoliticsEvent",
@@ -7915,8 +7945,8 @@
       "feature": "Autotest",
       "title": "Investigation: the themes of the windows",
       "result": "OK",
-      "lastRun": "2026-12-17T10:11:32",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261217-100856",
+      "lastRun": "2026-12-21T13:17:19",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261221-131405",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -7931,13 +7961,33 @@
       }
     },
     {
+      "id": "TI-17",
+      "kind": "tool",
+      "feature": "Autotest",
+      "title": "Investigation: the window of the devil demon",
+      "result": "OK",
+      "lastRun": "2026-12-21T13:58:46",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261221-135543",
+      "tester": "autotest",
+      "note": null,
+      "checks": {
+        "TI-17-01": "OK",
+        "TI-17-02": "OK",
+        "TI-17-03": "OK",
+        "TI-17-04": "OK",
+        "TI-17-05": "OK",
+        "TI-17-06": "OK",
+        "TI-17-07": "OK"
+      }
+    },
+    {
       "id": "TI-16",
       "kind": "tool",
       "feature": "Autotest",
       "title": "Investigation: the windows no test shows",
       "result": "OK",
-      "lastRun": "2026-12-20T13:54:45",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261220-135053",
+      "lastRun": "2026-12-21T12:35:56",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261221-123131",
       "tester": "autotest",
       "note": null,
       "checks": {

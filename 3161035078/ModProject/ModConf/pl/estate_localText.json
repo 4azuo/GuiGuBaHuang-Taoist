@@ -1543,5 +1543,30 @@
 		"id": "-1000021196",
 		"key": "elder_council_win",
 		"en|ch|tc|kr": "Szansa na zwycięstwo {0} %"
+	},
+	{
+		"id": "-1000021197",
+		"key": "race_cause_clan_brawl",
+		"en|ch|tc|kr": "bójka klanów"
+	},
+	{
+		"id": "-1000021198",
+		"key": "race_cause_clan_war",
+		"en|ch|tc|kr": "wojna klanów"
+	},
+	{
+		"id": "-1000021199",
+		"key": "race_cause_clan_traitor",
+		"en|ch|tc|kr": "zdrajca klanu"
+	},
+	{
+		"id": "-1000021200",
+		"key": "race_cause_clan_hunt",
+		"en|ch|tc|kr": "klan ściga swojego zdrajcę"
+	},
+	{
+		"id": "-1000021201",
+		"key": "race_cause_bounty",
+		"en|ch|tc|kr": "polowanie na nagrodę"
 	}
 ]

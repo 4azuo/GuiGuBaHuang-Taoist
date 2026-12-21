@@ -18,8 +18,9 @@ namespace MOD_nE7UL2.Helper
         /// <summary>1: the battle stats; 2: births (RegisterBirthProvider, RegisterChildCallback, PregnantUntil);
         /// 3: towns (TownMastersOf, RegisterPriceProvider); 4: races (RegisterRaceRelationProvider); 5: rebirth
         /// (RebirthCount, RebirthLevel, RegisterRebirthCallback); 6: the profile of a unit (ProfileJson); 7: the S&amp;M
-        /// configs of the save (SMPreset, SMScore; the part "SM" of the ProfileJson of the player).</summary>
-        public const int VERSION = 7;
+        /// configs of the save (SMPreset, SMScore; the part "SM" of the ProfileJson of the player); 8: the cohesion of the
+        /// races (RegisterRaceCohesionProvider, RaceCohesion).</summary>
+        public const int VERSION = 8;
 
         /// <summary>Taoist is loaded and a game is open (its events and configs ready).</summary>
         public static bool IsReady => ModMain.ModObj != null && SMLocalConfigsEvent.Instance?.Configs != null;
@@ -150,6 +151,20 @@ namespace MOD_nE7UL2.Helper
 
         /// <summary>The relation of two races as Taoist reads it (VERSION 4): the provider, else the prior.</summary>
         public static int RaceRelation(string a, string b) => RaceBridge.Relation(a, b);
+
+        /// <summary>
+        /// The cohesion of the races (VERSION 8): cohesion (race) -> -100 (civil war) .. 100 (united); change (race, delta,
+        /// cause) adds to it when a strife of Taoist sets members of one race against each other (a clan brawl or war, a
+        /// clan traitor: -2..-8); killed (killer unit id, victim unit id, cause) = an NPC killed by another NPC in a system
+        /// of Taoist (clan brawls and wars, the hunts of clan traitors, bounty hunters; any races: the provider decides what
+        /// a kinslaying is; the player's kills are not told). cause: a localText key of Taoist ("race_cause_*").
+        /// Registering again replaces it; a null cohesion removes it; exceptions are caught.
+        /// </summary>
+        public static bool RegisterRaceCohesionProvider(string source, Func<string, int> cohesion, Action<string, int, string> change, Action<string, string, string> killed) =>
+            RaceBridge.RegisterCohesion(source, cohesion, change, killed);
+
+        /// <summary>The cohesion of a race as Taoist reads it (VERSION 8; 0 without a provider).</summary>
+        public static int RaceCohesion(string race) => RaceBridge.Cohesion(race);
 
         /// <summary>The base the battle pipeline starts from (not the refine base): the caps of the chances, the evade of
         /// the wind basis...; 0 for the stats that are only bonuses.</summary>

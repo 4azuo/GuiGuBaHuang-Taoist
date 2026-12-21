@@ -670,6 +670,7 @@ namespace MOD_nE7UL2.Mod
                 if (deathRoll < 100.0 * DeathOf(TARGET_DEATH, hp, tp))
                 {
                     target.Die();
+                    Helper.RaceBridge.Killed(hunter, target, "race_cause_bounty");
                     if (b.PosterId == Player.GetUnitId())
                         InfoDialog.Msg(GameTool.LS("wanted_title"), string.Format(GameTool.LS("wanted_done"), hunter.GetName(), target.GetName(), b.Reward));
                     Claim(b, hunter, near);
@@ -686,6 +687,7 @@ namespace MOD_nE7UL2.Mod
                 if (deathRoll < 100.0 * DeathOf(HUNTER_DEATH, tp, hp))
                 {
                     hunter.Die();
+                    Helper.RaceBridge.Killed(target, hunter, "race_cause_bounty");
                     TaoistLogEvent.Log("log_wanted_hunter_died", hunter.GetName(), target.GetName());
                 }
                 else
