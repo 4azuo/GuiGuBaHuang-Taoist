@@ -10,13 +10,17 @@ using static MOD_nE7UL2.AutoTest.LossTestHelper;
 namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
 {
     /// <summary>
-    /// TB-12 (BattleRewardEventV2, lost real duel): with LostItemWhenDie the sellable items of the player are lost (each kept with a chance of luck/10 % + ring lock) and the killer gets them.
+    /// TB-12 (BattleRewardEventV2, lost real duel): with LostItemWhenDie the sellable items of the player are lost (each kept with a chance of luck/10 % + ring lock) and the killer gets them;
+    /// the Soul Devour Sword is kept (the game drops it itself) and is not sellable in the market of the mod.
     /// The lose options are set for the test only; the player state is restored afterwards.
     /// </summary>
     public class TB12_LoseItems : IScenarioDefinition
     {
         /// <summary>Scenario id (see 3161035078/tests/scenarios.json).</summary>
         public string Id => "TB-12";
+
+        /// <summary>The Soul Devour Sword, level 1 (ConfItemSoulDevourSword).</summary>
+        private const int SWORD_ID = 8104130;
 
         /// <summary>Builds the scenario and its steps.</summary>
         public Scenario Create()
@@ -31,6 +35,11 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
                     c.Bag["mine"] = ids.Select(id => Player.GetUnitPropCount(id)).ToArray();
                     c.Bag["his"] = ids.Select(id => LossNpc(c)?.GetUnitPropCount(id) ?? 0).ToArray();
                     c.Info($"5 herb kinds added; luck {Player.GetDynProperty(UnitDynPropertyEnum.Luck).value} (keep chance luck/10 %)");
+                    // the Soul Devour Sword: never lost (the game drops it itself when its holder dies: the prompt to take it)
+                    var sword = SWORD_ID;
+                    c.Bag["sword"] = Player.GetUnitPropCount(sword);
+                    if ((int)c.Bag["sword"] == 0) Player.AddUnitProp(sword, 1);
+                    c.Assert(!RealMarketEvent3.IsSellableItem(Player.GetUnitProps().FirstOrDefault(x => x.propsID == sword)), "the Soul Devour Sword: not sellable in the market of the mod");
                 })
                 .LoseDuel()
                 .Step("penalty", c =>
@@ -41,8 +50,14 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
                     var lost = ids.Where((id, i) => Player.GetUnitPropCount(id) < mine[i]).ToList();
                     c.Assert(lost.Count > 0, $"items lost: {lost.Count}/5");
                     c.Assert(lost.All(id => LossNpc(c).GetUnitPropCount(id) > his[System.Array.IndexOf(ids, id)]), "the killer received every lost item");
+                    c.Assert(Player.GetUnitPropCount(SWORD_ID) > 0, "the Soul Devour Sword kept by its holder");
                 }, 2000)
-                .Step("restore", c => RestoreAfterLoss(c));
+                .Step("restore", c =>
+                {
+                    if (c.Bag.ContainsKey("sword") && (int)c.Bag["sword"] == 0)
+                        Player.RemoveUnitProp(SWORD_ID, Player.GetUnitPropCount(SWORD_ID));
+                    RestoreAfterLoss(c);
+                });
         }
     }
 }

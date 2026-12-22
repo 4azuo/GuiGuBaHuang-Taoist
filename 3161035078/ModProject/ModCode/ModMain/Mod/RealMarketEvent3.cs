@@ -109,7 +109,9 @@ namespace MOD_nE7UL2.Mod
         public static bool IsSellableItem(DataProps.PropsData x)
         {
             return x != null && x.propsInfoBase != null && x.propsInfoBase.sale > 0 && 
-                ModLibConst.MONEY_PROP_ID != x.propsID && ModLibConst.CONTRIBUTION_PROP_ID != x.propsID && ModLibConst.MAYOR_DEGREE_PROP_ID != x.propsID;
+                ModLibConst.MONEY_PROP_ID != x.propsID && ModLibConst.CONTRIBUTION_PROP_ID != x.propsID && ModLibConst.MAYOR_DEGREE_PROP_ID != x.propsID &&
+                // the Soul Devour Sword stays with its holder (the game moves it itself: drop, devouring)
+                !BattleRewardEventV2.IsSoulDevourSword(x.propsID);
         }
 
         /// <summary>

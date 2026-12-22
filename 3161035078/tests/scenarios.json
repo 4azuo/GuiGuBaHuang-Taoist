@@ -1490,7 +1490,7 @@
       "kind": "auto",
       "feature": "BattleRewardEventV2",
       "title": "Battle lost with lost items when die: items go to the killer",
-      "description": "Real duel lost by the player (the player unit is killed by the opponent). With LostItemWhenDie the sellable items are lost (each kept with a chance of luck/10 % + ring lock score) and the killer receives them.",
+      "description": "Real duel lost by the player (the player unit is killed by the opponent). With LostItemWhenDie the sellable items are lost (each kept with a chance of luck/10 % + ring lock score) and the killer receives them. The Soul Devour Sword is never lost (the game drops it itself when its holder dies: a chance of the prompt to take it) and is not sellable in the market of the mod.",
       "preconditions": "Save loaded",
       "steps": [
         "LostItemWhenDie on, 5 herb kinds in the bag",

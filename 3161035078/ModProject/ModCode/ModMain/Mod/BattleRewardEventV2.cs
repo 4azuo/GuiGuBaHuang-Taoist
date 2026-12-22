@@ -780,6 +780,11 @@ namespace MOD_nE7UL2.Mod
         }
 
         /// <summary>
+        /// The Soul Devour Sword of the game (every level: ConfItemSoulDevourSword, props 8104130..8104132).
+        /// </summary>
+        public static bool IsSoulDevourSword(int propsId) => g.conf.itemSoulDevourSword?.GetItem(propsId) != null;
+
+        /// <summary>
         /// Rewards/penalties on unit death (righteous/evil, teammates).
         /// </summary>
         public override void OnBattleUnitDie(UnitDie e)
@@ -824,6 +829,10 @@ namespace MOD_nE7UL2.Mod
                         var luck = dieUnitWUnit.GetDynProperty(UnitDynPropertyEnum.Luck).value;
                         foreach (var item in dieUnitWUnit.GetUnitProps())
                         {
+                            // the Soul Devour Sword stays with its holder: the game drops it itself when the holder dies (SoulDevourSwordMgr.Drop:
+                            // a chance of the prompt to take it); taken here, the sword was gone and the prompt never came (a report)
+                            if (IsSoulDevourSword(item.propsID))
+                                continue;
                             if (item.propsInfoBase.sale > 0 &&
                                 !CommonTool.Random(0.00f, 100.00f).IsBetween(0.00f, (luck / 10.0f) + (ringLockScore / 100.0f)))
                             {
