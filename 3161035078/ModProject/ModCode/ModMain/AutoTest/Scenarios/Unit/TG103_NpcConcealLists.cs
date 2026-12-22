@@ -35,6 +35,14 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
     {
         public string Id => "TG-103";
 
+        /// <summary>The cultivators on the cards of the scan window, in its order (SpiritSenseEvent.OpenScanWindow: the
+        /// marked first, room kept for the unknown presences).</summary>
+        private static List<WorldUnitBase> Cards(SpiritSenseEvent.ScanResult r)
+        {
+            var presences = (r.Marks ?? new List<SpiritSenseEvent.ScanMark>()).Where(x => x.Presence).Take(SpiritSenseEvent.SCAN_MAX_UNITS / 2).Count();
+            return (r.UnitList ?? new List<WorldUnitBase>()).OrderByDescending(SpiritSenseEvent.IsMarked).Take(SpiritSenseEvent.SCAN_MAX_UNITS - presences).ToList();
+        }
+
         public Scenario Create()
         {
             var saved = new NpcConcealTestHelper.Saved();
@@ -197,14 +205,15 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                     if (strong != null) c.Assert(scan.UnitList.All(x => x.GetUnitId() != strong.GetUnitId()), $"{strong.GetName()}: a spirit sense as strong as the player's slips past");
                     c.AssertEqual(scan.Units, scan.UnitList.Count, "the count is the list");
                     // the cards: not greeted, no name
-                    foreach (var u in scan.UnitList.Take(SpiritSenseEvent.SCAN_MAX_UNITS)) { saved.Unit(u); NpcConcealEvent.Instance.Known.Remove(u.GetUnitId()); }
-                    if (scan.UnitList.Count > 0) NpcConcealEvent.Greet(scan.UnitList[0]);
+                    var cards = Cards(scan);
+                    foreach (var u in cards) { saved.Unit(u); NpcConcealEvent.Instance.Known.Remove(u.GetUnitId()); }
+                    if (cards.Count > 0) NpcConcealEvent.Greet(cards[0]);
                     SpiritSenseEvent.OpenScanWindow(scan);
                 }, 1500)
                 .Step("scan window", c =>
                 {
                     if (scan == null) { c.Skip("no scan"); return; }
-                    var shown = scan.UnitList.Take(SpiritSenseEvent.SCAN_MAX_UNITS).ToList();
+                    var shown = Cards(scan);
                     if (shown.Count == 0) { c.Skip("nobody sensed"); return; }
                     var unknown = GameTool.LS("conceal_unknown");
                     c.Assert(FindButtons(UIType.TextInfoLong, shown[0].GetName()).Any(), $"the one greeted: its name on its card ({shown[0].GetName()})");

@@ -254,7 +254,7 @@ Field `replaces`: former manual ids now covered by the scenario.
 | TB-01 | ModBattleEvent/MonstStrongerEvent/BattleManashieldEvent | Battle start: statistics reset, monsters buffed, humans shielded | Run with -WatchBattles, then enter any battle | 1. Battle damage statistics reset<br>2. Monster stats valid<br>3. Screenshots at start and after 10 s (shield bar, damage multiplier) | `Battle/TB01_ModBattleEvent.cs` |
 | TB-02 | BattleRewardEventV2/SliceLifeQuestEvent/ChallengeQuestEvent | Battle end: rewards logged, slice-life counter reset | Run with -WatchBattles | 1. Damage dealt/received recorded<br>2. Slice-life counter = 0<br>3. Screenshot of the result | `Battle/TB02_BattleRewardEventV2.cs` |
 
-## Tool scenarios (121)
+## Tool scenarios (122)
 
 Not in a full run (only by id, `-Scenario`, or by their own script): probes, performance, promotion pictures, balance, effect galleries.
 
@@ -282,6 +282,7 @@ Not in a full run (only by id, `-Scenario`, or by their own script): probes, per
 | TI-14 | Autotest | Investigation: the background of the world map window | Save loaded | 1. The background and the cell positions in the results | `Tool/TI14_MinMapProbe.cs` |
 | TI-15 | Autotest | Investigation: the themes of the windows | Save loaded | 1. Each theme shown (ThemeShown), the pictures to check | `Tool/TI15_WindowThemes.cs` |
 | TI-17 | Autotest | Investigation: the window of the devil demon | Save loaded | 1. The panel shown with the imp in battle, hidden on Teaming; the texts of the game unchanged | `Tool/TI17_DevilDemonWindow.cs` |
+| TI-18 | Autotest | Investigation: frames a second of the NPC info window | Save loaded | 1. Frames a second of each phase, the time of each cover | `Tool/TI18_NpcInfoFps.cs` |
 | TI-16 | Autotest | Investigation: the windows no test shows | Save loaded | 1. Each window shown, the pictures to check | `Tool/TI16_WindowGallery.cs` |
 | TI-06 | Autotest | Investigation: micro-benchmarks of the monthly hot paths | An existing save | 1. A timing line for each part | `Tool/TI06_MonthlyBench.cs` |
 | TR-01 | Promo | Promotion pictures: S&M configs (title screen) | Title screen | 1. promo_sm-configs-&lt;n&gt;.png in SteamImg | `Tool/TR_PromoShots.cs` |

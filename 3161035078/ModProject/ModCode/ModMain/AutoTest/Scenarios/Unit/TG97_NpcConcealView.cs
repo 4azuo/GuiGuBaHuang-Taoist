@@ -104,11 +104,13 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                     var before = NpcConcealEvent.ViewOf(npc).D;
                     Player.SetProperty<int>(UnitPropertyEnum.Sp, Player.GetDynProperty(UnitDynPropertyEnum.SpMax).value / 10);
                     Player.SetProperty<int>(UnitPropertyEnum.Mp, Player.GetDynProperty(UnitDynPropertyEnum.MpMax).value / 10);
+                    NpcConcealEvent.ForgetPlayerLow();   // read again at once (kept a second: slow to read)
                     var after = NpcConcealEvent.ViewOf(npc).D;
                     c.AssertEqual(Expected(npc).D, after, $"focus and energy at 10 %: D {before} -> {after} (-1 each, within the cap)");
                     c.Assert(after <= before, "a tired viewer never sees more");
                     Player.SetProperty<int>(UnitPropertyEnum.Sp, sp);
                     Player.SetProperty<int>(UnitPropertyEnum.Mp, mp);
+                    NpcConcealEvent.ForgetPlayerLow();
                     c.AssertEqual(before, NpcConcealEvent.ViewOf(npc).D, "rested: D back");
                 })
                 .Step("intimacy tiers", c =>
@@ -257,6 +259,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                 {
                     if (sp > 0) Player.SetProperty<int>(UnitPropertyEnum.Sp, sp);
                     if (mp > 0) Player.SetProperty<int>(UnitPropertyEnum.Mp, mp);
+                    NpcConcealEvent.ForgetPlayerLow();
                     saved.Restore();
                 });
         }

@@ -110,7 +110,7 @@ namespace MOD_nE7UL2.Mod
             var perception = NpcConceal.Perception(senseLvl,
                 p.GetDynProperty(UnitDynPropertyEnum.Talent).value - npc.GetDynProperty(UnitDynPropertyEnum.Talent).value,
                 p.GetDynProperty(UnitDynPropertyEnum.Luck).value - npc.GetDynProperty(UnitDynPropertyEnum.Luck).value,
-                Low(p, UnitDynPropertyEnum.Sp, UnitDynPropertyEnum.SpMax), Low(p, UnitDynPropertyEnum.Mp, UnitDynPropertyEnum.MpMax))
+                PlayerLowSp, PlayerLowMp)
                 - (IsSenseWounded ? NpcConceal.WOUNDED_SENSE : 0);
             var concealment = NpcConceal.Concealment(SpiritSenseEvent.Level(npc), DaoHeartEvent.Level(npc), BattleEvent.enemyInTraits.Contains(npc.data.unitData.propertyData.inTrait),
                 NpcConceal.NpcTalisman(ArtisanEvent.Rank(npc, ArtisanEvent.Craft.Talisman)));
@@ -122,6 +122,31 @@ namespace MOD_nE7UL2.Mod
             v.Intel = WantedEvent.IntelOf(npc);
             return v;
         }
+
+        /// <summary>
+        /// Low focus / energy of the player, read again after LOW_CACHE_SECONDS: the current Sp / Mp of the player are slow to
+        /// read (DynInt.value runs the modifiers of SpMax / MpMax: 1-3 ms a read, measured by TI-18), and ViewOf runs for
+        /// every masked text of the NPC info, every 100 ms while it is open (60 -> 20 fps in a report).
+        /// </summary>
+        private const float LOW_CACHE_SECONDS = 1f;
+        private static float _lowAt = float.MinValue;
+        private static bool _lowSp, _lowMp;
+
+        private static bool PlayerLowSp { get { ReadPlayerLow(); return _lowSp; } }
+        private static bool PlayerLowMp { get { ReadPlayerLow(); return _lowMp; } }
+
+        private static void ReadPlayerLow()
+        {
+            var now = Time.realtimeSinceStartup;
+            if (now - _lowAt >= 0f && now - _lowAt < LOW_CACHE_SECONDS) return;
+            var p = Player;
+            _lowSp = Low(p, UnitDynPropertyEnum.Sp, UnitDynPropertyEnum.SpMax);
+            _lowMp = Low(p, UnitDynPropertyEnum.Mp, UnitDynPropertyEnum.MpMax);
+            _lowAt = now;
+        }
+
+        /// <summary>The focus / energy of the player read again at the next ViewOf (a new NPC info window, tests that set them).</summary>
+        public static void ForgetPlayerLow() => _lowAt = float.MinValue;
 
         private static bool Low(WorldUnitBase w, UnitDynPropertyEnum cur, UnitDynPropertyEnum max)
         {
@@ -191,6 +216,7 @@ namespace MOD_nE7UL2.Mod
             if (ui?.unit == null || ui.unit.IsPlayer()) return;
             // a new window: the objects of the last one are gone (their pointers may be reused)
             _tabsOff.Clear(); _standOff.Clear(); _iconsOff.Clear(); _colors.Clear(); _rayOff.Clear(); _names.Clear(); _lastSig = null;
+            ForgetPlayerLow();
             if (Backfire(ui)) return;
             var cover = new UICover<UINPCInfo>(ui);
             var p = ui.uiProperty;

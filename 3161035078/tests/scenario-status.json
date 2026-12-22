@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-21T18:37:13",
+  "updatedAt": "2026-12-22T09:50:42",
   "counts": {
-    "OK": 319,
+    "OK": 320,
     "NG": 1,
-    "SKIP": 6,
-    "NOT RUN": 6,
+    "SKIP": 7,
+    "NOT RUN": 5,
     "-": 5
   },
   "scenarios": [
@@ -422,8 +422,8 @@
       "feature": "Pre-test (new character)",
       "title": "Create a new character (trainer on, CrueltyShura, 3 artifacts, intro skipped)",
       "result": "SKIP",
-      "lastRun": "2026-12-21T18:37:13",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261221-183336",
+      "lastRun": "2026-12-22T09:50:42",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261222-094659",
       "tester": "autotest",
       "note": null,
       "checks": {}
@@ -4130,8 +4130,8 @@
       "feature": "NpcConcealEvent",
       "title": "Hidden NPC info: stranger, greeted, confidant, layout",
       "result": "OK",
-      "lastRun": "2026-12-10T10:19:06",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261210-095930",
+      "lastRun": "2026-12-22T09:26:49",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261222-091337",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4165,8 +4165,8 @@
       "feature": "NpcConcealEvent",
       "title": "Hidden NPC info: every tier of the window (forced views)",
       "result": "OK",
-      "lastRun": "2026-12-10T07:12:31",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261210-010426",
+      "lastRun": "2026-12-22T09:26:49",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261222-091337",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4257,8 +4257,8 @@
       "feature": "NpcConcealEvent",
       "title": "Hidden NPC info: the view of the NPCs of the save",
       "result": "OK",
-      "lastRun": "2026-12-10T10:19:06",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261210-095930",
+      "lastRun": "2026-12-22T09:26:49",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261222-091337",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4372,7 +4372,8 @@
         "TG-97-108": "OK",
         "TG-97-109": "OK",
         "TG-97-110": "OK",
-        "TG-97-111": "OK"
+        "TG-97-111": "OK",
+        "TG-97-112": "OK"
       }
     },
     {
@@ -4381,8 +4382,8 @@
       "feature": "NpcConcealEvent",
       "title": "Hidden NPC info: the window in use, layout",
       "result": "OK",
-      "lastRun": "2026-12-10T21:51:17",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261210-213343",
+      "lastRun": "2026-12-22T09:26:49",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261222-091337",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4432,8 +4433,8 @@
       "feature": "NpcConcealEvent",
       "title": "Hidden NPC info: skills seen, worn items, constitutions",
       "result": "OK",
-      "lastRun": "2026-12-10T07:12:31",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261210-010426",
+      "lastRun": "2026-12-22T09:26:49",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261222-091337",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4476,8 +4477,8 @@
       "feature": "NpcConcealEvent",
       "title": "Hidden NPC info: backfire of a close look",
       "result": "OK",
-      "lastRun": "2026-12-10T07:12:31",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261210-010426",
+      "lastRun": "2026-12-22T09:26:49",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261222-091337",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4506,8 +4507,8 @@
       "feature": "NpcConcealEvent",
       "title": "Hidden NPC info: the NPC search list",
       "result": "OK",
-      "lastRun": "2026-12-10T23:17:26",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261210-230841",
+      "lastRun": "2026-12-22T09:26:49",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261222-091337",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4523,7 +4524,8 @@
         "TG-78-10": "OK",
         "TG-78-11": "OK",
         "TG-78-12": "OK",
-        "TG-78-13": "OK"
+        "TG-78-13": "OK",
+        "TG-78-14": "OK"
       }
     },
     {
@@ -4532,8 +4534,8 @@
       "feature": "NpcConcealEvent",
       "title": "Hidden NPC info: the player's concealment, talismans",
       "result": "OK",
-      "lastRun": "2026-12-20T08:17:27",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261220-081234",
+      "lastRun": "2026-12-22T09:26:49",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261222-091337",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4716,8 +4718,8 @@
       "feature": "NpcConcealEvent",
       "title": "Hidden NPC info: the lists and windows of the mod",
       "result": "OK",
-      "lastRun": "2026-12-10T11:03:45",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261210-105231",
+      "lastRun": "2026-12-22T09:50:42",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261222-094659",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5311,9 +5313,9 @@
       "kind": "auto",
       "feature": "NpcConcealEvent",
       "title": "Heaven-Veiling Talisman over months",
-      "result": "NOT RUN",
-      "lastRun": "2026-12-10T07:12:31",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261210-010426",
+      "result": "OK",
+      "lastRun": "2026-12-22T09:26:49",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261222-091337",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -7979,6 +7981,18 @@
         "TI-17-06": "OK",
         "TI-17-07": "OK"
       }
+    },
+    {
+      "id": "TI-18",
+      "kind": "tool",
+      "feature": "Autotest",
+      "title": "Investigation: frames a second of the NPC info window",
+      "result": "SKIP",
+      "lastRun": "2026-12-22T09:26:49",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261222-091337",
+      "tester": "autotest",
+      "note": null,
+      "checks": {}
     },
     {
       "id": "TI-16",

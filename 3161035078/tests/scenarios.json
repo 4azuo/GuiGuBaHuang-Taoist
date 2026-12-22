@@ -5565,6 +5565,24 @@
       ]
     },
     {
+      "id": "TI-18",
+      "kind": "tool",
+      "feature": "Autotest",
+      "title": "Investigation: frames a second of the NPC info window",
+      "description": "Tool, not a test (runs only with -Scenario TI-18): the frames a second (PerfProbe) of the map with no window, with the NPC info window of a NPC open, open with the covers of the mods not updated (IsAutoUpdate off) and closed again; the time of each cover of the window (its items and its UIWork, 20 updates), named by the method of its callbacks. Written to the mod log and the checks.",
+      "preconditions": "Save loaded",
+      "steps": [
+        "6 s on the map, no window",
+        "6 s with the NPC info open",
+        "Time of each cover",
+        "6 s open, covers not updated",
+        "6 s closed again"
+      ],
+      "expected": [
+        "Frames a second of each phase, the time of each cover"
+      ]
+    },
+    {
       "id": "TI-16",
       "kind": "tool",
       "feature": "Autotest",

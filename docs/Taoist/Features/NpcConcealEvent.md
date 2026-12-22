@@ -26,6 +26,12 @@ the game much harder). The autotests turn it on (TP-01).
 
 The tuning values are the constants of `NpcConceal` (`BONUS_CAP`, `SENSE_LEVEL`, `INTIM_TIERS`...).
 
+**Performance (6.6.8)**: the low SP / MP of the player are read again at most once a second (`ReadPlayerLow`, cleared
+by `ForgetPlayerLow` when a NPC info opens and by the tests that set them): reading the current SP / MP of the player
+(`DynInt.value`, the modifiers of SpMax / MpMax) took 1-3 ms, and `ViewOf` runs for every masked text of the NPC info
+every 100 ms (5.6 ms a call, 38 ms an update of the window; a report: 60 -> 20 fps while a NPC info is open). Measured by
+TI-18 (tool: frames a second and the time of each cover of the window, A/B with the covers not updated): `ViewOf` 0.17 ms.
+
 **Full view** (nothing hidden): family / spouse / children (`FamilyEvent`), every game relation (parents, children,
 sworn siblings, spouse, lover, master, disciples), the team (`HirePeopleEvent.IsTeam`), the guardians of the player's
 towns, dead units, the player; `TestFullView` (set by `AutoTestEvent` for the whole run: the tests of the other features
@@ -225,4 +231,4 @@ everything changed put back):
 | TG-79 | the player's concealment: find factor = f(H), Breath-Hiding / Realm-Masking / Heaven-Veiling, stalkers lose track, the talismans of a town (stock, sold out, back next month, listed in its market), draw limits, the Concealment window (no Buy), NPC talismans and shops, the hostile features (factor 0: never found), greedy eyes |
 | TX-11 | the Heaven-Veiling Talisman over 2 months (the game's 'Hidden' feature, the world goes on), a 1-month talisman ends by itself |
 
-TG-43 reads the Qi lines in the Paths block; TI-03 (tool) dumps the window's hierarchy.
+TG-43 reads the Qi lines in the Paths block; TI-03 (tool) dumps the window's hierarchy; TI-18 (tool) measures its frames a second.
