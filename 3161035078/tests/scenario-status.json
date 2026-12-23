@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-23T09:20:25",
+  "updatedAt": "2026-12-23T12:18:42",
   "counts": {
-    "OK": 322,
+    "OK": 324,
     "NG": 1,
-    "SKIP": 7,
+    "SKIP": 6,
     "NOT RUN": 5,
     "-": 5
   },
@@ -187,8 +187,8 @@
       "feature": "CrashReportHelper (ModLib)",
       "title": "Error reports to the mod's endpoint only with the player's consent",
       "result": "OK",
-      "lastRun": "2026-12-14T05:04:02",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261214-045934",
+      "lastRun": "2026-12-23T12:18:42",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261223-120728",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -240,7 +240,13 @@
         "TT-06-46": "OK",
         "TT-06-47": "OK",
         "TT-06-48": "OK",
-        "TT-06-49": "OK"
+        "TT-06-49": "OK",
+        "TT-06-50": "OK",
+        "TT-06-51": "OK",
+        "TT-06-52": "OK",
+        "TT-06-53": "OK",
+        "TT-06-54": "OK",
+        "TT-06-55": "OK"
       }
     },
     {
@@ -421,12 +427,37 @@
       "kind": "auto",
       "feature": "Pre-test (new character)",
       "title": "Create a new character (trainer on, CrueltyShura, 3 artifacts, intro skipped)",
-      "result": "SKIP",
-      "lastRun": "2026-12-23T09:20:24",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261223-090652",
+      "result": "OK",
+      "lastRun": "2026-12-23T12:18:42",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261223-120728",
       "tester": "autotest",
       "note": null,
-      "checks": {}
+      "checks": {
+        "TP-01-01": "OK",
+        "TP-01-02": "OK",
+        "TP-01-03": "OK",
+        "TP-01-04": "OK",
+        "TP-01-05": "OK",
+        "TP-01-06": "OK",
+        "TP-01-07": "OK",
+        "TP-01-08": "OK",
+        "TP-01-09": "OK",
+        "TP-01-10": "OK",
+        "TP-01-11": "OK",
+        "TP-01-12": "OK",
+        "TP-01-13": "OK",
+        "TP-01-14": "OK",
+        "TP-01-15": "OK",
+        "TP-01-16": "OK",
+        "TP-01-17": "OK",
+        "TP-01-18": "OK",
+        "TP-01-19": "OK",
+        "TP-01-20": "OK",
+        "TP-01-21": "OK",
+        "TP-01-22": "OK",
+        "TP-01-23": "OK",
+        "TP-01-24": "OK"
+      }
     },
     {
       "id": "TP-02",
@@ -1940,8 +1971,8 @@
       "feature": "BattleRewardEventV2",
       "title": "Battle lost with lost items when die: items go to the killer",
       "result": "OK",
-      "lastRun": "2026-12-22T10:17:57",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261222-101353",
+      "lastRun": "2026-12-23T12:18:42",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261223-120728",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -2548,6 +2579,40 @@
         "TB-25-06": "OK",
         "TB-25-07": "OK",
         "TB-25-08": "OK"
+      }
+    },
+    {
+      "id": "TB-26",
+      "kind": "auto",
+      "feature": "BattleRewardEventV2",
+      "title": "Equipment slot without its item: the map still loads after a battle",
+      "result": "OK",
+      "lastRun": "2026-12-23T12:18:42",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261223-120728",
+      "tester": "autotest",
+      "note": null,
+      "checks": {
+        "TB-26-01": "OK",
+        "TB-26-02": "OK",
+        "TB-26-03": "OK",
+        "TB-26-04": "OK",
+        "TB-26-05": "OK",
+        "TB-26-06": "OK",
+        "TB-26-07": "OK",
+        "TB-26-08": "OK",
+        "TB-26-09": "OK",
+        "TB-26-10": "OK",
+        "TB-26-11": "OK",
+        "TB-26-12": "OK",
+        "TB-26-13": "OK",
+        "TB-26-14": "OK",
+        "TB-26-15": "OK",
+        "TB-26-16": "OK",
+        "TB-26-17": "OK",
+        "TB-26-18": "OK",
+        "TB-26-19": "OK",
+        "TB-26-20": "OK",
+        "TB-26-21": "OK"
       }
     },
     {

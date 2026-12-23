@@ -63,7 +63,7 @@ Not in town wars / monster waves.
 |---|---|
 | NPC killer exp | `(dead max HP + killer max HP) x killer Talent / 100` |
 | Lifespan (`LostLifespanWhenDie`) | dead loses `max(6 x gameLevel, maxHP / (3000 / gameLevel))` months; a world-unit killer gains half |
-| Items (`LostItemWhenDie`) | each sellable item is lost unless `Random < Luck / 10 + ring lockScore / 100` %; the killer receives it (non-stackable items keep their data; player killer: removed from the drop list) |
+| Items (`LostItemWhenDie`) | each sellable item is lost unless `Random < Luck / 10 + ring lockScore / 100` %; the killer receives it (non-stackable items keep their data; player killer: removed from the drop list); then no equipment slot names a lost item (`RepairEquips`, ModLib 2.4.19: the game cannot load the map with such a slot, TB-26) |
 | Player died to a world unit | the killer takes all of the battle's drops |
 | Money (`LostMoneyWhenDie`) | the killer takes it all, the dead has 0 |
 | Reputation | dead rep > killer rep: killer + dead rep / 10; dead rep > 2 x killer rep: dead - rep / 10 |

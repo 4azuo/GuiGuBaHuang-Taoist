@@ -1,5 +1,6 @@
 {
 	"Endpoint": "https://fpage.site/api/public/crash",
 	"ModName": "Taoist",
-	"LogLines": 200
+	"LogLines": 200,
+	"GameErrors": true
 }

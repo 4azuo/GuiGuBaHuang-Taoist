@@ -54,6 +54,15 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
         private static List<MockBugSplatServer.Request> Posts(AutoTestContext c) =>
             Mock(c)?.Requests.Where(r => r.Method == "POST" && r.Path == ENDPOINT_PATH).ToList() ?? new List<MockBugSplatServer.Request>();
 
+        /// <summary>The error of the game (and no other) reached the endpoint of Taoist.</summary>
+        private static void CheckGameError(AutoTestContext c, string text)
+        {
+            c.AssertEqual("sent", CrashReportHelper.LastResult, "result of the upload");
+            var posts = Posts(c).Skip((int)c.Bag["posts"]).Select(r => { try { return JObject.Parse(Encoding.UTF8.GetString(r.Body)); } catch { return new JObject(); } }).ToList();
+            c.Assert(posts.Count > 0 && posts.All(b => (b.Value<string>("callstack") ?? string.Empty).Contains(text)), $"only the error of the scene load sent: {string.Join("; ", posts.Select(b => b.Value<string>("description")))}");
+            c.Assert(posts.All(b => b.Value<string>("modId") == TaoistId), "to Taoist (GameErrors)");
+        }
+
         /// <summary>Builds the scenario and its steps.</summary>
         public Scenario Create()
         {
@@ -75,7 +84,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
                     var mock = new MockBugSplatServer();
                     c.Bag["mock"] = mock;
                     CrashReportHelper.Mods.Clear();
-                    CrashReportHelper.Mods[TaoistId] = new CrashReportHelper.ModSettings { Endpoint = REAL_ENDPOINT, ModName = MOD_NAME, LogLines = 100 };
+                    CrashReportHelper.Mods[TaoistId] = new CrashReportHelper.ModSettings { Endpoint = REAL_ENDPOINT, ModName = MOD_NAME, LogLines = 100, GameErrors = true };
                     CrashReportHelper.EndpointOverride = mock.EndpointUrl;   // sent to the stand-in, never to fpage.site
                     CrashReportHelper.ResetSession();
                     DebugHelper.IsDebugMode = false;   // no exception dialog over the evidence
@@ -252,6 +261,24 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Title
                     var before = c.Bag.TryGetValue("count", out var n) ? (int)n : 3;
                     c.AssertEqual(before, Mock(c).Requests.Count, "no new request for the same error (sent once per session)");
                 }, delayMs: 3000)
+                // errors of the game while a scene loads (GameErrorHelper): seen by no mod, read from MelonLoader and Unity
+                .Step("error of the game (MelonLoader)", c =>
+                {
+                    CrashReportHelper.ResetSession();
+                    c.Bag["posts"] = Posts(c).Count;
+                    MelonLoader.MelonLogger.Error("AUTOTEST: another error\nSystem.NullReferenceException: other\n  at UIMapMain.Update ()");
+                    MelonLoader.MelonLogger.Error("AUTOTEST: During invoking native->managed trampoline\nSystem.NullReferenceException: autotest TT-06 melon\n  at MapWorldMgr.Init (System.Int32 mapWidth, System.Int32 mapHeight) [0x00000] in <0>:0");
+                })
+                .Wait("sent (MelonLoader)", c => CrashReportHelper.LastResult != string.Empty, timeoutMs: 20000)
+                .Step("error of the game (Unity)", c =>
+                {
+                    CheckGameError(c, "autotest TT-06 melon");
+                    CrashReportHelper.ResetSession();
+                    c.Bag["posts"] = Posts(c).Count;
+                    UnityEngine.Debug.LogException(new Il2CppSystem.Exception("autotest TT-06 unity, at MapWorldMgr.Init"));
+                })
+                .Wait("sent (Unity)", c => CrashReportHelper.LastResult != string.Empty, timeoutMs: 20000)
+                .Step("errors of the game sent", c => CheckGameError(c, "autotest TT-06 unity"))
                 .Step("ModCreator window", c =>
                 {
                     var btn = FindButtons(UIType.Login, GameTool.LS("libtxt999990009")).FirstOrDefault();

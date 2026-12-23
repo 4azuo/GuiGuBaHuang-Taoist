@@ -1903,6 +1903,24 @@
       ]
     },
     {
+      "id": "TB-26",
+      "kind": "auto",
+      "feature": "BattleRewardEventV2",
+      "title": "Equipment slot without its item: the map still loads after a battle",
+      "description": "An equipment slot naming an item that is gone: the game throws on it when it builds the equipment, on the player this froze the loading screen after a battle (a report). ModLib (EquipRepairHelper) empties such slots of the player right before the map is built; LostItemWhenDie leaves no slot naming a lost item.",
+      "preconditions": "Save loaded",
+      "steps": [
+        "The calls of the game on such a slot of an NPC (caught)",
+        "Lose a duel with LostItemWhenDie; a slot of the player names a missing item",
+        "Back to the map"
+      ],
+      "expected": [
+        "Intact units: nothing emptied",
+        "The map loads, no loading screen left",
+        "No slot names a missing item"
+      ]
+    },
+    {
       "id": "TG-113",
       "kind": "auto",
       "feature": "ClanArtsEvent",

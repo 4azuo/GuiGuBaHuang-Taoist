@@ -859,6 +859,8 @@ namespace MOD_nE7UL2.Mod
                                 }
                             }
                         }
+                        // an equipped item is lost too: no slot may still name it (the game cannot load the map with such a slot)
+                        dieUnitWUnit.RepairEquips();
                     }
 
                     if (dieUnitWUnit.IsPlayer() && isKillerWUnit)
