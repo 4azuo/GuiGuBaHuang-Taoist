@@ -182,11 +182,14 @@ opponent), every guardian and the town guards (`GuardsOf`: 2 + 2 a palace level,
 a wave of 3 righteous cultivators of the town (8 cells, StandUp above StandDown, realm at least the player's - 2, not
 its kin or hired; 3 waves at most).
 
-- **Won** (the player stands, the master and every guardian fell): they die and leave the council; the player is the
+- **Won** (the player stands, the master and every guardian fell - noted as they die, `Seize.Fallen`, `FallenOf`: the list
+  of the battle does not keep all its dead): they die and leave the council; the player is the
   master of an empty council; stability 10, half of the budget gone, the mortals x0.7, karma -1,000
   (`merit_src_usurp`); the helpers still standing hate the player +200; the alliance is scheduled
   (`AllianceDelay` = 36 - 6 a righteous master within an area of it - 3 a karma level, at least 3 months).
 - **Lost**: karma -200, the same hatred of the helpers.
+- **Nobody left in the council** (all dead: no master is elected any more): the drama offers to claim the town without a
+  battle (`OfferClaim`, `politics_claim_*`), at the same price as a town won (`ApplyUsurpation`).
 
 **The righteous alliance** (monthly, a usurped town the player still holds):
 

@@ -14,7 +14,12 @@ None.
 
 ## Flow
 
-`IsInTrial` = `DungeonHelper.IsTrailOfLightning()`.
+`IsInTrial` = `DungeonHelper.IsTrailOfLightning()`: dungeon 110081, only entered by the mod (body tribulation, stories).
+`trial_dungeonBase.json` gives it the type 42 of the dungeon 13 (`SpecialBattle42` makes the lightning): with its type 20 of the game no lightning
+ever struck. The player fallen, `RealTrialPatches` ends it 2 s later instead of at the end of its 30 s.
+The breakthroughs of the game use dungeon **13** (`RoleGrade.dungeonID`, every realm; `BREAKTHROUGH_DUNGEON`): the damage and
+the growth below do **not** apply there. That trial ends without the event
+`BattleEndHandler`: `RealTrialPatches` (`SpecialBattle42.BattleEnd`) gives its Thunder Body points ([ConstitutionEvent](ConstitutionEvent.md)).
 
 | Hook | What happens |
 |---|---|
@@ -42,4 +47,4 @@ Reward (`UnitTypeEnum.Trial`, growth = `max(value x ratio, minimum)`):
 
 ## Tests
 
-TB-08.
+TB-08, TG-71.

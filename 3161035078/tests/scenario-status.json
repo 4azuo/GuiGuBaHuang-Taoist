@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-22T10:17:57",
+  "updatedAt": "2026-12-23T09:20:25",
   "counts": {
-    "OK": 320,
+    "OK": 322,
     "NG": 1,
     "SKIP": 7,
     "NOT RUN": 5,
@@ -422,8 +422,8 @@
       "feature": "Pre-test (new character)",
       "title": "Create a new character (trainer on, CrueltyShura, 3 artifacts, intro skipped)",
       "result": "SKIP",
-      "lastRun": "2026-12-22T10:17:57",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261222-101353",
+      "lastRun": "2026-12-23T09:20:24",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261223-090652",
       "tester": "autotest",
       "note": null,
       "checks": {}
@@ -612,8 +612,8 @@
       "feature": "MapBuildPropertyEvent",
       "title": "Town budget add/remove and taxes",
       "result": "OK",
-      "lastRun": "2026-12-10T07:12:31",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261210-010426",
+      "lastRun": "2026-12-23T09:20:25",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261223-090652",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -621,7 +621,18 @@
         "TG-10-02": "OK",
         "TG-10-03": "OK",
         "TG-10-04": "OK",
-        "TG-10-05": "OK"
+        "TG-10-05": "OK",
+        "TG-10-06": "OK",
+        "TG-10-07": "OK",
+        "TG-10-08": "OK",
+        "TG-10-09": "OK",
+        "TG-10-10": "OK",
+        "TG-10-11": "OK",
+        "TG-10-12": "OK",
+        "TG-10-13": "OK",
+        "TG-10-14": "OK",
+        "TG-10-15": "OK",
+        "TG-10-16": "OK"
       }
     },
     {
@@ -728,8 +739,8 @@
       "feature": "BuildingArrangeEvent",
       "title": "Original buildings are known and building costs are valid",
       "result": "OK",
-      "lastRun": "2026-12-14T09:23:05",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261214-091933",
+      "lastRun": "2026-12-23T09:20:25",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261223-090652",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -741,7 +752,8 @@
         "TG-16-06": "OK",
         "TG-16-07": "OK",
         "TG-16-08": "OK",
-        "TG-16-09": "OK"
+        "TG-16-09": "OK",
+        "TG-16-10": "OK"
       }
     },
     {
@@ -1831,8 +1843,8 @@
       "feature": "RealTrialEvent",
       "title": "Trial of lightning: damage scaled on the player, properties after surviving",
       "result": "OK",
-      "lastRun": "2026-12-09T20:33:46",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261209-183148",
+      "lastRun": "2026-12-23T09:20:25",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261223-090652",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -1841,7 +1853,15 @@
         "TB-08-03": "OK",
         "TB-08-04": "OK",
         "TB-08-05": "OK",
-        "TB-08-06": "OK"
+        "TB-08-06": "OK",
+        "TB-08-07": "OK",
+        "TB-08-08": "OK",
+        "TB-08-09": "OK",
+        "TB-08-10": "OK",
+        "TB-08-11": "OK",
+        "TB-08-12": "OK",
+        "TB-08-13": "OK",
+        "TB-08-14": "OK"
       }
     },
     {
@@ -2234,8 +2254,8 @@
       "feature": "PillBodyEvent/BattleModifyEvent",
       "title": "Potion bonus of the pill body in a battle",
       "result": "OK",
-      "lastRun": "2026-12-10T07:12:31",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261210-010426",
+      "lastRun": "2026-12-23T09:20:25",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261223-090652",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -2251,7 +2271,9 @@
         "TB-18-10": "OK",
         "TB-18-11": "OK",
         "TB-18-12": "OK",
-        "TB-18-13": "OK"
+        "TB-18-13": "OK",
+        "TB-18-14": "OK",
+        "TB-18-15": "OK"
       }
     },
     {
@@ -3237,8 +3259,8 @@
       "feature": "BodyCulEvent",
       "title": "Body refining: tempering place and body tribulation",
       "result": "OK",
-      "lastRun": "2026-12-10T07:12:31",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261210-010426",
+      "lastRun": "2026-12-23T09:20:25",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261223-090652",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -3260,7 +3282,12 @@
         "TG-71-16": "OK",
         "TG-71-17": "OK",
         "TG-71-18": "OK",
-        "TG-71-19": "OK"
+        "TG-71-19": "OK",
+        "TG-71-20": "OK",
+        "TG-71-21": "OK",
+        "TG-71-22": "OK",
+        "TG-71-23": "OK",
+        "TG-71-24": "OK"
       }
     },
     {
@@ -4008,8 +4035,8 @@
       "feature": "ConfBalance/PillBodyEvent",
       "title": "Skill values by S&M, pill body, Nine-Turn Golden Pill",
       "result": "OK",
-      "lastRun": "2026-12-09T20:33:46",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261209-183148",
+      "lastRun": "2026-12-23T00:50:47",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261223-004553",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4046,8 +4073,8 @@
       "feature": "ConstitutionEvent",
       "title": "Constitutions: many at once, treasures, herbs, NPCs, window",
       "result": "OK",
-      "lastRun": "2026-12-09T20:33:46",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261209-183148",
+      "lastRun": "2026-12-23T09:20:25",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261223-090652",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5831,8 +5858,8 @@
       "feature": "TownPoliticsEvent",
       "title": "Usurpation: a town taken by force, the righteous alliance",
       "result": "OK",
-      "lastRun": "2026-12-15T00:48:39",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261215-004325",
+      "lastRun": "2026-12-23T09:20:25",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261223-090652",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -5866,7 +5893,16 @@
         "TG-119-28": "OK",
         "TG-119-29": "OK",
         "TG-119-30": "OK",
-        "TG-119-31": "OK"
+        "TG-119-31": "OK",
+        "TG-119-32": "OK",
+        "TG-119-33": "OK",
+        "TG-119-34": "OK",
+        "TG-119-35": "OK",
+        "TG-119-36": "OK",
+        "TG-119-37": "OK",
+        "TG-119-38": "OK",
+        "TG-119-39": "OK",
+        "TG-119-40": "OK"
       }
     },
     {
@@ -6460,6 +6496,52 @@
         "TG-130-50": "OK",
         "TG-130-51": "OK",
         "TG-130-52": "OK"
+      }
+    },
+    {
+      "id": "TG-132",
+      "kind": "auto",
+      "feature": "BuildingArrangeEvent",
+      "title": "An auction house built later has a date",
+      "result": "OK",
+      "lastRun": "2026-12-23T09:20:25",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261223-090652",
+      "tester": "autotest",
+      "note": null,
+      "checks": {
+        "TG-132-01": "OK",
+        "TG-132-02": "OK",
+        "TG-132-03": "OK",
+        "TG-132-04": "OK",
+        "TG-132-05": "OK",
+        "TG-132-06": "OK",
+        "TG-132-07": "OK",
+        "TG-132-08": "OK",
+        "TG-132-09": "OK",
+        "TG-132-10": "OK",
+        "TG-132-11": "OK",
+        "TG-132-12": "OK",
+        "TG-132-13": "OK",
+        "TG-132-14": "OK",
+        "TG-132-15": "OK"
+      }
+    },
+    {
+      "id": "TG-133",
+      "kind": "auto",
+      "feature": "BuildingArrangeEvent",
+      "title": "NPCs at the auctions of the built houses",
+      "result": "OK",
+      "lastRun": "2026-12-23T09:20:25",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261223-090652",
+      "tester": "autotest",
+      "note": null,
+      "checks": {
+        "TG-133-01": "OK",
+        "TG-133-02": "OK",
+        "TG-133-03": "OK",
+        "TG-133-04": "OK",
+        "TG-133-05": "OK"
       }
     },
     {

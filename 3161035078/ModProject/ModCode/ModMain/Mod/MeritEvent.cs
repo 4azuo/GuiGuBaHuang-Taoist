@@ -295,6 +295,7 @@ namespace MOD_nE7UL2.Mod
         {
             base.OnBattleUnitDie(e);
             var dead = e?.unit;
+            NoteFallen(dead);
             var killer = e?.hitData?.attackUnit?.GetWorldUnit();
             if (dead == null || killer == null || !killer.IsPlayer() || dead.IsPlayer())
                 return;

@@ -94,6 +94,59 @@ namespace MOD_nE7UL2.Mod
             if (FullTowns && !FullTownsFilled)
                 FillAll();
             BuildFree();
+            FixAuctions();
+        }
+
+        /// <summary>Months between two auctions of a town, and between the letter that announces one and the auction (game: TownAuction.json).</summary>
+        public const int AUCTION_INTERVAL = 24, AUCTION_NOTICE = 6;
+
+        /// <summary>
+        /// The month of the next auction, when the date kept is already past (null: the date is good). The game then announces it at
+        /// its next month and holds it AUCTION_NOTICE months later, its window without any date meanwhile.
+        /// </summary>
+        public static int? NextAuction(int now, int last, bool noticed, int noticeMonth) =>
+            last + AUCTION_INTERVAL > now ? (int?)null : noticed ? Math.Max(now, noticeMonth + AUCTION_NOTICE - 1) + 1 : now + 1 + AUCTION_NOTICE;
+
+        /// <summary>Items of the auction of a town of level 0 (game: itemCountMin of TownAuction.json).</summary>
+        public const int AUCTION_ITEMS = 14;
+        /// <summary>Quality of these items (game: BattleSkillCombine 13103... of TownAuctionProp.json).</summary>
+        public const int AUCTION_QUALITY = 5;
+        private static readonly MartialType[] AuctionTypes = { MartialType.SkillLeft, MartialType.SkillRight, MartialType.Ultimate, MartialType.Step, MartialType.Ability, MartialType.Ability };
+
+        /// <summary>
+        /// The items of an announced auction in a town of level 0 (the first area): the game has no auction house there and brings no
+        /// item, and an auction without item is skipped to the next one, 2 years later. They are manuals of the
+        /// first realm, of the quality the game brings to the other towns.
+        /// </summary>
+        private static void StockAuction(MapBuildTown town, DataBuildTown.AuctionData d)
+        {
+            if (!d.isNotice || town.townData?.levelItem == null || town.townData.levelItem.level > 0) return;
+            for (var i = d.allAuctionProp.Count; i < AUCTION_ITEMS; i++)
+            {
+                var type = AuctionTypes[CommonTool.Random(0, AuctionTypes.Length * 100) % AuctionTypes.Length];
+                var pool = SkillHelper.GetMartialBaseIds(type, 1);
+                if (pool.Count == 0) continue;
+                var prop = SkillHelper.NewMartial(type, pool[CommonTool.Random(0, pool.Count * 100) % pool.Count], 1, AUCTION_QUALITY);
+                d.AddProp(string.Empty, prop, prop.propsInfoBase.worth);
+            }
+        }
+
+        /// <summary>
+        /// The auction houses with a past date get the real one: a town without an auction house for more than 2 years (never built,
+        /// destroyed) keeps the date of its last auction, or none (a report: "The next auction begins in" and nothing).
+        /// </summary>
+        public static void FixAuctions()
+        {
+            var now = GameHelper.GetGameTotalMonth();
+            foreach (var town in ModMain.Store.Towns)
+            {
+                if (town.GetBuildSub(MapBuildSubType.TownAuction) == null) continue;
+                var d = g.data.buildTown.allBuild[town.buildData.id].auctionData;
+                if (d == null || d.isAuction) continue;
+                var next = NextAuction(now, d.lastAuctionMonth, d.isNotice, d.noticeMonth);
+                if (next != null) d.lastAuctionMonth = next.Value - AUCTION_INTERVAL;
+                StockAuction(town, d);
+            }
         }
 
         /// <summary>
@@ -241,6 +294,7 @@ namespace MOD_nE7UL2.Mod
                     AddBuildSub(build, e);
                 }
             }
+            FixAuctions();
         }
 
         /// <summary>
@@ -356,6 +410,7 @@ namespace MOD_nE7UL2.Mod
             if (e.Build(build))
             {
                 MapBuildPropertyEvent.AddBuildProperty(build, -GetBuildingCost(build, e));
+                if (e.BuildType == MapBuildSubType.TownAuction) FixAuctions();
             }
         }
 

@@ -7,7 +7,7 @@
 	{
 		"id": "-1000016001",
 		"key": "pill_summary",
-		"en|ch|tc|kr": "Ciało Pigułek poziom {0} (limit królestwa {1}), {2} pkt. pigułek (następny poziom: {3}).\nKażda mikstura wypita w walce dodaje swój stopień.\n- Poziomy: +{4}% odnowy z mikstur\n- Alchemia: +{5}% z rodzajem mikstury, który wytworzyłeś\n- Złota Pigułka Dziewięciu Obrotów: {6} (+10% maks. HP / MP na miksturę)\n- Testament Króla Medycyny: {7}"
+		"en|ch|tc|kr": "Ciało Pigułek poziom {0} (limit królestwa {1}), {2} pkt. pigułek (następny poziom: {3}).\nKażda wypita mikstura odnowy, w walce lub poza nią, dodaje swój stopień.\n- Poziomy: +{4}% odnowy z mikstur\n- Alchemia: +{5}% z rodzajem mikstury, który wytworzyłeś\n- Złota Pigułka Dziewięciu Obrotów: {6} (+10% maks. HP / MP na miksturę)\n- Testament Króla Medycyny: {7}"
 	},
 	{
 		"id": "-1000016002",

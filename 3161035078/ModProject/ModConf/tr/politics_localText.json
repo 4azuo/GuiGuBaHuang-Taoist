@@ -3268,5 +3268,20 @@
 		"id": "-1000025708",
 		"key": "politics_chat_war_no_2",
 		"en|ch|tc|kr": "Önce konuşalım, sonra savaşalım."
+	},
+	{
+		"id": "-1000025709",
+		"key": "politics_claim_text",
+		"en|ch|tc|kr": "{0} içinde kimse kalmadı: efendisi ve muhafızları öldü, yoluna çıkacak kimse yok. Savaşmadan sahiplenilsin mi? Bu yine de bir gasptır: bütçenin yarısı ve pek çok ölümlü yitirilecek, karma -{1} ve çevredeki doğru yol şehirleri bunu affetmeyecek."
+	},
+	{
+		"id": "-1000025710",
+		"key": "politics_claim_go",
+		"en|ch|tc|kr": "Şehri sahiplen"
+	},
+	{
+		"id": "-1000025711",
+		"key": "politics_claim_won",
+		"en|ch|tc|kr": "{0} artık senin. Seni durduracak kimse kalmamıştı; bütçenin yarısı kargaşada yağmalandı ve pek çok ölümlü kaçtı. Çevredeki doğru yol şehirleri toplanıyor..."
 	}
 ]

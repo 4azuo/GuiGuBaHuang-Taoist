@@ -7,7 +7,7 @@
 	{
 		"id": -1000016001,
 		"key": "pill_summary",
-		"en|ch|tc|kr": "Cuerpo de píldoras nivel {0} (tope del reino {1}), {2} puntos (siguiente nivel: {3}).\nCada poción tomada en combate suma su grado.\n- Niveles: +{4}% de recuperación\n- Alquimia: +{5}% con un tipo de poción que hayas fabricado\n- Píldora dorada de nueve vueltas: {6} (+10% del HP / MP máx. por poción)\n- Testamento del Rey de la Medicina: {7}"
+		"en|ch|tc|kr": "Cuerpo de píldoras nivel {0} (tope del reino {1}), {2} puntos (siguiente nivel: {3}).\nCada poción de recuperación, en combate o fuera de él, suma su grado.\n- Niveles: +{4}% de recuperación\n- Alquimia: +{5}% con un tipo de poción que hayas fabricado\n- Píldora dorada de nueve vueltas: {6} (+10% del HP / MP máx. por poción)\n- Testamento del Rey de la Medicina: {7}"
 	},
 	{
 		"id": -1000016002,

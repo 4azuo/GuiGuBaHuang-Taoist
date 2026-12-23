@@ -7,7 +7,7 @@
 	{
 		"id": -1000016001,
 		"key": "pill_summary",
-		"en|ch|tc|kr": "Pillenkörper Stufe {0} (Grenze des Reichs {1}), {2} Pillenpunkte (nächste Stufe: {3}).\nJede Heilpille im Kampf zählt ihren Grad.\n- Stufen: +{4}% Heilung der Pillen\n- Alchemie: +{5}% mit einer selbst gebrauten Pillenart\n- Neunfach gedrehte Goldpille: {6} (+10% der max. HP / MP je Pille)\n- Vermächtnis des Medizinkönigs: {7}"
+		"en|ch|tc|kr": "Pillenkörper Stufe {0} (Grenze des Reichs {1}), {2} Pillenpunkte (nächste Stufe: {3}).\nJede Heilpille, im Kampf oder außerhalb, zählt ihren Grad.\n- Stufen: +{4}% Heilung der Pillen\n- Alchemie: +{5}% mit einer selbst gebrauten Pillenart\n- Neunfach gedrehte Goldpille: {6} (+10% der max. HP / MP je Pille)\n- Vermächtnis des Medizinkönigs: {7}"
 	},
 	{
 		"id": -1000016002,

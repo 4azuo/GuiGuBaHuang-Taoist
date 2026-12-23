@@ -3268,5 +3268,20 @@
 		"id": "-1000025708",
 		"key": "politics_chat_war_no_2",
 		"en|ch|tc|kr": "Najpierw rozmowa, potem walka."
+	},
+	{
+		"id": "-1000025709",
+		"key": "politics_claim_text",
+		"en|ch|tc|kr": "W {0} nikt już nie został: władca i strażnicy nie żyją, nikt nie stanie ci na drodze. Przejąć je bez walki? To wciąż uzurpacja: przepadnie połowa budżetu i wielu śmiertelników, karma -{1}, a okoliczne prawe miasta tego nie wybaczą."
+	},
+	{
+		"id": "-1000025710",
+		"key": "politics_claim_go",
+		"en|ch|tc|kr": "Przejmij miasto"
+	},
+	{
+		"id": "-1000025711",
+		"key": "politics_claim_won",
+		"en|ch|tc|kr": "{0} jest twoje. Nie było nikogo, kto by cię powstrzymał; połowę budżetu rozgrabiono w zamęcie, a wielu śmiertelników uciekło. Okoliczne prawe miasta się zbierają..."
 	}
 ]

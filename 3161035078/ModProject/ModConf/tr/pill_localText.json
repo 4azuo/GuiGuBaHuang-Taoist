@@ -7,7 +7,7 @@
 	{
 		"id": "-1000016001",
 		"key": "pill_summary",
-		"en|ch|tc|kr": "Hap Bedeni kademe {0} (âlem sınırı {1}), {2} hap puanı (sonraki kademe: {3}).\nSavaşta içilen her iksir kendi derecesini ekler.\n- Kademeler: +%{4} iksir iyileşmesi\n- Simya: kendi yaptığın bir iksir türüyle +%{5}\n- Dokuz Dönüşlü Altın Hap: {6} (iksir başına maks HP / MP'nin +%10'u)\n- İlaç Kralı'nın Vasiyeti: {7}"
+		"en|ch|tc|kr": "Hap Bedeni kademe {0} (âlem sınırı {1}), {2} hap puanı (sonraki kademe: {3}).\nSavaşta veya dışında içilen her iyileşme iksiri kendi derecesini ekler.\n- Kademeler: +%{4} iksir iyileşmesi\n- Simya: kendi yaptığın bir iksir türüyle +%{5}\n- Dokuz Dönüşlü Altın Hap: {6} (iksir başına maks HP / MP'nin +%10'u)\n- İlaç Kralı'nın Vasiyeti: {7}"
 	},
 	{
 		"id": "-1000016002",

@@ -82,6 +82,8 @@
     <Compile Include="Mod\DamageInfo.cs" />
     <Compile Include="Mod\ConfBalance.cs" />
     <Compile Include="Mod\PillBodyEvent.cs" />
+    <Compile Include="Mod\PillBodyPatches.cs" />
+    <Compile Include="Mod\RealTrialPatches.cs" />
     <Compile Include="Mod\ConstitutionEvent.cs" />
     <Compile Include="Mod\NpcConcealEvent.cs" />
     <Compile Include="Mod\NpcConcealEvent.Battle.cs" />
@@ -397,6 +399,8 @@
     <Compile Include="AutoTest\Scenarios\Core\TG112_Achievements.cs" />
     <Compile Include="AutoTest\Scenarios\Core\TG114_Standalone.cs" />
     <Compile Include="AutoTest\Scenarios\Core\TG131_RewardLuck.cs" />
+    <Compile Include="AutoTest\Scenarios\Town\TG132_AuctionBuilt.cs" />
+    <Compile Include="AutoTest\Scenarios\Town\TG133_AuctionNpcs.cs" />
     <Compile Include="AutoTest\Scenarios\Town\TG102_TownLaw.cs" />
     <Compile Include="AutoTest\Scenarios\Unit\TG95_NpcConceal.cs" />
     <Compile Include="AutoTest\Scenarios\Unit\TG96_NpcConcealTiers.cs" />

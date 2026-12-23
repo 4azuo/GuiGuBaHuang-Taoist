@@ -1,4 +1,5 @@
 using ModLib.AutoTest;
+using ModLib.Enum;
 using ModLib.Helper;
 using ModLib.Mod;
 using MOD_nE7UL2.Mod;
@@ -11,7 +12,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
     /// <summary>
     /// TB-18 (PillBodyEvent/BattleModifyEvent, NPC duel started by code): in a battle, a recovery potion of the player gets the
     /// bonus of the pill body (tiers), the Nine-Turn Golden Pill (10 % of the max HP) and the focus of storyline S back;
-    /// the pill points grow by the grade of the potion. The time bonus of the damage is 0 at the start of the battle and
+    /// the pill points grow by the grade of the potion - a real one from the bag on the map, and one drunk by its key in the battle. The time bonus of the damage is 0 at the start of the battle and
     /// the HP regeneration keeps its fractions. The flags of the save are put back.
     /// </summary>
     public class TB18_PotionBonus : IScenarioDefinition
@@ -22,7 +23,28 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
         {
             WorldUnitBase npc = null;
             (int points, bool nine, bool heal, bool focus) saved = default;
+            string sole = null;
+            var grade = 0;
+            var points = 0;
             return new Scenario { Id = "TB-18", Feature = "PillBodyEvent/BattleModifyEvent", Title = "Potion bonus of the pill body in a battle", Overlay = false }
+                .Step("a potion from the bag", c =>
+                {
+                    // potions of the realm of the player: one drunk on the map, the others in the first slot of the battle
+                    var item = g.conf.itemProps._allConfList.ToArray().Where(x => x.IsPotion() != null && x.IsPotion().grade <= Player.GetGradeLvl() && PillBodyEvent.Recovery(x.IsPotion()).hp > 0)
+                        .OrderByDescending(x => x.IsPotion().grade).First();
+                    grade = item.IsPotion().grade;
+                    Player.AddUnitProp(item.id, 5);
+                    sole = Player.GetUnitProps(item.id).First().soleID;
+                    Player.SetProperty<int>(UnitPropertyEnum.Hp, 1);
+                    points = PillBodyEvent.Instance.Points;
+                    var r = Player.CreateAction(new UnitActionPropUse(sole));
+                    c.Info($"potion {item.id} grade {grade}, use on the map: {r}");
+                }, 1000)
+                .Step("points on the map", c =>
+                {
+                    c.AssertEqual(points + grade, PillBodyEvent.Instance.Points, "a potion drunk out of a battle: pill points + its grade");
+                    c.Info($"equip in slot 0: {Player.CreateAction(new UnitActionPropEquip(sole, 0))}");
+                }, 500)
                 .Step("start duel", c =>
                 {
                     npc = Npcs.Where(x => !HirePeopleEvent.IsHired(x) && !x.isDie).OrderBy(x => x.GetGradeLvl()).FirstOrDefault();
@@ -31,6 +53,25 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
                 })
                 .Wait("battle loaded", c => { StartBattle(); ProtectPlayer(); return npc == null || InBattle && ModBattleEvent.PlayerUnit != null; }, 90000, 1000)
                 .Wait("battle started", c => { ProtectPlayer(); return npc == null || StartBattle(); }, 60000, 1000)
+                .Step("a potion drunk in the battle", c =>
+                {
+                    if (!InBattle) { c.Assert(false, "in the battle"); return; }
+                    var u = ModBattleEvent.PlayerUnit.TryCast<UnitCtrlPlayer>();
+                    u.data.hp = System.Math.Max(1, u.data.maxHP.value / 4);
+                    c.Bag["hp0"] = u.data.hp;
+                    points = PillBodyEvent.Instance.Points;
+                    c.Info($"battle items: {string.Join(", ", u.inputCtrl.props.Select(x => x ?? "-"))}");
+                    // what the key of the item does
+                    u.inputCtrl.UseProp(sole, u.posiCenter.position);
+                    // the key pressed again at once: refused by the game (the potion recharges), no points for it
+                    u.inputCtrl.UseProp(sole, u.posiCenter.position);
+                }, 2000)
+                .Step("points in the battle", c =>
+                {
+                    if (!InBattle) return;
+                    c.Info($"HP {c.Bag["hp0"]} -> {ModBattleEvent.PlayerUnit.data.hp}");
+                    c.AssertEqual(points + grade, PillBodyEvent.Instance.Points, "a potion drunk in the battle by its key: pill points + its grade");
+                }, 500)
                 .Step("time bonus", c =>
                 {
                     c.Info($"battle time {ModBattleEvent.BattleStayTime:0.0} s, multiplier x{BattleModifyEvent.Instance.GetDamageMultiplier():0.000}");

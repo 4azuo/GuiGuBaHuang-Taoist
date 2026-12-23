@@ -5230,5 +5230,29 @@
 		"ch": "先谈，再打。",
 		"tc": "先談，再打。",
 		"kr": "먼저 말로, 싸움은 나중에."
+	},
+	{
+		"id": "-1000025709",
+		"key": "politics_claim_text",
+		"en": "{0} has nobody left: its master and guardians are all dead, and no one will stand in your way. Claim it without a fight? It is still a usurpation: half of the budget and many mortals will be gone, karma -{1}, and the righteous towns around will not forgive it.",
+		"ch": "{0}已无人主事：城主与护卫尽数身亡，再无人能阻拦你。要不战而取吗？这仍是篡夺：一半城库与许多凡人将会散失，业障-{1}，周边正道城镇绝不会善罢甘休。",
+		"tc": "{0}已無人主事：城主與護衛盡數身亡，再無人能阻攔你。要不戰而取嗎？這仍是篡奪：一半城庫與許多凡人將會散失，業障-{1}，周邊正道城鎮絕不會善罷甘休。",
+		"kr": "{0}에는 아무도 남지 않았다. 성주와 수호자들이 모두 죽어 당신을 막을 자가 없다. 싸우지 않고 차지하겠는가? 그래도 찬탈이다: 금고의 절반과 많은 주민을 잃고, 업보 -{1}, 주변의 정도 마을들은 용서하지 않을 것이다."
+	},
+	{
+		"id": "-1000025710",
+		"key": "politics_claim_go",
+		"en": "Claim the town",
+		"ch": "占据此城",
+		"tc": "佔據此城",
+		"kr": "마을을 차지한다"
+	},
+	{
+		"id": "-1000025711",
+		"key": "politics_claim_won",
+		"en": "{0} is yours. Nobody was left to stop you; half of the budget was plundered in the disorder and many mortals fled. The righteous towns around are gathering...",
+		"ch": "{0}已归你所有。无人阻拦；一半城库在混乱中被劫掠，许多凡人逃离。周边正道城镇正在集结……",
+		"tc": "{0}已歸你所有。無人阻攔；一半城庫在混亂中被劫掠，許多凡人逃離。周邊正道城鎮正在集結……",
+		"kr": "{0}은(는) 이제 당신의 것이다. 막을 자는 없었다. 혼란 속에 금고의 절반이 약탈당하고 많은 주민이 달아났다. 주변의 정도 마을들이 모이고 있다..."
 	}
 ]

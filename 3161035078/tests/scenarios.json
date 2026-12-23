@@ -421,7 +421,7 @@
       "kind": "auto",
       "feature": "MapBuildPropertyEvent",
       "title": "Town budget add/remove and taxes",
-      "description": "Each town has a budget (money) that receives taxes and pays for things (buying from the player, rebuilding). The test adds 12345 to a town budget, removes it again, and checks taxes are not negative. The council window of the town (the 'Tax' window of a town that is not the player's) lists its members (screenshot of the game window).",
+      "description": "Each town has a budget (money) that receives taxes and pays for things (buying from the player, rebuilding). The test adds 12345 to a town budget, removes it again, and checks taxes are not negative. The council window of the town (the 'Tax' window of a town that is not the player's) lists its members, its buttons inside its frame (screenshot of the game window).",
       "preconditions": "A town exists",
       "steps": [
         "Add 12345 to the budget then remove it",
@@ -431,7 +431,8 @@
       "expected": [
         "Budget +12345 then restored",
         "Taxes >= 0",
-        "Its council members listed"
+        "Its council members listed",
+        "The buttons of the council window inside its frame, none over another"
       ]
     },
     {
@@ -1424,11 +1425,13 @@
       "steps": [
         "Enter the trial",
         "Check the trial units",
-        "Survive (win), back to the map"
+        "Struck by lightning; the trial goes to its end by itself, back to the map",
+        "The trial of a breakthrough (dungeon 13), survived to its end"
       ],
       "expected": [
         "Unit attack = formula",
-        "Atk/Def/HpMax/MpMax increased"
+        "The player loses HP to the lightning; Atk/Def/HpMax/MpMax increased",
+        "Thunder Body: 10 x realm points"
       ],
       "replaces": [
         "TM-25"
@@ -1756,12 +1759,15 @@
       "description": "NPC duel (started by code): a recovery potion of the player gets the bonus of the pill body tier, the Nine-Turn Golden Pill (+10 % of the max HP) and the focus back of storyline S; the pill points grow by the grade of the potion. The time bonus of the damage is about 0 at the start of the battle; the HP regeneration keeps its fractions. The constitutions add their stats when the player enters the battle (Sword Bone + Dragon Blood tier 1: attack +2 %, max HP +4 %).",
       "preconditions": "Save with an NPC to fight",
       "steps": [
+        "A potion drunk from the bag on the map",
         "Start a duel",
+        "A potion drunk by its key",
         "Use a potion through PillBodyEvent with tier 3, then with the Nine-Turn pill, then with the focus perk",
         "Watch the regeneration",
         "Win, back to the map"
       ],
       "expected": [
+        "A real potion, on the map and in the battle: points + its grade, once",
         "HP added = base x tier bonus (+ 10 % of the max HP)",
         "Points + grade, half of the focus back",
         "No time bonus at x1"
@@ -2331,14 +2337,14 @@
         "Take up body refining; the reward of a year at the waterfall",
         "Copper Skin - Late at the bottleneck, grade 3, materials; start the tribulation",
         "In the battle: MP",
-        "Survive (end the battle won), back to the map",
+        "Struck by lightning, survived to its end, back to the map; a second one, fallen",
         "Restore"
       ],
       "expected": [
         "Body exp of a year at the waterfall; the result text",
         "Materials used; tribulation under way; the trial battle loads",
         "MP at most 20 % of the max",
-        "Iron Bone - Early; tempering 0.2; Taoist log; no trial properties",
+        "Iron Bone - Early; tempering 0.2; Taoist log; no trial properties; fallen: the battle ends within 10 s, no breakthrough",
         "Grade and body restored"
       ]
     },
@@ -4246,6 +4252,7 @@
         "The ransom",
         "Beaten off, forgotten",
         "Stepping down",
+        "A town with nobody left, claimed",
         "Restore"
       ],
       "expected": [
@@ -4254,13 +4261,14 @@
         "Not now; the usurpation under way",
         "In the battle",
         "Council and guards fight; nobody joins",
-        "No foe left; the result shown",
+        "No foe left, the defenders noted as they died (the dead taken out of the list of the battle: still won); the result shown",
         "Master; empty council; stability 10; budget halved; mortals x0.7; karma -1,000; the alliance on its way; logged",
         "Warned",
         "The envoy's drama (when a righteous master is around)",
         "Back in 10 years; paid from the budget",
         "1 defense, back later; legit after 20 years",
         "Out of the council; no usurpation",
+        "Claimed without a battle: master, karma -1,000, the alliance on its way",
         "Council, lucks, merit, money, stability, usurpations restored"
       ]
     },
@@ -4607,6 +4615,38 @@
         "Causes found; none shakes the town; shown in the declaration",
         "Torn and pills as told",
         "Councils, bonds, usurpations, charges, tasks, money restored"
+      ]
+    },
+    {
+      "id": "TG-132",
+      "kind": "auto",
+      "feature": "BuildingArrangeEvent",
+      "title": "An auction house built later has a date",
+      "description": "An auction house built where the last auction was more than 2 years ago gets a date (its window showed \"The next auction begins in\" and nothing); one already announced keeps its month and is held.",
+      "preconditions": "Save loaded (a month passes), two towns with an auction house",
+      "steps": [
+        "Rebuilt with a past date; another announced 5 months ago",
+        "The dates fixed",
+        "A month passes"
+      ],
+      "expected": [
+        "In 7 months / next month; the window shows the date",
+        "The first announced, its date kept; the auction of the built house (level 0) held with 14 items, joined by the player"
+      ]
+    },
+    {
+      "id": "TG-133",
+      "kind": "auto",
+      "feature": "BuildingArrangeEvent",
+      "title": "NPCs at the auctions of the built houses",
+      "description": "The auctions of every town announced and held: the NPCs that come and the items they bring, in the houses of the game and in the ones built by the mod.",
+      "preconditions": "Save loaded (4 months pass)",
+      "steps": [
+        "Every auction announced, held in 3 months",
+        "4 months pass"
+      ],
+      "expected": [
+        "NPCs at the auctions of the game and at the built ones"
       ]
     },
     {

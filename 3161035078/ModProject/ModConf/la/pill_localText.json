@@ -7,7 +7,7 @@
 	{
 		"id": -1000016001,
 		"key": "pill_summary",
-		"en|ch|tc|kr": "Corpus pilularum gradus {0} (finis regni {1}), {2} puncta (gradus proximus: {3}).\nQuaeque potio in proelio sumpta gradum suum addit.\n- Gradus: +{4}% recreationis\n- Alchimia: +{5}% cum genere potionis a te facto\n- Pilula aurea novies versa: {6} (+10% HP / MP maximi per potionem)\n- Testamentum Regis Medicinae: {7}"
+		"en|ch|tc|kr": "Corpus pilularum gradus {0} (finis regni {1}), {2} puncta (gradus proximus: {3}).\nQuaeque potio recreans, in proelio vel extra sumpta, gradum suum addit.\n- Gradus: +{4}% recreationis\n- Alchimia: +{5}% cum genere potionis a te facto\n- Pilula aurea novies versa: {6} (+10% HP / MP maximi per potionem)\n- Testamentum Regis Medicinae: {7}"
 	},
 	{
 		"id": -1000016002,

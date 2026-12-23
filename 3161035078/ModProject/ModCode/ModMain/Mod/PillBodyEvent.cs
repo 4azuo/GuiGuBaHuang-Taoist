@@ -1,4 +1,3 @@
-using EBattleTypeData;
 using MOD_nE7UL2.Const;
 using ModLib.Attributes;
 using ModLib.Enum;
@@ -11,12 +10,12 @@ namespace MOD_nE7UL2.Mod
 {
     /// <summary>
     /// Recovery of the potions (HP/MP) of the player in a battle, for the middle and the end of the game:
-    /// - Pill Body (A): every potion taken adds its grade to the pill points; tier n at 20 x n² points (tier 10: 2,000),
+    /// - Pill Body (A): every potion taken, in a battle or not, adds its grade to the pill points; tier 1 at 100 points, tier n at 50 x n² (tier 10: 5,000),
     ///   +10 % recovery a tier; the realm caps the tier (3 below realm 5, 6 below realm 7, 9 below realm 9, then 10).
     /// - Alchemy (C, ArtisanEvent): +5 % a rank of alchemy with a potion of a kind the player crafted.
     /// - Nine-Turn Golden Pill (D, a rare encounter of realm 8 and above): each potion also gives 10 % of the max HP / MP.
     /// - Medicine King's Testament (B, storyline S): +30 % recovery, or half of the focus (SP) of a potion given back.
-    /// The bonus is given when the potion is used (OnBattleUnitUseProp), on top of the recovery of the game.
+    /// The bonus is given when the potion is drunk (PillBodyPatches), on top of the recovery of the game.
     /// </summary>
     [Cache(ModConst.PILL_BODY_EVENT)]
     public class PillBodyEvent : ModEvent
@@ -34,7 +33,7 @@ namespace MOD_nE7UL2.Mod
         public const float KING_HEAL = 0.30f;          // storyline S: recovery
         public const float KING_FOCUS = 0.50f;         // storyline S: share of the focus given back
 
-        /// <summary>Pill points (sum of the grades of the potions taken in battles).</summary>
+        /// <summary>Pill points (sum of the grades of the potions taken, in battles or not).</summary>
         public int Points { get; set; }
         /// <summary>Highest tier reached (the log is written once a tier).</summary>
         public int LoggedTier { get; set; }
@@ -50,7 +49,7 @@ namespace MOD_nE7UL2.Mod
 
         // ------------------------------------------------------------------ rules (no game object: unit tests)
 
-        /// <summary>Pill points of a tier (20 x tier²).</summary>
+        /// <summary>Pill points of a tier (100, then 50 x tier²).</summary>
         public static int PointsOf(int tier) => tier <= 0 ? 0 : tier == 1 ? AWAKEN_POINTS : TIER_POINTS * tier * tier;
 
         /// <summary>Highest tier the realm allows: 3 (realms 1-4), 6 (5-6), 9 (7-8), 10 (9+).</summary>
@@ -99,27 +98,12 @@ namespace MOD_nE7UL2.Mod
             return (hp, mp);
         }
 
-        /// <summary>A potion used by the player in a battle: the bonus recovery, the pill points, the focus given back.</summary>
-        public override void OnBattleUnitUseProp(UnitUseProp e)
-        {
-            base.OnBattleUnitUseProp(e);
-            var unit = e?.unit;
-            var props = e?.prop?.data?.propsItem;
-            if (unit == null || props == null || !unit.IsPlayer()) return;
-            var pill = props.IsPotion();
-            if (pill == null) return;
-            Use(unit, props, pill);
-        }
-
-        /// <summary>The bonus of one potion (also called by the tests). Returns the HP and MP added.</summary>
+        /// <summary>A potion drunk by the player in a battle (PillBodyPatches): the bonus recovery, the pill points, the focus given back. Returns the HP and MP added.</summary>
         public (int hp, int mp) Use(UnitCtrlBase unit, ConfItemPropsItem props, ConfItemPillItem pill)
         {
             var grade = Math.Max(1, pill.grade);
             var gradeLvl = Player.GetGradeLvl();
-            var before = Tier;
-            Points = ValueHelper.SafeAddInt(Points, grade);
-            ConstitutionEvent.Instance?.Add(Player, ConstitutionEvent.Kind.Pill, 0);   // the awakening roll, the log of the tiers
-            var tier = Tier;
+            var tier = Drink(pill);
             var (rank, own) = Alchemy(props.id);
             var bonus = Bonus(tier, rank, own, KingHeal);
             var (hp, mp) = Recovery(pill);
@@ -131,16 +115,27 @@ namespace MOD_nE7UL2.Mod
             if (KingFocus) data.AddSP((pill.spCost * KING_FOCUS).ToIntClamp());
             if (hp > 0) Helper.TaoistStats.Potion(gradeLvl, hp + addHp, data.maxHP.value);
             DebugHelper.WriteLine($"PillBodyEvent: potion {props.id} grade {grade}: +{addHp} HP, +{addMp} MP (base {hp}/{mp}, bonus {bonus:0.00}, nine-turn {NineTurn}), points {Points}, tier {tier}");
+            return (addHp, addMp);
+        }
+
+        /// <summary>The pill points of a potion drunk, in a battle or not (PillBodyPatches): its grade, then the awakening roll
+        /// and the log of a new tier. Returns the tier.</summary>
+        public int Drink(ConfItemPillItem pill)
+        {
+            var before = Tier;
+            Points = ValueHelper.SafeAddInt(Points, Math.Max(1, pill.grade));
+            ConstitutionEvent.Instance?.Add(Player, ConstitutionEvent.Kind.Pill, 0);   // the awakening roll, the log of the tiers
+            var tier = Tier;
             if (tier > before && tier > LoggedTier)
             {
                 LoggedTier = tier;
                 TaoistLogEvent.Log("log_pill_tier", tier, (tier * TIER_BONUS * 100).ToString("0"));
-                if (tier == TierCap(gradeLvl) && tier < MAX_TIER)
+                if (tier == TierCap(Player.GetGradeLvl()) && tier < MAX_TIER)
                     TaoistLogEvent.Log("log_pill_capped", tier);
             }
             if (before == 0 && tier > 0)
                 DebugHelper.WriteLine($"PillBodyEvent: the Pill Body awakened ({Points} points)");
-            return (addHp, addMp);
+            return tier;
         }
 
         // ------------------------------------------------------------------ D: Nine-Turn Golden Pill

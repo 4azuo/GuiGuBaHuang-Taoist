@@ -57,7 +57,27 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
                     var expected = (int)c.Bag["expected"];
                     c.Assert(units.All(x => x.data.attack.baseValue == expected), $"trial unit attack = {expected}: {string.Join(", ", units.Select(x => x.data.attack.baseValue).Distinct())}");
                 }, 2000)
-                .Step("survive", c => { if (InBattle) EndBattle(true); }, 1500)
+                .Wait("struck by lightning", c =>
+                {
+                    if (!InBattle) return true;
+                    BattleHelper.KeepAlive();
+                    var d = ModBattleEvent.PlayerUnit.data;
+                    d.defense.baseValue = 0;   // the hits of a weak trial show over the regeneration
+                    c.Bag.TryGetValue("hp", out var last);
+                    c.Bag["hp"] = d.hp;
+                    if (last == null || d.hp >= (int)last) return false;
+                    c.Bag["struck"] = true;
+                    c.Info($"HP {last} -> {d.hp} of {d.maxHP.value}, lightning attack {string.Join(", ", ModBattleEvent.BattleUnits.ToArray().Where(x => !x.IsPlayer()).Select(x => x.data.attack.value))}");
+                    return true;
+                }, 25000, 200)
+                .Step("lightning", c => c.Assert(c.Bag.ContainsKey("struck"), "the lightning strikes the player"))
+                .Wait("to its end", c =>
+                {
+                    if (!InBattle) return true;
+                    BattleHelper.KeepAlive();
+                    return ModBattleEvent.SceneBattle?.battleEnd?.isEnd == true;
+                }, 60000, 500)
+                .Step("over by itself", c => { c.Assert(!InBattle || ModBattleEvent.SceneBattle?.battleEnd?.isEnd == true, "the trial ends by itself"); if (InBattle && ModBattleEvent.SceneBattle?.battleEnd?.isEnd != true) EndBattle(true); }, 1500)
                 .Wait("back to the map", c => LeaveBattle(), 90000, 2000)
                 .Step("properties", c =>
                 {
@@ -66,7 +86,30 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Battle
                     if (!c.Assert(before.Count > 0, $"{before.Count} trial properties")) return;
                     foreach (var p in before)
                         c.Assert(Player.GetProperty<int>(p.Key) > p.Value, $"{p.Key}: {p.Value} -> {Player.GetProperty<int>(p.Key)}");
-                }, 2000);
+                }, 2000)
+                .Step("enter the trial of a breakthrough", c =>
+                {
+                    // the one the game opens for the breakthroughs (another dungeon than the trial above)
+                    var grades = g.conf.roleGrade._allConfList.ToArray();
+                    c.Assert(grades.All(x => x.dungeonID == RealTrialEvent.BREAKTHROUGH_DUNGEON), $"the trial of every realm: dungeon {string.Join(", ", grades.Select(x => x.dungeonID).Distinct())}");
+                    c.Bag["thunder"] = ConstitutionEvent.Instance.Get(Player, ConstitutionEvent.Kind.Thunder);
+                    c.Bag["expected"] = ExpectedAttack();
+                    g.world.battle.IntoBattle(new DataMap.MonstData { id = RealTrialEvent.BREAKTHROUGH_DUNGEON, level = Player.GetGradeLvl() * 5 });
+                })
+                .Wait("trial loaded", c => { StartBattle(); return InBattle; }, 90000, 1000)
+                .Wait("trial started", c => StartBattle(), 60000, 1000)
+                .Step("the lightning of the game", c =>
+                {
+                    if (!InBattle) return;
+                    c.Assert(g.world.battle.data.dungeonBaseItem.id == RealTrialEvent.BREAKTHROUGH_DUNGEON, $"dungeon {g.world.battle.data.dungeonBaseItem.id}");
+                    c.Info($"lightning attack {string.Join(", ", ModBattleEvent.BattleUnits.ToArray().Where(x => !x.IsPlayer()).Select(x => x.data.attack.value))} (the formula of the mod: {c.Bag["expected"]}), player {ModBattleEvent.PlayerUnit.data.hp}/{ModBattleEvent.PlayerUnit.data.maxHP.value} HP");
+                }, 1000)
+                // survived to its end (30 s), not ended by the test; then the test leaves (the window of the breakthrough does it in the game)
+                .Wait("survived", c => { if (InBattle) BattleHelper.KeepAlive(); return !InBattle || ConstitutionEvent.Instance.Get(Player, ConstitutionEvent.Kind.Thunder) > (int)c.Bag["thunder"]; }, 60000, 500)
+                .Step("leave", c => { if (InBattle) EndBattle(true); }, 1500)
+                .Wait("back to the map again", c => LeaveBattle(), 90000, 2000)
+                .Step("thunder points", c => c.AssertEqual((int)c.Bag["thunder"] + ConstitutionEvent.THUNDER_TRIAL_POINTS * System.Math.Max(1, Player.GetGradeLvl()),
+                    ConstitutionEvent.Instance.Get(Player, ConstitutionEvent.Kind.Thunder), "Thunder Body: 10 x realm points"), 1000);
         }
     }
 }

@@ -40,6 +40,8 @@ namespace MOD_nE7UL2.Mod
             public List<string> Fled { get; set; } = new List<string>();
             public int Guards { get; set; }
             public bool Spawned { get; set; }
+            /// <summary>The cultivators slain in the battle, noted as they die (the list of the battle does not keep all its dead).</summary>
+            public List<string> Fallen { get; set; } = new List<string>();
         }
 
         /// <summary>Massacre under way (its battle).</summary>
@@ -155,6 +157,14 @@ namespace MOD_nE7UL2.Mod
             }
         }
 
+        /// <summary>A cultivator slain in the massacre battle is noted at once.</summary>
+        private static void NoteFallen(UnitCtrlBase dead)
+        {
+            if (dead == null || !InMassacre) return;
+            var id = dead.GetWorldUnit()?.GetUnitId();
+            if (id != null && !Instance.CurrentMassacre.Fallen.Contains(id)) Instance.CurrentMassacre.Fallen.Add(id);
+        }
+
         /// <summary>The end of the massacre battle: won when the player stands and the town master (or every defender) fell.</summary>
         public override void OnBattleEndHandler(BattleEndHandler e)
         {
@@ -162,8 +172,7 @@ namespace MOD_nE7UL2.Mod
             if (!InMassacre)
                 return;
             var m = Instance.CurrentMassacre;
-            var fallen = new HashSet<string>(ModBattleEvent.BattleUnitsIncludeDie.ToArray().Where(x => x.isDie)
-                .Select(x => x.GetWorldUnit()?.GetUnitId()).Where(x => x != null));
+            var fallen = TownPoliticsEvent.FallenOf(m.Fallen, m.Defenders.Concat(new[] { m.MasterId }));
             var playerUp = ModBattleEvent.PlayerUnit != null && !ModBattleEvent.PlayerUnit.isDie;
             var won = playerUp && (m.MasterId != null ? fallen.Contains(m.MasterId) : m.Defenders.All(fallen.Contains));
             PendingMessage = EndMassacre(won, fallen);

@@ -114,10 +114,10 @@
 	{
 		"id": -1000017014,
 		"key": "const_pill_how",
-		"en": "Potions taken in battles (their grade).",
-		"ch": "战斗中服用的丹药（按品阶）。",
-		"tc": "戰鬥中服用的丹藥（按品階）。",
-		"kr": "전투에서 먹은 단약 (품계만큼)."
+		"en": "Recovery elixirs taken, in or out of battle (their grade).",
+		"ch": "服用的恢复丹药，战斗内外皆可（按品阶）。",
+		"tc": "服用的恢復丹藥，戰鬥內外皆可（按品階）。",
+		"kr": "먹은 회복 단약, 전투 안팎 모두 (품계만큼)."
 	},
 	{
 		"id": -1000017015,

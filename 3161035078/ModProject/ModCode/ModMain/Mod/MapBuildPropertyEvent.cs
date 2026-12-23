@@ -1001,6 +1001,23 @@ namespace MOD_nE7UL2.Mod
         }
 
         /// <summary>
+        /// The centre of the button n of the council window (0: the lowest): a tight column in the bottom right corner of its
+        /// frame. The grid is the whole screen, the frame of the game's list ends about 7 rows above its bottom ("Policies"
+        /// stood under the frame).
+        /// </summary>
+        private static Vector2 CouncilButton(UICustomBase ui, int n) =>
+            new Vector2(ui.Columns[ui.LastCol - 10] + 140f, ui.Rows[ui.LastRow - 9] - 14f + n * (COUNCIL_H + COUNCIL_GAP));
+
+        /// <summary>The size of a button of the council window and the space between two.</summary>
+        private const float COUNCIL_W = 300f, COUNCIL_H = 44f, COUNCIL_GAP = 6f;
+
+        private static UIItemButton AddCouncilButton(UICustomBase ui, int n, Action act, string text)
+        {
+            var at = CouncilButton(ui, n);
+            return ui.AddButton(at.x, at.y, act, text);
+        }
+
+        /// <summary>
         /// Guardians list.
         /// </summary>
         public static void OpenUITownGuardians(MapBuildTown town)
@@ -1010,6 +1027,7 @@ namespace MOD_nE7UL2.Mod
             ui.units = GetTownGuardians(town).ToIl2CppList();
             ui.UpdateUI();
             isShowManageTeamUI2 = true;
+            var slot = 0;   // the buttons, from the lowest up
 
             if (IsTownMaster(g.world.playerUnit) && !IsTownGuardian(town, g.world.playerUnit))
             {
@@ -1017,7 +1035,7 @@ namespace MOD_nE7UL2.Mod
                 {
                     // no war between towns in area 1 and 9+ (a single town there, 6.6.4)
                     if (MapBuildBattleEvent.ConflictsAllowed(town, GetGuardTown(g.world.playerUnit)))
-                    uiCover.AddButton(uiCover.LastCol - 10, uiCover.LastRow - 8, () =>
+                    AddCouncilButton(uiCover, slot++, () =>
                     {
                         // the goal of the war first (TownPoliticsEvent): pillage, a spot, a vassal, annex, liberate
                         if (TownPoliticsEvent.Enabled)
@@ -1030,12 +1048,12 @@ namespace MOD_nE7UL2.Mod
                         {
                             MapBuildBattleEvent.TownWar(town, GetGuardTown(g.world.playerUnit), true);
                         });
-                    }, GameTool.LS("other500020014")).Format(Color.black, 17).Align(TextAnchor.MiddleCenter).Size(300, 64);
+                    }, GameTool.LS("other500020014")).Format(Color.black, 17).Align(TextAnchor.MiddleCenter).Size(COUNCIL_W, COUNCIL_H);
                     // a spy in its council (TownPoliticsEvent, step 8): plant one, or read what it tells
                     if (TownPoliticsEvent.Enabled)
                     {
                         var spy = TownPoliticsEvent.SpyIn(town);
-                        uiCover.AddButton(uiCover.LastCol - 10, uiCover.LastRow - 13, () =>
+                        AddCouncilButton(uiCover, slot++, () =>
                         {
                             if (TownPoliticsEvent.SpyIn(town) != null) { TownPoliticsEvent.ShowIntel(town); return; }
                             var err = TownPoliticsEvent.CannotSpy(town);
@@ -1045,7 +1063,7 @@ namespace MOD_nE7UL2.Mod
                             {
                                 if (TownPoliticsEvent.PlantSpy(town)) InfoDialog.Msg(town.name, string.Format(GameTool.LS("politics_spy_planted"), cand.GetName()));
                             });
-                        }, GameTool.LS(spy != null ? "politics_intel_button" : "politics_spy_button")).Format(Color.black, 17).Align(TextAnchor.MiddleCenter).Size(300, 48);
+                        }, GameTool.LS(spy != null ? "politics_intel_button" : "politics_spy_button")).Format(Color.black, 17).Align(TextAnchor.MiddleCenter).Size(COUNCIL_W, COUNCIL_H);
                     }
                 }
                 uiCover.UpdateUI();
@@ -1054,7 +1072,7 @@ namespace MOD_nE7UL2.Mod
             {
                 // ask the town for a seat in its council (TownPoliticsEvent): the conditions, then the council votes
                 var uiCover = new UICover<UINPCSearch>(ui);
-                uiCover.AddButton(uiCover.LastCol - 10, uiCover.LastRow - 8, () =>
+                AddCouncilButton(uiCover, 1, () =>
                 {
                     var err = TownPoliticsEvent.CannotAsk(town);
                     if (err != null) { InfoDialog.Msg(town.name, TownPoliticsEvent.CannotAskText(town, err)); return; }
@@ -1063,25 +1081,26 @@ namespace MOD_nE7UL2.Mod
                         g.ui.CloseUI(UIType.NPCSearch);
                         TownPoliticsEvent.AskSeat(town, () => CommonTool.Random(0f, 1f));
                     });
-                }, GameTool.LS("politics_seat_button")).Format(Color.black, 17).Align(TextAnchor.MiddleCenter).Size(300, 64);
+                }, GameTool.LS("politics_seat_button")).Format(Color.black, 17).Align(TextAnchor.MiddleCenter).Size(COUNCIL_W, COUNCIL_H);
                 // or take it by force: a usurpation (TownPoliticsEvent; any merit)
-                uiCover.AddButton(uiCover.LastCol - 10, uiCover.LastRow - 13, () =>
+                AddCouncilButton(uiCover, 0, () =>
                 {
                     g.ui.CloseUI(UIType.NPCSearch);
                     TownPoliticsEvent.OfferSeize(town);
-                }, GameTool.LS("politics_seize_button")).Format(new Color(0.6f, 0.1f, 0.1f), 17).Align(TextAnchor.MiddleCenter).Size(300, 48);
+                }, GameTool.LS("politics_seize_button")).Format(new Color(0.6f, 0.1f, 0.1f), 17).Align(TextAnchor.MiddleCenter).Size(COUNCIL_W, COUNCIL_H);
+                slot = 2;
                 uiCover.UpdateUI();
             }
             if (TownPoliticsEvent.Enabled)
             {
                 // the policies of the town and its stability (TownPoliticsEvent): to read, or to propose as a member
                 var uiCover = new UICover<UINPCSearch>(ui);
-                uiCover.AddButton(uiCover.LastCol - 10, uiCover.LastRow - 3, () => TownPoliticsEvent.OpenPolicies(town), GameTool.LS("politics_policies_button"))
-                    .Format(Color.black, 17).Align(TextAnchor.MiddleCenter).Size(300, 48);
-                uiCover.AddButton(uiCover.LastCol - 10, uiCover.LastRow - 18, () => TownPoliticsEvent.OpenResources(town), GameTool.LS("politics_res_button"))
-                    .Format(Color.black, 17).Align(TextAnchor.MiddleCenter).Size(300, 48);
-                uiCover.AddButton(uiCover.LastCol - 10, uiCover.LastRow - 23, () => TownPoliticsEvent.OpenVassals(town), GameTool.LS("politics_vassals_button"))
-                    .Format(Color.black, 17).Align(TextAnchor.MiddleCenter).Size(300, 48);
+                AddCouncilButton(uiCover, slot++, () => TownPoliticsEvent.OpenVassals(town), GameTool.LS("politics_vassals_button"))
+                    .Format(Color.black, 17).Align(TextAnchor.MiddleCenter).Size(COUNCIL_W, COUNCIL_H);
+                AddCouncilButton(uiCover, slot++, () => TownPoliticsEvent.OpenResources(town), GameTool.LS("politics_res_button"))
+                    .Format(Color.black, 17).Align(TextAnchor.MiddleCenter).Size(COUNCIL_W, COUNCIL_H);
+                AddCouncilButton(uiCover, slot++, () => TownPoliticsEvent.OpenPolicies(town), GameTool.LS("politics_policies_button"))
+                    .Format(Color.black, 17).Align(TextAnchor.MiddleCenter).Size(COUNCIL_W, COUNCIL_H);
                 uiCover.UpdateUI();
             }
         }

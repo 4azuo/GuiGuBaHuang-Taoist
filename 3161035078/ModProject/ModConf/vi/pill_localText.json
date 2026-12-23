@@ -7,7 +7,7 @@
 	{
 		"id": -1000016001,
 		"key": "pill_summary",
-		"en|ch|tc|kr": "Dược Thể tầng {0} (giới hạn theo cảnh giới {1}), {2} điểm dược lực (tầng sau: {3}).\nMỗi viên thuốc hồi dùng trong trận cộng thêm phẩm của nó.\n- Tầng: +{4}% lượng hồi của thuốc\n- Luyện đan: +{5}% với loại thuốc bạn từng luyện\n- Cửu Chuyển Kim Đan: {6} (mỗi viên hồi thêm 10% HP / MP tối đa)\n- Dược Vương di thư: {7}"
+		"en|ch|tc|kr": "Dược Thể tầng {0} (giới hạn theo cảnh giới {1}), {2} điểm dược lực (tầng sau: {3}).\nMỗi viên thuốc hồi, dùng trong hay ngoài trận, cộng thêm phẩm của nó.\n- Tầng: +{4}% lượng hồi của thuốc\n- Luyện đan: +{5}% với loại thuốc bạn từng luyện\n- Cửu Chuyển Kim Đan: {6} (mỗi viên hồi thêm 10% HP / MP tối đa)\n- Dược Vương di thư: {7}"
 	},
 	{
 		"id": -1000016002,

@@ -215,5 +215,14 @@ namespace UnitTests.Taoist
             Check.Eq(25d, MOD_nE7UL2.Helper.TaoistStats.Percent(250, 1000), 1e-9, "250 of 1000: 25 %");
             Check.Eq(0d, MOD_nE7UL2.Helper.TaoistStats.Percent(5, 0), 1e-12, "no whole: 0");
         }
+
+        [TestMethod, Description("BuildingArrangeEvent: a past auction date becomes the month the game holds the next one")]
+        public void AuctionDate_PastOnesGetTheMonthTheGameHoldsIt()
+        {
+            Check.Null(BuildingArrangeEvent.NextAuction(36, 27, false, 18), "in 15 months: kept");
+            Check.Eq(43, BuildingArrangeEvent.NextAuction(36, 0, false, 0).Value, "announced next month, held 6 months later");
+            Check.Eq(41, BuildingArrangeEvent.NextAuction(36, 12, true, 35).Value, "announced: 6 months after");
+            Check.Eq(37, BuildingArrangeEvent.NextAuction(36, 0, true, 20).Value, "long announced: next month");
+        }
     }
 }

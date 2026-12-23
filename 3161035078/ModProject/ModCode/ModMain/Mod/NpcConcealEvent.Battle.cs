@@ -76,12 +76,11 @@ namespace MOD_nE7UL2.Mod
             See(w, e.step?.data?.stepData?.data?.soleID);
         }
 
-        /// <summary>A potion used in the battle shows the Pill Body.</summary>
-        public override void OnBattleUnitUseProp(UnitUseProp e)
+        /// <summary>A potion drunk in the battle shows the Pill Body (PillBodyPatches).</summary>
+        public static void SeePotion(UnitCtrlBase unit)
         {
-            base.OnBattleUnitUseProp(e);
-            var w = Followed(e?.unit);
-            if (w != null && e.prop?.data?.propsItem?.IsPotion() != null) SeeBody(w, ConstitutionEvent.Kind.Pill);
+            var w = Followed(unit);
+            if (w != null) SeeBody(w, ConstitutionEvent.Kind.Pill);
         }
 
         /// <summary>Sword arts show the Sword Bone, wood (poison) arts the Venom Body.</summary>

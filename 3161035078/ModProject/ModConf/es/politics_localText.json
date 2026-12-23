@@ -3268,5 +3268,20 @@
 		"id": "-1000025708",
 		"key": "politics_chat_war_no_2",
 		"en|ch|tc|kr": "Primero hablar, luego luchar."
+	},
+	{
+		"id": "-1000025709",
+		"key": "politics_claim_text",
+		"en|ch|tc|kr": "En {0} no queda nadie: su señor y sus guardianes han muerto y nadie se interpondrá. ¿Reclamarla sin luchar? Sigue siendo una usurpación: se perderán la mitad del tesoro y muchos mortales, karma -{1}, y las ciudades justas de alrededor no lo perdonarán."
+	},
+	{
+		"id": "-1000025710",
+		"key": "politics_claim_go",
+		"en|ch|tc|kr": "Reclamar la ciudad"
+	},
+	{
+		"id": "-1000025711",
+		"key": "politics_claim_won",
+		"en|ch|tc|kr": "{0} es tuya. No quedaba nadie para detenerte; la mitad del tesoro fue saqueada en el desorden y muchos mortales huyeron. Las ciudades justas de alrededor se están reuniendo..."
 	}
 ]

@@ -4,8 +4,12 @@
 
 The recovery of the potions (HP / MP) of the **player** in a battle, for the middle and the end of the game (6.3; the
 recovery of the game grows slower than the HP and MP). The bonus is added when a potion is used
-(`OnBattleUnitUseProp`, a recovery potion: `ItemHelper.IsPotion`), on top of the recovery of the game (the values of
+(`PillBodyPatches`: `PropItemPill.Create`, once a potion; the game never fires its event `UnitUseProp` for the potions, so
+`OnBattleUnitUseProp` of ModLib does not see them; a recovery potion: `ItemHelper.IsPotion`), on top of the recovery of the game (the values of
 `roleEffect` scaled by `ModMain`). Texts: `pill_localText.json` (ids `-1000016000`...).
+
+A potion drunk from the bag on the map (`UnitActionPropUse.OnCreate`, `Drink`) gives its pill points and the awakening roll
+too, without the bonus recovery.
 
 ## Saved data
 
@@ -15,7 +19,7 @@ recovery of the game grows slower than the HP and MP). The bonus is added when a
 
 | Source | Rule |
 |---|---|
-| A. Pill Body | every potion taken in a battle adds its grade to `Points`; a constitution ([ConstitutionEvent](ConstitutionEvent.md)): awakened at 100 points with a chance under 1 % each potion, then tier n at `50 x n²` points (tier 10: 5,000), +10 % recovery a tier; the realm caps the tier: 3 (realms 1-4), 6 (5-6), 9 (7-8), 10 (9+) (`TierCap`). A new tier is written in the Taoist log (`log_pill_tier`, `log_pill_capped` at the cap) |
+| A. Pill Body | every recovery potion drunk, in a battle or from the bag on the map, adds its grade to `Points`; a constitution ([ConstitutionEvent](ConstitutionEvent.md)): awakened at 100 points with a chance under 1 % each potion, then tier n at `50 x n²` points (tier 10: 5,000), +10 % recovery a tier; the realm caps the tier: 3 (realms 1-4), 6 (5-6), 9 (7-8), 10 (9+) (`TierCap`). A new tier is written in the Taoist log (`log_pill_tier`, `log_pill_capped` at the cap) |
 | C. Alchemy | +5 % a rank of alchemy ([ArtisanEvent](ArtisanEvent.md), ranks 0-5) with a kind of potion the player crafted (`CraftedIds` of the alchemy); off with S&M `NoArtisan` |
 | D. Nine-Turn Golden Pill | rare encounter (realm 8+, 2 % a month, once, not during a time skip, off with S&M `NoEncounter`): 9 herbs and `EncounterEvent.Cost(200)` spirit stones; then each potion also gives **10 % of the max HP / MP** (keeps its value when the HP is huge) |
 | B. Medicine King's Testament | ending of storyline S ([Storylines/S-Medicine-King](../Storylines/S-Medicine-King.md)): `KingHeal` +30 % recovery, or `KingFocus` half of the focus (SP) of the potion given back |

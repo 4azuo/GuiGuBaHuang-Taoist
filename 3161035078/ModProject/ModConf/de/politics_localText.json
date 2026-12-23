@@ -3268,5 +3268,20 @@
 		"id": "-1000025708",
 		"key": "politics_chat_war_no_2",
 		"en|ch|tc|kr": "Erst reden, dann kämpfen."
+	},
+	{
+		"id": "-1000025709",
+		"key": "politics_claim_text",
+		"en|ch|tc|kr": "In {0} ist niemand mehr übrig: Herr und Wächter sind tot, niemand stellt sich dir in den Weg. Ohne Kampf beanspruchen? Es bleibt eine Usurpation: Die halbe Kasse und viele Sterbliche gehen verloren, Karma -{1}, und die rechtschaffenen Städte ringsum werden es nicht vergeben."
+	},
+	{
+		"id": "-1000025710",
+		"key": "politics_claim_go",
+		"en|ch|tc|kr": "Die Stadt beanspruchen"
+	},
+	{
+		"id": "-1000025711",
+		"key": "politics_claim_won",
+		"en|ch|tc|kr": "{0} gehört dir. Niemand war übrig, um dich aufzuhalten; die Hälfte der Kasse wurde im Chaos geplündert, viele Sterbliche flohen. Die rechtschaffenen Städte ringsum sammeln sich..."
 	}
 ]

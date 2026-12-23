@@ -3268,5 +3268,20 @@
 		"id": "-1000025708",
 		"key": "politics_chat_war_no_2",
 		"en|ch|tc|kr": "Prima parliamo, poi combattiamo."
+	},
+	{
+		"id": "-1000025709",
+		"key": "politics_claim_text",
+		"en|ch|tc|kr": "A {0} non è rimasto nessuno: il signore e i guardiani sono morti e nessuno ti ostacolerà. Rivendicarla senza combattere? Resta un'usurpazione: metà del bilancio e molti mortali andranno perduti, karma -{1}, e le città rette intorno non lo perdoneranno."
+	},
+	{
+		"id": "-1000025710",
+		"key": "politics_claim_go",
+		"en|ch|tc|kr": "Rivendica la città"
+	},
+	{
+		"id": "-1000025711",
+		"key": "politics_claim_won",
+		"en|ch|tc|kr": "{0} è tua. Non era rimasto nessuno a fermarti; metà del bilancio è stata saccheggiata nel disordine e molti mortali sono fuggiti. Le città rette intorno si stanno radunando..."
 	}
 ]

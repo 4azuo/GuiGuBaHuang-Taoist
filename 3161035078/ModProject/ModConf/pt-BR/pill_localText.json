@@ -7,7 +7,7 @@
 	{
 		"id": "-1000016001",
 		"key": "pill_summary",
-		"en|ch|tc|kr": "Corpo de Pílulas nível {0} (limite do reino {1}), {2} pontos de pílula (próximo nível: {3}).\nCada poção tomada numa batalha soma o seu grau.\n- Níveis: +{4}% de recuperação das poções\n- Alquimia: +{5}% com um tipo de poção que você fabricou\n- Pílula Dourada dos Nove Giros: {6} (+10% do HP / MP máx. por poção)\n- Testamento do Rei da Medicina: {7}"
+		"en|ch|tc|kr": "Corpo de Pílulas nível {0} (limite do reino {1}), {2} pontos de pílula (próximo nível: {3}).\nCada poção de recuperação tomada, em batalha ou fora dela, soma o seu grau.\n- Níveis: +{4}% de recuperação das poções\n- Alquimia: +{5}% com um tipo de poção que você fabricou\n- Pílula Dourada dos Nove Giros: {6} (+10% do HP / MP máx. por poção)\n- Testamento do Rei da Medicina: {7}"
 	},
 	{
 		"id": "-1000016002",

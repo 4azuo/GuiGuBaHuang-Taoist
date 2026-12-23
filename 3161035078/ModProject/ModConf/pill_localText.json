@@ -10,10 +10,10 @@
 	{
 		"id": -1000016001,
 		"key": "pill_summary",
-		"en": "Pill Body tier {0} (realm cap {1}), {2} pill points (next tier: {3}).\nEach potion taken in a battle adds its grade.\n- Tiers: +{4}% recovery of the potions\n- Alchemy: +{5}% with a kind of potion you crafted\n- Nine-Turn Golden Pill: {6} (+10% of the max HP / MP a potion)\n- Medicine King's Testament: {7}",
-		"ch": "药体第{0}层（境界上限{1}），药力{2}点（下一层：{3}）。\n战斗中每服一颗丹药，加上其品阶。\n- 层数：丹药恢复+{4}%\n- 炼丹：自己炼过的丹药+{5}%\n- 九转金丹：{6}（每颗丹药额外恢复10%最大体力/灵力）\n- 药王遗书：{7}",
-		"tc": "藥體第{0}層（境界上限{1}），藥力{2}點（下一層：{3}）。\n戰鬥中每服一顆丹藥，加上其品階。\n- 層數：丹藥恢復+{4}%\n- 煉丹：自己煉過的丹藥+{5}%\n- 九轉金丹：{6}（每顆丹藥額外恢復10%最大體力/靈力）\n- 藥王遺書：{7}",
-		"kr": "약체 {0}단계 (경지 상한 {1}), 약력 {2}점 (다음 단계: {3}).\n전투에서 단약을 먹을 때마다 그 품계만큼 더해집니다.\n- 단계: 단약 회복 +{4}%\n- 연단: 직접 만든 종류의 단약 +{5}%\n- 구전금단: {6} (단약마다 최대 HP/MP의 10% 추가)\n- 약왕의 유서: {7}"
+		"en": "Pill Body tier {0} (realm cap {1}), {2} pill points (next tier: {3}).\nEach recovery elixir taken, in or out of battle, adds its grade.\n- Tiers: +{4}% recovery of the potions\n- Alchemy: +{5}% with a kind of potion you crafted\n- Nine-Turn Golden Pill: {6} (+10% of the max HP / MP a potion)\n- Medicine King's Testament: {7}",
+		"ch": "药体第{0}层（境界上限{1}），药力{2}点（下一层：{3}）。\n每服一颗恢复丹药（战斗内外皆可），加上其品阶。\n- 层数：丹药恢复+{4}%\n- 炼丹：自己炼过的丹药+{5}%\n- 九转金丹：{6}（每颗丹药额外恢复10%最大体力/灵力）\n- 药王遗书：{7}",
+		"tc": "藥體第{0}層（境界上限{1}），藥力{2}點（下一層：{3}）。\n每服一顆恢復丹藥（戰鬥內外皆可），加上其品階。\n- 層數：丹藥恢復+{4}%\n- 煉丹：自己煉過的丹藥+{5}%\n- 九轉金丹：{6}（每顆丹藥額外恢復10%最大體力/靈力）\n- 藥王遺書：{7}",
+		"kr": "약체 {0}단계 (경지 상한 {1}), 약력 {2}점 (다음 단계: {3}).\n전투 안팎에서 회복 단약을 먹을 때마다 그 품계만큼 더해집니다.\n- 단계: 단약 회복 +{4}%\n- 연단: 직접 만든 종류의 단약 +{5}%\n- 구전금단: {6} (단약마다 최대 HP/MP의 10% 추가)\n- 약왕의 유서: {7}"
 	},
 	{
 		"id": -1000016002,

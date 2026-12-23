@@ -72,7 +72,7 @@
 	{
 		"id": -1000017014,
 		"key": "const_pill_how",
-		"en|ch|tc|kr": "Potions prises en combat (leur grade)."
+		"en|ch|tc|kr": "Potions de récupération prises, en combat ou non (leur grade)."
 	},
 	{
 		"id": -1000017015,

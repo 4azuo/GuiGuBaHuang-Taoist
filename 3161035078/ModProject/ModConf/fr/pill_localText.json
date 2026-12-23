@@ -7,7 +7,7 @@
 	{
 		"id": -1000016001,
 		"key": "pill_summary",
-		"en|ch|tc|kr": "Corps des pilules palier {0} (limite du royaume {1}), {2} points (palier suivant : {3}).\nChaque potion prise en combat ajoute son grade.\n- Paliers : +{4}% de récupération\n- Alchimie : +{5}% avec une sorte de potion que vous avez fabriquée\n- Pilule d'or aux neuf tours : {6} (+10% des PV / PM max par potion)\n- Testament du Roi des remèdes : {7}"
+		"en|ch|tc|kr": "Corps des pilules palier {0} (limite du royaume {1}), {2} points (palier suivant : {3}).\nChaque potion de récupération, en combat ou non, ajoute son grade.\n- Paliers : +{4}% de récupération\n- Alchimie : +{5}% avec une sorte de potion que vous avez fabriquée\n- Pilule d'or aux neuf tours : {6} (+10% des PV / PM max par potion)\n- Testament du Roi des remèdes : {7}"
 	},
 	{
 		"id": -1000016002,

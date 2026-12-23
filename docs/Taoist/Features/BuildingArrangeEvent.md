@@ -42,6 +42,11 @@ Towns and sects build their sub-buildings (portal, auction, forge, shops, bounty
 
 **By town level** (TownPoliticsEvent, 6.6.4; `MinLevel`, `LevelAllows`): a town builds a sub-building of its level even when it had none at creation - level 1 bounty board and dress market, 2 forge and book market, 3 portal and auction, 4 storage; the sub-buildings of a town of level 4+ cost x0.9 / 0.8 / 0.7 (`LevelBuildRate`). The town storage (`TownStorageBuildCost`: 5 %, 0 .. 240k) holds the player's items: never destroyed (`NoDestroy`: not by the build-up option, a war, a wave). The sect storage is commented out (not managed). `IsMatchBuildConds`: any town matches; sects only for the sect entries; the auction is marked for cities, but every town matches anyway (only the sub-buildings a town had at creation are built, `DefaultBuilding`).
 
+**Auction dates** (`FixAuctions`: on load, monthly, after an auction house is built): the game holds an auction every 24 months, announced 6 months before. A town without an auction house for more than 2 years keeps a past date: its window showed "The next auction begins in" and nothing, until the game announced one and held it 6 months later. A past date becomes the real month of the next auction (`NextAuction`).
+An auction without item is skipped to the next one, and the game brings none to a town of level 0 (the first area: `TownAuctionProp.json` has the
+levels 1 to 5): once announced, `StockAuction` puts 14 manuals of the first realm there. NPCs come to the auctions of the built houses as to the ones of the
+game (TG-133: 33 to 65 units at a built one, 45 to 114 at one of the game).
+
 ## Flow
 
 | Hook | What happens |

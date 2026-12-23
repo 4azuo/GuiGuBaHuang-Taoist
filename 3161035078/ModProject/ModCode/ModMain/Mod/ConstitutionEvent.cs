@@ -295,8 +295,11 @@ namespace MOD_nE7UL2.Mod
             battleHits.Clear();
             battleUnits.Clear();
             if (RealTrialEvent.IsInTrial && ModBattleEvent.PlayerUnit != null && !ModBattleEvent.PlayerUnit.isDie)
-                Add(Player, Kind.Thunder, THUNDER_TRIAL_POINTS * Math.Max(1, Player.GetGradeLvl()));
+                TrialSurvived();
         }
+
+        /// <summary>A lightning trial survived (of the mod: OnBattleEndHandler; of a breakthrough: RealTrialPatches): Thunder Body points.</summary>
+        public static void TrialSurvived() => Instance?.Add(Player, Kind.Thunder, THUNDER_TRIAL_POINTS * Math.Max(1, Player.GetGradeLvl()));
 
         /// <summary>Yearly: the NPCs grow the martial constitution of their best basis (sword: Sword Bone; fist, palm, finger: Vajra).</summary>
         [EventCondition(IsInGame = HandleEnum.True)]

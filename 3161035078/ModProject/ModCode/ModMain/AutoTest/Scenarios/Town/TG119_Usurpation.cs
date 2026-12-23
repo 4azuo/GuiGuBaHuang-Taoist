@@ -94,6 +94,18 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     foreach (var f in Foes()) PlayerKill(f);
                     return Foes().Count == 0;
                 }, 60000, 1000, 2000)
+                .Step("the dead leave the list of the battle", c =>
+                {
+                    // the list of the battle does not keep all its dead: a defender missing there still counts as fallen
+                    // (a report: every defender beaten, "the attack was repelled")
+                    var s = TownPoliticsEvent.Instance.CurrentSeize;
+                    if (!InBattle || s == null) return;
+                    c.Assert(s.Enemies.All(s.Fallen.Contains), $"the defenders noted as they died: {s.Fallen.Count} of {s.Enemies.Count}");
+                    var all = ModBattleEvent.BattleUnitsIncludeDie;
+                    c.Info($"{all.Count} units in the list, {all.ToArray().Count(x => x.isDie)} dead");
+                    foreach (var u in all.ToArray().Where(x => x.isDie)) all.Remove(u);
+                    c.Assert(!ModBattleEvent.BattleUnitsIncludeDie.ToArray().Any(x => x.isDie), "no dead left in the list");
+                }, 500)
                 .Step("won", c => { ProtectPlayer(); if (InBattle) EndBattle(true); }, 1500)
                 .Wait("back to the map", c => LeaveBattle(), 90000, 2000)
                 .Wait("the result shown", c => TownPoliticsEvent.PendingMessage == null, 15000, 500)
@@ -170,6 +182,28 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     c.Assert(!TownPoliticsEvent.Instance.Usurpations.Any(x => x.TownId == town.buildData.id), "no usurpation any more");
                     c.Info($"the new master: {MapBuildPropertyEvent.GetTownMaster(town)?.GetName() ?? "-"}");
                 }, 1500)
+                .Step("a town with nobody left", c =>
+                {
+                    if (town == null) return;
+                    CloseAll(UIType.TextInfo, UIType.CheckPopup);
+                    DismissDramas();
+                    foreach (var u in MapBuildPropertyEvent.GetTownGuardians(town).ToList()) MapBuildPropertyEvent.Leave(u);
+                    MapBuildPropertyEvent.Instance.TownMasters[town.buildData.id] = new List<string>();
+                    MapBuildPropertyEvent.ResetCaches();
+                    c.AssertEqual(0, TownPoliticsEvent.Defenders(town).Count, "nobody left in the council");
+                    if (MeritEvent.Enabled) c.Bag["merit2"] = MeritEvent.Get(Player, true).Merit;
+                    TownPoliticsEvent.OfferSeize(town);
+                    c.Assert(DramaUI() != null, "the drama of the claim");
+                }, 1500)
+                .Step("claimed", c =>
+                {
+                    if (town == null) return;
+                    c.Assert(ChooseOption(GameTool.LS("politics_claim_go")), "claim the town");
+                    c.Assert(!InBattle && TownPoliticsEvent.Instance.CurrentSeize == null, "no battle");
+                    c.Assert(MapBuildPropertyEvent.IsTownMaster(town, Player), "the player is master");
+                    c.Assert(TownPoliticsEvent.Instance.Usurpations.Any(x => x.TownId == town.buildData.id && x.AllianceMonth > GameHelper.GetGameTotalMonth()), "the alliance on its way");
+                    if (MeritEvent.Enabled) c.AssertEqual((long)c.Bag["merit2"] + Rules.USURP_KARMA, MeritEvent.Get(Player).Merit, "karma -1,000");
+                }, 2000)
                 .Step("restore", c =>
                 {
                     DismissDramas();

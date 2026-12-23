@@ -3268,5 +3268,20 @@
 		"id": "-1000025708",
 		"key": "politics_chat_war_no_2",
 		"en|ch|tc|kr": "Primeiro conversar, depois lutar."
+	},
+	{
+		"id": "-1000025709",
+		"key": "politics_claim_text",
+		"en|ch|tc|kr": "Não restou ninguém em {0}: o senhor e os guardiões estão mortos e ninguém ficará no seu caminho. Tomá-la sem lutar? Ainda é uma usurpação: metade do orçamento e muitos mortais se perderão, carma -{1}, e as cidades justas ao redor não vão perdoar."
+	},
+	{
+		"id": "-1000025710",
+		"key": "politics_claim_go",
+		"en|ch|tc|kr": "Tomar a cidade"
+	},
+	{
+		"id": "-1000025711",
+		"key": "politics_claim_won",
+		"en|ch|tc|kr": "{0} é sua. Não restava ninguém para impedir você; metade do orçamento foi saqueada na desordem e muitos mortais fugiram. As cidades justas ao redor estão se reunindo..."
 	}
 ]

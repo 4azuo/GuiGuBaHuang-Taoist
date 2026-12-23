@@ -18,6 +18,10 @@ namespace MOD_nE7UL2.Mod
         public static RealTrialEvent Instance { get; set; }
         public static RealTrialConfig RealTrialConfigs => RealTrialConfig.Conf;
         public static bool IsInTrial => DungeonHelper.IsTrailOfLightning();
+        /// <summary>The lightning trial of the breakthroughs of the game (RoleGrade.dungeonID: every realm); 110081 (IsInTrial) is
+        /// only entered by the mod (body tribulation, stories). Its end: RealTrialPatches.
+        /// 110081 gets its lightning from the type 42 too (trial_dungeonBase.json; type 20 in the game: none ever struck).</summary>
+        public const int BREAKTHROUGH_DUNGEON = 13;
 
         /// <summary>
         /// Sets the attack of trial units from player attack, game level and grade.

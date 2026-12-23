@@ -7,7 +7,7 @@
 	{
 		"id": "-1000016001",
 		"key": "pill_summary",
-		"en|ch|tc|kr": "Corpo delle Pillole livello {0} (limite del regno {1}), {2} punti pillola (livello successivo: {3}).\nOgni pozione presa in battaglia aggiunge il suo grado.\n- Livelli: +{4}% recupero delle pozioni\n- Alchimia: +{5}% con un tipo di pozione che hai creato\n- Pillola d'Oro dei Nove Giri: {6} (+10% degli HP / MP max a pozione)\n- Testamento del Re della Medicina: {7}"
+		"en|ch|tc|kr": "Corpo delle Pillole livello {0} (limite del regno {1}), {2} punti pillola (livello successivo: {3}).\nOgni pozione di recupero presa, in battaglia o fuori, aggiunge il suo grado.\n- Livelli: +{4}% recupero delle pozioni\n- Alchimia: +{5}% con un tipo di pozione che hai creato\n- Pillola d'Oro dei Nove Giri: {6} (+10% degli HP / MP max a pozione)\n- Testamento del Re della Medicina: {7}"
 	},
 	{
 		"id": "-1000016002",

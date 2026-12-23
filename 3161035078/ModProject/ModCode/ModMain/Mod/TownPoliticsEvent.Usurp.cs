@@ -42,6 +42,8 @@ namespace MOD_nE7UL2.Mod
             public int Guards { get; set; }
             public int Waves { get; set; }
             public bool Spawned { get; set; }
+            /// <summary>The cultivators slain in the battle, noted as they die: the list of the battle does not keep all its dead.</summary>
+            public List<string> Fallen { get; set; } = new List<string>();
         }
 
         /// <summary>A town the player took by force.</summary>
@@ -95,7 +97,6 @@ namespace MOD_nE7UL2.Mod
             if (!Enabled || town == null || Player == null || Instance.CurrentSeize != null || GameHelper.IsInBattlle()) return "politics_err_seize";
             if (MapBuildPropertyEvent.IsTownGuardian(Player)) return "politics_err_seated";
             if (MeritEvent.IsRuin(town)) return "politics_err_ruin";
-            if (Defenders(town).Count == 0) return "politics_err_no_master";
             return null;
         }
 
@@ -105,6 +106,7 @@ namespace MOD_nE7UL2.Mod
             var err = CannotSeize(town);
             if (err != null) { InfoDialog.Msg(town?.name ?? "-", GameTool.LS(err)); return; }
             var defenders = Defenders(town);
+            if (defenders.Count == 0) { OfferClaim(town); return; }
             var helpers = Helpers(town);
             var guards = GuardsOf(town);
             // outcasts of the town who side with the player (6.6.4)
@@ -115,6 +117,19 @@ namespace MOD_nE7UL2.Mod
             {
                 if (x.id % 10 != 0) return;
                 StartSeize(town, defenders, helpers, guards, outcasts);
+            }, "hundengshangren");
+        }
+
+        /// <summary>A town with nobody left in its council (all dead: no master is ever elected again): taken without a battle, with
+        /// the price of a usurpation (ApplyUsurpation: the town shaken, the karma, the alliance).</summary>
+        private static void OfferClaim(MapBuildTown town)
+        {
+            DramaHelper.OpenDrama2(string.Format(GameTool.LS("politics_claim_text"), town.name, -Rules.USURP_KARMA),
+                new List<string> { GameTool.LS("politics_claim_go"), GameTool.LS("politics_seize_leave") }, x =>
+            {
+                if (x.id % 10 != 0 || CannotSeize(town) != null || Defenders(town).Count > 0) return;
+                ApplyUsurpation(town);
+                PendingMessage = string.Format(GameTool.LS("politics_claim_won"), town.name);
             }, "hundengshangren");
         }
 
@@ -173,12 +188,30 @@ namespace MOD_nE7UL2.Mod
             if (wave.Length > 0) BattleEvent.NPCJoin(UnitType.Monst, wave);
         }
 
+        /// <summary>A cultivator slain in a seize battle is noted at once.</summary>
+        public override void OnBattleUnitDie(UnitDie e)
+        {
+            base.OnBattleUnitDie(e);
+            if (!InSeize) return;
+            var id = e?.unit?.GetWorldUnit()?.GetUnitId();
+            if (id != null && !Instance.CurrentSeize.Fallen.Contains(id)) Instance.CurrentSeize.Fallen.Add(id);
+        }
+
+        /// <summary>The fallen of a battle: those noted as they died, the dead still in the list of the battle, and those of ids dead or gone from the world.</summary>
+        public static HashSet<string> FallenOf(IEnumerable<string> noted, IEnumerable<string> ids)
+        {
+            var fallen = new HashSet<string>(noted);
+            fallen.UnionWith(ModBattleEvent.BattleUnitsIncludeDie.ToArray().Where(x => x.isDie).Select(x => x.GetWorldUnit()?.GetUnitId()).Where(x => x != null));
+            fallen.UnionWith(ids.Where(x => x != null && !Alive(Unit(x))));
+            return fallen;
+        }
+
         /// <summary>The end of a seize battle: won when the player stands and its enemies from the start fell (the alliance: the battle won).</summary>
         public static void EndSeizeBattle(bool isWin)
         {
             var s = Instance.CurrentSeize;
             Instance.CurrentSeize = null;
-            var fallen = new HashSet<string>(ModBattleEvent.BattleUnitsIncludeDie.ToArray().Where(x => x.isDie).Select(x => x.GetWorldUnit()?.GetUnitId()).Where(x => x != null));
+            var fallen = FallenOf(s.Fallen, s.Enemies.Concat(s.Helpers).Concat(s.Allies));
             var up = ModBattleEvent.PlayerUnit != null && !ModBattleEvent.PlayerUnit.isDie;
             var town = Town(s.TownId);
             if (town == null) return;

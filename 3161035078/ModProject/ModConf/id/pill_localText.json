@@ -7,7 +7,7 @@
 	{
 		"id": "-1000016001",
 		"key": "pill_summary",
-		"en|ch|tc|kr": "Tubuh Pil tingkat {0} (batas ranah {1}), {2} poin pil (tingkat berikutnya: {3}).\nSetiap ramuan yang diminum dalam pertarungan menambah tingkatnya.\n- Tingkat: +{4}% pemulihan ramuan\n- Alkimia: +{5}% untuk jenis ramuan yang kamu buat\n- Pil Emas Sembilan Putaran: {6} (+10% HP / MP maks per ramuan)\n- Wasiat Raja Obat: {7}"
+		"en|ch|tc|kr": "Tubuh Pil tingkat {0} (batas ranah {1}), {2} poin pil (tingkat berikutnya: {3}).\nSetiap ramuan pemulihan yang diminum, di dalam atau di luar pertarungan, menambah tingkatnya.\n- Tingkat: +{4}% pemulihan ramuan\n- Alkimia: +{5}% untuk jenis ramuan yang kamu buat\n- Pil Emas Sembilan Putaran: {6} (+10% HP / MP maks per ramuan)\n- Wasiat Raja Obat: {7}"
 	},
 	{
 		"id": "-1000016002",

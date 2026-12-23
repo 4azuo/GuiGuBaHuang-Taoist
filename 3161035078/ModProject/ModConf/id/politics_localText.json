@@ -3268,5 +3268,20 @@
 		"id": "-1000025708",
 		"key": "politics_chat_war_no_2",
 		"en|ch|tc|kr": "Bicara dulu, bertarung nanti."
+	},
+	{
+		"id": "-1000025709",
+		"key": "politics_claim_text",
+		"en|ch|tc|kr": "Tidak ada yang tersisa di {0}: penguasa dan para penjaganya telah tewas, tak seorang pun akan menghalangimu. Klaim tanpa bertarung? Ini tetap perebutan kekuasaan: separuh anggaran dan banyak manusia fana akan hilang, karma -{1}, dan kota-kota lurus di sekitar tidak akan memaafkannya."
+	},
+	{
+		"id": "-1000025710",
+		"key": "politics_claim_go",
+		"en|ch|tc|kr": "Klaim kota ini"
+	},
+	{
+		"id": "-1000025711",
+		"key": "politics_claim_won",
+		"en|ch|tc|kr": "{0} milikmu. Tak ada yang tersisa untuk menghentikanmu; separuh anggaran dijarah dalam kekacauan dan banyak manusia fana melarikan diri. Kota-kota lurus di sekitar sedang berkumpul..."
 	}
 ]
