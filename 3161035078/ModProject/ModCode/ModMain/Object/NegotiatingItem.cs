@@ -33,6 +33,9 @@ namespace MOD_nE7UL2.Object
         public DataProps.PropsData NegotiatingProp => ForDeal.Buyer.GetUnitProp(NegotiatingPropSoleId);
         [JsonIgnore]
         public List<DataProps.PropsData> NegotiatingSameProps => ForDeal.Buyer.GetUnitProps(NegotiatingPropPropId);
+        /// <summary>The item to show: a stackable one by its id (its stack can be another one than when offered: NegotiatingProp is null then).</summary>
+        [JsonIgnore]
+        public DataProps.PropsData ShownProp => IsPartialItem ? NegotiatingSameProps.FirstOrDefault() : NegotiatingProp;
         [JsonIgnore]
         public bool IsValid
         {

@@ -31,6 +31,11 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
         private const int OFFER = 123;
         private const int NPC_PRICE = 50;
 
+        /// <summary>SoleID of a stack that is no longer in the bag.</summary>
+        private const string REPLACED = "TG46_replaced";
+
+        private static int OreId => g.conf.itemProps._allConfList.ToArray().First(x => x.IsMineItem() != null && x.sale > 0 && x.isOverlay == 1).id;
+
         private static int HerbId => g.conf.itemProps._allConfList.ToArray().First(x => x.IsHerbItem() != null && x.sale > 0).id;
 
         /// <summary>Active custom button of a game UI whose label is exactly the text (the newest one).</summary>
@@ -81,7 +86,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
             MarketItem hidden = null;
             WorldUnitBase npc2 = null;
             return new Scenario { Id = "TG-46", Feature = "RealMarketEvent3", Title = "Player market: VIP, register, my items, price, deals, sell, buy, barter, buy orders", Overlay = false }
-                .Step("travel", c => TravelTo(c, FindTown(t => t.GetBuildSub<MapBuildTownMarket>() != null)))
+                .Step("travel", c => TravelTo(c, FindTown(t => t.GetBuildSub<MapBuildTownMarket>() != null && TownPoliticsEvent.FeatureOpen(t, "real_market"))))
                 .Step("open market", c =>
                 {
                     if (SMLocalConfigsEvent.Instance.Configs.NoMarketItem) { c.Skip("player market disabled (NoMarketItem)"); return; }
@@ -189,6 +194,12 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     RealMarketEvent3.SetNegotiatingPrice(item, npc, OFFER);
                     c.AssertEqual(OFFER, RealMarketEvent3.GetNegotiatingPrice(item, npc), "first offer of the NPC keeps its price");
                     c.Assert(!Known(npc), "an offer of an NPC alone: not met yet");
+                    // an ore in the offer whose stack was replaced since (another soleID)
+                    npc.AddUnitProp(OreId, 1);
+                    RealMarketEvent3.AddNegotiatingItem(item, npc, npc.GetUnitProps(OreId).First(), 1);
+                    var ore = RealMarketEvent3.GetNegotiatingValue(item, npc).Items.First(x => !x.IsSpiritStones);
+                    ore.NegotiatingPropSoleId = REPLACED;
+                    c.Assert(ore.IsValid && ore.NegotiatingProp == null, "the ore offered: valid, its first stack gone");
                 })
                 .Step("deals", c =>
                 {
@@ -217,6 +228,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     c.Assert(ui != null && RealMarketEvent3.IsOpenMyDeals, "deal list of the NPC opened");
                     c.Assert(ui != null && ui.allItems.allProps.ToArray().Any(x => x.propsID == ModLib.Const.ModLibConst.MONEY_PROP_ID && x.propsCount == OFFER),
                         $"the deal shows {OFFER} spirit stones");
+                    c.Assert(ui != null && ui.allItems.allProps.ToArray().Any(x => x.propsID == OreId), "the deal shows the ore of a replaced stack");
                 }, 1000)
                 .Step("accept deal", c =>
                 {
@@ -269,6 +281,9 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
                     };
                     RealMarketEvent3.Instance.MarketStack.Add(listing);
                     c.Assert(listing.IsValid, $"NPC listing: 1 x {npcProp.propsInfoBase.name} for {NPC_PRICE}");
+                    // the stack replaced since the listing (another soleID; a report: the sell list stopped at this item)
+                    listing.SoleId = REPLACED;
+                    c.Assert(listing.IsPartialItem && listing.IsValid && listing.Prop == null, "the listing stays valid, its first stack gone");
                 })
                 .Step("market sellers", c =>
                 {

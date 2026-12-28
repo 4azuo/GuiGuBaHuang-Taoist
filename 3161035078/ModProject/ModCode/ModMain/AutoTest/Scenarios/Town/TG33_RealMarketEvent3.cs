@@ -17,7 +17,7 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Town
         public Scenario Create()
         {
             return new Scenario { Id = "TG-33", Feature = "RealMarketEvent3", Title = "Town market: player market buttons and listings", Overlay = false }
-                .Step("travel", c => TravelTo(c, FindTown(t => t.GetBuildSub<MapBuildTownMarket>() != null)))
+                .Step("travel", c => TravelTo(c, FindTown(t => t.GetBuildSub<MapBuildTownMarket>() != null && TownPoliticsEvent.FeatureOpen(t, "real_market"))))
                 .Step("open market", c =>
                 {
                     var town = CurrentTown;

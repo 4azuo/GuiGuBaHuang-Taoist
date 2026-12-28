@@ -1060,7 +1060,7 @@
       "kind": "auto",
       "feature": "RealMarketEvent3",
       "title": "Player market: VIP, register, my items, price, deals, sell, buy, barter, buy orders",
-      "description": "Player market end to end through its windows. Sell: buy VIP access (fee to the town), register a herb in the Register window, the same item cannot be registered twice, the listing is shown in My Items with its price, Up/Down change the price, an NPC offers, the offer is listed under Deals, the player opens that NPC deal and clicks Deal (money to the player, item to the NPC). Buy: an NPC lists a herb, Market shows that NPC, its sell list shows the herb, the player offers with Up (first offer = seller price) and the seller accepts (money to the NPC, item to the player). The monthly random parts (NPCs joining, accept chance) are not driven; the deals they lead to are. Additions: recent deal prices are recorded and shown; a new NPC offer on a player listing is notified once (and logged); a barter deal moves the item offered by the buyer to the seller; Buy Orders opens a window and the new-order item list, with only stackable items even when a martial book or an artifact was seen in the market (bugsplat #8/#10); a buy order holds the spirit stones, is filled by an NPC owning the item (paid from the held stones) and a cancelled order is refunded; market events are in the Taoist log.",
+      "description": "Player market end to end through its windows. Sell: buy VIP access (fee to the town), register a herb in the Register window, the same item cannot be registered twice, the listing is shown in My Items with its price, Up/Down change the price, an NPC offers, the offer is listed under Deals, the player opens that NPC deal and clicks Deal (money to the player, item to the NPC). Buy: an NPC lists a herb, Market shows that NPC, its sell list shows the herb, the player offers with Up (first offer = seller price) and the seller accepts (money to the NPC, item to the player). The monthly random parts (NPCs joining, accept chance) are not driven; the deals they lead to are. Additions: recent deal prices are recorded and shown; a new NPC offer on a player listing is notified once (and logged); a barter deal moves the item offered by the buyer to the seller; Buy Orders opens a window and the new-order item list, with only stackable items even when a martial book or an artifact was seen in the market (bugsplat #8/#10); a buy order holds the spirit stones, is filled by an NPC owning the item (paid from the held stones) and a cancelled order is refunded; market events are in the Taoist log. A listing and an offered item whose stack was replaced (another soleID) are still shown (a report).",
       "preconditions": "Save loaded, player market on (NoMarketItem off)",
       "steps": [
         "Open the town market, buy VIP",
@@ -1918,6 +1918,24 @@
         "Intact units: nothing emptied",
         "The map loads, no loading screen left",
         "No slot names a missing item"
+      ]
+    },
+    {
+      "id": "TB-27",
+      "kind": "auto",
+      "feature": "BattleRewardEventV2",
+      "title": "Battle lost with a bag the game fails on: nothing doubled, the rest of the death done",
+      "description": "A bag without one of its caches: the game throws a NullReferenceException when an item is taken from it (UnitDataProps.DelPropsItem, a report), and with LostItemWhenDie the rest of the death was skipped (slots, money, reputation, hate). ModLib's TryRemoveUnitProp tells whether the item left the bag; an item that stays is not given to the killer.",
+      "preconditions": "Save loaded",
+      "steps": [
+        "Take an item from the bag of an NPC with each cache missing, by RemoveUnitProp and TryRemoveUnitProp",
+        "Lose a duel with LostItemWhenDie and such a bag",
+        "Back to the map"
+      ],
+      "expected": [
+        "RemoveUnitProp gives the error of the report, TryRemoveUnitProp never throws and tells the truth",
+        "No item doubled or gone, the dead hates the killer",
+        "Back on the world map"
       ]
     },
     {

@@ -841,7 +841,9 @@ namespace MOD_nE7UL2.Mod
                                 var propsId = item.propsID;
                                 var propsCount = item.propsCount;
                                 var stackable = item.propsItem?.isOverlay == 1;
-                                dieUnitWUnit.RemoveUnitProp(item.soleID);
+                                // a bag the game fails on (a report: the rest of the death was skipped): the item stays, nobody gets it
+                                if (!dieUnitWUnit.TryRemoveUnitProp(item))
+                                    continue;
                                 if (killerWUnit.IsPlayer())
                                     ModBattleEvent.SceneBattle.battleData.allDropRewardItem.Remove(item);
                                 else if (isKillerWUnit)

@@ -1005,7 +1005,7 @@ namespace MOD_nE7UL2.Mod
                     continue;
                 if (item.IsPartialItem)
                 {
-                    ui.allItems.AddProps(item.Prop.CopyProp(item.Count));
+                    ui.allItems.AddProps(item.ShownProp.CopyProp(item.Count));
                 }
                 else
                 {
@@ -1372,7 +1372,7 @@ namespace MOD_nE7UL2.Mod
                 }
                 else if (item.IsPartialItem)
                 {
-                    ui.allItems.AddProps(item.NegotiatingProp.CopyProp(item.Count));
+                    ui.allItems.AddProps(item.ShownProp.CopyProp(item.Count));
                 }
                 else
                 {

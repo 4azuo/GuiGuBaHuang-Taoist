@@ -40,6 +40,9 @@ namespace MOD_nE7UL2.Object
         public DataProps.PropsData Prop => Seller.GetUnitProp(SoleId);
         [JsonIgnore]
         public List<DataProps.PropsData> SameProps => Seller.GetUnitProps(PropId);
+        /// <summary>The item to show: a stackable one by its id (its stack can be another one than when listed: Prop is null then).</summary>
+        [JsonIgnore]
+        public DataProps.PropsData ShownProp => IsPartialItem ? SameProps.FirstOrDefault() : Prop;
         [JsonIgnore]
         public bool IsValid
         {

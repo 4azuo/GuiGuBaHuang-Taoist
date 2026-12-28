@@ -63,7 +63,7 @@ Not in town wars / monster waves.
 |---|---|
 | NPC killer exp | `(dead max HP + killer max HP) x killer Talent / 100` |
 | Lifespan (`LostLifespanWhenDie`) | dead loses `max(6 x gameLevel, maxHP / (3000 / gameLevel))` months; a world-unit killer gains half |
-| Items (`LostItemWhenDie`) | each sellable item is lost unless `Random < Luck / 10 + ring lockScore / 100` %; the killer receives it (non-stackable items keep their data; player killer: removed from the drop list); then no equipment slot names a lost item (`RepairEquips`, ModLib 2.4.19: the game cannot load the map with such a slot, TB-26) |
+| Items (`LostItemWhenDie`) | each sellable item is lost unless `Random < Luck / 10 + ring lockScore / 100` %; the killer receives it (non-stackable items keep their data; player killer: removed from the drop list); then no equipment slot names a lost item (`RepairEquips`, ModLib 2.4.19: the game cannot load the map with such a slot, TB-26). An item the game fails to take (`TryRemoveUnitProp`, ModLib 2.4.20, TB-27) stays with the dead, the killer does not get it |
 | Player died to a world unit | the killer takes all of the battle's drops |
 | Money (`LostMoneyWhenDie`) | the killer takes it all, the dead has 0 |
 | Reputation | dead rep > killer rep: killer + dead rep / 10; dead rep > 2 x killer rep: dead - rep / 10 |
@@ -75,4 +75,4 @@ The real-battle part (lifespan onwards) needs a real battle that is not the crow
 
 ## Tests
 
-TB-02, TM-29, TB-12, TZ-01.
+TB-02, TM-29, TB-12, TB-26, TB-27, TZ-01.
