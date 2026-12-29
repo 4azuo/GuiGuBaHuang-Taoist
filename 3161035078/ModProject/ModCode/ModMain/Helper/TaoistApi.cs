@@ -328,9 +328,9 @@ namespace MOD_nE7UL2.Helper
         private static object PathOf(string key, string lineKey, string value, int level, int max, long? exp, long? next) =>
             new { Key = key, Name = Label(lineKey), Value = value, Level = level, Max = max, Exp = exp, Next = next };
 
-        private static readonly Regex ICONS = new Regex(@"\[icon:[^\]]*\]\s*", RegexOptions.Compiled);
+        private static readonly Regex ICONS = new Regex(@"(\[icon:[^\]]*\]|<size=[^>]*><sprite [^>]*></size>)\s*", RegexOptions.Compiled);
 
-        //the label of a line of the game's texts: "Merit: {0}" -> "Merit" (its icons dropped)
+        //the label of a line of the game's texts: "Merit: {0}" -> "Merit" (its icons dropped, also as the tags ModLib makes of them)
         private static string Label(string key) =>
             ICONS.Replace(string.Format(GameTool.LS(key), ""), "").Trim().TrimEnd(':', '\uff1a').Trim();
 
