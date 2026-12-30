@@ -20,8 +20,8 @@ namespace MOD_nE7UL2.Helper
         /// (RebirthCount, RebirthLevel, RegisterRebirthCallback); 6: the profile of a unit (ProfileJson); 7: the S&amp;M
         /// configs of the save (SMPreset, SMScore; the part "SM" of the ProfileJson of the player); 8: the cohesion of the
         /// races (RegisterRaceCohesionProvider, RaceCohesion); 9: the options of the S&amp;M configs (SM.Options of the
-        /// ProfileJson of the player).</summary>
-        public const int VERSION = 9;
+        /// ProfileJson of the player); 10: the refine and expertise levels of the equipment and the arts (GearJson).</summary>
+        public const int VERSION = 10;
 
         /// <summary>Taoist is loaded and a game is open (its events and configs ready).</summary>
         public static bool IsReady => ModMain.ModObj != null && SMLocalConfigsEvent.Instance?.Configs != null;
@@ -325,6 +325,23 @@ namespace MOD_nE7UL2.Helper
                 TownMaster = MapBuildPropertyEvent.IsTownMaster(w),
             });
             return JsonConvert.SerializeObject(profile, new JsonSerializerSettings { NullValueHandling = NullValueHandling.Ignore });
+        }
+
+        /// <summary>
+        /// What Taoist adds to each equipped item and each martial art learned of a unit, as JSON by soleID (VERSION 10):
+        /// <code>
+        /// { "soleID": { "Refine": { Level, Exp, Next }, "Expert": { Level, Exp, Next? },     absent: no exp yet
+        ///               "Adds": [{ From, Name, Value, Tier?, Need? }] } }                    the stats it gives
+        /// </code>
+        /// From: "basic", "expert", "refine" or "slot" (a refine slot: Tier its quality 1..7, Need the refine level that
+        /// unlocks it, absent once unlocked). The numbers of the info windows; names in the player's game language. Null
+        /// when Taoist is not ready or the unit is unknown.
+        /// </summary>
+        public static string GearJson(string unitId)
+        {
+            var w = Unit(unitId);
+            if (!IsReady || w == null) return null;
+            return JsonConvert.SerializeObject(GearProfile.Read(w), new JsonSerializerSettings { NullValueHandling = NullValueHandling.Ignore });
         }
 
         //a path: the label of its line ("Merit: {0}" without the value), its level name, level and the exp to the next

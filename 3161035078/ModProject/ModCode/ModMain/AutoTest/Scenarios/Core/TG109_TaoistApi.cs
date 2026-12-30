@@ -33,6 +33,21 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Core
                     var reg = t.GetMethod("RegisterStatProvider");
                     c.Assert(reg != null && reg.GetParameters().Length == 3, "RegisterStatProvider(source, displayKey, provider)");
                 })
+                .Step("gear", c =>
+                {
+                    // the refine and expertise levels of the equipment and the arts (GearJson), as the info windows compute them
+                    var gear = Newtonsoft.Json.Linq.JObject.Parse(TaoistApi.GearJson(Player.GetUnitId()));
+                    c.Info($"gear: {gear.Count} items and arts: {gear.ToString(Newtonsoft.Json.Formatting.None)}");
+                    foreach (var p in CustomRefineEvent.GetEquippedRefinableItems(Player).Where(x => CustomRefineEvent.GetRefineExp(x) > 0))
+                        c.AssertEqual(CustomRefineEvent.GetRefineLvl(p), (int?)gear[p.soleID]?["Refine"]?["Level"] ?? -1, $"refine level of {p.propsInfoBase.name}");
+                    foreach (var kv in Player.GetActionMartials())
+                    {
+                        var m = kv.Value.data.To<DataProps.MartialData>();
+                        if (ExpertEvent.GetExpertExp(m.data.soleID) > 0)
+                            c.AssertEqual(ExpertEvent.GetExpertLvl(m.data.soleID, m.martialInfo.grade, m.martialInfo.level), (int?)gear[m.data.soleID]?["Expert"]?["Level"] ?? -1, $"expertise of {m.martialInfo.name}");
+                    }
+                    c.Assert(TaoistApi.GearJson("no such unit") == null, "an unknown unit: null");
+                })
                 .Step("sources", c =>
                 {
                     var id = Player.GetUnitId();
