@@ -19,8 +19,9 @@ namespace MOD_nE7UL2.Helper
         /// 3: towns (TownMastersOf, RegisterPriceProvider); 4: races (RegisterRaceRelationProvider); 5: rebirth
         /// (RebirthCount, RebirthLevel, RegisterRebirthCallback); 6: the profile of a unit (ProfileJson); 7: the S&amp;M
         /// configs of the save (SMPreset, SMScore; the part "SM" of the ProfileJson of the player); 8: the cohesion of the
-        /// races (RegisterRaceCohesionProvider, RaceCohesion).</summary>
-        public const int VERSION = 8;
+        /// races (RegisterRaceCohesionProvider, RaceCohesion); 9: the options of the S&amp;M configs (SM.Options of the
+        /// ProfileJson of the player).</summary>
+        public const int VERSION = 9;
 
         /// <summary>Taoist is loaded and a game is open (its events and configs ready).</summary>
         public static bool IsReady => ModMain.ModObj != null && SMLocalConfigsEvent.Instance?.Configs != null;
@@ -212,7 +213,8 @@ namespace MOD_nE7UL2.Helper
         ///   "Rebirth": { Count, Level },
         ///   "Family": { Spouse?, Children, Grown, Clan?, ClanMembers },
         ///   "Assets": { Houses, Debt, Team, TownMaster },
-        ///   "SM": { Preset, Name, Score, Tier, Title } }                 the player only (VERSION 7): the S&amp;M configs
+        ///   "SM": { Preset, Name, Score, Tier, Title,                    the player only (VERSION 7): the S&amp;M configs
+        ///           "Options": [{ Key, Group, Name, Kind, Value, Text?, Changed? }] } }   every option (VERSION 9, SMOptions.Read)
         /// </code>
         /// SM: Preset -1 Default, 0..10 Level n, -2 Custom; Name the name of the preset ("Level 3", "Custom"); Score the P of
         /// the save, Tier its tier 0..5 and Title the title of the tier.
@@ -297,6 +299,7 @@ namespace MOD_nE7UL2.Helper
                 Score = SMScore,
                 Tier = SMScoreEvent.Tier(SMScore),
                 Title = SMScoreEvent.TitleText(SMScore),
+                Options = SMOptions.Read(SMLocalConfigsEvent.Instance.Configs, new SMGlobalConfigsEvent(), Label),
             });
             if (w.IsPlayer()) Part("Rebirth", () => RebirthCount > 0 ? new { Count = RebirthCount, Level = RebirthLevel } : null);
             Part("Family", () =>

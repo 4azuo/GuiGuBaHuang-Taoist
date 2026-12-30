@@ -50,6 +50,7 @@
     <Compile Include="Helper\InfoPanel.cs" />
     <Compile Include="Helper\RankSheet.cs" />
     <Compile Include="Helper\QuickFeatures.cs" />
+    <Compile Include="Helper\SMOptions.cs" />
     <Compile Include="Helper\StatBonus.cs" />
     <Compile Include="Helper\TaoistApi.cs" />
     <Compile Include="Helper\TaoistSources.cs" />

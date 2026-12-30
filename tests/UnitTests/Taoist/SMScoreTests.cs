@@ -1,5 +1,10 @@
 using Microsoft.VisualStudio.TestTools.UnitTesting;
+using MOD_nE7UL2.Helper;
 using MOD_nE7UL2.Mod;
+using Newtonsoft.Json.Linq;
+using System.IO;
+using System.Linq;
+using System.Reflection;
 
 namespace UnitTests.Taoist
 {
@@ -19,6 +24,32 @@ namespace UnitTests.Taoist
             Check.Eq(5, SMScoreEvent.Tier(100000), "100,000 P");
             Check.Eq(5, SMScoreEvent.Tier(int.MaxValue), "max");
             Check.Eq(SMScoreEvent.TIER_MIN.Length, SMScoreEvent.TIER_ICONS.Length, "an icon per tier");
+        }
+
+        [TestMethod, Description("SMOptions (TaoistApi 9): every property of the S&M configs listed once or hidden, every label a localText key")]
+        public void Options_Complete()
+        {
+            var listed = SMOptions.SECTIONS.SelectMany(s => s.Options).ToList();
+            var known = listed.Select(o => o.Property).Concat(SMOptions.HIDDEN).ToList();
+            var props = typeof(SMGlobalConfigsEvent).GetProperties(BindingFlags.Public | BindingFlags.Instance | BindingFlags.DeclaredOnly)
+                .Where(x => x.GetSetMethod() != null).Select(x => x.Name).ToList();
+            Check.None(props.Except(known).ToList(), "options of SMGlobalConfigsEvent not in SMOptions");
+            Check.None(known.GroupBy(x => x).Where(x => x.Count() > 1).Select(x => x.Key).ToList(), "options listed twice");
+            var keys = JArray.Parse(File.ReadAllText(TestSetup.Repo("3161035078", "ModProject", "ModConf", "ui_smcfgs_localText.json"))).Select(x => (string)x["key"]).ToList();
+            var used = SMOptions.SECTIONS.Select(s => s.Title).Concat(listed.Select(o => o.Label)).Concat(listed.SelectMany(o => o.Items ?? new string[0]));
+            Check.None(used.Except(keys).ToList(), "texts of SMOptions not in ui_smcfgs_localText.json");
+        }
+
+        private class Configs { public float AddAtkRate { get; set; } public bool Onelife { get; set; } public int ChildSurname { get; set; } }
+
+        [TestMethod, Description("SMOptions.ValueOf: a rate in points of %, a toggle 0 / 1, a choice its index")]
+        public void Options_Values()
+        {
+            var c = new Configs { AddAtkRate = 0.35f, Onelife = true, ChildSurname = 2 };
+            double V(string p) => SMOptions.ValueOf(SMOptions.SECTIONS.SelectMany(s => s.Options).Single(o => o.Property == p), c);
+            Check.Eq(35d, V("AddAtkRate"), 0.001, "+35 %");
+            Check.Eq(1d, V("Onelife"), 0.001, "on");
+            Check.Eq(2d, V("ChildSurname"), 0.001, "the third item");
         }
 
         [TestMethod, Description("S&M score of GrowUpSpeed: 4,000 x (3 / v - 1) rounded to 100 (0 at the default 3); NPCAmount: above 2,000")]

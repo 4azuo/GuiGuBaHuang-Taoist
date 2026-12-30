@@ -99,7 +99,7 @@ namespace UnitTests.Taoist
         [TestMethod, Description("Cohesion of the races (TaoistApi VERSION 8): 0 without a provider; the provider read (cut to -100..100) and told of a change with its cause; a provider that throws: 0; null removes it")]
         public void Races_Cohesion()
         {
-            Check.Eq(8, MOD_nE7UL2.Helper.TaoistApi.VERSION, "VERSION 8");
+            Check.True(MOD_nE7UL2.Helper.TaoistApi.VERSION >= 8, "VERSION 8 or later", null);
             try
             {
                 Check.Eq(0, MOD_nE7UL2.Helper.RaceBridge.Cohesion("human"), "no provider: 0");
