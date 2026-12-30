@@ -3943,5 +3943,15 @@
 		"id": "-1000006891",
 		"key": "skip_why_error",
 		"en|ch|tc|kr": "ein Monat des Spiels endete nicht oder konnte nicht gespeichert werden"
+	},
+	{
+		"id": "-1000006892",
+		"key": "coma_woken_title",
+		"en|ch|tc|kr": "Du erwachst"
+	},
+	{
+		"id": "-1000006893",
+		"key": "coma_woken",
+		"en|ch|tc|kr": "Du erwachst nach {0} von {1} Monaten aus dem Koma: {2}."
 	}
 ]

@@ -120,6 +120,7 @@ Paid to the budget of the town / sect where the player stands; the slot gets a n
 
 ## Fixes
 
+- 6.6.13: no refine value (0) without the data of Taoist, and the imp panel (`PotmonStatePatches`) left out: a save played without Taoist after one with it keeps the Harmony patches in the process (crash report 55, TG-134).
 - 6.4.1: `GetEquippedRefinableItems` returns no item when the game cannot read the equipment of a unit (its `GetEquipProps` threw a NullReferenceException for a unit entering a battle, `BattleModifyEvent.OnBattleUnitInto`: bugsplat group 6, 5 reports 6.0-6.3.1); logged once per unit.
 
 ## Tests

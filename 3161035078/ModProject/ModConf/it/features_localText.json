@@ -3943,5 +3943,15 @@
 		"id": "-1000006891",
 		"key": "skip_why_error",
 		"en|ch|tc|kr": "un mese del gioco non è terminato o non è stato possibile salvarlo"
+	},
+	{
+		"id": "-1000006892",
+		"key": "coma_woken_title",
+		"en|ch|tc|kr": "Ti risvegli"
+	},
+	{
+		"id": "-1000006893",
+		"key": "coma_woken",
+		"en|ch|tc|kr": "Ti risvegli dal coma dopo {0} mesi su {1}: {2}."
 	}
 ]

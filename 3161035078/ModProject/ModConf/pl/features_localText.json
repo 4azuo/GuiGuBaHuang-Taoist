@@ -3943,5 +3943,15 @@
 		"id": "-1000006891",
 		"key": "skip_why_error",
 		"en|ch|tc|kr": "miesiąc gry się nie zakończył lub nie udało się go zapisać"
+	},
+	{
+		"id": "-1000006892",
+		"key": "coma_woken_title",
+		"en|ch|tc|kr": "Budzisz się"
+	},
+	{
+		"id": "-1000006893",
+		"key": "coma_woken",
+		"en|ch|tc|kr": "Budzisz się ze śpiączki po {0} z {1} miesięcy: {2}."
 	}
 ]

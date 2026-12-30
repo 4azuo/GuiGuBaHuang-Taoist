@@ -3943,5 +3943,15 @@
 		"id": "-1000006891",
 		"key": "skip_why_error",
 		"en|ch|tc|kr": "oyunun bir ayı bitmedi ya da kaydedilemedi"
+	},
+	{
+		"id": "-1000006892",
+		"key": "coma_woken_title",
+		"en|ch|tc|kr": "Uyanıyorsun"
+	},
+	{
+		"id": "-1000006893",
+		"key": "coma_woken",
+		"en|ch|tc|kr": "{1} aylık komadan {0} ay sonra uyanıyorsun: {2}."
 	}
 ]

@@ -371,7 +371,8 @@ namespace MOD_nE7UL2.Mod
         /// </summary>
         public static long GetRefineExp(string soleId)
         {
-            if (string.IsNullOrEmpty(soleId))
+            // no data: a game without Taoist loaded, its patches still in the process (crash report 55)
+            if (string.IsNullOrEmpty(soleId) || Instance?.RefineExp == null)
                 return 0;
             if (!Instance.RefineExp.ContainsKey(soleId))
                 return 0;
@@ -448,7 +449,7 @@ namespace MOD_nE7UL2.Mod
         /// </summary>
         public static double GetCustomAdjValue(WorldUnitBase wunit, AdjTypeEnum adjType)
         {
-            if (wunit == null || adjType == null)
+            if (wunit == null || adjType == null || Instance == null)
                 return 0d;
 
             var rs = 0d;

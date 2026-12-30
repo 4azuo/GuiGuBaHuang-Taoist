@@ -884,7 +884,7 @@ namespace MOD_nE7UL2.Mod
                         ui.UI.uiProperty.goGroupRoot.SetActive(false);
                         OpenSellingList(ui.UI.unit);
                     }
-                    else if (IsOpenMySellingList)
+                    else if (IsOpenMySellingList && selectedMarketItem != null)
                     {
                         var ui = new UICover<UINPCInfo>(e.ui);
                         ui.UI.tglTitle1.gameObject.SetActive(false);
@@ -917,6 +917,11 @@ namespace MOD_nE7UL2.Mod
                         IsOpenVipMarket = false;
                         IsOpenSellingList = false;
                         IsOpenNegotiatingList = false;
+                        // the offers opened from the market too: left on, the next NPC window opened anywhere was taken for a
+                        // buyer's, with no listing selected (crash report 54)
+                        IsOpenMySellingList = false;
+                        IsOpenAnonymousDeals = false;
+                        IsOpenMyDeals = false;
                     }
                     else
                     if (IsOpenMySellingList)
@@ -1333,6 +1338,10 @@ namespace MOD_nE7UL2.Mod
 
             // Mở UI NPC Search
             var ui = g.ui.OpenUISafe<UINPCSearch>(UIType.NPCSearch);
+            // the list of the market closed by this one forgets the listing and the view: set again
+            this.selectedProp = selectedProp;
+            this.selectedMarketItem = selectedMarketItem;
+            IsOpenAnonymousDeals = selectedMarketItem.IsHidden;
             ui.InitData(new Vector2Int(0, 0));
             ui.units = buyers.ToIl2CppList();
             ui.UpdateUI();

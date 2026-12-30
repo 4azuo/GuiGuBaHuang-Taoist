@@ -308,6 +308,7 @@
     <Compile Include="AutoTest\Scenarios\Battle\TB25_BountyAmbushEnd.cs" />
     <Compile Include="AutoTest\Scenarios\Battle\TB26_BrokenEquipSlot.cs" />
     <Compile Include="AutoTest\Scenarios\Battle\TB27_BrokenBag.cs" />
+    <Compile Include="AutoTest\Scenarios\Battle\TB28_SectDuelComa.cs" />
     <Compile Include="AutoTest\Scenarios\Town\TG113_ClanArts.cs" />
     <Compile Include="AutoTest\Scenarios\Time\TX15_Pregnancy.cs" />
     <Compile Include="AutoTest\Scenarios\Time\TX16_MarriedLife.cs" />
@@ -467,6 +468,7 @@
     <Compile Include="AutoTest\Scenarios\Unit\TG08_CustomRefineEvent.cs" />
     <Compile Include="AutoTest\Scenarios\Unit\TG09_HirePeopleEvent.cs" />
     <Compile Include="AutoTest\Scenarios\Unit\TG17_UnitModifyEvent.cs" />
+    <Compile Include="AutoTest\Scenarios\Unit\TG134_ReportedCrashes.cs" />
     <Compile Include="Mod\AutoTestEvent.cs" />
     <Compile Include="Mod\PrepareEvent.cs" />
     <Compile Include="Mod\UseSpiritStoneCulEvent.cs" />

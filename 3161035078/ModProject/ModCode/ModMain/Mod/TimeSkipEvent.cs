@@ -113,8 +113,9 @@ namespace MOD_nE7UL2.Mod
 
         /// <summary>
         /// Skips the months one by one (a month each MONTH_DELAY ms), then calls done (seclusion).
+        /// coma: the months of a coma (BattleRewardEventV2): an event that stops them wakes the player up, told so.
         /// </summary>
-        public void SkipTime(int months, Action done = null)
+        public void SkipTime(int months, Action done = null, bool coma = false)
         {
             if (months <= 0 || IsProcessing)
             {
@@ -122,6 +123,7 @@ namespace MOD_nE7UL2.Mod
                 return;
             }
             IsProcessing = true;
+            _coma = coma;
             Interrupted = false;
             InterruptReason = null;
             StoppedByPlayer = false;
@@ -167,20 +169,23 @@ namespace MOD_nE7UL2.Mod
             HideProgress();
         }
 
-        /// <summary>The text of a skip stopped by an event: months passed, months asked, why (tests).</summary>
-        public static string InterruptedText(int done, int total, string reasonKey) =>
-            string.Format(GameTool.LS("skip_interrupted"), done, total, GameTool.LS(reasonKey ?? "skip_why_error"), Math.Max(0, total - done));
+        /// <summary>The running skip is a coma (its own notice when an event wakes the player up).</summary>
+        private bool _coma;
+
+        /// <summary>The text of a skip (or a coma) stopped by an event: months passed, months asked, why (tests).</summary>
+        public static string InterruptedText(int done, int total, string reasonKey, bool coma = false) =>
+            string.Format(GameTool.LS(coma ? "coma_woken" : "skip_interrupted"), done, total, GameTool.LS(reasonKey ?? "skip_why_error"), Math.Max(0, total - done));
 
         /// <summary>The notice of a skip stopped by an event, once the drama / battle that stopped it is over.</summary>
-        private void ShowInterrupted(int done, int total, string reasonKey)
+        private void ShowInterrupted(int done, int total, string reasonKey, bool coma)
         {
             if (PlayerBusy() || g.ui.HasUI(UIType.Loading) || g.ui.HasUI(UIType.LoadingBar) || IsProcessing)
             {
                 if (IsProcessing) return;   // a new skip started meanwhile: the notice is stale
-                ModDelayEvent.Instance.DelayEvent(this, () => ShowInterrupted(done, total, reasonKey), 1000);
+                ModDelayEvent.Instance.DelayEvent(this, () => ShowInterrupted(done, total, reasonKey, coma), 1000);
                 return;
             }
-            InfoDialog.Msg(GameTool.LS("skip_interrupted_title"), InterruptedText(done, total, reasonKey));
+            InfoDialog.Msg(GameTool.LS(coma ? "coma_woken_title" : "skip_interrupted_title"), InterruptedText(done, total, reasonKey, coma));
         }
 
         /// <summary>A battle starts during the skip: interrupted.</summary>
@@ -266,7 +271,7 @@ namespace MOD_nE7UL2.Mod
                             IsProcessing = false; if (HidePlayer) Hide(false); HideProgress();
                             // a skip of the map stopped by an event: told why (a seclusion says it in its summary)
                             if (Interrupted && !StoppedByPlayer && done == null && !NoInterrupt)
-                                ShowInterrupted(Done, Total, InterruptReason);
+                                ShowInterrupted(Done, Total, InterruptReason, _coma);
                             done?.Invoke();
                         }
                         else

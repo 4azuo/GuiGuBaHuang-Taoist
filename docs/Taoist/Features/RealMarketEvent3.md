@@ -94,6 +94,7 @@ The tooltip of the market (`other500020041` + `conceal_market_desc`) tells the t
 
 ## Fixes
 
+- 6.6.13: closing the market also closes the offers opened from it; left open, the next NPC window opened anywhere became an offer list with no listing (NullReferenceException in `GetBuyerDeal`, crash report 54, TG-134).
 - 6.4.1: null listings (save file) are dropped and the market list needs a town under the player (NullReferenceException in `OpenMarket`: bugsplat #16); sellers no longer in the world are left out of the list.
 - 6.6.11: a stackable listing or offered item whose stack was replaced since (another soleID) is shown by its item id (`ShownProp`); before, the list of the seller / of the offer stopped there (NullReferenceException in `CopyProp`).
 

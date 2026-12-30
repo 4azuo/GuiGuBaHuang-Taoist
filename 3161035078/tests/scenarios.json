@@ -1939,6 +1939,23 @@
       ]
     },
     {
+      "id": "TB-28",
+      "kind": "auto",
+      "feature": "BattleRewardEventV2/TimeSkipEvent",
+      "title": "Sect duel lost: no coma; a coma stopped by an event: the player wakes up",
+      "description": "6.6.13: the duels to join a sect or to rise in it (flagged as real battles by the game) bring no coma, robbery or one-life death when lost: a real duel takes the DungeonBase row of the duel for Elder (100404) and is lost. Then a coma of 3 months is stopped by a drama: the player wakes up, told by the notice of the coma (coma_woken) instead of 'Time skip interrupted'. Player state restored.",
+      "preconditions": "Save loaded",
+      "steps": [
+        "Lose a duel with the row of the duel for Elder, a coma of 1 month set",
+        "A coma of 3 months, a drama opens meanwhile",
+        "Answer the drama"
+      ],
+      "expected": [
+        "No coma, no month passed, no spirit stones robbed",
+        "The coma stops early, the notice tells that the player wakes up"
+      ]
+    },
+    {
       "id": "TG-113",
       "kind": "auto",
       "feature": "ClanArtsEvent",
@@ -4683,6 +4700,24 @@
       ],
       "expected": [
         "NPCs at the auctions of the game and at the built ones"
+      ]
+    },
+    {
+      "id": "TG-134",
+      "kind": "auto",
+      "feature": "CustomRefineEvent/NpcConcealEvent/RealMarketEvent3",
+      "title": "Crash reports 51, 52, 54, 55",
+      "description": "The crash reports of 6.6.10 / 6.6.11: the refine values and the imp panel without the data of Taoist (a save played without the mod, its patches still loaded); the hidden texts of a closed NPC window; the offers of a listing left open when the market closes, then the window of any NPC taken for a buyer's.",
+      "preconditions": "Save loaded",
+      "steps": [
+        "Read the refine values with no refine data",
+        "Open and close an NPC window, mask with its texts",
+        "Close the market with the offers open, open an NPC window"
+      ],
+      "expected": [
+        "No exception, no refine value",
+        "Destroyed texts left alone",
+        "Every market flag off, the NPC window stays, no offer list"
       ]
     },
     {

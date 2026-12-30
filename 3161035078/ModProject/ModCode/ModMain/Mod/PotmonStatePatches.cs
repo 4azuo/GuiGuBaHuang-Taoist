@@ -58,6 +58,9 @@ namespace MOD_nE7UL2.Mod
         /// <summary>The panel made or filled again for the imp shown; hidden when the stats of an imp are not shown.</summary>
         public static void Refresh(UIPotmonListPotmonState state)
         {
+            // a save played without Taoist after one with it: the patches stay in the process, the data of Taoist is not loaded
+            // (crash report 55): the window of the game as it is
+            if (CustomRefineEvent.Instance == null || SMLocalConfigsEvent.Instance == null) return;
             var list = g.ui.GetUI<UIPotmonList>(UIType.PotmonList);
             var host = list?.transform.Find("bg")?.GetComponent<RectTransform>();
             if (host == null) return;

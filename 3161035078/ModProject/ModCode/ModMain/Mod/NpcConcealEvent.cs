@@ -386,8 +386,8 @@ namespace MOD_nE7UL2.Mod
                 | (p.goBornLuckRoot_En != p.goBornLuckRoot && ShowFates(p.goBornLuckRoot_En, v.Tier(4), v, npc, ref special));
             var added = ShowFates(p.goAddLuckRoot, v.Tier(3), v, npc, ref special)
                 | (p.goAddLuckRoot_En != p.goAddLuckRoot && ShowFates(p.goAddLuckRoot_En, v.Tier(3), v, npc, ref special));
-            SetActive(_bornHidden?.Component?.gameObject, !v.Tier(4) && !born);
-            SetActive(_addHidden?.Component?.gameObject, !v.Tier(3) && !added);
+            SetActive(_bornHidden, !v.Tier(4) && !born);
+            SetActive(_addHidden, !v.Tier(3) && !added);
             // numbers of the stats tables (Text2: the value, Text3: its bonus)
             if (v.Num != NpcConceal.Num.Exact)
                 foreach (var go in new[] { p.goItem1, p.goItem2, p.goItem4, p.goItem5, p.goItem6, p.goItem7, p.goItem7_En, p.goItem8, p.goItem8_En })
@@ -473,6 +473,16 @@ namespace MOD_nE7UL2.Mod
         private static void SetText(Text t, string s)
         {
             if (t != null && s != null && t.text != s) t.text = s;
+        }
+
+        /// <summary>
+        /// A text of ours: the game draws a window opened again before OnOpenUIEnd makes its texts, those of the last window
+        /// are destroyed then ("?." does not see it: get_gameObject threw, crash reports 51 / 52).
+        /// </summary>
+        private static void SetActive(UIItemBase item, bool on)
+        {
+            var comp = item?.Component;
+            if (comp != null) SetActive(comp.gameObject, on);
         }
 
         private static void SetActive(GameObject go, bool on)

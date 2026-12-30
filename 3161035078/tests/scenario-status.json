@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-28T14:23:26",
+  "updatedAt": "2026-12-30T21:12:42",
   "counts": {
-    "OK": 326,
+    "OK": 328,
     "NG": 1,
     "SKIP": 6,
     "NOT RUN": 4,
@@ -428,8 +428,8 @@
       "feature": "Pre-test (new character)",
       "title": "Create a new character (trainer on, CrueltyShura, 3 artifacts, intro skipped)",
       "result": "OK",
-      "lastRun": "2026-12-28T14:23:26",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261228-135553",
+      "lastRun": "2026-12-30T21:12:42",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261230-210507",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -606,8 +606,8 @@
       "feature": "CustomRefineEvent",
       "title": "Refine exp API",
       "result": "OK",
-      "lastRun": "2026-12-10T07:12:31",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261210-010426",
+      "lastRun": "2026-12-30T20:25:54",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261230-200419",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -1384,8 +1384,8 @@
       "feature": "RealMarketEvent3",
       "title": "Player market: VIP, register, my items, price, deals, sell, buy, barter, buy orders",
       "result": "OK",
-      "lastRun": "2026-12-28T12:56:19",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261228-124643",
+      "lastRun": "2026-12-30T21:12:42",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261230-210507",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -1926,8 +1926,8 @@
       "feature": "BattleRewardEventV2",
       "title": "Battle lost without body reconstruction item: a coma, the exp kept",
       "result": "OK",
-      "lastRun": "2026-12-09T20:33:46",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261209-183148",
+      "lastRun": "2026-12-30T19:24:02",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261230-191405",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -2036,8 +2036,8 @@
       "feature": "BattleRewardEventV2",
       "title": "Battle lost with auto save after lost: one month passes and the game saves",
       "result": "OK",
-      "lastRun": "2026-12-09T20:33:46",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261209-183148",
+      "lastRun": "2026-12-30T19:24:02",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261230-191405",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -2647,6 +2647,31 @@
         "TB-27-16": "OK",
         "TB-27-17": "OK",
         "TB-27-18": "OK"
+      }
+    },
+    {
+      "id": "TB-28",
+      "kind": "auto",
+      "feature": "BattleRewardEventV2/TimeSkipEvent",
+      "title": "Sect duel lost: no coma; a coma stopped by an event: the player wakes up",
+      "result": "OK",
+      "lastRun": "2026-12-30T19:24:02",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261230-191405",
+      "tester": "autotest",
+      "note": null,
+      "checks": {
+        "TB-28-01": "OK",
+        "TB-28-02": "OK",
+        "TB-28-03": "OK",
+        "TB-28-04": "OK",
+        "TB-28-05": "OK",
+        "TB-28-06": "OK",
+        "TB-28-07": "OK",
+        "TB-28-08": "OK",
+        "TB-28-09": "OK",
+        "TB-28-10": "OK",
+        "TB-28-11": "OK",
+        "TB-28-12": "OK"
       }
     },
     {
@@ -4293,8 +4318,8 @@
       "feature": "NpcConcealEvent",
       "title": "Hidden NPC info: every tier of the window (forced views)",
       "result": "OK",
-      "lastRun": "2026-12-22T09:26:49",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261222-091337",
+      "lastRun": "2026-12-30T20:25:54",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261230-200419",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4510,8 +4535,8 @@
       "feature": "NpcConcealEvent",
       "title": "Hidden NPC info: the window in use, layout",
       "result": "OK",
-      "lastRun": "2026-12-22T09:26:49",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261222-091337",
+      "lastRun": "2026-12-30T20:25:54",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261230-200419",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -4561,8 +4586,8 @@
       "feature": "NpcConcealEvent",
       "title": "Hidden NPC info: skills seen, worn items, constitutions",
       "result": "OK",
-      "lastRun": "2026-12-22T09:26:49",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261222-091337",
+      "lastRun": "2026-12-30T20:25:54",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261230-200419",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -6641,6 +6666,29 @@
         "TG-133-03": "OK",
         "TG-133-04": "OK",
         "TG-133-05": "OK"
+      }
+    },
+    {
+      "id": "TG-134",
+      "kind": "auto",
+      "feature": "CustomRefineEvent/NpcConcealEvent/RealMarketEvent3",
+      "title": "Crash reports 51, 52, 54, 55",
+      "result": "OK",
+      "lastRun": "2026-12-30T20:25:54",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261230-200419",
+      "tester": "autotest",
+      "note": null,
+      "checks": {
+        "TG-134-01": "OK",
+        "TG-134-02": "OK",
+        "TG-134-03": "OK",
+        "TG-134-04": "OK",
+        "TG-134-05": "OK",
+        "TG-134-06": "OK",
+        "TG-134-07": "OK",
+        "TG-134-08": "OK",
+        "TG-134-09": "OK",
+        "TG-134-10": "OK"
       }
     },
     {

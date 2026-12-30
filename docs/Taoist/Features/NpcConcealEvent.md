@@ -232,3 +232,7 @@ everything changed put back):
 | TX-11 | the Heaven-Veiling Talisman over 2 months (the game's 'Hidden' feature, the world goes on), a 1-month talisman ends by itself |
 
 TG-43 reads the Qi lines in the Paths block; TI-03 (tool) dumps the window's hierarchy; TI-18 (tool) measures its frames a second.
+
+## Fixes
+
+- 6.6.13: the "hidden" texts of a closed window are left alone when the game draws the next one before `OnOpenUIEnd` (NullReferenceException in `ApplyStats`, crash reports 51 / 52, TG-134).

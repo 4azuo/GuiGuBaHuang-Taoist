@@ -492,7 +492,7 @@ namespace MOD_nE7UL2.Mod
         /// <summary>
         /// The coma after a defeat: waits for the end of a time skip / seclusion it interrupted and for the open dramas,
         /// then may be robbed (COMA_ROB_CHANCE %: COMA_ROB_MIN..MAX % of the spirit stones), a drama tells it, and the
-        /// months pass (TimeSkipEvent). The cultivation exp is kept.
+        /// months pass (TimeSkipEvent; an event meanwhile wakes the player up). The cultivation exp is kept.
         /// </summary>
         public void StartComa() => StartComa(false);
 
@@ -530,7 +530,7 @@ namespace MOD_nE7UL2.Mod
             TaoistLogEvent.Log(robbed > 0 ? "log_coma_robbed" : "log_coma", months, robbed);
             var text = string.Format(GameTool.LS("coma_text"), months) + (robbed > 0 ? "\n" + string.Format(GameTool.LS("coma_robbed"), robbed) : string.Empty);
             // queued by ModLib when another drama / the game's action course popup is up: opens after it
-            DramaHelper.OpenDrama2(text, new List<string> { GameTool.LS("coma_o1") }, x => TimeSkipEvent.Instance.SkipTime(months), "hundengshangren");
+            DramaHelper.OpenDrama2(text, new List<string> { GameTool.LS("coma_o1") }, x => TimeSkipEvent.Instance.SkipTime(months, coma: true), "hundengshangren");
         }
 
         /// <summary>
@@ -725,7 +725,8 @@ namespace MOD_nE7UL2.Mod
             else
             {
                 DebugHelper.WriteLine($"BattleRewardEvent: lose");
-                if (DungeonHelper.IsRealBattle() && !DungeonHelper.IsThreeLegsCrowBattle())
+                // a duel to join a sect or to rise in it is a contest, not a killing: no coma, no robbery, no one-life death
+                if (DungeonHelper.IsRealBattle() && !DungeonHelper.IsThreeLegsCrowBattle() && !DungeonHelper.IsSectPromotion())
                 {
                     if (ModBattleEvent.PlayerUnit.isDie)
                     {
