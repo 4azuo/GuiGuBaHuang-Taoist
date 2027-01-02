@@ -51,6 +51,13 @@ namespace MOD_nE7UL2.Mod
             try { g.ui.CloseUI(e.ui); DebugHelper.WriteLine("[AUTOTEST] GodEye opened by the game: closed"); } catch { }
         }
 
+        /// <summary>A frame of a performance measure (PerfFrames, TP-04).</summary>
+        public override void OnMonoUpdate()
+        {
+            base.OnMonoUpdate();
+            AutoTest.PerfFrames.Tick();
+        }
+
         /// <summary>The tests never fight a hired NPC (HirePeopleEvent).</summary>
         public override bool CanFightInTests(WorldUnitBase npc) => !HirePeopleEvent.IsHired(npc);
 

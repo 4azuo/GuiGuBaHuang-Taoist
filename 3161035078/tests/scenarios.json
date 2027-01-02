@@ -271,6 +271,42 @@
       ]
     },
     {
+      "id": "TP-03",
+      "kind": "tool",
+      "feature": "Performance",
+      "title": "Performance: the end of a month over 100 years",
+      "description": "Tool, not a test (runs only with -Scenario TP-03): at the years 0, 10, 30, 60 and 100 of a world, 3 months of the normal play from November on (one starts a year): the time of each, the part of the mods and their handlers (ProfileHelper), the RAM, the NPCs, the market and the files of the Taoist save. The years between are skipped (TimeSkipEvent: what grows every month grows less than in a real play). Results in perf-longplay.json of the run. Changes the save (restored by run-autotest.ps1).",
+      "preconditions": "An existing save",
+      "steps": [
+        "Skip to November",
+        "At each year: the world, 3 months",
+        "Restore"
+      ],
+      "expected": [
+        "Start month reached",
+        "3 months measured at each of the 5 years",
+        "The player shown again"
+      ]
+    },
+    {
+      "id": "TP-04",
+      "kind": "tool",
+      "feature": "Performance",
+      "title": "Performance: a crowded battle at every realm",
+      "description": "Tool, not a test (runs only with -Scenario TP-04): in one battle, realm by realm (1 to 10, then 1 again as a control), 20 monsters of the realm (16 commons, 3 elites, a boss) and 4 NPCs of the realm fight around the player; 12 s of frames without a frame limit: their length (average, p95, p99, longest), the time of the mods in them and of each handler, the hits. Results in perf-battle.json of the run.",
+      "preconditions": "An existing save",
+      "steps": [
+        "Start a duel",
+        "Each realm: the units, 4 s, 12 s measured",
+        "Win, back to the map"
+      ],
+      "expected": [
+        "In the battle",
+        "11 battles measured",
+        "Back on the map"
+      ]
+    },
+    {
       "id": "TG-01",
       "kind": "auto",
       "feature": "ModMain",

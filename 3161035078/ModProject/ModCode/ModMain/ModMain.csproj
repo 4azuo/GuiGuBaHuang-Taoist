@@ -423,6 +423,9 @@
     <Compile Include="AutoTest\NpcConcealTestHelper.cs" />
     <Compile Include="AutoTest\PerfProbe.cs" />
     <Compile Include="AutoTest\Scenarios\Title\TP02_Performance.cs" />
+    <Compile Include="AutoTest\Scenarios\Tool\TP03_LongPlay.cs" />
+    <Compile Include="AutoTest\Scenarios\Tool\TP04_BattleByRealm.cs" />
+    <Compile Include="AutoTest\PerfFrames.cs" />
     <Compile Include="AutoTest\Scenarios\Tool\TR_PromoShots.cs" />
     <Compile Include="AutoTest\Scenarios\Tool\TR04_Promo60.cs" />
     <Compile Include="AutoTest\Scenarios\Tool\TR05_Promo666.cs" />
