@@ -426,6 +426,7 @@
     <Compile Include="AutoTest\Scenarios\Tool\TP03_LongPlay.cs" />
     <Compile Include="AutoTest\Scenarios\Tool\TP04_BattleByRealm.cs" />
     <Compile Include="AutoTest\PerfFrames.cs" />
+    <Compile Include="AutoTest\Scenarios\Title\TT11_ReloadTexts.cs" />
     <Compile Include="AutoTest\Scenarios\Tool\TR_PromoShots.cs" />
     <Compile Include="AutoTest\Scenarios\Tool\TR04_Promo60.cs" />
     <Compile Include="AutoTest\Scenarios\Tool\TR05_Promo666.cs" />

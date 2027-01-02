@@ -45,7 +45,7 @@ counts by its craft value, +15 a rank); each try picks an item the game gives in
 the area, by weight, need = basHerb; ores of the `WorldBlockMine` row of the area, same weight, need = `MINE_NEED` by
 level: 0, 0, 12, 45, 120, 240, 390 for levels 0-6) and succeeds with `GatherChance` = 80 x craft value / need - 15 a
 level of the item above the area's level (the lowest level of its items with a need), 5..95 % (no need: 95 %); the items
-gathered and their craft exp. The drama shows the expected count (`SpotExpected`). Every spot has a marker on the world map (`UpdateSpotMarkers`: a sprite `ModImg/map_herb.png` / `map_mine.png`: the game's map pictures `ziyuanyaocaoyuan` / `ziyuankuangmai`, under `SceneType.map.world.mapRoot` at `PointToWorld` of its cell, 1.6 cells wide, the sorting layer of the player model; made again when the map scene is new). The spirit sense's scan tells the
+gathered and their craft exp. The drama shows the expected count (`SpotExpected`). Every spot has a marker on the world map (`UpdateSpotMarkers`, on `MapLayerHelper.Layer()`: hidden in a battle and its end: a sprite `ModImg/map_herb.png` / `map_mine.png`: the game's map pictures `ziyuanyaocaoyuan` / `ziyuankuangmai`, under `SceneType.map.world.mapRoot` at `PointToWorld` of its cell, 1.6 cells wide, the sorting layer of the player model; made again when the map scene is new). The spirit sense's scan tells the
 nearest one, its distance and direction (`SpiritSenseEvent.Scan`).
 
 ## Formulas

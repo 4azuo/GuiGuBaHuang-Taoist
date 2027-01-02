@@ -30,6 +30,9 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                 .Count(b => b.gameObject.activeInHierarchy && !string.IsNullOrEmpty(ModLib.Helper.UIClickHelper.GetLabel(b)));
         }
 
+        /// <summary>A marker of a spot can be seen (its picture active in the scene).</summary>
+        private static bool SpotsShown() => ArtisanEvent.Instance.Spots.Any(x => ArtisanEvent.SpotMarker(x)?.activeInHierarchy ?? false);
+
         /// <summary>Builds the scenario and its steps.</summary>
         public Scenario Create()
         {
@@ -152,6 +155,36 @@ namespace MOD_nE7UL2.AutoTest.Scenarios.Unit
                     var near = ArtisanEvent.NearestSpot(Player.GetUnitPos(), ArtisanEvent.SpotKind.Herb);
                     c.Assert(near != null && ArtisanEvent.SpotMarker(near) != null, "the herb valley next to the player has its marker (screenshot)");
                 })
+                // the pictures of the map must not show in a battle, nor at its end
+                .Step("a battle", c =>
+                {
+                    DramaHelper.DismissDramas();
+                    c.Assert(SpotsShown(), $"the markers are shown on the map (battle scene {SceneType.battle != null})");
+                    BattleHelper.StartRealDuel(g.world.unit.GetUnits().ToArray().First(x => x != null && !x.isDie && !x.IsPlayer()));
+                })
+                .Wait("battle started", c => { BattleHelper.KeepAlive(); return BattleHelper.ClickFight(); }, 120000, 1000)
+                .Step("no marker in the battle", c =>
+                {
+                    ArtisanEvent.UpdateSpotMarkers();
+                    c.Info($"battle: map root active {SceneType.map?.world?.mapRoot?.gameObject.activeInHierarchy}, MapMain {g.ui.HasUI(UIType.MapMain)}");
+                    c.Assert(!SpotsShown(), "the markers are hidden in a battle");
+                    // the end of a battle: the battle scene still there, isBattle false already
+                    g.world.battle.isBattle = false;
+                    try
+                    {
+                        ArtisanEvent.UpdateSpotMarkers();
+                        MapLayerHelper.Refresh();
+                        c.Assert(!SpotsShown(), $"the markers are hidden at the end of a battle (battle scene {SceneType.battle != null}, MapMain {g.ui.HasUI(UIType.MapMain)})");
+                    }
+                    finally { g.world.battle.isBattle = true; }
+                }, 1500)
+                .Step("battle end", c => BattleHelper.EndBattle(true))
+                .Wait("back on the map", c => BattleHelper.LeaveBattle(), 120000, 1000)
+                .Step("the markers again", c =>
+                {
+                    ArtisanEvent.UpdateSpotMarkers();
+                    c.Assert(SpotsShown(), $"the markers are shown again on the map (battle scene {SceneType.battle != null})");
+                }, 2000)
                 .Step("restore", c =>
                 {
                     DramaHelper.DismissDramas();

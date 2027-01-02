@@ -218,8 +218,7 @@ namespace MOD_nE7UL2.Mod
             MapWorldMgr world = null;
             try { world = SceneType.map?.world; } catch { }
             if (world == null || Instance == null) return;
-            Transform root = null;
-            try { root = world.mapRoot; } catch { }
+            var root = MapLayerHelper.Layer();   // null: the map is not shown (a battle, its end)
             if (root == null) return;
             var list = Instance.Sieges.Select(s => (s, b: BuildOf(s.DefId))).Where(x => x.b != null && SiegeSprite(x.s.Kind) != null).ToList();
             var keys = list.Select(x => $"{x.s.DefId}:{x.s.Kind}").ToList();

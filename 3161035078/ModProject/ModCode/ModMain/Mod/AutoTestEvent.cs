@@ -51,11 +51,12 @@ namespace MOD_nE7UL2.Mod
             try { g.ui.CloseUI(e.ui); DebugHelper.WriteLine("[AUTOTEST] GodEye opened by the game: closed"); } catch { }
         }
 
-        /// <summary>A frame of a performance measure (PerfFrames, TP-04).</summary>
+        /// <summary>A frame of a performance measure (PerfFrames, TP-04); the confirmation of the reload of TT-11.</summary>
         public override void OnMonoUpdate()
         {
             base.OnMonoUpdate();
             AutoTest.PerfFrames.Tick();
+            AutoTest.Scenarios.Title.TT11_ReloadTexts.Tick();
         }
 
         /// <summary>The tests never fight a hired NPC (HirePeopleEvent).</summary>

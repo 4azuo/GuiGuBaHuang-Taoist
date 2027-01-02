@@ -313,6 +313,8 @@ namespace MOD_nE7UL2.Mod
             MapWorldMgr world = null;
             try { world = SceneType.map?.world; } catch { }
             if (world == null) return;
+            var layer = MapLayerHelper.Layer();   // null: the map is not shown (a battle, its end)
+            if (layer == null) return;
             Transform root = null;
             try { root = world.mapRoot; } catch { }
             if (root == null) return;
@@ -332,7 +334,7 @@ namespace MOD_nE7UL2.Mod
                     foreach (var (town, level) in list)
                     {
                         var go = new GameObject($"TaoistTownLevel_{town.buildData.id}_{level}");
-                        go.transform.SetParent(root, true);
+                        go.transform.SetParent(layer, true);
                         var sr = go.AddComponent<SpriteRenderer>();
                         sr.sprite = LevelSprite(level);
                         LevelMarkers.Objects.Add(go);

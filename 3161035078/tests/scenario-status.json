@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-30T21:12:42",
+  "updatedAt": "2027-01-02T23:22:52",
   "counts": {
-    "OK": 328,
-    "NG": 1,
+    "OK": 330,
+    "NG": 2,
     "SKIP": 6,
     "NOT RUN": 4,
     "-": 5
@@ -423,13 +423,28 @@
       }
     },
     {
+      "id": "TT-11",
+      "kind": "auto",
+      "feature": "ModMaster",
+      "title": "Texts of the mods after a reload of the save",
+      "result": "OK",
+      "lastRun": "2027-01-02T23:22:06",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20270102-231141-s2",
+      "tester": "autotest",
+      "note": null,
+      "checks": {
+        "TT-11-01": "OK",
+        "TT-11-02": "OK"
+      }
+    },
+    {
       "id": "TP-01",
       "kind": "auto",
       "feature": "Pre-test (new character)",
       "title": "Create a new character (trainer on, CrueltyShura, 3 artifacts, intro skipped)",
       "result": "OK",
-      "lastRun": "2026-12-30T21:12:42",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261230-210507",
+      "lastRun": "2027-01-02T23:22:52",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20270102-231133-s3",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -470,6 +485,48 @@
       "tester": "autotest",
       "note": null,
       "checks": {}
+    },
+    {
+      "id": "TP-03",
+      "kind": "tool",
+      "feature": "Performance",
+      "title": "Performance: the end of a month over 100 years",
+      "result": "NG",
+      "lastRun": "2027-01-02T10:50:04",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20270102-091002-s2",
+      "tester": "autotest",
+      "note": null,
+      "checks": {
+        "TP-03-01": "NG"
+      }
+    },
+    {
+      "id": "TP-04",
+      "kind": "tool",
+      "feature": "Performance",
+      "title": "Performance: a crowded battle at every realm",
+      "result": "OK",
+      "lastRun": "2027-01-02T08:43:47",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20270102-083345-s2",
+      "tester": "autotest",
+      "note": null,
+      "checks": {
+        "TP-04-01": "OK",
+        "TP-04-02": "OK",
+        "TP-04-03": "OK",
+        "TP-04-04": "OK",
+        "TP-04-05": "OK",
+        "TP-04-06": "OK",
+        "TP-04-07": "OK",
+        "TP-04-08": "OK",
+        "TP-04-09": "OK",
+        "TP-04-10": "OK",
+        "TP-04-11": "OK",
+        "TP-04-12": "OK",
+        "TP-04-13": "OK",
+        "TP-04-14": "OK",
+        "TP-04-15": "OK"
+      }
     },
     {
       "id": "TG-01",
@@ -3909,8 +3966,8 @@
       "feature": "ArtisanEvent",
       "title": "Mine veins and herb valleys of every area",
       "result": "OK",
-      "lastRun": "2026-12-14T18:15:20",
-      "evidence": "logs/test-viewer/index.html#tab=auto&run=20261214-181244",
+      "lastRun": "2027-01-02T23:22:52",
+      "evidence": "logs/test-viewer/index.html#tab=auto&run=20270102-231133-s3",
       "tester": "autotest",
       "note": null,
       "checks": {
@@ -3944,7 +4001,12 @@
         "TG-86-28": "OK",
         "TG-86-29": "OK",
         "TG-86-30": "OK",
-        "TG-86-31": "OK"
+        "TG-86-31": "OK",
+        "TG-86-32": "OK",
+        "TG-86-33": "OK",
+        "TG-86-34": "OK",
+        "TG-86-35": "OK",
+        "TG-86-36": "OK"
       }
     },
     {

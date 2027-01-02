@@ -221,6 +221,21 @@
       ]
     },
     {
+      "id": "TT-11",
+      "kind": "auto",
+      "exclusive": true,
+      "feature": "ModMaster",
+      "title": "Texts of the mods after a reload of the save",
+      "description": "The game unloads and loads the mods again when a save is reloaded from its menu: the texts of the mods are still there.",
+      "preconditions": "An existing save",
+      "steps": [
+        "Reload the save from the game menu"
+      ],
+      "expected": [
+        "The texts of the mods are shown as before"
+      ]
+    },
+    {
       "id": "TP-01",
       "kind": "auto",
       "feature": "Pre-test (new character)",
@@ -3212,6 +3227,7 @@
         "Stand on a mine vein",
         "The drama of the stay",
         "The reward of a year in the vein and in a herb valley",
+        "The markers on the map, hidden in a battle and at its end, shown again on the map",
         "Restore"
       ],
       "expected": [

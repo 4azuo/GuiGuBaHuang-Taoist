@@ -26,7 +26,7 @@ Automatic scenario code: `3161035078/ModProject/ModCode/ModMain/AutoTest/Scenari
 
 **Test data**: use a dedicated copy of a save (mid game, in or near a town, a few NPCs around, some items in storage). The scenarios call mod functions on it (most changes are reverted, NPC exp is not).
 
-## Automatic scenarios (220)
+## Automatic scenarios (221)
 
 Field `replaces`: former manual ids now covered by the scenario.
 
@@ -42,6 +42,7 @@ Field `replaces`: former manual ids now covered by the scenario.
 | TT-08 | ModTitleEvent (ModLib) | ModLib title buttons in the frame of the DLC buttons | Title screen | 1. 'Powered by ModLib' and the language panel show the picture of the DLC frame<br>2. No DLC icon and no 'Claimed' mark on them<br>3. The ModLib text stays (also after 2 s) | `Title/TT08_ModLibTitleFrame.cs` |
 | TT-09 | WallpaperHelper (ModLib) / ModConf taoist_*_wallpaper.json | Mod wallpapers: wallpaper files, Change Theme window, title screen, startup wallpaper | Title screen | 1. Both Taoist wallpapers found in their order with their settings; every setting and default read; missing image, wrong type and broken JSON skipped<br>2. No draw when the player uses a Taoist wallpaper; about half of the draws without a Taoist wallpaper, both wallpapers drawn; rates over 1 always draw; startupWhenChosen kept in; drawn once a session; not saved; game's title hidden (setting of the wallpaper file)<br>3. One item per mod wallpaper in the window, the wallpaper shown is selected; the 'hide the game's title' toggle above the list is on<br>4. Choosing a mod wallpaper: saved and shown on the title screen<br>5. Choosing the game's wallpaper: saved as the game's, removed from the title screen<br>6. Player's choice restored | `Title/TT09_Wallpapers.cs` |
 | TT-10 | CustomDestinyEvent | New game: pick any destinies | Title screen | 1. Notice about the score<br>2. List sorted and filtered, picked ones in their own column<br>3. 5 destinies kept, their cost | `Title/TT10_CustomDestiny.cs` |
+| TT-11 | ModMaster | Texts of the mods after a reload of the save | An existing save | 1. The texts of the mods are shown as before | `Title/TT11_ReloadTexts.cs` |
 | TP-01 | Pre-test (new character) | Create a new character (trainer on, CrueltyShura, 3 artifacts, intro skipped) | Title screen, a free save slot | 1. New save loaded on the map<br>2. Grade 1, CrueltyShura<br>3. Trainer on in the save configs, TrainerEvent loaded<br>4. Bagua Jade, God Eye and Devil Demon pot active; no intro screen and no first battle | `Title/TP01_NewCharacter.cs` |
 | TG-01 | ModMain | Taoist settings and events are loaded in the save | Test save loaded (map screen) | 1. mod_configs.json deserialized<br>2. Core events loaded<br>3. Optional events (Trainer, QiCul, UpgradeNaturally, RepairShinki) loaded only when enabled in S&M configs | `Core/TG01_ModMain.cs` |
 | TG-02 | SMLocalConfigsEvent | Per-save S&M configs exist and Calculate applies rates | Save loaded | 1. 150 / 100 / 50 | `Core/TG02_SMLocalConfigsEvent.cs` |
@@ -260,13 +261,15 @@ Field `replaces`: former manual ids now covered by the scenario.
 | TB-01 | ModBattleEvent/MonstStrongerEvent/BattleManashieldEvent | Battle start: statistics reset, monsters buffed, humans shielded | Run with -WatchBattles, then enter any battle | 1. Battle damage statistics reset<br>2. Monster stats valid<br>3. Screenshots at start and after 10 s (shield bar, damage multiplier) | `Battle/TB01_ModBattleEvent.cs` |
 | TB-02 | BattleRewardEventV2/SliceLifeQuestEvent/ChallengeQuestEvent | Battle end: rewards logged, slice-life counter reset | Run with -WatchBattles | 1. Damage dealt/received recorded<br>2. Slice-life counter = 0<br>3. Screenshot of the result | `Battle/TB02_BattleRewardEventV2.cs` |
 
-## Tool scenarios (122)
+## Tool scenarios (124)
 
 Not in a full run (only by id, `-Scenario`, or by their own script): probes, performance, promotion pictures, balance, effect galleries.
 
 | Id | Feature | Title | Preconditions | Expected | Code |
 |---|---|---|---|---|---|
 | TP-02 | Performance | Performance: RAM, CPU, disk, GPU by phase | A new character (perf.json written by run-perf.ps1) | 1. Snapshots<br>2. Idle phase<br>3. Month phases<br>4. Save phase, results file | `Title/TP02_Performance.cs` |
+| TP-03 | Performance | Performance: the end of a month over 100 years | An existing save | 1. Start month reached<br>2. 3 months measured at each of the 5 years<br>3. The player shown again | `Tool/TP03_LongPlay.cs` |
+| TP-04 | Performance | Performance: a crowded battle at every realm | An existing save | 1. In the battle<br>2. 11 battles measured<br>3. Back on the map | `Tool/TP04_BattleByRealm.cs` |
 | TR-03 | Promo | Promotion pictures: houses and the city | An existing save | 1. SteamImg/promo-5.5.45/promo_TR-03_&lt;name&gt;.jpg for every picture | `Tool/TR_PromoShots.cs` |
 | TR-04 | Promo | Promotion pictures: Taoist 6.0 | An existing save | 1. SteamImg/promo-6.0.00/promo_TR-04_&lt;name&gt;.jpg for every picture | `Tool/TR04_Promo60.cs` |
 | TR-05 | Promo | Promotion pictures: Taoist 6.6.6 | An existing save | 1. SteamImg/promo-6.6.6/promo_TR-05_&lt;name&gt;.jpg for every picture | `Tool/TR05_Promo666.cs` |

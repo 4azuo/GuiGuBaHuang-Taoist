@@ -194,8 +194,7 @@ namespace MOD_nE7UL2.Mod
             MapWorldMgr world = null;
             try { world = SceneType.map?.world; } catch { }
             if (world == null) return;
-            Transform root = null;
-            try { root = world.mapRoot; } catch { }
+            var root = MapLayerHelper.Layer();   // null: the map is not shown (a battle, its end)
             if (root == null) return;
             var same = !SpotMarkersDirty && Markers.Root != null && Markers.Objects.Count == Instance.Spots.Count && Markers.Objects.All(Alive)
                 && Markers.Root.GetInstanceID() == root.GetInstanceID();

@@ -167,8 +167,7 @@ namespace MOD_nE7UL2.Mod
             MapWorldMgr world = null;
             try { world = SceneType.map?.world; } catch { }
             if (world == null) return;
-            Transform root = null;
-            try { root = world.mapRoot; } catch { }
+            var root = MapLayerHelper.Layer();   // null: the map is not shown (a battle, its end)
             if (root == null) return;
             if (!OverlayDirty && UAlive(Overlay.Object) && Overlay.Root != null && Overlay.Root.GetInstanceID() == root.GetInstanceID() && Overlay.Month == Month) return;
             if (UAlive(Overlay.Object)) { try { UnityEngine.Object.Destroy(Overlay.Object); } catch { } }
