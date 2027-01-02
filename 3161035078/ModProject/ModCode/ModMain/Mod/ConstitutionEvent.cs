@@ -289,11 +289,16 @@ namespace MOD_nE7UL2.Mod
         public override void OnBattleEndHandler(BattleEndHandler e)
         {
             base.OnBattleEndHandler(e);
-            foreach (var x in battleHits)
-                if (battleUnits.TryGetValue(x.Key, out var w) && w != null)
-                    foreach (var h in x.Value) Add(w, h.Key, h.Value);
+            // emptied first: a unit that fails keeps nothing for the next battles (its hits would count again), nor stops the others
+            var done = battleHits.Where(x => battleUnits.ContainsKey(x.Key)).Select(x => (unit: battleUnits[x.Key], hits: x.Value)).ToList();
             battleHits.Clear();
             battleUnits.Clear();
+            foreach (var x in done)
+            {
+                if (x.unit == null) continue;
+                try { foreach (var h in x.hits) Add(x.unit, h.Key, h.Value); }
+                catch (Exception ex) { DebugHelper.WriteLine(ex); }
+            }
             if (RealTrialEvent.IsInTrial && ModBattleEvent.PlayerUnit != null && !ModBattleEvent.PlayerUnit.isDie)
                 TrialSurvived();
         }

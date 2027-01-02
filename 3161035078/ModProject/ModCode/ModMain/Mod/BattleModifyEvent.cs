@@ -583,35 +583,43 @@ namespace MOD_nE7UL2.Mod
 
             foreach (var unit in ModBattleEvent.BattleUnits)
             {
-                //monster recovery
-                var monstData = unit?.data?.TryCast<UnitDataMonst>();
-                if (monstData != null && monstData.grade.value >= 3)
-                {
-                    if (monstData.hp < monstData.maxHP.value)
-                        monstData.hp += (Math.Sqrt(Math.Sqrt(monstData.maxHP.value / 3)) + Math.Sqrt(monstData.basisWood.value / 100)).Parse<int>();
-                }
+                // a unit leaving the battle (destroyed by the game) does not stop the recovery of the others
+                try { Recover(unit); }
+                catch (Exception ex) { DebugHelper.WriteIgnoredError("BattleModifyEvent.Recover", ex); }
+            }
+        }
 
-                //human recovery: the fractions are kept until they make a whole point (0.44 HP a tick = 2.2 HP a second)
-                var humanData = unit?.data?.TryCast<UnitDataHuman>();
-                if (humanData?.worldUnitData?.unit != null)
-                {
-                    var wunit = humanData.worldUnitData.unit;
-                    var id = wunit.GetUnitId();
-                    if (!_regenLeft.TryGetValue(id, out var left))
-                        _regenLeft[id] = left = new double[4];
-                    if (humanData.hp < humanData.maxHP.value)
-                        humanData.hp = ValueHelper.SafeAddInt(humanData.hp, Regen(ref left[0], GetHpRecoveryBase(wunit) + GetHpRecoveryPlus(wunit)));
-                    else left[0] = 0;
-                    if (humanData.mp < humanData.maxMP.value)
-                        humanData.mp = ValueHelper.SafeAddInt(humanData.mp, Regen(ref left[1], GetMpRecoveryBase(wunit) + GetMpRecoveryPlus(wunit)));
-                    else left[1] = 0;
-                    if (humanData.sp < humanData.maxSP.value)
-                        humanData.sp = ValueHelper.SafeAddInt(humanData.sp, Regen(ref left[2], GetSpRecoveryBase(wunit) + GetSpRecoveryPlus(wunit)));
-                    else left[2] = 0;
-                    if (humanData.dp < humanData.maxDP.value)
-                        humanData.dp = ValueHelper.SafeAddInt(humanData.dp, Regen(ref left[3], GetDpRecoveryBase(wunit) + GetDpRecoveryPlus(wunit)));
-                    else left[3] = 0;
-                }
+        private static void Recover(UnitCtrlBase unit)
+        {
+            //monster recovery
+            var monstData = unit?.data?.TryCast<UnitDataMonst>();
+            if (monstData != null)
+            {
+                if (monstData.grade.value >= 3 && monstData.hp < monstData.maxHP.value)
+                    monstData.hp += (Math.Sqrt(Math.Sqrt(monstData.maxHP.value / 3)) + Math.Sqrt(monstData.basisWood.value / 100)).Parse<int>();
+                return;
+            }
+
+            //human recovery: the fractions are kept until they make a whole point (0.44 HP a tick = 2.2 HP a second)
+            var humanData = unit?.data?.TryCast<UnitDataHuman>();
+            if (humanData?.worldUnitData?.unit != null)
+            {
+                var wunit = humanData.worldUnitData.unit;
+                var id = wunit.GetUnitId();
+                if (!_regenLeft.TryGetValue(id, out var left))
+                    _regenLeft[id] = left = new double[4];
+                if (humanData.hp < humanData.maxHP.value)
+                    humanData.hp = ValueHelper.SafeAddInt(humanData.hp, Regen(ref left[0], GetHpRecoveryBase(wunit) + GetHpRecoveryPlus(wunit)));
+                else left[0] = 0;
+                if (humanData.mp < humanData.maxMP.value)
+                    humanData.mp = ValueHelper.SafeAddInt(humanData.mp, Regen(ref left[1], GetMpRecoveryBase(wunit) + GetMpRecoveryPlus(wunit)));
+                else left[1] = 0;
+                if (humanData.sp < humanData.maxSP.value)
+                    humanData.sp = ValueHelper.SafeAddInt(humanData.sp, Regen(ref left[2], GetSpRecoveryBase(wunit) + GetSpRecoveryPlus(wunit)));
+                else left[2] = 0;
+                if (humanData.dp < humanData.maxDP.value)
+                    humanData.dp = ValueHelper.SafeAddInt(humanData.dp, Regen(ref left[3], GetDpRecoveryBase(wunit) + GetDpRecoveryPlus(wunit)));
+                else left[3] = 0;
             }
         }
 

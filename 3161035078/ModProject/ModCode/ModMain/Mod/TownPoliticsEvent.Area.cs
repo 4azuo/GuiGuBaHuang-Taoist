@@ -682,6 +682,32 @@ namespace MOD_nE7UL2.Mod
         }
     }
 
+    /// <summary>The rules of the portals for the patches below: an error is logged and the portal works as in the game (an
+    /// exception in a call of the game would leave its window open with nothing to click).</summary>
+    internal static class PortalRules
+    {
+        public static string Refused(Vector2Int p)
+        {
+            try { return TownPoliticsEvent.PortalRefused(p); }
+            catch (Exception ex) { DebugHelper.WriteLine(ex); return null; }
+        }
+
+        public static bool Free(Vector2Int from, Vector2Int to)
+        {
+            try { return TownPoliticsEvent.FreePortal(from, to); }
+            catch (Exception ex) { DebugHelper.WriteLine(ex); return false; }
+        }
+
+        public static bool Enabled
+        {
+            get
+            {
+                try { return TownPoliticsEvent.Enabled; }
+                catch (Exception ex) { DebugHelper.WriteLine(ex); return false; }
+            }
+        }
+    }
+
     /// <summary>Seal the borders / Portal network on the portals of the game (MapBuildTownTransfer.OpenTransfer, its costs).</summary>
     [HarmonyPatch(typeof(MapBuildTownTransfer), nameof(MapBuildTownTransfer.OpenTransfer),
         new[] { typeof(ReturnAction<DataStruct<int, int>, Vector2Int, Vector2Int>), typeof(ReturnAction<bool, Vector2Int>), typeof(ReturnAction<Vector2Int, Vector2Int>), typeof(ReturnAction<string, Vector2Int>), typeof(Il2CppSystem.Action) })]
@@ -689,11 +715,11 @@ namespace MOD_nE7UL2.Mod
     {
         public static void Prefix(ref ReturnAction<bool, Vector2Int> checkCall, ref ReturnAction<string, Vector2Int> cantTransferTips)
         {
-            if (!TownPoliticsEvent.Enabled) return;
+            if (!PortalRules.Enabled) return;
             var check = checkCall;
             var tips = cantTransferTips;
-            checkCall = (Func<Vector2Int, bool>)(p => TownPoliticsEvent.PortalRefused(p) == null && (check == null || check.Invoke(p)));
-            cantTransferTips = (Func<Vector2Int, string>)(p => TownPoliticsEvent.PortalRefused(p) ?? tips?.Invoke(p));
+            checkCall = (Func<Vector2Int, bool>)(p => PortalRules.Refused(p) == null && (check == null || check.Invoke(p)));
+            cantTransferTips = (Func<Vector2Int, string>)(p => PortalRules.Refused(p) ?? tips?.Invoke(p));
         }
     }
 
@@ -703,9 +729,9 @@ namespace MOD_nE7UL2.Mod
     {
         public static void Prefix(ref ReturnAction<bool, Vector2Int> checkCall)
         {
-            if (!TownPoliticsEvent.Enabled) return;
+            if (!PortalRules.Enabled) return;
             var check = checkCall;
-            checkCall = (Func<Vector2Int, bool>)(p => TownPoliticsEvent.PortalRefused(p) == null && (check == null || check.Invoke(p)));
+            checkCall = (Func<Vector2Int, bool>)(p => PortalRules.Refused(p) == null && (check == null || check.Invoke(p)));
         }
     }
 
@@ -714,7 +740,7 @@ namespace MOD_nE7UL2.Mod
     {
         public static void Postfix(Vector2Int startPoint, Vector2Int targetPos, ref int __result)
         {
-            if (TownPoliticsEvent.FreePortal(startPoint, targetPos)) __result = 0;
+            if (PortalRules.Free(startPoint, targetPos)) __result = 0;
         }
     }
 
@@ -723,7 +749,7 @@ namespace MOD_nE7UL2.Mod
     {
         public static void Postfix(Vector2Int startPoint, Vector2Int targetPos, ref int __result)
         {
-            if (TownPoliticsEvent.FreePortal(startPoint, targetPos)) __result = 0;
+            if (PortalRules.Free(startPoint, targetPos)) __result = 0;
         }
     }
 }

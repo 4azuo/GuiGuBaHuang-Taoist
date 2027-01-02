@@ -1,9 +1,9 @@
 {
-    "modVersion":  "6.6.13",
+    "modVersion":  "6.6.14",
     "melonLoaderVersion":  "0.7.3",
     "modFolder":  "Mod_nE7UL2",
-    "modLibVersion":  "2.4.22",
+    "modLibVersion":  "2.4.23",
     "files":  {
-                  "Mod_nE7UL2/ModCode/dll/MOD_nE7UL2.dll":  "4c16c871632189efaa265001da9d70aebcc9798819cbedb9609b8709a7f57c48"
+                  "Mod_nE7UL2/ModCode/dll/MOD_nE7UL2.dll":  "edae7e8b7d00fccc948d58f71443a3dd10d7157e56711be065c8fe8006f290bd"
               }
 }

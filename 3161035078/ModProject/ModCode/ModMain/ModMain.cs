@@ -91,7 +91,12 @@ namespace MOD_nE7UL2
             if (Harmony == null)
             {
                 Harmony = new HarmonyLib.Harmony("Taoist." + modId);
-                Harmony.PatchAll(typeof(ModMain).Assembly);
+                //class by class: one the game refuses (changed by an update...) is logged, the other patches are still applied
+                foreach (var type in HarmonyLib.AccessTools.GetTypesFromAssembly(typeof(ModMain).Assembly))
+                {
+                    try { Harmony.CreateClassProcessor(type).Patch(); }
+                    catch (System.Exception ex) { DebugHelper.WriteLine(new System.Exception($"Patch {type.FullName} not applied", ex)); }
+                }
                 DebugHelper.WriteLine($"Taoist-Patches: {string.Join(", ", Harmony.GetPatchedMethods())}");
             }
             //exp, skill mastery exp, skill MP cost / cooldown / requirements: the values of the game kept, worked out again for
